@@ -110,3 +110,4 @@ label { display: block; margin: .8rem 0 .3rem; }
 .mot.sans-image { grid-template-columns: 1fr auto; }
 .bandeau { background: #fff7e6; border: 1px solid #e8c87a; border-radius: var(--rayon); padding: .8rem 1rem; margin: .8rem 0; }
 @media (prefers-reduced-motion: no-preference) { button { transition: background .15s; } }
+button.juste:disabled, button.faux:disabled { opacity: 1; }
