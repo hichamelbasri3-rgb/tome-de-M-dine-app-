@@ -26,6 +26,7 @@
 - Voix de synthèse (celle de l'appareil).
 - Langue de l'interface choisie dans l'application.
 - Motivation sobre.
+- Unité pilote : grammaire T1, leçon 1 « Ceci » (هذا), fiche `T1-GRAM-L1` dans `inventaire/echantillon.json`.
 - Rythme choisi par l'utilisateur ; l'application calcule le calendrier. Un jour manqué décale la suite, rien n'est perdu.
 - Plan modulaire en 395 séances de 30 min :
 
@@ -41,17 +42,16 @@
   Le détail est dans le document Claude « Programme annuel d'arabe — 54 semaines » (section « Version 2 — Plan modulaire »).
 
 ## Décisions encore ouvertes (à demander à l'utilisateur avant de construire)
-1. L'unité pilote (première unité à construire entièrement pour valider le modèle).
-2. Le nom de l'application.
-3. La page de crédits. Les infos sont déjà relevées dans les champs `a_verifier` (« NOTE (pour la page de credits) ») :
+1. Le nom de l'application.
+2. La page de crédits. Les infos sont déjà relevées dans les champs `a_verifier` (« NOTE (pour la page de credits) ») :
    - Université islamique de Médine, doyennat de la recherche scientifique, 1422 H / 2002 ;
    - préparateur des PDF T2 : Abou Soulayman ... al-Amriki ;
    - grammaire T3 : Dr V. 'Abdur-Raheem, via Fatwa-Online.
-4. L'ordre des langues.
+3. L'ordre des langues.
 
 ## État au 2 décembre 2026
 - Relevé terminé : les 4 tomes, tous les livres. Tout a été vérifié au zoom (200-300 dpi).
-- `inventaire/` contient 172 fichiers et 359 fiches (une fiche par leçon). Tous passent le contrôle.
+- `inventaire/` contient 172 fichiers et 359 fiches (une fiche par leçon), plus `echantillon.json` (4 fiches : lecture T1 U1 L1-L2, grammaire T1 L1-L2, à compter dans le relevé). Tous passent le contrôle.
 - `inventaire/banque_tout.json` :
   - 11 568 mots voyellés uniques (T1 1 990 · T2 5 242 · T3 3 446 · T4 890) ;
   - pour chaque mot : les fiches où il apparaît, les tomes, la fiche de première apparition.
