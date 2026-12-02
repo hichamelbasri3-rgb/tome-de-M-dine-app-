@@ -1,7 +1,7 @@
-# « Mon arabe de Médine » : paramètres proposés (à valider)
+# « Mon arabe de Médine » : paramètres (validés le 2 décembre 2026)
 
 Version 2 du 2 décembre 2026. Elle est calée sur votre programme (`docs/programme_54_semaines.md`) et sur le relevé (`inventaire/`).
-Rien n'est codé tant que ce document n'est pas validé.
+Validé par l'utilisateur le 2 décembre 2026.
 
 ---
 

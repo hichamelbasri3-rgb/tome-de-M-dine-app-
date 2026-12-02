@@ -44,7 +44,7 @@
   | R | 20 |
 
   Le détail, semaine par semaine, est recopié dans `docs/programme_54_semaines.md` (source : document Claude « Programme annuel d'arabe — 54 semaines »).
-- Paramètres de l'application proposés dans `docs/proposition_parametres.md` (en attente de validation).
+- Paramètres de l'application : `docs/proposition_parametres.md`, **validés par l'utilisateur le 2 décembre 2026**. Ils font foi.
 
 ## Décisions encore ouvertes
 - Aucune : les quatre décisions ont été tranchées le 2 décembre 2026.
