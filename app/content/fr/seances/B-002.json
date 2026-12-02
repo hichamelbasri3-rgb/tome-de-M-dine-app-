@@ -9,99 +9,457 @@
   "titre_ar": "أَهَٰذَا…؟ مَنْ هَٰذَا؟",
   "titre_fr": "Ceci : « est-ce un… ? », oui / non, et « qui est-ce ? »",
   "mots": [
-    {"ar": "نَعَمْ", "releve": "نَعَمْ / لا", "fr": "oui", "cat": "particule"},
-    {"ar": "لَا", "releve": "نَعَمْ / لا", "fr": "non", "cat": "particule", "de_moi": "voyelles"},
-    {"ar": "مَنْ", "releve": "ما / مَنْ", "fr": "qui ? (pour une personne)", "cat": "interrogatif"},
-    {"ar": "رَجُلٌ", "img": "👨", "fr": "un homme"},
-    {"ar": "وَلَدٌ", "img": "👦", "fr": "un garçon"},
-    {"ar": "طالِبٌ", "img": "🧑‍🎓", "fr": "un étudiant"},
-    {"ar": "مُدَرِّسٌ", "img": "🧑‍🏫", "fr": "un enseignant"},
-    {"ar": "طَبِيبٌ", "img": "🧑‍⚕️", "fr": "un médecin"},
-    {"ar": "تاجِرٌ", "fr": "un commerçant"},
-    {"ar": "كَلْبٌ", "img": "🐕", "fr": "un chien"},
-    {"ar": "قِطٌّ", "img": "🐈", "fr": "un chat"},
-    {"ar": "حِمارٌ", "img": "🫏", "fr": "un âne"},
-    {"ar": "حِصانٌ", "img": "🐎", "fr": "un cheval"},
-    {"ar": "جَمَلٌ", "img": "🐪", "fr": "un chameau"},
-    {"ar": "دِيكٌ", "img": "🐓", "fr": "un coq"}
+    {
+      "ar": "نَعَمْ",
+      "releve": "نَعَمْ / لا",
+      "fr": "oui",
+      "cat": "particule"
+    },
+    {
+      "ar": "لَا",
+      "releve": "نَعَمْ / لا",
+      "fr": "non",
+      "cat": "particule",
+      "de_moi": "voyelles"
+    },
+    {
+      "ar": "مَنْ",
+      "releve": "ما / مَنْ",
+      "fr": "qui ? (pour une personne)",
+      "cat": "interrogatif"
+    },
+    {
+      "ar": "رَجُلٌ",
+      "img": "👨",
+      "fr": "un homme"
+    },
+    {
+      "ar": "وَلَدٌ",
+      "img": "👦",
+      "fr": "un garçon"
+    },
+    {
+      "ar": "طَالِبٌ",
+      "img": "🧑‍🎓",
+      "fr": "un étudiant",
+      "releve": "طالِبٌ"
+    },
+    {
+      "ar": "مُدَرِّسٌ",
+      "img": "🧑‍🏫",
+      "fr": "un enseignant"
+    },
+    {
+      "ar": "طَبِيبٌ",
+      "img": "🧑‍⚕️",
+      "fr": "un médecin"
+    },
+    {
+      "ar": "تَاجِرٌ",
+      "fr": "un commerçant",
+      "releve": "تاجِرٌ"
+    },
+    {
+      "ar": "كَلْبٌ",
+      "img": "🐕",
+      "fr": "un chien"
+    },
+    {
+      "ar": "قِطٌّ",
+      "img": "🐈",
+      "fr": "un chat"
+    },
+    {
+      "ar": "حِمَارٌ",
+      "img": "🫏",
+      "fr": "un âne",
+      "releve": "حِمارٌ"
+    },
+    {
+      "ar": "حِصَانٌ",
+      "img": "🐎",
+      "fr": "un cheval",
+      "releve": "حِصانٌ"
+    },
+    {
+      "ar": "جَمَلٌ",
+      "img": "🐪",
+      "fr": "un chameau"
+    },
+    {
+      "ar": "دِيكٌ",
+      "img": "🐓",
+      "fr": "un coq"
+    }
   ],
   "contenu": [
-    {"t": "texte", "fr": "Dans cette séance, vous apprenez à poser une question fermée (« est-ce un… ? »), à répondre oui ou non, et à demander « qui est-ce ? »."},
-    {"t": "titre", "fr": "أَ : « est-ce que… ? »"},
-    {"t": "texte", "fr": "Pour une question à laquelle on répond par oui ou par non, on colle أَ (a-) devant la phrase. La phrase ne change pas d'ordre."},
-    {"t": "exemple", "ar": "أَهَٰذَا كَلْبٌ؟", "fr": "Est-ce un chien ?", "img": "🐕"},
-    {"t": "texte", "fr": "On répond نَعَمْ (naʿam, « oui ») ou لَا (lā, « non »). Après لَا, on donne la bonne réponse."},
-    {"t": "exemple", "ar": "أَهَٰذَا كَلْبٌ؟ — نَعَمْ، هَٰذَا كَلْبٌ.", "fr": "Est-ce un chien ? — Oui, c'est un chien.", "img": "🐕"},
-    {"t": "exemple", "ar": "أَهَٰذَا حِصانٌ؟ — لَا، هَٰذَا حِمارٌ.", "fr": "Est-ce un cheval ? — Non, c'est un âne.", "img": "🫏"},
-    {"t": "titre", "fr": "مَنْ : « qui ? »"},
-    {"t": "texte", "fr": "Pour une personne, on ne dit pas مَا mais مَنْ (man) : « qui ? ». Pour un animal, on emploie مَا, comme pour une chose : مَنْ est réservé aux personnes."},
-    {"t": "exemple", "ar": "مَنْ هَٰذَا؟ — هَٰذَا طَبِيبٌ.", "fr": "Qui est-ce ? — C'est un médecin.", "img": "🧑‍⚕️"},
-    {"t": "exemple", "ar": "مَا هَٰذَا؟ — هَٰذَا جَمَلٌ.", "fr": "Qu'est-ce que c'est ? — C'est un chameau.", "img": "🐪"},
-    {"t": "titre", "fr": "وَ : « et »"},
-    {"t": "texte", "fr": "وَ (wa-) veut dire « et ». Il s'écrit collé au mot qui le suit : وَهَٰذَا = « et ceci »."},
-    {"t": "exemple", "ar": "هَٰذَا رَجُلٌ وَهَٰذَا وَلَدٌ.", "fr": "Voici un homme, et voici un garçon.", "img": "👨 👦"}
+    {
+      "t": "texte",
+      "fr": "Dans cette séance, vous apprenez à poser une question fermée (« est-ce un… ? »), à répondre oui ou non, et à demander « qui est-ce ? »."
+    },
+    {
+      "t": "titre",
+      "fr": "أَ : « est-ce que… ? »"
+    },
+    {
+      "t": "texte",
+      "fr": "Pour une question à laquelle on répond par oui ou par non, on colle أَ (a-) devant la phrase. La phrase ne change pas d'ordre."
+    },
+    {
+      "t": "exemple",
+      "ar": "أَهَٰذَا كَلْبٌ؟",
+      "fr": "Est-ce un chien ?",
+      "img": "🐕"
+    },
+    {
+      "t": "texte",
+      "fr": "On répond نَعَمْ (naʿam, « oui ») ou لَا (lā, « non »). Après لَا, on donne la bonne réponse."
+    },
+    {
+      "t": "exemple",
+      "ar": "أَهَٰذَا كَلْبٌ؟ — نَعَمْ، هَٰذَا كَلْبٌ.",
+      "fr": "Est-ce un chien ? — Oui, c'est un chien.",
+      "img": "🐕"
+    },
+    {
+      "t": "exemple",
+      "ar": "أَهَٰذَا حِصَانٌ؟ — لَا، هَٰذَا حِمَارٌ.",
+      "fr": "Est-ce un cheval ? — Non, c'est un âne.",
+      "img": "🫏"
+    },
+    {
+      "t": "titre",
+      "fr": "مَنْ : « qui ? »"
+    },
+    {
+      "t": "texte",
+      "fr": "Pour une personne, on ne dit pas مَا mais مَنْ (man) : « qui ? ». Pour un animal, on emploie مَا, comme pour une chose : مَنْ est réservé aux personnes."
+    },
+    {
+      "t": "exemple",
+      "ar": "مَنْ هَٰذَا؟ — هَٰذَا طَبِيبٌ.",
+      "fr": "Qui est-ce ? — C'est un médecin.",
+      "img": "🧑‍⚕️"
+    },
+    {
+      "t": "exemple",
+      "ar": "مَا هَٰذَا؟ — هَٰذَا جَمَلٌ.",
+      "fr": "Qu'est-ce que c'est ? — C'est un chameau.",
+      "img": "🐪"
+    },
+    {
+      "t": "titre",
+      "fr": "وَ : « et »"
+    },
+    {
+      "t": "texte",
+      "fr": "وَ (wa-) veut dire « et ». Il s'écrit collé au mot qui le suit : وَهَٰذَا = « et ceci »."
+    },
+    {
+      "t": "exemple",
+      "ar": "هَٰذَا رَجُلٌ وَهَٰذَا وَلَدٌ.",
+      "fr": "Voici un homme, et voici un garçon.",
+      "img": "👨 👦"
+    }
   ],
   "exercices": [
     {
       "forme": "qcm",
       "consigne": "Regardez l'image et choisissez la bonne réponse.",
       "items": [
-        {"img": "🐪", "ar": "أَهَٰذَا حِصانٌ؟", "choix": ["لَا، هَٰذَا جَمَلٌ.", "نَعَمْ، هَٰذَا حِصانٌ.", "لَا، هَٰذَا دِيكٌ."], "rep": 0, "corrige": "L'image montre un chameau : لَا، هَٰذَا جَمَلٌ.", "mot": "جَمَلٌ"},
-        {"img": "🐈", "ar": "أَهَٰذَا قِطٌّ؟", "choix": ["نَعَمْ، هَٰذَا قِطٌّ.", "لَا، هَٰذَا قِطٌّ.", "نَعَمْ، هَٰذَا كَلْبٌ."], "rep": 0, "corrige": "C'est bien un chat : on répond نَعَمْ.", "mot": "قِطٌّ"},
-        {"img": "🐓", "ar": "أَهَٰذَا كَلْبٌ؟", "choix": ["لَا، هَٰذَا دِيكٌ.", "نَعَمْ، هَٰذَا كَلْبٌ.", "لَا، هَٰذَا جَمَلٌ."], "rep": 0, "corrige": "C'est un coq : لَا، هَٰذَا دِيكٌ.", "mot": "دِيكٌ"},
-        {"img": "🧑‍🏫", "ar": "أَهَٰذَا طالِبٌ؟", "choix": ["لَا، هَٰذَا مُدَرِّسٌ.", "نَعَمْ، هَٰذَا طالِبٌ.", "لَا، هَٰذَا وَلَدٌ."], "rep": 0, "corrige": "C'est un enseignant : لَا، هَٰذَا مُدَرِّسٌ.", "mot": "مُدَرِّسٌ"}
+        {
+          "img": "🐪",
+          "ar": "أَهَٰذَا حِصَانٌ؟",
+          "choix": [
+            "لَا، هَٰذَا جَمَلٌ.",
+            "نَعَمْ، هَٰذَا حِصَانٌ.",
+            "لَا، هَٰذَا دِيكٌ."
+          ],
+          "rep": 0,
+          "corrige": "L'image montre un chameau : لَا، هَٰذَا جَمَلٌ.",
+          "mot": "جَمَلٌ"
+        },
+        {
+          "img": "🐈",
+          "ar": "أَهَٰذَا قِطٌّ؟",
+          "choix": [
+            "نَعَمْ، هَٰذَا قِطٌّ.",
+            "لَا، هَٰذَا قِطٌّ.",
+            "نَعَمْ، هَٰذَا كَلْبٌ."
+          ],
+          "rep": 0,
+          "corrige": "C'est bien un chat : on répond نَعَمْ.",
+          "mot": "قِطٌّ"
+        },
+        {
+          "img": "🐓",
+          "ar": "أَهَٰذَا كَلْبٌ؟",
+          "choix": [
+            "لَا، هَٰذَا دِيكٌ.",
+            "نَعَمْ، هَٰذَا كَلْبٌ.",
+            "لَا، هَٰذَا جَمَلٌ."
+          ],
+          "rep": 0,
+          "corrige": "C'est un coq : لَا، هَٰذَا دِيكٌ.",
+          "mot": "دِيكٌ"
+        },
+        {
+          "img": "🧑‍🏫",
+          "ar": "أَهَٰذَا طَالِبٌ؟",
+          "choix": [
+            "لَا، هَٰذَا مُدَرِّسٌ.",
+            "نَعَمْ، هَٰذَا طَالِبٌ.",
+            "لَا، هَٰذَا وَلَدٌ."
+          ],
+          "rep": 0,
+          "corrige": "C'est un enseignant : لَا، هَٰذَا مُدَرِّسٌ.",
+          "mot": "مُدَرِّسٌ"
+        }
       ]
     },
     {
       "forme": "completer",
       "consigne": "Complétez avec مَا ou مَنْ.",
       "items": [
-        {"img": "👨", "ar": "___ هَٰذَا؟", "choix": ["مَنْ", "مَا"], "rep": 0, "corrige": "Un homme est une personne : مَنْ هَٰذَا؟", "mot": "مَنْ"},
-        {"img": "🐎", "ar": "___ هَٰذَا؟", "choix": ["مَنْ", "مَا"], "rep": 1, "corrige": "Un cheval est un animal : مَا هَٰذَا؟", "mot": "مَا"},
-        {"img": "📖", "ar": "___ هَٰذَا؟", "choix": ["مَنْ", "مَا"], "rep": 1, "corrige": "Un livre est une chose : مَا هَٰذَا؟", "mot": "مَا"},
-        {"img": "🧑‍🎓", "ar": "___ هَٰذَا؟", "choix": ["مَنْ", "مَا"], "rep": 0, "corrige": "Un étudiant est une personne : مَنْ هَٰذَا؟", "mot": "مَنْ"}
+        {
+          "img": "👨",
+          "ar": "___ هَٰذَا؟",
+          "choix": [
+            "مَنْ",
+            "مَا"
+          ],
+          "rep": 0,
+          "corrige": "Un homme est une personne : مَنْ هَٰذَا؟",
+          "mot": "مَنْ"
+        },
+        {
+          "img": "🐎",
+          "ar": "___ هَٰذَا؟",
+          "choix": [
+            "مَنْ",
+            "مَا"
+          ],
+          "rep": 1,
+          "corrige": "Un cheval est un animal : مَا هَٰذَا؟",
+          "mot": "مَا"
+        },
+        {
+          "img": "📖",
+          "ar": "___ هَٰذَا؟",
+          "choix": [
+            "مَنْ",
+            "مَا"
+          ],
+          "rep": 1,
+          "corrige": "Un livre est une chose : مَا هَٰذَا؟",
+          "mot": "مَا"
+        },
+        {
+          "img": "🧑‍🎓",
+          "ar": "___ هَٰذَا؟",
+          "choix": [
+            "مَنْ",
+            "مَا"
+          ],
+          "rep": 0,
+          "corrige": "Un étudiant est une personne : مَنْ هَٰذَا؟",
+          "mot": "مَنْ"
+        }
       ]
     },
     {
       "forme": "ecoute",
       "consigne": "Écoutez, puis choisissez l'image qui correspond.",
       "items": [
-        {"audio": "هَٰذَا وَلَدٌ.", "choix": ["👦", "👨", "🧑‍⚕️"], "rep": 0, "corrige": "هَٰذَا وَلَدٌ. = C'est un garçon.", "mot": "وَلَدٌ"},
-        {"audio": "هَٰذَا حِمارٌ.", "choix": ["🫏", "🐎", "🐪"], "rep": 0, "corrige": "هَٰذَا حِمارٌ. = C'est un âne.", "mot": "حِمارٌ"},
-        {"audio": "مَنْ هَٰذَا؟ هَٰذَا طَبِيبٌ.", "choix": ["🧑‍⚕️", "🧑‍🏫", "🧑‍🎓"], "rep": 0, "corrige": "هَٰذَا طَبِيبٌ. = C'est un médecin.", "mot": "طَبِيبٌ"}
+        {
+          "audio": "هَٰذَا وَلَدٌ.",
+          "choix": [
+            "👦",
+            "👨",
+            "🧑‍⚕️"
+          ],
+          "rep": 0,
+          "corrige": "هَٰذَا وَلَدٌ. = C'est un garçon.",
+          "mot": "وَلَدٌ"
+        },
+        {
+          "audio": "هَٰذَا حِمَارٌ.",
+          "choix": [
+            "🫏",
+            "🐎",
+            "🐪"
+          ],
+          "rep": 0,
+          "corrige": "هَٰذَا حِمَارٌ. = C'est un âne.",
+          "mot": "حِمَارٌ"
+        },
+        {
+          "audio": "مَنْ هَٰذَا؟ هَٰذَا طَبِيبٌ.",
+          "choix": [
+            "🧑‍⚕️",
+            "🧑‍🏫",
+            "🧑‍🎓"
+          ],
+          "rep": 0,
+          "corrige": "هَٰذَا طَبِيبٌ. = C'est un médecin.",
+          "mot": "طَبِيبٌ"
+        }
       ]
     },
     {
       "forme": "ordre",
       "consigne": "Touchez les mots dans le bon ordre pour former la phrase.",
       "items": [
-        {"mots": ["أَهَٰذَا", "دِيكٌ", "؟"], "fr": "Est-ce un coq ?", "corrige": "أَهَٰذَا دِيكٌ؟"},
-        {"mots": ["لَا", "،", "هَٰذَا", "تاجِرٌ"], "fr": "Non, c'est un commerçant.", "corrige": "لَا، هَٰذَا تاجِرٌ."},
-        {"mots": ["هَٰذَا", "رَجُلٌ", "وَهَٰذَا", "وَلَدٌ"], "fr": "Voici un homme, et voici un garçon.", "corrige": "هَٰذَا رَجُلٌ وَهَٰذَا وَلَدٌ."}
+        {
+          "mots": [
+            "أَهَٰذَا",
+            "دِيكٌ",
+            "؟"
+          ],
+          "fr": "Est-ce un coq ?",
+          "corrige": "أَهَٰذَا دِيكٌ؟"
+        },
+        {
+          "mots": [
+            "لَا",
+            "،",
+            "هَٰذَا",
+            "تَاجِرٌ"
+          ],
+          "fr": "Non, c'est un commerçant.",
+          "corrige": "لَا، هَٰذَا تَاجِرٌ."
+        },
+        {
+          "mots": [
+            "هَٰذَا",
+            "رَجُلٌ",
+            "وَهَٰذَا",
+            "وَلَدٌ"
+          ],
+          "fr": "Voici un homme, et voici un garçon.",
+          "corrige": "هَٰذَا رَجُلٌ وَهَٰذَا وَلَدٌ."
+        }
       ]
     },
     {
       "forme": "relier",
       "consigne": "Reliez chaque mot arabe à son sens : touchez un mot, puis sa traduction.",
       "items": [
-        {"paires": [["كَلْبٌ", "un chien"], ["حِصانٌ", "un cheval"], ["جَمَلٌ", "un chameau"], ["تاجِرٌ", "un commerçant"], ["طالِبٌ", "un étudiant"], ["رَجُلٌ", "un homme"]], "corrige": "كَلْبٌ chien · حِصانٌ cheval · جَمَلٌ chameau · تاجِرٌ commerçant · طالِبٌ étudiant · رَجُلٌ homme."}
+        {
+          "paires": [
+            [
+              "كَلْبٌ",
+              "un chien"
+            ],
+            [
+              "حِصَانٌ",
+              "un cheval"
+            ],
+            [
+              "جَمَلٌ",
+              "un chameau"
+            ],
+            [
+              "تَاجِرٌ",
+              "un commerçant"
+            ],
+            [
+              "طَالِبٌ",
+              "un étudiant"
+            ],
+            [
+              "رَجُلٌ",
+              "un homme"
+            ]
+          ],
+          "corrige": "كَلْبٌ chien · حِصَانٌ cheval · جَمَلٌ chameau · تَاجِرٌ commerçant · طَالِبٌ étudiant · رَجُلٌ homme."
+        }
       ]
     },
     {
       "forme": "libre",
       "consigne": "Écrivez la phrase en arabe (sur papier ou à l'écran), puis comparez avec le corrigé.",
       "items": [
-        {"fr": "Qui est-ce ? — C'est un enseignant.", "modele": "مَنْ هَٰذَا؟ — هَٰذَا مُدَرِّسٌ."},
-        {"fr": "Est-ce une maison ? — Non, c'est une mosquée.", "modele": "أَهَٰذَا بَيْتٌ؟ — لَا، هَٰذَا مَسْجِدٌ."}
+        {
+          "fr": "Qui est-ce ? — C'est un enseignant.",
+          "modele": "مَنْ هَٰذَا؟ — هَٰذَا مُدَرِّسٌ."
+        },
+        {
+          "fr": "Est-ce une maison ? — Non, c'est une mosquée.",
+          "modele": "أَهَٰذَا بَيْتٌ؟ — لَا، هَٰذَا مَسْجِدٌ."
+        }
       ]
     }
   ],
   "quiz": [
-    {"forme": "completer", "consigne": "Complétez avec مَا ou مَنْ.", "img": "🐕", "ar": "___ هَٰذَا؟", "choix": ["مَا", "مَنْ"], "rep": 0, "corrige": "Un chien est un animal : on demande مَا.", "mot": "مَا"},
-    {"forme": "completer", "consigne": "Complétez avec مَا ou مَنْ.", "img": "🧑‍⚕️", "ar": "___ هَٰذَا؟", "choix": ["مَنْ", "مَا"], "rep": 0, "corrige": "Un médecin est une personne : مَنْ هَٰذَا؟", "mot": "مَنْ"},
-    {"forme": "vf", "consigne": "La réponse correspond-elle à l'image ?", "img": "🐎", "ar": "أَهَٰذَا حِصانٌ؟ — نَعَمْ، هَٰذَا حِصانٌ.", "rep": true, "corrige": "Oui : حِصانٌ est un cheval.", "mot": "حِصانٌ"},
-    {"forme": "vf", "consigne": "La phrase correspond-elle à l'image ?", "img": "🐓", "ar": "هَٰذَا جَمَلٌ.", "rep": false, "corrige": "Non : c'est un coq, دِيكٌ. جَمَلٌ est un chameau.", "mot": "دِيكٌ"},
-    {"forme": "qcm", "consigne": "Que veut dire لَا ?", "choix": ["non", "oui", "qui ?"], "rep": 0, "corrige": "لَا = non ; نَعَمْ = oui.", "mot": "لَا"},
-    {"forme": "qcm", "consigne": "Choisissez la bonne réponse.", "img": "🐪", "ar": "أَهَٰذَا جَمَلٌ؟", "choix": ["نَعَمْ، هَٰذَا جَمَلٌ.", "لَا، هَٰذَا جَمَلٌ."], "rep": 0, "corrige": "C'est bien un chameau : نَعَمْ، هَٰذَا جَمَلٌ.", "mot": "جَمَلٌ"}
+    {
+      "forme": "completer",
+      "consigne": "Complétez avec مَا ou مَنْ.",
+      "img": "🐕",
+      "ar": "___ هَٰذَا؟",
+      "choix": [
+        "مَا",
+        "مَنْ"
+      ],
+      "rep": 0,
+      "corrige": "Un chien est un animal : on demande مَا.",
+      "mot": "مَا"
+    },
+    {
+      "forme": "completer",
+      "consigne": "Complétez avec مَا ou مَنْ.",
+      "img": "🧑‍⚕️",
+      "ar": "___ هَٰذَا؟",
+      "choix": [
+        "مَنْ",
+        "مَا"
+      ],
+      "rep": 0,
+      "corrige": "Un médecin est une personne : مَنْ هَٰذَا؟",
+      "mot": "مَنْ"
+    },
+    {
+      "forme": "vf",
+      "consigne": "La réponse correspond-elle à l'image ?",
+      "img": "🐎",
+      "ar": "أَهَٰذَا حِصَانٌ؟ — نَعَمْ، هَٰذَا حِصَانٌ.",
+      "rep": true,
+      "corrige": "Oui : حِصَانٌ est un cheval.",
+      "mot": "حِصَانٌ"
+    },
+    {
+      "forme": "vf",
+      "consigne": "La phrase correspond-elle à l'image ?",
+      "img": "🐓",
+      "ar": "هَٰذَا جَمَلٌ.",
+      "rep": false,
+      "corrige": "Non : c'est un coq, دِيكٌ. جَمَلٌ est un chameau.",
+      "mot": "دِيكٌ"
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Que veut dire لَا ?",
+      "choix": [
+        "non",
+        "oui",
+        "qui ?"
+      ],
+      "rep": 0,
+      "corrige": "لَا = non ; نَعَمْ = oui.",
+      "mot": "لَا"
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Choisissez la bonne réponse.",
+      "img": "🐪",
+      "ar": "أَهَٰذَا جَمَلٌ؟",
+      "choix": [
+        "نَعَمْ، هَٰذَا جَمَلٌ.",
+        "لَا، هَٰذَا جَمَلٌ."
+      ],
+      "rep": 0,
+      "corrige": "C'est bien un chameau : نَعَمْ، هَٰذَا جَمَلٌ.",
+      "mot": "جَمَلٌ"
+    }
   ]
 }

@@ -1,3 +1,10 @@
+/* Police arabe intégrée (licence SIL OFL 1.1 : fonts/OFL.txt) : identique sur tous les appareils, même hors ligne */
+@font-face {
+  font-family: "Noto Naskh Arabic";
+  src: url("fonts/NotoNaskhArabic.ttf") format("truetype");
+  font-weight: 400 700;
+  font-display: swap;
+}
 :root {
   --encre: #1c2430;
   --doux: #5b6472;
@@ -34,7 +41,7 @@ main { max-width: 640px; margin: 0 auto; padding: 1rem; outline: none; }
 .menu a[aria-current="page"] { color: var(--accent); font-weight: 600; box-shadow: inset 0 3px 0 var(--accent); }
 
 .ar {
-  font-family: "Noto Naskh Arabic", "Amiri", "Scheherazade New", "Geeza Pro", "Traditional Arabic", "Arial", serif;
+  font-family: "Noto Naskh Arabic", serif;
   font-size: 1.6rem; line-height: 2.1; direction: rtl; unicode-bidi: isolate;
 }
 .ar.grand { font-size: 2.4rem; }
@@ -111,3 +118,4 @@ label { display: block; margin: .8rem 0 .3rem; }
 .bandeau { background: #fff7e6; border: 1px solid #e8c87a; border-radius: var(--rayon); padding: .8rem 1rem; margin: .8rem 0; }
 @media (prefers-reduced-motion: no-preference) { button { transition: background .15s; } }
 button.juste:disabled, button.faux:disabled { opacity: 1; }
+[lang="ar"], textarea { font-family: "Noto Naskh Arabic", serif; }

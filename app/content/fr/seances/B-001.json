@@ -9,87 +9,399 @@
   "titre_ar": "هَٰذَا",
   "titre_fr": "Ceci : « c'est un… » et « qu'est-ce que c'est ? »",
   "mots": [
-    {"ar": "هَٰذَا", "releve": "هذا", "fr": "ceci, ce (proche)", "de_moi": "voyelles"},
-    {"ar": "مَا", "releve": "ما / مَنْ", "fr": "que ?, qu'est-ce que ? (pour une chose)", "cat": "interrogatif", "de_moi": "voyelles"},
-    {"ar": "بَيْتٌ", "img": "🏠", "fr": "une maison"},
-    {"ar": "مَسْجِدٌ", "img": "🕌", "fr": "une mosquée"},
-    {"ar": "بابٌ", "img": "🚪", "fr": "une porte"},
-    {"ar": "كِتابٌ", "img": "📖", "fr": "un livre"},
-    {"ar": "قَلَمٌ", "img": "🖊️", "fr": "un stylo"},
-    {"ar": "مِفْتاحٌ", "img": "🔑", "fr": "une clé"},
-    {"ar": "مَكْتَبٌ", "fr": "un bureau (meuble)"},
-    {"ar": "سَرِيرٌ", "img": "🛏️", "fr": "un lit"},
-    {"ar": "كُرْسِيٌّ", "img": "🪑", "fr": "une chaise"},
-    {"ar": "قَمِيصٌ", "img": "👕", "fr": "une chemise"},
-    {"ar": "نَجْمٌ", "img": "⭐", "fr": "une étoile"},
-    {"ar": "مِنْدِيلٌ", "fr": "un mouchoir"}
+    {
+      "ar": "هَٰذَا",
+      "releve": "هذا",
+      "fr": "ceci, ce (proche)",
+      "de_moi": "voyelles"
+    },
+    {
+      "ar": "مَا",
+      "releve": "ما / مَنْ",
+      "fr": "que ?, qu'est-ce que ? (pour une chose)",
+      "cat": "interrogatif",
+      "de_moi": "voyelles"
+    },
+    {
+      "ar": "بَيْتٌ",
+      "img": "🏠",
+      "fr": "une maison"
+    },
+    {
+      "ar": "مَسْجِدٌ",
+      "img": "🕌",
+      "fr": "une mosquée"
+    },
+    {
+      "ar": "بَابٌ",
+      "img": "🚪",
+      "fr": "une porte",
+      "releve": "بابٌ"
+    },
+    {
+      "ar": "كِتَابٌ",
+      "img": "📖",
+      "fr": "un livre",
+      "releve": "كِتابٌ"
+    },
+    {
+      "ar": "قَلَمٌ",
+      "img": "🖊️",
+      "fr": "un stylo"
+    },
+    {
+      "ar": "مِفْتَاحٌ",
+      "img": "🔑",
+      "fr": "une clé",
+      "releve": "مِفْتاحٌ"
+    },
+    {
+      "ar": "مَكْتَبٌ",
+      "fr": "un bureau (meuble)"
+    },
+    {
+      "ar": "سَرِيرٌ",
+      "img": "🛏️",
+      "fr": "un lit"
+    },
+    {
+      "ar": "كُرْسِيٌّ",
+      "img": "🪑",
+      "fr": "une chaise"
+    },
+    {
+      "ar": "قَمِيصٌ",
+      "img": "👕",
+      "fr": "une chemise"
+    },
+    {
+      "ar": "نَجْمٌ",
+      "img": "⭐",
+      "fr": "une étoile"
+    },
+    {
+      "ar": "مِنْدِيلٌ",
+      "fr": "un mouchoir"
+    }
   ],
   "contenu": [
-    {"t": "texte", "fr": "Dans cette séance, vous apprenez à dire « c'est un… » et à demander « qu'est-ce que c'est ? »."},
-    {"t": "titre", "fr": "هَٰذَا : montrer une chose proche"},
-    {"t": "texte", "fr": "هَٰذَا (hādhā) veut dire « ceci ». On l'emploie pour désigner une chose proche de soi. Suivi d'un nom, il forme déjà une phrase complète."},
-    {"t": "exemple", "ar": "هَٰذَا مَسْجِدٌ.", "fr": "C'est une mosquée.", "img": "🕌"},
-    {"t": "exemple", "ar": "هَٰذَا مِفْتاحٌ.", "fr": "C'est une clé.", "img": "🔑"},
-    {"t": "texte", "fr": "Il n'y a pas de verbe « être » dans cette phrase : mot à mot, on dit « ceci mosquée ». Le sens « c'est une mosquée » vient de l'ordre des mots."},
-    {"t": "titre", "fr": "La terminaison -un"},
-    {"t": "texte", "fr": "Le petit signe doublé à la fin du nom (ـٌ) se lit « -un ». On l'appelle le tanwin. Ici, il indique que le nom est indéfini : مَسْجِدٌ (masjidun) = « une mosquée », « un » lieu de prière quelconque."},
-    {"t": "titre", "fr": "مَا هَٰذَا؟ : « qu'est-ce que c'est ? »"},
-    {"t": "texte", "fr": "Pour demander ce qu'est une chose, on place مَا (mā) devant هَٰذَا. On répond en reprenant هَٰذَا, suivi du nom. Le point d'interrogation arabe est tourné dans l'autre sens : ؟"},
-    {"t": "exemple", "ar": "مَا هَٰذَا؟ — هَٰذَا كُرْسِيٌّ.", "fr": "Qu'est-ce que c'est ? — C'est une chaise.", "img": "🪑"},
-    {"t": "exemple", "ar": "مَا هَٰذَا؟ — هَٰذَا قَمِيصٌ.", "fr": "Qu'est-ce que c'est ? — C'est une chemise.", "img": "👕"}
+    {
+      "t": "texte",
+      "fr": "Dans cette séance, vous apprenez à dire « c'est un… » et à demander « qu'est-ce que c'est ? »."
+    },
+    {
+      "t": "titre",
+      "fr": "هَٰذَا : montrer une chose proche"
+    },
+    {
+      "t": "texte",
+      "fr": "هَٰذَا (hādhā) veut dire « ceci ». On l'emploie pour désigner une chose proche de soi. Suivi d'un nom, il forme déjà une phrase complète."
+    },
+    {
+      "t": "exemple",
+      "ar": "هَٰذَا مَسْجِدٌ.",
+      "fr": "C'est une mosquée.",
+      "img": "🕌"
+    },
+    {
+      "t": "exemple",
+      "ar": "هَٰذَا مِفْتَاحٌ.",
+      "fr": "C'est une clé.",
+      "img": "🔑"
+    },
+    {
+      "t": "texte",
+      "fr": "Il n'y a pas de verbe « être » dans cette phrase : mot à mot, on dit « ceci mosquée ». Le sens « c'est une mosquée » vient de l'ordre des mots."
+    },
+    {
+      "t": "titre",
+      "fr": "La terminaison -un"
+    },
+    {
+      "t": "texte",
+      "fr": "Le petit signe doublé à la fin du nom (ـٌ) se lit « -un ». On l'appelle le tanwin. Ici, il indique que le nom est indéfini : مَسْجِدٌ (masjidun) = « une mosquée », « un » lieu de prière quelconque."
+    },
+    {
+      "t": "titre",
+      "fr": "مَا هَٰذَا؟ : « qu'est-ce que c'est ? »"
+    },
+    {
+      "t": "texte",
+      "fr": "Pour demander ce qu'est une chose, on place مَا (mā) devant هَٰذَا. On répond en reprenant هَٰذَا, suivi du nom. Le point d'interrogation arabe est tourné dans l'autre sens : ؟"
+    },
+    {
+      "t": "exemple",
+      "ar": "مَا هَٰذَا؟ — هَٰذَا كُرْسِيٌّ.",
+      "fr": "Qu'est-ce que c'est ? — C'est une chaise.",
+      "img": "🪑"
+    },
+    {
+      "t": "exemple",
+      "ar": "مَا هَٰذَا؟ — هَٰذَا قَمِيصٌ.",
+      "fr": "Qu'est-ce que c'est ? — C'est une chemise.",
+      "img": "👕"
+    }
   ],
   "exercices": [
     {
       "forme": "qcm",
       "consigne": "Regardez l'image et choisissez la bonne réponse à la question.",
       "items": [
-        {"img": "🔑", "ar": "مَا هَٰذَا؟", "choix": ["هَٰذَا مِفْتاحٌ.", "هَٰذَا بابٌ.", "هَٰذَا قَلَمٌ."], "rep": 0, "corrige": "L'image montre une clé : مِفْتاحٌ.", "mot": "مِفْتاحٌ"},
-        {"img": "🛏️", "ar": "مَا هَٰذَا؟", "choix": ["هَٰذَا سَرِيرٌ.", "هَٰذَا كُرْسِيٌّ.", "هَٰذَا مَكْتَبٌ."], "rep": 0, "corrige": "C'est un lit : سَرِيرٌ. (كُرْسِيٌّ est une chaise.)", "mot": "سَرِيرٌ"},
-        {"img": "🏠", "ar": "مَا هَٰذَا؟", "choix": ["هَٰذَا بَيْتٌ.", "هَٰذَا مَسْجِدٌ.", "هَٰذَا بابٌ."], "rep": 0, "corrige": "C'est une maison : بَيْتٌ.", "mot": "بَيْتٌ"},
-        {"img": "📖", "ar": "مَا هَٰذَا؟", "choix": ["هَٰذَا كِتابٌ.", "هَٰذَا قَلَمٌ.", "هَٰذَا مِنْدِيلٌ."], "rep": 0, "corrige": "C'est un livre : كِتابٌ.", "mot": "كِتابٌ"},
-        {"img": "⭐", "ar": "مَا هَٰذَا؟", "choix": ["هَٰذَا نَجْمٌ.", "هَٰذَا قَمِيصٌ.", "هَٰذَا بَيْتٌ."], "rep": 0, "corrige": "C'est une étoile : نَجْمٌ.", "mot": "نَجْمٌ"},
-        {"img": "👕", "ar": "مَا هَٰذَا؟", "choix": ["هَٰذَا قَمِيصٌ.", "هَٰذَا مِنْدِيلٌ.", "هَٰذَا سَرِيرٌ."], "rep": 0, "corrige": "C'est une chemise : قَمِيصٌ.", "mot": "قَمِيصٌ"}
+        {
+          "img": "🔑",
+          "ar": "مَا هَٰذَا؟",
+          "choix": [
+            "هَٰذَا مِفْتَاحٌ.",
+            "هَٰذَا بَابٌ.",
+            "هَٰذَا قَلَمٌ."
+          ],
+          "rep": 0,
+          "corrige": "L'image montre une clé : مِفْتَاحٌ.",
+          "mot": "مِفْتَاحٌ"
+        },
+        {
+          "img": "🛏️",
+          "ar": "مَا هَٰذَا؟",
+          "choix": [
+            "هَٰذَا سَرِيرٌ.",
+            "هَٰذَا كُرْسِيٌّ.",
+            "هَٰذَا مَكْتَبٌ."
+          ],
+          "rep": 0,
+          "corrige": "C'est un lit : سَرِيرٌ. (كُرْسِيٌّ est une chaise.)",
+          "mot": "سَرِيرٌ"
+        },
+        {
+          "img": "🏠",
+          "ar": "مَا هَٰذَا؟",
+          "choix": [
+            "هَٰذَا بَيْتٌ.",
+            "هَٰذَا مَسْجِدٌ.",
+            "هَٰذَا بَابٌ."
+          ],
+          "rep": 0,
+          "corrige": "C'est une maison : بَيْتٌ.",
+          "mot": "بَيْتٌ"
+        },
+        {
+          "img": "📖",
+          "ar": "مَا هَٰذَا؟",
+          "choix": [
+            "هَٰذَا كِتَابٌ.",
+            "هَٰذَا قَلَمٌ.",
+            "هَٰذَا مِنْدِيلٌ."
+          ],
+          "rep": 0,
+          "corrige": "C'est un livre : كِتَابٌ.",
+          "mot": "كِتَابٌ"
+        },
+        {
+          "img": "⭐",
+          "ar": "مَا هَٰذَا؟",
+          "choix": [
+            "هَٰذَا نَجْمٌ.",
+            "هَٰذَا قَمِيصٌ.",
+            "هَٰذَا بَيْتٌ."
+          ],
+          "rep": 0,
+          "corrige": "C'est une étoile : نَجْمٌ.",
+          "mot": "نَجْمٌ"
+        },
+        {
+          "img": "👕",
+          "ar": "مَا هَٰذَا؟",
+          "choix": [
+            "هَٰذَا قَمِيصٌ.",
+            "هَٰذَا مِنْدِيلٌ.",
+            "هَٰذَا سَرِيرٌ."
+          ],
+          "rep": 0,
+          "corrige": "C'est une chemise : قَمِيصٌ.",
+          "mot": "قَمِيصٌ"
+        }
       ]
     },
     {
       "forme": "relier",
       "consigne": "Reliez chaque mot arabe à son sens : touchez un mot, puis sa traduction.",
       "items": [
-        {"paires": [["بابٌ", "une porte"], ["قَلَمٌ", "un stylo"], ["مَكْتَبٌ", "un bureau (meuble)"], ["مِنْدِيلٌ", "un mouchoir"], ["كُرْسِيٌّ", "une chaise"], ["مَسْجِدٌ", "une mosquée"]], "corrige": "بابٌ porte · قَلَمٌ stylo · مَكْتَبٌ bureau · مِنْدِيلٌ mouchoir · كُرْسِيٌّ chaise · مَسْجِدٌ mosquée."}
+        {
+          "paires": [
+            [
+              "بَابٌ",
+              "une porte"
+            ],
+            [
+              "قَلَمٌ",
+              "un stylo"
+            ],
+            [
+              "مَكْتَبٌ",
+              "un bureau (meuble)"
+            ],
+            [
+              "مِنْدِيلٌ",
+              "un mouchoir"
+            ],
+            [
+              "كُرْسِيٌّ",
+              "une chaise"
+            ],
+            [
+              "مَسْجِدٌ",
+              "une mosquée"
+            ]
+          ],
+          "corrige": "بَابٌ porte · قَلَمٌ stylo · مَكْتَبٌ bureau · مِنْدِيلٌ mouchoir · كُرْسِيٌّ chaise · مَسْجِدٌ mosquée."
+        }
       ]
     },
     {
       "forme": "ordre",
       "consigne": "Touchez les mots dans le bon ordre pour former la phrase.",
       "items": [
-        {"mots": ["مَا", "هَٰذَا", "؟"], "fr": "Qu'est-ce que c'est ?", "corrige": "مَا vient en premier, puis هَٰذَا : مَا هَٰذَا؟"},
-        {"mots": ["هَٰذَا", "مَكْتَبٌ"], "fr": "C'est un bureau.", "corrige": "هَٰذَا d'abord, puis le nom : هَٰذَا مَكْتَبٌ."}
+        {
+          "mots": [
+            "مَا",
+            "هَٰذَا",
+            "؟"
+          ],
+          "fr": "Qu'est-ce que c'est ?",
+          "corrige": "مَا vient en premier, puis هَٰذَا : مَا هَٰذَا؟"
+        },
+        {
+          "mots": [
+            "هَٰذَا",
+            "مَكْتَبٌ"
+          ],
+          "fr": "C'est un bureau.",
+          "corrige": "هَٰذَا d'abord, puis le nom : هَٰذَا مَكْتَبٌ."
+        }
       ]
     },
     {
       "forme": "ecoute",
       "consigne": "Écoutez la phrase, puis choisissez l'image qui correspond.",
       "items": [
-        {"audio": "هَٰذَا سَرِيرٌ.", "choix": ["🛏️", "🪑", "🚪"], "rep": 0, "corrige": "هَٰذَا سَرِيرٌ. = C'est un lit.", "mot": "سَرِيرٌ"},
-        {"audio": "هَٰذَا قَلَمٌ.", "choix": ["🖊️", "📖", "🔑"], "rep": 0, "corrige": "هَٰذَا قَلَمٌ. = C'est un stylo.", "mot": "قَلَمٌ"},
-        {"audio": "هَٰذَا مَسْجِدٌ.", "choix": ["🕌", "🏠", "⭐"], "rep": 0, "corrige": "هَٰذَا مَسْجِدٌ. = C'est une mosquée.", "mot": "مَسْجِدٌ"}
+        {
+          "audio": "هَٰذَا سَرِيرٌ.",
+          "choix": [
+            "🛏️",
+            "🪑",
+            "🚪"
+          ],
+          "rep": 0,
+          "corrige": "هَٰذَا سَرِيرٌ. = C'est un lit.",
+          "mot": "سَرِيرٌ"
+        },
+        {
+          "audio": "هَٰذَا قَلَمٌ.",
+          "choix": [
+            "🖊️",
+            "📖",
+            "🔑"
+          ],
+          "rep": 0,
+          "corrige": "هَٰذَا قَلَمٌ. = C'est un stylo.",
+          "mot": "قَلَمٌ"
+        },
+        {
+          "audio": "هَٰذَا مَسْجِدٌ.",
+          "choix": [
+            "🕌",
+            "🏠",
+            "⭐"
+          ],
+          "rep": 0,
+          "corrige": "هَٰذَا مَسْجِدٌ. = C'est une mosquée.",
+          "mot": "مَسْجِدٌ"
+        }
       ]
     },
     {
       "forme": "libre",
       "consigne": "Écrivez la phrase en arabe (sur papier ou à l'écran), puis comparez avec le corrigé.",
       "items": [
-        {"fr": "C'est une porte.", "modele": "هَٰذَا بابٌ."},
-        {"fr": "Qu'est-ce que c'est ? — C'est une étoile.", "modele": "مَا هَٰذَا؟ — هَٰذَا نَجْمٌ."}
+        {
+          "fr": "C'est une porte.",
+          "modele": "هَٰذَا بَابٌ."
+        },
+        {
+          "fr": "Qu'est-ce que c'est ? — C'est une étoile.",
+          "modele": "مَا هَٰذَا؟ — هَٰذَا نَجْمٌ."
+        }
       ]
     }
   ],
   "quiz": [
-    {"forme": "qcm", "consigne": "Choisissez la bonne réponse.", "img": "🚪", "ar": "مَا هَٰذَا؟", "choix": ["هَٰذَا بابٌ.", "هَٰذَا بَيْتٌ.", "هَٰذَا كِتابٌ."], "rep": 0, "corrige": "C'est une porte : بابٌ.", "mot": "بابٌ"},
-    {"forme": "vf", "consigne": "La phrase correspond-elle à l'image ?", "img": "⭐", "ar": "هَٰذَا نَجْمٌ.", "rep": true, "corrige": "Oui : نَجْمٌ est une étoile.", "mot": "نَجْمٌ"},
-    {"forme": "vf", "consigne": "La phrase correspond-elle à l'image ?", "img": "🪑", "ar": "هَٰذَا سَرِيرٌ.", "rep": false, "corrige": "Non : c'est une chaise, كُرْسِيٌّ. سَرِيرٌ est un lit.", "mot": "كُرْسِيٌّ"},
-    {"forme": "completer", "consigne": "Complétez la phrase.", "img": "🕌", "ar": "هَٰذَا ___.", "choix": ["مَسْجِدٌ", "مِفْتاحٌ", "قَمِيصٌ"], "rep": 0, "corrige": "هَٰذَا مَسْجِدٌ. = C'est une mosquée.", "mot": "مَسْجِدٌ"},
-    {"forme": "qcm", "consigne": "Comment dit-on « qu'est-ce que c'est ? » ?", "choix": ["مَا هَٰذَا؟", "هَٰذَا مَا؟", "هَٰذَا كِتابٌ."], "rep": 0, "corrige": "مَا se place en tête : مَا هَٰذَا؟", "mot": "مَا"},
-    {"forme": "qcm", "consigne": "Comment se lit la fin du mot قَلَمٌ ?", "choix": ["-un (qalamun)", "-an (qalaman)", "-a (qalama)"], "rep": 0, "corrige": "Le signe doublé ـٌ se lit « -un » : qalamun."}
+    {
+      "forme": "qcm",
+      "consigne": "Choisissez la bonne réponse.",
+      "img": "🚪",
+      "ar": "مَا هَٰذَا؟",
+      "choix": [
+        "هَٰذَا بَابٌ.",
+        "هَٰذَا بَيْتٌ.",
+        "هَٰذَا كِتَابٌ."
+      ],
+      "rep": 0,
+      "corrige": "C'est une porte : بَابٌ.",
+      "mot": "بَابٌ"
+    },
+    {
+      "forme": "vf",
+      "consigne": "La phrase correspond-elle à l'image ?",
+      "img": "⭐",
+      "ar": "هَٰذَا نَجْمٌ.",
+      "rep": true,
+      "corrige": "Oui : نَجْمٌ est une étoile.",
+      "mot": "نَجْمٌ"
+    },
+    {
+      "forme": "vf",
+      "consigne": "La phrase correspond-elle à l'image ?",
+      "img": "🪑",
+      "ar": "هَٰذَا سَرِيرٌ.",
+      "rep": false,
+      "corrige": "Non : c'est une chaise, كُرْسِيٌّ. سَرِيرٌ est un lit.",
+      "mot": "كُرْسِيٌّ"
+    },
+    {
+      "forme": "completer",
+      "consigne": "Complétez la phrase.",
+      "img": "🕌",
+      "ar": "هَٰذَا ___.",
+      "choix": [
+        "مَسْجِدٌ",
+        "مِفْتَاحٌ",
+        "قَمِيصٌ"
+      ],
+      "rep": 0,
+      "corrige": "هَٰذَا مَسْجِدٌ. = C'est une mosquée.",
+      "mot": "مَسْجِدٌ"
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Comment dit-on « qu'est-ce que c'est ? » ?",
+      "choix": [
+        "مَا هَٰذَا؟",
+        "هَٰذَا مَا؟",
+        "هَٰذَا كِتَابٌ."
+      ],
+      "rep": 0,
+      "corrige": "مَا se place en tête : مَا هَٰذَا؟",
+      "mot": "مَا"
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Comment se lit la fin du mot قَلَمٌ ?",
+      "choix": [
+        "-un (qalamun)",
+        "-an (qalaman)",
+        "-a (qalama)"
+      ],
+      "rep": 0,
+      "corrige": "Le signe doublé ـٌ se lit « -un » : qalamun."
+    }
   ]
 }

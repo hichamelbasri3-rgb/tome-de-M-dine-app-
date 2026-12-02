@@ -21,7 +21,8 @@
 - Les PDF sources ne vont jamais dans un dépôt public.
 
 ## Décisions déjà prises
-- Voyelles brèves toujours affichées.
+- Voyelles brèves toujours affichées : **harakat complets sur chaque lettre** (fatha devant l'alif de prolongation comprise ; seules les lettres de prolongation et le lam solaire de l'article en sont dispensés). Le contrôle `scripts/build_contenu.py` refuse tout mot incomplet. La forme imprimée du relevé est gardée dans le champ `releve` ; une fatha ajoutée devant un alif ne reçoit pas la marque ✎.
+- Police arabe : **Noto Naskh Arabic**, intégrée à l'application (`app/fonts/`, licence SIL OFL), pour tout texte arabe.
 - Translittération réglable.
 - Voix de synthèse (celle de l'appareil).
 - Langue de l'interface choisie dans l'application.

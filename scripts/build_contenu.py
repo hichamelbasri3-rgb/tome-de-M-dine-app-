@@ -7,7 +7,7 @@ Contrôles :
 - chaque mot de séance existe dans la fiche indiquée (forme exacte, ou forme « releve ») ;
 - chaque mot arabe écrit dans la séance (exemples, exercices, corrigés) est un mot du relevé
   (comparaison sans voyelles, préfixes وَ / أَ / فَ admis) : on n'invente aucun mot ;
-- chaque mot arabe porte au moins une voyelle (voyelles toujours affichées) ;
+- chaque lettre arabe porte son signe (harakat complets), sauf les lettres de prolongation ;
 - chaque exercice a la forme attendue (7 formes) et une bonne réponse valide.
 Le contrôle ne peut pas vérifier qu'aucune phrase n'est recopiée d'un livre : cela reste une relecture humaine.
 """
@@ -49,6 +49,28 @@ def connu(token, connus):
     if s in connus or s in PARTICULES:
         return True
     return len(s) > 1 and s[0] in "وأف" and connu(s[1:], connus)
+
+
+def lettres_sans_haraka(token):
+    """Lettres qui ne portent aucun signe. Exceptions admises : alif de prolongation ou muet,
+    و / ي de prolongation (après damma / kasra), lam de l'article devant une lettre solaire (chadda)."""
+    groupes = []  # [lettre, signes]
+    for c in token:
+        if LETTRE.search(c):
+            groupes.append([c, ""])
+        elif groupes and MARQUES.match(c):
+            groupes[-1][1] += c
+    manque = []
+    for i, (l, signes) in enumerate(groupes):
+        if VOYELLE.search(signes) or l in "اآى":
+            continue
+        avant = groupes[i - 1][1] if i else ""
+        if (l == "و" and "\u064F" in avant) or (l == "ي" and "\u0650" in avant):
+            continue
+        if l == "ل" and i == 1 and groupes[0][0] == "ا" and i + 1 < len(groupes) and "\u0651" in groupes[i + 1][1]:
+            continue
+        manque.append(l)
+    return manque
 
 
 def tokens_arabes(texte):
@@ -111,10 +133,9 @@ def main():
     for chemin in sorted(glob.glob(os.path.join(CONTENU, "seances", "*.json"))):
         s = json.load(open(chemin, encoding="utf-8"))
         sid = s.get("id", os.path.basename(chemin))
-        for k in ("id", "n", "module", "semaine", "type", "fiche", "titre_fr", "titre_ar", "mots", "contenu", "exercices", "quiz"):
-            if k not in s:
-                problemes.append("%s : clé « %s » manquante" % (sid, k))
-        if problemes:
+        manquantes = [k for k in ("id", "n", "module", "semaine", "type", "fiche", "titre_fr", "titre_ar", "mots", "contenu", "exercices", "quiz") if k not in s]
+        if manquantes:
+            problemes.append("%s : clé(s) manquante(s) : %s" % (sid, ", ".join(manquantes)))
             continue
         if s["type"] not in TYPES or s["module"] not in MODULES:
             problemes.append("%s : type ou module inconnu" % sid)
@@ -152,8 +173,8 @@ def main():
             for t in tokens_arabes(texte):
                 if not connu(t, connus):
                     problemes.append("%s : mot inconnu du relevé : %s" % (sid, t))
-                if not VOYELLE.search(t):
-                    problemes.append("%s : mot sans voyelles : %s" % (sid, t))
+                if lettres_sans_haraka(t):
+                    problemes.append("%s : harakat incomplets dans %s (lettres : %s)" % (sid, t, " ".join(lettres_sans_haraka(t))))
         seances.append({k: s[k] for k in ("id", "n", "module", "semaine", "type", "titre_fr", "titre_ar")})
 
     if not seances:
@@ -161,6 +182,7 @@ def main():
     if len({x["n"] for x in seances}) != len(seances):
         problemes.append("numéros de séance en double")
     print("seances:", len(seances), "| mots:", len(mots), "| essentiels:", sum(m["essentiel"] for m in mots.values()))
+    problemes = list(dict.fromkeys(problemes))  # sans doublons, dans l'ordre
     print("problemes:", "\n  " + "\n  ".join(problemes) if problemes else "aucun")
     if problemes:
         sys.exit(1)
@@ -178,6 +200,8 @@ def ecrire(nom, donnees):
 # Auto-contrôle rapide des règles de reconnaissance des mots
 assert squelette("هَٰذَا") == "هذا"
 assert connu("أَهَٰذَا", {"هذا"}) and connu("وَهَٰذَا", {"هذا"}) and not connu("كَلْبٌ", {"هذا"})
+assert lettres_sans_haraka("بابٌ") == ["ب"] and lettres_sans_haraka("بَابٌ") == []
+assert lettres_sans_haraka("هَٰذَا") == [] and lettres_sans_haraka("سَرِيرٌ") == [] and lettres_sans_haraka("مُدَرِّسٌ") == []
 assert list(tokens_arabes("مَا هَٰذَا؟ — (ـٌ) -un")) == ["مَا", "هَٰذَا"]
 
 if __name__ == "__main__":

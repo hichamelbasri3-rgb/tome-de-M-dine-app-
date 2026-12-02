@@ -9,6 +9,7 @@ test('translittération des mots de la leçon pilote', () => {
     'أَهَٰذَا': 'ahādhā', 'وَهَٰذَا': 'wahādhā', 'قِطٌّ': 'qiṭṭun', 'طالِبٌ': 'ṭālibun',
     'سَرِيرٌ': 'sarīrun', 'مِنْدِيلٌ': 'mindīlun', 'دِيكٌ': 'dīkun', 'مَا هَٰذَا؟': 'mā hādhā?',
     'لَا، هَٰذَا جَمَلٌ.': 'lā, hādhā jamalun.', 'مَدِينَةٌ': 'madīnatun', 'كِتابًا': 'kitāban',
+    'كِتَابٌ': 'kitābun', 'بَابٌ': 'bābun', 'مِفْتَاحٌ': 'miftāḥun', 'حِصَانٌ': 'ḥiṣānun',
   };
   for (const [ar, attendu] of Object.entries(cas)) assert.equal(L.translitterer(ar), attendu, ar);
 });

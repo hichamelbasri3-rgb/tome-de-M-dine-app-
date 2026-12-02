@@ -1,8 +1,8 @@
 // Fonctionnement hors ligne : tout est mis en cache à l'installation, puis servi depuis le cache.
 // Changer VERSION à chaque mise à jour du code ou du contenu pour que l'appareil la récupère.
-const VERSION = 'mam-2026-12-02-2';
+const VERSION = 'mam-2026-12-02-3';
 const FICHIERS = [
-  './', 'index.html', 'style.css', 'app.js', 'logic.js', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png',
+  './', 'index.html', 'style.css', 'app.js', 'logic.js', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png', 'fonts/NotoNaskhArabic.ttf',
   'content/fr/index.json', 'content/fr/mots.json',
 ];
 async function installer() {

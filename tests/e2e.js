@@ -64,6 +64,10 @@ async function faireSeance(p, id, fauteQuiz = -1) {
   p.on('pageerror', (e) => erreurs.push(String(e)));
   await p.goto(URL); await p.getByText('Commencer la séance').waitFor();
   await p.screenshot({ path: SH + 'accueil.png', fullPage: true });
+  await p.evaluate(() => document.fonts.ready);
+  const police = await p.evaluate(() => [...document.fonts].filter((f) => f.family.includes('Noto Naskh Arabic')).map((f) => f.status));
+  console.log('police Noto Naskh Arabic :', police);
+  if (!police.includes('loaded')) throw new Error('police arabe non chargée');
   const bilan1 = await faireSeance(p, 'B-001');
   console.log('--- bilan B-001\n' + bilan1);
   let st = await p.evaluate(() => JSON.parse(localStorage.getItem('mam_v1')));
