@@ -29,6 +29,8 @@
 - Unité pilote : grammaire T1, leçon 1 « Ceci » (هذا), fiche `T1-GRAM-L1` dans `inventaire/echantillon.json`.
 - Nom de l'application : « Mon arabe de Médine » (reprend le nom des livres : à revoir si publication).
 - Page de crédits : tout mettre. Université islamique de Médine (doyennat de la recherche scientifique, 1422 H / 2002) ; introductions : Dr V. 'Abdur-Raheem (ف. عبد الرحيم, 1414 H), 'Ali ibn Muhammad Ibrahim Mujahid et Muhammad ibn 'Abd al-Majid Namankani, Nizar al-Mubayyid (1408 H) ; grammaire T3 : Dr V. 'Abdur-Raheem via Fatwa-Online ; mise en page des PDF : Abou Soulayman Muhammad 'Abd al-'Azim ibn Bikr al-Amriki ; expliquer que le « Tome 4 » se dit « troisième partie » / « niveau 4 ». Avertissement : « Application indépendante, non affiliée à l'Université islamique de Médine. Les textes et exercices sont originaux. »
+- Ordre d'affichage : arabe d'abord par défaut (puis translittération, puis traduction), inversable dans les réglages.
+- Langues : français seul pour l'interface et les traductions (d'autres langues possibles plus tard, sans tout refaire).
 - Rythme choisi par l'utilisateur ; l'application calcule le calendrier. Un jour manqué décale la suite, rien n'est perdu.
 - Plan modulaire en 395 séances de 30 min :
 
@@ -43,8 +45,8 @@
 
   Le détail est dans le document Claude « Programme annuel d'arabe — 54 semaines » (section « Version 2 — Plan modulaire »).
 
-## Décisions encore ouvertes (à demander à l'utilisateur avant de construire)
-1. L'ordre des langues.
+## Décisions encore ouvertes
+- Aucune : les quatre décisions ont été tranchées le 2 décembre 2026.
 
 ## État au 2 décembre 2026
 - Relevé terminé : les 4 tomes, tous les livres. Tout a été vérifié au zoom (200-300 dpi).
@@ -80,7 +82,7 @@
 - Lancer Python avec `-I`. Pour modifier un JSON contenant de l'arabe, passer par un petit script Python plutôt que par une édition texte.
 
 ## Prochaine étape suggérée
-1. Faire trancher les décisions ouvertes (liste ci-dessus).
+1. ~~Faire trancher les décisions ouvertes~~ (fait).
 2. Trier `banque_tout_a_revoir.json`.
 3. Concevoir le format du contenu de l'application (leçons, exercices, corrigés, cartes), généré à partir des fiches, avec du texte original.
 4. Construire l'unité pilote, la faire valider, puis étendre.
