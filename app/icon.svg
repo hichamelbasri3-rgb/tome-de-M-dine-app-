@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" fill="#1f3a5f"/>
-  <rect x="56" y="56" width="400" height="400" rx="40" fill="none" stroke="#d6b56d" stroke-width="10"/>
-  <text x="256" y="318" text-anchor="middle" font-size="230" fill="#faf8f3" font-family="Noto Naskh Arabic, serif">ع</text>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8bff"/><stop offset="1" stop-color="#0062d6"/></linearGradient></defs>
+  <rect width="512" height="512" fill="url(#g)"/>
+  <text x="256" y="330" text-anchor="middle" font-size="240" fill="#ffffff" font-family="Noto Naskh Arabic, serif">ع</text>
 </svg>
