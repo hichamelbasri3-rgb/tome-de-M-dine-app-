@@ -27,6 +27,7 @@
 - Langue de l'interface choisie dans l'application.
 - Motivation sobre.
 - Unité pilote : grammaire T1, leçon 1 « Ceci » (هذا), fiche `T1-GRAM-L1` dans `inventaire/echantillon.json`.
+- Nom de l'application : « Mon arabe de Médine » (reprend le nom des livres : à revoir si publication).
 - Rythme choisi par l'utilisateur ; l'application calcule le calendrier. Un jour manqué décale la suite, rien n'est perdu.
 - Plan modulaire en 395 séances de 30 min :
 
@@ -42,12 +43,11 @@
   Le détail est dans le document Claude « Programme annuel d'arabe — 54 semaines » (section « Version 2 — Plan modulaire »).
 
 ## Décisions encore ouvertes (à demander à l'utilisateur avant de construire)
-1. Le nom de l'application.
-2. La page de crédits. Les infos sont déjà relevées dans les champs `a_verifier` (« NOTE (pour la page de credits) ») :
+1. La page de crédits. Les infos sont déjà relevées dans les champs `a_verifier` (« NOTE (pour la page de credits) ») :
    - Université islamique de Médine, doyennat de la recherche scientifique, 1422 H / 2002 ;
    - préparateur des PDF T2 : Abou Soulayman ... al-Amriki ;
    - grammaire T3 : Dr V. 'Abdur-Raheem, via Fatwa-Online.
-3. L'ordre des langues.
+2. L'ordre des langues.
 
 ## État au 2 décembre 2026
 - Relevé terminé : les 4 tomes, tous les livres. Tout a été vérifié au zoom (200-300 dpi).
