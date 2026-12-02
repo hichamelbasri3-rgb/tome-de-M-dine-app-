@@ -25,7 +25,7 @@
 - Translittération réglable.
 - Voix de synthèse (celle de l'appareil).
 - Langue de l'interface choisie dans l'application.
-- Motivation sobre.
+- Motivation sobre : progression et série de jours, sans points ni classements.
 - Unité pilote : grammaire T1, leçon 1 « Ceci » (هذا), fiche `T1-GRAM-L1` dans `inventaire/echantillon.json`.
 - Nom de l'application : « Mon arabe de Médine » (reprend le nom des livres : à revoir si publication).
 - Page de crédits : tout mettre. Université islamique de Médine (doyennat de la recherche scientifique, 1422 H / 2002) ; introductions : Dr V. 'Abdur-Raheem (ف. عبد الرحيم, 1414 H), 'Ali ibn Muhammad Ibrahim Mujahid et Muhammad ibn 'Abd al-Majid Namankani, Nizar al-Mubayyid (1408 H) ; grammaire T3 : Dr V. 'Abdur-Raheem via Fatwa-Online ; mise en page des PDF : Abou Soulayman Muhammad 'Abd al-'Azim ibn Bikr al-Amriki ; expliquer que le « Tome 4 » se dit « troisième partie » / « niveau 4 ». Avertissement : « Application indépendante, non affiliée à l'Université islamique de Médine. Les textes et exercices sont originaux. »
@@ -43,7 +43,8 @@
   | E | 40 |
   | R | 20 |
 
-  Le détail est dans le document Claude « Programme annuel d'arabe — 54 semaines » (section « Version 2 — Plan modulaire »).
+  Le détail, semaine par semaine, est recopié dans `docs/programme_54_semaines.md` (source : document Claude « Programme annuel d'arabe — 54 semaines »).
+- Paramètres de l'application proposés dans `docs/proposition_parametres.md` (en attente de validation).
 
 ## Décisions encore ouvertes
 - Aucune : les quatre décisions ont été tranchées le 2 décembre 2026.

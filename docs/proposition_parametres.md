@@ -1,123 +1,152 @@
 # « Mon arabe de Médine » : paramètres proposés (à valider)
 
-Proposition du 2 décembre 2026, fondée sur le relevé (`inventaire/`).
+Version 2 du 2 décembre 2026. Elle est calée sur votre programme (`docs/programme_54_semaines.md`) et sur le relevé (`inventaire/`).
 Rien n'est codé tant que ce document n'est pas validé.
 
 ---
 
-## 1. Les 4 types de cours
+## 1. Les types de cours
 
-Le relevé couvre 19 livres. Je les regroupe en 4 types de cours.
+Il y a **4 types de cours de langue**. Les deux premières lignes du tableau ci-dessous (vocabulaire et grammaire) sont les deux piliers.
 
-| Type | Ce qu'on y fait | Livres du relevé qui l'alimentent |
+| Type | Ce qu'on y fait | Livres |
 |---|---|---|
-| **1. Vocabulaire** | Découvrir les mots nouveaux, puis les réviser avec des cartes | Tous les livres (11 568 mots) |
-| **2. Grammaire** | Une règle expliquée simplement, des exemples, des exercices corrigés | Grammaire T1, T2, T3 ; T4 |
-| **3. Lecture et compréhension** | Un court texte original avec les mots de la leçon, des questions, un dialogue | Lecture, expression, audio (T1 à T3) ; thèmes des livres de fiqh, hadith, prophètes et tawhid (*sans* recopier les textes religieux) |
-| **4. Écriture et orthographe** | Les lettres, leur tracé, les voyelles, la dictée avec la voix de l'appareil | Écriture T1, orthographe T2 |
+| **Écriture et orthographe** | Les lettres et leur tracé, les voyelles, puis les règles d'orthographe ; dictée avec la voix de l'appareil | Écriture T1 (phase A), orthographe T2 |
+| **Grammaire** | Une règle expliquée simplement, des exemples originaux, des exercices corrigés | Grammaire T1, T2, T3 ; T4 |
+| **Lecture** | Un court texte original écrit avec les mots et les règles déjà vus, et des questions de compréhension | Lecture T1, T2, T3 |
+| **Expression** | Des dialogues et des situations de la vie courante : répondre, poser une question, compléter un échange | Expression T1, T2, T3 |
 
-Pourquoi ces 4 types :
-- ils couvrent tout le relevé sans en oublier ;
-- ils correspondent aux 4 savoir-faire de base : connaître les mots, comprendre les règles, lire et comprendre, écrire juste ;
-- l'**écriture** pèse surtout au début, puisque c'est l'alphabet. Ensuite, elle se réduit à la dictée et à l'orthographe.
+**Le vocabulaire ne fait pas un cours à part : il traverse tout.** Chaque leçon commence par ses mots nouveaux, puis ces mots entrent dans les cartes de révision.
 
-## 2. Ordre dans une séance de 30 minutes
+En plus, il y a **deux pistes facultatives**, à activer ou non dans les réglages (le programme les prévoit) :
+- **Études islamiques** : fiqh, hadith, prophètes, tawhid, du Tome 2 et du Tome 3 (95 séances).
+- **Écoute** : exercices audio du Tome 2 (10 séances).
 
-**Révision → vocabulaire → grammaire → lecture → bilan.**
+## 2. Une séance de 30 minutes (reprise du programme)
 
-| Étape | Durée | Pourquoi à ce moment-là |
+| Durée | Étape | Ce qui se passe |
 |---|---|---|
-| Révision des cartes dues | ~5 min | On consolide la mémoire avant d'ajouter du neuf |
-| Vocabulaire nouveau | ~5 min | On connaît les mots *avant* que la règle les utilise |
-| Grammaire | ~10 min | La règle s'appuie sur des mots déjà vus |
-| Lecture (ou écriture au début) | ~8 min | On met les deux ensemble dans un texte |
-| Bilan | ~2 min | Score, mots ratés envoyés en révision, prochaine séance |
+| 5 min | **Cartes** | Les mots dus aujourd'hui |
+| 10 min | **Contenu du jour** | D'abord les **mots nouveaux** de la leçon, *puis* la règle ou le texte |
+| 10 min | **Exercices** | Chaque réponse a un corrigé expliqué |
+| 5 min | **Mini-quiz et bilan** | Score, mots ratés renvoyés en révision, annonce de la séance suivante |
 
-Au début du parcours (alphabet), la place de la lecture est prise par l'écriture.
+C'est l'ordre « vocabulaire, puis grammaire, puis pratique » que vous vouliez. Il s'applique **à l'intérieur de chaque séance**.
 
-## 3. Le parcours (ordre des leçons)
+**Chaque séance porte sur un seul type de cours.** Sur une semaine de 5 séances, les types alternent, comme dans votre programme :
+- 3 séances de grammaire ;
+- 1 séance de lecture ;
+- 1 séance d'expression (ou d'orthographe au Tome 2, en alternance).
 
-- **Fil conducteur : les livres de grammaire.** Ils sont progressifs et numérotés (T1 → T2 → T3 → T4).
-- Les autres livres (lecture, expression, thèmes) se placent automatiquement après la leçon de grammaire qui apporte le plus de leurs mots. Le relevé note déjà, pour chaque mot, sa leçon de première apparition, donc ce placement se calcule.
-- **À faire concorder avec votre plan modulaire en 395 séances (modules A à E et R).** Le détail de ce plan est dans un autre document Claude (« Programme annuel d'arabe — 54 semaines »), et ce dépôt ne le contient pas. → *Collez-le-moi, et je cale le parcours dessus.*
+Une séance n'est pas toujours une leçon entière. Par exemple, 2 leçons de grammaire se répartissent sur 3 séances.
+
+## 3. Le parcours (repris du programme, sans changement)
+
+- C'est une **suite numérotée de 395 séances**, rangées en modules :
+  - A : alphabet ;
+  - B : Tome 1 ;
+  - C : Tome 2 ;
+  - D : Tome 3 ;
+  - E : Tome 4 ;
+  - R : révisions et tests.
+- **Vous réglez** les minutes par jour, les jours par semaine, la date de départ et les pistes actives. L'application calcule le calendrier, et un jour manqué décale la suite.
+- **Réglage de départ : « langue seule, 5 jours × 30 min »**, soit 270 séances et 54 semaines.
+- À la fin de chaque tome, il y a une semaine de révision et un **test** (score et points faibles).
+- L'ordre exact, semaine par semaine, est celui du programme. La leçon pilote, « Ceci », est la première séance de la semaine 4 (module B).
 
 ## 4. Le suivi
 
 | Ce qui est suivi | Comment c'est affiché |
 |---|---|
-| Avancement | Pourcentage de leçons terminées, par type et par tome |
-| Calendrier | Calculé selon votre rythme ; un jour manqué décale la suite (déjà décidé) |
-| Mots | Pour chaque mot : nouveau / en cours / acquis. Total des mots acquis |
-| Points faibles | Les mots et les règles les plus souvent ratés, remis automatiquement en révision |
-| Régularité | Jours étudiés ce mois-ci, présentés sobrement (pas de flammes ni de série à ne pas casser) |
-| **Sauvegarde** | Bouton « Exporter ma progression » (un fichier), et « Importer » pour la récupérer sur un autre appareil |
+| Avancement | « Séance 37 sur 270 », plus le pourcentage par tome et par type de cours |
+| Calendrier | La date de fin prévue, recalculée chaque jour selon votre rythme |
+| Mots | Pour chaque mot : nouveau / en cours / acquis, et le total des mots acquis |
+| Points faibles | Les mots et les règles les plus souvent ratés ; ils reviennent automatiquement dans les cartes et dans les quiz de révision |
+| Tests | Le score de chaque test de fin de tome, avec le détail par type de cours |
+| Régularité | **La série de jours** (comme prévu dans le programme), présentée sobrement : sans points, sans classement, sans message culpabilisant si elle s'arrête |
+| **Sauvegarde** | « Exporter ma progression » (un fichier) et « Importer », avec un rappel d'export chaque semaine |
 
-Une **leçon est validée** quand on a au moins **80 %** de bonnes réponses. Sinon, on la refait plus tard, sans blocage.
-
-La sauvegarde est importante : la progression reste sur l'appareil. Si l'on vide le navigateur sans avoir exporté, elle est perdue. L'application proposera un rappel d'export une fois par semaine.
+**Une séance est validée** à partir de **80 %** de bonnes réponses au mini-quiz. En dessous, on passe quand même à la suite, et les points ratés reviennent en révision. Rien ne bloque.
 
 ## 5. Les cartes de révision
 
-- **Méthode : 6 boîtes.** Un mot réussi monte d'une boîte ; un mot raté revient dans la boîte 1.
-- **Prochaine révision selon la boîte** : 1 jour, 3 jours, 7 jours, 14 jours, 30 jours, puis 90 jours. Un mot réussi dans la boîte 6 est **acquis**.
+- **Le problème** : les livres de langue contiennent environ **7 900 mots** (sans les noms propres ni les consignes). Cela ferait 34 mots nouveaux par séance, ce qui est impossible à retenir.
+- **La solution** : deux niveaux de mots.
+  - **Mots essentiels**, mis en cartes : ceux qui reviennent dans **au moins deux leçons**. Il y en a 2 446, soit environ **10 par séance**.
+  - **Mots de la leçon** : tous les autres. On les voit dans la leçon et dans un **lexique** consultable. Un bouton « ajouter à mes cartes » permet d'en faire des cartes.
+- **Les boîtes** : il y en a **6**. On revoit un mot après 1, 3, 7, 14, 30, puis 90 jours. Un mot raté retourne dans la boîte 1. Après la boîte 6, il est **acquis**.
 - **Sens des cartes** :
-  - d'abord arabe → français (reconnaître) ;
-  - à partir de la boîte 3, aussi français → arabe (retrouver le mot).
-- **Limites par séance** : 10 mots nouveaux au maximum, et 60 révisions au maximum. Les deux sont réglables.
-- Chaque carte montre le mot voyellé, sa catégorie, et le bouton 🔊 (voix de l'appareil).
+  - d'abord arabe → français ;
+  - à partir de la boîte 3, aussi français → arabe.
+- **Limites par jour** : 10 mots nouveaux par tranche de 30 minutes, et 60 révisions au maximum. Les deux sont réglables.
+- Chaque carte affiche :
+  - le mot voyellé ;
+  - la translittération (si elle est activée) ;
+  - le sens ;
+  - la catégorie ;
+  - le bouton 🔊.
 
-## 6. Les types d'exercices
+## 6. Les 7 formes d'exercices
 
-Le relevé contient 1 844 consignes différentes. L'application les ramène à **7 formes** :
+Les 1 844 consignes différentes du relevé sont ramenées à **7 formes** :
 
 1. **QCM** : choisir la bonne réponse parmi 3 ou 4.
 2. **Relier** : associer deux colonnes (mot ↔ sens, question ↔ réponse).
 3. **Remettre en ordre** : réordonner des mots pour former une phrase.
 4. **Compléter** : choisir le mot manquant dans une liste.
-5. **Vrai / faux.**
-6. **Écoute** : la voix de l'appareil lit, on choisit ou on reconstitue avec des lettres à toucher (pas besoin de clavier arabe).
-7. **Réponse libre** : on écrit sur papier ou à l'écran, puis on compare avec le corrigé modèle et on s'auto-évalue (« juste / à revoir »).
+5. **Vrai / faux** : il remplace aussi les exercices que le professeur lisait à voix haute. La voix de l'appareil lit nos propres phrases.
+6. **Écoute** : la voix de l'appareil lit, puis on choisit la réponse ou on reconstitue le mot avec des lettres à toucher (pas besoin de clavier arabe).
+7. **Réponse libre** : on écrit, puis on compare avec le corrigé modèle et on s'auto-évalue (« juste / à revoir »).
 
-Chaque exercice a un **corrigé**. Les réponses rédigées par nous, et non imprimées dans le livre (« de moi »), portent une petite marque ✎.
+Chaque exercice a un **corrigé expliqué**. Ce qui n'est pas imprimé dans le livre (voyelle, sens, réponse) porte la marque **✎ « de moi »**.
 
 ## 7. Le contenu à écrire
 
-- Les fiches **décrivent** les exercices sans en donner le texte (règle de droit d'auteur). Pour chaque leçon, il faut donc écrire à neuf :
-  - l'explication de la règle ;
-  - les phrases d'exemple ;
+- Les fiches **décrivent** les exercices sans les recopier (règle de droit d'auteur). Pour chaque séance, il faut donc écrire à neuf :
+  - l'explication ;
+  - les exemples ;
   - les exercices et leurs corrigés ;
-  - le petit texte de lecture.
-- Ces textes, je les rédige à partir des notions et des mots de la fiche ; vous les relisez.
-- La leçon pilote servira à mesurer ce travail, avant de l'étendre aux 363 fiches.
+  - les textes.
+- Je rédige ces contenus à partir des notions et des mots de la fiche ; vous les relisez.
+- Un programme de contrôle vérifie chaque séance avant de l'intégrer :
+  - les voyelles sont présentes ;
+  - la marque « de moi » est posée là où il faut ;
+  - aucun mot n'est absent du relevé ;
+  - aucun texte des livres n'est recopié.
+- **Études islamiques : précaution.** Le Coran et les hadiths ne sont jamais recopiés. Ces séances enseignent donc :
+  - le vocabulaire ;
+  - les notions, avec la **référence** imprimée ;
+  - une explication originale.
+
+  Une explication religieuse écrite par moi peut contenir des erreurs. C'est une raison de plus pour garder cette piste en version 2, après relecture par vous ou par une personne compétente.
 
 ## 8. Avant de construire la leçon pilote (« Ceci », هذا)
 
 Points relevés dans le relevé lui-même :
-- **هذا** figure sans voyelles dans la fiche pilote, et avec voyelles (هَذا) ailleurs. → On l'affiche voyellé, avec la marque « de moi » si le livre ne l'imprime pas.
-- **مِفْتاحٌ / مُفْتاحٌ** (« clé ») : les deux voyelles existent dans le relevé. → À trancher. La forme courante est مِفْتاح, mais il faut vérifier sur la page du T2.
+- **هذا** figure sans voyelles dans la fiche pilote, et voyellé (هَذا) ailleurs. → On l'affiche voyellé, avec la marque « de moi » si le livre ne l'imprime pas.
+- **مِفْتاحٌ / مُفْتاحٌ** (« clé ») : les deux voyelles existent dans le relevé. → La forme courante est مِفْتاح, mais il faut vérifier la page du T2.
 - **« ما / مَنْ »** et **« نَعَمْ / لا »** sont groupés dans une seule entrée. → Pour les cartes, on les sépare en deux mots chacun.
-- La fiche signale un point non tranché sur l'encadré du *tanwin* (page 8). Il faudra le vérifier dans le livre papier.
-
-Ces points font partie du tri de la liste des cas douteux (902 cas en tout). Pour l'instant, je ne traite que ceux de la leçon pilote.
+- L'encadré du *tanwin* (page 8) est illisible, même agrandi. → À vérifier dans le livre papier, si vous l'avez. Sinon, on explique le tanwin avec nos propres mots, sans s'appuyer sur l'encadré.
 
 ## 9. Choix techniques (en bref)
 
 - **Application web installable (PWA)** :
-  - elle fonctionne hors ligne une fois ouverte ;
-  - elle s'installe sur l'écran d'accueil d'un téléphone ou d'un ordinateur.
+  - elle fonctionne hors ligne ;
+  - elle s'installe sur l'écran d'accueil.
 - **Aucun serveur, aucun compte, aucune IA, aucune publicité.** La progression est enregistrée sur l'appareil.
-- **Le contenu est rangé à part du code**, dans des fichiers de leçons. Un petit programme vérifie chaque leçon avant de l'intégrer (contrôle des voyelles, marque « de moi », pas de mot inventé).
-- **La voix arabe dépend de l'appareil.** S'il n'en a pas, le bouton 🔊 est masqué et l'application l'indique. *Pas encore vérifié sur vos appareils : il faudra tester sur votre téléphone.*
-- **Hébergement** : votre dépôt GitHub est public. Pour l'usage personnel, l'application peut tourner sur votre propre appareil ou sur une page GitHub. Ce choix pourra se faire plus tard.
+- **Le contenu est rangé à part du code** : un fichier par séance, séparé par langue (le français d'abord).
+- **Le code reste simple**, sans outils lourds, pour durer et être facile à reprendre.
+- **La voix arabe dépend de l'appareil.** S'il n'en a pas, le bouton 🔊 est masqué et l'application l'indique. *À tester tôt sur votre téléphone, comme le programme le recommande.*
+- **Hébergement** : le dépôt GitHub est public. Il ne contient aucun PDF, et les fiches ne recopient aucun texte des livres. Le choix d'hébergement pourra se faire plus tard.
 
 ## 10. Décisions déjà prises (rappel)
 
 - Voyelles brèves toujours affichées.
 - Translittération réglable.
 - Arabe affiché en premier, ordre inversable.
-- Interface en français seul.
-- Motivation sobre.
+- Interface en français.
+- Motivation sobre, avec la série de jours.
 - Rythme choisi par l'utilisateur.
 - Unité pilote : grammaire T1, leçon 1.
 - Nom : « Mon arabe de Médine ».
-- Page de crédits : tous les noms relevés, avec l'avertissement « application indépendante ».
+- Page de crédits complète, avec l'avertissement « application indépendante ».
