@@ -1,0 +1,231 @@
+{
+ "mots": [
+  {
+   "ar": "هَٰذَا",
+   "fr": "ceci, ce (proche)",
+   "cat": "demonstratif",
+   "de_moi": "voyelles",
+   "essentiel": true,
+   "seance": "B-001"
+  },
+  {
+   "ar": "مَا",
+   "fr": "que ?, qu'est-ce que ? (pour une chose)",
+   "cat": "interrogatif",
+   "de_moi": "voyelles",
+   "essentiel": true,
+   "seance": "B-001"
+  },
+  {
+   "ar": "بَيْتٌ",
+   "fr": "une maison",
+   "cat": "nom",
+   "img": "🏠",
+   "essentiel": true,
+   "seance": "B-001"
+  },
+  {
+   "ar": "مَسْجِدٌ",
+   "fr": "une mosquée",
+   "cat": "nom",
+   "img": "🕌",
+   "essentiel": true,
+   "seance": "B-001"
+  },
+  {
+   "ar": "بابٌ",
+   "fr": "une porte",
+   "cat": "nom",
+   "img": "🚪",
+   "essentiel": true,
+   "seance": "B-001"
+  },
+  {
+   "ar": "كِتابٌ",
+   "fr": "un livre",
+   "cat": "nom",
+   "img": "📖",
+   "essentiel": true,
+   "seance": "B-001"
+  },
+  {
+   "ar": "قَلَمٌ",
+   "fr": "un stylo",
+   "cat": "nom",
+   "img": "🖊️",
+   "essentiel": true,
+   "seance": "B-001"
+  },
+  {
+   "ar": "مِفْتاحٌ",
+   "fr": "une clé",
+   "cat": "nom",
+   "img": "🔑",
+   "essentiel": true,
+   "seance": "B-001"
+  },
+  {
+   "ar": "مَكْتَبٌ",
+   "fr": "un bureau (meuble)",
+   "cat": "nom",
+   "essentiel": true,
+   "seance": "B-001"
+  },
+  {
+   "ar": "سَرِيرٌ",
+   "fr": "un lit",
+   "cat": "nom",
+   "img": "🛏️",
+   "essentiel": true,
+   "seance": "B-001"
+  },
+  {
+   "ar": "كُرْسِيٌّ",
+   "fr": "une chaise",
+   "cat": "nom",
+   "img": "🪑",
+   "essentiel": true,
+   "seance": "B-001"
+  },
+  {
+   "ar": "قَمِيصٌ",
+   "fr": "une chemise",
+   "cat": "nom",
+   "img": "👕",
+   "essentiel": true,
+   "seance": "B-001"
+  },
+  {
+   "ar": "نَجْمٌ",
+   "fr": "une étoile",
+   "cat": "nom",
+   "img": "⭐",
+   "essentiel": true,
+   "seance": "B-001"
+  },
+  {
+   "ar": "مِنْدِيلٌ",
+   "fr": "un mouchoir",
+   "cat": "nom",
+   "essentiel": true,
+   "seance": "B-001"
+  },
+  {
+   "ar": "نَعَمْ",
+   "fr": "oui",
+   "cat": "particule",
+   "essentiel": true,
+   "seance": "B-002"
+  },
+  {
+   "ar": "لَا",
+   "fr": "non",
+   "cat": "particule",
+   "de_moi": "voyelles",
+   "essentiel": true,
+   "seance": "B-002"
+  },
+  {
+   "ar": "مَنْ",
+   "fr": "qui ? (pour une personne)",
+   "cat": "interrogatif",
+   "essentiel": true,
+   "seance": "B-002"
+  },
+  {
+   "ar": "رَجُلٌ",
+   "fr": "un homme",
+   "cat": "nom",
+   "img": "👨",
+   "essentiel": true,
+   "seance": "B-002"
+  },
+  {
+   "ar": "وَلَدٌ",
+   "fr": "un garçon",
+   "cat": "nom",
+   "img": "👦",
+   "essentiel": true,
+   "seance": "B-002"
+  },
+  {
+   "ar": "طالِبٌ",
+   "fr": "un étudiant",
+   "cat": "nom",
+   "img": "🧑‍🎓",
+   "essentiel": true,
+   "seance": "B-002"
+  },
+  {
+   "ar": "مُدَرِّسٌ",
+   "fr": "un enseignant",
+   "cat": "nom",
+   "img": "🧑‍🏫",
+   "essentiel": true,
+   "seance": "B-002"
+  },
+  {
+   "ar": "طَبِيبٌ",
+   "fr": "un médecin",
+   "cat": "nom",
+   "img": "🧑‍⚕️",
+   "essentiel": true,
+   "seance": "B-002"
+  },
+  {
+   "ar": "تاجِرٌ",
+   "fr": "un commerçant",
+   "cat": "nom",
+   "essentiel": true,
+   "seance": "B-002"
+  },
+  {
+   "ar": "كَلْبٌ",
+   "fr": "un chien",
+   "cat": "nom",
+   "img": "🐕",
+   "essentiel": true,
+   "seance": "B-002"
+  },
+  {
+   "ar": "قِطٌّ",
+   "fr": "un chat",
+   "cat": "nom",
+   "img": "🐈",
+   "essentiel": false,
+   "seance": "B-002"
+  },
+  {
+   "ar": "حِمارٌ",
+   "fr": "un âne",
+   "cat": "nom",
+   "img": "🫏",
+   "essentiel": true,
+   "seance": "B-002"
+  },
+  {
+   "ar": "حِصانٌ",
+   "fr": "un cheval",
+   "cat": "nom",
+   "img": "🐎",
+   "essentiel": false,
+   "seance": "B-002"
+  },
+  {
+   "ar": "جَمَلٌ",
+   "fr": "un chameau",
+   "cat": "nom",
+   "img": "🐪",
+   "essentiel": false,
+   "seance": "B-002"
+  },
+  {
+   "ar": "دِيكٌ",
+   "fr": "un coq",
+   "cat": "nom",
+   "img": "🐓",
+   "essentiel": true,
+   "seance": "B-002"
+  }
+ ]
+}

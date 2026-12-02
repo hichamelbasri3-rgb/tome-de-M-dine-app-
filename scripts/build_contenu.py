@@ -1,0 +1,184 @@
+"""Contrôle les séances (app/content/fr/seances/*.json) et produit index.json et mots.json.
+
+usage : python3 -I scripts/build_contenu.py
+Résultat attendu : « problemes: aucun ». Sinon, rien n'est écrit et le script s'arrête en erreur.
+
+Contrôles :
+- chaque mot de séance existe dans la fiche indiquée (forme exacte, ou forme « releve ») ;
+- chaque mot arabe écrit dans la séance (exemples, exercices, corrigés) est un mot du relevé
+  (comparaison sans voyelles, préfixes وَ / أَ / فَ admis) : on n'invente aucun mot ;
+- chaque mot arabe porte au moins une voyelle (voyelles toujours affichées) ;
+- chaque exercice a la forme attendue (7 formes) et une bonne réponse valide.
+Le contrôle ne peut pas vérifier qu'aucune phrase n'est recopiée d'un livre : cela reste une relecture humaine.
+"""
+import glob
+import json
+import os
+import re
+import sys
+
+RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+INV = os.path.join(RACINE, "inventaire")
+CONTENU = os.path.join(RACINE, "app", "content", "fr")
+
+MARQUES = re.compile("[ً-ْٰـ]")  # voyelles, shadda, soukoun, alif suscrit, tatweel
+LETTRE = re.compile("[\u0621-\u063F\u0641-\u064A]")  # lettres arabes, sans le tatweel
+PONCT = "؟،.!?,:;«»()—-…"
+VOYELLE = re.compile("[\u064B-\u0652\u0670]")
+# Particules d'une lettre (« et », « est-ce que ») : présentes dans les notions des fiches, pas dans les listes de mots
+PARTICULES = {"و", "أ"}
+ISLAM = ("FIQH", "HADITH", "PROPH", "TAWHID", "AUDIO")
+CAT_GRAMMATICALES = {"demonstratif", "interrogatif", "particule", "pronom", "preposition", "conjonction", "pronom relatif"}
+FORMES = {
+    "qcm": ("choix", "rep"), "completer": ("ar", "choix", "rep"), "vf": ("ar", "rep"),
+    "ecoute": ("audio", "choix", "rep"), "relier": ("paires",), "ordre": ("mots", "fr"), "libre": ("fr", "modele"),
+}
+TYPES = ("ecriture", "grammaire", "lecture", "expression", "revision")
+# Totaux du programme « langue seule » (docs/programme_54_semaines.md)
+TOTAL = 270
+MODULES = {"A": 15, "B": 55, "C": 80, "D": 60, "E": 40, "R": 20}
+TOTAUX_TYPES = {"ecriture": 23, "grammaire": 157, "lecture": 39, "expression": 31, "revision": 20}
+
+
+def squelette(mot):
+    return MARQUES.sub("", mot)
+
+
+def connu(token, connus):
+    s = squelette(token)
+    if s in connus or s in PARTICULES:
+        return True
+    return len(s) > 1 and s[0] in "وأف" and connu(s[1:], connus)
+
+
+def tokens_arabes(texte):
+    for t in texte.split():
+        t = t.strip(PONCT)
+        if LETTRE.search(t):
+            yield t
+
+
+def chaines(obj):
+    if isinstance(obj, str):
+        yield obj
+    elif isinstance(obj, list):
+        for x in obj:
+            yield from chaines(x)
+    elif isinstance(obj, dict):
+        for k, v in obj.items():
+            if k not in ("releve", "fiche", "id"):
+                yield from chaines(v)
+
+
+def controler_item(item, forme, ou, problemes):
+    for k in FORMES[forme]:
+        if k not in item:
+            problemes.append("%s : clé « %s » manquante" % (ou, k))
+            return
+    if "choix" in FORMES[forme]:
+        if len(item["choix"]) < 2 or not isinstance(item["rep"], int) or not 0 <= item["rep"] < len(item["choix"]):
+            problemes.append("%s : choix ou bonne réponse invalide" % ou)
+        if len(set(item["choix"])) != len(item["choix"]):
+            problemes.append("%s : choix en double" % ou)
+    if forme == "vf" and not isinstance(item["rep"], bool):
+        problemes.append("%s : rep doit valoir true ou false" % ou)
+    if forme == "completer" and "___" not in item["ar"]:
+        problemes.append("%s : il manque le trou ___" % ou)
+    if forme == "relier" and len(item["paires"]) < 2:
+        problemes.append("%s : il faut au moins 2 paires" % ou)
+    if forme == "ordre" and len(item["mots"]) < 2:
+        problemes.append("%s : il faut au moins 2 mots" % ou)
+    if forme != "libre" and "corrige" not in item:
+        problemes.append("%s : corrigé manquant" % ou)
+
+
+def main():
+    banque = json.load(open(os.path.join(INV, "banque_tout.json"), encoding="utf-8"))["entrees"]
+    connus = set()
+    lecons_langue = {}
+    for e in banque:
+        for forme in [e["ar"]] + e.get("variantes", []):
+            for morceau in forme.split(" / "):
+                connus.add(squelette(morceau.strip()))
+        lecons_langue[e["ar"]] = len([l for l in e["lecons"] if not any(k in l for k in ISLAM)])
+    fiches = {}
+    for f in glob.glob(os.path.join(INV, "*.json")):
+        if not os.path.basename(f).startswith("banque_"):
+            for x in json.load(open(f, encoding="utf-8"))["fiches"]:
+                fiches[x["id"]] = x
+
+    problemes, seances, mots = [], [], {}
+    for chemin in sorted(glob.glob(os.path.join(CONTENU, "seances", "*.json"))):
+        s = json.load(open(chemin, encoding="utf-8"))
+        sid = s.get("id", os.path.basename(chemin))
+        for k in ("id", "n", "module", "semaine", "type", "fiche", "titre_fr", "titre_ar", "mots", "contenu", "exercices", "quiz"):
+            if k not in s:
+                problemes.append("%s : clé « %s » manquante" % (sid, k))
+        if problemes:
+            continue
+        if s["type"] not in TYPES or s["module"] not in MODULES:
+            problemes.append("%s : type ou module inconnu" % sid)
+        fiche = fiches.get(s["fiche"])
+        if not fiche:
+            problemes.append("%s : fiche %s introuvable" % (sid, s["fiche"]))
+            continue
+        vocab = {v["ar"]: v for v in fiche["vocabulaire"]}
+        for m in s["mots"]:
+            source = vocab.get(m.get("releve", m["ar"]))
+            if not source:
+                problemes.append("%s : mot %s absent de la fiche %s" % (sid, m["ar"], s["fiche"]))
+                continue
+            if "releve" in m and squelette(m["ar"]) not in [squelette(p.strip()) for p in m["releve"].split(" / ")]:
+                problemes.append("%s : %s ne correspond pas au relevé %s" % (sid, m["ar"], m["releve"]))
+            cat = m.get("cat", source["cat"])
+            essentiel = lecons_langue.get(source["ar"], 0) >= 2 or cat in CAT_GRAMMATICALES
+            if m["ar"] not in mots:
+                mots[m["ar"]] = {k: v for k, v in {
+                    "ar": m["ar"], "fr": m.get("fr", source["fr"]), "cat": cat, "img": m.get("img"),
+                    "de_moi": m.get("de_moi"), "essentiel": essentiel, "seance": sid,
+                }.items() if v is not None}
+        for e in s["exercices"]:
+            if e.get("forme") not in FORMES or not e.get("consigne") or not e.get("items"):
+                problemes.append("%s : exercice invalide (%s)" % (sid, e.get("forme")))
+                continue
+            for i, item in enumerate(e["items"]):
+                controler_item(item, e["forme"], "%s %s n°%d" % (sid, e["forme"], i + 1), problemes)
+        for i, q in enumerate(s["quiz"]):
+            if q.get("forme") not in FORMES or not q.get("consigne"):
+                problemes.append("%s : question de quiz n°%d invalide" % (sid, i + 1))
+            else:
+                controler_item(q, q["forme"], "%s quiz n°%d" % (sid, i + 1), problemes)
+        for texte in chaines({k: s[k] for k in ("titre_ar", "mots", "contenu", "exercices", "quiz")}):
+            for t in tokens_arabes(texte):
+                if not connu(t, connus):
+                    problemes.append("%s : mot inconnu du relevé : %s" % (sid, t))
+                if not VOYELLE.search(t):
+                    problemes.append("%s : mot sans voyelles : %s" % (sid, t))
+        seances.append({k: s[k] for k in ("id", "n", "module", "semaine", "type", "titre_fr", "titre_ar")})
+
+    if not seances:
+        problemes.append("aucune séance trouvée dans %s" % CONTENU)
+    if len({x["n"] for x in seances}) != len(seances):
+        problemes.append("numéros de séance en double")
+    print("seances:", len(seances), "| mots:", len(mots), "| essentiels:", sum(m["essentiel"] for m in mots.values()))
+    print("problemes:", "\n  " + "\n  ".join(problemes) if problemes else "aucun")
+    if problemes:
+        sys.exit(1)
+    seances.sort(key=lambda x: x["n"])
+    ecrire("index.json", {"total": TOTAL, "modules": MODULES, "totaux_types": TOTAUX_TYPES, "seances": seances})
+    ecrire("mots.json", {"mots": list(mots.values())})
+
+
+def ecrire(nom, donnees):
+    with open(os.path.join(CONTENU, nom), "w", encoding="utf-8") as f:
+        json.dump(donnees, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+
+
+# Auto-contrôle rapide des règles de reconnaissance des mots
+assert squelette("هَٰذَا") == "هذا"
+assert connu("أَهَٰذَا", {"هذا"}) and connu("وَهَٰذَا", {"هذا"}) and not connu("كَلْبٌ", {"هذا"})
+assert list(tokens_arabes("مَا هَٰذَا؟ — (ـٌ) -un")) == ["مَا", "هَٰذَا"]
+
+if __name__ == "__main__":
+    main()

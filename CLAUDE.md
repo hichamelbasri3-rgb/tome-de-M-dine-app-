@@ -82,8 +82,16 @@
 - `work/resolve.py` et `work/note.py` : petits outils pour clore un point de `a_verifier`.
 - Lancer Python avec `-I`. Pour modifier un JSON contenant de l'arabe, passer par un petit script Python plutôt que par une édition texte.
 
+## Application (pilote construit le 2 décembre 2026)
+- `app/` : l'application web installable (PWA), sans outil de construction : `index.html`, `style.css`, `app.js` (écrans), `logic.js` (calculs : cartes, calendrier, série, translittération), `sw.js` (hors ligne), `manifest.webmanifest`, icônes.
+- `app/content/fr/seances/<id>.json` : une séance = un fichier (contenu **original**). Les numéros `n` suivent `docs/programme_54_semaines.md` (B-001 = séance 16, première de la semaine 4).
+- Après tout ajout ou modification de séance : `python3 -I scripts/build_contenu.py` (contrôle + génère `index.json` et `mots.json`). Résultat attendu : `problemes: aucun`. Puis changer `VERSION` dans `app/sw.js`.
+- Tests : `node --test app/logic.test.mjs` ; essai complet dans un navigateur : `(cd app && python3 -m http.server 8765)` puis `node tests/e2e.js`.
+- Séances construites : B-001 et B-002 (grammaire T1 leçon 1, « Ceci »). En attente de l'essai par l'utilisateur.
+- Règles : seules les révisions de cartes font monter un mot ; une erreur d'exercice le renvoie en boîte 1. Mots « essentiels » (mis en cartes) = vus dans au moins 2 leçons de langue, ou mots grammaticaux.
+
 ## Prochaine étape suggérée
 1. ~~Faire trancher les décisions ouvertes~~ (fait).
 2. Trier `banque_tout_a_revoir.json`.
 3. Concevoir le format du contenu de l'application (leçons, exercices, corrigés, cartes), généré à partir des fiches, avec du texte original.
-4. Construire l'unité pilote, la faire valider, puis étendre.
+4. Construire l'unité pilote (fait : B-001, B-002), la faire valider par l'utilisateur, puis étendre.

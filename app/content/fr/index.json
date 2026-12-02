@@ -1,0 +1,38 @@
+{
+ "total": 270,
+ "modules": {
+  "A": 15,
+  "B": 55,
+  "C": 80,
+  "D": 60,
+  "E": 40,
+  "R": 20
+ },
+ "totaux_types": {
+  "ecriture": 23,
+  "grammaire": 157,
+  "lecture": 39,
+  "expression": 31,
+  "revision": 20
+ },
+ "seances": [
+  {
+   "id": "B-001",
+   "n": 16,
+   "module": "B",
+   "semaine": 4,
+   "type": "grammaire",
+   "titre_fr": "Ceci : « c'est un… » et « qu'est-ce que c'est ? »",
+   "titre_ar": "هَٰذَا"
+  },
+  {
+   "id": "B-002",
+   "n": 17,
+   "module": "B",
+   "semaine": 4,
+   "type": "grammaire",
+   "titre_fr": "Ceci : « est-ce un… ? », oui / non, et « qui est-ce ? »",
+   "titre_ar": "أَهَٰذَا…؟ مَنْ هَٰذَا؟"
+  }
+ ]
+}
