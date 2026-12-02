@@ -1,0 +1,304 @@
+{
+ "_description": "Expression T1, lecon 9 'في مكتب البريد' (pdf 110-114). Un dialogue au bureau de poste + 5 exercices (numerotation continue ajoutee par moi). Pas d'encadre. La lecon commence en haut de page 110 et se termine en haut de page 114 ; la lecon 10 commence en milieu de page 114.",
+ "fiches": [
+  {
+   "id": "T1-EXPR-L9",
+   "livre": "T1 expression",
+   "unite": "9",
+   "titre_ar": "فِي مَكْتَبِ البَرِيدِ",
+   "titre_fr": "Au bureau de poste",
+   "pages_pdf": [
+    110,
+    114
+   ],
+   "forme": "un dialogue entre un client et l'employe de la poste (envoyer une lettre a l'etranger : adresse, tarif, delai) + 5 exercices ; 5 pages",
+   "notions": [
+    "formuler une demande avec أُرِيدُ أَنْ + subjonctif : أُرِيدُ أَنْ أُرْسِلَ هَذا الخِطابَ إِلى أُزْبِكِسْتانَ ; exercice 1 : أُرِيدُ أَنْ أُرْسِلَ رِسالَةً, بَرْقِيَّةً, أَكْتُبَ رِسالَةً, أَشْتَرِيَ قَلَماً, أَقْرَأَ صَحِيفَةً",
+    "demander le tarif : كَمِ الأُجْرَةُ ؟ ; reponse : نِصْفُ رِيالٍ بِالبَرِيدِ العادِيِّ",
+    "demander le delai : مَتَى تَصِلُ الرِّسالَةُ إِلى ... ؟ — تَصِلُ بَعْدَ أُسْبُوعٍ تَقْرِيباً، إِنْ شاءَ اللهُ",
+    "demander si l'adresse est ecrite : هَلْ كَتَبْتَ العُنْوانَ ؟",
+    "mots du courrier : خِطابٌ / رِسالَةٌ, بَرْقِيَّةٌ, عُنْوانٌ, ظَرْفٌ (enveloppe), صُنْدُوقٌ (boite aux lettres), البَرِيدُ العادِيُّ, البَرِيدُ المَرْكَزِيُّ",
+    "enchainement des etapes d'un envoi (exercice 4) : aller au bureau de poste, mettre la lettre dans l'enveloppe, ecrire l'adresse, ecrire a sa mere, donner la lettre a l'employe, payer le montant",
+    "verbes au passe 1re personne : ذَهَبْتُ, وَضَعْتُ, كَتَبْتُ, أَعْطَيْتُ, دَفَعْتُ",
+    "types d'exercices : ecouter et repeter, remettre des mots dans l'ordre, remplir des blancs avec un mot parmi deux, ordonner des phrases en paragraphe, employer des mots dans ses phrases",
+    "consignes : اِسْمَعْ وَرَدِّدْ, رَتِّبِ الكَلِماتِ الآتِيَةَ لِتُكَوِّنَ مِنْ كُلِّ سَطْرٍ جُمْلَةً مُفِيدَةً, امْلَأِ الفَراغَ بِالكَلِمَةِ المُناسِبَةِ مِمّا بَيْنَ القَوْسَيْنِ, رَتِّبِ العِباراتِ لِتُكَوِّنَ مِنْها فِقْرَةً مُناسِبَةً, أَدْخِلْ هَذِهِ الكَلِماتِ فِي جُمَلٍ مِنْ إِنْشائِكَ"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "مَكْتَبُ البَرِيدِ",
+     "fr": "bureau de poste",
+     "cat": "expression"
+    },
+    {
+     "ar": "بَرِيدٌ",
+     "fr": "poste, courrier",
+     "cat": "nom"
+    },
+    {
+     "ar": "البَرِيدُ العادِيُّ",
+     "fr": "la poste ordinaire",
+     "cat": "expression"
+    },
+    {
+     "ar": "البَرِيدُ المَرْكَزِيُّ",
+     "fr": "la poste centrale",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَرْكَزِيٌّ",
+     "fr": "central",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "خِطابٌ",
+     "fr": "lettre",
+     "cat": "nom"
+    },
+    {
+     "ar": "رِسالَةٌ",
+     "fr": "lettre, message",
+     "cat": "nom"
+    },
+    {
+     "ar": "بَرْقِيَّةٌ",
+     "fr": "telegramme",
+     "cat": "nom"
+    },
+    {
+     "ar": "عُنْوانٌ",
+     "fr": "adresse, titre",
+     "cat": "nom"
+    },
+    {
+     "ar": "ظَرْفٌ",
+     "fr": "enveloppe",
+     "cat": "nom"
+    },
+    {
+     "ar": "صُنْدُوقٌ",
+     "fr": "boite, caisse",
+     "cat": "nom"
+    },
+    {
+     "ar": "قِيمَةٌ",
+     "fr": "valeur, montant",
+     "cat": "nom"
+    },
+    {
+     "ar": "أُجْرَةٌ",
+     "fr": "tarif, frais",
+     "cat": "nom"
+    },
+    {
+     "ar": "كَمِ الأُجْرَةُ",
+     "fr": "combien coute l'envoi ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "نِصْفُ رِيالٍ",
+     "fr": "un demi-riyal",
+     "cat": "expression"
+    },
+    {
+     "ar": "نِصْفٌ",
+     "fr": "moitie",
+     "cat": "nom"
+    },
+    {
+     "ar": "رِيالٌ",
+     "fr": "riyal",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُوَظَّفٌ",
+     "fr": "employe",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُوَظَّفُ البَرِيدِ",
+     "fr": "l'employe de la poste",
+     "cat": "expression"
+    },
+    {
+     "ar": "أُزْبِكِسْتانُ",
+     "fr": "Ouzbekistan",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "مِصْرُ",
+     "fr": "l'Egypte",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الكَهْرُباءُ",
+     "fr": "l'electricite",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَكْتَبٌ",
+     "fr": "bureau, agence",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَكْتَبَةٌ",
+     "fr": "librairie, bibliotheque",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُدَرِّسٌ",
+     "fr": "professeur",
+     "cat": "nom"
+    },
+    {
+     "ar": "أُرِيدُ أَنْ",
+     "fr": "je veux (+ subjonctif)",
+     "cat": "expression"
+    },
+    {
+     "ar": "أُرْسِلُ",
+     "fr": "j'envoie",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَكْتُبُ",
+     "fr": "j'ecris",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَشْتَرِي",
+     "fr": "j'achete",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَقْرَأُ",
+     "fr": "je lis",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَرْسَلَ",
+     "fr": "il a envoye",
+     "cat": "verbe",
+     "note": "forme imprimee : أَرْسَلَ / أَرْسَلْتُ"
+    },
+    {
+     "ar": "كَتَبْتَ",
+     "fr": "tu as ecrit (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "كَتَبْتُ",
+     "fr": "j'ai ecrit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "وَضَعْتُ",
+     "fr": "j'ai mis",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَعْطَيْتُ",
+     "fr": "j'ai donne",
+     "cat": "verbe"
+    },
+    {
+     "ar": "دَفَعْتُ",
+     "fr": "j'ai paye",
+     "cat": "verbe"
+    },
+    {
+     "ar": "ذَهَبْتُ",
+     "fr": "je suis alle",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَصِلُ",
+     "fr": "elle arrive",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَقْرِيباً",
+     "fr": "environ",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "بَعْدَ أُسْبُوعٍ",
+     "fr": "dans une semaine",
+     "cat": "expression"
+    },
+    {
+     "ar": "قَلَمٌ",
+     "fr": "stylo",
+     "cat": "nom"
+    },
+    {
+     "ar": "صَحِيفَةٌ",
+     "fr": "journal",
+     "cat": "nom"
+    },
+    {
+     "ar": "والِدَةٌ",
+     "fr": "mere",
+     "cat": "nom",
+     "note": "dans والِدَتِي : ma mere"
+    },
+    {
+     "ar": "هَلْ تَعْرِفُ",
+     "fr": "connais-tu ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "هَلْ كَتَبْتَ العُنْوانَ",
+     "fr": "as-tu ecrit l'adresse ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "تَفَضَّلْ",
+     "fr": "tiens, je t'en prie",
+     "cat": "expression"
+    },
+    {
+     "ar": "جَسُورٌ",
+     "fr": "Jasur (prenom)",
+     "cat": "nom propre",
+     "note": "imprime : جَسُورٌ (verifie au zoom)"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "exercice 1 (pdf p. 111) : ecouter et repeter 5 phrases commencant par أُرِيدُ أَنْ (envoyer une lettre, un telegramme, ecrire une lettre, acheter un stylo, lire un journal)",
+     "items": 5
+    },
+    {
+     "n": 2,
+     "type": "exercice 2 (pdf pp. 111-112) : remettre dans l'ordre les mots de 6 phrases",
+     "items": 6
+    },
+    {
+     "n": 3,
+     "type": "exercice 3 (pdf p. 112) : remplir 6 phrases avec le mot qui convient parmi deux (مكتب/مكتبة, مدرس/موظف, الريال/ريالاً, العادي/العنوان, من/أن, المركزي/الكهرباء)",
+     "items": 6
+    },
+    {
+     "n": 4,
+     "type": "exercice 4 (pdf p. 113) : remettre dans l'ordre 6 phrases pour obtenir un paragraphe sur l'envoi d'une lettre",
+     "items": 6
+    },
+    {
+     "n": 5,
+     "type": "exercice 5 (pdf pp. 113-114) : employer 8 mots dans des phrases de son invention (رسالة, موظف, البريد, العنوان, الظرف, الصندوق, أرسل, مكتب)",
+     "items": 8
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : dialogue (pdf p. 110) lu a 100 dpi sans zoom : voyelles non recopiees ligne par ligne",
+    "VERIFIE AU ZOOM : pdf p. 110 a 200 dpi : imprime « جَسورٌ » sans chadda ; entree corrigee en جَسُورٌ",
+    "'أُزْبِكِسْتانَ' est imprime avec des voyelles que je n'ai pas toutes recopiees ; forme du texte : إِلى أُزْبِكِسْتانَ",
+    "exercice 3, item 6 (pdf p. 112) : 'هَلْ تَعْرِفُ مَكْتَبَ البَرِيدِ ...؟' avec choix (المركزي / الكهرباء)",
+    "exercice 4 (pdf p. 113) : les 6 phrases a ordonner sont imprimees dans le bon ordre logique ; l'exercice demande de les recopier en paragraphe",
+    "exercice 5, items 7 et 8 (pdf p. 114) : أَرْسِلْ et مَكْتَبٌ sont imprimes avec voyelles partielles",
+    "mots avec voyelles non imprimees ajoutees par moi : مَرْكَزِيٌّ, الكَهْرُباءُ, أَرْسَلَ"
+   ]
+  }
+ ]
+}

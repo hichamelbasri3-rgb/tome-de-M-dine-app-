@@ -1,0 +1,630 @@
+{
+  "_description": "Tome 4, pdf 51-58 : lecon 9, avec le tableau recapitulatif des formes verbales (pdf 57-58). Numeros pdf. Dialogue resume ; versets, hadiths et anecdote du grammairien non recopies ; seuls les mots sont releves.",
+  "fiches": [
+    {
+      "id": "T4-L9",
+      "livre": "T4",
+      "unite": "9",
+      "titre_ar": "الدَّرْسُ التّاسِعُ",
+      "titre_fr": "Lecon 9 : le verbe quadrilitere ; pronom de separation ; tableau des formes verbales",
+      "pages_pdf": [
+        51,
+        58
+      ],
+      "forme": "dialogue de classe (pdf 51-52) ; exercices et regles (pdf 52-57) ; tableau recapitulatif (pdf 57-58)",
+      "notions": [
+        "resume : le professeur demande a 'Ammar de traduire en francais un livret destine aux nouveaux convertis ; 'Ammar a deja traduit plusieurs livres islamiques ; il parle francais comme un natif car il est ne et a grandi a Paris, ou son pere a travaille quinze ans ; Ahmad recite des versets (Al-Baqara, Az-Zumar 23 et 45) ; le nouveau surveillant est presente ; Hamid demande l'inscription d'un camarade au camp de l'universite ; le surveillant invite a aider les etudiants dans le besoin par le « fonds de bienfaisance » (contacter son tresorier ou le directeur)",
+        "le verbe est trilitere (3 radicales) ou quadrilitere (4 radicales) ; le quadrilitere nu a une forme, « فَعْلَلَ » (ترجم ، بعثر ، هرول ، دحرج ، فرقع ، زلزل ، وسوس ، قهقه) ; le quadrilitere augmente en a trois : « تَفَعْلَلَ » (ترعرع ، تمضمض ، تدحرج), « افْعَلَلَّ » (اطمأنّ ، اشمأزّ ، اقشعرّ), « افْعَنْلَلَ » (احرنجم ، افرنقع)",
+        "pronom de separation (« ضمير الفصل ») : pronom au nominatif qui separe le predicat d'un element subordonne (epithete ou apposition) ; il n'a pas de fonction grammaticale (« هذا هو المراقب الجديد » ; sans lui, « المراقب » pourrait etre une apposition ; « حامد هو الناجح » ; sans lui, « الناجح » pourrait etre une epithete)",
+        "« من » partitive (« من التبعيضية ») : « منّا » = certains d'entre nous",
+        "le hamza interrogatif se place avant les conjonctions de coordination (أفعشت ، أولم ، أفلم ، أثمّ) ; les autres interrogatifs se placent apres (فهل)",
+        "« وإذ قال... » : « إذ » est complement d'un verbe omis (« اذكروا »)",
+        "pluriel « فَعْلَى » (diptote) : ميت → موتى",
+        "vocatif annexe au pronom de la 1re personne (« يا ربي ») : cinq facons : supprimer le ya en gardant la kasra (يا ربِّ, le plus frequent) ; garder le ya sans voyelle (يا ربّي) ; ya avec fatha (يا ربّيَ) ; changer le ya en alif (يا ربّا, parfois avec ha de pause : يا ربّاه) ; changer le ya en alif, le supprimer et garder la fatha (يا ربَّ)",
+        "si la reponse d'une condition est une phrase nominale, elle prend « ف » ; « إذا » de surprise peut la remplacer",
+        "inaccompli apocope et imperatif d'un verbe sourd : assimilation ou separation permises (لم يشدَّ / لم يشدد ; شدَّ / اشدد)",
+        "« ما » circonstancielle de duree (« ما المصدرية الظرفية ») : « ما لم يغرغر » = tant qu'il n'agonise pas",
+        "tableau recapitulatif : trilitere nu, 6 formes (كتب يكتب ، جلس يجلس ، ذهب يذهب ، سمع يسمع ، ورث يرث ، كثر يكثر) ; trilitere augmente, 12 formes : d'une lettre (فعّل ، أفعل ، فاعل), de deux (تفعّل ، تفاعل ، انفعل ، افتعل ، افعلّ), de trois (استفعل ، افعالّ ، افعوعل : اعشوشب ، افعوّل : اجلوّذ) ; quadrilitere nu, 1 forme (فعلل) ; quadrilitere augmente, 3 formes (تفعلل ; افعللّ ، افعنلل)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "عَمّارٌ",
+          "fr": "'Ammar (prenom)",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "كُتَيِّبٌ",
+          "fr": "livret, petit livre",
+          "cat": "nom",
+          "note": "imprime : هذا هو الكتيب (diminutif de كتاب)"
+        },
+        {
+          "ar": "تَرْجَمَ",
+          "fr": "il a traduit",
+          "cat": "verbe",
+          "note": "imprime : أتستطيع أن تترجمه ؟ ; masdar : ترجمة"
+        },
+        {
+          "ar": "تَرْجَمَةٌ",
+          "fr": "traduction",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "الفَرَنْسِيَّةُ",
+          "fr": "le francais",
+          "cat": "nom",
+          "note": "imprime : إلى اللغة الفرنسية"
+        },
+        {
+          "ar": "بِعَوْنِ اللهِ",
+          "fr": "avec l'aide de Dieu",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "وَزَّعَ",
+          "fr": "il a distribue",
+          "cat": "verbe",
+          "note": "imprime : أريد أن أوزع الكتيب"
+        },
+        {
+          "ar": "مُتَرْجَمٌ",
+          "fr": "traduit",
+          "cat": "adjectif",
+          "note": "imprime : الكتيب المترجم"
+        },
+        {
+          "ar": "حَدِيثُو العَهْدِ بِالإِسْلامِ",
+          "fr": "nouveaux convertis a l'islam",
+          "cat": "expression",
+          "note": "imprime : على إخوان حديثي العهد بالإسلام"
+        },
+        {
+          "ar": "فِي أَقْرَبِ وَقْتٍ مُمْكِنٍ",
+          "fr": "le plus tot possible",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "أَجادَ",
+          "fr": "il a maitrise",
+          "cat": "verbe",
+          "note": "imprime : إنك تجيد اللغة الفرنسية"
+        },
+        {
+          "ar": "فَرَنْسا",
+          "fr": "la France",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "نَشَأَ",
+          "fr": "il a grandi",
+          "cat": "verbe",
+          "note": "imprime : ولدت ونشأت وترعرعت في باريس"
+        },
+        {
+          "ar": "تَرَعْرَعَ",
+          "fr": "il a grandi, s'est epanoui",
+          "cat": "verbe",
+          "note": "imprime ; masdar : ترعرع"
+        },
+        {
+          "ar": "بارِيسُ",
+          "fr": "Paris",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "رَدَّ التَّحِيَّةَ",
+          "fr": "il a rendu le salut",
+          "cat": "expression",
+          "note": "imprime : بعد ما يرد التحية"
+        },
+        {
+          "ar": "المُعَسْكَرُ",
+          "fr": "le camp",
+          "cat": "nom",
+          "note": "imprime : أن يشترك في معسكر الجامعة"
+        },
+        {
+          "ar": "سَجَّلَ",
+          "fr": "il a inscrit",
+          "cat": "verbe",
+          "note": "imprime : أفيسجل اسمه لديك الآن ؟"
+        },
+        {
+          "ar": "أَجْرٌ",
+          "fr": "recompense (divine)",
+          "cat": "nom",
+          "note": "imprime : على أمر فيه أجر"
+        },
+        {
+          "ar": "بِحاجَةٍ إِلَى",
+          "fr": "dans le besoin de",
+          "cat": "expression",
+          "note": "imprime : من هم بحاجة إلى مساعدة"
+        },
+        {
+          "ar": "أَمِينُ صُنْدُوقِ البِرِّ",
+          "fr": "le tresorier du fonds de bienfaisance",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "صُنْدُوقٌ",
+          "fr": "caisse, fonds",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "رُباعِيٌّ",
+          "fr": "quadrilitere",
+          "cat": "adjectif",
+          "note": "imprime : الفعل إما ثلاثي وإما رباعي"
+        },
+        {
+          "ar": "ثُلاثِيٌّ",
+          "fr": "trilitere",
+          "cat": "adjectif",
+          "note": "imprime"
+        },
+        {
+          "ar": "أَحْرُفٌ أَصْلِيَّةٌ",
+          "fr": "lettres radicales",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "مُجَرَّدٌ",
+          "fr": "nu (sans lettre ajoutee)",
+          "cat": "adjectif",
+          "note": "imprime : وهو إما مجرد وإما مزيد"
+        },
+        {
+          "ar": "مَزِيدٌ",
+          "fr": "augmente",
+          "cat": "adjectif",
+          "note": "imprime"
+        },
+        {
+          "ar": "بَعْثَرَ",
+          "fr": "il a eparpille",
+          "cat": "verbe",
+          "note": "imprime ; exemple : بعثر الكتب والأوراق"
+        },
+        {
+          "ar": "هَرْوَلَ",
+          "fr": "il a trottine, marche vite",
+          "cat": "verbe",
+          "note": "imprime"
+        },
+        {
+          "ar": "دَحْرَجَ",
+          "fr": "il a fait rouler",
+          "cat": "verbe",
+          "note": "imprime"
+        },
+        {
+          "ar": "فَرْقَعَ",
+          "fr": "il a fait claquer",
+          "cat": "verbe",
+          "note": "imprime"
+        },
+        {
+          "ar": "زَلْزَلَ",
+          "fr": "il a secoue",
+          "cat": "verbe",
+          "note": "imprime"
+        },
+        {
+          "ar": "وَسْوَسَ",
+          "fr": "il a souffle de mauvaises pensees",
+          "cat": "verbe",
+          "note": "imprime"
+        },
+        {
+          "ar": "قَهْقَهَ",
+          "fr": "il a ri aux eclats",
+          "cat": "verbe",
+          "note": "imprime"
+        },
+        {
+          "ar": "تَمَضْمَضَ",
+          "fr": "il s'est rince la bouche",
+          "cat": "verbe",
+          "note": "imprime"
+        },
+        {
+          "ar": "تَدَحْرَجَ",
+          "fr": "il a roule",
+          "cat": "verbe",
+          "note": "imprime"
+        },
+        {
+          "ar": "اطْمَأَنَّ",
+          "fr": "il a ete rassure, apaise",
+          "cat": "verbe",
+          "note": "imprime : اطمأن ، يطمئن ، اطمئنان"
+        },
+        {
+          "ar": "اطْمِئْنانٌ",
+          "fr": "tranquillite",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "اشْمَأَزَّ",
+          "fr": "il a eprouve du degout",
+          "cat": "verbe",
+          "note": "imprime"
+        },
+        {
+          "ar": "اقْشَعَرَّ",
+          "fr": "il a frissonne",
+          "cat": "verbe",
+          "note": "imprime"
+        },
+        {
+          "ar": "احْرَنْجَمَ",
+          "fr": "il s'est rassemble (foule)",
+          "cat": "verbe",
+          "note": "imprime : احرنجم ، يحرنجم ، احرنجام"
+        },
+        {
+          "ar": "افْرَنْقَعَ",
+          "fr": "il s'est disperse",
+          "cat": "verbe",
+          "note": "imprime"
+        },
+        {
+          "ar": "دَغْدَغَ",
+          "fr": "il a chatouille",
+          "cat": "verbe",
+          "note": "imprime : دغدغت الطفل فضحك"
+        },
+        {
+          "ar": "الغَرْغَرَةُ",
+          "fr": "le gargarisme ; le rale de l'agonie",
+          "cat": "nom",
+          "note": "imprime : أعطاني الطبيب دواء للغرغرة ; ما لم يغرغر أي مدة عدم الغرغرة"
+        },
+        {
+          "ar": "غَرْغَرَ",
+          "fr": "il s'est gargarise ; il a rale (agonie)",
+          "cat": "verbe",
+          "note": "hadith cite (non recopie)"
+        },
+        {
+          "ar": "زُحْزِحَ",
+          "fr": "il a ete ecarte",
+          "cat": "verbe",
+          "note": "exemple coranique (non recopie)"
+        },
+        {
+          "ar": "المَضْمَضَةُ",
+          "fr": "le rincage de la bouche",
+          "cat": "nom",
+          "note": "imprime : لا بأس بالمضمضة والتبرد للصائم"
+        },
+        {
+          "ar": "التَّبَرُّدُ",
+          "fr": "le fait de se rafraichir",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "اسْتَنْثَرَ",
+          "fr": "il a rejete l'eau du nez",
+          "cat": "verbe",
+          "note": "hadith cite ; exercice 15"
+        },
+        {
+          "ar": "خَطايا",
+          "fr": "peches, fautes",
+          "cat": "pluriel",
+          "note": "hadith cite (non recopie)"
+        },
+        {
+          "ar": "النَّحْوِيُّ",
+          "fr": "le grammairien",
+          "cat": "nom",
+          "note": "imprime : كان النحوي عيسى بن عمر الثقفي يتقعر في كلامه"
+        },
+        {
+          "ar": "عِيسَى بْنُ عُمَرَ الثَّقَفِيُّ",
+          "fr": "'Isa ibn 'Umar ath-Thaqafi (grammairien)",
+          "cat": "nom propre",
+          "note": "anecdote resumee : tombe de son ane, il chasse la foule avec des mots rares ; quelqu'un dit que son demon parle indien"
+        },
+        {
+          "ar": "تَقَعَّرَ",
+          "fr": "il a parle de facon affectee (mots rares)",
+          "cat": "verbe",
+          "note": "imprime ; exercice 15"
+        },
+        {
+          "ar": "حِمارٌ",
+          "fr": "ane",
+          "cat": "nom",
+          "note": "imprime : سقط يوما عن حماره"
+        },
+        {
+          "ar": "تَكَأْكَأَ",
+          "fr": "il s'est attroupe",
+          "cat": "verbe",
+          "note": "anecdote (non recopiee)"
+        },
+        {
+          "ar": "ذُو جِنَّةٍ",
+          "fr": "possede, fou",
+          "cat": "expression",
+          "note": "anecdote"
+        },
+        {
+          "ar": "شَيْطانٌ",
+          "fr": "demon",
+          "cat": "nom",
+          "note": "imprime : فإن شيطانه يتكلم بالهندية"
+        },
+        {
+          "ar": "الهِنْدِيَّةُ",
+          "fr": "la langue indienne",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "ضَمِيرُ الفَصْلِ",
+          "fr": "le pronom de separation",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "تابِعٌ",
+          "fr": "element subordonne (epithete, apposition...)",
+          "cat": "nom",
+          "note": "imprime : بين ما هو خبر وما هو تابع"
+        },
+        {
+          "ar": "لا مَحَلَّ لَهُ مِنَ الإِعْرابِ",
+          "fr": "sans fonction grammaticale",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "نَشِيطٌ",
+          "fr": "actif, energique",
+          "cat": "adjectif",
+          "note": "imprime : المراقب الجديد نشيط"
+        },
+        {
+          "ar": "المُفْلِحُونَ",
+          "fr": "ceux qui reussissent",
+          "cat": "pluriel",
+          "note": "exemple coranique (non recopie)"
+        },
+        {
+          "ar": "الأَبْتَرُ",
+          "fr": "celui qui est sans posterite",
+          "cat": "adjectif",
+          "note": "exemple coranique (non recopie)"
+        },
+        {
+          "ar": "مِنَ التَّبْعِيضِيَّةُ",
+          "fr": "le « min » partitif",
+          "cat": "expression",
+          "note": "imprime : هذه (من التبعيضية)"
+        },
+        {
+          "ar": "الثَّرِيدُ",
+          "fr": "le tharid (pain trempe dans du bouillon)",
+          "cat": "nom",
+          "note": "imprime : كل من هذا الثريد"
+        },
+        {
+          "ar": "الإِنْكْلِيزِيَّةُ",
+          "fr": "l'anglais",
+          "cat": "nom",
+          "note": "imprime : من يعرف الإنكليزية"
+        },
+        {
+          "ar": "أَدَبٌ",
+          "fr": "bonne education",
+          "cat": "nom",
+          "note": "imprime : أحسن الطلاب أدبا وعلما"
+        },
+        {
+          "ar": "حُرُوفُ العَطْفِ",
+          "fr": "les conjonctions de coordination",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "مَوْتَى",
+          "fr": "morts",
+          "cat": "pluriel",
+          "note": "imprime : موتى جمع ميت ، على وزن فعلى"
+        },
+        {
+          "ar": "مَيِّتٌ",
+          "fr": "mort",
+          "cat": "adjectif",
+          "note": "imprime"
+        },
+        {
+          "ar": "مَمْنُوعٌ مِنَ الصَّرْفِ",
+          "fr": "diptote",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "قَتِيلٌ",
+          "fr": "tue",
+          "cat": "nom",
+          "note": "exercice 9"
+        },
+        {
+          "ar": "أَسِيرٌ",
+          "fr": "prisonnier",
+          "cat": "nom",
+          "note": "exercice 9"
+        },
+        {
+          "ar": "صَرِيعٌ",
+          "fr": "terrasse, tombe a terre",
+          "cat": "nom",
+          "note": "exercice 9"
+        },
+        {
+          "ar": "أَحْمَقُ",
+          "fr": "sot",
+          "cat": "adjectif",
+          "note": "exercice 9"
+        },
+        {
+          "ar": "المُنادَى",
+          "fr": "le nom au vocatif",
+          "cat": "nom",
+          "note": "imprime : هذا مثال للمنادى المضاف إلى ياء المتكلم"
+        },
+        {
+          "ar": "حَرْفُ النِّداءِ",
+          "fr": "la particule du vocatif",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "الاسْتِغْناءُ عَنْ",
+          "fr": "le fait de se passer de",
+          "cat": "expression",
+          "note": "imprime : والاستغناء عنها بالفتحة"
+        },
+        {
+          "ar": "اسْتَبْشَرَ",
+          "fr": "il s'est rejoui",
+          "cat": "verbe",
+          "note": "verset cite ; exercice 15"
+        },
+        {
+          "ar": "المُضَعَّفُ",
+          "fr": "(verbe) sourd, a radicale redoublee",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "الإِدْغامُ وَالفَكُّ",
+          "fr": "l'assimilation et la separation (des lettres)",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "عُقْدَةٌ",
+          "fr": "noeud",
+          "cat": "nom",
+          "note": "exemple coranique (non recopie)"
+        },
+        {
+          "ar": "الجُلُودُ",
+          "fr": "les peaux",
+          "cat": "pluriel",
+          "note": "verset cite ; exercice 14 (singulier a donner)"
+        },
+        {
+          "ar": "لانَ",
+          "fr": "il s'est adouci",
+          "cat": "verbe",
+          "note": "exercice 15"
+        },
+        {
+          "ar": "ما المَصْدَرِيَّةُ الظَّرْفِيَّةُ",
+          "fr": "le « ma » circonstanciel de duree",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "بَقاءٌ",
+          "fr": "permanence, subsistance",
+          "cat": "nom",
+          "note": "imprime : أي مدة بقاء العالم"
+        },
+        {
+          "ar": "اعْشَوْشَبَ",
+          "fr": "il s'est couvert d'herbe",
+          "cat": "verbe",
+          "note": "tableau : افعوعل"
+        },
+        {
+          "ar": "اجْلَوَّذَ",
+          "fr": "il a marche longtemps et vite",
+          "cat": "verbe",
+          "note": "tableau : افعول"
+        },
+        {
+          "ar": "خُلاصَةٌ",
+          "fr": "recapitulatif",
+          "cat": "nom",
+          "note": "imprime : خلاصة"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "questions sur le texte (pdf p. 52)",
+          "items": 3
+        },
+        {
+          "n": 2,
+          "type": "relever les verbes quadrilitere de la lecon et leurs derives, avec leur forme (pdf p. 52)",
+          "items": 1
+        },
+        {
+          "n": 3,
+          "type": "inaccompli et nom d'action de 7 verbes quadrilitere (pdf p. 53)",
+          "items": 7
+        },
+        {
+          "n": 4,
+          "type": "identifier les verbes quadrilitere et leurs derives, avec leur forme, dans 10 exemples (pdf p. 53-54)",
+          "items": 10
+        },
+        {
+          "n": 5,
+          "type": "relever les pronoms de separation de la lecon ; mettre l'article au predicat et ajouter un pronom de separation (pdf p. 54-55)",
+          "items": 5
+        },
+        {
+          "n": 6,
+          "type": "ajouter le waw de coordination a deux phrases interrogatives (pdf p. 55)",
+          "items": 2
+        },
+        {
+          "n": 7,
+          "type": "pluriel sur « فعلى » de 6 noms (pdf p. 55-56)",
+          "items": 6
+        },
+        {
+          "n": 8,
+          "type": "nature du « ما » dans « كما يتكلم أهل فرنسا » (pdf p. 56)",
+          "items": 1
+        },
+        {
+          "n": 9,
+          "type": "singulier de « الجلود » (pdf p. 56)",
+          "items": 1
+        },
+        {
+          "n": 10,
+          "type": "forme de 4 verbes (pdf p. 57)",
+          "items": 4
+        }
+      ],
+      "a_verifier": [
+        "pdf p. 51 : reference imprimee « البقرة/265 » pour le verset d'Ibrahim : c'est Al-Baqara 260 (deja cite en T4-L1 avec 260)",
+        "versets et hadiths cites (Az-Zumar 23 et 45, Ar-Ra'd 28, Al 'Imran 185, Al-Baqara 8 et 3, deux exemples sans reference imprimee, Al-A'raf 185, Yusuf 109, Yunus 51, Al-Ahqaf 35, Ta-Ha 27 ; hadith qudsi d'Ahmad, hadiths d'as-Sunabihi et d'Ibn 'Umar) non recopies ; anecdote d'Isa ibn 'Umar resumee",
+        "numerotation : le livre numerote les exercices et les regles ensemble (1 a 16) ; ici seuls les exercices sont numerotes"
+      ]
+    }
+  ]
+}

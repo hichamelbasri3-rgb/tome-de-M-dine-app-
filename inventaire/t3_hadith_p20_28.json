@@ -1,0 +1,125 @@
+{
+  "_description": "Livre « hadith » du Tome 3, pdf 20-28 : hadith 7, hadiths 8 et 9 (traites ensemble), hadiths 10 et 11. Numero imprime = numero pdf. Texte des hadiths non recopie : compagnon, reference et sens ; vocabulaire des tableaux releve avec sens reformule ; exemples de grammaire de l'auteur non recopies au-dela des mots.",
+  "fiches": [
+    {
+      "id": "T3-HADITH-7", "livre": "T3 hadith", "unite": "7",
+      "titre_ar": "الحَدِيثُ السّابِعُ : فِي ذَمِّ مَنْ يَتَخَلَّى فِي طَرِيقِ النّاسِ أَوْ ظِلِّهِمْ", "titre_fr": "Hadith 7 : blame de celui qui se soulage sur le chemin ou a l'ombre des gens",
+      "pages_pdf": [20, 22],
+      "forme": "hadith encadre (pdf 20) ; sens des mots et sens (pdf 21) ; 6 questions (pdf 22)",
+      "notions": [
+        "hadith d'Abu Hurayra (Muslim) : gardez-vous des deux choses qui attirent la malediction des gens : se soulager sur leur chemin ou a leur ombre",
+        "sens : le Prophete a ordonne d'eviter l'acte des deux personnes qui font maudire par les gens : faire ses besoins sur le chemin et dans les lieux ombrages ou les gens se reposent, car c'est nuire aux musulmans ; dans les lieux ombrages abandonnes et non utilises, ce n'est pas interdit"
+      ],
+      "vocabulaire": [
+        {"ar": "اتَّقَى", "fr": "il s'est garde de", "cat": "verbe", "note": "tableau : حذره وتجنبه ؛ المضارع : يتقي ؛ الأمر : اتّق"},
+        {"ar": "تَجَنَّبَ", "fr": "il a evite", "cat": "verbe", "note": "tableau"},
+        {"ar": "تَخَلَّى", "fr": "il s'est soulage (a fait ses besoins)", "cat": "verbe", "note": "tableau : تغوّط ؛ المضارع : يتخلّى"},
+        {"ar": "تَغَوَّطَ", "fr": "il a fait ses besoins", "cat": "verbe", "note": "tableau ; nom d'action : تَغَوُّطٌ"},
+        {"ar": "اللَّعّانُ", "fr": "ce qui attire la malediction", "cat": "nom", "note": "tableau : المراد به هنا صاحب اللعن الذي يلعنه الناس ; duel : اللعانان"},
+        {"ar": "لَعَنَ", "fr": "il a maudit", "cat": "verbe", "note": "tableau : يلعنه الناس ; nom d'action : اللَّعْنُ"},
+        {"ar": "سَلَكَ", "fr": "il a emprunte (un chemin)", "cat": "verbe", "note": "tableau : السبيل الذي يسلكه الناس"},
+        {"ar": "الظِّلُّ", "fr": "l'ombre", "cat": "nom", "note": "tableau : المكان الذي لا تأتيه أشعة الشمس ... وجمعه : ظلال"},
+        {"ar": "أَشِعَّةٌ", "fr": "rayons", "cat": "pluriel", "note": "singulier : شُعاعٌ ; tableau : أشعة الشمس"},
+        {"ar": "ضَوْءٌ", "fr": "lumiere", "cat": "nom", "note": "tableau : ويأتيه ضوؤها"},
+        {"ar": "ظَلِيلٌ", "fr": "ombrage", "cat": "adjectif", "note": "tableau : المكان الظليل"},
+        {"ar": "مَهْجُورٌ", "fr": "abandonne", "cat": "adjectif", "note": "imprime : الأماكن الظليلة المهجورة"}
+      ],
+      "exercices": [
+        {"n": 1, "type": "6 questions : qui sont les deux, est-ce interdit en tout lieu ombrage, sens de « اللعان », sens de 2 verbes, inaccompli de 4 verbes, pluriel de 3 noms (pdf p. 22)", "items": 6}
+      ],
+      "a_verifier": []
+    },
+    {
+      "id": "T3-HADITH-8-9", "livre": "T3 hadith", "unite": "8-9",
+      "titre_ar": "الحَدِيثُ الثّامِنُ وَالتّاسِعُ : فِي غُسْلِ يَوْمِ الجُمُعَةِ", "titre_fr": "Hadiths 8 et 9 : le bain du vendredi",
+      "pages_pdf": [22, 24],
+      "forme": "hadith encadre (pdf 22) ; sens des mots, sens et 4 questions (pdf 23) ; remarque (pdf 24)",
+      "notions": [
+        "hadith 8 : Abu Sa'id al-Khudri (les Sept) : le bain du vendredi est obligatoire pour tout pubere ; hadith 9 (cite dans le sens) : Samura (les Cinq, juge hasan par at-Tirmidhi) : celui qui fait ses ablutions le vendredi, c'est bien ; celui qui se lave, le bain est meilleur",
+        "divergence des savants : la majorite juge le bain du vendredi sunna appuyee (hadith de Samura) ; un groupe le juge obligatoire pour tout pubere ; le plus prudent pour le croyant : ne pas le delaisser, pour sortir de la divergence",
+        "remarque imprimee : l'enseignant explique la tournure « ذهب فلان إلى كذا » (tel savant a adopte tel avis), expression importante en fiqh"
+      ],
+      "vocabulaire": [
+        {"ar": "غُسْلُ يَوْمِ الجُمُعَةِ", "fr": "le bain du vendredi", "cat": "expression", "note": "imprime : في غسل يوم الجمعة"},
+        {"ar": "المُحْتَلِمُ", "fr": "le pubere", "cat": "nom", "note": "tableau : البالغ الحلم"},
+        {"ar": "الحُلُمُ", "fr": "la puberte", "cat": "nom", "note": "imprime avec voyelles : البالغ الحُلُم"},
+        {"ar": "اغْتَسَلَ", "fr": "il s'est lave (bain)", "cat": "verbe", "note": "tableau : غسل بدنه بالماء"},
+        {"ar": "السَّبْعَةُ", "fr": "les Sept (grands recueils)", "cat": "nom", "note": "imprime : أخرجه السبعة"},
+        {"ar": "الخَمْسَةُ", "fr": "les Cinq (recueils)", "cat": "nom", "note": "imprime : رواه الخمسة"},
+        {"ar": "الجُمْهُورُ", "fr": "la majorite (des savants)", "cat": "nom", "note": "imprime : فذهب الجمهور"},
+        {"ar": "سُنَّةٌ مُؤَكَّدَةٌ", "fr": "sunna appuyee", "cat": "expression", "note": "imprime : إلى أنه سنة مؤكدة"},
+        {"ar": "سَمُرَةُ", "fr": "Samura (compagnon)", "cat": "nom propre", "note": "rapporteur (les Cinq)"},
+        {"ar": "الأَحْوَطُ", "fr": "le plus prudent", "cat": "adjectif", "note": "imprime : والأحوط للمؤمن"},
+        {"ar": "الخُرُوجُ مِنَ الخِلافِ", "fr": "le fait de sortir de la divergence (par precaution)", "cat": "expression", "note": "imprime : خروجا من الخلاف"},
+        {"ar": "وَفَّقَ بَيْنَ", "fr": "il a concilie", "cat": "verbe", "note": "imprime : كيف نوفق بين الحديثين ؟ ; question 2"},
+        {"ar": "ذَهَبَ إِلَى", "fr": "il a adopte (un avis)", "cat": "expression", "note": "remarque : ذهب فلان إلى كذا ; question 1 : إلامَ ذهب الجمهور"},
+        {"ar": "تَعْبِيرٌ", "fr": "expression, tournure", "cat": "nom", "note": "imprime : فإنه تعبير مهم"}
+      ],
+      "exercices": [
+        {"n": 1, "type": "4 questions : avis de la majorite et preuve, concilier les deux hadiths, le plus prudent, sens de « المحتلم » (pdf p. 23)", "items": 4}
+      ],
+      "a_verifier": ["pdf p. 22-23 : les « hadiths 8 et 9 » sont annonces ensemble ; seul le premier est encadre, le second (Samura) est cite dans le sens"]
+    },
+    {
+      "id": "T3-HADITH-10", "livre": "T3 hadith", "unite": "10",
+      "titre_ar": "الحَدِيثُ العاشِرُ : فِي تَحِيَّةِ المَسْجِدِ", "titre_fr": "Hadith 10 : la priere de salutation de la mosquee",
+      "pages_pdf": [24, 26],
+      "forme": "hadith encadre et remarques de grammaire (pdf 24-25) ; statuts et 4 questions (pdf 25) ; remarque (pdf 26)",
+      "notions": [
+        "hadith d'Abu Qatada (متفق عليه) : qui entre a la mosquee ne s'assoit pas avant d'avoir prie deux rak'as",
+        "grammaire : (1) « لا » d'interdiction (exemples de l'auteur) ; (2) l'inaccompli apres « حتى » est au subjonctif par « أن » sous-entendu ; (3) si la reponse de la condition est un verbe de demande (ordre ou interdiction), elle prend « ف »",
+        "statuts : deux rak'as de salutation sont recommandees pour quiconque entre a la mosquee ; s'asseoir avant de les prier est deconseille ; il est recommande de faire ses ablutions avant d'entrer pour ne pas manquer la salutation ; remarque : « المندوب » = le recommande ; « النَّدْب » = la recommandation ; « يُنْدَب » = il est recommande"
+      ],
+      "vocabulaire": [
+        {"ar": "تَحِيَّةُ المَسْجِدِ", "fr": "la priere de salutation de la mosquee", "cat": "expression", "note": "imprime : في تحية المسجد"},
+        {"ar": "أَبُو قَتادَةَ", "fr": "Abu Qatada (compagnon)", "cat": "nom propre", "note": "rapporteur (متفق عليه)"},
+        {"ar": "اغْتابَ", "fr": "il a medit de", "cat": "verbe", "note": "exemple imprime : لا يغتب بعضكم بعضا"},
+        {"ar": "الخُبْزُ", "fr": "le pain", "cat": "nom", "note": "exemple imprime : حتى أشتري الخبز"},
+        {"ar": "ماجِدٌ", "fr": "Majid (prenom)", "cat": "nom propre", "note": "exemple imprime"},
+        {"ar": "يُوسُفُ", "fr": "Yusuf (prenom)", "cat": "nom propre", "note": "exemple imprime"},
+        {"ar": "أَذِنَ لِ", "fr": "il a permis a", "cat": "verbe", "note": "exemple imprime : حتى يأذن له المدرس"},
+        {"ar": "يُنْدَبُ", "fr": "il est recommande", "cat": "verbe", "note": "imprime : ينْدب صلاة ركعتين ; remarque : يندب : يستحب"},
+        {"ar": "النَّدْبُ", "fr": "la recommandation", "cat": "nom", "note": "remarque : الندب : الاستحباب"},
+        {"ar": "يُكْرَهُ", "fr": "il est deconseille", "cat": "verbe", "note": "imprime : يكره الجلوس"},
+        {"ar": "فاتَ", "fr": "il a echappe, ete manque", "cat": "verbe", "note": "imprime : حتى لا تفوته تحية المسجد"}
+      ],
+      "exercices": [
+        {"n": 1, "type": "4 questions : un hadith sur la salutation, statuts, phrase avec subjonctif apres « حتى », 3 conditions dont la reponse est un verbe de demande (pdf p. 25)", "items": 4}
+      ],
+      "a_verifier": []
+    },
+    {
+      "id": "T3-HADITH-11", "livre": "T3 hadith", "unite": "11",
+      "titre_ar": "الحَدِيثُ الحادِي عَشَرَ : فِي أَرْكانِ الصَّلاةِ", "titre_fr": "Hadith 11 : les piliers de la priere",
+      "pages_pdf": [26, 28],
+      "forme": "hadith encadre et sens des mots (pdf 26-27) ; sens et statuts (pdf 27-28) ; 7 questions (pdf 28)",
+      "notions": [
+        "hadith d'Abu Hurayra (les Sept ; termes d'al-Bukhari ; variante d'Ibn Maja) : instructions a celui qui priait mal : faire parfaitement les ablutions, se tourner vers la qibla, dire le takbir, reciter ce qui est facile du Coran, s'incliner avec tranquillite, se relever et se tenir droit, se prosterner avec tranquillite, s'asseoir avec tranquillite, se prosterner, et faire ainsi dans toute la priere",
+        "sens : un homme entre et prie mal ; le Prophete lui dit trois fois de recommencer ; l'homme dit ne pas savoir mieux faire et demande a etre instruit ; le Prophete lui decrit la priere (le takbir = takbir d'entree ; recitation apres la Fatiha selon certaines versions)",
+        "statuts : deux conditions de validite (ablutions et orientation) ; des piliers qui ne tombent ni expres ni par oubli : intention, takbir d'entree, inclinaison, relevement, prosternation, redressement, tranquillite ; obligation de la tranquillite au relevement et entre les prosternations ; obligation d'enseigner et d'apprendre la priere ; legitimite de parfaire les ablutions"
+      ],
+      "vocabulaire": [
+        {"ar": "أَسْبَغَ الوُضُوءَ", "fr": "il a fait parfaitement les ablutions", "cat": "expression", "note": "tableau : أتمه وأحسنه ؛ المضارع : يسبغ ؛ الأمر : أسبغ"},
+        {"ar": "اسْتَقْبَلَ القِبْلَةَ", "fr": "il s'est tourne vers la qibla", "cat": "expression", "note": "tableau : توجه إلى الكعبة ؛ المضارع : يستقبل ؛ المصدر : استقبال"},
+        {"ar": "تَوَجَّهَ إِلَى", "fr": "il s'est tourne vers", "cat": "verbe", "note": "tableau"},
+        {"ar": "تَيَسَّرَ", "fr": "il a ete facile", "cat": "verbe", "note": "tableau : كان سهلا ؛ اقرأ ما تيسر من القرآن : ce qui t'est facile"},
+        {"ar": "اطْمَأَنَّ", "fr": "il s'est stabilise, apaise", "cat": "verbe", "note": "tableau : سكن وثبت واستقر ؛ المضارع : يطمئن ؛ المصدر : اطمئنان ؛ اسم المصدر : طمأنينة"},
+        {"ar": "اطْمِئْنانٌ", "fr": "tranquillite", "cat": "nom", "note": "tableau"},
+        {"ar": "اسْمُ المَصْدَرِ", "fr": "nom tenant lieu de nom d'action", "cat": "expression", "note": "tableau : واسم المصدر : طمأنينة"},
+        {"ar": "اعْتَدَلَ", "fr": "il s'est redresse", "cat": "verbe", "note": "tableau : استقام ؛ المضارع : يعتدل ؛ المصدر : اعتدال"},
+        {"ar": "اسْتَقامَ", "fr": "il s'est tenu droit", "cat": "verbe", "note": "tableau"},
+        {"ar": "رَدَّ عَلَيْهِ", "fr": "il lui a rendu (le salut)", "cat": "verbe", "note": "imprime : فرد عليه"},
+        {"ar": "عَقِبَ", "fr": "a la suite de", "cat": "adverbe", "note": "imprime : عقب كل منها"},
+        {"ar": "بَعَثَ", "fr": "il a envoye (en prophete)", "cat": "verbe", "note": "imprime : والذي بعثك بالحق"},
+        {"ar": "رِوايَةٌ", "fr": "version (d'un hadith)", "cat": "nom", "note": "imprime : كما جاء في بعض الروايات"},
+        {"ar": "مُعْتَدِلٌ", "fr": "droit, redresse", "cat": "adjectif", "note": "imprime : معتدلا مطمئنا"},
+        {"ar": "مُطْمَئِنٌّ", "fr": "tranquille, stable", "cat": "adjectif", "note": "imprime : مطمئنا"},
+        {"ar": "إِسْباغٌ", "fr": "le fait de parfaire", "cat": "nom", "note": "imprime : إتمام الوضوء وإسباغه"}
+      ],
+      "exercices": [
+        {"n": 1, "type": "7 questions : formulation, piliers cites, deux conditions, sens de 4 verbes, inaccompli et imperatif de 3 verbes, extraire reponse avec « ف », 4 « hal », 2 subjonctifs apres « حتى », pourquoi « أسبغ » prend « ف » (pdf p. 28)", "items": 7}
+      ],
+      "a_verifier": []
+    }
+  ]
+}

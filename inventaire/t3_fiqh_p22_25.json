@@ -1,0 +1,81 @@
+{
+  "_description": "Livre « fiqh » du Tome 3, pdf 22-25 : les annulatifs des ablutions, le doute en matiere de purete, questions de fin du livre de la purification. Numero imprime = numero pdf. Regles reformulees ; versets non recopies ; hadiths : compagnon et reference + sens.",
+  "fiches": [
+    {
+      "id": "T3-FIQH-NAWAQID", "livre": "T3 fiqh", "unite": "annulatifs et doute",
+      "titre_ar": "نَواقِضُ الوُضُوءِ ، الشَّكُّ فِي الطَّهارَةِ", "titre_fr": "Les annulatifs des ablutions ; le doute en matiere de purete",
+      "pages_pdf": [22, 25],
+      "forme": "expose avec preuves (pdf 22-24) ; une note de bas de page (pdf 23) ; 10 questions sur l'ensemble des ablutions (pdf 24-25)",
+      "notions": [
+        "annulatif 1 : tout ce qui sort des deux voies (urine, selles, gaz, sperme « مني », liquide preseminal « مذي », liquide « ودي », etc.), et aussi l'urine ou les selles sortant par une autre voie (une plaie) ; preuves : verset Al-Ma'ida 6 et hadith d'Abu Hurayra (متفق عليه) : un homme du Hadramawt demande ce qu'est le hadath : un gaz, silencieux ou sonore",
+        "annulatif 2 : la perte ou l'obnubilation de la raison (ivresse, evanouissement, sommeil, folie, medicament) ; hadith de Safwan ibn 'Assal (Ahmad, an-Nasa'i, at-Tirmidhi qui l'authentifie) : en voyage, garder ses chaussons trois jours et trois nuits, sauf pour la janaba, mais apres selles, urine et sommeil ; le sommeil leger, ou assis bien assure sur le sol en attendant la priere, n'annule pas (hadith d'Anas : Muslim, at-Tirmidhi, Abu Dawud : les compagnons attendaient la priere de 'icha jusqu'a dodeliner de la tete, puis priaient sans refaire leurs ablutions) ; Ibn al-Mubarak (imam ascete des premieres generations, en note) : c'est le cas de celui qui est assis ; la perte de raison autre que le sommeil est plus grave",
+        "annulatif 3 : toucher son sexe sans ecran : hadith de Busra bint Safwan (les Cinq, authentifie par at-Tirmidhi qui cite al-Bukhari : le plus authentique du chapitre) ; hadith d'Abu Hurayra (Ahmad, Ibn Hibban dans son Sahih, authentifie par al-Hakim et Ibn 'Abd al-Barr, rapporte par al-Bayhaqi)",
+        "annulatif 4 : manger de la viande de chameau : hadith de Jabir ibn Samura (Muslim, Ahmad) : apres la viande de mouton, les ablutions sont au choix ; apres la viande de chameau, oui ; on peut prier dans les enclos des moutons, pas dans les lieux de repos des chameaux",
+        "doute : (1) celui qui est certain d'etre pur et doute d'un hadath reste juge pur, car la certitude n'est pas levee par le doute ; (2) celui qui est certain du hadath et doute de s'etre purifie reste en etat de hadath ; preuves : hadith de 'Abbad ibn Tamim d'apres son oncle (al-Jama'a sauf at-Tirmidhi) et hadith d'Abu Hurayra (Muslim, Abu Dawud, at-Tirmidhi) : ne pas quitter la priere ou la mosquee tant qu'on n'a pas entendu un son ou senti une odeur",
+        "regle generale (formulee par moi a partir du texte) : la certitude n'est pas levee par le doute"
+      ],
+      "vocabulaire": [
+        {"ar": "نَواقِضُ", "fr": "annulatifs", "cat": "pluriel", "note": "singulier : ناقِضٌ ; imprime avec voyelles : نَوَاقِضُ الْوُضُوءِ"},
+        {"ar": "أَبْطَلَ", "fr": "il a annule", "cat": "verbe", "note": "imprime : تبطله"},
+        {"ar": "السَّبِيلانِ", "fr": "les deux voies (avant et arriere)", "cat": "nom", "note": "imprime : من السبيلين"},
+        {"ar": "رِيحٌ", "fr": "gaz (vent)", "cat": "nom", "note": "imprime avec voyelles : ريحاً"},
+        {"ar": "مَنِيٌّ", "fr": "sperme", "cat": "nom", "note": "imprime avec voyelles : مَنِيّاً"},
+        {"ar": "مَذْيٌ", "fr": "liquide preseminal", "cat": "nom", "note": "imprime avec voyelles : مَذْياً"},
+        {"ar": "وَدْيٌ", "fr": "liquide (ecoulement apres la miction)", "cat": "nom", "note": "imprime avec voyelles : وَدْياً"},
+        {"ar": "الجُرْحُ", "fr": "la plaie", "cat": "nom", "note": "imprime : كالجرح"},
+        {"ar": "حَضْرَمَوْتُ", "fr": "le Hadramawt", "cat": "nom propre", "note": "imprime avec voyelles : من حَضْرَمَوْت"},
+        {"ar": "فُساءٌ", "fr": "gaz silencieux", "cat": "nom", "note": "imprime avec voyelles : فُساءٌ"},
+        {"ar": "ضُراطٌ", "fr": "gaz sonore", "cat": "nom", "note": "imprime avec voyelles : ضُراطٌ"},
+        {"ar": "زَوالٌ", "fr": "disparition", "cat": "nom", "note": "imprime : زوال العقل"},
+        {"ar": "تَغْطِيَةٌ", "fr": "obnubilation, le fait de couvrir", "cat": "nom", "note": "imprime avec voyelles : تَغْطِيَتُهُ"},
+        {"ar": "سُكْرٌ", "fr": "ivresse", "cat": "nom", "note": "imprime avec voyelles : بِسُكْرٍ"},
+        {"ar": "إِغْماءٌ", "fr": "evanouissement", "cat": "nom", "note": "imprime avec voyelles : إِغْماءٍ"},
+        {"ar": "جُنُونٌ", "fr": "folie", "cat": "nom", "note": "imprime avec voyelles : جُنُونٍ"},
+        {"ar": "صَفْوانُ بْنُ عَسّالٍ", "fr": "Safwan ibn 'Assal (compagnon)", "cat": "nom propre", "note": "rapporteur d'un hadith (Ahmad, an-Nasa'i, at-Tirmidhi)"},
+        {"ar": "سَفْرٌ", "fr": "voyageurs", "cat": "nom", "note": "imprime avec voyelles : إذا كنا سَفْراً"},
+        {"ar": "خِفافٌ", "fr": "chaussons de cuir", "cat": "pluriel", "note": "singulier : خُفٌّ ; imprime avec voyelles : خِفافَنا"},
+        {"ar": "يَسِيرٌ", "fr": "leger, peu", "cat": "adjectif", "note": "imprime : فإن كان النوم يسيراً"},
+        {"ar": "مُمَكِّنٌ مَقْعَدَتَهُ", "fr": "bien assis (assure sur son siege)", "cat": "expression", "note": "imprime avec voyelles : مُمَكِّناً مَقْعَدَتَهُ من الأرض"},
+        {"ar": "انْتَقَضَ", "fr": "il a ete annule", "cat": "verbe", "note": "imprime : فإنه لا ينتقض وضوؤه"},
+        {"ar": "العِشاءُ", "fr": "la priere de la nuit ('icha)", "cat": "nom", "note": "imprime avec voyelles : العِشاء الآخرة"},
+        {"ar": "خَفَقَ", "fr": "il a dodeline (de la tete)", "cat": "verbe", "note": "imprime avec voyelles : حتى تَخْفِقَ رؤوسهم"},
+        {"ar": "أُوقِظَ", "fr": "il a ete reveille", "cat": "verbe", "note": "passif ; imprime avec voyelles : يُوقَظون للصلاة"},
+        {"ar": "غَطِيطٌ", "fr": "ronflement", "cat": "nom", "note": "imprime avec voyelles : غَطِيطاً"},
+        {"ar": "ابْنُ المُبارَكِ", "fr": "Ibn al-Mubarak (imam)", "cat": "nom propre", "note": "note : هو الإمام الزاهد عبد الله بن المبارك من أئمة السلف"},
+        {"ar": "جُلُوسٌ", "fr": "assis (pluriel)", "cat": "pluriel", "note": "singulier : جالِسٌ ; imprime avec voyelles : وَهُمْ جُلُوسٌ"},
+        {"ar": "مَسٌّ", "fr": "toucher", "cat": "nom", "note": "imprime : مس الفرج"},
+        {"ar": "الفَرْجُ", "fr": "le sexe (partie intime)", "cat": "nom", "note": "imprime : مس الفرج"},
+        {"ar": "حائِلٌ", "fr": "ecran, obstacle", "cat": "nom", "note": "imprime : بدون حائل"},
+        {"ar": "بُسْرَةُ بِنْتُ صَفْوانَ", "fr": "Busra bint Safwan (compagnonne)", "cat": "nom propre", "note": "rapporteuse d'un hadith (les Cinq)"},
+        {"ar": "أَفْضَى بِيَدِهِ إِلَى", "fr": "il a touche directement de la main", "cat": "expression", "note": "imprime avec voyelles : مَنْ أَفْضَى بيده إلى"},
+        {"ar": "سِتْرٌ", "fr": "ecran, voile", "cat": "nom", "note": "imprime : ليس دونه ستر"},
+        {"ar": "لَحْمُ الإِبِلِ", "fr": "la viande de chameau", "cat": "expression", "note": "imprime avec voyelles : لحمَ الإبلِ"},
+        {"ar": "جابِرُ بْنُ سَمُرَةَ", "fr": "Jabir ibn Samura (compagnon)", "cat": "nom propre", "note": "rapporteur d'un hadith (Muslim, Ahmad)"},
+        {"ar": "الغَنَمُ", "fr": "les moutons", "cat": "nom", "note": "imprime avec voyelles : لحوم الغَنَم"},
+        {"ar": "مَرابِضُ الغَنَمِ", "fr": "les enclos des moutons", "cat": "expression", "note": "imprime : في مرابض الغنم"},
+        {"ar": "مَبارِكُ الإِبِلِ", "fr": "les lieux de repos des chameaux", "cat": "expression", "note": "imprime : في مبارك الإبل"},
+        {"ar": "الشَّكُّ", "fr": "le doute", "cat": "nom", "note": "imprime avec voyelles : الشَّكُّ فِي الطَّهَارَةِ"},
+        {"ar": "تَيَقَّنَ", "fr": "il a ete certain", "cat": "verbe", "note": "imprime avec voyelles : مَن تَيَقَّن"},
+        {"ar": "بَقاءٌ", "fr": "maintien, persistance", "cat": "nom", "note": "imprime avec voyelles : بِبَقائِهِ"},
+        {"ar": "لا عِبْرَةَ بِ", "fr": "on ne tient pas compte de", "cat": "expression", "note": "imprime : ولا عبرة بالشك"},
+        {"ar": "المُتَيَقَّنُ", "fr": "ce qui est certain", "cat": "nom", "note": "imprime avec voyelles : المتَيَقَّنَةُ ; المتيقن"},
+        {"ar": "اليَقِينُ", "fr": "la certitude", "cat": "nom", "note": "imprime avec voyelles : إلا بِيَقِيْنٍ"},
+        {"ar": "بَنَى عَلَى", "fr": "il s'est fonde sur", "cat": "verbe", "note": "imprime : بنى على اليقين"},
+        {"ar": "عَبّادُ بْنُ تَمِيمٍ", "fr": "'Abbad ibn Tamim", "cat": "nom propre", "note": "rapporteur d'un hadith d'apres son oncle (al-Jama'a sauf at-Tirmidhi)"},
+        {"ar": "خُيِّلَ إِلَيْهِ", "fr": "il lui a semble", "cat": "expression", "note": "imprime avec voyelles : يُخَيَّلُ إليه"},
+        {"ar": "أَشْكَلَ عَلَيْهِ", "fr": "il ne savait pas (la chose lui fut ambigue)", "cat": "expression", "note": "imprime : فأشكل عليه"},
+        {"ar": "المُسْتَحَبُّ", "fr": "le recommande", "cat": "nom", "note": "imprime avec voyelles : والمُسْتَحَبَّ ; question 3"},
+        {"ar": "اشْتِراطٌ", "fr": "le fait d'exiger comme condition", "cat": "nom", "note": "imprime : اشتراط النية ; question 6"}
+      ],
+      "exercices": [
+        {"n": 1, "type": "repondre a 10 questions de cours sur les ablutions (statut, obligations, distinguer condition / obligation / recommande dans 7 elements, annulatifs, invocation, preuves, doute, essuyage) (pdf p. 24-25)", "items": 10}
+      ],
+      "a_verifier": [
+        "pdf p. 22 : verset Al-Ma'ida 6 cite ; non recopie",
+        "hadiths cites et non recopies : Abu Hurayra (متفق عليه) ; Safwan ibn 'Assal (Ahmad, an-Nasa'i, at-Tirmidhi) ; Anas (Muslim, at-Tirmidhi, Abu Dawud) ; Busra bint Safwan (les Cinq) ; Abu Hurayra (Ahmad, Ibn Hibban, al-Hakim, Ibn 'Abd al-Barr, al-Bayhaqi) ; Jabir ibn Samura (Muslim, Ahmad) ; 'Abbad ibn Tamim (al-Jama'a sauf at-Tirmidhi) ; Abu Hurayra (Muslim, Abu Dawud, at-Tirmidhi)",
+        "pdf p. 22 : la duree de trois jours pour le voyageur apparait dans le hadith de Safwan (section annulatifs), pas dans la section de l'essuyage",
+        "pdf p. 25 : la question 5 cite le debut de la formule de temoignage ; non recopie"
+      ]
+    }
+  ]
+}

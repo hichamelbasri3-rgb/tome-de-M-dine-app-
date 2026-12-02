@@ -1,0 +1,305 @@
+{
+ "_description": "Grammaire T1, lecons 16 et 17 (pdf 89-96). Pluriels releves comme entrees separees (cat 'pluriel') ; 'boite' = encadre 'mots nouveaux'.",
+ "fiches": [
+  {
+   "id": "T1-GRAM-L16",
+   "livre": "T1 grammaire",
+   "unite": "-",
+   "titre_ar": "الدرس السادس عشر",
+   "titre_fr": "Lecon 16 : le pluriel des noms non humains (accord au feminin singulier), recapitulatif des demonstratifs",
+   "pages_pdf": [
+    89,
+    92
+   ],
+   "forme": "mini-dialogue de classe + 4 exercices + 4 tableaux recapitulatifs des demonstratifs",
+   "notions": [
+    "un pluriel qui designe des choses (غَيْرُ العاقِل) s'accorde comme un feminin singulier : هذه كُتُبٌ جَدِيدَةٌ ; هِيَ مِنْ أَمْرِيكا",
+    "comparaison avec le pluriel humain : هؤلاءِ طُلّابٌ جُدُدٌ ; هُمْ مِنْ أَمْرِيكا (partie أ de l'exercice 1)",
+    "pronom de reprise : هِيَ pour un pluriel de choses (au lieu de هُمْ)",
+    "demonstratifs de proximite et d'eloignement pour le singulier et le pluriel humains (tableaux 1 et 2, p. 92)",
+    "demonstratifs pour le non-humain : هذا بَيْتٌ / هذِهِ بُيُوتٌ ; هذِهِ سَيّارَةٌ / هذِهِ سَيّاراتٌ ; ذلِكَ بَيْتٌ / تِلْكَ بُيُوتٌ ; تِلْكَ سَيّارَةٌ / تِلْكَ سَيّاراتٌ (tableaux 3 et 4)",
+    "pluriels brises de noms usuels a apprendre : نُجُوم, دُرُوس, أَقْلام, أَبْواب, أَنْهار, جِبال, كِلاب, بِحار, كُتُب, حُمُر, سُرُر, دَفاتِر, مَكاتِب, فَنادِق",
+    "pluriels sains en ـات pour des feminins : سَيّارات, ساعات, طائِرات, دَرّاجات, مُدَرِّسات",
+    "choisir هذا / هذه / هؤلاء (exercice 3) puis ذلك / تلك / أولئك (exercice 4) selon le nom"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "نَهْرٌ",
+     "fr": "fleuve, riviere",
+     "cat": "nom"
+    },
+    {
+     "ar": "جَبَلٌ",
+     "fr": "montagne",
+     "cat": "nom"
+    },
+    {
+     "ar": "بَحْرٌ",
+     "fr": "mer",
+     "cat": "nom"
+    },
+    {
+     "ar": "فُنْدُقٌ",
+     "fr": "hotel",
+     "cat": "nom"
+    },
+    {
+     "ar": "طائِرَةٌ",
+     "fr": "avion",
+     "cat": "nom"
+    },
+    {
+     "ar": "بُيُوتٌ",
+     "fr": "maisons (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : بَيْتٌ"
+    },
+    {
+     "ar": "نُجُومٌ",
+     "fr": "etoiles (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : نَجْمٌ"
+    },
+    {
+     "ar": "دُرُوسٌ",
+     "fr": "lecons, cours (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : دَرْسٌ"
+    },
+    {
+     "ar": "أَقْلامٌ",
+     "fr": "stylos (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : قَلَمٌ"
+    },
+    {
+     "ar": "أَبْوابٌ",
+     "fr": "portes (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : بابٌ"
+    },
+    {
+     "ar": "أَنْهارٌ",
+     "fr": "fleuves (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : نَهْرٌ"
+    },
+    {
+     "ar": "جِبالٌ",
+     "fr": "montagnes (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : جَبَلٌ"
+    },
+    {
+     "ar": "كِلابٌ",
+     "fr": "chiens (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : كَلْبٌ"
+    },
+    {
+     "ar": "بِحارٌ",
+     "fr": "mers (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : بَحْرٌ"
+    },
+    {
+     "ar": "كُتُبٌ",
+     "fr": "livres (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : كِتابٌ"
+    },
+    {
+     "ar": "حُمُرٌ",
+     "fr": "anes (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : حِمارٌ"
+    },
+    {
+     "ar": "سُرُرٌ",
+     "fr": "lits (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : سَرِيرٌ"
+    },
+    {
+     "ar": "دَفاتِرُ",
+     "fr": "cahiers (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : دَفْتَرٌ"
+    },
+    {
+     "ar": "مَكاتِبُ",
+     "fr": "bureaux (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : مَكْتَبٌ"
+    },
+    {
+     "ar": "فَنادِقُ",
+     "fr": "hotels (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : فُنْدُقٌ"
+    },
+    {
+     "ar": "سَيّاراتٌ",
+     "fr": "voitures (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : سَيّارَةٌ"
+    },
+    {
+     "ar": "ساعاتٌ",
+     "fr": "montres, heures (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : ساعَةٌ"
+    },
+    {
+     "ar": "طائِراتٌ",
+     "fr": "avions (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : طائِرَةٌ"
+    },
+    {
+     "ar": "دَرّاجاتٌ",
+     "fr": "bicyclettes (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : دَرّاجَةٌ"
+    },
+    {
+     "ar": "مُدَرِّساتٌ",
+     "fr": "enseignantes (pluriel) ; le livre ecrit aussi مَدْرَسات pour ecoles",
+     "cat": "pluriel",
+     "note": "singulier : مُدَرِّسَةٌ"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "comparer deux paires d'exemples : (أ) pluriel humain, (ب) pluriel non humain",
+     "items": 2
+    },
+    {
+     "n": 2,
+     "type": "mettre le sujet au pluriel : 15 noms de choses avec pluriel donne, puis 4 phrases a pluriel libre (ذلك نجم, تلك سيارة, ...)",
+     "items": 19
+    },
+    {
+     "n": 3,
+     "type": "designer 17 noms (singuliers et pluriels) avec هذا / هذه / هؤلاء",
+     "items": 17
+    },
+    {
+     "n": 4,
+     "type": "designer 17 noms avec ذلك / تلك / أولئك",
+     "items": 17
+    }
+   ],
+   "a_verifier": [
+    "NOTE (texte non repris dans l'application ; sans effet sur les entrees) : p. 89 : sur le dialogue d'ouverture, la phrase 'وهذه الكتب الجديدة أهي لك ؟' est lue a 100 dpi",
+    "p. 90 : la liste (1) a (15) donne des pluriels entre parentheses ; (16) a (19) sont sur p. 91",
+    "exercice 3 : les series (1) a (17) melangent singuliers et pluriels ; compte par mots (17)",
+    "les quatre tableaux de la page 92 sont numerotes (1) a (4) dans le livre ; notion reconstituee a partir d'eux"
+   ]
+  },
+  {
+   "id": "T1-GRAM-L17",
+   "livre": "T1 grammaire",
+   "unite": "-",
+   "titre_ar": "الدرس السابع عشر",
+   "titre_fr": "Lecon 17 : phrases avec pluriels non humains, entrainement de reconnaissance",
+   "pages_pdf": [
+    93,
+    96
+   ],
+   "forme": "13 phrases modeles + 4 exercices + encadre de mots nouveaux",
+   "notions": [
+    "13 phrases modeles du livre : sujet pluriel de chose + adjectif feminin singulier (الأبوابُ مَفْتُوحَةٌ, هذِهِ الدُّرُوسُ سَهْلَةٌ, تِلْكَ السُّرُرُ مَكْسُورَةٌ)",
+    "un pluriel peut etre suivi de كَثِيرَة : فِي الهِنْدِ لُغاتٌ كَثِيرَةٌ",
+    "annexion + pluriel : مُدِيرُ الشَّرِكَةِ, مَكاتِبُ الطُّلّابِ, كُتُبُ أُخْتِي",
+    "pluriel avec pronom : أَيْنَ كُتُبُكُنَّ يا أَخَواتُ ؟ — هِيَ فِي الفَصْلِ",
+    "deux pluriels pour un meme nom : حُمُر et حَمِير (le livre donne حُمُر puis entre parentheses حَمِير)",
+    "exercice 2 : mettre le sujet au pluriel et accorder l'adjectif (البابُ مَفْتُوحٌ ← الأَبْوابُ مَفْتُوحَةٌ)",
+    "exercice 3 : completer avec un attribut adequat 11 noms de choses ou de personnes",
+    "exercice 4 : donner le pluriel de 17 mots (باب, بيت, نجم, قلم, حمار, سرير, نهر, سيارة, كلب, طائرة, درس, بحر, كتاب, قميص, دراجة, حقل, جبل)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "شَرِكَةٌ",
+     "fr": "societe, entreprise",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "شَرِكاتٌ",
+     "fr": "societes (pluriel)",
+     "cat": "pluriel",
+     "note": "boite ; singulier : شَرِكَةٌ"
+    },
+    {
+     "ar": "مُدِيرُ الشَّرِكَةِ",
+     "fr": "directeur de la societe",
+     "cat": "expression",
+     "note": "boite"
+    },
+    {
+     "ar": "رَخِيصٌ",
+     "fr": "bon marche",
+     "cat": "adjectif",
+     "note": "boite"
+    },
+    {
+     "ar": "قُمْصانٌ",
+     "fr": "chemises (pluriel)",
+     "cat": "pluriel",
+     "note": "boite ; singulier : قَمِيصٌ"
+    },
+    {
+     "ar": "كَثِيرٌ",
+     "fr": "nombreux, beaucoup",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "لُغاتٌ",
+     "fr": "langues (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : لُغَةٌ"
+    },
+    {
+     "ar": "حَمِيرٌ",
+     "fr": "anes (pluriel, variante de حُمُر)",
+     "cat": "pluriel",
+     "note": "singulier : حِمارٌ"
+    },
+    {
+     "ar": "يابانِيٌّ",
+     "fr": "japonais (adjectif)",
+     "cat": "adjectif"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "repondre a 10 questions ecrites (ou sont les livres, a qui sont ces maisons, les portes de la voiture sont-elles ouvertes...)",
+     "items": 10
+    },
+    {
+     "n": 2,
+     "type": "mettre le sujet au pluriel dans 13 phrases (modele donne)",
+     "items": 13
+    },
+    {
+     "n": 3,
+     "type": "completer 11 phrases avec un attribut",
+     "items": 11
+    },
+    {
+     "n": 4,
+     "type": "ecrire le pluriel de 17 mots",
+     "items": 17
+    }
+   ],
+   "a_verifier": [
+    "VERIFIE AU ZOOM : pdf p. 93 a 200 dpi : imprime « رَخِيْصَة » ; entree رَخِيصٌ conforme",
+    "ordre des exercices : le livre commence l'exercice 3 sur la page 95 (pdf p. 95) avec les attributs ; fin de l'exercice 4 sur p. 96 (pdf)",
+    "l'encadre de la page 99 (pdf p. 96) contient 5 mots dont مدير الشركة : note comme expression"
+   ]
+  }
+ ]
+}

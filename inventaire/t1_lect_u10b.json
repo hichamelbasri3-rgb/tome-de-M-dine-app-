@@ -1,0 +1,272 @@
+{
+ "_description": "Lecture T1, unite 10, lecon 2 (pdf 61-63, notes de bas de page en haut de pdf 63). Pas d'encadre.",
+ "fiches": [
+  {
+   "id": "T1-LECT-U10-L2",
+   "livre": "T1 lecture",
+   "unite": "10",
+   "titre_ar": "مِنْ آدابِ الطَّعامِ",
+   "titre_fr": "Quelques regles de bienseance a table",
+   "pages_pdf": [
+    61,
+    63
+   ],
+   "forme": "texte court d'environ 6 lignes (trois hadiths sur les usages du repas, sources en notes de bas de page) + 4 exercices",
+   "notions": [
+    "le texte cite trois hadiths sur les regles de table : mentionner le nom d'Allah avant de manger (et la formule a dire si on l'a oublie), manger et boire de la main droite, ne pas fixer du regard la bouchee de son frere, ne jamais critiquer un aliment",
+    "sources donnees en bas de page (pdf p. 63) : Abu Dawud (livre des aliments, chapitre 15), at-Tirmidhi (aliments, chapitre 47), Sahih al-Bukhari (manaqib, chapitre 23) ; seuls les mots sont releves ici",
+    "verbes a l'imperatif avec fa et lam d'ordre : فَلْيَذْكُرِ, فَلْيَقُلْ, فَلْيَأْكُلْ, فَلْيَشْرَبْ",
+    "proposition conditionnelle avec إِذا et إِنْ : إِذا أَكَلَ أَحَدُكُمْ ... ; إِنْ نَسِيَ ...",
+    "interdire et ordonner : نَهَى (il a interdit), أَمَرَ (il a ordonne)",
+    "negation renforcee : ما عابَ ... قَطُّ (il n'a jamais critique) ; exception : إِلّا",
+    "formule d'honneur apres un compagnon : رَضِيَ اللهُ عَنْهُ / عَنْهُما",
+    "exercice 4 : relier 4 mots a leur contraire (أول/آخر, تذكر/نسي, الجوع/الشبع, نهى/أمر)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "أَدَبٌ",
+     "fr": "regle de bienseance, politesse",
+     "cat": "nom"
+    },
+    {
+     "ar": "آدابٌ",
+     "fr": "regles de bienseance (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : أَدَبٌ"
+    },
+    {
+     "ar": "طَعامٌ",
+     "fr": "nourriture, repas",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَكَلَ",
+     "fr": "il a mange",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَأْكُلُ",
+     "fr": "il mange",
+     "cat": "verbe"
+    },
+    {
+     "ar": "شَرِبَ",
+     "fr": "il a bu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَشْرَبُ",
+     "fr": "il boit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَذْكُرُ",
+     "fr": "il mentionne, il se souvient",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَذَكَّرَ",
+     "fr": "il s'est rappele",
+     "cat": "verbe"
+    },
+    {
+     "ar": "نَسِيَ",
+     "fr": "il a oublie",
+     "cat": "verbe"
+    },
+    {
+     "ar": "نَسِيتَ",
+     "fr": "tu as oublie (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "بِسْمِ اللهِ",
+     "fr": "au nom d'Allah",
+     "cat": "expression"
+    },
+    {
+     "ar": "بَسْمَلَةٌ",
+     "fr": "formule 'bismillah'",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَوَّلُ",
+     "fr": "premier, debut",
+     "cat": "nom"
+    },
+    {
+     "ar": "آخِرُ",
+     "fr": "dernier, fin",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَمِينٌ",
+     "fr": "droite, main droite",
+     "cat": "nom",
+     "note": "dans بِيَمِينِهِ"
+    },
+    {
+     "ar": "شِمالٌ",
+     "fr": "gauche, main gauche",
+     "cat": "nom",
+     "note": "dans بِالشِّمالِ"
+    },
+    {
+     "ar": "نَهَى",
+     "fr": "il a interdit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَمَرَ",
+     "fr": "il a ordonne",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَتْبَعُ",
+     "fr": "il suit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "بَصَرٌ",
+     "fr": "vue, regard",
+     "cat": "nom"
+    },
+    {
+     "ar": "لُقْمَةٌ",
+     "fr": "bouchee",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَخٌ",
+     "fr": "frere",
+     "cat": "nom"
+    },
+    {
+     "ar": "رَضِيَ اللهُ عَنْهُ",
+     "fr": "qu'Allah soit satisfait de lui",
+     "cat": "expression"
+    },
+    {
+     "ar": "رَضِيَ اللهُ عَنْهُما",
+     "fr": "qu'Allah soit satisfait d'eux deux",
+     "cat": "expression"
+    },
+    {
+     "ar": "ابْنُ عَبّاسٍ",
+     "fr": "Ibn 'Abbas",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أَبُو هُرَيْرَةَ",
+     "fr": "Abu Hurayra",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "عابَ",
+     "fr": "il a critique, il a dedaigne",
+     "cat": "verbe"
+    },
+    {
+     "ar": "قَطُّ",
+     "fr": "jamais (dans le passe, apres une negation)",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "إِلّا",
+     "fr": "sauf, si ce n'est",
+     "cat": "particule"
+    },
+    {
+     "ar": "اشْتَهَى",
+     "fr": "il a desire (un aliment)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَرَكَ",
+     "fr": "il a laisse",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يُعْجِبُ",
+     "fr": "il plait",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَشْعُرُ",
+     "fr": "tu ressens (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الجُوعُ",
+     "fr": "la faim",
+     "cat": "nom"
+    },
+    {
+     "ar": "الشِّبَعُ",
+     "fr": "la satiete",
+     "cat": "nom"
+    },
+    {
+     "ar": "شُرْبٌ",
+     "fr": "action de boire",
+     "cat": "nom"
+    },
+    {
+     "ar": "تَعِبْ",
+     "fr": "ne critique pas (apocope de عابَ, apres لا)",
+     "cat": "verbe",
+     "note": "banque de mots, exercice 3 (pdf p. 62) : imprime « تعبْ » ; voyelle du ع de moi"
+    },
+    {
+     "ar": "مَرِيضٌ",
+     "fr": "malade",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "أَيْضاً",
+     "fr": "aussi",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "أَبَداً",
+     "fr": "jamais, toujours (selon la negation)",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "النَّبِيُّ",
+     "fr": "le Prophete",
+     "cat": "nom"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "vrai / faux (صحيح وخطأ) : phrases dictees par le professeur (المرشد), non imprimees",
+     "items": 0
+    },
+    {
+     "n": 2,
+     "type": "repondre a 3 questions sur le texte (reponse complete)",
+     "items": 3
+    },
+    {
+     "n": 3,
+     "type": "completer 4 phrases avec des mots proposes (نهى, أيضاً, تعب, الجوع)",
+     "items": 4
+    },
+    {
+     "n": 4,
+     "type": "relier chaque mot de la liste (أ) a son contraire dans la liste (ب) ; 4 paires (أول/آخر, تذكر/نسي, الجوع/الشبع, نهى/أمر)",
+     "items": 4
+    }
+   ],
+   "a_verifier": [
+    "VERIFIE AU ZOOM : pdf p. 62 a 200 dpi : la banque de mots imprime « تعبْ » (soukoun final seul) ; la phrase 3 « لا ...... الطعام أبداً » appelle « لا تَعِبْ » (apocope de عابَ) ; entree corrigee",
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : texte (pdf p. 61) lu a 100 dpi sans zoom : voyelles des trois hadiths non recopiees",
+    "NOTE (texte non repris dans l'application ; sans effet sur les entrees) : notes de bas de page : 'رواه أبو داود في باب الأطعمة ١٥ والترمذي في باب أطعمة ٤٧' et 'انظر صحيح البخاري مناقب: ٢٣' lues a 100 dpi",
+    "l'exercice 1 est annonce '(1) صحيح وخطأ (المرشد.)' : phrases non imprimees",
+    "l'exercice 3 est sur pdf p. 62 avec les 4 mots proposes dans la marge gauche"
+   ]
+  }
+ ]
+}

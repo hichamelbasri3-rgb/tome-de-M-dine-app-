@@ -1,0 +1,189 @@
+{
+ "_description": "Lecture T1, unite 7, lecon 1 (pdf 42-44, haut de page). La lecon 2 (pdf 44 a ...) est dans t1_lect_u7b.json.",
+ "fiches": [
+  {
+   "id": "T1-LECT-U7-L1",
+   "livre": "T1 lecture",
+   "unite": "7",
+   "titre_ar": "الهِواياتُ",
+   "titre_fr": "Les passe-temps",
+   "pages_pdf": [
+    42,
+    44
+   ],
+   "forme": "dialogue entre deux etudiants (7 repliques) + 2 exercices dont un dialogue en chaine",
+   "notions": [
+    "demander et dire ses passe-temps : ما هِواياتُكَ؟ / هِواياتِي كَثِيرَةٌ مِثْلُ ...",
+    "enumeration avec و : القِراءَةِ, والمُراسَلَةِ, وجَمْعِ الطَّوابِعِ, والرِّحْلاتِ",
+    "opposition avec أَمّا ... فَـ : أَمّا أَنا فَهِواياتِي كَثِيرَةٌ أَيْضاً",
+    "demander le moment : مَتَى تُمارِسُ هذِهِ الهِواياتِ؟ ; reponse : فِي أَوْقاتِ الفَراغِ",
+    "adjectif apres un pluriel de choses : feminin singulier (هِواياتٌ كَثِيرَةٌ) ; demonstratif feminin singulier : هذِهِ الهِواياتِ",
+    "annexion avec possessifs : هِوايَتُكَ (singulier), هِواياتُكَ (pluriel) ; dans le dialogue en chaine le singulier هِوايَتِي est utilise",
+    "exercice 2 : dialogue en chaine entre deux etudiants (ط١ / ط٢) avec des couples de passe-temps entre parentheses (modele puis 5 couples)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "هِوايَةٌ",
+     "fr": "passe-temps, hobby",
+     "cat": "nom"
+    },
+    {
+     "ar": "هِواياتٌ",
+     "fr": "passe-temps (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : هِوايَةٌ"
+    },
+    {
+     "ar": "مِثْلُ",
+     "fr": "comme, tel que",
+     "cat": "preposition"
+    },
+    {
+     "ar": "قِراءَةٌ",
+     "fr": "lecture",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُراسَلَةٌ",
+     "fr": "correspondance, echange de lettres",
+     "cat": "nom"
+    },
+    {
+     "ar": "جَمْعٌ",
+     "fr": "collecte, action de collectionner",
+     "cat": "nom"
+    },
+    {
+     "ar": "طابِعٌ",
+     "fr": "timbre",
+     "cat": "nom"
+    },
+    {
+     "ar": "طَوابِعُ",
+     "fr": "timbres (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : طابِعٌ"
+    },
+    {
+     "ar": "رِحْلَةٌ",
+     "fr": "voyage, excursion",
+     "cat": "nom"
+    },
+    {
+     "ar": "رِحْلاتٌ",
+     "fr": "voyages (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : رِحْلَةٌ"
+    },
+    {
+     "ar": "أَمّا ... فَـ",
+     "fr": "quant a ... alors (opposition)",
+     "cat": "particule"
+    },
+    {
+     "ar": "أَيْضاً",
+     "fr": "aussi, egalement",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "رَسْمٌ",
+     "fr": "dessin",
+     "cat": "nom"
+    },
+    {
+     "ar": "رِياضَةٌ",
+     "fr": "sport",
+     "cat": "nom"
+    },
+    {
+     "ar": "تُمارِسُ",
+     "fr": "tu pratiques (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أُمارِسُ",
+     "fr": "je pratique",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يُمارِسُ",
+     "fr": "il pratique",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَوْقاتُ الفَراغِ",
+     "fr": "temps libres",
+     "cat": "expression"
+    },
+    {
+     "ar": "وَقْتٌ",
+     "fr": "temps, moment",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَوْقاتٌ",
+     "fr": "moments (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : وَقْتٌ"
+    },
+    {
+     "ar": "فَراغٌ",
+     "fr": "temps libre, vide",
+     "cat": "nom"
+    },
+    {
+     "ar": "كُرَةُ السَّلَّةِ",
+     "fr": "basket-ball",
+     "cat": "expression"
+    },
+    {
+     "ar": "كُرَةُ القَدَمِ",
+     "fr": "football",
+     "cat": "expression"
+    },
+    {
+     "ar": "كُرَةُ اليَدِ",
+     "fr": "handball",
+     "cat": "expression"
+    },
+    {
+     "ar": "الكُرَةُ الطّائِرَةُ",
+     "fr": "volley-ball",
+     "cat": "expression"
+    },
+    {
+     "ar": "هاشِمٌ",
+     "fr": "Hachim (prenom masculin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "صالِحٌ",
+     "fr": "Salih (prenom masculin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "كَثِيرَةٌ",
+     "fr": "nombreux, nombreuses (feminin)",
+     "cat": "adjectif"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "repondre a 4 questions sur le dialogue (reponse complete) : هوايات صالح / هوايات هاشم / متى يمارس هاشم هواياته / ما هواياتك",
+     "items": 4
+    },
+    {
+     "n": 2,
+     "type": "dialogue en chaine (حوار مُتَسَلْسِلٌ) : demander a son voisin ses passe-temps, avec 2 passe-temps entre parentheses comme modele puis 5 couples (كرة اليد + الكرة الطائرة ; جمع الطوابع + القراءة ; المراسلة + الرسم ; القراءة + الرحلات ; الرياضة + المراسلة)",
+     "items": 5
+    }
+   ],
+   "a_verifier": [
+    "exercice 2 : l'enonce du modele et le premier couple sont sur pdf p. 43 ; les 4 autres couples sont sur pdf p. 44 (haut de page)",
+    "VERIFIE AU ZOOM : pdf p. 43 a 200 dpi : imprime « هِواياتُكَ » (damma sur ت) et, dans l'exercice 2, le singulier « هِوايَتُكَ »",
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : dialogue lu a 100 dpi sans zoom"
+   ]
+  }
+ ]
+}

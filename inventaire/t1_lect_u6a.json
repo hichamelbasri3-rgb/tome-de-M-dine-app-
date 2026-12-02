@@ -1,0 +1,285 @@
+{
+  "_description": "Lecture T1, unite 6, lecon 1 (pdf 35-37). La lecon 2 (pdf 38 a ...) est dans t1_lect_u6b.json.",
+  "fiches": [
+    {
+      "id": "T1-LECT-U6-L1",
+      "livre": "T1 lecture",
+      "unite": "6",
+      "titre_ar": "الصَّلاةُ (أ)",
+      "titre_fr": "La priere (1)",
+      "pages_pdf": [
+        35,
+        37
+      ],
+      "forme": "dialogue entre un enseignant et des etudiants (7 repliques) avec un hadith cite et une note de bas de page + 2 exercices",
+      "notions": [
+        "le dialogue porte sur la raison des ablutions (أَتَوَضَّأُ لِأَقِفَ طاهِراً أَمامَ رَبِّي) et sur la priere en groupe",
+        "premier emploi de لِ + verbe au subjonctif pour exprimer le but : لِأَقِفَ (afin que je me tienne)",
+        "demander la cause : لِماذا + verbe ? ; repondre par une phrase en لِـ + but",
+        "demander la quantite : بِكَمْ دَرَجَةٍ ... ؟ (de combien de degres ?)",
+        "le hadith cite compare la priere en groupe a la priere seul (source en note : al-Bukhari, livre 10, chapitre 30) ; seuls les mots sont releves ici",
+        "félicitation du professeur : أَحْسَنْتَ",
+        "exercice 2 : transformer question + but entre parentheses en phrase complete avec لِـ (modele puis 5 items)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "المُدَرِّسُ",
+          "fr": "l'enseignant",
+          "cat": "nom"
+        },
+        {
+          "ar": "الطُّلّابُ",
+          "fr": "les etudiants",
+          "cat": "pluriel",
+          "note": "singulier : طالِبٌ"
+        },
+        {
+          "ar": "لِماذا",
+          "fr": "pourquoi ?",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "أَتَوَضَّأُ",
+          "fr": "je fais les ablutions",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَتَوَضَّأُ",
+          "fr": "tu fais les ablutions (masculin)",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يَتَوَضَّأُ",
+          "fr": "il fait les ablutions",
+          "cat": "verbe"
+        },
+        {
+          "ar": "قَبْلَ الصَّلاةِ",
+          "fr": "avant la priere",
+          "cat": "expression"
+        },
+        {
+          "ar": "لِأَقِفَ",
+          "fr": "afin que je me tienne",
+          "cat": "verbe",
+          "note": "لِـ + subjonctif"
+        },
+        {
+          "ar": "طاهِراً",
+          "fr": "en etat de purete",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "أَمامَ",
+          "fr": "devant",
+          "cat": "preposition"
+        },
+        {
+          "ar": "رَبِّي",
+          "fr": "mon Seigneur",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَحْسَنْتَ",
+          "fr": "bravo, tu as bien fait",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَيْنَ تُصَلِّي",
+          "fr": "ou pries-tu ?",
+          "cat": "expression"
+        },
+        {
+          "ar": "الجَماعَةُ",
+          "fr": "le groupe, la communaute",
+          "cat": "nom"
+        },
+        {
+          "ar": "صَلاةُ الجَماعَةِ",
+          "fr": "la priere en groupe",
+          "cat": "expression"
+        },
+        {
+          "ar": "صَلاةُ الفَذِّ",
+          "fr": "la priere de l'individu seul",
+          "cat": "expression",
+          "note": "imprime صَلاةِ الفَرْدِ dans les exercices"
+        },
+        {
+          "ar": "فَرْدٌ",
+          "fr": "individu",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَفْضُلُ",
+          "fr": "elle l'emporte, elle est meilleure",
+          "cat": "verbe"
+        },
+        {
+          "ar": "دَرَجَةٌ",
+          "fr": "degre, niveau",
+          "cat": "nom"
+        },
+        {
+          "ar": "بِكَمْ",
+          "fr": "de combien ? (بِ + كَمْ)",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "سَبْعٌ وَعِشْرُونَ",
+          "fr": "vingt-sept",
+          "cat": "nombre"
+        },
+        {
+          "ar": "دَرْسُنا",
+          "fr": "notre lecon",
+          "cat": "nom"
+        },
+        {
+          "ar": "اليَوْمَ",
+          "fr": "aujourd'hui",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "عَنِ",
+          "fr": "au sujet de",
+          "cat": "preposition"
+        },
+        {
+          "ar": "الصَّلاةُ",
+          "fr": "la priere",
+          "cat": "nom"
+        },
+        {
+          "ar": "المَغْرِبُ",
+          "fr": "le coucher du soleil, la priere du coucher",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَدْخُلُ",
+          "fr": "j'entre",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَدْخُلُ",
+          "fr": "tu entres (masculin)",
+          "cat": "verbe"
+        },
+        {
+          "ar": "مَكْتَبَةٌ",
+          "fr": "bibliotheque",
+          "cat": "nom"
+        },
+        {
+          "ar": "كِتابٌ",
+          "fr": "livre",
+          "cat": "nom"
+        },
+        {
+          "ar": "كُتُبٌ",
+          "fr": "livres (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : كِتابٌ"
+        },
+        {
+          "ar": "تَفْتَحُ",
+          "fr": "tu ouvres (masculin)",
+          "cat": "verbe"
+        },
+        {
+          "ar": "حَقِيبَةٌ",
+          "fr": "sac, valise",
+          "cat": "nom"
+        },
+        {
+          "ar": "آخُذُ",
+          "fr": "je prends",
+          "cat": "verbe"
+        },
+        {
+          "ar": "قَلَمٌ",
+          "fr": "stylo, crayon",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَنامُ",
+          "fr": "tu dors (masculin)",
+          "cat": "verbe"
+        },
+        {
+          "ar": "مُبَكِّراً",
+          "fr": "tot",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "أَسْتَيْقِظُ",
+          "fr": "je me reveille",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَقِفُ",
+          "fr": "tu t'arretes, tu te tiens (masculin)",
+          "cat": "verbe"
+        },
+        {
+          "ar": "هُنا",
+          "fr": "ici",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "أَرْكَبُ",
+          "fr": "je monte (dans un vehicule)",
+          "cat": "verbe"
+        },
+        {
+          "ar": "حافِلَةٌ",
+          "fr": "autobus",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَطْعَمٌ",
+          "fr": "restaurant",
+          "cat": "nom"
+        },
+        {
+          "ar": "فُطُورٌ",
+          "fr": "petit-dejeuner",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَتَناوَلُ",
+          "fr": "je prends (un repas)",
+          "cat": "verbe"
+        },
+        {
+          "ar": "فَيْصَلٌ",
+          "fr": "Faysal (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "مُحَمَّدٌ",
+          "fr": "Muhammad (prenom masculin)",
+          "cat": "nom propre"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre a 3 questions sur le dialogue (reponse complete) : لماذا يتوضأ فيصل / بكم درجة / أين تصلي المغرب",
+          "items": 3
+        },
+        {
+          "n": 2,
+          "type": "repondre a la question avec le but entre parentheses, comme dans le modele (لماذا تتوضأ؟ → أتوضأ لأقف طاهراً أمام ربي) ; 5 items : المكتبة, الحقيبة, النوم, الوقوف, المطعم",
+          "items": 5
+        }
+      ],
+      "a_verifier": [
+        "NOTE (texte non repris dans l'application ; sans effet sur les entrees) : réplique du professeur : 'أَحْسَنْتَ' et 'أَحْسَنْتَ.. دَرْسُنا اليَوْمَ' lues a 100 dpi",
+        "NOTE (texte non repris dans l'application ; sans effet sur les entrees) : note de bas de page (pdf p. 37) : 'البخاري في كتاب ١٠ باب ٣٠' lue a 100 dpi",
+        "hadith : le terme imprime pour la priere solitaire est الفَذِّ dans le dialogue et الفَرْدِ dans la question de l'exercice 1 ; les deux formes sont notees",
+        "VERIFIE AU ZOOM : pdf p. 35 a 200 dpi : imprime « أَتَوَضَّأُ لِأَقِفَ طاهِراً أمامَ رَبِّي » ; conforme"
+      ]
+    }
+  ]
+}

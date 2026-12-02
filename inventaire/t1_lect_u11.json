@@ -1,0 +1,627 @@
+{
+ "_description": "Lecture T1, unite 11 (pdf 63-70), derniere unite du livre. Pas d'encadre.",
+ "fiches": [
+  {
+   "id": "T1-LECT-U11-L1",
+   "livre": "T1 lecture",
+   "unite": "11",
+   "titre_ar": "فِي البِقالَةِ",
+   "titre_fr": "A l'epicerie",
+   "pages_pdf": [
+    63,
+    66
+   ],
+   "forme": "dialogue entre un client et un epicier (11 repliques) + 4 exercices",
+   "notions": [
+    "faire un achat poliment : مِنْ فَضْلِكَ, أُرِيدُ ..., تَفَضَّلْ ; demander le prix : كَمِ الحِسابُ؟ ; prendre conconge : مَعَ السَّلامَةِ",
+    "enumeration d'objets du quotidien : jus d'orange, regle, stylo a encre, savon, brosse, dentifrice",
+    "les prix en riyals : عِشْرُونَ رِيالاً ; les dizaines 20 a 90 se terminent en ـُونَ / ـِينَ ; le nom compte est au singulier accusatif",
+    "le duel pour 2 unites : رِيالانِ (deux riyals)",
+    "كَمْ + nom singulier accusatif : كَمْ رِيالاً عِنْدَكَ؟ كَمْ بَقّالَةً فِي الجامِعَةِ؟",
+    "exercice 3 : remplacer le nom de la monnaie dans كَمْ ... عِنْدَكَ؟ (6 devises : روبية, جنيه, مارك, دينار, ين, فرنك)",
+    "exercice 2 : demander a son voisin l'heure, le prix d'un stylo, son batiment, son numero de chambre, en utilisant مِنْ فَضْلِكَ",
+    "exercice 4 : trouver la question qui correspond a la reponse (4 reponses, dont un nombre de dizaines : ثَلاثُونَ شَجَرَةً)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "بَقّالٌ",
+     "fr": "epicier",
+     "cat": "nom"
+    },
+    {
+     "ar": "بَقّالَةٌ",
+     "fr": "epicerie",
+     "cat": "nom"
+    },
+    {
+     "ar": "مِنْ فَضْلِكَ",
+     "fr": "s'il vous plait, s'il te plait",
+     "cat": "expression"
+    },
+    {
+     "ar": "أُرِيدُ",
+     "fr": "je veux",
+     "cat": "verbe"
+    },
+    {
+     "ar": "عَصِيرٌ",
+     "fr": "jus",
+     "cat": "nom"
+    },
+    {
+     "ar": "عَصِيرُ بُرْتُقالٍ",
+     "fr": "jus d'orange",
+     "cat": "expression"
+    },
+    {
+     "ar": "بُرْتُقالٌ",
+     "fr": "orange",
+     "cat": "nom"
+    },
+    {
+     "ar": "تَفَضَّلْ",
+     "fr": "tiens, je t'en prie (en tendant un objet)",
+     "cat": "expression"
+    },
+    {
+     "ar": "مِسْطَرَةٌ",
+     "fr": "regle (instrument)",
+     "cat": "nom"
+    },
+    {
+     "ar": "قَلَمُ حِبْرٍ",
+     "fr": "stylo a encre",
+     "cat": "expression"
+    },
+    {
+     "ar": "حِبْرٌ",
+     "fr": "encre",
+     "cat": "nom"
+    },
+    {
+     "ar": "صابُونَةٌ",
+     "fr": "savon (une barre)",
+     "cat": "nom"
+    },
+    {
+     "ar": "فُرْشاةٌ",
+     "fr": "brosse",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَعْجُونٌ",
+     "fr": "pate",
+     "cat": "nom"
+    },
+    {
+     "ar": "سِنٌّ",
+     "fr": "dent",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَسْنانٌ",
+     "fr": "dents (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : سِنٌّ"
+    },
+    {
+     "ar": "مَعْجُونُ أَسْنانٍ",
+     "fr": "dentifrice",
+     "cat": "expression"
+    },
+    {
+     "ar": "حِسابٌ",
+     "fr": "addition, compte, facture",
+     "cat": "nom"
+    },
+    {
+     "ar": "كَمِ الحِسابُ",
+     "fr": "combien fait l'addition ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "رِيالٌ",
+     "fr": "riyal",
+     "cat": "nom"
+    },
+    {
+     "ar": "رِيالانِ",
+     "fr": "deux riyals",
+     "cat": "nom",
+     "note": "duel"
+    },
+    {
+     "ar": "عِشْرُونَ",
+     "fr": "vingt",
+     "cat": "nombre"
+    },
+    {
+     "ar": "ثَلاثُونَ",
+     "fr": "trente",
+     "cat": "nombre"
+    },
+    {
+     "ar": "خَمْسُونَ",
+     "fr": "cinquante",
+     "cat": "nombre"
+    },
+    {
+     "ar": "مَعَ السَّلامَةِ",
+     "fr": "au revoir (avec la paix)",
+     "cat": "expression"
+    },
+    {
+     "ar": "شُكْراً",
+     "fr": "merci",
+     "cat": "expression"
+    },
+    {
+     "ar": "اشْتَرَى",
+     "fr": "il a achete",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اشْتَرَيْتَ",
+     "fr": "tu as achete (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "ثَمَنٌ",
+     "fr": "prix",
+     "cat": "nom"
+    },
+    {
+     "ar": "قَلَمٌ",
+     "fr": "stylo",
+     "cat": "nom"
+    },
+    {
+     "ar": "رَقْمٌ",
+     "fr": "numero",
+     "cat": "nom"
+    },
+    {
+     "ar": "غُرْفَةٌ",
+     "fr": "chambre",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَهْجَعٌ",
+     "fr": "pavillon d'hebergement",
+     "cat": "nom"
+    },
+    {
+     "ar": "السّاعَةُ",
+     "fr": "l'heure",
+     "cat": "nom"
+    },
+    {
+     "ar": "الآنَ",
+     "fr": "maintenant",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "حَدِيقَةٌ",
+     "fr": "jardin",
+     "cat": "nom"
+    },
+    {
+     "ar": "شَجَرَةٌ",
+     "fr": "arbre",
+     "cat": "nom"
+    },
+    {
+     "ar": "دَفْتَرٌ",
+     "fr": "cahier",
+     "cat": "nom"
+    },
+    {
+     "ar": "رُوبِيَّةٌ",
+     "fr": "roupie",
+     "cat": "nom"
+    },
+    {
+     "ar": "جُنَيْهٌ",
+     "fr": "livre (monnaie)",
+     "cat": "nom"
+    },
+    {
+     "ar": "مارْكٌ",
+     "fr": "mark (monnaie)",
+     "cat": "nom"
+    },
+    {
+     "ar": "دِينارٌ",
+     "fr": "dinar",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَنٌّ",
+     "fr": "yen",
+     "cat": "nom"
+    },
+    {
+     "ar": "فَرَنْكٌ",
+     "fr": "franc",
+     "cat": "nom"
+    },
+    {
+     "ar": "دُولارٌ",
+     "fr": "dollar",
+     "cat": "nom"
+    },
+    {
+     "ar": "عِنْدَكَ",
+     "fr": "tu as (masculin)",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَحْمَدُ",
+     "fr": "Ahmad (prenom masculin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "جامِعَةٌ",
+     "fr": "universite",
+     "cat": "nom"
+    },
+    {
+     "ar": "اليَوْمَ",
+     "fr": "aujourd'hui",
+     "cat": "adverbe"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "repondre a 4 questions sur le dialogue (reponse complete) : ماذا اشترى أحمد / كم ريالاً حسابه / كم بقالة في الجامعة / ماذا اشتريت اليوم",
+     "items": 4
+    },
+    {
+     "n": 2,
+     "type": "demander a son voisin avec 'مِنْ فَضْلِكَ' : l'heure, le prix de son stylo, le pavillon ou il habite, le numero de sa chambre",
+     "items": 4
+    },
+    {
+     "n": 3,
+     "type": "remplacer le nom de la monnaie dans le modele 'كَمْ رِيالاً عِنْدَكَ؟' (دولار → دولاراً) ; 6 devises",
+     "items": 6
+    },
+    {
+     "n": 4,
+     "type": "donner la question qui correspond a chaque reponse (4 reponses)",
+     "items": 4
+    }
+   ],
+   "a_verifier": [
+    "VERIFIE AU ZOOM : pdf p. 63 a 200 dpi : imprime « مِسْطَرَةً »، « صابُونَةً »، « فُرْشاةً » ; conformes",
+    "la replique 'مَعَ السَّلامَةِ' et le montant 'عِشْرُونَ رِيالاً' sont en haut de pdf p. 64",
+    "exercice 3 : les devises sont imprimees dans l'ordre : روبية, جنيها, ماركا, ديناراً, ينا, فرنكاً (accusatif)",
+    "'صابُونَةٌ' : le livre emploie 'صابونة' (une barre) ; sens 'savon' retenu",
+    "note de bas de page de l'unite 10 en haut de pdf p. 63 (sources de hadiths) : releve en U10-L2"
+   ]
+  },
+  {
+   "id": "T1-LECT-U11-L2",
+   "livre": "T1 lecture",
+   "unite": "11",
+   "titre_ar": "بائِعُ السَّمَكِ",
+   "titre_fr": "Le marchand de poisson",
+   "pages_pdf": [
+    67,
+    70
+   ],
+   "forme": "recit court d'environ 10 lignes (un commerçant et trois passants qui lui font retirer les mots de son enseigne un a un) + 4 exercices ; derniere lecon du livre",
+   "notions": [
+    "premier recit suivi sous forme d'historiette : un commerçant ouvre une boutique, accroche une enseigne ; trois visiteurs critiquent chacun un mot ; il retire tous les mots",
+    "verbes au passe, 3e masculin singulier : فَتَحَ, عَلَّقَ, كَتَبَ, جاءَ, قالَ, مَسَحَ, حَذَفَ, أَنْزَلَ",
+    "voix passive au passe : كُتِبَ عَلَيْها (il a ete ecrit dessus)",
+    "verbes au present, 3e pluriel masculin : يَفْهَمُونَ, يَرَوْنَ, يَشُمُّونَ",
+    "negation et interdiction : لا تُوَزِّعُ ... مَجّاناً",
+    "adverbes de lieu : هُنا / هُناكَ ; فَوْقَ, أَمامَ",
+    "ordinaux masculins : الأَوَّلُ, الثّانِي, الثّالِثُ (le premier / deuxieme / troisieme homme)",
+    "exercice 3 : completer 6 phrases avec 6 mots proposes (البيع, وزع, أنزلت, فضلك, فوق, أمام)",
+    "exercice 4 : remettre en ordre 5 phrases"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "فَتَحَ",
+     "fr": "il a ouvert",
+     "cat": "verbe"
+    },
+    {
+     "ar": "دُكّانٌ",
+     "fr": "boutique",
+     "cat": "nom"
+    },
+    {
+     "ar": "بَيْعٌ",
+     "fr": "vente",
+     "cat": "nom"
+    },
+    {
+     "ar": "بائِعٌ",
+     "fr": "vendeur",
+     "cat": "nom"
+    },
+    {
+     "ar": "بائِعُ السَّمَكِ",
+     "fr": "marchand de poisson",
+     "cat": "expression"
+    },
+    {
+     "ar": "سَمَكٌ",
+     "fr": "poisson",
+     "cat": "nom"
+    },
+    {
+     "ar": "عَلَّقَ",
+     "fr": "il a accroche",
+     "cat": "verbe"
+    },
+    {
+     "ar": "فَوْقَ",
+     "fr": "au-dessus de",
+     "cat": "preposition"
+    },
+    {
+     "ar": "بابٌ",
+     "fr": "porte",
+     "cat": "nom"
+    },
+    {
+     "ar": "لَوْحَةٌ",
+     "fr": "panneau, enseigne",
+     "cat": "nom"
+    },
+    {
+     "ar": "كُتِبَ",
+     "fr": "il a ete ecrit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "كَتَبْتَ",
+     "fr": "tu as ecrit (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "هُنا",
+     "fr": "ici",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "هُناكَ",
+     "fr": "la-bas",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "كَلِمَةٌ",
+     "fr": "mot",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَوْجُودٌ",
+     "fr": "present, disponible",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "مَسَحَ",
+     "fr": "il a efface",
+     "cat": "verbe"
+    },
+    {
+     "ar": "طَلَبَ مِنْهُ",
+     "fr": "il lui a demande",
+     "cat": "expression"
+    },
+    {
+     "ar": "ثانٍ",
+     "fr": "deuxieme, second",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "ثالِثٌ",
+     "fr": "troisieme",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "يَفْهَمُونَ",
+     "fr": "ils comprennent",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تُوَزِّعُ",
+     "fr": "tu distribues / elle distribue",
+     "cat": "verbe"
+    },
+    {
+     "ar": "وَزَّعَ",
+     "fr": "il a distribue",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مَجّاناً",
+     "fr": "gratuitement",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "حَذَفَ",
+     "fr": "il a supprime",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَنْزَلَ",
+     "fr": "il a descendu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَنْزَلْتُ",
+     "fr": "j'ai descendu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَرَوْنَ",
+     "fr": "ils voient",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَشُمُّونَ",
+     "fr": "ils sentent (une odeur)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "رائِحَةٌ",
+     "fr": "odeur",
+     "cat": "nom"
+    },
+    {
+     "ar": "صاحِبُ الدُّكّانِ",
+     "fr": "le proprietaire de la boutique",
+     "cat": "expression"
+    },
+    {
+     "ar": "رَجُلٌ",
+     "fr": "homme",
+     "cat": "nom"
+    },
+    {
+     "ar": "النّاسُ",
+     "fr": "les gens",
+     "cat": "nom"
+    },
+    {
+     "ar": "الأَوَّلُ",
+     "fr": "le premier (m.)",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "الثّانِي",
+     "fr": "le deuxieme (m.)",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "الثّالِثُ",
+     "fr": "le troisieme (m.)",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "السَّبّورَةُ",
+     "fr": "le tableau",
+     "cat": "nom"
+    },
+    {
+     "ar": "الدَّفاتِرُ",
+     "fr": "les cahiers",
+     "cat": "pluriel",
+     "note": "singulier : دَفْتَرٌ"
+    },
+    {
+     "ar": "ثَمَنُ البَيْعِ",
+     "fr": "le prix de vente",
+     "cat": "expression"
+    },
+    {
+     "ar": "ثَمَنُ الشِّراءِ",
+     "fr": "le prix d'achat",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَقَلُّ",
+     "fr": "moins, plus petit",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "صُورَةٌ",
+     "fr": "image, photo",
+     "cat": "nom"
+    },
+    {
+     "ar": "حائِطٌ",
+     "fr": "mur",
+     "cat": "nom"
+    },
+    {
+     "ar": "فَضْلٌ",
+     "fr": "faveur, bienveillance",
+     "cat": "nom",
+     "note": "dans مِنْ فَضْلِكَ"
+    },
+    {
+     "ar": "أَمامَ",
+     "fr": "devant",
+     "cat": "preposition"
+    },
+    {
+     "ar": "يَشْتَرُونَ",
+     "fr": "ils achetent",
+     "cat": "verbe"
+    },
+    {
+     "ar": "جَمِيلٌ",
+     "fr": "beau",
+     "cat": "adjectif",
+     "note": "feminin : جَمِيلَةٌ"
+    },
+    {
+     "ar": "اُنْظُرْ",
+     "fr": "regarde !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "طالِبٌ",
+     "fr": "etudiant",
+     "cat": "nom"
+    },
+    {
+     "ar": "حَقِيبَةٌ",
+     "fr": "sac, valise",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَمْسِ",
+     "fr": "hier",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "جَدِيدٌ",
+     "fr": "nouveau",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "أَخِي",
+     "fr": "mon frere",
+     "cat": "nom"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "vrai / faux (صحيح / خطأ) : phrases dictees par le professeur (مرشد المعلم), non imprimees",
+     "items": 0
+    },
+    {
+     "n": 2,
+     "type": "repondre a 4 questions sur le recit (reponse complete)",
+     "items": 4
+    },
+    {
+     "n": 3,
+     "type": "completer 6 phrases avec des mots proposes (البيع, وزع, أنزلت, فضلك, فوق, أمام)",
+     "items": 6
+    },
+    {
+     "n": 4,
+     "type": "remettre en ordre les mots de 5 phrases",
+     "items": 5
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : texte (pdf p. 67) lu a 100 dpi sans zoom ; les phrases entre parentheses du recit sont des repliques directes",
+    "dernier exercice : l'item 5 se termine sur pdf p. 70 ; le livre s'arrete la (70 pages au total)",
+    "exercice 3 : l'appariement des 6 mots (colonne de gauche) avec les 6 phrases est deduit de la mise en page",
+    "exercice 3, item 4 : 'ثَمَنُ ... أَقَلُّ مِنْ ثَمَنِ الشِّراءِ' : le mot de la marge est البيع (prix de vente)",
+    "'السَّبّورَةُ' et 'الدَّفاتِرُ' viennent des phrases de l'exercice 3 ; 'ثانٍ' est la forme imprimee (الثّانِي)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,293 @@
+{
+ "_description": "Grammaire T1, lecon 23 (pdf 117-120 = livre pp. 120-123), derniere lecon du livre. Pas d'encadre 'mots nouveaux'.",
+ "fiches": [
+  {
+   "id": "T1-GRAM-L23",
+   "livre": "T1 grammaire",
+   "unite": "-",
+   "titre_ar": "الدرس الثالث والعشرون",
+   "titre_fr": "Lecon 23 : dialogue en classe, la preposition لِـ, verbes ذهب / خرج, revision du diptote",
+   "pages_pdf": [
+    117,
+    120
+   ],
+   "forme": "dialogue enseignant / eleves (18 repliques) + 4 exercices ; aucun encadre de mots nouveaux ; fin du livre (dernier exercice a la page 123 du livre)",
+   "notions": [
+    "presentation : مَنْ أَنْتَ يا أَخِي؟ / أَنا طالِبٌ جَدِيدٌ ; ما اسْمُكَ؟ / اسْمِي أَحْمَدُ ; مِنْ أَيْنَ أَنْتَ؟ / أَنا مِنْ باكِسْتانَ",
+    "le dialogue montre le diptote au genitif : مِنْ باكِسْتانَ, إِلى مَكَّةَ (fatha et pas de tanwin) ; de meme سَبْعَةُ دَفاتِرَ",
+    "la preposition لِـ exprime l'appartenance : لِي, لِمُحَمَّدٍ, لِإِبْراهِيمَ, لِعُثْمانَ, لِيُوسُفَ, لِطَلْحَةَ ; question لِمَنْ هِيَ؟",
+    "exercice 1 (تأمّل) : deux series d'exemples en parallele : nom regulier مُحَمَّدٌ (مِنْ مُحَمَّدٍ, إِلى مُحَمَّدٍ, لِمُحَمَّدٍ, كِتابُ مُحَمَّدٍ) et nom diptote زَيْنَبُ (مِنْ زَيْنَبَ, إِلى زَيْنَبَ, لِزَيْنَبَ, كِتابُ زَيْنَبَ)",
+    "les verbes au passe, 3e personne du masculin singulier : ذَهَبَ إِلى (aller vers), خَرَجَ (sortir)",
+    "interrogatifs : أَيْنَ ذَهَبَ ... ؟, مَتَى خَرَجَ ؟, مِنْ أَيْنَ ؟, لِمَنْ ؟",
+    "قَبْلَ + genitif : قَبْلَ خَمْسِ دَقائِقَ (nombre au genitif, nom diptote avec fatha)",
+    "vocatif avec يا : يا أَخِي, يا أُسْتاذ, يا إِخْوانُ, يا لَيْلى",
+    "هاتِ : donne ! (imperatif)",
+    "les couleurs dans une phrase : سَيّارَتِي لَوْنُها أَخْضَرُ ; عِنْدِي قَلَمٌ أَحْمَرُ ; « البَيْتُ الأَبْيَضُ » فِي واشِنْطُنَ",
+    "exercice 2 : 20 phrases a lire et a ecrire (revision generale : مِنْ / إِلى / فِي + noms propres, nombres, couleurs, هذا / ذلك)",
+    "exercice 3 : consigne explicite 'lire et ecrire avec les voyelles finales' pour environ 27 mots ou groupes (noms propres, مِنْ / لِـ / إِلى / فِي + nom)",
+    "exercice 4 : ecrire les nombres de 3 a 10 et placer chacun des 9 noms comme objet compte"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "أُسْتاذٌ",
+     "fr": "maitre, professeur",
+     "cat": "nom",
+     "note": "vocatif : يا أُسْتاذ"
+    },
+    {
+     "ar": "جَدِيدٌ",
+     "fr": "nouveau",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "اسْمٌ",
+     "fr": "nom, prenom",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَنْ",
+     "fr": "qui ?",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "مِنْ أَيْنَ",
+     "fr": "d'ou ?",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "أَيْنَ",
+     "fr": "ou ?",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "مَتَى",
+     "fr": "quand ?",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "لِمَنْ",
+     "fr": "a qui ?",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "دَفْتَرٌ",
+     "fr": "cahier",
+     "cat": "nom"
+    },
+    {
+     "ar": "دَفاتِرُ",
+     "fr": "cahiers (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : دَفْتَرٌ ; diptote"
+    },
+    {
+     "ar": "هاتِ",
+     "fr": "donne !",
+     "cat": "verbe",
+     "note": "imperatif"
+    },
+    {
+     "ar": "ذَهَبَ",
+     "fr": "il est alle",
+     "cat": "verbe"
+    },
+    {
+     "ar": "خَرَجَ",
+     "fr": "il est sorti",
+     "cat": "verbe"
+    },
+    {
+     "ar": "قَبْلَ",
+     "fr": "avant",
+     "cat": "preposition"
+    },
+    {
+     "ar": "يا",
+     "fr": "ô (particule du vocatif)",
+     "cat": "particule"
+    },
+    {
+     "ar": "إِخْوانٌ",
+     "fr": "freres (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : أَخٌ ; vocatif : يا إِخْوانُ"
+    },
+    {
+     "ar": "شارِعٌ",
+     "fr": "rue",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَرِيضٌ",
+     "fr": "malade",
+     "cat": "adjectif",
+     "note": "feminin dans le texte : مَرِيضَةٌ"
+    },
+    {
+     "ar": "قَدِيمٌ",
+     "fr": "ancien, vieux (chose)",
+     "cat": "adjectif",
+     "note": "feminin dans le texte : قَدِيمَةٌ"
+    },
+    {
+     "ar": "زَوْجٌ",
+     "fr": "epoux, mari",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَخٌ",
+     "fr": "frere",
+     "cat": "nom"
+    },
+    {
+     "ar": "أُخْتٌ",
+     "fr": "soeur",
+     "cat": "nom"
+    },
+    {
+     "ar": "عَمٌّ",
+     "fr": "oncle paternel",
+     "cat": "nom"
+    },
+    {
+     "ar": "الكَعْبَةُ",
+     "fr": "la Kaaba",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "البَيْتُ الأَبْيَضُ",
+     "fr": "la Maison-Blanche",
+     "cat": "expression",
+     "note": "imprime entre guillemets dans la phrase 16"
+    },
+    {
+     "ar": "واشِنْطُنُ",
+     "fr": "Washington",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الرِّياضُ",
+     "fr": "Riyad",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الطّائِفُ",
+     "fr": "Taif (ville d'Arabie)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "إِصْطَنْبُولُ",
+     "fr": "Istanbul",
+     "cat": "nom propre",
+     "note": "graphie du livre : إصطنبول (non vocalise)"
+    },
+    {
+     "ar": "لَنْدَنُ",
+     "fr": "Londres",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "بارِيسُ",
+     "fr": "Paris",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "بَغْدادُ",
+     "fr": "Bagdad",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "مَكَّةُ",
+     "fr": "La Mecque",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "جُدَّةُ",
+     "fr": "Djeddah",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "باكِسْتانُ",
+     "fr": "Pakistan",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "وِلْيَمُ",
+     "fr": "William (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "لُوِيسُ",
+     "fr": "Louis, Lewis (prenom)",
+     "cat": "nom propre",
+     "note": "voyelles de moi"
+    },
+    {
+     "ar": "خَدِيجَةُ",
+     "fr": "Khadija (prenom feminin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "لَيْلى",
+     "fr": "Layla (prenom feminin)",
+     "cat": "nom propre",
+     "note": "vocatif : يا لَيْلى"
+    },
+    {
+     "ar": "أُسامَةُ",
+     "fr": "Usama (prenom masculin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "مَرْوانُ",
+     "fr": "Marwan (prenom masculin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "مُعاوِيَةُ",
+     "fr": "Muawiya (prenom masculin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "عائِشَةُ",
+     "fr": "Aicha (prenom feminin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "نُعْمانُ",
+     "fr": "Numan (prenom masculin)",
+     "cat": "nom propre"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "observer (تأمّل) deux series d'exemples : nom regulier مُحَمَّدٌ et nom diptote زَيْنَبُ avec مِنْ, إِلى, لِـ, كِتابُ",
+     "items": 2
+    },
+    {
+     "n": 2,
+     "type": "lire et ecrire 20 phrases (revision de مِنْ / إِلى / فِي + noms propres, nombres, couleurs)",
+     "items": 20
+    },
+    {
+     "n": 3,
+     "type": "lire et ecrire avec les voyelles finales environ 27 mots ou groupes (noms propres, مِنْ / لِـ / إِلى / فِي + nom)",
+     "items": 27
+    },
+    {
+     "n": 4,
+     "type": "ecrire les nombres de 3 a 10 et rendre chacun des 9 noms 'compte' (مسجد, فندق, منديل, مفتاح, صديق, زميل, كرسيّ, مدرسة, دقيقة)",
+     "items": 9
+    }
+   ],
+   "a_verifier": [
+    "VERIFIE AU ZOOM : pdf p. 117 a 200 dpi : imprime « وهذا لِحامِدٍ »",
+    "VERIFIE AU ZOOM : pdf p. 119 a 200 dpi : imprime « وَاشِنْطُنُ », « لُوِيْس », « وِلْيم » ; « إصطنبول » et « بغداد » sans voyelles dans le livre (voyelles des entrees : de moi)",
+    "exercices 2 et 3 : plusieurs mots sont etires par des tirets de prolongation (أحمـــد, مريضـــة...) ; la consigne de l'exercice 2 (اقرأ واكتب) ne mentionne pas les voyelles finales, contrairement a l'exercice 3",
+    "VERIFIE AU ZOOM : pdf pp. 119-120 a 200 dpi : 27 mots recomptes ; conforme",
+    "pas de table des matieres ni d'annexe lue : le pdf de 120 pages s'arrete a l'exercice 4 de la lecon 23"
+   ]
+  }
+ ]
+}

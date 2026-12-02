@@ -1,0 +1,830 @@
+{
+  "_description": "Tome 4, pdf 21-27 : lecon 4, avec la section « الأحرف المشبهة بالفعل » (pdf 26-27). Numeros pdf. Dialogue resume ; versets et hadiths non recopies ; seuls les mots sont releves.",
+  "fiches": [
+    {
+      "id": "T4-L4",
+      "livre": "T4",
+      "unite": "4",
+      "titre_ar": "الدَّرْسُ الرّابِعُ",
+      "titre_fr": "Lecon 4 : avant l'examen ; la forme tafa'ala ; inna et ses soeurs",
+      "pages_pdf": [
+        21,
+        27
+      ],
+      "forme": "dialogue de classe (pdf 21-22) ; exercices et regles (pdf 22-26) ; section « الأحرف المشبهة بالفعل » (pdf 26-27)",
+      "notions": [
+        "resume : les eleves s'interrogent sur l'examen (facile ou difficile ? une mention « excellent » ?) ; le professeur les rassure : reviser, s'entraider, ne pas etre paresseux ; Mas'ud regrette d'avoir passe l'annee a jouer ; le professeur : soyez optimistes, ayez confiance en vous ; Abu Bakr baille a cause d'un medicament pris apres le petit dejeuner ; Hamid et 'Abbas se disputent car ils s'appellent « le borgne » et « le boiteux » : le professeur rappelle l'interdiction de s'affubler de sobriquets (Al-Hujurat) ; ils se repentent et se serrent la main ; 'Ali dit etre tres fatigue : le professeur le met en garde contre le fait de simuler une maladie ; Mas'ud demande d'apprendre a chercher un mot dans le dictionnaire : le professeur en mettra un a portee de main en classe",
+        "la forme « تَفاعَلَ » (= ت + فاعل) : inaccompli « يتفاعل », imperatif « تفاعل », nom d'action « تفاعُل » (verbes a derniere radicale faible : « تباكٍ », a l'origine « تباكيٌ ») ; sens : participation mutuelle (« تعاون », « تصافح ») et fait de montrer ce qui n'est pas (« تمارض » : faire semblant d'etre malade) ; on peut supprimer l'un des deux ta a l'inaccompli",
+        "« ليت » (soeur de « إنّ ») exprime le souhait (« التمني ») : demander ce qu'on n'espere pas ou ce qui est difficile",
+        "« لا » de negation generique (« لا النافية للجنس ») : son nom, s'il est simple (non annexe), est invariable sur la marque de l'accusatif",
+        "« إياك أن تكذب » : le waw est supprime devant le nom d'action interprete (« المصدر المؤول ») ; de meme la preposition peut etre omise devant lui (« أعوذ بالله أن... » pour « من أن... »)",
+        "adjectifs de couleur et d'infirmite « أفعل » : feminin « فعلاء », pluriel « فُعْل » (أعرج ، عرجاء ، عرج ; أبيض → بِيض, a l'origine بُيض)",
+        "verbes assimiles a waw initial : deux noms d'action, l'un avec waw, l'autre sans (« ثقة » / « وثوق ») ; « حُجْرة » → « حُجُرات »",
+        "l'apposition (« البدل ») : quatre types : totale (« بدل الكل من الكل »), partielle (« بدل البعض من الكل »), d'inclusion (« بدل الاشتمال »), distincte (« البدل المباين ») ; pas d'accord obligatoire en determination ; un nom remplace un nom, un verbe un verbe, une phrase un mot",
+        "les six particules semblables au verbe : « إنّ » et « أنّ » (renforcement), « كأنّ » (comparaison, parfois supposition), « لكنّ » (rectification, « استدراك »), « ليت » (souhait), « لعلّ » (espoir et crainte, « الترجي والإشفاق ») ; elles mettent le sujet a l'accusatif (leur « nom ») et laissent le predicat au nominatif (leur « predicat »)",
+        "regles : leur nom peut etre indefini ; leur predicat peut etre un mot, une phrase ou une quasi-phrase ; il ne peut preceder ni la particule ni son nom ; il peut s'intercaler entre la particule et son nom si le nom est defini et le predicat une quasi-phrase, et doit le faire si le nom est indefini ; le « nun de protection » peut s'ajouter a إنّ ، أنّ ، كأنّ ، لكنّ (إنني / إني) ; avec « ليت » il n'est que rarement omis (ليتني) ; avec « لعلّ » il n'est que rarement ajoute (لعلي)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "تَساءَلَ",
+          "fr": "ils se sont interroges (mutuellement)",
+          "cat": "verbe",
+          "note": "imprime : عم تتساءلون يا إخوان ؟"
+        },
+        {
+          "ar": "عَمَّ",
+          "fr": "a propos de quoi (= عن + ما)",
+          "cat": "interrogatif",
+          "note": "imprime : عم تتساءلون"
+        },
+        {
+          "ar": "سَهْلٌ",
+          "fr": "facile",
+          "cat": "adjectif",
+          "note": "imprime : أسهلة تكون الأسئلة أم صعبة ؟"
+        },
+        {
+          "ar": "صَعْبٌ",
+          "fr": "difficile",
+          "cat": "adjectif",
+          "note": "imprime"
+        },
+        {
+          "ar": "تَقْدِيرٌ",
+          "fr": "mention (note d'appreciation)",
+          "cat": "nom",
+          "note": "imprime : بتقدير ممتاز"
+        },
+        {
+          "ar": "مُمْتازٌ",
+          "fr": "excellent",
+          "cat": "adjectif",
+          "note": "imprime"
+        },
+        {
+          "ar": "اطْمَأَنَّ",
+          "fr": "il a ete rassure",
+          "cat": "verbe",
+          "note": "imprime : اطمئنوا يا إخوان"
+        },
+        {
+          "ar": "تَعاوَنَ",
+          "fr": "ils se sont entraides",
+          "cat": "verbe",
+          "note": "imprime : وتعاونوا ولا تتكاسلوا"
+        },
+        {
+          "ar": "تَكاسَلَ",
+          "fr": "il a ete paresseux",
+          "cat": "verbe",
+          "note": "imprime"
+        },
+        {
+          "ar": "خائِفُونَ",
+          "fr": "qui ont peur",
+          "cat": "pluriel",
+          "note": "singulier : خائِفٌ ; imprime : نحن خائفون"
+        },
+        {
+          "ar": "اللَّهْوُ",
+          "fr": "le divertissement, l'amusement",
+          "cat": "nom",
+          "note": "imprime : قضينا السنة كلها في اللهو واللعب"
+        },
+        {
+          "ar": "اللَّعِبُ",
+          "fr": "le jeu",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "قَضَى",
+          "fr": "il a passe (le temps)",
+          "cat": "verbe",
+          "note": "imprime : قضينا السنة"
+        },
+        {
+          "ar": "يا لَيْتَنا",
+          "fr": "si seulement nous avions",
+          "cat": "expression",
+          "note": "imprime : يا ليتنا اجتهدنا"
+        },
+        {
+          "ar": "طَوالَ",
+          "fr": "pendant toute la duree de",
+          "cat": "preposition",
+          "note": "imprime : طوال العام"
+        },
+        {
+          "ar": "قُبَيْلَ",
+          "fr": "peu avant",
+          "cat": "adverbe",
+          "note": "imprime : قبيل الامتحان (diminutif de قبل)"
+        },
+        {
+          "ar": "مُتَفائِلٌ",
+          "fr": "optimiste",
+          "cat": "adjectif",
+          "note": "imprime : كونوا متفائلين"
+        },
+        {
+          "ar": "مُتَشائِمٌ",
+          "fr": "pessimiste",
+          "cat": "adjectif",
+          "note": "imprime : ولا تكونوا متشائمين"
+        },
+        {
+          "ar": "تَشاءَمَ",
+          "fr": "il a ete pessimiste",
+          "cat": "verbe",
+          "note": "exercice 4"
+        },
+        {
+          "ar": "تَفاءَلَ",
+          "fr": "il a ete optimiste",
+          "cat": "verbe",
+          "note": "exercice 4"
+        },
+        {
+          "ar": "لا داعِيَ لِ",
+          "fr": "il n'y a pas lieu de",
+          "cat": "expression",
+          "note": "imprime : لا داعي للخوف"
+        },
+        {
+          "ar": "مُجْتَهِدٌ",
+          "fr": "travailleur, studieux",
+          "cat": "adjectif",
+          "note": "imprime : طلاب مجتهدون"
+        },
+        {
+          "ar": "الثِّقَةُ بِالنَّفْسِ",
+          "fr": "la confiance en soi",
+          "cat": "expression",
+          "note": "imprime : لا بد من الثقة بأنفسكم"
+        },
+        {
+          "ar": "ثِقَةٌ",
+          "fr": "confiance",
+          "cat": "nom",
+          "note": "imprime : ثقة مصدر وثق ، وله مصدر آخر : وثوق"
+        },
+        {
+          "ar": "وُثُوقٌ",
+          "fr": "confiance (autre nom d'action)",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "تَثاءَبَ",
+          "fr": "il a baille",
+          "cat": "verbe",
+          "note": "imprime : ما لك تتثاءب ؟"
+        },
+        {
+          "ar": "تَناوَلَ",
+          "fr": "il a pris (un medicament, un repas)",
+          "cat": "verbe",
+          "note": "imprime : تناولت دواء بعد الفطور"
+        },
+        {
+          "ar": "الفُطُورُ",
+          "fr": "le petit dejeuner",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "يَبْدُو",
+          "fr": "il semble",
+          "cat": "verbe",
+          "note": "imprime : يبدو أنه منوم"
+        },
+        {
+          "ar": "مُنَوِّمٌ",
+          "fr": "somnifere",
+          "cat": "adjectif",
+          "note": "imprime"
+        },
+        {
+          "ar": "اسْتَراحَ",
+          "fr": "il s'est repose",
+          "cat": "verbe",
+          "note": "imprime : اذهب إلى غرفتك واسترح"
+        },
+        {
+          "ar": "تَشاجَرَ",
+          "fr": "ils se sont disputes",
+          "cat": "verbe",
+          "note": "imprime : يتشاجران دائما"
+        },
+        {
+          "ar": "نَصَحَ",
+          "fr": "il a conseille",
+          "cat": "verbe",
+          "note": "imprime : أرجو أن تنصحهما"
+        },
+        {
+          "ar": "أَعْوَرُ",
+          "fr": "borgne",
+          "cat": "adjectif",
+          "note": "imprime : يا أعور"
+        },
+        {
+          "ar": "أَعْرَجُ",
+          "fr": "boiteux",
+          "cat": "adjectif",
+          "note": "imprime : يا أعرج ; feminin : عرجاء ; pluriel : عرج"
+        },
+        {
+          "ar": "عَرْجاءُ",
+          "fr": "boiteuse",
+          "cat": "adjectif",
+          "note": "imprime"
+        },
+        {
+          "ar": "عُرْجٌ",
+          "fr": "boiteux (pluriel)",
+          "cat": "pluriel",
+          "note": "imprime"
+        },
+        {
+          "ar": "تَنابَزَ بِالأَلْقابِ",
+          "fr": "ils se sont affubles de sobriquets",
+          "cat": "expression",
+          "note": "imprime : هو أن يدعو بعضنا بعضا بلقب السوء"
+        },
+        {
+          "ar": "لَقَبٌ",
+          "fr": "surnom, sobriquet",
+          "cat": "nom",
+          "note": "imprime : بلقب السوء ; pluriel : ألقاب"
+        },
+        {
+          "ar": "نَهَى",
+          "fr": "il a interdit",
+          "cat": "verbe",
+          "note": "imprime : فقد نهانا الله عنه"
+        },
+        {
+          "ar": "اسْتَغْفَرَ",
+          "fr": "il a demande pardon",
+          "cat": "verbe",
+          "note": "imprime : فتوبا إلى الله واستغفراه"
+        },
+        {
+          "ar": "أَوَدُّ",
+          "fr": "j'aimerais",
+          "cat": "verbe",
+          "note": "imprime : أود أن تتصافحا"
+        },
+        {
+          "ar": "تَصافَحَ",
+          "fr": "ils se sont serre la main",
+          "cat": "verbe",
+          "note": "imprime"
+        },
+        {
+          "ar": "الانْصِرافُ",
+          "fr": "le fait de partir",
+          "cat": "nom",
+          "note": "imprime : أن تسمح لي بالانصراف"
+        },
+        {
+          "ar": "تَعَبٌ",
+          "fr": "fatigue",
+          "cat": "nom",
+          "note": "imprime : أشعر بتعب شديد"
+        },
+        {
+          "ar": "شَعَرَ بِ",
+          "fr": "il a ressenti",
+          "cat": "verbe",
+          "note": "imprime"
+        },
+        {
+          "ar": "تَمارَضَ",
+          "fr": "il a fait semblant d'etre malade",
+          "cat": "verbe",
+          "note": "imprime : إياك أن تتمارض ; أي أظهر المرض وليس به مرض"
+        },
+        {
+          "ar": "أَعُوذُ بِاللهِ",
+          "fr": "je cherche refuge aupres de Dieu",
+          "cat": "expression",
+          "note": "imprime : أعوذ بالله أن أكون من الكاذبين"
+        },
+        {
+          "ar": "أَوْشَكَ",
+          "fr": "il a ete sur le point de",
+          "cat": "verbe",
+          "note": "imprime : يوشك أن نتخرج"
+        },
+        {
+          "ar": "البَحْثُ عَنْ",
+          "fr": "la recherche de",
+          "cat": "expression",
+          "note": "imprime : طريقة البحث عن الكلمة في المعجم"
+        },
+        {
+          "ar": "فِكْرَةٌ",
+          "fr": "idee",
+          "cat": "nom",
+          "note": "imprime : إن هذه لفكرة جيدة"
+        },
+        {
+          "ar": "فِي مُتَناوَلِ أَيْدِيكُمْ",
+          "fr": "a portee de votre main",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "قُرْصٌ",
+          "fr": "comprime",
+          "cat": "nom",
+          "note": "imprime : تناول قرصين من هذا الدواء"
+        },
+        {
+          "ar": "الغَداءُ",
+          "fr": "le dejeuner",
+          "cat": "nom",
+          "note": "imprime : بعد الغداء"
+        },
+        {
+          "ar": "مُتَمارِضٌ",
+          "fr": "qui simule la maladie",
+          "cat": "adjectif",
+          "note": "imprime : إنما أنت متمارض"
+        },
+        {
+          "ar": "تَباكَى",
+          "fr": "il a fait semblant de pleurer",
+          "cat": "verbe",
+          "note": "imprime : أتبكي أم تتباكى ؟ ; masdar : تباك (a l'origine تباكي)"
+        },
+        {
+          "ar": "مَشُورَةٌ",
+          "fr": "conseil, avis",
+          "cat": "nom",
+          "note": "imprime : بغير مشورة الطبيب"
+        },
+        {
+          "ar": "تَناوَمَ",
+          "fr": "il a fait semblant de dormir",
+          "cat": "verbe",
+          "note": "imprime : تناوم الجاسوس"
+        },
+        {
+          "ar": "الجاسُوسُ",
+          "fr": "l'espion",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "تَضارَبَ",
+          "fr": "ils se sont battus",
+          "cat": "verbe",
+          "note": "imprime : تشاجر هؤلاء وتضاربوا"
+        },
+        {
+          "ar": "أَعْمَى",
+          "fr": "aveugle",
+          "cat": "adjectif",
+          "note": "imprime : ليس بأعمى ; exercice 8"
+        },
+        {
+          "ar": "تَعامَى",
+          "fr": "il a fait l'aveugle",
+          "cat": "verbe",
+          "note": "imprime : إنما يتعامى"
+        },
+        {
+          "ar": "تَصَدَّقَ",
+          "fr": "il a fait l'aumone",
+          "cat": "verbe",
+          "note": "imprime : حتى يتصدق عليه الناس"
+        },
+        {
+          "ar": "تَعارَفَ",
+          "fr": "ils ont fait connaissance",
+          "cat": "verbe",
+          "note": "exemple coranique : لتعارفوا (a l'origine لتتعارفوا)"
+        },
+        {
+          "ar": "المُشارَكَةُ",
+          "fr": "la participation mutuelle",
+          "cat": "nom",
+          "note": "imprime : من معاني باب تفاعل : المشاركة"
+        },
+        {
+          "ar": "إِظْهارُ ما لَيْسَ فِي الباطِنِ",
+          "fr": "montrer ce qui n'est pas en soi (simulation)",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "التَّمَنِّي",
+          "fr": "le souhait (irrealisable)",
+          "cat": "nom",
+          "note": "imprime : وهو طلب ما لا طمع فيه ، أو ما فيه عسر"
+        },
+        {
+          "ar": "طَمَعٌ",
+          "fr": "espoir, convoitise",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "عُسْرٌ",
+          "fr": "difficulte",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "الشَّبابُ",
+          "fr": "la jeunesse",
+          "cat": "nom",
+          "note": "imprime : ليت الشباب يعود"
+        },
+        {
+          "ar": "طائِرٌ",
+          "fr": "oiseau",
+          "cat": "nom",
+          "note": "imprime : ليتني طائر أطير في الجو"
+        },
+        {
+          "ar": "طارَ",
+          "fr": "il a vole",
+          "cat": "verbe",
+          "note": "imprime"
+        },
+        {
+          "ar": "الكافِرُ",
+          "fr": "le mecreant",
+          "cat": "nom",
+          "note": "imprime : سيقول الكافر يوم القيامة"
+        },
+        {
+          "ar": "تُرابٌ",
+          "fr": "poussiere, terre",
+          "cat": "nom",
+          "note": "exemple coranique (non recopie)"
+        },
+        {
+          "ar": "عُطْلَةُ الصَّيْفِ",
+          "fr": "les vacances d'ete",
+          "cat": "expression",
+          "note": "imprime : عطلة الصيف لا تنتهي"
+        },
+        {
+          "ar": "جَناحانِ",
+          "fr": "deux ailes",
+          "cat": "nom",
+          "note": "imprime : لي جناحان ; singulier : جَناحٌ"
+        },
+        {
+          "ar": "النُّجُومُ",
+          "fr": "les etoiles",
+          "cat": "pluriel",
+          "note": "singulier : نَجْمٌ ; imprime : النجوم في متناول أيدينا"
+        },
+        {
+          "ar": "لا النّافِيَةُ لِلْجِنْسِ",
+          "fr": "le « la » de negation generique",
+          "cat": "expression",
+          "note": "imprime : يبنى اسمها على ما ينصب به"
+        },
+        {
+          "ar": "إِكْراهٌ",
+          "fr": "contrainte",
+          "cat": "nom",
+          "note": "exemple coranique (non recopie)"
+        },
+        {
+          "ar": "ضَرَرٌ",
+          "fr": "dommage, nocivite",
+          "cat": "nom",
+          "note": "imprime : هذا الدواء لا ضرر فيه"
+        },
+        {
+          "ar": "المَجَلَّةُ",
+          "fr": "la revue, le magazine",
+          "cat": "nom",
+          "note": "exercice 6"
+        },
+        {
+          "ar": "خِلافٌ",
+          "fr": "divergence",
+          "cat": "nom",
+          "note": "exercice 6"
+        },
+        {
+          "ar": "مِلْحٌ",
+          "fr": "sel",
+          "cat": "nom",
+          "note": "exercice 6"
+        },
+        {
+          "ar": "الزِّنا",
+          "fr": "la fornication",
+          "cat": "nom",
+          "note": "exercice 7 : إياكم والزنا"
+        },
+        {
+          "ar": "المَصْدَرُ المُؤَوَّلُ",
+          "fr": "le nom d'action interprete (أن + verbe)",
+          "cat": "expression",
+          "note": "imprime : تحذف الواو قبل المصدر المؤول"
+        },
+        {
+          "ar": "أَبْكَمُ",
+          "fr": "muet (de naissance)",
+          "cat": "adjectif",
+          "note": "exercice 8"
+        },
+        {
+          "ar": "أَخْرَسُ",
+          "fr": "muet",
+          "cat": "adjectif",
+          "note": "exercice 8"
+        },
+        {
+          "ar": "أَحْوَرُ",
+          "fr": "aux yeux d'un noir et blanc tres contrastes",
+          "cat": "adjectif",
+          "note": "exercice 8"
+        },
+        {
+          "ar": "أَحْوَلُ",
+          "fr": "qui louche",
+          "cat": "adjectif",
+          "note": "exercice 8"
+        },
+        {
+          "ar": "أَصَمُّ",
+          "fr": "sourd",
+          "cat": "adjectif",
+          "note": "exercice 8"
+        },
+        {
+          "ar": "أَحْمَرُ",
+          "fr": "rouge",
+          "cat": "adjectif",
+          "note": "exercice 8"
+        },
+        {
+          "ar": "أَصْفَرُ",
+          "fr": "jaune",
+          "cat": "adjectif",
+          "note": "exercice 8"
+        },
+        {
+          "ar": "أَسْوَدُ",
+          "fr": "noir",
+          "cat": "adjectif",
+          "note": "exercice 8"
+        },
+        {
+          "ar": "أَبْيَضُ",
+          "fr": "blanc",
+          "cat": "adjectif",
+          "note": "exercice 8 ; pluriel : بِيض (a l'origine بُيض)"
+        },
+        {
+          "ar": "أَعْيَنُ",
+          "fr": "aux grands yeux",
+          "cat": "adjectif",
+          "note": "exercice 8"
+        },
+        {
+          "ar": "المِثالُ الواوِيُّ",
+          "fr": "le verbe assimile a waw initial",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "وَعَظَ",
+          "fr": "il a exhorte",
+          "cat": "verbe",
+          "note": "exercice 9"
+        },
+        {
+          "ar": "وَهَبَ",
+          "fr": "il a donne (en don)",
+          "cat": "verbe",
+          "note": "exercice 9"
+        },
+        {
+          "ar": "وَسَمَ",
+          "fr": "il a marque",
+          "cat": "verbe",
+          "note": "exercice 9"
+        },
+        {
+          "ar": "وَزَنَ",
+          "fr": "il a pese",
+          "cat": "verbe",
+          "note": "exercice 9"
+        },
+        {
+          "ar": "حُجْرَةٌ",
+          "fr": "chambre",
+          "cat": "nom",
+          "note": "imprime : تجمع حجرة على حجرات"
+        },
+        {
+          "ar": "شُرْفَةٌ",
+          "fr": "balcon",
+          "cat": "nom",
+          "note": "exercice 10"
+        },
+        {
+          "ar": "خُطْوَةٌ",
+          "fr": "pas",
+          "cat": "nom",
+          "note": "exercice 10"
+        },
+        {
+          "ar": "البَدَلُ",
+          "fr": "l'apposition (permutatif)",
+          "cat": "nom",
+          "note": "imprime : هنا كيف يكون بدل من الامتحان"
+        },
+        {
+          "ar": "بَدَلُ الكُلِّ مِنَ الكُلِّ",
+          "fr": "apposition totale",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "بَدَلُ البَعْضِ مِنَ الكُلِّ",
+          "fr": "apposition partielle",
+          "cat": "expression",
+          "note": "imprime : أكلت الدجاجة نصفها"
+        },
+        {
+          "ar": "بَدَلُ الاشْتِمالِ",
+          "fr": "apposition d'inclusion",
+          "cat": "expression",
+          "note": "imprime : أعجبني هذا الكتاب أسلوبه"
+        },
+        {
+          "ar": "البَدَلُ المُبايِنُ",
+          "fr": "apposition distincte",
+          "cat": "expression",
+          "note": "imprime : أعطني الكتاب الدفتر"
+        },
+        {
+          "ar": "أُسْلُوبٌ",
+          "fr": "style",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "الدَّجاجَةُ",
+          "fr": "la poule",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "التَّعْرِيفُ وَالتَّنْكِيرُ",
+          "fr": "la determination et l'indetermination",
+          "cat": "expression",
+          "note": "imprime : لا يشترط أن يطابق البدل المبدل منه في التعريف والتنكير"
+        },
+        {
+          "ar": "طابَقَ",
+          "fr": "il s'est accorde avec",
+          "cat": "verbe",
+          "note": "imprime"
+        },
+        {
+          "ar": "الإِبِلُ",
+          "fr": "les chameaux",
+          "cat": "nom",
+          "note": "exemple coranique (non recopie)"
+        },
+        {
+          "ar": "الأَحْرُفُ المُشَبَّهَةُ بِالفِعْلِ",
+          "fr": "les particules semblables au verbe (inna et ses soeurs)",
+          "cat": "expression",
+          "note": "titre de section pdf 26"
+        },
+        {
+          "ar": "الاسْتِدْراكُ",
+          "fr": "la rectification (sens de lakinna)",
+          "cat": "nom",
+          "note": "imprime : لكن تفيد الاستدراك"
+        },
+        {
+          "ar": "التَّرَجِّي",
+          "fr": "l'espoir (sens de la'alla)",
+          "cat": "nom",
+          "note": "imprime : تفيد الترجي والإشفاق"
+        },
+        {
+          "ar": "الإِشْفاقُ",
+          "fr": "la crainte (sens de la'alla)",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "ذَكِيٌّ",
+          "fr": "intelligent",
+          "cat": "adjectif",
+          "note": "imprime : حامد ذكي ولكنه كسلان"
+        },
+        {
+          "ar": "شِبْهُ جُمْلَةٍ",
+          "fr": "quasi-phrase (groupe prepositionnel ou adverbial)",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "الصِّينُ",
+          "fr": "la Chine",
+          "cat": "nom propre",
+          "note": "imprime : كأنك من الصين"
+        },
+        {
+          "ar": "تَوَسَّطَ",
+          "fr": "il s'est intercale",
+          "cat": "verbe",
+          "note": "imprime : يجوز توسط خبرها بينها وبين اسمها"
+        },
+        {
+          "ar": "نُونُ الوِقايَةِ",
+          "fr": "le nun de protection",
+          "cat": "expression",
+          "note": "imprime : يجوز دخول نون الوقاية"
+        },
+        {
+          "ar": "نُدُوراً",
+          "fr": "rarement",
+          "cat": "adverbe",
+          "note": "imprime : فلا تحذف منها إلا ندورا"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "questions sur le texte (pdf p. 22)",
+          "items": 5
+        },
+        {
+          "n": 2,
+          "type": "relever les verbes de forme تفاعل dans la lecon (pdf p. 22)",
+          "items": 1
+        },
+        {
+          "n": 3,
+          "type": "inaccompli, imperatif et nom d'action de 5 verbes (pdf p. 22)",
+          "items": 5
+        },
+        {
+          "n": 4,
+          "type": "noms d'agent de 3 verbes (pdf p. 23)",
+          "items": 3
+        },
+        {
+          "n": 5,
+          "type": "identifier les formes de تفاعل (accompli, inaccompli, imperatif, nom d'action, d'agent, de lieu et de temps) dans 10 exemples (pdf p. 23)",
+          "items": 10
+        },
+        {
+          "n": 6,
+          "type": "introduire « ليت » dans 6 phrases (pdf p. 24)",
+          "items": 6
+        },
+        {
+          "n": 7,
+          "type": "former des phrases avec « لا » de negation generique et 6 mots (pdf p. 24)",
+          "items": 6
+        },
+        {
+          "n": 8,
+          "type": "transformer « إياك والكذب » en « إياك أن تكذب » (pdf p. 24-25)",
+          "items": 3
+        },
+        {
+          "n": 9,
+          "type": "feminin et pluriel de 12 adjectifs « أفعل » (pdf p. 25)",
+          "items": 12
+        },
+        {
+          "n": 10,
+          "type": "les deux noms d'action de 7 verbes a waw initial (pdf p. 25)",
+          "items": 7
+        },
+        {
+          "n": 11,
+          "type": "pluriel sur « حجرات » de 3 noms (pdf p. 25)",
+          "items": 3
+        }
+      ],
+      "a_verifier": [
+        "versets et hadiths cites dans les exemples : non recopies ; seule la reference An-Naba' 1-2 est imprimee, la sourate Al-Hujurat est nommee dans le dialogue, un hadith est attribue a Ahmad ; les autres exemples coraniques sont sans reference imprimee (ne pas en deduire)",
+        "question 1(4) demande de citer le verset sur les sobriquets : dans l'application, renvoi au mushaf"
+      ]
+    }
+  ]
+}

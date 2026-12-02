@@ -1,0 +1,77 @@
+{
+  "_description": "Grammaire T2, lecon 22 (pdf 153, une seule page) : tableau recapitulatif des trois etats du present (المُضارِعُ المَرْفُوعُ, المَنْصُوبُ, المَجْزُومُ) du verbe ذَهَبَ pour dix sujets. Pas de dialogue, pas d'exercice, pas de mots nouveaux. Regle deduite du tableau.",
+  "fiches": [
+    {
+      "id": "T2-GRAM-L22",
+      "livre": "T2 grammaire",
+      "unite": "22",
+      "titre_ar": "الدَّرْسُ الثّانِي وَالعِشْرُونَ",
+      "titre_fr": "Lecon 22 : les trois etats du present (حالاتُ المُضارِعِ الثَّلاثُ)",
+      "pages_pdf": [
+        153,
+        153
+      ],
+      "forme": "tableau recapitulatif sur une seule page (pdf p. 153) : trois colonnes (rafa', nasb, jazm), dix lignes de sujets, regroupees en trois blocs (3e personne, 2e personne, 1re personne) ; la lecon 23 commence a pdf p. 154",
+      "notions": [
+        "le tableau donne, pour chaque sujet, le present a l'indicatif (المَرْفُوعُ), au subjonctif apres لَنْ (المَنْصُوبُ) et au jussif apres لَمْ (المَجْزُومُ)",
+        "3e personne : حامِدٌ يَذْهَبُ / لَنْ يَذْهَبَ / لَمْ يَذْهَبْ ; الطُّلّابُ يَذْهَبُونَ / لَنْ يَذْهَبُوا / لَمْ يَذْهَبُوا ; آمِنَةُ تَذْهَبُ / لَنْ تَذْهَبَ / لَمْ تَذْهَبْ ; الطّالِباتُ يَذْهَبْنَ / لَنْ يَذْهَبْنَ / لَمْ يَذْهَبْنَ",
+        "2e personne : أَنْتَ تَذْهَبُ / لَنْ تَذْهَبَ / لَمْ تَذْهَبْ ; أَنْتُمْ تَذْهَبُونَ / لَنْ تَذْهَبُوا / لَمْ تَذْهَبُوا ; أَنْتِ تَذْهَبِينَ / لَنْ تَذْهَبِي / لَمْ تَذْهَبِي ; أَنْتُنَّ تَذْهَبْنَ / لَنْ تَذْهَبْنَ / لَمْ تَذْهَبْنَ",
+        "1re personne : أَنا أَذْهَبُ / لَنْ أَذْهَبَ / لَمْ أَذْهَبْ ; نَحْنُ نَذْهَبُ / لَنْ نَذْهَبَ / لَمْ نَذْهَبْ",
+        "regle deduite du tableau : au rafa' la marque est la damma ou le maintien du nun ; au nasb la marque est la fatha ou la chute du nun ; au jazm la marque est le sukun ou la chute du nun ; le feminin pluriel garde sa forme (nun feminin) aux trois etats",
+        "les noms de sujets du tableau : حامِدٌ, الطُّلّابُ, آمِنَةُ, الطّالِباتُ"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "المُضارِعُ المَرْفُوعُ",
+          "fr": "le present a l'indicatif",
+          "cat": "expression"
+        },
+        {
+          "ar": "المُضارِعُ المَنْصُوبُ",
+          "fr": "le present au subjonctif",
+          "cat": "expression"
+        },
+        {
+          "ar": "المُضارِعُ المَجْزُومُ",
+          "fr": "le present au jussif",
+          "cat": "expression"
+        },
+        {
+          "ar": "حالاتُ المُضارِعِ الثَّلاثُ",
+          "fr": "les trois etats du present",
+          "cat": "expression"
+        },
+        {
+          "ar": "الطُّلّابُ",
+          "fr": "les etudiants",
+          "cat": "pluriel",
+          "note": "singulier : طالِبٌ"
+        },
+        {
+          "ar": "الطّالِباتُ",
+          "fr": "les etudiantes",
+          "cat": "pluriel",
+          "note": "singulier : طالِبَةٌ"
+        },
+        {
+          "ar": "آمِنَةُ",
+          "fr": "Amina (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "حامِدٌ",
+          "fr": "Hamid (prenom)",
+          "cat": "nom propre"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "VERIFIE AU ZOOM : pdf p. 153 a 200 dpi : 10 lignes (حامد، الطلاب، آمنة، الطالبات، أنتَ، أنتم، أنتِ، أنتنّ، أنا، نحن) x 3 colonnes ; conforme",
+        "VERIFIE AU ZOOM : pdf p. 153 a 200 dpi : imprime « المُضارِعُ المَرْفُوعُ / المُضارِعُ المَنْصُوبُ / المُضارِعُ المَجْزُومُ » ; conforme",
+        "'الطّالِباتُ' : pluriel, singulier ajoute par moi",
+        "la regle resumee dans les notions est deduite du tableau ; le livre ne l'enonce pas sur cette page",
+        "ouverture de la lecon 23 a pdf p. 154 (confirmee)"
+      ]
+    }
+  ]
+}

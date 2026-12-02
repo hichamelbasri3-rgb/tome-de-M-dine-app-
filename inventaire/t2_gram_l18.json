@@ -1,0 +1,551 @@
+{
+  "_description": "Grammaire T2, lecon 18 (pdf 127-132) : le subjonctif (المُضارِعُ المَنْصُوبُ) a toutes les personnes (chute du nun au masculin pluriel et au feminin singulier, feminin pluriel inchange), أَلّا = أَنْ + لا, قَبْلَ أَنْ / بَعْدَ أَنْ + subjonctif, la preposition كَـ. Dialogue en famille (un pere et sa femme, ses enfants, la visite a une malade a l'hopital) : texte non recopie ; seuls les mots utiles sont releves ; pas de corriges imprimes.",
+  "fiches": [
+    {
+      "id": "T2-GRAM-L18",
+      "livre": "T2 grammaire",
+      "unite": "18",
+      "titre_ar": "الدَّرْسُ الثّامِنَ عَشَرَ",
+      "titre_fr": "Lecon 18 : le subjonctif a toutes les personnes, أَلّا, كَـ (comme)",
+      "pages_pdf": [
+        127,
+        132
+      ],
+      "forme": "dialogue en famille (pdf pp. 127-128) + 9 exercices (pdf pp. 128-132) + liste de 6 mots nouveaux (pdf p. 132) ; la lecon 19 commence a pdf p. 133",
+      "notions": [
+        "dialogue en famille : un homme demande a sa femme ou elle veut aller et lui demande de laver et repasser une chemise ; il interroge ses fils puis ses filles sur ce qu'elles veulent emporter pour une malade a l'hopital ; il refuse trop de cadeaux car l'hopital limite les entrees ; les filles encore absentes sont attendues",
+        "le subjonctif aux 10 personnes : يَذْهَبَ (3e m. sg.), تَذْهَبَ (3e f. sg. ; 2e m. sg.), أَذْهَبَ, نَذْهَبَ ; pluriel masculin : يَذْهَبُوا, تَذْهَبُوا (chute du nun + alif de prolongation) ; 2e f. sg. : تَذْهَبِي (chute du nun) ; feminin pluriel : يَذْهَبْنَ, تَذْهَبْنَ (forme inchangee, dite مَبْنِيّ)",
+        "exercice 4 (a, b, c) : comparer present et subjonctif : هُوَ يَذْهَبُ -> هُوَ يُرِيدُ أَنْ يَذْهَبَ ; هُمْ يَذْهَبُونَ -> هُمْ يُرِيدُونَ أَنْ يَذْهَبُوا ; أَنْتِ تَذْهَبِينَ -> أَنْتِ تُرِيدِينَ أَنْ تَذْهَبِي ; هُنَّ يَذْهَبْنَ -> هُنَّ يُرِدْنَ أَنْ يَذْهَبْنَ ; أَنْتُنَّ تَذْهَبْنَ -> أَنْتُنَّ تُرِدْنَ أَنْ تَذْهَبْنَ",
+        "exercice 7 : tableau recapitulatif : le present indicatif (المُضارِعُ المَرْفُوعُ) a pour marque la damma ou la presence du nun ; le subjonctif (المُضارِعُ المَنْصُوبُ) a pour marque la fatha ou la chute du nun ; le feminin pluriel est invariable (مَبْنِيّ) ; 7 couples : يَذْهَبُ / يَذْهَبَ ; يَذْهَبُونَ / يَذْهَبُوا ; تَذْهَبُ / تَذْهَبَ ; تَذْهَبِينَ / تَذْهَبِي ; تَذْهَبْنَ ; أَذْهَبُ / أَذْهَبَ ; نَذْهَبُ / نَذْهَبَ",
+        "exercice 5 : completer 10 phrases avec le subjonctif de ذَهَبَ selon le sujet (الطلاب, أسامة, أنا, عمي, أخوات, نحن, أخواتي, أمي, أم كلثوم, إخوان) ; exercice 6 : completer 8 phrases avec un present adapte (apres أَنْ, لِـ, قَبْلَ أَنْ, بَعْدَ أَنْ)",
+        "أَلّا = أَنْ + لا (exercice 8) : أَرْجُو أَنْ تَدْخُلَ / أَرْجُو أَلّا تَدْخُلَ ; أَرْجُو أَنْ تَجْلِسَ هُنا / أَرْجُو أَلّا تَجْلِسَ هُنا ; le verbe reste au subjonctif apres أَلّا",
+        "la preposition كَـ (exercice 9) : comme, de la meme facon que : هذِهِ المَدْرَسَةُ كَالمَسْجِدِ ; هذِهِ القَهْوَةُ كَالماءِ ; حامِدٌ كَسْلانُ كَزَمِيلِهِ ; ساعَتِي كَساعَتِكَ ; la lettre كَـ est collee au mot qui suit et le met au genitif",
+        "demande a une femme : يُمْكِنُكِ أَنْ تَرْجِعِي ; أَرْجُو أَنْ تَغْسِلِي ; أُرِيدُ أَنْ أَزُورَ ; questions : أَيْنَ تُرِيدِينَ أَنْ تَذْهَبِي ؟ ; أَتُرِدْنَ أَنْ تَذْهَبْنَ مَعِي ؟ ; ماذا تُرِدْنَ أَنْ تَأْخُذْنَ لَها ؟",
+        "لِـ + nom verbal pour le but : لِعِيادَةِ سَلْمَى ; لِزِيارَةِ عَمِّنا ; formule de depart : هَيّا بِنا (allons-y)",
+        "negation indirecte : لا أَدْرِي أَيْنَ هُنَّ ; أَظُنُّ أَنَّهُنَّ ما رَجَعْنَ مِنَ المَدْرَسَةِ ; pronoms feminins pluriels : هُنَّ, أَنْتُنَّ",
+        "emploi de الأَشْياءُ كُلَّها : toutes ces choses ; هذِهِ المَلابِسُ ; consigne d'hopital : لا يَسْمَحُ بِدُخُولِ أَشْياءَ كَثِيرَةٍ",
+        "exercice 3 (oral) : le professeur demande ce que veulent les etudiants ; l'eleve repond en choisissant parmi 15 verbes conjugues a la 3e personne du masculin pluriel (يذهبون, يسكنون, يجلسون, يرجعون, يفتحون, يأخذون, يغسلون, يضربونني, يقرأون, يدخلون, يقولون, يسألونك, يأكلون, يشربون, يزورون) en les mettant au subjonctif apres هؤلاء يريدون أن"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "آمِنَةُ",
+          "fr": "Amina (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "حامِدٌ",
+          "fr": "Hamid (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "أُمُّ كُلْثُومٍ",
+          "fr": "Oumm Kulthum (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "أَيْنَ تُرِيدِينَ أَنْ تَذْهَبِي",
+          "fr": "ou veux-tu aller ? (a une femme)",
+          "cat": "expression"
+        },
+        {
+          "ar": "بَعْدَ صَلاةِ العَصْرِ",
+          "fr": "apres la priere de l'apres-midi",
+          "cat": "expression"
+        },
+        {
+          "ar": "صَلاةُ المَغْرِبِ",
+          "fr": "la priere du coucher du soleil",
+          "cat": "expression"
+        },
+        {
+          "ar": "قَبْلَ صَلاةِ المَغْرِبِ",
+          "fr": "avant la priere du coucher du soleil",
+          "cat": "expression"
+        },
+        {
+          "ar": "المَغْرِبُ",
+          "fr": "le coucher du soleil, le couchant",
+          "cat": "nom"
+        },
+        {
+          "ar": "الجارَةُ",
+          "fr": "la voisine",
+          "cat": "nom",
+          "note": "imprime : جارَتَنا"
+        },
+        {
+          "ar": "زارَتْنِي",
+          "fr": "elle m'a rendu visite",
+          "cat": "expression"
+        },
+        {
+          "ar": "يُمْكِنُكِ",
+          "fr": "il t'est possible (f.)",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَرْجُو أَنْ تَغْسِلِي",
+          "fr": "je te prie de laver (a une femme)",
+          "cat": "expression"
+        },
+        {
+          "ar": "قَمِيصِي الأَبْيَضَ",
+          "fr": "ma chemise blanche",
+          "cat": "expression"
+        },
+        {
+          "ar": "سَأَغْسِلُهُ وَأَكْوِيهِ",
+          "fr": "je la laverai et la repasserai",
+          "cat": "expression"
+        },
+        {
+          "ar": "كَوَى",
+          "fr": "il a repasse",
+          "cat": "verbe",
+          "note": "present : يَكْوِي"
+        },
+        {
+          "ar": "نَذْهَبُ الآنَ إِلَى المَسْجِدِ",
+          "fr": "nous allons maintenant a la mosquee",
+          "cat": "expression"
+        },
+        {
+          "ar": "لِنَشْتَرِيَ",
+          "fr": "pour acheter (nous)",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَقْلامٌ",
+          "fr": "stylos",
+          "cat": "pluriel",
+          "note": "singulier : قَلَمٌ"
+        },
+        {
+          "ar": "دَفاتِرُ",
+          "fr": "cahiers",
+          "cat": "pluriel",
+          "note": "singulier : دَفْتَرٌ"
+        },
+        {
+          "ar": "مَساطِرُ",
+          "fr": "regles",
+          "cat": "pluriel",
+          "note": "singulier : مِسْطَرَةٌ"
+        },
+        {
+          "ar": "زُمَلاءُ",
+          "fr": "camarades",
+          "cat": "pluriel",
+          "note": "singulier : زَمِيلٌ ; imprime : زُمَلاؤُكُمْ"
+        },
+        {
+          "ar": "كَعادَتِهِمْ كُلَّ أُسْبُوعٍ",
+          "fr": "comme a leur habitude chaque semaine",
+          "cat": "expression"
+        },
+        {
+          "ar": "عادَةٌ",
+          "fr": "habitude",
+          "cat": "nom"
+        },
+        {
+          "ar": "عاداتٌ",
+          "fr": "habitudes",
+          "cat": "pluriel",
+          "note": "singulier : عادَةٌ"
+        },
+        {
+          "ar": "المَتْحَفُ",
+          "fr": "le musee",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَتْحَفٌ",
+          "fr": "musee",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَتاحِفُ",
+          "fr": "musees",
+          "cat": "pluriel",
+          "note": "singulier : مَتْحَفٌ"
+        },
+        {
+          "ar": "عِيادَةٌ",
+          "fr": "visite a un malade",
+          "cat": "nom",
+          "note": "imprime : لِعِيادَةِ سَلْمَى"
+        },
+        {
+          "ar": "سَلْمَى",
+          "fr": "Salma (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "عُلْبَةُ الحَلْوَى",
+          "fr": "la boite de sucreries",
+          "cat": "expression"
+        },
+        {
+          "ar": "عُلْبَةٌ",
+          "fr": "boite",
+          "cat": "nom"
+        },
+        {
+          "ar": "عُلَبٌ",
+          "fr": "boites",
+          "cat": "pluriel",
+          "note": "singulier : عُلْبَةٌ"
+        },
+        {
+          "ar": "الحَلْوَى",
+          "fr": "les sucreries",
+          "cat": "nom"
+        },
+        {
+          "ar": "تُحِبُّ",
+          "fr": "tu aimes ; elle aime",
+          "cat": "verbe"
+        },
+        {
+          "ar": "كَثِيراً",
+          "fr": "beaucoup",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "المَلابِسُ",
+          "fr": "les vetements",
+          "cat": "pluriel",
+          "note": "singulier : مَلْبَسٌ"
+        },
+        {
+          "ar": "أَرْجُو أَلّا تَأْخُذْنَ",
+          "fr": "je vous prie de ne pas prendre (f.)",
+          "cat": "expression"
+        },
+        {
+          "ar": "كُلَّها",
+          "fr": "toutes",
+          "cat": "expression"
+        },
+        {
+          "ar": "الأَشْياءُ",
+          "fr": "les choses",
+          "cat": "pluriel",
+          "note": "singulier : شَيْءٌ"
+        },
+        {
+          "ar": "لا يَسْمَحُ",
+          "fr": "il ne permet pas",
+          "cat": "expression"
+        },
+        {
+          "ar": "هُنَّ",
+          "fr": "elles",
+          "cat": "pronom"
+        },
+        {
+          "ar": "أَنْتُنَّ",
+          "fr": "vous (f.)",
+          "cat": "pronom"
+        },
+        {
+          "ar": "ما رَجَعْنَ",
+          "fr": "elles ne sont pas revenues",
+          "cat": "expression"
+        },
+        {
+          "ar": "هَيّا بِنا",
+          "fr": "allons-y",
+          "cat": "expression"
+        },
+        {
+          "ar": "إِحْدَى البَناتِ",
+          "fr": "l'une des filles",
+          "cat": "expression"
+        },
+        {
+          "ar": "حَدِيقَةُ الحَيَواناتِ",
+          "fr": "le zoo",
+          "cat": "expression"
+        },
+        {
+          "ar": "حَدِيقَةٌ",
+          "fr": "jardin",
+          "cat": "nom"
+        },
+        {
+          "ar": "الحَيَواناتُ",
+          "fr": "les animaux",
+          "cat": "pluriel",
+          "note": "singulier : حَيَوانٌ"
+        },
+        {
+          "ar": "صَيْدَلِيَّةٌ",
+          "fr": "pharmacie",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَكْتَبُ البَرِيدِ",
+          "fr": "le bureau de poste",
+          "cat": "expression"
+        },
+        {
+          "ar": "البَرْقِيَّةُ",
+          "fr": "le telegramme",
+          "cat": "nom"
+        },
+        {
+          "ar": "جُدَّةُ",
+          "fr": "Djeddah",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "باكِسْتانُ",
+          "fr": "le Pakistan",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "أُسامَةُ",
+          "fr": "Oussama (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "عِيادَةُ الخالَةِ",
+          "fr": "la visite a la tante maternelle (malade)",
+          "cat": "expression"
+        },
+        {
+          "ar": "خالَةٌ",
+          "fr": "tante maternelle",
+          "cat": "nom"
+        },
+        {
+          "ar": "الإِذاعَةُ",
+          "fr": "la radio",
+          "cat": "nom"
+        },
+        {
+          "ar": "الأَخْبارُ",
+          "fr": "les nouvelles",
+          "cat": "pluriel"
+        },
+        {
+          "ar": "العُنْوانُ",
+          "fr": "l'adresse",
+          "cat": "nom"
+        },
+        {
+          "ar": "اللُّغَةُ الفَرَنْسِيَّةُ",
+          "fr": "la langue francaise",
+          "cat": "expression"
+        },
+        {
+          "ar": "بِلادٌ مُخْتَلِفَةٌ",
+          "fr": "pays differents",
+          "cat": "expression"
+        },
+        {
+          "ar": "مُخْتَلِفٌ",
+          "fr": "different",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "الحَدِيثُ",
+          "fr": "le hadith",
+          "cat": "nom"
+        },
+        {
+          "ar": "الفِقْهُ",
+          "fr": "le fiqh",
+          "cat": "nom"
+        },
+        {
+          "ar": "التَّوْحِيدُ",
+          "fr": "le tawhid",
+          "cat": "nom"
+        },
+        {
+          "ar": "بَعْدَ أَنْ",
+          "fr": "apres que",
+          "cat": "conjonction"
+        },
+        {
+          "ar": "قَبْلَ أَنْ",
+          "fr": "avant que",
+          "cat": "conjonction"
+        },
+        {
+          "ar": "أَلّا",
+          "fr": "que ... ne ... pas (أَنْ + لا)",
+          "cat": "conjonction"
+        },
+        {
+          "ar": "أَلَيْسَ كَذلِكَ",
+          "fr": "n'est-ce pas ?",
+          "cat": "expression"
+        },
+        {
+          "ar": "كَـ",
+          "fr": "comme (preposition)",
+          "cat": "preposition"
+        },
+        {
+          "ar": "كَسْلانُ",
+          "fr": "paresseux",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "سَبَبُ الضَّوْضاءِ",
+          "fr": "la cause du bruit",
+          "cat": "expression"
+        },
+        {
+          "ar": "المَسْجِدُ",
+          "fr": "la mosquee",
+          "cat": "nom"
+        },
+        {
+          "ar": "الماءُ",
+          "fr": "l'eau",
+          "cat": "nom"
+        },
+        {
+          "ar": "القَهْوَةُ",
+          "fr": "le cafe",
+          "cat": "nom"
+        },
+        {
+          "ar": "هذِهِ السّاعَةُ",
+          "fr": "cette montre",
+          "cat": "expression"
+        },
+        {
+          "ar": "نُرِيدُ أَنْ نَأْخُذَ",
+          "fr": "nous voulons prendre",
+          "cat": "expression"
+        },
+        {
+          "ar": "يَأْخُذْنَ",
+          "fr": "elles prennent",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يَأْخُذُونَ",
+          "fr": "ils prennent",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يَزُورُونَ المُدِيرَ",
+          "fr": "ils rendent visite au directeur",
+          "cat": "expression"
+        },
+        {
+          "ar": "يَضْرِبُونَنِي",
+          "fr": "ils me frappent",
+          "cat": "expression"
+        },
+        {
+          "ar": "يَسْأَلُونَكَ سُؤالاً",
+          "fr": "ils te posent une question",
+          "cat": "expression"
+        },
+        {
+          "ar": "الصَّفُّ الأَوَّلُ",
+          "fr": "la premiere rangee",
+          "cat": "expression"
+        },
+        {
+          "ar": "الحِصَّةُ الثّانِيَةُ",
+          "fr": "la deuxieme heure de cours",
+          "cat": "expression"
+        },
+        {
+          "ar": "حِصَّةٌ",
+          "fr": "heure de cours, seance",
+          "cat": "nom"
+        },
+        {
+          "ar": "المَهاجِعُ",
+          "fr": "les dortoirs",
+          "cat": "pluriel",
+          "note": "singulier : مَهْجَعٌ"
+        },
+        {
+          "ar": "الفُصُولُ",
+          "fr": "les classes",
+          "cat": "pluriel",
+          "note": "singulier : فَصْلٌ"
+        },
+        {
+          "ar": "الطّالِباتُ الجُدُدُ",
+          "fr": "les nouvelles etudiantes",
+          "cat": "expression"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre a 2 questions sur le dialogue (pdf p. 128)",
+          "items": 2
+        },
+        {
+          "n": 2,
+          "type": "corriger 6 phrases fausses sur le dialogue (pdf pp. 128-129)",
+          "items": 6
+        },
+        {
+          "n": 3,
+          "type": "le professeur demande ce que veulent les etudiants ; l'eleve repond en choisissant parmi 15 verbes proposes (pdf p. 129)",
+          "items": 15
+        },
+        {
+          "n": 4,
+          "type": "observer present / subjonctif : (a) 5 couples, (b) 3 couples, (c) 2 couples (pdf pp. 129-130)",
+          "items": 10
+        },
+        {
+          "n": 5,
+          "type": "completer 10 phrases avec le subjonctif de ذهب selon le sujet (pdf pp. 130-131)",
+          "items": 10
+        },
+        {
+          "n": 6,
+          "type": "completer 8 phrases avec un present adapte (l'item 7 contient 3 blancs) (pdf p. 131)",
+          "items": 8
+        },
+        {
+          "n": 7,
+          "type": "tableau recapitulatif present indicatif / subjonctif et leurs marques : 7 couples (pdf pp. 131-132)",
+          "items": 7
+        },
+        {
+          "n": 8,
+          "type": "observer أَلّا = أَنْ + لا : 2 couples de phrases (pdf p. 132)",
+          "items": 4
+        },
+        {
+          "n": 9,
+          "type": "observer كَـ comme preposition : 4 phrases (pdf p. 132)",
+          "items": 4
+        },
+        {
+          "n": 10,
+          "type": "liste de 6 mots nouveaux (الكلمات الجديدة) : عادة (عادات), متحف (ج متاحف), علبة (ج علب), ملابس, حديقة الحيوانات, صيدلية (pdf p. 132)",
+          "items": 6
+        }
+      ],
+      "a_verifier": [
+        "VERIFIE AU ZOOM : pp. 131-132 relues a 200 dpi ; conforme aux entrees",
+        "VERIFIE AU ZOOM : pdf p. 44 a 200 dpi : imprime « كَسْلانُ » sans tanwin (diptote) ; conforme",
+        "VERIFIE AU ZOOM : pdf p. 131 a 200 dpi : exercice 6 item 4 imprime « خرجت الطالبات الجُدُد لـ ... » (sans voyelle finale) ; la damma finale de l'entree est de moi",
+        "'إِحْدَى البَناتِ' : mot a mot 'l'une des filles' ; sens deduit du contexte",
+        "exercice 6 : les 8 phrases sont lues dans l'ordre pdf p. 131 ; l'item 7 contient trois blancs ; les formes attendues ne sont pas imprimees",
+        "exercice 3 : la liste de 15 verbes est lue de droite a gauche comme imprimee (pdf p. 129)",
+        "'مَلْبَسٌ' : singulier ajoute par moi (le pluriel 'مَلابِسُ' est imprime)",
+        "VERIFIE AU ZOOM : pdf p. 132 a 200 dpi : imprime « عُلْبَةٌ (ج عُلَبٌ) » ; entrees conformes",
+        "fin de la lecon 18 : la liste de 6 mots nouveaux est en bas de pdf p. 132 ; la lecon 19 s'ouvre a pdf p. 133 (confirme)"
+      ]
+    }
+  ]
+}

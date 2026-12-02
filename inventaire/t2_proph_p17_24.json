@@ -1,0 +1,1876 @@
+{
+  "_description": "Livre « histoires des prophetes » du Tome 2, pdf 17-24 : deuxieme recit, « la plus belle des histoires » (Yousouf), sommaire de 25 sections (pdf 17) puis sections 1 a 8 (pdf 18-24). Meme principe que les fichiers precedents : aucun recit recopie (resume original en francais, structures observees, vocabulaire) ; les citations coraniques (caracteres ornementaux) ne sont pas recopiees ; pas de notes de vocabulaire ni d'exercices dans ces pages. Voyelles imprimees reprises, voyelles non imprimees ajoutees par moi. Les ids de ce recit portent le prefixe Y (Yousouf) pour les distinguer de ceux du recit d'Ibrahim (S).",
+  "fiches": [
+    {
+      "id": "T2-PROPH-Y00",
+      "livre": "T2 prophetes",
+      "unite": "Y0",
+      "titre_ar": "أَحْسَنُ القَصَصِ",
+      "titre_fr": "Sommaire du deuxieme recit : la plus belle des histoires (Yousouf)",
+      "pages_pdf": [
+        17,
+        17
+      ],
+      "forme": "page de sommaire avec un titre et 25 titres de sections numerotes, soulignes, sur trois colonnes",
+      "notions": [
+        "titre du recit : « ahsan al-qasas » (la plus belle des histoires)",
+        "sommaire de 25 sections : 1 un reve admirable ; 2 la jalousie des freres ; 3 une delegation chez Ya'qub ; 4 vers la foret ; 5 devant Ya'qub ; 6 Yousouf dans le puits ; 7 du puits au palais ; 8 la loyaute et la fidelite ; 9 le sermon de la prison ; 10 la sagesse de Yousouf ; 11 le sermon de l'unicite ; 12 l'interpretation du reve ; 13 le reve du roi ; 14 le roi envoie chercher Yousouf ; 15 Yousouf demande l'enquete ; 16 sur les tresors de la terre ; 17 les freres de Yousouf arrivent ; 18 entre Yousouf et ses freres ; 19 entre Ya'qub et ses fils ; 20 Binyamin chez Yousouf ; 21 vers Ya'qub ; 22 le secret apparait ; 23 Yousouf envoie vers Ya'qub ; 24 Ya'qub chez Yousouf ; 25 la belle issue (fin heureuse)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "أَحْسَنُ",
+          "fr": "le plus beau, le meilleur",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "القَصَصُ",
+          "fr": "les histoires",
+          "cat": "pluriel",
+          "note": "singulier : قِصَّةٌ"
+        },
+        {
+          "ar": "رُؤْيا",
+          "fr": "reve, vision",
+          "cat": "nom"
+        },
+        {
+          "ar": "عَجِيبٌ",
+          "fr": "admirable, etonnant",
+          "cat": "adjectif",
+          "note": "imprime : عَجِيبَةٌ"
+        },
+        {
+          "ar": "حَسَدٌ",
+          "fr": "jalousie, envie",
+          "cat": "nom"
+        },
+        {
+          "ar": "إِخْوَةٌ",
+          "fr": "freres",
+          "cat": "pluriel",
+          "note": "singulier : أَخٌ ; imprime : الإِخْوَةِ"
+        },
+        {
+          "ar": "وَفْدٌ",
+          "fr": "delegation",
+          "cat": "nom",
+          "note": "imprime sans voyelles : وفد"
+        },
+        {
+          "ar": "الغابَةُ",
+          "fr": "la foret",
+          "cat": "nom",
+          "note": "imprime : إلى الغاية"
+        },
+        {
+          "ar": "الوَفاءُ",
+          "fr": "la loyaute, la fidelite",
+          "cat": "nom"
+        },
+        {
+          "ar": "الأَمانَةُ",
+          "fr": "la confiance, la probite",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَوْعِظَةٌ",
+          "fr": "sermon, exhortation",
+          "cat": "nom",
+          "note": "imprime : مَوْعِظَةُ السِّجْنِ"
+        },
+        {
+          "ar": "السِّجْنُ",
+          "fr": "la prison",
+          "cat": "nom"
+        },
+        {
+          "ar": "حِكْمَةٌ",
+          "fr": "sagesse",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَوْحِيدٌ",
+          "fr": "unicite de Dieu (tawhid)",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَأْوِيلٌ",
+          "fr": "interpretation (d'un reve)",
+          "cat": "nom"
+        },
+        {
+          "ar": "المَلِكُ",
+          "fr": "le roi",
+          "cat": "nom"
+        },
+        {
+          "ar": "يُرْسِلُ",
+          "fr": "il envoie",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يَسْأَلُ",
+          "fr": "il demande",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَفْتِيشٌ",
+          "fr": "enquete, inspection",
+          "cat": "nom",
+          "note": "imprime : التفتيش"
+        },
+        {
+          "ar": "خَزائِنُ",
+          "fr": "tresors, reserves",
+          "cat": "pluriel",
+          "note": "singulier : خِزانَةٌ"
+        },
+        {
+          "ar": "الأَرْضُ",
+          "fr": "la terre",
+          "cat": "nom"
+        },
+        {
+          "ar": "جاءَ",
+          "fr": "il est venu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "بَيْنَ",
+          "fr": "entre",
+          "cat": "preposition"
+        },
+        {
+          "ar": "أَبْناءٌ",
+          "fr": "fils",
+          "cat": "pluriel",
+          "note": "singulier : اِبْنٌ ; imprime : وأبنائه"
+        },
+        {
+          "ar": "بِنْيامِينُ",
+          "fr": "Binyamin (Benjamin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "عِنْدَ",
+          "fr": "chez",
+          "cat": "preposition"
+        },
+        {
+          "ar": "يَظْهَرُ",
+          "fr": "il apparait",
+          "cat": "verbe"
+        },
+        {
+          "ar": "السِّرُّ",
+          "fr": "le secret",
+          "cat": "nom"
+        },
+        {
+          "ar": "حُسْنُ العاقِبَةِ",
+          "fr": "la belle issue, la bonne fin",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَمامَ",
+          "fr": "devant",
+          "cat": "preposition"
+        },
+        {
+          "ar": "مِنْ ... إِلَى",
+          "fr": "de ... a",
+          "cat": "expression"
+        },
+        {
+          "ar": "البِئْرُ",
+          "fr": "le puits",
+          "cat": "nom"
+        },
+        {
+          "ar": "القَصْرُ",
+          "fr": "le palais",
+          "cat": "nom"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 17 : le titre de la section 14 est imprime 'الملك يرسل إلى يوسف' sur deux lignes ; la section 10 est imprimee 'حكمة يوسف' ; lecture sans ambiguite",
+        "pdf p. 17 : le titre 'وَفْدٌ إِلَى يَعْقُوبَ' est imprime avec 'وفد' (sans voyelles) ; sens retenu : delegation",
+        "pdf p. 17 : le titre 'إِلَى الغابَةِ' est imprime avec 'الغاية' (sans point sur la lettre) ; lu 'الغابة' d'apres la section correspondante (pdf p. 21)",
+        "pdf p. 17 : tous les titres sont imprimes avec voyelles partielles ; voyelles de mes entrees ajoutees par moi lorsqu'elles ne sont pas imprimees",
+        "pdf p. 17 : titre de la section 15 : 'يوسف يسأل التفتيش' (imprime sur deux lignes) ; le contenu de la section (pdf p. 31) confirme qu'il s'agit de la demande d'enquete de Yousouf"
+      ]
+    },
+    {
+      "id": "T2-PROPH-Y01",
+      "livre": "T2 prophetes",
+      "unite": "Y1",
+      "titre_ar": "رُؤْيا عَجِيبَةٌ",
+      "titre_fr": "Y1 - Un reve admirable",
+      "pages_pdf": [
+        18,
+        19
+      ],
+      "forme": "recit avec un dialogue pere-fils ; une phrase coranique imprimee en caracteres ornementaux (non recopiee) ; aucune note, aucun exercice",
+      "notions": [
+        "resume : Yousouf est un petit garcon qui a onze freres ; il est beau et intelligent, et son pere Ya'qub l'aime plus que tous ses freres ; une nuit, il fait un reve admirable : onze etoiles, le soleil et la lune se prosternent devant lui ; il s'etonne beaucoup de ce reve ; il va raconter ce reve a son pere Ya'qub, qui est prophete et en est ravi ; Ya'qub lui dit que ce reve est une bonne nouvelle de science et de prophetie, que Dieu a comble ses ancetres Ishaq et Ibrahim et qu'Il comblera de meme la famille de Ya'qub ; Ya'qub, vieil homme qui connait la nature des gens, sait comment le diable agit sur l'etre humain ; il demande a son fils de ne raconter ce reve a aucun de ses freres car ils le jalouseraient et seraient pour lui des ennemis",
+        "structure observee : « kana lahu ahada 'ashara akhan » (il avait onze freres) ; « kana + nom + ism (jamilan, dhakiyyan) » ; « ya'qubu yuhibbuhu aktharu min jami'i ikhwatihi » (comparatif avec « min ») ; interdiction « la tukhbir bi-hadhihi ar-ru'ya ahadan » (ne raconte ce reve a personne) ; « fa-inna-hum » + present (car ils ...) ; « kana ya'rifu kayfa » (il savait comment ...)",
+        "structure observee : « ra'a Yusufu ru'ya 'ajibatan » ; « ra'a ahada 'ashara kawkaban wa ash-shamsa wa al-qamara kullun yasjudu lahu » (il a vu onze etoiles, le soleil et la lune, chacun se prosterne devant lui) ; verbe d'etonnement « ta'ajjaba » suivi d'une question indirecte « kayfa tasjudu » (comment ... se prosterne)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "غُلامٌ",
+          "fr": "garcon, jeune garcon",
+          "cat": "nom",
+          "note": "imprime : غُلاماً جَمِيلاً, غُلاماً ذَكِيّاً"
+        },
+        {
+          "ar": "جَمِيلٌ",
+          "fr": "beau",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "ذَكِيٌّ",
+          "fr": "intelligent",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "أَحَدَ عَشَرَ",
+          "fr": "onze",
+          "cat": "nombre",
+          "note": "imprime sans voyelles : أحد عشر"
+        },
+        {
+          "ar": "أَخٌ",
+          "fr": "frere",
+          "cat": "nom",
+          "note": "imprime : أَخاً ; اخوته"
+        },
+        {
+          "ar": "أَبٌ",
+          "fr": "pere",
+          "cat": "nom",
+          "note": "imprime : أَبُوهُ"
+        },
+        {
+          "ar": "يَعْقُوبُ",
+          "fr": "Ya'qub (Jacob)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "يُحِبُّ",
+          "fr": "il aime",
+          "cat": "verbe",
+          "note": "imprime : يُحِبُّهُ أَكْثَرَ"
+        },
+        {
+          "ar": "جَمِيعٌ",
+          "fr": "tous",
+          "cat": "nom",
+          "note": "imprime : مِنْ جَمِيعِ اخوته"
+        },
+        {
+          "ar": "ذاتَ لَيْلَةٍ",
+          "fr": "une nuit",
+          "cat": "expression"
+        },
+        {
+          "ar": "كَوْكَبٌ",
+          "fr": "etoile",
+          "cat": "nom",
+          "note": "imprime : كَوْكَباً ; الكَواكِبُ"
+        },
+        {
+          "ar": "الكَواكِبُ",
+          "fr": "les etoiles",
+          "cat": "pluriel",
+          "note": "singulier : كَوْكَبٌ"
+        },
+        {
+          "ar": "الشَّمْسُ",
+          "fr": "le soleil",
+          "cat": "nom"
+        },
+        {
+          "ar": "القَمَرُ",
+          "fr": "la lune",
+          "cat": "nom"
+        },
+        {
+          "ar": "كُلٌّ",
+          "fr": "chacun",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَسْجُدُ",
+          "fr": "il se prosterne",
+          "cat": "verbe",
+          "note": "imprime : كُلٌّ يَسْجُدُ لَهُ ; تَسْجُدُ"
+        },
+        {
+          "ar": "تَعَجَّبَ",
+          "fr": "il s'est etonne",
+          "cat": "verbe"
+        },
+        {
+          "ar": "كَثِيراً",
+          "fr": "beaucoup",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "فَهِمَ",
+          "fr": "il a compris",
+          "cat": "verbe",
+          "note": "imprime : وَما فَهِمَ"
+        },
+        {
+          "ar": "كَيْفَ",
+          "fr": "comment",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "ذَهَبَ",
+          "fr": "il est parti, il est alle",
+          "cat": "verbe"
+        },
+        {
+          "ar": "حَكَى",
+          "fr": "il a raconte",
+          "cat": "verbe",
+          "note": "imprime : وَحَكَى لَهُ هَذِهِ الرُّؤْيا"
+        },
+        {
+          "ar": "نَبِيٌّ",
+          "fr": "prophete",
+          "cat": "nom",
+          "note": "imprime : نَبِيًّا"
+        },
+        {
+          "ar": "فَرِحَ",
+          "fr": "il s'est rejoui",
+          "cat": "verbe"
+        },
+        {
+          "ar": "بارَكَ",
+          "fr": "il a beni",
+          "cat": "verbe",
+          "note": "imprime : وَقالَ بارَكَ اللهُ لَكَ"
+        },
+        {
+          "ar": "شَأْنٌ",
+          "fr": "destin, importance",
+          "cat": "nom",
+          "note": "imprime : فَسَيَكُونُ لَكَ شَأْنٌ"
+        },
+        {
+          "ar": "بِشارَةٌ",
+          "fr": "bonne nouvelle",
+          "cat": "nom",
+          "note": "imprime : بِشارَةٌ بِعِلْمٍ وَنُبُوَّةٍ"
+        },
+        {
+          "ar": "عِلْمٌ",
+          "fr": "science, savoir",
+          "cat": "nom"
+        },
+        {
+          "ar": "نُبُوَّةٌ",
+          "fr": "prophetie",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَنْعَمَ",
+          "fr": "il a comble de bienfaits",
+          "cat": "verbe",
+          "note": "imprime : وَقَدْ أَنْعَمَ اللهُ عَلَى جَدِّكَ إِسْحاقَ"
+        },
+        {
+          "ar": "جَدٌّ",
+          "fr": "grand-pere, ancetre",
+          "cat": "nom",
+          "note": "imprime : جَدِّكَ"
+        },
+        {
+          "ar": "إِسْحاقُ",
+          "fr": "Ishaq",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "إِبْراهِيمُ",
+          "fr": "Ibrahim",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "آلُ",
+          "fr": "famille de",
+          "cat": "nom",
+          "note": "imprime : عَلَى آلِ يَعْقُوبَ"
+        },
+        {
+          "ar": "شَيْخٌ",
+          "fr": "vieil homme",
+          "cat": "nom",
+          "note": "imprime : شَيْخاً كَبِيراً"
+        },
+        {
+          "ar": "طَبائِعُ",
+          "fr": "natures, caracteres",
+          "cat": "pluriel",
+          "note": "singulier : طَبِيعَةٌ ; imprime : طَبائِعَ النّاسِ"
+        },
+        {
+          "ar": "يَغْلِبُ",
+          "fr": "il vainc, il l'emporte sur",
+          "cat": "verbe",
+          "note": "imprime : كَيْفَ يَغْلِبُ الشَّيْطانُ"
+        },
+        {
+          "ar": "الشَّيْطانُ",
+          "fr": "le diable",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَلْعَبُ",
+          "fr": "il joue",
+          "cat": "verbe",
+          "note": "imprime : كَيْفَ يَلْعَبُ الشَّيْطانُ بِالإِنْسانِ"
+        },
+        {
+          "ar": "الإِنْسانُ",
+          "fr": "l'etre humain",
+          "cat": "nom"
+        },
+        {
+          "ar": "لا تُخْبِرْ",
+          "fr": "ne raconte pas, n'informe pas",
+          "cat": "expression",
+          "note": "imprime : لا تُخْبِرْ بِهَذِهِ الرُّؤْيا أَحَداً مِنَ اخوتك"
+        },
+        {
+          "ar": "أَحَدٌ",
+          "fr": "personne, quelqu'un",
+          "cat": "nom",
+          "note": "imprime : أَحَداً"
+        },
+        {
+          "ar": "يَحْسُدُونَ",
+          "fr": "ils jalousent",
+          "cat": "verbe",
+          "note": "imprime : فَإِنَّهُمْ يَحْسُدُونَكَ"
+        },
+        {
+          "ar": "يَكُونُونَ",
+          "fr": "ils seront",
+          "cat": "verbe"
+        },
+        {
+          "ar": "عَدُوٌّ",
+          "fr": "ennemi",
+          "cat": "nom",
+          "note": "imprime : عَدُوًّا, a la page suivante"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 18 : la phrase du reve de Yousouf a son pere est imprimee en caracteres ornementaux (citation coranique) ; non recopiee",
+        "pdf p. 18-19 : la section 1 se termine sur pdf p. 19 par un mot isole ('عَدُوًّا') en haut de page ; la section 2 commence en dessous",
+        "pdf p. 18 : 'أَخاً' dans 'كانَ لَهُ أَحَدَ عَشَرَ أَخاً' : accord du denombre avec 'أَخاً' a l'accusatif ; imprime sans voyelles ; releve sous forme de notion",
+        "texte partiellement voyelle : voyelles non imprimees ajoutees par moi"
+      ]
+    },
+    {
+      "id": "T2-PROPH-Y02",
+      "livre": "T2 prophetes",
+      "unite": "Y2",
+      "titre_ar": "حَسَدُ الإِخْوَةِ",
+      "titre_fr": "Y2 - La jalousie des freres",
+      "pages_pdf": [
+        19,
+        19
+      ],
+      "forme": "recit avec un dialogue entre les freres ; aucune note, aucun exercice",
+      "notions": [
+        "resume : Yousouf a un autre frere, Binyamin, ne de la meme mere ; Ya'qub les aime tous deux d'un amour tres fort ; les freres jalousent Yousouf et Binyamin et se mettent en colere en disant qu'ils ne comprennent pas pourquoi leur pere les aime davantage alors qu'ils sont petits et faibles, tandis qu'eux sont de jeunes hommes forts ; Yousouf, petit garcon, raconte son reve a ses freres, qui se fachent beaucoup et dont la jalousie augmente ; ils se reunissent un jour et se disent : tuons Yousouf ou jetons-le dans une terre lointaine, alors notre pere sera a nous seuls et son amour nous sera exclusivement reserve ; l'un d'eux propose plutot de le jeter dans un puits sur une route, d'ou des voyageurs le prendront ; tous les freres acceptent",
+        "structure observee : « kana lahu akhun akharu min ummihi ismuhu ... » (il avait un autre frere de sa mere nomme ...) ; « kanu yaqulun » + question « limadha yuhibbu abuna ... aktharu ? » ; question « limadha la » (pourquoi pas) ; impératifs pluriels « uqtulu, itrahu, alquhu »",
+        "structure observee : « hina'idhin yakunu abukum lakum khalisan » (alors votre pere sera a vous seuls) ; « bal » (au contraire) pour rejeter une proposition ; « wafaqa 'alayhi jami'u al-ikhwa » (tous les freres ont approuve)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "أَخٌ آخَرُ",
+          "fr": "un autre frere",
+          "cat": "expression"
+        },
+        {
+          "ar": "أُمٌّ",
+          "fr": "mere",
+          "cat": "nom",
+          "note": "imprime : مِنْ أُمِّهِ"
+        },
+        {
+          "ar": "بِنْيامِينُ",
+          "fr": "Binyamin",
+          "cat": "nom propre",
+          "note": "imprime : بنيامين ; بنيامينَ"
+        },
+        {
+          "ar": "حُبٌّ",
+          "fr": "amour",
+          "cat": "nom",
+          "note": "imprime : حُبّاً شَدِيداً"
+        },
+        {
+          "ar": "شَدِيدٌ",
+          "fr": "fort, intense",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "يَحْسُدُ",
+          "fr": "il jalouse",
+          "cat": "verbe",
+          "note": "imprime : يحسدون ; حَسَدُهُمْ"
+        },
+        {
+          "ar": "يَغْضَبُ",
+          "fr": "il se met en colere",
+          "cat": "verbe",
+          "note": "imprime : يغضبون"
+        },
+        {
+          "ar": "لِماذا",
+          "fr": "pourquoi",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "ضَعِيفٌ",
+          "fr": "faible",
+          "cat": "adjectif",
+          "note": "imprime : ضَعِيفانِ (duel)"
+        },
+        {
+          "ar": "صَغِيرٌ",
+          "fr": "petit",
+          "cat": "adjectif",
+          "note": "imprime : صَغِيرانِ (duel)"
+        },
+        {
+          "ar": "شَبابٌ",
+          "fr": "jeunes gens",
+          "cat": "pluriel",
+          "note": "imprime : شباب"
+        },
+        {
+          "ar": "أَقْوِياءُ",
+          "fr": "forts",
+          "cat": "pluriel",
+          "note": "singulier : قَوِيٌّ ; imprime : أَقْوِياءُ"
+        },
+        {
+          "ar": "أَمْرٌ",
+          "fr": "affaire, chose",
+          "cat": "nom",
+          "note": "imprime : هَذا أَمْرٌ عَجِيبٌ"
+        },
+        {
+          "ar": "الرُّؤْيا",
+          "fr": "le reve",
+          "cat": "nom"
+        },
+        {
+          "ar": "غَضِبَ",
+          "fr": "il s'est mis en colere",
+          "cat": "verbe"
+        },
+        {
+          "ar": "جِدّاً",
+          "fr": "tres",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "سَمِعَ",
+          "fr": "il a entendu",
+          "cat": "verbe",
+          "note": "imprime : لَمّا سَمِعُوا"
+        },
+        {
+          "ar": "اِشْتَدَّ",
+          "fr": "il s'est intensifie",
+          "cat": "verbe",
+          "note": "imprime : وَاشْتَدَّ حَسَدُهُمْ"
+        },
+        {
+          "ar": "اِجْتَمَعَ",
+          "fr": "il s'est reuni",
+          "cat": "verbe",
+          "note": "imprime : وَاجْتَمَعَ الإِخْوَةُ"
+        },
+        {
+          "ar": "يَوْماً",
+          "fr": "un jour",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "اُقْتُلُوا",
+          "fr": "tuez",
+          "cat": "verbe",
+          "note": "imperatif ; imprime : وَقالُوا اقْتُلُوا يُوسُفَ"
+        },
+        {
+          "ar": "اِطْرَحُوا",
+          "fr": "jetez",
+          "cat": "verbe",
+          "note": "imperatif ; imprime sans voyelles : أو اطرحوا"
+        },
+        {
+          "ar": "أَرْضٌ",
+          "fr": "terre, pays",
+          "cat": "nom",
+          "note": "imprime sans voyelles : أرضا بعيدة"
+        },
+        {
+          "ar": "بَعِيدٌ",
+          "fr": "lointain",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "حِينَئِذٍ",
+          "fr": "a ce moment-la",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "خالِصٌ",
+          "fr": "pur, exclusif",
+          "cat": "adjectif",
+          "note": "imprime : خالصا"
+        },
+        {
+          "ar": "لَكُمْ",
+          "fr": "pour vous",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَلْقُوهُ",
+          "fr": "jetez-le",
+          "cat": "verbe",
+          "note": "imperatif ; imprime sans voyelles : ألقوه"
+        },
+        {
+          "ar": "بِئْرٌ",
+          "fr": "puits",
+          "cat": "nom",
+          "note": "imprime sans voyelles : في بئر"
+        },
+        {
+          "ar": "طَرِيقٌ",
+          "fr": "route, chemin",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَأْخُذُ",
+          "fr": "il prend",
+          "cat": "verbe",
+          "note": "imprime : يأخذه"
+        },
+        {
+          "ar": "بَعْضُ",
+          "fr": "certains, quelques",
+          "cat": "nom",
+          "note": "imprime : بَعْضُ المُسافِرِينَ"
+        },
+        {
+          "ar": "المُسافِرُونَ",
+          "fr": "les voyageurs",
+          "cat": "pluriel",
+          "note": "singulier : مُسافِرٌ"
+        },
+        {
+          "ar": "وافَقَ",
+          "fr": "il a approuve",
+          "cat": "verbe",
+          "note": "imprime : وَافَقَ عَلَيْهِ جَمِيعُ الاخوة"
+        },
+        {
+          "ar": "لا بَلْ",
+          "fr": "non plutot",
+          "cat": "expression"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 19 : 'لا يحب مثلها أحدا' : le pronom 'ها' (f.) est imprime la ou l'on attendrait le duel ('مثلهما') ; releve tel quel ; sens : il n'aimait personne autant qu'eux",
+        "pdf p. 19 : le texte dit que Yousouf raconte son reve a ses freres alors que son pere le lui avait deconseille (fin de la section 1) ; releve tel quel, sans commentaire",
+        "pdf p. 19 : la section 2 commence au milieu de pdf p. 19 (apres le mot isole en haut) et s'acheve en bas de page",
+        "texte partiellement voyelle : voyelles non imprimees ajoutees par moi"
+      ]
+    },
+    {
+      "id": "T2-PROPH-Y03",
+      "livre": "T2 prophetes",
+      "unite": "Y3",
+      "titre_ar": "وَفْدٌ إِلَى يَعْقُوبَ",
+      "titre_fr": "Y3 - Une delegation chez Ya'qub",
+      "pages_pdf": [
+        20,
+        20
+      ],
+      "forme": "recit avec un dialogue entre les freres et Ya'qub ; deux phrases coraniques imprimees en caracteres ornementaux (non recopiees) ; aucune note, aucun exercice",
+      "notions": [
+        "resume : une fois d'accord, les freres vont trouver Ya'qub ; Ya'qub craint beaucoup pour Yousouf, sait que ses freres le jalousent et ne l'aiment pas, et n'envoie jamais Yousouf avec eux : Yousouf jouait avec son frere et ne s'eloignait pas ; mais les freres sont decides a faire le mal ; ils lui disent : pere, pourquoi n'envoies-tu pas Yousouf avec nous, que crains-tu ? c'est notre frere cheri, notre petit frere, nous sommes fils d'un meme pere, et les freres jouent toujours tous ensemble : pourquoi n'irions-nous pas jouer ensemble ? ils ajoutent (citation coranique non recopiee) qu'ils le gardent ; Ya'qub, vieil homme sage et patient, ne veut pas que Yousouf s'eloigne de lui ; il craint pour lui qu'un loup le mange, ce que les freres contestent : comment le loup le mangerait-il alors qu'ils sont presents et sont de jeunes hommes forts ? Ya'qub permet alors a Yousouf de partir",
+        "structure observee : « lamma ittafaqu 'ala hadha ar-ra'y ja'u ila ya'qub » (quand ils se furent mis d'accord sur cette idee, ils vinrent) ; « kana ya'qubu yakhafu 'ala Yusuf kathiran » (verbe de crainte + preposition « 'ala ») ; « la yuhibbu an yab'uda » (il n'aime pas qu'il s'eloigne)",
+        "structure observee : questions en cascade « limadha la tursil ... ma dha takhaf ? » ; « wa nahnu abna'u abin » (et nous sommes fils d'un pere) ; « abadan » apres un refus ; « kayfa ya'kuluhu ... wa nahnu hadirun ? » (comment le mangerait-il alors que nous sommes presents ?)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "لَمّا",
+          "fr": "quand",
+          "cat": "conjonction"
+        },
+        {
+          "ar": "اِتَّفَقَ",
+          "fr": "il s'est mis d'accord",
+          "cat": "verbe",
+          "note": "imprime : وَلَمّا اتَّفَقُوا عَلَى هَذا الرَّأْيِ"
+        },
+        {
+          "ar": "رَأْيٌ",
+          "fr": "avis, idee",
+          "cat": "nom"
+        },
+        {
+          "ar": "جاؤُوا",
+          "fr": "ils sont venus",
+          "cat": "verbe",
+          "note": "imprime : جاؤُوا إِلَى يَعْقُوبَ"
+        },
+        {
+          "ar": "يَخافُ",
+          "fr": "il craint",
+          "cat": "verbe",
+          "note": "imprime : يَخافُ عَلَى يُوسُفَ"
+        },
+        {
+          "ar": "يَعْرِفُ",
+          "fr": "il sait",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يَحْسُدُونَهُ",
+          "fr": "ils le jalousent",
+          "cat": "verbe",
+          "note": "imprime avec voyelles partielles : يحسدونه ولا يحبونه"
+        },
+        {
+          "ar": "لا يُحِبُّونَهُ",
+          "fr": "ils ne l'aiment pas",
+          "cat": "expression"
+        },
+        {
+          "ar": "يُرْسِلُ",
+          "fr": "il envoie",
+          "cat": "verbe",
+          "note": "imprime : لا يُرْسِلُ يُوسُفَ مَعَ الاخوة"
+        },
+        {
+          "ar": "مَعَ",
+          "fr": "avec",
+          "cat": "preposition"
+        },
+        {
+          "ar": "يَلْعَبُ",
+          "fr": "il joue",
+          "cat": "verbe",
+          "note": "imprime : يُوسُفُ يَلْعَبُ مَعَ أَخِيهِ"
+        },
+        {
+          "ar": "بَعِيداً",
+          "fr": "loin",
+          "cat": "adverbe",
+          "note": "imprime : وَلا يَذْهَبُ بَعِيداً"
+        },
+        {
+          "ar": "عَزَمُوا عَلَى",
+          "fr": "ils se sont decides a",
+          "cat": "expression",
+          "note": "imprime : عَزَمُوا عَلَى الشَّرِّ"
+        },
+        {
+          "ar": "الشَّرُّ",
+          "fr": "le mal",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَبانا",
+          "fr": "notre pere",
+          "cat": "expression",
+          "note": "imprime : يا أَبانا"
+        },
+        {
+          "ar": "لِماذا",
+          "fr": "pourquoi",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "ماذا",
+          "fr": "que, quoi",
+          "cat": "interrogatif",
+          "note": "imprime : ماذا تَخافُ"
+        },
+        {
+          "ar": "عَزِيزٌ",
+          "fr": "cher",
+          "cat": "adjectif",
+          "note": "imprime : أَخُونا العَزِيزُ"
+        },
+        {
+          "ar": "أَخُونا",
+          "fr": "notre frere",
+          "cat": "expression"
+        },
+        {
+          "ar": "الصَّغِيرُ",
+          "fr": "le petit",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "أَبْناءُ أَبٍّ",
+          "fr": "fils d'un meme pere",
+          "cat": "expression",
+          "note": "imprime : نَحْنُ أَبْناءَ أَبٍّ"
+        },
+        {
+          "ar": "دائِماً",
+          "fr": "toujours",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "جَمِيعاً",
+          "fr": "tous ensemble",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "نَذْهَبُ",
+          "fr": "nous allons",
+          "cat": "verbe",
+          "note": "imprime : لا نَذْهَبُ نَحْنُ وَنَلْعَبُ جَمِيعاً"
+        },
+        {
+          "ar": "نَلْعَبُ",
+          "fr": "nous jouons",
+          "cat": "verbe"
+        },
+        {
+          "ar": "غَداً",
+          "fr": "demain",
+          "cat": "adverbe",
+          "note": "mot isole d'une citation coranique"
+        },
+        {
+          "ar": "ذِئْبٌ",
+          "fr": "loup",
+          "cat": "nom",
+          "note": "imprime : الذِّئْبُ ; mot repris du texte du narrateur (pdf p. 20)"
+        },
+        {
+          "ar": "شَيْخٌ",
+          "fr": "vieil homme",
+          "cat": "nom",
+          "note": "imprime : شَيْخاً كَبِيراً"
+        },
+        {
+          "ar": "عاقِلٌ",
+          "fr": "sage, raisonnable",
+          "cat": "adjectif",
+          "note": "imprime : عاقِلاً حَلِيماً"
+        },
+        {
+          "ar": "حَلِيمٌ",
+          "fr": "patient",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "أَبَداً",
+          "fr": "jamais",
+          "cat": "adverbe",
+          "note": "imprime : أَبَداً"
+        },
+        {
+          "ar": "كَيْفَ",
+          "fr": "comment",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "يَأْكُلُهُ",
+          "fr": "il le mange",
+          "cat": "verbe",
+          "note": "imprime : يَأْكُلُهُ الذِّئْبُ"
+        },
+        {
+          "ar": "حاضِرٌ",
+          "fr": "present",
+          "cat": "adjectif",
+          "note": "imprime : حاضِرُونَ"
+        },
+        {
+          "ar": "شَبابٌ",
+          "fr": "jeunes gens",
+          "cat": "pluriel",
+          "note": "imprime : شُبّانٌ أَقْوِياءُ"
+        },
+        {
+          "ar": "أَذِنَ",
+          "fr": "il a permis",
+          "cat": "verbe",
+          "note": "imprime : وَأَذِنَ يَعْقُوبُ لِيُوسُفَ"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 20 : deux phrases ('أرسله معنا غدا...' et 'أخاف أن يأكله الذئب...') sont imprimees en caracteres ornementaux (citations coraniques) ; non recopiees ; seul le mot 'غَداً' est releve",
+        "pdf p. 20 : la section 3 commence en haut de pdf p. 20 et occupe toute la page ; la section 4 commence en haut de pdf p. 21",
+        "texte partiellement voyelle : voyelles non imprimees ajoutees par moi",
+        "VERIFIE AU ZOOM : pdf p. 20 a 200 dpi : imprime « يَحْسُدونه » ; lecture confirmee"
+      ]
+    },
+    {
+      "id": "T2-PROPH-Y04",
+      "livre": "T2 prophetes",
+      "unite": "Y4",
+      "titre_ar": "إِلَى الغابَةِ",
+      "titre_fr": "Y4 - Vers la foret",
+      "pages_pdf": [
+        21,
+        21
+      ],
+      "forme": "recit avec dialogue entre les freres ; aucune note, aucun exercice",
+      "notions": [
+        "resume : les freres se rejouissent beaucoup quand Ya'qub accepte de laisser partir Yousouf ; ils vont dans une foret et le jettent dans un puits au fond de la foret, sans pitie pour le petit Yousouf ni pour le vieux Ya'qub ; Yousouf est un petit garcon au coeur petit, le puits est profond et sombre, et Yousouf est seul ; mais Dieu annonce a Yousouf une bonne nouvelle et lui dit de ne pas s'affliger ni craindre, que Dieu est avec lui et qu'il aura un grand destin, et que ses freres viendront a lui et qu'il les informera de ce qu'ils ont fait ; quand les freres ont fini, ils se reunissent pres du puits et se demandent ce qu'ils vont dire a leur pere ; l'un propose de dire que le loup l'a mange, ce que le pere craignait ; les freres approuvent ; un frere demande quel signe ils apporteront ; ils repondent : le sang ; ils prennent un belier, l'egorgent, prennent la chemise de Yousouf et la teignent de sang ; ils se rejouissent et disent que leur pere va maintenant les croire",
+        "structure observee : « lamma adhina ya'qubu li-yusuf » (quand Ya'qub eut permis a Yousouf) ; « lam yarhamu » (jussif apres « lam ») ; « kana + nom + ism » pour decrire le puits (profond, sombre) ; formule consolante « la tahzan wa la takhaf » (ne t'afflige pas, ne crains pas) ; « inna Allaha ma'aka » (Dieu est avec toi)",
+        "structure observee : « lamma faraghu min sha'nihim » (quand ils eurent fini leur affaire) ; « ma dha naqulu li-abina ? » ; « qad akalahu adh-dhi'b » (le loup l'a mange) ; « ayatu dhalika ad-damm » (le signe en est le sang)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "فَرِحَ",
+          "fr": "il s'est rejoui",
+          "cat": "verbe",
+          "note": "imprime : وَفَرِحَ الاخوة كَثِيراً"
+        },
+        {
+          "ar": "أَذِنَ",
+          "fr": "il a permis",
+          "cat": "verbe"
+        },
+        {
+          "ar": "ذَهَبُوا",
+          "fr": "ils sont partis",
+          "cat": "verbe"
+        },
+        {
+          "ar": "غابَةٌ",
+          "fr": "foret",
+          "cat": "nom",
+          "note": "imprime : فِي غابَةٍ"
+        },
+        {
+          "ar": "أَلْقَوْا",
+          "fr": "ils ont jete",
+          "cat": "verbe",
+          "note": "imprime : وَأَلْقَوْا يُوسُفَ فِي بِئْرٍ"
+        },
+        {
+          "ar": "يَرْحَمُوا",
+          "fr": "qu'ils aient pitie",
+          "cat": "verbe",
+          "note": "jussif ; imprime : لَمْ يَرْحَمُوا"
+        },
+        {
+          "ar": "الشَّيْخُ الكَبِيرُ",
+          "fr": "le vieil homme",
+          "cat": "expression"
+        },
+        {
+          "ar": "قَلْبٌ",
+          "fr": "coeur",
+          "cat": "nom",
+          "note": "imprime : قَلْبُهُ صَغِيراً"
+        },
+        {
+          "ar": "عَمِيقٌ",
+          "fr": "profond",
+          "cat": "adjectif",
+          "note": "imprime : عَمِيقَةً"
+        },
+        {
+          "ar": "مُظْلِمٌ",
+          "fr": "sombre",
+          "cat": "adjectif",
+          "note": "imprime sans voyelles : مظلمة"
+        },
+        {
+          "ar": "وَحِيدٌ",
+          "fr": "seul",
+          "cat": "adjectif",
+          "note": "imprime : وَحِيداً"
+        },
+        {
+          "ar": "بَشَّرَ",
+          "fr": "il a annonce une bonne nouvelle",
+          "cat": "verbe",
+          "note": "imprime : بَشَّرَ يُوسُفَ"
+        },
+        {
+          "ar": "لا تَحْزَنْ",
+          "fr": "ne t'afflige pas",
+          "cat": "expression",
+          "note": "imprime sans voyelles : لا تحزن"
+        },
+        {
+          "ar": "لا تَخَفْ",
+          "fr": "ne crains pas",
+          "cat": "expression"
+        },
+        {
+          "ar": "مَعَكَ",
+          "fr": "avec toi",
+          "cat": "expression"
+        },
+        {
+          "ar": "سَيَحْضُرُ",
+          "fr": "il viendra",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : سيحضر"
+        },
+        {
+          "ar": "تُخْبِرُ",
+          "fr": "tu informes",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وتخبرهم بما فعلوه"
+        },
+        {
+          "ar": "فَعَلُوا",
+          "fr": "ils ont fait",
+          "cat": "verbe"
+        },
+        {
+          "ar": "فَرَغَ",
+          "fr": "il a termine",
+          "cat": "verbe",
+          "note": "imprime : ولما فرغوا"
+        },
+        {
+          "ar": "شَأْنٌ",
+          "fr": "affaire",
+          "cat": "nom"
+        },
+        {
+          "ar": "اِجْتَمَعُوا",
+          "fr": "ils se sont reunis",
+          "cat": "verbe"
+        },
+        {
+          "ar": "نَقُولُ",
+          "fr": "nous disons",
+          "cat": "verbe"
+        },
+        {
+          "ar": "بَعْضُهُمْ",
+          "fr": "certains d'entre eux",
+          "cat": "expression"
+        },
+        {
+          "ar": "آيَةٌ",
+          "fr": "signe, preuve",
+          "cat": "nom",
+          "note": "imprime : آيَةُ ذلك الدمُّ"
+        },
+        {
+          "ar": "الدَّمُ",
+          "fr": "le sang",
+          "cat": "nom"
+        },
+        {
+          "ar": "كَبْشٌ",
+          "fr": "belier",
+          "cat": "nom",
+          "note": "imprime : كَبْشاً"
+        },
+        {
+          "ar": "ذَبَحُوهُ",
+          "fr": "ils l'ont egorge",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وذبحوه"
+        },
+        {
+          "ar": "قَمِيصٌ",
+          "fr": "chemise",
+          "cat": "nom",
+          "note": "imprime : قَمِيصَ يُوسُفَ"
+        },
+        {
+          "ar": "صَبَغُوهُ",
+          "fr": "ils l'ont teint",
+          "cat": "verbe",
+          "note": "imprime : وَصَبَغُوهُ"
+        },
+        {
+          "ar": "الآنَ",
+          "fr": "maintenant",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "يُصَدِّقُ",
+          "fr": "il croit, il tient pour vrai",
+          "cat": "verbe",
+          "note": "imprime : يُصَدِّقُ أَبُونا"
+        },
+        {
+          "ar": "صَدَقْتَ",
+          "fr": "tu as dit vrai",
+          "cat": "verbe",
+          "note": "imprime : صدقتَ يا أبانا"
+        },
+        {
+          "ar": "أَكَلَهُ",
+          "fr": "il l'a mange",
+          "cat": "verbe",
+          "note": "imprime : قد أكله الذئب"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "VERIFIE AU ZOOM : pdf p. 21 a 200 dpi : le titre imprime « إلى الغاية » (ya points) ; le texte dit « ذهبوا إلى غابَة » et « في الغابَة » : coquille du titre, lecture الغابة confirmee",
+        "pdf p. 21 : 'وَلَكِنْ بَشَّرَ' : la promesse de Dieu a Yousouf est imprimee sans guillemets ornementaux ; mots isoles releves sans copie",
+        "pdf p. 21 : 'يُصَدِّقُ أَبُونا' : la forme du verbe et le sens sont sans ambiguite ; releve tel quel",
+        "texte partiellement voyelle : voyelles non imprimees ajoutees par moi"
+      ]
+    },
+    {
+      "id": "T2-PROPH-Y05",
+      "livre": "T2 prophetes",
+      "unite": "Y5",
+      "titre_ar": "أَمامَ يَعْقُوبَ",
+      "titre_fr": "Y5 - Devant Ya'qub",
+      "pages_pdf": [
+        22,
+        22
+      ],
+      "forme": "recit court ; trois phrases imprimees en caracteres ornementaux (citations coraniques, non recopiees) ; aucune note, aucun exercice",
+      "notions": [
+        "resume : les freres reviennent chez leur pere le soir, en pleurant (citation non recopiee) ; ils disent qu'ils sont partis faire une course et ont laisse Yousouf pres de leurs affaires, et qu'un loup l'a mange (citation non recopiee) ; ils apportent une chemise tachee de sang (citation non recopiee) et disent que c'est le sang de Yousouf ; Ya'qub, prophete et vieil homme plus sensé que ses fils, sait que si un loup mange un homme, il le blesse et dechire sa chemise ; la chemise de Yousouf est intacte, seulement teinte de sang ; Ya'qub comprend que c'est du faux sang et que l'histoire du loup est inventee ; il dit a ses fils que c'est une histoire qu'ils ont arrangee (citation non recopiee) ; Ya'qub est tres afflige pour Yousouf, mais il se montre patient d'une belle patience",
+        "structure observee : « kana + nom + ism » ; « a'qal min awladihi » (plus sensé que ses fils : comparatif + « min ») ; « inna adh-dhi'ba idha akala insanan jarahahu wa shaqqa qamisahu » (condition avec « idha » + passe + verbes d'action) ; « kana qamisu Yusufa salima... wa kana masbughan bi-d-damm » (description d'etat par deux phrases coordonnees)",
+        "structure observee : « fa-'arafa Ya'qubu anna-hu damu kadhib » (alors Ya'qub sut que c'etait du sang mensonger) ; « qissatu adh-dhi'bi qissatun mawdu'a » (histoire du loup = histoire inventee)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "جاءَ",
+          "fr": "il est venu",
+          "cat": "verbe",
+          "note": "imprime en citation coranique ; mot isole"
+        },
+        {
+          "ar": "أَبٌ",
+          "fr": "pere",
+          "cat": "nom",
+          "note": "imprime : أَبُوهُمْ"
+        },
+        {
+          "ar": "عِشاءٌ",
+          "fr": "soir, nuit tombante",
+          "cat": "nom",
+          "note": "imprime en citation coranique ; mot isole"
+        },
+        {
+          "ar": "يَبْكِي",
+          "fr": "il pleure",
+          "cat": "verbe",
+          "note": "imprime en citation coranique ; mot isole"
+        },
+        {
+          "ar": "مَتاعٌ",
+          "fr": "affaires, bagages",
+          "cat": "nom",
+          "note": "imprime en citation coranique ; mot isole"
+        },
+        {
+          "ar": "قَمِيصٌ",
+          "fr": "chemise",
+          "cat": "nom",
+          "note": "imprime : قَمِيصُ يُوسُفَ"
+        },
+        {
+          "ar": "دَمٌ",
+          "fr": "sang",
+          "cat": "nom",
+          "note": "imprime : فِي الدَّمِ ; دَمُ يُوسُفَ"
+        },
+        {
+          "ar": "كَذِبٌ",
+          "fr": "mensonge",
+          "cat": "nom",
+          "note": "imprime : دَمُ كَذِبٍ"
+        },
+        {
+          "ar": "نَبِيٌّ",
+          "fr": "prophete",
+          "cat": "nom"
+        },
+        {
+          "ar": "شَيْخٌ",
+          "fr": "vieil homme",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَعْقَلُ",
+          "fr": "plus sense, plus sage",
+          "cat": "adjectif",
+          "note": "imprime sans voyelles : أعقل من أولاده"
+        },
+        {
+          "ar": "جُرْحٌ",
+          "fr": "blessure",
+          "cat": "nom",
+          "note": "imprime sans voyelles : جرحه"
+        },
+        {
+          "ar": "شَقَّ",
+          "fr": "il a dechire",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وشق قميصه"
+        },
+        {
+          "ar": "إِنْسانٌ",
+          "fr": "etre humain",
+          "cat": "nom",
+          "note": "imprime : إنسانا"
+        },
+        {
+          "ar": "سالِمٌ",
+          "fr": "intact, sain et sauf",
+          "cat": "adjectif",
+          "note": "imprime : سالِمًا"
+        },
+        {
+          "ar": "مَصْبُوغٌ",
+          "fr": "teint, taché",
+          "cat": "adjectif",
+          "note": "imprime : مَصْبُوغاً"
+        },
+        {
+          "ar": "عَرَفَ",
+          "fr": "il a su, il a compris",
+          "cat": "verbe",
+          "note": "imprime : فَعَرَفَ يَعْقُوبُ"
+        },
+        {
+          "ar": "قِصَّةٌ",
+          "fr": "histoire",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَوْضُوعٌ",
+          "fr": "invente, forge",
+          "cat": "adjectif",
+          "note": "imprime : مَوْضُوعَةٌ"
+        },
+        {
+          "ar": "ذِئْبٌ",
+          "fr": "loup",
+          "cat": "nom",
+          "note": "imprime : الذِّئْبِ ; الذِّئْبُ"
+        },
+        {
+          "ar": "أَوْلادٌ",
+          "fr": "enfants (fils)",
+          "cat": "pluriel",
+          "note": "imprime : لِأَوْلادِهِ"
+        },
+        {
+          "ar": "حَزِنَ",
+          "fr": "il s'est afflige",
+          "cat": "verbe",
+          "note": "imprime : وَحَزِنَ يَعْقُوبُ عَلَى يُوسُفَ"
+        },
+        {
+          "ar": "حُزْناً",
+          "fr": "affliction",
+          "cat": "nom",
+          "note": "imprime : حزنا شديداً ; mot au masdar"
+        },
+        {
+          "ar": "صَبَرَ",
+          "fr": "il a patiente",
+          "cat": "verbe",
+          "note": "imprime : صَبَرَ صَبْراً جَمِيلاً"
+        },
+        {
+          "ar": "صَبْرٌ",
+          "fr": "patience",
+          "cat": "nom"
+        },
+        {
+          "ar": "جَمِيلٌ",
+          "fr": "beau",
+          "cat": "adjectif"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 22 : trois phrases imprimees en caracteres ornementaux (citations coraniques) ; non recopiees ; seuls des mots isoles sont releves",
+        "pdf p. 22 : 'وَكانَ قَمِيصُ يُوسُفَ سَالِمًا' : le verbe 'كانَ' est suivi de deux predicats ('سالما' et 'مصبوغا') ; releve tel quel",
+        "pdf p. 22 : la section 5 commence en haut de pdf p. 22 ; la section 6 commence plus bas",
+        "texte partiellement voyelle : voyelles non imprimees ajoutees par moi"
+      ]
+    },
+    {
+      "id": "T2-PROPH-Y06",
+      "livre": "T2 prophetes",
+      "unite": "Y6",
+      "titre_ar": "يُوسُفُ فِي البِئْرِ",
+      "titre_fr": "Y6 - Yousouf dans le puits",
+      "pages_pdf": [
+        22,
+        23
+      ],
+      "forme": "court recit descriptif ; aucune note, aucun exercice",
+      "notions": [
+        "resume : les freres rentrent a la maison et laissent Yousouf dans le puits ; ils mangent, dorment sur des lits ; Yousouf dans le puits n'a ni lit ni nourriture ; les freres oublient Yousouf et dorment, tandis que Yousouf ne dort pas et n'oublie personne ; Ya'qub continue de penser a Yousouf et Yousouf continue de penser a Ya'qub ; la scene : Yousouf dans le puits, puits profond dans la foret, foret sauvage, de nuit, nuit obscure",
+        "structure observee : « wa ma nama Yusuf, wa ma nasiya ahadan » (negation du passe par « ma » + passe) ; « baqiya Ya'qub yadhkuru Yusuf » (il continua de penser a Yousouf : « baqiya » + present) ; « kana + nom + ism » pour decrire le lieu et le temps (« kanat al-bi'ru 'amiqatan, kanat al-ghabatu mawhishatan, kana al-laylu muzliman »)",
+        "structure observee : « wa la firasha wa la ta'ama » (ni lit ni nourriture)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "رَجَعَ",
+          "fr": "il est rentre",
+          "cat": "verbe",
+          "note": "imprime : وَرَجَعَ الاخوة إِلَى البَيْتِ"
+        },
+        {
+          "ar": "البَيْتُ",
+          "fr": "la maison",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَرَكَ",
+          "fr": "il a laisse",
+          "cat": "verbe",
+          "note": "imprime : وَتَرَكُوا يُوسُفَ فِي البِئْرِ"
+        },
+        {
+          "ar": "أَكَلَ",
+          "fr": "il a mange",
+          "cat": "verbe",
+          "note": "imprime : وَأَكَلَ الاخوة الطَّعامَ"
+        },
+        {
+          "ar": "الطَّعامُ",
+          "fr": "la nourriture",
+          "cat": "nom"
+        },
+        {
+          "ar": "نامَ",
+          "fr": "il a dormi",
+          "cat": "verbe",
+          "note": "imprime : وَناموا"
+        },
+        {
+          "ar": "فِراشٌ",
+          "fr": "lit, couche",
+          "cat": "nom",
+          "note": "imprime sans voyelles : الفراش"
+        },
+        {
+          "ar": "نَسِيَ",
+          "fr": "il a oublie",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : ونسي الإخوان يوسف ; وما نسي أحدا ; voyelles ajoutees par moi"
+        },
+        {
+          "ar": "ما نامَ",
+          "fr": "il n'a pas dormi",
+          "cat": "expression"
+        },
+        {
+          "ar": "بَقِيَ",
+          "fr": "il est reste, il a continue",
+          "cat": "verbe",
+          "note": "imprime : وَبَقِيَ يَعْقُوبُ يَذْكُرُ يُوسُفَ"
+        },
+        {
+          "ar": "يَذْكُرُ",
+          "fr": "il se souvient de, il pense a",
+          "cat": "verbe"
+        },
+        {
+          "ar": "عَمِيقٌ",
+          "fr": "profond",
+          "cat": "adjectif",
+          "note": "imprime sans voyelles : عميقة"
+        },
+        {
+          "ar": "مُوحِشٌ",
+          "fr": "sauvage, effrayant",
+          "cat": "adjectif",
+          "note": "imprime sans voyelles : موحشة"
+        },
+        {
+          "ar": "اللَّيْلُ",
+          "fr": "la nuit",
+          "cat": "nom"
+        },
+        {
+          "ar": "مُظْلِمٌ",
+          "fr": "sombre",
+          "cat": "adjectif",
+          "note": "imprime sans voyelles : مظلما"
+        },
+        {
+          "ar": "وَحِيدٌ",
+          "fr": "seul",
+          "cat": "adjectif"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 23 : la fin de la section 6 est en haut de pdf p. 23 ('وَبَقِيَ يَعْقُوبُ يَذْكُرُ يُوسُفَ ... وَكانَ اللَّيْلُ مُظْلِماً') ; la section 7 commence en dessous",
+        "texte partiellement voyelle : voyelles non imprimees ajoutees par moi",
+        "VERIFIE AU ZOOM : pdf p. 22 a 200 dpi : imprime sans voyelles « ونسي الإخوان يوسف » suivi de « وما نسي أحداً » ; lecture active وَنَسِيَ conservee (voyelles de moi)"
+      ]
+    },
+    {
+      "id": "T2-PROPH-Y07",
+      "livre": "T2 prophetes",
+      "unite": "Y7",
+      "titre_ar": "مِنَ البِئْرِ إِلَى القَصْرِ",
+      "titre_fr": "Y7 - Du puits au palais",
+      "pages_pdf": [
+        23,
+        24
+      ],
+      "forme": "recit avec dialogue ; une phrase coranique imprimee en caracteres ornementaux (non recopiee) ; aucune note, aucun exercice",
+      "notions": [
+        "resume : une caravane voyage dans cette foret ; les voyageurs ont soif sur la route et cherchent un puits ; ils en trouvent un et envoient un homme chercher de l'eau ; l'homme arrive au puits et y descend son seau ; en le remontant, il le trouve tres lourd ; en le sortant, il y trouve un garcon ; l'homme est stupefait et s'ecrie (citation coranique non recopiee) ; les gens se rejouissent beaucoup et cachent le garcon (comme une marchandise) ; arrives en Egypte, ils se tiennent au marche et proposent : qui achete ce garcon ? Al-'Aziz achete Yousouf pour quelques dirhams, et les marchands le vendent sans savoir qui est Yousouf ; Al-'Aziz l'emmene dans son palais et dit a sa femme de l'honorer, car c'est un garcon sense",
+        "structure observee : « kanat jama'atun tusafiru fi hadhihi al-ghaba » (une caravane voyageait dans cette foret) ; verbes d'actions successifs coordonnes par « wa » et « fa » ; « fa-idha ad-dalwu thaqila » (alors voici que le seau est lourd) ; « fa-idha fi ad-dalwi ghulam » (alors voici qu'il y a un garcon dans le seau) ; « man yashtari hadha al-ghulam ? » (qui achete ce garcon ?)",
+        "structure observee : « ishtara al-'azizu Yusufa bi-darahima ma'dudatin » (achat pour un petit nombre de dirhams) ; « wa ma 'arafu Yusufa » (et ils ne reconnurent pas Yousouf) ; « dhahaba bihi ila qasrihi » (il l'emmena a son palais) ; imperatif f. « akrimi » (honore)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "جَماعَةٌ",
+          "fr": "groupe, caravane",
+          "cat": "nom"
+        },
+        {
+          "ar": "تُسافِرُ",
+          "fr": "elle voyage",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : تسافر"
+        },
+        {
+          "ar": "عَطِشَ",
+          "fr": "il a eu soif",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وعطشوا"
+        },
+        {
+          "ar": "بَحَثَ عَنْ",
+          "fr": "il a cherche",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وبحثوا عن بئر"
+        },
+        {
+          "ar": "رَأَى",
+          "fr": "il a vu",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : ورأوا بئرا"
+        },
+        {
+          "ar": "أَرْسَلَ",
+          "fr": "il a envoye",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : فأرسلوا"
+        },
+        {
+          "ar": "ماءٌ",
+          "fr": "eau",
+          "cat": "nom",
+          "note": "imprime sans voyelles : بالماء"
+        },
+        {
+          "ar": "جاءَ",
+          "fr": "il est venu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "أَدْلَى",
+          "fr": "il a descendu (le seau)",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وأدلى دلوه"
+        },
+        {
+          "ar": "دَلْوٌ",
+          "fr": "seau",
+          "cat": "nom"
+        },
+        {
+          "ar": "نَزَعَ",
+          "fr": "il a tire",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : ونزع"
+        },
+        {
+          "ar": "ثَقِيلٌ",
+          "fr": "lourd",
+          "cat": "adjectif",
+          "note": "imprime sans voyelles : ثقيلة"
+        },
+        {
+          "ar": "أَخْرَجَ",
+          "fr": "il a sorti",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وأخرجها"
+        },
+        {
+          "ar": "غُلامٌ",
+          "fr": "garcon",
+          "cat": "nom"
+        },
+        {
+          "ar": "دَهِشَ",
+          "fr": "il a ete stupefait",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : دهش الرجل"
+        },
+        {
+          "ar": "نادَى",
+          "fr": "il a crie, il a appele",
+          "cat": "verbe"
+        },
+        {
+          "ar": "بُشْرَى",
+          "fr": "bonne nouvelle",
+          "cat": "nom",
+          "note": "mot isole d'une citation coranique"
+        },
+        {
+          "ar": "أَخْفَوْهُ",
+          "fr": "ils l'ont cache",
+          "cat": "verbe",
+          "note": "imprime : وَأَخْفَوْهُ"
+        },
+        {
+          "ar": "وَصَلُوا",
+          "fr": "ils sont arrives",
+          "cat": "verbe",
+          "note": "imprime : وَوَصَلُوا إِلَى مِصْرَ"
+        },
+        {
+          "ar": "مِصْرُ",
+          "fr": "l'Egypte",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "قامُوا",
+          "fr": "ils se sont tenus debout",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وقاموا في السوق"
+        },
+        {
+          "ar": "السُّوقُ",
+          "fr": "le marche",
+          "cat": "nom"
+        },
+        {
+          "ar": "نادَوْا",
+          "fr": "ils ont appele",
+          "cat": "verbe",
+          "note": "imprime : وَنادَوْا"
+        },
+        {
+          "ar": "يَشْتَرِي",
+          "fr": "il achete",
+          "cat": "verbe",
+          "note": "imprime : مَنْ يَشْتَرِي هَذا الغُلامَ"
+        },
+        {
+          "ar": "اِشْتَرَى",
+          "fr": "il a achete",
+          "cat": "verbe",
+          "note": "imprime : اِشْتَرَى العَزِيزُ يُوسُفَ"
+        },
+        {
+          "ar": "العَزِيزُ",
+          "fr": "Al-'Aziz (titre d'un haut dignitaire)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "دِرْهَمٌ",
+          "fr": "dirham (monnaie)",
+          "cat": "nom",
+          "note": "pluriel : دَراهِمُ ; imprime : بِدَراهِمَ مَعْدُودَةٍ"
+        },
+        {
+          "ar": "مَعْدُودٌ",
+          "fr": "compte, en petit nombre",
+          "cat": "adjectif",
+          "note": "imprime : مَعْدُودَةٍ"
+        },
+        {
+          "ar": "باعَ",
+          "fr": "il a vendu",
+          "cat": "verbe",
+          "note": "imprime : وَباعَهُ التُّجّارُ"
+        },
+        {
+          "ar": "التُّجّارُ",
+          "fr": "les marchands",
+          "cat": "pluriel",
+          "note": "singulier : تاجِرٌ"
+        },
+        {
+          "ar": "ما عَرَفُوا",
+          "fr": "ils n'ont pas reconnu",
+          "cat": "expression"
+        },
+        {
+          "ar": "ذَهَبَ بِهِ",
+          "fr": "il l'a emmene",
+          "cat": "expression"
+        },
+        {
+          "ar": "قَصْرٌ",
+          "fr": "palais",
+          "cat": "nom",
+          "note": "imprime : إِلَى قَصْرِهِ"
+        },
+        {
+          "ar": "اِمْرَأَةٌ",
+          "fr": "femme",
+          "cat": "nom",
+          "note": "imprime : لاِمْرَأَتِهِ"
+        },
+        {
+          "ar": "أَكْرِمِي",
+          "fr": "honore (f.)",
+          "cat": "verbe",
+          "note": "imperatif f. ; imprime : أَكْرِمِي يُوسُفَ"
+        },
+        {
+          "ar": "رَشِيدٌ",
+          "fr": "sense, sage",
+          "cat": "adjectif",
+          "note": "imprime : وَلَدٌ رَشِيدٌ"
+        },
+        {
+          "ar": "مُوحِشٌ",
+          "fr": "sauvage",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "الغابَةُ",
+          "fr": "la foret",
+          "cat": "nom"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 23 : la phrase 'يا بشرى هذا غلام' est imprimee en caracteres ornementaux (citation coranique) ; non recopiee ; seul le mot 'بُشْرَى' est releve",
+        "pdf p. 23-24 : la section 7 s'acheve en haut de pdf p. 24 ('وَذَهَبَ بِهِ العَزِيزُ إِلَى قَصْرِهِ ...') ; la section 8 commence en dessous",
+        "pdf p. 23 : 'العَزِيزُ' : titre ou nom propre selon le contexte ; l'imprime utilise 'العزيز' sans nom propre ; releve comme nom propre",
+        "pdf p. 23 : certaines parties du texte sont imprimees sans voyelles ; voyelles non imprimees ajoutees par moi",
+        "entrees en doublon avec d'autres fiches ('مُوحِشٌ', 'الغابَةُ') : a fusionner au nettoyage"
+      ]
+    },
+    {
+      "id": "T2-PROPH-Y08",
+      "livre": "T2 prophetes",
+      "unite": "Y8",
+      "titre_ar": "الوَفاءُ وَالأَمانَةُ",
+      "titre_fr": "Y8 - La loyaute et la fidelite",
+      "pages_pdf": [
+        24,
+        24
+      ],
+      "forme": "recit avec dialogue entre Yousouf, l'epouse d'al-'Aziz et al-'Aziz ; trois phrases coraniques imprimees en caracteres ornementaux (non recopiees) ; aucune note, aucun exercice",
+      "notions": [
+        "resume : l'epouse d'al-'Aziz essaie d'entrainer Yousouf a la trahison ; Yousouf refuse en disant jamais, qu'il ne trahira pas son maitre qui l'a bien traite et honore, et qu'il craint Dieu ; l'epouse se met en colere et se plaint a son mari ; al-'Aziz comprend que sa femme a menti et que Yousouf est digne de confiance, et il dit a sa femme (citation non recopiee) ; Yousouf est connu en Egypte pour sa beaute, et quand quelqu'un le voit il dit (citation non recopiee) qu'il n'est pas un etre humain ; la colere de la femme augmente et elle dit a Yousouf qu'il ira en prison ; Yousouf repond (citation non recopiee) que la prison lui est plus chere ; quelques jours apres, al-'Aziz decide d'envoyer Yousouf en prison, tout en sachant qu'il est innocent ; Yousouf entre en prison",
+        "structure observee : « kalla ! ana la akhunu sayyidi » (jamais ! je ne trahis pas mon maitre) avec « inna-hu ahsana ilayya wa akramani » (il m'a bien traite et honore) ; « inni akhafu Allah » ; « 'arafa al-'azizu anna al-mar'ata kadhiba » (al-'Aziz sut que la femme etait menteuse)",
+        "structure observee : voix passive « 'urifa Yusufu fi Misra » (Yousouf fut connu en Egypte) ; « idha ra'ahu ahadun qala » (quand quelqu'un le voyait, il disait) ; « idhan tadhhabu ila as-sijn » (alors tu iras en prison) ; « ra'a al-'azizu an yursila Yusufa ila as-sijn » (al-'Aziz decida d'envoyer Yousouf en prison)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "راوَدَ",
+          "fr": "il a cherche a entrainer (qqn a faire qqch)",
+          "cat": "verbe",
+          "note": "imprime : وَراوَدَتْ اِمْرَأَةُ العَزِيزِ يُوسُفَ"
+        },
+        {
+          "ar": "خِيانَةٌ",
+          "fr": "trahison",
+          "cat": "nom",
+          "note": "imprime : عَلَى الخِيانَةِ"
+        },
+        {
+          "ar": "أَبَى",
+          "fr": "il a refuse",
+          "cat": "verbe",
+          "note": "imprime : لَكِنْ يُوسُفَ أَبَى"
+        },
+        {
+          "ar": "كَلّا",
+          "fr": "jamais, non",
+          "cat": "particule",
+          "note": "imprime sans voyelles : كلا"
+        },
+        {
+          "ar": "أَخُونُ",
+          "fr": "je trahis",
+          "cat": "verbe",
+          "note": "imprime : لا أَخُون"
+        },
+        {
+          "ar": "سَيِّدٌ",
+          "fr": "maitre",
+          "cat": "nom",
+          "note": "imprime : سَيِّدِي"
+        },
+        {
+          "ar": "أَحْسَنَ إِلَى",
+          "fr": "il a bien traite",
+          "cat": "expression",
+          "note": "imprime : أَحْسَنَ إِلَيَّ"
+        },
+        {
+          "ar": "أَكْرَمَ",
+          "fr": "il a honore",
+          "cat": "verbe",
+          "note": "imprime : وَأَكْرَمَنِي"
+        },
+        {
+          "ar": "أَخافُ",
+          "fr": "je crains",
+          "cat": "verbe",
+          "note": "imprime : إِنِّي أَخافُ اللهَ"
+        },
+        {
+          "ar": "غَضِبَتْ",
+          "fr": "elle s'est mise en colere",
+          "cat": "verbe",
+          "note": "imprime : وَغَضِبَتْ اِمْرَأَةُ العَزِيزِ"
+        },
+        {
+          "ar": "شَكَا",
+          "fr": "il s'est plaint",
+          "cat": "verbe",
+          "note": "imprime : وَشَكَتْ إِلَى زَوْجِها"
+        },
+        {
+          "ar": "زَوْجٌ",
+          "fr": "epoux",
+          "cat": "nom",
+          "note": "imprime : زَوْجِها"
+        },
+        {
+          "ar": "كاذِبٌ",
+          "fr": "menteur",
+          "cat": "adjectif",
+          "note": "imprime : كاذِبَةٌ"
+        },
+        {
+          "ar": "أَمِينٌ",
+          "fr": "digne de confiance",
+          "cat": "adjectif",
+          "note": "imprime : أَمِينٌ"
+        },
+        {
+          "ar": "خاطِئٌ",
+          "fr": "fautif, pecheur",
+          "cat": "adjectif",
+          "note": "pluriel dans la citation coranique ; mot isole"
+        },
+        {
+          "ar": "عُرِفَ",
+          "fr": "il a ete connu",
+          "cat": "verbe",
+          "note": "passif ; imprime : وَعُرِفَ يُوسُفُ فِي مِصْرَ بِجَمالِهِ"
+        },
+        {
+          "ar": "جَمالٌ",
+          "fr": "beaute",
+          "cat": "nom",
+          "note": "imprime : بِجَمالِهِ"
+        },
+        {
+          "ar": "بَشَرٌ",
+          "fr": "etre humain",
+          "cat": "nom",
+          "note": "mot isole d'une citation coranique"
+        },
+        {
+          "ar": "مَلَكٌ",
+          "fr": "ange",
+          "cat": "nom",
+          "note": "mot isole d'une citation coranique"
+        },
+        {
+          "ar": "كَرِيمٌ",
+          "fr": "noble, genereux",
+          "cat": "adjectif",
+          "note": "mot isole d'une citation coranique"
+        },
+        {
+          "ar": "اِشْتَدَّ",
+          "fr": "il s'est intensifie",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : واشتد غضب المرأة"
+        },
+        {
+          "ar": "إِذَنْ",
+          "fr": "alors, dans ce cas",
+          "cat": "particule",
+          "note": "imprime : إذن تذهب إلى السجن"
+        },
+        {
+          "ar": "السِّجْنُ",
+          "fr": "la prison",
+          "cat": "nom",
+          "note": "imprime : السِّجْنَ ; السِّجْنِ"
+        },
+        {
+          "ar": "أَحَبُّ",
+          "fr": "plus cher, preferable",
+          "cat": "adjectif",
+          "note": "imprime sans voyelles dans la citation ; mot isole"
+        },
+        {
+          "ar": "بَعْدَ أَيّامٍ",
+          "fr": "apres quelques jours",
+          "cat": "expression",
+          "note": "imprime sans voyelles : وبعد أيام"
+        },
+        {
+          "ar": "رَأَى",
+          "fr": "il a decide, il a juge bon",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : رأى العزيز أن يرسل يوسف"
+        },
+        {
+          "ar": "بَرِيءٌ",
+          "fr": "innocent",
+          "cat": "adjectif",
+          "note": "imprime : بَرِيءٌ"
+        },
+        {
+          "ar": "دَخَلَ",
+          "fr": "il est entre",
+          "cat": "verbe",
+          "note": "imprime : وَدَخَلَ يُوسُفُ السِّجْنَ"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 24 : trois phrases sont imprimees en caracteres ornementaux (citations coraniques) ; non recopiees ; seuls des mots isoles sont releves",
+        "pdf p. 24 : 'وَراوَدَتْ اِمْرَأَةُ العَزِيزِ يُوسُفَ عَلَى الخِيانَةِ' : verbe 'راوَدَ' avec la preposition 'عَلَى' ; releve tel quel",
+        "pdf p. 24 : la section 8 commence au milieu de pdf p. 24 et s'acheve avec 'وَدَخَلَ يُوسُفُ السِّجْنَ' ; la section 9 commence sur pdf p. 25 (non encore lue)",
+        "terminologie sensible (trahison conjugale evoquee par allusion) : releve a l'identique de la forme imprimee, sans commentaire",
+        "texte partiellement voyelle : voyelles non imprimees ajoutees par moi"
+      ]
+    }
+  ]
+}

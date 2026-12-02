@@ -1,0 +1,1010 @@
+{
+ "_description": "Livre « lecture » du Tome 3, pdf 45-51 : lecon 6 « la garde de la langue » (texte en prose pdf 45-46 haut, glossaire en tableau de 20 entrees pdf 46-47, neuf exercices pdf 48-51). Le texte est un expose moral fonde sur des paroles de la tradition ; il n'est pas recopie : seul le contenu est resume en francais, de maniere neutre. Les definitions arabes du glossaire ne sont pas recopiees. Les corriges ne sont pas imprimes ; toute reponse attendue ajoutee par moi est marquee. Voyelles : le texte est non voyelle, le glossaire et les exercices comportent des voyelles ; voyelles imprimees reprises, voyelles non imprimees ajoutees par moi.",
+ "fiches": [
+  {
+   "id": "T3-LECT-L6",
+   "livre": "T3 lecture",
+   "unite": "6",
+   "titre_ar": "حِفْظُ اللِّسانِ",
+   "titre_fr": "Lecon 6 : la garde de la langue",
+   "pages_pdf": [
+    45,
+    51
+   ],
+   "forme": "texte moral en prose non voyelle (six paragraphes) ; aucun verset en caracteres ornementaux ; glossaire de 20 entrees (une ligne vide en fin de tableau pdf 46) ; neuf exercices : vrai/faux, questions, choix de la bonne desinence avec justification, antonymes, derivation a partir de la racine ك-ل-م, singulier -> pluriel, duels « de surnom » (مثنّى تلقيبيّ), duels a retrouver, annexion du duel",
+   "notions": [
+    "resume du texte : l'homme vaut par ses deux plus petites parties, son coeur et sa langue ; il doit d'abord redresser son coeur puis s'efforcer de garder sa langue pour qu'elle reste droite ; la langue est comparee a un fauve : si son maitre la garde il est sauf, s'il la lache elle le blesse ; rien ne merite plus une longue incarceration que la langue ; l'equitable envers ses oreilles ecoute plus qu'il ne parle, car l'homme a deux oreilles et une seule langue ; le sage compte ses paroles parmi ses actes et parle peu de ce qui ne lui sert pas",
+    "resume du texte (suite) : le failli (muflis) du jour de la resurrection est celui qui vient avec priere, jeune et aumone mais qui a insulte l'un, calomnie l'autre ; on donne de ses bonnes actions a chacun ; si elles sont epuisees avant qu'il ait paye, on prend de leurs fautes pour les mettre sur lui, puis on le jette dans le Feu ; il faut se garder d'un mot qui fait glisser et qui peut precipiter dans l'enfer sans qu'on y prenne garde ; il faut eviter l'insulte, le mensonge, la medisance, la calomnie",
+    "resume du texte (fin) : insulter un musulman est une perversite, le mensonge mene a la perversion qui mene au Feu ; le delateur (nammam) qui rapporte les propos pour semer la discorde n'entre pas au Paradis ; le medisant (mughtab) est compare a celui qui mange la chair de son frere mort, et son mot jete dans la mer en changerait le gout ; la calomnie (bahta) est plus grave que la medisance ; le pire des gens devant Dieu au jour de la resurrection est celui que les gens ont delaisse par crainte de ses propos obscenes ; celui qui croit en Dieu et au jour dernier doit dire du bien ou se taire",
+    "structure observee : « al-mar'u bi-asgharayhi » (« l'homme [vaut] par ses deux plus petits ») : « asgharan » est un duel de surnom ; « innama ju'ila li-l-insani udhunani wa lisanun wahid » (« inna » + « ma » d'exclusion ; passif « ju'ila » ; sujet du passif « udhunani ») ; « rubba kalimatin yatakallamu biha » (« rubba » + genitif + relative a pronom de rappel)",
+    "structure observee : « fa-in faniyat hasanatuhu qabla an yuqda ma 'alayhi » (condition + « qabla an » + subjonctif passif ; « ma » relatif) ; « ma shay'un ahwaja ila tuli sijnin mina l-lisan » (« ma » negatif + comparatif « ahwaja » + « min » du comparé) ; « man tarakahu an-nasu ittiqa'a fuhshihi » (relative ; « ittiqa' » = complement de cause a l'accusatif)",
+    "grammaire (exercice 3) : choix de la bonne desinence avec justification : (a) « al-mar'u bi-asgharayhi qalbihi wa lisanihi » -> « qalbihi » (genitif, en apposition de « asgharayhi ») ; (b) « sama'uhu akthara » (khabar de « kana », accusatif) ; (c) « inna al-bahta » (nom de « inna », accusatif) ; (d) « sharru an-nasi 'inda Allahi manzilatan » (specification, accusatif) ; (e) « tuli sijnin » (second terme d'annexion, genitif) : mes reponses attendues, non imprimees",
+    "grammaire (exercice 7) : « الأصغران » est un duel de surnom (مثنّى تلقيبيّ) : il designe une paire particuliere, et le singulier perd le sens de la paire ; exemples de duels de surnom imprimes plus loin (exercice 8) : « الحُسْنَيان », « الخافِقان », « الزَّهْراوان », « الدَّمان » ; (exercice 9) a l'annexion, le duel perd son « نون » : « أصغرَيْنِ + ـه » -> « أصغَرَيْه »",
+    "morphologie (exercice 5) : derivation a partir de la racine ك-ل-م : quatre phrases a completer avec une forme derivee adaptee ; (exercice 4) trouver dans le texte le contraire de six mots ; (exercice 6) mettre au pluriel les mots soulignes dans trois phrases en changeant ce qui doit l'etre"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "حِفْظٌ",
+     "fr": "garde, protection",
+     "cat": "nom",
+     "note": "imprime : حفظ اللسان"
+    },
+    {
+     "ar": "لِسانٌ",
+     "fr": "langue",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَرْءُ",
+     "fr": "l'homme, la personne",
+     "cat": "nom",
+     "note": "imprime : المرء بأصغريه"
+    },
+    {
+     "ar": "أَصْغَرانِ",
+     "fr": "les deux plus petits (coeur et langue)",
+     "cat": "nom",
+     "note": "duel de surnom ; imprime : بأصغريه (génitif) ; exercice 7"
+    },
+    {
+     "ar": "قَلْبٌ",
+     "fr": "coeur",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَصْلَحَ",
+     "fr": "il a redresse, il a reforme",
+     "cat": "verbe",
+     "note": "imprime : أن يصلح قلبه أوّلاً"
+    },
+    {
+     "ar": "يَجْتَهِدُ",
+     "fr": "il s'efforce",
+     "cat": "verbe",
+     "note": "imprime : ثم يجتهد في حفظ لسانه"
+    },
+    {
+     "ar": "يَسْتَقِيمُ",
+     "fr": "il est droit",
+     "cat": "verbe",
+     "note": "imprime : حتى يستقيم له على الخير ; exercice 4 (contraire : مستقيم / أعوج)"
+    },
+    {
+     "ar": "المُورِدُ",
+     "fr": "celui qui fait arriver (a)",
+     "cat": "nom",
+     "note": "imprime : إذ اللسان هو المورد المرءَ موارد الهلاك"
+    },
+    {
+     "ar": "مَوارِدُ",
+     "fr": "lieux d'arrivee, destinations",
+     "cat": "pluriel",
+     "note": "singulier : مَوْرِدٌ ; imprime : موارد الهلاك"
+    },
+    {
+     "ar": "هَلاكٌ",
+     "fr": "perdition",
+     "cat": "nom",
+     "note": "imprime : الهلاك ; exercice 4 (contraire de « السلامة »)"
+    },
+    {
+     "ar": "أَوْرَدَ",
+     "fr": "il a fait arriver, il a mene pres de",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : أَوْرَدَ اللسانُ المرءَ الهلاكَ يُورِد إيراداً : جعله يُقاربه، فهو مُورِدٌ"
+    },
+    {
+     "ar": "إيرادٌ",
+     "fr": "le fait de mener pres de",
+     "cat": "nom",
+     "note": "imprime avec voyelles : إيراداً"
+    },
+    {
+     "ar": "مُورِدٌ",
+     "fr": "celui qui mene pres de",
+     "cat": "nom",
+     "note": "imprime avec voyelles : مُورِدٌ"
+    },
+    {
+     "ar": "سَبُعٌ",
+     "fr": "fauve, bete de proie",
+     "cat": "nom",
+     "note": "imprime avec voyelles : السَّبُع ; sens imprime : tout ce qui a des crocs et attaque les gens et les betes, comme le lion, le loup, le tigre"
+    },
+    {
+     "ar": "سِباعٌ",
+     "fr": "fauves",
+     "cat": "pluriel",
+     "note": "singulier : سَبُعٌ ; imprime avec voyelles : سِباعٌ"
+    },
+    {
+     "ar": "أَسْبُعٌ",
+     "fr": "fauves",
+     "cat": "pluriel",
+     "note": "singulier : سَبُعٌ ; imprime avec voyelles : وأَسْبُعٌ"
+    },
+    {
+     "ar": "سُبُوعٌ",
+     "fr": "fauves",
+     "cat": "pluriel",
+     "note": "singulier : سَبُعٌ ; imprime avec voyelles : وسُبُوعٌ"
+    },
+    {
+     "ar": "عَقُورٌ",
+     "fr": "qui mord, qui blesse (intensif)",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : وعَقُورٌ ; pluriel : عُقُرٌ"
+    },
+    {
+     "ar": "عُقُرٌ",
+     "fr": "qui mordent",
+     "cat": "pluriel",
+     "note": "singulier : عَقُورٌ ; imprime avec voyelles : عُقُرٌ"
+    },
+    {
+     "ar": "عَقَرَ",
+     "fr": "il a mordu, il a blesse",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : عَقَر السبعُ صاحبَه يعقِر عَقْراً : جرحه وافترسه"
+    },
+    {
+     "ar": "عَقْرٌ",
+     "fr": "le fait de blesser",
+     "cat": "nom",
+     "note": "imprime avec voyelles : عَقْراً"
+    },
+    {
+     "ar": "عاقِرٌ",
+     "fr": "qui blesse",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : فهو عاقِرٌ"
+    },
+    {
+     "ar": "حَفِظَ",
+     "fr": "il a garde",
+     "cat": "verbe",
+     "note": "imprime : إن حفظه صاحبه سلم"
+    },
+    {
+     "ar": "صاحِبٌ",
+     "fr": "possesseur, compagnon",
+     "cat": "nom"
+    },
+    {
+     "ar": "سَلِمَ",
+     "fr": "il est sauf",
+     "cat": "verbe",
+     "note": "imprime : سلم ; exercice 4 : « السلامة » a opposer a « الهلاك »"
+    },
+    {
+     "ar": "أَرْسَلَ",
+     "fr": "il a lache, il a laisse aller",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : أَرْسَلَ الرجلُ السبعَ : أطلقه وأهمله ; exercice 4 : contraire de « قيّده »"
+    },
+    {
+     "ar": "أَحْوَجُ",
+     "fr": "plus necessiteux",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : وأَحْوَجُ صيغة تفضيل ; imprime : ما شيء أحوج إلى طول سجن من اللسان"
+    },
+    {
+     "ar": "حاجَ",
+     "fr": "il a ete pauvre, il a eu besoin",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : حاج يَحُوج حَوْجاً : افتقر، فهو حائجٌ"
+    },
+    {
+     "ar": "حَوْجٌ",
+     "fr": "le fait d'avoir besoin",
+     "cat": "nom",
+     "note": "imprime avec voyelles : حَوْجاً"
+    },
+    {
+     "ar": "حائِجٌ",
+     "fr": "necessiteux",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : حائِجٌ"
+    },
+    {
+     "ar": "طُولٌ",
+     "fr": "longueur",
+     "cat": "nom",
+     "note": "imprime : طول سجن"
+    },
+    {
+     "ar": "سَجْنٌ",
+     "fr": "emprisonnement",
+     "cat": "nom",
+     "note": "exercice 3, item هـ : options imprimees « سَجْنٍ، سِجْنٍ، سَجْنٌ » (p. 48) ; la bonne reponse est de moi"
+    },
+    {
+     "ar": "مُنْصِفٌ",
+     "fr": "equitable",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : فهو مُنْصِفٌ ; imprime : المنصف من أنصف أذنيه من لسانه"
+    },
+    {
+     "ar": "أَنْصَفَ",
+     "fr": "il a ete equitable envers",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : أَنْصَفَ المرءُ أذنيه من لسانه : استوفى لها حقّها منه"
+    },
+    {
+     "ar": "أُذُنٌ",
+     "fr": "oreille",
+     "cat": "nom",
+     "note": "imprime : أذنيه (duel) ; imprime : أذنان"
+    },
+    {
+     "ar": "سَماعٌ",
+     "fr": "ecoute",
+     "cat": "nom",
+     "note": "imprime : فكان سماعه أكثر من كلامه"
+    },
+    {
+     "ar": "كَلامٌ",
+     "fr": "parole, discours",
+     "cat": "nom",
+     "note": "imprime : من كلامه"
+    },
+    {
+     "ar": "يَسْمَعُ",
+     "fr": "il ecoute",
+     "cat": "verbe",
+     "note": "imprime : ليسمع أكثر ممّا يقول"
+    },
+    {
+     "ar": "عاقِلٌ",
+     "fr": "sage, raisonnable",
+     "cat": "adjectif",
+     "note": "imprime : والعاقل من عدّ كلامه من عمله"
+    },
+    {
+     "ar": "عَدَّ",
+     "fr": "il a compte",
+     "cat": "verbe",
+     "note": "imprime : عدّ كلامه من عمله"
+    },
+    {
+     "ar": "عَمَلٌ",
+     "fr": "action, oeuvre",
+     "cat": "nom"
+    },
+    {
+     "ar": "قَلَّ",
+     "fr": "il a diminue",
+     "cat": "verbe",
+     "note": "imprime : فقلّ كلامه فيما لا ينفعه ; exercice 1 et 5"
+    },
+    {
+     "ar": "يَنْفَعُ",
+     "fr": "il est utile",
+     "cat": "verbe",
+     "note": "imprime : فيما لا ينفعه"
+    },
+    {
+     "ar": "مُفْلِسٌ",
+     "fr": "failli, sans bien",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : فهو مُفْلِسٌ ; sens imprime : celui qui n'a pas de bien, ou dont la dette absorbe tout son bien"
+    },
+    {
+     "ar": "أَفْلَسَ",
+     "fr": "il a perdu son bien, il est ruine",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : أَفْلَسَ فلانٌ : فقد مالَه"
+    },
+    {
+     "ar": "صِيامٌ",
+     "fr": "jeune",
+     "cat": "nom",
+     "note": "imprime : وصيام"
+    },
+    {
+     "ar": "زَكاةٌ",
+     "fr": "aumone legale",
+     "cat": "nom"
+    },
+    {
+     "ar": "شَتَمَ",
+     "fr": "il a insulte",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : شَتَمَه يشتُمه شَتْماً : سبَّه"
+    },
+    {
+     "ar": "شَتْمٌ",
+     "fr": "le fait d'insulter",
+     "cat": "nom",
+     "note": "imprime avec voyelles : شَتْماً"
+    },
+    {
+     "ar": "قَذَفَ",
+     "fr": "il a lance une accusation",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : قذفه بالشيء من كَذِب أو زنا وغيرهما يقذِف قَذْفاً : رماه به"
+    },
+    {
+     "ar": "قَذْفٌ",
+     "fr": "le fait d'accuser faussement",
+     "cat": "nom",
+     "note": "imprime avec voyelles : قَذْفاً"
+    },
+    {
+     "ar": "أُعْطِيَ",
+     "fr": "on lui a donne",
+     "cat": "verbe",
+     "note": "passif ; imprime : فيُعطى هذا من حسناته"
+    },
+    {
+     "ar": "حَسَنَةٌ",
+     "fr": "bonne action",
+     "cat": "nom",
+     "note": "pluriel : حَسَناتٌ ; imprime : حسناته"
+    },
+    {
+     "ar": "فَنِيَ",
+     "fr": "il a disparu, il s'est epuise",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : فَنِيَت حسناتُه تفنَى فَناءً : انتهى وجودُها"
+    },
+    {
+     "ar": "فَناءٌ",
+     "fr": "disparition",
+     "cat": "nom",
+     "note": "imprime avec voyelles : فَناءً"
+    },
+    {
+     "ar": "يُقْضَى",
+     "fr": "il est regle, il est paye",
+     "cat": "verbe",
+     "note": "passif ; imprime : قبل أن يُقضى ما عليه"
+    },
+    {
+     "ar": "خَطِيئَةٌ",
+     "fr": "faute",
+     "cat": "nom",
+     "note": "pluriel : خَطايا ; imprime : من خطاياهم"
+    },
+    {
+     "ar": "خَطايا",
+     "fr": "fautes",
+     "cat": "pluriel",
+     "note": "singulier : خَطِيئَةٌ ; imprime : خطاياهم"
+    },
+    {
+     "ar": "طُرِحَ",
+     "fr": "il a ete jete",
+     "cat": "verbe",
+     "note": "passif ; imprime : فطرحت عليه ثم طرح في النار"
+    },
+    {
+     "ar": "يَحْذَرُ",
+     "fr": "il se garde de",
+     "cat": "verbe",
+     "note": "imprime : وليحذر المرء من كلمة"
+    },
+    {
+     "ar": "حَذِرَ",
+     "fr": "il a craint, il s'est garde de",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : حَذِر الشيءَ (وحَذِر منه) يحذَر حَذَراً : خافه واحترز منه، وهو حاذِرٌ وحَذِرٌ"
+    },
+    {
+     "ar": "حَذَرٌ",
+     "fr": "precaution",
+     "cat": "nom",
+     "note": "imprime avec voyelles : حَذَراً"
+    },
+    {
+     "ar": "حاذِرٌ",
+     "fr": "qui se garde de",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : حاذِرٌ"
+    },
+    {
+     "ar": "حَذِرٌ",
+     "fr": "prudent",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : وحَذِرٌ"
+    },
+    {
+     "ar": "مَحْذُورٌ",
+     "fr": "redoute, a eviter",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : مَحذورٌ (والشيءُ محذورٌ ومحذورٌ منه)"
+    },
+    {
+     "ar": "يَزِلُّ",
+     "fr": "il glisse, il fait un faux pas",
+     "cat": "verbe",
+     "note": "imprime : كلمة يزلّ بها لسانه"
+    },
+    {
+     "ar": "رُبَّ",
+     "fr": "il arrive souvent que, maint",
+     "cat": "particule",
+     "note": "imprime : فربّ كلمة"
+    },
+    {
+     "ar": "سَخِطَ",
+     "fr": "il a deteste et s'est irrite",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : سَخِطَه (وسَخِطَ عليه) يسخَط سَخَطاً وسُخْطاً : كرهه وغضب عليه"
+    },
+    {
+     "ar": "سَخَطٌ",
+     "fr": "colere, mecontentement",
+     "cat": "nom",
+     "note": "imprime avec voyelles : سَخَطاً ; imprime : من سخط الله"
+    },
+    {
+     "ar": "سُخْطٌ",
+     "fr": "colere, mecontentement",
+     "cat": "nom",
+     "note": "imprime avec voyelles : وسُخْطاً"
+    },
+    {
+     "ar": "بالٌ",
+     "fr": "attention, souci",
+     "cat": "nom",
+     "note": "imprime : لا يلقي لها بالاً"
+    },
+    {
+     "ar": "أَمْرٌ ذُو بالٍ",
+     "fr": "affaire importante",
+     "cat": "expression",
+     "note": "imprime avec voyelles : أَمْرٌ ذو بالٍ : شأنٌ شريف يُهْتَمّ به"
+    },
+    {
+     "ar": "أَلْقَى بالاً",
+     "fr": "il a prete attention",
+     "cat": "expression",
+     "note": "imprime avec voyelles : أَلْقَى للشيء (وإليه) بالاً : اهتمّ به"
+    },
+    {
+     "ar": "يَهْوِي",
+     "fr": "il tombe",
+     "cat": "verbe",
+     "note": "imprime : يهوي بها في جهنّم"
+    },
+    {
+     "ar": "جَهَنَّمُ",
+     "fr": "la Geenne, l'enfer",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "سِبابٌ",
+     "fr": "injure, insulte",
+     "cat": "nom",
+     "note": "imprime : السباب ; imprime : سباب المسلم فسوق"
+    },
+    {
+     "ar": "كَذِبٌ",
+     "fr": "mensonge",
+     "cat": "nom"
+    },
+    {
+     "ar": "نَمِيمَةٌ",
+     "fr": "delation, rapport de propos pour diviser",
+     "cat": "nom",
+     "note": "imprime avec voyelles : النَّمِيمَةُ : نَقْلُ الحديث بين الناس للإفساد بينهم"
+    },
+    {
+     "ar": "غِيبَةٌ",
+     "fr": "medisance",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الغِيبَة : ذِكْرُ المرءِ غيرَه بما فيه ممّا يكرهه"
+    },
+    {
+     "ar": "فُسُوقٌ",
+     "fr": "perversite, desobeissance",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الفُسُوق : العصيان ومجاوزة حدود الشرع"
+    },
+    {
+     "ar": "فُجُورٌ",
+     "fr": "debauche, impiete",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الفُجُور : الإسراع في المعاصي"
+    },
+    {
+     "ar": "يَهْدِي",
+     "fr": "il guide, il mene",
+     "cat": "verbe",
+     "note": "imprime : فجور يهدي إلى النار"
+    },
+    {
+     "ar": "نَمّامٌ",
+     "fr": "delateur",
+     "cat": "nom",
+     "note": "imprime avec voyelles : النَّمّام ; schema d'intensite « فَعّال »"
+    },
+    {
+     "ar": "يَنْقُلُ",
+     "fr": "il rapporte, il transporte",
+     "cat": "verbe",
+     "note": "imprime : الذي ينقل الحديث بين الناس"
+    },
+    {
+     "ar": "يُوقِعُ",
+     "fr": "il fait tomber (entre)",
+     "cat": "verbe",
+     "note": "imprime : ليوقع بينهم"
+    },
+    {
+     "ar": "لا يَدْخُلُ الجَنَّةَ",
+     "fr": "il n'entre pas au Paradis",
+     "cat": "expression",
+     "note": "imprime : لا يدخل الجنة (le texte continue sur pdf p. 46)"
+    },
+    {
+     "ar": "مُغْتابٌ",
+     "fr": "medisant",
+     "cat": "nom",
+     "note": "imprime avec voyelles : المُغْتاب ; imprime : المغتاب الذي يذكر غيره بما فيه من المكروه"
+    },
+    {
+     "ar": "مَكْرُوهٌ",
+     "fr": "chose detestee",
+     "cat": "nom",
+     "note": "imprime : من المكروه"
+    },
+    {
+     "ar": "لَحْمُ أَخِيهِ مَيِّتاً",
+     "fr": "la chair de son frere mort",
+     "cat": "expression",
+     "note": "imprime : كآكل لحم أخيه ميتا"
+    },
+    {
+     "ar": "بَحْرٌ",
+     "fr": "mer",
+     "cat": "nom",
+     "note": "imprime : لو وقعت في البحر"
+    },
+    {
+     "ar": "غَيَّرَ",
+     "fr": "il a change",
+     "cat": "verbe",
+     "note": "imprime : لغيّرت طعمه"
+    },
+    {
+     "ar": "بَهْتٌ",
+     "fr": "calomnie",
+     "cat": "nom",
+     "note": "imprime avec voyelles : البَهْت : ذِكْرُ المرءِ غيرَه بما ليس فيه"
+    },
+    {
+     "ar": "فُحْشٌ",
+     "fr": "obscenite, grossierete",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الفُحْش : القبيح الشنيع من قول أو فعل"
+    },
+    {
+     "ar": "مَنْزِلَةٌ",
+     "fr": "rang, position",
+     "cat": "nom",
+     "note": "imprime : منزلة يوم القيامة"
+    },
+    {
+     "ar": "تَرَكَ",
+     "fr": "il a delaisse",
+     "cat": "verbe",
+     "note": "imprime : من تركه الناس اتقاء فحشه"
+    },
+    {
+     "ar": "اِتِّقاءٌ",
+     "fr": "le fait de se garder de",
+     "cat": "nom",
+     "note": "imprime : اتقاء فحشه (complement de cause)"
+    },
+    {
+     "ar": "يُؤْمِنُ بِاللهِ",
+     "fr": "il croit en Dieu",
+     "cat": "expression",
+     "note": "imprime : ومن كان يؤمن بالله واليوم الآخر"
+    },
+    {
+     "ar": "اليَوْمُ الآخِرُ",
+     "fr": "le jour dernier",
+     "cat": "expression"
+    },
+    {
+     "ar": "فَلْيَقُلْ خَيْراً أَوْ لِيَسْكُتْ",
+     "fr": "qu'il dise du bien ou qu'il se taise",
+     "cat": "expression",
+     "note": "imprime : فليقل خيراً أو ليسكت ; deux ordres a la 3e personne avec « لِـ »"
+    },
+    {
+     "ar": "سَكَتَ",
+     "fr": "il s'est tu",
+     "cat": "verbe",
+     "note": "imprime : ليسكت"
+    },
+    {
+     "ar": "مَثَلٌ",
+     "fr": "comparaison, exemple",
+     "cat": "nom",
+     "note": "imprime avec voyelles : مَثَلُ اللسان ; exercice 2, items أ, ز"
+    },
+    {
+     "ar": "مُحاسَبٌ",
+     "fr": "qui doit rendre des comptes",
+     "cat": "adjectif",
+     "note": "imprime : الذي يحاسب عليه ; exercice 2, item ب : « كلام الإنسان من عمله الذي يحاسب عليه »"
+    },
+    {
+     "ar": "حُكْمٌ",
+     "fr": "statut, jugement",
+     "cat": "nom",
+     "note": "imprime : ما حكم سباب المسلم ; exercice 2, item د"
+    },
+    {
+     "ar": "يَقُودُ",
+     "fr": "il conduit, il mene",
+     "cat": "verbe",
+     "note": "imprime : إلام يقود الكذب ; exercice 2, item هـ"
+    },
+    {
+     "ar": "عاقِبَةٌ",
+     "fr": "consequence",
+     "cat": "nom",
+     "note": "imprime : ما عاقبة النمّام ; exercice 2, item و"
+    },
+    {
+     "ar": "قَدْرٌ",
+     "fr": "valeur, rang",
+     "cat": "nom",
+     "note": "imprime : قدر المرء وقيمته ; exercice 1, item و"
+    },
+    {
+     "ar": "قِيمَةٌ",
+     "fr": "valeur",
+     "cat": "nom",
+     "note": "imprime : قيمته ; exercice 1"
+    },
+    {
+     "ar": "مَلْبَسٌ",
+     "fr": "vetement, habit",
+     "cat": "nom",
+     "note": "imprime : جمال ملابسه ; exercice 1, item و ; pluriel : مَلابِسُ"
+    },
+    {
+     "ar": "أَعْوَجُ",
+     "fr": "tordu, courbe",
+     "cat": "adjectif",
+     "note": "imprime : أعوج (exercice 4, mot donne) ; contraire attendu : مُسْتَقِيم (de moi)"
+    },
+    {
+     "ar": "قَيَّدَ",
+     "fr": "il a attache, il a enchaine",
+     "cat": "verbe",
+     "note": "exercice 4 : contraire attendu : أَرْسَلَه (de moi)"
+    },
+    {
+     "ar": "الرِّضا",
+     "fr": "le contentement",
+     "cat": "nom",
+     "note": "exercice 4 ; contraire attendu : السَّخَطُ (de moi)"
+    },
+    {
+     "ar": "البِرُّ",
+     "fr": "la bonte, la piete filiale",
+     "cat": "nom",
+     "note": "exercice 4 ; contraire attendu : الفُجُورُ (de moi)"
+    },
+    {
+     "ar": "السَّلامَةُ",
+     "fr": "la saine et sauve condition",
+     "cat": "nom",
+     "note": "exercice 4 ; contraire attendu : الهَلاكُ (de moi)"
+    },
+    {
+     "ar": "يُفْسِدُ",
+     "fr": "il corrompt",
+     "cat": "verbe",
+     "note": "exercice 4 ; contraire attendu : يُصْلِحُ (de moi)"
+    },
+    {
+     "ar": "كَلِمَةٌ",
+     "fr": "mot",
+     "cat": "nom",
+     "note": "exercice 5 : forme attendue pour « كلمة التوحيد » (de moi) ; imprime dans le texte : من كلمة"
+    },
+    {
+     "ar": "كَلِيمٌ",
+     "fr": "interlocuteur (de Dieu)",
+     "cat": "nom",
+     "note": "exercice 5 ; forme attendue : كَلِيمُ اللهِ (de moi)"
+    },
+    {
+     "ar": "كَلْمٌ",
+     "fr": "blessure",
+     "cat": "nom",
+     "note": "exercice 5 ; forme attendue : « كَلْمُ اللسان أنكى من كَلْمِ السنان » (de moi)"
+    },
+    {
+     "ar": "أَنْكَى",
+     "fr": "plus cuisant, plus nuisible",
+     "cat": "adjectif",
+     "note": "imprime : أنكى من السنان ; exercice 5, item د"
+    },
+    {
+     "ar": "سِنانٌ",
+     "fr": "fer de lance",
+     "cat": "nom",
+     "note": "imprime avec voyelles : السِّنان ; exercice 5, item د"
+    },
+    {
+     "ar": "خَطَأٌ",
+     "fr": "erreur",
+     "cat": "nom",
+     "note": "imprime : خطؤه ; exercice 5, item ج"
+    },
+    {
+     "ar": "كَثُرَ",
+     "fr": "il est devenu nombreux",
+     "cat": "verbe",
+     "note": "imprime : من كثر ... كثر خطؤه"
+    },
+    {
+     "ar": "اِجْتَهِدْ",
+     "fr": "efforce-toi",
+     "cat": "verbe",
+     "note": "imprime : اجتهد في حفظ لسانك ; exercice 6, item أ (mot souligne)"
+    },
+    {
+     "ar": "المُنْصِفُ",
+     "fr": "l'equitable",
+     "cat": "nom",
+     "note": "imprime : المنصف من كان سماعه أكثر من كلامه ; exercice 6, item ب (mot souligne)"
+    },
+    {
+     "ar": "الثَّقَلانِ",
+     "fr": "les deux charges (hommes et djinns)",
+     "cat": "nom",
+     "note": "exercice 7, item 1 : duel de surnom attendu (de moi) pour « الجنّ والإنس »"
+    },
+    {
+     "ar": "النَّقْدانِ",
+     "fr": "les deux monnaies (or et argent)",
+     "cat": "nom",
+     "note": "exercice 7, item 3 : duel de surnom attendu (de moi) pour « الذهب والفضّة »"
+    },
+    {
+     "ar": "المَيْتَتانِ",
+     "fr": "les deux bêtes mortes licites (poisson et criquet)",
+     "cat": "nom",
+     "note": "exercice 7, item 4 : duel de surnom attendu (de moi) pour « السمك والجراد »"
+    },
+    {
+     "ar": "الجَدِيدانِ",
+     "fr": "les deux nouveaux (la nuit et le jour)",
+     "cat": "nom",
+     "note": "exercice 7, item 2 : reponse de moi (non imprimee)"
+    },
+    {
+     "ar": "الجِنُّ",
+     "fr": "les djinns",
+     "cat": "nom",
+     "note": "imprime : الجنّ والإنس ; exercice 7"
+    },
+    {
+     "ar": "الإِنْسُ",
+     "fr": "les humains",
+     "cat": "nom",
+     "note": "imprime : والإنس ; exercice 7"
+    },
+    {
+     "ar": "السَّمَكُ",
+     "fr": "poisson",
+     "cat": "nom",
+     "note": "imprime : السمك والجراد ; exercice 7"
+    },
+    {
+     "ar": "الجَرادُ",
+     "fr": "criquet",
+     "cat": "nom",
+     "note": "imprime : والجراد ; exercice 7"
+    },
+    {
+     "ar": "الحُسْنَيانِ",
+     "fr": "les deux belles (issues)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الحُسْنَيَان ; exercice 8, item 1 ; reponse attendue : النصر والشهادة (de moi, d'apres la liste imprimee)"
+    },
+    {
+     "ar": "الخافِقانِ",
+     "fr": "les deux horizons (est et ouest)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الخافِقان ; exercice 8, item 2 ; reponse attendue : الشرق والغرب (de moi)"
+    },
+    {
+     "ar": "الزَّهْراوانِ",
+     "fr": "les deux brillantes (deux sourates)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الزَّهْراوان ; exercice 8, item 3 ; reponse attendue : سورتا البقرة وآل عمران (de moi)"
+    },
+    {
+     "ar": "الدَّمانِ",
+     "fr": "les deux sangs (foie et rate)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الدَّمان ; exercice 8, item 4 ; reponse attendue : الكَبِد والطِّحال (de moi)"
+    },
+    {
+     "ar": "الكَبِدُ",
+     "fr": "foie",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الكَبِد ; exercice 8"
+    },
+    {
+     "ar": "الطِّحالُ",
+     "fr": "rate",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الطِّحال ; exercice 8"
+    },
+    {
+     "ar": "النَّصْرُ",
+     "fr": "la victoire",
+     "cat": "nom",
+     "note": "imprime : النصر والشهادة ; exercice 8"
+    },
+    {
+     "ar": "الشَّهادَةُ",
+     "fr": "le martyre, le temoignage",
+     "cat": "nom",
+     "note": "imprime : والشهادة ; exercice 8"
+    },
+    {
+     "ar": "الشَّرْقُ",
+     "fr": "l'est",
+     "cat": "nom",
+     "note": "imprime : الشرق والغرب ; exercice 8"
+    },
+    {
+     "ar": "الغَرْبُ",
+     "fr": "l'ouest",
+     "cat": "nom",
+     "note": "imprime : والغرب ; exercice 8"
+    },
+    {
+     "ar": "نافِذَةٌ",
+     "fr": "fenetre",
+     "cat": "nom",
+     "note": "imprime : نافذتين (duel) ; exercice 9, item أ"
+    },
+    {
+     "ar": "كِتابانِ",
+     "fr": "deux livres",
+     "cat": "nom",
+     "note": "imprime : كتابان+المدرّس = كتابا المدرّس ; exercice 9 (modele)"
+    },
+    {
+     "ar": "المُدَرِّسُ",
+     "fr": "l'enseignant",
+     "cat": "nom",
+     "note": "imprime avec voyelles : المدرّسِ ; exercice 9 (modele)"
+    },
+    {
+     "ar": "نونُ المُثَنَّى",
+     "fr": "le nun du duel",
+     "cat": "expression",
+     "note": "imprime : تحذف نون المثنّى عند الإضافة ; exercice 9"
+    },
+    {
+     "ar": "المَوْضُوعُ لَهُ",
+     "fr": "ce pour quoi (le mot) a ete etabli",
+     "cat": "expression",
+     "note": "imprime : لم يُفِد المعنى الموضوع له في التثنية ; exercice 7"
+    },
+    {
+     "ar": "مُثَنًّى تَلْقِيبِيٌّ",
+     "fr": "duel de surnom",
+     "cat": "expression",
+     "note": "imprime avec voyelles : مثنّى تلقيبيّ ; exercice 7"
+    },
+    {
+     "ar": "الأَزْواجُ",
+     "fr": "les couples, les paires",
+     "cat": "pluriel",
+     "note": "imprime : الأزواج الآتية من الكلمات ; exercice 7"
+    },
+    {
+     "ar": "عَكْسٌ",
+     "fr": "contraire",
+     "cat": "nom",
+     "note": "imprime : عكس الكلمات الآتية ; exercice 4"
+    },
+    {
+     "ar": "اِشْتَقَّ",
+     "fr": "derive",
+     "cat": "consigne",
+     "note": "imprime : اشتقّ من مادة (ك ل م) ; exercice 5"
+    },
+    {
+     "ar": "الصِّيَغُ المُناسِبَةُ",
+     "fr": "les formes appropriees",
+     "cat": "expression",
+     "note": "imprime : الصيغ المناسبة ; exercice 5"
+    },
+    {
+     "ar": "التَّعْلِيلُ",
+     "fr": "la justification",
+     "cat": "nom",
+     "note": "imprime : مع التعليل ; exercice 3"
+    },
+    {
+     "ar": "اِمْلَأْ",
+     "fr": "remplis",
+     "cat": "consigne",
+     "note": "imprime : املاء الفراغ بالكلمة الصحيحة (graphie imprimee : « املاء ») ; exercice 3"
+    },
+    {
+     "ar": "الفَراغُ",
+     "fr": "le blanc, le vide",
+     "cat": "nom",
+     "note": "imprime : الفراغ ; exercice 3"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "vrai/faux (6 phrases) sur le contenu du texte (pdf p. 48)",
+     "items": 6
+    },
+    {
+     "n": 2,
+     "type": "repondre par des phrases completes a 10 questions de comprehension (pdf p. 48-49)",
+     "items": 10
+    },
+    {
+     "n": 3,
+     "type": "remplir 5 blancs avec le mot juste parmi trois formes de desinence, en justifiant (pdf p. 49)",
+     "items": 5
+    },
+    {
+     "n": 4,
+     "type": "donner du texte le contraire de 6 mots (يُفسِد, أعوج, السلامة, قيّده, الرضا, البرّ) (pdf p. 49)",
+     "items": 6
+    },
+    {
+     "n": 5,
+     "type": "deriver de la racine ك-ل-م la forme adaptee pour completer 4 phrases (pdf p. 49-50)",
+     "items": 4
+    },
+    {
+     "n": 6,
+     "type": "mettre au pluriel les mots soulignes dans 3 phrases, en changeant ce qui doit l'etre (pdf p. 50)",
+     "items": 3
+    },
+    {
+     "n": 7,
+     "type": "donner le duel de surnom qui designe 4 paires de mots (الجنّ والإنس, الليل والنهار, الذهب والفضّة, السمك والجراد) (pdf p. 50)",
+     "items": 4
+    },
+    {
+     "n": 8,
+     "type": "associer 4 duels de surnom (الحُسْنَيان, الخافِقان, الزَّهْراوان, الدَّمان) a des paires de mots donnees dans la consigne (pdf p. 51)",
+     "items": 4
+    },
+    {
+     "n": 9,
+     "type": "annexion du duel : ajouter le duel au mot indique et construire une phrase ; un seul item imprime (نافذتين) (pdf p. 51)",
+     "items": 1
+    }
+   ],
+   "a_verifier": [
+    "pdf p. 45-46 : aucun renvoi de note de bas de page visible dans le texte ; les paroles citees (ecrites comme des enonces de la tradition) n'ont pas de reference imprimee sur les pages lues ; ne pas indiquer de compagnon ni de recueil",
+    "pdf p. 46 : le glossaire compte 8 entrees sur pdf p. 46 (plus une ligne vide imprimee en fin de tableau) et 12 sur pdf p. 47, soit 20 entrees",
+    "VERIFIE AU ZOOM : pdf p. 47 a 200 dpi : imprime « يحذَر حَذَراً : خافه واحترز منه، وهو حاذِرٌ وحَذِرٌ، والشيءُ محذورٌ ومحذورٌ منه » : deux adjectifs (حاذِرٌ، حَذِرٌ) et deux formes passives (مَحْذُورٌ، مَحْذُورٌ مِنْهُ) ; pas de repetition",
+    "pdf p. 48 : exercice 1 : les 6 phrases sont paraphrasees seulement en tete ; reponses non imprimees",
+    "VERIFIE AU ZOOM : pdf p. 48 a 200 dpi : 5 phrases (أ قلبه/قلبِه/قلبُه ; ب أكثرَ/أكثرِ/أكثرُ ; ج البهتَ/البهتِ/البهتُ ; د منزلةً/منزلةٍ/منزلةٌ ; هـ سَجْنٍ/سِجْنٍ/سَجْنٌ) ; reponses de moi",
+    "VERIFIE AU ZOOM : pdf p. 48 a 200 dpi : imprime « ٣- املاء الفراغ في الجمل الآتية بالكلمة الصحيحة مما بين القوسين، مع التعليل » : graphie fautive املاء (pour املأ), relevee telle quelle",
+    "NOTE (reponses de moi, marquees comme telles dans l'application) : pdf p. 50 : exercice 7 : les reponses attendues sont de moi : (1) الثَّقَلان, (2) a verifier, (3) النَّقْدان (ou الأَصْفَران pour or et safran), (4) المَيْتَتان ; non imprimees",
+    "pdf p. 51 : exercice 8 : la liste imprimee des paires dans la consigne (سورتا البقرة وآل عمران, النصر والشهادة, الكبد والطحال, الشرق والغرب) permet un appariement ; mes reponses ne sont pas imprimees",
+    "pdf p. 51 : exercice 9 : un seul item (« أ- نافذتين ») est imprime et la page se termine ensuite ; la lecon 7 commence sur pdf p. 52 ; peut-etre des items manquants dans cette edition",
+    "texte non voyelle ; voyelles ajoutees par moi pour les mots non imprimes avec voyelles ; formes d'exercices sont mes reponses attendues (non imprimees)"
+   ]
+  }
+ ]
+}

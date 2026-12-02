@@ -1,0 +1,312 @@
+{
+  "_description": "Lecture T1, unite 8, lecon 2 (pdf 50-52, haut de page). Pas d'encadre.",
+  "fiches": [
+    {
+      "id": "T1-LECT-U8-L2",
+      "livre": "T1 lecture",
+      "unite": "8",
+      "titre_ar": "مَكَّةُ المُكَرَّمَةُ",
+      "titre_fr": "La Mecque la noble",
+      "pages_pdf": [
+        50,
+        52
+      ],
+      "forme": "texte court d'environ 10 lignes en 3 paragraphes (description de la ville, de la Kaaba et de la Mosquee sacree) + 4 exercices",
+      "notions": [
+        "description de La Mecque : ville ancienne et sacree, avec la Kaaba construite par Ibrahim et son fils Ismail sur ordre d'Allah",
+        "la Mosquee sacree entoure la Kaaba ; devant la porte de la Kaaba se trouve le maqam d'Ibrahim ; a l'est de la mosquee se trouvent as-Safa, al-Marwa et le puits de Zamzam",
+        "le haram : zone aux limites determinees autour de La Mecque, ou le combat et la chasse sont interdits",
+        "les musulmans se tournent vers la Kaaba pour prier et y font le pelerinage chaque annee",
+        "La Mecque est le lieu de la descente de la Revelation et le lieu de naissance du Prophete",
+        "dual a l'accusatif et au genitif avec pronom : عَلَيْهِما السَّلامُ (paix sur eux deux)",
+        "verbe au passif : تُسَمَّى (elle est appelee), وُلِدَ (il est ne)",
+        "pronoms et suffixes : بِناها (qu'il a construite), اسْمُهُ, صَلاتِهِمْ",
+        "exercice 3 : completer 5 phrases avec 5 mots donnes (مهبط, الصفا, حرم, كيف, أمام)",
+        "exercice 4 : remettre en ordre 3 phrases ; plusieurs contiennent une formule de salutation apres le nom du prophete"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "مَدِينَةٌ",
+          "fr": "ville",
+          "cat": "nom"
+        },
+        {
+          "ar": "قَدِيمٌ",
+          "fr": "ancien",
+          "cat": "adjectif",
+          "note": "feminin dans le texte : قَدِيمَةٌ"
+        },
+        {
+          "ar": "مُقَدَّسٌ",
+          "fr": "sacre",
+          "cat": "adjectif",
+          "note": "feminin dans le texte : مُقَدَّسَةٌ"
+        },
+        {
+          "ar": "الكَعْبَةُ المُشَرَّفَةُ",
+          "fr": "la Kaaba honoree",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "بَنَى",
+          "fr": "il a construit",
+          "cat": "verbe"
+        },
+        {
+          "ar": "ابْنٌ",
+          "fr": "fils",
+          "cat": "nom"
+        },
+        {
+          "ar": "إِسْماعِيلُ",
+          "fr": "Ismail (Ismael)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "أَمْرٌ",
+          "fr": "ordre, commandement",
+          "cat": "nom"
+        },
+        {
+          "ar": "بِأَمْرٍ مِنَ اللهِ",
+          "fr": "par ordre d'Allah",
+          "cat": "expression"
+        },
+        {
+          "ar": "سُبْحانَهُ وَتَعالى",
+          "fr": "gloire a Lui, le Tres-Haut",
+          "cat": "expression"
+        },
+        {
+          "ar": "حَوْلَ",
+          "fr": "autour de",
+          "cat": "preposition"
+        },
+        {
+          "ar": "عَظِيمٌ",
+          "fr": "grand, immense",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "اسْمُهُ",
+          "fr": "son nom",
+          "cat": "nom"
+        },
+        {
+          "ar": "المَسْجِدُ الحَرامُ",
+          "fr": "la Mosquee sacree",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "أَمامَ",
+          "fr": "devant",
+          "cat": "preposition"
+        },
+        {
+          "ar": "بابٌ",
+          "fr": "porte",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَقامُ إِبْراهِيمَ",
+          "fr": "le maqam d'Ibrahim",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "جِهَةٌ",
+          "fr": "cote, direction",
+          "cat": "nom"
+        },
+        {
+          "ar": "شَرْقِيٌّ",
+          "fr": "oriental, de l'est",
+          "cat": "adjectif",
+          "note": "feminin dans le texte : الشَّرْقِيَّةُ"
+        },
+        {
+          "ar": "الصَّفا",
+          "fr": "as-Safa",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "المَرْوَةُ",
+          "fr": "al-Marwa",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "زَمْزَمُ",
+          "fr": "Zamzam",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "بِئْرٌ",
+          "fr": "puits",
+          "cat": "nom"
+        },
+        {
+          "ar": "مُبارَكٌ",
+          "fr": "beni",
+          "cat": "adjectif",
+          "note": "feminin dans le texte : مُبارَكَةٌ"
+        },
+        {
+          "ar": "أَرْضٌ",
+          "fr": "terre, terrain",
+          "cat": "nom"
+        },
+        {
+          "ar": "واسِعٌ",
+          "fr": "vaste",
+          "cat": "adjectif",
+          "note": "feminin dans le texte : واسِعَةٌ"
+        },
+        {
+          "ar": "حُدُودٌ",
+          "fr": "limites, frontieres",
+          "cat": "pluriel",
+          "note": "singulier : حَدٌّ"
+        },
+        {
+          "ar": "تُسَمَّى",
+          "fr": "elle est appelee",
+          "cat": "verbe"
+        },
+        {
+          "ar": "الحَرَمُ",
+          "fr": "le haram, territoire sacre",
+          "cat": "nom"
+        },
+        {
+          "ar": "حَرَّمَ",
+          "fr": "il a interdit",
+          "cat": "verbe"
+        },
+        {
+          "ar": "قِتالٌ",
+          "fr": "combat",
+          "cat": "nom"
+        },
+        {
+          "ar": "صَيْدٌ",
+          "fr": "chasse",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَتَّجِهُ",
+          "fr": "il se dirige, il se tourne vers",
+          "cat": "verbe"
+        },
+        {
+          "ar": "قِبْلَةٌ",
+          "fr": "qibla, direction de la priere",
+          "cat": "nom",
+          "note": "dans قِبْلَةُ المُسْلِمِينَ"
+        },
+        {
+          "ar": "صَلاةٌ",
+          "fr": "priere",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَحُجُّونَ",
+          "fr": "ils font le pelerinage (hajj)",
+          "cat": "verbe"
+        },
+        {
+          "ar": "حَجٌّ",
+          "fr": "pelerinage (hajj)",
+          "cat": "nom"
+        },
+        {
+          "ar": "عامٌ",
+          "fr": "annee",
+          "cat": "nom",
+          "note": "dans كُلَّ عامٍ"
+        },
+        {
+          "ar": "مَهْبِطٌ",
+          "fr": "lieu de descente",
+          "cat": "nom"
+        },
+        {
+          "ar": "وَحْيٌ",
+          "fr": "revelation",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَهْبِطُ الوَحْيِ",
+          "fr": "le lieu de la descente de la Revelation",
+          "cat": "expression"
+        },
+        {
+          "ar": "وُلِدَ",
+          "fr": "il est ne",
+          "cat": "verbe"
+        },
+        {
+          "ar": "النَّبِيُّ",
+          "fr": "le Prophete",
+          "cat": "nom"
+        },
+        {
+          "ar": "نُحِبُّ",
+          "fr": "nous aimons",
+          "cat": "verbe"
+        },
+        {
+          "ar": "مُعْتَمِرٌ",
+          "fr": "celui qui fait la 'umra",
+          "cat": "nom"
+        },
+        {
+          "ar": "سَعَى",
+          "fr": "il a effectue le sa'y",
+          "cat": "verbe"
+        },
+        {
+          "ar": "كانَ",
+          "fr": "il etait",
+          "cat": "verbe"
+        },
+        {
+          "ar": "كَيْفَ",
+          "fr": "comment ?",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "الجِهَةُ",
+          "fr": "le cote",
+          "cat": "nom"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "dire 'صحيح' ou 'خطأ' pour des phrases dictees par le professeur (مرشد المعلم), non imprimees",
+          "items": 0
+        },
+        {
+          "n": 2,
+          "type": "repondre a 3 questions sur le texte (reponse complete) : قبلة المسلمين / من بنى الكعبة / أين مقام إبراهيم",
+          "items": 3
+        },
+        {
+          "n": 3,
+          "type": "completer 5 phrases avec des mots proposes (مهبط, الصفا, حرم, كيف, أمام)",
+          "items": 5
+        },
+        {
+          "n": 4,
+          "type": "remettre en ordre les mots de 3 phrases",
+          "items": 3
+        }
+      ],
+      "a_verifier": [
+        "VERIFIE AU ZOOM : pdf p. 50 a 200 dpi : imprime « بَناها، تُسَمَّى، وُلِدَ » ; conformes",
+        "exercice 3 : l'appariement des 5 mots avec les 5 phrases est deduit de la mise en page (mot a gauche de chaque phrase)",
+        "exercice 4 : item 1 sur pdf p. 51 ; items 2 et 3 en haut de pdf p. 52",
+        "consigne de l'exercice 1 : formule 'قُلْ (صَحِيحٌ) ... وَقُلْ (خَطَأٌ)' differente des unites precedentes ; a ajouter aux consignes"
+      ]
+    }
+  ]
+}

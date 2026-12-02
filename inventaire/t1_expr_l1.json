@@ -1,0 +1,818 @@
+{
+ "_description": "Expression T1 : introduction (pdf 2-6) et lecon 1 'التعارف' (pdf 7-30). 'boite' = encadre. Pas d'encadre dans cette lecon.",
+ "fiches": [
+  {
+   "id": "T1-EXPR-INTRO",
+   "livre": "T1 expression",
+   "unite": "-",
+   "titre_ar": "مُقَدِّمَةٌ",
+   "titre_fr": "Introduction methodologique du livre d'expression",
+   "pages_pdf": [
+    2,
+    6
+   ],
+   "forme": "preface de 5 pages (explication de la methode, pas de lecon ; pas d'exercice ; pas de vocabulaire a apprendre)",
+   "notions": [
+    "l'expression (orale et ecrite) est presentee comme l'une des activites les plus difficiles de l'enseignement d'une langue etrangere ; son but final est de permettre a l'apprenant de communiquer",
+    "le livre se fonde sur des dialogues tires de la vie quotidienne de l'etudiant : classe, section, residence, mosquee, bibliotheque, restaurant, aeroport, marche",
+    "trois etapes de l'expression : l'expression guidee ou limitee (التعبير المقيد), l'expression dirigee (الموجه), l'expression libre (الحر)",
+    "au niveau 1, on commence par l'expression guidee : l'apprenant reste dans les limites de ce qu'il a appris et construit des phrases ; un mois d'etude du manuel de base est conseille avant de commencer, pour avoir un stock de mots",
+    "les fautes des debutants sont considerees comme normales ; le professeur ne doit pas s'en agacer mais les corriger progressivement avec des exercices adaptes",
+    "supports pedagogiques recommandes : images, dessins, cartes, scenes naturelles, objets, mise en scene de situations, visites sur le terrain",
+    "ce livre est une contribution d'un ensemble de travaux anterieurs ; il doit rester ouvert a la discussion et a la correction continue"
+   ],
+   "vocabulaire": [],
+   "exercices": [],
+   "a_verifier": [
+    "NOTE (texte non repris dans l'application ; sans effet sur les entrees) : preface lue a 100 dpi : seuls les points de methode sont resumes ; le texte n'est pas reproduit",
+    "la preface se termine par une invocation coranique et la mention d'un auteur et d'une annee ; non recopiee"
+   ]
+  },
+  {
+   "id": "T1-EXPR-L1",
+   "livre": "T1 expression",
+   "unite": "1",
+   "titre_ar": "التَّعارُفُ",
+   "titre_fr": "Faire connaissance",
+   "pages_pdf": [
+    7,
+    30
+   ],
+   "forme": "4 dialogues (rencontre entre etudiants) suivis chacun d'une serie d'exercices : 6 + 4 + 6 + 4 exercices ; 24 pages",
+   "notions": [
+    "dialogue 1 : saluer, demander l'origine (مِنْ أَيْنَ أَنْتَ يا أَخِي؟), nommer le pays et le continent (فَرَنْسا فِي أُورُبَّا), prendre conge (إِلى اللِّقاءِ)",
+    "dialogue 2 : demander le nom, l'origine, la capitale (ما عاصِمَةُ بَلَدِكَ؟), la residence (pavillon, etage), le lieu et la matiere d'etudes, le niveau (فِي أَيِّ مُسْتَوًى أَنْتَ؟)",
+    "dialogue 3 : parler de ses etudes d'arabe avant et maintenant (دَرَسْتُ اللُّغَةَ العَرَبِيَّةَ فِي بِلادِي ; هَلْ دَرَسْتَ ... ؟), difficulte, souhait (أُرِيدُ أَنْ أَتَعَلَّمَ ... بِسُرْعَةٍ), formule شَيْئاً فَشَيْئاً إِنْ شاءَ اللهُ",
+    "dialogue 4 : dire sa nationalite avec l'adjectif de relation (أَنا أَمْرِيكِيٌّ, سُعُودِيٌّ, هِنْدِيٌّ, فَرَنْسِيٌّ, تَشادِيٌّ), la langue maternelle, la date de conversion a l'islam (أَسْلَمْتُ قَبْلَ عامَيْنِ)",
+    "structures de phrase nominale : X مَدِينَةٌ فِي Y ; X عاصِمَةُ Y ; أَنا مِنْ + pays ; أَنا + nisba",
+    "interrogatifs : مَنْ, ما, أَيْنَ, مِنْ أَيْنَ, أَيُّ, لِماذا, مَتَى, كَمْ, هَلْ / أَ + nom",
+    "negation d'une phrase nominale par لَيْسَتْ بِـ : اللُّغَةُ العَرَبِيَّةُ لَيْسَتْ بِصَعْبَةٍ (exercice 5 du dialogue 3)",
+    "types d'exercices rencontres : completer un modele, former des phrases a partir d'un tableau a colonnes, remettre dans l'ordre, relier deux listes, completer par un mot manquant, poser la question qui correspond a la reponse, repondre a une liste de questions, utiliser un mot dans une phrase de son invention, ecouter et repeter",
+    "toutes les consignes sont a l'imperatif masculin : أَكْمِلْ, رَتِّبْ, صِلْ, ضَعْ, أَجِبْ, كَوِّنْ, حَوِّلْ, اسْتَعْمِلْ, اسْتَمِعْ ثُمَّ رَدِّدْ"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "التَّعارُفُ",
+     "fr": "le fait de se connaitre, presentation mutuelle",
+     "cat": "nom"
+    },
+    {
+     "ar": "لِقاءٌ",
+     "fr": "rencontre",
+     "cat": "nom"
+    },
+    {
+     "ar": "إِلى اللِّقاءِ",
+     "fr": "au revoir (jusqu'a la rencontre)",
+     "cat": "expression"
+    },
+    {
+     "ar": "مِنْ أَيْنَ أَنْتَ؟",
+     "fr": "d'ou es-tu ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "يا أَخِي",
+     "fr": "mon frere (vocatif)",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَنا مِنْ ...",
+     "fr": "je viens de ...",
+     "cat": "expression"
+    },
+    {
+     "ar": "وَأَنْتَ؟",
+     "fr": "et toi ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "الهِنْدُ",
+     "fr": "Inde",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الصِّينُ",
+     "fr": "Chine",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "فَرَنْسا",
+     "fr": "France",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أُورُبَّا",
+     "fr": "Europe",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "آسْيا",
+     "fr": "Asie",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "إِسْبانِيا",
+     "fr": "Espagne",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "زِمْبابْوِي",
+     "fr": "Zimbabwe",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "السُّعُودِيَّةُ",
+     "fr": "l'Arabie saoudite",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "إِنْجِلْتِرا",
+     "fr": "Angleterre",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "باكِسْتانُ",
+     "fr": "Pakistan",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أَلْمانْيا",
+     "fr": "Allemagne",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "تُرْكِيا",
+     "fr": "Turquie",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "زامْبِيا",
+     "fr": "Zambie",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الوِلاياتُ المُتَّحِدَةُ",
+     "fr": "les Etats-Unis",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "إِنْدِيانا",
+     "fr": "Indiana (Etat americain)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "اليابانُ",
+     "fr": "Japon",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "بِشاوَرُ",
+     "fr": "Peshawar",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "بُومْباي",
+     "fr": "Bombay",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "جُدَّةُ",
+     "fr": "Djeddah",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "هَرارِي",
+     "fr": "Harare",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أَنْقَرَةُ",
+     "fr": "Ankara",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "باريسُ",
+     "fr": "Paris",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "لَنْدَنُ",
+     "fr": "Londres",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "طُوكْيُو",
+     "fr": "Tokyo",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "دَلْهِي",
+     "fr": "Delhi",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "مَدِينَةٌ",
+     "fr": "ville",
+     "cat": "nom"
+    },
+    {
+     "ar": "عاصِمَةٌ",
+     "fr": "capitale",
+     "cat": "nom"
+    },
+    {
+     "ar": "عاصِمَةُ بَلَدِكَ",
+     "fr": "la capitale de ton pays",
+     "cat": "expression"
+    },
+    {
+     "ar": "بَلَدٌ",
+     "fr": "pays",
+     "cat": "nom"
+    },
+    {
+     "ar": "بِلادٌ",
+     "fr": "pays (pluriel de بَلَدٌ)",
+     "cat": "pluriel",
+     "note": "dans فِي بِلادِي : dans mon pays"
+    },
+    {
+     "ar": "فِي",
+     "fr": "dans, en",
+     "cat": "preposition"
+    },
+    {
+     "ar": "بِخَيْرٍ",
+     "fr": "en bonne sante, bien",
+     "cat": "expression"
+    },
+    {
+     "ar": "كَيْفَ حالُكَ؟",
+     "fr": "comment vas-tu ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "حالٌ",
+     "fr": "etat, situation",
+     "cat": "nom"
+    },
+    {
+     "ar": "الحَمْدُ لِلَّهِ",
+     "fr": "louange a Allah",
+     "cat": "expression"
+    },
+    {
+     "ar": "اسْمِي ...",
+     "fr": "je m'appelle ...",
+     "cat": "expression"
+    },
+    {
+     "ar": "ما اسْمُكَ؟",
+     "fr": "comment t'appelles-tu ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "طالِبٌ",
+     "fr": "etudiant",
+     "cat": "nom"
+    },
+    {
+     "ar": "طالِبٌ جَدِيدٌ",
+     "fr": "nouvel etudiant",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَهْجَعٌ",
+     "fr": "pavillon d'hebergement",
+     "cat": "nom"
+    },
+    {
+     "ar": "دَوْرٌ",
+     "fr": "etage",
+     "cat": "nom"
+    },
+    {
+     "ar": "غُرْفَةٌ",
+     "fr": "chambre",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَسْكُنُ",
+     "fr": "j'habite",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَسْكُنُ",
+     "fr": "tu habites (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَدْرُسُ",
+     "fr": "j'etudie",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَدْرُسُ",
+     "fr": "tu etudies (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "دَرَسْتُ",
+     "fr": "j'ai etudie",
+     "cat": "verbe"
+    },
+    {
+     "ar": "دَرَسْتَ",
+     "fr": "tu as etudie (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "شُعْبَةُ اللُّغَةِ العَرَبِيَّةِ",
+     "fr": "section de langue arabe",
+     "cat": "expression"
+    },
+    {
+     "ar": "كُلِّيَّةُ اللُّغَةِ العَرَبِيَّةِ",
+     "fr": "faculte de langue arabe",
+     "cat": "expression"
+    },
+    {
+     "ar": "اللُّغَةُ العَرَبِيَّةُ",
+     "fr": "la langue arabe",
+     "cat": "expression"
+    },
+    {
+     "ar": "لُغَةٌ",
+     "fr": "langue",
+     "cat": "nom"
+    },
+    {
+     "ar": "لُغَتُكَ",
+     "fr": "ta langue",
+     "cat": "nom"
+    },
+    {
+     "ar": "القُرْآنُ الكَرِيمُ",
+     "fr": "le noble Coran",
+     "cat": "expression"
+    },
+    {
+     "ar": "الحَدِيثُ الشَّرِيفُ",
+     "fr": "le noble hadith",
+     "cat": "expression"
+    },
+    {
+     "ar": "المُسْتَوَى الأَوَّلُ",
+     "fr": "le premier niveau",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَيُّ",
+     "fr": "quel, quelle",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "فِي أَيِّ مُسْتَوًى",
+     "fr": "dans quel niveau ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "فِي أَيِّ دَوْرٍ",
+     "fr": "a quel etage ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "مِنْ أَيِّ وِلايَةٍ",
+     "fr": "de quel Etat ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "وِلايَةٌ",
+     "fr": "Etat (federal)",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُتَزَوِّجٌ",
+     "fr": "marie",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "أَوْلادٌ",
+     "fr": "enfants (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : وَلَدٌ"
+    },
+    {
+     "ar": "سِنٌّ",
+     "fr": "age",
+     "cat": "nom",
+     "note": "dans كَمْ سِنُّكَ ؟"
+    },
+    {
+     "ar": "المُسْتَقْبَلُ",
+     "fr": "l'avenir",
+     "cat": "nom"
+    },
+    {
+     "ar": "أُحِبُّ أَنْ أَكُونَ",
+     "fr": "j'aimerais etre",
+     "cat": "expression"
+    },
+    {
+     "ar": "لِماذا جِئْتَ إِلى المَدِينَةِ؟",
+     "fr": "pourquoi es-tu venu a la ville ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "جِئْتُ",
+     "fr": "je suis venu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "المَدْرَسَةُ الثّانَوِيَّةُ",
+     "fr": "le lycee",
+     "cat": "expression"
+    },
+    {
+     "ar": "صَعْبٌ",
+     "fr": "difficile",
+     "cat": "adjectif",
+     "note": "feminin : صَعْبَةٌ"
+    },
+    {
+     "ar": "سَهْلٌ",
+     "fr": "facile",
+     "cat": "adjectif",
+     "note": "feminin : سَهْلَةٌ"
+    },
+    {
+     "ar": "لَيْسَتْ",
+     "fr": "elle n'est pas",
+     "cat": "verbe",
+     "note": "avec بِ : لَيْسَتْ بِصَعْبَةٍ"
+    },
+    {
+     "ar": "أُرِيدُ أَنْ أَتَعَلَّمَ",
+     "fr": "je veux apprendre",
+     "cat": "expression"
+    },
+    {
+     "ar": "بِسُرْعَةٍ",
+     "fr": "rapidement",
+     "cat": "expression"
+    },
+    {
+     "ar": "سُرْعَةٌ",
+     "fr": "vitesse",
+     "cat": "nom"
+    },
+    {
+     "ar": "شَيْئاً فَشَيْئاً",
+     "fr": "petit a petit",
+     "cat": "expression"
+    },
+    {
+     "ar": "إِنْ شاءَ اللهُ",
+     "fr": "si Allah le veut",
+     "cat": "expression"
+    },
+    {
+     "ar": "جَيِّدٌ",
+     "fr": "bon",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "نَعَمْ",
+     "fr": "oui",
+     "cat": "particule"
+    },
+    {
+     "ar": "لا",
+     "fr": "non",
+     "cat": "particule"
+    },
+    {
+     "ar": "جُمْلَةٌ",
+     "fr": "phrase",
+     "cat": "nom"
+    },
+    {
+     "ar": "جُمَلٌ",
+     "fr": "phrases (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : جُمْلَةٌ"
+    },
+    {
+     "ar": "اسْمٌ",
+     "fr": "nom",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَسْماءٌ",
+     "fr": "noms (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : اسْمٌ"
+    },
+    {
+     "ar": "إِنْشاءٌ",
+     "fr": "composition, creation (de phrases)",
+     "cat": "nom",
+     "note": "dans مِنْ إِنْشائِكَ : de ta composition"
+    },
+    {
+     "ar": "جَدْوَلٌ",
+     "fr": "tableau",
+     "cat": "nom"
+    },
+    {
+     "ar": "عَمُودٌ",
+     "fr": "colonne",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُدَرِّسٌ",
+     "fr": "enseignant",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَدْرَسَةٌ",
+     "fr": "ecole",
+     "cat": "nom"
+    },
+    {
+     "ar": "جامِعَةٌ",
+     "fr": "universite",
+     "cat": "nom"
+    },
+    {
+     "ar": "قَرِيبٌ",
+     "fr": "proche",
+     "cat": "adjectif",
+     "note": "feminin : قَرِيبَةٌ"
+    },
+    {
+     "ar": "جَمِيلٌ",
+     "fr": "beau",
+     "cat": "adjectif",
+     "note": "feminin : جَمِيلَةٌ"
+    },
+    {
+     "ar": "الفَرَنْسِيَّةُ",
+     "fr": "le francais (langue)",
+     "cat": "nom"
+    },
+    {
+     "ar": "الصِّينِيَّةُ",
+     "fr": "le chinois (langue)",
+     "cat": "nom"
+    },
+    {
+     "ar": "الإِنْجِلِيزِيَّةُ",
+     "fr": "l'anglais (langue)",
+     "cat": "nom"
+    },
+    {
+     "ar": "اليابانِيَّةُ",
+     "fr": "le japonais (langue)",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَمْرِيكِيٌّ",
+     "fr": "americain",
+     "cat": "adjectif",
+     "note": "nisba"
+    },
+    {
+     "ar": "سُعُودِيٌّ",
+     "fr": "saoudien",
+     "cat": "adjectif",
+     "note": "nisba"
+    },
+    {
+     "ar": "هِنْدِيٌّ",
+     "fr": "indien",
+     "cat": "adjectif",
+     "note": "nisba"
+    },
+    {
+     "ar": "فَرَنْسِيٌّ",
+     "fr": "francais",
+     "cat": "adjectif",
+     "note": "nisba"
+    },
+    {
+     "ar": "تَشادِيٌّ",
+     "fr": "tchadien",
+     "cat": "adjectif",
+     "note": "nisba"
+    },
+    {
+     "ar": "أَسْلَمْتُ",
+     "fr": "je suis devenu musulman (j'ai embrasse l'islam)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَسْلَمْتَ",
+     "fr": "tu es devenu musulman (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مَتَى أَسْلَمْتَ؟",
+     "fr": "quand as-tu embrasse l'islam ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "قَبْلَ عامَيْنِ",
+     "fr": "il y a deux ans",
+     "cat": "expression"
+    },
+    {
+     "ar": "مُسْلِمٌ مُنْذُ مَوْلِدِي",
+     "fr": "musulman depuis ma naissance",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَوْلِدٌ",
+     "fr": "naissance",
+     "cat": "nom"
+    },
+    {
+     "ar": "نِعْمَةٌ",
+     "fr": "bienfait, grace",
+     "cat": "nom"
+    },
+    {
+     "ar": "نِعْمَةُ الإِسْلامِ",
+     "fr": "le bienfait de l'islam",
+     "cat": "expression"
+    },
+    {
+     "ar": "الإِسْلامُ",
+     "fr": "l'islam",
+     "cat": "nom"
+    },
+    {
+     "ar": "حامِدٌ",
+     "fr": "Hamid (prenom masculin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "إِرْشادٌ",
+     "fr": "Irshad (prenom masculin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "رَشِيدٌ",
+     "fr": "Rachid (prenom masculin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "مُحَمَّدٌ",
+     "fr": "Muhammad (prenom masculin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "خالِدٌ",
+     "fr": "Khalid (prenom masculin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "فَرِيدٌ",
+     "fr": "Farid (prenom masculin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أَنَسٌ",
+     "fr": "Anas (prenom masculin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "نَعِيمٌ",
+     "fr": "Naim (prenom masculin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "عَلِيٌّ",
+     "fr": "Ali (prenom masculin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "مَحْمُودٌ",
+     "fr": "Mahmud (prenom masculin)",
+     "cat": "nom propre"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "dialogue 1, exercice 1 : completer sur le modele 'باريس مدينة في فرنسا' (5 villes : بشاور, بومباي, جدة, هراري, أنقرة)",
+     "items": 5
+    },
+    {
+     "n": 2,
+     "type": "dialogue 1, exercice 2 : completer sur le modele 'باكستان في آسيا' (5 pays : إسبانيا, زمبابوي, الهند, السعودية, إنجلترا)",
+     "items": 5
+    },
+    {
+     "n": 3,
+     "type": "dialogue 1, exercice 3 : former 5 phrases a partir d'un tableau a 3 colonnes (un mot par colonne)",
+     "items": 5
+    },
+    {
+     "n": 4,
+     "type": "dialogue 1, exercice 4 : remettre dans l'ordre les mots de 4 phrases",
+     "items": 4
+    },
+    {
+     "n": 5,
+     "type": "dialogue 1, exercice 5 : completer 6 phrases de salutation par le mot manquant",
+     "items": 6
+    },
+    {
+     "n": 6,
+     "type": "dialogue 1, exercice 6 : relier 5 mots de la liste (أ) a 5 mots de la liste (ب)",
+     "items": 5
+    },
+    {
+     "n": 7,
+     "type": "dialogue 2, exercice 1 : lire un texte court (من أنا؟) puis repondre a 7 questions",
+     "items": 7
+    },
+    {
+     "n": 8,
+     "type": "dialogue 2, exercice 2 : repondre a 10 questions personnelles (nom, pays, raison de la venue, langue, age, etat civil, enfants, etudes, avenir)",
+     "items": 10
+    },
+    {
+     "n": 9,
+     "type": "dialogue 2, exercice 3 : poser la question qui correspond a 6 reponses",
+     "items": 6
+    },
+    {
+     "n": 10,
+     "type": "dialogue 2, exercice 4 : ecrire le mot manquant dans 5 phrases",
+     "items": 5
+    },
+    {
+     "n": 11,
+     "type": "dialogue 3, exercice 1 : repondre a 5 questions sur le dialogue",
+     "items": 5
+    },
+    {
+     "n": 12,
+     "type": "dialogue 3, exercice 2 : remettre dans l'ordre les mots de 5 phrases, en commencant par le mot souligne",
+     "items": 5
+    },
+    {
+     "n": 13,
+     "type": "dialogue 3, exercice 3 : mettre un mot approprie dans 5 phrases a trous",
+     "items": 5
+    },
+    {
+     "n": 14,
+     "type": "dialogue 3, exercice 4 : former 4 phrases a partir d'un tableau a 4 colonnes puis les recopier dans l'ordre",
+     "items": 4
+    },
+    {
+     "n": 15,
+     "type": "dialogue 3, exercice 5 : transformer 5 phrases affirmatives en phrases negatives avec لَيْسَتْ بِـ",
+     "items": 5
+    },
+    {
+     "n": 16,
+     "type": "dialogue 3, exercice 6 : employer 5 noms dans des phrases de son invention (اللغة, الشعبة, الجامعة, المدرسة, المدرس)",
+     "items": 5
+    },
+    {
+     "n": 17,
+     "type": "dialogue 4, exercice 1 : ecouter et repeter 5 phrases de nationalite",
+     "items": 5
+    },
+    {
+     "n": 18,
+     "type": "dialogue 4, exercice 2 : completer sur le modele (pays → nationalite) pour 4 repliques",
+     "items": 4
+    },
+    {
+     "n": 19,
+     "type": "dialogue 4, exercice 3 : completer 5 phrases 'X est la capitale de Y' sur le modele",
+     "items": 5
+    },
+    {
+     "n": 20,
+     "type": "dialogue 4, exercice 4 : repondre a 3 questions (ville, capitale, date de conversion)",
+     "items": 3
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : dialogue 1 (pdf p. 7), dialogue 2 (pdf pp. 13-14), dialogue 3 (pdf p. 20), dialogue 4 (pdf p. 27) lus a 100 dpi sans zoom ; voyelles non recopiees ligne par ligne",
+    "VERIFIE AU ZOOM : pdf p. 29 a 200 dpi : imprime « أَلْمانْيا » ; entree corrigee",
+    "NOTE (6 reponses imprimees ; nombre d'items repris tel quel) : exercice 9 : nombre d'items a verifier : 6 reponses sont imprimees (pdf p. 18)",
+    "le nombre de pages de la lecon est 24 (pdf 7 a 30) ; la lecon 2 commence pdf p. 31",
+    "les 6 exercices du dialogue 1 sont sur pdf pp. 8-12 ; le tableau de l'exercice 3 est sur pdf pp. 9-10",
+    "numeros d'exercices (1 a 20) : numerotation continue ajoutee par moi ; le livre numerote les exercices de 1 a 6 par dialogue"
+   ]
+  }
+ ]
+}

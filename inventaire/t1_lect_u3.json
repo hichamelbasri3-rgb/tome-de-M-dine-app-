@@ -1,0 +1,541 @@
+{
+ "_description": "Lecture T1, unite 3 (pdf 16-21). Pas d'encadre dans cette unite.",
+ "fiches": [
+  {
+   "id": "T1-LECT-U3-L1",
+   "livre": "T1 lecture",
+   "unite": "3",
+   "titre_ar": "إِلى شُعْبَةِ تَعْلِيمِ اللُّغَةِ العَرَبِيَّةِ",
+   "titre_fr": "Vers la section d'enseignement de la langue arabe",
+   "pages_pdf": [
+    16,
+    18
+   ],
+   "forme": "dialogue a trois voix (8 repliques) + 3 exercices",
+   "notions": [
+    "trois etudiants se retrouvent et se rendent ensemble en classe : هَيّا بِنا إِلى ...",
+    "demander si l'on est dans la meme classe : أَنَحْنُ فِي فَصْلٍ واحِدٍ؟ ; reponse نَعَمْ",
+    "la section de langue arabe, niveau 1 (groupe أ) a l'Universite islamique de Medine",
+    "remerciement a Allah : الحَمْدُ لِلَّهِ ; الحَمْدُ لِلَّهِ كَثِيراً",
+    "pronom nous (نَحْنُ) avec فِي + lieu",
+    "l'adjectif واحِدٌ s'accorde avec le nom : فَصْلٌ واحِدٌ / غُرْفَةٌ واحِدَةٌ",
+    "exercice 3 : fabriquer une question en أَ + نَحْنُ + فِي + nom + واحِد(ة) a partir de deux modeles"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "شُعْبَةٌ",
+     "fr": "section, filiere",
+     "cat": "nom"
+    },
+    {
+     "ar": "تَعْلِيمٌ",
+     "fr": "enseignement",
+     "cat": "nom"
+    },
+    {
+     "ar": "اللُّغَةُ العَرَبِيَّةُ",
+     "fr": "la langue arabe",
+     "cat": "expression"
+    },
+    {
+     "ar": "شُعْبَةُ تَعْلِيمِ اللُّغَةِ العَرَبِيَّةِ",
+     "fr": "section d'enseignement de la langue arabe",
+     "cat": "expression"
+    },
+    {
+     "ar": "هَيّا بِنا",
+     "fr": "allons-y, partons",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَنَحْنُ",
+     "fr": "sommes-nous ? (أَ + نَحْنُ)",
+     "cat": "pronom"
+    },
+    {
+     "ar": "فَصْلٌ",
+     "fr": "classe, salle de classe",
+     "cat": "nom"
+    },
+    {
+     "ar": "واحِدٌ",
+     "fr": "un, unique (masculin)",
+     "cat": "nombre"
+    },
+    {
+     "ar": "واحِدَةٌ",
+     "fr": "une, unique (feminin)",
+     "cat": "nombre"
+    },
+    {
+     "ar": "مُسْتَوًى",
+     "fr": "niveau",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُسْتَوى الأَوَّلُ",
+     "fr": "le premier niveau",
+     "cat": "expression"
+    },
+    {
+     "ar": "الجامِعَةُ الإِسْلامِيَّةُ",
+     "fr": "l'Universite islamique",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَدِينَةُ المُنَوَّرَةُ",
+     "fr": "Medine la lumineuse",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "كَثِيراً",
+     "fr": "beaucoup",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "الآنَ",
+     "fr": "maintenant",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "ذَهَبَ",
+     "fr": "il est alle",
+     "cat": "verbe"
+    },
+    {
+     "ar": "شارِعٌ",
+     "fr": "rue",
+     "cat": "nom"
+    },
+    {
+     "ar": "بَيْتٌ",
+     "fr": "maison",
+     "cat": "nom"
+    },
+    {
+     "ar": "عِمارَةٌ",
+     "fr": "immeuble",
+     "cat": "nom"
+    },
+    {
+     "ar": "قِطارٌ",
+     "fr": "train",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَسْجِدٌ",
+     "fr": "mosquee",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَكْتَبَةٌ",
+     "fr": "bibliotheque",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَقْصِفٌ",
+     "fr": "cafeteria, buvette",
+     "cat": "nom"
+    },
+    {
+     "ar": "جامِعَةٌ",
+     "fr": "universite",
+     "cat": "nom"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "repondre a 3 questions sur le dialogue (reponse complete)",
+     "items": 3
+    },
+    {
+     "n": 2,
+     "type": "substitution (modele : هَيّا بِنا إِلى الشُّعْبَةِ → إِلى الفَصْلِ) puis 6 mots : الجامعة, المسجد, المكتبة, البيت, المقصف, الفصل",
+     "items": 6
+    },
+    {
+     "n": 3,
+     "type": "former une question comme dans 2 modeles (فَصْلٌ / واحِدٌ ; غُرْفَةٌ / واحِدَةٌ) pour 5 couples : شارع, جامعة, بيت, عمارة, قطار",
+     "items": 5
+    }
+   ],
+   "a_verifier": [
+    "VERIFIE AU ZOOM : pdf p. 16 a 200 dpi : imprime « الـمُسْتَوَى الأَوَّلُ (أ.) » ; entrees conformes",
+    "NOTE (traduction de moi, d'apres le contexte) : 'مَقْصِفٌ' lu comme 'cafeteria' d'apres le contexte ; sens a confirmer"
+   ]
+  },
+  {
+   "id": "T1-LECT-U3-L2",
+   "livre": "T1 lecture",
+   "unite": "3",
+   "titre_ar": "الهِجْرَةُ",
+   "titre_fr": "L'Hegire",
+   "pages_pdf": [
+    19,
+    21
+   ],
+   "forme": "texte court d'environ 12 lignes en 3 paragraphes (histoire de l'emigration du Prophete de La Mecque a Medine) + 5 exercices",
+   "notions": [
+    "premier texte historique : ordre d'Allah d'emigrer, nuit de l'Hegire, encerclement de la maison, depart avec Abu Bakr, accueil par les Ansar et les Muhajirun",
+    "le Prophete cree la fraternite entre Muhajir et Ansari ; construction du masjid de Quba (premier masjid en Islam) puis du masjid an-Nabawi au centre de Medine",
+    "le Prophete vit dix annees a Medine : l'islam se propage dans le monde entier",
+    "formule apres le nom du Prophete : صلى الله عليه وسلم ou le symbole ﷺ",
+    "verbes au passe, 3e masculin singulier / duel / pluriel : أَمَرَ, وَقَفَ, خَرَجَ, هاجَرَ, وَصَلَ, وَصَلا (duel), اسْتَقْبَلَهُما, بَنَى, عاشَ, انْتَشَرَ ; verbes au present : يَقْتُلُوهُ, يَرَهُ, يُبَلِّغُ, يُجاهِدُ",
+    "premier emploi systematique de مُنْذُ + nom : مُنْذُ دُخُولِهِ",
+    "ظرف مكان : حَوْلَ, بَيْنَ, جَنُوبِ, وَسَطِ",
+    "exercice 3 : completer 5 phrases avec 6 verbes proposes (وصلت, عشت, سالماً, انتشر, منذ, استقبلني)",
+    "exercice 4 : remettre en ordre 3 phrases ; exercice 5 : donner le singulier de 6 pluriels"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "هِجْرَةٌ",
+     "fr": "emigration, Hegire",
+     "cat": "nom"
+    },
+    {
+     "ar": "هاجَرَ",
+     "fr": "il a emigre",
+     "cat": "verbe"
+    },
+    {
+     "ar": "هاجَرْتُ",
+     "fr": "j'ai emigre",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مُهاجِرٌ",
+     "fr": "emigre (muhajir)",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُهاجِرُونَ",
+     "fr": "emigres (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : مُهاجِرٌ"
+    },
+    {
+     "ar": "أَنْصارِيٌّ",
+     "fr": "ansari (habitant de Medine qui a aide les emigres)",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَنْصارٌ",
+     "fr": "auxiliaires, ansar (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : نَصِيرٌ ; ici نَصْرِيّ / أَنْصارِيٌّ"
+    },
+    {
+     "ar": "أَمَرَ",
+     "fr": "il a ordonne",
+     "cat": "verbe"
+    },
+    {
+     "ar": "سُبْحانَهُ",
+     "fr": "gloire a Lui",
+     "cat": "expression"
+    },
+    {
+     "ar": "النَّبِيُّ",
+     "fr": "le Prophete",
+     "cat": "nom"
+    },
+    {
+     "ar": "الرَّسُولُ",
+     "fr": "le Messager",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَكَّةُ المُكَرَّمَةُ",
+     "fr": "La Mecque la noble",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "المَدِينَةُ المُنَوَّرَةُ",
+     "fr": "Medine la lumineuse",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "لَيْلَةٌ",
+     "fr": "nuit",
+     "cat": "nom"
+    },
+    {
+     "ar": "كافِرٌ",
+     "fr": "mecreant",
+     "cat": "nom"
+    },
+    {
+     "ar": "كُفّارٌ",
+     "fr": "mecreants (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : كافِرٌ"
+    },
+    {
+     "ar": "وَقَفَ",
+     "fr": "il s'est tenu, il s'est arrete",
+     "cat": "verbe"
+    },
+    {
+     "ar": "حَوْلَ",
+     "fr": "autour de",
+     "cat": "preposition"
+    },
+    {
+     "ar": "مَنْزِلٌ",
+     "fr": "maison, domicile",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَقْتُلُوهُ",
+     "fr": "ils le tuent (forme subjonctive apres لِـ)",
+     "cat": "verbe",
+     "note": "lu dans لِيَقْتُلُوهُ"
+    },
+    {
+     "ar": "خَرَجَ",
+     "fr": "il est sorti",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَرَهُ",
+     "fr": "il le voit",
+     "cat": "verbe",
+     "note": "forme apres لَمْ : لَمْ يَرَهُ"
+    },
+    {
+     "ar": "أَحَدٌ",
+     "fr": "quelqu'un, personne (apres negation)",
+     "cat": "nom"
+    },
+    {
+     "ar": "قُدْرَةٌ",
+     "fr": "pouvoir, puissance",
+     "cat": "nom"
+    },
+    {
+     "ar": "صاحِبٌ",
+     "fr": "compagnon",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَصْحابٌ",
+     "fr": "compagnons (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : صاحِبٌ"
+    },
+    {
+     "ar": "أَبُو بَكْرٍ الصِّدِّيقُ",
+     "fr": "Abu Bakr as-Siddiq",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "وَصَلَ",
+     "fr": "il est arrive",
+     "cat": "verbe"
+    },
+    {
+     "ar": "وَصَلْتُ",
+     "fr": "je suis arrive",
+     "cat": "verbe"
+    },
+    {
+     "ar": "وَصَلا",
+     "fr": "ils (deux) sont arrives",
+     "cat": "verbe"
+    },
+    {
+     "ar": "سالِمٌ",
+     "fr": "sain et sauf",
+     "cat": "adjectif",
+     "note": "imprime « وَصَلا إليها سالِمين » (p. 19) ; voyelle du ya de moi (duel : سالِمَيْنِ)"
+    },
+    {
+     "ar": "اسْتَقْبَلَ",
+     "fr": "il a accueilli",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اسْتَقْبَلَنِي",
+     "fr": "il m'a accueilli",
+     "cat": "verbe"
+    },
+    {
+     "ar": "فَرَحٌ",
+     "fr": "joie",
+     "cat": "nom"
+    },
+    {
+     "ar": "سُرُورٌ",
+     "fr": "bonheur",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُنْذُ",
+     "fr": "depuis",
+     "cat": "preposition"
+    },
+    {
+     "ar": "دُخُولٌ",
+     "fr": "entree",
+     "cat": "nom"
+    },
+    {
+     "ar": "آخَى",
+     "fr": "il a lie par la fraternite",
+     "cat": "verbe"
+    },
+    {
+     "ar": "بَيْنَ",
+     "fr": "entre",
+     "cat": "preposition"
+    },
+    {
+     "ar": "بَنَى",
+     "fr": "il a construit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مَسْجِدُ قُباءٍ",
+     "fr": "la mosquee de Quba",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "جَنُوبٌ",
+     "fr": "sud",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَوَّلُ",
+     "fr": "premier (devant un nom)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "المَسْجِدُ النَّبَوِيُّ",
+     "fr": "la mosquee du Prophete",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "وَسَطٌ",
+     "fr": "milieu, centre",
+     "cat": "nom"
+    },
+    {
+     "ar": "عاشَ",
+     "fr": "il a vecu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "عِشْتُ",
+     "fr": "j'ai vecu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "سَنَةٌ",
+     "fr": "annee",
+     "cat": "nom"
+    },
+    {
+     "ar": "سَنَواتٌ",
+     "fr": "annees (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : سَنَةٌ"
+    },
+    {
+     "ar": "عَشْرُ سَنَواتٍ",
+     "fr": "dix ans",
+     "cat": "expression"
+    },
+    {
+     "ar": "يُبَلِّغُ",
+     "fr": "il transmet",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يُجاهِدُ",
+     "fr": "il combat, il lutte",
+     "cat": "verbe"
+    },
+    {
+     "ar": "انْتَشَرَ",
+     "fr": "il s'est repandu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "كُلُّ مَكانٍ",
+     "fr": "chaque endroit",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَكانٌ",
+     "fr": "lieu",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَماكِنُ",
+     "fr": "lieux (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : مَكانٌ"
+    },
+    {
+     "ar": "العالَمُ",
+     "fr": "le monde",
+     "cat": "nom"
+    },
+    {
+     "ar": "الخَبَرُ",
+     "fr": "la nouvelle",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُتَأَخِّراً",
+     "fr": "en retard",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "تَحِيَّةُ المَسْجِدِ",
+     "fr": "salutation de la mosquee (priere d'entree)",
+     "cat": "expression"
+    },
+    {
+     "ar": "الشُّعْبَةُ",
+     "fr": "la section",
+     "cat": "nom"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "vrai / faux (صحيح أو خطأ) : phrases dictees par le professeur (مرشد المعلم), non imprimees",
+     "items": 0
+    },
+    {
+     "n": 2,
+     "type": "repondre a 4 questions sur le texte (reponse complete)",
+     "items": 4
+    },
+    {
+     "n": 3,
+     "type": "completer 5 phrases a trous avec des mots proposes (وصلت, عشت, سالماً, انتشر, منذ, استقبلني)",
+     "items": 5
+    },
+    {
+     "n": 4,
+     "type": "remettre en ordre les mots de 3 phrases",
+     "items": 3
+    },
+    {
+     "n": 5,
+     "type": "donner le singulier de 6 mots (الكفار, المهاجرون, الأنصار, أصحاب, سنوات, أماكن)",
+     "items": 6
+    }
+   ],
+   "a_verifier": [
+    "VERIFIE AU ZOOM : pdf pp. 20-21 a 200 dpi : 6 mots (وصلتُ، عشتُ، سالماً، انتشر، منذ، استقبلني) pour 5 phrases ; la phrase 4 (« وصلتُ بلدي ... و ... أهلي بالفرح ») a deux trous ; conforme",
+    "'أَنْصارٌ' : le singulier donne par l'exercice 5 est الأنصاري (dans la phrase 3 de l'exercice 4 : مهاجر وأنصاري)",
+    "VERIFIE AU ZOOM : pdf p. 19 a 200 dpi : imprime « لِيَقْتُلُوهُ » et « لَمْ يَرَهُ » ; « سالِمين » est imprime sans voyelle sur le ya : la lecture duelle سالِمَيْنِ (deux personnes) est de moi",
+    "exercice 1 : phrases vrai / faux non imprimees (guide du professeur)"
+   ]
+  }
+ ]
+}

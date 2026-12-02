@@ -1,0 +1,968 @@
+{
+ "_description": "Livre « grammaire » du Tome 3, pdf 97-105 : lecon 13 (dialogue de classe ; le « ل » de l'imperatif « لام الأمر » ; le « لا » de l'interdiction a la 3e personne ; les quatre particules qui mettent un seul verbe au jussif ; le jussif en reponse a une demande ; la lamentation « الندبة » ; « آهِ » ; exercices generaux). Numero imprime = pdf + 7. Le dialogue est resume en francais ; les phrases d'exemple ne sont pas recopiees ; les versets (Abasa 24, Al-Balad 8-9, Al-Hujurat 14, At-Tawba 40, Ghafir 60, Al-A'raf 143) et les hadiths ne sont pas recopies. Toute reponse attendue ajoutee par moi est marquee « (de moi) ».",
+ "fiches": [
+  {
+   "id": "T3-GRAM-L13",
+   "livre": "T3 grammaire",
+   "unite": "13",
+   "titre_ar": "الدَّرْسُ الثّالِثَ عَشَرَ : لامُ الأَمْرِ ، لا النّاهِيَةُ ، الجازِمُ فِعْلاً واحِداً ، جَوابُ الطَّلَبِ ، النُّدْبَةُ",
+   "titre_fr": "Lecon 13 : le « l » de l'imperatif ; « la » d'interdiction ; les particules du jussif ; le jussif en reponse a un ordre ; la lamentation",
+   "pages_pdf": [
+    97,
+    105
+   ],
+   "forme": "dialogue de classe (pdf 97-98) ; 3 questions (pdf 99) ; expose « لام الأمر » (pdf 99) ; 4 exercices (pdf 99-100) ; expose « لا الناهية » a la 3e personne (pdf 100) ; 3 exercices (pdf 101-102) ; tableau des quatre particules du jussif avec versets (pdf 102) ; 1 exercice (pdf 103) ; expose « جواب الطلب » (pdf 103) ; 3 exercices (pdf 103-104) ; « الندبة » (pdf 104) ; « آهِ » (pdf 105) ; 4 exercices generaux (pdf 105)",
+   "notions": [
+    "resume du dialogue : un etudiant n'a pas compris la lecon de la veille ; l'enseignant lui dit de la relire ; un etudiant ne trouve pas son cahier (couverture jaune) puis le retrouve ; un infirmier de l'hopital universitaire vient chercher les nouveaux etudiants pour la vaccination ; l'enseignant annonce la visite le lendemain d'une delegation d'une universite du Nigeria : que personne ne soit absent ni en retard, que chacun porte un beau vetement ; un etudiant ecrit un verset au tableau, un autre a la belle voix le recite ; personne ne sort pendant la lecon ; un etudiant a un fort mal de tete et l'enseignant l'envoie a l'hopital accompagne d'un camarade de la residence",
+    "« لام الأمر » (le « l » de l'ordre) : il entre sur l'inaccompli, le met au jussif et lui donne le sens d'un ordre ; il s'emploie avec la 3e personne (« ليجلس كل طالب ») et la 1re personne (« لنجلس معاً ») ; il porte une kasra (« لِ ») et prend le soukoun apres « و », « ف » et « ثمّ » (« وَلْيَذْهَبْ », « فَلْيَذْهَبْ », « ثُمَّ لْنَذْهَبْ »)",
+    "« لا الناهية » (le « la » d'interdiction), deja vu avec la 2e personne (« لا تلعب », « لا تذهبوا », « لا تجلسي », « لا تفتحن »), s'emploie aussi avec la 3e personne (modele : « لا يخرج أحدهم من الفصل »)",
+    "les particules qui mettent un seul verbe au jussif sont quatre : « لم », « لمّا », « لا » d'interdiction et « ل » de l'ordre ; chacune illustree par un verset (Al-Balad 8-9, Al-Hujurat 14, At-Tawba 40, Abasa 24 ; non recopies)",
+    "le jussif en reponse a une demande (« جواب الطلب ») : quand l'inaccompli vient en reponse a une demande, il est au jussif ; exemple tire du dialogue : « تَفْهَمْ » dans « اقرأه مرة أخرى تفهمه » ; deux types de demande sont cites : l'ordre (modele : « اعمل عملا صالحا تدخل الجنة ») et l'interdiction (modele : « لا تكسل تنجح »)",
+    "la lamentation (« النُّدْبَة ») : on exprime la douleur d'une partie du corps par « وا » + le nom + « اه » (modeles : « رأسي » → « وارأساه ! », « يدي » → « وايداه ! », « بطني » → « وابطناه ! ») ; a completer pour 5 autres parties du corps",
+    "« آهِ » et « آهٍ » : nom verbal (« اسم فعل مضارع ») au sens de « أتوجّع » (j'ai mal), indeclinable sur la kasra ; son sujet est un pronom implicite obligatoire, sous-entendu « أنا »",
+    "exercices oraux (« شفهيان ») : demander a un camarade de montrer son livre, sa montre, son stylo ; lui demander de montrer a un autre etudiant son cahier, sa montre, son livre (formes « أرني », « أره »)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "فَهِمَ",
+     "fr": "il a compris",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : لَمْ أَفْهَمْ ; تَفْهَمْهُ"
+    },
+    {
+     "ar": "الأَمْسُ",
+     "fr": "la veille, hier",
+     "cat": "nom",
+     "note": "imprime avec voyelles : دَرْسَ الأَمْسِ"
+    },
+    {
+     "ar": "جَيِّداً",
+     "fr": "bien",
+     "cat": "adverbe",
+     "note": "imprime avec voyelles : جَيِّداً"
+    },
+    {
+     "ar": "مَرَّةً أُخْرَى",
+     "fr": "encore une fois",
+     "cat": "expression",
+     "note": "imprime avec voyelles : مَرَّةً أُخْرَى"
+    },
+    {
+     "ar": "دَفْتَرٌ",
+     "fr": "cahier",
+     "cat": "nom",
+     "note": "imprime : دفتري"
+    },
+    {
+     "ar": "دَفاتِرُ",
+     "fr": "cahiers",
+     "cat": "pluriel",
+     "note": "singulier : دَفْتَرٌ ; imprime avec voyelles : دَفاتِرَكُمْ"
+    },
+    {
+     "ar": "وَجَدَ",
+     "fr": "il a trouve",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : لَمْ أَجِدْ ; تَجِدْهُ"
+    },
+    {
+     "ar": "بَحَثَ",
+     "fr": "il a cherche",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : اِبْحَثْ"
+    },
+    {
+     "ar": "غِلافٌ",
+     "fr": "couverture (d'un livre)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : غِلافٍ ; exercice general 1 (pluriel attendu : أَغْلِفَةٌ, de moi)"
+    },
+    {
+     "ar": "أَصْفَرُ",
+     "fr": "jaune",
+     "cat": "adjectif",
+     "note": "imprime : أصفر"
+    },
+    {
+     "ar": "ها هُوَ ذا",
+     "fr": "le voici",
+     "cat": "expression",
+     "note": "imprime avec voyelles : هَا هُوَ ذَا"
+    },
+    {
+     "ar": "رَجُلٌ",
+     "fr": "homme",
+     "cat": "nom",
+     "note": "imprime : رجل"
+    },
+    {
+     "ar": "مُمَرِّضٌ",
+     "fr": "infirmier",
+     "cat": "nom",
+     "note": "imprime avec voyelles : مُمَرِّضٌ"
+    },
+    {
+     "ar": "مُسْتَشْفَى الجامِعَةِ",
+     "fr": "l'hopital universitaire",
+     "cat": "expression",
+     "note": "imprime : مستشفى الجامعة"
+    },
+    {
+     "ar": "التَّطْعِيمُ",
+     "fr": "la vaccination",
+     "cat": "nom",
+     "note": "imprime avec voyelles : لِلتَّطْعِيمِ"
+    },
+    {
+     "ar": "الطُّلّابُ الجُدُدُ",
+     "fr": "les nouveaux etudiants",
+     "cat": "expression",
+     "note": "imprime avec voyelles : الطُّلّابُ الجُدُدُ"
+    },
+    {
+     "ar": "زارَ",
+     "fr": "il a rendu visite",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : سَيَزُورُ"
+    },
+    {
+     "ar": "المَعْهَدُ",
+     "fr": "l'institut",
+     "cat": "nom",
+     "note": "imprime avec voyelles : المَعْهَدَ"
+    },
+    {
+     "ar": "وَفْدٌ",
+     "fr": "delegation",
+     "cat": "nom",
+     "note": "imprime avec voyelles : وَفْدٌ ; exercice general 1 (pluriel attendu : وُفُودٌ, de moi)"
+    },
+    {
+     "ar": "إِحْدَى",
+     "fr": "l'une de",
+     "cat": "nom",
+     "note": "imprime avec voyelles : إِحْدَى"
+    },
+    {
+     "ar": "جامِعاتٌ",
+     "fr": "universites",
+     "cat": "pluriel",
+     "note": "singulier : جامِعَةٌ ; imprime : جامعات"
+    },
+    {
+     "ar": "نَيْجِيرِيا",
+     "fr": "le Nigeria",
+     "cat": "nom propre",
+     "note": "imprime avec voyelles : نَيْجِيرِيا"
+    },
+    {
+     "ar": "يَغِبْ",
+     "fr": "qu'il ne s'absente pas",
+     "cat": "verbe",
+     "note": "jussif de « غابَ » ; imprime avec voyelles : فَلا يَغِبْ أَحَدٌ"
+    },
+    {
+     "ar": "تَأَخَّرَ",
+     "fr": "il a ete en retard",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : وَلا يَتَأَخَّرْ"
+    },
+    {
+     "ar": "لَبِسَ",
+     "fr": "il a porte (un vetement)",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : وَلْيَلْبَسْ ; exercice general 3"
+    },
+    {
+     "ar": "ثَوْبٌ",
+     "fr": "vetement, robe",
+     "cat": "nom",
+     "note": "imprime avec voyelles : ثَوْباً جَمِيلاً"
+    },
+    {
+     "ar": "عَدْنانُ",
+     "fr": "Adnan (prenom)",
+     "cat": "nom propre",
+     "note": "imprime : ياعدنان"
+    },
+    {
+     "ar": "الآيَةُ",
+     "fr": "le verset",
+     "cat": "nom",
+     "note": "imprime : هذه الآية"
+    },
+    {
+     "ar": "السَّبُّورَةُ",
+     "fr": "le tableau",
+     "cat": "nom",
+     "note": "imprime avec voyelles : السَّبُّورَةِ"
+    },
+    {
+     "ar": "خَطٌّ",
+     "fr": "ecriture (calligraphie)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : خَطَّهُ ; خَطِّي"
+    },
+    {
+     "ar": "أَجْمَلُ",
+     "fr": "plus beau",
+     "cat": "adjectif",
+     "note": "imprime : أجمل من خطي"
+    },
+    {
+     "ar": "فَراغٌ",
+     "fr": "le fait de finir ; vide (espace a remplir)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : فَراغِهِ مِنَ الكِتابَةِ ; consigne de l'exercice 2 (L13, lot 2) : الفَراغ"
+    },
+    {
+     "ar": "قارِئٌ",
+     "fr": "recitateur (du Coran)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : قارِئٌ ذُو صَوْتٍ جَمِيلٍ"
+    },
+    {
+     "ar": "ذُو",
+     "fr": "qui a, dote de",
+     "cat": "nom",
+     "note": "imprime avec voyelles : ذُو صَوْتٍ ; ذُو غِلافٍ"
+    },
+    {
+     "ar": "صَوْتٌ",
+     "fr": "voix",
+     "cat": "nom",
+     "note": "imprime avec voyelles : صَوْتٍ"
+    },
+    {
+     "ar": "الاسْتِعاذَةُ",
+     "fr": "la formule de protection (avant la recitation)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الاسْتِعاذَةِ"
+    },
+    {
+     "ar": "البَسْمَلَةُ",
+     "fr": "la formule « au nom de Dieu »",
+     "cat": "nom",
+     "note": "imprime avec voyelles : البَسْمَلَةِ"
+    },
+    {
+     "ar": "أَنْوَرُ",
+     "fr": "Anwar (prenom)",
+     "cat": "nom propre",
+     "note": "imprime : أنور"
+    },
+    {
+     "ar": "أَثْناءَ",
+     "fr": "pendant",
+     "cat": "adverbe",
+     "note": "imprime avec voyelles : فِي أَثْناءِ الدَّرْسِ"
+    },
+    {
+     "ar": "وارَأْساهْ",
+     "fr": "aie, ma tete !",
+     "cat": "expression",
+     "note": "imprime avec voyelles : وارَأْساهْ ! ; lamentation"
+    },
+    {
+     "ar": "صُداعٌ",
+     "fr": "mal de tete",
+     "cat": "nom",
+     "note": "imprime avec voyelles : بِي صُداعٌ شَدِيدٌ"
+    },
+    {
+     "ar": "آهِ",
+     "fr": "ah ! (j'ai mal)",
+     "cat": "expression",
+     "note": "imprime avec voyelles : آهِ آهْ ; آهٍ ; nom verbal au sens de « أَتَوَجَّعُ »"
+    },
+    {
+     "ar": "زُمَلاءُ",
+     "fr": "camarades, collegues",
+     "cat": "pluriel",
+     "note": "singulier : زَمِيلٌ ; imprime : زملائك"
+    },
+    {
+     "ar": "السَّكَنُ",
+     "fr": "la residence (logement des etudiants)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : فِي السَّكَنِ"
+    },
+    {
+     "ar": "لامُ الأَمْرِ",
+     "fr": "le « l » de l'ordre",
+     "cat": "expression",
+     "note": "imprime avec voyelles : لامُ الأَمْرِ"
+    },
+    {
+     "ar": "تَجْزِمُهُ",
+     "fr": "elle le met au jussif",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : وَتَجْزِمُهُ"
+    },
+    {
+     "ar": "الغائِبُ",
+     "fr": "la 3e personne (l'absent)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : فِعْلِ الغائِبِ"
+    },
+    {
+     "ar": "المُتَكَلِّمُ",
+     "fr": "la 1re personne (celui qui parle)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : المُتَكَلِّمِ"
+    },
+    {
+     "ar": "مَعاً",
+     "fr": "ensemble",
+     "cat": "adverbe",
+     "note": "imprime avec voyelles : مَعاً"
+    },
+    {
+     "ar": "مَكْسُورَةٌ",
+     "fr": "portant une kasra",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : مَكْسُورَةٌ"
+    },
+    {
+     "ar": "تُسَكَّنُ",
+     "fr": "elle prend le soukoun",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : وَتُسَكَّنُ"
+    },
+    {
+     "ar": "ثُمَّ",
+     "fr": "puis",
+     "cat": "conjonction",
+     "note": "imprime avec voyelles : وَثُمَّ"
+    },
+    {
+     "ar": "مُقابَلَةٌ",
+     "fr": "entretien, rencontre",
+     "cat": "nom",
+     "note": "imprime avec voyelles : مُقابَلَتِهِ ; exercice 2"
+    },
+    {
+     "ar": "أَجْوِبَةٌ",
+     "fr": "reponses",
+     "cat": "pluriel",
+     "note": "imprime avec voyelles : الأَجْوِبَةَ ; exercices 2 et general 2 (singulier attendu : جَوابٌ, de moi)"
+    },
+    {
+     "ar": "الحِبْرُ",
+     "fr": "l'encre",
+     "cat": "nom",
+     "note": "imprime avec voyelles : بِالحِبْرِ ; exercice 2"
+    },
+    {
+     "ar": "أَزْرَقُ",
+     "fr": "bleu",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : الأَزْرَقِ ; exercice 2"
+    },
+    {
+     "ar": "أَسْوَدُ",
+     "fr": "noir",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : الأَسْوَدِ ; exercice 2"
+    },
+    {
+     "ar": "أَحْمَرُ",
+     "fr": "rouge",
+     "cat": "adjectif",
+     "note": "imprime : بالحبر الأحمر ; exercice (lot 2) 1"
+    },
+    {
+     "ar": "المَكْتَبَةُ",
+     "fr": "la bibliotheque",
+     "cat": "nom",
+     "note": "imprime : إلى المكتبة ; exercice 2"
+    },
+    {
+     "ar": "صُحُفٌ",
+     "fr": "journaux",
+     "cat": "pluriel",
+     "note": "singulier : صَحِيفَةٌ ; imprime avec voyelles : الصُّحُفَ ; exercice 2"
+    },
+    {
+     "ar": "مَجَلّاتٌ",
+     "fr": "revues, magazines",
+     "cat": "pluriel",
+     "note": "singulier : مَجَلَّةٌ ; imprime avec voyelles : المَجَلّاتِ ; exercice 2"
+    },
+    {
+     "ar": "قُدامَى",
+     "fr": "anciens",
+     "cat": "pluriel",
+     "note": "imprime avec voyelles : القُدامَى ; exercices 2 et general 2 (singulier attendu : قَدِيمٌ, de moi)"
+    },
+    {
+     "ar": "الحَدِيقَةُ",
+     "fr": "le jardin",
+     "cat": "nom",
+     "note": "imprime : في الحديقة ; exercice 2"
+    },
+    {
+     "ar": "اضْبِطْها بِالشَّكْلِ",
+     "fr": "mets-y les voyelles",
+     "cat": "consigne",
+     "note": "imprime avec voyelles : وَاضْبِطْها بِالشَّكْلِ"
+    },
+    {
+     "ar": "رَكَعَ",
+     "fr": "il s'est incline (dans la priere)",
+     "cat": "verbe",
+     "note": "imprime : يركع ; exercice 3"
+    },
+    {
+     "ar": "سَجَدَ",
+     "fr": "il s'est prosterne",
+     "cat": "verbe",
+     "note": "imprime : يسجد ; exercice 3"
+    },
+    {
+     "ar": "نَسِيَ",
+     "fr": "il a oublie",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : يَنْسَى ; exercice 3 et lot 2 ex 1"
+    },
+    {
+     "ar": "باعَ",
+     "fr": "il a vendu",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : يَبِيعُ ; exercice 3"
+    },
+    {
+     "ar": "دَعا",
+     "fr": "il a invoque, appele",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : نَدْعُو ; exercice 3"
+    },
+    {
+     "ar": "اشْتَرَى",
+     "fr": "il a achete",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : يَشْتَرِي ; exercices 3 et lot 3 ex 2"
+    },
+    {
+     "ar": "لا النّاهِيَةُ",
+     "fr": "le « la » d'interdiction",
+     "cat": "expression",
+     "note": "imprime avec voyelles : لا النّاهِيَةَ"
+    },
+    {
+     "ar": "المُخاطَبُ",
+     "fr": "la 2e personne (l'interlocuteur)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : المُخاطَبِ"
+    },
+    {
+     "ar": "المَطْعَمُ",
+     "fr": "le restaurant",
+     "cat": "nom",
+     "note": "imprime : إلى المطعم"
+    },
+    {
+     "ar": "آمِنَةُ",
+     "fr": "Amina (prenom)",
+     "cat": "nom propre",
+     "note": "imprime : ياآمنة"
+    },
+    {
+     "ar": "النَّوافِذُ",
+     "fr": "les fenetres",
+     "cat": "pluriel",
+     "note": "singulier : نافِذَةٌ ; imprime : النوافذ"
+    },
+    {
+     "ar": "الأُجْرَةُ",
+     "fr": "le louage ; sayyarat al-ujra : le taxi",
+     "cat": "nom",
+     "note": "imprime avec voyelles : سَيّارَةُ الأُجْرَةِ ; exercice (lot 2) 1"
+    },
+    {
+     "ar": "بِغَيْرِ إِذْنٍ",
+     "fr": "sans autorisation",
+     "cat": "expression",
+     "note": "imprime avec voyelles : بِغَيْرِ إِذْنِ المُدَرِّسِ ; exercice (lot 2) 1"
+    },
+    {
+     "ar": "الشِّمالُ",
+     "fr": "la main gauche",
+     "cat": "nom",
+     "note": "imprime avec voyelles : بِالشِّمالِ ; exercice (lot 2) 1"
+    },
+    {
+     "ar": "خارِجَ",
+     "fr": "hors de",
+     "cat": "adverbe",
+     "note": "imprime : خارج المكتبة ; exercice (lot 2) 1"
+    },
+    {
+     "ar": "سَخِرَ مِنْ",
+     "fr": "il s'est moque de",
+     "cat": "verbe",
+     "note": "imprime : لا يسخر ; exercices (lot 2) 1, 2 et general 3"
+    },
+    {
+     "ar": "سَبَّ",
+     "fr": "il a insulte",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : لا يَسُبَّ ; exercice (lot 2) 1"
+    },
+    {
+     "ar": "جَوازُ سَفَرٍ",
+     "fr": "passeport",
+     "cat": "expression",
+     "note": "imprime avec voyelles : جَوازَ سَفَرِهِ ; exercice (lot 2) 1"
+    },
+    {
+     "ar": "المُسْتَقْبَلُ",
+     "fr": "l'avenir",
+     "cat": "nom",
+     "note": "imprime avec voyelles : فِي المُسْتَقْبَلِ ; exercice (lot 2) 1"
+    },
+    {
+     "ar": "ابْنُ عُمَرَ",
+     "fr": "Ibn 'Umar (compagnon)",
+     "cat": "nom propre",
+     "note": "rapporteur d'un hadith cite dans l'exercice (lot 2) 1, item 12 ; reference imprimee : al-Bukhari"
+    },
+    {
+     "ar": "أَبُو هُرَيْرَةَ",
+     "fr": "Abu Hurayra (compagnon)",
+     "cat": "nom propre",
+     "note": "rapporteur d'un hadith cite dans l'exercice (lot 2) 1, item 13 ; reference imprimee : متفق عليه"
+    },
+    {
+     "ar": "المَرْأَةُ",
+     "fr": "la femme",
+     "cat": "nom",
+     "note": "imprime avec voyelles : المَرْأَةُ"
+    },
+    {
+     "ar": "ذُو مَحْرَمٍ",
+     "fr": "un parent proche qu'on ne peut epouser (mahram)",
+     "cat": "expression",
+     "note": "imprime avec voyelles : ذِي مَحْرَمٍ"
+    },
+    {
+     "ar": "جارٌ",
+     "fr": "voisin",
+     "cat": "nom",
+     "note": "imprime : جار ; exercice general 1 (pluriel attendu : جِيرانٌ, de moi)"
+    },
+    {
+     "ar": "مَنَعَ",
+     "fr": "il a empeche",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : لا يَمْنَعْ"
+    },
+    {
+     "ar": "غَرَزَ",
+     "fr": "il a enfonce, plante",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : يَغْرِزَ ; exercice general 3"
+    },
+    {
+     "ar": "خَشَبٌ",
+     "fr": "bois, poutre(s)",
+     "cat": "nom",
+     "note": "imprime « خَشَبَهُ » (p. 101, verifie au zoom) ; forme sans suffixe de moi"
+    },
+    {
+     "ar": "جِدارٌ",
+     "fr": "mur",
+     "cat": "nom",
+     "note": "imprime : جداره ; exercice general 1 (pluriel attendu : جُدْرانٌ, de moi)"
+    },
+    {
+     "ar": "الطَّرِيقُ",
+     "fr": "la route, le chemin",
+     "cat": "nom",
+     "note": "imprime : في الطريق ; exercice (lot 2) 2"
+    },
+    {
+     "ar": "رَنَّ",
+     "fr": "il a sonne",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : يَرِنَّ ; exercice (lot 2) 2"
+    },
+    {
+     "ar": "الجَرَسُ",
+     "fr": "la sonnerie, la cloche",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الجَرَسُ ; exercice (lot 2) 2"
+    },
+    {
+     "ar": "الحِصَّةُ الأَخِيرَةُ",
+     "fr": "le dernier cours (la derniere seance)",
+     "cat": "expression",
+     "note": "imprime avec voyelles : الحِصَّةِ الأَخِيرَةِ ; exercice (lot 2) 2"
+    },
+    {
+     "ar": "عُوّادٌ",
+     "fr": "visiteurs (de malades)",
+     "cat": "pluriel",
+     "note": "imprime avec voyelles : العُوّادُ ; exercices (lot 2) 2 et general 2 (singulier attendu : عائِدٌ, de moi)"
+    },
+    {
+     "ar": "قاعَةٌ",
+     "fr": "salle",
+     "cat": "nom",
+     "note": "imprime : قاعة الامتحان ; exercice (lot 2) 2"
+    },
+    {
+     "ar": "الامْتِحانُ",
+     "fr": "l'examen",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الامْتِحانِ ; exercice (lot 2) 2"
+    },
+    {
+     "ar": "رَفَعَ",
+     "fr": "il a eleve",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : يَرْفَعُ صَوْتَهُ ; exercice (lot 2) 2"
+    },
+    {
+     "ar": "الإِجابَةُ",
+     "fr": "la reponse",
+     "cat": "nom",
+     "note": "imprime : دفاتر الإجابة ; exercice (lot 2) 2"
+    },
+    {
+     "ar": "الجازِمُ",
+     "fr": "ce qui met au jussif",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الجازِمُ فِعْلاً واحِداً"
+    },
+    {
+     "ar": "لَمْ",
+     "fr": "ne ... pas (negation du passe)",
+     "cat": "particule",
+     "note": "imprime avec voyelles : لَمْ"
+    },
+    {
+     "ar": "لَمّا",
+     "fr": "pas encore",
+     "cat": "particule",
+     "note": "imprime avec voyelles : لَمّا ; dialogue de la lecon 14 : لَمّا يَأْتِ"
+    },
+    {
+     "ar": "إِنْشاءٌ",
+     "fr": "redaction, composition",
+     "cat": "nom",
+     "note": "imprime avec voyelles : مِنْ إِنْشائِكَ"
+    },
+    {
+     "ar": "مَجْزُومٌ",
+     "fr": "au jussif",
+     "cat": "adjectif",
+     "note": "imprime : مجزوم"
+    },
+    {
+     "ar": "الطَّلَبُ",
+     "fr": "la demande (ordre ou interdiction)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : جَواباً لِلطَّلَبِ"
+    },
+    {
+     "ar": "النَّهْيُ",
+     "fr": "l'interdiction",
+     "cat": "nom",
+     "note": "imprime avec voyelles : وَالنَّهْيُ"
+    },
+    {
+     "ar": "عَمَلٌ صالِحٌ",
+     "fr": "bonne action",
+     "cat": "expression",
+     "note": "imprime avec voyelles : عَمَلاً صالِحاً"
+    },
+    {
+     "ar": "كَسِلَ",
+     "fr": "il a ete paresseux",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : لا تَكْسَلْ ; exercice general 3"
+    },
+    {
+     "ar": "الأَخْبارُ",
+     "fr": "les nouvelles",
+     "cat": "pluriel",
+     "note": "singulier : خَبَرٌ ; imprime : نسمع الأخبار ; exercice (lot 3) 1"
+    },
+    {
+     "ar": "الإِعْلانُ",
+     "fr": "l'annonce, l'affiche",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الإِعْلانَ ; exercice (lot 3) 1"
+    },
+    {
+     "ar": "السُّوقُ",
+     "fr": "le marche",
+     "cat": "nom",
+     "note": "imprime : إلى السوق ; exercice (lot 3) 1"
+    },
+    {
+     "ar": "أَشْرَكَ",
+     "fr": "il a associe (a Dieu)",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : لا تُشْرِكْ ; exercice general 3"
+    },
+    {
+     "ar": "التَّنْزِيلُ",
+     "fr": "la Revelation (le Coran)",
+     "cat": "nom",
+     "note": "imprime : في التنزيل"
+    },
+    {
+     "ar": "مُوسَى",
+     "fr": "Moise",
+     "cat": "nom propre",
+     "note": "imprime : قال موسى عليه السلام"
+    },
+    {
+     "ar": "ابْنُ عَبّاسٍ",
+     "fr": "Ibn 'Abbas (compagnon)",
+     "cat": "nom propre",
+     "note": "rapporteur d'un hadith cite dans l'exercice (lot 3) 1, item 9 ; reference imprimee : at-Tirmidhi"
+    },
+    {
+     "ar": "تَعالَ",
+     "fr": "viens !",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : تَعالَ ; exercices (lot 3) 1 et 2"
+    },
+    {
+     "ar": "مَكْتَباتٌ",
+     "fr": "bibliotheques, librairies",
+     "cat": "pluriel",
+     "note": "singulier : مَكْتَبَةٌ ; imprime avec voyelles : فِي المَكْتَباتِ ; exercice (lot 3) 2, item 3 ; voyelles lues a basse resolution"
+    },
+    {
+     "ar": "مَسْأَلَةٌ",
+     "fr": "question, probleme",
+     "cat": "nom",
+     "note": "imprime avec voyelles : المَسْأَلَةِ ; exercice (lot 3) 2"
+    },
+    {
+     "ar": "شَرَحَ",
+     "fr": "il a explique",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : يَشْرَحُ ; exercice (lot 3) 2"
+    },
+    {
+     "ar": "اسْتَجابَ",
+     "fr": "il a exauce",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : يَسْتَجِيبُ ; exercices (lot 3) 2 et general 3"
+    },
+    {
+     "ar": "النُّدْبَةُ",
+     "fr": "la lamentation",
+     "cat": "nom",
+     "note": "imprime avec voyelles : لِلنُّدْبَةِ"
+    },
+    {
+     "ar": "يَدٌ",
+     "fr": "main",
+     "cat": "nom",
+     "note": "imprime avec voyelles : يَدِي ; وايَداهْ"
+    },
+    {
+     "ar": "بَطْنٌ",
+     "fr": "ventre",
+     "cat": "nom",
+     "note": "imprime avec voyelles : بَطْنِي ; وابَطْناهْ"
+    },
+    {
+     "ar": "قَلْبٌ",
+     "fr": "coeur",
+     "cat": "nom",
+     "note": "imprime avec voyelles : قَلْبِي"
+    },
+    {
+     "ar": "ظَهْرٌ",
+     "fr": "dos",
+     "cat": "nom",
+     "note": "imprime avec voyelles : ظَهْرِي"
+    },
+    {
+     "ar": "عَيْنٌ",
+     "fr": "oeil",
+     "cat": "nom",
+     "note": "imprime avec voyelles : عَيْنِي"
+    },
+    {
+     "ar": "سِنٌّ",
+     "fr": "dent",
+     "cat": "nom",
+     "note": "imprime avec voyelles : سِنِّي"
+    },
+    {
+     "ar": "رِجْلٌ",
+     "fr": "jambe, pied",
+     "cat": "nom",
+     "note": "imprime avec voyelles : رِجْلِي"
+    },
+    {
+     "ar": "اسْمُ فِعْلٍ",
+     "fr": "nom verbal (interjection a valeur de verbe)",
+     "cat": "expression",
+     "note": "imprime avec voyelles : اسْمُ فِعْلٍ مُضارِعٍ"
+    },
+    {
+     "ar": "أَتَوَجَّعُ",
+     "fr": "j'ai mal, je souffre",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : أَتَوَجَّعُ"
+    },
+    {
+     "ar": "ضَمِيرٌ مُسْتَتِرٌ",
+     "fr": "pronom implicite",
+     "cat": "expression",
+     "note": "imprime avec voyelles : ضَمِيرٌ مُسْتَتِرٌ وُجُوباً"
+    },
+    {
+     "ar": "طَعامٌ",
+     "fr": "nourriture",
+     "cat": "nom",
+     "note": "imprime : طعام ; exercice general 1 (pluriel attendu : أَطْعِمَةٌ, de moi)"
+    },
+    {
+     "ar": "شَفَةٌ",
+     "fr": "levre",
+     "cat": "nom",
+     "note": "imprime avec voyelles : شَفَة ; exercice general 1 (pluriel attendu : شِفاهٌ, de moi)"
+    },
+    {
+     "ar": "مَرِيضٌ",
+     "fr": "malade",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : مَرِيض ; exercice general 1 (pluriel attendu : مَرْضَى, de moi)"
+    },
+    {
+     "ar": "فَرَغَ",
+     "fr": "il a fini",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : فَرَغَ ; exercice general 3"
+    },
+    {
+     "ar": "حَزِنَ",
+     "fr": "il a ete triste",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : حَزِنَ ; exercice general 3"
+    },
+    {
+     "ar": "شَفَهِيٌّ",
+     "fr": "oral",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : الشَّفَهِيّانِ ; exercice general 4"
+    },
+    {
+     "ar": "أَرِنِي",
+     "fr": "montre-moi",
+     "cat": "verbe",
+     "note": "imperatif de « أَرَى » ; imprime avec voyelles : أَرِنِي ; exercice general 4"
+    },
+    {
+     "ar": "أَرِهِ",
+     "fr": "montre-lui",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : أَرِهِ ; exercice general 4"
+    },
+    {
+     "ar": "مُشِيراً",
+     "fr": "en montrant du doigt",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : مُشِيراً ; exercice general 4"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "repondre a 3 questions sur le dialogue (pdf p. 99)",
+     "items": 3
+    },
+    {
+     "n": 2,
+     "type": "extraire du dialogue les exemples du « ل » de l'ordre (pdf p. 99)",
+     "items": 1
+    },
+    {
+     "n": 3,
+     "type": "identifier le « ل » de l'ordre dans 7 phrases et les vocaliser (pdf p. 99-100)",
+     "items": 7
+    },
+    {
+     "n": 4,
+     "type": "faire preceder 14 verbes du « ل » de l'ordre et les vocaliser (pdf p. 100)",
+     "items": 14
+    },
+    {
+     "n": 5,
+     "type": "donner 5 exemples du « ل » de l'ordre (pdf p. 100)",
+     "items": 5
+    },
+    {
+     "n": 6,
+     "type": "vocaliser les verbes apres « لا » d'interdiction dans 13 phrases, dont deux hadiths (pdf p. 101)",
+     "items": 13
+    },
+    {
+     "n": 7,
+     "type": "placer un inaccompli precede de « لا » d'interdiction dans 10 phrases et vocaliser sa fin (pdf p. 101-102)",
+     "items": 10
+    },
+    {
+     "n": 8,
+     "type": "donner trois exemples de « لا » d'interdiction avec la 3e personne (pdf p. 102)",
+     "items": 3
+    },
+    {
+     "n": 9,
+     "type": "ecrire 4 phrases chacune avec une particule du jussif (pdf p. 103)",
+     "items": 4
+    },
+    {
+     "n": 10,
+     "type": "identifier la reponse a la demande dans 9 phrases (dont 2 versets et 1 hadith) et la vocaliser (pdf p. 103-104)",
+     "items": 9
+    },
+    {
+     "n": 11,
+     "type": "completer 5 phrases avec le verbe donne (pdf p. 104)",
+     "items": 5
+    },
+    {
+     "n": 12,
+     "type": "donner trois exemples de jussif en reponse a une demande (pdf p. 104)",
+     "items": 3
+    },
+    {
+     "n": 13,
+     "type": "completer la lamentation pour 5 parties du corps (pdf p. 104)",
+     "items": 5
+    },
+    {
+     "n": 14,
+     "type": "exercices generaux : pluriel de 7 noms ; singulier de 3 pluriels ; inaccompli de 8 verbes (pdf p. 105)",
+     "items": 18
+    },
+    {
+     "n": 15,
+     "type": "deux exercices oraux : « أرني » et « أره » avec trois objets chacun (pdf p. 105)",
+     "items": 6
+    }
+   ],
+   "a_verifier": [
+    "pdf p. 98 : un verset (Abasa 24) est recite dans le dialogue ; non recopie",
+    "pdf p. 101 : deux hadiths dans l'exercice (Ibn 'Umar, al-Bukhari ; Abu Hurayra, متفق عليه) ; non recopies ; le sens est resume dans les notes de vocabulaire",
+    "VERIFIE AU ZOOM : pdf p. 101 (livre p. 108) a 200 dpi : imprime « لا يَمْنع جارٌ جارَه أن يَغْرِزَ خَشَبَهُ في جداره » (متفق عليه) : lecture خَشَبَهُ confirmee",
+    "pdf p. 102 : les quatre particules sont illustrees par des versets (Al-Balad 8-9, Al-Hujurat 14, At-Tawba 40, Abasa 24) ; non recopies",
+    "pdf p. 103-104 : deux versets (Ghafir 60, Al-A'raf 143) et un hadith d'Ibn 'Abbas (at-Tirmidhi) dans l'exercice ; non recopies",
+    "pdf p. 105 : reponses attendues des exercices generaux (pluriels, singuliers) ajoutees par moi dans les notes",
+    "la numerotation des exercices de ma fiche est continue ; le livre recommence a 1 pour chaque bloc ; « lot 2 » = bloc sur « لا الناهية », « lot 3 » = bloc sur « جواب الطلب »",
+    "VERIFIE AU ZOOM : pdf p. 104 (livre p. 111) a 200 dpi : imprime « ابْحَثْ عن هذا الكتاب في المَكْتَبات » ; conforme"
+   ]
+  }
+ ]
+}

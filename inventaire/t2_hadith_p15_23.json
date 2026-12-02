@@ -1,0 +1,925 @@
+{
+  "_description": "Hadith T2, pdf 15-23 : lecons 6 a 9 (la lecon 10 commence en bas de pdf p. 23 et sera traitee dans le fichier suivant). Meme structure que les lecons 1 a 5 : hadith encadre (voyelle), notes de vocabulaire (asterisque), grammaire avec phrases d'exemple, puis discussion (A comprehension et identification, B langue). Les textes des hadiths ne sont pas recopies ; les phrases coraniques citees comme exemples de grammaire (lecon 7) ne sont pas recopiees. Aucun corrige n'est imprime. Pages lues a 100 dpi sans zoom ; voyelles imprimees reprises, voyelles non imprimees ajoutees par moi.",
+  "fiches": [
+    {
+      "id": "T2-HADITH-L6",
+      "livre": "T2 hadith",
+      "unite": "6",
+      "titre_ar": "الدَّرْسُ السّادِسُ",
+      "titre_fr": "Lecon 6 : interdiction de la soie et de l'or pour les hommes",
+      "pages_pdf": [
+        15,
+        18
+      ],
+      "forme": "un hadith encadre (voyelle) avec chaine et trois collecteurs ; notes de vocabulaire (soie, or, males, interdit, communaute, mettre) ; grammaire : le duel apres « inna », le pluriel de « yamin » et « shimal », la particule « thumma » ; « discussion » : (A) 8 questions, (B) 7 questions",
+      "notions": [
+        "hadith : rapporte par 'Ali ibn Abi Talib (que Dieu l'agree) : le Messager de Dieu a pris de la soie et l'a mise dans sa main droite, a pris de l'or et l'a mis dans sa main gauche, puis a dit que ces deux choses sont interdites aux males de sa communaute ; reference : rapporte par Ahmad, Abou Dawoud et an-Nasa'i",
+        "vocabulaire : الحَرِيرُ : tissu de fil que secretent les vers a soie ; الذَّهَبُ : metal connu ; الذُّكُورُ : pluriel de ذَكَر ; الذَّكَرُ : contraire de الأُنْثَى ; pluriel de الأُنْثَى : إِناثٌ ; الحَرامُ : contraire de الحَلال ; الأُمَّةُ : pluriel أُمَمٌ ; جَعَلَ : il a mis, present يَجْعَلُ ; صِيغَة : مُضارِع أَخَذَ et جَعَلَ a donner en exercice",
+        "grammaire : apres إِنَّ, le duel s'ecrit en -ayn : هَذانِ جَدِيدانِ → إِنَّ هَذَيْنِ جَدِيدانِ ; هَذانِ مُجْتَهِدانِ → إِنَّ هَذَيْنِ مُجْتَهِدانِ ; هَذانِ مَرِيضانِ → إِنَّ هَذَيْنِ مَرِيضانِ",
+        "vocabulaire : pluriel de اليَمِين : أَيْمانٌ ; pluriel de الشِّمال : شَمائِلُ ; ثُمَّ : particule de coordination avec delai : جاءَ عَلِيٌّ ثُمَّ أَحْمَدُ ; تَوَضَّأْتُ ثُمَّ ذَهَبْتُ إِلَى المَسْجِدِ ; أَكَلْتُ ثُمَّ شَرِبْتُ",
+        "discussion A : 1) que mit le Prophete dans sa main droite et que mit-il dans sa gauche ; 2) dans quelle main la soie et dans quelle main l'or ; 3) que dit le Prophete a propos de la soie et de l'or ; 4) qu'est-ce qui est interdit aux males de ma communaute ; sont-ils aussi interdits aux femelles ; 5) citer un hadith sur l'interdiction du port de la soie pour les hommes ; 6) completer le hadith (debut donne) ; 7) completer par des mots convenables : la soie et l'or ... sur les musulmans, et ... pour leurs femelles ; 8) compagnon rapporteur et collecteur",
+        "discussion B : 1) singulier de الذُّكُور et son contraire ; 2) pluriel de الأُنْثَى ; 3) contraire de الحَرام ; 4) pluriel de اليَمِين et de الشِّمال ; 5) employer اليَمِين, الشِّمال, حَرام, ثُمَّ dans des phrases ; 6) introduire إِنَّ dans la phrase هَذانِ مُدَرِّسانِ ; 7) present de أَخَذَ et de جَعَلَ"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "الدَّرْسُ السّادِسُ",
+          "fr": "la sixieme lecon",
+          "cat": "expression"
+        },
+        {
+          "ar": "عَلِيُّ بْنُ أَبِي طالِبٍ",
+          "fr": "'Ali ibn Abi Talib (compagnon)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "أَخَذَ",
+          "fr": "il a pris",
+          "cat": "verbe",
+          "note": "present : يَأْخُذُ"
+        },
+        {
+          "ar": "الحَرِيرُ",
+          "fr": "la soie",
+          "cat": "nom"
+        },
+        {
+          "ar": "الذَّهَبُ",
+          "fr": "l'or",
+          "cat": "nom"
+        },
+        {
+          "ar": "جَعَلَ",
+          "fr": "il a mis",
+          "cat": "verbe",
+          "note": "present : يَجْعَلُ"
+        },
+        {
+          "ar": "يَمِينٌ",
+          "fr": "droite, main droite",
+          "cat": "nom",
+          "note": "imprime : فِي يَمِينِهِ"
+        },
+        {
+          "ar": "شِمالٌ",
+          "fr": "gauche, main gauche",
+          "cat": "nom"
+        },
+        {
+          "ar": "حَرامٌ",
+          "fr": "interdit",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "حَلالٌ",
+          "fr": "licite",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "الذُّكُورُ",
+          "fr": "les males",
+          "cat": "pluriel",
+          "note": "singulier : ذَكَرٌ"
+        },
+        {
+          "ar": "الذَّكَرُ",
+          "fr": "le male",
+          "cat": "nom"
+        },
+        {
+          "ar": "الأُنْثَى",
+          "fr": "la femelle, la femme",
+          "cat": "nom"
+        },
+        {
+          "ar": "إِناثٌ",
+          "fr": "femelles",
+          "cat": "pluriel",
+          "note": "singulier : أُنْثَى"
+        },
+        {
+          "ar": "أُمَّةٌ",
+          "fr": "communaute, nation",
+          "cat": "nom",
+          "note": "imprime : أُمَّتِي"
+        },
+        {
+          "ar": "أُمَمٌ",
+          "fr": "communautes, nations",
+          "cat": "pluriel",
+          "note": "singulier : أُمَّةٌ"
+        },
+        {
+          "ar": "نَسِيجٌ",
+          "fr": "tissu",
+          "cat": "nom"
+        },
+        {
+          "ar": "خَيْطٌ",
+          "fr": "fil",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَفْرِزُ",
+          "fr": "il secrete",
+          "cat": "verbe",
+          "note": "imprime : يَفْرِزُهُ"
+        },
+        {
+          "ar": "دُودُ القَزِّ",
+          "fr": "les vers a soie",
+          "cat": "expression"
+        },
+        {
+          "ar": "مَعْدِنٌ",
+          "fr": "metal",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَعْرُوفٌ",
+          "fr": "connu",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "وَضَعَ",
+          "fr": "il a pose",
+          "cat": "verbe"
+        },
+        {
+          "ar": "أَحْمَدُ",
+          "fr": "Ahmad (collecteur de hadiths)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "أَبُو داوُدَ",
+          "fr": "Abou Dawoud (collecteur de hadiths)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "النَّسائِيُّ",
+          "fr": "an-Nasa'i (collecteur de hadiths)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "هَذانِ",
+          "fr": "ces deux (m.)",
+          "cat": "demonstratif",
+          "note": "imprime : هَذَيْنِ apres إِنَّ"
+        },
+        {
+          "ar": "جَدِيدانِ",
+          "fr": "deux nouveaux",
+          "cat": "adjectif",
+          "note": "duel"
+        },
+        {
+          "ar": "مُجْتَهِدانِ",
+          "fr": "deux assidus",
+          "cat": "adjectif",
+          "note": "duel"
+        },
+        {
+          "ar": "مَرِيضانِ",
+          "fr": "deux malades",
+          "cat": "adjectif",
+          "note": "duel"
+        },
+        {
+          "ar": "مُدَرِّسانِ",
+          "fr": "deux enseignants",
+          "cat": "nom",
+          "note": "duel"
+        },
+        {
+          "ar": "أَيْمانٌ",
+          "fr": "droites, mains droites",
+          "cat": "pluriel",
+          "note": "singulier : يَمِينٌ"
+        },
+        {
+          "ar": "شَمائِلُ",
+          "fr": "gauches, mains gauches",
+          "cat": "pluriel",
+          "note": "singulier : شِمالٌ"
+        },
+        {
+          "ar": "حَرْفُ عَطْفٍ",
+          "fr": "particule de coordination",
+          "cat": "expression"
+        },
+        {
+          "ar": "ثُمَّ",
+          "fr": "puis, ensuite",
+          "cat": "conjonction"
+        },
+        {
+          "ar": "جاءَ",
+          "fr": "il est venu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَوَضَّأْتُ",
+          "fr": "j'ai fait mes ablutions",
+          "cat": "verbe"
+        },
+        {
+          "ar": "أَكَلْتُ",
+          "fr": "j'ai mange",
+          "cat": "verbe"
+        },
+        {
+          "ar": "شَرِبْتُ",
+          "fr": "j'ai bu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "بِالنِّسْبَةِ إِلَى",
+          "fr": "en ce qui concerne",
+          "cat": "expression"
+        },
+        {
+          "ar": "حُرْمَةٌ",
+          "fr": "interdiction, caractere illicite",
+          "cat": "nom"
+        },
+        {
+          "ar": "لُبْسٌ",
+          "fr": "port (d'un vetement)",
+          "cat": "nom"
+        },
+        {
+          "ar": "الرِّجالُ",
+          "fr": "les hommes",
+          "cat": "pluriel",
+          "note": "singulier : رَجُلٌ"
+        },
+        {
+          "ar": "الإِناثُ",
+          "fr": "les femelles",
+          "cat": "pluriel"
+        },
+        {
+          "ar": "أَيْضاً",
+          "fr": "aussi",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "ماذا جَعَلَ",
+          "fr": "que a-t-il mis",
+          "cat": "expression"
+        },
+        {
+          "ar": "ما هُما",
+          "fr": "que sont-ils (les deux)",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَهُما",
+          "fr": "est-ce que les deux",
+          "cat": "expression"
+        },
+        {
+          "ar": "عَلَى",
+          "fr": "sur, interdit a",
+          "cat": "preposition"
+        },
+        {
+          "ar": "اِمْلَأِ الفَراغاتِ",
+          "fr": "remplis les blancs",
+          "cat": "consigne"
+        },
+        {
+          "ar": "أَدْخِلْ إِنَّ",
+          "fr": "introduis « inna »",
+          "cat": "consigne"
+        },
+        {
+          "ar": "مُضارِعُ",
+          "fr": "le present de",
+          "cat": "nom"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "A : 8 questions de comprehension sur le hadith (pdf pp. 16-17)",
+          "items": 8
+        },
+        {
+          "n": 2,
+          "type": "B : 7 questions de langue (pdf pp. 17-18)",
+          "items": 7
+        }
+      ],
+      "a_verifier": [
+        "le hadith (encadre pdf p. 15) n'est pas recopie ; compagnon : 'Ali ibn Abi Talib ; references : Ahmad, Abou Dawoud, an-Nasa'i",
+        "pdf p. 16 : la regle du duel apres 'inna' est illustree par trois couples ; la phrase d'exercice B6 'هَذانِ مُدَرِّسانِ' est a mettre avec 'إِنَّ' → 'إِنَّ هَذَيْنِ مُدَرِّسانِ' ; reponse a fournir par moi",
+        "pdf p. 18 : le numero 7 de la discussion (B) est imprime en haut de la page (suite de la page precedente)",
+        "pluriels, contraires et presents demandes : non imprimes ; aucun corrige dans le livre"
+      ]
+    },
+    {
+      "id": "T2-HADITH-L7",
+      "livre": "T2 hadith",
+      "unite": "7",
+      "titre_ar": "الدَّرْسُ السّابِعُ",
+      "titre_fr": "Lecon 7 : l'espace entre ma maison et ma chaire est un jardin du Paradis",
+      "pages_pdf": [
+        18,
+        19
+      ],
+      "forme": "un hadith encadre (voyelle) avec chaine et reference ; notes de vocabulaire (minbar, rawda) et grammaire (« ma » relative) avec exemples dont une phrase coranique non recopiee ; « discussion » : (A) 4 questions, (B) 3 questions",
+      "notions": [
+        "hadith : rapporte par Abou Hourayra (que Dieu l'agree) : ce qu'il y a entre ma maison et ma chaire est un jardin des jardins du Paradis ; reference : d'accord entre les deux recueils (Boukhari et Mouslim)",
+        "grammaire : مَا الْمَوْصُولَةُ (le « ma » relatif, « ce que ») : أَكْتُبُ ما تَكْتُبُ ; exemple coranique (non recopie) : « ce qui est chez vous s'epuise et ce qui est chez Dieu demeure »",
+        "vocabulaire : المِنْبَرُ : pluriel مَنابِرُ ; le Prophete avait sa maison a l'emplacement de sa tombe aujourd'hui ; الرَّوْضَةُ : jardin, verger ; pluriel رِياضٌ",
+        "discussion A : 1) dans la mosquee prophetique il y a un jardin des jardins du Paradis : preciser son emplacement ; 2) ou etait la maison du Prophete ; 3) comment le Prophete a-t-il decrit l'endroit entre sa maison et sa chaire ; 4) compagnon rapporteur et collecteur ; discussion B : 1) sens de الرَّوْضَة et son pluriel ; 2) pluriel de مِنْبَر ; 3) employer « ma » relatif dans une phrase de son cru"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "الدَّرْسُ السّابِعُ",
+          "fr": "la septieme lecon",
+          "cat": "expression"
+        },
+        {
+          "ar": "بَيْنَ",
+          "fr": "entre",
+          "cat": "preposition"
+        },
+        {
+          "ar": "بَيْتِي",
+          "fr": "ma maison",
+          "cat": "nom"
+        },
+        {
+          "ar": "مِنْبَرٌ",
+          "fr": "chaire, minbar",
+          "cat": "nom",
+          "note": "imprime : مِنْبَرِي"
+        },
+        {
+          "ar": "مَنابِرُ",
+          "fr": "chaires",
+          "cat": "pluriel",
+          "note": "singulier : مِنْبَرٌ"
+        },
+        {
+          "ar": "رَوْضَةٌ",
+          "fr": "jardin, verger",
+          "cat": "nom"
+        },
+        {
+          "ar": "رِياضٌ",
+          "fr": "jardins",
+          "cat": "pluriel",
+          "note": "singulier : رَوْضَةٌ"
+        },
+        {
+          "ar": "البُسْتانُ",
+          "fr": "le jardin, le verger",
+          "cat": "nom"
+        },
+        {
+          "ar": "الحَدِيقَةُ",
+          "fr": "le jardin public",
+          "cat": "nom"
+        },
+        {
+          "ar": "ما المَوْصُولَةُ",
+          "fr": "le « ma » relatif (« ce que »)",
+          "cat": "expression"
+        },
+        {
+          "ar": "عِنْدَ",
+          "fr": "chez, aupres de",
+          "cat": "preposition"
+        },
+        {
+          "ar": "يَنْفَدُ",
+          "fr": "il s'epuise",
+          "cat": "verbe",
+          "note": "mot isole releve dans la phrase coranique citee"
+        },
+        {
+          "ar": "بَاقٍ",
+          "fr": "qui demeure",
+          "cat": "adjectif",
+          "note": "mot isole releve dans la phrase coranique citee"
+        },
+        {
+          "ar": "مَوْضِعٌ",
+          "fr": "emplacement",
+          "cat": "nom",
+          "note": "imprime : مَوْضِعِ قَبْرِهِ"
+        },
+        {
+          "ar": "قَبْرٌ",
+          "fr": "tombe",
+          "cat": "nom"
+        },
+        {
+          "ar": "المَسْجِدُ النَّبَوِيُّ",
+          "fr": "la mosquee du Prophete",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "الآنَ",
+          "fr": "maintenant",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "كانَ بَيْتُ النَّبِيِّ",
+          "fr": "la maison du Prophete etait",
+          "cat": "expression"
+        },
+        {
+          "ar": "وَصَفَ",
+          "fr": "il a decrit",
+          "cat": "verbe"
+        },
+        {
+          "ar": "بِماذا",
+          "fr": "par quoi",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "بَيِّنْ",
+          "fr": "precise, indique",
+          "cat": "consigne"
+        },
+        {
+          "ar": "مِنْ عِنْدِكَ",
+          "fr": "de ton propre chef",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَكْتُبُ",
+          "fr": "j'ecris",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَكْتُبُ",
+          "fr": "tu ecris",
+          "cat": "verbe"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "A : preciser l'emplacement du jardin du Paradis dans la mosquee (pdf p. 19)",
+          "items": 1
+        },
+        {
+          "n": 2,
+          "type": "A : ou etait la maison du Prophete (pdf p. 19)",
+          "items": 1
+        },
+        {
+          "n": 3,
+          "type": "A : comment le Prophete a-t-il decrit cet endroit (pdf p. 19)",
+          "items": 1
+        },
+        {
+          "n": 4,
+          "type": "A : compagnon rapporteur et collecteur (pdf p. 19)",
+          "items": 1
+        },
+        {
+          "n": 5,
+          "type": "B : sens et pluriel de الرَّوْضَة (pdf p. 19)",
+          "items": 1
+        },
+        {
+          "n": 6,
+          "type": "B : pluriel de مِنْبَر (pdf p. 19)",
+          "items": 1
+        },
+        {
+          "n": 7,
+          "type": "B : employer « ma » relatif dans une phrase (pdf p. 19)",
+          "items": 1
+        }
+      ],
+      "a_verifier": [
+        "le hadith (encadre pdf p. 18) n'est pas recopie ; reference imprimee : 'متفق عليه'",
+        "la phrase coranique de la note 2 (pdf p. 18) n'est pas recopiee ; seuls deux mots isoles sont releves ; je ne cite pas le numero de sourate",
+        "VERIFIE AU ZOOM : pdf p. 18 a 200 dpi : imprime « الرَّوْضَةُ : البُسْتانُ، الحَدِيقَةُ. جمعها : رِياضٌ » ; conforme"
+      ]
+    },
+    {
+      "id": "T2-HADITH-L8",
+      "livre": "T2 hadith",
+      "unite": "8",
+      "titre_ar": "الدَّرْسُ الثّامِنُ",
+      "titre_fr": "Lecon 8 : ne pas prier vers les tombes ni s'y asseoir",
+      "pages_pdf": [
+        20,
+        21
+      ],
+      "forme": "un hadith encadre (voyelle) avec chaine et reference ; notes de vocabulaire et de conjugaison ; « discussion » : (A) 3 questions, (B) 2 questions",
+      "notions": [
+        "hadith : rapporte par Abou Marthad al-Ghanawi (que Dieu l'agree) : il a entendu le Messager de Dieu dire de ne pas prier vers les tombes et de ne pas s'y asseoir ; reference : rapporte par Mouslim",
+        "vocabulaire : صَلَّى / يُصَلِّي ; القُبُورُ : pluriel de القَبْر ; جَلَسَ / يَجْلِسُ ; nom d'action : جُلُوسٌ",
+        "discussion A : 1) quel est le statut de la priere vers les tombes et du fait de s'y asseoir ; 2) citer un hadith sur l'interdiction de prier vers les tombes ; 3) compagnon rapporteur et collecteur ; discussion B : 1) singulier de القُبُور ; 2) employer صَلَّى dans une phrase"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "الدَّرْسُ الثّامِنُ",
+          "fr": "la huitieme lecon",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَبُو مَرْثَدٍ الغَنَوِيُّ",
+          "fr": "Abou Marthad al-Ghanawi (compagnon)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "سَمِعْتُ",
+          "fr": "j'ai entendu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يَقُولُ",
+          "fr": "il dit",
+          "cat": "verbe"
+        },
+        {
+          "ar": "لا تُصَلُّوا",
+          "fr": "ne priez pas",
+          "cat": "expression"
+        },
+        {
+          "ar": "لا تَجْلِسُوا",
+          "fr": "ne vous asseyez pas",
+          "cat": "expression"
+        },
+        {
+          "ar": "صَلَّى",
+          "fr": "il a prie",
+          "cat": "verbe",
+          "note": "present : يُصَلِّي"
+        },
+        {
+          "ar": "الصَّلاةُ إِلَى القُبُورِ",
+          "fr": "la priere vers les tombes",
+          "cat": "expression"
+        },
+        {
+          "ar": "القُبُورُ",
+          "fr": "les tombes",
+          "cat": "pluriel",
+          "note": "singulier : قَبْرٌ"
+        },
+        {
+          "ar": "جَلَسَ",
+          "fr": "il s'est assis",
+          "cat": "verbe",
+          "note": "present : يَجْلِسُ"
+        },
+        {
+          "ar": "جُلُوسٌ",
+          "fr": "le fait de s'asseoir",
+          "cat": "nom"
+        },
+        {
+          "ar": "الجُلُوسُ عَلَيْها",
+          "fr": "le fait de s'y asseoir",
+          "cat": "expression"
+        },
+        {
+          "ar": "حُكْمٌ",
+          "fr": "statut, regle",
+          "cat": "nom"
+        },
+        {
+          "ar": "النَّهْيُ عَنِ",
+          "fr": "l'interdiction de",
+          "cat": "expression"
+        },
+        {
+          "ar": "مُفْرَدُ",
+          "fr": "le singulier de",
+          "cat": "nom"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "A : statut de la priere vers les tombes et de s'y asseoir (pdf p. 20)",
+          "items": 1
+        },
+        {
+          "n": 2,
+          "type": "A : citer un hadith sur l'interdiction (pdf p. 20)",
+          "items": 1
+        },
+        {
+          "n": 3,
+          "type": "A : compagnon rapporteur et collecteur (pdf p. 20)",
+          "items": 1
+        },
+        {
+          "n": 4,
+          "type": "B : singulier de القُبُور (pdf p. 21)",
+          "items": 1
+        },
+        {
+          "n": 5,
+          "type": "B : employer صَلَّى dans une phrase (pdf p. 21)",
+          "items": 1
+        }
+      ],
+      "a_verifier": [
+        "le hadith (encadre pdf p. 20) n'est pas recopie ; reference : Mouslim",
+        "VERIFIE AU ZOOM : pdf p. 20 a 200 dpi : imprime « عَنْ أبي مَرْثَدٍ الغَنَوِيِّ » ; au cas direct : أَبُو مَرْثَدٍ الغَنَوِيُّ (de moi)"
+      ]
+    },
+    {
+      "id": "T2-HADITH-L9",
+      "livre": "T2 hadith",
+      "unite": "9",
+      "titre_ar": "الدَّرْسُ التّاسِعُ",
+      "titre_fr": "Lecon 9 : les oeuvres les plus aimees de Dieu (priere a son heure, bonte envers les parents, jihad)",
+      "pages_pdf": [
+        21,
+        23
+      ],
+      "forme": "un hadith encadre (voyelle) sous forme de dialogue question-reponse avec chaine et reference ; notes de vocabulaire ; grammaire de l'interrogatif « ayy » avec exemples ; conjugaison de « sa'ala » ; « discussion » : (A) 6 questions, (B) 6 questions",
+      "notions": [
+        "hadith : rapporte par 'Abdoullah ibn Mas'oud (que Dieu l'agree) : il a demande au Messager de Dieu quelle oeuvre est la plus aimee de Dieu ; reponse : la priere a son heure ; puis laquelle ? : la bonte envers les parents ; puis laquelle ? : le jihad dans la voie de Dieu ; reference : d'accord entre les deux recueils",
+        "vocabulaire : الصَّلاةُ عَلَى وَقْتِها : c'est-a-dire a son heure ; الوالِدانِ : le pere et la mere ; بِرُّ الوالِدَيْنِ : leur obeir dans ce qui est convenable et leur faire du bien ; son contraire : العُقُوقُ ; celui qui est bon envers ses parents : بَرٌّ ou بارٌّ ; pluriel de البَرّ : أَبْرارٌ ; pluriel de البارّ : بَرَرَةٌ ; الجِهادُ : le combat dans la voie de Dieu",
+        "grammaire : أَيُّ interrogatif : أَيُّ طالِبٍ غابَ اليَوْمَ ؟ ; مِنْ أَيِّ بَلَدٍ أَنْتَ ؟ ; أَيَّ كِتابٍ تُرِيدُ ؟",
+        "conjugaison : سَأَلَ / يَسْأَلُ ; nom d'action : سُؤالٌ",
+        "discussion A : 1) le Prophete a cite a Ibn Mas'oud trois choses qui sont les plus aimees de Dieu : lesquelles ; 2) « quelle oeuvre est la plus aimee de Dieu » : qui a dit cela et a qui ; 3) citer un hadith sur le merite de la priere a son heure ; 4) sur le merite de la bonte envers les parents ; 5) sur le merite du jihad dans la voie de Dieu ; 6) compagnon rapporteur et collecteur",
+        "discussion B : 1) sens de « 'ala » dans « la priere 'ala son heure » ; 2) sens de بِرّ الوالِدَيْن et son contraire ; 3) sens de الوالِدَيْن ; 4) sens de الجِهاد فِي سَبِيلِ اللهِ ; 5) employer سَأَلَ, أَيّ, أَحَبّ dans des phrases utiles ; 6) pluriel de العَمَل"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "الدَّرْسُ التّاسِعُ",
+          "fr": "la neuvieme lecon",
+          "cat": "expression"
+        },
+        {
+          "ar": "عَبْدُ اللهِ بْنُ مَسْعُودٍ",
+          "fr": "'Abdoullah ibn Mas'oud (compagnon)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "سَأَلْتُ",
+          "fr": "j'ai demande",
+          "cat": "verbe"
+        },
+        {
+          "ar": "سَأَلَ",
+          "fr": "il a demande",
+          "cat": "verbe",
+          "note": "present : يَسْأَلُ"
+        },
+        {
+          "ar": "سُؤالٌ",
+          "fr": "question",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَيُّ الْعَمَلِ أَحَبُّ إِلَى اللهِ",
+          "fr": "quelle oeuvre est la plus aimee de Dieu ?",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَيٌّ",
+          "fr": "quel, lequel (interrogatif)",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "قُلْتُ",
+          "fr": "j'ai dit",
+          "cat": "verbe"
+        },
+        {
+          "ar": "ثُمَّ أَيٌّ",
+          "fr": "puis lequel ?",
+          "cat": "expression"
+        },
+        {
+          "ar": "الصَّلاةُ عَلَى وَقْتِها",
+          "fr": "la priere a son heure",
+          "cat": "expression"
+        },
+        {
+          "ar": "بِرُّ الوالِدَيْنِ",
+          "fr": "la bonte envers les parents",
+          "cat": "expression"
+        },
+        {
+          "ar": "الجِهادُ فِي سَبِيلِ اللهِ",
+          "fr": "le jihad dans la voie de Dieu",
+          "cat": "expression"
+        },
+        {
+          "ar": "الجِهادُ",
+          "fr": "le combat",
+          "cat": "nom"
+        },
+        {
+          "ar": "القِتالُ",
+          "fr": "le combat armé",
+          "cat": "nom"
+        },
+        {
+          "ar": "سَبِيلُ اللهِ",
+          "fr": "la voie de Dieu",
+          "cat": "expression"
+        },
+        {
+          "ar": "الوالِدانِ",
+          "fr": "les deux parents",
+          "cat": "nom",
+          "note": "imprime : الوالِدَيْنِ"
+        },
+        {
+          "ar": "الأَبُ",
+          "fr": "le pere",
+          "cat": "nom"
+        },
+        {
+          "ar": "الأُمُّ",
+          "fr": "la mere",
+          "cat": "nom"
+        },
+        {
+          "ar": "طاعَةٌ",
+          "fr": "obeissance",
+          "cat": "nom",
+          "note": "imprime : طاعَتُهُما"
+        },
+        {
+          "ar": "المَعْرُوفُ",
+          "fr": "le convenable, le bien reconnu",
+          "cat": "nom"
+        },
+        {
+          "ar": "الإِحْسانُ",
+          "fr": "le fait de bien agir",
+          "cat": "nom"
+        },
+        {
+          "ar": "العُقُوقُ",
+          "fr": "l'impiete filiale",
+          "cat": "nom"
+        },
+        {
+          "ar": "بَرٌّ",
+          "fr": "bon (envers ses parents)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "بارٌّ",
+          "fr": "bon (envers ses parents)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "أَبْرارٌ",
+          "fr": "gens bons",
+          "cat": "pluriel",
+          "note": "singulier : بَرٌّ"
+        },
+        {
+          "ar": "بَرَرَةٌ",
+          "fr": "gens bons",
+          "cat": "pluriel",
+          "note": "singulier : بارٌّ"
+        },
+        {
+          "ar": "غابَ",
+          "fr": "il s'est absente",
+          "cat": "verbe"
+        },
+        {
+          "ar": "اليَوْمَ",
+          "fr": "aujourd'hui",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "مِنْ أَيِّ بَلَدٍ",
+          "fr": "de quel pays",
+          "cat": "expression"
+        },
+        {
+          "ar": "تُرِيدُ",
+          "fr": "tu veux",
+          "cat": "verbe"
+        },
+        {
+          "ar": "الأُمُورُ",
+          "fr": "les choses, les affaires",
+          "cat": "pluriel",
+          "note": "singulier : أَمْرٌ"
+        },
+        {
+          "ar": "أَحَبُّ الأُمُورِ",
+          "fr": "les choses les plus aimees",
+          "cat": "expression"
+        },
+        {
+          "ar": "الأَعْمالُ",
+          "fr": "les oeuvres, les actes",
+          "cat": "pluriel",
+          "note": "singulier : عَمَلٌ"
+        },
+        {
+          "ar": "فَضْلٌ",
+          "fr": "merite",
+          "cat": "nom"
+        },
+        {
+          "ar": "لِمَنْ",
+          "fr": "a qui",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "وَلِمَنْ",
+          "fr": "et a qui",
+          "cat": "expression",
+          "note": "imprime : مَنْ قالَ هَذا وَلِمَنْ"
+        },
+        {
+          "ar": "ما مَعْنَى",
+          "fr": "quel est le sens de",
+          "cat": "expression"
+        },
+        {
+          "ar": "ما ضِدُّهُ",
+          "fr": "quel est son contraire",
+          "cat": "expression"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "A : citer les trois choses les plus aimees de Dieu (pdf p. 22)",
+          "items": 1
+        },
+        {
+          "n": 2,
+          "type": "A : qui a dit « quelle oeuvre est la plus aimee », et a qui (pdf p. 22)",
+          "items": 1
+        },
+        {
+          "n": 3,
+          "type": "A : citer un hadith sur le merite de la priere a son heure (pdf p. 22)",
+          "items": 1
+        },
+        {
+          "n": 4,
+          "type": "A : sur le merite de la bonte envers les parents (pdf p. 22)",
+          "items": 1
+        },
+        {
+          "n": 5,
+          "type": "A : sur le merite du jihad dans la voie de Dieu (pdf p. 22)",
+          "items": 1
+        },
+        {
+          "n": 6,
+          "type": "A : compagnon rapporteur et collecteur (pdf pp. 22-23)",
+          "items": 1
+        },
+        {
+          "n": 7,
+          "type": "B : sens de « 'ala » dans « la priere 'ala son heure » (pdf p. 23)",
+          "items": 1
+        },
+        {
+          "n": 8,
+          "type": "B : sens de بِرّ الوالِدَيْن et contraire (pdf p. 23)",
+          "items": 1
+        },
+        {
+          "n": 9,
+          "type": "B : sens de الوالِدَيْن (pdf p. 23)",
+          "items": 1
+        },
+        {
+          "n": 10,
+          "type": "B : sens de الجِهاد فِي سَبِيلِ اللهِ (pdf p. 23)",
+          "items": 1
+        },
+        {
+          "n": 11,
+          "type": "B : employer 3 mots dans une phrase (pdf p. 23)",
+          "items": 3
+        },
+        {
+          "n": 12,
+          "type": "B : pluriel de العَمَل (pdf p. 23)",
+          "items": 1
+        }
+      ],
+      "a_verifier": [
+        "le hadith (encadre pdf p. 21) est un dialogue ; non recopie ; sens resume ; reference imprimee : 'متفق عليه'",
+        "'القِتالُ' : le livre ecrit 'القِتال فِي سَبِيلِ اللهِ' ; note de mon cru 'combat arme'",
+        "VERIFIE AU ZOOM : pdf p. 21 a 200 dpi : imprime « والذي يَبَرُّ الوالِدَيْنِ : بَرٌّ وبارّ. جمع البَرّ : أبرار » ; conforme",
+        "VERIFIE AU ZOOM : pdf p. 22 a 200 dpi : imprime « (وجمع) البارّ : بَرَرَةٌ » ; conforme"
+      ]
+    }
+  ]
+}

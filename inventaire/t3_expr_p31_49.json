@@ -1,0 +1,1641 @@
+{
+  "_description": "Livre « expression » du Tome 3, pdf 31-49 : themes 8 a 12 (fin du livre). Numero imprime = numero pdf. Pas de texte de lecture : exercices et mots d'aide. Les phrases d'exercices ne sont pas recopiees ; seuls les mots sont releves ; proverbes et vers non recopies. Reponses attendues non imprimees. Un mot n'est releve qu'une fois par fichier (premiere fiche ou il apparait), avec mention des autres themes dans la note.",
+  "fiches": [
+    {
+      "id": "T3-EXPR-8",
+      "livre": "T3 expression",
+      "unite": "8",
+      "titre_ar": "أَوْقاتُ الفَراغِ وَكَيْفَ نَقْضِيها ؟",
+      "titre_fr": "Theme 8 : le temps libre et comment l'occuper",
+      "pages_pdf": [
+        31,
+        35
+      ],
+      "forme": "sept exercices (pdf 32-34) et des mots d'aide avec un vers de poesie (pdf 34-35)",
+      "notions": [
+        "theme : pourquoi un repos hebdomadaire ; l'equilibre entre travail et repos ; occuper utilement son temps libre ; les loisirs",
+        "exercice 3 : expliquer la difference entre deux attitudes (vivre seulement pour le travail / allier travail et repos ; passer son temps libre utilement / de facon nuisible ; lecture serieuse et ordonnee / lecture legere et dispersee)",
+        "exercice 6 : expliquer en une ou deux phrases trois maximes sur le temps (le temps est la vie ; le temps vaut de l'or ; l'oisivete corrompt la jeunesse)",
+        "exercice 5 contient un proverbe arabe connu sur le temps compare a une epee ; les mots d'aide citent un vers de poesie classique sur la jeunesse, l'oisivete et la richesse ; non recopies"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "أَوْقاتُ الفَراغِ",
+          "fr": "le temps libre",
+          "cat": "expression",
+          "note": "imprime : أوقات الفراغ"
+        },
+        {
+          "ar": "الفَراغُ",
+          "fr": "le temps libre, l'oisivete",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الفَراغَ ; exercice 6 et mots d'aide"
+        },
+        {
+          "ar": "إِجازَةٌ",
+          "fr": "conge, jour de repos",
+          "cat": "nom",
+          "note": "imprime : نأخذ إجازةً ; exercice 1"
+        },
+        {
+          "ar": "مُتَواصِلٌ",
+          "fr": "continu, ininterrompu",
+          "cat": "adjectif",
+          "note": "imprime : عملا متواصلا ; exercices 1 et 7"
+        },
+        {
+          "ar": "حَدَثَ",
+          "fr": "il s'est produit",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : ماذا يَحْدُثُ ؟ ; exercice 1"
+        },
+        {
+          "ar": "اليَوْمُ الدِّراسِيُّ",
+          "fr": "la journee de cours",
+          "cat": "expression",
+          "note": "imprime : نقضي اليوم الدراسي ; exercice 2"
+        },
+        {
+          "ar": "التَّحْصِيلُ",
+          "fr": "l'acquisition (du savoir)",
+          "cat": "nom",
+          "note": "imprime : والتحصيل ; exercice 2"
+        },
+        {
+          "ar": "بَيْنَ الحِينِ وَالحِينِ",
+          "fr": "de temps en temps",
+          "cat": "expression",
+          "note": "imprime : بين الحين والحين ; exercice 2"
+        },
+        {
+          "ar": "اهْتَمَّ بِ",
+          "fr": "il s'est interesse a, a pris soin de",
+          "cat": "verbe",
+          "note": "imprime : كما نهتم بأوقات ; exercice 2"
+        },
+        {
+          "ar": "أُمَّةٌ",
+          "fr": "communaute, nation",
+          "cat": "nom",
+          "note": "imprime : واستفادت أمتهم ; exercice 2"
+        },
+        {
+          "ar": "الفَرْقُ",
+          "fr": "la difference",
+          "cat": "nom",
+          "note": "imprime : ما الفرق بين ; exercice 3"
+        },
+        {
+          "ar": "جادٌّ",
+          "fr": "serieux",
+          "cat": "adjectif",
+          "note": "imprime : قراءة جادة ; exercice 3"
+        },
+        {
+          "ar": "مُنَظَّمٌ",
+          "fr": "organise",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : منظَّمة ; exercice 3"
+        },
+        {
+          "ar": "خَفِيفٌ",
+          "fr": "leger",
+          "cat": "adjectif",
+          "note": "imprime : قراءة خفيفة ; exercice 3"
+        },
+        {
+          "ar": "مُشَتَّتٌ",
+          "fr": "disperse",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : مشتَّتة ; exercice 3"
+        },
+        {
+          "ar": "جِدٌّ",
+          "fr": "serieux, application",
+          "cat": "nom",
+          "note": "imprime : في جدّ ونشاط ; exercice 4"
+        },
+        {
+          "ar": "الإِنْتاجُ",
+          "fr": "la production, le rendement",
+          "cat": "nom",
+          "note": "imprime : أقدر على الإنتاج ; exercice 4"
+        },
+        {
+          "ar": "أَقْدَرُ",
+          "fr": "plus capable",
+          "cat": "adjectif",
+          "note": "imprime : أقدر على ; exercice 4"
+        },
+        {
+          "ar": "التَّرْوِيحُ",
+          "fr": "la detente",
+          "cat": "nom",
+          "note": "imprime : النُّزهة والترويح ; exercice 4"
+        },
+        {
+          "ar": "رَوَّحَ عَنْ نَفْسِهِ",
+          "fr": "il s'est detendu",
+          "cat": "expression",
+          "note": "imprime avec voyelles : ولا يروِّح عن نفسه ; exercice 4"
+        },
+        {
+          "ar": "أَضْعَفُ",
+          "fr": "plus faible",
+          "cat": "adjectif",
+          "note": "imprime : فهو أضعف عملا ; exercice 4"
+        },
+        {
+          "ar": "أَقَلُّ",
+          "fr": "moindre",
+          "cat": "adjectif",
+          "note": "imprime : وأقلّ إنتاجا ; exercice 4"
+        },
+        {
+          "ar": "ضَيَّعَ",
+          "fr": "il a gaspille, perdu",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : يضيِّع أحمد أوقات فراغه ; exercice 5"
+        },
+        {
+          "ar": "جَدَّدَ",
+          "fr": "il a renouvele",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : نُجَدِّد نشاطنا ; exercice 5"
+        },
+        {
+          "ar": "طَرَدَ",
+          "fr": "il a chasse",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : ونَطْرُد عن أنفسنا ; exercice 5"
+        },
+        {
+          "ar": "المَلَلُ",
+          "fr": "l'ennui",
+          "cat": "nom",
+          "note": "imprime avec voyelles : المَلَل ; exercice 5"
+        },
+        {
+          "ar": "اللَّهْوُ",
+          "fr": "le divertissement futile",
+          "cat": "nom",
+          "note": "imprime : في اللهو واللعب ; exercice 5"
+        },
+        {
+          "ar": "اللَّعِبُ",
+          "fr": "le jeu",
+          "cat": "nom",
+          "note": "exercice 5"
+        },
+        {
+          "ar": "السَّيْفُ",
+          "fr": "l'epee",
+          "cat": "nom",
+          "note": "imprime avec voyelles : كالسَّيْفِ ; exercice 5 (proverbe non recopie)"
+        },
+        {
+          "ar": "قَطَعَ",
+          "fr": "il a coupe ; il a parcouru (une distance)",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : تَقْطَعْهُ قَطَعَكَ ; exercice 5 ; theme 12, exercice 2 : تقطع الطائرة ... بين المدينة المنورة وجدة (parcourir)"
+        },
+        {
+          "ar": "ذَهَبٌ",
+          "fr": "or",
+          "cat": "nom",
+          "note": "imprime : الوقت من ذهب ; exercice 6"
+        },
+        {
+          "ar": "مَفْسَدَةٌ",
+          "fr": "cause de corruption",
+          "cat": "nom",
+          "note": "imprime avec voyelles : مَفْسَدَة للشَّباب ; exercice 6 et mots d'aide"
+        },
+        {
+          "ar": "طُرُقٌ",
+          "fr": "moyens, voies",
+          "cat": "pluriel",
+          "note": "singulier : طَرِيقٌ ; imprime avec voyelles : وطُرُق الإفادة منها ; exercice 7"
+        },
+        {
+          "ar": "الإِفادَةُ",
+          "fr": "le fait de tirer profit",
+          "cat": "nom",
+          "note": "imprime : الإفادة ; exercice 7"
+        },
+        {
+          "ar": "مَلْءٌ",
+          "fr": "le fait de remplir",
+          "cat": "nom",
+          "note": "imprime : لملء أوقات الفراغ ; exercice 7"
+        },
+        {
+          "ar": "العابِثُونَ",
+          "fr": "les desinvoltes, ceux qui perdent leur temps",
+          "cat": "pluriel",
+          "note": "singulier : عابِثٌ ; exercice 7"
+        },
+        {
+          "ar": "مارَسَ",
+          "fr": "il a pratique",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : يُمارِسُ فلان هواية ; mots d'aide"
+        },
+        {
+          "ar": "الجِدَةُ",
+          "fr": "l'aisance, la richesse",
+          "cat": "nom",
+          "note": "imprime avec voyelles : والجِدَة ; mot d'un vers des mots d'aide (non recopie)"
+        },
+        {
+          "ar": "المَرْءُ",
+          "fr": "l'homme, la personne",
+          "cat": "nom",
+          "note": "imprime avec voyelles : للمَرْءِ ; mots d'aide"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre a 3 questions par des phrases completes (pdf p. 32)",
+          "items": 3
+        },
+        {
+          "n": 2,
+          "type": "remplir les blancs de 7 phrases (pdf p. 32)",
+          "items": 7
+        },
+        {
+          "n": 3,
+          "type": "expliquer la difference entre 3 paires d'attitudes (pdf p. 32-33)",
+          "items": 3
+        },
+        {
+          "n": 4,
+          "type": "ordonner 5 phrases pour former un paragraphe (pdf p. 33)",
+          "items": 5
+        },
+        {
+          "n": 5,
+          "type": "associer 4 debuts (a) a 4 fins (b) (pdf p. 33)",
+          "items": 4
+        },
+        {
+          "n": 6,
+          "type": "expliquer en une ou deux phrases 3 maximes (pdf p. 34)",
+          "items": 3
+        },
+        {
+          "n": 7,
+          "type": "parler puis ecrire sur le temps libre en repondant a 7 questions (pdf p. 34)",
+          "items": 7
+        }
+      ],
+      "a_verifier": [
+        "pdf p. 35 : un vers de poesie dans les mots d'aide (sans nom d'auteur imprime) ; non recopie"
+      ]
+    },
+    {
+      "id": "T3-EXPR-9",
+      "livre": "T3 expression",
+      "unite": "9",
+      "titre_ar": "مُساعَدَةُ المُحْتاجِينَ",
+      "titre_fr": "Theme 9 : aider les personnes dans le besoin",
+      "pages_pdf": [
+        35,
+        38
+      ],
+      "forme": "six exercices (pdf 35-37) et des mots d'aide (pdf 38)",
+      "notions": [
+        "theme : aider les personnes agees, les pauvres, les aveugles, les malades et les blesses ; reagir face a une urgence",
+        "exercice 3 (histoire a remettre en ordre, resumee) : en rentrant de la mosquee par temps froid, le narrateur rencontre une femme pauvre portant un enfant qui pleure de faim ; elle demande de l'aide ; il lui donne nourriture et argent ; elle le remercie ; il rentre heureux",
+        "exercice 6 : un homme age tombe malade devant soi : le conduire a l'hopital, l'accueil, l'examen par le medecin, la visite au malade, les sentiments de chacun",
+        "mots d'aide (pdf 38) : pauvre ; aveugle ; infirme ; blesse ; pauvrete ; faim ; soif ; visite au malade ; premiers secours ; service des urgences ; brancard"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "مُساعَدَةٌ",
+          "fr": "aide",
+          "cat": "nom",
+          "note": "imprime avec voyelles : مُساعَدَةُ ; exercices 1, 3, 4"
+        },
+        {
+          "ar": "المُحْتاجُونَ",
+          "fr": "les necessiteux",
+          "cat": "pluriel",
+          "note": "singulier : مُحْتاجٌ ; imprime avec voyelles : المُحْتاجِين"
+        },
+        {
+          "ar": "مُسِنٌّ",
+          "fr": "age, personne agee",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : مُسِنٌّ ; رجلاً مُسِنّاً ; exercices 1, 2, 6"
+        },
+        {
+          "ar": "الأَعْمَى",
+          "fr": "l'aveugle",
+          "cat": "nom",
+          "note": "imprime : الأعمى ; exercices 1, 5 et mots d'aide"
+        },
+        {
+          "ar": "عائِدٌ",
+          "fr": "de retour, revenant",
+          "cat": "adjectif",
+          "note": "imprime : كنت عائدا ; exercices 2 et 3"
+        },
+        {
+          "ar": "الحافِلَةُ",
+          "fr": "l'autobus",
+          "cat": "nom",
+          "note": "imprime : الحافلة ; exercices 2 et 4 ; aussi theme 12"
+        },
+        {
+          "ar": "رَكِبَ",
+          "fr": "il est monte (dans un vehicule)",
+          "cat": "verbe",
+          "note": "imprime : ركب الرجل ; exercice 2 ; aussi theme 12"
+        },
+        {
+          "ar": "شِدَّةٌ",
+          "fr": "intensite",
+          "cat": "nom",
+          "note": "imprime avec voyelles : من شدَّة الجوع ; exercice 3"
+        },
+        {
+          "ar": "انْصَرَفَ",
+          "fr": "il est parti",
+          "cat": "verbe",
+          "note": "imprime : وانصرفت ; exercice 3"
+        },
+        {
+          "ar": "قابَلَ",
+          "fr": "il a rencontre",
+          "cat": "verbe",
+          "note": "imprime : قابلت ; exercices 3 et 5"
+        },
+        {
+          "ar": "سَعِيدٌ",
+          "fr": "heureux",
+          "cat": "adjectif",
+          "note": "imprime : سعيداً ; exercice 3"
+        },
+        {
+          "ar": "نُقُودٌ",
+          "fr": "argent",
+          "cat": "pluriel",
+          "note": "singulier : نَقْدٌ ; imprime avec voyelles : ونُقُوداً ; exercice 3"
+        },
+        {
+          "ar": "رابِطٌ",
+          "fr": "mot de liaison",
+          "cat": "nom",
+          "note": "imprime : برابط مناسب ; exercice 4"
+        },
+        {
+          "ar": "إِمّا ... وَإِمّا",
+          "fr": "soit ... soit",
+          "cat": "conjonction",
+          "note": "imprime : إما مريض و ... مسافر ; exercice 4"
+        },
+        {
+          "ar": "التَّعَبُ",
+          "fr": "la fatigue",
+          "cat": "nom",
+          "note": "imprime avec voyelles : يُصيبُك التَّعَبُ ; exercice 4"
+        },
+        {
+          "ar": "عَبَرَ",
+          "fr": "il a traverse",
+          "cat": "verbe",
+          "note": "imprime : يريد أن يعبر الطريق ; exercice 5"
+        },
+        {
+          "ar": "صَدَمَ",
+          "fr": "il a heurte",
+          "cat": "verbe",
+          "note": "imprime : صدمته سيارة ; exercice 5"
+        },
+        {
+          "ar": "هَرَبَ",
+          "fr": "il s'est enfui",
+          "cat": "verbe",
+          "note": "imprime : وهرب صاحبها ; exercice 5"
+        },
+        {
+          "ar": "سَقَطَ",
+          "fr": "il est tombe",
+          "cat": "verbe",
+          "note": "imprime : يسقط أمامك ; exercice 6"
+        },
+        {
+          "ar": "بَعِيدٌ",
+          "fr": "loin",
+          "cat": "adjectif",
+          "note": "imprime : بعيداً ; exercice 6"
+        },
+        {
+          "ar": "فَحَصَ",
+          "fr": "il a examine",
+          "cat": "verbe",
+          "note": "imprime : هل فحصه الطبيب ؟ ; exercice 6"
+        },
+        {
+          "ar": "عادَ المَرِيضَ",
+          "fr": "il a rendu visite au malade",
+          "cat": "expression",
+          "note": "imprime avec voyelles : هل عُدتَ الرجل ؟ ; exercice 6"
+        },
+        {
+          "ar": "أَوْصَلَ",
+          "fr": "il a conduit (quelqu'un a destination)",
+          "cat": "verbe",
+          "note": "imprime : أوصلت الرجل ; exercice 6"
+        },
+        {
+          "ar": "الفَقِيرُ",
+          "fr": "le pauvre",
+          "cat": "nom",
+          "note": "imprime : الفقير ; mots d'aide"
+        },
+        {
+          "ar": "المُقْعَدُ",
+          "fr": "l'infirme, le paralyse",
+          "cat": "nom",
+          "note": "imprime avec voyelles : المُقْعَد ; mots d'aide"
+        },
+        {
+          "ar": "الفَقْرُ",
+          "fr": "la pauvrete",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الفَقْر ; mots d'aide"
+        },
+        {
+          "ar": "الجُوعُ",
+          "fr": "la faim",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الجُوع ; mots d'aide et exercice 3"
+        },
+        {
+          "ar": "العَطَشُ",
+          "fr": "la soif",
+          "cat": "nom",
+          "note": "imprime avec voyelles : العَطَش ; mots d'aide"
+        },
+        {
+          "ar": "عِيادَةُ المَرِيضِ",
+          "fr": "la visite au malade",
+          "cat": "expression",
+          "note": "mots d'aide"
+        },
+        {
+          "ar": "الإِسْعافُ الأَوَّلِيُّ",
+          "fr": "les premiers secours",
+          "cat": "expression",
+          "note": "imprime avec voyelles : الإِسعاف الأوَّلي ; mots d'aide"
+        },
+        {
+          "ar": "قِسْمُ الطَّوارِئِ",
+          "fr": "le service des urgences",
+          "cat": "expression",
+          "note": "mots d'aide"
+        },
+        {
+          "ar": "النَّقّالَةُ",
+          "fr": "le brancard",
+          "cat": "nom",
+          "note": "imprime avec voyelles : النقّالة ; mots d'aide"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre a 3 questions par des phrases completes (pdf p. 35)",
+          "items": 3
+        },
+        {
+          "n": 2,
+          "type": "remplir les blancs de 6 phrases (pdf p. 35)",
+          "items": 6
+        },
+        {
+          "n": 3,
+          "type": "ordonner 8 phrases pour former un paragraphe (pdf p. 36)",
+          "items": 8
+        },
+        {
+          "n": 4,
+          "type": "relier 5 paires de phrases par un mot de liaison adapte (pdf p. 36)",
+          "items": 5
+        },
+        {
+          "n": 5,
+          "type": "dire ce qu'on fait dans 4 situations (pdf p. 37)",
+          "items": 4
+        },
+        {
+          "n": 6,
+          "type": "parler puis ecrire sur un homme age tombe malade devant soi, en repondant a 9 questions (pdf p. 37)",
+          "items": 9
+        }
+      ],
+      "a_verifier": []
+    },
+    {
+      "id": "T3-EXPR-10",
+      "livre": "T3 expression",
+      "unite": "10",
+      "titre_ar": "مُسْتَقْبَلُكَ",
+      "titre_fr": "Theme 10 : ton avenir",
+      "pages_pdf": [
+        39,
+        41
+      ],
+      "forme": "six exercices (pdf 39-41) et des mots d'aide (pdf 41-42)",
+      "notions": [
+        "theme : ses projets d'avenir (etudes, metier, mariage, utilite pour la societe) et les moyens de les realiser (effort, planification, bonnes actions)",
+        "exercice 5 : cinq metiers (juge, chef militaire, medecin, predicateur, ingenieur) : ce que chacun etudie et ce que la societe en tire",
+        "mots d'aide (pdf 41-42) : metier ; domaine (predication, enseignement, commerce, journalisme) ; corps diplomatique ; emploi ; journaliste ; medias"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "مُسْتَقْبَلٌ",
+          "fr": "avenir",
+          "cat": "nom",
+          "note": "imprime avec voyelles : مُسْتَقْبَلُكَ"
+        },
+        {
+          "ar": "العُظَماءُ",
+          "fr": "les grands hommes",
+          "cat": "pluriel",
+          "note": "singulier : عَظِيمٌ ; exercice 1"
+        },
+        {
+          "ar": "الأَمانِيُّ",
+          "fr": "les souhaits, reves",
+          "cat": "pluriel",
+          "note": "singulier : أُمْنِيَّةٌ ; imprime : الأمانيُّ وحدَها ; exercice 2"
+        },
+        {
+          "ar": "سَعَى إِلَى",
+          "fr": "il a tendu vers, s'est efforce d'atteindre",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : يَسْعَى المسلم ; exercice 2"
+        },
+        {
+          "ar": "السَّعادَةُ",
+          "fr": "le bonheur",
+          "cat": "nom",
+          "note": "imprime : إلى السعادة ; exercices 2, 4, 6"
+        },
+        {
+          "ar": "تَطَلَّعَ إِلَى",
+          "fr": "il a aspire a",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : أَتَطَلَّعُ إلى ; exercice 2"
+        },
+        {
+          "ar": "باهِرٌ",
+          "fr": "brillant, eclatant",
+          "cat": "adjectif",
+          "note": "imprime : باهرٍ ومفيدٍ ; exercice 2"
+        },
+        {
+          "ar": "اسْتَمَرَّ",
+          "fr": "il a continue",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : أَسْتَمِرَّ في دراستي ; exercice 2"
+        },
+        {
+          "ar": "نالَ",
+          "fr": "il a obtenu",
+          "cat": "verbe",
+          "note": "imprime : حتى أنالَ أعلى الشهادات ; exercice 2"
+        },
+        {
+          "ar": "الشَّهاداتُ",
+          "fr": "les diplomes",
+          "cat": "pluriel",
+          "note": "singulier : شَهادَةٌ ; exercice 2"
+        },
+        {
+          "ar": "الاجْتِهادُ",
+          "fr": "l'effort assidu",
+          "cat": "nom",
+          "note": "imprime : بالجدّ والاجتهاد ; exercice 2"
+        },
+        {
+          "ar": "حَقَّقَ",
+          "fr": "il a realise",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : لا تُحَقِّقُ شيئا ; سَأُحَقِّقُ ; exercices 2, 3, 6"
+        },
+        {
+          "ar": "التَّدْرِيسُ",
+          "fr": "l'enseignement",
+          "cat": "nom",
+          "note": "imprime : العمل بالتدريس ; exercice 3 et mots d'aide"
+        },
+        {
+          "ar": "الحِكْمَةُ",
+          "fr": "la sagesse",
+          "cat": "nom",
+          "note": "imprime : بالحكمة والموعظة الحسنة ; exercice 3"
+        },
+        {
+          "ar": "المَوْعِظَةُ الحَسَنَةُ",
+          "fr": "la bonne exhortation",
+          "cat": "expression",
+          "note": "exercice 3"
+        },
+        {
+          "ar": "قاضٍ",
+          "fr": "juge",
+          "cat": "nom",
+          "note": "imprime : إذا كنت قاضيا ; القاضي (exercice 5)"
+        },
+        {
+          "ar": "حَكَمَ",
+          "fr": "il a juge",
+          "cat": "verbe",
+          "note": "imprime : فسأحكم بالعدل ; exercice 3"
+        },
+        {
+          "ar": "العَدْلُ",
+          "fr": "la justice",
+          "cat": "nom",
+          "note": "exercice 3"
+        },
+        {
+          "ar": "بِإِذْنِ اللهِ",
+          "fr": "avec la permission de Dieu",
+          "cat": "expression",
+          "note": "exercice 3"
+        },
+        {
+          "ar": "التَّخْطِيطُ",
+          "fr": "la planification",
+          "cat": "nom",
+          "note": "imprime : بالتخطيط ; exercice 3"
+        },
+        {
+          "ar": "مَعِيشَةٌ",
+          "fr": "subsistance, vie",
+          "cat": "nom",
+          "note": "imprime avec voyelles : لِمَعِيشَتِي ; exercice 4"
+        },
+        {
+          "ar": "ابْتَعَدَ عَنْ",
+          "fr": "il s'est eloigne de",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : أن يَبْتَعِدَ عن الكسب ; exercice 4"
+        },
+        {
+          "ar": "الكَسْبُ",
+          "fr": "le gain",
+          "cat": "nom",
+          "note": "exercice 4"
+        },
+        {
+          "ar": "رَغِبَ فِي",
+          "fr": "il a desire",
+          "cat": "verbe",
+          "note": "imprime : أرغب في الزواج ; exercices 4 et 6"
+        },
+        {
+          "ar": "تَكْوِينٌ",
+          "fr": "formation, constitution",
+          "cat": "nom",
+          "note": "imprime : لتكوين ; exercice 4"
+        },
+        {
+          "ar": "الدَّعْوَةُ",
+          "fr": "la predication (da'wa)",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الدَّعوة ; exercice 4 et mots d'aide"
+        },
+        {
+          "ar": "الطِّبُّ",
+          "fr": "la medecine",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الطِّبَّ ; exercice 4"
+        },
+        {
+          "ar": "عالَجَ",
+          "fr": "il a soigne",
+          "cat": "verbe",
+          "note": "imprime : حتى أعالج ; exercice 4"
+        },
+        {
+          "ar": "خَفَّفَ",
+          "fr": "il a allege, soulage",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : وأخَفِّفَ ; exercice 4"
+        },
+        {
+          "ar": "فُنُونٌ",
+          "fr": "arts, techniques",
+          "cat": "pluriel",
+          "note": "singulier : فَنٌّ ; imprime : فنونَ الحرب ; exercice 4"
+        },
+        {
+          "ar": "القِتالُ",
+          "fr": "le combat",
+          "cat": "nom",
+          "note": "exercice 4"
+        },
+        {
+          "ar": "دافَعَ عَنْ",
+          "fr": "il a defendu",
+          "cat": "verbe",
+          "note": "imprime : وأدافع عن ; exercice 4"
+        },
+        {
+          "ar": "آمُلُ",
+          "fr": "j'espere",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : آمُلُ أن ; exercices 2 et 4"
+        },
+        {
+          "ar": "القائِدُ",
+          "fr": "le chef (militaire)",
+          "cat": "nom",
+          "note": "exercice 5"
+        },
+        {
+          "ar": "الطَّبِيبُ",
+          "fr": "le medecin",
+          "cat": "nom",
+          "note": "exercice 5 ; aussi theme 9"
+        },
+        {
+          "ar": "الدّاعِيَةُ",
+          "fr": "le predicateur",
+          "cat": "nom",
+          "note": "exercice 5"
+        },
+        {
+          "ar": "المُهَنْدِسُ",
+          "fr": "l'ingenieur",
+          "cat": "nom",
+          "note": "exercice 5"
+        },
+        {
+          "ar": "المُجْتَمَعُ",
+          "fr": "la societe",
+          "cat": "nom",
+          "note": "imprime : ماذا يستفيد المجتمع ؟ ; exercice 5 ; aussi theme 11"
+        },
+        {
+          "ar": "آمالٌ",
+          "fr": "espoirs",
+          "cat": "pluriel",
+          "note": "singulier : أَمَلٌ ; imprime avec voyelles : آمالك ; exercice 6"
+        },
+        {
+          "ar": "فَكَّرَ فِي",
+          "fr": "il a pense a",
+          "cat": "verbe",
+          "note": "imprime : هل يفكر الناس في المستقبل ؟ ; exercice 6"
+        },
+        {
+          "ar": "الأَحْلامُ",
+          "fr": "les reves",
+          "cat": "pluriel",
+          "note": "singulier : حُلْمٌ ; exercice 6"
+        },
+        {
+          "ar": "مِهْنَةٌ",
+          "fr": "metier, profession",
+          "cat": "nom",
+          "note": "pluriel imprime : مِهَنٌ ; mots d'aide"
+        },
+        {
+          "ar": "مَجالٌ",
+          "fr": "domaine",
+          "cat": "nom",
+          "note": "pluriel imprime : مَجالاتٌ ; mots d'aide"
+        },
+        {
+          "ar": "التِّجارَةُ",
+          "fr": "le commerce",
+          "cat": "nom",
+          "note": "imprime avec voyelles : التِّجارة ; mots d'aide"
+        },
+        {
+          "ar": "الصِّحافَةُ",
+          "fr": "le journalisme",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الصِّحافة ; mots d'aide"
+        },
+        {
+          "ar": "السِّلْكُ الدِّبْلُوماسِيُّ",
+          "fr": "le corps diplomatique",
+          "cat": "expression",
+          "note": "imprime avec voyelles : السِّلْك الدِّبْلُوماسيّ ; mots d'aide"
+        },
+        {
+          "ar": "وَظِيفَةٌ",
+          "fr": "emploi, poste",
+          "cat": "nom",
+          "note": "pluriel imprime : وَظائِفُ ; mots d'aide"
+        },
+        {
+          "ar": "صَحَفِيٌّ",
+          "fr": "journaliste",
+          "cat": "nom",
+          "note": "pluriel imprime : صَحَفِيُّونَ ; mots d'aide"
+        },
+        {
+          "ar": "الإِعْلامُ",
+          "fr": "les medias, l'information",
+          "cat": "nom",
+          "note": "mots d'aide"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre a 2 questions (pdf p. 39)",
+          "items": 2
+        },
+        {
+          "n": 2,
+          "type": "associer 5 debuts (liste a) a 5 fins (liste b) (pdf p. 39)",
+          "items": 5
+        },
+        {
+          "n": 3,
+          "type": "formuler les questions de 4 reponses (pdf p. 39-40)",
+          "items": 4
+        },
+        {
+          "n": 4,
+          "type": "completer 8 phrases (pdf p. 40)",
+          "items": 8
+        },
+        {
+          "n": 5,
+          "type": "pour 5 metiers, dire ce que chacun etudie et ce que la societe en tire (pdf p. 40-41)",
+          "items": 5
+        },
+        {
+          "n": 6,
+          "type": "rediger un sujet sur ses espoirs d'avenir et les moyens de les realiser, en repondant a 8 questions (pdf p. 41)",
+          "items": 8
+        }
+      ],
+      "a_verifier": []
+    },
+    {
+      "id": "T3-EXPR-11",
+      "livre": "T3 expression",
+      "unite": "11",
+      "titre_ar": "حَرِيقٌ فِي عِمارَةٍ مُجاوِرَةٍ",
+      "titre_fr": "Theme 11 : un incendie dans un immeuble voisin",
+      "pages_pdf": [
+        42,
+        45
+      ],
+      "forme": "cinq exercices (pdf 42-44) et des mots d'aide (pdf 44-45)",
+      "notions": [
+        "theme : le feu, ses utilites et ses dangers ; un incendie domestique (cause, propagation, intervention des pompiers, blesses, pertes) ; la prevention (ne pas laisser un enfant jouer avec le feu)",
+        "exercice 3 (histoire a remettre en ordre, resumee) : le feu a pris d'abord dans la cuisine ; un enfant avait vu sa mere allumer la cuisiniere avec une allumette ; profitant de son inattention, il en a allume une et l'a jetee par terre ; une bouteille de gaz a explose et l'incendie s'est etendu ; un voisin a telephone aux pompiers, qui ont eteint le feu",
+        "mots d'aide (pdf 44-45) : court-circuit ; extincteur ; bouche d'incendie ; tuyaux d'eau ; un incendie s'est declare ; les flammes se sont elevees ; eteindre / s'eteindre"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "حَرِيقٌ",
+          "fr": "incendie",
+          "cat": "nom",
+          "note": "imprime avec voyelles : حَرِيقٌ"
+        },
+        {
+          "ar": "عِمارَةٌ",
+          "fr": "immeuble",
+          "cat": "nom",
+          "note": "pluriel imprime : العَمائِرُ (exercice 4)"
+        },
+        {
+          "ar": "العَمائِرُ",
+          "fr": "les immeubles",
+          "cat": "pluriel",
+          "note": "singulier : عِمارَةٌ ; exercice 4"
+        },
+        {
+          "ar": "مُجاوِرٌ",
+          "fr": "voisin, adjacent",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : مُجاوِرَةٍ"
+        },
+        {
+          "ar": "النّارُ",
+          "fr": "le feu",
+          "cat": "nom",
+          "note": "imprime : للنار منافع ومضار ; exercices 1 et suivants"
+        },
+        {
+          "ar": "مَنافِعُ",
+          "fr": "utilites, avantages",
+          "cat": "pluriel",
+          "note": "singulier : مَنْفَعَةٌ ; exercice 1"
+        },
+        {
+          "ar": "مَضارُّ",
+          "fr": "dangers, mefaits",
+          "cat": "pluriel",
+          "note": "singulier : مَضَرَّةٌ ; exercice 1"
+        },
+        {
+          "ar": "أَشْعَلَ",
+          "fr": "il a allume",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : أَشْعَلَ الطفلُ ; تُشْعِلُ ; exercices 2 et 3"
+        },
+        {
+          "ar": "عُودُ ثِقابٍ",
+          "fr": "allumette",
+          "cat": "expression",
+          "note": "imprime avec voyelles : عُودَ ثِقابٍ ; exercice 2"
+        },
+        {
+          "ar": "الثِّقابُ",
+          "fr": "les allumettes",
+          "cat": "nom",
+          "note": "imprime avec voyelles : بالثِّقاب ; exercice 3"
+        },
+        {
+          "ar": "انْتَقَلَ",
+          "fr": "il s'est propage, deplace",
+          "cat": "verbe",
+          "note": "imprime : انتقلت ... إلى الستائر ; exercice 2"
+        },
+        {
+          "ar": "السَّتائِرُ",
+          "fr": "les rideaux",
+          "cat": "pluriel",
+          "note": "singulier : سِتارَةٌ ; exercice 2"
+        },
+        {
+          "ar": "حاصَرَ",
+          "fr": "il a encercle",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : وحاصَرَتْ ; exercice 2"
+        },
+        {
+          "ar": "فِي الحالِ",
+          "fr": "immediatement",
+          "cat": "expression",
+          "note": "exercice 2"
+        },
+        {
+          "ar": "رِجالُ المَطافِي",
+          "fr": "les pompiers",
+          "cat": "expression",
+          "note": "imprime avec voyelles : رجال المَطافي ; exercices 2 et 3"
+        },
+        {
+          "ar": "خَسائِرُ",
+          "fr": "pertes, degats",
+          "cat": "pluriel",
+          "note": "singulier : خَسارَةٌ ; exercices 2 et 5"
+        },
+        {
+          "ar": "أُصِيبَ",
+          "fr": "il a ete atteint, blesse",
+          "cat": "verbe",
+          "note": "passif ; imprime avec voyelles : أُصِيبَ ; exercice 2"
+        },
+        {
+          "ar": "حُرُوقٌ",
+          "fr": "brulures",
+          "cat": "pluriel",
+          "note": "singulier : حَرْقٌ ; imprime avec voyelles : بِحُرُوقٍ ; exercice 2"
+        },
+        {
+          "ar": "نُقِلَ",
+          "fr": "il a ete transporte",
+          "cat": "verbe",
+          "note": "passif ; imprime avec voyelles : فَنُقِلا ; exercice 2"
+        },
+        {
+          "ar": "عِلاجٌ",
+          "fr": "traitement (medical)",
+          "cat": "nom",
+          "note": "imprime : علاج ; exercice 2"
+        },
+        {
+          "ar": "شَرارَةٌ",
+          "fr": "etincelle",
+          "cat": "nom",
+          "note": "imprime avec voyelles : شَرارة صغيرة ; exercice 2"
+        },
+        {
+          "ar": "الهاتِفُ",
+          "fr": "le telephone",
+          "cat": "nom",
+          "note": "imprime : إلى الهاتف ; exercice 3"
+        },
+        {
+          "ar": "اشْتَعَلَ",
+          "fr": "il s'est enflamme",
+          "cat": "verbe",
+          "note": "imprime : اشتعلت النار ; exercices 3 et 5"
+        },
+        {
+          "ar": "المَطْبَخُ",
+          "fr": "la cuisine",
+          "cat": "nom",
+          "note": "imprime : في المطبخ ; exercices 3 et 5"
+        },
+        {
+          "ar": "المَوْقِدُ",
+          "fr": "la cuisiniere, le rechaud",
+          "cat": "nom",
+          "note": "imprime avec voyelles : المَوْقِدَ ; exercice 3"
+        },
+        {
+          "ar": "سَمِيرٌ",
+          "fr": "Samir (prenom)",
+          "cat": "nom propre",
+          "note": "exercice 3"
+        },
+        {
+          "ar": "غافَلَ",
+          "fr": "il a profite de l'inattention de",
+          "cat": "verbe",
+          "note": "imprime : غافل سمير أمَّه ; exercice 3"
+        },
+        {
+          "ar": "انْفَجَرَ",
+          "fr": "il a explose",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : انْفَجَرَ ; exercices 3 et 5"
+        },
+        {
+          "ar": "أُنْبُوبُ الغازِ",
+          "fr": "la bouteille de gaz",
+          "cat": "expression",
+          "note": "imprime avec voyelles : أُنْبُوبُ الغاز ; exercice 3"
+        },
+        {
+          "ar": "اتَّسَعَ",
+          "fr": "il s'est etendu",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : واتَّسَعَ الحريق ; exercice 3"
+        },
+        {
+          "ar": "اتَّصَلَ بِ",
+          "fr": "il a contacte",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : واتَّصَلَ ; exercice 3"
+        },
+        {
+          "ar": "النِّيرانُ",
+          "fr": "les feux, les flammes",
+          "cat": "pluriel",
+          "note": "singulier : نارٌ ; exercice 3"
+        },
+        {
+          "ar": "الغازُ",
+          "fr": "le gaz",
+          "cat": "nom",
+          "note": "exercices 3 et 4"
+        },
+        {
+          "ar": "وَقُودٌ",
+          "fr": "combustible",
+          "cat": "nom",
+          "note": "imprime avec voyelles : وقُوداً ; exercice 4"
+        },
+        {
+          "ar": "الخَشَبُ",
+          "fr": "le bois",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الخَشَبَ ; exercice 4"
+        },
+        {
+          "ar": "خافَ",
+          "fr": "il a eu peur",
+          "cat": "verbe",
+          "note": "imprime : فخافوا ; exercice 4"
+        },
+        {
+          "ar": "صَرَخَ",
+          "fr": "il a crie",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : وصَرَخُوا ; exercice 4"
+        },
+        {
+          "ar": "لَعِبَ بِ",
+          "fr": "il a joue avec",
+          "cat": "verbe",
+          "note": "imprime : يلعب الطفل بالنار ; exercice 4"
+        },
+        {
+          "ar": "لَوْلا",
+          "fr": "n'eut ete",
+          "cat": "particule",
+          "note": "imprime : لولا لطف الله ; exercice 4"
+        },
+        {
+          "ar": "لُطْفُ اللهِ",
+          "fr": "la bienveillance de Dieu",
+          "cat": "expression",
+          "note": "exercice 4"
+        },
+        {
+          "ar": "جُهُودٌ",
+          "fr": "efforts",
+          "cat": "pluriel",
+          "note": "singulier : جُهْدٌ ; exercice 4"
+        },
+        {
+          "ar": "مَوادُّ",
+          "fr": "matieres, produits",
+          "cat": "pluriel",
+          "note": "singulier : مادَّةٌ ; imprime avec voyelles : مَوادُّ ; exercice 4"
+        },
+        {
+          "ar": "النَّجْدَةُ",
+          "fr": "le secours",
+          "cat": "nom",
+          "note": "imprime avec voyelles : والنَّجْدَة ; exercice 4"
+        },
+        {
+          "ar": "احْتَرَقَ",
+          "fr": "il a brule",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : لاحْتَرَقَتِ ; exercice 4"
+        },
+        {
+          "ar": "أَحْرَقَ",
+          "fr": "il a brule (quelque chose)",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : فَتُحْرِقُ ; exercice 4"
+        },
+        {
+          "ar": "نافِعٌ",
+          "fr": "utile",
+          "cat": "adjectif",
+          "note": "imprime : المسلم نافع لمجتمعه ; exercice 4"
+        },
+        {
+          "ar": "أَصابِعُ",
+          "fr": "doigts",
+          "cat": "pluriel",
+          "note": "singulier : إِصْبَعٌ ; exercice 4"
+        },
+        {
+          "ar": "دارٌ",
+          "fr": "maison",
+          "cat": "nom",
+          "note": "imprime : مجاورة لدارك ; exercice 5"
+        },
+        {
+          "ar": "الإِطْفاءُ",
+          "fr": "l'extinction (pompiers)",
+          "cat": "nom",
+          "note": "imprime : رجال الإطفاء ; exercice 5"
+        },
+        {
+          "ar": "سُكّانٌ",
+          "fr": "habitants",
+          "cat": "pluriel",
+          "note": "singulier : ساكِنٌ ; imprime avec voyelles : وسُكّانُها ; exercice 5"
+        },
+        {
+          "ar": "حَصْرٌ",
+          "fr": "inventaire, decompte",
+          "cat": "nom",
+          "note": "imprime avec voyelles : بِحَصْرِها ; exercice 5"
+        },
+        {
+          "ar": "الإِسْعافُ",
+          "fr": "les secours, l'ambulance",
+          "cat": "nom",
+          "note": "imprime : رجال الإسعاف ; exercice 5"
+        },
+        {
+          "ar": "التَّماسُّ الكَهْرَبائِيُّ",
+          "fr": "le court-circuit",
+          "cat": "expression",
+          "note": "imprime avec voyelles : التَّماسُّ الكهربائي ; mots d'aide"
+        },
+        {
+          "ar": "المُطْفِئَةُ",
+          "fr": "l'extincteur ; la caserne de pompiers",
+          "cat": "nom",
+          "note": "pluriel imprime : مَطافِي ; mots d'aide"
+        },
+        {
+          "ar": "فُوَّهَةُ الحَرِيقِ",
+          "fr": "la bouche d'incendie",
+          "cat": "expression",
+          "note": "imprime avec voyelles : فُوَّهَة الحريق ; mots d'aide"
+        },
+        {
+          "ar": "خَراطِيمُ المِياهِ",
+          "fr": "les tuyaux d'eau",
+          "cat": "expression",
+          "note": "singulier : خُرْطُومٌ ; mots d'aide"
+        },
+        {
+          "ar": "شَبَّ",
+          "fr": "il s'est declare (incendie)",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : شبّ حريقٌ ; mots d'aide"
+        },
+        {
+          "ar": "أَلْسِنَةُ النّارِ",
+          "fr": "les flammes",
+          "cat": "expression",
+          "note": "imprime avec voyelles : ارْتفعت أَلْسِنَةُ النار ; mots d'aide"
+        },
+        {
+          "ar": "انْطَفَأَ",
+          "fr": "il s'est eteint",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : أطْفَأْتُ النارَ فانْطَفَأَتْ ; mots d'aide"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre a 3 questions par des phrases completes (pdf p. 42)",
+          "items": 3
+        },
+        {
+          "n": 2,
+          "type": "remplir les blancs de 9 phrases (pdf p. 42-43)",
+          "items": 9
+        },
+        {
+          "n": 3,
+          "type": "ordonner 7 phrases pour former un paragraphe (pdf p. 43)",
+          "items": 7
+        },
+        {
+          "n": 4,
+          "type": "associer 7 debuts (a) a 7 fins (b) (pdf p. 43-44)",
+          "items": 7
+        },
+        {
+          "n": 5,
+          "type": "parler d'un incendie vu pres de chez soi en repondant a 10 questions (pdf p. 44)",
+          "items": 10
+        }
+      ],
+      "a_verifier": [
+        "pdf p. 45 : « المطفئة ج مطافي » : sens exact (extincteur ou caserne) a preciser ; le livre emploie « رجال المطافي » pour les pompiers"
+      ]
+    },
+    {
+      "id": "T3-EXPR-12",
+      "livre": "T3 expression",
+      "unite": "12",
+      "titre_ar": "رِحْلَةٌ إِلَى مَكَّةَ المُكَرَّمَةِ",
+      "titre_fr": "Theme 12 : un voyage a La Mecque",
+      "pages_pdf": [
+        45,
+        49
+      ],
+      "forme": "six exercices (pdf 45-48) et des mots d'aide (pdf 48-49)",
+      "notions": [
+        "theme : le voyage de Medine a La Mecque pour la 'umra : transport (avion, bus), arrivee a Djeddah, entree en etat de sacralisation, circumambulation, priere derriere le Maqam Ibrahim, eau de Zamzam, parcours entre Safa et Marwa, visite d'institutions, marches, retour",
+        "exercice 5 : remettre dans l'ordre 6 idees d'un recit de voyage (raison de la visite, moyen de transport, temps et accueil a l'aeroport, decouverte de La Mecque, cadeaux et achats, voyage du retour)",
+        "mots d'aide (pdf 48-49) : gare routiere ; taxi ; document de voyage ; zone sacree et hors zone sacree ; miqat ; at-Tan'im ; tourner autour de la Maison (tawaf) ; sept tours ; parcourir entre Safa et Marwa (sa'y) ; prononcer la talbiya ; entrer en ihram ; formuler l'intention"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "مَكَّةُ المُكَرَّمَةُ",
+          "fr": "La Mecque l'honoree",
+          "cat": "nom propre",
+          "note": "imprime : مكة المكرمة"
+        },
+        {
+          "ar": "الرِّحْلاتُ",
+          "fr": "les voyages",
+          "cat": "pluriel",
+          "note": "singulier : رِحْلَةٌ ; imprime avec voyelles : الرِّحْلات ; exercice 1"
+        },
+        {
+          "ar": "عاصِمَةٌ",
+          "fr": "capitale",
+          "cat": "nom",
+          "note": "imprime : ما عاصمة ؟ ; exercice 1"
+        },
+        {
+          "ar": "المَمْلَكَةُ العَرَبِيَّةُ السُّعُودِيَّةُ",
+          "fr": "le royaume d'Arabie saoudite",
+          "cat": "nom propre",
+          "note": "exercice 1"
+        },
+        {
+          "ar": "جُدَّةُ",
+          "fr": "Djeddah",
+          "cat": "nom propre",
+          "note": "imprime avec voyelles : جُدة ; exercices 2 et 4"
+        },
+        {
+          "ar": "واسِعٌ",
+          "fr": "vaste",
+          "cat": "adjectif",
+          "note": "imprime : مدينة واسعة ; exercice 2"
+        },
+        {
+          "ar": "الجَماعِيُّ",
+          "fr": "collectif",
+          "cat": "adjectif",
+          "note": "imprime : حافلة ... الجماعي ; exercice 2 (expression complete dans un blanc)"
+        },
+        {
+          "ar": "صَدْرٌ",
+          "fr": "poitrine",
+          "cat": "nom",
+          "note": "imprime : صدري ; exercice 2"
+        },
+        {
+          "ar": "إِرْهاقٌ",
+          "fr": "epuisement",
+          "cat": "nom",
+          "note": "imprime : أو إرهاق ; exercice 2"
+        },
+        {
+          "ar": "مَقَرٌّ",
+          "fr": "siege (d'une institution)",
+          "cat": "nom",
+          "note": "imprime avec voyelles : زُرْت مقرَّ رابطة ; exercice 2"
+        },
+        {
+          "ar": "رابِطَةٌ",
+          "fr": "ligue",
+          "cat": "nom",
+          "note": "imprime : رابطة ... الإسلامي ; exercice 2 (nom complet dans un blanc)"
+        },
+        {
+          "ar": "مُحْرِمٌ",
+          "fr": "en etat de sacralisation (ihram)",
+          "cat": "adjectif",
+          "note": "imprime : محرم ; exercice 3"
+        },
+        {
+          "ar": "المَسْجِدُ الحَرامُ",
+          "fr": "la Mosquee sacree",
+          "cat": "nom propre",
+          "note": "exercice 3"
+        },
+        {
+          "ar": "بابُ المَلِكِ عَبْدِ العَزِيزِ",
+          "fr": "la porte du roi Abdelaziz",
+          "cat": "nom propre",
+          "note": "exercice 3"
+        },
+        {
+          "ar": "طافَ",
+          "fr": "il a tourne autour (de la Ka'ba)",
+          "cat": "verbe",
+          "note": "imprime : طفت بالكعبة ; طاف بالبيت طوافا (mots d'aide)"
+        },
+        {
+          "ar": "طَوافٌ",
+          "fr": "circumambulation",
+          "cat": "nom",
+          "note": "imprime : بعد طوافي ; طوافا ; exercice 3 et mots d'aide"
+        },
+        {
+          "ar": "حارٌّ",
+          "fr": "chaud",
+          "cat": "adjectif",
+          "note": "imprime : الجو حاراً ; exercice 3"
+        },
+        {
+          "ar": "مَقامُ إِبْراهِيمَ",
+          "fr": "la station d'Abraham",
+          "cat": "nom propre",
+          "note": "exercice 3"
+        },
+        {
+          "ar": "ماءُ زَمْزَمَ",
+          "fr": "l'eau de Zamzam",
+          "cat": "expression",
+          "note": "exercice 3"
+        },
+        {
+          "ar": "مُبارَكٌ",
+          "fr": "beni",
+          "cat": "adjectif",
+          "note": "imprime : مباركٌ ; exercice 3"
+        },
+        {
+          "ar": "سَعَى",
+          "fr": "il a parcouru (entre Safa et Marwa)",
+          "cat": "verbe",
+          "note": "imprime : سعيت مع زميلي ; سعى بين الصفا والمروة (mots d'aide)"
+        },
+        {
+          "ar": "الصَّفا وَالمَرْوَةُ",
+          "fr": "as-Safa et al-Marwa",
+          "cat": "nom propre",
+          "note": "exercice 3 et mots d'aide"
+        },
+        {
+          "ar": "الْتَفَتَ",
+          "fr": "il s'est retourne, a regarde autour",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : والْتَفَتُّ يمينا وشمالاً ; exercice 4"
+        },
+        {
+          "ar": "يَمِيناً وَشِمالاً",
+          "fr": "a droite et a gauche",
+          "cat": "expression",
+          "note": "exercice 4"
+        },
+        {
+          "ar": "فَجْأَةً",
+          "fr": "soudain",
+          "cat": "adverbe",
+          "note": "imprime avec voyelles : وفجأةً ; exercice 4"
+        },
+        {
+          "ar": "عانَقَ",
+          "fr": "il a embrasse, serre dans ses bras",
+          "cat": "verbe",
+          "note": "imprime : فعانقته ; exercice 4"
+        },
+        {
+          "ar": "مُسَلِّمٌ",
+          "fr": "qui salue",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : مسلِّما عليّ ; exercice 4"
+        },
+        {
+          "ar": "الزِّيارَةُ",
+          "fr": "la visite",
+          "cat": "nom",
+          "note": "imprime : سبب الزيارة ; exercice 5"
+        },
+        {
+          "ar": "المُسْتَقْبِلُونَ",
+          "fr": "ceux qui accueillent",
+          "cat": "pluriel",
+          "note": "singulier : مُسْتَقْبِلٌ ; exercice 5"
+        },
+        {
+          "ar": "مُشاهَدَةٌ",
+          "fr": "visite, decouverte",
+          "cat": "nom",
+          "note": "imprime : مشاهدة مكة المكرمة ; exercice 5"
+        },
+        {
+          "ar": "الهَدايا",
+          "fr": "les cadeaux",
+          "cat": "pluriel",
+          "note": "singulier : هَدِيَّةٌ ; exercice 5"
+        },
+        {
+          "ar": "المُشْتَرَياتُ",
+          "fr": "les achats",
+          "cat": "pluriel",
+          "note": "exercice 5"
+        },
+        {
+          "ar": "العَوْدَةُ",
+          "fr": "le retour",
+          "cat": "nom",
+          "note": "imprime : رحلة العودة ; exercice 5"
+        },
+        {
+          "ar": "رافَقَ",
+          "fr": "il a accompagne",
+          "cat": "verbe",
+          "note": "imprime : هل رافقك زملاؤك ؟ ; exercice 6"
+        },
+        {
+          "ar": "أَسْواقٌ",
+          "fr": "marches",
+          "cat": "pluriel",
+          "note": "singulier : سُوقٌ ; exercice 6"
+        },
+        {
+          "ar": "امْتازَ بِ",
+          "fr": "il s'est distingue par",
+          "cat": "verbe",
+          "note": "imprime : بم تمتاز أسواق مكة ؟ ; exercice 6"
+        },
+        {
+          "ar": "مَحَطَّةُ الحافِلاتِ",
+          "fr": "la gare routiere",
+          "cat": "expression",
+          "note": "mots d'aide"
+        },
+        {
+          "ar": "سَيّارَةُ الأُجْرَةِ",
+          "fr": "le taxi",
+          "cat": "expression",
+          "note": "mots d'aide"
+        },
+        {
+          "ar": "وَثِيقَةُ السَّفَرِ",
+          "fr": "le document de voyage",
+          "cat": "expression",
+          "note": "mots d'aide"
+        },
+        {
+          "ar": "الحِلُّ وَالحَرَمُ",
+          "fr": "la zone hors sacree et la zone sacree",
+          "cat": "expression",
+          "note": "imprime avec voyelles : الحِل والحرم ; mots d'aide"
+        },
+        {
+          "ar": "المِيقاتُ",
+          "fr": "le miqat (point d'entree en ihram)",
+          "cat": "nom",
+          "note": "pluriel imprime : مَواقِيتُ ; mots d'aide"
+        },
+        {
+          "ar": "التَّنْعِيمُ",
+          "fr": "at-Tan'im (lieu pres de La Mecque)",
+          "cat": "nom propre",
+          "note": "mots d'aide"
+        },
+        {
+          "ar": "شَوْطٌ",
+          "fr": "tour (de tawaf ou de sa'y)",
+          "cat": "nom",
+          "note": "pluriel imprime : أَشْواطٌ (« طاف أسبوعا (سبعة أشواط) ») ; mots d'aide"
+        },
+        {
+          "ar": "لَبَّى",
+          "fr": "il a prononce la talbiya",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : لبّى يُلَبِّي تلبيةً ; mots d'aide"
+        },
+        {
+          "ar": "تَلْبِيَةٌ",
+          "fr": "la talbiya (formule du pelerin)",
+          "cat": "nom",
+          "note": "mots d'aide"
+        },
+        {
+          "ar": "أَحْرَمَ",
+          "fr": "il est entre en ihram",
+          "cat": "verbe",
+          "note": "imprime : أحرم يحرم إحراماً ; mots d'aide"
+        },
+        {
+          "ar": "إِحْرامٌ",
+          "fr": "l'etat de sacralisation (ihram)",
+          "cat": "nom",
+          "note": "mots d'aide"
+        },
+        {
+          "ar": "نَوَى",
+          "fr": "il a eu l'intention",
+          "cat": "verbe",
+          "note": "imprime : نوى ينوي نيةً ; mots d'aide"
+        },
+        {
+          "ar": "نِيَّةٌ",
+          "fr": "intention",
+          "cat": "nom",
+          "note": "mots d'aide"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre a 3 questions par des phrases completes (pdf p. 45)",
+          "items": 3
+        },
+        {
+          "n": 2,
+          "type": "remplir les blancs de 8 phrases (pdf p. 46)",
+          "items": 8
+        },
+        {
+          "n": 3,
+          "type": "relier par un mot adapte 6 paires de phrases (pdf p. 46)",
+          "items": 6
+        },
+        {
+          "n": 4,
+          "type": "completer un paragraphe en ajoutant 3 phrases entre 3 phrases donnees (pdf p. 47)",
+          "items": 3
+        },
+        {
+          "n": 5,
+          "type": "ordonner 6 idees (pdf p. 47)",
+          "items": 6
+        },
+        {
+          "n": 6,
+          "type": "decrire un voyage a La Mecque en repondant a 9 questions (pdf p. 47-48)",
+          "items": 9
+        }
+      ],
+      "a_verifier": [
+        "pdf p. 46 : les noms d'institutions dans les blancs (« رابطة ... الإسلامي », « جامعة ... بمكة ») ne sont pas complets dans le livre ; non ajoutes"
+      ]
+    }
+  ]
+}

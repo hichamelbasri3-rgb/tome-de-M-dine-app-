@@ -1,0 +1,778 @@
+{
+ "_description": "Expression T1, lecon 3 'الصلاة' (pdf 43-60). 4 dialogues (la mosquee 1, la mosquee 2 / priere en groupe, les cinq prieres, la priere de l'Aid) ; 14 blocs d'exercices (numerotation continue ajoutee par moi). Pas d'encadre. La lecon 4 commence en milieu de la page 60.",
+ "fiches": [
+  {
+   "id": "T1-EXPR-L3",
+   "livre": "T1 expression",
+   "unite": "3",
+   "titre_ar": "الصَّلاةُ",
+   "titre_fr": "La priere",
+   "pages_pdf": [
+    43,
+    60
+   ],
+   "forme": "4 dialogues sur la priere (1 : la mosquee, travail oral sur une image ; 2 : la priere en groupe ; 3 : les cinq prieres ; 4 : la priere de l'Aid al-Adha) suivis de 4 + 3 + 4 + 3 exercices ; 18 pages",
+   "notions": [
+    "dialogue 1 (travail sur image) : decrire une mosquee (minaret, dome, portes), dire ou se place l'imam, combien de prieres on fait a la mosquee, comment s'appelle l'appel a la priere, qui appelle, ce que l'on fait avant d'aller prier, si la mosquee est loin de sa chambre",
+    "routine du matin avant la priere (exercice 4 du dialogue 1) : se reveiller tot, se brosser les dents (سِواك), faire les ablutions, aller a la mosquee puis rentrer au pavillon",
+    "dialogue 2 : dire ou l'on prie chaque jour et pourquoi la priere en groupe est meilleure ; la phrase 'plus meritoire de vingt-cinq degres' est reprise dans un hadith du Sahih Muslim donne en lecture (exercice 3 du dialogue 2) ; formule de reponse هَداني اللهُ وإِيّاكَ، بارَكَ اللهُ فِيكَ",
+    "adjectif relie a des noms de mosquee : سَكَنٌ قَرِيبٌ, مَسْجِدٌ كَبِيرٌ, مَنارَةٌ عالِيَةٌ ; مَسْجِدُ الشُّعْبَةِ, المَسْجِدُ النَّبَوِيُّ, المَسْجِدُ الحَرامُ, المَسْجِدُ الأَقْصَى, مَسْجِدُ قُباءٍ",
+    "comparatif et superlatif de base : أَفْضَلُ مِنْ ... ; أَقْرَبُ ما يَكُونُ العَبْدُ مِنْ رَبِّهِ وَهُوَ ساجِدٌ (observation, exercice 1 du dialogue 2)",
+    "dialogue 3 : nommer les cinq prieres (الصُّبْحُ, الظُّهْرُ, العَصْرُ, المَغْرِبُ, العِشاءُ) et donner le nombre de rak'a (deux, quatre, quatre, trois, quatre) avec l'accord nombre-nom : رَكْعَتانِ, ثَلاثُ رَكَعاتٍ, أَرْبَعُ رَكَعاتٍ",
+    "choix grammatical dans l'exercice 1 du dialogue 3 : أَرْبَعُ رَكَعاتٍ (correct) contre أَرْبَعَةُ رَكَعاتٍ et أَرْبَعُ رَكْعَةٍ",
+    "etiquette d'entree a la mosquee : on avance le pied droit (exercice 1 du dialogue 3, case a cocher)",
+    "dialogue 4 : voeux de l'Aid تَقَبَّلَ اللهُ مِنّا وَمِنْكُمْ ; se rendre au lieu de priere de l'Aid (المُصَلَّى) ; sacrifier l'animal apres la priere et le sermon, par obeissance a l'ordre d'Allah et suivant la Sunna du Prophete ; les deux Aids du musulman : عِيدُ الفِطْرِ (apres Ramadan) et عِيدُ الأَضْحَى (le 10 de dhul-hijja)",
+    "types d'exercices : repondre sur une image, remettre des mots dans l'ordre (avec ligne de reponse), remplir les blancs, remettre des phrases dans l'ordre pour faire un paragraphe, observer des phrases modeles (تَأَمَّلْ), cocher la bonne formulation et recopier, employer des mots dans ses propres phrases, repondre a des questions, lire un hadith",
+    "formules a retenir : إِنْ شاءَ اللهُ, بارَكَ اللهُ فِيكَ — وَفِيكَ, فِي أَمانِ اللهِ, أَحْسَنَ اللهُ إِلَيْكَ"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "الصَّلاةُ",
+     "fr": "la priere",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَسْجِدٌ",
+     "fr": "mosquee",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَساجِدُ",
+     "fr": "mosquees (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : مَسْجِدٌ"
+    },
+    {
+     "ar": "المَسْجِدُ النَّبَوِيُّ",
+     "fr": "la mosquee du Prophete (Medine)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "المَسْجِدُ الحَرامُ",
+     "fr": "la Mosquee sacree (La Mecque)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "المَسْجِدُ الأَقْصَى",
+     "fr": "la mosquee al-Aqsa",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "مَسْجِدُ قُباءٍ",
+     "fr": "la mosquee de Quba",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الكَعْبَةُ",
+     "fr": "la Ka'ba",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "مَنارَةٌ",
+     "fr": "minaret",
+     "cat": "nom"
+    },
+    {
+     "ar": "مِئْذَنَةٌ",
+     "fr": "minaret",
+     "cat": "nom"
+    },
+    {
+     "ar": "مِحْرابٌ",
+     "fr": "mihrab (niche de priere)",
+     "cat": "nom"
+    },
+    {
+     "ar": "مِنْبَرٌ",
+     "fr": "minbar (chaire)",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُصَلًّى",
+     "fr": "lieu de priere (de l'Aid)",
+     "cat": "nom"
+    },
+    {
+     "ar": "الدَّوْرُ الأَرْضِيُّ",
+     "fr": "le rez-de-chaussee",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَرْضِيٌّ",
+     "fr": "du sol, de plain-pied",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "سَكَنٌ",
+     "fr": "logement, residence",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَبْوابٌ",
+     "fr": "portes (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : بابٌ"
+    },
+    {
+     "ar": "إِمامٌ",
+     "fr": "imam, celui qui dirige la priere",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُصَلٍّ",
+     "fr": "celui qui prie, fidele",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُصَلُّونَ",
+     "fr": "les fideles qui prient",
+     "cat": "pluriel",
+     "note": "singulier : مُصَلٍّ ; accusatif : المُصَلِّينَ"
+    },
+    {
+     "ar": "مُؤَذِّنٌ",
+     "fr": "muezzin",
+     "cat": "nom"
+    },
+    {
+     "ar": "خَطِيبٌ",
+     "fr": "predicateur",
+     "cat": "nom"
+    },
+    {
+     "ar": "عَبْدٌ",
+     "fr": "serviteur",
+     "cat": "nom"
+    },
+    {
+     "ar": "رَبٌّ",
+     "fr": "Seigneur",
+     "cat": "nom",
+     "note": "dans مِنْ رَبِّهِ"
+    },
+    {
+     "ar": "صَدِيقٌ",
+     "fr": "ami",
+     "cat": "nom"
+    },
+    {
+     "ar": "فَقِيرٌ",
+     "fr": "pauvre",
+     "cat": "nom"
+    },
+    {
+     "ar": "فُقَراءُ",
+     "fr": "pauvres (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : فَقِيرٌ"
+    },
+    {
+     "ar": "مِسْكِينٌ",
+     "fr": "indigent",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَساكِينُ",
+     "fr": "indigents (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : مِسْكِينٌ"
+    },
+    {
+     "ar": "ساجِدٌ",
+     "fr": "prosterne",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "صَلاةُ الجَماعَةِ",
+     "fr": "la priere en groupe",
+     "cat": "expression"
+    },
+    {
+     "ar": "جَماعَةٌ",
+     "fr": "groupe",
+     "cat": "nom"
+    },
+    {
+     "ar": "صَلاةُ الفَرْدِ",
+     "fr": "la priere individuelle",
+     "cat": "expression"
+    },
+    {
+     "ar": "فَرْدٌ",
+     "fr": "individu",
+     "cat": "nom"
+    },
+    {
+     "ar": "الأَذانُ",
+     "fr": "l'appel a la priere",
+     "cat": "nom"
+    },
+    {
+     "ar": "يُؤَذِّنُ",
+     "fr": "il fait l'appel a la priere",
+     "cat": "verbe"
+    },
+    {
+     "ar": "النِّداءُ",
+     "fr": "l'appel",
+     "cat": "nom"
+    },
+    {
+     "ar": "يُنادِي",
+     "fr": "il appelle",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَحِينُ",
+     "fr": "(le moment) arrive",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مَوْعِدٌ",
+     "fr": "heure convenue, rendez-vous",
+     "cat": "nom"
+    },
+    {
+     "ar": "الفَجْرُ",
+     "fr": "l'aube",
+     "cat": "nom"
+    },
+    {
+     "ar": "الصُّبْحُ",
+     "fr": "le matin (priere du matin)",
+     "cat": "nom"
+    },
+    {
+     "ar": "الظُّهْرُ",
+     "fr": "midi (priere de midi)",
+     "cat": "nom"
+    },
+    {
+     "ar": "العَصْرُ",
+     "fr": "l'apres-midi (priere de l'apres-midi)",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَغْرِبُ",
+     "fr": "le coucher du soleil (priere du coucher)",
+     "cat": "nom"
+    },
+    {
+     "ar": "العِشاءُ",
+     "fr": "la soiree (priere du soir)",
+     "cat": "nom"
+    },
+    {
+     "ar": "الصَّلَواتُ الخَمْسُ",
+     "fr": "les cinq prieres",
+     "cat": "expression"
+    },
+    {
+     "ar": "خَمْسُ صَلَواتٍ",
+     "fr": "cinq prieres",
+     "cat": "expression"
+    },
+    {
+     "ar": "صَلَواتٌ",
+     "fr": "prieres (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : صَلاةٌ"
+    },
+    {
+     "ar": "رَكْعَتانِ",
+     "fr": "deux rak'a",
+     "cat": "nom",
+     "note": "duel de رَكْعَةٌ ; en position de complement : رَكْعَتَيْنِ"
+    },
+    {
+     "ar": "رَكَعاتٌ",
+     "fr": "rak'a (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : رَكْعَةٌ"
+    },
+    {
+     "ar": "ثَلاثُ رَكَعاتٍ",
+     "fr": "trois rak'a",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَرْبَعُ رَكَعاتٍ",
+     "fr": "quatre rak'a",
+     "cat": "expression"
+    },
+    {
+     "ar": "الرُّكُوعُ",
+     "fr": "l'inclinaison (dans la priere)",
+     "cat": "nom"
+    },
+    {
+     "ar": "صَلاةُ التَّراوِيحِ",
+     "fr": "la priere du tarawih (nuits de Ramadan)",
+     "cat": "expression"
+    },
+    {
+     "ar": "خُطْبَةٌ",
+     "fr": "sermon",
+     "cat": "nom"
+    },
+    {
+     "ar": "خُطْبَةُ الجُمُعَةِ",
+     "fr": "le sermon du vendredi",
+     "cat": "expression"
+    },
+    {
+     "ar": "صَلاةُ الجُمُعَةِ",
+     "fr": "la priere du vendredi",
+     "cat": "expression"
+    },
+    {
+     "ar": "الجُمُعَةُ",
+     "fr": "le vendredi",
+     "cat": "nom"
+    },
+    {
+     "ar": "العِيدُ",
+     "fr": "la fete (l'Aid)",
+     "cat": "nom"
+    },
+    {
+     "ar": "خُطْبَةُ العِيدِ",
+     "fr": "le sermon de l'Aid",
+     "cat": "expression"
+    },
+    {
+     "ar": "صَلاةُ العِيدِ",
+     "fr": "la priere de l'Aid",
+     "cat": "expression"
+    },
+    {
+     "ar": "عِيدُ الأَضْحَى",
+     "fr": "l'Aid al-Adha (fete du sacrifice)",
+     "cat": "expression"
+    },
+    {
+     "ar": "الأُضْحِيَّةُ",
+     "fr": "la bete du sacrifice",
+     "cat": "nom"
+    },
+    {
+     "ar": "نَذْبَحُ",
+     "fr": "nous sacrifions, nous egorgeons",
+     "cat": "verbe"
+    },
+    {
+     "ar": "رَمَضانُ",
+     "fr": "Ramadan",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "ذُو الحِجَّةِ",
+     "fr": "dhul-hijja (mois du pelerinage)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "القِبْلَتانِ",
+     "fr": "les deux qibla",
+     "cat": "nom",
+     "note": "forme imprimee a l'accusatif : القِبْلَتَيْنِ ; singulier : قِبْلَةٌ"
+    },
+    {
+     "ar": "أَتَوَضَّأُ",
+     "fr": "je fais mes ablutions",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَسْتاكُ",
+     "fr": "je me brosse les dents avec le siwak",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أُنَظِّفُ",
+     "fr": "je nettoie",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَسْنانٌ",
+     "fr": "dents (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : سِنٌّ"
+    },
+    {
+     "ar": "أَسْتَيْقِظُ",
+     "fr": "je me reveille",
+     "cat": "verbe"
+    },
+    {
+     "ar": "النَّوْمُ",
+     "fr": "le sommeil",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُبَكِّراً",
+     "fr": "tot",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "نُؤَدِّي",
+     "fr": "nous accomplissons",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مَرّاتٌ",
+     "fr": "fois (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : مَرَّةٌ"
+    },
+    {
+     "ar": "المَكانُ",
+     "fr": "le lieu",
+     "cat": "nom"
+    },
+    {
+     "ar": "الَّذِي",
+     "fr": "qui, que (relatif masculin)",
+     "cat": "pronom"
+    },
+    {
+     "ar": "جُزْءٌ",
+     "fr": "partie, degre",
+     "cat": "nom"
+    },
+    {
+     "ar": "وَحْدَهُ",
+     "fr": "seul, tout seul",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "أَحَدُكُمْ",
+     "fr": "l'un de vous",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَلْفٌ",
+     "fr": "mille",
+     "cat": "nombre"
+    },
+    {
+     "ar": "أَفْضَلُ",
+     "fr": "meilleur, plus meritoire",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "أَقْرَبُ",
+     "fr": "le plus proche",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "فَضْلٌ",
+     "fr": "merite, vertu",
+     "cat": "nom"
+    },
+    {
+     "ar": "قَرِيبٌ",
+     "fr": "proche",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "بَعِيدٌ",
+     "fr": "loin, eloigne",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "كَبِيرٌ",
+     "fr": "grand",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "كَثِيرٌ",
+     "fr": "nombreux, beaucoup",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "عالٍ",
+     "fr": "haut, eleve",
+     "cat": "adjectif",
+     "note": "feminin : عالِيَةٌ"
+    },
+    {
+     "ar": "الحافِلَةُ",
+     "fr": "le bus",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَقِفُ",
+     "fr": "il se tient debout",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَصْعَدُ",
+     "fr": "il monte",
+     "cat": "verbe"
+    },
+    {
+     "ar": "صَعِدَ",
+     "fr": "il est monte",
+     "cat": "verbe"
+    },
+    {
+     "ar": "سَمِعْتُ",
+     "fr": "j'ai entendu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "ذَهَبْتُ",
+     "fr": "je suis alle",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَقُولُ",
+     "fr": "il dit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَقُولُ",
+     "fr": "tu dis (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَدْخُلُ",
+     "fr": "j'entre",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَخْرُجُ",
+     "fr": "tu sors (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَعْرِفُ",
+     "fr": "tu connais (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَذْكُرُ",
+     "fr": "je cite",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَزُورُ",
+     "fr": "je rends visite",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أُقَدِّمُ",
+     "fr": "j'avance",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَأْتِي",
+     "fr": "il vient",
+     "cat": "verbe"
+    },
+    {
+     "ar": "نَأْكُلُ",
+     "fr": "nous mangeons",
+     "cat": "verbe"
+    },
+    {
+     "ar": "نُطْعِمُ",
+     "fr": "nous nourrissons",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تُقابِلُ",
+     "fr": "tu rencontres (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "نَفْعَلُ",
+     "fr": "nous faisons",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَرَى",
+     "fr": "tu vois (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "هَدانِي اللهُ وَإِيّاكَ",
+     "fr": "qu'Allah nous guide, toi et moi",
+     "cat": "expression"
+    },
+    {
+     "ar": "بارَكَ اللهُ فِيكَ",
+     "fr": "qu'Allah te benisse",
+     "cat": "expression"
+    },
+    {
+     "ar": "وَفِيكَ",
+     "fr": "et toi aussi (reponse a la benediction)",
+     "cat": "expression"
+    },
+    {
+     "ar": "تَقَبَّلَ اللهُ مِنّا وَمِنْكُمْ",
+     "fr": "qu'Allah accepte (nos actes) de nous et de vous",
+     "cat": "expression"
+    },
+    {
+     "ar": "فِي أَمانِ اللهِ",
+     "fr": "sous la protection d'Allah (au revoir)",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَمانٌ",
+     "fr": "securite, protection",
+     "cat": "nom"
+    },
+    {
+     "ar": "امْتِثالٌ",
+     "fr": "obeissance, fait de se conformer",
+     "cat": "nom",
+     "note": "forme imprimee : امْتِثالاً"
+    },
+    {
+     "ar": "اقْتِداءٌ",
+     "fr": "imitation, fait de suivre un modele",
+     "cat": "nom",
+     "note": "forme imprimee : اقْتِداءً"
+    },
+    {
+     "ar": "سُنَّةٌ",
+     "fr": "tradition du Prophete (Sunna)",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَمْرٌ",
+     "fr": "ordre",
+     "cat": "nom"
+    },
+    {
+     "ar": "الإِسْلامُ",
+     "fr": "l'islam",
+     "cat": "nom"
+    },
+    {
+     "ar": "اليُمْنَى",
+     "fr": "la droite (feminin)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "اليُسْرَى",
+     "fr": "la gauche (feminin)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "رِجْلٌ",
+     "fr": "pied, jambe",
+     "cat": "nom",
+     "note": "dans رِجْلِي : mon pied"
+    },
+    {
+     "ar": "هُنا",
+     "fr": "ici",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "دائِماً",
+     "fr": "toujours",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "قُمْ",
+     "fr": "leve-toi !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "قَبْلَ أَنْ",
+     "fr": "avant de",
+     "cat": "conjonction"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "dialogue 1, exercice 1 (oral) : regarder une image de mosquee puis repondre a 10 questions (que vois-tu, qu'y fait-on, qu'y a-t-il, ou est l'imam, combien de prieres, nom de l'appel, qui appelle, que fais-tu avant d'y aller, distance de ton pavillon, combien de mosquees a l'universite)",
+     "items": 10
+    },
+    {
+     "n": 2,
+     "type": "dialogue 1, exercice 2 : remettre dans l'ordre les mots de 5 lignes (avec ligne de reponse 'ب')",
+     "items": 5
+    },
+    {
+     "n": 3,
+     "type": "dialogue 1, exercice 3 : completer 5 phrases a trous avec le mot qui convient (المكان, مرات, أفضل, خير ?, قم)",
+     "items": 5
+    },
+    {
+     "n": 4,
+     "type": "dialogue 1, exercice 4 : remettre dans l'ordre 5 phrases pour obtenir un paragraphe (reveil, dents, ablutions, mosquee, retour)",
+     "items": 5
+    },
+    {
+     "n": 5,
+     "type": "dialogue 2, exercice 1 : observer (تَأَمَّلْ) 15 phrases modeles sur la mosquee et la priere ; aucune consigne de reponse",
+     "items": 15
+    },
+    {
+     "n": 6,
+     "type": "dialogue 2, exercice 2 : completer 7 phrases (أ a ز) avec le mot qui convient",
+     "items": 7
+    },
+    {
+     "n": 7,
+     "type": "dialogue 2, exercice 3 : lire un hadith (priere en groupe plus meritoire que priere seul) ; pas de question imprimee",
+     "items": 1
+    },
+    {
+     "n": 8,
+     "type": "dialogue 3, exercice 1 : cocher (صح) la formulation correcte parmi 3 choix puis recopier la phrase ; 5 groupes (sermon de l'Aid, priere de midi, entree a la mosquee, Medine, place de l'imam)",
+     "items": 5
+    },
+    {
+     "n": 9,
+     "type": "dialogue 3, exercice 2 : remettre dans l'ordre les mots de 6 phrases",
+     "items": 6
+    },
+    {
+     "n": 10,
+     "type": "dialogue 3, exercice 3 : employer 7 mots ou expressions dans des phrases de son invention (مسجد قباء, منارة, المحراب, صلاة الجماعة, صلاة التراويح, الكعبة, الإمام)",
+     "items": 7
+    },
+    {
+     "n": 11,
+     "type": "dialogue 3, exercice 4 : repondre a 10 questions (formule apres l'adhan, a l'entree, a la sortie, priere seul ou en groupe, les deux qibla, merite de la priere a la Mosquee sacree puis a la mosquee du Prophete, priere quotidienne, trois mosquees de Medine, premiere mosquee de l'islam)",
+     "items": 10
+    },
+    {
+     "n": 12,
+     "type": "dialogue 4, exercice 1 : repondre a 7 questions sur l'Aid (voeux, nombre d'Aids, lieu, ordre sermon/priere, nom de l'Aid apres Ramadan, nom de l'Aid du 10 dhul-hijja, pourquoi sacrifier)",
+     "items": 7
+    },
+    {
+     "n": 13,
+     "type": "dialogue 4, exercice 2 : completer 5 phrases par le mot qui convient",
+     "items": 5
+    },
+    {
+     "n": 14,
+     "type": "dialogue 4, exercice 3 : employer 5 mots dans des phrases de son invention (الأضحية, العيد, الخطبة, الفقراء, أزور)",
+     "items": 5
+    }
+   ],
+   "a_verifier": [
+    "dialogue 1 (pdf p. 43) : le dessin du minaret et du dome est une illustration ; aucun texte de dialogue n'est imprime, seulement l'exercice oral sur image",
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : dialogue 2 (pdf pp. 47-48), dialogue 3 (pdf pp. 51-52) et dialogue 4 (pdf p. 57) lus a 100 dpi sans zoom : voyelles non recopiees ligne par ligne",
+    "VERIFIE AU ZOOM : pdf p. 46 a 200 dpi : phrase 4 « الصلاة ...... من النوم » : le mot manquant n'est pas imprime (phrase a trous) ; rien ajoute au vocabulaire",
+    "exercice 11 (pdf p. 56) : la numerotation imprimee saute (1, 3, 3, 4, ...) ; le livre repete le 3 ; 10 questions en tout, la dernière est numerotee ١٠",
+    "exercice 8, premier groupe (pdf p. 53) : les trois propositions sont 'قبل الصلاة / بعد الصلاة / قبل الفجر' ; une seule est la bonne (pas de corrige imprime)",
+    "'مُصَلٍّ / المُصَلُّونَ' : le livre emploie aussi la forme 'المُصَلِّينَ' (accusatif / genitif) ; les deux sont notees",
+    "'مِئْذَنَة' : imprime sans voyelles dans l'exercice 2 (pdf p. 55) ; voyelles ajoutees par moi",
+    "'القِبْلَتَيْن' : imprime القبلتين avec voyelles partielles (pdf p. 56) ; forme du duel retenue",
+    "le hadith de l'exercice 7 (pdf p. 50) est cite avec la source 'صحيح مسلم' ; seuls les mots وَحْدَهُ, أَحَدُكُمْ, جُزْءاً sont retenus",
+    "debut de la lecon 4 (في المطار) a la mi-page de pdf p. 60 : pas compte dans cette fiche",
+    "mots du vocabulaire dont les voyelles sont les miennes (non imprimees) : أَسْتَيْقِظُ, أُنَظِّفُ, يَحِينُ, نُطْعِمُ, نَأْكُلُ, تُقابِلُ"
+   ]
+  }
+ ]
+}

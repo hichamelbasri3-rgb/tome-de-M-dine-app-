@@ -1,0 +1,571 @@
+{
+ "_description": "Expression T1, lecon 8 'يوم في حياة طالب' (pdf 102-109). Un dialogue (la journee d'un etudiant) + 8 blocs d'exercices dont une expression orale finale (numerotation continue ajoutee par moi). Pas d'encadre. La lecon commence en milieu de page 102 ; la lecon 9 commence en haut de page 110.",
+ "fiches": [
+  {
+   "id": "T1-EXPR-L8",
+   "livre": "T1 expression",
+   "unite": "8",
+   "titre_ar": "يَوْمٌ فِي حَياةِ طالِبٍ",
+   "titre_fr": "Une journee dans la vie d'un etudiant",
+   "pages_pdf": [
+    102,
+    109
+   ],
+   "forme": "un dialogue entre deux etudiants sur l'emploi du temps d'une journee (reveil, priere, petit-dejeuner, cours, etude, coucher) + exercices (8 blocs) ; 8 pages",
+   "notions": [
+    "decrire une journee dans l'ordre : le reveil avant la priere de l'aube, la priere a la mosquee, le petit-dejeuner au restaurant, retour au pavillon pour se preparer, s'habiller, prendre ses livres, aller a la section ; debut et fin des cours ; etude des lecons apres la priere de l'apres-midi ; coucher",
+    "exprimer l'heure avec إِلّا رُبْعاً : تَنْتَهِي فِي الواحِدَةِ إِلّا رُبْعاً ظُهْراً (12 h 45)",
+    "ordinal feminin pour 11 h : الحادِيَةَ عَشْرَةَ لَيْلاً ; apparaissent aussi السّابِعَةُ (7 h)",
+    "le but avec لِـ + subjonctif : أَعُودُ إِلى المَهْجَعِ لِأَسْتَعِدَّ ; لِأَسْتَرِيحَ",
+    "enchainer des actions avec ثُمَّ et وَ : ثُمَّ أَلْبَسُ مَلابِسِي، وَأَحْمِلُ كُتُبِي، وَأَذْهَبُ إِلى الشُّعْبَةِ",
+    "interroger sur le moment : مَتَى تَسْتَيْقِظُ ؟ مَتَى تَبْدَأُ الدِّراسَةُ ؟ وَمَتَى تَنْتَهِي ؟ مَتَى تَسْتَذْكِرُ دُرُوسَكَ ؟ مَتَى تَنامُ ؟",
+    "verbes de la routine au present, 1re personne : أَسْتَيْقِظُ, أُصَلِّي, أَتَناوَلُ, أَعُودُ, أَسْتَعِدُّ, أَلْبَسُ, أَحْمِلُ, أَذْهَبُ, أَسْتَذْكِرُ, أَنامُ, أَرْتَدِي, أَجْلِسُ, أَقْرَأُ, أَتَوَضَّأُ, أَسْتَرِيحُ",
+    "impératifs masculins de la vie de classe (expression orale finale, 10 consignes a donner a un camarade) : اِفْتَحْ, أَغْلِقْ, تَعالَ, اجْلِسْ, اذْهَبْ, كُلْ, اُكْتُبْ, قُمْ, ضَعْ",
+    "un texte de la tradition a copier : ce que disait le Prophete en se reveillant (rapporte par al-Bukhari) ; seuls des mots sont releves ici",
+    "types d'exercices : ecrire deux phrases apres chaque phrase donnee pour faire un paragraphe, ordonner des mots, repondre par une phrase complete, remplir des blancs, ordonner des phrases pour faire un paragraphe, employer des verbes dans ses phrases, copier un texte, expression orale par ordres a un camarade",
+    "consignes nouvelles : اكْتُبْ جُمْلَتَيْنِ مُناسِبَتَيْنِ بَعْدَ كُلِّ جُمْلَةٍ, أَجِبْ فِي جُمْلَةٍ كامِلَةٍ, رَتِّبِ العِباراتِ لِتُكَوِّنَ مِنْها فِقْرَةً مُناسِبَةً, أَدْخِلِ الأَفْعالَ التّالِيَةَ فِي جُمَلٍ مِنْ إِنْشائِكَ, اُكْتُبْ فِي دَفْتَرِكَ, اُطْلُبْ مِنْ زَمِيلِكَ أَنْ يَفْعَلَ ما يَلِي"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "يَوْمٌ فِي حَياةِ طالِبٍ",
+     "fr": "une journee dans la vie d'un etudiant",
+     "cat": "expression"
+    },
+    {
+     "ar": "حَياةٌ",
+     "fr": "vie",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَسْتَيْقِظُ",
+     "fr": "je me reveille",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَسْتَيْقِظُ",
+     "fr": "tu te reveilles (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "نَوْمٌ",
+     "fr": "sommeil",
+     "cat": "nom"
+    },
+    {
+     "ar": "قُبَيْلَ",
+     "fr": "juste avant",
+     "cat": "preposition"
+    },
+    {
+     "ar": "صَلاةُ الفَجْرِ",
+     "fr": "la priere de l'aube",
+     "cat": "expression"
+    },
+    {
+     "ar": "الفَجْرُ",
+     "fr": "l'aube",
+     "cat": "nom"
+    },
+    {
+     "ar": "أُصَلِّي",
+     "fr": "je prie",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تُصَلِّي",
+     "fr": "tu pries (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مَسْجِدُ الجامِعَةِ",
+     "fr": "la mosquee de l'universite",
+     "cat": "expression"
+    },
+    {
+     "ar": "فُطُورٌ",
+     "fr": "petit-dejeuner",
+     "cat": "nom",
+     "note": "dans فُطُورِي : mon petit-dejeuner"
+    },
+    {
+     "ar": "أَتَناوَلُ",
+     "fr": "je prends (un repas)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَتَناوَلُ",
+     "fr": "tu prends (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مَطْعَمٌ",
+     "fr": "restaurant",
+     "cat": "nom"
+    },
+    {
+     "ar": "ماذا تَفْعَلُ بَعْدَ ذلِكَ",
+     "fr": "que fais-tu ensuite ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَعُودُ",
+     "fr": "je reviens",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَعُودُ",
+     "fr": "tu reviens (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مَهْجَعٌ",
+     "fr": "pavillon d'hebergement",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَسْتَعِدُّ",
+     "fr": "je me prepare",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَلْبَسُ",
+     "fr": "je mets (un vetement)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَرْتَدِي",
+     "fr": "je revets",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مَلابِسُ",
+     "fr": "vetements",
+     "cat": "pluriel",
+     "note": "dans مَلابِسِي : mes vetements"
+    },
+    {
+     "ar": "أَحْمِلُ",
+     "fr": "je porte",
+     "cat": "verbe"
+    },
+    {
+     "ar": "كُتُبٌ",
+     "fr": "livres (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : كِتابٌ"
+    },
+    {
+     "ar": "أَذْهَبُ",
+     "fr": "je vais",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَذْهَبُ",
+     "fr": "tu vas (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "شُعْبَةٌ",
+     "fr": "section",
+     "cat": "nom"
+    },
+    {
+     "ar": "الدِّراسَةُ",
+     "fr": "les etudes, les cours",
+     "cat": "nom"
+    },
+    {
+     "ar": "تَبْدَأُ",
+     "fr": "elle commence",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَنْتَهِي",
+     "fr": "elle se termine",
+     "cat": "verbe"
+    },
+    {
+     "ar": "فِي السّاعَةِ السّابِعَةِ",
+     "fr": "a sept heures",
+     "cat": "expression"
+    },
+    {
+     "ar": "إِلّا",
+     "fr": "moins (pour l'heure), sauf",
+     "cat": "particule"
+    },
+    {
+     "ar": "رُبْعٌ",
+     "fr": "quart",
+     "cat": "nom"
+    },
+    {
+     "ar": "الواحِدَةُ إِلّا رُبْعاً",
+     "fr": "une heure moins le quart",
+     "cat": "expression"
+    },
+    {
+     "ar": "فِي السّاعَةِ الحادِيَةَ عَشْرَةَ",
+     "fr": "a onze heures",
+     "cat": "expression"
+    },
+    {
+     "ar": "ظُهْراً",
+     "fr": "a midi",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "صَباحاً",
+     "fr": "le matin",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "لَيْلاً",
+     "fr": "la nuit",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "أَسْتَذْكِرُ",
+     "fr": "j'etudie, je revise",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَسْتَذْكِرُ",
+     "fr": "tu etudies (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "دَرْسٌ",
+     "fr": "lecon, cours",
+     "cat": "nom"
+    },
+    {
+     "ar": "دُرُوسٌ",
+     "fr": "lecons (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : دَرْسٌ"
+    },
+    {
+     "ar": "بَعْدَ صَلاةِ العَصْرِ",
+     "fr": "apres la priere de l'apres-midi",
+     "cat": "expression"
+    },
+    {
+     "ar": "تَنامُ",
+     "fr": "tu dors (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَنامُ",
+     "fr": "je dors",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مُتَأَخِّراً",
+     "fr": "tard",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "مُبَكِّراً",
+     "fr": "tot",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "فَأَتَوَضَّأُ",
+     "fr": "puis je fais mes ablutions",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَسْتَرِيحُ",
+     "fr": "je me repose",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَجْلِسُ",
+     "fr": "je m'assois",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَقْرَأُ",
+     "fr": "je lis",
+     "cat": "verbe"
+    },
+    {
+     "ar": "المَوادُّ",
+     "fr": "les matieres",
+     "cat": "pluriel",
+     "note": "singulier : مادَّةٌ"
+    },
+    {
+     "ar": "اِسْتِذْكارٌ",
+     "fr": "revision, etude",
+     "cat": "nom",
+     "note": "forme imprimee : اِسْتِذْكارَها"
+    },
+    {
+     "ar": "كَيْفَ تَذْهَبُ إِلى الشُّعْبَةِ",
+     "fr": "comment vas-tu a la section ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَتَى تَبْدَأُ الدِّراسَةُ",
+     "fr": "quand les cours commencent-ils ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "فِي جَماعَةٍ",
+     "fr": "en groupe",
+     "cat": "expression"
+    },
+    {
+     "ar": "المَدْرَسَةُ",
+     "fr": "l'ecole",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَسْجِدُ النَّبَوِيُّ",
+     "fr": "la mosquee du Prophete",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "دائِماً",
+     "fr": "toujours",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "فِقْرَةٌ",
+     "fr": "paragraphe",
+     "cat": "nom"
+    },
+    {
+     "ar": "فِقْرَةٌ مُناسِبَةٌ",
+     "fr": "un paragraphe coherent",
+     "cat": "expression"
+    },
+    {
+     "ar": "اِفْتَحْ",
+     "fr": "ouvre !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَغْلِقْ",
+     "fr": "ferme !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَعالَ",
+     "fr": "viens !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اِجْلِسْ",
+     "fr": "assieds-toi !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اِذْهَبْ",
+     "fr": "va !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "كُلْ",
+     "fr": "mange !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اُكْتُبْ",
+     "fr": "ecris !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "قُمْ",
+     "fr": "leve-toi !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "ضَعْ",
+     "fr": "pose !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "هُنا",
+     "fr": "ici",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "هُناكَ",
+     "fr": "la-bas",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "فَمٌ",
+     "fr": "bouche",
+     "cat": "nom",
+     "note": "forme imprimee : فَمَكَ"
+    },
+    {
+     "ar": "نافِذَةٌ",
+     "fr": "fenetre",
+     "cat": "nom"
+    },
+    {
+     "ar": "بابٌ",
+     "fr": "porte",
+     "cat": "nom"
+    },
+    {
+     "ar": "دَفْتَرٌ",
+     "fr": "cahier",
+     "cat": "nom"
+    },
+    {
+     "ar": "تُفّاحَةٌ",
+     "fr": "une pomme",
+     "cat": "nom"
+    },
+    {
+     "ar": "كَلِمَةٌ",
+     "fr": "mot",
+     "cat": "nom"
+    },
+    {
+     "ar": "سَبُّورَةٌ",
+     "fr": "tableau",
+     "cat": "nom"
+    },
+    {
+     "ar": "قَلَمٌ",
+     "fr": "stylo",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَكْتَبٌ",
+     "fr": "bureau",
+     "cat": "nom"
+    },
+    {
+     "ar": "زَمِيلٌ",
+     "fr": "camarade",
+     "cat": "nom"
+    },
+    {
+     "ar": "بِشْرٌ",
+     "fr": "Bishr (prenom)",
+     "cat": "nom propre",
+     "note": "forme imprimee : بَشِيرُ"
+    },
+    {
+     "ar": "بَشِيرٌ",
+     "fr": "Bashir (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "عَلِيٌّ",
+     "fr": "Ali (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "طارِقٌ",
+     "fr": "Tariq (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "جَمِيلٌ",
+     "fr": "Jamil (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أَشْرَفُ",
+     "fr": "Ashraf (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "بَهادُر",
+     "fr": "Bahadur (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أَحْيانا",
+     "fr": "il nous a rendu la vie",
+     "cat": "verbe",
+     "note": "texte de la tradition ; mot releve seulement"
+    },
+    {
+     "ar": "أَماتَنا",
+     "fr": "il nous a fait mourir",
+     "cat": "verbe",
+     "note": "texte de la tradition ; mot releve seulement"
+    },
+    {
+     "ar": "النُّشُورُ",
+     "fr": "la resurrection",
+     "cat": "nom",
+     "note": "texte de la tradition ; mot releve seulement"
+    },
+    {
+     "ar": "كانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ إِذا اسْتَيْقَظَ قالَ",
+     "fr": "le Messager d'Allah disait en se reveillant",
+     "cat": "expression",
+     "note": "formule d'introduction releve seulement"
+    },
+    {
+     "ar": "رَواهُ البُخارِيُّ",
+     "fr": "rapporte par al-Bukhari",
+     "cat": "expression"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "exercice 1 (pdf p. 103) : ecrire deux phrases appropriees apres chaque phrase donnee pour que les six phrases forment un paragraphe (phrases donnees : 'أستيقظ من نومي قبيل صلاة الفجر' et 'ألبس ملابسي وأحمل كتبي')",
+     "items": 6
+    },
+    {
+     "n": 2,
+     "type": "exercice 2 (pdf p. 104) : remettre dans l'ordre les mots de 5 phrases",
+     "items": 5
+    },
+    {
+     "n": 3,
+     "type": "exercice 3 (pdf pp. 105-106) : repondre par une phrase complete a 12 questions sur sa journee",
+     "items": 12
+    },
+    {
+     "n": 4,
+     "type": "exercice 4 (pdf pp. 106-107) : remplir 5 phrases a trous par le mot qui convient",
+     "items": 5
+    },
+    {
+     "n": 5,
+     "type": "exercice 4 (suite, pdf p. 107) : remettre dans l'ordre 6 groupes de mots pour obtenir un paragraphe (consigne sans numero)",
+     "items": 6
+    },
+    {
+     "n": 6,
+     "type": "exercice 5 (pdf pp. 107-108) : employer 8 verbes dans des phrases de son invention (أستذكر, أتناول, أرتدي, أجلس, أذهب, أصلي, أقرأ, أعود)",
+     "items": 8
+    },
+    {
+     "n": 7,
+     "type": "exercice 6 (pdf p. 108) : copier dans son cahier un texte de la tradition (ce que disait le Prophete en se reveillant ; source al-Bukhari)",
+     "items": 1
+    },
+    {
+     "n": 8,
+     "type": "expression orale (تعبير شفوي, pdf p. 109) : demander a un camarade de faire 10 actions (ouvrir la porte, la bouche, le cahier, fermer la fenetre, venir s'asseoir, aller la-bas, manger la pomme, ecrire sur le tableau, se lever et s'asseoir ailleurs, poser le stylo)",
+     "items": 10
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : dialogue (pdf pp. 102-103) lu a 100 dpi sans zoom : voyelles non recopiees ligne par ligne",
+    "'قُبَيْلَ' (pdf p. 102) imprime avec voyelles ; sens 'juste avant' (diminutif de قَبْلَ) deduit du contexte",
+    "VERIFIE AU ZOOM : pdf p. 103 a 200 dpi : imprime « تَنْتَهِي فِي الوَاحِدَةِ إِلاَّ رُبُعاً ظُهْراً » ; noter رُبُعاً (avec damma) dans le livre",
+    "exercice 4, item 5 (pdf p. 107) : 'أَسْتَيْقِظُ مِنْ نَوْمِي ...، فَأَتَوَضَّأُ ثُمَّ ... الفَجْرَ' deux blancs a remplir",
+    "exercice 5 (pdf p. 107) : le premier bloc 'رَتِّبِ العِباراتِ ...' n'a pas de numero de rubrique ; je le rattache a l'exercice 4",
+    "exercice 8 (pdf p. 109) : les 10 consignes sont imprimees avec voyelles partielles ; le point 1 a le nom 'بَشِيرُ'",
+    "exercice 7 (pdf p. 108) : le texte de la tradition n'est pas recopie",
+    "mots a voyelles non imprimees ajoutees par moi : أَرْتَدِي, بِشْرٌ (entree notee a part pour la variante imprimee), سَبُّورَةٌ"
+   ]
+  }
+ ]
+}

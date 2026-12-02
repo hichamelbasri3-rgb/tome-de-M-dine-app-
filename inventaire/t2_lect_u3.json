@@ -1,0 +1,950 @@
+{
+  "_description": "Lecture T2, unite 3 (pdf 27-37) : chez le medecin (dialogue), Abu Bakr ar-Razi (texte), exercices ecrits + note sur le nombre 100. Textes non recopies. Pas de corriges imprimes ; les formes passees et impératifs de la table de verbes sont en partie imprimees sans voyelles (voyelles ajoutees par moi, a verifier).",
+  "fiches": [
+    {
+      "id": "T2-LECT-U3-L1",
+      "livre": "T2 lecture",
+      "unite": "3.1",
+      "titre_ar": "عِنْدَ الطَّبِيبِ",
+      "titre_fr": "Chez le medecin",
+      "pages_pdf": [
+        27,
+        32
+      ],
+      "forme": "dialogue entre le medecin et Said (maux de tete et fievre, examen, ordonnance) + 4 exercices dont deux observations de grammaire (contraction de ما avec حتى / مِنْ / عَنْ ; formation de l'imperatif a partir du present) suivies d'un grand tableau de 18 verbes a completer ; 6 pages",
+      "notions": [
+        "se plaindre d'un mal : مِمَّ تَشْكُو ؟ — أَشْكُو مِنْ صُداعٍ شَدِيدٍ وَحُمَّى (مِنْ + ما = مِمَّ)",
+        "instructions du medecin a l'impératif : اِرْقُدْ عَلَى السَّرِيرِ، اِفْتَحْ فَمَكَ، ضَعِ المِقْياسَ تَحْتَ لِسانِكَ ; conseil : اِذْهَبْ إِلَى الصَّيْدَلِيَّةِ، اِسْتَرِحْ حَتَّى يَزُولَ الصُّداعُ",
+        "question avec حَتَّامَ ؟ (حَتَّى + ما = حَتَّامَ) : jusqu'a quand ?",
+        "question de choix avec أَ ... أَمْ : أَحُقْناً تُرِيدُ أَمْ أَقْراصاً ؟",
+        "contractions interrogatives a connaitre : حَتَّامَ (حتى + ما), مِمَّ (مِنْ + ما), عَمَّ (عَنْ + ما), بِمَ (بِـ + ما)",
+        "voeu au malade : شَفاكَ اللهُ ; remerciement : جَزاكَ اللهُ خَيْراً",
+        "imperatif : se forme a partir du present ; si la lettre du present qui precede la derniere est vocalisee par damma (يَفْعُلُ), l'imperatif commence par اُ ; si elle est vocalisee par kasra ou fatha, l'imperatif commence par اِ (trois groupes de verbes presentes en tableau)",
+        "exemples du premier groupe (damma) : اُرْقُدْ, اُكْتُبْ, اُقْتُلْ, اُطْبُخْ, اُسْجُدْ, اُدْخُلْ ; deuxieme groupe (kasra) : اِجْلِسْ, اِكْسِرْ, اِغْسِلْ, اِضْرِبْ, اِعْرِفْ ; troisieme groupe (fatha) : اِذْهَبْ, اِجْمَعْ, اِفْتَحْ, اِمْنَعْ, اِشْرَبْ",
+        "types d'exercices : repondre, former une question de choix avec أَ ... أَمْ, former des questions avec les mots contractes, completer un tableau passe/present/imperatif"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "سَعِيدٌ",
+          "fr": "Said (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "الطَّبِيبُ",
+          "fr": "le medecin",
+          "cat": "nom"
+        },
+        {
+          "ar": "مِمَّ تَشْكُو",
+          "fr": "de quoi te plains-tu ?",
+          "cat": "expression"
+        },
+        {
+          "ar": "يَشْكُو",
+          "fr": "il se plaint",
+          "cat": "verbe",
+          "note": "imprime : أَشْكُو"
+        },
+        {
+          "ar": "إِنَّنِي",
+          "fr": "certes moi",
+          "cat": "particule"
+        },
+        {
+          "ar": "صُداعٌ",
+          "fr": "mal de tete",
+          "cat": "nom"
+        },
+        {
+          "ar": "شَدِيدٌ",
+          "fr": "intense, fort",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "حُمَّى",
+          "fr": "fievre",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَرْقُدُ",
+          "fr": "je m'allonge",
+          "cat": "verbe",
+          "note": "impératif imprime : اُرْقُدْ"
+        },
+        {
+          "ar": "سَرِيرٌ",
+          "fr": "lit",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَفْحَصُ",
+          "fr": "j'examine",
+          "cat": "verbe",
+          "note": "imprime : لِأَفْحَصَكَ"
+        },
+        {
+          "ar": "فَمٌ",
+          "fr": "bouche",
+          "cat": "nom",
+          "note": "imprime : فَمَكَ"
+        },
+        {
+          "ar": "مِقْياسُ الحَرارَةِ",
+          "fr": "thermometre",
+          "cat": "expression"
+        },
+        {
+          "ar": "حَرارَةٌ",
+          "fr": "chaleur, temperature",
+          "cat": "nom"
+        },
+        {
+          "ar": "لِسانٌ",
+          "fr": "langue (organe)",
+          "cat": "nom",
+          "note": "imprime : لِسانِكَ"
+        },
+        {
+          "ar": "تَحْتَ",
+          "fr": "sous",
+          "cat": "preposition"
+        },
+        {
+          "ar": "فَحْصٌ",
+          "fr": "examen",
+          "cat": "nom"
+        },
+        {
+          "ar": "بَعْدَ الفَحْصِ",
+          "fr": "apres l'examen",
+          "cat": "expression"
+        },
+        {
+          "ar": "زُكامٌ",
+          "fr": "rhume",
+          "cat": "nom"
+        },
+        {
+          "ar": "خَفِيفٌ",
+          "fr": "leger",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "حُقْنَةٌ",
+          "fr": "piqure, injection",
+          "cat": "nom",
+          "note": "imprime : حُقَنٌ (pluriel) et حُقْناً"
+        },
+        {
+          "ar": "حُقَنٌ",
+          "fr": "piqures (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : حُقْنَةٌ"
+        },
+        {
+          "ar": "قُرْصٌ",
+          "fr": "comprime",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَقْراصٌ",
+          "fr": "comprimes (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : قُرْصٌ"
+        },
+        {
+          "ar": "دُكْتُورٌ",
+          "fr": "docteur",
+          "cat": "nom"
+        },
+        {
+          "ar": "الصَّيْدَلِيَّةُ",
+          "fr": "la pharmacie",
+          "cat": "nom"
+        },
+        {
+          "ar": "دَواءٌ",
+          "fr": "medicament",
+          "cat": "nom",
+          "note": "imprime : الدَّواءَ"
+        },
+        {
+          "ar": "أَسْتَرِيحُ",
+          "fr": "je me repose",
+          "cat": "verbe",
+          "note": "impératif imprime : اِسْتَرِحْ"
+        },
+        {
+          "ar": "المَهْجَعُ",
+          "fr": "le pavillon d'hebergement",
+          "cat": "nom"
+        },
+        {
+          "ar": "حَتَّامَ",
+          "fr": "jusqu'a quand ?",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "مِمَّ",
+          "fr": "de quoi ?",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "عَمَّ",
+          "fr": "au sujet de quoi ?",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "بِمَ",
+          "fr": "de quoi, avec quoi ?",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "يَزُولُ",
+          "fr": "il disparait",
+          "cat": "verbe"
+        },
+        {
+          "ar": "شَفاكَ اللهُ",
+          "fr": "qu'Allah te guerisse",
+          "cat": "expression"
+        },
+        {
+          "ar": "بُرْتُقالٌ",
+          "fr": "orange",
+          "cat": "nom"
+        },
+        {
+          "ar": "تُفّاحٌ",
+          "fr": "pommes",
+          "cat": "nom"
+        },
+        {
+          "ar": "سُكَّرٌ",
+          "fr": "sucre",
+          "cat": "nom"
+        },
+        {
+          "ar": "مِلْحٌ",
+          "fr": "sel",
+          "cat": "nom"
+        },
+        {
+          "ar": "جُبْنٌ",
+          "fr": "fromage",
+          "cat": "nom"
+        },
+        {
+          "ar": "زَيْتُونٌ",
+          "fr": "olives",
+          "cat": "nom"
+        },
+        {
+          "ar": "حِذاءٌ",
+          "fr": "chaussure",
+          "cat": "nom"
+        },
+        {
+          "ar": "ثَوْبٌ",
+          "fr": "vetement, robe",
+          "cat": "nom"
+        },
+        {
+          "ar": "كُرْسِيٌّ",
+          "fr": "chaise",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَكْتَبٌ",
+          "fr": "bureau",
+          "cat": "nom"
+        },
+        {
+          "ar": "قَلَمٌ",
+          "fr": "stylo",
+          "cat": "nom"
+        },
+        {
+          "ar": "وَرَقٌ",
+          "fr": "papier",
+          "cat": "nom"
+        },
+        {
+          "ar": "خُبْزٌ",
+          "fr": "pain",
+          "cat": "nom"
+        },
+        {
+          "ar": "بَيْضٌ",
+          "fr": "oeufs",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَرْقُدُ",
+          "fr": "il s'allonge",
+          "cat": "verbe",
+          "note": "impératif : اُرْقُدْ"
+        },
+        {
+          "ar": "يَكْتُبُ",
+          "fr": "il ecrit",
+          "cat": "verbe",
+          "note": "impératif : اُكْتُبْ"
+        },
+        {
+          "ar": "يَقْتُلُ",
+          "fr": "il tue",
+          "cat": "verbe",
+          "note": "impératif : اُقْتُلْ"
+        },
+        {
+          "ar": "يَطْبُخُ",
+          "fr": "il cuisine",
+          "cat": "verbe",
+          "note": "impératif : اُطْبُخْ"
+        },
+        {
+          "ar": "يَسْجُدُ",
+          "fr": "il se prosterne",
+          "cat": "verbe",
+          "note": "impératif : اُسْجُدْ"
+        },
+        {
+          "ar": "يَدْخُلُ",
+          "fr": "il entre",
+          "cat": "verbe",
+          "note": "impératif : اُدْخُلْ ; passe : دَخَلَ"
+        },
+        {
+          "ar": "يَجْلِسُ",
+          "fr": "il s'assoit",
+          "cat": "verbe",
+          "note": "impératif : اِجْلِسْ"
+        },
+        {
+          "ar": "يَكْسِرُ",
+          "fr": "il casse",
+          "cat": "verbe",
+          "note": "impératif : اِكْسِرْ"
+        },
+        {
+          "ar": "يَغْسِلُ",
+          "fr": "il lave",
+          "cat": "verbe",
+          "note": "impératif : اِغْسِلْ"
+        },
+        {
+          "ar": "يَضْرِبُ",
+          "fr": "il frappe",
+          "cat": "verbe",
+          "note": "impératif : اِضْرِبْ"
+        },
+        {
+          "ar": "يَعْرِفُ",
+          "fr": "il connait",
+          "cat": "verbe",
+          "note": "impératif : اِعْرِفْ"
+        },
+        {
+          "ar": "يَذْهَبُ",
+          "fr": "il va",
+          "cat": "verbe",
+          "note": "impératif : اِذْهَبْ ; passe : ذَهَبَ"
+        },
+        {
+          "ar": "يَجْمَعُ",
+          "fr": "il rassemble",
+          "cat": "verbe",
+          "note": "impératif : اِجْمَعْ ; passe : جَمَعَ"
+        },
+        {
+          "ar": "يَفْتَحُ",
+          "fr": "il ouvre",
+          "cat": "verbe",
+          "note": "impératif : اِفْتَحْ"
+        },
+        {
+          "ar": "يَمْنَعُ",
+          "fr": "il interdit",
+          "cat": "verbe",
+          "note": "impératif : اِمْنَعْ"
+        },
+        {
+          "ar": "يَشْرَبُ",
+          "fr": "il boit",
+          "cat": "verbe",
+          "note": "impératif : اِشْرَبْ ; passe : شَرِبَ"
+        },
+        {
+          "ar": "نَظَرَ",
+          "fr": "il a regarde",
+          "cat": "verbe",
+          "note": "présent : يَنْظُرُ ; impératif : اُنْظُرْ ; voyelles ajoutees par moi"
+        },
+        {
+          "ar": "كَنَسَ",
+          "fr": "il a balaye",
+          "cat": "verbe",
+          "note": "présent : يَكْنُسُ ; impératif : اُكْنُسْ ; voyelles ajoutees par moi"
+        },
+        {
+          "ar": "شَكَرَ",
+          "fr": "il a remercie",
+          "cat": "verbe",
+          "note": "présent : يَشْكُرُ ; impératif : اُشْكُرْ ; voyelles ajoutees par moi"
+        },
+        {
+          "ar": "سَكَتَ",
+          "fr": "il s'est tu",
+          "cat": "verbe",
+          "note": "présent : يَسْكُتُ ; impératif : اُسْكُتْ ; voyelles ajoutees par moi"
+        },
+        {
+          "ar": "خَرَجَ",
+          "fr": "il est sorti",
+          "cat": "verbe",
+          "note": "présent : يَخْرُجُ ; impératif : اُخْرُجْ ; voyelles ajoutees par moi"
+        },
+        {
+          "ar": "قَطَعَ",
+          "fr": "il a coupe",
+          "cat": "verbe",
+          "note": "présent : يَقْطَعُ ; impératif : اِقْطَعْ ; voyelles ajoutees par moi"
+        },
+        {
+          "ar": "قَرَأَ",
+          "fr": "il a lu",
+          "cat": "verbe",
+          "note": "présent : يَقْرَأُ ; impératif : اِقْرَأْ ; voyelles ajoutees par moi"
+        },
+        {
+          "ar": "ضَحِكَ",
+          "fr": "il a ri",
+          "cat": "verbe",
+          "note": "présent : يَضْحَكُ ; impératif : اِضْحَكْ ; voyelles ajoutees par moi"
+        },
+        {
+          "ar": "رَفَعَ",
+          "fr": "il a leve",
+          "cat": "verbe",
+          "note": "présent : يَرْفَعُ ; impératif : اِرْفَعْ ; voyelles ajoutees par moi"
+        },
+        {
+          "ar": "نَهَضَ",
+          "fr": "il s'est leve",
+          "cat": "verbe",
+          "note": "présent : يَنْهَضُ ; impératif : اِنْهَضْ ; voyelles ajoutees par moi"
+        },
+        {
+          "ar": "سَمِعَ",
+          "fr": "il a entendu",
+          "cat": "verbe",
+          "note": "présent : يَسْمَعُ ; impératif : اِسْمَعْ ; voyelles ajoutees par moi"
+        },
+        {
+          "ar": "حَلَقَ",
+          "fr": "il a rase",
+          "cat": "verbe",
+          "note": "présent : يَحْلِقُ ; impératif : اِحْلِقْ ; voyelles ajoutees par moi"
+        },
+        {
+          "ar": "نَزَلَ",
+          "fr": "il est descendu",
+          "cat": "verbe",
+          "note": "présent : يَنْزِلُ ; impératif : اِنْزِلْ ; voyelles ajoutees par moi"
+        },
+        {
+          "ar": "لَعِبَ",
+          "fr": "il a joue",
+          "cat": "verbe",
+          "note": "présent : يَلْعَبُ ; impératif : اِلْعَبْ ; voyelles ajoutees par moi"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre en phrase complete a 4 questions sur le dialogue (pdf p. 28)",
+          "items": 4
+        },
+        {
+          "n": 2,
+          "type": "former une question de choix avec أَ ... أَمْ ... d'apres un modele (حُقَن / أقراص) pour 8 paires de mots (pdf pp. 28-29)",
+          "items": 8
+        },
+        {
+          "n": 3,
+          "type": "observation des contractions حتى+ما = حتام, مِن+ما = مِمَّ, عَن+ما = عَمَّ, puis former 7 questions avec ces mots (modele : بِمَ تَشْعُرُ يا سعيد ؟) (pdf pp. 29-30)",
+          "items": 7
+        },
+        {
+          "n": 4,
+          "type": "observation d'un tableau present -> imperative en trois groupes (16 verbes) (pdf pp. 30-31)",
+          "items": 16
+        },
+        {
+          "n": 5,
+          "type": "donner l'imperatif de 18 verbes dont le passe et le present sont imprimes (دخل, نظر, كنس, شكر, سكت, خرج, قطع, قرأ, ضحك, ذهب, رفع, جمع, نهض, شرب, سمع, حلق, نزل, لعب) (pdf pp. 31-32)",
+          "items": 18
+        }
+      ],
+      "a_verifier": [
+        "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : dialogue lu a 100 dpi sans zoom",
+        "tableau de 16 verbes (pdf pp. 30-31) : groupes marques 1, 2, 3 dans la marge ; le groupe 2 commence par 'يَجْلِسُ' en bas de la page 30 puis se poursuit a la page 31",
+        "tableau de 18 verbes (pdf pp. 31-32) : colonnes passe / present / imperatif ; imperatifs non imprimes (a remplir) ; plusieurs formes passees et presents sont imprimees sans voyelles (ذهب, جمع, نهض, سمع, يسمع, يجمع, يذهب...) : j'ai ajoute les voyelles standard et note que c'est de moi",
+        "VERIFIE AU ZOOM : pdf p. 27 a 200 dpi : imprime « وَضَعْ مِقْيَاسَ الحَرارَةِ تَحْتَ لِسانِكَ » ; conforme",
+        "'حُقَنٌ' : pluriel de حُقْنَةٌ imprime dans le modele de l'exercice 2 ; mot 'حُقْناً' dans le dialogue"
+      ]
+    },
+    {
+      "id": "T2-LECT-U3-L2",
+      "livre": "T2 lecture",
+      "unite": "3.2",
+      "titre_ar": "أَبُو بَكْرٍ الرّازِيُّ",
+      "titre_fr": "Abu Bakr ar-Razi",
+      "pages_pdf": [
+        33,
+        35
+      ],
+      "forme": "court texte biographique (3 paragraphes) sur le savant et medecin ar-Razi et son ouvrage de medecine + 4 exercices ; lecon commencant en haut de pdf p. 33 et se terminant en milieu de pdf p. 35",
+      "notions": [
+        "present de continuite : لا يَزالُ + sujet + present (idee de 'encore aujourd'hui') ; mots du texte : يَسْتَفِيدُونَ مِنْ عُلُومِهِ وَكُتُبِهِ",
+        "verbe صارَ + attribut : صارَ رَئِيسَ الأَطِبّاءِ ; أَصْبَحَ أَعْظَمَ طَبِيبٍ فِي زَمانِهِ",
+        "comparatif / superlatif de forme أَفْعَلُ + nom indetermine au genitif : أَعْظَمُ طَبِيبٍ, أَشْهَرُ كِتابٍ, أَعْظَمُ مَرْجِعٍ (transformation d'une phrase 'X est un grand medecin' en 'X est le plus grand medecin')",
+        "adjectif de relation (nisba) : الرّازِيُّ (originaire de Rayy)",
+        "types d'exercices : vrai ou faux, repondre, transformer une phrase en superlatif avec أَفْعَلُ, relier des synonymes"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "أَبُو بَكْرٍ الرّازِيُّ",
+          "fr": "Abu Bakr ar-Razi (medecin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "عالِمٌ",
+          "fr": "savant",
+          "cat": "nom"
+        },
+        {
+          "ar": "عُلَماءُ",
+          "fr": "savants (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : عالِمٌ"
+        },
+        {
+          "ar": "مَشْهُورٌ",
+          "fr": "celebre",
+          "cat": "adjectif",
+          "note": "imprime : مَشْهُوراً"
+        },
+        {
+          "ar": "لا يَزالُ",
+          "fr": "il continue a (toujours)",
+          "cat": "expression"
+        },
+        {
+          "ar": "يَسْتَفِيدُونَ",
+          "fr": "ils tirent profit",
+          "cat": "verbe"
+        },
+        {
+          "ar": "عُلُومٌ",
+          "fr": "sciences (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : عِلْمٌ"
+        },
+        {
+          "ar": "مُخْتَلِفٌ",
+          "fr": "different, varie",
+          "cat": "adjectif",
+          "note": "imprime : المُخْتَلِفَةِ"
+        },
+        {
+          "ar": "عَرَفَ",
+          "fr": "il a connu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "عِلْمُ الطِّبِّ",
+          "fr": "la medecine (science medicale)",
+          "cat": "expression"
+        },
+        {
+          "ar": "الطِّبُّ",
+          "fr": "la medecine",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَهَمُّ",
+          "fr": "le plus important",
+          "cat": "adjectif",
+          "note": "imprime : أَهَمُّها"
+        },
+        {
+          "ar": "أَعْظَمُ طَبِيبٍ",
+          "fr": "le plus grand medecin",
+          "cat": "expression"
+        },
+        {
+          "ar": "زَمانٌ",
+          "fr": "epoque, temps",
+          "cat": "nom",
+          "note": "imprime : زَمانِهِ"
+        },
+        {
+          "ar": "صارَ",
+          "fr": "il est devenu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "رَئِيسٌ",
+          "fr": "chef, president",
+          "cat": "nom"
+        },
+        {
+          "ar": "الأَطِبّاءُ",
+          "fr": "les medecins",
+          "cat": "pluriel",
+          "note": "singulier : طَبِيبٌ"
+        },
+        {
+          "ar": "بَغْدادُ",
+          "fr": "Bagdad",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "عَدِيدٌ",
+          "fr": "nombreux",
+          "cat": "adjectif",
+          "note": "imprime : عَدِيدَةً"
+        },
+        {
+          "ar": "الحاوِي فِي صِناعَةِ الطِّبِّ",
+          "fr": "al-Hawi (titre d'un ouvrage de medecine)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "صِناعَةٌ",
+          "fr": "art, metier",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَشْهَرُ",
+          "fr": "le plus celebre",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "كِتابٌ",
+          "fr": "livre",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَرْجِعٌ",
+          "fr": "reference, ouvrage de reference",
+          "cat": "nom"
+        },
+        {
+          "ar": "طُلّابُ الطِّبِّ",
+          "fr": "les etudiants en medecine",
+          "cat": "expression"
+        },
+        {
+          "ar": "النَّصارَى",
+          "fr": "les chretiens",
+          "cat": "pluriel"
+        },
+        {
+          "ar": "عاشَ",
+          "fr": "il a vecu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "اسْمٌ",
+          "fr": "nom",
+          "cat": "nom"
+        },
+        {
+          "ar": "مُهِمٌّ",
+          "fr": "important",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "أَحْمَدُ",
+          "fr": "Ahmad (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "حَدِيقَةٌ",
+          "fr": "jardin",
+          "cat": "nom"
+        },
+        {
+          "ar": "فَصْلٌ",
+          "fr": "classe, salle de cours",
+          "cat": "nom"
+        },
+        {
+          "ar": "سَرِيعٌ",
+          "fr": "rapide",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "طَوِيلٌ",
+          "fr": "long, grand",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "عَدِيدَةٌ",
+          "fr": "nombreuses",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "مَعْرُوفٌ",
+          "fr": "connu",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "زَمَنٌ",
+          "fr": "temps, epoque",
+          "cat": "nom"
+        },
+        {
+          "ar": "كَثِيرَةٌ",
+          "fr": "nombreuses",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "عَهْدٌ",
+          "fr": "epoque",
+          "cat": "nom"
+        },
+        {
+          "ar": "شَرابٌ",
+          "fr": "boisson",
+          "cat": "nom",
+          "note": "imprime : شَراباً"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "dire 'صحيح' ou 'خطأ' pour 4 phrases sur le texte (pdf p. 33)",
+          "items": 4
+        },
+        {
+          "n": 2,
+          "type": "repondre en phrase complete a 3 questions sur le texte (pdf p. 34)",
+          "items": 3
+        },
+        {
+          "n": 3,
+          "type": "transformer une phrase en superlatif avec أَفْعَل selon un modele (الرازي طبيب عظيم -> الرازي أعظم طبيب) pour 4 phrases (pdf pp. 34-35)",
+          "items": 4
+        },
+        {
+          "n": 4,
+          "type": "relier les mots de sens proche : colonne (أ) عديدة, معروف, عهد ; colonne (ب) زمن, كثيرة, مشهور (pdf p. 35)",
+          "items": 3
+        }
+      ],
+      "a_verifier": [
+        "VERIFIE AU ZOOM : pdf p. 33 a 200 dpi : imprime « كِتابُ (الحاوي في صِناعةِ الطِّبِّ) » (titre entre parentheses, sans voyelle finale) ; conforme",
+        "exercice 1, item 1 : mot 'النَّصارَى' imprime avec des voyelles partielles",
+        "exercice 3 : 4 phrases a transformer ; les formes 'أَحْمَدُ طالِبٌ طَوِيلٌ', 'هَذِهِ حَدِيقَةٌ جَمِيلَةٌ', 'هَذا فَصْلٌ كَبِيرٌ', 'هَذِهِ سَيّارَةٌ سَرِيعَةٌ'"
+      ]
+    },
+    {
+      "id": "T2-LECT-U3-L3",
+      "livre": "T2 lecture",
+      "unite": "3.3",
+      "titre_ar": "التَّدْرِيباتُ الكِتابِيَّةُ",
+      "titre_fr": "Exercices ecrits (unite 3) et nombre 100",
+      "pages_pdf": [
+        35,
+        37
+      ],
+      "forme": "4 exercices ecrits (completer avec liste, ordonner, observer la conjugaison de تَحْتَرِمُ avec 4 pronoms, inserer لا يَزالُ) + note sur le nombre 100 ; la lecon commence en milieu de pdf p. 35 ; l'unite 4 commence a la page 38",
+      "notions": [
+        "completer avec un mot choisi dans une liste : يَشْعُرُ, الحَرارَةِ, الأَقْراصَ, حَتَّامَ, مِمَّ, الصَّيْدَلِيَّةِ",
+        "ordonner des mots de 4 lignes pour former une phrase",
+        "conjugaison du present avec les pronoms a la 2e personne : أَنْتَ تَحْتَرِمُ, أَنْتِ تَحْتَرِمِينَ, أَنْتُمْ تَحْتَرِمُونَ, أَنْتُنَّ تَحْتَرِمْنَ (puis remplir avec تَعْرِفُ et تَتَناوَلُ)",
+        "لا يَزالُ + sujet + attribut accusatif : لا يَزالُ الطَّقْسُ بارِداً (modele a appliquer a 4 phrases)",
+        "nombre 100 : هَؤُلاءِ مِائَةُ طالِبٍ / مِائَةُ طالِبَةٍ (le nom compte est au singulier genitif)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "يَشْعُرُ",
+          "fr": "il ressent",
+          "cat": "verbe"
+        },
+        {
+          "ar": "الحَرارَةُ",
+          "fr": "la chaleur, la temperature",
+          "cat": "nom"
+        },
+        {
+          "ar": "الأَقْراصُ",
+          "fr": "les comprimes",
+          "cat": "pluriel",
+          "note": "singulier : قُرْصٌ"
+        },
+        {
+          "ar": "بَطْنٌ",
+          "fr": "ventre",
+          "cat": "nom",
+          "note": "imprime : بَطْنِهِ"
+        },
+        {
+          "ar": "ألَمٌ",
+          "fr": "douleur",
+          "cat": "nom",
+          "note": "forme imprimee : بِأَلَمٍ"
+        },
+        {
+          "ar": "يَحْتَرِمُ",
+          "fr": "il respecte",
+          "cat": "verbe",
+          "note": "imprime : تَحْتَرِمُ"
+        },
+        {
+          "ar": "الطَّقْسُ",
+          "fr": "le temps (meteo)",
+          "cat": "nom"
+        },
+        {
+          "ar": "بارِدٌ",
+          "fr": "froid",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "الصُّداعُ",
+          "fr": "le mal de tete",
+          "cat": "nom"
+        },
+        {
+          "ar": "المَطَرُ",
+          "fr": "la pluie",
+          "cat": "nom"
+        },
+        {
+          "ar": "نازِلٌ",
+          "fr": "qui tombe",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "الطّالِبُ",
+          "fr": "l'etudiant",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَرِيضٌ",
+          "fr": "malade",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "مُحَمَّدٌ",
+          "fr": "Muhammad (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "غائِبٌ",
+          "fr": "absent",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "مِائَةٌ",
+          "fr": "cent",
+          "cat": "nombre",
+          "note": "imprime : مِائَةُ طالِبٍ"
+        },
+        {
+          "ar": "تَتَناوَلُ",
+          "fr": "tu prends (un repas, un medicament)",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَعْرِفُ",
+          "fr": "tu connais",
+          "cat": "verbe"
+        },
+        {
+          "ar": "أَنْتَ",
+          "fr": "tu (masculin)",
+          "cat": "pronom"
+        },
+        {
+          "ar": "أَنْتِ",
+          "fr": "tu (feminin)",
+          "cat": "pronom"
+        },
+        {
+          "ar": "أَنْتُمْ",
+          "fr": "vous (masculin pluriel)",
+          "cat": "pronom"
+        },
+        {
+          "ar": "أَنْتُنَّ",
+          "fr": "vous (feminin pluriel)",
+          "cat": "pronom"
+        },
+        {
+          "ar": "تَحْتَرِمِينَ",
+          "fr": "tu respectes (feminin)",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَحْتَرِمُونَ",
+          "fr": "vous respectez (masculin)",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَحْتَرِمْنَ",
+          "fr": "vous respectez (feminin)",
+          "cat": "verbe"
+        },
+        {
+          "ar": "شَرابٌ",
+          "fr": "boisson",
+          "cat": "nom"
+        },
+        {
+          "ar": "العُلَماءُ",
+          "fr": "les savants",
+          "cat": "pluriel",
+          "note": "singulier : عالِمٌ"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "completer 6 phrases avec un mot de la liste (pdf pp. 35-36)",
+          "items": 6
+        },
+        {
+          "n": 2,
+          "type": "ordonner les mots de 4 lignes pour former une phrase utile (pdf p. 36)",
+          "items": 4
+        },
+        {
+          "n": 3,
+          "type": "observer la conjugaison de تحترم (4 pronoms), puis remplir deux tableaux de 3 lignes avec تعرف et تتناول (pdf p. 36)",
+          "items": 6
+        },
+        {
+          "n": 4,
+          "type": "inserer لا يزال devant 4 phrases selon le modele (الطقس بارد -> لا يزال الطقس بارداً) (pdf p. 37)",
+          "items": 4
+        },
+        {
+          "n": 5,
+          "type": "note de grammaire 'العدد' : le nombre 100 (هؤلاء مائة طالب / مائة طالبة) (pdf p. 37)",
+          "items": 1
+        }
+      ],
+      "a_verifier": [
+        "VERIFIE AU ZOOM : pdf p. 36 a 200 dpi : تَعْرِفُ et تَتَناوَلُ avec أنتِ، أنتم، أنتنّ (3 lignes chacun) apres un modele avec تحترم ; conforme",
+        "exercice 4, item 3 'الطالب مريض' et item 4 'محمد غائب' : voyelles imprimees partielles",
+        "le nombre 'مائة' : orthographe imprimee 'مائة' (avec ya porteur de hamza)"
+      ]
+    }
+  ]
+}

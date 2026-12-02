@@ -1,0 +1,313 @@
+{
+  "_description": "Lecture T1, unite 7, lecon 2 (pdf 44-47, haut de page). Pas d'encadre.",
+  "fiches": [
+    {
+      "id": "T1-LECT-U7-L2",
+      "livre": "T1 lecture",
+      "unite": "7",
+      "titre_ar": "هِواياتُ صالِحٍ",
+      "titre_fr": "Les passe-temps de Salih",
+      "pages_pdf": [
+        44,
+        47
+      ],
+      "forme": "texte court d'environ 10 lignes en 3 paragraphes (lecture, correspondance, collection de timbres, sports) + 5 exercices",
+      "notions": [
+        "description des passe-temps d'une personne a la 3e personne : lecture de livres, revues et journaux, correspondance, collection de timbres, sports apres la priere de l'apres-midi",
+        "verbes au present, 3e personne du masculin singulier : يَقْرَأُ, يَمْلِكُ, يَكْتُبُ, يَجْمَعُ, يَضَعُ, يَلْعَبُ",
+        "نَ de pluriel : هُمْ يَكْتُبُونَ لَهُ (ils lui ecrivent)",
+        "démonstratifs : هذا طابِعٌ ... وذلِكَ طابِعٌ ... وهذِهِ مَجْمُوعَةٌ",
+        "adverbes de frequence : أَحْياناً (parfois), كُلَّ يَوْمٍ",
+        "preposition لَدَى + pronom : لَدَيْهِ (il a)",
+        "adjectif apres un pluriel de choses (feminin singulier) : أَصْدِقاءُ كَثِيرَةٌ (exercice 4)",
+        "adjectif apres un pluriel de personnes : أَصْدِقاءُ كَثِيرُونَ",
+        "exercice 3 : donner le singulier de 7 pluriels ; exercice 4 : completer 5 phrases avec 5 mots donnes ; exercice 5 : employer 5 mots dans des phrases"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "يَقْرَأُ",
+          "fr": "il lit",
+          "cat": "verbe"
+        },
+        {
+          "ar": "كِتابٌ",
+          "fr": "livre",
+          "cat": "nom"
+        },
+        {
+          "ar": "كُتُبٌ",
+          "fr": "livres (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : كِتابٌ"
+        },
+        {
+          "ar": "مَجَلَّةٌ",
+          "fr": "revue, magazine",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَجَلّاتٌ",
+          "fr": "revues (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : مَجَلَّةٌ"
+        },
+        {
+          "ar": "صَحِيفَةٌ",
+          "fr": "journal",
+          "cat": "nom"
+        },
+        {
+          "ar": "صُحُفٌ",
+          "fr": "journaux (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : صَحِيفَةٌ"
+        },
+        {
+          "ar": "يَوْمِيٌّ",
+          "fr": "quotidien",
+          "cat": "adjectif",
+          "note": "pluriel de choses : اليَوْمِيَّةُ"
+        },
+        {
+          "ar": "يَمْلِكُ",
+          "fr": "il possede",
+          "cat": "verbe"
+        },
+        {
+          "ar": "أَمْلِكُ",
+          "fr": "je possede",
+          "cat": "verbe"
+        },
+        {
+          "ar": "مَكْتَبَةٌ",
+          "fr": "bibliotheque",
+          "cat": "nom"
+        },
+        {
+          "ar": "بَيْتٌ",
+          "fr": "maison",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَكْتُبُ",
+          "fr": "il ecrit",
+          "cat": "verbe"
+        },
+        {
+          "ar": "رِسالَةٌ",
+          "fr": "lettre, message",
+          "cat": "nom"
+        },
+        {
+          "ar": "رَسائِلُ",
+          "fr": "lettres (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : رِسالَةٌ"
+        },
+        {
+          "ar": "صَدِيقٌ",
+          "fr": "ami",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَصْدِقاءُ",
+          "fr": "amis (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : صَدِيقٌ"
+        },
+        {
+          "ar": "يَجْمَعُ",
+          "fr": "il collectionne, il rassemble",
+          "cat": "verbe"
+        },
+        {
+          "ar": "طابِعٌ",
+          "fr": "timbre",
+          "cat": "nom"
+        },
+        {
+          "ar": "طَوابِعُ",
+          "fr": "timbres (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : طابِعٌ"
+        },
+        {
+          "ar": "بَرِيدٌ",
+          "fr": "poste, courrier",
+          "cat": "nom"
+        },
+        {
+          "ar": "طَوابِعُ البَرِيدِ",
+          "fr": "timbres-poste",
+          "cat": "expression"
+        },
+        {
+          "ar": "دَوْلَةٌ",
+          "fr": "pays, Etat",
+          "cat": "nom"
+        },
+        {
+          "ar": "دُوَلٌ",
+          "fr": "pays, Etats (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : دَوْلَةٌ"
+        },
+        {
+          "ar": "العالَمُ",
+          "fr": "le monde",
+          "cat": "nom"
+        },
+        {
+          "ar": "دَفْتَرٌ",
+          "fr": "cahier",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَضَعُ",
+          "fr": "il met, il pose",
+          "cat": "verbe"
+        },
+        {
+          "ar": "مَجْمُوعَةٌ",
+          "fr": "collection, groupe",
+          "cat": "nom"
+        },
+        {
+          "ar": "إِنْدُونِيسِيَّةٌ",
+          "fr": "indonesienne (adjectif f.)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "بِرِيطانْيا",
+          "fr": "Grande-Bretagne",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "اليابانُ",
+          "fr": "Japon",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "أَحْياناً",
+          "fr": "parfois",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "كُرَةُ القَدَمِ",
+          "fr": "football",
+          "cat": "expression"
+        },
+        {
+          "ar": "كُرَةُ المِضْرَبِ",
+          "fr": "tennis",
+          "cat": "expression"
+        },
+        {
+          "ar": "كُرَةُ السَّلَّةِ",
+          "fr": "basket-ball",
+          "cat": "expression"
+        },
+        {
+          "ar": "الكُرَةُ الطّائِرَةُ",
+          "fr": "volley-ball",
+          "cat": "expression"
+        },
+        {
+          "ar": "يَلْعَبُ",
+          "fr": "il joue",
+          "cat": "verbe"
+        },
+        {
+          "ar": "لَدَيْهِ",
+          "fr": "il a (chez lui)",
+          "cat": "expression"
+        },
+        {
+          "ar": "لَدَيَّ",
+          "fr": "j'ai",
+          "cat": "expression"
+        },
+        {
+          "ar": "سُوقٌ",
+          "fr": "marche",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَشْتَرِي",
+          "fr": "j'achete",
+          "cat": "verbe"
+        },
+        {
+          "ar": "كَثِيرُونَ",
+          "fr": "nombreux (pluriel masculin de personnes)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "كَبِيراً",
+          "fr": "grand (accusatif)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "كُلَّ يَوْمٍ",
+          "fr": "chaque jour",
+          "cat": "expression"
+        },
+        {
+          "ar": "هِوايَةٌ",
+          "fr": "passe-temps",
+          "cat": "nom"
+        },
+        {
+          "ar": "هِواياتٌ",
+          "fr": "passe-temps (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : هِوايَةٌ"
+        },
+        {
+          "ar": "وَقْتٌ",
+          "fr": "moment",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَوْقاتٌ",
+          "fr": "moments (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : وَقْتٌ"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "vrai / faux (صحيح أو خطأ) : phrases dictees par le professeur (مرشد المعلم), non imprimees",
+          "items": 0
+        },
+        {
+          "n": 2,
+          "type": "repondre a 4 questions sur le texte (reponse complete)",
+          "items": 4
+        },
+        {
+          "n": 3,
+          "type": "donner le singulier de 7 mots (هوايات, أوقات, مجلات, رسائل, أصدقاء, طوابع, دول)",
+          "items": 7
+        },
+        {
+          "n": 4,
+          "type": "completer 5 phrases avec des mots proposes (كثيرون, كبيراً, اليومية, كثيرة, يوم)",
+          "items": 5
+        },
+        {
+          "n": 5,
+          "type": "employer chaque mot dans une phrase utile : يضع, مجموعة, أحياناً, لديّ, دول",
+          "items": 5
+        }
+      ],
+      "a_verifier": [
+        "VERIFIE AU ZOOM : pdf p. 44 a 300 dpi : imprime « بِريطانيا » (seule la kasra sous le ba) et « الإندونيسيةِ » ; les autres voyelles et la chadda des entrees sont de moi",
+        "l'ex. 5 commence sur pdf p. 46 (items 1 a 4) et se termine en haut de la pdf p. 47 (item 5 : دُوَل)",
+        "exercice 4 : l'appariement des 5 mots proposes avec les 5 phrases est deduit de la mise en page (mot a gauche de chaque phrase)",
+        "المجموعة : lue comme 'collection' ; le texte l'emploie avec 'مِنَ الطَّوابِعِ الإِنْدُونِيسِيَّةِ'"
+      ]
+    }
+  ]
+}

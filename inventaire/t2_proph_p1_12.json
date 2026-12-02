@@ -1,0 +1,1957 @@
+{
+  "_description": "Livre « histoires des prophetes » du Tome 2 (Arabic Lessons in Stories of the Prophets, Level 2), pdf 1-12. Ce livre est un recueil de recits courts, en arabe en grande partie voyelle, SANS notes de vocabulaire ni exercices dans les pages lues. Il contient des citations coraniques (entre guillemets ornementaux) qui ne sont pas recopiees ; seuls des mots isoles en sont releves. Les recits ne sont pas recopies : chaque fiche donne un resume original en francais, les structures observees et le vocabulaire. Les voyelles imprimees sont reprises ; les voyelles non imprimees (texte partiellement voyelle) sont ajoutees par moi. Pas de corriges (pas d'exercices). Page 1 : couverture ; page 2 : sommaire des 16 sections du premier recit (histoire d'Ibrahim). Numerotation : pdf = page imprimee.",
+  "fiches": [
+    {
+      "id": "T2-PROPH-INTRO",
+      "livre": "T2 prophetes",
+      "unite": "intro",
+      "titre_ar": "قِصَصُ الأَنْبِياءِ",
+      "titre_fr": "Couverture et sommaire du livre des histoires des prophetes (niveau 2)",
+      "pages_pdf": [
+        1,
+        2
+      ],
+      "forme": "couverture (titre, programmes de l'institut, niveau, mention de coordination) ; page 2 : liste de 16 titres de sections avec une ligne de question isolee en haut",
+      "notions": [
+        "titre : histoires des prophetes pour les non-arabophones ; programmes de l'Institut d'enseignement de la langue arabe, Universite islamique de Medine ; deuxieme niveau ; une mention de coordination (« tansiq ») au nom d'Abou Sulayman Mouhammad 'Abd al-'Azim ibn Bakr al-Amriki est imprimee sur la couverture",
+        "sommaire (pdf p. 2) : 16 sections consacrees au premier recit : 1 le vendeur d'idoles ; 2 le fils d'Azar ; 3 le conseil d'Ibrahim ; 4 Ibrahim brise les idoles ; 5 qui a fait cela ; 6 un feu froid ; 7 qui est mon Seigneur ; 8 mon Seigneur est Dieu ; 9 l'appel d'Ibrahim ; 10 devant le roi ; 11 l'appel au pere ; 12 vers la Mecque ; 13 le puits de Zamzam ; 14 la vision d'Ibrahim ; 15 la Ka'ba ; 16 la Maison sainte (Jerusalem)",
+        "la ligne isolee en haut de pdf p. 2 est une question : qui a brise les idoles ?"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "قِصَصٌ",
+          "fr": "histoires, recits",
+          "cat": "pluriel",
+          "note": "singulier : قِصَّةٌ"
+        },
+        {
+          "ar": "الأَنْبِياءُ",
+          "fr": "les prophetes",
+          "cat": "pluriel",
+          "note": "singulier : نَبِيٌّ"
+        },
+        {
+          "ar": "لِغَيْرِ النّاطِقِينَ بِالعَرَبِيَّةِ",
+          "fr": "pour les non-arabophones",
+          "cat": "expression",
+          "note": "imprime : لغير الناطقين باللغة العربية"
+        },
+        {
+          "ar": "مَناهِجُ",
+          "fr": "programmes, cursus",
+          "cat": "pluriel",
+          "note": "singulier : مَنْهَجٌ"
+        },
+        {
+          "ar": "مَعْهَدٌ",
+          "fr": "institut",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَعْلِيمٌ",
+          "fr": "enseignement",
+          "cat": "nom"
+        },
+        {
+          "ar": "الجامِعَةُ الإِسْلامِيَّةُ",
+          "fr": "l'Universite islamique",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "المَدِينَةُ المُنَوَّرَةُ",
+          "fr": "Medine la lumineuse",
+          "cat": "nom propre",
+          "note": "imprime : بالمدينة النورة"
+        },
+        {
+          "ar": "المُسْتَوَى الثّانِي",
+          "fr": "le deuxieme niveau",
+          "cat": "expression"
+        },
+        {
+          "ar": "تَنْسِيقٌ",
+          "fr": "coordination",
+          "cat": "nom"
+        },
+        {
+          "ar": "بائِعٌ",
+          "fr": "vendeur",
+          "cat": "nom",
+          "note": "imprime sans voyelles : بائع الأصنام"
+        },
+        {
+          "ar": "صَنَمٌ",
+          "fr": "idole",
+          "cat": "nom",
+          "note": "pluriel : أَصْنامٌ"
+        },
+        {
+          "ar": "نَصِيحَةٌ",
+          "fr": "conseil",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَكْسِرُ",
+          "fr": "il brise",
+          "cat": "verbe"
+        },
+        {
+          "ar": "فَعَلَ",
+          "fr": "il a fait",
+          "cat": "verbe",
+          "note": "imprime : من فعل هذا"
+        },
+        {
+          "ar": "نارٌ",
+          "fr": "feu",
+          "cat": "nom"
+        },
+        {
+          "ar": "بارِدٌ",
+          "fr": "froid",
+          "cat": "adjectif",
+          "note": "imprime : بارِدَةٌ"
+        },
+        {
+          "ar": "رَبٌّ",
+          "fr": "Seigneur, maitre",
+          "cat": "nom",
+          "note": "imprime : رَبِّي"
+        },
+        {
+          "ar": "دَعْوَةٌ",
+          "fr": "appel, invitation",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَمامَ",
+          "fr": "devant",
+          "cat": "preposition"
+        },
+        {
+          "ar": "المَلِكُ",
+          "fr": "le roi",
+          "cat": "nom"
+        },
+        {
+          "ar": "الوالِدُ",
+          "fr": "le pere",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَكَّةُ",
+          "fr": "la Mecque",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "بِئْرٌ",
+          "fr": "puits",
+          "cat": "nom"
+        },
+        {
+          "ar": "زَمْزَمُ",
+          "fr": "Zamzam",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "رُؤْيا",
+          "fr": "vision, reve",
+          "cat": "nom"
+        },
+        {
+          "ar": "الكَعْبَةُ",
+          "fr": "la Ka'ba",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "بَيْتُ المَقْدِسِ",
+          "fr": "la Maison sainte (Jerusalem)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "مَنْ كَسَرَ",
+          "fr": "qui a brise",
+          "cat": "expression"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "NOTE (pour la page de credits) : pdf p. 1 : la couverture est en grande partie en police decorative ; le titre 'قصص الأنبياء' est lu sans ambiguite ; la mention de coordination est lue avec un nom long (Abou Sulayman Mouhammad 'Abd al-'Azim ibn Bakr al-Amriki) ; a confirmer au zoom si cette mention doit etre reprise dans la page de credits de l'application",
+        "pdf p. 2 : la liste des titres est imprimee sur deux colonnes, soulignee ; certaines voyelles ('مَنْ رَبِّي', 'رَبِّيَ اللهُ', 'دَعْوَةُ إِبْراهِيمَ') sont imprimees, les autres non ; voyelles de mes entrees ajoutees par moi lorsqu'elles ne sont pas imprimees",
+        "VERIFIE AU ZOOM : pdf p. 2 a 200 dpi : « من كسر الأصنام؟ » est le titre de la premiere partie (histoire d'Ibrahim), suivi de sa table de 16 sections (بائع الأصنام ... بيت المقدس) ; ce n'est pas une ligne isolee",
+        "le livre ne contient, dans les pages lues, ni notes de vocabulaire ni exercices : les fiches de ce livre donnent le vocabulaire releve dans les recits, avec voyelles ajoutees par moi"
+      ]
+    },
+    {
+      "id": "T2-PROPH-S01",
+      "livre": "T2 prophetes",
+      "unite": "1",
+      "titre_ar": "بائِعُ الأَصْنامِ",
+      "titre_fr": "1 - Le vendeur d'idoles",
+      "pages_pdf": [
+        3,
+        3
+      ],
+      "forme": "recit court en phrases simples, en grande partie voyelle ; aucune note, aucun exercice",
+      "notions": [
+        "resume : il y a bien longtemps, dans un village, vivait un homme tres connu nomme Azar, qui vendait des idoles ; dans une grande maison du village se trouvaient de nombreuses idoles ; les gens se prosternaient devant elles, et Azar lui-meme se prosternait devant elles et les adorait",
+        "structure observee : « kana » + sujet + present (habitude dans le passe) ; phrases courtes coordonnees par « wa » ; adverbe « jiddan » (tres) apres un adjectif",
+        "formule d'ouverture du recit : une expression de temps indefini (« il y a de nombreux jours ») pour dire « il y a longtemps »"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "قَبْلَ أَيّامٍ كَثِيرَةٍ",
+          "fr": "il y a de nombreux jours (il y a longtemps)",
+          "cat": "expression"
+        },
+        {
+          "ar": "قَبْلَ",
+          "fr": "avant, il y a",
+          "cat": "preposition"
+        },
+        {
+          "ar": "أَيّامٌ",
+          "fr": "jours",
+          "cat": "pluriel",
+          "note": "singulier : يَوْمٌ"
+        },
+        {
+          "ar": "كَثِيرٌ",
+          "fr": "nombreux, beaucoup",
+          "cat": "adjectif",
+          "note": "imprime : كَثِيرَةٌ"
+        },
+        {
+          "ar": "جِدّاً",
+          "fr": "tres",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "كانَ",
+          "fr": "il etait, il y avait",
+          "cat": "verbe"
+        },
+        {
+          "ar": "قَرْيَةٌ",
+          "fr": "village",
+          "cat": "nom"
+        },
+        {
+          "ar": "رَجُلٌ",
+          "fr": "homme",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَشْهُورٌ",
+          "fr": "connu, celebre",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "اِسْمٌ",
+          "fr": "nom",
+          "cat": "nom"
+        },
+        {
+          "ar": "آزَرُ",
+          "fr": "Azar",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "هَذا",
+          "fr": "ce, celui-ci",
+          "cat": "demonstratif"
+        },
+        {
+          "ar": "هَذِهِ",
+          "fr": "cette, celle-ci",
+          "cat": "demonstratif"
+        },
+        {
+          "ar": "يَبِيعُ",
+          "fr": "il vend",
+          "cat": "verbe"
+        },
+        {
+          "ar": "الأَصْنامُ",
+          "fr": "les idoles",
+          "cat": "pluriel",
+          "note": "singulier : صَنَمٌ"
+        },
+        {
+          "ar": "بَيْتٌ",
+          "fr": "maison",
+          "cat": "nom"
+        },
+        {
+          "ar": "كَبِيرٌ",
+          "fr": "grand",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "النّاسُ",
+          "fr": "les gens",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَسْجُدُ",
+          "fr": "il se prosterne",
+          "cat": "verbe",
+          "note": "imprime : يَسْجُدُونَ, يَسْجُدُ"
+        },
+        {
+          "ar": "يَعْبُدُ",
+          "fr": "il adore",
+          "cat": "verbe",
+          "note": "imprime : يعبدُ"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "texte partiellement voyelle : voyelles non imprimees ajoutees par moi",
+        "'كَثِيرَةً !جداً' : ponctuation et position de la marque d'exclamation imprimees de facon irreguliere (pdf p. 3) ; sans consequence sur le sens",
+        "'يَعْبُدُ' note comme verbe : le livre imprime 'يعبدُ' avec une voyelle finale seulement"
+      ]
+    },
+    {
+      "id": "T2-PROPH-S02",
+      "livre": "T2 prophetes",
+      "unite": "2",
+      "titre_ar": "وَلَدُ آزَرَ",
+      "titre_fr": "2 - Le fils d'Azar",
+      "pages_pdf": [
+        3,
+        4
+      ],
+      "forme": "recit court ; suite d'une serie de phrases en « kana ya'rifu anna... la... wa la... » ; aucune note, aucun exercice",
+      "notions": [
+        "resume : Azar avait un fils tres sage nomme Ibrahim ; Ibrahim voyait les gens adorer les idoles et savait que ces idoles n'etaient que des pierres : elles ne parlent pas, n'entendent pas, ne font ni mal ni bien ; il voyait des mouches se poser sur elles sans qu'elles les chassent, et une souris manger la nourriture qu'on leur offrait sans qu'elles l'en empechent ; il se demandait en lui-meme pourquoi les gens se prosternent devant les idoles et leur demandent quelque chose",
+        "structure observee : « kana ya'rifu anna » + nom + verbe au present negatif (« la tatakallamu wa la tasma'u ») ; « anna » + nom + predicat ; negation du present par « la » ; interrogation « limadha » (pourquoi) apres un verbe de pensee",
+        "structure observee : « kana yara anna » + sujet + verbe (il voyait que...) puis consequence introduite par « fa » ; reflexif « yas'alu nafsahu » (il se demande)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "وَلَدٌ",
+          "fr": "fils, enfant",
+          "cat": "nom"
+        },
+        {
+          "ar": "رَشِيدٌ",
+          "fr": "sage, bien guide",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "إِبْراهِيمُ",
+          "fr": "Ibrahim (Abraham)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "يَرَى",
+          "fr": "il voit",
+          "cat": "verbe",
+          "note": "passe : رَأَى"
+        },
+        {
+          "ar": "يَعْرِفُ",
+          "fr": "il sait, il connait",
+          "cat": "verbe",
+          "note": "passe : عَرَفَ"
+        },
+        {
+          "ar": "حِجارَةٌ",
+          "fr": "pierres",
+          "cat": "pluriel",
+          "note": "singulier : حَجَرٌ"
+        },
+        {
+          "ar": "تَتَكَلَّمُ",
+          "fr": "elle parle",
+          "cat": "verbe",
+          "note": "imprime : لا تَتَكَلَّمُ"
+        },
+        {
+          "ar": "تَسْمَعُ",
+          "fr": "elle entend",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَضُرُّ",
+          "fr": "elle nuit",
+          "cat": "verbe",
+          "note": "passe : ضَرَّ"
+        },
+        {
+          "ar": "تَنْفَعُ",
+          "fr": "elle est utile",
+          "cat": "verbe",
+          "note": "passe : نَفَعَ"
+        },
+        {
+          "ar": "الذُّبابُ",
+          "fr": "les mouches",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَجْلِسُ",
+          "fr": "il s'assoit, il se pose",
+          "cat": "verbe",
+          "note": "imprime : يَجْلِسُ"
+        },
+        {
+          "ar": "تَدْفَعُ",
+          "fr": "elle repousse",
+          "cat": "verbe"
+        },
+        {
+          "ar": "الفَأْرُ",
+          "fr": "la souris",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَأْكُلُ",
+          "fr": "il mange",
+          "cat": "verbe"
+        },
+        {
+          "ar": "طَعامٌ",
+          "fr": "nourriture",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَمْنَعُ",
+          "fr": "elle empeche",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يَقُولُ",
+          "fr": "il dit",
+          "cat": "verbe",
+          "note": "imprime : يَقُولُ فِي نَفْسِهِ"
+        },
+        {
+          "ar": "نَفْسٌ",
+          "fr": "soi-meme, ame",
+          "cat": "nom",
+          "note": "imprime : نَفْسِهِ, نَفْسَهُ"
+        },
+        {
+          "ar": "لِماذا",
+          "fr": "pourquoi",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "يَسْأَلُ",
+          "fr": "il demande",
+          "cat": "verbe",
+          "note": "imprime : يَسْأَلُ نَفْسَهُ"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 3-4 : la section 2 commence en bas de pdf p. 3 et se prolonge sur pdf p. 4 ; la section 3 commence au milieu de pdf p. 4 ; le titre '٣ - نصيحة إبراهيم' est imprime apres la phrase qui precede ; limite choisie par le titre",
+        "texte partiellement voyelle : voyelles non imprimees ajoutees par moi",
+        "VERIFIE AU ZOOM : pdf p. 4 a 200 dpi : imprime « يَجْلِسُ على الأصنامِ فلا تَدْفَعُ » (sujet implicite : les idoles) ; conforme"
+      ]
+    },
+    {
+      "id": "T2-PROPH-S03",
+      "livre": "T2 prophetes",
+      "unite": "3",
+      "titre_ar": "نَصِيحَةُ إِبْراهِيمَ",
+      "titre_fr": "3 - Le conseil d'Ibrahim",
+      "pages_pdf": [
+        4,
+        5
+      ],
+      "forme": "recit avec une suite de questions d'Ibrahim a son pere ; aucune note, aucun exercice",
+      "notions": [
+        "resume : Ibrahim s'adresse a son pere avec une serie de questions respectueuses : pourquoi adores-tu ces idoles, pourquoi te prosternes-tu devant elles, pourquoi leur demandes-tu quelque chose ; il rappelle que ces idoles ne parlent pas, n'entendent pas, ne font ni mal ni bien, et ne mangent pas la nourriture qu'on leur offre ; Azar se met en colere et ne comprend pas ; Ibrahim conseille son peuple mais les gens se fachent et ne comprennent pas non plus ; Ibrahim declare qu'il brisera les idoles quand les gens seront partis, et alors ils comprendront",
+        "structure observee : vocatif « ya abi » (o mon pere) ; question « limadha + present » ; negation « inna... la tatakallamu wa la tasma'u » ; verbe de sentiment au present (« yaghdabu wa la yafhamu ») ; « idha » (quand) + passe + « hina'idhin » (a ce moment-la) + present",
+        "structure observee : interrogation negative « ala + present » (« n'... pas ? ») pour inviter ; usage de « fa » pour la consequence"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "نَصِيحَةٌ",
+          "fr": "conseil",
+          "cat": "nom"
+        },
+        {
+          "ar": "والِدٌ",
+          "fr": "pere",
+          "cat": "nom",
+          "note": "imprime : لِوالِدِهِ"
+        },
+        {
+          "ar": "يا أَبِي",
+          "fr": "o mon pere",
+          "cat": "expression",
+          "note": "imprime : يا أَبِي, يا أَبَتِ"
+        },
+        {
+          "ar": "تَعْبُدُ",
+          "fr": "tu adores",
+          "cat": "verbe",
+          "note": "imprime : لِماذا تَعْبُدُ هَذِهِ الأَصْنامَ"
+        },
+        {
+          "ar": "تَسْجُدُ",
+          "fr": "tu te prosternes",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَسْأَلُ",
+          "fr": "tu demandes",
+          "cat": "verbe"
+        },
+        {
+          "ar": "شَيْءٌ",
+          "fr": "chose",
+          "cat": "nom",
+          "note": "imprime : لِأَيِّ شَيْءٍ"
+        },
+        {
+          "ar": "أَيٌّ",
+          "fr": "quel, lequel",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "تَضَعُ",
+          "fr": "tu poses, tu places",
+          "cat": "verbe",
+          "note": "passe : وَضَعَ"
+        },
+        {
+          "ar": "الطَّعامُ",
+          "fr": "la nourriture",
+          "cat": "nom"
+        },
+        {
+          "ar": "الشَّرابُ",
+          "fr": "la boisson",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَأْكُلُ",
+          "fr": "elle mange",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَشْرَبُ",
+          "fr": "elle boit",
+          "cat": "verbe",
+          "note": "imprime : لا تَشْرَبُ"
+        },
+        {
+          "ar": "يَغْضَبُ",
+          "fr": "il se met en colere",
+          "cat": "verbe",
+          "note": "passe : غَضِبَ"
+        },
+        {
+          "ar": "يَفْهَمُ",
+          "fr": "il comprend",
+          "cat": "verbe",
+          "note": "passe : فَهِمَ"
+        },
+        {
+          "ar": "يَنْصَحُ",
+          "fr": "il conseille",
+          "cat": "verbe",
+          "note": "passe : نَصَحَ"
+        },
+        {
+          "ar": "قَوْمٌ",
+          "fr": "peuple, gens",
+          "cat": "nom",
+          "note": "imprime : لِقَوْمِهِ"
+        },
+        {
+          "ar": "أَكْسِرُ",
+          "fr": "je brise",
+          "cat": "verbe",
+          "note": "passe : كَسَرَ"
+        },
+        {
+          "ar": "ذَهَبَ",
+          "fr": "il est parti",
+          "cat": "verbe",
+          "note": "imprime : إِذا ذَهَبَ النّاسُ"
+        },
+        {
+          "ar": "حِينَئِذٍ",
+          "fr": "a ce moment-la",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "إِذا",
+          "fr": "quand, lorsque",
+          "cat": "conjonction"
+        },
+        {
+          "ar": "أَلا",
+          "fr": "n'est-ce pas ? (introduit une question)",
+          "cat": "particule",
+          "note": "imprime : أَلا تَخْرُجُ مَعَنا"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 4-5 : la section 3 s'etend de pdf p. 4 (titre en milieu de page) a la premiere moitie de pdf p. 5 ; 'يا أَبَتِ' est imprime en citation coranique dans certaines phrases ; la forme n'est pas recopiee",
+        "pdf p. 5 : phrase 'قال إبراهيم أنا أكسر الأصنام إذا ذهب الناس وحينئذ يفهم الناس' : imprimee sans voyelles ; present 'أَكْسِرُ' ajoute par moi",
+        "texte partiellement voyelle : voyelles non imprimees ajoutees par moi",
+        "les questions d'Ibrahim a son pere (pdf p. 4) sont imprimees sans caracteres ornementaux ; aucune citation coranique signalee dans ce passage"
+      ]
+    },
+    {
+      "id": "T2-PROPH-S04",
+      "livre": "T2 prophetes",
+      "unite": "4",
+      "titre_ar": "إِبْراهِيمُ يَكْسِرُ الأَصْنامَ",
+      "titre_fr": "4 - Ibrahim brise les idoles",
+      "pages_pdf": [
+        5,
+        5
+      ],
+      "forme": "recit dramatique avec dialogue ; une courte citation coranique imprimee en caracteres ornementaux (non recopiee) ; aucune note, aucun exercice",
+      "notions": [
+        "resume : le jour de la fete, les gens sortent avec les enfants ; le pere d'Ibrahim l'invite a venir ; Ibrahim dit qu'il est malade ; tout le monde part et Ibrahim reste dans la maison ; il entre dans le temple des idoles, leur propose de la nourriture et de la boisson et leur demande pourquoi elles ne repondent pas, puis, en colere, il prend une hache, brise les idoles et epargne la plus grande, a laquelle il suspend la hache autour du cou",
+        "structure observee : « kharaja/dhahaba » + sujet ; interrogation negative « ala + present » ; negation du passe par « ma » + passe (« ma nataqat ») ; present apres « idha »",
+        "structure observee : « fa » pour enchainer des actions ; enumeration de verbes d'action au passe (prendre, frapper, briser, laisser, suspendre)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "جاءَ",
+          "fr": "il est venu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يَوْمُ عِيدٍ",
+          "fr": "jour de fete",
+          "cat": "expression"
+        },
+        {
+          "ar": "عِيدٌ",
+          "fr": "fete",
+          "cat": "nom"
+        },
+        {
+          "ar": "فَرِحَ",
+          "fr": "il s'est rejoui",
+          "cat": "verbe",
+          "note": "imprime : فَرِحَ النّاسُ"
+        },
+        {
+          "ar": "خَرَجَ",
+          "fr": "il est sorti",
+          "cat": "verbe"
+        },
+        {
+          "ar": "الأَطْفالُ",
+          "fr": "les enfants (jeunes)",
+          "cat": "pluriel",
+          "note": "singulier : طِفْلٌ"
+        },
+        {
+          "ar": "سَقِيمٌ",
+          "fr": "malade",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "بَقِيَ",
+          "fr": "il est reste",
+          "cat": "verbe"
+        },
+        {
+          "ar": "البَيْتُ",
+          "fr": "le temple, la maison",
+          "cat": "nom",
+          "note": "imprime : فِي الْبَيْتِ"
+        },
+        {
+          "ar": "هَذا طَعامٌ وَشَرابٌ",
+          "fr": "voici de la nourriture et de la boisson",
+          "cat": "expression"
+        },
+        {
+          "ar": "شَرابٌ",
+          "fr": "boisson",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَتَكَلَّمُونَ",
+          "fr": "vous parlez",
+          "cat": "verbe",
+          "note": "imprime sans voyelles"
+        },
+        {
+          "ar": "تَسْمَعُونَ",
+          "fr": "vous entendez",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَأْكُلُونَ",
+          "fr": "vous mangez",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَشْرَبُونَ",
+          "fr": "vous buvez",
+          "cat": "verbe"
+        },
+        {
+          "ar": "سَكَتَ",
+          "fr": "il s'est tu",
+          "cat": "verbe",
+          "note": "imprime : سَكَتَتِ الأَصْنامُ"
+        },
+        {
+          "ar": "حِجارَةٌ",
+          "fr": "pierres",
+          "cat": "pluriel",
+          "note": "imprime : حِجارَةٌ لا تَنْطِقُ"
+        },
+        {
+          "ar": "تَنْطِقُ",
+          "fr": "elle parle",
+          "cat": "verbe",
+          "note": "passe : نَطَقَ"
+        },
+        {
+          "ar": "غَضِبَ",
+          "fr": "il s'est mis en colere",
+          "cat": "verbe"
+        },
+        {
+          "ar": "أَخَذَ",
+          "fr": "il a pris",
+          "cat": "verbe"
+        },
+        {
+          "ar": "الفَأْسُ",
+          "fr": "la hache",
+          "cat": "nom"
+        },
+        {
+          "ar": "ضَرَبَ",
+          "fr": "il a frappe",
+          "cat": "verbe"
+        },
+        {
+          "ar": "كَسَرَ",
+          "fr": "il a brise",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَرَكَ",
+          "fr": "il a laisse",
+          "cat": "verbe"
+        },
+        {
+          "ar": "الصَّنَمُ الأَكْبَرُ",
+          "fr": "la plus grande idole",
+          "cat": "expression",
+          "note": "imprime : الصَّنَمَ الأَكْبَرَ"
+        },
+        {
+          "ar": "عَلَّقَ",
+          "fr": "il a suspendu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "عُنُقٌ",
+          "fr": "cou",
+          "cat": "nom",
+          "note": "imprime : فِي عُنُقِهِ"
+        },
+        {
+          "ar": "ذَهَبَ",
+          "fr": "il est parti",
+          "cat": "verbe"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 5 : une courte citation coranique est imprimee en caracteres ornementaux (« ما لكم لا تنطقون ») ; non recopiee ; seul le verbe est releve",
+        "texte partiellement voyelle : voyelles non imprimees ajoutees par moi",
+        "VERIFIE AU ZOOM : pdf p. 6 a 200 dpi : la section 5 imprime « دخلوا في بَيْتِ الأصنامِ » : le sens « temple des idoles » est confirme par le livre"
+      ]
+    },
+    {
+      "id": "T2-PROPH-S05",
+      "livre": "T2 prophetes",
+      "unite": "5",
+      "titre_ar": "مَنْ فَعَلَ هَذا ؟",
+      "titre_fr": "5 - Qui a fait cela ?",
+      "pages_pdf": [
+        6,
+        7
+      ],
+      "forme": "recit avec dialogue ; plusieurs citations coraniques imprimees en caracteres ornementaux (non recopiees) ; aucune note, aucun exercice",
+      "notions": [
+        "resume : les gens reviennent et entrent dans le temple des idoles ; ils voulaient se prosterner devant elles car c'est un jour de fete, mais ils sont stupefaits, attristes et furieux ; ils demandent qui a fait cela et se souviennent d'un jeune homme appele Ibrahim ; ils l'interrogent et il repond que c'est la plus grande idole qui l'a fait, qu'ils n'ont qu'a interroger les idoles si elles parlent ; les gens savaient bien que ce ne sont que des pierres qui ne parlent ni n'entendent, et que la plus grande ne peut ni marcher ni bouger ni briser les autres ; Ibrahim leur dit alors : comment adorez-vous ce qui ne nuit ni ne sert, comprenez-vous ? Les gens se taisent et ont honte",
+        "structure observee : « wa lakin » (mais) + passe ; « anna » + nom + « la » + present (negation) ; « kana yaqdiru an » + subjonctif (il pouvait ...) ; « kayfa » (comment) + present",
+        "structure observee : le comparatif « al-akbar » (le plus grand) en apposition de « as-sanam » ; suite de verbes d'emotion au passe (« ta'ajjaba, dahisha, ta'assafa, ghadiba »)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "رَجَعَ",
+          "fr": "il est revenu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "دَخَلَ",
+          "fr": "il est entre",
+          "cat": "verbe",
+          "note": "imprime : وَدَخَلُوا"
+        },
+        {
+          "ar": "أَرادَ",
+          "fr": "il a voulu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يَسْجُدُوا",
+          "fr": "qu'ils se prosternent",
+          "cat": "verbe",
+          "note": "subjonctif pluriel ; imprime : أَنْ يَسْجُدُوا"
+        },
+        {
+          "ar": "لِأَنَّ",
+          "fr": "parce que",
+          "cat": "conjonction",
+          "note": "imprime : لِأَنَّهُ"
+        },
+        {
+          "ar": "يَوْمُ عِيدٍ",
+          "fr": "jour de fete",
+          "cat": "expression"
+        },
+        {
+          "ar": "تَعَجَّبَ",
+          "fr": "il s'est etonne",
+          "cat": "verbe"
+        },
+        {
+          "ar": "دَهِشَ",
+          "fr": "il a ete stupefait",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَأَسَّفَ",
+          "fr": "il a regrette, il a ete peine",
+          "cat": "verbe"
+        },
+        {
+          "ar": "غَضِبَ",
+          "fr": "il s'est mis en colere",
+          "cat": "verbe"
+        },
+        {
+          "ar": "فَعَلَ",
+          "fr": "il a fait",
+          "cat": "verbe",
+          "note": "imprime : فَعَلَ هَذا"
+        },
+        {
+          "ar": "آلِهَةٌ",
+          "fr": "divinites",
+          "cat": "pluriel",
+          "note": "singulier : إِلَهٌ ; imprime : بِآلِهَتِنا"
+        },
+        {
+          "ar": "سَمِعَ",
+          "fr": "il a entendu",
+          "cat": "verbe",
+          "note": "imprime : سَمِعْنا"
+        },
+        {
+          "ar": "فَتًى",
+          "fr": "jeune homme",
+          "cat": "nom"
+        },
+        {
+          "ar": "يُذْكَرُ",
+          "fr": "on mentionne",
+          "cat": "verbe",
+          "note": "passif ; imprime : يَذْكُرُهُمْ"
+        },
+        {
+          "ar": "يُقالُ لَهُ",
+          "fr": "on l'appelle",
+          "cat": "expression"
+        },
+        {
+          "ar": "كَبِيرٌ",
+          "fr": "grand",
+          "cat": "adjectif",
+          "note": "imprime : كَبِيرُهُمْ"
+        },
+        {
+          "ar": "نَطَقَ",
+          "fr": "il a parle",
+          "cat": "verbe",
+          "note": "imprime : يَنْطِقُونَ"
+        },
+        {
+          "ar": "حَجَرٌ",
+          "fr": "pierre",
+          "cat": "nom",
+          "note": "imprime : حَجَرٌ, حِجارَةٌ"
+        },
+        {
+          "ar": "الأَكْبَرُ",
+          "fr": "le plus grand",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "يَقْدِرُ",
+          "fr": "il peut",
+          "cat": "verbe",
+          "note": "passe : قَدَرَ ; imprime : لا يَقْدِرُ"
+        },
+        {
+          "ar": "أَنْ",
+          "fr": "que (introduit un subjonctif)",
+          "cat": "conjonction"
+        },
+        {
+          "ar": "يَمْشِيَ",
+          "fr": "qu'il marche",
+          "cat": "verbe",
+          "note": "subjonctif"
+        },
+        {
+          "ar": "يَتَحَرَّكَ",
+          "fr": "qu'il bouge",
+          "cat": "verbe",
+          "note": "subjonctif"
+        },
+        {
+          "ar": "يَكْسِرَ",
+          "fr": "qu'il brise",
+          "cat": "verbe",
+          "note": "subjonctif"
+        },
+        {
+          "ar": "تَعْلَمُ",
+          "fr": "tu sais",
+          "cat": "verbe"
+        },
+        {
+          "ar": "كَيْفَ",
+          "fr": "comment",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "تَعْبُدُونَ",
+          "fr": "vous adorez",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَسْأَلُونَ",
+          "fr": "vous demandez",
+          "cat": "verbe"
+        },
+        {
+          "ar": "أَلا تَفْهَمُونَ",
+          "fr": "ne comprenez-vous pas ?",
+          "cat": "expression"
+        },
+        {
+          "ar": "تَعْقِلُونَ",
+          "fr": "vous raisonnez",
+          "cat": "verbe",
+          "note": "passe : عَقَلَ ; imprime : أَفَلا تَعْقِلُونَ"
+        },
+        {
+          "ar": "خَجِلَ",
+          "fr": "il a eu honte",
+          "cat": "verbe",
+          "note": "imprime : خَجِلُوا"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 6 : plusieurs phrases sont imprimees en caracteres ornementaux (citations coraniques) ; non recopiees ; seuls des mots isoles sont releves",
+        "VERIFIE AU ZOOM : pdf p. 6 a 200 dpi : imprime « لا تَنْطِقُ ولا تَسْعُ » : coquille du livre pour « تَسْمَعُ » (la meme page imprime « لا تَسْمع ولا تنطق ») ; aucune entree تسع",
+        "pdf p. 6-7 : la section 5 s'acheve en haut de pdf p. 7 ('أَلا تَفْهَمُونَ شَيْئاً أَفَلا تَعْقِلُونَ ؟ وَسَكَتَ النّاسُ وَخَجِلُوا') ; la section 6 commence apres ; limite choisie par le titre",
+        "texte partiellement voyelle : voyelles non imprimees ajoutees par moi"
+      ]
+    },
+    {
+      "id": "T2-PROPH-S06",
+      "livre": "T2 prophetes",
+      "unite": "6",
+      "titre_ar": "نارٌ بارِدَةٌ",
+      "titre_fr": "6 - Un feu froid",
+      "pages_pdf": [
+        7,
+        7
+      ],
+      "forme": "recit avec dialogue ; une citation coranique imprimee en caracteres ornementaux (non recopiee) ; aucune note, aucun exercice",
+      "notions": [
+        "resume : les gens se reunissent et se demandent quoi faire d'Ibrahim, qui a brise les idoles et insulte les dieux ; la sentence est de le bruler : ils allument un grand feu et l'y jettent ; mais Dieu secourt Ibrahim et ordonne au feu d'etre fraicheur et salut pour lui ; le feu devient froid et ne lui fait aucun mal ; les gens voient qu'Ibrahim est joyeux et sain et sauf, et ils sont stupefaits et perplexes",
+        "structure observee : « ma 'iqabu ... ? ma jaza'u ... ? » (quelle est la punition ?) ; « kana + nom » pour le dialogue ; « raa an-nasu anna » + nom + predicat (les gens ont vu que...) ; « wa lakin » + nom en apposition",
+        "structure observee : « hakadha kana » (c'est ainsi que cela s'est passe) pour marquer l'issue du recit"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "نارٌ",
+          "fr": "feu",
+          "cat": "nom",
+          "note": "imprime : نَاراً, النّارَ"
+        },
+        {
+          "ar": "بارِدٌ",
+          "fr": "froid",
+          "cat": "adjectif",
+          "note": "imprime : بارِدَةٌ"
+        },
+        {
+          "ar": "اِجْتَمَعَ",
+          "fr": "il s'est reuni",
+          "cat": "verbe"
+        },
+        {
+          "ar": "نَفْعَلُ",
+          "fr": "nous faisons",
+          "cat": "verbe",
+          "note": "imprime : ماذا نَفْعَلُ"
+        },
+        {
+          "ar": "أَهانَ",
+          "fr": "il a insulte, il a humilie",
+          "cat": "verbe"
+        },
+        {
+          "ar": "الآلِهَةُ",
+          "fr": "les divinites",
+          "cat": "pluriel",
+          "note": "singulier : إِلَهٌ"
+        },
+        {
+          "ar": "سَأَلَ",
+          "fr": "il a demande",
+          "cat": "verbe",
+          "note": "imprime : وَسَأَلَ النّاسُ"
+        },
+        {
+          "ar": "عِقابٌ",
+          "fr": "chatiment",
+          "cat": "nom"
+        },
+        {
+          "ar": "جَزاءٌ",
+          "fr": "sanction, retribution",
+          "cat": "nom"
+        },
+        {
+          "ar": "الجَوابُ",
+          "fr": "la reponse",
+          "cat": "nom"
+        },
+        {
+          "ar": "هَكَذا",
+          "fr": "ainsi",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "أَوْقَدَ",
+          "fr": "il a allume",
+          "cat": "verbe",
+          "note": "imprime : أَوْقَدُوا"
+        },
+        {
+          "ar": "أَلْقَى",
+          "fr": "il a jete",
+          "cat": "verbe",
+          "note": "imprime : وَأَلْقَوْا"
+        },
+        {
+          "ar": "نَصَرَ",
+          "fr": "il a secouru, il a donne la victoire",
+          "cat": "verbe",
+          "note": "imprime : نَصَرَ إِبْراهِيمَ"
+        },
+        {
+          "ar": "قالَ لِـ",
+          "fr": "il a dit a",
+          "cat": "expression",
+          "note": "imprime : وَقالَ لِلنّارِ"
+        },
+        {
+          "ar": "بَرْدٌ",
+          "fr": "fraicheur, froid",
+          "cat": "nom",
+          "note": "imprime : بَرْداً"
+        },
+        {
+          "ar": "سَلامٌ",
+          "fr": "salut, securite",
+          "cat": "nom",
+          "note": "imprime : سَلاماً"
+        },
+        {
+          "ar": "كانَ",
+          "fr": "il etait",
+          "cat": "verbe",
+          "note": "imprime : كانَتِ النّارُ بَرْداً وَسَلاماً"
+        },
+        {
+          "ar": "رَأَى",
+          "fr": "il a vu",
+          "cat": "verbe",
+          "note": "imprime : وَرَأى"
+        },
+        {
+          "ar": "مَسْرُورٌ",
+          "fr": "heureux, joyeux",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "سالِمٌ",
+          "fr": "sain et sauf",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "دَهِشَ",
+          "fr": "il a ete stupefait",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَحَيَّرَ",
+          "fr": "il a ete perplexe",
+          "cat": "verbe",
+          "note": "imprime : تَحَيَّرُوا"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 7 : la citation coranique 'حَرِّقُوهُ وَانْصُرُوا آلِهَتَكُمْ' et la phrase d'ordre au feu sont imprimees en caracteres ornementaux ; non recopiees ; seuls les mots isoles (بَرْدٌ, سَلامٌ) sont releves",
+        "texte partiellement voyelle : voyelles non imprimees ajoutees par moi",
+        "pdf p. 7 : 'وَقالَ لِلنّارِ' : le sujet est Dieu (phrase precedente) ; interpretation conforme au recit"
+      ]
+    },
+    {
+      "id": "T2-PROPH-S07",
+      "livre": "T2 prophetes",
+      "unite": "7",
+      "titre_ar": "مَنْ رَبِّي ؟",
+      "titre_fr": "7 - Qui est mon Seigneur ?",
+      "pages_pdf": [
+        7,
+        8
+      ],
+      "forme": "recit de la recherche d'Ibrahim (etoile, lune, soleil) avec reflexions et conclusion ; une phrase coranique imprimee en caracteres ornementaux (non recopiee) ; aucune note, aucun exercice",
+      "notions": [
+        "resume : une nuit, Ibrahim voit une etoile et dit que c'est son Seigneur ; quand elle disparait, il dit que ce n'est pas son Seigneur ; il voit la lune et dit la meme chose, puis elle disparait ; au lever du soleil, il dit que celui-ci est plus grand ; quand le soleil se couche a la nuit, il dit qu'il n'est pas son Seigneur ; il conclut que Dieu est vivant et ne meurt pas, qu'il est eternel et ne disparait pas, qu'il est fort et que rien ne le vainc ; l'etoile est faible car le jour la vainc, la lune est faible car le soleil la vainc, le soleil est faible car la nuit et les nuages le vainquent ; aucun d'eux ne peut le secourir, mais Dieu le secourt car il est vivant, eternel et fort",
+        "structure observee : « lamma » + passe, suivi de « qala » ; « laysa » + nom pour la negation nominale (« hadha laysa bi-rabbi ») ; negation du present par « la » + present (« la yamutu », « la yaghibu ») ; « inna » + nom + predicat adjectif",
+        "structure observee : comparaison d'attributs (vivant / mort, eternel / disparaissant, fort / faible) ; « yaghlibuhu » + sujet (verbe + pronom objet attache) ; « li-anna » pour donner la cause"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "ذاتَ لَيْلَةٍ",
+          "fr": "une nuit",
+          "cat": "expression"
+        },
+        {
+          "ar": "لَيْلَةٌ",
+          "fr": "nuit",
+          "cat": "nom"
+        },
+        {
+          "ar": "رَأَى",
+          "fr": "il a vu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "كَوْكَبٌ",
+          "fr": "etoile, astre",
+          "cat": "nom",
+          "note": "imprime : كَوْكَباً"
+        },
+        {
+          "ar": "رَبٌّ",
+          "fr": "Seigneur",
+          "cat": "nom",
+          "note": "imprime : هَذا رَبِّي"
+        },
+        {
+          "ar": "لَمّا",
+          "fr": "quand",
+          "cat": "conjonction"
+        },
+        {
+          "ar": "غابَ",
+          "fr": "il a disparu, il s'est absente",
+          "cat": "verbe",
+          "note": "imprime : غابَ الكَوْكَبُ"
+        },
+        {
+          "ar": "لَيْسَ",
+          "fr": "il n'est pas",
+          "cat": "verbe",
+          "note": "imprime : لَيْسَ بِرَبِّي"
+        },
+        {
+          "ar": "الْقَمَرُ",
+          "fr": "la lune",
+          "cat": "nom"
+        },
+        {
+          "ar": "طَلَعَ",
+          "fr": "il s'est leve",
+          "cat": "verbe",
+          "note": "imprime : وَطَلَعَتِ الشَّمْسُ"
+        },
+        {
+          "ar": "الشَّمْسُ",
+          "fr": "le soleil",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَكْبَرُ",
+          "fr": "plus grand",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "غابَتْ",
+          "fr": "elle a disparu (f.)",
+          "cat": "verbe"
+        },
+        {
+          "ar": "اللَّيْلُ",
+          "fr": "la nuit",
+          "cat": "nom",
+          "note": "imprime : فِي اللَّيْلِ ; يَغْلِبُهَا اللَّيْلُ"
+        },
+        {
+          "ar": "حَيٌّ",
+          "fr": "vivant",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "يَمُوتُ",
+          "fr": "il meurt",
+          "cat": "verbe",
+          "note": "imprime : لا يَمُوتُ"
+        },
+        {
+          "ar": "باقٍ",
+          "fr": "durable, eternel",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "يَغِيبُ",
+          "fr": "il disparait",
+          "cat": "verbe",
+          "note": "imprime : لا يَغِيبُ"
+        },
+        {
+          "ar": "قَوِيٌّ",
+          "fr": "fort",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "يَغْلِبُ",
+          "fr": "il vainc",
+          "cat": "verbe",
+          "note": "imprime : لا يَغْلِبُهُ شَيْءٌ"
+        },
+        {
+          "ar": "شَيْءٌ",
+          "fr": "chose, rien (avec negation)",
+          "cat": "nom"
+        },
+        {
+          "ar": "ضَعِيفٌ",
+          "fr": "faible",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "الصُّبْحُ",
+          "fr": "le matin, le jour",
+          "cat": "nom",
+          "note": "imprime : يَغْلِبُهُ الصُّبْحُ"
+        },
+        {
+          "ar": "الغَيْمُ",
+          "fr": "les nuages",
+          "cat": "nom",
+          "note": "imprime : وَيَغْلِبُها الغَيْمُ"
+        },
+        {
+          "ar": "يَنْصُرُ",
+          "fr": "il secourt",
+          "cat": "verbe",
+          "note": "imprime : وَلا يَنْصُرُنِي ; وَيَنْصُرُنِي اللهُ"
+        },
+        {
+          "ar": "لِأَنَّ",
+          "fr": "parce que",
+          "cat": "conjonction"
+        },
+        {
+          "ar": "ضَعِيفَةٌ",
+          "fr": "faible (f.)",
+          "cat": "adjectif",
+          "note": "imprime : الشَّمْسُ ضَعِيفَةٌ"
+        },
+        {
+          "ar": "اللهُ",
+          "fr": "Dieu",
+          "cat": "nom propre"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 8 : la phrase 'هَذا رَبِّي هَذا أَكْبَرُ' est imprimee en caracteres ornementaux (citation coranique) ; non recopiee",
+        "pdf p. 8 : 'وَلِما غَابَ الْقَمَرُ' : une graphie 'ولما' sans shadda est imprimee a un endroit ; releve 'لَمّا'",
+        "pdf p. 8 : 'وَلا تَنْصُرُنِي الشَّمْسُ لِأَنَّها ضَعِيفَةٌ' : accord du verbe a la 3e f. ; lu sans ambiguite",
+        "pdf p. 7-8 : la section 7 s'etend de bas de pdf p. 7 a la fin de pdf p. 8 ; la section 8 commence en haut de pdf p. 9",
+        "texte partiellement voyelle : voyelles non imprimees ajoutees par moi"
+      ]
+    },
+    {
+      "id": "T2-PROPH-S08",
+      "livre": "T2 prophetes",
+      "unite": "8",
+      "titre_ar": "رَبِّيَ اللهُ",
+      "titre_fr": "8 - Mon Seigneur est Dieu",
+      "pages_pdf": [
+        9,
+        9
+      ],
+      "forme": "court recit de conclusion ; aucune note, aucun exercice",
+      "notions": [
+        "resume : Ibrahim sait que Dieu est son Seigneur : Dieu est vivant et ne meurt pas, eternel et ne disparait pas, fort et rien ne le vainc ; Ibrahim sait aussi que Dieu est le Seigneur de l'etoile, de la lune, du soleil et des mondes ; Dieu guide Ibrahim, le fait prophete et ami, et lui ordonne d'appeler son peuple a Lui et de les empecher d'adorer les idoles",
+        "structure observee : repetition de « wa 'arafa Ibrahimu anna Allaha rabbu ... » (liste d'attributs) ; « jaa'ala-hu nabiyyan wa khalilan » (il l'a fait prophete et ami) ; « amara ... an ya'uwa wa yamna'ahum min ... » (il lui a ordonne d'appeler et de les empecher de ...)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "عَرَفَ",
+          "fr": "il a su",
+          "cat": "verbe",
+          "note": "imprime : وَعَرَفَ"
+        },
+        {
+          "ar": "رَبُّ",
+          "fr": "Seigneur de",
+          "cat": "nom",
+          "note": "imprime : رَبُّ الكَوْكَبِ, رَبُّ القَمَرِ, رَبُّ الشَّمْسِ, رَبُّ العالَمِينَ"
+        },
+        {
+          "ar": "العالَمُونَ",
+          "fr": "les mondes, les etres",
+          "cat": "pluriel",
+          "note": "imprime : العالَمِينَ"
+        },
+        {
+          "ar": "هَدَى",
+          "fr": "il a guide",
+          "cat": "verbe"
+        },
+        {
+          "ar": "جَعَلَ",
+          "fr": "il a fait (devenir)",
+          "cat": "verbe",
+          "note": "imprime : وَجَعَلَهُ نَبِيًّا وَخَلِيلاً"
+        },
+        {
+          "ar": "نَبِيٌّ",
+          "fr": "prophete",
+          "cat": "nom",
+          "note": "imprime : نبيًّا"
+        },
+        {
+          "ar": "خَلِيلٌ",
+          "fr": "ami intime",
+          "cat": "nom",
+          "note": "imprime : خَلِيلاً"
+        },
+        {
+          "ar": "أَمَرَ",
+          "fr": "il a ordonne",
+          "cat": "verbe",
+          "note": "imprime : وَأَمَرَ اللهُ إِبْراهِيمَ"
+        },
+        {
+          "ar": "يَدْعُوَ",
+          "fr": "qu'il appelle",
+          "cat": "verbe",
+          "note": "subjonctif ; imprime : أَنْ يَدْعُوَ قَوْمَهُ"
+        },
+        {
+          "ar": "يَمْنَعَهُمْ",
+          "fr": "qu'il les empeche",
+          "cat": "verbe",
+          "note": "subjonctif ; imprime : وَيَمْنَعَهُمْ مِنْ عِبادَةِ الأَصْنامِ"
+        },
+        {
+          "ar": "عِبادَةٌ",
+          "fr": "adoration",
+          "cat": "nom"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 9 : le texte reprend l'enchainement de la section 7 sous forme de conclusion ; les voyelles imprimees de 'رَبُّ الكَوْكَبِ !' sont reprises",
+        "texte partiellement voyelle : voyelles non imprimees ajoutees par moi",
+        "'يَمْنَعَهُمْ' : forme avec pronom suffixe ; le livre l'imprime 'وَيَمْنَعَهُمْ' ; retenu tel quel"
+      ]
+    },
+    {
+      "id": "T2-PROPH-S09",
+      "livre": "T2 prophetes",
+      "unite": "9",
+      "titre_ar": "دَعْوَةُ إِبْراهِيمَ",
+      "titre_fr": "9 - L'appel d'Ibrahim",
+      "pages_pdf": [
+        9,
+        10
+      ],
+      "forme": "recit de dialogue entre Ibrahim et son peuple, avec plusieurs citations coraniques imprimees en caracteres ornementaux (non recopiees) ; aucune note, aucun exercice",
+      "notions": [
+        "resume : Ibrahim appelle son peuple a Dieu et leur interdit d'adorer les idoles ; il leur demande ce qu'ils adorent ; ils repondent qu'ils adorent des idoles ; il leur demande si elles les entendent quand ils les appellent, si elles leur sont utiles ou nuisibles ; ils repondent qu'ils ont trouve leurs peres faisant de meme ; Ibrahim declare qu'il n'adorera pas ces idoles mais qu'il est leur ennemi, et qu'il n'adore que le Seigneur des mondes qui l'a cree et le guide, le nourrit et l'abreuve, le guerit quand il est malade, le fait mourir puis revivre ; les idoles, au contraire, ne creent pas, ne guident pas, ne nourrissent pas, ne guerissent pas, ne font ni mourir ni vivre",
+        "structure observee : « ma ta'buduna » (qu'adorez-vous ?) ; « fa-ana la a'budu » (je n'adore donc pas) ; « bal ana 'aduwwun li- » (au contraire je suis ennemi de) ; une serie de verbes au present attribues a Dieu, puis les memes verbes a la forme negative attribues aux idoles",
+        "structure observee : « wa inna-ha la + present + ahadan » (elles ne ... personne) avec « ahadan » apres une negation"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "دَعا",
+          "fr": "il a appele, il a invite",
+          "cat": "verbe",
+          "note": "imprime : وَدَعَا إِبْراهِيمُ قَوْمَهُ إِلَى اللهِ"
+        },
+        {
+          "ar": "مَنَعَ",
+          "fr": "il a empeche",
+          "cat": "verbe",
+          "note": "imprime : وَمَنَعَهُمْ"
+        },
+        {
+          "ar": "ما تَعْبُدُونَ",
+          "fr": "qu'adorez-vous",
+          "cat": "expression"
+        },
+        {
+          "ar": "نَعْبُدُ",
+          "fr": "nous adorons",
+          "cat": "verbe"
+        },
+        {
+          "ar": "أَصْناماً",
+          "fr": "des idoles",
+          "cat": "pluriel",
+          "note": "imprime sans voyelles : أصناما"
+        },
+        {
+          "ar": "هَلْ",
+          "fr": "est-ce que (interrogation)",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "يَسْمَعُونَكُمْ",
+          "fr": "ils vous entendent",
+          "cat": "verbe",
+          "note": "imprime en citation coranique ; seul le mot est releve"
+        },
+        {
+          "ar": "تَدْعُونَ",
+          "fr": "vous appelez",
+          "cat": "verbe",
+          "note": "imprime en citation coranique ; seul le mot est releve"
+        },
+        {
+          "ar": "يَنْفَعُونَكُمْ",
+          "fr": "ils vous sont utiles",
+          "cat": "verbe",
+          "note": "imprime en citation coranique ; seul le mot est releve"
+        },
+        {
+          "ar": "يَضُرُّونَ",
+          "fr": "ils nuisent",
+          "cat": "verbe",
+          "note": "imprime en citation coranique ; seul le mot est releve"
+        },
+        {
+          "ar": "وَجَدَ",
+          "fr": "il a trouve",
+          "cat": "verbe",
+          "note": "imprime : وَجَدْنا"
+        },
+        {
+          "ar": "آباءٌ",
+          "fr": "peres",
+          "cat": "pluriel",
+          "note": "singulier : أَبٌ ; imprime : آباءَنا"
+        },
+        {
+          "ar": "كَذَلِكَ",
+          "fr": "de cette maniere",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "يَفْعَلُونَ",
+          "fr": "ils font",
+          "cat": "verbe"
+        },
+        {
+          "ar": "أَعْبُدُ",
+          "fr": "j'adore",
+          "cat": "verbe",
+          "note": "imprime : لا أَعْبُدُ"
+        },
+        {
+          "ar": "عَدُوٌّ",
+          "fr": "ennemi",
+          "cat": "nom"
+        },
+        {
+          "ar": "رَبُّ العالَمِينَ",
+          "fr": "le Seigneur des mondes",
+          "cat": "expression"
+        },
+        {
+          "ar": "خَلَقَ",
+          "fr": "il a cree",
+          "cat": "verbe",
+          "note": "imprime : تَخْلُقُ"
+        },
+        {
+          "ar": "يَهْدِي",
+          "fr": "il guide",
+          "cat": "verbe",
+          "note": "imprime : تَهْدِي (3e f.)"
+        },
+        {
+          "ar": "يُطْعِمُ",
+          "fr": "il nourrit",
+          "cat": "verbe",
+          "note": "imprime : تُطْعِمُ"
+        },
+        {
+          "ar": "يَسْقِي",
+          "fr": "il abreuve",
+          "cat": "verbe",
+          "note": "imprime : تَسْقِي"
+        },
+        {
+          "ar": "مَرِضَ",
+          "fr": "il est tombe malade",
+          "cat": "verbe",
+          "note": "imprime : مَرِضَ أَحَدٌ"
+        },
+        {
+          "ar": "يَشْفِي",
+          "fr": "il guerit",
+          "cat": "verbe",
+          "note": "imprime : تَشْفِي"
+        },
+        {
+          "ar": "يُمِيتُ",
+          "fr": "il fait mourir",
+          "cat": "verbe",
+          "note": "imprime : تُمِيتُ"
+        },
+        {
+          "ar": "يُحْيِي",
+          "fr": "il fait vivre",
+          "cat": "verbe",
+          "note": "imprime : تُحْيِي"
+        },
+        {
+          "ar": "أَحَدٌ",
+          "fr": "quelqu'un, personne (avec negation)",
+          "cat": "nom",
+          "note": "imprime : أَحَداً"
+        },
+        {
+          "ar": "هَذِهِ الأَصْنامُ",
+          "fr": "ces idoles",
+          "cat": "expression"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 9-10 : plusieurs phrases imprimees en caracteres ornementaux (citations coraniques) ; non recopiees ; seuls des mots isoles sont releves",
+        "pdf p. 10 : la section 9 s'acheve vers le milieu de pdf p. 10 et la section 10 commence en dessous ; limite choisie par le titre",
+        "VERIFIE AU ZOOM : pdf p. 10 a 200 dpi : imprime « لا تَخْلُقُ ولا تَهدي... لا تُطعم... ولا تَسْقي... لا تَشفي... لا تُميتُ ولا تُحيي » (3e f. pour les idoles) ; entrees a la 3e m. : forme de citation de moi",
+        "texte partiellement voyelle : voyelles non imprimees ajoutees par moi"
+      ]
+    },
+    {
+      "id": "T2-PROPH-S10",
+      "livre": "T2 prophetes",
+      "unite": "10",
+      "titre_ar": "أَمامَ المَلِكِ",
+      "titre_fr": "10 - Devant le roi",
+      "pages_pdf": [
+        10,
+        11
+      ],
+      "forme": "recit avec dialogue entre Ibrahim et le roi ; plusieurs citations coraniques imprimees en caracteres ornementaux (non recopiees) ; aucune note, aucun exercice",
+      "notions": [
+        "resume : dans la ville vit un roi tres puissant et injuste devant lequel les gens se prosternent ; il apprend qu'Ibrahim ne se prosterne que devant Dieu, se met en colere et le convoque ; Ibrahim, qui ne craint que Dieu, vient et le roi lui demande qui est son Seigneur ; Ibrahim repond que son Seigneur est Dieu, celui qui fait vivre et mourir ; le roi repond qu'il fait vivre et mourir aussi : il fait venir deux hommes, tue l'un et laisse vivre l'autre ; le roi est stupide, comme tout associateur ; Ibrahim voulait lui faire comprendre ainsi qu'a son peuple ; il lui dit que Dieu fait venir le soleil de l'orient et le defie de le faire venir de l'occident ; le roi reste perplexe, se tait, a honte et ne trouve pas de reponse",
+        "structure observee : « kana fi al-madinati malikun kabirun jiddan wa zalimun » (presentation d'un personnage avec deux qualificatifs) ; « kana + sujet + la yakhafu ahadan illa Allaha » (exception apres negation) ; « wa-kadhalika kullu mushrikin » (et de meme pour tout associateur)",
+        "structure observee : « qala ... qala ... » : enchainement de repliques sans particule ; verbes d'etat apres un echec (« tahayyara, sakata, khajila »)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "مَلِكٌ",
+          "fr": "roi",
+          "cat": "nom"
+        },
+        {
+          "ar": "المَدِينَةُ",
+          "fr": "la ville",
+          "cat": "nom",
+          "note": "imprime : فِي المَدِينَةِ"
+        },
+        {
+          "ar": "ظالِمٌ",
+          "fr": "injuste, tyran",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "سَجَدَ",
+          "fr": "il s'est prosterne",
+          "cat": "verbe",
+          "note": "imprime : يَسْجُدُونَ لِلْمَلِكِ"
+        },
+        {
+          "ar": "سَمِعَ",
+          "fr": "il a entendu",
+          "cat": "verbe",
+          "note": "imprime : وَسَمِعَ المَلِكُ"
+        },
+        {
+          "ar": "لا يَسْجُدُ لِأَحَدٍ",
+          "fr": "il ne se prosterne devant personne",
+          "cat": "expression"
+        },
+        {
+          "ar": "غَضِبَ",
+          "fr": "il s'est mis en colere",
+          "cat": "verbe"
+        },
+        {
+          "ar": "طَلَبَ",
+          "fr": "il a demande, il a fait venir",
+          "cat": "verbe",
+          "note": "imprime : وَطَلَبَ إِبْراهِيمَ"
+        },
+        {
+          "ar": "يَخافُ",
+          "fr": "il craint",
+          "cat": "verbe",
+          "note": "imprime : لا يَخافُ أَحَداً إِلا اللهَ"
+        },
+        {
+          "ar": "إِلّا",
+          "fr": "sauf",
+          "cat": "particule"
+        },
+        {
+          "ar": "مَنْ رَبُّكَ",
+          "fr": "qui est ton Seigneur",
+          "cat": "expression"
+        },
+        {
+          "ar": "الَّذِي يُحْيِي وَيُمِيتُ",
+          "fr": "celui qui fait vivre et mourir",
+          "cat": "expression",
+          "note": "imprime en citation coranique ; non recopie ; mots isoles releves ailleurs"
+        },
+        {
+          "ar": "أُحْيِي",
+          "fr": "je fais vivre",
+          "cat": "verbe",
+          "note": "imprime : أَنا أُحْيِي"
+        },
+        {
+          "ar": "أُمِيتُ",
+          "fr": "je fais mourir",
+          "cat": "verbe"
+        },
+        {
+          "ar": "دَعا",
+          "fr": "il a appele",
+          "cat": "verbe",
+          "note": "imprime : وَدَعا المَلِكُ رَجُلاً وَقَتَلَهُ"
+        },
+        {
+          "ar": "قَتَلَ",
+          "fr": "il a tue",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَرَكَ",
+          "fr": "il a laisse",
+          "cat": "verbe",
+          "note": "imprime : وَتَرَكَهُ"
+        },
+        {
+          "ar": "رَجُلٌ",
+          "fr": "homme",
+          "cat": "nom",
+          "note": "imprime : رَجُلاً, رَجُلاً آخَرَ"
+        },
+        {
+          "ar": "آخَرُ",
+          "fr": "autre",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "بَلِيدٌ",
+          "fr": "stupide, lent d'esprit",
+          "cat": "adjectif",
+          "note": "imprime : بَلِيداً جِدّاً"
+        },
+        {
+          "ar": "كَذَلِكَ",
+          "fr": "de meme",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "كُلُّ",
+          "fr": "tout, chaque",
+          "cat": "nom"
+        },
+        {
+          "ar": "مُشْرِكٌ",
+          "fr": "associateur, polytheiste",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَفْهَمَ",
+          "fr": "qu'il comprenne",
+          "cat": "verbe",
+          "note": "subjonctif ; imprime : أَنْ يَفْهَمَ المَلِكُ وَيَفْهَمَ قَوْمُهُ"
+        },
+        {
+          "ar": "الشَّمْسُ",
+          "fr": "le soleil",
+          "cat": "nom"
+        },
+        {
+          "ar": "الْمَشْرِقُ",
+          "fr": "l'orient (levant)",
+          "cat": "nom"
+        },
+        {
+          "ar": "الْمَغْرِبُ",
+          "fr": "l'occident (couchant)",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَأْتِي",
+          "fr": "il vient, il fait venir",
+          "cat": "verbe",
+          "note": "imprime en citation coranique ; mot isole releve"
+        },
+        {
+          "ar": "تَحَيَّرَ",
+          "fr": "il a ete perplexe",
+          "cat": "verbe",
+          "note": "imprime : فَتَحَيَّرَ المَلِكُ"
+        },
+        {
+          "ar": "سَكَتَ",
+          "fr": "il s'est tu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "خَجِلَ",
+          "fr": "il a eu honte",
+          "cat": "verbe",
+          "note": "imprime : وَخَجِلَ المَلِكُ"
+        },
+        {
+          "ar": "جَوابٌ",
+          "fr": "reponse",
+          "cat": "nom",
+          "note": "imprime : جَواباً"
+        },
+        {
+          "ar": "وَجَدَ",
+          "fr": "il a trouve",
+          "cat": "verbe",
+          "note": "imprime : وَما وَجَدَ جَواباً"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 11 : plusieurs phrases sont imprimees en caracteres ornementaux (citations coraniques) ; non recopiees ; seuls des mots isoles sont releves",
+        "pdf p. 10-11 : la section 10 commence en bas de pdf p. 10 et se prolonge jusqu'a la moitie de pdf p. 11 ; la section 11 commence en bas de pdf p. 11",
+        "VERIFIE AU ZOOM : pdf p. 11 a 200 dpi : imprime « وكان الملك بليداً جدّا » (le roi qui croit « faire vivre » en epargnant un homme) : sens « stupide, borne » confirme ; voyelles internes de moi",
+        "texte partiellement voyelle : voyelles non imprimees ajoutees par moi",
+        "'أُحْيِي' et 'أُمِيتُ' : formes a la 1re personne imprimees avec voyelles ; sens inverse de la forme de citation coranique ; retenu tel quel"
+      ]
+    },
+    {
+      "id": "T2-PROPH-S11",
+      "livre": "T2 prophetes",
+      "unite": "11",
+      "titre_ar": "دَعْوَةُ الوالِدِ",
+      "titre_fr": "11 - L'appel au pere",
+      "pages_pdf": [
+        11,
+        12
+      ],
+      "forme": "recit avec dialogue entre Ibrahim et son pere ; plusieurs citations coraniques imprimees en caracteres ornementaux (non recopiees) ; aucune note, aucun exercice",
+      "notions": [
+        "resume : Ibrahim veut aussi appeler son pere ; il lui demande pourquoi il adore ce qui n'entend pas, ne voit pas, ne sert ni ne nuit, lui dit de ne pas adorer le diable et de n'adorer que le Tres Misericordieux ; le pere se met en colere, le menace de le frapper et lui dit de le laisser en paix et de ne rien dire ; Ibrahim, plein de patience, lui dit une salutation et lui annonce qu'il s'en va d'ici pour invoquer son Seigneur ; Ibrahim est tres peine et veut aller dans un autre pays pour y adorer son Seigneur et appeler les gens a Dieu",
+        "structure observee : « ya abati » (vocatif particulier de « mon pere ») ; interdiction « la ta'bud + accusatif » (« n'adore pas ») ; menace « ana adribuka » (je te frapperai) ; negation de l'ordre « la taqul shay'an » ; « kana Ibrahimu halim » (Ibrahim etait patient)",
+        "structure observee : « arada an yaduwa » (il voulait appeler) ; « arada an yadhhaba » (il voulait partir) : verbe de volonte + subjonctif"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "أَرادَ",
+          "fr": "il a voulu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يَدْعُوَ",
+          "fr": "qu'il appelle",
+          "cat": "verbe",
+          "note": "subjonctif ; imprime : أَنْ يَدْعُوَ والِدَهُ"
+        },
+        {
+          "ar": "والِدٌ",
+          "fr": "pere",
+          "cat": "nom",
+          "note": "imprime : والِدَهُ, لِوالِدِهِ"
+        },
+        {
+          "ar": "أَيْضاً",
+          "fr": "aussi, egalement",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "لِمَ",
+          "fr": "pourquoi",
+          "cat": "interrogatif",
+          "note": "imprime : لِمَ تَعْبُدُ"
+        },
+        {
+          "ar": "يُبْصِرُ",
+          "fr": "il voit",
+          "cat": "verbe",
+          "note": "imprime en citation coranique ; mot isole releve"
+        },
+        {
+          "ar": "الشَّيْطانُ",
+          "fr": "le diable",
+          "cat": "nom",
+          "note": "imprime en citation coranique ; mot isole releve"
+        },
+        {
+          "ar": "الرَّحْمَنُ",
+          "fr": "le Tres Misericordieux",
+          "cat": "nom propre",
+          "note": "imprime : اعْبُدِ الرَّحْمَنَ"
+        },
+        {
+          "ar": "اُعْبُدْ",
+          "fr": "adore",
+          "cat": "verbe",
+          "note": "imperatif"
+        },
+        {
+          "ar": "أَضْرِبُكَ",
+          "fr": "je te frapperai",
+          "cat": "verbe",
+          "note": "imprime : أَنا أَضْرِبُكَ"
+        },
+        {
+          "ar": "اُتْرُكْنِي",
+          "fr": "laisse-moi",
+          "cat": "verbe",
+          "note": "imperatif ; imprime : فَاتْرُكْنِي"
+        },
+        {
+          "ar": "لا تَقُلْ",
+          "fr": "ne dis pas",
+          "cat": "expression"
+        },
+        {
+          "ar": "حَلِيمٌ",
+          "fr": "patient, doux",
+          "cat": "adjectif",
+          "note": "imprime : حَلِيماً"
+        },
+        {
+          "ar": "سَلامٌ",
+          "fr": "salut, paix",
+          "cat": "nom",
+          "note": "imprime en citation coranique ; mot isole releve"
+        },
+        {
+          "ar": "أَذْهَبُ",
+          "fr": "je pars",
+          "cat": "verbe"
+        },
+        {
+          "ar": "مِنْ هُنا",
+          "fr": "d'ici",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَدْعُو",
+          "fr": "j'invoque, j'appelle",
+          "cat": "verbe"
+        },
+        {
+          "ar": "رَبِّي",
+          "fr": "mon Seigneur",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَأَسَّفَ",
+          "fr": "il a ete peine",
+          "cat": "verbe"
+        },
+        {
+          "ar": "بَلَدٌ",
+          "fr": "pays, ville",
+          "cat": "nom",
+          "note": "imprime : بَلَدٍ آخَرَ"
+        },
+        {
+          "ar": "آخَرُ",
+          "fr": "autre",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "يَعْبُدَ",
+          "fr": "qu'il adore",
+          "cat": "verbe",
+          "note": "subjonctif ; imprime : وَيَعْبُدَ رَبَّهُ"
+        },
+        {
+          "ar": "النّاسُ",
+          "fr": "les gens",
+          "cat": "nom"
+        },
+        {
+          "ar": "إِلَى اللهِ",
+          "fr": "vers Dieu",
+          "cat": "expression"
+        },
+        {
+          "ar": "شَيْئاً",
+          "fr": "quelque chose, rien (avec negation)",
+          "cat": "nom",
+          "note": "imprime : وَلا تَقُلْ شَيْئاً"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 12 : plusieurs phrases sont imprimees en caracteres ornementaux (citations coraniques) ; non recopiees ; seuls des mots isoles sont releves",
+        "'يا أَبَتِ' : la forme imprimee est 'يا أَبَتِ' avec ta marbouta ouverte ; non retenue comme entree separee (la forme 'يا أَبِي' est deja en section 3)",
+        "pdf p. 11-12 : la section 11 commence en bas de pdf p. 11 et s'acheve vers le milieu de pdf p. 12 ; la section 12 commence apres ; limite choisie par le titre",
+        "texte partiellement voyelle : voyelles non imprimees ajoutees par moi"
+      ]
+    }
+  ]
+}

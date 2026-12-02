@@ -1,0 +1,537 @@
+{
+ "_description": "Grammaire T2, lecon 19 (pdf 133-137) : la negation du futur avec لَنْ + subjonctif, les trois negations (ما + passe, لا + present, لَنْ + futur), le subjonctif des verbes a finale faible (يَبْقَى -> يَبْقَوْا / يَبْقَيْنَ), عِنْدَما + present, vocabulaire de la vie religieuse et des pays. Dialogue entre deux etudiants (acheter un livre en ourdou, vacances, voyage a La Mecque) : texte non recopie ; une phrase coranique et une phrase prophetique de l'exercice 5 ne sont pas recopiees ; seuls les mots utiles sont releves ; pas de corriges imprimes.",
+ "fiches": [
+  {
+   "id": "T2-GRAM-L19",
+   "livre": "T2 grammaire",
+   "unite": "19",
+   "titre_ar": "الدَّرْسُ التّاسِعَ عَشَرَ",
+   "titre_fr": "Lecon 19 : la negation du futur avec لَنْ",
+   "pages_pdf": [
+    133,
+    137
+   ],
+   "forme": "dialogue entre deux etudiants (pdf pp. 133-134) + 6 exercices (pdf pp. 135-136) + liste de 19 mots nouveaux (pdf p. 137) ; la lecon 20 commence a pdf p. 138",
+   "notions": [
+    "dialogue : un etudiant demande a un camarade de lui acheter un livre en ourdou pendant ses vacances en Inde ; celui-ci s'excuse car il ne ira pas en Inde cet ete ; ses freres veulent rester a Medine pour apprendre le Coran, ses sœurs veulent d'abord faire la omra a La Mecque puis aller chez un oncle a Riyad ; un camarade indien partira bientot sans revenir (maladie) ; on suggere d'acheter le livre au Pakistan ; formules de politesse et de depart",
+    "la negation du futur : لَنْ + present au subjonctif : لَنْ أَذْهَبَ ; لَنْ يَذْهَبُوا ; لَنْ يَذْهَبْنَ ; لَنْ يَرْجِعَ ; le verbe se met a l'accusatif (fatha finale, chute du nun au masculin pluriel et au feminin singulier, feminin pluriel inchange)",
+    "les trois negations (exercice 4) : passe : ما ذَهَبْتُ إِلى السُّوقِ أَمْسِ ; present : لا أَذْهَبُ إِلى السُّوقِ كُلَّ يَوْمٍ ; futur : لَنْ أَذْهَبَ إِلى السُّوقِ غَداً (en regard : ذَهَبْتُ / أَذْهَبُ / سَأَذْهَبُ)",
+    "exercice 3 : repondre par la negation avec لَنْ a 5 questions d'avenir (أتذهب, أتذهبون, أيذهب, أتلعبون, أيرجع)",
+    "exercice 5 : lire 9 phrases avec لَنْ ; deux d'entre elles citent un verset et un hadith (non recopies) ; 7 phrases libres : لَنْ أَذْهَبَ إِلى قَرْيَتِي ; إِنِّي مُتْعَبٌ جِدّاً فَلَنْ أَخْرُجَ ; لَنْ أَتْرُكَ الصَّلاةَ أَبَداً ; لَنْ أَسْمَحَ لَكُمْ بِالدُّخُولِ ; لَنْ أَحْلِقَ لِحْيَتِي أَبَداً ; لَنْ يَرْجِعَ أَبِي مِنْ مَكَّةَ قَبْلَ رَمَضانَ ; لَنْ نَشْرَبَ الخَمْرَ أَبَداً",
+    "exercice 6 : mettre لَنْ devant 8 verbes (يَخْرُجُ, تَكْتُبِينَ, يَشْرَبُونَ, يَغْسِلْنَ, أَدْخُلُ, تَفْتَحْنَ, تَأْكُلِينَ, تَجْلِسُ) et noter la voyelle finale",
+    "subjonctif apres لِـ aux personnes du pluriel : لِيَحْفَظُوا (m.), لِيَعْتَمِرْنَ (f.) ; verbe a finale faible : يَبْقَى -> أَنْ يَبْقَوْا (m. pl.), يَبْقَيْنَ (f. pl.)",
+    "عِنْدَما + present : 'quand' (circonstance) : عِنْدَما تَذْهَبُ إِلى هُناكَ",
+    "أَحَدٌ avec genitif ou accusatif : أَتَعْرِفُ أَحَداً مِنَ الطُّلّابِ ؟ ; فِي أَحَدِ المَصارِفِ (l'un des ...)",
+    "lieux : الهِنْدُ, باكِسْتانُ, بَغْدادُ, مَكَّةُ, المَدِينَةُ المُنَوَّرَةُ, الرِّياضُ ; mois : رَمَضانُ ; langue : الأُرْدِيَّةُ",
+    "formules : أَنا آسِفٌ ; جَزاكَ اللهُ خَيْراً ; فِي أَمانِ اللهِ ; لِمَهْ (pourquoi ?) ; هُمْ أَيْضاً لَنْ يَذْهَبُوا (ils non plus n'iront pas)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "عَمْرٌو",
+     "fr": "Amr (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أَيُّوبُ",
+     "fr": "Ayyub (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "جَعْفَرٌ",
+     "fr": "Jafar (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "خالِدٌ",
+     "fr": "Khalid (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أَرْجُو أَنْ تَشْتَرِيَ لِي",
+     "fr": "je te prie de m'acheter",
+     "cat": "expression"
+    },
+    {
+     "ar": "عِنْدَما",
+     "fr": "quand, lorsque",
+     "cat": "conjonction"
+    },
+    {
+     "ar": "الأُرْدِيَّةُ",
+     "fr": "l'ourdou (langue)",
+     "cat": "nom"
+    },
+    {
+     "ar": "الكُتُبُ الأُرْدِيَّةُ",
+     "fr": "les livres en ourdou",
+     "cat": "expression"
+    },
+    {
+     "ar": "المَكْتَباتُ",
+     "fr": "les librairies, les bibliotheques",
+     "cat": "pluriel",
+     "note": "singulier : مَكْتَبَةٌ"
+    },
+    {
+     "ar": "آسِفٌ",
+     "fr": "desole",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "لَنْ",
+     "fr": "ne ... jamais (negation du futur)",
+     "cat": "particule"
+    },
+    {
+     "ar": "الهِنْدُ",
+     "fr": "l'Inde",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "هِنْدِيٌّ",
+     "fr": "indien",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "هُنُودٌ",
+     "fr": "Indiens (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : هِنْدِيٌّ"
+    },
+    {
+     "ar": "بَغْدادُ",
+     "fr": "Bagdad",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "خالِي",
+     "fr": "mon oncle maternel",
+     "cat": "nom"
+    },
+    {
+     "ar": "سِفارَةٌ",
+     "fr": "ambassade",
+     "cat": "nom",
+     "note": "imprime : سِفارَةِ الهِنْدِ"
+    },
+    {
+     "ar": "سِفارَةُ الهِنْدِ",
+     "fr": "l'ambassade de l'Inde",
+     "cat": "expression"
+    },
+    {
+     "ar": "إِخْوَتُكَ",
+     "fr": "tes freres",
+     "cat": "pluriel"
+    },
+    {
+     "ar": "أَخَواتُكَ",
+     "fr": "tes sœurs",
+     "cat": "pluriel"
+    },
+    {
+     "ar": "هذا العامَ",
+     "fr": "cette annee",
+     "cat": "expression"
+    },
+    {
+     "ar": "عامٌ",
+     "fr": "annee",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَعْوامٌ",
+     "fr": "annees",
+     "cat": "pluriel",
+     "note": "singulier : عامٌ"
+    },
+    {
+     "ar": "يَبْقَوْا",
+     "fr": "qu'ils restent",
+     "cat": "verbe",
+     "note": "subjonctif ; present : يَبْقَوْنَ ; passe : بَقِيَ"
+    },
+    {
+     "ar": "يَبْقَيْنَ",
+     "fr": "elles restent",
+     "cat": "verbe"
+    },
+    {
+     "ar": "لِيَحْفَظُوا القُرْآنَ",
+     "fr": "pour apprendre le Coran par coeur",
+     "cat": "expression"
+    },
+    {
+     "ar": "لِيَعْتَمِرْنَ",
+     "fr": "pour faire la omra (f.)",
+     "cat": "expression"
+    },
+    {
+     "ar": "اِعْتَمَرَ",
+     "fr": "il a fait la omra",
+     "cat": "verbe",
+     "note": "present : يَعْتَمِرُ"
+    },
+    {
+     "ar": "عُمْرَةٌ",
+     "fr": "omra (petit pelerinage)",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَوَّلاً",
+     "fr": "d'abord",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "شَهْراً",
+     "fr": "un mois",
+     "cat": "expression",
+     "note": "imprime : شَهْراً عِنْدَ خالَتِنا"
+    },
+    {
+     "ar": "خالَتُنا",
+     "fr": "notre tante maternelle",
+     "cat": "expression"
+    },
+    {
+     "ar": "ثُمَّ",
+     "fr": "puis",
+     "cat": "conjonction"
+    },
+    {
+     "ar": "عَمُّنا",
+     "fr": "notre oncle paternel",
+     "cat": "expression"
+    },
+    {
+     "ar": "المَصارِفُ",
+     "fr": "les banques",
+     "cat": "pluriel",
+     "note": "singulier : مَصْرِفٌ"
+    },
+    {
+     "ar": "فِي أَحَدِ المَصارِفِ",
+     "fr": "dans l'une des banques",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَحَدٌ",
+     "fr": "un, quelqu'un",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَتَعْرِفُ أَحَداً",
+     "fr": "connais-tu quelqu'un ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "الطُّلّابُ الهُنُودُ",
+     "fr": "les etudiants indiens",
+     "cat": "expression"
+    },
+    {
+     "ar": "قَرِيباً",
+     "fr": "bientot",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "الأُسْبُوعُ المُقْبِلُ",
+     "fr": "la semaine prochaine",
+     "cat": "expression"
+    },
+    {
+     "ar": "لِمَهْ",
+     "fr": "pourquoi ?",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "لِلْعِلاجِ",
+     "fr": "pour se soigner",
+     "cat": "expression"
+    },
+    {
+     "ar": "يُمْكِنُهُ أَنْ يَشْتَرِيَ",
+     "fr": "il peut acheter",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَوْجُودٌ",
+     "fr": "present, disponible",
+     "cat": "adjectif",
+     "note": "imprime au feminin : مَوْجُودَةٌ"
+    },
+    {
+     "ar": "جَزاكَ اللهُ خَيْراً",
+     "fr": "que Dieu te recompense",
+     "cat": "expression"
+    },
+    {
+     "ar": "فِي أَمانِ اللهِ",
+     "fr": "que Dieu te garde",
+     "cat": "expression"
+    },
+    {
+     "ar": "مُتْعَبٌ",
+     "fr": "fatigue",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "حَرِيرٌ",
+     "fr": "soie",
+     "cat": "nom"
+    },
+    {
+     "ar": "الدُّنْيا",
+     "fr": "ce bas monde",
+     "cat": "nom"
+    },
+    {
+     "ar": "الآخِرَةُ",
+     "fr": "l'au-dela",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُسْتَقْبَلٌ",
+     "fr": "avenir",
+     "cat": "nom",
+     "note": "imprime : فِي المُسْتَقْبَلِ"
+    },
+    {
+     "ar": "بَدْءٌ",
+     "fr": "debut",
+     "cat": "nom",
+     "note": "imprime : بَعْدَ بَدْءِ الدَّرْسِ"
+    },
+    {
+     "ar": "لَبِسَ",
+     "fr": "il a porte (un vetement)",
+     "cat": "verbe",
+     "note": "present : يَلْبَسُ"
+    },
+    {
+     "ar": "أَبَداً",
+     "fr": "jamais, a jamais",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "صَبَرَ",
+     "fr": "il a patiente",
+     "cat": "verbe",
+     "note": "present : يَصْبِرُ"
+    },
+    {
+     "ar": "تَرَكَ",
+     "fr": "il a laisse, il a abandonne",
+     "cat": "verbe",
+     "note": "present : يَتْرُكُ"
+    },
+    {
+     "ar": "خَمْرٌ",
+     "fr": "vin, boisson alcoolisee",
+     "cat": "nom"
+    },
+    {
+     "ar": "خُمُورٌ",
+     "fr": "boissons alcoolisees",
+     "cat": "pluriel",
+     "note": "singulier : خَمْرٌ"
+    },
+    {
+     "ar": "رَمَضانُ",
+     "fr": "Ramadan",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "لا أَتْرُكُ الصَّلاةَ",
+     "fr": "je n'abandonne pas la priere",
+     "cat": "expression"
+    },
+    {
+     "ar": "الصَّلاةُ",
+     "fr": "la priere",
+     "cat": "nom"
+    },
+    {
+     "ar": "لا أَحْلِقُ لِحْيَتِي",
+     "fr": "je ne rase pas ma barbe",
+     "cat": "expression"
+    },
+    {
+     "ar": "لِحْيَةٌ",
+     "fr": "barbe",
+     "cat": "nom"
+    },
+    {
+     "ar": "الدُّخُولُ",
+     "fr": "l'entree",
+     "cat": "nom"
+    },
+    {
+     "ar": "قَرْيَةٌ",
+     "fr": "village",
+     "cat": "nom"
+    },
+    {
+     "ar": "سُورَةُ البَقَرَةِ",
+     "fr": "sourate al-Baqara",
+     "cat": "nom propre",
+     "note": "nom de sourate uniquement ; verset non recopie"
+    },
+    {
+     "ar": "البُخارِيُّ",
+     "fr": "al-Bukhari (compilateur de hadiths)",
+     "cat": "nom propre",
+     "note": "nom du rapporteur uniquement ; hadith non recopie"
+    },
+    {
+     "ar": "اليَهُودُ",
+     "fr": "les Juifs",
+     "cat": "pluriel"
+    },
+    {
+     "ar": "النَّبِيُّ",
+     "fr": "le Prophete",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَخْرُجُ",
+     "fr": "il sort",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَكْتُبِينَ",
+     "fr": "tu ecris (f.)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَشْرَبُونَ",
+     "fr": "ils boivent",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَغْسِلْنَ",
+     "fr": "elles lavent",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَدْخُلُ",
+     "fr": "j'entre",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَفْتَحْنَ",
+     "fr": "vous ouvrez (f.)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَأْكُلِينَ",
+     "fr": "tu manges (f.)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَجْلِسُ",
+     "fr": "tu t'assois",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَدْوَاتُ النَّفْيِ",
+     "fr": "les particules de negation",
+     "cat": "expression"
+    },
+    {
+     "ar": "ما ذَهَبْتُ",
+     "fr": "je ne suis pas alle",
+     "cat": "expression"
+    },
+    {
+     "ar": "لا أَذْهَبُ",
+     "fr": "je ne vais pas",
+     "cat": "expression"
+    },
+    {
+     "ar": "لَنْ أَذْهَبَ",
+     "fr": "je n'irai pas",
+     "cat": "expression"
+    },
+    {
+     "ar": "سَأَذْهَبُ",
+     "fr": "j'irai",
+     "cat": "expression"
+    },
+    {
+     "ar": "المُتْحَفُ",
+     "fr": "le musee",
+     "cat": "nom"
+    },
+    {
+     "ar": "الملعب",
+     "fr": "le terrain",
+     "cat": "nom",
+     "note": "imprime sans voyelles : voyelles de moi (المَلْعَب)"
+    },
+    {
+     "ar": "جُدَّةُ",
+     "fr": "Djeddah",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "دَرْسٌ",
+     "fr": "lecon",
+     "cat": "nom"
+    },
+    {
+     "ar": "بَقِيَ",
+     "fr": "il est reste",
+     "cat": "verbe",
+     "note": "present : يَبْقَى"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "repondre a 5 questions sur le dialogue (pdf p. 135)",
+     "items": 5
+    },
+    {
+     "n": 2,
+     "type": "corriger 3 phrases fausses sur le dialogue (pdf p. 135)",
+     "items": 3
+    },
+    {
+     "n": 3,
+     "type": "repondre par la negation avec لن a 5 questions d'avenir (pdf p. 135)",
+     "items": 5
+    },
+    {
+     "n": 4,
+     "type": "observer les trois negations (passe ما, present لا, futur لن) sur 3 couples de phrases (pdf p. 136)",
+     "items": 6
+    },
+    {
+     "n": 5,
+     "type": "lire 9 phrases avec لن ; la 8e cite un verset et la 9e un hadith (pdf p. 136)",
+     "items": 9
+    },
+    {
+     "n": 6,
+     "type": "mettre لن devant 8 verbes et noter la voyelle finale (pdf p. 136)",
+     "items": 8
+    },
+    {
+     "n": 7,
+     "type": "liste de 19 mots nouveaux (الكلمات الجديدة) : آسف, سفارة, عام (ج أعوام), هندي (ج هنود), خمر (ج خمور), موجود, متعب, حرير, الدنيا, الآخرة, مستقبل, بدء, أحد, أبداً, لبس (يلبس), صبر (يصبر), ترك (يترك), اعتمر (يعتمر), عمرة (pdf p. 137)",
+     "items": 19
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale ; les points precis de la lecon ont ete verifies a part) : dialogue et exercices lus a 100 dpi sans zoom ; un verset et un hadith de l'exercice 5 ne sont pas recopies ; seuls un nom de sourate et le nom du rapporteur (البخاري) sont notes",
+    "VERIFIE AU ZOOM : pdf p. 133 a 200 dpi : imprime « أن يَبْقَوْا » et « ويَبْقَيْنَ » ; conforme",
+    "'الملعب' et 'المتحف' : releves sans voyelles complets dans les questions de l'exercice ; voyelles ajoutees par moi",
+    "'مَوْجُودَةٌ' : imprime au feminin ; forme masculine de la liste de mots nouveaux 'مَوْجُودٌ'",
+    "mots 'المُتْحَفُ' et 'الملعب' : releves ici seulement par l'exercice 3 ; a retirer si l'exercice les ecrit sans les mots",
+    "exercice 5 : le nom 'رَمَضانَ' est imprime sans ال ; item 6 du livre",
+    "fin de la lecon 19 : la liste de 19 mots nouveaux occupe pdf p. 137 ; la lecon 20 s'ouvre a pdf p. 138 (confirme)"
+   ]
+  }
+ ]
+}

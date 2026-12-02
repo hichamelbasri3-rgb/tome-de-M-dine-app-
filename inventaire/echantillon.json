@@ -1,0 +1,180 @@
+{
+  "_description": "Echantillon de fiches d'inventaire : lecture T1 unite 1 et grammaire T1 lecons 1-2. Notes de travail internes ; les sens francais sont rediges par nous, aucun texte du livre n'est recopie.",
+  "fiches": [
+    {
+      "id": "T1-LECT-U1-L1",
+      "livre": "T1 lecture",
+      "unite": "1",
+      "titre_ar": "تعارف",
+      "titre_fr": "Se presenter",
+      "pages_pdf": [2, 5],
+      "forme": "dialogue + 3 exercices",
+      "notions": [
+        "salutation islamique complete et sa reponse",
+        "se presenter : nom et pays d'origine (أنا ... من ...)",
+        "demander et donner l'origine (من أين أنت ؟)",
+        "demander et donner le nom (ما اسمك ؟ / اسمي ...)",
+        "oui / non (نعم)",
+        "accueillir quelqu'un (مرحبا بك)",
+        "interpeller un professeur (يا أستاذ)"
+      ],
+      "vocabulaire": [
+        {"ar": "السَّلامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكاتُهُ", "fr": "salutation : que la paix, la misericorde d'Allah et ses benedictions soient sur vous", "cat": "expression"},
+        {"ar": "وَعَلَيْكُمُ السَّلامُ وَرَحْمَةُ اللهِ وَبَرَكاتُهُ", "fr": "reponse a la salutation", "cat": "expression"},
+        {"ar": "أَنَا", "fr": "je", "cat": "pronom"},
+        {"ar": "أَنْتَ", "fr": "tu (masculin)", "cat": "pronom"},
+        {"ar": "هُوَ", "fr": "il", "cat": "pronom"},
+        {"ar": "مِنْ", "fr": "de (origine)", "cat": "particule"},
+        {"ar": "مِنْ أَيْنَ", "fr": "d'ou", "cat": "expression"},
+        {"ar": "أَيْنَ", "fr": "ou", "cat": "particule"},
+        {"ar": "نَعَمْ", "fr": "oui", "cat": "particule"},
+        {"ar": "ما", "fr": "quel / quoi (dans ما اسمك)", "cat": "particule"},
+        {"ar": "اسْمٌ", "fr": "nom", "cat": "nom", "note": "formes vues : اسْمِي, اسْمُكَ, اسْمُهُ"},
+        {"ar": "طالِبٌ جَدِيدٌ", "fr": "nouvel etudiant", "cat": "expression", "pl": "طُلّابٌ"},
+        {"ar": "مَرْحَبًا بِكَ", "fr": "bienvenue a toi", "cat": "expression"},
+        {"ar": "الجامِعَةُ الإِسْلامِيَّةُ", "fr": "l'Universite islamique", "cat": "nom"},
+        {"ar": "يا أُسْتاذُ", "fr": "o professeur (vocatif)", "cat": "expression"},
+        {"ar": "مُحَمَّدٌ / حَسَنٌ / عَلِيٌّ", "fr": "prenoms masculins", "cat": "nom propre"},
+        {"ar": "الصِّينُ", "fr": "la Chine", "cat": "nom propre"},
+        {"ar": "الهِنْدُ", "fr": "l'Inde", "cat": "nom propre"},
+        {"ar": "اليابانُ", "fr": "le Japon", "cat": "nom propre"},
+        {"ar": "تُرْكِيا", "fr": "la Turquie", "cat": "nom propre"},
+        {"ar": "السَّنَغالُ", "fr": "le Senegal", "cat": "nom propre"},
+        {"ar": "هُولَنْدا", "fr": "la Hollande", "cat": "nom propre"},
+        {"ar": "فَرَنْسا", "fr": "la France", "cat": "nom propre"},
+        {"ar": "السُّوَيْدُ", "fr": "la Suede", "cat": "nom propre"},
+        {"ar": "أَمْرِيكا", "fr": "l'Amerique", "cat": "nom propre"},
+        {"ar": "زامْبِيا", "fr": "la Zambie", "cat": "nom propre"},
+        {"ar": "يُوغَنْدا", "fr": "l'Ouganda", "cat": "nom propre"},
+        {"ar": "كِينْيا", "fr": "le Kenya", "cat": "nom propre"}
+      ],
+      "exercices": [
+        {"n": 1, "type": "questions-reponses (reponse complete)", "items": 3},
+        {"n": 2, "type": "substitution (2 modeles puis 8 pays a remplacer)", "items": 8},
+        {"n": 3, "type": "dialogue guide a deux voix, en 2 parties (a : saluer puis se presenter au voisin ; b : 2 mini-dialogues de 3 repliques, origine puis nom, avec compte rendu a l'enseignant)", "items": 2}
+      ],
+      "a_verifier": []
+    },
+    {
+      "id": "T1-LECT-U1-L2",
+      "livre": "T1 lecture",
+      "unite": "1",
+      "titre_ar": "الجامعة الإسلامية",
+      "titre_fr": "L'Universite islamique",
+      "pages_pdf": [6, 8],
+      "forme": "court texte descriptif + 5 exercices",
+      "notions": [
+        "texte court : debut des etudes, cinq facultes, etudiants de pays varies",
+        "verbes au passe et au present a la 3e personne (بدأت, جاءوا, يدرس)",
+        "pluriels irreguliers (بلاد, علوم, كليات, طلاب)",
+        "synonymes",
+        "ordre des mots dans la phrase"
+      ],
+      "vocabulaire": [
+        {"ar": "بَدَأَتْ", "fr": "a commence (elle)", "cat": "verbe"},
+        {"ar": "الدِّراسَةُ", "fr": "les etudes", "cat": "nom"},
+        {"ar": "كُلِّيَّةٌ", "fr": "faculte", "cat": "nom", "pl": "كُلِّيّاتٌ"},
+        {"ar": "القُرْآنُ الكَرِيمُ", "fr": "le Coran noble", "cat": "nom"},
+        {"ar": "الحَدِيثُ الشَّرِيفُ", "fr": "le hadith noble", "cat": "nom"},
+        {"ar": "الشَّرِيعَةُ", "fr": "la charia", "cat": "nom"},
+        {"ar": "الدَّعْوَةُ", "fr": "la da'wa (appel a l'islam)", "cat": "nom"},
+        {"ar": "اللُّغَةُ العَرَبِيَّةُ", "fr": "la langue arabe", "cat": "nom"},
+        {"ar": "العُلُومُ الإِسْلامِيَّةُ", "fr": "les sciences islamiques", "cat": "nom", "note": "sing. عِلْمٌ"},
+        {"ar": "يَدْرُسُ", "fr": "il etudie", "cat": "verbe"},
+        {"ar": "طُلّابٌ", "fr": "etudiants", "cat": "nom", "note": "sing. طالِبٌ"},
+        {"ar": "جاءُوا", "fr": "ils sont venus", "cat": "verbe", "note": "meme sens : مَشَى, ذَهَبَ, أَتَى proposes en exercice"},
+        {"ar": "بِلادٌ", "fr": "pays", "cat": "nom", "note": "sing. بَلَدٌ"},
+        {"ar": "مُخْتَلِفَةٌ", "fr": "differentes", "cat": "adjectif", "note": "options de synonymes : واحِدَةٌ, مُتَعَدِّدَةٌ, قَرِيبَةٌ"},
+        {"ar": "يَقُولُ / يَتَعَلَّمُ / يَقْرَأُ", "fr": "il dit / il apprend / il lit", "cat": "verbe", "note": "options de l'exercice sur يدرس"},
+        {"ar": "المَدِينَةُ المُنَوَّرَةُ", "fr": "Medine (la ville illuminee)", "cat": "nom propre"},
+        {"ar": "يَوْمُ الأَحَدِ", "fr": "le dimanche", "cat": "expression"}
+      ],
+      "exercices": [
+        {"n": 1, "type": "vrai / faux (صحيح / خطأ), phrases lues par l'enseignant : aucune phrase imprimee", "items": 0},
+        {"n": 2, "type": "questions-reponses sur le texte", "items": 4},
+        {"n": 3, "type": "donner le pluriel", "items": 4},
+        {"n": 4, "type": "choisir le synonyme (3 options par mot)", "items": 3},
+        {"n": 5, "type": "remettre des mots en ordre pour former une phrase", "items": 3}
+      ],
+      "a_verifier": ["l'exercice 1 est oral : l'appli devra fournir ses propres phrases"]
+    },
+    {
+      "id": "T1-GRAM-L1",
+      "livre": "T1 grammaire",
+      "unite": "-",
+      "titre_ar": "هذا",
+      "titre_fr": "Ceci (demonstratif proche)",
+      "pages_pdf": [2, 8],
+      "forme": "enseignement par images + 4 exercices",
+      "notions": [
+        "هذا + nom indefini : c'est un ...",
+        "ما هذا ؟ (qu'est-ce que c'est)",
+        "أ هذا ... ؟ (question oui/non) ; نعم / لا",
+        "من هذا ؟ (qui) pour les personnes",
+        "و (et) en debut de phrase",
+        "tanwin : encadre explicatif a relire en page 8"
+      ],
+      "vocabulaire": [
+        {"ar": "هذا", "fr": "ceci, ce (masculin proche)", "cat": "demonstratif"},
+        {"ar": "بَيْتٌ", "fr": "maison", "cat": "nom"},
+        {"ar": "مَسْجِدٌ", "fr": "mosquee", "cat": "nom"},
+        {"ar": "بابٌ", "fr": "porte", "cat": "nom"},
+        {"ar": "كِتابٌ", "fr": "livre", "cat": "nom"},
+        {"ar": "قَلَمٌ", "fr": "stylo", "cat": "nom"},
+        {"ar": "مِفْتاحٌ", "fr": "cle", "cat": "nom"},
+        {"ar": "مَكْتَبٌ", "fr": "bureau (meuble)", "cat": "nom"},
+        {"ar": "سَرِيرٌ", "fr": "lit", "cat": "nom"},
+        {"ar": "كُرْسِيٌّ", "fr": "chaise", "cat": "nom"},
+        {"ar": "قَمِيصٌ", "fr": "chemise", "cat": "nom"},
+        {"ar": "نَجْمٌ", "fr": "etoile", "cat": "nom"},
+        {"ar": "طَبِيبٌ", "fr": "medecin", "cat": "nom"},
+        {"ar": "وَلَدٌ", "fr": "garcon", "cat": "nom"},
+        {"ar": "رَجُلٌ", "fr": "homme", "cat": "nom"},
+        {"ar": "طالِبٌ", "fr": "etudiant", "cat": "nom"},
+        {"ar": "تاجِرٌ", "fr": "commercant", "cat": "nom"},
+        {"ar": "كَلْبٌ", "fr": "chien", "cat": "nom"},
+        {"ar": "قِطٌّ", "fr": "chat", "cat": "nom"},
+        {"ar": "حِمارٌ", "fr": "ane", "cat": "nom"},
+        {"ar": "حِصانٌ", "fr": "cheval", "cat": "nom"},
+        {"ar": "جَمَلٌ", "fr": "chameau", "cat": "nom"},
+        {"ar": "دِيكٌ", "fr": "coq", "cat": "nom"},
+        {"ar": "مُدَرِّسٌ", "fr": "enseignant", "cat": "nom"},
+        {"ar": "مِنْدِيلٌ", "fr": "mouchoir", "cat": "nom"},
+        {"ar": "ما / مَنْ", "fr": "quoi / qui", "cat": "interrogatif"},
+        {"ar": "نَعَمْ / لا", "fr": "oui / non", "cat": "particule"}
+      ],
+      "exercices": [
+        {"n": 1, "type": "image -> ما هذا ؟ (repondre)", "items": 6},
+        {"n": 2, "type": "image -> أهذا ... ؟ (repondre par oui ou non)", "items": 4},
+        {"n": 3, "type": "lire et ecrire : phrases modeles et من هذا ؟ avec 4 images", "items": 4},
+        {"n": 4, "type": "lire et ecrire 10 phrases courtes", "items": 10}
+      ],
+      "a_verifier": ["encadre du tanwin en page 8 : deux signes separes par un egal ; lecture exacte non tranchee meme a 250 dpi, a confirmer avec le livre papier"]
+    },
+    {
+      "id": "T1-GRAM-L2",
+      "livre": "T1 grammaire",
+      "unite": "-",
+      "titre_ar": "ذلك",
+      "titre_fr": "Cela (demonstratif eloigne)",
+      "pages_pdf": [9, 10],
+      "forme": "enseignement par images + 1 exercice + encadre de mots nouveaux",
+      "notions": [
+        "ذلك + nom : c'est un ... (la-bas)",
+        "ما ذلك ؟ / من ذلك ؟ / أذلك ... ؟",
+        "opposer هذا (proche) et ذلك (eloigne)"
+      ],
+      "vocabulaire": [
+        {"ar": "ذلِكَ", "fr": "cela, celui-la (masculin eloigne)", "cat": "demonstratif"},
+        {"ar": "إِمامٌ", "fr": "imam", "cat": "nom"},
+        {"ar": "حَجَرٌ", "fr": "pierre", "cat": "nom"},
+        {"ar": "سُكَّرٌ", "fr": "sucre", "cat": "nom"},
+        {"ar": "لَبَنٌ", "fr": "lait", "cat": "nom"}
+      ],
+      "exercices": [
+        {"n": 1, "type": "lire et ecrire 4 phrases", "items": 4}
+      ],
+      "a_verifier": []
+    }
+  ]
+}

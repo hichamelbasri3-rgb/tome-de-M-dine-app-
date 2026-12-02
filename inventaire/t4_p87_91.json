@@ -1,0 +1,370 @@
+{
+  "_description": "Tome 4, pdf 87-91 : lecon 16. Numeros pdf. Dialogue resume ; versets, hadith, vers de rajaz et vers de poesie non recopies ; seuls les mots sont releves.",
+  "fiches": [
+    {
+      "id": "T4-L16",
+      "livre": "T4",
+      "unite": "16",
+      "titre_ar": "الدَّرْسُ السّادِسَ عَشَرَ",
+      "titre_fr": "Lecon 16 : l'appel a Dieu ; le nun d'insistance",
+      "pages_pdf": [
+        87,
+        91
+      ],
+      "forme": "dialogue de classe (pdf 87-88) ; regles (pdf 88-90) ; exercices (pdf 90-91)",
+      "notions": [
+        "resume : il fait froid, le professeur demande de n'ouvrir que la petite fenetre ; il rappelle que l'appel a la religion de Dieu est l'un des devoirs les plus importants du musulman (Al 'Imran 110, Fussilat 33) ; chaque eleve jure de s'y employer dans son pays : appeler les gens, repandre l'islam, combattre le polytheisme et l'innovation, ecrire des livres en anglais pour expliquer l'islam ; le professeur rappelle la methode enseignee par Dieu : la sagesse, la bonne exhortation et la discussion de la meilleure facon (An-Nahl 125) ; lecture d'un hadith d'al-Bara' ibn 'Azib (al-Bukhari) : le jour du Fosse, le Prophete transportait la terre en recitant des vers ; Wiliam recite un vers sur le lion qui montre les crocs sans sourire",
+        "le nun d'insistance lourd (« نون التوكيد الثقيلة » : ـنّ) et leger (« الخفيفة » : ـنْ) ; on ne l'ajoute pas a l'accompli, seulement a l'inaccompli et a l'imperatif",
+        "fin du verbe avec le nun : singulier masculin : fatha (اذهبَنّ) ; pluriel masculin : le waw tombe (اذهبُنّ) et le nun de l'indicatif tombe (تذهبُنّ) ; feminin singulier : le ya tombe (اذهبِنّ) ; duel : l'alif reste et le nun prend la kasra (اذهبانِّ) ; feminin pluriel : on ajoute un alif entre les deux nun (اذهبنانِّ), le nun feminin ne tombe pas car il est sujet ; verbe defectueux : la derniere radicale revient (امشِيَنّ ، لا تنسَيَنّ ، ادعُوَنّ)",
+        "emplois : imperatif : toujours permis ; inaccompli : permis s'il exprime une demande (ordre, interdiction, interrogation, incitation) ; presque obligatoire apres « إمّا » conditionnel (« إنْ » + « ما » explicatif) ; obligatoire en reponse a un serment si le verbe est affirmatif, futur et non separe du lam de reponse ; interdit si l'une de ces conditions manque (negation, present, separation)",
+        "« أفّ » : nom verbal au sens de l'inaccompli « أتضجّر » (j'en ai assez)",
+        "« بل » devant une phrase : particule de debut de phrase qui exprime la rectification (« الإضراب ») : soit annulation (« إبطالي »), soit passage a autre chose (« انتقالي »)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "البَرْدُ شَدِيدٌ",
+          "fr": "il fait tres froid",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "النَّوافِذُ",
+          "fr": "les fenetres",
+          "cat": "pluriel",
+          "note": "singulier : نافِذَةٌ ; imprime"
+        },
+        {
+          "ar": "اسْتَمَعَ إِلَيَّ",
+          "fr": "il m'a ecoute",
+          "cat": "expression",
+          "note": "imprime : فاستمعن إلي"
+        },
+        {
+          "ar": "الدَّعْوَةُ إِلَى اللهِ",
+          "fr": "l'appel a Dieu",
+          "cat": "expression",
+          "note": "imprime : إن من أهم واجبات المسلم الدعوة إلى الله"
+        },
+        {
+          "ar": "المَعْرُوفُ وَالمُنْكَرُ",
+          "fr": "le bien et le blamable",
+          "cat": "expression",
+          "note": "verset cite (non recopie)"
+        },
+        {
+          "ar": "نَشَرَ",
+          "fr": "il a repandu",
+          "cat": "verbe",
+          "note": "imprime : والله لأنشرن الإسلام في بلدي ; exercice 4"
+        },
+        {
+          "ar": "حارَبَ",
+          "fr": "il a combattu",
+          "cat": "verbe",
+          "note": "imprime : لنحاربن الشرك والبدعة ; exercice 4"
+        },
+        {
+          "ar": "وِلْيَمُ",
+          "fr": "Wiliam (prenom)",
+          "cat": "nom propre",
+          "note": "imprime avec voyelles : وِلْيَم"
+        },
+        {
+          "ar": "أَلَّفَ",
+          "fr": "il a compose (un livre)",
+          "cat": "verbe",
+          "note": "imprime : لسوف أؤلف كتبا باللغة الإنكليزية"
+        },
+        {
+          "ar": "تَعالِيمُ الإِسْلامِ",
+          "fr": "les enseignements de l'islam",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "خَيْرٌ لِ",
+          "fr": "bien pour",
+          "cat": "expression",
+          "note": "imprime : لما فيه خير الإسلام والمسلمين"
+        },
+        {
+          "ar": "الحِكْمَةُ",
+          "fr": "la sagesse",
+          "cat": "nom",
+          "note": "verset cite (non recopie)"
+        },
+        {
+          "ar": "المَوْعِظَةُ الحَسَنَةُ",
+          "fr": "la bonne exhortation",
+          "cat": "expression",
+          "note": "verset cite"
+        },
+        {
+          "ar": "جادَلَ",
+          "fr": "il a discute, debattu",
+          "cat": "verbe",
+          "note": "verset cite ; exercice 4"
+        },
+        {
+          "ar": "اتَّبَعَ",
+          "fr": "il a suivi",
+          "cat": "verbe",
+          "note": "imprime : فعلينا أن نتبع هذه الطريقة"
+        },
+        {
+          "ar": "مُرَبٍّ",
+          "fr": "educateur",
+          "cat": "nom",
+          "note": "imprime : فإنك لمرب عظيم"
+        },
+        {
+          "ar": "جَزاكَ اللهُ عَنّا أَحْسَنَ الجَزاءِ",
+          "fr": "que Dieu te recompense pour nous de la meilleure recompense",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "هِشامٌ",
+          "fr": "Hisham (prenom)",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "البَراءُ بْنُ عازِبٍ",
+          "fr": "al-Bara' ibn 'Azib (compagnon)",
+          "cat": "nom propre",
+          "note": "rapporteur du hadith (al-Bukhari), non recopie"
+        },
+        {
+          "ar": "يَوْمُ الخَنْدَقِ",
+          "fr": "le jour du Fosse (bataille)",
+          "cat": "expression",
+          "note": "hadith resume"
+        },
+        {
+          "ar": "نَقَلَ",
+          "fr": "il a transporte",
+          "cat": "verbe",
+          "note": "hadith : ينقل التراب"
+        },
+        {
+          "ar": "سَكِينَةٌ",
+          "fr": "serenite",
+          "cat": "nom",
+          "note": "vers cites dans le hadith ; imprime : فأنزلن سكينة علينا"
+        },
+        {
+          "ar": "الأَقْدامُ",
+          "fr": "les pieds",
+          "cat": "pluriel",
+          "note": "vers cites ; singulier : قَدَمٌ"
+        },
+        {
+          "ar": "بَغَى",
+          "fr": "il a opprime, agresse",
+          "cat": "verbe",
+          "note": "vers cites ; exercice 4"
+        },
+        {
+          "ar": "فِتْنَةٌ",
+          "fr": "trouble, epreuve",
+          "cat": "nom",
+          "note": "vers cites"
+        },
+        {
+          "ar": "نُيُوبٌ",
+          "fr": "crocs",
+          "cat": "pluriel",
+          "note": "vers recite ; singulier : نابٌ"
+        },
+        {
+          "ar": "بارِزٌ",
+          "fr": "saillant, visible",
+          "cat": "adjectif",
+          "note": "vers recite"
+        },
+        {
+          "ar": "ابْتَسَمَ",
+          "fr": "il a souri",
+          "cat": "verbe",
+          "note": "vers recite"
+        },
+        {
+          "ar": "نُونُ التَّوْكِيدِ الثَّقِيلَةُ",
+          "fr": "le nun d'insistance lourd (ـنّ)",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "نُونُ التَّوْكِيدِ الخَفِيفَةُ",
+          "fr": "le nun d'insistance leger (ـنْ)",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "التِقاءُ السّاكِنَيْنِ",
+          "fr": "la rencontre de deux lettres quiescentes",
+          "cat": "expression",
+          "note": "imprime : تحذف واو الجماعة لالتقاء الساكنين"
+        },
+        {
+          "ar": "نُونُ الرَّفْعِ",
+          "fr": "le nun de l'indicatif",
+          "cat": "expression",
+          "note": "imprime : تحذف نون الرفع لتوالي الأمثال"
+        },
+        {
+          "ar": "تَوالِي الأَمْثالِ",
+          "fr": "la succession de lettres identiques",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "الفِعْلُ النّاقِصُ",
+          "fr": "le verbe defectueux (a derniere radicale faible)",
+          "cat": "expression",
+          "note": "imprime : ترد لام الفعل الناقص"
+        },
+        {
+          "ar": "مَواضِعُ",
+          "fr": "cas, emplois",
+          "cat": "pluriel",
+          "note": "singulier : مَوْضِعٌ ; imprime : مواضع توكيد الفعل بالنون"
+        },
+        {
+          "ar": "مُطْلَقاً",
+          "fr": "dans tous les cas",
+          "cat": "adverbe",
+          "note": "imprime : يجوز توكيده مطلقا"
+        },
+        {
+          "ar": "طَلَبِيٌّ",
+          "fr": "exprimant une demande",
+          "cat": "adjectif",
+          "note": "imprime : إذا كان طلبيا"
+        },
+        {
+          "ar": "غافِلٌ",
+          "fr": "inattentif",
+          "cat": "adjectif",
+          "note": "verset cite (non recopie)"
+        },
+        {
+          "ar": "إِمّا الشَّرْطِيَّةُ",
+          "fr": "« imma » conditionnel",
+          "cat": "expression",
+          "note": "imprime : وهي إن أكدت بما الزائدة"
+        },
+        {
+          "ar": "كادَ يَكِيدُ",
+          "fr": "il a ruse, complote contre",
+          "cat": "verbe",
+          "note": "verset cite (non recopie)"
+        },
+        {
+          "ar": "مَنْفِيٌّ",
+          "fr": "nie",
+          "cat": "adjectif",
+          "note": "imprime : لكونه منفيا"
+        },
+        {
+          "ar": "لِلْحالِ",
+          "fr": "au present",
+          "cat": "expression",
+          "note": "imprime : لكونه للحال"
+        },
+        {
+          "ar": "صَواباً",
+          "fr": "juste, correct",
+          "cat": "adjectif",
+          "note": "exercice 3 : أظنه صوابا"
+        },
+        {
+          "ar": "نَهَرَ",
+          "fr": "il a rabroue",
+          "cat": "verbe",
+          "note": "exercice 4"
+        },
+        {
+          "ar": "أُفٍّ",
+          "fr": "fi ! (expression d'agacement)",
+          "cat": "nom",
+          "note": "imprime : اسم فعل مضارع بمعنى أتضجر"
+        },
+        {
+          "ar": "تَضَجَّرَ",
+          "fr": "il s'est agace, lasse",
+          "cat": "verbe",
+          "note": "imprime"
+        },
+        {
+          "ar": "اسْمُ فِعْلٍ",
+          "fr": "nom verbal",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "بَلْ",
+          "fr": "mais plutot",
+          "cat": "particule",
+          "note": "imprime : بل هم أحياء"
+        },
+        {
+          "ar": "الإِضْرابُ",
+          "fr": "la rectification (sens de bal)",
+          "cat": "nom",
+          "note": "imprime : وتفيد الإضراب"
+        },
+        {
+          "ar": "إِبْطالِيٌّ",
+          "fr": "d'annulation",
+          "cat": "adjectif",
+          "note": "imprime"
+        },
+        {
+          "ar": "انْتِقالِيٌّ",
+          "fr": "de transition",
+          "cat": "adjectif",
+          "note": "imprime"
+        },
+        {
+          "ar": "آثَرَ",
+          "fr": "il a prefere",
+          "cat": "verbe",
+          "note": "exemple coranique (non recopie)"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "ajouter le nun d'insistance lourd a 14 verbes (pdf p. 89)",
+          "items": 14
+        },
+        {
+          "n": 2,
+          "type": "relever les verbes renforces par le nun et dire ou il est obligatoire ou permis (pdf p. 90)",
+          "items": 1
+        },
+        {
+          "n": 3,
+          "type": "exercice oral en deux parties : « والله لأفعلن كذا » / « والله لا أفعل كذا » (pdf p. 90)",
+          "items": 2
+        },
+        {
+          "n": 4,
+          "type": "faire du verbe la reponse d'un serment et modifier ce qu'il faut (pdf p. 90-91)",
+          "items": 8
+        },
+        {
+          "n": 5,
+          "type": "inaccompli et imperatif de 5 verbes (pdf p. 91)",
+          "items": 5
+        }
+      ],
+      "a_verifier": [
+        "versets, hadith (al-Bara' ibn 'Azib, al-Bukhari) avec vers de rajaz, et vers recite par Wiliam : non recopies ; references imprimees : Al 'Imran 110 et 169, Fussilat 33, An-Nahl 125, Al-Hajj 40, Al-Isra' 23, Ibrahim 42, Al-Anbiya' 57, Al-A'la 16",
+        "VERIFIE AU ZOOM : confirme aussi en pdf p. 33 a 200 dpi"
+      ]
+    }
+  ]
+}

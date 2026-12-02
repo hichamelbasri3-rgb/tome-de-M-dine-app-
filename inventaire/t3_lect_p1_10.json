@@ -1,0 +1,711 @@
+{
+  "_description": "Livre « lecture » du Tome 3 (القراءة لغير الناطقين باللغة العربية, niveau 3), pdf 1-10 : couverture, introduction (guide pour l'enseignant, pdf 2-5), lecon 1 (« la fin de l'ostentation », un hadith encadre de pdf 6, glossaire en tableau pdf 6-7, huit exercices pdf 8-10). Le livre compte huit lecons annoncees dans l'introduction. Format nouveau par rapport aux tomes 1 et 2 : les mots sont expliques par des definitions en arabe (tableau « شرح المفردات » : mot a gauche, sens a droite) ; ces definitions ne sont pas recopiees, seul le sens est donne en francais, et le pluriel indique par « (ج) » est releve a part. Le hadith n'est pas recopie : compagnon, reference, sens, vocabulaire, grammaire, exercices seulement. Les corriges ne sont pas imprimes ; toute reponse attendue ajoutee par moi est marquee comme telle. Voyelles : le texte est presque entierement non voyelle, mais le glossaire et les exercices comportent des voyelles ; voyelles imprimees reprises, voyelles ajoutees par moi pour les autres mots.",
+  "fiches": [
+    {
+      "id": "T3-LECT-INTRO",
+      "livre": "T3 lecture",
+      "unite": "0",
+      "titre_ar": "المُقَدِّمَةُ",
+      "titre_fr": "Couverture et introduction : guide pour l'enseignant",
+      "pages_pdf": [
+        1,
+        5
+      ],
+      "forme": "couverture (titre, public, programme du Departement d'enseignement de l'arabe de l'Universite islamique de Medine, niveau 3, credit de mise en forme) ; introduction de 4 pages, formules d'ouverture et de cloture, destinee a l'enseignant : objectifs, liste des huit lecons, methode de conduite d'une lecon, points d'attention pendant la lecture et les exercices, orthographe",
+      "notions": [
+        "couverture : titre « la lecture », sous-titre « pour les non-arabophones », programme de l'Institut d'enseignement de l'arabe, Universite islamique de Medine, troisieme niveau ; credit : « mise en forme » par Abou Souleyman Mohamed Abdel Azim ibn Bakr al-Amriki (meme credit que dans le livre des prophetes du Tome 2)",
+        "objectifs des lecons de lecture : redresser la prononciation de l'etudiant, corriger ses voyelles et son analyse grammaticale, lui donner des competences de lecteur (vitesse, comprehension, bon arret en fin de phrase, expression des sens : information, interrogation, etonnement, invocation, ordre) et le doter de mots, de constructions et de modeles de phrases pour exprimer ce qu'il pense ; orienter aussi l'etudiant vers ce qui lui est utile dans sa religion et sa vie ici-bas",
+        "plan thematique des huit lecons : 1 deconseiller l'ostentation et encourager la sincerite ; 2 encourager l'attachement a la Sunna et mettre en garde contre l'innovation ; 3 donner envie du Paradis ; 4 effrayer du Feu ; 5 mettre en garde contre des peches (mensonge, usure, adultere, abandon du Coran) ; 6 inciter a garder sa langue et mettre en garde contre la medisance, la calomnie rapportee et l'accusation mensongere ; 7 encourager a multiplier l'evocation de Dieu et l'invocation ; 8 faire connaitre une grande figure des gens de la Sunna a l'epoque moderne",
+        "methode proposee pour conduire une lecon (6 etapes) : 1 commencer par les idees principales du texte ou questionner les etudiants sur le sujet d'apres le titre ; 2 l'enseignant lit le texte en lecture modele ; 3 les etudiants lisent en silence pour comprendre le sens, meme en devinant les mots obscurs ; 4 l'enseignant explique la lecon en repartissant son attention entre le contenu et les questions de langue et de grammaire ; 5 passage aux exercices de comprehension, et, s'il y a un exercice sur l'analyse grammaticale et les voyelles, le faire avant de revenir au texte ; 6 retour au texte en lecture a voix haute, sans suivre l'ordre des places, chaque etudiant lisant un paragraphe ; consacrer un long moment a cette lecture et soigner l'amelioration de la lecture des etudiants",
+        "points d'attention pendant la lecture : reperer les fautes de structure des mots, de voyelles, d'analyse, d'articulation des lettres (avec renvoi au livre d'exercices audio) et de maniere de dire adaptee au sens ; ne corriger l'erreur d'un etudiant qu'apres la fin de la phrase, sauf en lui demandant de repeter le mot indique, de demander a un camarade de corriger, de se corriger lui-meme puis d'imiter l'enseignant (surtout pour l'articulation), ou de demander l'analyse grammaticale du mot pour qu'il remarque son erreur ; avec un etudiant tres faible, ne l'arreter que pour des erreurs grossieres ; connaissant le niveau du groupe, insister sur les faiblesses et laisser aux bons lecteurs la lecture modele ou la correction de leurs camarades faibles",
+        "points d'attention pendant les exercices : laisser l'etudiant resoudre l'exercice par ecrit ou au moins mentalement avant d'ecouter la reponse ; ne pas autoriser la reponse collective ni se concentrer sur quelques etudiants seulement ; veiller a la memorisation des schemas de pluriel brise des exercices ; donner si possible un exemple de la composition de l'etudiant ; si le mot est un verbe au passe, il n'y a pas de mal a ce que l'etudiant fournisse l'inaccompli, l'imperatif ou le passif tant qu'il ne le fait pas sortir de sa categorie verbale ; de meme pour un nom singulier masculin",
+        "orthographe : il est bon que l'enseignant s'attache aux regles d'orthographe, surtout la hamza, en demandant son type et la raison de sa graphie ; cloture de l'introduction par une invocation demandant que le travail soit sincere pour Dieu et utile, et par la louange et la priere sur le Prophete, sa famille et ses compagnons"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "المُقَدِّمَةُ",
+          "fr": "l'introduction",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَهْدِفُ إِلَى",
+          "fr": "il vise a",
+          "cat": "expression",
+          "note": "imprime : تهدف إلى"
+        },
+        {
+          "ar": "تَقْوِيمٌ",
+          "fr": "redressement, correction",
+          "cat": "nom"
+        },
+        {
+          "ar": "نُطْقٌ",
+          "fr": "prononciation",
+          "cat": "nom"
+        },
+        {
+          "ar": "ضَبْطٌ",
+          "fr": "vocalisation",
+          "cat": "nom"
+        },
+        {
+          "ar": "إِعْرابٌ",
+          "fr": "analyse grammaticale (desinences)",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَهارَةٌ",
+          "fr": "competence, habilete",
+          "cat": "nom",
+          "note": "pluriel : مَهاراتٌ"
+        },
+        {
+          "ar": "سُرْعَةُ القِراءَةِ",
+          "fr": "la vitesse de lecture",
+          "cat": "expression"
+        },
+        {
+          "ar": "فَهْمُ المَعْنَى",
+          "fr": "la comprehension du sens",
+          "cat": "expression"
+        },
+        {
+          "ar": "الوَقْفُ",
+          "fr": "l'arret (en fin de phrase)",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَمْثِيلُ المَعانِي",
+          "fr": "la mise en voix des sens",
+          "cat": "expression"
+        },
+        {
+          "ar": "إِخْبارٌ",
+          "fr": "information, enonce",
+          "cat": "nom"
+        },
+        {
+          "ar": "اِسْتِفْهامٌ",
+          "fr": "interrogation",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَعَجُّبٌ",
+          "fr": "etonnement, exclamation",
+          "cat": "nom"
+        },
+        {
+          "ar": "دُعاءٌ",
+          "fr": "invocation",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَمْرٌ",
+          "fr": "ordre, imperatif",
+          "cat": "nom"
+        },
+        {
+          "ar": "مُفْرَداتٌ",
+          "fr": "mots, vocabulaire",
+          "cat": "pluriel"
+        },
+        {
+          "ar": "تَراكِيبُ",
+          "fr": "constructions de phrase",
+          "cat": "pluriel",
+          "note": "singulier : تَرْكِيبٌ"
+        },
+        {
+          "ar": "أَنْماطٌ لُغَوِيَّةٌ",
+          "fr": "modeles linguistiques",
+          "cat": "expression",
+          "note": "singulier : نَمَطٌ"
+        },
+        {
+          "ar": "خاطِرٌ",
+          "fr": "pensee, esprit",
+          "cat": "nom"
+        },
+        {
+          "ar": "الزَّجْرُ عَنِ الرِّياءِ",
+          "fr": "la dissuasion de l'ostentation",
+          "cat": "expression"
+        },
+        {
+          "ar": "الحَثُّ عَلَى",
+          "fr": "l'incitation a",
+          "cat": "expression"
+        },
+        {
+          "ar": "الإِخْلاصُ",
+          "fr": "la sincerite (envers Dieu)",
+          "cat": "nom"
+        },
+        {
+          "ar": "التَّرْغِيبُ",
+          "fr": "l'encouragement, l'incitation",
+          "cat": "nom"
+        },
+        {
+          "ar": "التَّرْهِيبُ",
+          "fr": "la mise en garde par la crainte",
+          "cat": "nom"
+        },
+        {
+          "ar": "السُّنَّةُ",
+          "fr": "la Sunna (la voie du Prophete)",
+          "cat": "nom"
+        },
+        {
+          "ar": "البِدْعَةُ",
+          "fr": "l'innovation (en religion)",
+          "cat": "nom"
+        },
+        {
+          "ar": "التَّشْوِيقُ",
+          "fr": "le fait de donner envie",
+          "cat": "nom"
+        },
+        {
+          "ar": "التَّخْوِيفُ",
+          "fr": "le fait d'effrayer",
+          "cat": "nom"
+        },
+        {
+          "ar": "المَعاصِي",
+          "fr": "les desobeissances, les peches",
+          "cat": "pluriel",
+          "note": "singulier : مَعْصِيَةٌ"
+        },
+        {
+          "ar": "الكَذِبُ",
+          "fr": "le mensonge",
+          "cat": "nom"
+        },
+        {
+          "ar": "الرِّبا",
+          "fr": "l'usure",
+          "cat": "nom"
+        },
+        {
+          "ar": "الزِّنَى",
+          "fr": "l'adultere, la fornication",
+          "cat": "nom"
+        },
+        {
+          "ar": "هَجْرُ القُرْآنِ",
+          "fr": "l'abandon du Coran",
+          "cat": "expression"
+        },
+        {
+          "ar": "الغِيبَةُ",
+          "fr": "la medisance",
+          "cat": "nom"
+        },
+        {
+          "ar": "النَّمِيمَةُ",
+          "fr": "la calomnie rapportee (semer la discorde)",
+          "cat": "nom"
+        },
+        {
+          "ar": "البُهْتانُ",
+          "fr": "l'accusation mensongere",
+          "cat": "nom"
+        },
+        {
+          "ar": "الذِّكْرُ",
+          "fr": "l'evocation de Dieu",
+          "cat": "nom"
+        },
+        {
+          "ar": "عَلَمٌ",
+          "fr": "figure eminente",
+          "cat": "nom",
+          "note": "pluriel : أَعْلامٌ ; imprime : علم من أعلام"
+        },
+        {
+          "ar": "أَهْلُ السُّنَّةِ وَالجَماعَةِ",
+          "fr": "les gens de la Sunna et de la communaute",
+          "cat": "expression"
+        },
+        {
+          "ar": "العَصْرُ الحَدِيثُ",
+          "fr": "l'epoque moderne",
+          "cat": "expression"
+        },
+        {
+          "ar": "قِراءَةٌ مِثالِيَّةٌ",
+          "fr": "lecture modele",
+          "cat": "expression"
+        },
+        {
+          "ar": "القِراءَةُ الصّامِتَةُ",
+          "fr": "la lecture silencieuse",
+          "cat": "expression"
+        },
+        {
+          "ar": "القِراءَةُ الجَهْرِيَّةُ",
+          "fr": "la lecture a voix haute",
+          "cat": "expression"
+        },
+        {
+          "ar": "كَلِمَةٌ غامِضَةٌ",
+          "fr": "un mot obscur",
+          "cat": "expression"
+        },
+        {
+          "ar": "التَّخْمِينُ",
+          "fr": "la conjecture, le fait de deviner",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَمارِينُ الفَهْمِ",
+          "fr": "les exercices de comprehension",
+          "cat": "expression"
+        },
+        {
+          "ar": "مَخْرَجُ الحَرْفِ",
+          "fr": "le point d'articulation de la lettre",
+          "cat": "expression",
+          "note": "imprime : مخارجها, الحروف من مخارجها"
+        },
+        {
+          "ar": "الإِجابَةُ الجَماعِيَّةُ",
+          "fr": "la reponse collective",
+          "cat": "expression"
+        },
+        {
+          "ar": "جَمْعُ التَّكْسِيرِ",
+          "fr": "le pluriel brise",
+          "cat": "expression",
+          "note": "imprime : أوزان جمع التكسير"
+        },
+        {
+          "ar": "مَبْنِيٌّ لِلْمَجْهُولِ",
+          "fr": "au passif",
+          "cat": "expression"
+        },
+        {
+          "ar": "الإِمْلاءُ",
+          "fr": "l'orthographe",
+          "cat": "nom"
+        },
+        {
+          "ar": "الهَمْزَةُ",
+          "fr": "la hamza",
+          "cat": "nom"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 1 : la couverture est une page de titre sans voyelles ; titres imprimes avec shadda sur les mots du bandeau ; credit imprime 'إعداد : أبو سليمان محمد عبد العظيم بن بيكر الأمريكي' ; meme credit de mise en forme que dans le livre des prophetes du Tome 2 ; a trancher pour la page de credits de l'application",
+        "pdf p. 2-5 : les formules d'ouverture et de cloture (basmala, louanges et prieres sur le Prophete, invocation finale) ne sont pas recopiees",
+        "pdf p. 3-4 : l'introduction est un guide pour l'enseignant ; je le garde comme page de methode (notions) et non comme lecon ; a decider pour l'application : le contenu pourrait alimenter l'aide d'un mode « lecture guidee »",
+        "pdf p. 4 : un point de la liste des exercices dit qu'il est bon de demander le type de la hamza et la raison de sa graphie ; l'imprime ecrit 'يجيب' au lieu de 'يجب' dans le titre de la sous-liste ('وثمّة أمور يجيب مراعاتها') ; coquille d'impression non reprise",
+        "texte presque non voyelle ; voyelles du vocabulaire ajoutees par moi (formes d'usage)"
+      ]
+    },
+    {
+      "id": "T3-LECT-L1",
+      "livre": "T3 lecture",
+      "unite": "1",
+      "titre_ar": "عاقِبَةُ الرِّياءِ",
+      "titre_fr": "Lecon 1 : la fin de l'ostentation",
+      "pages_pdf": [
+        6,
+        10
+      ],
+      "forme": "un hadith en prose non voyelle (un paragraphe de trois recits), renvoi de note de bas de page apres la fin ; glossaire « شرح المفردات » (tableau de 13 entrees) ; huit exercices : (1) vrai/faux, (2) questions, (3) completer, (4) analyse grammaticale, (5) antonymes, (6) genre d'un mot, (7) singulier et pluriel, (8) passif et actif",
+      "notions": [
+        "hadith : rapporte par Abou Hourayra, le Prophete a dit que le premier jugement du jour de la resurrection concernera trois hommes : un homme mort en martyr, un homme qui a appris la science, l'a enseignee et a lu le Coran, et un homme a qui Dieu a donne de la richesse sous toutes ses formes ; a chacun, Dieu rappelle Ses bienfaits, il les reconnait, puis est interroge sur ce qu'il en a fait ; le premier dit qu'il a combattu pour Dieu, le deuxieme qu'il a appris, enseigne et recite, le troisieme qu'il a depense dans toutes les voies que Dieu aime ; Dieu repond a chacun qu'il ment, car il a agi pour qu'on dise de lui qu'il est courageux, savant et lecteur, ou genereux ; on le dit, puis on le traine sur le visage et on le jette dans le Feu ; reference imprimee en note de bas de page (non visible sur les pages lues)",
+        "grammaire : passif du verbe (les formes du passif apparaissent presque a chaque ligne du texte : on les rencontre aussi dans l'exercice 8) ; la lettre « li- » + subjonctif pour le but, avec un verbe au passif (« li-yuqala » : pour qu'on dise) ; les verbes de la famille des hamzes : أُتِيَ بِهِ « on l'a amene », أُمِرَ بِهِ « on l'a ordonne a son sujet », أُلْقِيَ « on l'a jete » ; « lakinna » + pronom suffixe pour l'opposition (« ولكنّك »)",
+        "grammaire : plusieurs schemas de pluriel brise sont travailles dans les exercices 7 et 8 de la lecon 2 ; dans la lecon 1, l'exercice 7 ne demande que le pluriel (ou le singulier) de mots du texte",
+        "vocabulaire en tableau : 13 entrees (voir la liste) ; le mot « السبيل » est dit masculin et feminin (genre double), avec pluriel « سُبُلٌ »",
+        "exercice 8 : tableau a quatre colonnes (inaccompli passif, accompli passif, inaccompli actif, accompli actif) avec la ligne modele « قال / يقول / قيل / يُقال » ; deux lignes a completer a partir d'un verbe donne au passif (inaccompli « يُقْضَى » pour la premiere, accompli « اسْتُشْهِدَ » pour la seconde)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "عاقِبَةٌ",
+          "fr": "issue, fin, sanction",
+          "cat": "nom"
+        },
+        {
+          "ar": "الرِّياءُ",
+          "fr": "l'ostentation",
+          "cat": "nom"
+        },
+        {
+          "ar": "اِسْتُشْهِدَ",
+          "fr": "il est mort en martyr",
+          "cat": "verbe",
+          "note": "passif ; imprime avec voyelles dans le glossaire : اسْتُشْهِد"
+        },
+        {
+          "ar": "شَهِيدٌ",
+          "fr": "martyr",
+          "cat": "nom"
+        },
+        {
+          "ar": "يُقْضَى عَلَيْهِ",
+          "fr": "il est juge",
+          "cat": "expression",
+          "note": "passif de قَضَى ; imprime : يُقْضَى عليه"
+        },
+        {
+          "ar": "عَرَفَ",
+          "fr": "il a reconnu, il a connu",
+          "cat": "verbe",
+          "note": "present : يَعْرِفُ ; nom d'action : مَعْرِفَةٌ"
+        },
+        {
+          "ar": "عَرَّفَ",
+          "fr": "il a fait reconnaitre",
+          "cat": "verbe",
+          "note": "imprime : عَرَّفَه نِعَمَه ; present : يُعَرِّفُ"
+        },
+        {
+          "ar": "نِعْمَةٌ",
+          "fr": "bienfait",
+          "cat": "nom",
+          "note": "imprime avec voyelles dans le glossaire : النِّعْمَة"
+        },
+        {
+          "ar": "نِعَمٌ",
+          "fr": "bienfaits",
+          "cat": "pluriel",
+          "note": "singulier : نِعْمَةٌ ; imprime : (ج) نِعَمٌ"
+        },
+        {
+          "ar": "أَنْعُمٌ",
+          "fr": "bienfaits (autre pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : نِعْمَةٌ ; imprime : وأَنْعُمٌ"
+        },
+        {
+          "ar": "عَمِلَ فِيهِ",
+          "fr": "il a agi a son sujet, il en a fait",
+          "cat": "expression",
+          "note": "imprime : فما عملت فيها"
+        },
+        {
+          "ar": "قاتَلَ",
+          "fr": "il a combattu",
+          "cat": "verbe",
+          "note": "imprime : قاتلت فيك"
+        },
+        {
+          "ar": "كَذَبَ",
+          "fr": "il a menti",
+          "cat": "verbe",
+          "note": "imprime : كذبتَ"
+        },
+        {
+          "ar": "جَرُؤَ",
+          "fr": "il a ete audacieux",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : جَرُؤَ على الشيء يجرُؤ جُرْأةً وجَراءَةً"
+        },
+        {
+          "ar": "جُرْأَةٌ",
+          "fr": "audace",
+          "cat": "nom",
+          "note": "imprime avec voyelles : جُرْأةً"
+        },
+        {
+          "ar": "جَراءَةٌ",
+          "fr": "audace",
+          "cat": "nom",
+          "note": "imprime avec voyelles : جَراءَةً"
+        },
+        {
+          "ar": "جَرِيءٌ",
+          "fr": "audacieux, courageux",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : جَرِيْءٌ"
+        },
+        {
+          "ar": "جُرَآءُ",
+          "fr": "audacieux (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : جَرِيءٌ ; imprime avec voyelles : جُرَآءُ"
+        },
+        {
+          "ar": "أَجْرِئاءُ",
+          "fr": "audacieux (autre pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : جَرِيءٌ ; imprime avec voyelles : أَجْرِئاءُ"
+        },
+        {
+          "ar": "شُجاعٌ",
+          "fr": "brave",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : شُجاعٌ"
+        },
+        {
+          "ar": "سَحَبَ",
+          "fr": "il a traine",
+          "cat": "verbe",
+          "note": "present : يَسْحَبُ ; nom d'action : سَحْبٌ ; imprime avec voyelles : سَحَبَ الشيءَ يسحَب سَحْباً"
+        },
+        {
+          "ar": "سُحِبَ",
+          "fr": "il a ete traine",
+          "cat": "verbe",
+          "note": "passif ; imprime : فسُحب على وجهه"
+        },
+        {
+          "ar": "أُلْقِيَ",
+          "fr": "il a ete jete",
+          "cat": "verbe",
+          "note": "passif ; imprime avec voyelles : أُلْقِيَ في النار"
+        },
+        {
+          "ar": "طُرِحَ",
+          "fr": "il a ete jete",
+          "cat": "verbe",
+          "note": "passif ; imprime avec voyelles : طُرِحَ"
+        },
+        {
+          "ar": "وَسَّعَ عَلَيْهِ",
+          "fr": "il l'a comble de bien",
+          "cat": "expression",
+          "note": "imprime avec voyelles : وسَّع الله عليه يوسِّع تَوْسِيعاً وتَوْسِعَةً"
+        },
+        {
+          "ar": "تَوْسِيعٌ",
+          "fr": "le fait de combler, elargissement",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَوْسِعَةٌ",
+          "fr": "le fait de combler, elargissement",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَغْنَى",
+          "fr": "il a enrichi",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : أَغْناه"
+        },
+        {
+          "ar": "صِنْفٌ",
+          "fr": "sorte, categorie",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الصِّنْف"
+        },
+        {
+          "ar": "أَصْنافٌ",
+          "fr": "sortes, categories",
+          "cat": "pluriel",
+          "note": "singulier : صِنْفٌ ; imprime avec voyelles : أَصْنافٌ"
+        },
+        {
+          "ar": "نَوْعٌ",
+          "fr": "espece, genre",
+          "cat": "nom"
+        },
+        {
+          "ar": "سَبِيلٌ",
+          "fr": "chemin, voie",
+          "cat": "nom",
+          "note": "imprime avec voyelles : السَّبِيل (يذكّر ويؤنّث) ; genre masculin et feminin"
+        },
+        {
+          "ar": "سُبُلٌ",
+          "fr": "chemins",
+          "cat": "pluriel",
+          "note": "singulier : سَبِيلٌ ; imprime avec voyelles : سُبُلٌ"
+        },
+        {
+          "ar": "سَبِيلُ اللهِ",
+          "fr": "la voie de Dieu",
+          "cat": "expression",
+          "note": "imprime avec voyelles : سبيل الله"
+        },
+        {
+          "ar": "أَنْفَقَ فِي",
+          "fr": "il a depense pour",
+          "cat": "expression",
+          "note": "imprime : أنفقت فيها ; passif : يُنْفَقُ"
+        },
+        {
+          "ar": "جادَ",
+          "fr": "il a ete genereux",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : جاد يجُود جُوداً"
+        },
+        {
+          "ar": "جُودٌ",
+          "fr": "generosite",
+          "cat": "nom",
+          "note": "imprime avec voyelles : جُوداً"
+        },
+        {
+          "ar": "جَوادٌ",
+          "fr": "genereux",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : جَوادٌ"
+        },
+        {
+          "ar": "أَجْوادٌ",
+          "fr": "genereux (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : جَوادٌ ; imprime avec voyelles : أجوادٌ"
+        },
+        {
+          "ar": "جُوَداءُ",
+          "fr": "genereux (autre pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : جَوادٌ ; imprime avec voyelles : وجُوَداءُ"
+        },
+        {
+          "ar": "سَخِيٌّ",
+          "fr": "genereux",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : سَخِيٌّ"
+        },
+        {
+          "ar": "عالِمٌ",
+          "fr": "savant",
+          "cat": "nom",
+          "note": "imprime : عالم"
+        },
+        {
+          "ar": "قارِئٌ",
+          "fr": "lecteur, recitant",
+          "cat": "nom",
+          "note": "imprime : قارئ"
+        },
+        {
+          "ar": "ضِدٌّ",
+          "fr": "contraire",
+          "cat": "nom",
+          "note": "consigne des exercices 5 : « هات عكس » (donne le contraire)"
+        },
+        {
+          "ar": "مُفْرَدٌ",
+          "fr": "singulier",
+          "cat": "nom",
+          "note": "pluriel de la consigne 7 : « جمع المفرد ومفرد الجمع »"
+        },
+        {
+          "ar": "المَبْنِيُّ لِلْمَعْلُومِ",
+          "fr": "la voix active",
+          "cat": "expression",
+          "note": "imprime avec voyelles dans le tableau"
+        },
+        {
+          "ar": "المَبْنِيُّ لِلْمَجْهُولِ",
+          "fr": "la voix passive",
+          "cat": "expression",
+          "note": "imprime avec voyelles dans le tableau"
+        },
+        {
+          "ar": "الماضِي",
+          "fr": "l'accompli",
+          "cat": "nom",
+          "note": "imprime avec voyelles dans le tableau"
+        },
+        {
+          "ar": "المُضارِعُ",
+          "fr": "l'inaccompli",
+          "cat": "nom",
+          "note": "imprime avec voyelles dans le tableau"
+        },
+        {
+          "ar": "ضَعْ عَلامَةَ ( صح )",
+          "fr": "mets la marque « correct »",
+          "cat": "consigne"
+        },
+        {
+          "ar": "كَمِّلْ",
+          "fr": "complete",
+          "cat": "consigne",
+          "note": "imprime : كمّل العبارات الآتية"
+        },
+        {
+          "ar": "أَعْرِبْ",
+          "fr": "fais l'analyse grammaticale",
+          "cat": "consigne",
+          "note": "imprime : أعرب ما تحته خط فيما يأتي"
+        },
+        {
+          "ar": "ما تَحْتَهُ خَطٌّ",
+          "fr": "ce qui est souligne",
+          "cat": "expression"
+        },
+        {
+          "ar": "هاتِ عَكْسَ",
+          "fr": "donne le contraire de",
+          "cat": "consigne",
+          "note": "imprime : هات عكس الكلمات الآتية"
+        },
+        {
+          "ar": "تَأَمَّلِ المِثالَ",
+          "fr": "observe l'exemple",
+          "cat": "consigne",
+          "note": "imprime : تأمل المثال، ثم أكمل على غراره"
+        },
+        {
+          "ar": "عَلَى غِرارِهِ",
+          "fr": "sur son modele",
+          "cat": "expression"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "vrai/faux (5 phrases, avec marque « صح » ou « خطأ ») sur le contenu du hadith (pdf p. 8)",
+          "items": 5
+        },
+        {
+          "n": 2,
+          "type": "completer 3 debuts de phrases avec le contenu du hadith (pdf p. 8)",
+          "items": 3
+        },
+        {
+          "n": 3,
+          "type": "remplir le blanc par le mot juste a choisir entre 3 formes voyellees (pdf p. 8-9)",
+          "items": 3
+        },
+        {
+          "n": 4,
+          "type": "analyse grammaticale de 2 mots soulignes (pdf p. 9)",
+          "items": 2
+        },
+        {
+          "n": 5,
+          "type": "donner le contraire de 5 mots (pdf p. 9)",
+          "items": 5
+        },
+        {
+          "n": 6,
+          "type": "trouver dans le texte la preuve que « السبيل » est feminin (pdf p. 9)",
+          "items": 1
+        },
+        {
+          "n": 7,
+          "type": "donner le pluriel ou le singulier de 6 mots (pdf p. 9)",
+          "items": 6
+        },
+        {
+          "n": 8,
+          "type": "completer un tableau actif/passif, accompli/inaccompli, a partir d'une ligne modele et de 2 lignes a remplir (pdf p. 10)",
+          "items": 2
+        }
+      ],
+      "a_verifier": [
+        "pdf p. 6 : le hadith est imprime en une seule page sans voyelles ; un renvoi de note de bas de page est imprime apres le dernier mot, mais le texte de la note (reference de la collection) n'est pas visible sur les pages lues ; a rechercher (probablement 'رواه مسلم') ; non affirme",
+        "pdf p. 6 : 'جريء..' est imprime avec deux points de suite dans le hadith ; typographie non reprise",
+        "pdf p. 6 : le mot 'فقدت' est imprime pour 'فقد' dans la derniere phrase du troisieme recit ; coquille d'impression probable ; non reprise",
+        "pdf p. 7 : l'entree 'الصِّنْف' est imprimee avec le sens 'النوع' ; 'أَصْنافٌ' en pluriel ; l'entree 'السَّبِيل' porte la mention (يذكّر ويؤنّث) ; les deux releves ci-dessus",
+        "pdf p. 7 : la premiere ligne du tableau est 'عَرَفَ الشيءَ يعرِفه مَعْرِفَةً' avec le sens 'il l'a perçu par l'un des sens' ; l'entree suivante 'عَرَّفَه نِعَمَه' en est l'exemple causatif ; rendue par deux entrees (عَرَفَ, عَرَّفَ)",
+        "pdf p. 8 : exercice 1 : les cinq phrases a juger (a-e) ne sont pas recopiees ; les reponses attendues ne sont pas imprimees ; a fournir par moi (non fait ici)",
+        "pdf p. 9 : exercice 6 : 'السبيل يذكّر ويؤنّث' : preuve a trouver dans le texte du hadith (la phrase 'ما تركت من سبيل تحبّ أن يُنفق فيها' : 'تحبّ' et 'فيها' au feminin) ; reponse attendue de moi, non imprimee",
+        "VERIFIE AU ZOOM : pdf p. 10 a 200 dpi : tableau (معلوم : ماضٍ / مضارع ; مجهول : ماضٍ / مضارع), modele قالَ يقولُ قِيلَ يُقالُ ; (أ) donne « يُقضى », (ب) donne « استُشهد » ; reponses attendues de moi (قَضَى يَقْضِي قُضِيَ ; اِسْتَشْهَدَ يَسْتَشْهِدُ يُسْتَشْهَدُ)",
+        "pdf p. 10 : la lecon 2 commence en bas de pdf p. 10 ; la page 9 s'acheve sur la fin de l'exercice 7",
+        "texte non voyelle ; voyelles ajoutees par moi pour les mots non imprimes avec voyelles"
+      ]
+    }
+  ]
+}

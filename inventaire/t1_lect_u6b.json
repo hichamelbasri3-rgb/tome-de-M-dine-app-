@@ -1,0 +1,387 @@
+{
+  "_description": "Lecture T1, unite 6, lecon 2 (pdf 38-41). Pas d'encadre.",
+  "fiches": [
+    {
+      "id": "T1-LECT-U6-L2",
+      "livre": "T1 lecture",
+      "unite": "6",
+      "titre_ar": "الصَّلاةُ (ب)",
+      "titre_fr": "La priere (2)",
+      "pages_pdf": [
+        38,
+        41
+      ],
+      "forme": "texte court d'environ 12 lignes en 2 paragraphes (obligation de la priere, facilites pour le voyageur et le malade, actes deconseilles pendant la priere ; un verset cite) + 5 exercices",
+      "notions": [
+        "la priere est le deuxieme pilier de l'islam, obligatoire pour tout musulman pubere et sain d'esprit ; il est interdit de la retarder au-dela de son heure",
+        "le voyageur et le malade peuvent retarder la priere du Dhuhr avec celle de l'Asr, et celle du Maghrib avec celle de l'Isha, en vue de la jonction",
+        "actes deconseilles pendant la priere : se tourner a droite ou a gauche, faire craquer les doigts, lever les yeux au ciel, poser les mains sur les hanches, retenir l'urine ou les selles",
+        "geste recommande : regarder l'endroit de la prosternation ; poser la main droite sur la main gauche au-dessus de la poitrine",
+        "verbes au passif : يُباحُ, يُكْرَهُ, يُحَرَّمُ / يَحْرُمُ ; formules juridiques : يَجِبُ, يَحْرُمُ, يُباحُ, يُكْرَهُ",
+        "pronoms de la 3e personne attaches : وَقْتِها (son heure), يَدَيْهِ (ses deux mains), سُجُودِهِ (sa prosternation)",
+        "le texte cite un verset ; seuls les mots sont releves ici",
+        "exercice 3 : choisir le synonyme parmi trois propositions pour 3 mots (يُباحُ, يَلْتَفِتُ, الخاصِرَةُ)",
+        "exercice 4 : employer 5 verbes juridiques dans une phrase",
+        "exercice 5 : remettre en ordre 3 phrases"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "رُكْنٌ",
+          "fr": "pilier",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَرْكانٌ",
+          "fr": "piliers (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : رُكْنٌ"
+        },
+        {
+          "ar": "أَرْكانُ الإِسْلامِ الخَمْسَةُ",
+          "fr": "les cinq piliers de l'islam",
+          "cat": "expression"
+        },
+        {
+          "ar": "الثّانِي",
+          "fr": "le deuxieme (m.)",
+          "cat": "ordinal"
+        },
+        {
+          "ar": "تَجِبُ عَلَى",
+          "fr": "elle est obligatoire pour",
+          "cat": "expression"
+        },
+        {
+          "ar": "يَجِبُ",
+          "fr": "il est obligatoire",
+          "cat": "verbe"
+        },
+        {
+          "ar": "بالِغٌ",
+          "fr": "pubere, majeur",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "عاقِلٌ",
+          "fr": "sain d'esprit",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "يَحْرُمُ",
+          "fr": "il est interdit",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَأْخِيرٌ",
+          "fr": "retard, report",
+          "cat": "nom"
+        },
+        {
+          "ar": "وَقْتٌ",
+          "fr": "temps, heure",
+          "cat": "nom"
+        },
+        {
+          "ar": "كانَتْ",
+          "fr": "elle etait",
+          "cat": "verbe"
+        },
+        {
+          "ar": "مُؤْمِنُونَ",
+          "fr": "croyants (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : مُؤْمِنٌ"
+        },
+        {
+          "ar": "مَوْقُوتٌ",
+          "fr": "fixe dans le temps, a heure determinee",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "يُباحُ",
+          "fr": "il est permis",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يُباحُ لِـ",
+          "fr": "il est permis a",
+          "cat": "expression"
+        },
+        {
+          "ar": "مُسافِرٌ",
+          "fr": "voyageur",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَرِيضٌ",
+          "fr": "malade",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "نِيَّةٌ",
+          "fr": "intention",
+          "cat": "nom"
+        },
+        {
+          "ar": "جَمْعٌ",
+          "fr": "jonction, rassemblement",
+          "cat": "nom"
+        },
+        {
+          "ar": "بِنِيَّةِ الجَمْعِ",
+          "fr": "avec l'intention de joindre (les deux prieres)",
+          "cat": "expression"
+        },
+        {
+          "ar": "دَخَلَ",
+          "fr": "il est entre",
+          "cat": "verbe"
+        },
+        {
+          "ar": "مُصَلٍّ",
+          "fr": "celui qui prie",
+          "cat": "nom",
+          "note": "forme imprimee : المُصَلِّي"
+        },
+        {
+          "ar": "يُكْرَهُ",
+          "fr": "il est deconseille, mal vu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "مَكْرُوهٌ",
+          "fr": "deconseille",
+          "cat": "adjectif",
+          "note": "pluriel dans la consigne : الأَعْمالُ المَكْرُوهَةُ"
+        },
+        {
+          "ar": "أَعْمالٌ",
+          "fr": "actes, actions (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : عَمَلٌ"
+        },
+        {
+          "ar": "فِي أَثْناءِ",
+          "fr": "pendant, au cours de",
+          "cat": "expression"
+        },
+        {
+          "ar": "يَلْتَفِتُ",
+          "fr": "il se tourne, il regarde de cote",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يَمِيناً",
+          "fr": "a droite",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "شِمالاً",
+          "fr": "a gauche",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "يُفَرْقِعُ",
+          "fr": "il fait craquer",
+          "cat": "verbe"
+        },
+        {
+          "ar": "إِصْبَعٌ",
+          "fr": "doigt",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَصابِعُ",
+          "fr": "doigts (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : إِصْبَعٌ"
+        },
+        {
+          "ar": "يَرْفَعُ",
+          "fr": "il leve",
+          "cat": "verbe"
+        },
+        {
+          "ar": "بَصَرٌ",
+          "fr": "vue, regard",
+          "cat": "nom"
+        },
+        {
+          "ar": "السَّماءُ",
+          "fr": "le ciel",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَجْعَلُ",
+          "fr": "il place, il met",
+          "cat": "verbe"
+        },
+        {
+          "ar": "مَوْضِعٌ",
+          "fr": "endroit, emplacement",
+          "cat": "nom"
+        },
+        {
+          "ar": "سُجُودٌ",
+          "fr": "prosternation",
+          "cat": "nom"
+        },
+        {
+          "ar": "وَضْعٌ",
+          "fr": "action de poser",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَضَعُ",
+          "fr": "il pose",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يَدٌ",
+          "fr": "main",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَدانِ",
+          "fr": "deux mains",
+          "cat": "nom",
+          "note": "duel irregulier ; au genitif : يَدَيْهِ"
+        },
+        {
+          "ar": "اليُمْنى",
+          "fr": "la droite (main droite)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "اليُسْرى",
+          "fr": "la gauche (main gauche)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "خاصِرَةٌ",
+          "fr": "hanche, flanc",
+          "cat": "nom"
+        },
+        {
+          "ar": "فَوْقَ",
+          "fr": "au-dessus de",
+          "cat": "preposition"
+        },
+        {
+          "ar": "صَدْرٌ",
+          "fr": "poitrine",
+          "cat": "nom"
+        },
+        {
+          "ar": "جَنْبٌ",
+          "fr": "cote, flanc",
+          "cat": "nom"
+        },
+        {
+          "ar": "رَأْسٌ",
+          "fr": "tete",
+          "cat": "nom"
+        },
+        {
+          "ar": "حابِسٌ",
+          "fr": "celui qui retient",
+          "cat": "nom"
+        },
+        {
+          "ar": "بَوْلٌ",
+          "fr": "urine",
+          "cat": "nom"
+        },
+        {
+          "ar": "غائِطٌ",
+          "fr": "selles",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَحْبِسُ",
+          "fr": "il retient",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يُحَرِّكُ",
+          "fr": "il remue, il bouge",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يَنْظُرُ",
+          "fr": "il regarde",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يَسْمَحُ",
+          "fr": "il permet",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يُمْنَعُ",
+          "fr": "il est interdit",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يَجِدُ",
+          "fr": "il trouve",
+          "cat": "verbe",
+          "note": "dans عَلَى مَنْ تَجِدُ الصَّلاةُ"
+        },
+        {
+          "ar": "الظُّهْرُ",
+          "fr": "midi",
+          "cat": "nom"
+        },
+        {
+          "ar": "العَصْرُ",
+          "fr": "apres-midi",
+          "cat": "nom"
+        },
+        {
+          "ar": "المَغْرِبُ",
+          "fr": "coucher du soleil",
+          "cat": "nom"
+        },
+        {
+          "ar": "العِشاءُ",
+          "fr": "nuit",
+          "cat": "nom"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "vrai / faux (صحيح أو خطأ) : phrases dictees par le professeur (مرشد المعلم), non imprimees",
+          "items": 0
+        },
+        {
+          "n": 2,
+          "type": "repondre a 3 questions sur le texte (reponse complete)",
+          "items": 3
+        },
+        {
+          "n": 3,
+          "type": "choisir le synonyme parmi trois propositions et le marquer (صح) : يُباحُ, يَلْتَفِتُ, الخاصِرَةُ",
+          "items": 3
+        },
+        {
+          "n": 4,
+          "type": "employer chaque mot dans une phrase utile : يُكْرَهُ, يُباحُ, يَجِبُ, يَحْبِسُ, يَضَعُ",
+          "items": 5
+        },
+        {
+          "n": 5,
+          "type": "remettre en ordre les mots de 3 phrases",
+          "items": 3
+        }
+      ],
+      "a_verifier": [
+        "VERIFIE AU ZOOM : pdf p. 38 a 200 dpi : imprime « وأنْ يُفَرْقِعَ أصابِعَهُ » (entree au present يُفَرْقِعُ conforme) ; verset non recopie ; 'مُصَلٍّ' est la forme indefinie de « المُصَلِّي » (forme indefinie de moi)",
+        "exercice 4 : la 5e consigne (يَضَعُ) est sur pdf p. 41 ; les 4 premieres sur p. 40",
+        "ordinal 'الثّانِي' : dans le texte 'الرُّكْنُ الثّانِي' ; non imprime dans un encadre",
+        "VERIFIE AU ZOOM : pdf p. 39 a 200 dpi : propositions « يجب / يسمح / يُمْنَع » ; la 3e est vocalisee يُمْنَعُ (passif) ; exercice 4 (pdf p. 40) imprime « يَجْبِسُ » : coquille pour يَحْبِسُ"
+      ]
+    }
+  ]
+}

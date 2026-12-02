@@ -1,0 +1,691 @@
+{
+ "_description": "Tome 4, pdf 97-98 : annexe 1, schemas des noms d'action du trilitere nu. Numeros pdf. Tableau releve integralement. Les verbes deja presents ailleurs dans l'inventaire ne sont pas repetes en entree (ils figurent dans les notes).",
+ "fiches": [
+  {
+   "id": "T4-ANNEXE-1",
+   "livre": "T4",
+   "unite": "annexe 1",
+   "titre_ar": "مِنْ أَبْنِيَةِ مَصادِرِ الفِعْلِ الثُّلاثِيِّ المُجَرَّدِ",
+   "titre_fr": "Annexe 1 : schemas des noms d'action du trilitere nu",
+   "pages_pdf": [
+    97,
+    98
+   ],
+   "forme": "tableau de 27 schemas avec exemples ; note de bas de page",
+   "notions": [
+    "titre : « من أبنية مصادر الفعل الثلاثي المجرد » (annexe 1) : 27 schemas de nom d'action du trilitere nu, chacun avec des exemples",
+    "note de bas de page : la plupart de ces schemas relevent de l'usage (« سماعية ») ; ceux du trilitere augmente et du quadrilitere sont reguliers (« قياسية »)",
+    "beaucoup de verbes ont plus d'un nom d'action ; le nom d'action mentionne apres le verbe est a l'accusatif comme complement absolu (رضي : رضا ، رضاء ، رضوان ، مرضاة ; سمع : سمع ، سماع)",
+    "1) فَعْل : ضَرَبَ : ضَرْبٌ ; فَهِمَ : فَهْمٌ ; قالَ : قَوْلٌ ; غَزا : غَزْوٌ ; نَهَى : نَهْيٌ",
+    "2) فَعَل : طَلَبَ : طَلَبٌ ; نَظَرَ : نَظَرٌ ; عَمِلَ : عَمَلٌ ; تَعِبَ : تَعَبٌ ; فَرِحَ : فَرَحٌ",
+    "3) فَعِل : كَذَبَ : كَذِبٌ ; لَعِبَ : لَعِبٌ ; حَلَفَ : حَلِفٌ",
+    "4) فِعْل : حَفِظَ : حِفْظٌ ; عَلِمَ : عِلْمٌ ; ذَكَرَ : ذِكْرٌ",
+    "5) فِعَل : كَبِرَ : كِبَرٌ ; عَظُمَ : عِظَمٌ ; صَغُرَ : صِغَرٌ ; رَضِيَ : رِضًى",
+    "6) فُعْل : شَكَرَ : شُكْرٌ ; شَرِبَ : شُرْبٌ ; وَدَّ : وُدٌّ ; سَخِطَ : سُخْطٌ",
+    "7) فُعَل : هَدَى : هُدًى ; سَرَى : سُرًى",
+    "8) فَعْلة : رَحِمَ : رَحْمَةٌ ; كَثُرَ : كَثْرَةٌ ; حارَ : حَيْرَةٌ",
+    "9) فَعَلة : غَلَبَ : غَلَبَةٌ ; شَكا : شَكاةٌ",
+    "10) فَعِلة : سَرَقَ : سَرِقَةٌ",
+    "11) فِعْلة : حَمَى : حِمْيَةٌ ; عَصَمَ : عِصْمَةٌ",
+    "12) فَعْلى : دَعا : دَعْوَى ; شَكا : شَكْوَى",
+    "13) فِعْلى : ذَكَرَ : ذِكْرَى",
+    "14) فُعْلى : رَجَعَ : رُجْعَى",
+    "15) فَعَلان : جالَ : جَوَلانٌ ; دارَ : دَوَرانٌ ; خَفَقَ : خَفَقانٌ ; هاجَ : هَيَجانٌ ; شَنَأَ : شَنَآنٌ",
+    "16) فِعْلان : نَسِيَ : نِسْيانٌ ; حَرَمَ : حِرْمانٌ ; رَضِيَ : رِضْوانٌ",
+    "17) فُعْلان : رَجَحَ : رُجْحانٌ ; غَفَرَ : غُفْرانٌ ; كَفَرَ : كُفْرانٌ",
+    "18) فَعال : ذَهَبَ : ذَهابٌ ; نَجَحَ : نَجاحٌ ; فَسَدَ : فَسادٌ ; صَلَحَ : صَلاحٌ ; نَفِدَ : نَفادٌ",
+    "19) فِعال : نَكَحَ : نِكاحٌ ; قامَ : قِيامٌ ; صامَ : صِيامٌ ; آبَ : إِيابٌ",
+    "20) فُعال : سَأَلَ : سُؤالٌ ; دَعا : دُعاءٌ ; مَزَحَ : مُزاحٌ ; سَعَلَ : سُعالٌ ; زُكِمَ : زُكامٌ",
+    "21) فَعالة : نَظُفَ : نَظافَةٌ ; فَصُحَ : فَصاحَةٌ ; ضَخُمَ : ضَخامَةٌ ; ظَرُفَ : ظَرافَةٌ",
+    "22) فِعالة : كَتَبَ : كِتابَةٌ ; قَرَأَ : قِراءَةٌ ; عَبَدَ : عِبادَةٌ ; صانَ : صِيانَةٌ ; تَلا : تِلاوَةٌ ; زارَ : زِيارَةٌ",
+    "23) فَعالية : كَرِهَ : كَراهِيَةٌ ; عَلَنَ : عَلانِيَةٌ",
+    "24) فَعول : قَبِلَ : قَبُولٌ ; وَلِعَ : وَلُوعٌ",
+    "25) فُعول : خَرَجَ : خُرُوجٌ ; رَكَعَ : رُكُوعٌ ; لَزِمَ : لُزُومٌ ; غَدا : غُدُوٌّ",
+    "26) فُعولة : سَهُلَ : سُهُولَةٌ ; صَعُبَ : صُعُوبَةٌ ; عَذُبَ : عُذُوبَةٌ",
+    "27) فَعيل : رَنَّ : رَنِينٌ ; أَنَّ : أَنِينٌ ; شَخَرَ : شَخِيرٌ ; رَحَلَ : رَحِيلٌ"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "ضَرْبٌ",
+     "fr": "le fait de frapper",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de ضَرَبَ, schema فَعْل"
+    },
+    {
+     "ar": "فَهْمٌ",
+     "fr": "comprehension",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de فَهِمَ, schema فَعْل"
+    },
+    {
+     "ar": "قَوْلٌ",
+     "fr": "parole",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de قالَ, schema فَعْل"
+    },
+    {
+     "ar": "غَزْوٌ",
+     "fr": "expedition",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de غَزا, schema فَعْل"
+    },
+    {
+     "ar": "نَهْيٌ",
+     "fr": "interdiction",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de نَهَى, schema فَعْل"
+    },
+    {
+     "ar": "طَلَبٌ",
+     "fr": "demande",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de طَلَبَ, schema فَعَل"
+    },
+    {
+     "ar": "نَظَرٌ",
+     "fr": "regard",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de نَظَرَ, schema فَعَل"
+    },
+    {
+     "ar": "عَمَلٌ",
+     "fr": "travail, action",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de عَمِلَ, schema فَعَل"
+    },
+    {
+     "ar": "تَعَبٌ",
+     "fr": "fatigue",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de تَعِبَ, schema فَعَل"
+    },
+    {
+     "ar": "فَرَحٌ",
+     "fr": "joie",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de فَرِحَ, schema فَعَل"
+    },
+    {
+     "ar": "كَذِبٌ",
+     "fr": "mensonge",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de كَذَبَ, schema فَعِل"
+    },
+    {
+     "ar": "لَعِبٌ",
+     "fr": "jeu",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de لَعِبَ, schema فَعِل"
+    },
+    {
+     "ar": "حَلِفٌ",
+     "fr": "serment",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de حَلَفَ, schema فَعِل"
+    },
+    {
+     "ar": "حَلَفَ",
+     "fr": "il a jure",
+     "cat": "verbe",
+     "note": "annexe 1 : verbe dont le nom d'action est حَلِفٌ"
+    },
+    {
+     "ar": "حِفْظٌ",
+     "fr": "memorisation",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de حَفِظَ, schema فِعْل"
+    },
+    {
+     "ar": "عِلْمٌ",
+     "fr": "savoir",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de عَلِمَ, schema فِعْل"
+    },
+    {
+     "ar": "ذِكْرٌ",
+     "fr": "mention, rappel",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de ذَكَرَ, schema فِعْل"
+    },
+    {
+     "ar": "كِبَرٌ",
+     "fr": "grand age",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de كَبِرَ, schema فِعَل"
+    },
+    {
+     "ar": "عِظَمٌ",
+     "fr": "grandeur",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de عَظُمَ, schema فِعَل"
+    },
+    {
+     "ar": "صِغَرٌ",
+     "fr": "petitesse, jeune age",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de صَغُرَ, schema فِعَل"
+    },
+    {
+     "ar": "رِضًى",
+     "fr": "satisfaction",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de رَضِيَ, schema فِعَل"
+    },
+    {
+     "ar": "شُكْرٌ",
+     "fr": "remerciement",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de شَكَرَ, schema فُعْل"
+    },
+    {
+     "ar": "شُرْبٌ",
+     "fr": "le fait de boire",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de شَرِبَ, schema فُعْل"
+    },
+    {
+     "ar": "وُدٌّ",
+     "fr": "affection",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de وَدَّ, schema فُعْل"
+    },
+    {
+     "ar": "سُخْطٌ",
+     "fr": "mecontentement, courroux",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de سَخِطَ, schema فُعْل"
+    },
+    {
+     "ar": "هُدًى",
+     "fr": "bonne direction",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de هَدَى, schema فُعَل"
+    },
+    {
+     "ar": "سُرًى",
+     "fr": "voyage de nuit",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de سَرَى, schema فُعَل"
+    },
+    {
+     "ar": "رَحْمَةٌ",
+     "fr": "misericorde",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de رَحِمَ, schema فَعْلة"
+    },
+    {
+     "ar": "كَثْرَةٌ",
+     "fr": "abondance",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de كَثُرَ, schema فَعْلة"
+    },
+    {
+     "ar": "حَيْرَةٌ",
+     "fr": "perplexite",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de حارَ, schema فَعْلة"
+    },
+    {
+     "ar": "غَلَبَةٌ",
+     "fr": "victoire, domination",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de غَلَبَ, schema فَعَلة"
+    },
+    {
+     "ar": "شَكاةٌ",
+     "fr": "plainte (a l'origine شكوة)",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de شَكا, schema فَعَلة"
+    },
+    {
+     "ar": "سَرِقَةٌ",
+     "fr": "vol",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de سَرَقَ, schema فَعِلة"
+    },
+    {
+     "ar": "حِمْيَةٌ",
+     "fr": "protection ; diete",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de حَمَى, schema فِعْلة"
+    },
+    {
+     "ar": "عِصْمَةٌ",
+     "fr": "preservation (du peche)",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de عَصَمَ, schema فِعْلة"
+    },
+    {
+     "ar": "دَعْوَى",
+     "fr": "pretention, plainte en justice",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de دَعا, schema فَعْلى"
+    },
+    {
+     "ar": "شَكْوَى",
+     "fr": "plainte",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de شَكا, schema فَعْلى"
+    },
+    {
+     "ar": "ذِكْرَى",
+     "fr": "souvenir",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de ذَكَرَ, schema فِعْلى"
+    },
+    {
+     "ar": "رُجْعَى",
+     "fr": "retour",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de رَجَعَ, schema فُعْلى"
+    },
+    {
+     "ar": "جَوَلانٌ",
+     "fr": "circulation, va-et-vient",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de جالَ, schema فَعَلان"
+    },
+    {
+     "ar": "جالَ",
+     "fr": "il a circule",
+     "cat": "verbe",
+     "note": "annexe 1 : verbe dont le nom d'action est جَوَلانٌ"
+    },
+    {
+     "ar": "دَوَرانٌ",
+     "fr": "rotation",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de دارَ, schema فَعَلان"
+    },
+    {
+     "ar": "خَفَقانٌ",
+     "fr": "palpitation",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de خَفَقَ, schema فَعَلان"
+    },
+    {
+     "ar": "هَيَجانٌ",
+     "fr": "agitation",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de هاجَ, schema فَعَلان"
+    },
+    {
+     "ar": "شَنَآنٌ",
+     "fr": "haine",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de شَنَأَ, schema فَعَلان"
+    },
+    {
+     "ar": "شَنَأَ",
+     "fr": "il a hai",
+     "cat": "verbe",
+     "note": "annexe 1 : verbe dont le nom d'action est شَنَآنٌ"
+    },
+    {
+     "ar": "نِسْيانٌ",
+     "fr": "oubli",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de نَسِيَ, schema فِعْلان"
+    },
+    {
+     "ar": "حِرْمانٌ",
+     "fr": "privation",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de حَرَمَ, schema فِعْلان"
+    },
+    {
+     "ar": "رِضْوانٌ",
+     "fr": "agrement",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de رَضِيَ, schema فِعْلان"
+    },
+    {
+     "ar": "رُجْحانٌ",
+     "fr": "preponderance",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de رَجَحَ, schema فُعْلان"
+    },
+    {
+     "ar": "رَجَحَ",
+     "fr": "il l'a emporte (poids)",
+     "cat": "verbe",
+     "note": "annexe 1 : verbe dont le nom d'action est رُجْحانٌ"
+    },
+    {
+     "ar": "غُفْرانٌ",
+     "fr": "pardon",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de غَفَرَ, schema فُعْلان"
+    },
+    {
+     "ar": "كُفْرانٌ",
+     "fr": "ingratitude",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de كَفَرَ, schema فُعْلان"
+    },
+    {
+     "ar": "ذَهابٌ",
+     "fr": "le fait d'aller",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de ذَهَبَ, schema فَعال"
+    },
+    {
+     "ar": "نَجاحٌ",
+     "fr": "reussite",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de نَجَحَ, schema فَعال"
+    },
+    {
+     "ar": "فَسادٌ",
+     "fr": "corruption",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de فَسَدَ, schema فَعال"
+    },
+    {
+     "ar": "صَلاحٌ",
+     "fr": "bonte, vertu",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de صَلَحَ, schema فَعال"
+    },
+    {
+     "ar": "نَفادٌ",
+     "fr": "epuisement",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de نَفِدَ, schema فَعال"
+    },
+    {
+     "ar": "نِكاحٌ",
+     "fr": "mariage",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de نَكَحَ, schema فِعال"
+    },
+    {
+     "ar": "قِيامٌ",
+     "fr": "le fait de se lever ; debout (pluriel de قائم)",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de قامَ, schema فِعال"
+    },
+    {
+     "ar": "صِيامٌ",
+     "fr": "jeune",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de صامَ, schema فِعال"
+    },
+    {
+     "ar": "إِيابٌ",
+     "fr": "retour",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de آبَ, schema فِعال"
+    },
+    {
+     "ar": "سُؤالٌ",
+     "fr": "question",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de سَأَلَ, schema فُعال"
+    },
+    {
+     "ar": "دُعاءٌ",
+     "fr": "invocation",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de دَعا, schema فُعال"
+    },
+    {
+     "ar": "مُزاحٌ",
+     "fr": "plaisanterie",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de مَزَحَ, schema فُعال"
+    },
+    {
+     "ar": "مَزَحَ",
+     "fr": "il a plaisante",
+     "cat": "verbe",
+     "note": "annexe 1 : verbe dont le nom d'action est مُزاحٌ"
+    },
+    {
+     "ar": "سُعالٌ",
+     "fr": "toux",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de سَعَلَ, schema فُعال"
+    },
+    {
+     "ar": "زُكامٌ",
+     "fr": "rhume",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de زُكِمَ, schema فُعال"
+    },
+    {
+     "ar": "زُكِمَ",
+     "fr": "il a ete enrhume",
+     "cat": "verbe",
+     "note": "annexe 1 : verbe dont le nom d'action est زُكامٌ"
+    },
+    {
+     "ar": "نَظافَةٌ",
+     "fr": "proprete",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de نَظُفَ, schema فَعالة"
+    },
+    {
+     "ar": "فَصاحَةٌ",
+     "fr": "eloquence",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de فَصُحَ, schema فَعالة"
+    },
+    {
+     "ar": "فَصُحَ",
+     "fr": "il a ete eloquent",
+     "cat": "verbe",
+     "note": "annexe 1 : verbe dont le nom d'action est فَصاحَةٌ"
+    },
+    {
+     "ar": "ضَخامَةٌ",
+     "fr": "enormite",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de ضَخُمَ, schema فَعالة"
+    },
+    {
+     "ar": "ظَرافَةٌ",
+     "fr": "esprit, elegance",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de ظَرُفَ, schema فَعالة"
+    },
+    {
+     "ar": "كِتابَةٌ",
+     "fr": "ecriture",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de كَتَبَ, schema فِعالة"
+    },
+    {
+     "ar": "قِراءَةٌ",
+     "fr": "lecture",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de قَرَأَ, schema فِعالة"
+    },
+    {
+     "ar": "عِبادَةٌ",
+     "fr": "adoration",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de عَبَدَ, schema فِعالة"
+    },
+    {
+     "ar": "صِيانَةٌ",
+     "fr": "entretien, preservation",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de صانَ, schema فِعالة"
+    },
+    {
+     "ar": "تِلاوَةٌ",
+     "fr": "recitation",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de تَلا, schema فِعالة"
+    },
+    {
+     "ar": "زِيارَةٌ",
+     "fr": "visite",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de زارَ, schema فِعالة"
+    },
+    {
+     "ar": "كَراهِيَةٌ",
+     "fr": "aversion",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de كَرِهَ, schema فَعالية"
+    },
+    {
+     "ar": "عَلانِيَةٌ",
+     "fr": "le fait d'etre public",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de عَلَنَ, schema فَعالية"
+    },
+    {
+     "ar": "عَلَنَ",
+     "fr": "il a ete public",
+     "cat": "verbe",
+     "note": "annexe 1 : verbe dont le nom d'action est عَلانِيَةٌ"
+    },
+    {
+     "ar": "قَبُولٌ",
+     "fr": "acceptation",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de قَبِلَ, schema فَعول"
+    },
+    {
+     "ar": "وَلُوعٌ",
+     "fr": "passion",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de وَلِعَ, schema فَعول"
+    },
+    {
+     "ar": "وَلِعَ",
+     "fr": "il s'est passionne",
+     "cat": "verbe",
+     "note": "annexe 1 : verbe dont le nom d'action est وَلُوعٌ"
+    },
+    {
+     "ar": "خُرُوجٌ",
+     "fr": "sortie",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de خَرَجَ, schema فُعول"
+    },
+    {
+     "ar": "رُكُوعٌ",
+     "fr": "inclinaison (priere)",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de رَكَعَ, schema فُعول"
+    },
+    {
+     "ar": "لُزُومٌ",
+     "fr": "necessite, attachement",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de لَزِمَ, schema فُعول"
+    },
+    {
+     "ar": "لَزِمَ",
+     "fr": "il s'est attache a",
+     "cat": "verbe",
+     "note": "annexe 1 : verbe dont le nom d'action est لُزُومٌ"
+    },
+    {
+     "ar": "غُدُوٌّ",
+     "fr": "depart matinal",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de غَدا, schema فُعول"
+    },
+    {
+     "ar": "سُهُولَةٌ",
+     "fr": "facilite",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de سَهُلَ, schema فُعولة"
+    },
+    {
+     "ar": "صُعُوبَةٌ",
+     "fr": "difficulte",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de صَعُبَ, schema فُعولة"
+    },
+    {
+     "ar": "عُذُوبَةٌ",
+     "fr": "douceur",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de عَذُبَ, schema فُعولة"
+    },
+    {
+     "ar": "رَنِينٌ",
+     "fr": "sonnerie",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de رَنَّ, schema فَعيل"
+    },
+    {
+     "ar": "أَنِينٌ",
+     "fr": "gemissement",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de أَنَّ, schema فَعيل"
+    },
+    {
+     "ar": "شَخِيرٌ",
+     "fr": "ronflement",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de شَخَرَ, schema فَعيل"
+    },
+    {
+     "ar": "شَخَرَ",
+     "fr": "il a ronfle",
+     "cat": "verbe",
+     "note": "annexe 1 : verbe dont le nom d'action est شَخِيرٌ"
+    },
+    {
+     "ar": "رَحِيلٌ",
+     "fr": "depart",
+     "cat": "nom",
+     "note": "annexe 1 : nom d'action de رَحَلَ, schema فَعيل"
+    },
+    {
+     "ar": "رِضاءٌ",
+     "fr": "satisfaction (autre nom d'action)",
+     "cat": "nom",
+     "note": "imprime : رضي يرضى رضا ورضاء ورضوانا ومرضاة"
+    },
+    {
+     "ar": "مَرْضاةٌ",
+     "fr": "agrement (nom d'action a mim)",
+     "cat": "nom",
+     "note": "imprime"
+    },
+    {
+     "ar": "سَماعٌ",
+     "fr": "audition (nom d'action)",
+     "cat": "nom",
+     "note": "imprime : سمع يسمع سمعا وسماعا"
+    },
+    {
+     "ar": "سَمْعٌ",
+     "fr": "le fait d'entendre",
+     "cat": "nom",
+     "note": "imprime"
+    },
+    {
+     "ar": "سَماعِيٌّ",
+     "fr": "fonde sur l'usage (non regulier)",
+     "cat": "adjectif",
+     "note": "note de bas de page : معظم هذه الأبنية سماعية"
+    },
+    {
+     "ar": "قِياسِيٌّ",
+     "fr": "regulier (selon une regle)",
+     "cat": "adjectif",
+     "note": "note de bas de page"
+    },
+    {
+     "ar": "أَبْنِيَةٌ",
+     "fr": "schemas, formes",
+     "cat": "pluriel",
+     "note": "singulier : بِناءٌ ; titre"
+    }
+   ],
+   "exercices": [],
+   "a_verifier": [
+    "confirme la lecture « شخر يشخر » (schema فعيل : شخير) pour l'exercice 10 de la lecon 10 (pdf 63)"
+   ]
+  }
+ ]
+}

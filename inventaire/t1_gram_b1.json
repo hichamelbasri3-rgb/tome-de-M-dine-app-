@@ -1,0 +1,932 @@
+{
+  "_description": "Grammaire T1, lecons 3 a 5 (pdf 11-29). Les mots sont releves sous leur forme indefinie (citation) ; 'boite' = mot de l'encadre 'mots nouveaux' du livre.",
+  "fiches": [
+    {
+      "id": "T1-GRAM-L3",
+      "livre": "T1 grammaire",
+      "unite": "-",
+      "titre_ar": "الدرس الثالث",
+      "titre_fr": "Lecon 3 : l'article defini ال, la phrase nominale simple, lettres lunaires et solaires",
+      "pages_pdf": [
+        11,
+        17
+      ],
+      "forme": "modeles (nom indefini : nom defini) + phrases a lire + 2 encadres 'mots nouveaux' + tableau lunaires/solaires + exercices",
+      "notions": [
+        "l'article defini ال se place devant un nom indefini : كِتابٌ ← الكِتابُ (modeles du livre : بيت, كتاب, قلم, جمل)",
+        "la phrase nominale : sujet defini + attribut indefini (القَلَمُ مَكْسُورٌ, البابُ مَفْتُوحٌ)",
+        "deux phrases coordonnees par و (الوَلَدُ جالِسٌ وَالمُدَرِّسُ واقِفٌ)",
+        "adjectifs qualificatifs courants en attribut : neuf/ancien, propre/sale, chaud/froid, grand/petit, lourd/leger, riche/pauvre, long/court",
+        "lettres lunaires (14) : ا ب ج ح خ ع غ ف ق ك م و ه ي, le lam de ال se prononce",
+        "lettres solaires (14) : ت ث د ذ ر ز س ش ص ض ط ظ ل ن, le lam de ال s'assimile (la lettre suivante est doublee)",
+        "mots-modeles du tableau : القَمَرُ (lunaire) et الشَّمْسُ (solaire), marques d'une etoile",
+        "exercice de 'ضبط أواخر الكلمات' : ajouter les voyelles finales (damma ou tanwin damma selon defini ou indefini)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "قَمَرٌ",
+          "fr": "lune",
+          "cat": "nom",
+          "note": "boite 1 ; mot-modele lunaire"
+        },
+        {
+          "ar": "جَدِيدٌ",
+          "fr": "neuf, nouveau",
+          "cat": "adjectif",
+          "note": "boite 1"
+        },
+        {
+          "ar": "قَدِيمٌ",
+          "fr": "ancien, vieux",
+          "cat": "adjectif",
+          "note": "boite 1"
+        },
+        {
+          "ar": "وَسِخٌ",
+          "fr": "sale",
+          "cat": "adjectif",
+          "note": "boite 1"
+        },
+        {
+          "ar": "نَظِيفٌ",
+          "fr": "propre",
+          "cat": "adjectif",
+          "note": "boite 1"
+        },
+        {
+          "ar": "حارٌّ",
+          "fr": "chaud",
+          "cat": "adjectif",
+          "note": "boite 1"
+        },
+        {
+          "ar": "بارِدٌ",
+          "fr": "froid",
+          "cat": "adjectif",
+          "note": "boite 1"
+        },
+        {
+          "ar": "صَغِيرٌ",
+          "fr": "petit",
+          "cat": "adjectif",
+          "note": "boite 1"
+        },
+        {
+          "ar": "كَبِيرٌ",
+          "fr": "grand",
+          "cat": "adjectif",
+          "note": "boite 1"
+        },
+        {
+          "ar": "مَفْتُوحٌ",
+          "fr": "ouvert",
+          "cat": "adjectif",
+          "note": "boite 1"
+        },
+        {
+          "ar": "مَكْسُورٌ",
+          "fr": "casse",
+          "cat": "adjectif",
+          "note": "boite 1"
+        },
+        {
+          "ar": "ثَقِيلٌ",
+          "fr": "lourd",
+          "cat": "adjectif",
+          "note": "boite 1"
+        },
+        {
+          "ar": "خَفِيفٌ",
+          "fr": "leger",
+          "cat": "adjectif",
+          "note": "boite 1"
+        },
+        {
+          "ar": "جَمِيلٌ",
+          "fr": "beau",
+          "cat": "adjectif",
+          "note": "boite 1"
+        },
+        {
+          "ar": "واقِفٌ",
+          "fr": "debout",
+          "cat": "adjectif",
+          "note": "boite 1 ; participe actif"
+        },
+        {
+          "ar": "جالِسٌ",
+          "fr": "assis",
+          "cat": "adjectif",
+          "note": "boite 1 ; participe actif"
+        },
+        {
+          "ar": "حُلْوٌ",
+          "fr": "doux, sucre",
+          "cat": "adjectif",
+          "note": "boite 2"
+        },
+        {
+          "ar": "مَرِيضٌ",
+          "fr": "malade",
+          "cat": "adjectif",
+          "note": "boite 2"
+        },
+        {
+          "ar": "دُكَّانٌ",
+          "fr": "boutique",
+          "cat": "nom",
+          "note": "boite 2"
+        },
+        {
+          "ar": "غَنِيٌّ",
+          "fr": "riche",
+          "cat": "adjectif",
+          "note": "boite 2"
+        },
+        {
+          "ar": "طَوِيلٌ",
+          "fr": "long, grand (de taille)",
+          "cat": "adjectif",
+          "note": "boite 2"
+        },
+        {
+          "ar": "فَقِيرٌ",
+          "fr": "pauvre",
+          "cat": "adjectif",
+          "note": "boite 2"
+        },
+        {
+          "ar": "قَصِيرٌ",
+          "fr": "court, petit (de taille)",
+          "cat": "adjectif",
+          "note": "boite 2"
+        },
+        {
+          "ar": "تُفَّاحٌ",
+          "fr": "pommes (la pomme)",
+          "cat": "nom",
+          "note": "boite 2"
+        },
+        {
+          "ar": "ماءٌ",
+          "fr": "eau",
+          "cat": "nom"
+        },
+        {
+          "ar": "وَرَقٌ",
+          "fr": "papier, feuilles",
+          "cat": "nom"
+        },
+        {
+          "ar": "دَفْتَرٌ",
+          "fr": "cahier",
+          "cat": "nom"
+        },
+        {
+          "ar": "لَذِيذٌ",
+          "fr": "delicieux",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "بَعِيدٌ",
+          "fr": "loin, lointain",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "قَرِيبٌ",
+          "fr": "proche",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "أَبٌ",
+          "fr": "pere",
+          "cat": "nom",
+          "note": "tableau lunaires/solaires"
+        },
+        {
+          "ar": "جَنَّةٌ",
+          "fr": "paradis, jardin",
+          "cat": "nom",
+          "note": "tableau"
+        },
+        {
+          "ar": "خُبْزٌ",
+          "fr": "pain",
+          "cat": "nom",
+          "note": "tableau"
+        },
+        {
+          "ar": "عَيْنٌ",
+          "fr": "oeil",
+          "cat": "nom",
+          "note": "tableau"
+        },
+        {
+          "ar": "غَداءٌ",
+          "fr": "dejeuner (repas)",
+          "cat": "nom",
+          "note": "tableau"
+        },
+        {
+          "ar": "فَمٌ",
+          "fr": "bouche",
+          "cat": "nom",
+          "note": "tableau"
+        },
+        {
+          "ar": "هَواءٌ",
+          "fr": "air",
+          "cat": "nom",
+          "note": "tableau"
+        },
+        {
+          "ar": "يَدٌ",
+          "fr": "main",
+          "cat": "nom",
+          "note": "tableau"
+        },
+        {
+          "ar": "ثَوْبٌ",
+          "fr": "vetement, robe",
+          "cat": "nom",
+          "note": "tableau"
+        },
+        {
+          "ar": "ذَهَبٌ",
+          "fr": "or (metal)",
+          "cat": "nom",
+          "note": "tableau"
+        },
+        {
+          "ar": "زَهْرَةٌ",
+          "fr": "fleur",
+          "cat": "nom",
+          "note": "tableau"
+        },
+        {
+          "ar": "سَمَكٌ",
+          "fr": "poisson (nourriture)",
+          "cat": "nom",
+          "note": "tableau"
+        },
+        {
+          "ar": "شَمْسٌ",
+          "fr": "soleil",
+          "cat": "nom",
+          "note": "tableau ; mot-modele solaire"
+        },
+        {
+          "ar": "صَدْرٌ",
+          "fr": "poitrine",
+          "cat": "nom",
+          "note": "tableau"
+        },
+        {
+          "ar": "ضَيْفٌ",
+          "fr": "invite, hote de passage",
+          "cat": "nom",
+          "note": "tableau"
+        },
+        {
+          "ar": "ظَهْرٌ",
+          "fr": "dos",
+          "cat": "nom",
+          "note": "tableau"
+        },
+        {
+          "ar": "لَحْمٌ",
+          "fr": "viande",
+          "cat": "nom",
+          "note": "tableau"
+        },
+        {
+          "ar": "أَخٌ",
+          "fr": "frere",
+          "cat": "nom"
+        },
+        {
+          "ar": "وَجْهٌ",
+          "fr": "visage",
+          "cat": "nom"
+        },
+        {
+          "ar": "صَدِيقٌ",
+          "fr": "ami",
+          "cat": "nom"
+        },
+        {
+          "ar": "قُرْآنٌ",
+          "fr": "Coran",
+          "cat": "nom"
+        },
+        {
+          "ar": "صَلاةٌ",
+          "fr": "priere",
+          "cat": "nom"
+        },
+        {
+          "ar": "كَعْبَةٌ",
+          "fr": "Kaaba",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "رَأْسٌ",
+          "fr": "tete",
+          "cat": "nom"
+        },
+        {
+          "ar": "إِصْبَعٌ",
+          "fr": "doigt",
+          "cat": "nom"
+        },
+        {
+          "ar": "صابُونٌ",
+          "fr": "savon",
+          "cat": "nom"
+        },
+        {
+          "ar": "ظُفْرٌ",
+          "fr": "ongle",
+          "cat": "nom"
+        },
+        {
+          "ar": "فَجْرٌ",
+          "fr": "aube (priere de l'aube)",
+          "cat": "nom"
+        },
+        {
+          "ar": "عَصْرٌ",
+          "fr": "apres-midi (priere de l'apres-midi)",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَغْرِبٌ",
+          "fr": "coucher du soleil (priere du maghrib)",
+          "cat": "nom"
+        },
+        {
+          "ar": "عِشاءٌ",
+          "fr": "nuit tombee (priere du soir)",
+          "cat": "nom"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "lire et ecrire des mots indefinis et definis avec voyelles finales (18 mots)",
+          "items": 18
+        },
+        {
+          "n": 2,
+          "type": "lire et ecrire 10 phrases nominales",
+          "items": 10
+        },
+        {
+          "n": 3,
+          "type": "completer 6 phrases avec l'adjectif qui convient (liste donnee)",
+          "items": 6
+        },
+        {
+          "n": 4,
+          "type": "completer 10 phrases avec un adjectif de la boite",
+          "items": 10
+        },
+        {
+          "n": 5,
+          "type": "relier chaque mot de la liste (أ) a l'adjectif qui lui convient dans la liste (ب)",
+          "items": 6
+        },
+        {
+          "n": 6,
+          "type": "lire et ecrire 12 mots definis avec voyelles finales",
+          "items": 12
+        },
+        {
+          "n": 7,
+          "type": "completer 6 phrases avec un adjectif",
+          "items": 6
+        },
+        {
+          "n": 8,
+          "type": "lire 23 mots definis en respectant lunaire / solaire",
+          "items": 23
+        }
+      ],
+      "a_verifier": [
+        "p. 14 : l'exercice de liaison porte de nouveau le numero 3 (le livre repete le chiffre) ; numerotation interne reconstituee",
+        "p. 15 : 11 phrases-modeles avant 'tamarin' ; ce sont des exemples de lecon, pas un exercice numerote"
+      ]
+    },
+    {
+      "id": "T1-GRAM-L4",
+      "livre": "T1 grammaire",
+      "unite": "-",
+      "titre_ar": "الدرس الرابع",
+      "titre_fr": "Lecon 4 : أين, les prepositions في / على / من / إلى, il / elle, noms propres",
+      "pages_pdf": [
+        18,
+        23
+      ],
+      "forme": "(أ) lieu : في et على ; (ب) provenance et direction : من et إلى ; dialogues illustres ; 4 series d'exercices",
+      "notions": [
+        "أين (ou ?) + sujet defini ; reponse : هُوَ / هِيَ + preposition + nom",
+        "هو (il) et هي (elle) pour repondre selon le genre du sujet",
+        "في (dans) et على (sur) suivies d'un nom au genitif : البيتُ : في البيتِ, المكتبُ : على المكتبِ",
+        "من أين أنت ؟ — أنا من + pays ; من (de) + genitif",
+        "إلى (vers) + genitif : ذهب إلى المدير",
+        "verbes du passe a la 3e personne du masculin : ذَهَبَ, خَرَجَ",
+        "mots interrogatifs : أين, من أين, من (qui), ماذا (quoi)",
+        "particule interrogative أ en tete de phrase (أآمنةُ في الغرفةِ ؟)",
+        "les quatre prepositions في, على, من, إلى sont appelees حروف الجر (encadre final) et mettent le nom au genitif",
+        "ajouter les voyelles finales sur des noms propres feminins et masculins (liste de 16)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "فِي",
+          "fr": "dans, en",
+          "cat": "preposition",
+          "note": "encadre des prepositions"
+        },
+        {
+          "ar": "عَلَى",
+          "fr": "sur",
+          "cat": "preposition",
+          "note": "encadre des prepositions"
+        },
+        {
+          "ar": "مِنْ",
+          "fr": "de (provenance)",
+          "cat": "preposition",
+          "note": "encadre des prepositions"
+        },
+        {
+          "ar": "إِلَى",
+          "fr": "vers, a",
+          "cat": "preposition",
+          "note": "encadre des prepositions"
+        },
+        {
+          "ar": "أَيْنَ",
+          "fr": "ou ?",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "مِنْ أَيْنَ",
+          "fr": "d'ou ?",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "ماذا",
+          "fr": "quoi ? que ?",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "هُوَ",
+          "fr": "il",
+          "cat": "pronom"
+        },
+        {
+          "ar": "هِيَ",
+          "fr": "elle",
+          "cat": "pronom"
+        },
+        {
+          "ar": "أَنْتَ",
+          "fr": "toi (masculin)",
+          "cat": "pronom"
+        },
+        {
+          "ar": "أَنا",
+          "fr": "moi, je",
+          "cat": "pronom"
+        },
+        {
+          "ar": "غُرْفَةٌ",
+          "fr": "chambre, piece",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "حَمّامٌ",
+          "fr": "salle de bain",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "مَطْبَخٌ",
+          "fr": "cuisine (piece)",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "مِرْحاضٌ",
+          "fr": "toilettes",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "مَدْرَسَةٌ",
+          "fr": "ecole",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "فَصْلٌ",
+          "fr": "classe, salle de classe",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "جامِعَةٌ",
+          "fr": "universite",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "سُوقٌ",
+          "fr": "marche",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "مُدِيرٌ",
+          "fr": "directeur",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "سَماءٌ",
+          "fr": "ciel",
+          "cat": "nom"
+        },
+        {
+          "ar": "ساعَةٌ",
+          "fr": "heure ; montre, horloge",
+          "cat": "nom"
+        },
+        {
+          "ar": "الصِّينُ",
+          "fr": "la Chine",
+          "cat": "nom propre",
+          "note": "boite"
+        },
+        {
+          "ar": "الهِنْدُ",
+          "fr": "l'Inde",
+          "cat": "nom propre",
+          "note": "boite"
+        },
+        {
+          "ar": "اليابانُ",
+          "fr": "le Japon",
+          "cat": "nom propre",
+          "note": "boite"
+        },
+        {
+          "ar": "الفِلِبِّينُ",
+          "fr": "les Philippines",
+          "cat": "nom propre",
+          "note": "boite ; graphie voyellee telle qu'imprimee"
+        },
+        {
+          "ar": "ذَهَبَ",
+          "fr": "il est alle",
+          "cat": "verbe",
+          "note": "boite"
+        },
+        {
+          "ar": "خَرَجَ",
+          "fr": "il est sorti",
+          "cat": "verbe",
+          "note": "boite"
+        },
+        {
+          "ar": "مُحَمَّدٌ",
+          "fr": "Muhammad (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "خالِدٌ",
+          "fr": "Khalid (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "حامِدٌ",
+          "fr": "Hamid (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "ياسِرٌ",
+          "fr": "Yasir (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "عَمّارٌ",
+          "fr": "Ammar (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "سَعِيدٌ",
+          "fr": "Said (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "عَلِيٌّ",
+          "fr": "Ali (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "عَبّاسٌ",
+          "fr": "Abbas (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "آمِنَةُ",
+          "fr": "Amina (prenom feminin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "زَيْنَبُ",
+          "fr": "Zaynab (prenom feminin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "فاطِمَةُ",
+          "fr": "Fatima (prenom feminin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "مَرْيَمُ",
+          "fr": "Maryam (prenom feminin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "عائِشَةُ",
+          "fr": "Aicha (prenom feminin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "خَدِيجَةُ",
+          "fr": "Khadija (prenom feminin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "صَفِيَّةُ",
+          "fr": "Safiyya (prenom feminin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "رُقَيَّةُ",
+          "fr": "Ruqayya (prenom feminin)",
+          "cat": "nom propre"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre a 11 questions ecrites (أين ... ؟ / من في ... ؟ / ماذا على ... ؟)",
+          "items": 11
+        },
+        {
+          "n": 2,
+          "type": "lire et ecrire 12 expressions (nom + preposition + nom) avec voyelles finales",
+          "items": 12
+        },
+        {
+          "n": 3,
+          "type": "lire et ecrire 10 phrases-reponses (lieu)",
+          "items": 10
+        },
+        {
+          "n": 4,
+          "type": "lire et ecrire 16 prenoms avec voyelles finales",
+          "items": 16
+        },
+        {
+          "n": 5,
+          "type": "lire le dialogue illustre 'd'ou es-tu ?' (6 repliques-reponses)",
+          "items": 6
+        },
+        {
+          "n": 6,
+          "type": "repondre a 6 questions ecrites (d'ou, qui est de, ou est alle)",
+          "items": 6
+        },
+        {
+          "n": 7,
+          "type": "lire et ecrire 14 groupes (lieu + preposition) avec voyelles finales",
+          "items": 14
+        },
+        {
+          "n": 8,
+          "type": "lire et ecrire 7 phrases (provenance / direction)",
+          "items": 7
+        },
+        {
+          "n": 9,
+          "type": "completer 5 phrases avec la preposition qui convient parmi من, إلى, في, على",
+          "items": 5
+        }
+      ],
+      "a_verifier": [
+        "dialogue p. 21 : repliques du professeur et de Muhammad en alternance ; les noms de pays sont presentes avec une image chacun",
+        "graphie الفلبين imprimee avec kasra sous le lam et chadda sur le ba : conservee telle quelle"
+      ]
+    },
+    {
+      "id": "T1-GRAM-L5",
+      "livre": "T1 grammaire",
+      "unite": "-",
+      "titre_ar": "الدرس الخامس",
+      "titre_fr": "Lecon 5 : l'annexion (الإضافة), le vocatif يا, ابن et اسم",
+      "pages_pdf": [
+        24,
+        29
+      ],
+      "forme": "dialogue illustre + exercices numerotes de 1 a 9 + encadres 'mots nouveaux' et 'annexion'",
+      "notions": [
+        "l'annexion (الإضافة) : deux noms accoles, le premier (مُضاف) sans ال ni tanwin, le second (مُضاف إليه) au genitif : سَيّارَةُ المُدَرِّسِ",
+        "formule d'appui : مُضاف + مُضاف إليه (encadre p. 29)",
+        "annexion avec le nom d'Allah : كِتابُ اللهِ, بَيْتُ اللهِ, رَسُولُ اللهِ",
+        "formule de salutation apres le nom du Prophete : مُحَمَّدٌ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ رَسُولُ اللهِ",
+        "qui possede ? : قَلَمُ مَنْ هذا ؟ — هذا قَلَمُ المُدَرِّسِ",
+        "هذا / ذلك pour proche et lointain : هذا بيتُ حامدٍ وذلك بيتُ خالدٍ",
+        "lieu de position : تَحْتَ (sous), هُناكَ (la-bas)",
+        "le vocatif يا + nom propre : يا مُحَمَّدُ, يا أُسْتاذُ, يا وَلَدُ (le nom appele est a la damma)",
+        "ابن et اسم : mots a hamza de liaison, la hamza ne se prononce pas dans l'enchainement",
+        "correction d'erreurs dans des groupes annexes (exercice 6)",
+        "ajouter la premiere phrase a la seconde pour former des annexions (exercice 2)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "رَسُولٌ",
+          "fr": "messager, envoye",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "اسْمٌ",
+          "fr": "nom, prenom",
+          "cat": "nom",
+          "note": "boite ; hamza de liaison"
+        },
+        {
+          "ar": "ابْنٌ",
+          "fr": "fils",
+          "cat": "nom",
+          "note": "boite ; hamza de liaison"
+        },
+        {
+          "ar": "عَمٌّ",
+          "fr": "oncle paternel",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "خالٌ",
+          "fr": "oncle maternel",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "حَقِيبَةٌ",
+          "fr": "cartable, sac",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "سَيّارَةٌ",
+          "fr": "voiture",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "شارِعٌ",
+          "fr": "rue",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "مُغْلَقٌ",
+          "fr": "ferme",
+          "cat": "adjectif",
+          "note": "boite"
+        },
+        {
+          "ar": "تَحْتَ",
+          "fr": "sous",
+          "cat": "preposition",
+          "note": "boite"
+        },
+        {
+          "ar": "هُناكَ",
+          "fr": "la-bas",
+          "cat": "adverbe",
+          "note": "boite"
+        },
+        {
+          "ar": "الله",
+          "fr": "Allah",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "بِنْتٌ",
+          "fr": "fille",
+          "cat": "nom"
+        },
+        {
+          "ar": "مُهَنْدِسٌ",
+          "fr": "ingenieur",
+          "cat": "nom"
+        },
+        {
+          "ar": "وَزِيرٌ",
+          "fr": "ministre",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَدِينَةٌ",
+          "fr": "ville",
+          "cat": "nom"
+        },
+        {
+          "ar": "المَدِينَةُ المُنَوَّرَةُ",
+          "fr": "Medine (la ville illuminee)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "أُسْتاذٌ",
+          "fr": "professeur, maitre",
+          "cat": "nom"
+        },
+        {
+          "ar": "دُكْتُورٌ",
+          "fr": "docteur",
+          "cat": "nom"
+        },
+        {
+          "ar": "شَيْخٌ",
+          "fr": "cheikh, homme age ou savant",
+          "cat": "nom"
+        },
+        {
+          "ar": "يا",
+          "fr": "o ! (particule d'appel)",
+          "cat": "particule"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre a 3 questions ecrites (ou est le livre de..., le cartable de...)",
+          "items": 3
+        },
+        {
+          "n": 2,
+          "type": "ajouter le premier mot au second pour former une annexion (14 paires)",
+          "items": 14
+        },
+        {
+          "n": 3,
+          "type": "lire et ecrire des groupes avec voyelles finales (~20 groupes)",
+          "items": 20
+        },
+        {
+          "n": 4,
+          "type": "lire et ecrire 20 phrases (annexions, questions, noms propres, formule du Prophete)",
+          "items": 20
+        },
+        {
+          "n": 5,
+          "type": "former des phrases utiles en completant les blancs (10)",
+          "items": 10
+        },
+        {
+          "n": 6,
+          "type": "corriger 6 groupes annexes fautifs",
+          "items": 6
+        },
+        {
+          "n": 7,
+          "type": "vocatif : 4 paires modeles + lire et ecrire une liste d'appels avec voyelles finales (~9)",
+          "items": 13
+        },
+        {
+          "n": 8,
+          "type": "lire le modele puis former des questions 'كِتابُ مَنْ هذا ؟' sur 4 images",
+          "items": 4
+        },
+        {
+          "n": 9,
+          "type": "lire 4 phrases sur اسم et ابن, puis 6 phrases en respectant les regles de la hamza de liaison",
+          "items": 10
+        }
+      ],
+      "a_verifier": [
+        "VERIFIE AU ZOOM : pdf p. 26 (livre p. 29) a 200 dpi : le signe au-dessus de l'alif de « ابن / اسم » est la marque du hamza de liaison (il apparait aussi au milieu de phrase, ex. « وآسم », « ما آسمك » p. 117) : ce n'est pas un hamza interrogatif ; entrees ecrites avec alif simple",
+        "mot 'الله' : on garde la graphie du livre (sans chadda ni alif dagger dans certains passages non voyelles)",
+        "il y a deux 'tamarin' separes sur p. 27 et p. 28-29 : le decoupage 1-9 est reconstitue"
+      ]
+    }
+  ]
+}

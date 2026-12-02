@@ -1,0 +1,566 @@
+{
+ "_description": "Grammaire T1, lecon 13 (pdf 65-70). Pluriels releves comme entrees separees (cat 'pluriel') avec le singulier en note ; 'boite' = encadre 'mots nouveaux'.",
+ "fiches": [
+  {
+   "id": "T1-GRAM-L13",
+   "livre": "T1 grammaire",
+   "unite": "-",
+   "titre_ar": "الدرس الثالث عشر",
+   "titre_fr": "Lecon 13 : les demonstratifs et pronoms du pluriel (هؤلاء, أولئك, هم, هن), pluriel sain et brise, passe a la 3e personne",
+   "pages_pdf": [
+    65,
+    78
+   ],
+   "forme": "3 parties : (أ) pluriel masculin avec هؤلاء/هم ; (ب) pluriel feminin avec هؤلاء/هن ; (ج) أولئك ; 16 exercices repartis en 3 groupes + encadres de mots nouveaux",
+   "notions": [
+    "هؤُلاءِ : demonstratif de proximite pour le pluriel humain ; هُمْ : pronom 'ils'",
+    "pluriel masculin sain nominatif en ـُونَ : مُجْتَهِدُونَ, مُدَرِّسُونَ, مُهَنْدِسُونَ, فَلّاحُونَ, مُسْلِمُونَ",
+    "pluriels brises (formes irregulieres a apprendre un par un) : طُلّاب, تُجّار, حُجّاج, رِجال, كِبار, صِغار, قِصار, طِوال, أَوْلاد, أَبْناء, أَعْمام, شُيُوخ, ضُيُوف, زُمَلاء, فُقَراء, أَغْنِياء, أَصْدِقاء, أَطِبّاء, فِتْيَة, إِخْوَة, جُدُد, أَسْماء, حُقُول",
+    "accord de l'adjectif avec un pluriel humain : طُلّابٌ جُدُدٌ, الفِتْيَةُ الطِّوالُ, الرِّجالُ القِصارُ",
+    "pluriel du nom propre en annexion : أَبْناءُ مُحَمَّدٍ ; avec pronom : أَبْناؤُهُ",
+    "suffixe pluriel ـهُمْ (leur) : أَسْماؤُهُمْ, أَبُوهُمْ, بَعْضُهُمْ",
+    "passe a la 3e personne du masculin pluriel : ذَهَبُوا, خَرَجُوا (le alif apres و ne se prononce pas)",
+    "بَعْض + pronom : بَعْضُهُمْ مِنَ الصِّينِ وَبَعْضُهُمْ مِنَ اليابانِ",
+    "exercice 1 : passer le sujet du singulier au pluriel (25 mots)",
+    "exercice 4 : transformer le sujet et le verbe du singulier au pluriel (الطالب ذهب ← الطلاب ذهبوا)",
+    "(ب) pluriel feminin : هُنَّ (elles), suffixe ـهُنَّ (leur, fem.), hؤلاء الفَتَيات : هُنَّ زَمِيلاتِي",
+    "pluriel feminin sain en ـات : فَتَيات, أَخَوات, بَنات, طالِبات, زَمِيلات, مُدَرِّسات, طَبِيبات, مُمَرِّضات, مُسْلِمات",
+    "passe a la 3e personne du feminin pluriel : ذَهَبْنَ, خَرَجْنَ (suffixe ـنَ)",
+    "tableau des demonstratifs de proximite : هذا طالِبٌ / هؤلاءِ طُلّابٌ ; هذِهِ طالِبَةٌ / هؤلاءِ طالِباتٌ",
+    "(ج) أُولئِكَ : demonstratif d'eloignement du pluriel (masc. et fem.)",
+    "tableau des demonstratifs d'eloignement : ذلِكَ طالِبٌ / أُولئِكَ طُلّابٌ ; تِلْكَ طالِبَةٌ / أُولئِكَ طالِباتٌ",
+    "tableau du verbe : مُحَمَّدٌ ذَهَبَ / مُحَمَّدٌ وَحامِدٌ وَعَلِيٌّ ذَهَبُوا ; مَرْيَمُ ذَهَبَتْ / مَرْيَمُ وَآمِنَةُ وَفاطِمَةُ ذَهَبْنَ",
+    "pluriels brises feminins et divers : أُمَّهات (de أُمّ), آباء (de أَب), نِساء (de امْرَأَة), أَزْواج (de زَوْج), ضِعاف, أَقْوِياء, عُلَماء, وُزَراء",
+    "امْرَأَة : sans ال on ecrit امْرَأَة (hamza de liaison), avec ال : المَرْأَة (remarque de l'encadre p. 78)",
+    "exercices de pointage : choisir هذا/هذه/هؤلاء ou ذلك/تلك/أولئك selon le nom"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "هؤُلاءِ",
+     "fr": "ceux-ci, ces gens (pluriel humain)",
+     "cat": "demonstratif"
+    },
+    {
+     "ar": "هُمْ",
+     "fr": "ils, eux",
+     "cat": "pronom"
+    },
+    {
+     "ar": "ـهُمْ",
+     "fr": "leur, leurs (suffixe)",
+     "cat": "suffixe possessif"
+    },
+    {
+     "ar": "ذَهَبُوا",
+     "fr": "ils sont alles",
+     "cat": "verbe"
+    },
+    {
+     "ar": "خَرَجُوا",
+     "fr": "ils sont sortis",
+     "cat": "verbe"
+    },
+    {
+     "ar": "حَقْلٌ",
+     "fr": "champ",
+     "cat": "nom",
+     "note": "boite ; pluriel حُقُولٌ"
+    },
+    {
+     "ar": "ناسٌ",
+     "fr": "gens, les gens",
+     "cat": "nom",
+     "note": "boite ; collectif"
+    },
+    {
+     "ar": "قَرْيَةٌ",
+     "fr": "village",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "مَطْعَمٌ",
+     "fr": "restaurant",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "مَدْرَسَةٌ ابْتِدائِيَّةٌ",
+     "fr": "ecole primaire",
+     "cat": "expression",
+     "note": "boite"
+    },
+    {
+     "ar": "حاجٌّ",
+     "fr": "pelerin",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَلْعَبٌ",
+     "fr": "terrain de jeu, stade",
+     "cat": "nom"
+    },
+    {
+     "ar": "بَعْضٌ",
+     "fr": "une partie de, certains",
+     "cat": "nom"
+    },
+    {
+     "ar": "تُرْكِيا",
+     "fr": "Turquie",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "المُصْطَفَى",
+     "fr": "Al-Mustafa (nom propre, 'l'elu')",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "زَكَرِيّا",
+     "fr": "Zakariyya (prenom masculin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "طُلّابٌ",
+     "fr": "etudiants (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : طالِبٌ"
+    },
+    {
+     "ar": "تُجّارٌ",
+     "fr": "commercants (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : تاجِرٌ"
+    },
+    {
+     "ar": "حُجّاجٌ",
+     "fr": "pelerins (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : حاجٌّ"
+    },
+    {
+     "ar": "رِجالٌ",
+     "fr": "hommes (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : رَجُلٌ"
+    },
+    {
+     "ar": "كِبارٌ",
+     "fr": "grands (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : كَبِيرٌ"
+    },
+    {
+     "ar": "صِغارٌ",
+     "fr": "petits (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : صَغِيرٌ"
+    },
+    {
+     "ar": "قِصارٌ",
+     "fr": "courts, petits de taille (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : قَصِيرٌ"
+    },
+    {
+     "ar": "طِوالٌ",
+     "fr": "longs, grands de taille (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : طَوِيلٌ"
+    },
+    {
+     "ar": "أَوْلادٌ",
+     "fr": "garcons, enfants (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : وَلَدٌ"
+    },
+    {
+     "ar": "أَبْناءٌ",
+     "fr": "fils (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : ابْنٌ"
+    },
+    {
+     "ar": "أَعْمامٌ",
+     "fr": "oncles paternels (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : عَمٌّ"
+    },
+    {
+     "ar": "شُيُوخٌ",
+     "fr": "cheikhs, anciens (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : شَيْخٌ"
+    },
+    {
+     "ar": "ضُيُوفٌ",
+     "fr": "invites (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : ضَيْفٌ"
+    },
+    {
+     "ar": "زُمَلاءُ",
+     "fr": "camarades (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : زَمِيلٌ"
+    },
+    {
+     "ar": "فُقَراءُ",
+     "fr": "pauvres (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : فَقِيرٌ"
+    },
+    {
+     "ar": "أَغْنِياءُ",
+     "fr": "riches (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : غَنِيٌّ"
+    },
+    {
+     "ar": "أَصْدِقاءُ",
+     "fr": "amis (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : صَدِيقٌ"
+    },
+    {
+     "ar": "أَطِبّاءُ",
+     "fr": "medecins (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : طَبِيبٌ"
+    },
+    {
+     "ar": "فِتْيَةٌ",
+     "fr": "jeunes gens (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : فَتًى"
+    },
+    {
+     "ar": "إِخْوَةٌ",
+     "fr": "freres (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : أَخٌ"
+    },
+    {
+     "ar": "جُدُدٌ",
+     "fr": "neufs, nouveaux (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : جَدِيدٌ"
+    },
+    {
+     "ar": "أَسْماءٌ",
+     "fr": "noms (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : اسْمٌ"
+    },
+    {
+     "ar": "حُقُولٌ",
+     "fr": "champs (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : حَقْلٌ ; donne dans la boite"
+    },
+    {
+     "ar": "مُدَرِّسُونَ",
+     "fr": "enseignants (pluriel sain)",
+     "cat": "pluriel",
+     "note": "singulier : مُدَرِّسٌ"
+    },
+    {
+     "ar": "مُهَنْدِسُونَ",
+     "fr": "ingenieurs (pluriel sain)",
+     "cat": "pluriel",
+     "note": "singulier : مُهَنْدِسٌ"
+    },
+    {
+     "ar": "فَلّاحُونَ",
+     "fr": "agriculteurs (pluriel sain)",
+     "cat": "pluriel",
+     "note": "singulier : فَلّاحٌ"
+    },
+    {
+     "ar": "مُجْتَهِدُونَ",
+     "fr": "studieux (pluriel sain)",
+     "cat": "pluriel",
+     "note": "singulier : مُجْتَهِدٌ"
+    },
+    {
+     "ar": "مُسْلِمُونَ",
+     "fr": "musulmans (pluriel sain)",
+     "cat": "pluriel",
+     "note": "singulier : مُسْلِمٌ"
+    },
+    {
+     "ar": "هُنَّ",
+     "fr": "elles",
+     "cat": "pronom"
+    },
+    {
+     "ar": "ـهُنَّ",
+     "fr": "leur (fem.) (suffixe)",
+     "cat": "suffixe possessif"
+    },
+    {
+     "ar": "أُولئِكَ",
+     "fr": "ceux-la, celles-la (pluriel, eloignement)",
+     "cat": "demonstratif"
+    },
+    {
+     "ar": "ذَهَبْنَ",
+     "fr": "elles sont allees",
+     "cat": "verbe"
+    },
+    {
+     "ar": "خَرَجْنَ",
+     "fr": "elles sont sorties",
+     "cat": "verbe"
+    },
+    {
+     "ar": "امْرَأَةٌ",
+     "fr": "femme",
+     "cat": "nom",
+     "note": "boite ; avec ال : المَرْأَةُ ; pluriel نِساءٌ"
+    },
+    {
+     "ar": "ضَعِيفٌ",
+     "fr": "faible",
+     "cat": "adjectif",
+     "note": "boite ; pluriel ضِعافٌ"
+    },
+    {
+     "ar": "قَوِيٌّ",
+     "fr": "fort, puissant",
+     "cat": "adjectif",
+     "note": "boite ; pluriel أَقْوِياءُ"
+    },
+    {
+     "ar": "عالِمٌ",
+     "fr": "savant, homme de science",
+     "cat": "nom",
+     "note": "boite ; pluriel عُلَماءُ"
+    },
+    {
+     "ar": "أُسْتاذَةٌ",
+     "fr": "professeure, maitresse",
+     "cat": "nom"
+    },
+    {
+     "ar": "لَيْلَى",
+     "fr": "Layla (prenom feminin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الرِّياضُ",
+     "fr": "Riyad",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "المَمْلَكَةُ العَرَبِيَّةُ السُّعُودِيَّةُ",
+     "fr": "le Royaume d'Arabie saoudite",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "فَتَياتٌ",
+     "fr": "jeunes filles (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : فَتاةٌ"
+    },
+    {
+     "ar": "أَخَواتٌ",
+     "fr": "soeurs (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : أُخْتٌ"
+    },
+    {
+     "ar": "بَناتٌ",
+     "fr": "filles (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : بِنْتٌ"
+    },
+    {
+     "ar": "طالِباتٌ",
+     "fr": "etudiantes (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : طالِبَةٌ"
+    },
+    {
+     "ar": "زَمِيلاتٌ",
+     "fr": "camarades (fem., pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : زَمِيلَةٌ"
+    },
+    {
+     "ar": "مُدَرِّساتٌ",
+     "fr": "enseignantes (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : مُدَرِّسَةٌ"
+    },
+    {
+     "ar": "طَبِيباتٌ",
+     "fr": "medecins (fem., pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : طَبِيبَةٌ"
+    },
+    {
+     "ar": "مُمَرِّضاتٌ",
+     "fr": "infirmieres (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : مُمَرِّضَةٌ"
+    },
+    {
+     "ar": "مُسْلِماتٌ",
+     "fr": "musulmanes (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : مُسْلِمَةٌ"
+    },
+    {
+     "ar": "أُمَّهاتٌ",
+     "fr": "meres (pluriel)",
+     "cat": "pluriel",
+     "note": "boite ; singulier : أُمٌّ"
+    },
+    {
+     "ar": "آباءٌ",
+     "fr": "peres (pluriel)",
+     "cat": "pluriel",
+     "note": "boite ; singulier : أَبٌ"
+    },
+    {
+     "ar": "نِساءٌ",
+     "fr": "femmes (pluriel)",
+     "cat": "pluriel",
+     "note": "boite ; singulier : امْرَأَةٌ"
+    },
+    {
+     "ar": "أَزْواجٌ",
+     "fr": "epoux (pluriel)",
+     "cat": "pluriel",
+     "note": "boite ; singulier : زَوْجٌ"
+    },
+    {
+     "ar": "ضِعافٌ",
+     "fr": "faibles (pluriel)",
+     "cat": "pluriel",
+     "note": "boite ; singulier : ضَعِيفٌ"
+    },
+    {
+     "ar": "أَقْوِياءُ",
+     "fr": "forts (pluriel)",
+     "cat": "pluriel",
+     "note": "boite ; singulier : قَوِيٌّ"
+    },
+    {
+     "ar": "عُلَماءُ",
+     "fr": "savants (pluriel)",
+     "cat": "pluriel",
+     "note": "boite ; singulier : عالِمٌ"
+    },
+    {
+     "ar": "وُزَراءُ",
+     "fr": "ministres (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : وَزِيرٌ"
+    },
+    {
+     "ar": "عَمّاتٌ",
+     "fr": "tantes paternelles (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : عَمَّةٌ"
+    },
+    {
+     "ar": "خالاتٌ",
+     "fr": "tantes maternelles (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : خالَةٌ"
+    }
+   ],
+   "exercices": [
+    {
+     "n": "A1",
+     "type": "(partie أ) mettre le sujet au pluriel (25 phrases 'هذا ...', pluriel donne)",
+     "items": 25
+    },
+    {
+     "n": "A2",
+     "type": "(أ) mettre au pluriel le mot souligne dans 10 phrases (modele donne)",
+     "items": 10
+    },
+    {
+     "n": "A3",
+     "type": "(أ) ajouter un pluriel (أسماء, زملاء, أصدقاء) a un nom, puis a un pronom (modele أبناء محمد / أبناؤه)",
+     "items": 3
+    },
+    {
+     "n": "A4",
+     "type": "(أ) mettre sujet et verbe au pluriel dans 3 phrases (modele donne)",
+     "items": 3
+    },
+    {
+     "n": "A5",
+     "type": "(أ) lire et ecrire 16 phrases avec pluriels",
+     "items": 16
+    },
+    {
+     "n": "A6",
+     "type": "(أ) ecrire le pluriel de 12 mots (كبير, مسلم, رجل, ابن, ضيف, فتى, حاج, أخ, صغير, طويل, غني, فقير)",
+     "items": 12
+    },
+    {
+     "n": "B1",
+     "type": "(partie ب) mettre le sujet au pluriel feminin (11 phrases 'هذه ...', pluriel donne)",
+     "items": 11
+    },
+    {
+     "n": "B2",
+     "type": "(ب) lire et ecrire 12 phrases au pluriel feminin",
+     "items": 12
+    },
+    {
+     "n": "B3",
+     "type": "(ب) lire le modele (زينب خرجت ... → زينب وآمنة ومريم خرجن) puis transformer 3 phrases",
+     "items": 3
+    },
+    {
+     "n": "B4",
+     "type": "(ب) designer 10 noms avec هذا / هذه / هؤلاء",
+     "items": 10
+    },
+    {
+     "n": "B5",
+     "type": "(ب) completer 10 phrases avec le pronom qui convient (هو, هي, هم, هن)",
+     "items": 10
+    },
+    {
+     "n": "B6",
+     "type": "(ب) ecrire le pluriel de 14 mots (أخت, بنت, مسلمة, طبيبة, طبيب, زوج, زوجة, فتاة, كبيرة, طويلة, جديدة, أخ, كبير, جديد)",
+     "items": 14
+    },
+    {
+     "n": "C1",
+     "type": "(partie ج) mettre le sujet au pluriel avec أولئك (10 phrases, modele donne)",
+     "items": 10
+    },
+    {
+     "n": "C2",
+     "type": "(ج) designer 11 noms avec ذلك / تلك / أولئك",
+     "items": 11
+    },
+    {
+     "n": "C3",
+     "type": "(ج) ecrire le pluriel de 7 mots (أم, أب, امرأة, عمة, ضعيف, وزير, اسم)",
+     "items": 7
+    },
+    {
+     "n": "C4",
+     "type": "(ج) lire et ecrire 8 pluriels brises (أصدقاء, أغنياء, أقوياء, أطباء, فقراء, زملاء, وزراء, علماء)",
+     "items": 8
+    }
+   ],
+   "a_verifier": [
+    "les formes de pluriel de l'exercice 1 sont donnees dans le livre entre parentheses ; elles sont releves ici une fois",
+    "VERIFIE AU ZOOM : pdf p. 67 (livre p. 70) a 200 dpi, exercice 1 item 18 : imprime « فِتْيَةٌ » sans chadda ; entree conforme",
+    "le livre decoupe la lecon 13 en trois parties (أ ب ج) ; les exercices sont numerotes a nouveau dans chaque partie, ici ils sont notes A1..C4",
+    "p. 71 : 'فتية' = pluriel de فتى ; 'فتيات' (pluriel de فتاة) apparait dans la partie ب, a ne pas confondre",
+    "NOTE (texte non repris dans l'application ; sans effet sur les entrees) : pdf p. 74 ex. B5 : question 6 'أين الطبيبات ؟' : lecture a 100 dpi"
+   ]
+  }
+ ]
+}

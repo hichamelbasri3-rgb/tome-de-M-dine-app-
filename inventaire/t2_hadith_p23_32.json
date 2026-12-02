@@ -1,0 +1,811 @@
+{
+  "_description": "Hadith T2, pdf 23-32 : lecons 10 a 13. La lecon 10 commence par son titre en bas de pdf p. 23 ; son hadith est sur pdf p. 24. Meme structure que les lecons precedentes : hadith encadre (voyelle) avec chaine et reference, notes de vocabulaire (asterisque) et de grammaire avec phrases d'exemple, discussion (A comprehension et identification, B langue). Les textes des hadiths ne sont pas recopies ; les phrases coraniques citees comme exemples de grammaire (lecon 10) ne sont pas recopiees. Aucun corrige n'est imprime. Pages lues a 100 dpi sans zoom ; voyelles imprimees reprises, voyelles non imprimees ajoutees par moi.",
+  "fiches": [
+    {
+      "id": "T2-HADITH-L10",
+      "livre": "T2 hadith",
+      "unite": "10",
+      "titre_ar": "الدَّرْسُ العاشِرُ",
+      "titre_fr": "Lecon 10 : le meilleur d'entre vous est celui qui apprend le Coran et l'enseigne",
+      "pages_pdf": [
+        23,
+        25
+      ],
+      "forme": "un hadith encadre (voyelle) avec chaine et reference ; notes de conjugaison des verbes « 'allama » et « ta'allama » avec phrases d'exemple ; « discussion » : (A) 3 questions, (B) 3 questions",
+      "notions": [
+        "hadith : rapporte par 'Outhman (que Dieu l'agree) : le meilleur d'entre vous est celui qui apprend le Coran et l'enseigne ; reference : rapporte par al-Boukhari",
+        "conjugaison : عَلَّمَ / يُعَلِّمُ (forme II) ; nom d'action : تَعْلِيمٌ ; imperatif : عَلِّمْ ; exemples : عَلَّمَنِي أَبِي اللُّغَةَ العَرَبِيَّةَ ; يا أُسْتاذُ عَلِّمْنِي كَيْفَ أُصَلِّي ; une phrase coranique avec « 'allama » est citee (non recopiee)",
+        "conjugaison : تَعَلَّمَ / يَتَعَلَّمُ (forme V) ; imperatif : تَعَلَّمْ ; nom d'action : تَعَلُّمٌ ; exemples : تَعَلَّمْتُ اللُّغَةَ العَرَبِيَّةَ وَأَنا صَغِيرٌ ; أَنا الآنَ أَتَعَلَّمُ اللُّغَةَ الإِنْجِلِيزِيَّةَ ; تَعَلَّمْ قِيادَةَ السَّيّارَةِ فَإِنَّها مُفِيدَةٌ",
+        "vocabulaire : خَيْرُكُمْ : le meilleur d'entre vous, c'est-a-dire أَفْضَلُكُمْ",
+        "discussion A : 1) citer un hadith sur le merite d'apprendre et d'enseigner le Coran ; 2) completer le hadith « le meilleur d'entre vous est... » ; 3) compagnon rapporteur et collecteur ; discussion B : 1) sens de خَيْرُكُمْ ; 2) donner le present, l'imperatif et le nom d'action de تَعَلَّمَ et de عَلَّمَ ; 3) employer chacun de ces deux verbes dans une phrase utile"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "الدَّرْسُ العاشِرُ",
+          "fr": "la dixieme lecon",
+          "cat": "expression"
+        },
+        {
+          "ar": "خَيْرُكُمْ",
+          "fr": "le meilleur d'entre vous",
+          "cat": "expression",
+          "note": "pluriel de reference : أَفْضَلُكُمْ"
+        },
+        {
+          "ar": "تَعَلَّمَ",
+          "fr": "il a appris",
+          "cat": "verbe",
+          "note": "forme V ; present : يَتَعَلَّمُ ; imperatif : تَعَلَّمْ ; nom d'action : تَعَلُّمٌ"
+        },
+        {
+          "ar": "عَلَّمَ",
+          "fr": "il a enseigne",
+          "cat": "verbe",
+          "note": "forme II ; present : يُعَلِّمُ ; imperatif : عَلِّمْ ; nom d'action : تَعْلِيمٌ"
+        },
+        {
+          "ar": "الْقُرْآنُ",
+          "fr": "le Coran",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "تَعْلِيمٌ",
+          "fr": "enseignement",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَعَلُّمٌ",
+          "fr": "apprentissage",
+          "cat": "nom"
+        },
+        {
+          "ar": "عَلَّمَنِي",
+          "fr": "il m'a enseigne",
+          "cat": "verbe"
+        },
+        {
+          "ar": "أَبِي",
+          "fr": "mon pere",
+          "cat": "nom"
+        },
+        {
+          "ar": "أُسْتاذٌ",
+          "fr": "professeur, maitre",
+          "cat": "nom",
+          "note": "imprime au vocatif : يا أُسْتاذُ"
+        },
+        {
+          "ar": "كَيْفَ",
+          "fr": "comment",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "أُصَلِّي",
+          "fr": "je prie",
+          "cat": "verbe"
+        },
+        {
+          "ar": "صَغِيرٌ",
+          "fr": "petit, jeune",
+          "cat": "adjectif",
+          "note": "imprime : وَأَنا صَغِيرٌ"
+        },
+        {
+          "ar": "الإِنْجِلِيزِيَّةُ",
+          "fr": "l'anglais",
+          "cat": "nom propre",
+          "note": "imprime : اللُّغَةَ الإِنْجِلِيزِيَّةَ"
+        },
+        {
+          "ar": "قِيادَةٌ",
+          "fr": "conduite (d'un vehicule)",
+          "cat": "nom"
+        },
+        {
+          "ar": "السَّيّارَةُ",
+          "fr": "la voiture",
+          "cat": "nom"
+        },
+        {
+          "ar": "فَضْلٌ",
+          "fr": "merite",
+          "cat": "nom",
+          "note": "imprime : فَضْلِ تَعَلُّمِ القُرْآنِ وَتَعْلِيمِهِ"
+        },
+        {
+          "ar": "هاتِ",
+          "fr": "donne, fournis",
+          "cat": "consigne"
+        },
+        {
+          "ar": "الأَمْرُ",
+          "fr": "l'imperatif",
+          "cat": "nom"
+        },
+        {
+          "ar": "المَصْدَرُ",
+          "fr": "le nom d'action",
+          "cat": "nom"
+        },
+        {
+          "ar": "كِلا",
+          "fr": "chacun des deux",
+          "cat": "nom",
+          "note": "imprime : أَدْخِلْ كِلا مِنْ تَعَلَّمَ وَعَلَّمَ"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "A : citer un hadith sur le merite d'apprendre et d'enseigner le Coran (pdf p. 25)",
+          "items": 1
+        },
+        {
+          "n": 2,
+          "type": "A : completer le hadith (debut donne) (pdf p. 25)",
+          "items": 1
+        },
+        {
+          "n": 3,
+          "type": "A : compagnon rapporteur et collecteur (pdf p. 25)",
+          "items": 1
+        },
+        {
+          "n": 4,
+          "type": "B : sens de خَيْرُكُمْ (pdf p. 25)",
+          "items": 1
+        },
+        {
+          "n": 5,
+          "type": "B : present, imperatif et nom d'action de تَعَلَّمَ et عَلَّمَ (pdf p. 25)",
+          "items": 2
+        },
+        {
+          "n": 6,
+          "type": "B : employer chaque verbe dans une phrase utile (pdf p. 25)",
+          "items": 2
+        }
+      ],
+      "a_verifier": [
+        "le hadith (encadre pdf p. 24) n'est pas recopie ; reference : rapporte par al-Boukhari ; compagnon : 'Outhman",
+        "la phrase coranique de l'exemple 3 (pdf p. 24) n'est pas recopiee ; seul le verbe est signale",
+        "la rubrique 'مناقشة' est imprimee en bas de pdf p. 24, les exercices sur pdf p. 25 ; verifie"
+      ]
+    },
+    {
+      "id": "T2-HADITH-L11",
+      "livre": "T2 hadith",
+      "unite": "11",
+      "titre_ar": "الدَّرْسُ الحادِي عَشَرَ",
+      "titre_fr": "Lecon 11 : ne pas interdire aux femmes d'aller aux mosquees",
+      "pages_pdf": [
+        26,
+        27
+      ],
+      "forme": "un hadith encadre (voyelle) avec chaine et reference ; notes de conjugaison de « mana'a » avec phrases d'exemple et de vocabulaire ; « discussion » : (A) 6 questions, (B) 2 questions",
+      "notions": [
+        "hadith : rapporte par Ibn 'Oumar (que Dieu les agree tous les deux) : ne retenez pas vos femmes loin des mosquees, et leurs maisons sont meilleures pour elles ; reference : rapporte par Abou Dawoud",
+        "conjugaison : مَنَعَ / يَمْنَعُ ; imperatif : اِمْنَعْ ; construction directe ou avec « min » : مَنَعَنِي المُدَرِّسُ الخُرُوجَ ou مَنَعَنِي المُدَرِّسُ مِنَ الخُرُوجِ",
+        "vocabulaire : النِّساءُ : pluriel de اِمْرَأَة ; بُيُوتُهُنَّ خَيْرٌ لَهُنَّ : c'est-a-dire leur priere chez elles est meilleure pour elles",
+        "discussion A : 1) est-il permis a la femme de prier a la mosquee ; 2) lequel est meilleur pour la femme : prier chez elle ou a la mosquee ; 3) citer un hadith sur la permission de la priere de la femme a la mosquee ; 4) completer le hadith « ne retenez pas... » ; 5) vrai ou faux (quatre phrases : nous empechons les femmes de prier dans les mosquees ; nous ne les empechons pas ; la priere de la femme a la mosquee est meilleure ; sa priere chez elle est meilleure) ; 6) compagnon rapporteur et collecteur",
+        "discussion B : 1) singulier de النِّساء ; 2) dans « منع المديرُ الطلابَ من الدخول », supprimer la particule « min » et mettre les voyelles au mot « الدُّخُول »"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "الدَّرْسُ الحادِي عَشَرَ",
+          "fr": "la onzieme lecon",
+          "cat": "expression"
+        },
+        {
+          "ar": "ابْنُ عُمَرَ",
+          "fr": "Ibn 'Oumar (compagnon)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "رَضِيَ اللهُ عَنْهُما",
+          "fr": "que Dieu les agree tous les deux",
+          "cat": "expression"
+        },
+        {
+          "ar": "مَنَعَ",
+          "fr": "il a empeche",
+          "cat": "verbe",
+          "note": "present : يَمْنَعُ ; imperatif : اِمْنَعْ"
+        },
+        {
+          "ar": "لا تَمْنَعُوا",
+          "fr": "n'empechez pas",
+          "cat": "expression"
+        },
+        {
+          "ar": "نِساءٌ",
+          "fr": "femmes",
+          "cat": "pluriel",
+          "note": "singulier : اِمْرَأَةٌ ; imprime : نِساءَكُمُ"
+        },
+        {
+          "ar": "المَساجِدُ",
+          "fr": "les mosquees",
+          "cat": "pluriel",
+          "note": "singulier : مَسْجِدٌ"
+        },
+        {
+          "ar": "بُيُوتٌ",
+          "fr": "maisons",
+          "cat": "pluriel",
+          "note": "singulier : بَيْتٌ ; imprime : بُيُوتُهُنَّ"
+        },
+        {
+          "ar": "خَيْرٌ لَهُنَّ",
+          "fr": "meilleur pour elles",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَفْضَلُ",
+          "fr": "meilleur",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "صَلاتُهُنَّ",
+          "fr": "leur priere (f.)",
+          "cat": "expression"
+        },
+        {
+          "ar": "الخُرُوجُ",
+          "fr": "le fait de sortir",
+          "cat": "nom"
+        },
+        {
+          "ar": "المُدَرِّسُ",
+          "fr": "l'enseignant",
+          "cat": "nom"
+        },
+        {
+          "ar": "المُدِيرُ",
+          "fr": "le directeur",
+          "cat": "nom"
+        },
+        {
+          "ar": "الطُّلّابُ",
+          "fr": "les etudiants",
+          "cat": "pluriel"
+        },
+        {
+          "ar": "الدُّخُولُ",
+          "fr": "le fait d'entrer",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَيَجُوزُ",
+          "fr": "est-il permis",
+          "cat": "expression"
+        },
+        {
+          "ar": "المَرْأَةُ",
+          "fr": "la femme",
+          "cat": "nom"
+        },
+        {
+          "ar": "جَوازٌ",
+          "fr": "permission, licite",
+          "cat": "nom",
+          "note": "imprime : فِي جَوازِ صَلاةِ المَرْأَةِ فِي المَسْجِدِ"
+        },
+        {
+          "ar": "نَمْنَعُ",
+          "fr": "nous empechons",
+          "cat": "verbe"
+        },
+        {
+          "ar": "احْذِفْ",
+          "fr": "supprime",
+          "cat": "consigne"
+        },
+        {
+          "ar": "اِضْبِطْ",
+          "fr": "mets les voyelles a",
+          "cat": "consigne"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "A : la femme peut-elle prier a la mosquee (pdf p. 26)",
+          "items": 1
+        },
+        {
+          "n": 2,
+          "type": "A : priere chez elle ou a la mosquee, laquelle est meilleure (pdf p. 26)",
+          "items": 1
+        },
+        {
+          "n": 3,
+          "type": "A : citer un hadith sur la permission (pdf p. 26)",
+          "items": 1
+        },
+        {
+          "n": 4,
+          "type": "A : completer le hadith (pdf p. 27)",
+          "items": 1
+        },
+        {
+          "n": 5,
+          "type": "A : vrai ou faux (4 phrases) (pdf p. 27)",
+          "items": 4
+        },
+        {
+          "n": 6,
+          "type": "A : compagnon rapporteur et collecteur (pdf p. 27)",
+          "items": 1
+        },
+        {
+          "n": 7,
+          "type": "B : singulier de النِّساء (pdf p. 27)",
+          "items": 1
+        },
+        {
+          "n": 8,
+          "type": "B : supprimer la particule et mettre les voyelles (pdf p. 27)",
+          "items": 1
+        }
+      ],
+      "a_verifier": [
+        "le hadith (encadre pdf p. 26) n'est pas recopie ; reference imprimee : 'رواه أبو داود' ; sens resume",
+        "VERIFIE AU ZOOM : pdf p. 26 a 200 dpi : imprime « أي صلاتُهُنَّ في بيوتهنّ أفضلُ لهنّ » ; conforme",
+        "VERIFIE AU ZOOM : pdf p. 26 a 200 dpi : imprime « النِّساءُ جَمْعُ امْرَأَةٍ » ; conforme",
+        "exercice B2 : la phrase 'منع المديرُ الطلابَ من الدخولِ' est imprimee avec des voyelles partielles ; la reponse (accusatif sans 'min' : 'منعَ المديرُ الطلابَ الدخولَ') est de mon cru"
+      ]
+    },
+    {
+      "id": "T2-HADITH-L12",
+      "livre": "T2 hadith",
+      "unite": "12",
+      "titre_ar": "الدَّرْسُ الثّانِي عَشَرَ",
+      "titre_fr": "Lecon 12 : le merite de la priere dans la mosquee du Prophete",
+      "pages_pdf": [
+        28,
+        30
+      ],
+      "forme": "un hadith encadre (voyelle) avec chaine et reference ; notes de vocabulaire (salat, masjidi hadha, fima siwahu, al-masjid al-haram), note de bas de page (autre hadith), grammaire du demonstratif en apposition (« hadha » adjectif) avec exemples ; « discussion » : (A) 7 questions, (B) 3 questions",
+      "notions": [
+        "hadith : rapporte par Abou Hourayra : une priere dans cette mosquee de moi est meilleure que mille prieres ailleurs sauf dans la Mosquee sacree ; reference : d'accord entre les deux recueils",
+        "vocabulaire : صَلاةٌ : une seule priere ; مَسْجِدِي هَذا : c'est-a-dire la mosquee du Prophete (a Medine) ; فِيما سِواهُ : c'est-a-dire ailleurs ; المَسْجِدُ الحَرامُ : celui qui est a la Mecque ; la priere qui y est faite vaut plus de cent mille prieres dans la mosquee du Prophete (note 1 : comme dans le hadith de 'Abdoullah ibn az-Zoubayr, chez Ahmad et Ibn Hibban)",
+        "grammaire : dans مَسْجِدِي هَذا, le mot هَذا est ici un adjectif en apposition (نَعْتٌ) : خُذْ دَفْتَرَكَ هَذا ; ماذا فِي حَقِيبَتِكِ هَذِهِ ؟ ; ماذا يَدْرُسُ ابْنُكَ هَذا ؟",
+        "discussion A : 1) que signifie « مَسْجِدِي هَذا » ; 2) ou est la mosquee du Prophete ; 3) ou est la Mosquee sacree ; 4) vrai ou faux (quatre phrases comparant la priere dans la mosquee du Prophete et dans la Mosquee sacree) ; 5) completer des phrases lacunaires (deux phrases) ; 6) citer un hadith sur le merite de la mosquee du Prophete ; 7) compagnon rapporteur et collecteur",
+        "discussion B : 1) sens de فِيما سِواهُ ; 2) donner un exemple de demonstratif employe comme adjectif ; 3) completer par un denombre voyelle : عِنْدِي أَلْفُ ..."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "الدَّرْسُ الثّانِي عَشَرَ",
+          "fr": "la douzieme lecon",
+          "cat": "expression"
+        },
+        {
+          "ar": "صَلاةٌ",
+          "fr": "priere (une)",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَسْجِدِي هَذا",
+          "fr": "cette mosquee de moi (la mosquee du Prophete)",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَلْفٌ",
+          "fr": "mille",
+          "cat": "nombre"
+        },
+        {
+          "ar": "مِائَةٌ",
+          "fr": "cent",
+          "cat": "nombre",
+          "note": "imprime : مِنْ مِائَةِ صَلاةٍ"
+        },
+        {
+          "ar": "فِيما سِواهُ",
+          "fr": "ailleurs, dans ce qui est autre que lui",
+          "cat": "expression"
+        },
+        {
+          "ar": "سِوَى",
+          "fr": "autre que",
+          "cat": "preposition",
+          "note": "imprime : سِواهُ"
+        },
+        {
+          "ar": "إِلّا",
+          "fr": "sauf",
+          "cat": "particule"
+        },
+        {
+          "ar": "المَسْجِدُ الحَرامُ",
+          "fr": "la Mosquee sacree (a la Mecque)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "المَسْجِدُ النَّبَوِيُّ",
+          "fr": "la mosquee du Prophete",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "هَذا",
+          "fr": "ce, celui-ci",
+          "cat": "demonstratif"
+        },
+        {
+          "ar": "هَذِهِ",
+          "fr": "cette (f.)",
+          "cat": "demonstratif"
+        },
+        {
+          "ar": "نَعْتٌ",
+          "fr": "adjectif, epithete",
+          "cat": "nom"
+        },
+        {
+          "ar": "خُذْ",
+          "fr": "prends",
+          "cat": "verbe",
+          "note": "imperatif ; passe : أَخَذَ"
+        },
+        {
+          "ar": "دَفْتَرٌ",
+          "fr": "cahier",
+          "cat": "nom",
+          "note": "imprime : دَفْتَرَكَ"
+        },
+        {
+          "ar": "حَقِيبَةٌ",
+          "fr": "sac, cartable",
+          "cat": "nom",
+          "note": "imprime : حَقِيبَتِكِ"
+        },
+        {
+          "ar": "يَدْرُسُ",
+          "fr": "il etudie",
+          "cat": "verbe"
+        },
+        {
+          "ar": "ابْنٌ",
+          "fr": "fils",
+          "cat": "nom",
+          "note": "imprime : ابْنُكَ"
+        },
+        {
+          "ar": "الشَّرِيفُ",
+          "fr": "noble",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "ابْنُ الزُّبَيْرِ",
+          "fr": "Ibn az-Zoubayr (compagnon)",
+          "cat": "nom propre",
+          "note": "imprime en note : عَبْدِ اللهِ بْنِ الزُّبَيْرِ"
+        },
+        {
+          "ar": "ابْنُ حِبّانَ",
+          "fr": "Ibn Hibban (collecteur de hadiths)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "ما المُرادُ بِـ",
+          "fr": "que veut-on dire par",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَيْنَ",
+          "fr": "ou",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "بِمَكَّةَ",
+          "fr": "a la Mecque",
+          "cat": "expression"
+        },
+        {
+          "ar": "اِمْلَأِ الفَراغاتِ",
+          "fr": "remplis les blancs",
+          "cat": "consigne"
+        },
+        {
+          "ar": "مَعْدُودٌ",
+          "fr": "denombre",
+          "cat": "nom"
+        },
+        {
+          "ar": "اِسْمُ إِشارَةٍ",
+          "fr": "demonstratif",
+          "cat": "expression"
+        },
+        {
+          "ar": "عِنْدِي",
+          "fr": "j'ai",
+          "cat": "expression"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "A : que signifie « مَسْجِدِي هَذا » (pdf p. 29)",
+          "items": 1
+        },
+        {
+          "n": 2,
+          "type": "A : ou est la mosquee du Prophete (pdf p. 29)",
+          "items": 1
+        },
+        {
+          "n": 3,
+          "type": "A : ou est la Mosquee sacree (pdf p. 29)",
+          "items": 1
+        },
+        {
+          "n": 4,
+          "type": "A : vrai ou faux (4 phrases) (pdf p. 29)",
+          "items": 4
+        },
+        {
+          "n": 5,
+          "type": "A : completer 2 phrases lacunaires (pdf pp. 29-30)",
+          "items": 2
+        },
+        {
+          "n": 6,
+          "type": "A : citer un hadith sur le merite de la mosquee du Prophete (pdf p. 30)",
+          "items": 1
+        },
+        {
+          "n": 7,
+          "type": "A : compagnon rapporteur et collecteur (pdf p. 30)",
+          "items": 1
+        },
+        {
+          "n": 8,
+          "type": "B : sens de فِيما سِواهُ (pdf p. 30)",
+          "items": 1
+        },
+        {
+          "n": 9,
+          "type": "B : donner un exemple de demonstratif en apposition (pdf p. 30)",
+          "items": 1
+        },
+        {
+          "n": 10,
+          "type": "B : completer par un denombre voyelle (pdf p. 30)",
+          "items": 1
+        }
+      ],
+      "a_verifier": [
+        "le hadith (encadre pdf p. 28) n'est pas recopie ; reference imprimee : 'متفق عليه' ; sens resume",
+        "VERIFIE AU ZOOM : pdf p. 28 a 200 dpi : note imprimee « المسجد الحرام : الذي بمكة. صلاة فيه أفضل من مائة صلاة في المسجد النبوي (1) » ; valeur conforme a l'imprime",
+        "pdf p. 30, note 1 : renvoi au hadith de 'Abdoullah ibn az-Zoubayr ; collecteurs cites : Ahmad et Ibn Hibban ; non recopie",
+        "exercice B3 : 'عِنْدِي أَلْفُ ........' : le mot a ajouter est un denombre au genitif (ex. كِتابٍ) ; reponse a fournir par moi"
+      ]
+    },
+    {
+      "id": "T2-HADITH-L13",
+      "livre": "T2 hadith",
+      "unite": "13",
+      "titre_ar": "الدَّرْسُ الثّالِثَ عَشَرَ",
+      "titre_fr": "Lecon 13 : mourir en associant quelqu'un a Dieu, ou sans associer",
+      "pages_pdf": [
+        31,
+        32
+      ],
+      "forme": "un hadith encadre (voyelle) avec chaine et reference ; notes de vocabulaire et conjugaison (mata, ashraka) ; « discussion » : (A) 7 questions, (B) 4 questions",
+      "notions": [
+        "hadith : rapporte par 'Abdoullah ibn Mas'oud (que Dieu l'agree) : le Prophete a dit que celui qui meurt en associant quelque chose a Dieu entre en enfer ; et Ibn Mas'oud dit pour sa part : celui qui meurt sans rien associer a Dieu entre au Paradis ; reference : rapporte par al-Boukhari et Mouslim",
+        "conjugaison : مَاتَ / يَمُوتُ ; nom d'action : مَوْتٌ ; أَشْرَكَ بِاللهِ شَيْئاً : il a donne un associe a Dieu le Tres-Haut ; present يُشْرِكُ ; participe actif مُشْرِكٌ ; مَاتَ يُشْرِكُ : il est mort en etat d'association, mort alors qu'il est associateur ; النّارُ : ici, l'enfer",
+        "discussion A : 1) que dit le Prophete a propos de celui qui meurt associateur ; 2) qui a dit « celui qui meurt en associant... entre en enfer » ; 3) et qui a dit « celui qui meurt sans associer... entre au Paradis » ; 4) l'associateur n'entre pas au Paradis : citer un hadith dans ce sens ; 5) completer le hadith (debut donne) ; 6) completer par des mots convenables (un texte a deux blancs) ; 7) compagnon rapporteur et collecteur",
+        "discussion B : 1) sens de « associer quelque chose a Dieu » ; 2) present et participe actif de أَشْرَكَ ; 3) ce que designe « النّار » ; 4) present et nom d'action de مَاتَ"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "الدَّرْسُ الثّالِثَ عَشَرَ",
+          "fr": "la treizieme lecon",
+          "cat": "expression"
+        },
+        {
+          "ar": "مَاتَ",
+          "fr": "il est mort",
+          "cat": "verbe",
+          "note": "present : يَمُوتُ ; nom d'action : مَوْتٌ"
+        },
+        {
+          "ar": "مَوْتٌ",
+          "fr": "mort",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَشْرَكَ",
+          "fr": "il a associe (un autre a Dieu)",
+          "cat": "verbe",
+          "note": "forme IV ; present : يُشْرِكُ"
+        },
+        {
+          "ar": "يُشْرِكُ",
+          "fr": "il associe",
+          "cat": "verbe"
+        },
+        {
+          "ar": "مُشْرِكٌ",
+          "fr": "associateur, polytheiste",
+          "cat": "nom",
+          "note": "participe actif de أَشْرَكَ"
+        },
+        {
+          "ar": "شَرِيكٌ",
+          "fr": "associe",
+          "cat": "nom",
+          "note": "imprime : شَرِيكاً لِلَّهِ تَعالَى"
+        },
+        {
+          "ar": "شِرْكٌ",
+          "fr": "association (d'autres a Dieu), polytheisme",
+          "cat": "nom",
+          "note": "imprime : حالَةِ الشِّرْكِ"
+        },
+        {
+          "ar": "حالَةٌ",
+          "fr": "etat, situation",
+          "cat": "nom"
+        },
+        {
+          "ar": "شَيْءٌ",
+          "fr": "quelque chose",
+          "cat": "nom",
+          "note": "imprime : شَيْئاً"
+        },
+        {
+          "ar": "النّارُ",
+          "fr": "le feu, l'enfer",
+          "cat": "nom"
+        },
+        {
+          "ar": "جَهَنَّمُ",
+          "fr": "la geenne, l'enfer",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "دَخَلَ",
+          "fr": "il est entre",
+          "cat": "verbe",
+          "note": "imprime : دَخَلَ النّارَ"
+        },
+        {
+          "ar": "الجَنَّةُ",
+          "fr": "le Paradis",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَنا",
+          "fr": "moi",
+          "cat": "pronom",
+          "note": "imprime : وَقُلْتُ أَنا"
+        },
+        {
+          "ar": "قُلْتُ",
+          "fr": "j'ai dit",
+          "cat": "verbe"
+        },
+        {
+          "ar": "مَنْ مَاتَ",
+          "fr": "celui qui est mort",
+          "cat": "expression"
+        },
+        {
+          "ar": "بِالنِّسْبَةِ إِلَى",
+          "fr": "a l'egard de",
+          "cat": "expression"
+        },
+        {
+          "ar": "الْبُخارِيُّ",
+          "fr": "al-Boukhari",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "الشِّرْكُ",
+          "fr": "l'association, le polytheisme",
+          "cat": "nom"
+        },
+        {
+          "ar": "ما مَعْنَى",
+          "fr": "quel est le sens de",
+          "cat": "expression"
+        },
+        {
+          "ar": "ما المُرادُ بِـ",
+          "fr": "que veut-on dire par",
+          "cat": "expression"
+        },
+        {
+          "ar": "المُشْرِكُ",
+          "fr": "l'associateur",
+          "cat": "nom"
+        },
+        {
+          "ar": "لا يَدْخُلُ",
+          "fr": "il n'entre pas",
+          "cat": "expression"
+        },
+        {
+          "ar": "اِسْمُ الفاعِلِ",
+          "fr": "le participe actif",
+          "cat": "expression"
+        },
+        {
+          "ar": "المُضارِعُ",
+          "fr": "le present",
+          "cat": "nom"
+        },
+        {
+          "ar": "المَصْدَرُ",
+          "fr": "le nom d'action",
+          "cat": "nom"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "A : que dit le Prophete a propos de celui qui meurt associateur (pdf p. 31)",
+          "items": 1
+        },
+        {
+          "n": 2,
+          "type": "A : qui a dit la premiere phrase (pdf p. 32)",
+          "items": 1
+        },
+        {
+          "n": 3,
+          "type": "A : qui a dit la seconde phrase (pdf p. 32)",
+          "items": 1
+        },
+        {
+          "n": 4,
+          "type": "A : citer un hadith sur l'associateur et le Paradis (pdf p. 32)",
+          "items": 1
+        },
+        {
+          "n": 5,
+          "type": "A : completer le hadith (debut donne) (pdf p. 32)",
+          "items": 1
+        },
+        {
+          "n": 6,
+          "type": "A : completer par des mots convenables (2 blancs) (pdf p. 32)",
+          "items": 2
+        },
+        {
+          "n": 7,
+          "type": "A : compagnon rapporteur et collecteur (pdf p. 32)",
+          "items": 1
+        },
+        {
+          "n": 8,
+          "type": "B : sens de « associer quelque chose a Dieu » (pdf p. 32)",
+          "items": 1
+        },
+        {
+          "n": 9,
+          "type": "B : present et participe actif de أَشْرَكَ (pdf p. 32)",
+          "items": 2
+        },
+        {
+          "n": 10,
+          "type": "B : ce que designe « النّار » (pdf p. 32)",
+          "items": 1
+        },
+        {
+          "n": 11,
+          "type": "B : present et nom d'action de مَاتَ (pdf p. 32)",
+          "items": 2
+        }
+      ],
+      "a_verifier": [
+        "le hadith (encadre pdf p. 31) est imprime en deux parties (le propos du Prophete et le propos de Ibn Mas'oud) ; non recopie ; sens resume ; reference : al-Boukhari et Mouslim",
+        "VERIFIE AU ZOOM : pdf p. 32 a 200 dpi : A2 « من قال هذا: من مات يشرك بالله شيئا دخل النار؟ » et A3 « ومن قال هذا: من مات لا يشرك بالله شيئا دخل الجنة؟ » ; attribution : la 1re au Prophete, la 2e a Ibn Mas'ud (d'apres l'encadre p. 31)",
+        "terminologie sensible (shirk, mushrik, enfer) : releve a l'identique de la forme imprimee, sans commentaire"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,503 @@
+{
+ "_description": "Grammaire T2, lecon 2 (pdf 12-17) : la negation de la phrase nominale avec ليس, et إنّ avec attribut avance. Dialogue de rencontre entre Hicham (ingenieur americain) et Bilal. Regles deduites des exercices d'observation ; textes non recopies ; pas de corriges imprimes.",
+ "fiches": [
+  {
+   "id": "T2-GRAM-L2",
+   "livre": "T2 grammaire",
+   "unite": "2",
+   "titre_ar": "الدَّرْسُ الثّانِي",
+   "titre_fr": "Lecon 2 : la negation avec ليس ; إنَّ avec attribut avance",
+   "pages_pdf": [
+    12,
+    17
+   ],
+   "forme": "dialogue de rencontre (nationalite, religion de la famille, enfants) + 8 exercices + liste de 7 mots nouveaux (pdf p. 17) ; la lecon 3 commence a pdf p. 18",
+   "notions": [
+    "formules d'accueil : أَهْلاً وَسَهْلاً وَمَرْحَباً بِكَ, أَنا مَسْرُورٌ بِلِقائِكَ ; presentation : اسْمِي ... ; origine : أَنا مِنَ الوِلاياتِ المُتَّحِدَةِ ; question d'origine avec أَ : أَمِنْ واشِنْطُنَ أَنْتَ ؟ ; reponse negative avec لَسْتُ مِنْ ...",
+    "ليس : negation de la phrase nominale ; se conjugue avec les terminaisons du passe : لَيْسَ (il), لَيْسَتْ (elle), لَيْسُوا (ils), لَسْنَ (elles), لَسْتَ (tu m.), لَسْتِ (tu f.), لَسْتُمْ (vous m.), لَسْتُنَّ (vous f.), لَسْتُ (je), لَسْنا (nous)",
+    "attribut de ليس : le plus souvent introduit par la preposition بِـ et au genitif : حامِدٌ لَيْسَ بِطالِبٍ, الطُّلّابُ لَيْسُوا بِصِغارٍ, آمِنَةُ لَيْسَتْ بِطَبِيبَةٍ, الفَتَياتُ لَسْنَ بِمُتَزَوِّجاتٍ, أَنْتَ لَسْتَ بِكَبِيرٍ",
+    "quand l'attribut est deja un groupe prepositionnel, on n'ajoute pas بِـ : هُوَ لَيْسَ مِنَ اليابانِ ; le nom defini ou le complement de lieu reste inchange apres ليس",
+    "attribut a diptote (جَوْعانُ) : apres بِـ prend la fatha : لَيْسَ بِجَوْعانَ ; (exercice 4, item 7)",
+    "ليس avec attribut avance : لَيْسَ لِي إِخْوَةٌ (le sujet du phrase est apres le groupe prepositionnel : sujet au nominatif)",
+    "reponse negative a une question avec أَ : أَمُهَنْدِسٌ أَبُوكَ ؟ -> لا، لَيْسَ بِمُهَنْدِسٍ ; reponse a la 2e personne : لَسْتُ ... (exercices 6 et 7)",
+    "pluriel de personnes : هُمْ لَيْسُوا ..., هُنَّ لَسْنَ ... ; les adjectifs pluriels de personnes humaines (صِغارٌ, تُجّارٌ, مُهَنْدِسُونَ)",
+    "إنَّ avec attribut avance (شِبْهُ جُمْلَةٍ) : لِي ثَلاثُ أَخَواتٍ -> إِنَّ لِي ثَلاثَ أَخَواتٍ (asl : إِنَّ ثَلاثَ أَخَواتٍ لِي) ; le nom de إنَّ vient apres le groupe, a l'accusatif ; 6 phrases a transformer (exercice 8)",
+    "rappels de la lecon 1 : إنَّ + nom accusatif, ذُو, nombres 100 et 1000"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "هِشامٌ",
+     "fr": "Hicham (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "بِلالُ بْنُ حامِدٍ",
+     "fr": "Bilal fils de Hamid",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "بْنُ",
+     "fr": "fils de",
+     "cat": "nom",
+     "note": "abreviation de ابْنُ ; imprime : بِلالُ بْنُ حامِدٍ"
+    },
+    {
+     "ar": "أَخِي",
+     "fr": "mon frere",
+     "cat": "nom",
+     "note": "imprime : يا أَخِي"
+    },
+    {
+     "ar": "مَنِ الأَخُ",
+     "fr": "qui est le frere ? (qui est ce frere ?)",
+     "cat": "expression"
+    },
+    {
+     "ar": "مُهَنْدِسٌ",
+     "fr": "ingenieur",
+     "cat": "nom"
+    },
+    {
+     "ar": "جَدِيدٌ",
+     "fr": "nouveau",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "اسْمِي",
+     "fr": "mon nom est",
+     "cat": "expression"
+    },
+    {
+     "ar": "الوِلاياتُ المُتَّحِدَةُ",
+     "fr": "les Etats-Unis",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أَهْلاً وَسَهْلاً وَمَرْحَباً بِكَ",
+     "fr": "bienvenue a toi",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَسْرُورٌ",
+     "fr": "content",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "بِلِقائِكَ",
+     "fr": "de te rencontrer",
+     "cat": "expression"
+    },
+    {
+     "ar": "لِقاءٌ",
+     "fr": "rencontre",
+     "cat": "nom"
+    },
+    {
+     "ar": "زَمِيلُكَ",
+     "fr": "ton camarade",
+     "cat": "expression"
+    },
+    {
+     "ar": "واشِنْطُنُ",
+     "fr": "Washington",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "نِيُويُورْكُ",
+     "fr": "New York",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "لَيْسَ",
+     "fr": "ne pas etre",
+     "cat": "verbe",
+     "note": "defectif ; conjugaison : لَيْسَتْ, لَيْسُوا, لَسْنَ, لَسْتَ, لَسْتِ, لَسْتُمْ, لَسْتُنَّ, لَسْتُ, لَسْنا"
+    },
+    {
+     "ar": "مُسْلِمٌ",
+     "fr": "musulman",
+     "cat": "nom",
+     "note": "imprime : بِمُسْلِمٍ"
+    },
+    {
+     "ar": "مُسْلِمَةٌ",
+     "fr": "musulmane",
+     "cat": "nom",
+     "note": "imprime : بِمُسْلِمَةٍ"
+    },
+    {
+     "ar": "مُسْلِماتٌ",
+     "fr": "musulmanes",
+     "cat": "pluriel",
+     "note": "singulier : مُسْلِمَةٌ"
+    },
+    {
+     "ar": "أَبْناءٌ",
+     "fr": "fils, enfants (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : ابْنٌ"
+    },
+    {
+     "ar": "بِنْتٌ",
+     "fr": "fille",
+     "cat": "nom"
+    },
+    {
+     "ar": "بَناتٌ",
+     "fr": "filles (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : بِنْتٌ"
+    },
+    {
+     "ar": "ستَّةٌ",
+     "fr": "six",
+     "cat": "nombre",
+     "note": "imprime : سِتَّةُ أَبْناءٍ"
+    },
+    {
+     "ar": "خَمْسٌ",
+     "fr": "cinq (f.)",
+     "cat": "nombre",
+     "note": "imprime : خَمْسُ بَناتٍ"
+    },
+    {
+     "ar": "بَعْضٌ",
+     "fr": "certains, une partie",
+     "cat": "nom",
+     "note": "imprime : بَعْضُهُمْ, بَعْضُهُنَّ"
+    },
+    {
+     "ar": "صِغارٌ",
+     "fr": "petits (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : صَغِيرٌ"
+    },
+    {
+     "ar": "المَدْرَسَةُ الابْتِدائِيَّةُ",
+     "fr": "l'ecole primaire",
+     "cat": "expression"
+    },
+    {
+     "ar": "المَدْرَسَةُ المُتَوَسِّطَةُ",
+     "fr": "le college",
+     "cat": "expression"
+    },
+    {
+     "ar": "مُتَزَوِّجاتٌ",
+     "fr": "mariees (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : مُتَزَوِّجَةٌ"
+    },
+    {
+     "ar": "مُهَنْدِسُونَ",
+     "fr": "ingenieurs",
+     "cat": "pluriel",
+     "note": "singulier : مُهَنْدِسٌ"
+    },
+    {
+     "ar": "تُجّارٌ",
+     "fr": "commercants",
+     "cat": "pluriel",
+     "note": "singulier : تاجِرٌ"
+    },
+    {
+     "ar": "ثَلاثُ أَخَواتٍ",
+     "fr": "trois sœurs",
+     "cat": "expression"
+    },
+    {
+     "ar": "ما اسْمُ",
+     "fr": "quel est le nom de",
+     "cat": "expression"
+    },
+    {
+     "ar": "كَسْلانُ",
+     "fr": "paresseux",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "كَسْلَى",
+     "fr": "paresseuses",
+     "cat": "pluriel",
+     "note": "imprime : كَسْلَى ; singulier : كَسْلانُ"
+    },
+    {
+     "ar": "الطُّلّابُ جُدُدٌ",
+     "fr": "les etudiants sont nouveaux",
+     "cat": "expression"
+    },
+    {
+     "ar": "جُدُدٌ",
+     "fr": "nouveaux (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : جَدِيدٌ"
+    },
+    {
+     "ar": "فَتَياتٌ",
+     "fr": "jeunes filles",
+     "cat": "pluriel",
+     "note": "singulier : فَتاةٌ"
+    },
+    {
+     "ar": "كَبِيرٌ",
+     "fr": "grand",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "فَقِيرَةٌ",
+     "fr": "pauvre (f.)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "مُجْتَهِداتٌ",
+     "fr": "travailleuses (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : مُجْتَهِدَةٌ"
+    },
+    {
+     "ar": "مُدَرِّسٌ",
+     "fr": "professeur",
+     "cat": "nom"
+    },
+    {
+     "ar": "طُلّابٌ",
+     "fr": "etudiants",
+     "cat": "pluriel",
+     "note": "singulier : طالِبٌ"
+    },
+    {
+     "ar": "البابُ",
+     "fr": "la porte",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُغْلَقٌ",
+     "fr": "ferme",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "المَسْجِدُ",
+     "fr": "la mosquee",
+     "cat": "nom"
+    },
+    {
+     "ar": "الطِّفْلُ",
+     "fr": "l'enfant",
+     "cat": "nom"
+    },
+    {
+     "ar": "جَوْعانُ",
+     "fr": "affame",
+     "cat": "adjectif",
+     "note": "diptote ; imprime : بِجَوْعانَ"
+    },
+    {
+     "ar": "نائِمٌ",
+     "fr": "endormi",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "مَرِيضٌ",
+     "fr": "malade",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "بارِدٌ",
+     "fr": "froid",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "العِراقُ",
+     "fr": "l'Irak",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أَذْكِياءُ",
+     "fr": "intelligents",
+     "cat": "pluriel"
+    },
+    {
+     "ar": "عَزَبٌ",
+     "fr": "celibataire",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُدَرِّسُونَ",
+     "fr": "les professeurs",
+     "cat": "pluriel",
+     "note": "singulier : مُدَرِّسٌ"
+    },
+    {
+     "ar": "ذَكِيَّةٌ",
+     "fr": "intelligente",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "كِبارٌ",
+     "fr": "grands (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : كَبِيرٌ"
+    },
+    {
+     "ar": "المَكْتَبَةُ",
+     "fr": "la bibliotheque",
+     "cat": "nom"
+    },
+    {
+     "ar": "طالِباتٌ",
+     "fr": "etudiantes",
+     "cat": "pluriel",
+     "note": "singulier : طالِبَةٌ"
+    },
+    {
+     "ar": "مُمَرِّضاتٌ",
+     "fr": "infirmieres",
+     "cat": "pluriel",
+     "note": "singulier : مُمَرِّضَةٌ"
+    },
+    {
+     "ar": "إِخْوَتُكَ",
+     "fr": "tes freres",
+     "cat": "expression",
+     "note": "imprime : أَطُلّابٌ إِخْوَتُكَ"
+    },
+    {
+     "ar": "أَخَواتُكَ",
+     "fr": "tes sœurs",
+     "cat": "expression"
+    },
+    {
+     "ar": "سَيّارَتُكَ",
+     "fr": "ta voiture",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَمْرِيكا",
+     "fr": "l'Amerique",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "جَيِّدٌ",
+     "fr": "bon, de bonne qualite",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "جَيْبٌ",
+     "fr": "poche",
+     "cat": "nom"
+    },
+    {
+     "ar": "جُيُوبٌ",
+     "fr": "poches (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : جَيْبٌ"
+    },
+    {
+     "ar": "نَهْرٌ",
+     "fr": "fleuve",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَنْهارٌ",
+     "fr": "fleuves (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : نَهْرٌ"
+    },
+    {
+     "ar": "بَرْقِيَّةٌ",
+     "fr": "telegramme",
+     "cat": "nom"
+    },
+    {
+     "ar": "بَرْقِيّاتٌ",
+     "fr": "telegrammes (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : بَرْقِيَّةٌ"
+    },
+    {
+     "ar": "مَصْرِفٌ",
+     "fr": "banque",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَصارِفُ",
+     "fr": "banques (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : مَصْرِفٌ"
+    },
+    {
+     "ar": "مَكْتَبُ البَرِيدِ",
+     "fr": "le bureau de poste",
+     "cat": "expression"
+    },
+    {
+     "ar": "خَمْسَةُ طُلّابٍ جُدُدٍ",
+     "fr": "cinq nouveaux etudiants",
+     "cat": "expression"
+    },
+    {
+     "ar": "لَنا مُدَرِّسٌ جَيِّدٌ",
+     "fr": "nous avons un bon professeur",
+     "cat": "expression"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "repondre a 3 questions sur le dialogue (من أين هشام ؟ من أي مدينة هو ؟ كم أختا له ؟) (pdf p. 14)",
+     "items": 3
+    },
+    {
+     "n": 2,
+     "type": "cocher les phrases justes et marquer les fausses : 6 phrases sur le dialogue (هشام من واشنطن ; أخواته مسلمات ; بناته لسن بمتزوجات ; أبناؤه طلاب ; أمه ليست بمسلمة ; أبوه مسلم) (pdf p. 14)",
+     "items": 6
+    },
+    {
+     "n": 3,
+     "type": "observer 10 couples phrase affirmative / phrase avec ليس (حامد طالب / حامد ليس بطالب ; الطلاب صغار ; آمنة طبيبة ; الفتيات متزوجات ; أنت كبير ; أنتم جدد ; أنت فقيرة ; أنتن مجتهدات ; أنا مدرس ; نحن طلاب) (pdf p. 14)",
+     "items": 10
+    },
+    {
+     "n": 4,
+     "type": "introduire ليس devant 7 phrases (الباب مغلق ; الماء بارد ; هشام مريض ; أبي نائم ; الدرس صعب ; المسجد قريب ; الطفل جوعان -> بجوعانَ) (pdf p. 15)",
+     "items": 7
+    },
+    {
+     "n": 5,
+     "type": "lire 2 exemples (هو تاجر / هو من اليابان) puis introduire ليس devant 11 phrases (السيارة جميلة ; أنا غني ; أنت فقير ; هي من العراق ; نحن أذكياء ; هو عزب ; المدرسون في الفصول ; أنت ذكية ; أنتم كبار ; الطالبات في المكتبة ; أنتن طالبات جدد) (pdf pp. 15-16)",
+     "items": 11
+    },
+    {
+     "n": 6,
+     "type": "repondre par la negation avec ليس a 7 questions (أمهندس أبوك ؟ أمدرسة أمك ؟ أطلاب إخوتك ؟ أممرضات أخواتك ؟ أمدرس أنت ؟ أجدد أنتم ؟ أجديدة سيارتك ؟) (pdf p. 16)",
+     "items": 7
+    },
+    {
+     "n": 7,
+     "type": "jeu de questions-reponses : le professeur pose a chacun une question dont la reponse est negative avec لَسْتُ (أمن أمريكا أنت ؟ أمتزوج أنت ؟ أمهندس أنت ؟ أمريض أنت ؟) (pdf p. 16)",
+     "items": 4
+    },
+    {
+     "n": 8,
+     "type": "lire l'exemple (لي ثلاث أخوات -> إنَّ لي ثلاثَ أخواتٍ) puis introduire إنَّ devant 6 phrases (في الفصل خمسة طلاب جدد ; لنا مدرس جيد ; في جيبي مائة ريال ; في الهند أنهار كثيرة ; لك برقية في مكتب البريد ; لي ألف دولار في المصرف) (pdf p. 17)",
+     "items": 6
+    },
+    {
+     "n": 9,
+     "type": "liste de 7 mots nouveaux (الكلمات الجديدة) : لقاء, جيد, جيب (ج جيوب), نهر (ج أنهار), برقية (ج برقيات), مصرف (ج مصارف), مكتب البريد (pdf p. 17)",
+     "items": 7
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale ; les points precis de la lecon ont ete verifies a part) : dialogue lu a 100 dpi sans zoom ; il est partiellement voyelle",
+    "exercice 3 : certains pronoms entre parentheses ne sont pas imprimes sur toutes les lignes ; l'ordre des 10 couples est conserve ici selon la lecture",
+    "VERIFIE AU ZOOM : pdf p. 15 a 200 dpi : imprime « (بجوعانَ) » a gauche de l'item 7 « الطِّفْلُ جَوْعانُ »",
+    "VERIFIE AU ZOOM : pdf p. 16 a 200 dpi : items 8 a 11 en haut de page, numerotation continue de l'exercice 5 confirmee",
+    "exercice 8 : 6 phrases ; le sens de 'أَصْلُهُ' (forme de base entre parentheses) est celui de l'avance de l'attribut",
+    "VERIFIE AU ZOOM : pdf p. 12 a 200 dpi : imprime « بلالُ بْنُ حامدٍ » (soukoun sur le ba, sans alif) et « لي ستّة أبناء » ; entrees conformes",
+    "mots entre guillemets 'ajoute par moi' : بَنُونَ, كِبارٌ (pluriels non imprimes) a eventuellement supprimer a la fusion",
+    "entree(s) retiree(s) car non imprimee(s) : بَنُونَ"
+   ]
+  }
+ ]
+}

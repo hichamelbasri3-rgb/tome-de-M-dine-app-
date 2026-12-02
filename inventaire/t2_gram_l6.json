@@ -1,0 +1,712 @@
+{
+ "_description": "Grammaire T2, lecon 6 (pdf 36-45) : verbe au passe + pronoms complements (ـهُ, ـهُمْ, ـها, ـهُنَّ), أَظُنُّ أَنَّ, nombres 11-20 au feminin, adjectifs en فَعْلانُ / فَعْلَى / فِعالٌ, declinaison des noms indefinis (nominatif, genitif, accusatif), imperatif de هاتِ. Deux dialogues (mere et fils, mere et fille). Regles deduites des exercices ; textes non recopies ; versets non recopies (seuls les noms de sourates sont releves) ; pas de corriges imprimes.",
+ "fiches": [
+  {
+   "id": "T2-GRAM-L6",
+   "livre": "T2 grammaire",
+   "unite": "6",
+   "titre_ar": "الدَّرْسُ السّادِسُ",
+   "titre_fr": "Lecon 6 : pronoms complements, أظنُّ أنَّ, nombres 11-20 (f.), فعلان/فعلى, cas des noms indefinis, هاتِ",
+   "pages_pdf": [
+    36,
+    45
+   ],
+   "forme": "deux dialogues (Said et sa mere ; Maryam et sa mere : cours, lecture a la bibliotheque, the) + 18 exercices + liste de 9 mots nouveaux (pdf p. 45) ; la lecon 7 commence a pdf p. 46",
+   "notions": [
+    "verbe au passe avec pronom complement a la 3e personne : رَأَيْتُهُ (lui, m.), رَأَيْتُهُمْ (eux), رَأَيْتُها (elle), رَأَيْتُهُنَّ (elles) ; le suffixe complement s'ajoute apres le pronom sujet : رَأَيْتُ + هُ ; ce schema est applique aux 4 exemples puis a 8 questions (exercice 9)",
+    "question 'ou, quand, pourquoi' avec أَ + passe a la 2e personne feminine : أَرَأَيْتِ ... ؟ ; 2e personne masculine : أَرَأَيْتَ ... ؟ ; reponse نَعَمْ رَأَيْتُهُ",
+    "question negative avec أَما + passe : أَما قَرَأْتَ القُرْآنَ اليَوْمَ ؟ — بَلَى قَرَأْتُ ; reponse negative a une question positive : لا، ما ... ; reponse نَعَمْ ما ... pour confirmer un fait negatif apres une question negative (exercice 7 de la page 40 : deux couples de questions-reponses)",
+    "أَظُنُّ + أَنَّ (je pense que) : أَظُنُّ أَنَّهُ مَرِيضٌ ; أَظُنُّ أَنَّ المُدَرِّسَ ما جاءَ ; أَنَّ est une sœur de إنَّ (nom a l'accusatif, attribut au nominatif ou phrase verbale) ; exercice 10 : relier deux phrases avec أَنَّ en partant de 10 phrases (ex. أنت طبيب -> أظن أنك طبيب)",
+    "nombres 11 a 20 au feminin : إِحْدَى عَشْرَةَ طالِبَةً, اثْنَتا عَشْرَةَ, ثَلاثَ عَشْرَةَ, أَرْبَعَ عَشْرَةَ, خَمْسَ عَشْرَةَ, سِتَّ عَشْرَةَ, سَبْعَ عَشْرَةَ, ثَمانِيَ عَشْرَةَ, تِسْعَ عَشْرَةَ, عِشْرُونَ طالِبَةً ; le nom compte (tamyiz) est singulier et a l'accusatif ; la partie unite est en genre oppose du nom compte (3 a 10), la partie dizaine en meme genre (عَشْرَةَ au feminin)",
+    "exercice 12 : ecrire en lettres 11 phrases avec des nombres (age, pages, passagers, chambres, enfants, sourates, medecins, mots, roupies, appartements) ; exercice 13 : mettre les nombres 11 a 20 avec 9 noms comme tamyiz (كتاب, طالبة, دقيقة, يوم, سيارة, رجل, سنة, قرية, طالب)",
+    "adjectifs d'etat a schema فَعْلانُ (masculin singulier), فَعْلَى (feminin singulier), فِعالٌ (pluriel) : جَوْعانُ / جَوْعَى / جِياعٌ ; عَطْشانُ / عَطْشَى / عِطاشٌ ; شَبْعانُ ; غَضْبانُ ; كَسْلانُ / كَسْلَى / كُسالَى ; sont diptotes (pas de tanwin)",
+    "لِمَ = لِماذا (pourquoi) ; forme de pause لِمَهْ ؟ : drill de dialogue (أَخَرَجْتَ مِنَ الفَصْلِ ؟ نَعَمْ. لِمَهْ ؟) (exercice 15)",
+    "declinaison des noms singuliers indefinis : nominatif (tanwin damma), genitif (tanwin kasra), accusatif (tanwin fatha) : كِتابٌ / كِتابٍ / كِتاباً ; سَيّارَةٌ / سَيّارَةٍ / سَيّارَةً ; exercice 16 : mettre 8 noms aux 3 cas (حامد, خالد, بيت, رجل, ساعة, مكواة, سبورة, مدرسة)",
+    "imperatif irregulier de هاتِ (donne !) : هاتِ (m. sg.), هاتِي (f. sg.), هاتُوا (m. pl.), هاتِينَ (f. pl.) ; exercice 17",
+    "formules d'invocation et de politesse : ما شاءَ اللهُ, زادَكَ اللهُ عِلْماً, أَنا مَسْرُورٌ بِكَ ; apostrophes avec يا + nom : يا بُنَيَّ, يا أُمِّي, يا أَخِي, يا بِنْتِي",
+    "partitif de duree : قَبْلَ نِصْفِ ساعَةٍ ; verbes d'obtention de nourriture : هاتِ الشّايَ, قِطْعَةَ خُبْزٍ ; verbe كَوَى (repasser)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "الأُمُّ",
+     "fr": "la mere",
+     "cat": "nom"
+    },
+    {
+     "ar": "سَعِيدٌ",
+     "fr": "Said (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "مَرْيَمُ",
+     "fr": "Maryam (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "آمِنَةُ",
+     "fr": "Amina (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "فاطِمَةُ",
+     "fr": "Fatima (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "سُعادُ",
+     "fr": "Souad (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "لَيْلَى",
+     "fr": "Layla (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "خَدِيجَةُ",
+     "fr": "Khadija (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "بَرِيرَةُ",
+     "fr": "Barira (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "يُونُسُ",
+     "fr": "Yunus (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "بُنَيَّ",
+     "fr": "mon petit (mon fils)",
+     "cat": "nom"
+    },
+    {
+     "ar": "نِصْفُ ساعَةٍ",
+     "fr": "une demi-heure",
+     "cat": "expression"
+    },
+    {
+     "ar": "قَبْلَ",
+     "fr": "avant",
+     "cat": "preposition"
+    },
+    {
+     "ar": "لا أَدْرِي",
+     "fr": "je ne sais pas",
+     "cat": "expression"
+    },
+    {
+     "ar": "ما رَأَيْتُها",
+     "fr": "je ne l'ai pas vue",
+     "cat": "expression"
+    },
+    {
+     "ar": "رَأَى",
+     "fr": "il a vu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الفِقْهُ",
+     "fr": "le fiqh (droit islamique)",
+     "cat": "nom"
+    },
+    {
+     "ar": "فَرِحَ بِ",
+     "fr": "il s'est rejoui de",
+     "cat": "verbe"
+    },
+    {
+     "ar": "كَثِيراً",
+     "fr": "beaucoup",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "أَحْسَنُ طالِبٍ",
+     "fr": "le meilleur etudiant",
+     "cat": "expression"
+    },
+    {
+     "ar": "زادَ",
+     "fr": "il a augmente",
+     "cat": "verbe",
+     "note": "imprime : زادَكَ اللهُ عِلْماً"
+    },
+    {
+     "ar": "عِلْمٌ",
+     "fr": "science, savoir",
+     "cat": "nom"
+    },
+    {
+     "ar": "كَوَى",
+     "fr": "il a repasse",
+     "cat": "verbe"
+    },
+    {
+     "ar": "خُذْ",
+     "fr": "prends",
+     "cat": "verbe"
+    },
+    {
+     "ar": "هاتِ",
+     "fr": "donne, apporte",
+     "cat": "verbe",
+     "note": "imperatif irregulier : هاتِي (f.), هاتُوا (m. pl.), هاتِينَ (f. pl.)"
+    },
+    {
+     "ar": "ذاكَ",
+     "fr": "celui-la",
+     "cat": "demonstratif"
+    },
+    {
+     "ar": "هذا",
+     "fr": "celui-ci",
+     "cat": "demonstratif"
+    },
+    {
+     "ar": "مَعَ",
+     "fr": "avec",
+     "cat": "preposition"
+    },
+    {
+     "ar": "خَرَجَ",
+     "fr": "il est sorti",
+     "cat": "verbe",
+     "note": "imprime : خَرَجْتِ"
+    },
+    {
+     "ar": "صَلاةُ الظُّهْرِ",
+     "fr": "la priere du midi",
+     "cat": "expression"
+    },
+    {
+     "ar": "بَعْدَ",
+     "fr": "apres",
+     "cat": "preposition"
+    },
+    {
+     "ar": "زَمِيلَةٌ",
+     "fr": "camarade (f.)",
+     "cat": "nom",
+     "note": "pluriel imprime : زَمِيلاتٌ ; imprime : زَمِيلاتُكِ"
+    },
+    {
+     "ar": "سُورَةُ الرَّحْمنِ",
+     "fr": "la sourate ar-Rahman",
+     "cat": "nom propre",
+     "note": "nom seul ; verset non recopie"
+    },
+    {
+     "ar": "سُورَةُ الحَدِيدِ",
+     "fr": "la sourate al-Hadid",
+     "cat": "nom propre",
+     "note": "nom seul"
+    },
+    {
+     "ar": "سُورَةُ النَّبَأِ",
+     "fr": "la sourate an-Naba",
+     "cat": "nom propre",
+     "note": "nom seul"
+    },
+    {
+     "ar": "أَطْوَلُ",
+     "fr": "plus longue",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "كَذلِكَ",
+     "fr": "de meme",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "سِتَّ عَشْرَةَ آيَةً",
+     "fr": "seize versets",
+     "cat": "expression"
+    },
+    {
+     "ar": "آيَةٌ",
+     "fr": "verset",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَسْرُورَةٌ بِكِ",
+     "fr": "contente de toi (f.)",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَجَلَّةٌ",
+     "fr": "revue, magazine",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَجَلّاتٌ",
+     "fr": "revues (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : مَجَلَّةٌ"
+    },
+    {
+     "ar": "الإِسْلامُ",
+     "fr": "l'Islam (titre de la revue)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الإِنْكِلِيزِيَّةُ",
+     "fr": "l'anglais",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُدِيرَةُ",
+     "fr": "la directrice",
+     "cat": "nom"
+    },
+    {
+     "ar": "ما جاءَتْ",
+     "fr": "elle n'est pas venue",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَظُنُّ",
+     "fr": "je pense",
+     "cat": "verbe"
+    },
+    {
+     "ar": "لِمَهْ",
+     "fr": "pourquoi ? (forme de pause)",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "الشّايُ",
+     "fr": "le the",
+     "cat": "nom"
+    },
+    {
+     "ar": "الخادِمَةُ",
+     "fr": "la domestique",
+     "cat": "nom"
+    },
+    {
+     "ar": "قِطْعَةُ خُبْزٍ",
+     "fr": "un morceau de pain",
+     "cat": "expression"
+    },
+    {
+     "ar": "خُبْزٌ",
+     "fr": "pain",
+     "cat": "nom"
+    },
+    {
+     "ar": "جَوْعَى",
+     "fr": "affamee",
+     "cat": "adjectif",
+     "note": "feminin de جَوْعانُ"
+    },
+    {
+     "ar": "جَوْعانُ",
+     "fr": "affame",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "جِياعٌ",
+     "fr": "affames (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : جَوْعانُ"
+    },
+    {
+     "ar": "عَطْشانُ",
+     "fr": "assoiffe",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "عَطْشَى",
+     "fr": "assoiffee",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "عِطاشٌ",
+     "fr": "assoiffes (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : عَطْشانُ"
+    },
+    {
+     "ar": "شَبْعانُ",
+     "fr": "rassasie",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "شِباعٌ",
+     "fr": "rassasies (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : شَبْعانُ (ajoute par moi)"
+    },
+    {
+     "ar": "غَضْبانُ",
+     "fr": "en colere",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "غِضابٌ",
+     "fr": "en colere (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : غَضْبانُ (ajoute par moi)"
+    },
+    {
+     "ar": "كَسْلانُ",
+     "fr": "paresseux",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "كَسْلَى",
+     "fr": "paresseuse",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "كُسالَى",
+     "fr": "paresseux (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : كَسْلانُ"
+    },
+    {
+     "ar": "ضَرَبَ",
+     "fr": "il a frappe",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الوَلَدُ",
+     "fr": "l'enfant",
+     "cat": "nom"
+    },
+    {
+     "ar": "سَمِعَ",
+     "fr": "il a entendu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الأَذانُ",
+     "fr": "l'appel a la priere",
+     "cat": "nom"
+    },
+    {
+     "ar": "كِتابٌ",
+     "fr": "livre",
+     "cat": "nom"
+    },
+    {
+     "ar": "الطُّلّابُ الجُدُدُ",
+     "fr": "les nouveaux etudiants",
+     "cat": "expression"
+    },
+    {
+     "ar": "الأَطِبّاءُ",
+     "fr": "les medecins",
+     "cat": "pluriel",
+     "note": "singulier : طَبِيبٌ"
+    },
+    {
+     "ar": "سَيّارَةُ المُدِيرِ",
+     "fr": "la voiture du directeur",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَفْتُوحَةٌ",
+     "fr": "ouverte",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "بارِدَةٌ",
+     "fr": "froide",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "مَدْرَسَةٌ",
+     "fr": "ecole",
+     "cat": "nom"
+    },
+    {
+     "ar": "ساعَةٌ",
+     "fr": "montre, heure",
+     "cat": "nom"
+    },
+    {
+     "ar": "مِكْواةٌ",
+     "fr": "fer a repasser",
+     "cat": "nom",
+     "note": "imprime : مكواة (voyelles absentes)"
+    },
+    {
+     "ar": "سَبُّورَةٌ",
+     "fr": "tableau",
+     "cat": "nom"
+    },
+    {
+     "ar": "بَيْتٌ",
+     "fr": "maison",
+     "cat": "nom"
+    },
+    {
+     "ar": "رَجُلٌ",
+     "fr": "homme",
+     "cat": "nom"
+    },
+    {
+     "ar": "دَقِيقَةٌ",
+     "fr": "minute",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَوْمٌ",
+     "fr": "jour",
+     "cat": "nom"
+    },
+    {
+     "ar": "قَرْيَةٌ",
+     "fr": "village",
+     "cat": "nom"
+    },
+    {
+     "ar": "سَنَةٌ",
+     "fr": "annee",
+     "cat": "nom"
+    },
+    {
+     "ar": "راكِبٌ",
+     "fr": "passager",
+     "cat": "nom"
+    },
+    {
+     "ar": "رُكّابٌ",
+     "fr": "passagers (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : راكِبٌ"
+    },
+    {
+     "ar": "راكِبَةٌ",
+     "fr": "passagere",
+     "cat": "nom"
+    },
+    {
+     "ar": "حافِلَةٌ",
+     "fr": "autobus",
+     "cat": "nom",
+     "note": "imprime « الحافلة » (p. 43)"
+    },
+    {
+     "ar": "شَقَّةٌ",
+     "fr": "appartement",
+     "cat": "nom"
+    },
+    {
+     "ar": "شُقَقٌ",
+     "fr": "appartements (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : شَقَّةٌ"
+    },
+    {
+     "ar": "عِمارَةٌ",
+     "fr": "immeuble",
+     "cat": "nom"
+    },
+    {
+     "ar": "عَمائِرُ",
+     "fr": "immeubles (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : عِمارَةٌ"
+    },
+    {
+     "ar": "سِنٌّ",
+     "fr": "age, dent",
+     "cat": "nom",
+     "note": "imprime : سِنُّكَ, سِنِّي"
+    },
+    {
+     "ar": "أَسْنانٌ",
+     "fr": "dents, ages (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : سِنٌّ"
+    },
+    {
+     "ar": "كَلِمَةٌ",
+     "fr": "mot",
+     "cat": "nom"
+    },
+    {
+     "ar": "كَلِماتٌ",
+     "fr": "mots (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : كَلِمَةٌ"
+    },
+    {
+     "ar": "سُورَةٌ",
+     "fr": "sourate",
+     "cat": "nom"
+    },
+    {
+     "ar": "سُوَرٌ",
+     "fr": "sourates (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : سُورَةٌ"
+    },
+    {
+     "ar": "جاءَ",
+     "fr": "il est venu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "فُنْدُقٌ",
+     "fr": "hotel",
+     "cat": "nom"
+    },
+    {
+     "ar": "غُرْفَةٌ",
+     "fr": "chambre",
+     "cat": "nom"
+    },
+    {
+     "ar": "رُوبِيَّةٌ",
+     "fr": "roupie",
+     "cat": "nom"
+    },
+    {
+     "ar": "الطَّبِيبُ",
+     "fr": "le medecin",
+     "cat": "nom"
+    },
+    {
+     "ar": "الطَّبِيبَةُ",
+     "fr": "la medecin (f.)",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُسْتَشْفَى",
+     "fr": "l'hopital",
+     "cat": "nom"
+    },
+    {
+     "ar": "عُثْمانُ",
+     "fr": "Uthman (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "ابْنٌ",
+     "fr": "fils",
+     "cat": "nom",
+     "note": "accusatif imprime : ابْناً"
+    },
+    {
+     "ar": "بِنْتٌ",
+     "fr": "fille",
+     "cat": "nom",
+     "note": "accusatif imprime : بِنْتاً"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "repondre a 4 questions sur les dialogues (quelle sourate Said a apprise ; combien de versets de la sourate an-Naba Maryam a appris ; nom de la revue lue a la bibliotheque et sa langue ; qui est Layla ?) (pdf p. 38)",
+     "items": 4
+    },
+    {
+     "n": 2,
+     "type": "cocher les phrases justes et marquer les fausses : 5 phrases (pdf pp. 38-39)",
+     "items": 5
+    },
+    {
+     "n": 3,
+     "type": "repondre a 6 questions personnelles sans rapport avec la lecon (aller a l'ecole, retour, sourate lue apres l'aube, sourate apprise cette semaine, lavage du visage, lavage de la chemise) (pdf p. 39)",
+     "items": 6
+    },
+    {
+     "n": 4,
+     "type": "mettre le sujet au feminin dans 6 phrases et mettre le pronom sujet en voyelles (modele : أشربتَ الشاي يا حامد ؟ -> أشربتِ الشاي يا سعاد ؟) (pdf p. 39)",
+     "items": 6
+    },
+    {
+     "n": 5,
+     "type": "mettre en voyelles le pronom sujet de 4 verbes soulignes (ذهبتُ, ذهبتَ, ذهبتْ, ذهبتِ) (pdf p. 40)",
+     "items": 4
+    },
+    {
+     "n": 6,
+     "type": "observer le schema ذَهَبَ + تْ / تَ / تِ / تُ et les 4 formes (pdf p. 40)",
+     "items": 4
+    },
+    {
+     "n": 7,
+     "type": "observer 2 couples question-reponse avec أ et أما (نعم / لا, ما ... ; بلى / نعم, ما ...) (pdf p. 40)",
+     "items": 4
+    },
+    {
+     "n": 8,
+     "type": "composer des questions adaptees a 7 reponses donnees (نعم، شربتُ ; نعم، كتبتُ ; بلى، رأيتُه ; نعم، ما قرأتُ هذا الكتاب في بلدي ; بلى، سمعتُ الأذان ; لا، ما سمعتُ الأذان ; لا، ما ضربتُ هذا الولد) (pdf pp. 40-41)",
+     "items": 7
+    },
+    {
+     "n": 9,
+     "type": "observer 4 exemples avec les pronoms complements (ـه, ـهم, ـها, ـهن) puis repondre a 8 questions (pdf p. 41)",
+     "items": 12
+    },
+    {
+     "n": 10,
+     "type": "lire 2 exemples avec أَظُنُّ أَنَّ puis relier 10 phrases a أَظُنُّ أَنَّ (pdf p. 42)",
+     "items": 12
+    },
+    {
+     "n": 11,
+     "type": "lire les nombres 11 a 20 au feminin avec طالبة (pdf pp. 42-43)",
+     "items": 10
+    },
+    {
+     "n": 12,
+     "type": "recopier 11 phrases avec les nombres ecrits en lettres (pdf p. 43)",
+     "items": 11
+    },
+    {
+     "n": 13,
+     "type": "ecrire les nombres de 11 a 20 avec 9 noms comme tamyiz (pdf p. 43)",
+     "items": 9
+    },
+    {
+     "n": 14,
+     "type": "lire le modele (جوعان / جوعى / جياع) puis completer 4 phrases (عطشان, شبعان, غضبان, كسلان) (pdf p. 44)",
+     "items": 4
+    },
+    {
+     "n": 15,
+     "type": "drill de dialogue : لِمَ (= لماذا) et la forme de pause لِمَهْ (2 couples) (pdf p. 44)",
+     "items": 2
+    },
+    {
+     "n": 16,
+     "type": "ecrire aux trois cas (nominatif, genitif, accusatif) 8 noms indefinis en 2 tableaux (كتاب et سيارة comme modeles) (pdf p. 45)",
+     "items": 8
+    },
+    {
+     "n": 17,
+     "type": "observer l'imperatif هات : هاتِ يا أحمد ; هاتي يا سعاد ; هاتوا يا إخوان ; هاتين يا أخوات (pdf p. 45)",
+     "items": 4
+    },
+    {
+     "n": 18,
+     "type": "recopier les cinq premiers versets de 3 sourates (non recopies ici) (pdf p. 45)",
+     "items": 3
+    },
+    {
+     "n": 19,
+     "type": "liste de 9 mots nouveaux (الكلمات الجديدة) : مجلة (ج مجلات), راكب (ج ركاب), شقة (ج شقق), عمارة (ج عمائر), سن (ج أسنان), كلمة (ج كلمات), سورة (ج سور), جاء, كوى (pdf p. 45)",
+     "items": 9
+    }
+   ],
+   "a_verifier": [
+    "VERIFIE AU ZOOM : exercices 12 et 14 relus a 200 dpi (pp. 43-44) ; le reste des dialogues est sans point douteux",
+    "exercice 9 : 4 exemples + 8 questions ; les reponses sont en pointilles",
+    "exercice 10 : le prefixe 'أَظُنُّ' est imprime au-dessus de chaque ligne de reponse",
+    "VERIFIE AU ZOOM : pdf p. 43 a 200 dpi : item 3 imprime « في هذه الحافلة ١٨ راكباً » (حافلة, pas قافلة : entree corrigee) ; item 5 « عثمان له ١١ ابناً و١٢ بنتاً » confirme",
+    "exercice 16 : les 8 noms listes sont lus comme (حامد, خالد, بيت, رجل ; ساعة, مكواة, سبورة, مدرسة) en deux tableaux",
+    "'مِكْواةٌ' : voyelles ajoutees par moi (imprime sans voyelles)",
+    "'شَبْعَى, شِباعٌ, غَضْبَى, غِضابٌ' : formes ajoutees par moi pour completer les series (seul le modele جوعان / جوعى / جياع est imprime)",
+    "VERIFIE AU ZOOM : pdf p. 44 a 200 dpi : modele كَسْلانُ / كَسْلَى (fem. sing.) et كُسالَى (pluriel des deux) ; le doublon 'كسلى = autre pluriel' est retire",
+    "entree(s) retiree(s) car non imprimee(s) : شَبْعَى ، غَضْبَى"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,621 @@
+{
+  "_description": "Grammaire T1, lecon 22 (pdf 114-116 = livre pp. 117-119). Texte + section 'le diptote' + encadre. 'boite' = encadre 'mots nouveaux'.",
+  "fiches": [
+    {
+      "id": "T1-GRAM-L22",
+      "livre": "T1 grammaire",
+      "unite": "-",
+      "titre_ar": "الدرس الثاني والعشرون",
+      "titre_fr": "Lecon 22 : les couleurs, les pluriels irreguliers et le diptote (الممنوع من الصرف)",
+      "pages_pdf": [
+        114,
+        116
+      ],
+      "forme": "texte suivi d'environ 15 lignes (famille de Hamid, stylos, mouchoirs, cles, mosquees) + section de regle 'الممنوع من الصرف' (6 listes de noms) + 1 exercice de lecture avec voyelles finales + encadre de mots nouveaux",
+      "notions": [
+        "les couleurs masculines suivent le modele أَفْعَلُ : أَحْمَرُ, أَزْرَقُ, أَخْضَرُ, أَسْوَدُ, أَصْفَرُ, أَبْيَضُ ; elles suivent le nom : قَلَمٌ أَحْمَرُ",
+        "question avec أَ : أَعِنْدَكِ مِنْدِيلٌ أَسْوَدُ؟ ; reponse negative : ما عِنْدِي مِنْدِيلٌ أَسْوَدُ",
+        "pluriels irreguliers (brises) de noms : أَقْلامٌ, مَناديلُ, مَفاتِيحُ, مَساجِدُ, مَدارِسُ, فَنادِقُ, أَطِبَّاءُ, عُلَماءُ",
+        "adjectif apres un pluriel de choses : feminin singulier (مَساجِدُ كَثِيرَةٌ, فَنادِقُ قَلِيلَةٌ) ; apres un pluriel de personnes : pluriel (عُلَماءُ كِبارٌ)",
+        "pluriel masculin sain : مُدَرِّسُونَ",
+        "الممنوع من الصرف : section titree ainsi, avec 6 listes numerotees de noms 'interdits de sarf' (sans tanwin)",
+        "liste 1 : noms propres feminins (زَيْنَبُ, مَرْيَمُ, فاطِمَةُ, عائِشَةُ, مَكَّةُ, جُدَّةُ)",
+        "liste 2 : noms propres masculins termines par ة (حَمْزَةُ, أُسامَةُ, مُعاوِيَةُ, طَلْحَةُ)",
+        "liste 3 : (أ) noms propres en ـان (عُثْمانُ, عَفّانُ, سُفْيانُ, مَرْوانُ, نُعْمانُ) ; (ب) adjectifs en ـان (كَسْلانُ, جَوْعانُ, عَطْشانُ, شَبْعانُ, مَلآنُ)",
+        "liste 4 : modele أَفْعَلُ : (أ) أَحْمَدُ, أَنْوَرُ, أَكْبَرُ, أَحْسَنُ ; (ب) les six couleurs",
+        "liste 5 : noms propres etrangers (وِلْيَمُ, إِدْوَرْدُ, لَنْدَنُ, بارِيسُ, باكِسْتانُ, بَغْدادُ, إِبْراهِيمُ, إِسْماعِيلُ, إِسْحاقُ, يَعْقُوبُ, يُونُسُ, يُوسُفُ)",
+        "liste 6 : pluriels brises de forme longue : (أ) أَغْنِياءُ, أَصْدِقاءُ, أَقْوِياءُ, أَطِبَّاءُ ; (ب) فُقَراءُ, وُزَراءُ, زُمَلاءُ, عُلَماءُ ; (ج) مَساجِدُ, مَدارِسُ, فَنادِقُ, مَكاتِبُ, دَقائِقُ ; (د) مَناديلُ, مَفاتِيحُ, فَناجِينُ, كَراسِيُّ",
+        "exercice : lire 48 mots et les ecrire en marquant les voyelles finales (melange de mots diptotes et de mots reguliers)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "طَبِيبٌ",
+          "fr": "medecin",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَطِبَّاءُ",
+          "fr": "medecins (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : طَبِيبٌ"
+        },
+        {
+          "ar": "زَوْجَةٌ",
+          "fr": "epouse",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَبْناءٌ",
+          "fr": "fils (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : ابْنٌ"
+        },
+        {
+          "ar": "مُجْتَهِدٌ",
+          "fr": "studieux, applique",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "كَسْلانُ",
+          "fr": "paresseux",
+          "cat": "adjectif",
+          "note": "diptote (liste 3)"
+        },
+        {
+          "ar": "قَلَمٌ",
+          "fr": "stylo, crayon",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَقْلامٌ",
+          "fr": "stylos, crayons (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : قَلَمٌ"
+        },
+        {
+          "ar": "أَحْمَرُ",
+          "fr": "rouge",
+          "cat": "adjectif",
+          "note": "boite ; couleur"
+        },
+        {
+          "ar": "أَزْرَقُ",
+          "fr": "bleu",
+          "cat": "adjectif",
+          "note": "boite ; couleur"
+        },
+        {
+          "ar": "أَخْضَرُ",
+          "fr": "vert",
+          "cat": "adjectif",
+          "note": "boite ; couleur"
+        },
+        {
+          "ar": "أَسْوَدُ",
+          "fr": "noir",
+          "cat": "adjectif",
+          "note": "boite ; couleur"
+        },
+        {
+          "ar": "أَصْفَرُ",
+          "fr": "jaune",
+          "cat": "adjectif",
+          "note": "boite ; couleur"
+        },
+        {
+          "ar": "أَبْيَضُ",
+          "fr": "blanc",
+          "cat": "adjectif",
+          "note": "boite ; couleur"
+        },
+        {
+          "ar": "مِنْدِيلٌ",
+          "fr": "mouchoir",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "مَناديلُ",
+          "fr": "mouchoirs (pluriel)",
+          "cat": "pluriel",
+          "note": "boite ; singulier : مِنْدِيلٌ"
+        },
+        {
+          "ar": "مِفْتاحٌ",
+          "fr": "cle",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "مَفاتِيحُ",
+          "fr": "cles (pluriel)",
+          "cat": "pluriel",
+          "note": "boite ; singulier : مِفْتاحٌ"
+        },
+        {
+          "ar": "فِنْجانٌ",
+          "fr": "tasse (a cafe)",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "فَناجِينُ",
+          "fr": "tasses (pluriel)",
+          "cat": "pluriel",
+          "note": "boite ; singulier : فِنْجانٌ"
+        },
+        {
+          "ar": "مَدْرَسَةٌ",
+          "fr": "ecole",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "مَدارِسُ",
+          "fr": "ecoles (pluriel)",
+          "cat": "pluriel",
+          "note": "boite ; singulier : مَدْرَسَةٌ"
+        },
+        {
+          "ar": "مَسْجِدٌ",
+          "fr": "mosquee",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "مَساجِدُ",
+          "fr": "mosquees (pluriel)",
+          "cat": "pluriel",
+          "note": "boite ; singulier : مَسْجِدٌ"
+        },
+        {
+          "ar": "دَقِيقَةٌ",
+          "fr": "minute",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "دَقائِقُ",
+          "fr": "minutes (pluriel)",
+          "cat": "pluriel",
+          "note": "boite ; singulier : دَقِيقَةٌ"
+        },
+        {
+          "ar": "قالَ",
+          "fr": "il a dit",
+          "cat": "verbe",
+          "note": "boite"
+        },
+        {
+          "ar": "حَقِيبَةٌ",
+          "fr": "sac, valise",
+          "cat": "nom"
+        },
+        {
+          "ar": "غُرْفَةٌ",
+          "fr": "chambre, piece",
+          "cat": "nom"
+        },
+        {
+          "ar": "فُنْدُقٌ",
+          "fr": "hotel",
+          "cat": "nom"
+        },
+        {
+          "ar": "فَنادِقُ",
+          "fr": "hotels (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : فُنْدُقٌ"
+        },
+        {
+          "ar": "قَلِيلٌ",
+          "fr": "peu nombreux, rare",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "عالِمٌ",
+          "fr": "savant, erudit",
+          "cat": "nom"
+        },
+        {
+          "ar": "عُلَماءُ",
+          "fr": "savants (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : عالِمٌ"
+        },
+        {
+          "ar": "كِبارٌ",
+          "fr": "grands (pluriel de l'adjectif)",
+          "cat": "pluriel",
+          "note": "singulier : كَبِيرٌ"
+        },
+        {
+          "ar": "مُدَرِّسُونَ",
+          "fr": "enseignants (pluriel masculin)",
+          "cat": "pluriel",
+          "note": "singulier : مُدَرِّسٌ"
+        },
+        {
+          "ar": "هؤُلاءِ",
+          "fr": "ceux-ci, ces (pluriel de personnes)",
+          "cat": "demonstratif"
+        },
+        {
+          "ar": "مَرْيَمُ",
+          "fr": "Maryam (prenom feminin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "عائِشَةُ",
+          "fr": "Aicha (prenom feminin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "زَيْنَبُ",
+          "fr": "Zaynab (prenom feminin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "فاطِمَةُ",
+          "fr": "Fatima (prenom feminin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "آمِنَةُ",
+          "fr": "Amina (prenom feminin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "مَكَّةُ",
+          "fr": "La Mecque",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "جُدَّةُ",
+          "fr": "Djeddah",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "حامِدٌ",
+          "fr": "Hamid (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "حَمْزَةُ",
+          "fr": "Hamza (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "أُسامَةُ",
+          "fr": "Usama (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "مُعاوِيَةُ",
+          "fr": "Muawiya (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "طَلْحَةُ",
+          "fr": "Talha (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "عُثْمانُ",
+          "fr": "Uthman (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "عَفّانُ",
+          "fr": "Affan (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "سُفْيانُ",
+          "fr": "Sufyan (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "مَرْوانُ",
+          "fr": "Marwan (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "نُعْمانُ",
+          "fr": "Numan (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "أَحْمَدُ",
+          "fr": "Ahmad (prenom masculin)",
+          "cat": "nom propre",
+          "note": "modele أَفْعَلُ"
+        },
+        {
+          "ar": "أَنْوَرُ",
+          "fr": "Anwar (prenom masculin)",
+          "cat": "nom propre",
+          "note": "modele أَفْعَلُ"
+        },
+        {
+          "ar": "جَوْعانُ",
+          "fr": "affame",
+          "cat": "adjectif",
+          "note": "diptote (liste 3)"
+        },
+        {
+          "ar": "عَطْشانُ",
+          "fr": "assoiffe",
+          "cat": "adjectif",
+          "note": "diptote (liste 3)"
+        },
+        {
+          "ar": "شَبْعانُ",
+          "fr": "rassasie",
+          "cat": "adjectif",
+          "note": "diptote (liste 3)"
+        },
+        {
+          "ar": "مَلآنُ",
+          "fr": "plein, rempli",
+          "cat": "adjectif",
+          "note": "diptote (liste 3)"
+        },
+        {
+          "ar": "أَكْبَرُ",
+          "fr": "plus grand",
+          "cat": "adjectif",
+          "note": "modele أَفْعَلُ"
+        },
+        {
+          "ar": "أَحْسَنُ",
+          "fr": "meilleur, plus beau",
+          "cat": "adjectif",
+          "note": "modele أَفْعَلُ"
+        },
+        {
+          "ar": "وِلْيَمُ",
+          "fr": "William (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "إِدْوَرْدُ",
+          "fr": "Edward (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "لَنْدَنُ",
+          "fr": "Londres",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "بارِيسُ",
+          "fr": "Paris",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "باكِسْتانُ",
+          "fr": "Pakistan",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "بَغْدادُ",
+          "fr": "Bagdad",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "إِبْراهِيمُ",
+          "fr": "Ibrahim (Abraham)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "إِسْماعِيلُ",
+          "fr": "Ismail (Ismael)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "إِسْحاقُ",
+          "fr": "Ishaq (Isaac)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "يَعْقُوبُ",
+          "fr": "Yaqub (Jacob)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "يُونُسُ",
+          "fr": "Yunus (Jonas)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "يُوسُفُ",
+          "fr": "Yusuf (Joseph)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "غَنِيٌّ",
+          "fr": "riche",
+          "cat": "adjectif",
+          "note": "singulier de أَغْنِياءُ"
+        },
+        {
+          "ar": "أَغْنِياءُ",
+          "fr": "riches (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : غَنِيٌّ"
+        },
+        {
+          "ar": "أَصْدِقاءُ",
+          "fr": "amis (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : صَدِيقٌ"
+        },
+        {
+          "ar": "قَوِيٌّ",
+          "fr": "fort, puissant",
+          "cat": "adjectif",
+          "note": "singulier de أَقْوِياءُ"
+        },
+        {
+          "ar": "أَقْوِياءُ",
+          "fr": "forts (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : قَوِيٌّ"
+        },
+        {
+          "ar": "فَقِيرٌ",
+          "fr": "pauvre",
+          "cat": "adjectif",
+          "note": "singulier de فُقَراءُ"
+        },
+        {
+          "ar": "فُقَراءُ",
+          "fr": "pauvres (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : فَقِيرٌ"
+        },
+        {
+          "ar": "وَزِيرٌ",
+          "fr": "ministre",
+          "cat": "nom",
+          "note": "singulier de وُزَراءُ"
+        },
+        {
+          "ar": "وُزَراءُ",
+          "fr": "ministres (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : وَزِيرٌ"
+        },
+        {
+          "ar": "زَمِيلٌ",
+          "fr": "camarade, collegue",
+          "cat": "nom",
+          "note": "singulier de زُمَلاءُ"
+        },
+        {
+          "ar": "زُمَلاءُ",
+          "fr": "camarades, collegues (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : زَمِيلٌ"
+        },
+        {
+          "ar": "مَكاتِبُ",
+          "fr": "bureaux (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : مَكْتَبٌ"
+        },
+        {
+          "ar": "كَراسِيُّ",
+          "fr": "chaises (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : كُرْسِيٌّ"
+        },
+        {
+          "ar": "كُتُبٌ",
+          "fr": "livres (pluriel)",
+          "cat": "pluriel",
+          "note": "liste d'exercice ; singulier : كِتابٌ"
+        },
+        {
+          "ar": "بُيُوتٌ",
+          "fr": "maisons (pluriel)",
+          "cat": "pluriel",
+          "note": "liste d'exercice ; singulier : بَيْتٌ"
+        },
+        {
+          "ar": "سَيّاراتٌ",
+          "fr": "voitures (pluriel)",
+          "cat": "pluriel",
+          "note": "liste d'exercice ; singulier : سَيّارَةٌ"
+        },
+        {
+          "ar": "طُلّابٌ",
+          "fr": "etudiants, eleves (pluriel)",
+          "cat": "pluriel",
+          "note": "liste d'exercice ; singulier : طالِبٌ"
+        },
+        {
+          "ar": "مُدَرِّساتٌ",
+          "fr": "enseignantes (pluriel)",
+          "cat": "pluriel",
+          "note": "liste d'exercice ; singulier : مُدَرِّسَةٌ"
+        },
+        {
+          "ar": "بابٌ",
+          "fr": "porte",
+          "cat": "nom",
+          "note": "liste d'exercice"
+        },
+        {
+          "ar": "طَوِيلٌ",
+          "fr": "long, grand (taille)",
+          "cat": "adjectif",
+          "note": "liste d'exercice"
+        },
+        {
+          "ar": "جَمِيلٌ",
+          "fr": "beau, joli",
+          "cat": "adjectif",
+          "note": "liste d'exercice"
+        },
+        {
+          "ar": "قَرِيبٌ",
+          "fr": "proche",
+          "cat": "adjectif",
+          "note": "liste d'exercice"
+        },
+        {
+          "ar": "مُحَمَّدٌ",
+          "fr": "Muhammad (prenom masculin)",
+          "cat": "nom propre",
+          "note": "liste d'exercice"
+        },
+        {
+          "ar": "خالِدٌ",
+          "fr": "Khalid (prenom masculin)",
+          "cat": "nom propre",
+          "note": "liste d'exercice"
+        },
+        {
+          "ar": "عَبّاسٌ",
+          "fr": "Abbas (prenom masculin)",
+          "cat": "nom propre",
+          "note": "liste d'exercice"
+        },
+        {
+          "ar": "مَحْمُودٌ",
+          "fr": "Mahmud (prenom masculin)",
+          "cat": "nom propre",
+          "note": "liste d'exercice"
+        },
+        {
+          "ar": "عَلِيٌّ",
+          "fr": "Ali (prenom masculin)",
+          "cat": "nom propre",
+          "note": "liste d'exercice"
+        },
+        {
+          "ar": "عَمّارٌ",
+          "fr": "Ammar (prenom masculin)",
+          "cat": "nom propre",
+          "note": "liste d'exercice"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "lire 48 mots (noms propres, pluriels, adjectifs, couleurs) et les ecrire avec les voyelles finales ; la consigne et la liste sont sur pdf p. 115-116",
+          "items": 48
+        }
+      ],
+      "a_verifier": [
+        "section 'الممنوع من الصرف' (livre p. 118) : le livre ne donne que la consigne et les 6 listes numerotees ; les libelles de categories (noms feminins, noms en ـان, modele أَفْعَلُ, noms etrangers, pluriels brises) sont de moi",
+        "la regle de desinence (pas de tanwin, fatha au genitif) n'est pas enoncee sur ces pages ; elle apparait par l'exemple en lecon 23 (exercice 1 : زَيْنَبُ / مِنْ زَيْنَبَ)",
+        "VERIFIE AU ZOOM : pdf p. 114 (livre p. 117) a 200 dpi : imprime « أَطِبّـاءُ »، « سُفْيانُ »، « أَحْمَرُ، أَزْرَقُ، أَخْضَرُ، أَسْوَدُ، أَصْفَرُ، أَبْيَضُ » ; conformes",
+        "VERIFIE AU ZOOM : pdf p. 116 (livre p. 119) a 200 dpi : 7 lignes de 8+8+7+8+7+7+3 = 48 mots ; compte confirme",
+        "جَمِيلٌ est aussi un prenom (Jamil) dans la liste d'exercice : une seule entree gardee"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1730 @@
+{
+ "_description": "Fiqh T2, pdf 16-30 (fin du livre) : lecon 6 (priere sur le defunt, pdf 16-18) ; lecon 7 (le hajj et la 'omra, pdf 18-30) en trois parties : les miqat (pdf 18-20), la 'omra (pdf 20-25 : piliers, description, ihram, tawaf, sa'y, interdits de l'ihram), le hajj (pdf 26-30 : piliers, trois types, description du tamattu', jours du hajj, exercices). Le livre se termine pdf p. 30 par une formule de cloture (« c'est fini avec l'aide de Dieu »). Les formules rituelles imprimees (invocations pour le defunt, talbiya, formules du tawaf et du sa'y, invocations de Safa et Marwa, extrait de hadith sur les miqat) ne sont pas recopiees : seul leur role est decrit. Aucun corrige n'est imprime. Pages lues a 100 dpi sans zoom ; le texte de la lecon 7 est voyelle en partie seulement ; voyelles ajoutees par moi et signalees.",
+ "fiches": [
+  {
+   "id": "T2-FIQH-L6",
+   "livre": "T2 fiqh",
+   "unite": "6",
+   "titre_ar": "(٦) صِفَةُ الصَّلاةِ عَلَى المَيِّتِ",
+   "titre_fr": "Lecon 6 : description de la priere sur le defunt",
+   "pages_pdf": [
+    16,
+    18
+   ],
+   "forme": "quatre etapes (quatre takbirs), puis une rubrique « parmi les invocations pour le defunt » (deux textes imprimes, non recopies), puis la regle, puis « exercices » : A (5 questions) et B (3 exercices de langue)",
+   "notions": [
+    "la priere sur le defunt comprend quatre takbirs : apres le premier, il a l'intention et recite la Fatiha ; apres le deuxieme, il prie sur le Prophete ; apres le troisieme, il invoque pour le defunt ; apres le quatrieme, il fait le salam",
+    "invocations pour le defunt : deux textes sont imprimes (pardon et misericorde pour les vivants et les morts, pour le defunt en particulier : pardon, paix, honneur de sa demeure, elargissement de son entree, lavage de ses fautes comme un vetement blanc lave de sa souillure, remplacement de sa demeure et de sa famille par mieux, entree au Paradis, protection contre le chatiment de la tombe) ; ces formules ne sont pas recopiees",
+    "regle : la priere sur le defunt est une obligation collective (fard kifaya) : si un groupe la fait, le peche tombe pour les autres",
+    "exercice A : 1) ecrire la description de la priere sur le defunt ; 2) combien de takbirs ; 3) que dit-on apres chaque takbir ; 4) fournir une invocation pour le defunt ; 5) quel est le statut de la priere sur le defunt",
+    "exercice B : 1) donner le present et l'imperatif des verbes : دَعا, غَفَرَ, رَحِمَ, عَفا, نَقَّى, أَحْيا, تَوَفَّى, أَكْرَمَ, أَبْدَلَ, أَدْخَلَ ; 2) donner le pluriel de ثَلْج, قَبْر, دَنَس, ثَوْب, حَيّ, مَيِّت, ذَكَر, أُنْثَى ; 3) donner le singulier de خَطايا et ذُنُوب"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "المَيِّتُ",
+     "fr": "le defunt",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَدْعُو لِـ",
+     "fr": "il invoque en faveur de",
+     "cat": "verbe",
+     "note": "passe : دَعا"
+    },
+    {
+     "ar": "الأَدْعِيَةُ",
+     "fr": "les invocations",
+     "cat": "pluriel",
+     "note": "singulier : دُعاءٌ"
+    },
+    {
+     "ar": "اِغْفِرْ",
+     "fr": "pardonne",
+     "cat": "verbe",
+     "note": "imperatif ; passe : غَفَرَ"
+    },
+    {
+     "ar": "اِرْحَمْ",
+     "fr": "fais misericorde",
+     "cat": "verbe",
+     "note": "imperatif ; passe : رَحِمَ"
+    },
+    {
+     "ar": "عافِ",
+     "fr": "accorde le bien-etre",
+     "cat": "verbe",
+     "note": "imperatif ; passe : عافَى"
+    },
+    {
+     "ar": "اِعْفُ",
+     "fr": "efface (les fautes)",
+     "cat": "verbe",
+     "note": "imperatif ; passe : عَفا"
+    },
+    {
+     "ar": "أَكْرِمْ",
+     "fr": "honore",
+     "cat": "verbe",
+     "note": "imperatif ; passe : أَكْرَمَ"
+    },
+    {
+     "ar": "نُزُلٌ",
+     "fr": "accueil, hospitalite",
+     "cat": "nom"
+    },
+    {
+     "ar": "وَسِّعْ",
+     "fr": "elargis",
+     "cat": "verbe",
+     "note": "imperatif ; passe : وَسَّعَ"
+    },
+    {
+     "ar": "مُدْخَلٌ",
+     "fr": "entree, lieu d'entree",
+     "cat": "nom"
+    },
+    {
+     "ar": "اِغْسِلْ",
+     "fr": "lave",
+     "cat": "verbe",
+     "note": "imperatif"
+    },
+    {
+     "ar": "ثَلْجٌ",
+     "fr": "neige",
+     "cat": "nom"
+    },
+    {
+     "ar": "بَرَدٌ",
+     "fr": "grele",
+     "cat": "nom"
+    },
+    {
+     "ar": "نَقِّ",
+     "fr": "purifie",
+     "cat": "verbe",
+     "note": "imperatif ; passe : نَقَّى"
+    },
+    {
+     "ar": "خَطايا",
+     "fr": "fautes, peches",
+     "cat": "pluriel",
+     "note": "singulier : خَطِيئَةٌ"
+    },
+    {
+     "ar": "ذُنُوبٌ",
+     "fr": "peches",
+     "cat": "pluriel",
+     "note": "singulier : ذَنْبٌ"
+    },
+    {
+     "ar": "الثَّوْبُ الأَبْيَضُ",
+     "fr": "le vetement blanc",
+     "cat": "expression"
+    },
+    {
+     "ar": "دَنَسٌ",
+     "fr": "souillure, saleté",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَبْدِلْ",
+     "fr": "remplace",
+     "cat": "verbe",
+     "note": "imperatif ; passe : أَبْدَلَ"
+    },
+    {
+     "ar": "دارٌ",
+     "fr": "demeure",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَهْلٌ",
+     "fr": "famille",
+     "cat": "nom"
+    },
+    {
+     "ar": "زَوْجٌ",
+     "fr": "epoux, epouse",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَدْخِلْ",
+     "fr": "fais entrer",
+     "cat": "verbe",
+     "note": "imperatif ; passe : أَدْخَلَ"
+    },
+    {
+     "ar": "الجَنَّةُ",
+     "fr": "le Paradis",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَعِذْ",
+     "fr": "protege (par refuge)",
+     "cat": "verbe",
+     "note": "imperatif ; passe : أَعاذَ"
+    },
+    {
+     "ar": "عَذابُ القَبْرِ",
+     "fr": "le chatiment de la tombe",
+     "cat": "expression"
+    },
+    {
+     "ar": "حَيٌّ",
+     "fr": "vivant",
+     "cat": "adjectif",
+     "note": "imprime : لِحَيِّنا"
+    },
+    {
+     "ar": "شاهِدٌ",
+     "fr": "present",
+     "cat": "adjectif",
+     "note": "imprime : شاهِدِنا"
+    },
+    {
+     "ar": "غائِبٌ",
+     "fr": "absent",
+     "cat": "adjectif",
+     "note": "imprime : غائِبِنا"
+    },
+    {
+     "ar": "صَغِيرٌ",
+     "fr": "petit",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "كَبِيرٌ",
+     "fr": "grand",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "ذَكَرٌ",
+     "fr": "male",
+     "cat": "nom"
+    },
+    {
+     "ar": "أُنْثَى",
+     "fr": "femelle",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَحْيا",
+     "fr": "il a fait vivre",
+     "cat": "verbe",
+     "note": "present : يُحْيِي"
+    },
+    {
+     "ar": "تَوَفَّى",
+     "fr": "il a fait mourir",
+     "cat": "verbe",
+     "note": "present : يَتَوَفَّى ; imprime : تَوَفَّيْتَهُ"
+    },
+    {
+     "ar": "الإِسْلامُ",
+     "fr": "l'islam",
+     "cat": "nom"
+    },
+    {
+     "ar": "الإِيمانُ",
+     "fr": "la foi",
+     "cat": "nom"
+    },
+    {
+     "ar": "فَرْضُ كِفايَةٍ",
+     "fr": "obligation collective",
+     "cat": "expression"
+    },
+    {
+     "ar": "فَرْضٌ",
+     "fr": "obligation",
+     "cat": "nom"
+    },
+    {
+     "ar": "كِفايَةٌ",
+     "fr": "suffisance",
+     "cat": "nom"
+    },
+    {
+     "ar": "قامَ بِـ",
+     "fr": "il s'en est acquitte",
+     "cat": "verbe",
+     "note": "imprime : إِذا قامَ بِهِ بَعْضٌ"
+    },
+    {
+     "ar": "بَعْضٌ",
+     "fr": "une partie, certains",
+     "cat": "nom"
+    },
+    {
+     "ar": "سَقَطَ",
+     "fr": "il est tombe, il s'est annule",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الإِثْمُ",
+     "fr": "le peche",
+     "cat": "nom"
+    },
+    {
+     "ar": "الباقِي",
+     "fr": "le reste, les autres",
+     "cat": "nom",
+     "note": "imprime : عَنِ الباقِي"
+    },
+    {
+     "ar": "حُكْمٌ",
+     "fr": "statut juridique, regle",
+     "cat": "nom"
+    },
+    {
+     "ar": "تَكْبِيرَةٌ",
+     "fr": "un takbir",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُضارِعُ",
+     "fr": "l'inaccompli (present)",
+     "cat": "nom"
+    },
+    {
+     "ar": "الأَمْرُ",
+     "fr": "l'imperatif",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُفْرَدٌ",
+     "fr": "singulier",
+     "cat": "nom",
+     "note": "imprime : هاتِ مُفْرَدَ"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "A : ecrire la description de la priere sur le defunt (pdf p. 17)",
+     "items": 1
+    },
+    {
+     "n": 2,
+     "type": "A : combien de takbirs (pdf p. 17)",
+     "items": 1
+    },
+    {
+     "n": 3,
+     "type": "A : que dit-on apres chaque takbir (pdf p. 17)",
+     "items": 1
+    },
+    {
+     "n": 4,
+     "type": "A : fournir une invocation pour le defunt (pdf p. 17)",
+     "items": 1
+    },
+    {
+     "n": 5,
+     "type": "A : statut de la priere sur le defunt (pdf p. 17)",
+     "items": 1
+    },
+    {
+     "n": 6,
+     "type": "B : present et imperatif de 10 verbes (pdf p. 17)",
+     "items": 10
+    },
+    {
+     "n": 7,
+     "type": "B : pluriel de 8 noms (pdf pp. 17-18)",
+     "items": 8
+    },
+    {
+     "n": 8,
+     "type": "B : singulier de 2 pluriels (pdf p. 18)",
+     "items": 2
+    }
+   ],
+   "a_verifier": [
+    "invocations du defunt : deux textes (pdf pp. 16-17) ; non recopies ; je n'ai releve que des mots isoles ; plusieurs mots (نُزُلٌ, مُدْخَلٌ, دَنَسٌ, خَطايا) sont des mots isoles tires des formules et leur sens est de mon cru",
+    "VERIFIE AU ZOOM : pdf p. 17 a 200 dpi : imprime « ودعا. غفر. رحم. عفا. نقّى. أحيا. توفّى. أكرم. أبدل. أدخل » : le و initial est une coquille ; verbe دَعا",
+    "VERIFIE AU ZOOM : pdf pp. 17-18 a 200 dpi : imprime « ثلج. قبر. دنس. ثوب. حيّ. ميت. ذكر. أنثى » puis (3) « خطايا وذنوب » ; voyelles de moi",
+    "pluriels, presents et imperatifs demandes : non imprimes ; aucun corrige dans le livre ; reponses a fournir par moi dans l'app"
+   ]
+  },
+  {
+   "id": "T2-FIQH-L7-MIQAT",
+   "livre": "T2 fiqh",
+   "unite": "7",
+   "titre_ar": "(٧) الحَجُّ وَالعُمْرَةُ — المَواقِيتُ",
+   "titre_fr": "Lecon 7, partie 1 : le hajj et la 'omra : les miqat (lieux et temps d'entree dans l'etat sacre)",
+   "pages_pdf": [
+    18,
+    20
+   ],
+   "forme": "une introduction « les miqat » en deux categories (temporelles et spatiales), liste des cinq miqat spatiaux avec le peuple concerne, un extrait de hadith commente (non recopie), puis « exercices » : A (8 questions) et B (2 exercices de langue)",
+   "notions": [
+    "les miqat sont de deux sortes : temporels et spatiaux",
+    "miqat temporels (pour le hajj) : chawwal, dhou-l-qa'da et les dix premiers jours de dhou-l-hijja ; aucun acte du hajj n'est valable en dehors de cette periode ; la 'omra, elle, est valable en tout temps",
+    "miqat spatiaux : ce sont les lieux a partir desquels entre en ihram celui qui veut faire le hajj et la 'omra",
+    "les cinq miqat spatiaux : 1) Dhou-l-Houlayfa, miqat des gens de Medine ; 2) al-Johfa, miqat des gens du Cham ; 3) Yalamlam, miqat des gens du Yemen ; 4) Qarn al-Manazil, miqat des gens du Najd ; 5) Dhat 'Irq, miqat des gens d'Irak",
+    "hadith sur les miqat (extrait imprime pdf p. 19, non recopie) et son explication : ces miqat sont pour les habitants des pays cites et pour tout autre qui y passe en se dirigeant vers la Mecque pour accomplir le hajj et la 'omra ; les gens de la Mecque entrent en ihram pour le hajj depuis la Mecque, et pour la 'omra depuis le point le plus proche de la zone non sacree",
+    "exercice A : 1) citer les deux sortes de miqat ; 2) que signifie « miqat temporels » ; 3) citer les cinq miqat spatiaux ; 4) a qui appartiennent ces miqat : Yalamlam, al-Johfa, Dhat 'Irq, Qarn al-Manazil, Dhou-l-Houlayfa ; 5) quel est le miqat des gens de chaque lieu : Medine, Yemen, Irak, Cham, Najd ; 6) d'ou les gens de la Mecque entrent-ils en ihram pour le hajj et la 'omra ; 7) la 'omra a-t-elle un temps determine ; 8) expliquer le hadith (cite)",
+    "exercice B : 1) donner le pluriel de مِيقات, عَمَل, مَكان ; 2) donner le present et l'imperatif de أَحْرَمَ"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "الحَجُّ",
+     "fr": "le grand pelerinage (hajj)",
+     "cat": "nom"
+    },
+    {
+     "ar": "العُمْرَةُ",
+     "fr": "le petit pelerinage ('omra)",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَواقِيتُ",
+     "fr": "les miqat (lieux et temps fixes)",
+     "cat": "pluriel",
+     "note": "singulier : مِيقاتٌ ; imprime : الْمَواقِيتُ"
+    },
+    {
+     "ar": "مِيقاتٌ",
+     "fr": "miqat (limite de temps ou de lieu)",
+     "cat": "nom"
+    },
+    {
+     "ar": "قِسْمانِ",
+     "fr": "deux categories",
+     "cat": "nom",
+     "note": "duel ; imprime : هِيَ قِسْمانِ"
+    },
+    {
+     "ar": "زَمانِيٌّ",
+     "fr": "temporel",
+     "cat": "adjectif",
+     "note": "imprime : وَاقِيتُ زَمانِيَّةٌ"
+    },
+    {
+     "ar": "مَكانِيٌّ",
+     "fr": "spatial",
+     "cat": "adjectif",
+     "note": "imprime : مَواقِيتُ مَكانِيَّةٌ"
+    },
+    {
+     "ar": "شَوَّالٌ",
+     "fr": "chawwal (10e mois lunaire)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "ذُو القَعْدَةِ",
+     "fr": "dhou-l-qa'da (11e mois)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "ذُو الحِجَّةِ",
+     "fr": "dhou-l-hijja (12e mois)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "عَشْرٌ",
+     "fr": "dix (jours)",
+     "cat": "nombre",
+     "note": "imprime : وَعَشْرٌ مِنْ ذِي الحِجَّةِ"
+    },
+    {
+     "ar": "يَصِحُّ",
+     "fr": "il est valable",
+     "cat": "verbe",
+     "note": "imprime : لا يَصِحُّ شَيْءٌ"
+    },
+    {
+     "ar": "أَعْمالُ الحَجِّ",
+     "fr": "les actes du hajj",
+     "cat": "expression"
+    },
+    {
+     "ar": "فَتَصِحُّ",
+     "fr": "elle est valable",
+     "cat": "verbe",
+     "note": "imprime : فَتَصِحُّ فِي كُلِّ وَقْتٍ"
+    },
+    {
+     "ar": "كُلُّ وَقْتٍ",
+     "fr": "tout moment",
+     "cat": "expression"
+    },
+    {
+     "ar": "الأَماكِنُ",
+     "fr": "les lieux",
+     "cat": "pluriel",
+     "note": "singulier : مَكانٌ"
+    },
+    {
+     "ar": "يُحْرِمُ",
+     "fr": "il entre en etat sacre (ihram)",
+     "cat": "verbe",
+     "note": "forme IV ; passe : أَحْرَمَ"
+    },
+    {
+     "ar": "أَرادَ",
+     "fr": "il a voulu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "ذُو الحُلَيْفَةِ",
+     "fr": "Dhou-l-Houlayfa (miqat de Medine)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أَهْلُ المَدِينَةِ",
+     "fr": "les gens de Medine",
+     "cat": "expression"
+    },
+    {
+     "ar": "الجُحْفَةُ",
+     "fr": "al-Johfa (miqat du Cham)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أَهْلُ الشّامِ",
+     "fr": "les gens du Cham (Syrie)",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَلَمْلَمُ",
+     "fr": "Yalamlam (miqat du Yemen)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أَهْلُ اليَمَنِ",
+     "fr": "les gens du Yemen",
+     "cat": "expression"
+    },
+    {
+     "ar": "قَرْنُ المَنازِلِ",
+     "fr": "Qarn al-Manazil (miqat du Najd)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أَهْلُ نَجْدٍ",
+     "fr": "les gens du Najd",
+     "cat": "expression"
+    },
+    {
+     "ar": "ذاتُ عِرْقٍ",
+     "fr": "Dhat 'Irq (miqat de l'Irak)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أَهْلُ العِراقِ",
+     "fr": "les gens d'Irak",
+     "cat": "expression"
+    },
+    {
+     "ar": "البِلادُ المَذْكُورَةُ",
+     "fr": "les pays cites",
+     "cat": "expression"
+    },
+    {
+     "ar": "كَذلِكَ",
+     "fr": "de meme",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "مَرَّ بِـ",
+     "fr": "il est passe par",
+     "cat": "verbe",
+     "note": "imprime : لِمَنْ مَرَّ بِها"
+    },
+    {
+     "ar": "مُتَّجِهٌ إِلَى",
+     "fr": "se dirigeant vers",
+     "cat": "adjectif",
+     "note": "imprime : مُتَّجِهاً إِلَى مَكَّةَ"
+    },
+    {
+     "ar": "مَكَّةُ",
+     "fr": "la Mecque",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أَداءٌ",
+     "fr": "accomplissement",
+     "cat": "nom",
+     "note": "imprime : لِأَداءِ الحَجِّ وَالعُمْرَةِ"
+    },
+    {
+     "ar": "أَهْلُ مَكَّةَ",
+     "fr": "les gens de la Mecque",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَدْنَى الحِلِّ",
+     "fr": "le point le plus proche de la zone non sacree",
+     "cat": "expression"
+    },
+    {
+     "ar": "الحِلُّ",
+     "fr": "la zone non sacree, hors du haram",
+     "cat": "nom"
+    },
+    {
+     "ar": "اُذْكُرْ",
+     "fr": "cite",
+     "cat": "consigne"
+    },
+    {
+     "ar": "ما المُرادُ بِـ",
+     "fr": "que veut-on dire par",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَوْضِعٌ",
+     "fr": "endroit",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُحَدَّدٌ",
+     "fr": "determine, precis",
+     "cat": "adjectif",
+     "note": "imprime : وَقْتٌ مُحَدَّدٌ"
+    },
+    {
+     "ar": "هَلْ",
+     "fr": "est-ce que",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "لِمَنْ",
+     "fr": "a qui (appartient)",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "اِشْرَحْ",
+     "fr": "explique",
+     "cat": "consigne"
+    },
+    {
+     "ar": "الحَدِيثُ",
+     "fr": "le hadith",
+     "cat": "nom",
+     "note": "imprime : هَذا الحَدِيثَ"
+    },
+    {
+     "ar": "عَمَلٌ",
+     "fr": "acte, travail",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَحْرَمَ",
+     "fr": "il est entre en ihram",
+     "cat": "verbe"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "A : citer les deux sortes de miqat (pdf p. 19)",
+     "items": 1
+    },
+    {
+     "n": 2,
+     "type": "A : sens de « miqat temporels » (pdf p. 19)",
+     "items": 1
+    },
+    {
+     "n": 3,
+     "type": "A : citer les cinq miqat spatiaux (pdf p. 19)",
+     "items": 1
+    },
+    {
+     "n": 4,
+     "type": "A : a qui appartiennent ces miqat (5 noms) (pdf p. 19)",
+     "items": 5
+    },
+    {
+     "n": 5,
+     "type": "A : miqat des gens de chaque lieu (5 lieux) (pdf p. 19)",
+     "items": 5
+    },
+    {
+     "n": 6,
+     "type": "A : d'ou les gens de la Mecque entrent-ils en ihram (pdf p. 19)",
+     "items": 1
+    },
+    {
+     "n": 7,
+     "type": "A : la 'omra a-t-elle un temps determine (pdf p. 19)",
+     "items": 1
+    },
+    {
+     "n": 8,
+     "type": "A : expliquer le hadith cite (pdf p. 20)",
+     "items": 1
+    },
+    {
+     "n": 9,
+     "type": "B : pluriel de 3 noms (pdf p. 20)",
+     "items": 3
+    },
+    {
+     "n": 10,
+     "type": "B : present et imperatif de أَحْرَمَ (pdf p. 20)",
+     "items": 1
+    }
+   ],
+   "a_verifier": [
+    "le hadith cite (pdf p. 19) est imprime en entier ; non recopie ; seule l'idee est notee",
+    "VERIFIE AU ZOOM : pdf p. 18 a 200 dpi : imprime « (أ) وَاقِيتُ زَمانِيَّةٌ » et « (ب) وَاقِيتُ مَكانِيَّةٌ » (mim initial manquant, coquille) sous le titre « المواقيت » : lecture مَواقِيتُ confirmee",
+    "VERIFIE AU ZOOM : pdf p. 18 a 200 dpi : imprime « ذُو الحُلَيْفَةِ »، « الجُحْفَةُ »، « يَلَمْلَمُ »، « قَرْنُ المَنازِلِ »، « ذاتُ عِرْق » ; conformes",
+    "VERIFIE AU ZOOM : pdf p. 19 a 200 dpi : imprime « يَلَمْلَمُ. الجُحْفَة. ذاتُ عرقٍ. قرنُ المنازل. ذو الحُلَيْفة » dans cet ordre ; conforme",
+    "pluriel de مِيقات, عَمَل, مَكان et present/imperatif de أَحْرَمَ : non imprimes ; reponses a fournir par moi dans l'app"
+   ]
+  },
+  {
+   "id": "T2-FIQH-L7-UMRA",
+   "livre": "T2 fiqh",
+   "unite": "7",
+   "titre_ar": "العُمْرَةُ وَمَحْظُوراتُ الإِحْرامِ",
+   "titre_fr": "Lecon 7, partie 2 : la 'omra et les interdits de l'ihram",
+   "pages_pdf": [
+    20,
+    25
+   ],
+   "forme": "piliers de la 'omra (liste de trois), description de la 'omra (suite de verbes au present), description de l'ihram depuis le miqat, du tawaf et du sa'y (paragraphes en prose, avec formules imprimees non recopiees), puis « les interdits de l'ihram » (liste numerotee de neuf), puis « exercices » : A (20 questions) et B (2 exercices de langue)",
+   "notions": [
+    "la 'omra a trois piliers : 1) l'ihram ; 2) le tawaf autour de la Ka'ba ; 3) le sa'y entre Safa et Marwa",
+    "description de la 'omra : le mou'tamir entre en ihram depuis le miqat, forme l'intention et prononce la talbiya ; il va a la Mecque et fait sept tours (chawt) autour de la Ka'ba en commencant par la Pierre noire ; il prie deux rak'a derriere le Maqam d'Ibrahim ; il fait le sa'y sept fois entre Safa et Marwa ; il se rase la tete ou se coupe les cheveux et sort de l'ihram",
+    "ihram depuis le miqat : il arrive au miqat, entre en ihram en prononcant la formule d'intention de la 'omra (non recopiee) puis fait la talbiya sans interruption jusqu'a la Ka'ba ; pour le hajj, la formule d'intention est celle du hajj ; il continue la talbiya jusqu'au dixieme jour et l'interrompt avant la lapidation du jamra",
+    "tawaf : il arrive a la Ka'ba et fait sept tours en commencant par la Pierre noire qu'il touche et embrasse en disant une formule (non recopiee) ; s'il ne peut pas la toucher et l'embrasser, il la designe de la main ; pendant le tawaf il invoque Dieu ; entre le coin yemenite et la Pierre noire il dit une invocation coranique (non recopiee) ; il n'y a pas d'invocation propre au tawaf, le musulman invoque comme il veut",
+    "sunna du tawaf d'arrivee : l'idtiba' (decouvrir l'epaule droite) et le ramal (marche rapide) aux trois premiers tours",
+    "sa'y : apres le tawaf, il va a la colline de Safa, la gravit ou s'y tient, se tourne vers la qibla et prononce des formules (non recopiees), leve les mains, invoque, repete trois fois ; il descend vers Marwa, accelere entre les deux reperes verts, puis marche jusqu'a Marwa, y monte ou s'y tient, et dit comme sur Safa ; c'est un tour ; il acheve les autres tours en multipliant les invocations ; apres le sa'y le mou'tamir se rase ou se coupe les cheveux et sort de l'ihram (note du bas de page : le premier repere vert indique la descente au fond de la vallee, le second la fin de cette zone)",
+    "interdits de l'ihram (neuf) : le muhrim ne rase pas ses cheveux ; ne se coupe pas les ongles ; ne couvre pas sa tete ; ne porte pas de vetements cousus (chemise, pantalon, ni chaussettes ni chaussures montantes) ; ne se parfume pas ; ne tue pas de gibier terrestre ; ne se marie pas, ne marie pas, ne fait pas de demande en mariage ; n'a pas de rapports sexuels ; n'a pas de contact charnel",
+    "exercice A : 1) citer les piliers de la 'omra ; 2) decrire l'ihram ; 3) citer la formule d'intention du hajj et de la 'omra ; 4) quand le pelerin interrompt-il la talbiya ; 5) citer la talbiya ; 6) decrire le tawaf ; 7) combien de tours ; 8) que dit-il entre le coin yemenite et la Pierre noire ; 9) y a-t-il une invocation propre au tawaf ; 10) que fait-il s'il ne peut pas toucher/embrasser la Pierre noire ; 11) dans quel tawaf le idtiba' et le ramal sont-ils sunna ; 12) entre quels deux lieux fait-on le sa'y ; 13) combien de tours ; 14) que dit-il sur Safa et Marwa ; 15) ou accelere-t-il ; 16) que fait le mou'tamir apres le tawaf et le sa'y ; 17) sens et nombre des interdits de l'ihram ; 18) en citer cinq ; 19) le muhrim peut-il tuer du gibier marin ; 20) le muhrim peut-il etre marie",
+    "exercice B : 1) donner le pluriel de شَوْط, ظُفْر, جَوْرَب, خُفّ, سِرْوال ; 2) donner le present de 22 verbes (طاف, سعى, رقي, قصّر, حلق, استلم, قبّل, أسرع, قلّم, غطّى, تطيّب, نكح, أنكح, خطب, جامع, باشر, لبّى, لبس, رمل, وصل, أكمل, أكثر)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "الإِحْرامُ",
+     "fr": "l'etat sacre (ihram)",
+     "cat": "nom"
+    },
+    {
+     "ar": "الطَّوافُ بِالكَعْبَةِ",
+     "fr": "la circumambulation autour de la Ka'ba",
+     "cat": "expression"
+    },
+    {
+     "ar": "الكَعْبَةُ",
+     "fr": "la Ka'ba",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "السَّعْيُ",
+     "fr": "le sa'y (parcours entre Safa et Marwa)",
+     "cat": "nom"
+    },
+    {
+     "ar": "الصَّفا",
+     "fr": "Safa (colline)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "المَرْوَةُ",
+     "fr": "Marwa (colline)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "رُكْنٌ",
+     "fr": "pilier",
+     "cat": "nom",
+     "note": "imprime au pluriel : أَرْكانٍ ; pluriel : أَرْكانٌ"
+    },
+    {
+     "ar": "ثَلاثَةُ أَرْكانٍ",
+     "fr": "trois piliers",
+     "cat": "expression"
+    },
+    {
+     "ar": "المُعْتَمِرُ",
+     "fr": "celui qui fait la 'omra",
+     "cat": "nom"
+    },
+    {
+     "ar": "يُلَبِّي",
+     "fr": "il dit la talbiya",
+     "cat": "verbe",
+     "note": "forme II ; passe : لَبَّى"
+    },
+    {
+     "ar": "التَّلْبِيَةُ",
+     "fr": "la talbiya (formule d'appel du pelerin)",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَذْهَبُ",
+     "fr": "il va",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَطُوفُ",
+     "fr": "il fait le tour",
+     "cat": "verbe",
+     "note": "passe : طافَ"
+    },
+    {
+     "ar": "سَبْعَةُ أَشْواطٍ",
+     "fr": "sept tours",
+     "cat": "expression"
+    },
+    {
+     "ar": "شَوْطٌ",
+     "fr": "tour, parcours",
+     "cat": "nom",
+     "note": "pluriel : أَشْواطٌ"
+    },
+    {
+     "ar": "مُبْتَدِئٌ",
+     "fr": "commencant",
+     "cat": "adjectif",
+     "note": "imprime : مُبْتَدِئاً بِالحَجَرِ الأَسْوَدِ"
+    },
+    {
+     "ar": "الحَجَرُ الأَسْوَدُ",
+     "fr": "la Pierre noire",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "يُصَلِّي رَكْعَتَيْنِ",
+     "fr": "il prie deux rak'a",
+     "cat": "expression"
+    },
+    {
+     "ar": "خَلْفَ",
+     "fr": "derriere",
+     "cat": "preposition"
+    },
+    {
+     "ar": "مَقامُ إِبْراهِيمَ",
+     "fr": "le Maqam d'Ibrahim",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "يَسْعَى",
+     "fr": "il fait le sa'y, il court",
+     "cat": "verbe",
+     "note": "passe : سَعَى"
+    },
+    {
+     "ar": "يَحْلِقُ",
+     "fr": "il rase",
+     "cat": "verbe",
+     "note": "passe : حَلَقَ ; imprime : يَحْلِقُ رَأْسَهُ"
+    },
+    {
+     "ar": "يُقَصِّرُ",
+     "fr": "il raccourcit (les cheveux)",
+     "cat": "verbe",
+     "note": "forme II ; passe : قَصَّرَ"
+    },
+    {
+     "ar": "يَتَحَلَّلُ",
+     "fr": "il sort de l'ihram",
+     "cat": "verbe",
+     "note": "forme V ; passe : تَحَلَّلَ ; imprime : وَيَتَحَلَّلُ مِنْ إِحْرامِهِ"
+    },
+    {
+     "ar": "صِفَةُ الإِحْرامِ مِنَ المِيقاتِ",
+     "fr": "description de l'ihram depuis le miqat",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَأْتِي",
+     "fr": "il vient, il arrive a",
+     "cat": "verbe"
+    },
+    {
+     "ar": "عُمْرَةٌ",
+     "fr": "omra",
+     "cat": "nom",
+     "note": "imprime dans la formule : لَبَّيْكَ اللَّهُمَّ عُمْرَةً (formule non recopiee)"
+    },
+    {
+     "ar": "يَسْتَمِرُّ",
+     "fr": "il continue",
+     "cat": "verbe"
+    },
+    {
+     "ar": "حَتَّى",
+     "fr": "jusqu'a ce que",
+     "cat": "conjonction"
+    },
+    {
+     "ar": "يَصِلُ",
+     "fr": "il arrive",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الحَجُّ",
+     "fr": "le hajj",
+     "cat": "nom"
+    },
+    {
+     "ar": "اليَوْمُ العاشِرُ",
+     "fr": "le dixieme jour",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَقْطَعُ",
+     "fr": "il interrompt",
+     "cat": "verbe",
+     "note": "imprime : وَيَقْطَعُها"
+    },
+    {
+     "ar": "رَمْيُ الجِمارِ",
+     "fr": "la lapidation des jamra",
+     "cat": "expression"
+    },
+    {
+     "ar": "الجَمْرَةُ",
+     "fr": "le jamra (stele)",
+     "cat": "nom",
+     "note": "pluriel : الجِمارُ"
+    },
+    {
+     "ar": "صِفَةُ الطَّوافِ",
+     "fr": "description du tawaf",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَسْتَلِمُ",
+     "fr": "il touche (la Pierre noire)",
+     "cat": "verbe",
+     "note": "forme VIII ; passe : اِسْتَلَمَ"
+    },
+    {
+     "ar": "يُقَبِّلُ",
+     "fr": "il embrasse",
+     "cat": "verbe",
+     "note": "forme II ; passe : قَبَّلَ"
+    },
+    {
+     "ar": "أَمْكَنَهُ",
+     "fr": "il lui a ete possible",
+     "cat": "verbe",
+     "note": "imprime : إِذا أَمْكَنَهُ ذلِكَ"
+    },
+    {
+     "ar": "أَشارَ إِلَيْهِ",
+     "fr": "il l'a designe",
+     "cat": "verbe",
+     "note": "imprime : وَإِلّا أَشارَ إِلَيْهِ بِيَدِهِ"
+    },
+    {
+     "ar": "إِلّا",
+     "fr": "sinon, sauf",
+     "cat": "particule"
+    },
+    {
+     "ar": "أَثْناءُ",
+     "fr": "pendant, au cours de",
+     "cat": "nom",
+     "note": "imprime : فِي أَثْناءِ الطَّوافِ"
+    },
+    {
+     "ar": "يَذْكُرُ اللهَ",
+     "fr": "il invoque Dieu, il le mentionne",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَدْعُوهُ",
+     "fr": "il l'invoque",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الرُّكْنُ اليَمانِي",
+     "fr": "le coin yemenite (de la Ka'ba)",
+     "cat": "nom propre",
+     "note": "imprime : الرُّكْنِ اليَمانِي"
+    },
+    {
+     "ar": "الاضْطِباعُ",
+     "fr": "l'idtiba' (epaule droite decouverte)",
+     "cat": "nom"
+    },
+    {
+     "ar": "الرَّمَلُ",
+     "fr": "le ramal (marche rapide)",
+     "cat": "nom"
+    },
+    {
+     "ar": "القُدُومُ",
+     "fr": "l'arrivee",
+     "cat": "nom",
+     "note": "imprime : طَوافِ القُدُومِ"
+    },
+    {
+     "ar": "يُسَنُّ",
+     "fr": "il est recommande (sunna)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَسْتُرُ",
+     "fr": "il couvre",
+     "cat": "verbe",
+     "note": "imprime : لا يَسْتُرَ"
+    },
+    {
+     "ar": "كَتِفٌ",
+     "fr": "epaule",
+     "cat": "nom",
+     "note": "imprime : كَتِفَهُ الأَيْمَنَ"
+    },
+    {
+     "ar": "يَرْمُلُ",
+     "fr": "il fait le ramal",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الأَشْواطُ الثَّلاثَةُ الأُولَى",
+     "fr": "les trois premiers tours",
+     "cat": "expression"
+    },
+    {
+     "ar": "صِفَةُ السَّعْيِ",
+     "fr": "description du sa'y",
+     "cat": "expression"
+    },
+    {
+     "ar": "جَبَلُ الصَّفا",
+     "fr": "la colline de Safa",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَرْقَى",
+     "fr": "il gravit",
+     "cat": "verbe",
+     "note": "imprime : فَيَرْقاهُ"
+    },
+    {
+     "ar": "يَقِفُ",
+     "fr": "il s'arrete",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَسْتَقْبِلُ القِبْلَةَ",
+     "fr": "il se tourne vers la qibla",
+     "cat": "expression"
+    },
+    {
+     "ar": "يُكَرِّرُ",
+     "fr": "il repete",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الذِّكْرُ",
+     "fr": "le rappel de Dieu, l'invocation",
+     "cat": "nom"
+    },
+    {
+     "ar": "الدُّعاءُ",
+     "fr": "l'invocation",
+     "cat": "nom"
+    },
+    {
+     "ar": "ثَلاثُ مَرّاتٍ",
+     "fr": "trois fois",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَنْزِلُ",
+     "fr": "il descend",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَمْشِي",
+     "fr": "il marche",
+     "cat": "verbe"
+    },
+    {
+     "ar": "العَلامَةُ الخَضْراءُ",
+     "fr": "le repere vert",
+     "cat": "expression"
+    },
+    {
+     "ar": "جِدارٌ",
+     "fr": "mur",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَسْعَى",
+     "fr": "le lieu du sa'y",
+     "cat": "nom"
+    },
+    {
+     "ar": "يُسْرِعُ",
+     "fr": "il accelere",
+     "cat": "verbe",
+     "note": "forme IV ; passe : أَسْرَعَ"
+    },
+    {
+     "ar": "بَطْنُ الوادِي",
+     "fr": "le fond de la vallee",
+     "cat": "expression",
+     "note": "imprime en bas de page"
+    },
+    {
+     "ar": "نُزُولٌ",
+     "fr": "descente",
+     "cat": "nom",
+     "note": "imprime en bas de page"
+    },
+    {
+     "ar": "دَلالَةٌ",
+     "fr": "indication",
+     "cat": "nom",
+     "note": "imprime en bas de page : دَلالَةٌ عَلَى نُزُولِ بَطْنِ الوادِي"
+    },
+    {
+     "ar": "نِهايَةٌ",
+     "fr": "fin",
+     "cat": "nom"
+    },
+    {
+     "ar": "الباقِيَةُ",
+     "fr": "restantes",
+     "cat": "adjectif",
+     "note": "imprime : الأَشْواطَ الباقِيَةَ"
+    },
+    {
+     "ar": "يُكْمِلُ",
+     "fr": "il acheve",
+     "cat": "verbe",
+     "note": "imprime : يُكْمِلُ ; passe : أَكْمَلَ"
+    },
+    {
+     "ar": "يُكْثِرُ",
+     "fr": "il multiplie",
+     "cat": "verbe",
+     "note": "forme IV"
+    },
+    {
+     "ar": "الانْتِهاءُ",
+     "fr": "la fin, l'achevement",
+     "cat": "nom"
+    },
+    {
+     "ar": "شَعْرٌ",
+     "fr": "cheveux, poils",
+     "cat": "nom",
+     "note": "imprime : شَعْرَهُ"
+    },
+    {
+     "ar": "مَحْظُوراتُ الإِحْرامِ",
+     "fr": "les interdits de l'ihram",
+     "cat": "expression",
+     "note": "imprime : مَحْظُوراتُ"
+    },
+    {
+     "ar": "المَنْهِيّاتُ",
+     "fr": "les choses interdites",
+     "cat": "pluriel"
+    },
+    {
+     "ar": "لا يَجُوزُ",
+     "fr": "il n'est pas permis",
+     "cat": "expression"
+    },
+    {
+     "ar": "المُحْرِمُ",
+     "fr": "celui qui est en etat d'ihram",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَفْعَلُ",
+     "fr": "il fait",
+     "cat": "verbe",
+     "note": "imprime : أَنْ يَفْعَلَها"
+    },
+    {
+     "ar": "تَحَلُّلٌ",
+     "fr": "sortie de l'etat sacre",
+     "cat": "nom"
+    },
+    {
+     "ar": "الأَظْفارُ",
+     "fr": "les ongles",
+     "cat": "pluriel",
+     "note": "singulier : ظُفْرٌ"
+    },
+    {
+     "ar": "يُقَلِّمُ",
+     "fr": "il coupe (les ongles)",
+     "cat": "verbe",
+     "note": "forme II"
+    },
+    {
+     "ar": "يُغَطِّي",
+     "fr": "il couvre",
+     "cat": "verbe",
+     "note": "forme II"
+    },
+    {
+     "ar": "يَلْبَسُ",
+     "fr": "il porte (un vetement)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "المَخِيطُ",
+     "fr": "le cousu, le vetement cousu",
+     "cat": "nom"
+    },
+    {
+     "ar": "القَمِيصُ",
+     "fr": "la chemise",
+     "cat": "nom"
+    },
+    {
+     "ar": "السِّرْوالُ",
+     "fr": "le pantalon",
+     "cat": "nom"
+    },
+    {
+     "ar": "الجَوْرَبُ",
+     "fr": "la chaussette",
+     "cat": "nom",
+     "note": "imprime au duel : الجَوْرَبَيْنِ"
+    },
+    {
+     "ar": "الخُفُّ",
+     "fr": "le soulier de cuir",
+     "cat": "nom",
+     "note": "imprime au duel : الخُفَّيْنِ"
+    },
+    {
+     "ar": "يَتَطَيَّبُ",
+     "fr": "il se parfume",
+     "cat": "verbe",
+     "note": "forme V"
+    },
+    {
+     "ar": "يَقْتُلُ",
+     "fr": "il tue",
+     "cat": "verbe"
+    },
+    {
+     "ar": "صَيْدُ البَرِّ",
+     "fr": "le gibier de terre",
+     "cat": "expression"
+    },
+    {
+     "ar": "صَيْدُ البَحْرِ",
+     "fr": "le gibier de mer",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَنْكِحُ",
+     "fr": "il se marie",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يُنْكِحُ",
+     "fr": "il marie (une autre personne)",
+     "cat": "verbe",
+     "note": "forme IV"
+    },
+    {
+     "ar": "يَخْطُبُ",
+     "fr": "il demande en mariage",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يُجامِعُ",
+     "fr": "il a des rapports conjugaux",
+     "cat": "verbe",
+     "note": "forme III"
+    },
+    {
+     "ar": "يُباشِرُ",
+     "fr": "il a un contact charnel",
+     "cat": "verbe",
+     "note": "forme III"
+    },
+    {
+     "ar": "الطّائِفُ",
+     "fr": "celui qui fait le tawaf",
+     "cat": "nom"
+    },
+    {
+     "ar": "السّاعِي",
+     "fr": "celui qui fait le sa'y",
+     "cat": "nom"
+    },
+    {
+     "ar": "الحاجُّ",
+     "fr": "le pelerin (du hajj)",
+     "cat": "nom"
+    },
+    {
+     "ar": "لَفْظُ النِّيَّةِ",
+     "fr": "la formule de l'intention",
+     "cat": "expression"
+    },
+    {
+     "ar": "النِّيَّةُ",
+     "fr": "l'intention",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَتَى",
+     "fr": "quand",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "هَلْ لِـ",
+     "fr": "y a-t-il pour",
+     "cat": "expression"
+    },
+    {
+     "ar": "دُعاءٌ خاصٌّ",
+     "fr": "une invocation propre",
+     "cat": "expression"
+    },
+    {
+     "ar": "المَوْضِعانِ",
+     "fr": "les deux endroits",
+     "cat": "nom",
+     "note": "imprime : المَوْضِعانِ اللَّذانِ يُسْعَى بَيْنَهُما"
+    },
+    {
+     "ar": "اللَّذانِ",
+     "fr": "lesquels (duel)",
+     "cat": "pronom"
+    },
+    {
+     "ar": "أَيُّ",
+     "fr": "quel",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "يَجُوزُ",
+     "fr": "il est permis",
+     "cat": "verbe",
+     "note": "imprime : أَيَجُوزُ ؟"
+    },
+    {
+     "ar": "ظُفْرٌ",
+     "fr": "ongle",
+     "cat": "nom",
+     "note": "pluriel demande dans l'exercice B : أَظْفار"
+    },
+    {
+     "ar": "سَبْعٌ",
+     "fr": "sept",
+     "cat": "nombre"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "A : 20 questions sur la 'omra, l'ihram, la talbiya, le tawaf, le sa'y et les interdits (pdf pp. 23-24)",
+     "items": 20
+    },
+    {
+     "n": 2,
+     "type": "B : pluriel de 5 noms (pdf p. 25)",
+     "items": 5
+    },
+    {
+     "n": 3,
+     "type": "B : present de 22 verbes (pdf p. 25)",
+     "items": 22
+    }
+   ],
+   "a_verifier": [
+    "toutes les formules rituelles (talbiya, intention de 'omra/hajj, formule de la Pierre noire, invocation entre le coin yemenite et la Pierre noire, invocations de Safa et Marwa) sont imprimees en entier ; non recopiees",
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : pdf p. 22 : note de bas de page sur les reperes verts lue a 100 dpi ; a confirmer au zoom",
+    "pdf p. 23 : liste des interdits de l'ihram, items 7 et 9 : vocabulaire de type juridique (mariage, contact charnel) ; releve a l'identique de forme, sans commentaire",
+    "doublons internes : 'شَوْطٌ' est present deux fois dans cette fiche ; a fusionner",
+    "VERIFIE AU ZOOM : pdf p. 18 a 200 dpi : imprime « قَرْنُ المَنازِلِ » ; conforme",
+    "VERIFIE AU ZOOM : pdf p. 25 a 250 dpi : 22 verbes « طاف. سعى. رَقِيَ. قصَّر. حلق، استلم. قبَّل. أسرع. قلَّم. غطَّى. تطيَّب. نكح. أنْكح. خطب. جامع. باشر. لبَّى. لبس. رَمَل. وصل. أكمل. أكثر » ; noms : شوط. ظُفْر. جورب. خُفّ. سروال ; conforme",
+    "present/pluriel demandes : non imprimes ; aucun corrige dans le livre ; reponses a fournir par moi dans l'app"
+   ]
+  },
+  {
+   "id": "T2-FIQH-L7-HAJJ",
+   "livre": "T2 fiqh",
+   "unite": "7",
+   "titre_ar": "أَرْكانُ الحَجِّ وَأَنْواعُهُ وَصِفَةُ التَّمَتُّعِ وَأَيّامُ الحَجِّ",
+   "titre_fr": "Lecon 7, partie 3 : piliers du hajj, ses trois types, description du tamattu', jours du hajj",
+   "pages_pdf": [
+    26,
+    30
+   ],
+   "forme": "piliers (liste de quatre), types (liste de trois definis), description du hajj de tamattu' (longue prose chronologique), rubrique « les jours du hajj » (noms des jours), puis « exercices » (20 questions) ; fin du livre",
+   "notions": [
+    "piliers du hajj (quatre) : l'ihram ; la station a 'Arafa ; le tawaf al-ifada ; le sa'y",
+    "types de hajj (trois) : 1) ifrad : le pelerin entre en ihram pour le seul hajj ; 2) qiran : il entre en ihram pour la 'omra et le hajj ensemble et ne sort pas de l'ihram apres la 'omra ; 3) tamattu' : il entre en ihram pour la 'omra pendant les mois du hajj, sort de l'ihram apres la 'omra, reste a la Mecque, puis entre en ihram pour le hajj le huitieme jour de dhou-l-hijja",
+    "description du tamattu' : le pelerin fait la 'omra puis le hajj, sort de l'ihram apres la 'omra et reste licite a la Mecque ; le 8 de dhou-l-hijja il entre en ihram pour le hajj depuis sa demeure et se dirige vers Mina apres la priere de l'aube ; il y prie dhouhr, 'asr, maghrib, 'icha, puis fajr du 9 ; apres le lever du soleil il va a 'Arafa ; la il prie dhouhr et 'asr reunies et raccourcies, avec un seul appel et deux iqama ; il reste a 'Arafa en invoquant Dieu jusqu'au coucher du soleil ; peu apres, il quitte 'Arafa et va a Mouzdalifa ; la il prie maghrib et 'icha reunies et raccourcies, avec un appel et deux iqama, et y passe la nuit ; le matin du 10 il prie fajr, se tient pres d'al-Mach'ar al-Haram et invoque Dieu jusqu'a ce qu'il fasse clair, puis va vers Mina avant le lever du soleil ; la il lapide le grand jamra de sept cailloux apres le lever du soleil ; il sacrifie, puis se rase ou se coupe les cheveux ; il sort alors du premier desacre (tahallul) et tout lui est permis sauf les femmes ; puis il va a la Mecque, fait le tawaf al-ifada et le sa'y entre Safa et Marwa, et tout lui est permis, y compris les femmes ; il retourne a Mina et y reste trois jours avec leurs nuits ; celui qui se hate lapide le douzieme jour seulement ; au retour a la Mecque il fait le tawaf al-wada' (d'adieu) avant de partir",
+    "jours du hajj : le huitieme jour de dhou-l-hijja est « jour de la provision d'eau » (yawm at-tarwiya) ; le neuvieme « jour de 'Arafa » ; le dixieme « jour du sacrifice » (yawm an-nahr) ; les trois jours 11, 12, 13 sont les « jours du tachriq »",
+    "exercice (20 questions) : types de hajj ; sens de ifrad, qiran, tamattu' ; quand le mutamatti' entre en ihram pour la 'omra et pour le hajj ; quand les pelerins vont de la Mecque a Mina ; de Mina a 'Arafa ; ce qu'ils font a 'Arafa ; quand ils quittent 'Arafa ; ce qu'ils font a Mouzdalifa ; quand ils la quittent ; ou vont-ils ensuite ; que font-ils a Mina le 10 ; quel jour lapident-ils le grand jamra seul ; avec combien de cailloux lapident-ils chacun des trois jamra ; que font-ils pendant les jours du tachriq ; quand lapident-ils les trois jamra et a quelle heure ; quand reviennent-ils de Mina a la Mecque ; quand sort-on du premier tahallul ; et du tahallul complet ; quand fait-on le tawaf al-wada'",
+    "pdf p. 30 : formule de cloture « c'est fini avec l'aide de Dieu le Tres-Haut » ; le livre se termine ici"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "أَرْكانُ الحَجِّ",
+     "fr": "les piliers du hajj",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَرْبَعَةٌ",
+     "fr": "quatre",
+     "cat": "nombre"
+    },
+    {
+     "ar": "وُقُوفُ عَرَفَةَ",
+     "fr": "la station a 'Arafa",
+     "cat": "expression"
+    },
+    {
+     "ar": "عَرَفَةُ",
+     "fr": "'Arafa (plaine du hajj)",
+     "cat": "nom propre",
+     "note": "imprime : عَرَفاتٌ, عَرَفَةُ"
+    },
+    {
+     "ar": "طَوافُ الإِفاضَةِ",
+     "fr": "le tawaf al-ifada (tawaf obligatoire du hajj)",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَنْواعُ الحَجِّ",
+     "fr": "les types de hajj",
+     "cat": "expression",
+     "note": "singulier : نَوْعٌ"
+    },
+    {
+     "ar": "الإِفْرادُ",
+     "fr": "l'ifrad (hajj seul)",
+     "cat": "nom"
+    },
+    {
+     "ar": "القِرانُ",
+     "fr": "le qiran (hajj et 'omra ensemble)",
+     "cat": "nom"
+    },
+    {
+     "ar": "التَّمَتُّعُ",
+     "fr": "le tamattu' (omra puis hajj, avec sortie d'ihram entre les deux)",
+     "cat": "nom"
+    },
+    {
+     "ar": "فَقَطْ",
+     "fr": "seulement",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "مَعاً",
+     "fr": "ensemble",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "أَشْهُرُ الحَجِّ",
+     "fr": "les mois du hajj",
+     "cat": "expression",
+     "note": "singulier : شَهْرٌ"
+    },
+    {
+     "ar": "يَبْقَى",
+     "fr": "il reste",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اليَوْمُ الثّامِنُ",
+     "fr": "le huitieme jour",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَعْتَمِرُ",
+     "fr": "il fait la 'omra",
+     "cat": "verbe",
+     "note": "imprime : يَعْتَمِرُ مَنْ أَرادَ التَّمَتُّعَ"
+    },
+    {
+     "ar": "حَلالٌ",
+     "fr": "licite, hors de l'ihram",
+     "cat": "adjectif",
+     "note": "imprime : حَلالاً"
+    },
+    {
+     "ar": "مَنْزِلٌ",
+     "fr": "demeure",
+     "cat": "nom",
+     "note": "imprime : مِنْ مَنْزِلِهِ"
+    },
+    {
+     "ar": "يَتَوَجَّهُ",
+     "fr": "il se dirige",
+     "cat": "verbe",
+     "note": "forme V ; imprime : وَيَتَوَجَّهُ إِلَى مِنًى"
+    },
+    {
+     "ar": "مِنًى",
+     "fr": "Mina (lieu du hajj)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "مُزْدَلِفَةُ",
+     "fr": "Mouzdalifa (lieu du hajj)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "يُصَلِّي الظُّهْرَ وَالعَصْرَ وَالمَغْرِبَ وَالعِشاءَ",
+     "fr": "il prie les quatre prieres",
+     "cat": "expression"
+    },
+    {
+     "ar": "جَمْعاً",
+     "fr": "en les reunissant",
+     "cat": "adverbe",
+     "note": "imprime : جَمْعاً وَقَصْراً"
+    },
+    {
+     "ar": "قَصْراً",
+     "fr": "en les raccourcissant",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "أَذانٌ",
+     "fr": "appel a la priere",
+     "cat": "nom",
+     "note": "imprime : بِأَذانٍ واحِدٍ"
+    },
+    {
+     "ar": "إِقامَتانِ",
+     "fr": "deux appels de mise en rangs (iqama)",
+     "cat": "nom",
+     "note": "duel ; imprime : وَإِقامَتَيْنِ"
+    },
+    {
+     "ar": "يَقِفُ",
+     "fr": "il se tient (en station)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يُغادِرُ",
+     "fr": "il quitte",
+     "cat": "verbe",
+     "note": "forme III"
+    },
+    {
+     "ar": "بِقَلِيلٍ",
+     "fr": "peu apres",
+     "cat": "expression",
+     "note": "imprime : وَبَعْدَ غُرُوبِ الشَّمْسِ بِقَلِيلٍ"
+    },
+    {
+     "ar": "يُبِيتُ",
+     "fr": "il passe la nuit",
+     "cat": "verbe",
+     "note": "imprime : وَيَبِيتُ بِها"
+    },
+    {
+     "ar": "صَباحٌ",
+     "fr": "matin",
+     "cat": "nom",
+     "note": "imprime : صَباحِ اليَوْمِ العاشِرِ"
+    },
+    {
+     "ar": "المَشْعَرُ الحَرامُ",
+     "fr": "al-Mach'ar al-Haram (lieu saint de Mouzdalifa)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "يُسْفِرُ",
+     "fr": "il fait clair, il fait jour",
+     "cat": "verbe",
+     "note": "imprime : حَتَّى يُسْفِرَ"
+    },
+    {
+     "ar": "يَرْمِي",
+     "fr": "il lapide, il jette",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الجَمْرَةُ الكُبْرَى",
+     "fr": "le grand jamra",
+     "cat": "expression"
+    },
+    {
+     "ar": "حَصاةٌ",
+     "fr": "caillou",
+     "cat": "nom",
+     "note": "imprime au pluriel : سَبْعِ حَصَياتٍ"
+    },
+    {
+     "ar": "يَذْبَحُ",
+     "fr": "il sacrifie, il egorge",
+     "cat": "verbe"
+    },
+    {
+     "ar": "التَّحَلُّلُ الأَوَّلُ",
+     "fr": "le premier desacre",
+     "cat": "expression"
+    },
+    {
+     "ar": "النِّساءُ",
+     "fr": "les femmes",
+     "cat": "pluriel"
+    },
+    {
+     "ar": "لَيالٍ",
+     "fr": "nuits",
+     "cat": "pluriel",
+     "note": "singulier : لَيْلَةٌ ; imprime : بِلَيالِيها"
+    },
+    {
+     "ar": "يَتَعَجَّلُ",
+     "fr": "il se hate",
+     "cat": "verbe",
+     "note": "forme V ; imprime : لَمْ يَتَعَجَّلْ"
+    },
+    {
+     "ar": "المُتَعَجِّلُ",
+     "fr": "celui qui se hate",
+     "cat": "nom",
+     "note": "imprime : لِلْمُتَعَجِّلِ"
+    },
+    {
+     "ar": "تَأَخَّرَ",
+     "fr": "il est reste plus longtemps",
+     "cat": "verbe",
+     "note": "imprime : لِمَنْ تَأَخَّرَ"
+    },
+    {
+     "ar": "يَرْجِعُ",
+     "fr": "il retourne",
+     "cat": "verbe"
+    },
+    {
+     "ar": "طَوافُ الوَداعِ",
+     "fr": "le tawaf d'adieu",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَيّامُ الحَجِّ",
+     "fr": "les jours du hajj",
+     "cat": "expression"
+    },
+    {
+     "ar": "يُسَمَّى",
+     "fr": "il est appele",
+     "cat": "verbe",
+     "note": "passif ; imprime : يُسَمَّى اليَوْمُ الثّامِنُ"
+    },
+    {
+     "ar": "يَوْمُ التَّرْوِيَةِ",
+     "fr": "le jour de la provision d'eau (8 dhou-l-hijja)",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَوْمُ عَرَفَةَ",
+     "fr": "le jour de 'Arafa (9 dhou-l-hijja)",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَوْمُ النَّحْرِ",
+     "fr": "le jour du sacrifice (10 dhou-l-hijja)",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَيّامُ التَّشْرِيقِ",
+     "fr": "les jours du tachriq (11, 12, 13)",
+     "cat": "expression"
+    },
+    {
+     "ar": "الحادِي عَشَرَ",
+     "fr": "le onzieme",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "الثّانِي عَشَرَ",
+     "fr": "le douzieme",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "الثّالِثَ عَشَرَ",
+     "fr": "le treizieme",
+     "cat": "ordinal",
+     "note": "imprime : وَالثّالِثَ عَشَرَ"
+    },
+    {
+     "ar": "الحُجّاجُ",
+     "fr": "les pelerins",
+     "cat": "pluriel",
+     "note": "singulier : حاجٌّ"
+    },
+    {
+     "ar": "الجَمَراتُ",
+     "fr": "les jamra",
+     "cat": "pluriel",
+     "note": "imprime : الجَمَراتِ الثَّلاثِ"
+    },
+    {
+     "ar": "بِكَمْ",
+     "fr": "avec combien de",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "وَقْتٌ",
+     "fr": "heure, moment",
+     "cat": "nom"
+    },
+    {
+     "ar": "ماذا يَعْمَلُ",
+     "fr": "que fait-il",
+     "cat": "expression"
+    },
+    {
+     "ar": "فَيَحِلُّ",
+     "fr": "alors devient licite",
+     "cat": "verbe",
+     "note": "imprime : فَيَحِلُّ لَهُ كُلُّ شَيْءٍ"
+    },
+    {
+     "ar": "كُلُّ شَيْءٍ",
+     "fr": "toute chose",
+     "cat": "expression"
+    },
+    {
+     "ar": "إِلّا النِّساءَ",
+     "fr": "sauf les femmes",
+     "cat": "expression"
+    },
+    {
+     "ar": "ثُمَّ",
+     "fr": "puis",
+     "cat": "conjonction"
+    },
+    {
+     "ar": "الثّانِي عَشَرَ فَقَطْ",
+     "fr": "le douzieme seulement",
+     "cat": "expression"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "questions : 20 questions sur le hajj de tamattu' (pdf pp. 28-29)",
+     "items": 20
+    }
+   ],
+   "a_verifier": [
+    "texte du hajj (pdf pp. 26-28) en grande partie imprime sans voyelles ou avec voyelles partielles ; voyelles ajoutees par moi",
+    "VERIFIE AU ZOOM : pdf pp. 26-28 a 200 dpi : etapes relues (8 : ihram et Mina ; 9 : Arafa puis Muzdalifa ; 10 : Mash'ar, Mina, jamra al-kubra, sacrifice, rasage, tahallul, tawaf al-ifada et sa'y ; 11-13 : Mina ; tawaf al-wada') ; ordre conforme au resume",
+    "VERIFIE AU ZOOM : pdf p. 27 a 200 dpi : imprime « وَيتَوَجَّهُ إلى مِنىً »، « يَتَوَجَّهُ إلى عَرَفَة »، « حتّى يُسْفِرَ » ; conformes",
+    "VERIFIE AU ZOOM : pdf p. 28 a 200 dpi : imprime « والأيام الثلاثة – الحادي عَشَرَ، والثّاني عَشَرَ، والثّالِثَ عَشَرَ، (11-12-13) أيّامَ التشريق » ; les nombres composes sont invariables (fatha) ; conforme",
+    "NOTE (choix de saisie) : 'عَرَفَةُ' : l'imprime utilise aussi la forme 'عَرَفاتٍ' (sans voyelle finale marquee) ; je l'ai notee comme un seul nom propre ; a verifier",
+    "pdf p. 30 : formule de cloture seule sur la page ; le livre se termine ici"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1079 @@
+{
+  "_description": "Livre « histoires des prophetes » du Tome 2, pdf 12-16 : fin du premier recit (Ibrahim), sections 12 a 16 (vers la Mecque ; le puits de Zamzam ; la vision d'Ibrahim ; la Ka'ba ; Bayt al-Maqdis). Meme principe que le fichier precedent : aucun recit recopie (resume original en francais, structures observees, vocabulaire), les citations coraniques (caracteres ornementaux) et les formules de salutation sur les prophetes ne sont pas recopiees. Pas de notes de vocabulaire ni d'exercices. Voyelles imprimees reprises, voyelles non imprimees ajoutees par moi.",
+  "fiches": [
+    {
+      "id": "T2-PROPH-S12",
+      "livre": "T2 prophetes",
+      "unite": "12",
+      "titre_ar": "إِلَى مَكَّةَ",
+      "titre_fr": "12 - Vers la Mecque",
+      "pages_pdf": [
+        12,
+        13
+      ],
+      "forme": "recit avec un court dialogue entre Hajar et Ibrahim ; aucune note, aucun exercice",
+      "notions": [
+        "resume : le peuple d'Ibrahim, le roi et le pere d'Ibrahim sont en colere ; Ibrahim veut voyager vers un autre pays pour y adorer Dieu et y appeler les gens a Lui ; il quitte son pays, fait ses adieux a son pere et se dirige vers la Mecque avec sa femme Hajar ; la Mecque n'avait alors ni herbe, ni arbre, ni puits, ni fleuve, ni animal, ni etre humain ; Ibrahim arrive et s'y installe, puis laisse sa femme Hajar et leur fils Isma'il ; au moment de partir, Hajar lui demande ou il va, s'il la laisse ici sans eau ni nourriture, et si Dieu le lui a ordonne ; il repond oui, et elle conclut que Dieu ne les abandonnera donc pas",
+        "structure observee : « laysa fiha + nom + wa la + nom » (il n'y avait ni ... ni ...) repetee plusieurs fois ; « arada an + subjonctif » (il voulait ...) ; question « hal amaraka Allahu bi-hadha ? » (est-ce que Dieu te l'a ordonne ?) ; « idhan la + present » (alors il ne ... pas)",
+        "structure observee : pronom attache apres un verbe (« tatruknI », « yudayyi'ana ») ; formule de politesse « ya sayyidi » (o mon maitre) dans la bouche de l'epouse"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "غَضِبَ",
+          "fr": "il s'est mis en colere",
+          "cat": "verbe"
+        },
+        {
+          "ar": "قَوْمٌ",
+          "fr": "peuple",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَلِكٌ",
+          "fr": "roi",
+          "cat": "nom"
+        },
+        {
+          "ar": "والِدٌ",
+          "fr": "pere",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَرادَ",
+          "fr": "il a voulu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يُسافِرَ",
+          "fr": "qu'il voyage",
+          "cat": "verbe",
+          "note": "subjonctif ; passe : سافَرَ"
+        },
+        {
+          "ar": "بَلَدٌ آخَرُ",
+          "fr": "un autre pays",
+          "cat": "expression"
+        },
+        {
+          "ar": "يَعْبُدَ",
+          "fr": "qu'il adore",
+          "cat": "verbe",
+          "note": "subjonctif ; imprime : وَيَعْبُدَ فِيهِ اللهَ"
+        },
+        {
+          "ar": "يَدْعُوَ",
+          "fr": "qu'il appelle",
+          "cat": "verbe",
+          "note": "subjonctif"
+        },
+        {
+          "ar": "النّاسُ",
+          "fr": "les gens",
+          "cat": "nom"
+        },
+        {
+          "ar": "خَرَجَ",
+          "fr": "il est sorti",
+          "cat": "verbe"
+        },
+        {
+          "ar": "مِنْ بَلَدِهِ",
+          "fr": "de son pays",
+          "cat": "expression"
+        },
+        {
+          "ar": "وَدَّعَ",
+          "fr": "il a fait ses adieux",
+          "cat": "verbe",
+          "note": "imprime : وَوَدَّعَ والِدَهُ"
+        },
+        {
+          "ar": "قَصَدَ",
+          "fr": "il s'est dirige vers",
+          "cat": "verbe",
+          "note": "imprime : وَقَصَدَ إِبْراهِيمُ مَكَّةَ"
+        },
+        {
+          "ar": "مَعَهُ",
+          "fr": "avec lui",
+          "cat": "expression"
+        },
+        {
+          "ar": "زَوْجٌ",
+          "fr": "epoux, epouse",
+          "cat": "nom",
+          "note": "imprime : زَوْجِهِ ; زَوْجُهُ"
+        },
+        {
+          "ar": "هاجَرُ",
+          "fr": "Hajar (Agar)",
+          "cat": "nom propre",
+          "note": "imprime sans voyelles : هاجر"
+        },
+        {
+          "ar": "مَكَّةُ",
+          "fr": "la Mecque",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "لَيْسَ فِيها",
+          "fr": "il n'y avait pas en elle",
+          "cat": "expression"
+        },
+        {
+          "ar": "عُشْبٌ",
+          "fr": "herbe",
+          "cat": "nom",
+          "note": "imprime sans voyelles : عشب"
+        },
+        {
+          "ar": "شَجَرٌ",
+          "fr": "arbres",
+          "cat": "nom",
+          "note": "imprime sans voyelles : شجر"
+        },
+        {
+          "ar": "بِئْرٌ",
+          "fr": "puits",
+          "cat": "nom"
+        },
+        {
+          "ar": "نَهْرٌ",
+          "fr": "fleuve, riviere",
+          "cat": "nom"
+        },
+        {
+          "ar": "حَيَوانٌ",
+          "fr": "animal",
+          "cat": "nom"
+        },
+        {
+          "ar": "بَشَرٌ",
+          "fr": "etre humain",
+          "cat": "nom"
+        },
+        {
+          "ar": "وَصَلَ",
+          "fr": "il est arrive",
+          "cat": "verbe",
+          "note": "imprime : وَوَصَلَ"
+        },
+        {
+          "ar": "نَزَلَ",
+          "fr": "il est descendu, il s'est installe",
+          "cat": "verbe",
+          "note": "imprime : وَنَزَلَ فِيها"
+        },
+        {
+          "ar": "تَرَكَ",
+          "fr": "il a laisse",
+          "cat": "verbe"
+        },
+        {
+          "ar": "وَلَدٌ",
+          "fr": "fils",
+          "cat": "nom",
+          "note": "imprime : وَلَدَهُ"
+        },
+        {
+          "ar": "إِسْماعِيلُ",
+          "fr": "Isma'il (Ismael)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "سَيِّدٌ",
+          "fr": "maitre, monsieur",
+          "cat": "nom",
+          "note": "imprime : يا سَيِّدِي"
+        },
+        {
+          "ar": "أَيْنَ",
+          "fr": "ou",
+          "cat": "interrogatif",
+          "note": "imprime : إِلَى أَيْنَ"
+        },
+        {
+          "ar": "هُنا",
+          "fr": "ici",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "ماءٌ",
+          "fr": "eau",
+          "cat": "nom",
+          "note": "imprime : ماءٌ"
+        },
+        {
+          "ar": "طَعامٌ",
+          "fr": "nourriture",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَمَرَ",
+          "fr": "il a ordonne",
+          "cat": "verbe",
+          "note": "imprime : أَمَرَكَ اللهُ"
+        },
+        {
+          "ar": "نَعَمْ",
+          "fr": "oui",
+          "cat": "particule"
+        },
+        {
+          "ar": "إِذاً",
+          "fr": "alors, donc",
+          "cat": "particule",
+          "note": "imprime : إِذاً لا يُضَيِّعَنا"
+        },
+        {
+          "ar": "ضَيَّعَ",
+          "fr": "il a abandonne, il a fait perdre",
+          "cat": "verbe",
+          "note": "imprime : يُضَيِّعَنا"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 12 : la section 12 commence en dessous de la fin de la section 11 sur pdf p. 12 et se poursuit sur pdf p. 13 ; limite choisie par le titre",
+        "pdf p. 13 : 'إِذا لاَ يُضَيِّعَنَا' ; la phrase finale de Hajar est imprimee avec 'لاَ' (longue) et 'يُضَيِّعَنَا' (avec fatha et nun d'emphase) ; je reprends la forme imprimee sans la discuter",
+        "pdf p. 12-13 : le nom de l'epouse 'هاجر' est imprime sans voyelles ; voyelles ajoutees par moi",
+        "texte partiellement voyelle : voyelles non imprimees ajoutees par moi"
+      ]
+    },
+    {
+      "id": "T2-PROPH-S13",
+      "livre": "T2 prophetes",
+      "unite": "13",
+      "titre_ar": "بِئْرُ زَمْزَمَ",
+      "titre_fr": "13 - Le puits de Zamzam",
+      "pages_pdf": [
+        13,
+        13
+      ],
+      "forme": "recit court avec une question finale adressee au lecteur ; aucune note, aucun exercice",
+      "notions": [
+        "resume : un jour Isma'il a soif ; sa mere veut lui donner de l'eau mais il n'y a ni puits ni fleuve a la Mecque ; Hajar court entre Safa et Marwa et entre Marwa et Safa en cherchant de l'eau ; Dieu secourt Hajar et Isma'il et cree de l'eau pour eux ; l'eau jaillit de la terre et Isma'il et Hajar boivent ; l'eau demeure et devient le puits de Zamzam, que Dieu a beni ; c'est le puits dont les gens boivent pendant le pelerinage et dont ils rapportent l'eau dans leur pays ; le texte pose au lecteur la question : as-tu bu de l'eau de Zamzam ?",
+        "structure observee : « wa lakin » (mais) + interrogatif (« ayna al-ma'u ? ») ; verbes de mouvement « tajri min ... ila ... » (elle court de ... a ...) ; construction relative « hiya al-bi'ru allati yashrabu minha an-nasu » (c'est le puits dont les gens boivent) ; question « hal sharibta » (as-tu bu ?)",
+        "structure observee : « kana + nom » pour decrire l'etat de la Mecque ; « fa + passe » pour la suite des evenements ; adverbe « marratan » (une fois)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "عَطِشَ",
+          "fr": "il a eu soif",
+          "cat": "verbe"
+        },
+        {
+          "ar": "مَرَّةً",
+          "fr": "une fois",
+          "cat": "adverbe",
+          "note": "imprime : مَرَّةً"
+        },
+        {
+          "ar": "أَرادَتْ",
+          "fr": "elle a voulu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "أُمٌّ",
+          "fr": "mere",
+          "cat": "nom",
+          "note": "imprime sans voyelles : أمه"
+        },
+        {
+          "ar": "تَسْقِيَهُ",
+          "fr": "qu'elle lui donne a boire",
+          "cat": "verbe",
+          "note": "subjonctif ; imprime : أَنْ تَسْقِيَهُ ماءً"
+        },
+        {
+          "ar": "ماءٌ",
+          "fr": "eau",
+          "cat": "nom",
+          "note": "imprime : ماءً, الماءُ"
+        },
+        {
+          "ar": "أَيْنَ",
+          "fr": "ou",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "لَكِنْ",
+          "fr": "mais",
+          "cat": "conjonction",
+          "note": "imprime : وَلَكِنْ"
+        },
+        {
+          "ar": "تَطْلُبُ",
+          "fr": "elle cherche, elle demande",
+          "cat": "verbe",
+          "note": "imprime : تَطْلُبُ الماءَ"
+        },
+        {
+          "ar": "تَجْرِي",
+          "fr": "elle court",
+          "cat": "verbe",
+          "note": "imprime : وَتَجْرِي مِنَ الصَّفا إِلَى المَرْوَةِ"
+        },
+        {
+          "ar": "الصَّفا",
+          "fr": "Safa (colline)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "المَرْوَةُ",
+          "fr": "Marwa (colline)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "نَصَرَ",
+          "fr": "il a secouru",
+          "cat": "verbe",
+          "note": "imprime : وَنَصَرَ اللهُ هاجَرَ وَنَصَرَ إِسْماعِيلَ"
+        },
+        {
+          "ar": "خَلَقَ",
+          "fr": "il a cree",
+          "cat": "verbe",
+          "note": "imprime : فَخَلَقَ لَهُما ماءً"
+        },
+        {
+          "ar": "خَرَجَ",
+          "fr": "il est sorti, il a jailli",
+          "cat": "verbe"
+        },
+        {
+          "ar": "الأَرْضُ",
+          "fr": "la terre",
+          "cat": "nom",
+          "note": "imprime sans voyelles : من الأرض"
+        },
+        {
+          "ar": "شَرِبَ",
+          "fr": "il a bu",
+          "cat": "verbe",
+          "note": "imprime : شَرِبَتْ هاجَرُ ; شَرِبَ إِسْماعِيلُ"
+        },
+        {
+          "ar": "بَقِيَ",
+          "fr": "il est reste",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وبقي الماء"
+        },
+        {
+          "ar": "بارَكَ",
+          "fr": "il a beni",
+          "cat": "verbe",
+          "note": "imprime : فَبارَكَ اللهُ فِي زَمْزَمَ"
+        },
+        {
+          "ar": "الحَجُّ",
+          "fr": "le pelerinage",
+          "cat": "nom",
+          "note": "imprime : فِي الحَجِّ"
+        },
+        {
+          "ar": "يَأْتُونَ بِـ",
+          "fr": "ils apportent",
+          "cat": "expression",
+          "note": "imprime : وَيَأْتُونَ بِماءِ زَمْزَمَ إِلَى بَلَدِهِمْ"
+        },
+        {
+          "ar": "هَلْ",
+          "fr": "est-ce que",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "شَرِبْتَ",
+          "fr": "tu as bu",
+          "cat": "verbe",
+          "note": "imprime : هَلْ شَرِبْتَ ماءَ زَمْزَمَ"
+        },
+        {
+          "ar": "فَكانَ",
+          "fr": "il est devenu",
+          "cat": "expression",
+          "note": "imprime : فَكانَ بِئْرَ زَمْزَمَ"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 13 : certaines parties du texte sont imprimees sans voyelles ; voyelles non imprimees ajoutees par moi",
+        "pdf p. 13 : 'هَذِهِ هِيَ البِئْرُ الَّتِي يَشْرَبُ مِنْها النّاسُ' : le texte ecrit 'هَذِهِ' et 'هِيَ' avec voyelles partielles ; sens retenu comme construction relative",
+        "pdf p. 13 : 'وَمَكَّةُ لَيْسَ فِيها بِئْرٌ' : la forme 'بِئْرٌ' est imprimee 'بِئْر' sans tanwin ; retenu sans tanwin dans l'entree ; releve sans commentaire"
+      ]
+    },
+    {
+      "id": "T2-PROPH-S14",
+      "livre": "T2 prophetes",
+      "unite": "14",
+      "titre_ar": "رُؤْيا إِبْراهِيمَ",
+      "titre_fr": "14 - La vision d'Ibrahim",
+      "pages_pdf": [
+        14,
+        15
+      ],
+      "forme": "recit avec dialogue pere-fils ; plusieurs citations coraniques imprimees en caracteres ornementaux (non recopiees) ; formules de salutation sur les prophetes en fin de section (non recopiees) ; aucune note, aucun exercice",
+      "notions": [
+        "resume : Ibrahim revient a la Mecque apres un certain temps et retrouve Isma'il et Hajar ; il se rejouit de voir son fils, qui est maintenant un petit garcon qui court, joue et sort avec son pere ; Ibrahim l'aime beaucoup ; une nuit, il voit en reve qu'il egorge Isma'il ; Ibrahim est un prophete veridique et les reves des prophetes sont vrais ; comme il est l'ami de Dieu, il veut accomplir ce que Dieu lui a ordonne en reve ; il parle a son fils (citation coranique non recopiee) et le fils lui repond (citation coranique non recopiee) ; il prend Isma'il et un couteau ; arrive a Mina, il veut l'egorger et Isma'il s'allonge sur la terre ; Ibrahim pose le couteau sur la gorge d'Isma'il ; Dieu voulait voir si Ibrahim aime Dieu davantage ou son fils davantage ; Ibrahim reussit l'epreuve ; Dieu envoie Jibril avec un belier du Paradis et dit d'egorger celui-ci et non Isma'il ; Dieu aime l'acte d'Ibrahim et ordonne aux musulmans d'egorger a la fete du sacrifice",
+        "structure observee : « kana + nom + ism (nabiyyan sadiqan) » ; « arada an + subjonctif » ; « wa lakinna Allaha uhibbu an yara hal + present » (Dieu voulait voir si ...) ; « ahabba ... akthar aw ... akthar » (aimer davantage ou davantage) ; « fa-arsala » + objet + « bi- » (il envoya ... avec ...)",
+        "structure observee : « lamma balagha ... arada » (quand il arriva ... il voulut) ; « wa lakinna » (mais) apres une negation implicite ; imperatif « idhbah » (egorge) et interdiction « la tadhbah » (n'egorge pas)",
+        "en fin de section (pdf p. 15) : formules de benediction sur Ibrahim, sur son fils et sur Mouhammad, imprimees chacune sur une ligne ; non recopiees"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "عادَ",
+          "fr": "il est revenu",
+          "cat": "verbe",
+          "note": "imprime : وَعادَ إِبْراهِيمُ إِلَى مَكَّةَ"
+        },
+        {
+          "ar": "بَعْدَ",
+          "fr": "apres",
+          "cat": "preposition"
+        },
+        {
+          "ar": "مُدَّةٌ",
+          "fr": "periode, duree",
+          "cat": "nom",
+          "note": "imprime : بَعْدَ مُدَّةٍ"
+        },
+        {
+          "ar": "لَقِيَ",
+          "fr": "il a rencontre",
+          "cat": "verbe",
+          "note": "imprime : وَلَقِيَ إِسْماعِيلَ وَلَقِيَ هاجَرَ"
+        },
+        {
+          "ar": "فَرِحَ",
+          "fr": "il s'est rejoui",
+          "cat": "verbe",
+          "note": "imprime : فَرِحَ إِبْراهِيمُ بِوَلَدِهِ"
+        },
+        {
+          "ar": "صَغِيرٌ",
+          "fr": "petit",
+          "cat": "adjectif",
+          "note": "imprime : وَلَداً صَغِيراً"
+        },
+        {
+          "ar": "يَجْرِي",
+          "fr": "il court",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يَلْعَبُ",
+          "fr": "il joue",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يَخْرُجُ",
+          "fr": "il sort",
+          "cat": "verbe"
+        },
+        {
+          "ar": "مَعَ",
+          "fr": "avec",
+          "cat": "preposition"
+        },
+        {
+          "ar": "يُحِبُّ",
+          "fr": "il aime",
+          "cat": "verbe",
+          "note": "imprime : يُحِبُّ إِسْماعِيلَ جِدّاً"
+        },
+        {
+          "ar": "ذاتَ لَيْلَةٍ",
+          "fr": "une nuit",
+          "cat": "expression"
+        },
+        {
+          "ar": "رَأَى",
+          "fr": "il a vu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "المَنامُ",
+          "fr": "le sommeil, le reve",
+          "cat": "nom",
+          "note": "imprime : فِي المَنامِ ; مَنامُهُ"
+        },
+        {
+          "ar": "يَذْبَحُ",
+          "fr": "il egorge",
+          "cat": "verbe",
+          "note": "imprime : أَنَّهُ يَذْبَحُ إِسْماعِيلَ ; اِذْبَحْ ; لا تَذْبَحْ"
+        },
+        {
+          "ar": "نَبِيٌّ",
+          "fr": "prophete",
+          "cat": "nom",
+          "note": "imprime : نَبِيّاً صادِقاً"
+        },
+        {
+          "ar": "صادِقٌ",
+          "fr": "veridique",
+          "cat": "adjectif",
+          "note": "imprime sans voyelles : نبيا صادقا ; منامه صادقا"
+        },
+        {
+          "ar": "خَلِيلٌ",
+          "fr": "ami intime",
+          "cat": "nom",
+          "note": "imprime : خَلِيلُ اللهِ"
+        },
+        {
+          "ar": "يَفْعَلَ",
+          "fr": "qu'il fasse",
+          "cat": "verbe",
+          "note": "subjonctif ; imprime : أَنْ يَفْعَلَ"
+        },
+        {
+          "ar": "أَمَرَهُ",
+          "fr": "il lui a ordonne",
+          "cat": "verbe"
+        },
+        {
+          "ar": "قالَ",
+          "fr": "il a dit",
+          "cat": "verbe"
+        },
+        {
+          "ar": "ابْنٌ",
+          "fr": "fils",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَخَذَ",
+          "fr": "il a pris",
+          "cat": "verbe"
+        },
+        {
+          "ar": "سِكِّينٌ",
+          "fr": "couteau",
+          "cat": "nom",
+          "note": "imprime : سِكِّيناً ; السِّكِّينَ"
+        },
+        {
+          "ar": "بَلَغَ",
+          "fr": "il est arrive a",
+          "cat": "verbe",
+          "note": "imprime : لَمّا بَلَغَ إِبْراهِيمُ مِنًى"
+        },
+        {
+          "ar": "مِنًى",
+          "fr": "Mina (lieu pres de la Mecque)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "اِضْطَجَعَ",
+          "fr": "il s'est allonge",
+          "cat": "verbe",
+          "note": "imprime : وَاضْطَجَعَ إِسْماعِيلُ عَلَى الأَرْضِ"
+        },
+        {
+          "ar": "الأَرْضُ",
+          "fr": "le sol, la terre",
+          "cat": "nom"
+        },
+        {
+          "ar": "وَضَعَ",
+          "fr": "il a pose",
+          "cat": "verbe",
+          "note": "imprime : فَوَضَعَ السِّكِّينَ"
+        },
+        {
+          "ar": "حَلْقٌ",
+          "fr": "gorge",
+          "cat": "nom",
+          "note": "imprime : عَلَى حَلْقِ إِسْماعِيلَ"
+        },
+        {
+          "ar": "لَكِنَّ",
+          "fr": "mais",
+          "cat": "conjonction",
+          "note": "imprime : وَلَكِنَّ اللهَ"
+        },
+        {
+          "ar": "يَرَى",
+          "fr": "il voit",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يَفْعَلُ",
+          "fr": "il fait",
+          "cat": "verbe"
+        },
+        {
+          "ar": "أَكْثَرُ",
+          "fr": "davantage",
+          "cat": "adjectif",
+          "note": "imprime : يُحِبُّ اللهَ أَكْثَرَ أَوْ يُحِبُّ ابْنَهُ أَكْثَرَ"
+        },
+        {
+          "ar": "اِمْتِحانٌ",
+          "fr": "epreuve, examen",
+          "cat": "nom",
+          "note": "imprime : فِي الاِمْتِحانِ"
+        },
+        {
+          "ar": "نَجَحَ",
+          "fr": "il a reussi",
+          "cat": "verbe",
+          "note": "imprime : وَنَجَحَ إِبْراهِيمُ"
+        },
+        {
+          "ar": "أَرْسَلَ",
+          "fr": "il a envoye",
+          "cat": "verbe",
+          "note": "imprime : فَأَرْسَلَ اللهُ جِبْرِيلَ"
+        },
+        {
+          "ar": "جِبْرِيلُ",
+          "fr": "Jibril (Gabriel)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "كَبْشٌ",
+          "fr": "belier",
+          "cat": "nom",
+          "note": "imprime : بِكَبْشٍ مِنَ الجَنَّةِ"
+        },
+        {
+          "ar": "الجَنَّةُ",
+          "fr": "le Paradis",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَحَبَّ",
+          "fr": "il a aime",
+          "cat": "verbe",
+          "note": "imprime : وَأَحَبَّ اللهُ عَمَلَ إِبْراهِيمَ"
+        },
+        {
+          "ar": "عَمَلٌ",
+          "fr": "acte, oeuvre",
+          "cat": "nom"
+        },
+        {
+          "ar": "المُسْلِمُونَ",
+          "fr": "les musulmans",
+          "cat": "pluriel",
+          "note": "singulier : مُسْلِمٌ ; imprime : الْمُسْلِمِينَ"
+        },
+        {
+          "ar": "الذَّبْحُ",
+          "fr": "le sacrifice (action d'egorger)",
+          "cat": "nom",
+          "note": "imprime : بِالذَّبْحِ"
+        },
+        {
+          "ar": "عِيدُ الأَضْحَى",
+          "fr": "la fete du sacrifice",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "الخَلِيلُ",
+          "fr": "l'ami intime",
+          "cat": "nom",
+          "note": "imprime : إِبْراهِيمَ الخَلِيلِ"
+        },
+        {
+          "ar": "عَلَى",
+          "fr": "sur",
+          "cat": "preposition"
+        },
+        {
+          "ar": "اِنْظُرْ",
+          "fr": "regarde",
+          "cat": "verbe",
+          "note": "imperatif ; mot isole d'une citation coranique"
+        },
+        {
+          "ar": "صابِرٌ",
+          "fr": "patient",
+          "cat": "adjectif",
+          "note": "pluriel dans la citation coranique ; mot isole"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 14 : deux phrases sont imprimees en caracteres ornementaux (dialogue pere-fils, citations coraniques) ; non recopiees ; seuls des mots isoles sont releves",
+        "pdf p. 14 : 'وَاضْطَجَعَ إِسْماعِيلُ عَلَى الأَرْضِ' : la forme du verbe est imprimee avec 'ض' et 'ط' ; lecture sans ambiguite",
+        "pdf p. 15 : trois lignes de formules de benediction sur les prophetes sont imprimees en fin de section ; non recopiees",
+        "'مِنًى' : voyelles ajoutees par moi (imprime 'مِنًى' avec tanwin dans la phrase)",
+        "'أَرادَ إِبْراهِيمُ أَنْ يَفْعَلَ ما أَمَرَهُ اللهُ فِي المَنامِ' : phrase construite sur deux verbes ; relevee sous forme de notions"
+      ]
+    },
+    {
+      "id": "T2-PROPH-S15",
+      "livre": "T2 prophetes",
+      "unite": "15",
+      "titre_ar": "الكَعْبَةُ",
+      "titre_fr": "15 - La Ka'ba",
+      "pages_pdf": [
+        15,
+        16
+      ],
+      "forme": "recit avec phrases explicatives au present adressees au lecteur (« nous nous tournons vers la Ka'ba ») ; une invocation imprimee en caracteres ornementaux (non recopiee) ; formules de benediction en fin de section (non recopiees) ; aucune note, aucun exercice",
+      "notions": [
+        "resume : Ibrahim part puis revient plus tard ; il veut construire une maison pour Dieu ; il y avait beaucoup de maisons mais aucune ou l'on adorait Dieu ; Isma'il veut construire une maison pour Dieu avec son pere ; ils transportent des pierres des montagnes ; Ibrahim construit la Ka'ba de sa main et Isma'il la construit de sa main ; Ibrahim invoque Dieu et mentionne son nom, Isma'il fait de meme ; une invocation de leur part est citee (non recopiee) ; Dieu accepte leur oeuvre et benit la Ka'ba",
+        "explication au lecteur (present) : nous nous tournons vers la Ka'ba dans chaque priere ; les musulmans voyagent vers la Ka'ba pendant les jours du pelerinage, font les tours autour d'elle et prient pres d'elle",
+        "structure observee : « kana + sujet + present » (continuite) pour decrire la construction ; « ma kana bayt li-llah ya'buduna fihi » (il n'y avait pas de maison ou l'on adorait Dieu) ; premiere personne du pluriel « nahnu natawajjahu » dans le commentaire ; verbes de rite a la 3e personne du pluriel (« yatufuna, yusalluna »)",
+        "structure observee : « wa naqala ... al-hijarata min al-jibal » (il a transporte les pierres des montagnes) ; « bi-yadihi » (de sa main)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "ذَهَبَ",
+          "fr": "il est parti",
+          "cat": "verbe",
+          "note": "imprime : وَذَهَبَ إِبْراهِيمُ"
+        },
+        {
+          "ar": "عادَ",
+          "fr": "il est revenu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "بَعْدَ ذَلِكَ",
+          "fr": "apres cela",
+          "cat": "expression"
+        },
+        {
+          "ar": "يَبْنِيَ",
+          "fr": "qu'il construise",
+          "cat": "verbe",
+          "note": "subjonctif ; imprime : أَنْ يَبْنِيَ بَيْتاً لِلَّهِ"
+        },
+        {
+          "ar": "بَيْتٌ",
+          "fr": "maison",
+          "cat": "nom"
+        },
+        {
+          "ar": "بُيُوتٌ",
+          "fr": "maisons",
+          "cat": "pluriel",
+          "note": "singulier : بَيْتٌ ; imprime : البُيُوتُ"
+        },
+        {
+          "ar": "كَثِيرَةٌ",
+          "fr": "nombreuses",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "يَعْبُدُونَ",
+          "fr": "ils adorent",
+          "cat": "verbe",
+          "note": "imprime : يَعْبُدُونَ فِيهِ اللهَ"
+        },
+        {
+          "ar": "نَقَلَ",
+          "fr": "il a transporte",
+          "cat": "verbe",
+          "note": "imprime : وَنَقَلَ إِبْراهِيمُ وَإِسْماعِيلُ الحِجارَةَ مِنَ الجِبالِ"
+        },
+        {
+          "ar": "حِجارَةٌ",
+          "fr": "pierres",
+          "cat": "pluriel",
+          "note": "imprime : الحِجارَةَ"
+        },
+        {
+          "ar": "جَبَلٌ",
+          "fr": "montagne",
+          "cat": "nom",
+          "note": "pluriel : جِبالٌ ; imprime : الجِبالِ"
+        },
+        {
+          "ar": "الكَعْبَةُ",
+          "fr": "la Ka'ba",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "يَدٌ",
+          "fr": "main",
+          "cat": "nom",
+          "note": "imprime : بِيَدِهِ"
+        },
+        {
+          "ar": "يَذْكُرُ",
+          "fr": "il mentionne, il invoque",
+          "cat": "verbe",
+          "note": "imprime : يَذْكُرُ اللهَ"
+        },
+        {
+          "ar": "يَدْعُو",
+          "fr": "il invoque",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَقَبَّلَ",
+          "fr": "il a accepte",
+          "cat": "verbe",
+          "note": "imprime : وَتَقَبَّلَ اللهُ مِنْ إِبْراهِيمَ وَإِسْماعِيلَ"
+        },
+        {
+          "ar": "بارَكَ",
+          "fr": "il a beni",
+          "cat": "verbe",
+          "note": "imprime : وَبارَكَ فِي الكَعْبَةِ"
+        },
+        {
+          "ar": "نَحْنُ",
+          "fr": "nous",
+          "cat": "pronom"
+        },
+        {
+          "ar": "نَتَوَجَّهُ",
+          "fr": "nous nous tournons",
+          "cat": "verbe",
+          "note": "imprime sans voyelles"
+        },
+        {
+          "ar": "كُلُّ",
+          "fr": "chaque, tout",
+          "cat": "nom",
+          "note": "imprime : كُلِّ صَلاةٍ"
+        },
+        {
+          "ar": "صَلاةٌ",
+          "fr": "priere",
+          "cat": "nom"
+        },
+        {
+          "ar": "يُسافِرُ",
+          "fr": "il voyage",
+          "cat": "verbe",
+          "note": "imprime : يُسافِرُ المُسْلِمُونَ إِلَى الكَعْبَةِ"
+        },
+        {
+          "ar": "الحَجُّ",
+          "fr": "le pelerinage",
+          "cat": "nom",
+          "note": "imprime : فِي أَيّامِ الحَجِّ"
+        },
+        {
+          "ar": "أَيّامٌ",
+          "fr": "jours",
+          "cat": "pluriel",
+          "note": "singulier : يَوْمٌ"
+        },
+        {
+          "ar": "يَطُوفُونَ",
+          "fr": "ils font les tours (rite)",
+          "cat": "verbe",
+          "note": "imprime : وَيَطُوفُونَ بِالكَعْبَةِ"
+        },
+        {
+          "ar": "يُصَلُّونَ",
+          "fr": "ils prient",
+          "cat": "verbe",
+          "note": "imprime : وَيُصَلُّونَ عِنْدَها"
+        },
+        {
+          "ar": "عِنْدَ",
+          "fr": "pres de",
+          "cat": "preposition",
+          "note": "imprime : عِنْدَها"
+        },
+        {
+          "ar": "سَمِيعٌ",
+          "fr": "qui entend tout",
+          "cat": "adjectif",
+          "note": "mot isole d'une invocation citee ; non recopiee"
+        },
+        {
+          "ar": "عَلِيمٌ",
+          "fr": "qui sait tout",
+          "cat": "adjectif",
+          "note": "mot isole d'une invocation citee ; non recopiee"
+        },
+        {
+          "ar": "وَالِدٌ",
+          "fr": "pere",
+          "cat": "nom",
+          "note": "imprime : مَعَ والِدِهِ"
+        },
+        {
+          "ar": "ابْنٌ",
+          "fr": "fils",
+          "cat": "nom",
+          "note": "imprime : ابْنِهِ"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 15 : l'invocation d'Ibrahim et d'Isma'il est imprimee en caracteres ornementaux ; non recopiee ; seuls deux attributs isoles (سَمِيعٌ, عَلِيمٌ) sont releves",
+        "pdf p. 15 : 'وَنَقَلَ إِبْراهِيمُ وَإِسْماعِيلُ الحِجارَةَ مِنَ الجِبالِ' : 'نَقَلَ' avec sujet double au singulier ; imprime tel quel",
+        "pdf p. 15-16 : la section 15 se poursuit par trois lignes de benediction (pdf p. 15 fin et pdf p. 16 debut) ; non recopiees",
+        "texte partiellement voyelle : voyelles non imprimees ajoutees par moi"
+      ]
+    },
+    {
+      "id": "T2-PROPH-S16",
+      "livre": "T2 prophetes",
+      "unite": "16",
+      "titre_ar": "بَيْتُ المَقْدِسِ",
+      "titre_fr": "16 - La Maison sainte (Jerusalem)",
+      "pages_pdf": [
+        16,
+        16
+      ],
+      "forme": "court recit de transition vers le recit suivant (Yousouf) ; aucune note, aucun exercice",
+      "notions": [
+        "resume : Ibrahim avait une autre epouse, Sara, qui lui donna un fils nomme Ishaq ; Ibrahim habita le Cham (la Syrie-Palestine) et Ishaq y habita aussi ; Ishaq construisit une maison pour Dieu au Cham, comme son pere et son frere en avaient construit une a la Mecque ; cette mosquee construite par Ishaq est Bayt al-Maqdis, la mosquee al-Aqsa, dont Dieu a beni les alentours ; Dieu a beni la descendance d'Ishaq comme celle d'Isma'il, et il y eut parmi eux des prophetes et des rois ; Ishaq eut un fils nomme Ya'qub, prophete, qui eut douze fils dont Yousouf ; Yousouf a une histoire admirable dans le Coran ; le texte annonce ce recit au lecteur",
+        "structure observee : « kana li-... zawjun ukhra ismuha ... » (il avait une autre epouse nommee ...) ; construction relative « allathi banahu Ishaq » ; « kama » + passe pour la comparaison (comme il avait construit) ; « min-hum » pour une partie d'un groupe",
+        "structure observee : « wa ilayka hadhihi al-qissa » (voici ce recit), formule d'adresse au lecteur"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "زَوْجٌ",
+          "fr": "epouse, epoux",
+          "cat": "nom",
+          "note": "imprime : زَوْجٌ أُخْرَى"
+        },
+        {
+          "ar": "أُخْرَى",
+          "fr": "autre (f.)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "اِسْمُها",
+          "fr": "son nom (f.)",
+          "cat": "expression"
+        },
+        {
+          "ar": "سارَةُ",
+          "fr": "Sara",
+          "cat": "nom propre",
+          "note": "imprime : سارَةُ ; سارَةَ"
+        },
+        {
+          "ar": "إِسْحاقُ",
+          "fr": "Ishaq (Isaac)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "سَكَنَ",
+          "fr": "il a habite",
+          "cat": "verbe",
+          "note": "imprime : وَسَكَنَ إِبْراهِيمُ فِي الشّامِ"
+        },
+        {
+          "ar": "الشّامُ",
+          "fr": "le Cham (Syrie-Palestine)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "بَنَى",
+          "fr": "il a construit",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وبني إسحاق بيتا لله ; lu وَبَنَى (voyelles ajoutees par moi) ; imprime aussi : كَما بَنَى أَبُوهُ وَأَخُوهُ"
+        },
+        {
+          "ar": "أَبٌ",
+          "fr": "pere",
+          "cat": "nom",
+          "note": "imprime : أَبُوهُ"
+        },
+        {
+          "ar": "أَخٌ",
+          "fr": "frere",
+          "cat": "nom",
+          "note": "imprime : أَخُوهُ"
+        },
+        {
+          "ar": "المَسْجِدُ",
+          "fr": "la mosquee",
+          "cat": "nom",
+          "note": "imprime : وَهَذا المَسْجِدُ الَّذِي بَناهُ إِسْحاقُ"
+        },
+        {
+          "ar": "بَيْتُ المَقْدِسِ",
+          "fr": "Bayt al-Maqdis (Jerusalem)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "المَسْجِدُ الأَقْصَى",
+          "fr": "la mosquee al-Aqsa",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "حَوْلَهُ",
+          "fr": "autour de lui",
+          "cat": "expression",
+          "note": "imprime : بارَكَ اللهُ حَوْلَهُ"
+        },
+        {
+          "ar": "أَوْلادٌ",
+          "fr": "enfants, descendants",
+          "cat": "pluriel",
+          "note": "singulier : وَلَدٌ"
+        },
+        {
+          "ar": "أَنْبِياءُ",
+          "fr": "prophetes",
+          "cat": "pluriel",
+          "note": "singulier : نَبِيٌّ"
+        },
+        {
+          "ar": "مُلُوكٌ",
+          "fr": "rois",
+          "cat": "pluriel",
+          "note": "singulier : مَلِكٌ"
+        },
+        {
+          "ar": "يَعْقُوبُ",
+          "fr": "Ya'qub (Jacob)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "اِثْنا عَشَرَ",
+          "fr": "douze",
+          "cat": "nombre",
+          "note": "imprime sans voyelles : اثنا عشر"
+        },
+        {
+          "ar": "يُوسُفُ",
+          "fr": "Yousouf (Joseph)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "قِصَّةٌ",
+          "fr": "histoire, recit",
+          "cat": "nom"
+        },
+        {
+          "ar": "عَجِيبٌ",
+          "fr": "admirable, etonnant",
+          "cat": "adjectif",
+          "note": "imprime sans voyelles : عجيبة"
+        },
+        {
+          "ar": "القُرْآنُ",
+          "fr": "le Coran",
+          "cat": "nom propre",
+          "note": "imprime : في القرآن"
+        },
+        {
+          "ar": "إِلَيْكَ",
+          "fr": "a toi, voici pour toi",
+          "cat": "expression",
+          "note": "imprime : وإليك هذه القصة"
+        },
+        {
+          "ar": "كَما",
+          "fr": "comme",
+          "cat": "conjonction"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 16 : trois lignes de benediction sur les prophetes en haut de la page ; non recopiees",
+        "pdf p. 16 : 'ما' dans 'بارَكَ اللهُ حَوْلَهُ' ; lecture sans ambiguite",
+        "texte partiellement voyelle : voyelles non imprimees ajoutees par moi",
+        "VERIFIE AU ZOOM : pdf p. 16 a 200 dpi : imprime « وبني إسحاق » (ya points, coquille) ; la suite « كما بنى أبوه » et « الذي بَناهُ إسحاقُ » confirment وَبَنَى (actif)"
+      ]
+    }
+  ]
+}

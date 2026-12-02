@@ -1,0 +1,616 @@
+{
+ "_description": "Expression T1, lecon 5 'في المطعم' (pdf 71-79). Un dialogue entre deux etudiants + 9 exercices (dont une expression orale et une lecture de textes de la tradition). Pas d'encadre. La lecon commence en milieu de page 71 ; la lecon 6 commence en haut de page 80.",
+ "fiches": [
+  {
+   "id": "T1-EXPR-L5",
+   "livre": "T1 expression",
+   "unite": "5",
+   "titre_ar": "فِي المَطْعَمِ",
+   "titre_fr": "Au restaurant",
+   "pages_pdf": [
+    71,
+    79
+   ],
+   "forme": "un dialogue (deux etudiants vont au restaurant universitaire avant le cours) + 9 exercices ; 9 pages",
+   "notions": [
+    "exprimer la faim et la soif : أَنا جَوْعانُ, هَلْ أَنْتَ عَطْشانُ ؟ ; ces deux adjectifs sont diptotes (sans tanwin)",
+    "inviter quelqu'un a faire quelque chose ensemble : هَيّا بِنا إِلى المَطْعَمِ ; هَيّا بِنا قَبْلَ أَنْ يَدْخُلَ المُدَرِّسُ الفَصْلَ ; هَيّا بِنا سَرِيعاً",
+    "dire ce que l'on veut manger ou boire : أُرِيدُ جُبْناً وَخُبْزاً, أُرِيدُ شاياً حارّاً, سَأَشْرَبُ عَصِيراً بارِداً ; le nom complement et son adjectif sont a l'accusatif",
+    "répondre « moi aussi » : وَأَنا كَذلِكَ",
+    "question de preference avec أَمْ : البُرْتُقالَ تُفَضِّلُ أَمِ التُّفَّاحَ ؟ — le complement est avance pour insister (exercice 1, modele 'م' / 'ت' : mot propose → question formee)",
+    "adjectifs et noms de boissons et aliments : شايٌ حارٌّ / عَصِيرٌ بارِدٌ / ماءٌ بارِدٌ / قَهْوَةٌ بِالحَلِيبِ والسُّكَّرِ",
+    "les trois repas de la journee : الفُطُورُ (petit-dejeuner), الغَداءُ (dejeuner), العَشاءُ (diner) ; verbes associes : أُفْطِرُ, أَتَغَذَّى, أَتَعَشَّى",
+    "mettre les couverts : طَبَقٌ, مِلْعَقَةٌ, شَوْكَةٌ, سِكِّينٌ sur المائِدَةِ",
+    "كَمْ وَجْبَةً ؟ (combien de repas ?) et réponse avec ثَلاثُ وَجَباتٍ",
+    "formules de table : mentionner le nom d'Allah avant de manger, dire la louange apres le repas ; textes de la tradition donnes en lecture (exercice 9) : le Prophete ne critiquait jamais un aliment, la louange apres le repas, la formule 'au nom d'Allah, au debut et a la fin' en cas d'oubli",
+    "types d'exercices : former une question de preference a partir de deux mots, completer avec un mot donne, remettre des mots dans l'ordre, ecrire trois phrases sur la nourriture, employer des mots dans ses phrases, observer 15 phrases modeles (تَأَمَّلْ), expression orale (8 questions), repondre a 10 questions, lire et copier trois textes courts",
+    "consignes nouvelles : اقْرَأْ كَما فِي المِثالِ, اكْتُبْ ثَلاثَ جُمَلٍ مُفِيدَةٍ عَنِ الطَّعامِ, تَعْبِيرٌ شَفَوِيٌّ : تَكَلَّمْ عَنِ الطَّعامِ, اقْرَأْ وَاكْتُبْ فِي دَفْتَرِكَ"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "مَطْعَمٌ",
+     "fr": "restaurant",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَطْعَمُ الجامِعَةِ",
+     "fr": "le restaurant de l'universite",
+     "cat": "expression"
+    },
+    {
+     "ar": "جَوْعانُ",
+     "fr": "affame",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "عَطْشانُ",
+     "fr": "assoiffe",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "هَيّا بِنا",
+     "fr": "allons-y ! viens avec moi !",
+     "cat": "expression"
+    },
+    {
+     "ar": "كَذلِكَ",
+     "fr": "de meme, aussi",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "خُبْزٌ",
+     "fr": "pain",
+     "cat": "nom"
+    },
+    {
+     "ar": "بَيْضٌ",
+     "fr": "oeufs",
+     "cat": "nom"
+    },
+    {
+     "ar": "جُبْنٌ",
+     "fr": "fromage",
+     "cat": "nom"
+    },
+    {
+     "ar": "عَسَلٌ",
+     "fr": "miel",
+     "cat": "nom"
+    },
+    {
+     "ar": "سُكَّرٌ",
+     "fr": "sucre",
+     "cat": "nom"
+    },
+    {
+     "ar": "مِلْحٌ",
+     "fr": "sel",
+     "cat": "nom"
+    },
+    {
+     "ar": "ماءٌ",
+     "fr": "eau",
+     "cat": "nom"
+    },
+    {
+     "ar": "قارُورَةٌ",
+     "fr": "bouteille",
+     "cat": "nom"
+    },
+    {
+     "ar": "قارُورَةُ ماءٍ",
+     "fr": "une bouteille d'eau",
+     "cat": "expression"
+    },
+    {
+     "ar": "شايٌ",
+     "fr": "the",
+     "cat": "nom"
+    },
+    {
+     "ar": "قَهْوَةٌ",
+     "fr": "cafe",
+     "cat": "nom"
+    },
+    {
+     "ar": "عَصِيرٌ",
+     "fr": "jus",
+     "cat": "nom"
+    },
+    {
+     "ar": "عَصِيرُ التُّفّاحِ",
+     "fr": "jus de pomme",
+     "cat": "expression"
+    },
+    {
+     "ar": "لَبَنٌ",
+     "fr": "lait (ou lait fermente)",
+     "cat": "nom"
+    },
+    {
+     "ar": "حَلِيبٌ",
+     "fr": "lait",
+     "cat": "nom"
+    },
+    {
+     "ar": "لَيْمُونٌ",
+     "fr": "citron",
+     "cat": "nom"
+    },
+    {
+     "ar": "بُرْتُقالٌ",
+     "fr": "orange",
+     "cat": "nom"
+    },
+    {
+     "ar": "تُفّاحٌ",
+     "fr": "pommes",
+     "cat": "nom"
+    },
+    {
+     "ar": "الفاكِهَةُ",
+     "fr": "les fruits",
+     "cat": "nom"
+    },
+    {
+     "ar": "دَجاجٌ",
+     "fr": "poulet",
+     "cat": "nom"
+    },
+    {
+     "ar": "سَمَكٌ",
+     "fr": "poisson",
+     "cat": "nom"
+    },
+    {
+     "ar": "حارٌّ",
+     "fr": "chaud",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "بارِدٌ",
+     "fr": "froid",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "مُثَلَّجٌ",
+     "fr": "glace",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "حُلْوٌ",
+     "fr": "doux, sucre",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "لَذِيذٌ",
+     "fr": "delicieux",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "شَهِيٌّ",
+     "fr": "appetissant",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "صَغِيرٌ",
+     "fr": "petit",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "كَثِيراً",
+     "fr": "beaucoup",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "دائِماً",
+     "fr": "toujours",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "سَرِيعاً",
+     "fr": "vite",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "الجَرَسُ",
+     "fr": "la sonnerie",
+     "cat": "nom"
+    },
+    {
+     "ar": "صَوْتٌ",
+     "fr": "voix, son",
+     "cat": "nom"
+    },
+    {
+     "ar": "قَبْلَ أَنْ",
+     "fr": "avant de",
+     "cat": "conjonction"
+    },
+    {
+     "ar": "يَدْخُلُ",
+     "fr": "il entre",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أُرِيدُ",
+     "fr": "je veux",
+     "cat": "verbe"
+    },
+    {
+     "ar": "آكُلُ",
+     "fr": "je mange",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَأْكُلُ",
+     "fr": "il mange",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَأْكُلُ",
+     "fr": "tu manges (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَشْرَبُ",
+     "fr": "je bois",
+     "cat": "verbe"
+    },
+    {
+     "ar": "سَأَشْرَبُ",
+     "fr": "je boirai",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَشْرَبُ",
+     "fr": "il boit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "نَشْرَبُ",
+     "fr": "nous buvons",
+     "cat": "verbe"
+    },
+    {
+     "ar": "شَرِبْتُ",
+     "fr": "j'ai bu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أُفَضِّلُ",
+     "fr": "je prefere",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تُفَضِّلُ",
+     "fr": "tu preferes (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَتَناوَلُ",
+     "fr": "je prends (un repas)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أُفْطِرُ",
+     "fr": "je prends le petit-dejeuner",
+     "cat": "verbe",
+     "note": "forme imprimee a la 2e personne : تُفْطِرُ"
+    },
+    {
+     "ar": "أَتَغَذَّى",
+     "fr": "je dejeune",
+     "cat": "verbe",
+     "note": "forme imprimee a la 2e personne : تَتَغَذَّى"
+    },
+    {
+     "ar": "أَتَعَشَّى",
+     "fr": "je dine",
+     "cat": "verbe",
+     "note": "forme imprimee : تَتَعَشَّى"
+    },
+    {
+     "ar": "وَضَعْتُ",
+     "fr": "j'ai pose",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الفُطُورُ",
+     "fr": "le petit-dejeuner",
+     "cat": "nom"
+    },
+    {
+     "ar": "الغَداءُ",
+     "fr": "le dejeuner",
+     "cat": "nom"
+    },
+    {
+     "ar": "العَشاءُ",
+     "fr": "le diner",
+     "cat": "nom"
+    },
+    {
+     "ar": "وَجْبَةٌ",
+     "fr": "repas",
+     "cat": "nom"
+    },
+    {
+     "ar": "وَجَباتٌ",
+     "fr": "repas (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : وَجْبَةٌ"
+    },
+    {
+     "ar": "ثَلاثُ وَجَباتٍ",
+     "fr": "trois repas",
+     "cat": "expression"
+    },
+    {
+     "ar": "كَمْ وَجْبَةً",
+     "fr": "combien de repas ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "الأَكْلُ",
+     "fr": "le fait de manger",
+     "cat": "nom"
+    },
+    {
+     "ar": "طَعامٌ",
+     "fr": "nourriture, repas",
+     "cat": "nom"
+    },
+    {
+     "ar": "الطَّبّاخُ",
+     "fr": "le cuisinier",
+     "cat": "nom"
+    },
+    {
+     "ar": "طَبَقٌ",
+     "fr": "assiette, plat",
+     "cat": "nom"
+    },
+    {
+     "ar": "مِلْعَقَةٌ",
+     "fr": "cuillere",
+     "cat": "nom"
+    },
+    {
+     "ar": "شَوْكَةٌ",
+     "fr": "fourchette",
+     "cat": "nom"
+    },
+    {
+     "ar": "سِكِّينٌ",
+     "fr": "couteau",
+     "cat": "nom"
+    },
+    {
+     "ar": "المائِدَةُ",
+     "fr": "la table (servie)",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَقْصِفٌ",
+     "fr": "buvette, cafeteria",
+     "cat": "nom"
+    },
+    {
+     "ar": "قِطْعَةٌ",
+     "fr": "morceau",
+     "cat": "nom"
+    },
+    {
+     "ar": "الفَطُورُ",
+     "fr": "petit-dejeuner (variante imprimee)",
+     "cat": "nom",
+     "note": "imprime ainsi (p. 76, exercice 6) ; le livre de lecture imprime الفُطُورَ"
+    },
+    {
+     "ar": "خارِجَ",
+     "fr": "a l'exterieur de",
+     "cat": "preposition"
+    },
+    {
+     "ar": "المَساءُ",
+     "fr": "le soir",
+     "cat": "nom"
+    },
+    {
+     "ar": "أُخْتٌ",
+     "fr": "soeur",
+     "cat": "nom",
+     "note": "dans أُخْتِي : ma soeur"
+    },
+    {
+     "ar": "والِدٌ",
+     "fr": "pere",
+     "cat": "nom",
+     "note": "dans والِدِي : mon pere"
+    },
+    {
+     "ar": "والِدَةٌ",
+     "fr": "mere",
+     "cat": "nom",
+     "note": "dans والِدَتِي : ma mere"
+    },
+    {
+     "ar": "نَوْمٌ",
+     "fr": "sommeil",
+     "cat": "nom"
+    },
+    {
+     "ar": "قِراءَةٌ",
+     "fr": "lecture",
+     "cat": "nom"
+    },
+    {
+     "ar": "سِباحَةٌ",
+     "fr": "natation",
+     "cat": "nom"
+    },
+    {
+     "ar": "رُكُوبُ الخَيْلِ",
+     "fr": "l'equitation",
+     "cat": "expression"
+    },
+    {
+     "ar": "خَيْلٌ",
+     "fr": "chevaux",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَتَى تُفْطِرُ",
+     "fr": "quand prends-tu le petit-dejeuner ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَتَى تَتَغَذَّى",
+     "fr": "quand dejeunes-tu ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَتَى تَتَعَشَّى",
+     "fr": "quand dines-tu ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "عابَ",
+     "fr": "il a critique",
+     "cat": "verbe",
+     "note": "texte de la tradition, mot releve seulement"
+    },
+    {
+     "ar": "قَطُّ",
+     "fr": "jamais (dans le passe)",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "اشْتَهَى",
+     "fr": "il a desire",
+     "cat": "verbe"
+    },
+    {
+     "ar": "كَرِهَ",
+     "fr": "il a deteste",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَرَكَ",
+     "fr": "il a laisse",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَطْعَمَنا",
+     "fr": "il nous a nourris",
+     "cat": "verbe"
+    },
+    {
+     "ar": "سَقانا",
+     "fr": "il nous a abreuves",
+     "cat": "verbe"
+    },
+    {
+     "ar": "جَعَلَنا",
+     "fr": "il nous a faits",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مُسْلِمِينَ",
+     "fr": "musulmans",
+     "cat": "pluriel",
+     "note": "singulier : مُسْلِمٌ ; forme du cas oblique"
+    },
+    {
+     "ar": "بِسْمِ اللهِ أَوَّلَهُ وَآخِرَهُ",
+     "fr": "au nom d'Allah, au debut et a la fin",
+     "cat": "expression"
+    },
+    {
+     "ar": "رَسُولُ اللهِ",
+     "fr": "le Messager d'Allah",
+     "cat": "expression"
+    },
+    {
+     "ar": "رَضِيَ اللهُ عَنْها",
+     "fr": "qu'Allah soit satisfait d'elle",
+     "cat": "expression"
+    },
+    {
+     "ar": "مُتَّفَقٌ عَلَيْهِ",
+     "fr": "rapporte par les deux (Bukhari et Muslim)",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَوَّلُ مَرَّةٍ",
+     "fr": "la premiere fois",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَقْصَفٌ",
+     "fr": "cafeteria, buvette",
+     "cat": "nom",
+     "note": "exercice 6, phrase 9 (pdf p. 76) : imprime sans voyelles « مقصف » ; voyelles de moi"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "exercice 1 : lire selon le modele (deux mots donnes → question de preference avec أَمْ) pour 6 couples (عصير/حلو, بيض/جبن, نوم/قراءة, سباحة/ركوب الخيل, شاي/قهوة, لبن/حليب)",
+     "items": 6
+    },
+    {
+     "n": 2,
+     "type": "exercice 2 : completer 5 phrases avec un mot donne (أفضل, من, تأكل, يشرب, عصير)",
+     "items": 5
+    },
+    {
+     "n": 3,
+     "type": "exercice 3 : remettre dans l'ordre les mots de 4 phrases",
+     "items": 4
+    },
+    {
+     "n": 4,
+     "type": "exercice 4 : ecrire trois phrases utiles sur la nourriture",
+     "items": 1
+    },
+    {
+     "n": 5,
+     "type": "exercice 5 : employer 10 mots dans des phrases (السمك, الدجاج, قهوة, مطعم, عصير, آكل, وجبة, طبق, ملح, ماء)",
+     "items": 10
+    },
+    {
+     "n": 6,
+     "type": "exercice 6 : observer (تَأَمَّلْ) 15 phrases modeles sur les repas et la table ; aucune consigne de reponse",
+     "items": 15
+    },
+    {
+     "n": 7,
+     "type": "exercice 7 : expression orale (تعبير شفوي) : parler de la nourriture, 8 questions",
+     "items": 8
+    },
+    {
+     "n": 8,
+     "type": "exercice 8 : repondre a 10 questions (nombre de repas, contenu du petit-dejeuner, poulet ou poisson, beaucoup au dejeuner, restaurant de l'universite delicieux, repas prefere du soir, nombre de restaurants, heure du petit-dejeuner, eau froide ou chaude, trois repas)",
+     "items": 10
+    },
+    {
+     "n": 9,
+     "type": "exercice 9 : lire et copier dans son cahier trois textes courts de la tradition (le Prophete ne critiquait jamais un aliment ; la louange apres le repas ; la formule si l'on a oublie le nom d'Allah avant de manger) avec leurs sources imprimees",
+     "items": 3
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : dialogue (pdf pp. 71-72) lu a 100 dpi sans zoom : voyelles non recopiees ligne par ligne",
+    "VERIFIE AU ZOOM : pdf p. 72 a 200 dpi : imprime « (العَصِير / الحَلْو!) » avec fatha sur ح : mot incomplet ou coquille (probablement الحَلْوَى) ; aucune entree ajoutee",
+    "exercice 3 (pdf p. 74) : les 4 lignes sont a remettre dans l'ordre ; la phrase 4 est 'ماء – شربت – بارداً'",
+    "VERIFIE AU ZOOM : pdf p. 76 a 200 dpi : la phrase 8 imprime bien « عَلا المائِدَةِ » (coquille pour عَلَى) ; la phrase 9 contient « مقصف » et la question 3 de l'exercice 7 imprime « تتغذى » (coquille pour تتغدى)",
+    "exercice 6, phrase 9 (pdf p. 76) : le mot 'مقصف' est imprime sans voyelles",
+    "exercice 9 (pdf p. 79) : les trois textes sont donnes avec leurs sources imprimees (Sahih al-Bukhari, Sunan Abi Dawud) ; seuls des mots isoles sont retenus, pas les textes",
+    "VERIFIE AU ZOOM : pdf p. 76 a 200 dpi : l'exercice 6 imprime « الفَطُورُ – الغَداءُ – العَشاءُ » (fatha) ; le livre de lecture (U5, p. 29) imprime « الفُطُورَ » (damma) : les deux formes sont imprimees dans la serie ; entrees conservees",
+    "mots dont les voyelles sont les miennes (non imprimees) : مُثَلَّجٌ, تُفَضِّلُ, أُفَضِّلُ, مَقْصِفٌ"
+   ]
+  }
+ ]
+}

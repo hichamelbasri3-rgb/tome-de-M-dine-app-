@@ -1,0 +1,580 @@
+{
+  "_description": "Livre « grammaire » du Tome 3, pdf 106-110 : lecon 14 (dialogue ; « إذا » adverbe a sens conditionnel ; cas ou la reponse prend « ف » ; rappel de la nisba avec ta' marbuta ; note sur « وذر » et « ودع »). Numero imprime = pdf + 7. Le dialogue est resume en francais ; les versets (Al-Baqara 186, Al-Ma'ida 6, Ash-Shu'ara' 80, Al-Jumu'a 9, An-Nahl 61), hadiths et vers de poesie ne sont pas recopies : seuls les compagnons et references imprimes sont notes. Toute reponse attendue ajoutee par moi est marquee « (de moi) ».",
+  "fiches": [
+    {
+      "id": "T3-GRAM-L14",
+      "livre": "T3 grammaire",
+      "unite": "14",
+      "titre_ar": "الدَّرْسُ الرّابِعَ عَشَرَ : إِذا",
+      "titre_fr": "Lecon 14 : « idha » (quand, si) et la reponse de la condition",
+      "pages_pdf": [
+        106,
+        110
+      ],
+      "forme": "dialogue de classe avec lecture d'un verset et de hadiths (pdf 106-107) ; 3 questions (pdf 108) ; expose sur « إذا » (pdf 108-109) ; 3 exercices (pdf 109-110) ; une note de bas de page sur « وذر » / « ودع » (pdf 109)",
+      "notions": [
+        "resume du dialogue : un etudiant demande si un livre est un dictionnaire ; l'enseignant dit que c'est un dictionnaire scolaire tres utile ; l'etudiant demande pourquoi « مدرسيّ » n'a plus de ta' ; le surveillant cherche un etudiant absent, a qui il a un telegramme a remettre, et un autre etudiant souvent en retard ; un etudiant lit un verset et un autre trois hadiths qui commencent par « إذا » ; un etudiant eternue et l'enseignant lui rappelle de louer Dieu",
+        "rappel de la nisba : quand on forme la nisba d'un nom termine par le ta' du feminin, on supprime le ta' (modeles : « مدرسة » → « مدرسيّ », « مكّة » → « مكّيّ »)",
+        "« لمّا » au sens de « pas encore » apparait dans le dialogue (« لمّا يأتِ ») : le verbe est au jussif",
+        "« إذا » est un adverbe (« ظرف ») qui inclut le sens de la condition ; il entre le plus souvent sur un verbe accompli qu'il tourne vers le futur ; on distingue la condition (« الشرط ») et la reponse de la condition (« جواب الشرط ») ; exemple tire d'un hadith du dialogue : « إذا جاء رمضان » (condition) / « فُتِحَتْ أبواب الجنة » (reponse)",
+        "« إذا » peut aussi entrer sur l'inaccompli, et la reponse peut etre un inaccompli (illustre par un vers de poesie, non recopie)",
+        "la reponse de la condition doit prendre « ف » dans plusieurs cas, dont : (1) quand la reponse est une phrase nominale (illustre par un verset, Al-Baqara 186) ; (2) quand la reponse est un verbe de demande : ordre (modele : « فاسأله »), interdiction (« فلا توقظه »), interrogation (« فماذا أقول له ؟ »)",
+        "note de bas de page : « وَذَرَ يَذَرُ » = laisser, imperatif « ذَرْ » ; de meme « وَدَعَ يَدَعُ », imperatif « دَعْ » ; leur accompli ne s'emploie pas",
+        "exercices : identifier condition et reponse dans 11 textes (versets, hadiths, vers) en justifiant le « ف » ; introduire « إذا » dans deux phrases sans « ف » ; dans quatre phrases avec une reponse : phrase nominale, imperatif, « ل » de l'ordre, « لا » d'interdiction"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "هِشامٌ",
+          "fr": "Hisham (prenom)",
+          "cat": "nom propre",
+          "note": "imprime : هشام"
+        },
+        {
+          "ar": "مُعْجَمٌ",
+          "fr": "dictionnaire",
+          "cat": "nom",
+          "note": "imprime avec voyelles : أَمُعْجَمٌ هذا ؟"
+        },
+        {
+          "ar": "فَضِيلَةُ الشَّيْخِ",
+          "fr": "honorable cheikh (formule de respect)",
+          "cat": "expression",
+          "note": "imprime avec voyelles : يافَضِيلَةَ الشَّيْخِ"
+        },
+        {
+          "ar": "مَدْرَسِيٌّ",
+          "fr": "scolaire",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : مُعْجَمٌ مَدْرَسِيٌّ"
+        },
+        {
+          "ar": "مُفِيدٌ",
+          "fr": "utile",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : مُفِيدٌ جِدّاً"
+        },
+        {
+          "ar": "مَنْسُوبٌ إِلَى",
+          "fr": "rapporte a, derive de (nisba)",
+          "cat": "expression",
+          "note": "imprime avec voyelles : مَنْسُوبٌ إِلَى"
+        },
+        {
+          "ar": "نَسَبَ",
+          "fr": "il a rattache (forme la nisba)",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : إِذا نَسَبْتَ"
+        },
+        {
+          "ar": "مَخْتُومٌ",
+          "fr": "termine par",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : مَخْتُومٍ بِتاءِ التَّأْنِيثِ"
+        },
+        {
+          "ar": "تاءُ التَّأْنِيثِ",
+          "fr": "le ta' du feminin",
+          "cat": "expression",
+          "note": "imprime avec voyelles : بِتاءِ التَّأْنِيثِ"
+        },
+        {
+          "ar": "حَذَفَ",
+          "fr": "il a supprime",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : حَذَفْتَ"
+        },
+        {
+          "ar": "مَكَّةُ",
+          "fr": "La Mecque",
+          "cat": "nom propre",
+          "note": "imprime avec voyelles : مَكَّةَ"
+        },
+        {
+          "ar": "مَكِّيٌّ",
+          "fr": "mecquois",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : مَكِّيٌّ"
+        },
+        {
+          "ar": "مَثَلاً",
+          "fr": "par exemple",
+          "cat": "adverbe",
+          "note": "imprime avec voyelles : مَثَلاً"
+        },
+        {
+          "ar": "جَزاكَ اللهُ خَيْراً",
+          "fr": "que Dieu te recompense (merci)",
+          "cat": "expression",
+          "note": "imprime avec voyelles : جَزاكَ اللهُ خَيْراً"
+        },
+        {
+          "ar": "المُراقِبُ",
+          "fr": "le surveillant",
+          "cat": "nom",
+          "note": "imprime avec voyelles : المُراقِبُ"
+        },
+        {
+          "ar": "سَلَّمَ",
+          "fr": "il a salue",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : وَيُسَلِّمُ"
+        },
+        {
+          "ar": "مَكْتَبٌ",
+          "fr": "bureau",
+          "cat": "nom",
+          "note": "imprime : في مكتبي"
+        },
+        {
+          "ar": "بَرْقِيَّةٌ",
+          "fr": "telegramme",
+          "cat": "nom",
+          "note": "imprime avec voyelles : بَرْقِيَّةً"
+        },
+        {
+          "ar": "إِبْراهِيمُ",
+          "fr": "Ibrahim (prenom)",
+          "cat": "nom propre",
+          "note": "imprime : إبراهيم"
+        },
+        {
+          "ar": "عادَةٌ",
+          "fr": "habitude",
+          "cat": "nom",
+          "note": "imprime avec voyelles : كَعادَتِهِ"
+        },
+        {
+          "ar": "الدُّخُولُ",
+          "fr": "l'entree",
+          "cat": "nom",
+          "note": "imprime : بالدخول"
+        },
+        {
+          "ar": "إِنْ شاءَ اللهُ",
+          "fr": "si Dieu le veut",
+          "cat": "expression",
+          "note": "imprime : إن شاء الله"
+        },
+        {
+          "ar": "الوارِدُ",
+          "fr": "qui figure (dans)",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : الآيَةَ الوارِدَةَ ; الأَحادِيثَ الوارِدَةَ"
+        },
+        {
+          "ar": "أَحادِيثُ",
+          "fr": "hadiths",
+          "cat": "pluriel",
+          "note": "singulier : حَدِيثٌ ; imprime avec voyelles : الأَحادِيثَ"
+        },
+        {
+          "ar": "أَبُو بَكْرٍ",
+          "fr": "Abu Bakr (prenom de l'etudiant)",
+          "cat": "nom propre",
+          "note": "imprime : ياأبابكر"
+        },
+        {
+          "ar": "أَبُو هُرَيْرَةَ",
+          "fr": "Abu Hurayra (compagnon)",
+          "cat": "nom propre",
+          "note": "rapporteur du 1er hadith du dialogue (sens : a l'arrivee de Ramadan les portes du paradis s'ouvrent) ; reference imprimee : متفق عليه"
+        },
+        {
+          "ar": "رَمَضانُ",
+          "fr": "Ramadan",
+          "cat": "nom propre",
+          "note": "imprime avec voyelles : رَمَضانُ"
+        },
+        {
+          "ar": "فُتِحَتْ",
+          "fr": "elles ont ete ouvertes",
+          "cat": "verbe",
+          "note": "passif de « فَتَحَ » ; imprime avec voyelles : فُتِحَتْ"
+        },
+        {
+          "ar": "أَبْوابٌ",
+          "fr": "portes",
+          "cat": "pluriel",
+          "note": "singulier : بابٌ ; imprime avec voyelles : أَبْوابُ"
+        },
+        {
+          "ar": "أَبُو بُرْدَةَ",
+          "fr": "Abu Burda",
+          "cat": "nom propre",
+          "note": "2e hadith du dialogue : il rapporte d'Abu Musa (sens : quand le serviteur tombe malade ou voyage, on lui ecrit l'equivalent de ce qu'il faisait sain et sedentaire) ; reference imprimee : al-Bukhari"
+        },
+        {
+          "ar": "أَبُو مُوسَى",
+          "fr": "Abu Musa (compagnon)",
+          "cat": "nom propre",
+          "note": "imprime : أبا موسى"
+        },
+        {
+          "ar": "مِراراً",
+          "fr": "a plusieurs reprises",
+          "cat": "adverbe",
+          "note": "imprime avec voyelles : مِراراً"
+        },
+        {
+          "ar": "العَبْدُ",
+          "fr": "le serviteur (de Dieu)",
+          "cat": "nom",
+          "note": "imprime avec voyelles : العَبْدُ"
+        },
+        {
+          "ar": "مُقِيمٌ",
+          "fr": "sedentaire, residant",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : مُقِيماً"
+        },
+        {
+          "ar": "صَحِيحٌ",
+          "fr": "en bonne sante",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : صَحِيحاً"
+        },
+        {
+          "ar": "أَبُو سَعِيدٍ الخُدْرِيُّ",
+          "fr": "Abu Sa'id al-Khudri (compagnon)",
+          "cat": "nom propre",
+          "note": "3e hadith du dialogue (sens : quand vous entendez l'appel, dites comme dit le muezzin) ; reference imprimee : متفق عليه"
+        },
+        {
+          "ar": "النِّداءُ",
+          "fr": "l'appel (a la priere)",
+          "cat": "nom",
+          "note": "imprime avec voyelles : النِّداءَ"
+        },
+        {
+          "ar": "المُؤَذِّنُ",
+          "fr": "le muezzin",
+          "cat": "nom",
+          "note": "imprime avec voyelles : المُؤَذِّنُ"
+        },
+        {
+          "ar": "العُطاسُ",
+          "fr": "l'eternuement",
+          "cat": "nom",
+          "note": "imprime avec voyelles : العُطاسِ"
+        },
+        {
+          "ar": "العاطِسُ",
+          "fr": "celui qui eternue",
+          "cat": "nom",
+          "note": "imprime avec voyelles : العاطِسُ"
+        },
+        {
+          "ar": "عَطَسَ",
+          "fr": "il a eternue",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : عَطَسْتَ"
+        },
+        {
+          "ar": "عَبْدُ الهادِي",
+          "fr": "Abd al-Hadi (prenom)",
+          "cat": "nom propre",
+          "note": "imprime : عبد الهادي"
+        },
+        {
+          "ar": "حَمِدَ",
+          "fr": "il a loue",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : فَاحْمَدِ اللهَ"
+        },
+        {
+          "ar": "يَرْحَمُكَ اللهُ",
+          "fr": "que Dieu te fasse misericorde (reponse a l'eternuement)",
+          "cat": "expression",
+          "note": "formule citee dans un hadith (al-Bukhari) ; le hadith n'est pas recopie"
+        },
+        {
+          "ar": "يَهْدِيكُمُ اللهُ وَيُصْلِحُ بالَكُمْ",
+          "fr": "que Dieu vous guide et ameliore votre etat (reponse de l'eternueur)",
+          "cat": "expression",
+          "note": "formule citee dans le meme hadith (al-Bukhari)"
+        },
+        {
+          "ar": "عَمَّنْ",
+          "fr": "au sujet de qui",
+          "cat": "interrogatif",
+          "note": "imprime avec voyelles : عَمَّنْ سَأَلَ ؟ ; « عن » + « من »"
+        },
+        {
+          "ar": "بِالنِّسْبَةِ إِلَى",
+          "fr": "au sujet de, concernant",
+          "cat": "expression",
+          "note": "imprime avec voyelles : بِالنِّسْبَةِ إِلَى"
+        },
+        {
+          "ar": "بِمَ",
+          "fr": "de quoi, avec quoi",
+          "cat": "interrogatif",
+          "note": "imprime : بم أمره ؟ ; « ب » + « ما »"
+        },
+        {
+          "ar": "إِذا",
+          "fr": "quand, si (condition)",
+          "cat": "particule",
+          "note": "adverbe a sens conditionnel ; imprime avec voyelles : إِذا"
+        },
+        {
+          "ar": "تَضَمَّنَ",
+          "fr": "il a inclus",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : تَضَمَّنَ مَعْنَى الشَّرْطِ"
+        },
+        {
+          "ar": "الشَّرْطُ",
+          "fr": "la condition",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الشَّرْطِ"
+        },
+        {
+          "ar": "جَوابُ الشَّرْطِ",
+          "fr": "la reponse de la condition",
+          "cat": "expression",
+          "note": "imprime avec voyelles : جَوابُ الشَّرْطِ"
+        },
+        {
+          "ar": "غالِباً",
+          "fr": "le plus souvent",
+          "cat": "adverbe",
+          "note": "imprime avec voyelles : غالِباً"
+        },
+        {
+          "ar": "حَوَّلَ",
+          "fr": "il a transforme",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : فَتُحَوِّلُهُ"
+        },
+        {
+          "ar": "المُسْتَقْبَلُ",
+          "fr": "le futur",
+          "cat": "nom",
+          "note": "imprime avec voyelles : المُسْتَقْبَلِ"
+        },
+        {
+          "ar": "الشّاعِرُ",
+          "fr": "le poete",
+          "cat": "nom",
+          "note": "imprime : قول الشاعر"
+        },
+        {
+          "ar": "اقْتِرانٌ",
+          "fr": "le fait d'etre accompagne de",
+          "cat": "nom",
+          "note": "imprime avec voyelles : اقْتِرانُ جَوابِ الشَّرْطِ بِالفاءِ"
+        },
+        {
+          "ar": "مَواضِعُ",
+          "fr": "cas, endroits",
+          "cat": "pluriel",
+          "note": "singulier : مَوْضِعٌ ; imprime avec voyelles : مَواضِعَ"
+        },
+        {
+          "ar": "طَلَبِيٌّ",
+          "fr": "de demande (verbe)",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : فِعْلاً طَلَبِيّاً"
+        },
+        {
+          "ar": "الاسْتِفْهامُ",
+          "fr": "l'interrogation",
+          "cat": "nom",
+          "note": "imprime avec voyelles : وَالاسْتِفْهامُ"
+        },
+        {
+          "ar": "مَوْعِدٌ",
+          "fr": "rendez-vous, date fixee",
+          "cat": "nom",
+          "note": "imprime avec voyelles : مَوْعِدِ السَّفَرِ"
+        },
+        {
+          "ar": "السَّفَرُ",
+          "fr": "le voyage",
+          "cat": "nom",
+          "note": "imprime avec voyelles : السَّفَرِ"
+        },
+        {
+          "ar": "نائِمٌ",
+          "fr": "endormi",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : نائِماً"
+        },
+        {
+          "ar": "أَيْقَظَ",
+          "fr": "il a reveille",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : فَلا تُوقِظْهُ"
+        },
+        {
+          "ar": "بِلالٌ",
+          "fr": "Bilal (prenom)",
+          "cat": "nom propre",
+          "note": "imprime : بلالاً"
+        },
+        {
+          "ar": "مُقْتَرِنٌ",
+          "fr": "accompagne (de)",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : مُقْتَرِناً بِالفاءِ"
+        },
+        {
+          "ar": "شَفَى",
+          "fr": "il a gueri",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : يَشْفِينِ = يَشْفِينِي (exercice 1, item 2)"
+        },
+        {
+          "ar": "الجُمُعَةُ",
+          "fr": "le vendredi",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الجُمُعَةِ ; exercice 1"
+        },
+        {
+          "ar": "وَذَرَ يَذَرُ",
+          "fr": "laisser (accompli inusite ; imperatif ذَرْ)",
+          "cat": "verbe",
+          "note": "note de bas de page imprimee : وَذَرَ الشيءَ يَذَرُهُ أي تركه ، والأمر : ذَرْ"
+        },
+        {
+          "ar": "وَدَعَ يَدَعُ",
+          "fr": "laisser (accompli inusite ; imperatif دَعْ)",
+          "cat": "verbe",
+          "note": "note de bas de page imprimee"
+        },
+        {
+          "ar": "تَرَكَ",
+          "fr": "il a laisse",
+          "cat": "verbe",
+          "note": "imprime : أي تركه"
+        },
+        {
+          "ar": "رَكْعَتانِ",
+          "fr": "deux unites de priere",
+          "cat": "nom",
+          "note": "imprime avec voyelles : رَكْعَتَيْنِ ; exercice 1, item 4"
+        },
+        {
+          "ar": "أَجَلٌ",
+          "fr": "terme (de la vie)",
+          "cat": "nom",
+          "note": "imprime avec voyelles : أَجَلُهُمْ ; exercice 1, item 5 (verset, non recopie)"
+        },
+        {
+          "ar": "الكَلْبُ",
+          "fr": "le chien",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الكَلْبُ ; exercice 1, item 6"
+        },
+        {
+          "ar": "إِناءٌ",
+          "fr": "recipient",
+          "cat": "nom",
+          "note": "imprime avec voyelles : إِناءِ ; exercice 1, item 6"
+        },
+        {
+          "ar": "غَسَلَ",
+          "fr": "il a lave",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : فَلْيَغْسِلْهُ ; exercice 1, item 6"
+        },
+        {
+          "ar": "الطّاعُونُ",
+          "fr": "la peste",
+          "cat": "nom",
+          "note": "imprime avec voyelles : بِالطّاعُونِ ; exercice 1, item 7"
+        },
+        {
+          "ar": "أَرْضٌ",
+          "fr": "terre, pays",
+          "cat": "nom",
+          "note": "imprime avec voyelles : بِأَرْضٍ ; exercice 1, item 7"
+        },
+        {
+          "ar": "نَعَسَ",
+          "fr": "il a somnole",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : نَعَسَ ; exercice 1, item 8"
+        },
+        {
+          "ar": "أُقِيمَتِ الصَّلاةُ",
+          "fr": "la priere a ete annoncee (iqama)",
+          "cat": "expression",
+          "note": "imprime avec voyelles : أُقِيمَتِ الصَّلاةُ ; exercice 1, item 9"
+        },
+        {
+          "ar": "المَكْتُوبَةُ",
+          "fr": "la priere prescrite",
+          "cat": "nom",
+          "note": "imprime avec voyelles : المَكْتُوبَةُ ; exercice 1, item 9"
+        },
+        {
+          "ar": "اسْتَطاعَ",
+          "fr": "il a pu",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : لَمْ تَسْتَطِعْ ; exercice 1, item 10 (vers)"
+        },
+        {
+          "ar": "جاوَزَ",
+          "fr": "il a depasse",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : وَجاوِزْهُ ; exercice 1, item 10 (vers)"
+        },
+        {
+          "ar": "شَوْقِيٌّ",
+          "fr": "Chawqi (poete)",
+          "cat": "nom propre",
+          "note": "imprime : قال شوقي ; exercice 1, item 11"
+        },
+        {
+          "ar": "مَدْحٌ",
+          "fr": "eloge",
+          "cat": "nom",
+          "note": "imprime : في مدح النبي ; exercice 1, item 11"
+        },
+        {
+          "ar": "خالٍ مِنْ",
+          "fr": "depourvu de",
+          "cat": "expression",
+          "note": "imprime avec voyelles : خالِياً مِنَ الفاءِ ; exercice 2"
+        },
+        {
+          "ar": "فِعْلُ أَمْرٍ",
+          "fr": "verbe a l'imperatif",
+          "cat": "expression",
+          "note": "imprime avec voyelles : فِعْلَ أَمْرٍ ; exercice 3"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre a 3 questions sur le dialogue (pdf p. 108)",
+          "items": 3
+        },
+        {
+          "n": 2,
+          "type": "identifier la condition et sa reponse dans 11 textes (4 versets : Al-Ma'ida 6, Ash-Shu'ara' 80, Al-Jumu'a 9, An-Nahl 61 ; 4 hadiths sans reference ; 2 vers) et justifier le « ف » (pdf p. 109-110)",
+          "items": 11
+        },
+        {
+          "n": 3,
+          "type": "introduire « إذا » dans 2 phrases dont la reponse est sans « ف » (pdf p. 110)",
+          "items": 2
+        },
+        {
+          "n": 4,
+          "type": "introduire « إذا » dans 4 phrases : reponse phrase nominale, imperatif, inaccompli avec « ل » de l'ordre, inaccompli avec « لا » d'interdiction (pdf p. 110)",
+          "items": 4
+        }
+      ],
+      "a_verifier": [
+        "pdf p. 107 : un verset (Al-Baqara 186) et 4 hadiths (3 lus par un etudiant, 1 cite par l'enseignant) ; non recopies ; compagnons et references notes dans le vocabulaire",
+        "pdf p. 108 : un vers de poesie illustre l'emploi de « إذا » avec l'inaccompli ; non recopie",
+        "pdf p. 109-110 : l'exercice 1 contient 4 versets, 4 hadiths sans compagnon ni reference imprimes, et 2 vers (dont un de Chawqi) ; non recopies",
+        "VERIFIE AU ZOOM : pdf p. 109 (livre p. 116) a 200 dpi : note 1 « وَذَرَ الشيءَ، يَذَرُه أي تركه، والأمر : ذَرْ. وكذلك : وَدَعَ الشيءَ يَدَعُه : تركه. والأمر : دَعْ. لا يستعمل ماضيهما » ; conforme",
+        "pdf p. 106 : « لمّا يأتِ » : la regle de « لمّا » est donnee a la lecon 13 ; ici elle n'est qu'employee"
+      ]
+    }
+  ]
+}

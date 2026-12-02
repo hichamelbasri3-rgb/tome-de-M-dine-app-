@@ -1,0 +1,503 @@
+{
+ "_description": "Grammaire T1, lecon 20 (pdf 106-110). 'boite' = encadre 'mots nouveaux'.",
+ "fiches": [
+  {
+   "id": "T1-GRAM-L20",
+   "livre": "T1 grammaire",
+   "unite": "-",
+   "titre_ar": "الدرس العشرون",
+   "titre_fr": "Lecon 20 : les nombres de 3 a 10 avec un nom feminin, chiffres arabes",
+   "pages_pdf": [
+    106,
+    110
+   ],
+   "forme": "dialogue entre deux etudiantes + 5 exercices + encadre de mots nouveaux",
+   "notions": [
+    "avec un nom feminin pluriel le nombre de 3 a 10 perd le ة : ثَلاثُ طالِباتٍ, أَرْبَعُ طالِباتٍ, خَمْسُ طالِباتٍ, سِتُّ طالِباتٍ, سَبْعُ طالِباتٍ, ثَمانِي طالِباتٍ, تِسْعُ طالِباتٍ, عَشْرُ طالِباتٍ",
+    "contraste dans le dialogue : ثَلاثُ أَخَواتٍ (feminin) / خَمْسَةُ إِخْوَةٍ (masculin) ; أَرْبَعَةُ إِخْوَةٍ وَأَرْبَعُ أَخَواتٍ",
+    "le nom compte est toujours au pluriel genitif apres le nombre",
+    "ثَمانِي : forme feminine (ya avec kasra) ; ثَمانِيَةُ : forme masculine",
+    "les chiffres arabes (orientaux) de 1 a 10 : ١ ٢ ٣ ٤ ٥ ٦ ٧ ٨ ٩ ١٠",
+    "exercice 4 : lire des phrases avec chiffres et ecrire les nombres en toutes lettres (10 phrases)",
+    "exercice 5 : combiner les nombres de 3 a 10 avec 6 noms feminins",
+    "reprise de مِنْ + pays : طالِباتٌ مِنَ الصِّينِ, مِنَ الهِنْدِ, مِنَ الفِلِبِّينِ, مِنَ الكُوَيْتِ",
+    "contraste de genre entre nombre et nom compte, dans le dialogue : ثَلاثُ أَخَواتٍ / ثَلاثَةُ إِخْوَةٍ ; ثَمانِيَةُ إِخْوَةٍ وثَمانِي أَخَواتٍ",
+    "dialogue : deux etudiantes comptent les etudiantes par pays (فِي فَصْلِنا خَمْسُ طالِباتٍ مِنَ الصِّينِ ...) puis comparent leurs freres et soeurs",
+    "كَمْ + nom singulier a l'accusatif (tanwin fatha) : كَمْ أَخاً لَكَ؟ كَمْ أُخْتاً لَكِ؟ كَمْ كِتاباً عِنْدَكَ؟ ; on repond par le nombre (exercice 3)",
+    "قَبْلَ + nombre + nom au genitif : قَبْلَ ٣ أَيّامٍ (exercice 4, phrase 10)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "ثَلاثٌ",
+     "fr": "trois (devant un nom feminin)",
+     "cat": "nombre"
+    },
+    {
+     "ar": "أَرْبَعٌ",
+     "fr": "quatre (devant un nom feminin)",
+     "cat": "nombre"
+    },
+    {
+     "ar": "خَمْسٌ",
+     "fr": "cinq (devant un nom feminin)",
+     "cat": "nombre"
+    },
+    {
+     "ar": "سِتٌّ",
+     "fr": "six (devant un nom feminin)",
+     "cat": "nombre"
+    },
+    {
+     "ar": "سَبْعٌ",
+     "fr": "sept (devant un nom feminin)",
+     "cat": "nombre"
+    },
+    {
+     "ar": "ثَمانِي",
+     "fr": "huit (devant un nom feminin)",
+     "cat": "nombre"
+    },
+    {
+     "ar": "تِسْعٌ",
+     "fr": "neuf (devant un nom feminin)",
+     "cat": "nombre"
+    },
+    {
+     "ar": "عَشْرٌ",
+     "fr": "dix (devant un nom feminin)",
+     "cat": "nombre"
+    },
+    {
+     "ar": "مَجَلَّةٌ",
+     "fr": "magazine, revue",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "مَجَلّاتٌ",
+     "fr": "magazines (pluriel)",
+     "cat": "pluriel",
+     "note": "boite ; singulier : مَجَلَّةٌ"
+    },
+    {
+     "ar": "حَرْفٌ",
+     "fr": "lettre (de l'alphabet)",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "حُرُوفٌ",
+     "fr": "lettres (pluriel)",
+     "cat": "pluriel",
+     "note": "boite ; singulier : حَرْفٌ"
+    },
+    {
+     "ar": "كَلِمَةٌ",
+     "fr": "mot",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "كَلِماتٌ",
+     "fr": "mots (pluriel)",
+     "cat": "pluriel",
+     "note": "boite ; singulier : كَلِمَةٌ"
+    },
+    {
+     "ar": "غُرَفٌ",
+     "fr": "chambres, pieces (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : غُرْفَةٌ"
+    },
+    {
+     "ar": "جامِعاتٌ",
+     "fr": "universites (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : جامِعَةٌ"
+    },
+    {
+     "ar": "دَجاجاتٌ",
+     "fr": "poules (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : دَجاجَةٌ"
+    },
+    {
+     "ar": "إِنْدُونِيسِيا",
+     "fr": "Indonesie",
+     "cat": "nom propre",
+     "note": "boite"
+    },
+    {
+     "ar": "الصِّينُ",
+     "fr": "Chine",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "اليابانُ",
+     "fr": "Japon",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الهِنْدُ",
+     "fr": "Inde",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الفِلِبِّينُ",
+     "fr": "Philippines",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الكُوَيْتُ",
+     "fr": "Koweit",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "سَلْمى",
+     "fr": "Salma (prenom feminin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "لَيْلى",
+     "fr": "Layla (prenom feminin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "خَدِيجَةُ",
+     "fr": "Khadija (prenom feminin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "طالِبَةٌ",
+     "fr": "etudiante, eleve (f.)",
+     "cat": "nom"
+    },
+    {
+     "ar": "طالِباتٌ",
+     "fr": "etudiantes (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : طالِبَةٌ"
+    },
+    {
+     "ar": "أُخْتٌ",
+     "fr": "soeur",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَخَواتٌ",
+     "fr": "soeurs (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : أُخْتٌ"
+    },
+    {
+     "ar": "أَخٌ",
+     "fr": "frere",
+     "cat": "nom"
+    },
+    {
+     "ar": "إِخْوَةٌ",
+     "fr": "freres (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : أَخٌ"
+    },
+    {
+     "ar": "زَمِيلَةٌ",
+     "fr": "camarade, collegue (f.)",
+     "cat": "nom"
+    },
+    {
+     "ar": "نَعَمْ",
+     "fr": "oui",
+     "cat": "particule"
+    },
+    {
+     "ar": "كَمْ",
+     "fr": "combien ?",
+     "cat": "interrogatif",
+     "note": "suivi d'un nom singulier a l'accusatif"
+    },
+    {
+     "ar": "ثَلاثَةٌ",
+     "fr": "trois (devant un nom masculin)",
+     "cat": "nombre",
+     "note": "dans ثَلاثَةُ أَبْناءٍ"
+    },
+    {
+     "ar": "أَرْبَعَةٌ",
+     "fr": "quatre (devant un nom masculin)",
+     "cat": "nombre",
+     "note": "dans أَرْبَعَةُ إِخْوَةٍ"
+    },
+    {
+     "ar": "خَمْسَةٌ",
+     "fr": "cinq (devant un nom masculin)",
+     "cat": "nombre",
+     "note": "dans خَمْسَةُ إِخْوَةٍ"
+    },
+    {
+     "ar": "ثَمانِيَةٌ",
+     "fr": "huit (devant un nom masculin)",
+     "cat": "nombre",
+     "note": "dans ثَمانِيَةُ إِخْوَةٍ"
+    },
+    {
+     "ar": "عَشَرَةٌ",
+     "fr": "dix (devant un nom masculin)",
+     "cat": "nombre",
+     "note": "dans عَشَرَةُ دُرُوسٍ"
+    },
+    {
+     "ar": "غُرْفَةٌ",
+     "fr": "chambre, piece",
+     "cat": "nom"
+    },
+    {
+     "ar": "حافِلَةٌ",
+     "fr": "autobus, bus",
+     "cat": "nom"
+    },
+    {
+     "ar": "حافِلاتٌ",
+     "fr": "autobus (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : حافِلَةٌ"
+    },
+    {
+     "ar": "مُدَرِّسَةٌ",
+     "fr": "enseignante",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُدَرِّساتٌ",
+     "fr": "enseignantes (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : مُدَرِّسَةٌ"
+    },
+    {
+     "ar": "بِنْتٌ",
+     "fr": "fille",
+     "cat": "nom"
+    },
+    {
+     "ar": "بَناتٌ",
+     "fr": "filles (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : بِنْتٌ"
+    },
+    {
+     "ar": "دَجاجَةٌ",
+     "fr": "poule",
+     "cat": "nom"
+    },
+    {
+     "ar": "كُلِّيَّةٌ",
+     "fr": "faculte, college",
+     "cat": "nom"
+    },
+    {
+     "ar": "كُلِّيّاتٌ",
+     "fr": "facultes (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : كُلِّيَّةٌ"
+    },
+    {
+     "ar": "مُسْتَشْفى",
+     "fr": "hopital",
+     "cat": "nom"
+    },
+    {
+     "ar": "طَبِيبَةٌ",
+     "fr": "medecin (f.)",
+     "cat": "nom"
+    },
+    {
+     "ar": "طَبِيباتٌ",
+     "fr": "medecins (f., pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : طَبِيبَةٌ"
+    },
+    {
+     "ar": "مُمَرِّضَةٌ",
+     "fr": "infirmiere",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُمَرِّضاتٌ",
+     "fr": "infirmieres (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : مُمَرِّضَةٌ"
+    },
+    {
+     "ar": "ابْنٌ",
+     "fr": "fils",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَبْناءٌ",
+     "fr": "fils (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : ابْنٌ"
+    },
+    {
+     "ar": "دَرْسٌ",
+     "fr": "lecon, cours",
+     "cat": "nom"
+    },
+    {
+     "ar": "دُرُوسٌ",
+     "fr": "lecons (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : دَرْسٌ"
+    },
+    {
+     "ar": "عَمٌّ",
+     "fr": "oncle paternel",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَعْمامٌ",
+     "fr": "oncles paternels (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : عَمٌّ"
+    },
+    {
+     "ar": "عَمَّةٌ",
+     "fr": "tante paternelle",
+     "cat": "nom"
+    },
+    {
+     "ar": "عَمّاتٌ",
+     "fr": "tantes paternelles (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : عَمَّةٌ"
+    },
+    {
+     "ar": "بَقَرَةٌ",
+     "fr": "vache",
+     "cat": "nom"
+    },
+    {
+     "ar": "حَقْلٌ",
+     "fr": "champ",
+     "cat": "nom"
+    },
+    {
+     "ar": "وِلادَةٌ",
+     "fr": "naissance, accouchement",
+     "cat": "nom",
+     "note": "dans مُسْتَشْفى الوِلادَةِ (maternite)"
+    },
+    {
+     "ar": "يَوْمٌ",
+     "fr": "jour",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَيّامٌ",
+     "fr": "jours (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : يَوْمٌ"
+    },
+    {
+     "ar": "قَمِيصٌ",
+     "fr": "chemise",
+     "cat": "nom"
+    },
+    {
+     "ar": "قُمْصانٌ",
+     "fr": "chemises (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : قَمِيصٌ"
+    },
+    {
+     "ar": "بابٌ",
+     "fr": "porte",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَبْوابٌ",
+     "fr": "portes (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : بابٌ"
+    },
+    {
+     "ar": "رَجُلٌ",
+     "fr": "homme",
+     "cat": "nom"
+    },
+    {
+     "ar": "رِجالٌ",
+     "fr": "hommes (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : رَجُلٌ"
+    },
+    {
+     "ar": "نِساءٌ",
+     "fr": "femmes (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : امْرَأَةٌ (non introduit dans la lecon)"
+    },
+    {
+     "ar": "سَيّارَةٌ",
+     "fr": "voiture",
+     "cat": "nom"
+    },
+    {
+     "ar": "ساعَةٌ",
+     "fr": "heure, montre",
+     "cat": "nom"
+    },
+    {
+     "ar": "كِتابٌ",
+     "fr": "livre",
+     "cat": "nom"
+    },
+    {
+     "ar": "كُتُبٌ",
+     "fr": "livres (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : كِتابٌ"
+    },
+    {
+     "ar": "الرِّياضُ",
+     "fr": "Riyad",
+     "cat": "nom propre"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "lire et ecrire 8 groupes 'nombre + طالبات' de 3 a 10",
+     "items": 8
+    },
+    {
+     "n": 2,
+     "type": "lire et ecrire 14 phrases avec nombre + nom (feminin ou masculin) au pluriel",
+     "items": 14
+    },
+    {
+     "n": 3,
+     "type": "repondre a 10 questions en كَمْ + nom singulier a l'accusatif, avec le nombre donne entre parentheses (6, 5, 10, 9, 8, 6, 4, 7, 3, 8)",
+     "items": 10
+    },
+    {
+     "n": 4,
+     "type": "lire 10 phrases avec chiffres arabes et les ecrire avec les nombres en lettres",
+     "items": 10
+    },
+    {
+     "n": 5,
+     "type": "ecrire les nombres de 3 a 10 avec 6 noms (سيارة, أخت, طالبة, مجلة, بنت, ساعة)",
+     "items": 6
+    }
+   ],
+   "a_verifier": [
+    "VERIFIE AU ZOOM : pdf p. 107 a 200 dpi : imprime « ثَمانِيْ طالباتٍ » (ya avec soukoun) ; entree ثَمانِي conforme",
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : dialogue (pdf p. 106) et exercices (pdf pp. 107-109) lus a 100 dpi sans zoom",
+    "exercice 3 : le livre emploie كَمْ + accusatif singulier ; verifier lors de la passe de controle si ce tour a ete presente avant la lecon 20",
+    "encadre (pdf p. 110) : 4 entrees (المَجَلَّةُ ج مَجَلّاتٌ, الحَرْفُ ج حُرُوفٌ, الكَلِمَةُ ج كَلِماتٌ, إِنْدُونِيسِيا)",
+    "نِساءٌ : le singulier امْرَأَةٌ n'est pas imprime dans la lecon ; entree posee a titre d'information"
+   ]
+  }
+ ]
+}

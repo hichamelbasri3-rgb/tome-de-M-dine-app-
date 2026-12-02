@@ -1,0 +1,224 @@
+{
+  "_description": "Grammaire T1, lecon 19 (pdf 102-105). 'boite' = encadre 'mots nouveaux'.",
+  "fiches": [
+    {
+      "id": "T1-GRAM-L19",
+      "livre": "T1 grammaire",
+      "unite": "-",
+      "titre_ar": "الدرس التاسع عشر",
+      "titre_fr": "Lecon 19 : les nombres de 3 a 10 avec un nom masculin, questions avec كم",
+      "pages_pdf": [
+        102,
+        105
+      ],
+      "forme": "dialogue directeur / enseignant + 4 exercices + encadre de mots nouveaux",
+      "notions": [
+        "de 3 a 10 le nombre est suivi d'un nom au pluriel au genitif : ثَلاثَةُ طُلّابٍ, أَرْبَعَةُ طُلّابٍ, خَمْسَةُ طُلّابٍ, سِتَّةُ طُلّابٍ, سَبْعَةُ طُلّابٍ, ثَمانِيَةُ طُلّابٍ, تِسْعَةُ طُلّابٍ, عَشَرَةُ طُلّابٍ",
+        "le nombre porte la terminaison ة devant un nom masculin (accord inverse en genre)",
+        "pour 1 et 2 on n'utilise pas ces formes : طالِبٌ واحِدٌ, طالِبانِ (duel de la lecon precedente)",
+        "ثَمانِيَةُ : la forme avec ya en milieu de nombre ; ثَمانِي pour le feminin dans la lecon suivante (le livre l'ecrit avec ya avant le genitif)",
+        "questions : كَمْ طالِباً جَدِيداً فِي فَصْلِكَ ؟ — فِيهِ عَشَرَةُ طُلّابٍ جُدُدٍ",
+        "كُلُّهُمْ (tous), مِنْهُمْ (parmi eux), بَلَدٌ واحِدٌ / بِلادٌ مُخْتَلِفَةٌ (adjectif au feminin singulier avec un pluriel de choses)",
+        "قُدامَى (anciens) et جُدُدٌ (nouveaux) : pluriels de قَدِيمٌ et جَدِيدٌ",
+        "ثَمَنُ + objet : كَمْ ثَمَنُ هذا الكِتابِ ؟ — ثَمَنُهُ سَبْعَةُ رِيالاتٍ وَنِصْفٌ",
+        "formule de remerciement : شُكْراً",
+        "exercice 4 : combiner les nombres de 3 a 10 avec 9 noms au pluriel genitif"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "ثَلاثَةٌ",
+          "fr": "trois",
+          "cat": "nombre",
+          "note": "forme devant un nom masculin"
+        },
+        {
+          "ar": "أَرْبَعَةٌ",
+          "fr": "quatre",
+          "cat": "nombre"
+        },
+        {
+          "ar": "خَمْسَةٌ",
+          "fr": "cinq",
+          "cat": "nombre"
+        },
+        {
+          "ar": "سِتَّةٌ",
+          "fr": "six",
+          "cat": "nombre"
+        },
+        {
+          "ar": "سَبْعَةٌ",
+          "fr": "sept",
+          "cat": "nombre"
+        },
+        {
+          "ar": "ثَمانِيَةٌ",
+          "fr": "huit",
+          "cat": "nombre"
+        },
+        {
+          "ar": "تِسْعَةٌ",
+          "fr": "neuf",
+          "cat": "nombre"
+        },
+        {
+          "ar": "عَشَرَةٌ",
+          "fr": "dix",
+          "cat": "nombre"
+        },
+        {
+          "ar": "شُكْراً",
+          "fr": "merci",
+          "cat": "expression"
+        },
+        {
+          "ar": "كُلٌّ",
+          "fr": "tout, chacun",
+          "cat": "nom"
+        },
+        {
+          "ar": "ثَمَنٌ",
+          "fr": "prix",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "نِصْفٌ",
+          "fr": "moitie, demi",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "قِرْشٌ",
+          "fr": "piastre (petite monnaie)",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "قُرُوشٌ",
+          "fr": "piastres (pluriel)",
+          "cat": "pluriel",
+          "note": "boite ; singulier : قِرْشٌ"
+        },
+        {
+          "ar": "حافِلَةٌ",
+          "fr": "autobus",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "حافِلاتٌ",
+          "fr": "autobus (pluriel)",
+          "cat": "pluriel",
+          "note": "boite ; singulier : حافِلَةٌ"
+        },
+        {
+          "ar": "سُؤالٌ",
+          "fr": "question",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "أَسْئِلَةٌ",
+          "fr": "questions (pluriel)",
+          "cat": "pluriel",
+          "note": "boite ; singulier : سُؤالٌ"
+        },
+        {
+          "ar": "راكِبٌ",
+          "fr": "passager",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "رُكّابٌ",
+          "fr": "passagers (pluriel)",
+          "cat": "pluriel",
+          "note": "boite ; singulier : راكِبٌ"
+        },
+        {
+          "ar": "قُدامَى",
+          "fr": "anciens (pluriel de قَدِيمٌ, pour des personnes)",
+          "cat": "pluriel",
+          "note": "boite ; singulier : قَدِيمٌ"
+        },
+        {
+          "ar": "بَلَدٌ",
+          "fr": "pays, localite",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "بِلادٌ",
+          "fr": "pays (pluriel)",
+          "cat": "pluriel",
+          "note": "boite ; singulier : بَلَدٌ"
+        },
+        {
+          "ar": "جَيْبٌ",
+          "fr": "poche",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "جُيُوبٌ",
+          "fr": "poches (pluriel)",
+          "cat": "pluriel",
+          "note": "boite ; singulier : جَيْبٌ"
+        },
+        {
+          "ar": "أَيّامٌ",
+          "fr": "jours (pluriel)",
+          "cat": "pluriel",
+          "note": "boite ; singulier : يَوْمٌ"
+        },
+        {
+          "ar": "أُورُبّا",
+          "fr": "Europe",
+          "cat": "nom propre",
+          "note": "boite"
+        },
+        {
+          "ar": "يُوغُسْلافِيا",
+          "fr": "Yougoslavie",
+          "cat": "nom propre",
+          "note": "boite"
+        },
+        {
+          "ar": "مُخْتَلِفٌ",
+          "fr": "different, varie",
+          "cat": "adjectif",
+          "note": "boite (feminin مُخْتَلِفَةٌ)"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "lire et ecrire 8 groupes 'nombre + طلاب' de 3 a 10",
+          "items": 8
+        },
+        {
+          "n": 2,
+          "type": "lire et ecrire 12 phrases avec nombre + pluriel (argent, jours, passagers, voitures, livres...)",
+          "items": 12
+        },
+        {
+          "n": 3,
+          "type": "repondre a 7 questions 'كم ... ؟' avec le nombre donne entre parentheses",
+          "items": 7
+        },
+        {
+          "n": 4,
+          "type": "ecrire les nombres de 3 a 10 comme dans l'exercice et les associer a 9 noms au pluriel (كتاب, قلم, تاجر, رجل, طالب, ريال, قرش, أخ, ابن)",
+          "items": 9
+        }
+      ],
+      "a_verifier": [
+        "encadre p. 105 : il contient 17 entrees au total (avec les pluriels et les noms de pays) ; releve integral",
+        "VERIFIE AU ZOOM : pdf p. 102 (livre p. 105) a 200 dpi : imprime « أكُلُّهم من بَلَدٍ واحدٍ » ; كُلُّهُمْ confirme",
+        "NOTE (texte non repris dans l'application ; sans effet sur les entrees) : ex. 2 item 8 : 'ثمنه سبعة ريالات ونصف' lu a 100 dpi",
+        "pas de regle ecrite sur l'inversion du genre : elle est deduite des exemples du livre"
+      ]
+    }
+  ]
+}

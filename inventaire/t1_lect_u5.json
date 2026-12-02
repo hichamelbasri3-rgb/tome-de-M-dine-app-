@@ -1,0 +1,552 @@
+{
+ "_description": "Lecture T1, unite 5 (pdf 29-34). Pas d'encadre.",
+ "fiches": [
+  {
+   "id": "T1-LECT-U5-L1",
+   "livre": "T1 lecture",
+   "unite": "5",
+   "titre_ar": "ماذا تَفْعَلُ يا هِشامُ؟",
+   "titre_fr": "Que fais-tu, Hisham ?",
+   "pages_pdf": [
+    29,
+    31
+   ],
+   "forme": "dialogue entre deux etudiants (8 repliques) + 3 exercices",
+   "notions": [
+    "premiere apparition du present (المضارع) a la 1re personne du singulier : أَسْتَيْقِظُ, أَغْتَسِلُ, أَتَوَضَّأُ, أُصَلِّي, أَتْلُو, أَتَناوَلُ, أَذْهَبُ",
+    "la 2e personne du masculin pour demander : مَتَى تَسْتَيْقِظُ؟ ماذا تَفْعَلُ؟",
+    "l'heure : فِي السّاعَةِ + ordinal feminin (الواحِدَةِ, الثّانِيَةِ, الثّالِثَةِ, الرّابِعَةِ ...) + صَباحاً",
+    "enchainer des actions avec ثُمَّ",
+    "routine du matin d'un etudiant : se lever, faire la toilette et les ablutions, prier le Fajr a la mosquee de l'universite, reciter le Coran, prendre le petit-dejeuner, aller a l'universite",
+    "exercice 2 : relier deux phrases avec ثُمَّ comme dans le modele (4 couples)",
+    "exercice 3 : substitution de l'heure : ordinaux feminins 3, 4, 5, 7, 8, 9 (6 items)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "أَسْتَيْقِظُ",
+     "fr": "je me reveille",
+     "cat": "verbe",
+     "note": "imprime « أَسْتَيْقِظُ » (p. 29, verifie au zoom)"
+    },
+    {
+     "ar": "تَسْتَيْقِظُ",
+     "fr": "tu te reveilles (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَسْتَيْقِظُ",
+     "fr": "il se reveille",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَغْتَسِلُ",
+     "fr": "je fais ma toilette, je me lave",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَتَوَضَّأُ",
+     "fr": "je fais les ablutions",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أُصَلِّي",
+     "fr": "je prie",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يُصَلِّي",
+     "fr": "il prie",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تُصَلِّي",
+     "fr": "tu pries (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَتْلُو",
+     "fr": "je recite",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَتَناوَلُ",
+     "fr": "je prends (un repas)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَذْهَبُ",
+     "fr": "je vais",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَفْعَلُ",
+     "fr": "tu fais (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَفْعَلُ",
+     "fr": "il fait",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَوَّلاً",
+     "fr": "d'abord",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "ثُمَّ",
+     "fr": "puis, ensuite",
+     "cat": "conjonction"
+    },
+    {
+     "ar": "صَباحاً",
+     "fr": "le matin",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "بَعْدَ ذلِكَ",
+     "fr": "apres cela",
+     "cat": "expression"
+    },
+    {
+     "ar": "السّاعَةُ",
+     "fr": "l'heure",
+     "cat": "nom"
+    },
+    {
+     "ar": "السّاعَةُ الواحِدَةُ",
+     "fr": "une heure",
+     "cat": "expression"
+    },
+    {
+     "ar": "الثّالِثَةُ",
+     "fr": "la troisieme (f.)",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "الرّابِعَةُ",
+     "fr": "la quatrieme (f.)",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "الخامِسَةُ",
+     "fr": "la cinquieme (f.)",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "السّابِعَةُ",
+     "fr": "la septieme (f.)",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "الثّامِنَةُ",
+     "fr": "la huitieme (f.)",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "التّاسِعَةُ",
+     "fr": "la neuvieme (f.)",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "الثّانِيَةُ",
+     "fr": "la deuxieme (f.)",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "مَسْجِدُ الجامِعَةِ",
+     "fr": "la mosquee de l'universite",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَغْسِلُ",
+     "fr": "je lave",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مَلابِسُ",
+     "fr": "vetements",
+     "cat": "pluriel",
+     "note": "dans أَغْسِلُ مَلابِسِي"
+    },
+    {
+     "ar": "أَكْتُبُ",
+     "fr": "j'ecris",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الواجِبُ المَنْزِلِيُّ",
+     "fr": "les devoirs a la maison",
+     "cat": "expression"
+    },
+    {
+     "ar": "أُفْطِرُ",
+     "fr": "je prends le petit-dejeuner",
+     "cat": "verbe"
+    },
+    {
+     "ar": "المَطْعَمُ",
+     "fr": "le restaurant",
+     "cat": "nom"
+    },
+    {
+     "ar": "أُصَلِّي العَصْرَ",
+     "fr": "je prie la priere de l'apres-midi",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَقْرَأُ",
+     "fr": "je lis",
+     "cat": "verbe"
+    },
+    {
+     "ar": "قَلِيلاً",
+     "fr": "un peu",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "أَنامُ",
+     "fr": "je dors",
+     "cat": "verbe"
+    },
+    {
+     "ar": "فَيْصَلٌ",
+     "fr": "Fayçal (prenom masculin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "هِشامٌ",
+     "fr": "Hicham (prenom masculin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "صالِحٌ",
+     "fr": "Salih (prenom masculin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الظُّهْرُ",
+     "fr": "midi, priere de midi",
+     "cat": "nom"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "repondre a 4 questions sur le dialogue (reponse complete) : متى يستيقظ هشام / ماذا يفعل أولاً / أين يصلي الفجر / أين تصلي الظهر",
+     "items": 4
+    },
+    {
+     "n": 2,
+     "type": "relier deux phrases avec ثُمَّ comme dans l'exemple (4 couples : أفطر / أذهب ; أصلي العصر / أتلو القرآن ; أقرأ قليلاً / أنام ; أتوضأ / أصلي)",
+     "items": 4
+    },
+    {
+     "n": 3,
+     "type": "substitution de l'heure dans أَسْتَيْقِظُ فِي السّاعَةِ الواحِدَةِ avec 6 ordinaux feminins (الثالثة, الرابعة, الخامسة, السابعة, الثامنة, التاسعة)",
+     "items": 6
+    }
+   ],
+   "a_verifier": [
+    "VERIFIE AU ZOOM : pdf p. 29 a 200 dpi : imprime « أَسْتَيْقِظُ، أَغْتَسِلُ، أَتَوَضَّأُ، أُصَلِّي، أَتْلُو، أَتَناوَلُ الفُطُورَ، أَذْهَبُ » ; conformes",
+    "exercice 1, item 4 : 'أَيْنَ تُصَلِّي الظُّهْرَ' : lecture directe",
+    "exercice 3 : les 6 ordinaux imprimes sont الثالثة, الرابعة, الخامسة, السابعة, الثامنة, التاسعة ; la sixieme est absente de la liste"
+   ]
+  },
+  {
+   "id": "T1-LECT-U5-L2",
+   "livre": "T1 lecture",
+   "unite": "5",
+   "titre_ar": "هِشامٌ يَتَحَدَّثُ",
+   "titre_fr": "Hisham raconte sa journee",
+   "pages_pdf": [
+    32,
+    34
+   ],
+   "forme": "texte court d'environ 9 lignes en 2 paragraphes (la journee d'un etudiant, a la premiere personne) + 5 exercices",
+   "notions": [
+    "recit d'une journee complete a la 1re personne du singulier, depuis le reveil avant l'adhan du Fajr jusqu'au coucher a 23 h",
+    "les cinq prieres rythment la journee : Fajr, Dhuhr (dans la mosquee de la faculte), Asr, Maghrib et Isha (a la mosquee du Prophete)",
+    "كُلَّ يَوْمٍ = chaque jour ; كُلُّ + nom singulier indetermine",
+    "قَبْلَ / بَعْدَ + nom au genitif : قَبْلَ أَذانِ الفَجْرِ, قَبْلَ غُرُوبِ الشَّمْسِ, بَعْدَ عَوْدَتِي",
+    "present de verbes a la forme VI / V / VIII : أَتَحَدَّثُ, أَتَغَدَّى, أَسْتَرِيحُ, أَسْتَذْكِرُ, أَسْتَعِدُّ",
+    "exercice 3 : relier des mots de sens contraire (5 paires : أستيقظ/أنام ; تنتهي/تبدأ ; قبل/بعد ; غروب/شروق ; قليلاً/كثيراً)",
+    "exercice 4 : completer 5 phrases avec 5 mots donnes (أداء, الرياضية, تفعل, أستعد, تفطر)",
+    "exercice 5 : remettre en ordre 3 phrases"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "يَتَحَدَّثُ",
+     "fr": "il parle, il raconte",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَتَحَدَّثُ",
+     "fr": "je parle, je discute",
+     "cat": "verbe"
+    },
+    {
+     "ar": "كُلَّ يَوْمٍ",
+     "fr": "chaque jour",
+     "cat": "expression"
+    },
+    {
+     "ar": "مُبَكِّراً",
+     "fr": "tot",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "أَذانٌ",
+     "fr": "appel a la priere",
+     "cat": "nom"
+    },
+    {
+     "ar": "الفَجْرُ",
+     "fr": "l'aube",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَسْتَعِدُّ",
+     "fr": "je me prepare",
+     "cat": "verbe"
+    },
+    {
+     "ar": "صَلاةٌ",
+     "fr": "priere",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَدَاءٌ",
+     "fr": "accomplissement (de la priere)",
+     "cat": "nom"
+    },
+    {
+     "ar": "أُفْطِرُ",
+     "fr": "je prends le petit-dejeuner",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تُفْطِرُ",
+     "fr": "tu prends le petit-dejeuner (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَنْتَهِي",
+     "fr": "elle se termine",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَبْدَأُ",
+     "fr": "elle commence",
+     "cat": "verbe"
+    },
+    {
+     "ar": "دِراسَةٌ",
+     "fr": "etude, cours",
+     "cat": "nom"
+    },
+    {
+     "ar": "الظُّهْرُ",
+     "fr": "midi, priere de midi",
+     "cat": "nom"
+    },
+    {
+     "ar": "العَصْرُ",
+     "fr": "apres-midi, priere de l'apres-midi",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَغْرِبُ",
+     "fr": "coucher du soleil, priere du coucher",
+     "cat": "nom"
+    },
+    {
+     "ar": "العِشاءُ",
+     "fr": "nuit, priere de la nuit",
+     "cat": "nom"
+    },
+    {
+     "ar": "كُلِّيَّةُ اللُّغَةِ العَرَبِيَّةِ",
+     "fr": "la faculte de langue arabe",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَتَغَدَّى",
+     "fr": "je dejeune",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَسْتَرِيحُ",
+     "fr": "je me repose",
+     "cat": "verbe"
+    },
+    {
+     "ar": "قَلِيلاً",
+     "fr": "un peu",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "كَثِيراً",
+     "fr": "beaucoup",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "الصّالَةُ الرِّياضِيَّةُ",
+     "fr": "la salle de sport",
+     "cat": "expression"
+    },
+    {
+     "ar": "رِياضِيٌّ",
+     "fr": "sportif",
+     "cat": "adjectif",
+     "note": "feminin : رِياضِيَّةٌ"
+    },
+    {
+     "ar": "أَلْعَبُ",
+     "fr": "je joue",
+     "cat": "verbe"
+    },
+    {
+     "ar": "كُرَةُ السَّلَّةِ",
+     "fr": "le basket-ball",
+     "cat": "expression"
+    },
+    {
+     "ar": "كُرَةُ القَدَمِ",
+     "fr": "le football",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَلْعَبٌ",
+     "fr": "terrain de sport",
+     "cat": "nom"
+    },
+    {
+     "ar": "غُرُوبُ الشَّمْسِ",
+     "fr": "le coucher du soleil",
+     "cat": "expression"
+    },
+    {
+     "ar": "شُرُوقٌ",
+     "fr": "lever (du soleil)",
+     "cat": "nom"
+    },
+    {
+     "ar": "الشَّمْسُ",
+     "fr": "le soleil",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَرْكَبُ",
+     "fr": "je monte (dans un vehicule)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "حافِلَةُ الجامِعَةِ",
+     "fr": "le bus de l'universite",
+     "cat": "expression"
+    },
+    {
+     "ar": "المَسْجِدُ النَّبَوِيُّ",
+     "fr": "la mosquee du Prophete",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "هُناكَ",
+     "fr": "la-bas",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "عَوْدَةٌ",
+     "fr": "retour",
+     "cat": "nom",
+     "note": "عَوْدَتِي = mon retour"
+    },
+    {
+     "ar": "أَكْتُبُ",
+     "fr": "j'ecris",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَسْتَذْكِرُ",
+     "fr": "je revise",
+     "cat": "verbe"
+    },
+    {
+     "ar": "دَرْسٌ",
+     "fr": "lecon, cours",
+     "cat": "nom"
+    },
+    {
+     "ar": "دُرُوسٌ",
+     "fr": "lecons (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : دَرْسٌ"
+    },
+    {
+     "ar": "زَمِيلٌ",
+     "fr": "camarade, collegue",
+     "cat": "nom"
+    },
+    {
+     "ar": "زُمَلاءُ",
+     "fr": "camarades (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : زَمِيلٌ"
+    },
+    {
+     "ar": "السّاعَةُ الحادِيَةَ عَشْرَةَ",
+     "fr": "onze heures",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَنامُ",
+     "fr": "je dors",
+     "cat": "verbe"
+    },
+    {
+     "ar": "ماذا",
+     "fr": "que ? quoi ?",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "لِماذا",
+     "fr": "pourquoi ?",
+     "cat": "interrogatif"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "vrai / faux (صحيح أو خطأ) : phrases dictees par le professeur (مرشد المعلم), non imprimees",
+     "items": 0
+    },
+    {
+     "n": 2,
+     "type": "repondre a 4 questions sur le texte (reponse complete)",
+     "items": 4
+    },
+    {
+     "n": 3,
+     "type": "relier 5 mots de la liste (أ) a leur contraire dans la liste (ب)",
+     "items": 5
+    },
+    {
+     "n": 4,
+     "type": "completer 5 phrases avec des mots proposes (أداء, الرياضية, تفعل, أستعد, تفطر)",
+     "items": 5
+    },
+    {
+     "n": 5,
+     "type": "remettre en ordre les mots de 3 phrases",
+     "items": 3
+    }
+   ],
+   "a_verifier": [
+    "VERIFIE AU ZOOM : pdf p. 32 a 200 dpi : imprime « فِي مَسْجِدِ كُلِيّةِ اللُّغَةِ العَرَبِيّةِ »",
+    "VERIFIE AU ZOOM : pdf p. 32 a 200 dpi : imprime « أَسْتَعِدُّ، أَتَغَدَّى، أَسْتَرِيحُ، أَسْتَذْكِرُ، أَتَحَدَّثُ، تَنْتَهِي » ; conformes",
+    "exercice 4 : mot 'تُفْطِرُ' lu avec damma finale"
+   ]
+  }
+ ]
+}

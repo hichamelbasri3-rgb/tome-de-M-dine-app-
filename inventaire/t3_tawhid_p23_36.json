@@ -1,0 +1,1185 @@
+{
+  "_description": "Livre « Tawhid » du Tome 3, pdf 23-36 (fin du livre) : lecons 5 et 6. Numero imprime = numero pdf. Dialogues resumes en francais ; versets, hadiths et invocations non recopies. Le livre se termine par l'annonce d'une seconde partie (« الدعاء إلى شهادة أن لا إله إلا الله وأن محمدا رسول الله »).",
+  "fiches": [
+    {
+      "id": "T3-TAWHID-5",
+      "livre": "T3 tawhid",
+      "unite": "5",
+      "titre_ar": "الدَّرْسُ الخامِسُ : الشِّرْكُ وَأَقْسامُهُ",
+      "titre_fr": "Lecon 5 : le polytheisme et ses divisions",
+      "pages_pdf": [
+        23,
+        29
+      ],
+      "forme": "dialogue de classe (pdf 23-27) ; vocabulaire (pdf 28) ; entrainement : 3 mots ; discussion : 5 questions (pdf 29)",
+      "notions": [
+        "« الشرك » en langue : la part ; association de deux personnes ou plus dans une chose, chacun y ayant une part (ce sont des « شركاء ») ; en religion : que l'associateur donne a un autre que Dieu une part de ce qui revient a Dieu ; c'est le plus grand des peches (An-Nisa 116) et le contraire du tawhid",
+        "deux divisions : le grand polytheisme et le petit ; le grand a plusieurs formes, autrefois comme aujourd'hui : dans l'invocation, dans l'amour, dans l'intention, dans l'obeissance et la crainte ; toutes mettent les creatures a egalite avec Dieu",
+        "dans l'invocation : demander a un autre que Dieu d'apporter un bien ou d'ecarter un mal (idoles, occupants des tombes) alors qu'ils ne possedent rien pour eux-memes ; c'est assimiler le Createur aux creatures (Al-Jinn 18)",
+        "dans l'amour : il y a l'amour propre a Dieu (base de la foi, avec veneration et glorification), qu'on ne peut adresser a nul autre (Al-Baqara 165) : l'amour des croyants est plus fort car pur, celui des polytheistes est partage avec des rivaux ; et l'amour commun, naturel (le paradis, les parents, les enfants, le compagnon d'etudes, de metier ou de voyage, les bonnes choses ; Al-Kahf 46), qui doit reposer sur la bonte et les liens, dans l'obeissance a Dieu, et ne pas depasser ses limites jusqu'a l'amour propre a Dieu",
+        "dans l'intention : l'intention a sa place dans le coeur et Dieu seul la connait ; certains veulent l'au-dela avec sincerite, d'autres sans sincerite (leur recompense diminue), d'autres veulent la vie d'ici-bas et sa parure : c'est le polytheisme d'intention (Hud 15-16 ; hadith de 'Umar ibn al-Khattab, متفق عليه, sur les actes selon les intentions)",
+        "dans l'obeissance et la crainte : faire passer avant l'ordre de Dieu les ordres de ceux qui gouvernent contre Sa loi (ex. obeir a qui ordonne de se prosterner devant un autre que Dieu) ; celui qui y est contraint, le coeur ferme dans la foi, n'a pas de peche ; pas d'obeissance aux parents dans la desobeissance a Dieu (Luqman 15)",
+        "consequence du grand polytheisme : il contredit le tawhid, fait sortir de l'islam, entraine l'entree eternelle en enfer et la privation du paradis, sauf repentir et droiture dans le tawhid (Dieu accepte le repentir)",
+        "le petit polytheisme : grand peche dont il faut se garder, mais qui ne fait pas sortir de l'islam ; exemples : un peu d'ostentation, ou des formules qui mettent la creature a egalite avec Dieu (« sans Dieu et toi », « ce que Dieu veut et ce que tu veux ») : exces envers la creature ; beaucoup de musulmans y sont tombes par ignorance et negligence ; le meilleur moyen de s'en preserver : bien connaitre sa religion, realiser le tawhid et s'eloigner de toutes les causes du polytheisme"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "الشِّرْكُ",
+          "fr": "le polytheisme, l'association",
+          "cat": "nom",
+          "note": "titre : الشرك وأقسامه"
+        },
+        {
+          "ar": "أَقْسامٌ",
+          "fr": "divisions",
+          "cat": "pluriel",
+          "note": "singulier : قِسْمٌ ; titre"
+        },
+        {
+          "ar": "مَضارُّ",
+          "fr": "mefaits, prejudices",
+          "cat": "pluriel",
+          "note": "singulier : مَضَرَّةٌ ; imprime : ومضاره على الناس"
+        },
+        {
+          "ar": "التَّخَلُّصُ مِنْ",
+          "fr": "le fait de se debarrasser de",
+          "cat": "expression",
+          "note": "imprime : كيفية التخلص منه"
+        },
+        {
+          "ar": "الابْتِعادُ",
+          "fr": "le fait de s'eloigner",
+          "cat": "nom",
+          "note": "imprime : والابتعاد عنه"
+        },
+        {
+          "ar": "النَّصِيبُ",
+          "fr": "la part",
+          "cat": "nom",
+          "note": "imprime : معنى كلمة الشرك لغة : النصيب"
+        },
+        {
+          "ar": "اشْتِراكٌ",
+          "fr": "association, participation",
+          "cat": "nom",
+          "note": "imprime : أن يكون اشتراك بين اثنين أو أكثر"
+        },
+        {
+          "ar": "شُرَكاءُ",
+          "fr": "associes",
+          "cat": "pluriel",
+          "note": "singulier : شَرِيكٌ ; imprime : فهم في هذه الحال شركاء"
+        },
+        {
+          "ar": "المُشْرِكُ",
+          "fr": "l'associateur",
+          "cat": "nom",
+          "note": "imprime : أن يصرف المشرك شيئا من حقوق الله"
+        },
+        {
+          "ar": "حُقُوقٌ",
+          "fr": "droits",
+          "cat": "pluriel",
+          "note": "singulier : حَقٌّ ; imprime : من حقوق الله"
+        },
+        {
+          "ar": "ضِدٌّ",
+          "fr": "contraire",
+          "cat": "nom",
+          "note": "imprime : ثم إن الشرك ضد التوحيد"
+        },
+        {
+          "ar": "شِرْكٌ أَكْبَرُ",
+          "fr": "grand polytheisme",
+          "cat": "expression",
+          "note": "imprime : شرك أكبر وشرك أصغر"
+        },
+        {
+          "ar": "شِرْكٌ أَصْغَرُ",
+          "fr": "petit polytheisme",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "المَحَبَّةُ",
+          "fr": "l'amour",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الشرك في المحبَّة"
+        },
+        {
+          "ar": "النِّيَّةُ",
+          "fr": "l'intention",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الشرك في النيَّة"
+        },
+        {
+          "ar": "تَسْوِيَةٌ",
+          "fr": "mise a egalite",
+          "cat": "nom",
+          "note": "imprime : فيها تسوية بين الله تعالى والمخلوقين"
+        },
+        {
+          "ar": "جَلْبُ نَفْعٍ",
+          "fr": "le fait d'apporter un bien",
+          "cat": "expression",
+          "note": "imprime : في جلب نفع أو دفع ضر"
+        },
+        {
+          "ar": "ضُرٌّ",
+          "fr": "mal, dommage",
+          "cat": "nom",
+          "note": "imprime : أو دفع ضر"
+        },
+        {
+          "ar": "أَصْنامٌ",
+          "fr": "idoles",
+          "cat": "pluriel",
+          "note": "singulier : صَنَمٌ ; imprime : كالأصنام وأصحاب القبور"
+        },
+        {
+          "ar": "أَصْحابُ القُبُورِ",
+          "fr": "les occupants des tombes",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "قاسَ",
+          "fr": "il a compare (par analogie)",
+          "cat": "verbe",
+          "note": "imprime : إنهم قاسوا الخالق بالمخلوقين"
+        },
+        {
+          "ar": "وَجَّهَ",
+          "fr": "il a dirige, adresse",
+          "cat": "verbe",
+          "note": "imprime : ووجهوا الدعاء لغير الله"
+        },
+        {
+          "ar": "أَوْقَعَ",
+          "fr": "il a fait tomber (dans)",
+          "cat": "verbe",
+          "note": "imprime : مما أوقعهم في هذا النوع"
+        },
+        {
+          "ar": "مُشْتَرَكٌ",
+          "fr": "commun, partage",
+          "cat": "adjectif",
+          "note": "imprime : المحبة المشتركة العامة"
+        },
+        {
+          "ar": "تَعْظِيمٌ",
+          "fr": "veneration",
+          "cat": "nom",
+          "note": "imprime : والتي فيها تعظيم وإجلال لله"
+        },
+        {
+          "ar": "إِجْلالٌ",
+          "fr": "glorification, respect",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "مِنْ شَأْنِهِ",
+          "fr": "de nature a",
+          "cat": "expression",
+          "note": "imprime : لأن هذا من شأنه الوقوع في الشرك"
+        },
+        {
+          "ar": "مُوَزَّعٌ",
+          "fr": "partage, reparti",
+          "cat": "adjectif",
+          "note": "imprime : وحب المشركين موزع بين الله والأنداد"
+        },
+        {
+          "ar": "أَنْدادٌ",
+          "fr": "rivaux, egaux (pretendus)",
+          "cat": "pluriel",
+          "note": "lexique : جمع ند ، والند هو المثيل والنظير والشبيه"
+        },
+        {
+          "ar": "نِدٌّ",
+          "fr": "egal, rival",
+          "cat": "nom",
+          "note": "lexique"
+        },
+        {
+          "ar": "إِشْراكٌ",
+          "fr": "le fait d'associer",
+          "cat": "nom",
+          "note": "imprime : وإشراك لغيره معه"
+        },
+        {
+          "ar": "طَبْعٌ",
+          "fr": "nature, disposition innee",
+          "cat": "nom",
+          "note": "imprime : هذا النوع من المحبة طبع في الإنسان"
+        },
+        {
+          "ar": "زَمِيلٌ",
+          "fr": "camarade, collegue",
+          "cat": "nom",
+          "note": "imprime : أو لزميله في الدراسة"
+        },
+        {
+          "ar": "الصِّناعَةُ",
+          "fr": "le metier, l'artisanat",
+          "cat": "nom",
+          "note": "imprime : أو الصناعة أو السفر"
+        },
+        {
+          "ar": "الخَيْراتُ",
+          "fr": "les bonnes choses",
+          "cat": "pluriel",
+          "note": "imprime : أو حب الخيرات"
+        },
+        {
+          "ar": "البِرُّ",
+          "fr": "la bonte, le bon caractere",
+          "cat": "nom",
+          "note": "lexique : حسن الخلق ، وعكسه الإثم سوء الخلق"
+        },
+        {
+          "ar": "الصِّلَةُ",
+          "fr": "le lien (de parente, d'amitie)",
+          "cat": "nom",
+          "note": "imprime avec voyelles : على البرّ والصِّلة"
+        },
+        {
+          "ar": "الفَسادُ",
+          "fr": "la corruption",
+          "cat": "nom",
+          "note": "imprime : وبعدا عن الفساد"
+        },
+        {
+          "ar": "تَجاوَزَ",
+          "fr": "il a depasse",
+          "cat": "verbe",
+          "note": "imprime : وأن لا تتجاوز المحبة المشتركة العامة حدودها"
+        },
+        {
+          "ar": "حُدُودٌ",
+          "fr": "limites",
+          "cat": "pluriel",
+          "note": "singulier : حَدٌّ ; imprime : حدودها"
+        },
+        {
+          "ar": "القَصْدُ",
+          "fr": "le but, l'intention",
+          "cat": "nom",
+          "note": "imprime : الشرك في القصد والإرادة"
+        },
+        {
+          "ar": "الإِرادَةُ",
+          "fr": "la volonte",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "سَعَى",
+          "fr": "il s'est efforce",
+          "cat": "verbe",
+          "note": "imprime : ويسعى لها بإخلاص"
+        },
+        {
+          "ar": "زِينَةٌ",
+          "fr": "parure, ornement",
+          "cat": "nom",
+          "note": "imprime : الحياة الدنيا وزينتها"
+        },
+        {
+          "ar": "عُمَرُ بْنُ الخَطّابِ",
+          "fr": "'Umar ibn al-Khattab (compagnon)",
+          "cat": "nom propre",
+          "note": "rapporteur du hadith sur les intentions (متفق عليه), non recopie"
+        },
+        {
+          "ar": "جازَى",
+          "fr": "il a retribue",
+          "cat": "verbe",
+          "note": "imprime : يعلمها الله ويجازي عليها"
+        },
+        {
+          "ar": "أَعْمالُ القُلُوبِ",
+          "fr": "les actes du coeur",
+          "cat": "expression",
+          "note": "imprime : فكذلك النيات وأعمال القلوب"
+        },
+        {
+          "ar": "أَلْقَى",
+          "fr": "il a lance, transmis",
+          "cat": "verbe",
+          "note": "imprime : الأوامر التي يلقيها إليهم"
+        },
+        {
+          "ar": "حَكَمَ",
+          "fr": "il a gouverne",
+          "cat": "verbe",
+          "note": "imprime : من يحكمهم بخلاف شرع الله"
+        },
+        {
+          "ar": "بِخِلافِ",
+          "fr": "contrairement a",
+          "cat": "preposition",
+          "note": "imprime : بخلاف شرع الله"
+        },
+        {
+          "ar": "مُقَدَّمٌ عَلَى",
+          "fr": "place avant",
+          "cat": "expression",
+          "note": "imprime : جعلوها مقدمة على أمر الله"
+        },
+        {
+          "ar": "السُّجُودُ",
+          "fr": "la prosternation",
+          "cat": "nom",
+          "note": "imprime : بالسجود لغير الله"
+        },
+        {
+          "ar": "أُكْرِهَ",
+          "fr": "il a ete contraint",
+          "cat": "verbe",
+          "note": "imprime : أما من كره عليه وقلبه مطمئن بالإيمان"
+        },
+        {
+          "ar": "مُطْمَئِنٌّ",
+          "fr": "tranquille, ferme",
+          "cat": "adjectif",
+          "note": "imprime : وقلبه مطمئن بالإيمان"
+        },
+        {
+          "ar": "إِثْمٌ",
+          "fr": "peche, faute",
+          "cat": "nom",
+          "note": "imprime : فلا إثم عليه ; lexique : الإثم سوء الخلق (contraire de البر)"
+        },
+        {
+          "ar": "مَعْصِيَةٌ",
+          "fr": "desobeissance",
+          "cat": "nom",
+          "note": "imprime : في معصية الله"
+        },
+        {
+          "ar": "أَخْرَجَ",
+          "fr": "il a fait sortir",
+          "cat": "verbe",
+          "note": "imprime : ويخرج صاحبه عن الإسلام"
+        },
+        {
+          "ar": "الخُلُودُ",
+          "fr": "l'eternite (le sejour eternel)",
+          "cat": "nom",
+          "note": "imprime : دخول النار والخلود فيها"
+        },
+        {
+          "ar": "حِرْمانٌ",
+          "fr": "privation",
+          "cat": "nom",
+          "note": "imprime : وحرمانه من الجنة"
+        },
+        {
+          "ar": "تابَ مِنْ",
+          "fr": "il s'est repenti de",
+          "cat": "verbe",
+          "note": "imprime : إلا أن يتوب منه"
+        },
+        {
+          "ar": "اسْتَقامَ عَلَى",
+          "fr": "il est reste droit dans",
+          "cat": "verbe",
+          "note": "imprime : ويستقيم على التوحيد"
+        },
+        {
+          "ar": "تَوْبَةٌ",
+          "fr": "repentir",
+          "cat": "nom",
+          "note": "imprime : يقبل توبته"
+        },
+        {
+          "ar": "اتَّقَى",
+          "fr": "il s'est garde de",
+          "cat": "verbe",
+          "note": "imprime : لنتقيه"
+        },
+        {
+          "ar": "الحَذَرُ",
+          "fr": "la prudence, le fait de se garder",
+          "cat": "nom",
+          "note": "imprime : يجب الحذر منه"
+        },
+        {
+          "ar": "الرِّياءُ",
+          "fr": "l'ostentation",
+          "cat": "nom",
+          "note": "imprime : كيسير الرياء"
+        },
+        {
+          "ar": "يَسِيرٌ",
+          "fr": "peu, petite quantite",
+          "cat": "adjectif",
+          "note": "imprime : كيسير الرياء"
+        },
+        {
+          "ar": "أَوْهَمَ",
+          "fr": "il a donne a croire",
+          "cat": "verbe",
+          "note": "imprime : ما يوهم المساواة"
+        },
+        {
+          "ar": "المُساواةُ",
+          "fr": "l'egalite",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "رُتْبَةٌ",
+          "fr": "rang, degre",
+          "cat": "nom",
+          "note": "imprime : لا يبلغ رتبة العبادة"
+        },
+        {
+          "ar": "ابْتُلِيَ بِ",
+          "fr": "il a ete eprouve par, est tombe dans",
+          "cat": "verbe",
+          "note": "imprime : ولقد ابتلي كثير من المسلمين"
+        },
+        {
+          "ar": "ماضِياً وَحاضِراً",
+          "fr": "par le passe et aujourd'hui",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "خَطَرٌ",
+          "fr": "danger",
+          "cat": "nom",
+          "note": "imprime : بسبب جهلهم لخطر هذا النوع"
+        },
+        {
+          "ar": "تَساهُلٌ",
+          "fr": "laxisme, negligence",
+          "cat": "nom",
+          "note": "imprime : وتساهلهم فيه"
+        },
+        {
+          "ar": "المُسْتَعانُ",
+          "fr": "Celui dont on implore l'aide",
+          "cat": "nom",
+          "note": "imprime : والله المستعان"
+        },
+        {
+          "ar": "عَلَى بَصِيرَةٍ",
+          "fr": "en pleine connaissance, avec clairvoyance",
+          "cat": "expression",
+          "note": "imprime : أن يكون المسلم على بصيرة من دينه"
+        },
+        {
+          "ar": "أَسْبابٌ",
+          "fr": "causes",
+          "cat": "pluriel",
+          "note": "singulier : سَبَبٌ ; imprime : عن كل أسباب الشرك"
+        },
+        {
+          "ar": "الفاسِدُ",
+          "fr": "mauvais, corrompu",
+          "cat": "adjectif",
+          "note": "lexique : الذي لا يصلح ولا يحمل فائدة ، بل يأتي بالضرر"
+        },
+        {
+          "ar": "حَبِطَ",
+          "fr": "il a ete reduit a neant (l'oeuvre)",
+          "cat": "verbe",
+          "note": "lexique : فعل ماض بمعنى خاب وخسر وبطل وسقط ؛ مأخوذ من الحَبَط : نوع نبات إذا أكلته الأنعام أصابها الحبط فتموت"
+        },
+        {
+          "ar": "خابَ",
+          "fr": "il a echoue",
+          "cat": "verbe",
+          "note": "lexique"
+        },
+        {
+          "ar": "خَسِرَ",
+          "fr": "il a perdu",
+          "cat": "verbe",
+          "note": "lexique"
+        },
+        {
+          "ar": "بَطَلَ",
+          "fr": "il est devenu nul",
+          "cat": "verbe",
+          "note": "lexique"
+        },
+        {
+          "ar": "سَقَطَ",
+          "fr": "il est tombe",
+          "cat": "verbe",
+          "note": "lexique"
+        },
+        {
+          "ar": "نَباتٌ",
+          "fr": "plante",
+          "cat": "nom",
+          "note": "lexique"
+        },
+        {
+          "ar": "الأَنْعامُ",
+          "fr": "le betail",
+          "cat": "nom",
+          "note": "lexique"
+        },
+        {
+          "ar": "نَوَى",
+          "fr": "il a eu l'intention de",
+          "cat": "verbe",
+          "note": "lexique : قصد ، أراد ; exemple imprime : نويت أن أزورك أمس فنسيت"
+        },
+        {
+          "ar": "الغُلُوُّ",
+          "fr": "l'exces, l'outrance",
+          "cat": "nom",
+          "note": "lexique : الزيادة مع مجاوزة الحد المطلوب مما يؤدي إلى الفساد ؛ غلا يغلو"
+        },
+        {
+          "ar": "غَلا",
+          "fr": "il a exagere",
+          "cat": "verbe",
+          "note": "lexique : غلا ، يغلو"
+        },
+        {
+          "ar": "مُجاوَزَةٌ",
+          "fr": "depassement",
+          "cat": "nom",
+          "note": "lexique"
+        },
+        {
+          "ar": "الخالِصُ",
+          "fr": "pur, sans melange",
+          "cat": "adjectif",
+          "note": "lexique : الصافي الذي لا يخالطه شيء ; exemple imprime : شربت لبنا خالصا"
+        },
+        {
+          "ar": "خالَطَ",
+          "fr": "il s'est mele a",
+          "cat": "verbe",
+          "note": "lexique"
+        },
+        {
+          "ar": "لا يُبْخَسُونَ",
+          "fr": "on ne les lese pas",
+          "cat": "expression",
+          "note": "lexique : لا ينقصون حقهم ، ولا يؤخذ منه شيء"
+        },
+        {
+          "ar": "حُسْنُ الخُلُقِ",
+          "fr": "le bon caractere",
+          "cat": "expression",
+          "note": "lexique"
+        },
+        {
+          "ar": "سُوءُ الخُلُقِ",
+          "fr": "le mauvais caractere",
+          "cat": "expression",
+          "note": "lexique"
+        },
+        {
+          "ar": "الطِّفْلَةُ",
+          "fr": "la petite fille",
+          "cat": "nom",
+          "note": "question 3"
+        },
+        {
+          "ar": "التَّعْبِيرُ",
+          "fr": "l'expression, la formule",
+          "cat": "nom",
+          "note": "question 3 : أيجوز للمسلم مثل هذا التعبير"
+        },
+        {
+          "ar": "مَمْنُوعٌ",
+          "fr": "interdit",
+          "cat": "adjectif",
+          "note": "question 4 : المحبة الممنوعة والمحبة الجائزة"
+        },
+        {
+          "ar": "جائِزٌ",
+          "fr": "permis",
+          "cat": "adjectif",
+          "note": "question 4"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "entrainement : employer 3 mots dans des phrases (pdf p. 29)",
+          "items": 3
+        },
+        {
+          "n": 2,
+          "type": "discussion : 5 questions (formes du grand polytheisme avec exemples ; cause du polytheisme d'obeissance ; une formule (« sans Dieu et toi... ») est-elle permise et pourquoi ; amour interdit et amour permis ; sens de 4 mots) (pdf p. 29)",
+          "items": 5
+        }
+      ],
+      "a_verifier": [
+        "versets cites et non recopies : An-Nisa 116, Al-Jinn 18, Al-Baqara 165, Al-Kahf 46, Hud 15-16, Luqman 15 ; hadith de 'Umar (متفق عليه) non recopie",
+        "VERIFIE AU ZOOM : pdf p. 26 a 200 dpi : imprime « أما من كره وقلبه مطمئن بالإيمان فلا إثم عليه » (sans voyelles, sans « عليه » apres le verbe) ; lecture passive أُكْرِهَ (contraint) conservee : voyelles de moi",
+        "lexique p. 28 : l'entree « حبط » apparait deux fois (sous « الفاسد » puis seule) avec le meme sens ; une seule entree gardee"
+      ]
+    },
+    {
+      "id": "T3-TAWHID-6",
+      "livre": "T3 tawhid",
+      "unite": "6",
+      "titre_ar": "الدَّرْسُ السّادِسُ : الإِيمانُ وَأَرْكانُهُ السِّتَّةُ",
+      "titre_fr": "Lecon 6 : la foi et ses six piliers",
+      "pages_pdf": [
+        30,
+        36
+      ],
+      "forme": "dialogue de classe (pdf 30-34) ; vocabulaire (pdf 34-35) ; entrainement : 3 mots ; discussion : 5 questions (pdf 35-36) ; mention de cloture de la premiere partie (pdf 36)",
+      "notions": [
+        "« الإيمان » en langue : croire vrai (contraire : traiter de menteur) ; en religion : croyance du coeur, parole de la langue et action des membres",
+        "hadith de Jibril (Muslim ; al-Bukhari de facon proche) : Jibril interroge le Prophete sur l'islam, la foi et l'ihsan ; les six piliers de la foi : croire en Dieu, Ses anges, Ses livres, Ses messagers, le Jour dernier et le decret, son bien et son mal",
+        "Dieu : Seigneur des mondes, Createur, Pourvoyeur, Il nous protege ; Lui obeir et L'adorer seul ; celui qui mecroit ou associe va au Feu ; les anges : creatures de Dieu, d'un nombre immense connu de Lui seul, qui ne Lui desobeissent pas et font ce qui leur est ordonne ; parmi eux Jibril, l'ange de la revelation",
+        "les livres : parole de Dieu revelee a Ses messagers, tout y est vrai ; parmi eux les Psaumes (donnes a Dawud), les feuillets d'Ibrahim, la Torah, l'Evangile et le Coran ; on croit a ce qui y vient de Dieu sans alteration, mais comme la Torah et l'Evangile ont ete alteres, on agit selon le Coran jusqu'a l'Heure ; il scelle les messages celestes, contient les nouvelles des anciens et de l'avenir, et Dieu l'a preserve (Al-Hijr 9)",
+        "les messagers : la foi n'est valide qu'en croyant a tous, sans distinction ; Dieu a choisi des hommes comme annonciateurs et avertisseurs, soutenus par des miracles ; Il les a honores et preserves des interdits ; noms cites : Nuh, Ibrahim, Musa, 'Isa fils de Maryam, puis le sceau des messagers Muhammad",
+        "le Jour dernier : le Jour de la resurrection ; s'y preparer ; les hommes sont ressuscites, il y a le compte et la balance ; les vertueux vont au paradis, les ennemis de Dieu au Feu (Ach-Choura 7)",
+        "le decret (« القدر ») : sixieme pilier ; la foi de celui qui le nie n'est pas valide ; c'est l'arret de Dieu, Son jugement, Son ordre, Sa mesure et Sa gestion des etats de l'univers ; ce que Dieu veut est, ce qu'Il ne veut pas n'est pas ; nul ne conteste Son arret ; il faut l'accepter et s'en satisfaire ; les hommes sont tenus d'obeir et de ne pas desobeir, et Dieu leur demandera compte : recompense pour l'obeissant, chatiment pour le desobeissant",
+        "l'ihsan : adorer Dieu comme si on Le voyait, car si on ne Le voit pas, Lui nous voit ; on accomplit alors le culte avec soin, sans negligence ; c'est le plus haut degre (An-Nisa 125, An-Nahl 128)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "التَّكْذِيبُ",
+          "fr": "le fait de traiter de menteur, de nier",
+          "cat": "nom",
+          "note": "imprime : وضده التكذيب"
+        },
+        {
+          "ar": "آمَنَ بِ",
+          "fr": "il a cru en",
+          "cat": "verbe",
+          "note": "imprime : آمن بالخبر قوم"
+        },
+        {
+          "ar": "كَذَّبَ بِ",
+          "fr": "il a traite de mensonge",
+          "cat": "verbe",
+          "note": "imprime : وكذب به قوم"
+        },
+        {
+          "ar": "اعْتِقادٌ بِالقَلْبِ",
+          "fr": "croyance du coeur",
+          "cat": "expression",
+          "note": "imprime : اعتقاد بالقلب ، وقول باللسان ، وعمل بالأركان"
+        },
+        {
+          "ar": "اللِّسانُ",
+          "fr": "la langue (organe)",
+          "cat": "nom",
+          "note": "imprime : وقول باللسان"
+        },
+        {
+          "ar": "أَرْكانٌ",
+          "fr": "piliers ; membres (du corps)",
+          "cat": "pluriel",
+          "note": "singulier : رُكْنٌ ; lexique : وأركان الشيء جوانبه التي يستند إليها ويقوم بها ; imprime : وعمل بالأركان"
+        },
+        {
+          "ar": "جِبْرِيلُ",
+          "fr": "Jibril (l'ange Gabriel)",
+          "cat": "nom propre",
+          "note": "imprime avec voyelles : حديث جَبريل ; ملك الوحي"
+        },
+        {
+          "ar": "أَنْصَتَ",
+          "fr": "il a ecoute en silence",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : لِيُنْصِتْ كل منكم"
+        },
+        {
+          "ar": "المَلائِكَةُ",
+          "fr": "les anges",
+          "cat": "pluriel",
+          "note": "singulier : مَلَكٌ ; imprime : ومفردهم ملك"
+        },
+        {
+          "ar": "الكُتُبُ",
+          "fr": "les livres",
+          "cat": "pluriel",
+          "note": "singulier : كِتابٌ ; imprime : الكتب جمع كتاب"
+        },
+        {
+          "ar": "الرُّسُلُ",
+          "fr": "les messagers",
+          "cat": "pluriel",
+          "note": "singulier : رَسُولٌ"
+        },
+        {
+          "ar": "اليَوْمُ الآخِرُ",
+          "fr": "le Jour dernier",
+          "cat": "expression",
+          "note": "imprime : هو يوم القيامة"
+        },
+        {
+          "ar": "القَدَرُ",
+          "fr": "le decret divin",
+          "cat": "nom",
+          "note": "imprime avec voyelles : القَدَر ; le bien et le mal qu'il comporte"
+        },
+        {
+          "ar": "مَصِيرٌ",
+          "fr": "destination finale, issue",
+          "cat": "nom",
+          "note": "lexique : مصيره : نهاية أمره وخاتمته"
+        },
+        {
+          "ar": "خاتِمَةٌ",
+          "fr": "fin",
+          "cat": "nom",
+          "note": "lexique"
+        },
+        {
+          "ar": "أَطاعَ",
+          "fr": "il a obei",
+          "cat": "verbe",
+          "note": "imprime : أمرهم بعبادته وحده لا شريك له فأطاعوه"
+        },
+        {
+          "ar": "عَصَى",
+          "fr": "il a desobei",
+          "cat": "verbe",
+          "note": "imprime : لا يعصون الله ما أمرهم"
+        },
+        {
+          "ar": "الوَحْيُ",
+          "fr": "la revelation",
+          "cat": "nom",
+          "note": "imprime : جبريل ملك الوحي"
+        },
+        {
+          "ar": "الزَّبُورُ",
+          "fr": "les Psaumes",
+          "cat": "nom propre",
+          "note": "imprime avec voyelles : الزَّبُور ، وقد آتاه الله رسوله داود"
+        },
+        {
+          "ar": "داوُدُ",
+          "fr": "Dawud (David, prophete)",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "صُحُفُ إِبْراهِيمَ",
+          "fr": "les feuillets d'Ibrahim",
+          "cat": "expression",
+          "note": "imprime avec voyelles : وصُحُف إبراهيم"
+        },
+        {
+          "ar": "الإِنْجِيلُ",
+          "fr": "l'Evangile",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "القُرْآنُ",
+          "fr": "le Coran",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "مُجْتَمِعَةً",
+          "fr": "ensemble, reunis",
+          "cat": "adverbe",
+          "note": "imprime : بكل هذه الكتب مجتمعة"
+        },
+        {
+          "ar": "النَّصارَى",
+          "fr": "les chretiens",
+          "cat": "nom",
+          "note": "imprime : كما فعل اليهود والنصارى"
+        },
+        {
+          "ar": "قامَتِ السّاعَةُ",
+          "fr": "l'Heure est arrivee",
+          "cat": "expression",
+          "note": "imprime : إلى أن تقوم الساعة"
+        },
+        {
+          "ar": "الرِّسالاتُ",
+          "fr": "les messages",
+          "cat": "pluriel",
+          "note": "singulier : رِسالَةٌ ; imprime : جميع الرسالات التي أنزلها من السماء"
+        },
+        {
+          "ar": "حَفِظَ",
+          "fr": "il a preserve, garde",
+          "cat": "verbe",
+          "note": "imprime : وهو الذي حفظه الله من التغيير"
+        },
+        {
+          "ar": "باقِي",
+          "fr": "le reste de",
+          "cat": "nom",
+          "note": "imprime : ويترك باقي المرسلين"
+        },
+        {
+          "ar": "المُرْسَلُونَ",
+          "fr": "les envoyes",
+          "cat": "pluriel",
+          "note": "singulier : مُرْسَلٌ ; imprime"
+        },
+        {
+          "ar": "اخْتارَ",
+          "fr": "il a choisi",
+          "cat": "verbe",
+          "note": "imprime : ولقد اختار الله رجالا"
+        },
+        {
+          "ar": "مُبَشِّرُونَ",
+          "fr": "annonciateurs",
+          "cat": "pluriel",
+          "note": "imprime : ليكونوا مبشرين ومنذرين"
+        },
+        {
+          "ar": "مُنْذِرُونَ",
+          "fr": "avertisseurs",
+          "cat": "pluriel",
+          "note": "imprime"
+        },
+        {
+          "ar": "أَيَّدَ",
+          "fr": "il a soutenu, appuye",
+          "cat": "verbe",
+          "note": "imprime : وأيدهم بالمعجزات"
+        },
+        {
+          "ar": "المُعْجِزاتُ",
+          "fr": "les miracles (des prophetes)",
+          "cat": "pluriel",
+          "note": "lexique : جمع معجزة ، وهي الأمر الخارق للعادة الذي يعجز الناس أن يفعلوه ، يجريه الله على يد الأنبياء تصديقا لهم ; exemple : le Coran, miracle de Muhammad"
+        },
+        {
+          "ar": "خارِقٌ لِلْعادَةِ",
+          "fr": "qui sort de l'ordinaire",
+          "cat": "expression",
+          "note": "lexique"
+        },
+        {
+          "ar": "أَقْوامٌ",
+          "fr": "peuples",
+          "cat": "pluriel",
+          "note": "singulier : قَوْمٌ ; lexique : أمام أقوامهم"
+        },
+        {
+          "ar": "بَلَّغَ",
+          "fr": "il a transmis",
+          "cat": "verbe",
+          "note": "imprime : فبلغوا رسالة ربهم ; lexique : بلّغوا : أخبروا ، وهو من البلاغ أي الخبر"
+        },
+        {
+          "ar": "البَلاغُ",
+          "fr": "la transmission, le message",
+          "cat": "nom",
+          "note": "lexique"
+        },
+        {
+          "ar": "فَرَّقَ بَيْنَ",
+          "fr": "il a fait une distinction entre",
+          "cat": "verbe",
+          "note": "imprime : ولا نفرق بين أحد منهم"
+        },
+        {
+          "ar": "كَرَّمَ",
+          "fr": "il a honore",
+          "cat": "verbe",
+          "note": "imprime : ولقد كرم الله الرسل"
+        },
+        {
+          "ar": "المُحَرَّماتُ",
+          "fr": "les interdits",
+          "cat": "pluriel",
+          "note": "imprime : الوقوع في المحرمات"
+        },
+        {
+          "ar": "نُوحٌ",
+          "fr": "Nuh (Noe, prophete)",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "مُوسَى",
+          "fr": "Musa (Moise, prophete)",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "عِيسَى بْنُ مَرْيَمَ",
+          "fr": "'Isa fils de Maryam (Jesus, prophete)",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "خاتَمُ المُرْسَلِينَ",
+          "fr": "le sceau des messagers",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "اسْتَعَدَّ لِ",
+          "fr": "il s'est prepare a",
+          "cat": "verbe",
+          "note": "imprime : فعلينا أن نؤمن به ونستعد له"
+        },
+        {
+          "ar": "بَعَثَ",
+          "fr": "il a ressuscite ; il a envoye",
+          "cat": "verbe",
+          "note": "imprime : يبعث الله الناس فيه"
+        },
+        {
+          "ar": "البَعْثُ",
+          "fr": "la resurrection",
+          "cat": "nom",
+          "note": "imprime : فيقومون للبعث بعد الموت"
+        },
+        {
+          "ar": "الحِسابُ",
+          "fr": "le compte (du Jugement)",
+          "cat": "nom",
+          "note": "imprime : وفيه الحساب والميزان"
+        },
+        {
+          "ar": "المِيزانُ",
+          "fr": "la balance",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "الصّالِحُونَ",
+          "fr": "les vertueux",
+          "cat": "pluriel",
+          "note": "imprime : فأما الصالحون فإلى الجنة"
+        },
+        {
+          "ar": "أَعْداءُ اللهِ",
+          "fr": "les ennemis de Dieu",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "قَضاءٌ",
+          "fr": "arret, decision (divine)",
+          "cat": "nom",
+          "note": "imprime : ومعنى القدر : قضاء الله وحكمه"
+        },
+        {
+          "ar": "تَقْدِيرٌ",
+          "fr": "mesure, predestination",
+          "cat": "nom",
+          "note": "imprime : وأمره وتقديره وتدبيره"
+        },
+        {
+          "ar": "تَدْبِيرٌ",
+          "fr": "gestion, administration",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "الكَوْنُ",
+          "fr": "l'univers",
+          "cat": "nom",
+          "note": "imprime : لأحوال الكون"
+        },
+        {
+          "ar": "قَدَّرَ",
+          "fr": "il a decrete, mesure",
+          "cat": "verbe",
+          "note": "imprime : ما قدره الله لابد من وقوعه"
+        },
+        {
+          "ar": "لابُدَّ مِنْ",
+          "fr": "il est inevitable que",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "تَصْرِيفٌ",
+          "fr": "disposition, gestion",
+          "cat": "nom",
+          "note": "imprime : بإرادة الله وحكمته وتصريفه"
+        },
+        {
+          "ar": "الاعْتِراضُ عَلَى",
+          "fr": "le fait de contester",
+          "cat": "expression",
+          "note": "imprime : ولا يجوز لأحد الاعتراض على قضاء الله"
+        },
+        {
+          "ar": "الرِّضا",
+          "fr": "la satisfaction, l'acceptation",
+          "cat": "nom",
+          "note": "imprime : التسليم والرضا بعد القضاء"
+        },
+        {
+          "ar": "مَنْهِيُّونَ عَنْ",
+          "fr": "a qui l'on a interdit",
+          "cat": "expression",
+          "note": "imprime : ومنهيون عن المعصية"
+        },
+        {
+          "ar": "حاسَبَ",
+          "fr": "il a demande des comptes",
+          "cat": "verbe",
+          "note": "imprime : وسيحاسبهم الله"
+        },
+        {
+          "ar": "الثَّوابُ",
+          "fr": "la recompense",
+          "cat": "nom",
+          "note": "imprime : فالثواب للمطيع"
+        },
+        {
+          "ar": "العِقابُ",
+          "fr": "le chatiment",
+          "cat": "nom",
+          "note": "imprime : والعقاب للعاصي"
+        },
+        {
+          "ar": "المُطِيعُ",
+          "fr": "l'obeissant",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "مَنْزِلَةٌ",
+          "fr": "rang, degre",
+          "cat": "nom",
+          "note": "imprime : توضيحا لمنزلة الإحسان"
+        },
+        {
+          "ar": "المُعايَنَةُ",
+          "fr": "le fait de voir de ses yeux",
+          "cat": "nom",
+          "note": "imprime : كما لو أنه في حال المعاينة والمشاهدة"
+        },
+        {
+          "ar": "المُشاهَدَةُ",
+          "fr": "la contemplation, le fait de voir",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "إِتْقانٌ",
+          "fr": "perfection, soin",
+          "cat": "nom",
+          "note": "imprime : بإتقان فلا يتساهل في أدائها"
+        },
+        {
+          "ar": "تَساهَلَ",
+          "fr": "il s'est relache",
+          "cat": "verbe",
+          "note": "imprime : فلا يتساهل"
+        },
+        {
+          "ar": "المُحْسِنُ",
+          "fr": "celui qui excelle (pratique l'ihsan)",
+          "cat": "nom",
+          "note": "imprime : فالعابد المحسن"
+        },
+        {
+          "ar": "سِرّاً وَعَلانِيَةً",
+          "fr": "en secret et en public",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "النَّتائِجُ",
+          "fr": "les resultats",
+          "cat": "pluriel",
+          "note": "singulier : نَتِيجَةٌ ; imprime : إلى أحسن النتائج"
+        },
+        {
+          "ar": "أَنْذَرَ",
+          "fr": "il a averti",
+          "cat": "verbe",
+          "note": "lexique : تنذر : تحذر ، تخوف من عاقبة العصيان ؛ الماضي : أنذر ؛ المصدر : إنذار"
+        },
+        {
+          "ar": "إِنْذارٌ",
+          "fr": "avertissement",
+          "cat": "nom",
+          "note": "lexique"
+        },
+        {
+          "ar": "خَوَّفَ",
+          "fr": "il a fait craindre",
+          "cat": "verbe",
+          "note": "lexique"
+        },
+        {
+          "ar": "العِصْيانُ",
+          "fr": "la desobeissance",
+          "cat": "nom",
+          "note": "lexique : من عاقبة العصيان"
+        },
+        {
+          "ar": "أُمُّ القُرَى",
+          "fr": "la Mere des cites (La Mecque)",
+          "cat": "expression",
+          "note": "lexique : المراد بها مكة ؛ القرى جمع قرية ؛ ainsi nommee pour sa preseance, la presence de la Maison sacree et le debut du message de l'islam"
+        },
+        {
+          "ar": "قُرًى",
+          "fr": "cites, villages",
+          "cat": "pluriel",
+          "note": "singulier : قَرْيَةٌ ; lexique"
+        },
+        {
+          "ar": "سائِرُ",
+          "fr": "l'ensemble des, tous les autres",
+          "cat": "nom",
+          "note": "lexique : على سائر القرى"
+        },
+        {
+          "ar": "يَوْمُ الجَمْعِ",
+          "fr": "le Jour du rassemblement",
+          "cat": "expression",
+          "note": "lexique : يوم القيامة ... يجمع الله الناس فيه للحساب ، الذي لا ريب فيه ولا شك"
+        },
+        {
+          "ar": "رَيْبٌ",
+          "fr": "doute",
+          "cat": "nom",
+          "note": "lexique : لا ريب فيه"
+        },
+        {
+          "ar": "مَوْضُوعٌ",
+          "fr": "sujet, redaction",
+          "cat": "nom",
+          "note": "question 3 : اكتب موضوعا في هذا المعنى"
+        },
+        {
+          "ar": "القِسْمُ الأَوَّلُ",
+          "fr": "la premiere partie",
+          "cat": "expression",
+          "note": "pdf 36 : تم القسم الأول من دروس التوحيد ويليه القسم الثاني"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "entrainement : employer 3 mots dans des phrases (pdf p. 35)",
+          "items": 3
+        },
+        {
+          "n": 2,
+          "type": "discussion : 5 questions (sens de la foi et ses six piliers ; la foi aux messagers avec cinq noms ; rediger sur le Jour dernier ; devoir envers le decret ; sens de l'ihsan et comment l'adorateur y parvient) (pdf p. 36)",
+          "items": 5
+        }
+      ],
+      "a_verifier": [
+        "hadith de Jibril (Muslim) cite en partie ; non recopie",
+        "versets cites et non recopies : Al-Hijr 9, Ach-Choura 7, An-Nisa 125, An-Nahl 128 ; invocation finale (pdf 34) non recopiee",
+        "pdf p. 36 : le livre annonce une seconde partie des lecons de tawhid (« الدعاء إلى شهادة... ») : verifier si elle se trouve dans le Tome 4"
+      ]
+    }
+  ]
+}

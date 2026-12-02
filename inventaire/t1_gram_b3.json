@@ -1,0 +1,414 @@
+{
+  "_description": "Grammaire T1, lecons 9 et 10 (pdf 44-57). Mots sous forme indefinie ; 'boite' = encadre 'mots nouveaux' du livre.",
+  "fiches": [
+    {
+      "id": "T1-GRAM-L9",
+      "livre": "T1 grammaire",
+      "unite": "-",
+      "titre_ar": "الدرس التاسع",
+      "titre_fr": "Lecon 9 : le nom et son adjectif (المنعوت والنعت), الذي, adjectifs en -ان",
+      "pages_pdf": [
+        44,
+        50
+      ],
+      "forme": "(أ) nom indefini + adjectif indefini ; (ب) nom defini + adjectif defini ; 3 exercices + encadre de mots nouveaux",
+      "notions": [
+        "nom + adjectif indefinis : عَبّاسٌ تاجِرٌ غَنِيٌّ ; العَرَبِيَّةُ لُغَةٌ سَهْلَةٌ",
+        "l'adjectif suit le nom et s'accorde avec lui en genre, nombre, cas et (in)definition",
+        "(ب) nom defini + adjectif defini forme un groupe (pas une phrase) : المُدَرِّسُ الجَدِيدُ, السَّيّارَةُ الجَمِيلَةُ, المِلْعَقَةُ الصَّغِيرَةُ",
+        "mots du schema : مَنْعُوتٌ (nom qualifie) et نَعْتٌ (adjectif qualificatif), avec fleches dans l'encadre p. 50",
+        "adjectifs de forme فَعْلان, sans tanwin : كَسْلانُ, جَوْعانُ, عَطْشانُ, غَضْبانُ, مَلْآنُ",
+        "le pronom relatif الذي apres un nom defini : الرَّجُلُ الطَّوِيلُ الَّذِي خَرَجَ الآنَ مِنَ المَدْرَسَةِ",
+        "عِنْدَ (chez, aupres de) : هُوَ عِنْدَ المُدِيرِ",
+        "question avec من et reponse en annexion : مَنْ ذلِكَ الرَّجُلُ الطَّوِيلُ ؟ — هُوَ المُدِيرُ الجَدِيدُ",
+        "choisir l'adjectif entre parentheses et le mettre avec ou sans ال selon le nom (exercice 2)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "لُغَةٌ",
+          "fr": "langue",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "شَهِيرٌ",
+          "fr": "celebre",
+          "cat": "adjectif",
+          "note": "boite"
+        },
+        {
+          "ar": "طائِرٌ",
+          "fr": "oiseau",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "يَوْمٌ",
+          "fr": "jour",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "عُصْفُورٌ",
+          "fr": "moineau, petit oiseau",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "كَسْلانُ",
+          "fr": "paresseux",
+          "cat": "adjectif",
+          "note": "boite"
+        },
+        {
+          "ar": "جَوْعانُ",
+          "fr": "affame",
+          "cat": "adjectif",
+          "note": "boite"
+        },
+        {
+          "ar": "عَطْشانُ",
+          "fr": "assoiffe",
+          "cat": "adjectif",
+          "note": "boite"
+        },
+        {
+          "ar": "غَضْبانُ",
+          "fr": "en colere",
+          "cat": "adjectif",
+          "note": "boite"
+        },
+        {
+          "ar": "مَلْآنُ",
+          "fr": "plein, rempli",
+          "cat": "adjectif",
+          "note": "boite"
+        },
+        {
+          "ar": "مَدِينَةٌ",
+          "fr": "ville",
+          "cat": "nom",
+          "note": "boite ; deja vu en lecon 5"
+        },
+        {
+          "ar": "فاكِهَةٌ",
+          "fr": "fruit",
+          "cat": "nom"
+        },
+        {
+          "ar": "سَهْلٌ",
+          "fr": "facile",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "صَعْبٌ",
+          "fr": "difficile",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "مُجْتَهِدٌ",
+          "fr": "studieux, applique",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "عِنْدَ",
+          "fr": "chez, aupres de",
+          "cat": "preposition"
+        },
+        {
+          "ar": "مَكْتَبَةٌ",
+          "fr": "bibliotheque",
+          "cat": "nom"
+        },
+        {
+          "ar": "كُوبٌ",
+          "fr": "verre, gobelet",
+          "cat": "nom"
+        },
+        {
+          "ar": "مُسْتَوْصَفٌ",
+          "fr": "dispensaire, clinique",
+          "cat": "nom"
+        },
+        {
+          "ar": "مِرْوَحَةٌ",
+          "fr": "ventilateur",
+          "cat": "nom"
+        },
+        {
+          "ar": "ثانَوِيٌّ",
+          "fr": "secondaire (ecole secondaire)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "حادٌّ",
+          "fr": "tranchant, pointu",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "الَّذِي",
+          "fr": "qui, celui qui (relatif masculin)",
+          "cat": "pronom relatif"
+        },
+        {
+          "ar": "العَرَبِيَّةُ",
+          "fr": "l'arabe (langue)",
+          "cat": "nom"
+        },
+        {
+          "ar": "الإِنْكِلِيزِيَّةُ",
+          "fr": "l'anglais (langue)",
+          "cat": "nom"
+        },
+        {
+          "ar": "القاهِرَةُ",
+          "fr": "Le Caire",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "الكُوَيْتُ",
+          "fr": "le Koweit",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "إِنْدُونِيسِيا",
+          "fr": "Indonesie",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "بِلالٌ",
+          "fr": "Bilal (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "فَيْصَلٌ",
+          "fr": "Faysal (prenom masculin)",
+          "cat": "nom propre"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "lire et ecrire 10 phrases (nom + adjectif)",
+          "items": 10
+        },
+        {
+          "n": 2,
+          "type": "completer 11 phrases avec l'adjectif entre parentheses, avec ال si necessaire",
+          "items": 11
+        },
+        {
+          "n": 3,
+          "type": "lire 5 phrases ou الذي est souligne",
+          "items": 5
+        }
+      ],
+      "a_verifier": [
+        "dialogue (أ) et (ب) : la limite entre les deux parties est celle du livre ; l'encadre de mots nouveaux est place en fin de partie (أ)",
+        "VERIFIE AU ZOOM : pdf p. 48 (livre p. 51) a 200 dpi : imprime « المُسْتَوْصَف » ; voyellation confirmee"
+      ]
+    },
+    {
+      "id": "T1-GRAM-L10",
+      "livre": "T1 grammaire",
+      "unite": "-",
+      "titre_ar": "الدرس العاشر",
+      "titre_fr": "Lecon 10 : les suffixes de possession (ـي ـك ـه ـها), لي / له / لها, عند, مع",
+      "pages_pdf": [
+        51,
+        57
+      ],
+      "forme": "dialogue de presentation + 9 exercices + encadre de mots nouveaux",
+      "notions": [
+        "pronoms suffixes de possession sur les noms : ـي (mon), ـكَ (ton, masc.), ـهُ (son, masc.), ـها (son, fem.)",
+        "declinaison de اسم, لُغَة, بَيْت, قَلَم, أَب, أَخ, أُمّ, أُخْت avec les quatre suffixes (tableaux p. 55-56)",
+        "أَب et أَخ prennent و devant le suffixe (أَبُوكَ, أَخُوهُ) et ي avec ـي (أَبِي, أَخِي)",
+        "la preposition ل avec pronoms : لِي, لَكَ, لَهُ, لَها (exercice 6)",
+        "عِنْدَ avec pronoms : عِنْدِي, عِنْدَكَ, عِنْدَهُ, عِنْدَها",
+        "مَعَ avec pronoms : مَعِي, مَعَكَ, مَعَهُ, مَعَها",
+        "regle d'emploi : on dit عِنْدِي كِتابٌ (objet) mais لِي أَخٌ (parent) ; on ne dit pas عِنْدِي أَخٌ",
+        "negation de la possession : ما عِنْدِي سَيّارَةٌ ; ما لِي أَخٌ",
+        "premier passe avec pronom sujet : أَذَهَبْتَ إلى الكُوَيْتِ ؟ — نَعَمْ, ذَهَبْتُ",
+        "questions de presentation : مَنْ أَنْتَ ؟ ما اسْمُكَ ؟ ما لُغَتُكَ ؟ أَيْنَ أَبُوكَ ؟",
+        "ب + nom : أَنا طالِبٌ بِالجامِعَةِ (etudiant a l'universite)",
+        "les 3 personnes : المُتَكَلِّم (celui qui parle), المُخاطَب (a qui l'on parle), الغائِب (absent) ; consigne de l'exercice 5",
+        "noms masculins se terminant par ة, sans tanwin : حَمْزَةُ, طَلْحَةُ, أُسامَةُ, مُعاوِيَةُ, عِكْرِمَةُ"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "زَوْجٌ",
+          "fr": "epoux, mari",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "زَمِيلٌ",
+          "fr": "camarade, collegue",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "واحِدٌ",
+          "fr": "un, seul",
+          "cat": "adjectif numeral",
+          "note": "boite"
+        },
+        {
+          "ar": "فَتًى",
+          "fr": "jeune homme, garcon",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "مَعَ",
+          "fr": "avec",
+          "cat": "preposition",
+          "note": "boite"
+        },
+        {
+          "ar": "طِفْلٌ",
+          "fr": "enfant en bas age",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "أُرْدِيَّةٌ",
+          "fr": "ourdou (langue)",
+          "cat": "nom"
+        },
+        {
+          "ar": "يابانِيَّةٌ",
+          "fr": "japonais (langue)",
+          "cat": "nom"
+        },
+        {
+          "ar": "ـِي",
+          "fr": "mon, ma, mes (suffixe)",
+          "cat": "suffixe possessif"
+        },
+        {
+          "ar": "ـكَ",
+          "fr": "ton, ta (masculin)",
+          "cat": "suffixe possessif"
+        },
+        {
+          "ar": "ـهُ",
+          "fr": "son, sa (masculin)",
+          "cat": "suffixe possessif"
+        },
+        {
+          "ar": "ـها",
+          "fr": "son, sa (feminin)",
+          "cat": "suffixe possessif"
+        },
+        {
+          "ar": "لِي / لَكَ / لَهُ / لَها",
+          "fr": "j'ai / tu as / il a / elle a (possession avec ل)",
+          "cat": "expression"
+        },
+        {
+          "ar": "عِنْدِي / عِنْدَكَ / عِنْدَهُ / عِنْدَها",
+          "fr": "j'ai chez moi / tu as / il a / elle a (possession d'objets)",
+          "cat": "expression"
+        },
+        {
+          "ar": "مَعِي / مَعَكَ / مَعَهُ / مَعَها",
+          "fr": "avec moi / toi / lui / elle",
+          "cat": "expression"
+        },
+        {
+          "ar": "ما (négation)",
+          "fr": "ne ... pas (devant عند, لـ)",
+          "cat": "particule"
+        },
+        {
+          "ar": "ذَهَبْتَ",
+          "fr": "tu es alle",
+          "cat": "verbe"
+        },
+        {
+          "ar": "ذَهَبْتُ",
+          "fr": "je suis alle",
+          "cat": "verbe"
+        },
+        {
+          "ar": "أُسامَةُ",
+          "fr": "Oussama (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "حَمْزَةُ",
+          "fr": "Hamza (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "طَلْحَةُ",
+          "fr": "Talha (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "مُعاوِيَةُ",
+          "fr": "Muawiya (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "عِكْرِمَةُ",
+          "fr": "Ikrima (prenom masculin)",
+          "cat": "nom propre"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre a 22 questions personnelles (nom, pays, langue, parents, objets, avec suffixes)",
+          "items": 22
+        },
+        {
+          "n": 2,
+          "type": "completer 6 phrases avec le suffixe ـه ou ـها",
+          "items": 6
+        },
+        {
+          "n": 3,
+          "type": "poser et repondre : 5 questions 'أعندك ... ؟ نعم، عندي ...' d'apres le modele",
+          "items": 5
+        },
+        {
+          "n": 4,
+          "type": "poser et repondre : 5 questions 'أعندك ... ؟ لا، ما عندي ...' d'apres le modele",
+          "items": 5
+        },
+        {
+          "n": 5,
+          "type": "ajouter les suffixes de 1re, 2e et 3e personnes a 8 noms (قلم en modele)",
+          "items": 8
+        },
+        {
+          "n": 6,
+          "type": "lire 4 phrases avec لي / لك / له / لها",
+          "items": 4
+        },
+        {
+          "n": 7,
+          "type": "lire 6 phrases avec مع",
+          "items": 6
+        },
+        {
+          "n": 8,
+          "type": "etudier le tableau بيت / أب / أخ x 4 suffixes + lire 6 phrases",
+          "items": 6
+        },
+        {
+          "n": 9,
+          "type": "lire et ecrire 10 prenoms, puis 11 prenoms avec voyelles finales",
+          "items": 21
+        }
+      ],
+      "a_verifier": [
+        "NOTE (texte non repris dans l'application ; sans effet sur les entrees) : p. 56 : la remarque 'نقول: عندي كتاب ... لا نقول: عندي أخ' est lue a 100 dpi (ligne en parentheses en haut de page)",
+        "numerotation interne reconstituee : les exercices 6 a 8 sont numerotes dans le livre, les precedents decoupes d'apres les consignes",
+        "VERIFIE AU ZOOM : pdf p. 26 (livre p. 29) a 200 dpi : le signe au-dessus de l'alif de « ابن / اسم » est la marque du hamza de liaison (il apparait aussi au milieu de phrase, ex. « وآسم », « ما آسمك » p. 117) : ce n'est pas un hamza interrogatif ; entrees ecrites avec alif simple"
+      ]
+    }
+  ]
+}

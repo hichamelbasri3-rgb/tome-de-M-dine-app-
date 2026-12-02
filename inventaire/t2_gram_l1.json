@@ -1,0 +1,815 @@
+{
+ "_description": "Grammaire T2 (Dr V. Abdur-Raheem, 'Lessons in Arabic Language, Book 2'), lecon 1 (pdf 5-11). Livre en deux blocs par lecon : dialogue d'introduction, puis 'تمارين' numerotes, puis la liste 'الكلمات الجديدة'. Les regles ne sont pas redigees ; elles se deduisent des exercices d'observation ('تأمل'). Pdf 1-4 = couverture, notice, page blanche et preface (note de l'auteur sur la methode d'enseignement). Textes non recopies ; notions et mots releves ; typographie du livre partiellement voyellee, voyelles ajoutees par moi signalees.",
+ "fiches": [
+  {
+   "id": "T2-GRAM-INTRO",
+   "livre": "T2 grammaire",
+   "unite": "0",
+   "titre_ar": "مُقَدِّمَةٌ",
+   "titre_fr": "Couverture, notice et preface",
+   "pages_pdf": [
+    1,
+    4
+   ],
+   "forme": "pdf 1 : couverture (titre 'دروس اللغة العربية لغير الناطقين بها', partie 2) ; pdf 2 : notice de catalogage ; pdf 3 : page blanche ; pdf 4 : preface de l'auteur (date 25 jumada al-akhira 1414 H) avec conseils de methode ; chaque page du pdf porte en pied de page la mention de courtoisie de Fatwa-Online et l'autorisation du Dr V. Abdur-Raheem",
+   "notions": [
+    "le livre est le deuxieme volume d'une serie pour non-arabophones ; il traite ensemble la grammaire (النحو), la morphologie (الصرف), le vocabulaire (المفردات) et le style (الأسلوب)",
+    "methode conseillee a l'enseignant en 4 etapes : introduire les notions principales de la lecon sans regarder le livre ; lire la lecon en renvoyant aux notions deja vues et expliquer les nouvelles, avec des questions de verification ; faire jouer la lecon par groupes d'etudiants ; faire resoudre tous les exercices a l'oral en classe puis a l'ecrit hors de la classe",
+    "l'ouvrage est publie avec mention 'usage personnel' ; le contenu de l'application reste donc original (notions et mots, pas de texte du livre)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "مُقَدِّمَةٌ",
+     "fr": "preface, introduction",
+     "cat": "nom"
+    },
+    {
+     "ar": "الجُزْءُ الثّانِي",
+     "fr": "la deuxieme partie",
+     "cat": "expression"
+    },
+    {
+     "ar": "النَّحْوُ",
+     "fr": "la grammaire (syntaxe)",
+     "cat": "nom"
+    },
+    {
+     "ar": "الصَّرْفُ",
+     "fr": "la morphologie",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُفْرَداتُ",
+     "fr": "le vocabulaire",
+     "cat": "nom"
+    },
+    {
+     "ar": "الأُسْلُوبُ",
+     "fr": "le style",
+     "cat": "nom"
+    },
+    {
+     "ar": "التَّمْهِيدُ",
+     "fr": "l'introduction (etape de preparation)",
+     "cat": "nom"
+    },
+    {
+     "ar": "التَّمْثِيلُ",
+     "fr": "la mise en scene, le jeu de roles",
+     "cat": "nom"
+    },
+    {
+     "ar": "التَّمارِينُ",
+     "fr": "les exercices",
+     "cat": "pluriel",
+     "note": "singulier : تَمْرِينٌ"
+    },
+    {
+     "ar": "شَفَوِيٌّ",
+     "fr": "oral",
+     "cat": "adjectif",
+     "note": "imprime : شَفَوِيّاً"
+    },
+    {
+     "ar": "تَحْرِيرِيٌّ",
+     "fr": "ecrit",
+     "cat": "adjectif",
+     "note": "imprime : تَحْرِيرِيّاً"
+    },
+    {
+     "ar": "المُدَرِّسُ",
+     "fr": "l'enseignant",
+     "cat": "nom"
+    },
+    {
+     "ar": "الطُّلّابُ",
+     "fr": "les etudiants",
+     "cat": "pluriel",
+     "note": "singulier : طالِبٌ"
+    },
+    {
+     "ar": "مَجْمُوعاتٌ",
+     "fr": "groupes",
+     "cat": "pluriel",
+     "note": "singulier : مَجْمُوعَةٌ"
+    },
+    {
+     "ar": "الفَصْلُ",
+     "fr": "la classe",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَدِينَةُ الرَّسُولِ",
+     "fr": "la ville du Messager (Medine)",
+     "cat": "nom propre"
+    }
+   ],
+   "exercices": [],
+   "a_verifier": [
+    "NOTE (lecture generale ; les points precis de la lecon ont ete verifies a part) : pdf 1-4 lus a 100 dpi sans zoom ; la date de la preface et la mention de la notice (pdf 2) ne sont pas recopiees ici",
+    "preface : les 4 etapes sont resumees, non recopiees"
+   ]
+  },
+  {
+   "id": "T2-GRAM-L1",
+   "livre": "T2 grammaire",
+   "unite": "1",
+   "titre_ar": "الدَّرْسُ الأَوَّلُ",
+   "titre_fr": "Lecon 1 : إنَّ et ses sœurs, ذو, nombres 100 et 1000",
+   "pages_pdf": [
+    5,
+    11
+   ],
+   "forme": "dialogue entre le professeur et l'etudiant Hachim (origine, montre, famille) + 13 exercices + liste de 15 mots nouveaux avec pluriels (pdf p. 11)",
+   "notions": [
+    "particule إنَّ (certes) : introduit une phrase nominale ; le premier terme (le sujet) devient son 'nom' à l'accusatif (اسم إنَّ), l'attribut (خبر) reste au nominatif (خبر إنَّ) ; exemples : إنَّ المُدَرِّسَ جَدِيدٌ, إنَّ فاطِمَةَ طَبِيبَةٌ, إنَّ حامِداً مُتَزَوِّجٌ",
+    "إنَّ + pronom personnel isole = pronom suffixe : إنَّهُ (il), إنَّها (elle), إنَّكَ (tu m.), إنَّكِ (tu f.), إنَّنِي / إنِّي (je), إنَّهُمْ (ils), إنَّهُنَّ (elles), إنَّكُمْ (vous m.), إنَّكُنَّ (vous f.), إنَّنا / إنَّا (nous)",
+    "schema du tableau : المُبْتَدَأُ + الخَبَرُ  ->  اسْمُ إنَّ + خَبَرُ إنَّ ; exercice de mise des voyelles finales (ضَبْطُ أَواخِرِ الكَلِماتِ)",
+    "لَعَلَّ (peut-etre que, esperons que) : l'une des sœurs de إنَّ ; meme construction que إنَّ (nom accusatif, attribut nominatif ; avec pronom : لَعَلَّهُ, لَعَلَّها, لَعَلَّكَ, ...)",
+    "question de choix avec أ ... أَمْ : أَمِنَ الهِنْدِ أَنْتَ أَمْ مِنْ باكِسْتانَ ؟ ; أَطَبِيبٌ أَنْتَ أَمْ مُهَنْدِسٌ ؟ (exercice 7, 10 items)",
+    "question d'appartenance de sexe/nombre avec أ + groupe : أَطُلّابٌ هُمْ ؟ — لا، إِنَّهُمْ تُجّارٌ ; أَطالِباتٌ هُنَّ ؟ — لا، إِنَّهُنَّ مُدَرِّساتٌ",
+    "كَمْ + nom a l'accusatif singulier : كَمْ أَخاً لَكَ ؟ كَمْ أُخْتاً لَكَ ؟ ; reponse avec un nombre cardinal : لِي ثَلاثَةُ إِخْوَةٍ, لِي أَرْبَعُ أَخَواتٍ (nombre et nom en désaccord de genre ; 3 et 4 prennent le genre inverse du nom)",
+    "pluriel des personnes : هُمْ pour des hommes, هُنَّ pour des femmes ; le dialogue utilise هُنَّ avec des sujets feminins pluriels humains",
+    "ذُو (possesseur de, 'celui qui a') : ذُو + nom complement au genitif ; formes : ذُو (m. sg.), ذاتُ (f. sg.), ذَوُو (m. pl.), ذَواتُ (f. pl.) ; exemples : ذُو خُلُقٍ, ذُو مالٍ كَثِيرٍ, ذُو مَنارَةٍ واحِدَةٍ (exercices 8-9)",
+    "adjectif defectif غالٍ (cher) : forme indefinie masculine sans ya (غالٍ, 'asluhu غالِيٌ') ; feminin غالِيَةٌ (exercice 11)",
+    "les nombres 100 et 1000 dans la phrase : مِائَةُ رَجُلٍ, مِائَةُ امْرَأَةٍ, أَلْفُ رَجُلٍ, أَلْفُ امْرَأَةٍ (le nom compte est au genitif singulier indefini) ; exercice : ecrire les nombres en lettres (exercice 12, 5 phrases)",
+    "ليس n'est pas encore introduit (voir lecon 2) ; dans cette lecon : formules de politesse de debut de conversation (السَّلامُ عَلَيْكُمْ, كَيْفَ حالُكَ, لَعَلَّكَ بِخَيْرٍ, الحَمْدُ لِلَّهِ)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "هاشِمٌ",
+     "fr": "Hachim (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "المُدَرِّسُ",
+     "fr": "le professeur",
+     "cat": "nom"
+    },
+    {
+     "ar": "كَيْفَ حالُكَ",
+     "fr": "comment vas-tu ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "يا أُسْتاذُ",
+     "fr": "o professeur !",
+     "cat": "expression"
+    },
+    {
+     "ar": "لَعَلَّكَ بِخَيْرٍ",
+     "fr": "j'espere que tu vas bien",
+     "cat": "expression"
+    },
+    {
+     "ar": "بِخَيْرٍ",
+     "fr": "en bonne sante, bien",
+     "cat": "expression"
+    },
+    {
+     "ar": "الحَمْدُ لِلَّهِ",
+     "fr": "louange a Allah",
+     "cat": "expression"
+    },
+    {
+     "ar": "أُحِبُّ",
+     "fr": "j'aime",
+     "cat": "verbe",
+     "note": "imprime : أُحِبُّكَ كَثِيراً"
+    },
+    {
+     "ar": "كَثِيراً",
+     "fr": "beaucoup",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "طالِبٌ",
+     "fr": "etudiant",
+     "cat": "nom"
+    },
+    {
+     "ar": "ذَكِيٌّ",
+     "fr": "intelligent",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "أَذْكِياءُ",
+     "fr": "intelligents (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : ذَكِيٌّ"
+    },
+    {
+     "ar": "مُجْتَهِدٌ",
+     "fr": "travailleur, assidu",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "كَسْلانُ",
+     "fr": "paresseux",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "ذُو خُلُقٍ",
+     "fr": "de bon caractere",
+     "cat": "expression"
+    },
+    {
+     "ar": "خُلُقٌ",
+     "fr": "caractere, morale",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَخْلاقٌ",
+     "fr": "morales, caracteres (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : خُلُقٌ"
+    },
+    {
+     "ar": "غَبِيٌّ",
+     "fr": "stupide, peu intelligent",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "أَغْبِياءُ",
+     "fr": "idiots (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : غَبِيٌّ"
+    },
+    {
+     "ar": "باكِسْتانُ",
+     "fr": "Pakistan",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الهِنْدُ",
+     "fr": "l'Inde",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "اليابانُ",
+     "fr": "le Japon",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الصِّينُ",
+     "fr": "la Chine",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "إِيرانُ",
+     "fr": "l'Iran",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "العِراقُ",
+     "fr": "l'Irak",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "إِنْدُونِيسِيا",
+     "fr": "l'Indonesie",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أَمِنْ",
+     "fr": "est-ce de ? (question de choix)",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "أَمْ",
+     "fr": "ou (apres hamza de choix)",
+     "cat": "conjonction"
+    },
+    {
+     "ar": "زَمِيلٌ",
+     "fr": "camarade, collegue",
+     "cat": "nom"
+    },
+    {
+     "ar": "خَرَجَ",
+     "fr": "il est sorti",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَيْضاً",
+     "fr": "aussi",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "ساعَةٌ",
+     "fr": "montre",
+     "cat": "nom"
+    },
+    {
+     "ar": "جَمِيلَةٌ",
+     "fr": "belle",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "غالٍ",
+     "fr": "cher",
+     "cat": "adjectif",
+     "note": "adjectif defectif ; feminin : غالِيَةٌ ; asl : غالِيٌ"
+    },
+    {
+     "ar": "غالِيَةٌ",
+     "fr": "chere (f.)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "رَخِيصٌ",
+     "fr": "bon marche",
+     "cat": "adjectif",
+     "note": "imprime : رَخِيصَةٌ"
+    },
+    {
+     "ar": "جِدّاً",
+     "fr": "tres",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "فَقَطْ",
+     "fr": "seulement",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "رُوبِيَّةٌ",
+     "fr": "roupie",
+     "cat": "nom"
+    },
+    {
+     "ar": "رُوبِيّاتٌ",
+     "fr": "roupies (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : رُوبِيَّةٌ"
+    },
+    {
+     "ar": "أَخٌ",
+     "fr": "frere",
+     "cat": "nom"
+    },
+    {
+     "ar": "إِخْوَةٌ",
+     "fr": "freres (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : أَخٌ ; imprime : « لي ثلاثة إِخوة » (p. 6)"
+    },
+    {
+     "ar": "أُخْتٌ",
+     "fr": "sœur",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَخَواتٌ",
+     "fr": "sœurs (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : أُخْتٌ ; imprime : « لي أربع أَخَوات » (p. 6)"
+    },
+    {
+     "ar": "تاجِرٌ",
+     "fr": "commercant",
+     "cat": "nom"
+    },
+    {
+     "ar": "تُجّارٌ",
+     "fr": "commercants (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : تاجِرٌ"
+    },
+    {
+     "ar": "مُهَنْدِسٌ",
+     "fr": "ingenieur",
+     "cat": "nom",
+     "note": "pluriel imprime : مُهَنْدِسُونَ"
+    },
+    {
+     "ar": "مُدَرِّسَةٌ",
+     "fr": "professeure",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُدَرِّساتٌ",
+     "fr": "professeures (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : مُدَرِّسَةٌ"
+    },
+    {
+     "ar": "المَدْرَسَةُ الثّانَوِيَّةُ",
+     "fr": "le lycee",
+     "cat": "expression"
+    },
+    {
+     "ar": "المَدْرَسَةُ الابْتِدائِيَّةُ",
+     "fr": "l'ecole primaire",
+     "cat": "expression"
+    },
+    {
+     "ar": "المَدْرَسَةُ المُتَوَسِّطَةُ",
+     "fr": "le college",
+     "cat": "expression"
+    },
+    {
+     "ar": "المَدِينَةُ المُنَوَّرَةُ",
+     "fr": "Medine la lumineuse",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "ثَلاثَةٌ",
+     "fr": "trois",
+     "cat": "nombre"
+    },
+    {
+     "ar": "أَرْبَعٌ",
+     "fr": "quatre (f.)",
+     "cat": "nombre",
+     "note": "imprime : أَرْبَعُ أَخَواتٍ"
+    },
+    {
+     "ar": "ثَلاثٌ",
+     "fr": "trois (f.)",
+     "cat": "nombre",
+     "note": "imprime : ثَلاثَ أَخَواتٍ"
+    },
+    {
+     "ar": "ثَلاثَةُ إِخْوَةٍ",
+     "fr": "trois freres",
+     "cat": "expression",
+     "note": "voyelles finales de moi (imprime sans voyelles finales, p. 6)"
+    },
+    {
+     "ar": "الآنَ",
+     "fr": "maintenant",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "مَعَ",
+     "fr": "avec",
+     "cat": "preposition"
+    },
+    {
+     "ar": "أَبٌ",
+     "fr": "pere",
+     "cat": "nom"
+    },
+    {
+     "ar": "أُمٌّ",
+     "fr": "mere",
+     "cat": "nom"
+    },
+    {
+     "ar": "نَصارَى",
+     "fr": "chretiens",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَهُودِيٌّ",
+     "fr": "juif",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَهُودٌ",
+     "fr": "juifs (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : يَهُودِيٌّ"
+    },
+    {
+     "ar": "عَزَبٌ",
+     "fr": "celibataire",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَعْزابٌ",
+     "fr": "celibataires (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : عَزَبٌ"
+    },
+    {
+     "ar": "مُتَزَوِّجٌ",
+     "fr": "marie",
+     "cat": "adjectif",
+     "note": "feminin : مُتَزَوِّجَةٌ ; pluriel feminin : مُتَزَوِّجاتٌ"
+    },
+    {
+     "ar": "خالَةٌ",
+     "fr": "tante maternelle",
+     "cat": "nom",
+     "note": "pluriel imprime : خالاتٌ"
+    },
+    {
+     "ar": "عَمَّةٌ",
+     "fr": "tante paternelle",
+     "cat": "nom",
+     "note": "pluriel imprime : عَمّاتٌ"
+    },
+    {
+     "ar": "مُعْجَمٌ",
+     "fr": "dictionnaire",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَعاجِمُ",
+     "fr": "dictionnaires (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : مُعْجَمٌ"
+    },
+    {
+     "ar": "دُولارٌ",
+     "fr": "dollar",
+     "cat": "nom"
+    },
+    {
+     "ar": "دُولاراتٌ",
+     "fr": "dollars (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : دُولارٌ"
+    },
+    {
+     "ar": "صَفْحَةٌ",
+     "fr": "page",
+     "cat": "nom"
+    },
+    {
+     "ar": "صَفَحاتٌ",
+     "fr": "pages (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : صَفْحَةٌ"
+    },
+    {
+     "ar": "ناجِحٌ",
+     "fr": "reussi, qui reussit",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "ناجِحُونَ",
+     "fr": "reussissants (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : ناجِحٌ"
+    },
+    {
+     "ar": "كُمٌّ",
+     "fr": "manche",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَكْمامٌ",
+     "fr": "manches (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : كُمٌّ"
+    },
+    {
+     "ar": "مِائَةٌ",
+     "fr": "cent",
+     "cat": "nombre"
+    },
+    {
+     "ar": "أَلْفٌ",
+     "fr": "mille",
+     "cat": "nombre"
+    },
+    {
+     "ar": "ذُو",
+     "fr": "possesseur de",
+     "cat": "nom",
+     "note": "formes : ذُو, ذاتُ, ذَوُو, ذَواتُ"
+    },
+    {
+     "ar": "قامَةٌ",
+     "fr": "taille, stature",
+     "cat": "nom",
+     "note": "imprime : قامَةٍ طَوِيلَةٍ"
+    },
+    {
+     "ar": "وَرَقٌ",
+     "fr": "papier, feuilles",
+     "cat": "nom",
+     "note": "imprime : وَرَقٍ مُسَطَّرٍ"
+    },
+    {
+     "ar": "مُسَطَّرٌ",
+     "fr": "ligne (papier)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "دَفْتَرٌ",
+     "fr": "cahier",
+     "cat": "nom"
+    },
+    {
+     "ar": "عِلْمٌ",
+     "fr": "science, savoir",
+     "cat": "nom"
+    },
+    {
+     "ar": "قَمِيصٌ",
+     "fr": "chemise",
+     "cat": "nom"
+    },
+    {
+     "ar": "قَصِيرٌ",
+     "fr": "court",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "طَوِيلٌ",
+     "fr": "long",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "مَنارَةٌ",
+     "fr": "minaret",
+     "cat": "nom"
+    },
+    {
+     "ar": "حَيٌّ",
+     "fr": "quartier",
+     "cat": "nom",
+     "note": "imprime : حَيِّنا"
+    },
+    {
+     "ar": "مالٌ",
+     "fr": "argent, bien",
+     "cat": "nom"
+    },
+    {
+     "ar": "قَلَمٌ",
+     "fr": "stylo",
+     "cat": "nom"
+    },
+    {
+     "ar": "كُلِّيَّةٌ",
+     "fr": "faculte",
+     "cat": "nom",
+     "note": "imprime : الكُلِّيَّةِ"
+    },
+    {
+     "ar": "تِلْفازٌ",
+     "fr": "television",
+     "cat": "nom",
+     "note": "imprime : التِّلْفازُ"
+    },
+    {
+     "ar": "حَقِيبَةٌ",
+     "fr": "sac, cartable",
+     "cat": "nom"
+    },
+    {
+     "ar": "بِكَمْ",
+     "fr": "a quel prix ?",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "سَهْلٌ",
+     "fr": "facile",
+     "cat": "adjectif",
+     "note": "imprime : سَهْلَةٌ"
+    },
+    {
+     "ar": "صَعْبٌ",
+     "fr": "difficile",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "غَنِيٌّ",
+     "fr": "riche",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "فَقِيرٌ",
+     "fr": "pauvre",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "الاخْتِبارُ",
+     "fr": "l'examen, le test",
+     "cat": "nom"
+    },
+    {
+     "ar": "غُرْفَةٌ",
+     "fr": "chambre, bureau",
+     "cat": "nom",
+     "note": "imprime : غُرْفَتِهِ"
+    },
+    {
+     "ar": "طَبِيبَةٌ",
+     "fr": "medecin (f.)",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُمَرِّضَةٌ",
+     "fr": "infirmiere",
+     "cat": "nom"
+    },
+    {
+     "ar": "فاطِمَةُ",
+     "fr": "Fatima (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "آمِنَةُ",
+     "fr": "Amina (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "حامِدٌ",
+     "fr": "Hamid (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "بِلالٌ",
+     "fr": "Bilal (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "القُرْآنُ كِتابُ اللهِ",
+     "fr": "le Coran est le livre d'Allah",
+     "cat": "expression"
+    },
+    {
+     "ar": "مُحَمَّدٌ رَسُولُ اللهِ",
+     "fr": "Muhammad est le Messager d'Allah",
+     "cat": "expression"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "repondre a 7 questions sur le dialogue (من أين هاشم ؟ أيحبّه المدرس ؟ من أين ساعته ؟ بكم هي ؟ كم أخا له ؟ كم أختا له ؟ أين أخواته ؟) (pdf p. 6)",
+     "items": 7
+    },
+    {
+     "n": 2,
+     "type": "cocher les phrases justes et marquer les fausses : 4 couples (أ/ب) de phrases sur le dialogue (pdf p. 7)",
+     "items": 8
+    },
+    {
+     "n": 3,
+     "type": "observer إنَّ + pronom -> pronom suffixe (tableau de 10 formes) (pdf p. 7)",
+     "items": 10
+    },
+    {
+     "n": 4,
+     "type": "introduire إنَّ devant 10 phrases a pronom sujet (هو تاجر, أنا طالب, هم من اليابان, أنتم أذكياء, هي متزوجة, نحن مسلمون, أنتن مجتهدات, هن مسلمات, أنت رجل غني, أنت ذكية) (pdf p. 7)",
+     "items": 10
+    },
+    {
+     "n": 5,
+     "type": "lire 3 exemples avec nom a l'accusatif apres إنَّ (pdf p. 8)",
+     "items": 3
+    },
+    {
+     "n": 6,
+     "type": "introduire إنَّ devant 10 phrases nominales et mettre les voyelles finales (الدرس صعب, السيارة جميلة, القرآن كتاب الله, محمد رسول الله, آمنة طالبة, اللغة العربية سهلة, هذه الساعة غالية, بلال غني, المدير في الفصل, الماء بارد) ; schema المبتدأ/الخبر -> اسم إنَّ/خبر إنَّ (pdf p. 8)",
+     "items": 10
+    },
+    {
+     "n": 7,
+     "type": "former des questions de choix avec أ ... أم sur le modele de 2 exemples ; 10 items (أنت/مجتهد/كسلان ; هي/الصين/اليابان ; أنت/طبيبة/ممرضة ; هم/نصارى/يهود ; هذا/مسجد/مدرسة ; هذه/سيارة المدير/سيارة المدرس ; أنت/متزوج/عزب ; هن/خالاتك/عماتك ; هو/باكستان/إيران ; بيتك/قريب/بعيد) (pdf pp. 8-9)",
+     "items": 10
+    },
+    {
+     "n": 8,
+     "type": "observer 5 exemples avec ذو (مديرنا ذو قامة طويلة ; هذا الدفتر ذو ورق مسطر ; أحمد طالب ذو علم وخلق ; هذا القميص ذو كم قصير وذاك ذو كم طويل ; المسجد الذي في حينا ذو منارة واحدة) (pdf p. 9)",
+     "items": 5
+    },
+    {
+     "n": 9,
+     "type": "lire les 4 formes (ذو, ذوو, ذات, ذوات) puis transformer la phrase 'هذا الرجل ذو مال كثير' selon le sujet : pluriel masculin, feminin, pluriel feminin (pdf p. 9)",
+     "items": 4
+    },
+    {
+     "n": 10,
+     "type": "introduire لَعَلَّ devant 12 phrases (هو بخير, هم بخير, هي بخير, هن بخير, أنت بخير, أنتم بخير, أنتِ بخير, أنتن بخير, أنا ناجح, نحن ناجحون, المدير في غرفته, الاختبار سهل) (pdf p. 10)",
+     "items": 12
+    },
+    {
+     "n": 11,
+     "type": "completer 4 phrases avec غالٍ ou غالية (2 exemples) (pdf p. 10)",
+     "items": 4
+    },
+    {
+     "n": 12,
+     "type": "lire les exemples avec مائة et ألف puis recopier 5 phrases avec le nombre ecrit en lettres (pdf pp. 10-11)",
+     "items": 5
+    },
+    {
+     "n": 13,
+     "type": "former des phrases avec les 7 mots : ذكي, مائة, متزوج, عزب, خلق, دولار, غال (pdf p. 11)",
+     "items": 7
+    },
+    {
+     "n": 14,
+     "type": "liste de 15 mots nouveaux (الكلمات الجديدة) avec pluriels : ذكي (ج أذكياء), غبي (ج أغبياء), خلق (ج أخلاق), روبية (ج روبيات), ألف, مائة, عزب (ج أعزاب), متزوج, يهودي (ج يهود), معجم (ج معاجم), دولار (ج دولارات), صفحة (ج صفحات), ناجح (ج ناجحون), غال, كم (ج أكمام) (pdf p. 11)",
+     "items": 15
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale ; les points precis de la lecon ont ete verifies a part) : dialogue lu a 100 dpi sans zoom ; il est partiellement voyelle, les voyelles manquantes ne sont pas ajoutees ici",
+    "VERIFIE AU ZOOM : pdf p. 7 a 200 dpi : 10 combinaisons en deux colonnes (هو، هي، أنتَ، أنتِ، أنا | هم، هن، أنتم، أنتن، نحن) ; imprime « إنّني / إنّي » et « إنّنا / إنّا »",
+    "exercice 9 : l'exemple (1) 'هذا الرجل ذو مال كثير' ; les cases (2), (3), (4) sont des pointilles ; l'ordre attendu des sujets (pluriel m., feminin, pluriel f.) est deduit des exemples A, B, C, D",
+    "exercice 11 : le mot 'اصله غالِيٌ' est imprime 'أصله : غاليٌ' ; ya final non voyelle sur toutes les occurrences",
+    "exercice 12 : 'ريال' / 'دولار' / 'صفحة' en chiffres arabes 100, 1000",
+    "VERIFIE AU ZOOM : pdf p. 6 a 200 dpi : imprime « لي ثلاثة إِخوة » et « لي أربع أَخَوات » sans voyelles finales ; « ثلاث أخوات » n'est pas imprime ; les voyelles finales des entrees sont de moi"
+   ]
+  }
+ ]
+}

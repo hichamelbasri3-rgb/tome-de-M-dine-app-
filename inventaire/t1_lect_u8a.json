@@ -1,0 +1,336 @@
+{
+  "_description": "Lecture T1, unite 8, lecon 1 (pdf 47-49). La lecon 2 (pdf 50 a ...) est dans t1_lect_u8b.json.",
+  "fiches": [
+    {
+      "id": "T1-LECT-U8-L1",
+      "livre": "T1 lecture",
+      "unite": "8",
+      "titre_ar": "العُمْرَةُ",
+      "titre_fr": "La 'Umra (le petit pelerinage)",
+      "pages_pdf": [
+        47,
+        49
+      ],
+      "forme": "dialogue entre deux etudiants (5 repliques, la 4e est un long recit) + 4 exercices",
+      "notions": [
+        "premier recit au passe a la 1re personne du singulier : لَبِسْتُ, صَلَّيْتُ, نَوَيْتُ, ذَهَبْتُ, وَصَلْتُ, دَخَلْتُ, طُفْتُ, سَعَيْتُ, حَلَقْتُ, خَلَعْتُ",
+        "passe a la 2e personne du masculin pour interroger : أَدَّيْتَ, فَعَلْتَ",
+        "verbes creux et defectueux au passe : طافَ → طُفْتُ ; سَعَى → سَعَيْتُ ; صَلَّى → صَلَّيْتُ",
+        "description des rites de la 'Umra : ihram, deux rak'at a la mosquee du miqat, intention, entree par la porte as-Salam, tawaf, deux rak'at derriere le maqam d'Ibrahim, sa'y entre Safa et Marwa, rasage, quitter l'ihram",
+        "locutions de lieu : بَيْنَ, خَلْفَ, أَمامَ",
+        "questions : كَيْفَ أَدَّيْتَ ... ؟, كَمْ شَوْطاً ... ؟, مَتَى ... ؟, مِنْ أَيْنَ ... ؟",
+        "formule d'invocation : تَقَبَّلَ اللهُ عُمْرَتَكَ",
+        "exercice 2 : passer du je au nous (ـتُ → ـنا) : modele ذَهَبْتُ إِلى مَكَّةَ لِلْعُمْرَةِ → ذَهَبْنا ... ; 5 items",
+        "exercice 3 : trouver la question qui correspond a une reponse (3 items) ; exercice 4 : employer بَيْنَ, خَلْفَ, أَمامَ"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "عُمْرَةٌ",
+          "fr": "'umra, petit pelerinage",
+          "cat": "nom"
+        },
+        {
+          "ar": "كَيْفَ",
+          "fr": "comment ?",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "أَدَّى",
+          "fr": "il a accompli",
+          "cat": "verbe"
+        },
+        {
+          "ar": "أَدَّيْتَ",
+          "fr": "tu as accompli (masculin)",
+          "cat": "verbe"
+        },
+        {
+          "ar": "لَبِسَ",
+          "fr": "il a mis (un vetement)",
+          "cat": "verbe"
+        },
+        {
+          "ar": "لَبِسْتُ",
+          "fr": "j'ai mis (un vetement)",
+          "cat": "verbe"
+        },
+        {
+          "ar": "مَلابِسُ",
+          "fr": "vetements",
+          "cat": "pluriel",
+          "note": "singulier : مَلْبَسٌ"
+        },
+        {
+          "ar": "إِحْرامٌ",
+          "fr": "ihram, etat de sacralisation",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَلابِسُ الإِحْرامِ",
+          "fr": "vetements de l'ihram",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَحْرَمَ",
+          "fr": "il est entre en etat d'ihram",
+          "cat": "verbe"
+        },
+        {
+          "ar": "رَكْعَةٌ",
+          "fr": "rak'a (unite de priere)",
+          "cat": "nom"
+        },
+        {
+          "ar": "رَكْعَتانِ",
+          "fr": "deux rak'at",
+          "cat": "nom",
+          "note": "duel"
+        },
+        {
+          "ar": "مِيقاتٌ",
+          "fr": "lieu fixe d'entree en ihram",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَسْجِدُ المِيقاتِ",
+          "fr": "la mosquee du miqat",
+          "cat": "expression"
+        },
+        {
+          "ar": "ذُو الحُلَيْفَةِ",
+          "fr": "Dhu l-Hulayfa (miqat des gens de Medine)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "نَوَى",
+          "fr": "il a eu l'intention de",
+          "cat": "verbe"
+        },
+        {
+          "ar": "نَوَيْتُ",
+          "fr": "j'ai eu l'intention de",
+          "cat": "verbe"
+        },
+        {
+          "ar": "ذَهَبْتُ",
+          "fr": "je suis alle",
+          "cat": "verbe"
+        },
+        {
+          "ar": "مَكَّةُ المُكَرَّمَةُ",
+          "fr": "La Mecque la noble",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "عِنْدَما",
+          "fr": "lorsque",
+          "cat": "conjonction"
+        },
+        {
+          "ar": "وَصَلْتُ",
+          "fr": "je suis arrive",
+          "cat": "verbe"
+        },
+        {
+          "ar": "المَسْجِدُ الحَرامُ",
+          "fr": "la Mosquee sacree",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "دَخَلْتُ",
+          "fr": "je suis entre",
+          "cat": "verbe"
+        },
+        {
+          "ar": "بابُ السَّلامِ",
+          "fr": "la porte as-Salam",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "طافَ",
+          "fr": "il a fait le tour",
+          "cat": "verbe"
+        },
+        {
+          "ar": "طُفْتُ",
+          "fr": "j'ai fait le tour",
+          "cat": "verbe"
+        },
+        {
+          "ar": "الكَعْبَةُ",
+          "fr": "la Kaaba",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "شَوْطٌ",
+          "fr": "tour (de tawaf ou de sa'y)",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَشْواطٌ",
+          "fr": "tours (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : شَوْطٌ"
+        },
+        {
+          "ar": "سَبْعَةُ أَشْواطٍ",
+          "fr": "sept tours",
+          "cat": "expression"
+        },
+        {
+          "ar": "خَلْفَ",
+          "fr": "derriere",
+          "cat": "preposition"
+        },
+        {
+          "ar": "أَمامَ",
+          "fr": "devant",
+          "cat": "preposition"
+        },
+        {
+          "ar": "بَيْنَ",
+          "fr": "entre",
+          "cat": "preposition"
+        },
+        {
+          "ar": "مَقامُ إِبْراهِيمَ",
+          "fr": "le maqam d'Ibrahim",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "سَعَى",
+          "fr": "il a effectue le sa'y",
+          "cat": "verbe"
+        },
+        {
+          "ar": "سَعَيْتُ",
+          "fr": "j'ai effectue le sa'y",
+          "cat": "verbe"
+        },
+        {
+          "ar": "الصَّفا",
+          "fr": "as-Safa",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "المَرْوَةُ",
+          "fr": "al-Marwa",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "حَلَقَ",
+          "fr": "il a rase",
+          "cat": "verbe"
+        },
+        {
+          "ar": "حَلَقْتُ",
+          "fr": "j'ai rase",
+          "cat": "verbe"
+        },
+        {
+          "ar": "رَأْسٌ",
+          "fr": "tete",
+          "cat": "nom"
+        },
+        {
+          "ar": "رَأْسِي",
+          "fr": "ma tete",
+          "cat": "nom"
+        },
+        {
+          "ar": "خَلَعَ",
+          "fr": "il a enleve",
+          "cat": "verbe"
+        },
+        {
+          "ar": "خَلَعْتُ",
+          "fr": "j'ai enleve",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَقَبَّلَ",
+          "fr": "il a accepte",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَقَبَّلَ اللهُ",
+          "fr": "qu'Allah accepte (invocation)",
+          "cat": "expression"
+        },
+        {
+          "ar": "فَعَلْتَ",
+          "fr": "tu as fait (masculin)",
+          "cat": "verbe"
+        },
+        {
+          "ar": "مُدِيرٌ",
+          "fr": "directeur",
+          "cat": "nom"
+        },
+        {
+          "ar": "قابَلَ",
+          "fr": "il a rencontre",
+          "cat": "verbe"
+        },
+        {
+          "ar": "قابَلْتُ",
+          "fr": "j'ai rencontre",
+          "cat": "verbe"
+        },
+        {
+          "ar": "مَتَى",
+          "fr": "quand ?",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "كَمْ",
+          "fr": "combien ?",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "المَدِينَةُ المُنَوَّرَةُ",
+          "fr": "Medine la lumineuse",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "مُحَمَّدٌ",
+          "fr": "Muhammad (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "حَسَنٌ",
+          "fr": "Hassan (prenom masculin)",
+          "cat": "nom propre"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre a 4 questions sur le dialogue (reponse complete) : d'ou Muhammad est-il entre en ihram / combien de tours / quand a-t-il enleve l'ihram / as-tu accompli la 'umra",
+          "items": 4
+        },
+        {
+          "n": 2,
+          "type": "transformer une phrase du je au nous, comme dans le modele ; 5 phrases",
+          "items": 5
+        },
+        {
+          "n": 3,
+          "type": "donner la question correspondant a chaque reponse (3 reponses)",
+          "items": 3
+        },
+        {
+          "n": 4,
+          "type": "employer dans une phrase chacun des mots : بَيْنَ, خَلْفَ, أَمامَ",
+          "items": 3
+        }
+      ],
+      "a_verifier": [
+        "VERIFIE AU ZOOM : pdf p. 47 a 200 dpi : imprime « لَبِسْتُ، نَوَيْتُ، سَعَيْتُ، حَلَقْتُ » ; conformes",
+        "'ذو الحليفة' : imprime ذِي الحُلَيْفَةِ (genitif) dans la phrase ; entree posee au nominatif",
+        "l'exercice 2 se termine sur pdf p. 49 (item 5 : طفتُ بالكعبة) ; items 1 a 4 sur pdf p. 48",
+        "رَكْعَتانِ lu comme duel imprime : رَكْعَتَيْنِ (accusatif) dans le texte"
+      ]
+    }
+  ]
+}

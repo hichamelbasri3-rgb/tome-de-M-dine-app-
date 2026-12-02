@@ -1,0 +1,716 @@
+{
+ "_description": "Tome 4, pdf 11-16 : lecon 2. Numeros pdf. Dialogue resume ; versets, hadiths et invocation d'ouverture (istiftah) non recopies ; seuls les mots sont releves.",
+ "fiches": [
+  {
+   "id": "T4-L2",
+   "livre": "T4",
+   "unite": "2",
+   "titre_ar": "الدَّرْسُ الثّانِي",
+   "titre_fr": "Lecon 2 : un nouvel etudiant ; la forme fa'ala",
+   "pages_pdf": [
+    11,
+    16
+   ],
+   "forme": "dialogue de classe (pdf 11-12) ; exercices et regles (pdf 13-16)",
+   "notions": [
+    "resume : Ahmad est parti a La Mecque rendre visite a son frere malade ; un nouvel etudiant, Mujahid, d'origine indienne : son pere a emigre de l'Inde en Australie quand il etait jeune, et lui y est ne ; l'an dernier il a visite son village en Inde et rencontre ses oncles paternels et maternels ; il est heureux d'etudier dans cette universite benie, la ou la revelation est descendue et ou le Prophete a emigre ; arrive un mois apres le debut, il demande de l'aide pour les lecons manquees ; Zuhayr, peu assidu, s'excuse ; revision : Ali lit As-Saff 10-12 ; le commerce indique par Dieu : la foi en Dieu et en Son Messager et le combat par sa personne et ses biens ; Dieu aime ceux qui combattent en rangs, fermes face a l'ennemi ; 'Abd Allah est somnolent : il a regarde un match a la television jusqu'a minuit ; le surveillant demande quand le directeur reviendra",
+    "« كأنّ » exprime la comparaison (« تشبيه ») et aussi la supposition (« ظن »)",
+    "la forme « فاعَلَ » (trilitere augmente d'un alif apres la premiere radicale) : inaccompli « يُفاعِلُ », imperatif « فاعِلْ », deux noms d'action « مُفاعَلَة » et « فِعال » (قاتل : مقاتلة / قتال) ; noms d'agent et de patient (« مُفاعِل », « مُفاعَل ») ; « ملاقاة » vient de « ملاقية », « نداء » de « نداي »",
+    "lam d'ouverture (« لام الابتداء ») qui entre sur le predicat de « إنّ » : on l'appelle alors « اللام المزحلقة »",
+    "« قد » + accompli : renforcement (« تأكيد ») ; « قد » + inaccompli : doute et possibilite, rarete (« تقليل »), ou realisation certaine (« تحقيق »)",
+    "« ذَوُو » (pluriel de « ذو ») se decline comme le pluriel masculin sain (ذوو / ذوي) ; « أولو » de meme",
+    "« لكنّ » allegee en « لكنْ » perd son action et entre sur la phrase nominale et verbale",
+    "le kaf d'adresse de « ذلك / تلك » peut s'accorder a l'interlocuteur (ذلكم ، تلكِ)",
+    "verbe au jussif en reponse a une demande implicite (« تؤمنون » au sens de « آمنوا »)",
+    "noms d'action sur « فِعالة » (عيادة de عاد) et « فُعول » (مضيّ, a l'origine مضوي) ; pluriel de forme finale (« منتهى الجموع ») des noms de 5 lettres ou plus : on supprime ce qui depasse quatre lettres (سفرجل → سفارج ، عنكبوت → عناكب ، عندليب → عنادل ، مستشفى → مشاف) ; « خطيئة » → « خطايا »"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "عِيادَةٌ",
+     "fr": "visite (a un malade)",
+     "cat": "nom",
+     "note": "imprime : سافر إلى مكة لعيادة أخيه المريض ; nom d'action de عاد يعود sur فعالة"
+    },
+    {
+     "ar": "عافاهُ اللهُ",
+     "fr": "que Dieu lui accorde la sante",
+     "cat": "expression",
+     "note": "imprime"
+    },
+    {
+     "ar": "كَأَنَّ",
+     "fr": "comme si, on dirait que",
+     "cat": "particule",
+     "note": "imprime : كأنك طالب جديد"
+    },
+    {
+     "ar": "مُجاهِدٌ",
+     "fr": "Mujahid (prenom) ; combattant",
+     "cat": "nom",
+     "note": "imprime : واسمي مجاهد"
+    },
+    {
+     "ar": "الهِنْدُ",
+     "fr": "l'Inde",
+     "cat": "nom propre",
+     "note": "imprime"
+    },
+    {
+     "ar": "أَصْلاً",
+     "fr": "d'origine",
+     "cat": "adverbe",
+     "note": "imprime : أنا أصلا من الهند"
+    },
+    {
+     "ar": "أُسْتُرالْيا",
+     "fr": "l'Australie",
+     "cat": "nom propre",
+     "note": "imprime"
+    },
+    {
+     "ar": "شابٌّ",
+     "fr": "jeune homme",
+     "cat": "nom",
+     "note": "imprime : وهو شاب"
+    },
+    {
+     "ar": "ذَوُو قُرْبَى",
+     "fr": "des proches parents",
+     "cat": "expression",
+     "note": "imprime : ألك ذوو قربى في الهند ؟"
+    },
+    {
+     "ar": "قَرْيَتُنا",
+     "fr": "notre village",
+     "cat": "expression",
+     "note": "imprime : إلى قريتنا في الهند"
+    },
+    {
+     "ar": "قابَلَ",
+     "fr": "il a rencontre",
+     "cat": "verbe",
+     "note": "imprime : وقابلت أعمامي وأخوالي"
+    },
+    {
+     "ar": "أَعْمامٌ",
+     "fr": "oncles paternels",
+     "cat": "pluriel",
+     "note": "singulier : عَمٌّ"
+    },
+    {
+     "ar": "أَخْوالٌ",
+     "fr": "oncles maternels",
+     "cat": "pluriel",
+     "note": "singulier : خالٌ"
+    },
+    {
+     "ar": "راسَلَ",
+     "fr": "il a correspondu avec",
+     "cat": "verbe",
+     "note": "imprime : ويراسلهم دائما"
+    },
+    {
+     "ar": "مَسْرُورٌ",
+     "fr": "content",
+     "cat": "adjectif",
+     "note": "imprime : أنا مسرور بالتحاقي"
+    },
+    {
+     "ar": "الْتِحاقٌ",
+     "fr": "inscription, le fait de rejoindre",
+     "cat": "nom",
+     "note": "imprime : بالتحاقي بهذه الجامعة"
+    },
+    {
+     "ar": "مُبارَكٌ",
+     "fr": "beni",
+     "cat": "adjectif",
+     "note": "imprime : الجامعة المباركة"
+    },
+    {
+     "ar": "مَهْبِطُ الوَحْيِ",
+     "fr": "le lieu de descente de la revelation",
+     "cat": "expression",
+     "note": "imprime"
+    },
+    {
+     "ar": "مُهاجَرٌ",
+     "fr": "lieu d'emigration",
+     "cat": "nom",
+     "note": "imprime : ومهاجر النبي"
+    },
+    {
+     "ar": "تَأَخَّرَ",
+     "fr": "il a ete en retard",
+     "cat": "verbe",
+     "note": "imprime : لم تأخرت يا مجاهد ؟"
+    },
+    {
+     "ar": "مُضِيٌّ",
+     "fr": "le fait de passer (temps)",
+     "cat": "nom",
+     "note": "imprime : بعد مضي شهر ; masdar de مضى sur فعول (a l'origine مضوي)"
+    },
+    {
+     "ar": "بَدْءٌ",
+     "fr": "debut",
+     "cat": "nom",
+     "note": "imprime : من بدء الدراسة"
+    },
+    {
+     "ar": "فاتَ",
+     "fr": "il a echappe a, manque",
+     "cat": "verbe",
+     "note": "imprime : وقد فاتتك دروس"
+    },
+    {
+     "ar": "حاوَلَ",
+     "fr": "il a essaye",
+     "cat": "verbe",
+     "note": "imprime : حاولت كثيرا"
+    },
+    {
+     "ar": "ساعَدَ",
+     "fr": "il a aide",
+     "cat": "verbe",
+     "note": "imprime : أرجو أن تساعدني"
+    },
+    {
+     "ar": "مُواظِبٌ",
+     "fr": "assidu",
+     "cat": "adjectif",
+     "note": "imprime : إنك غير مواظب"
+    },
+    {
+     "ar": "شَكا",
+     "fr": "il s'est plaint de",
+     "cat": "verbe",
+     "note": "imprime : أريد أن أشكوك إلى المدير"
+    },
+    {
+     "ar": "سامَحَ",
+     "fr": "il a pardonne",
+     "cat": "verbe",
+     "note": "imprime : سامحني يا أستاذ"
+    },
+    {
+     "ar": "راجَعَ",
+     "fr": "il a revise",
+     "cat": "verbe",
+     "note": "imprime : لنراجع الدرس"
+    },
+    {
+     "ar": "الاسْتِعاذَةُ وَالبَسْمَلَةُ",
+     "fr": "la formule de protection et la basmala",
+     "cat": "expression",
+     "note": "imprime : بعد الاستعاذة والبسملة"
+    },
+    {
+     "ar": "التِّجارَةُ",
+     "fr": "le commerce",
+     "cat": "nom",
+     "note": "imprime : ما التجارة التي دلنا الله عليها"
+    },
+    {
+     "ar": "دَلَّ عَلَى",
+     "fr": "il a indique",
+     "cat": "verbe",
+     "note": "imprime"
+    },
+    {
+     "ar": "الجِهادُ",
+     "fr": "le combat (dans la voie de Dieu)",
+     "cat": "nom",
+     "note": "imprime : والجهاد في سبيل الله بالنفس والمال"
+    },
+    {
+     "ar": "حَثَّ عَلَى",
+     "fr": "il a incite a",
+     "cat": "verbe",
+     "note": "imprime : تحث المسلمين على الجهاد ; exercice 12"
+    },
+    {
+     "ar": "قاتَلَ",
+     "fr": "il a combattu",
+     "cat": "verbe",
+     "note": "imprime : كيف يقاتل هؤلاء ؟ ; masdars : مقاتلة / قتال"
+    },
+    {
+     "ar": "صُفُوفٌ",
+     "fr": "rangs",
+     "cat": "pluriel",
+     "note": "singulier : صَفٌّ ; imprime : يقاتلون في صفوف"
+    },
+    {
+     "ar": "ثَبَتَ",
+     "fr": "il est reste ferme",
+     "cat": "verbe",
+     "note": "imprime : ويثبتون في أماكنهم"
+    },
+    {
+     "ar": "مُلاقاةٌ",
+     "fr": "rencontre (face a face)",
+     "cat": "nom",
+     "note": "imprime : عند ملاقاة العدو ; a l'origine ملاقية"
+    },
+    {
+     "ar": "لاقَى",
+     "fr": "il a rencontre",
+     "cat": "verbe",
+     "note": "exercice 3"
+    },
+    {
+     "ar": "العَدُوُّ",
+     "fr": "l'ennemi",
+     "cat": "nom",
+     "note": "imprime"
+    },
+    {
+     "ar": "نَعَسَ",
+     "fr": "il a somnole",
+     "cat": "verbe",
+     "note": "imprime : ما لك تنعس ؟ ; question 3 : نعسان"
+    },
+    {
+     "ar": "نَعْسانُ",
+     "fr": "somnolent",
+     "cat": "adjectif",
+     "note": "question 3"
+    },
+    {
+     "ar": "آخَذَ",
+     "fr": "il a tenu rigueur",
+     "cat": "verbe",
+     "note": "imprime : لا تؤاخذني يا أستاذ"
+    },
+    {
+     "ar": "جارٌ",
+     "fr": "voisin",
+     "cat": "nom",
+     "note": "imprime : زرت البارحة جارا لي"
+    },
+    {
+     "ar": "شاهَدَ",
+     "fr": "il a regarde",
+     "cat": "verbe",
+     "note": "imprime : أشاهد المباراة"
+    },
+    {
+     "ar": "المُباراةُ",
+     "fr": "le match",
+     "cat": "nom",
+     "note": "imprime"
+    },
+    {
+     "ar": "شاشَةُ التِّلْفازِ",
+     "fr": "l'ecran de television",
+     "cat": "expression",
+     "note": "imprime : على شاشة التلفاز"
+    },
+    {
+     "ar": "مُنْتَصَفُ اللَّيْلِ",
+     "fr": "minuit",
+     "cat": "expression",
+     "note": "imprime : إلى منتصف الليل"
+    },
+    {
+     "ar": "ضَيَّعَ",
+     "fr": "il a gaspille",
+     "cat": "verbe",
+     "note": "imprime : أن يضيع وقته ; exercice 12"
+    },
+    {
+     "ar": "المُسامَحَةُ",
+     "fr": "le pardon",
+     "cat": "nom",
+     "note": "imprime : أرجو المسامحة"
+    },
+    {
+     "ar": "نادَى",
+     "fr": "il a appele",
+     "cat": "verbe",
+     "note": "imprime : ينادي المدرس المراقب ; masdar : نداء (a l'origine نداي)"
+    },
+    {
+     "ar": "التَّحِيَّةُ",
+     "fr": "la salutation",
+     "cat": "nom",
+     "note": "imprime : بعد التحية والمصافحة"
+    },
+    {
+     "ar": "المُصافَحَةُ",
+     "fr": "la poignee de main",
+     "cat": "nom",
+     "note": "imprime"
+    },
+    {
+     "ar": "بارَى",
+     "fr": "il a rivalise avec",
+     "cat": "verbe",
+     "note": "exercice 3"
+    },
+    {
+     "ar": "نافَقَ",
+     "fr": "il a ete hypocrite",
+     "cat": "verbe",
+     "note": "exercice 4"
+    },
+    {
+     "ar": "عالَجَ",
+     "fr": "il a soigne, traite",
+     "cat": "verbe",
+     "note": "exercice 4 ; imprime : للعلاج"
+    },
+    {
+     "ar": "جاهَدَ",
+     "fr": "il a lutte, combattu",
+     "cat": "verbe",
+     "note": "exercice 4"
+    },
+    {
+     "ar": "راقَبَ",
+     "fr": "il a surveille",
+     "cat": "verbe",
+     "note": "exercice 5"
+    },
+    {
+     "ar": "خاطَبَ",
+     "fr": "il s'est adresse a",
+     "cat": "verbe",
+     "note": "exercice 6"
+    },
+    {
+     "ar": "المِيلادُ",
+     "fr": "l'ere chretienne (naissance)",
+     "cat": "nom",
+     "note": "imprime : عام 622 للميلاد"
+    },
+    {
+     "ar": "الرِّياضُ",
+     "fr": "Riyad",
+     "cat": "nom propre",
+     "note": "imprime : سافر أبي إلى الرياض للعلاج"
+    },
+    {
+     "ar": "بَرامِجُ",
+     "fr": "programmes",
+     "cat": "pluriel",
+     "note": "singulier : بَرْنامَجٌ ; imprime : برامج التلفاز"
+    },
+    {
+     "ar": "مُراسِلٌ",
+     "fr": "correspondant (de presse)",
+     "cat": "nom",
+     "note": "imprime : أنا مراسل صحيفة"
+    },
+    {
+     "ar": "صَحِيفَةٌ",
+     "fr": "journal",
+     "cat": "nom",
+     "note": "imprime"
+    },
+    {
+     "ar": "أَدْعِيَةُ الاسْتِفْتاحِ",
+     "fr": "les invocations d'ouverture (de la priere)",
+     "cat": "expression",
+     "note": "invocation citee (non recopiee)"
+    },
+    {
+     "ar": "قَتادَةُ",
+     "fr": "Qatada (tabi'i)",
+     "cat": "nom propre",
+     "note": "rapporteur (al-Bukhari) d'une question a Anas sur la poignee de main ; non recopie"
+    },
+    {
+     "ar": "أَنَسٌ",
+     "fr": "Anas (compagnon)",
+     "cat": "nom propre",
+     "note": "idem"
+    },
+    {
+     "ar": "لامُ الابْتِداءِ",
+     "fr": "le lam d'ouverture (d'emphase)",
+     "cat": "expression",
+     "note": "imprime"
+    },
+    {
+     "ar": "اللّامُ المُزَحْلَقَةُ",
+     "fr": "le lam « deplace » (sur le predicat de inna)",
+     "cat": "expression",
+     "note": "imprime"
+    },
+    {
+     "ar": "التَّأْكِيدُ",
+     "fr": "le renforcement",
+     "cat": "nom",
+     "note": "imprime : أفادت التأكيد"
+    },
+    {
+     "ar": "الاحْتِمالُ",
+     "fr": "la possibilite, l'eventualite",
+     "cat": "nom",
+     "note": "imprime : الشك والاحتمال"
+    },
+    {
+     "ar": "التَّقْلِيلُ",
+     "fr": "l'expression de la rarete",
+     "cat": "nom",
+     "note": "imprime"
+    },
+    {
+     "ar": "التَّحْقِيقُ",
+     "fr": "l'expression de la certitude",
+     "cat": "nom",
+     "note": "imprime"
+    },
+    {
+     "ar": "أَحْياناً",
+     "fr": "parfois",
+     "cat": "adverbe",
+     "note": "imprime : أي أحيانا ينجح الطالب الكسلان"
+    },
+    {
+     "ar": "ذَوُو",
+     "fr": "possesseurs de (pluriel de ذو)",
+     "cat": "pluriel",
+     "note": "imprime : ذوو جمع ذو ، يعرب إعراب جمع المذكر السالم"
+    },
+    {
+     "ar": "أَحَقُّ بِ",
+     "fr": "plus digne de",
+     "cat": "expression",
+     "note": "imprime : أحق بمساعدتك"
+    },
+    {
+     "ar": "مَساكِنُ",
+     "fr": "logements",
+     "cat": "pluriel",
+     "note": "singulier : مَسْكَنٌ ; imprime : هذه مساكن الطلاب"
+    },
+    {
+     "ar": "العائِلاتُ",
+     "fr": "les familles",
+     "cat": "pluriel",
+     "note": "singulier : عائِلَةٌ ; imprime : ذوي العائلات"
+    },
+    {
+     "ar": "أُولُو",
+     "fr": "possesseurs de (comme ذوو)",
+     "cat": "pluriel",
+     "note": "imprime : ومثل ذوو (أولو) معنى وإعرابا"
+    },
+    {
+     "ar": "خُفِّفَتْ",
+     "fr": "elle a ete allegee",
+     "cat": "verbe",
+     "note": "imprime : إذا خففت (لكنّ) أهمل عملها"
+    },
+    {
+     "ar": "أُهْمِلَ",
+     "fr": "il a ete neutralise (sans action)",
+     "cat": "verbe",
+     "note": "imprime"
+    },
+    {
+     "ar": "كافُ الخِطابِ",
+     "fr": "le kaf d'adresse",
+     "cat": "expression",
+     "note": "imprime"
+    },
+    {
+     "ar": "التَّصَرُّفُ",
+     "fr": "la variation (accord avec l'interlocuteur)",
+     "cat": "nom",
+     "note": "imprime : ومعنى التصرف أن يراعى المخاطب"
+    },
+    {
+     "ar": "مَجْزُومٌ بِالطَّلَبِ",
+     "fr": "au jussif en reponse a une demande",
+     "cat": "expression",
+     "note": "imprime"
+    },
+    {
+     "ar": "رَوَى",
+     "fr": "il a rapporte (transmis)",
+     "cat": "verbe",
+     "note": "exercice 8"
+    },
+    {
+     "ar": "هَوَى",
+     "fr": "il est tombe (de haut)",
+     "cat": "verbe",
+     "note": "exercice 9 : هوى ، يهوي"
+    },
+    {
+     "ar": "صِيغَةُ مُنْتَهَى الجُمُوعِ",
+     "fr": "la forme du pluriel « final »",
+     "cat": "expression",
+     "note": "imprime"
+    },
+    {
+     "ar": "سَفَرْجَلٌ",
+     "fr": "coing",
+     "cat": "nom",
+     "note": "imprime : سفرجل ، سفارج"
+    },
+    {
+     "ar": "عَنْكَبُوتٌ",
+     "fr": "araignee",
+     "cat": "nom",
+     "note": "imprime : عنكبوت ، عناكب"
+    },
+    {
+     "ar": "عَنْدَلِيبٌ",
+     "fr": "rossignol",
+     "cat": "nom",
+     "note": "imprime : عندليب ، عنادل"
+    },
+    {
+     "ar": "مَشافٍ",
+     "fr": "hopitaux",
+     "cat": "pluriel",
+     "note": "singulier : مُسْتَشْفًى ; imprime"
+    },
+    {
+     "ar": "خَطِيئَةٌ",
+     "fr": "faute, peche",
+     "cat": "nom",
+     "note": "imprime : تجمع خطيئة على خطايا"
+    },
+    {
+     "ar": "خَطايا",
+     "fr": "fautes",
+     "cat": "pluriel",
+     "note": "imprime"
+    },
+    {
+     "ar": "هَدِيَّةٌ",
+     "fr": "cadeau",
+     "cat": "nom",
+     "note": "exercice 10"
+    },
+    {
+     "ar": "مَطِيَّةٌ",
+     "fr": "monture",
+     "cat": "nom",
+     "note": "exercice 10"
+    },
+    {
+     "ar": "مِرْيَةٌ",
+     "fr": "doute",
+     "cat": "nom",
+     "note": "exercice 10 : imprime « مرية » ; voyelles de moi"
+    },
+    {
+     "ar": "سَرِيَّةٌ",
+     "fr": "detachement (militaire)",
+     "cat": "nom",
+     "note": "exercice 10"
+    },
+    {
+     "ar": "شَظِيَّةٌ",
+     "fr": "eclat (fragment)",
+     "cat": "nom",
+     "note": "exercice 10"
+    },
+    {
+     "ar": "بَرِيَّةٌ",
+     "fr": "creature ; desert",
+     "cat": "nom",
+     "note": "exercice 10"
+    },
+    {
+     "ar": "زاوِيَةٌ",
+     "fr": "angle, coin",
+     "cat": "nom",
+     "note": "exercice 10"
+    },
+    {
+     "ar": "أَوْهَنُ",
+     "fr": "le plus fragile",
+     "cat": "adjectif",
+     "note": "exercice 11 : nom d'elatif ; verbe et derives a trouver"
+    },
+    {
+     "ar": "مُشْتَقّاتٌ",
+     "fr": "derives",
+     "cat": "pluriel",
+     "note": "exercice 11 : أو مشتقاته"
+    },
+    {
+     "ar": "أَنْذَرَ",
+     "fr": "il a averti",
+     "cat": "verbe",
+     "note": "exercice 12"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "questions sur le texte (pdf p. 13)",
+     "items": 4
+    },
+    {
+     "n": 2,
+     "type": "relever les verbes de forme فاعل dans la lecon (pdf p. 13)",
+     "items": 1
+    },
+    {
+     "n": 3,
+     "type": "inaccompli, imperatif et nom d'action de 8 verbes de forme فاعل (pdf p. 13)",
+     "items": 8
+    },
+    {
+     "n": 4,
+     "type": "nom d'action sur فِعال de 4 verbes (pdf p. 13)",
+     "items": 4
+    },
+    {
+     "n": 5,
+     "type": "noms d'agent de 6 verbes (pdf p. 13-14)",
+     "items": 6
+    },
+    {
+     "n": 6,
+     "type": "nom d'agent et nom de patient de « خاطب » (pdf p. 14)",
+     "items": 1
+    },
+    {
+     "n": 7,
+     "type": "identifier accompli, inaccompli, imperatif, nom d'action, d'agent et de patient de forme فاعل dans 10 exemples (pdf p. 14)",
+     "items": 10
+    },
+    {
+     "n": 8,
+     "type": "nom d'action sur فِعالة de 7 verbes (pdf p. 16)",
+     "items": 7
+    },
+    {
+     "n": 9,
+     "type": "nom d'action de « هوى » sur فُعول (pdf p. 16)",
+     "items": 1
+    },
+    {
+     "n": 10,
+     "type": "pluriel sur le schema « خطايا » de 7 noms (pdf p. 16)",
+     "items": 7
+    },
+    {
+     "n": 11,
+     "type": "verbe d'origine de « أوهن », son inaccompli et son nom d'action ; 4 versets avec ce verbe ou ses derives (pdf p. 16)",
+     "items": 2
+    },
+    {
+     "n": 12,
+     "type": "inaccompli de 3 verbes (pdf p. 16)",
+     "items": 3
+    }
+   ],
+   "a_verifier": [
+    "versets cites et non recopies : As-Saff 10-12 (et un autre verset « de la meme sourate », sans numero), Al-Baqara 286, Ad-Dukhan 3, As-Saffat 4, Al-'Ankabut 41, Luqman 19, Al-Waqi'a 77, Al 'Imran 96, un verset de la sourate An-Naml (numero non imprime), Maryam 38 ; invocation d'ouverture et hadith de Qatada/Anas non recopies",
+    "pdf p. 15 : reference imprimee « الأنعام/133 » pour un verset sur « قد نعلم » : probablement Al-An'am 33",
+    "exercice 11 : demande de citer 4 versets : dans l'application, l'eleve ne cite pas de memoire ; prevoir une variante (reconnaitre le verbe et ses derives) ou un renvoi au mushaf"
+   ]
+  }
+ ]
+}

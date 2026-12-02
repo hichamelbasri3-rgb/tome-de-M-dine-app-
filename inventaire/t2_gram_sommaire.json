@@ -1,0 +1,307 @@
+{
+  "_description": "Grammaire T2 : sommaire du livre (فهرس الموضوعات, pdf 221-223), 31 lecons avec la page de depart. Sert de controle de couverture : chaque lecon inventoriee doit couvrir les notions du sommaire. Les intitules sont resumes en francais ; seuls des mots-cles arabes entre guillemets sont conserves. Les numeros de page du livre correspondent aux numeros de page pdf.",
+  "fiches": [
+    {
+      "id": "T2-GRAM-SOMMAIRE",
+      "livre": "T2 grammaire",
+      "unite": "sommaire",
+      "titre_ar": "فِهْرِسُ المَوْضُوعاتِ",
+      "titre_fr": "Sommaire du livre de grammaire T2 : 31 lecons et leurs notions",
+      "pages_pdf": [
+        221,
+        223
+      ],
+      "forme": "table des matieres sur 3 pages (pdf 221-223) : numero et titre de la lecon, notions traitees, page de depart ; pas d'exercice",
+      "notions": [
+        "L1 (p. 5) : « إنَّ » et certaines de ses sœurs ; « ذو » ; « مائة » et « ألف »",
+        "L2 (p. 12) : « ليس »",
+        "L3 (p. 18) : le comparatif/superlatif (اسم التفضيل) ; « كأنَّ » ; « لكنَّ » ; les nombres composes avec le masculin ; les ordinaux ; « أليس كذلك ؟ » ; « أيُّها »",
+        "L4 (p. 26) : le passe avec certains pronoms ; « لأنَّ » ; « نعم » et « بلى »",
+        "L5 (p. 30) : le sujet (الفاعل) et le complement d'objet (المفعول به)",
+        "L6 (p. 36) : le passe avec le pronom de la 2e personne feminin singulier ; certains pronoms suffixes du nasb ; les nombres composes avec le feminin ; « أظنُّ » ; le feminin de « جوعان » et son pluriel ; « لِمَهْ » (a confirmer) ; explication complementaire de « نعم » et « بلى » ; « هات »",
+        "L7 (p. 46) : le passe avec les pronoms de la 2e personne duelle et plurielle (m. et f.) ; « كان » avec un predicat quasi-phrase ; pronoms suffixes apres « فعلتم » ; damma sur le mim et kasra sur le ta devant l'article ; « ذو » ; les fractions",
+        "L8 (p. 55) : le passe avec tous les pronoms (revision) ; pronom cache et pronom apparent",
+        "L9 (p. 59) : revision du passe et des pronoms suffixes du nasb ; marque du nasb au pluriel feminin sain ; le verbe d'etonnement (ما أفعله !) ; l'appel avec un annexe ; hamza interrogative devant un mot a article ; chute du alif de « ما » interrogatif apres une preposition ; les relatifs",
+        "L10 (p. 69) : le present avec certains pronoms ; quatre des categories du verbe trilitere simple ; les nombres de 21 a 30 avec le masculin",
+        "L11 (p. 74) : le present avec davantage de pronoms ; la particule du futur ; le masdar ; « أمّا » ; la construction « أخ لي »",
+        "L12 (p. 84) : le present avec davantage de pronoms ; kasra ou fatha sur la hamza de « إنَّ » ; les noms des jours de la semaine",
+        "L13 (p. 91) : le present avec tous les pronoms ; la marque du rafa' du present",
+        "L14 (p. 95) : l'imperatif",
+        "L15 (p. 103) : « لا » prohibitif ; « كاد » ; difference entre « لا » et « ما » negatifs",
+        "L16 (p. 109) : le verbe « يريد » avec certains pronoms ; le feminin des noms de couleurs ; le nom propre diptote par changement de forme (العلم المعدول) ; difference d'ecriture entre « عمر » et « عمرو » ; « ما » relatif ; « ذو » au nasb ; « آخر » et « أخرى » ; quelques emplois de « ما » ; « غير »",
+        "L17 (p. 119) : le nasb du present avec « أنْ » ; le lam de cause ; « منذ » ; « يرى, ترى, أرى » ; « يمكن » ; les noms des saisons",
+        "L18 (p. 127) : chute du nun des cinq verbes au nasb ; la construction du present avec nun du feminin pluriel ; le kaf de comparaison",
+        "L19 (p. 133) : le nasb du present avec « لن » ; la negation du passe, du present et du futur",
+        "L20 (p. 138) : la declinaison du duel ; « أحدهما والآخر » et « إحداهما والأخرى »",
+        "L21 (p. 144) : le jussif avec « لم » et « لمّا » ; chute du nun des cinq verbes au jussif ; phrase nominale et phrase verbale : inchoatif et enonce, verbe et sujet ; les parties du discours ; « اللائي, واللاتي »",
+        "L22 (p. 153) : les trois etats du present (revision)",
+        "L23 (p. 154) : la declinaison du pluriel masculin sain ; les dizaines ; la negation du passe avec « لا »",
+        "L24 (p. 161) : revision des nombres",
+        "L25 (p. 167) : « كان » et « ما زال » ; la declinaison des cinq noms (الأب والأخ)",
+        "L26 (p. 173) : le verbe assimile (premiere radicale faible, de type waw) ; le diminutif ; le comparatif d'un verbe redouble ; « ها هو ذا » ; le masdar « ذهاب »",
+        "L27 (p. 180) : le verbe creux : passe et present avec les pronoms, imperatif, chute de la lettre faible par rencontre de deux sukun",
+        "L28 (p. 193) : le verbe defectif : passe et present avec les pronoms, imperatif, chute de la lettre finale au jussif ; « أرني »",
+        "L29 (p. 205) : le verbe redouble : passe et present avec les pronoms, imperatif, mise en mouvement de la derniere lettre au jussif ; « قطّ » et « أبداً » ; le comparatif de « طاب » et « لان »",
+        "L30 (p. 213) : le passe et le present avec le duel ; le pronom suffixe du nasb au duel ; la declinaison des cinq verbes",
+        "L31 (p. 218) : l'epithete : accord de l'epithete avec le qualifie"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "فِهْرِسُ المَوْضُوعاتِ",
+          "fr": "table des matieres",
+          "cat": "expression"
+        },
+        {
+          "ar": "فِهْرِسٌ",
+          "fr": "index, table des matieres",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَوْضُوعٌ",
+          "fr": "sujet, theme",
+          "cat": "nom",
+          "note": "imprime au pluriel : المَوْضُوعاتِ"
+        },
+        {
+          "ar": "الدَّرْسُ",
+          "fr": "la lecon",
+          "cat": "nom"
+        },
+        {
+          "ar": "الصَّفْحَةُ",
+          "fr": "la page",
+          "cat": "nom"
+        },
+        {
+          "ar": "الضَّمِيرُ المُسْتَتِرُ",
+          "fr": "le pronom cache (sous-entendu)",
+          "cat": "expression"
+        },
+        {
+          "ar": "الضَّمِيرُ البارِزُ",
+          "fr": "le pronom apparent",
+          "cat": "expression"
+        },
+        {
+          "ar": "ضَمِيرُ النَّصْبِ المُتَّصِلُ",
+          "fr": "le pronom suffixe du nasb",
+          "cat": "expression"
+        },
+        {
+          "ar": "الفِعْلُ المُضارِعُ",
+          "fr": "le verbe au present (inaccompli)",
+          "cat": "expression"
+        },
+        {
+          "ar": "الفِعْلُ الماضِي",
+          "fr": "le verbe au passe (accompli)",
+          "cat": "expression"
+        },
+        {
+          "ar": "فِعْلُ الأَمْرِ",
+          "fr": "le verbe a l'imperatif",
+          "cat": "expression"
+        },
+        {
+          "ar": "فِعْلُ التَّعَجُّبِ",
+          "fr": "le verbe d'etonnement (exclamation)",
+          "cat": "expression"
+        },
+        {
+          "ar": "نِداءُ المُضافِ",
+          "fr": "l'appel d'un nom annexe",
+          "cat": "expression"
+        },
+        {
+          "ar": "الأَسْماءُ المَوْصُولَةُ",
+          "fr": "les pronoms relatifs",
+          "cat": "expression"
+        },
+        {
+          "ar": "الأَسْماءُ الخَمْسَةُ",
+          "fr": "les cinq noms (père, frère, beau-pere, bouche, possesseur : declinaison speciale)",
+          "cat": "expression",
+          "note": "le sommaire ne cite que « الأب والأخ » comme exemples ; le reste de la liste est une note de ma part et n'est pas imprime"
+        },
+        {
+          "ar": "العُقُودُ",
+          "fr": "les dizaines (20, 30, ...)",
+          "cat": "nom"
+        },
+        {
+          "ar": "المُثَنَّى",
+          "fr": "le duel",
+          "cat": "nom"
+        },
+        {
+          "ar": "جَمْعُ المُذَكَّرِ السّالِمُ",
+          "fr": "le pluriel masculin sain",
+          "cat": "expression"
+        },
+        {
+          "ar": "جَمْعُ المُؤَنَّثِ السّالِمُ",
+          "fr": "le pluriel feminin sain",
+          "cat": "expression"
+        },
+        {
+          "ar": "اِسْمُ التَّفْضِيلِ",
+          "fr": "le comparatif / superlatif (nom d'elatif)",
+          "cat": "expression"
+        },
+        {
+          "ar": "العَدَدُ المُرَكَّبُ",
+          "fr": "le nombre compose (11-19)",
+          "cat": "expression"
+        },
+        {
+          "ar": "العَدَدُ التَّرْتِيبِيُّ",
+          "fr": "le nombre ordinal",
+          "cat": "expression"
+        },
+        {
+          "ar": "الفاعِلُ",
+          "fr": "le sujet (de la phrase verbale)",
+          "cat": "nom"
+        },
+        {
+          "ar": "المَفْعُولُ بِهِ",
+          "fr": "le complement d'objet direct",
+          "cat": "expression"
+        },
+        {
+          "ar": "المُبْتَدَأُ",
+          "fr": "l'inchoatif (sujet de la phrase nominale)",
+          "cat": "nom"
+        },
+        {
+          "ar": "الخَبَرُ",
+          "fr": "l'enonce (predicat de la phrase nominale)",
+          "cat": "nom"
+        },
+        {
+          "ar": "الجُمْلَةُ الاسْمِيَّةُ",
+          "fr": "la phrase nominale",
+          "cat": "expression"
+        },
+        {
+          "ar": "الجُمْلَةُ الفِعْلِيَّةُ",
+          "fr": "la phrase verbale",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَقْسامُ الكَلِمَةِ",
+          "fr": "les parties du discours",
+          "cat": "expression"
+        },
+        {
+          "ar": "المَصْدَرُ",
+          "fr": "le nom d'action (masdar)",
+          "cat": "nom"
+        },
+        {
+          "ar": "التَّصْغِيرُ",
+          "fr": "le diminutif",
+          "cat": "nom"
+        },
+        {
+          "ar": "العَلَمُ المَعْدُولُ",
+          "fr": "le nom propre a forme modifiee (diptote)",
+          "cat": "expression"
+        },
+        {
+          "ar": "كافُ التَّشْبِيهِ",
+          "fr": "le kaf de comparaison",
+          "cat": "expression"
+        },
+        {
+          "ar": "لامُ التَّعْلِيلِ",
+          "fr": "le lam de cause (de but)",
+          "cat": "expression"
+        },
+        {
+          "ar": "حَرْفُ الاسْتِقْبالِ",
+          "fr": "la particule du futur",
+          "cat": "expression"
+        },
+        {
+          "ar": "هَمْزَةُ الاسْتِفْهامِ",
+          "fr": "la hamza interrogative",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَسْماءُ فُصُولِ السَّنَةِ",
+          "fr": "les noms des saisons",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَسْماءُ أَيّامِ الأُسْبُوعِ",
+          "fr": "les noms des jours de la semaine",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَسْماءٌ دالَّةٌ عَلَى الأَلْوانِ",
+          "fr": "les noms designant des couleurs",
+          "cat": "expression"
+        },
+        {
+          "ar": "نُونُ النِّسْوَةِ",
+          "fr": "le nun du feminin pluriel",
+          "cat": "expression"
+        },
+        {
+          "ar": "النَّعْتُ",
+          "fr": "l'epithete",
+          "cat": "nom"
+        },
+        {
+          "ar": "المَنْعُوتُ",
+          "fr": "le qualifie",
+          "cat": "nom"
+        },
+        {
+          "ar": "المَعْتَلُّ الفاءِ",
+          "fr": "verbe dont la premiere radicale est faible",
+          "cat": "expression"
+        },
+        {
+          "ar": "المِثالُ الواوِيُّ",
+          "fr": "le verbe assimile de type waw",
+          "cat": "expression"
+        },
+        {
+          "ar": "مُراجَعَةٌ",
+          "fr": "revision",
+          "cat": "nom"
+        },
+        {
+          "ar": "عَلامَةُ الرَّفْعِ",
+          "fr": "la marque du rafa'",
+          "cat": "expression"
+        },
+        {
+          "ar": "عَلامَةُ النَّصْبِ",
+          "fr": "la marque du nasb",
+          "cat": "expression"
+        },
+        {
+          "ar": "الفَرْقُ",
+          "fr": "la difference",
+          "cat": "nom"
+        },
+        {
+          "ar": "الأَفْعالُ الخَمْسَةُ",
+          "fr": "les cinq verbes (a nun)",
+          "cat": "expression"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "VERIFIE AU ZOOM : pdf pp. 221-222 a 200 dpi : imprime « لِـمَهْ » (L6), « العلم المعدول » (L16), « يرى، ترى، أرى » (L17), « اللائي، واللاتي » (L21) ; page de depart de L12 corrigee (84, et non 82)",
+        "le sommaire n'est pas voyelle ; toutes les voyelles du vocabulaire de cette fiche sont ajoutees par moi",
+        "'الأَسْماءُ الخَمْسَةُ' : la liste des cinq noms n'est pas imprimee dans le sommaire ; seule la mention « (الأب والأخ) » apparait ; la liste complete n'est pas reprise ici",
+        "'المَعْتَلُّ الفاءِ' : la forme du sommaire est 'المعتلّ الفاء' ; dans le tableau pdf p. 212 et dans la lecon 26, la forme imprimee est 'المُعْتَلُّ الفاءِ' ; fusionner et garder la forme voyellee de la lecon",
+        "le sommaire indique les numeros de page de depart de chaque lecon : tous coincident avec les pages pdf confirmees dans les fiches de lecons"
+      ]
+    }
+  ]
+}

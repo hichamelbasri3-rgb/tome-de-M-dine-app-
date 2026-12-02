@@ -1,0 +1,191 @@
+{
+  "_description": "Livre « hadith » du Tome 3, pdf 36-49 (fin du livre) : hadiths 15 a 20. Numero imprime = numero pdf. Texte des hadiths non recopie : compagnon, reference et sens ; vocabulaire des tableaux releve avec sens reformule ; verset cite (Al-Hujurat 10) non recopie.",
+  "fiches": [
+    {
+      "id": "T3-HADITH-15", "livre": "T3 hadith", "unite": "15",
+      "titre_ar": "الحَدِيثُ الخامِسَ عَشَرَ : فِي آدابِ الصِّيامِ", "titre_fr": "Hadith 15 : les bonnes manieres du jeune",
+      "pages_pdf": [36, 38],
+      "forme": "hadith encadre (pdf 36) ; sens des mots, sens et ce qu'on en tire (pdf 37) ; 3 questions (pdf 38)",
+      "notions": [
+        "hadith d'Abu Hurayra (al-Bukhari, Abu Dawud, termes de ce dernier) : celui qui ne delaisse pas la parole fausse, l'action selon elle et l'ignorance (la sottise), Dieu n'a pas besoin qu'il delaisse sa nourriture et sa boisson",
+        "sens : le jeune est l'un des plus grands actes de rapprochement de Dieu ; le jeuneur doit le preserver des peches (mensonge, mauvaises moeurs) ; celui qui evite les peches recoit une recompense complete ; celui qui ne quitte que la nourriture et la boisson sans quitter les peches n'en tire que la faim et la soif ; Dieu n'a pas besoin de cela et ne l'accepte pas",
+        "ce qu'on en tire : le jeuneur doit eviter les peches pour profiter de son jeune ; le jeune du pecheur qui commet des mauvaises actions est sans profit ; interdiction de la fausse parole et de la fausse action, et de la sottise"
+      ],
+      "vocabulaire": [
+        {"ar": "آدابُ الصِّيامِ", "fr": "les bonnes manieres du jeune", "cat": "expression", "note": "imprime : في آداب الصيام"},
+        {"ar": "الزُّورُ", "fr": "la fausse parole, le mensonge", "cat": "nom", "note": "tableau : كل باطل من القول ، ومنه الكذب"},
+        {"ar": "باطِلٌ", "fr": "faux, vain", "cat": "adjectif", "note": "tableau"},
+        {"ar": "الكَذِبُ", "fr": "le mensonge", "cat": "nom", "note": "tableau"},
+        {"ar": "السَّفَهُ", "fr": "la sottise", "cat": "nom", "note": "tableau : السفه والاعتداء ، وهو ضد الحلم"},
+        {"ar": "الاعْتِداءُ", "fr": "l'agression", "cat": "nom", "note": "tableau"},
+        {"ar": "الحِلْمُ", "fr": "la longanimite, la maitrise de soi", "cat": "nom", "note": "tableau : ضد الحلم"},
+        {"ar": "الحاجَةُ", "fr": "le besoin, l'interet", "cat": "nom", "note": "tableau : المصلحة ، الفائدة"},
+        {"ar": "المَصْلَحَةُ", "fr": "l'interet, le benefice", "cat": "nom", "note": "tableau"},
+        {"ar": "قُرْبَةٌ", "fr": "acte de rapprochement (de Dieu)", "cat": "nom", "note": "imprime : من أعظم القربات ; pluriel : قُرُبات"},
+        {"ar": "صانَ", "fr": "il a preserve", "cat": "verbe", "note": "imprime : أن يصون صومه من الذنوب"},
+        {"ar": "سُوءُ الأَخْلاقِ", "fr": "les mauvaises moeurs", "cat": "expression", "note": "imprime : وسوء الأخلاق"},
+        {"ar": "أَعَدَّ", "fr": "il a prepare", "cat": "verbe", "note": "imprime : أعد الله له أجرا كاملا"},
+        {"ar": "غَنِيٌّ عَنْ", "fr": "qui n'a pas besoin de", "cat": "expression", "note": "imprime : والله تعالى غني عن جوعه وعطشه"},
+        {"ar": "العاصِي", "fr": "le pecheur", "cat": "nom", "note": "imprime : من صوم العاصي"},
+        {"ar": "السَّيِّئاتُ", "fr": "les mauvaises actions", "cat": "pluriel", "note": "singulier : سَيِّئَةٌ ; imprime : ويرتكب السيئات"}
+      ],
+      "exercices": [
+        {"n": 1, "type": "3 questions : citer un hadith sur l'evitement des peches par le jeuneur, sens de « الزور » et « الجهل », accompli et imperatif de « يدع » et son sens (pdf p. 38)", "items": 3}
+      ],
+      "a_verifier": []
+    },
+    {
+      "id": "T3-HADITH-16", "livre": "T3 hadith", "unite": "16",
+      "titre_ar": "الحَدِيثُ السّادِسَ عَشَرَ : فِي حُكْمِ مَنْ أَكَلَ أَوْ شَرِبَ ناسِياً وَهُوَ صائِمٌ", "titre_fr": "Hadith 16 : celui qui mange ou boit par oubli en jeunant",
+      "pages_pdf": [38, 40],
+      "forme": "hadith encadre et sens des mots (pdf 38) ; sens et statuts (pdf 39) ; 4 questions (pdf 39-40)",
+      "notions": [
+        "hadith d'Abu Hurayra (متفق عليه) : celui qui oublie qu'il jeune et mange ou boit, qu'il acheve son jeune : c'est Dieu qui l'a nourri et abreuve",
+        "statuts : pas de peche, ni expiation ni rattrapage, que ce soit en Ramadan ou dans un jeune surerogatoire ; il doit s'abstenir et achever son jeune jusqu'a la nuit ; s'il continue apres s'etre souvenu sans s'abstenir, il peche, et (pour Ramadan) doit l'expiation et le rattrapage"
+      ],
+      "vocabulaire": [
+        {"ar": "ناسِياً", "fr": "par oubli", "cat": "adverbe", "note": "imprime : من أكل أو شرب ناسيا"},
+        {"ar": "أَكْمَلَ", "fr": "il a complete", "cat": "verbe", "note": "tableau : أتم الشيء : أكمله"},
+        {"ar": "سَقَى", "fr": "il a abreuve", "cat": "verbe", "note": "imprime : أطعمه الله وسقاه ; question 3"},
+        {"ar": "صَوْمُ التَّطَوُّعِ", "fr": "le jeune surerogatoire", "cat": "expression", "note": "imprime : من صوم التطوع"},
+        {"ar": "مُتَعَمِّدٌ", "fr": "intentionnel", "cat": "adjectif", "note": "imprime : لأنه فعل ذلك غير متعمد"},
+        {"ar": "التَّذَكُّرُ", "fr": "le fait de se souvenir", "cat": "nom", "note": "imprime : بعد التذكر"},
+        {"ar": "بِالنِّسْبَةِ إِلَى", "fr": "en ce qui concerne", "cat": "expression", "note": "imprime : بالنسبة إلى صوم رمضان"}
+      ],
+      "exercices": [
+        {"n": 1, "type": "4 questions : que fait le jeuneur qui mange par oubli, rattrapage et expiation, quand ils s'imposent ; inaccompli et nom d'action de 2 verbes ; inaccompli et imperatif de 2 verbes ; nom du « ل » de « فليتم » (pdf p. 39-40)", "items": 4}
+      ],
+      "a_verifier": []
+    },
+    {
+      "id": "T3-HADITH-17", "livre": "T3 hadith", "unite": "17",
+      "titre_ar": "الحَدِيثُ السّابِعَ عَشَرَ : فِي فَضْلِ تَكْرارِ العُمْرَةِ", "titre_fr": "Hadith 17 : le merite de repeter la 'umra",
+      "pages_pdf": [40, 42],
+      "forme": "hadith encadre, sens des mots, sens (pdf 40-41) ; statuts et 9 questions (pdf 41-42)",
+      "notions": [
+        "hadith d'Abu Hurayra (متفق عليه) : une 'umra a la suivante expie ce qui est entre elles ; le pelerinage agree n'a d'autre recompense que le paradis",
+        "sens : les peches sont petits ou grands ; les petits sont expies par le hajj, la 'umra, la priere et les ablutions ; les grands seulement par le repentir ; deux bonnes nouvelles : la 'umra efface les petits peches qui la precedent ; le hajj accepte, sans peche, a pour recompense le paradis",
+        "statuts : merite du hajj et de la 'umra ; encouragement a les repeter et les enchainer ; ils effacent les petits peches ; le hajj agree a pour recompense le paradis ; encouragement a preserver le hajj des peches"
+      ],
+      "vocabulaire": [
+        {"ar": "تَكْرارٌ", "fr": "repetition", "cat": "nom", "note": "imprime : في فضل تكرار العمرة"},
+        {"ar": "قَصَدَ", "fr": "il s'est dirige vers", "cat": "verbe", "note": "tableau : أن يقصد المسلم بيت الله الحرام محرما"},
+        {"ar": "مُحِيَ", "fr": "il a ete efface", "cat": "verbe", "note": "tableau : ما يمحى به بعض الذنوب"},
+        {"ar": "المَقْبُولُ", "fr": "accepte", "cat": "adjectif", "note": "tableau : الحج المقبول الذي لا نقص فيه"},
+        {"ar": "صَغائِرُ", "fr": "petits peches", "cat": "pluriel", "note": "singulier : صَغِيرَةٌ ; imprime : صغائر وكبائر ; question 9"},
+        {"ar": "كَبائِرُ", "fr": "grands peches", "cat": "pluriel", "note": "singulier : كَبِيرَةٌ ; question 9"},
+        {"ar": "ذُنُوبٌ", "fr": "peches", "cat": "pluriel", "note": "singulier : ذَنْبٌ ; question 9"},
+        {"ar": "بَشَّرَ", "fr": "il a annonce une bonne nouvelle", "cat": "verbe", "note": "imprime : يبشرنا رسول الله"},
+        {"ar": "مَحا", "fr": "il a efface", "cat": "verbe", "note": "imprime : العمرة تمحو صغائر الذنوب"},
+        {"ar": "مُتابَعَةٌ", "fr": "le fait d'enchainer", "cat": "nom", "note": "imprime : ومتابعتها"},
+        {"ar": "تَنْزِيهٌ", "fr": "le fait de preserver, de purifier", "cat": "nom", "note": "imprime : الحث على تنزيه الحج"}
+      ],
+      "exercices": [
+        {"n": 1, "type": "9 questions : la 'umra, le hajj agree, sens d'une expression, deux sortes de peches, ce qui les expie, ce que seul le repentir expie, statuts, inaccompli et imperatif de « كفّر », singulier de 3 pluriels (pdf p. 41-42)", "items": 9}
+      ],
+      "a_verifier": []
+    },
+    {
+      "id": "T3-HADITH-18", "livre": "T3 hadith", "unite": "18",
+      "titre_ar": "الحَدِيثُ الثّامِنَ عَشَرَ : فِي الحَجِّ عَنِ الغَيْرِ", "titre_fr": "Hadith 18 : le pelerinage pour autrui",
+      "pages_pdf": [42, 44],
+      "forme": "hadith encadre et sens des mots (pdf 42-43) ; sens, statuts (pdf 43) ; 7 questions (pdf 43-44)",
+      "notions": [
+        "hadith d'Ibn 'Abbas (Abu Dawud et d'autres) : le Prophete entend un homme faire la talbiya pour un certain Chubruma ; il lui demande qui c'est (« un frere ou un proche ») et s'il a deja fait le pelerinage pour lui-meme ; non : qu'il le fasse d'abord pour lui-meme, puis pour Chubruma",
+        "« un frere ou un proche » : doute du rapporteur Ibn 'Abbas sur la parole de l'homme : exemple de la precision des rapporteurs",
+        "statuts : un musulman peut faire le pelerinage pour un autre a condition de l'avoir fait pour lui-meme ; pas de pelerinage pour autrui avant le sien"
+      ],
+      "vocabulaire": [
+        {"ar": "الحَجُّ عَنِ الغَيْرِ", "fr": "le pelerinage pour autrui", "cat": "expression", "note": "imprime : في الحج عن الغير"},
+        {"ar": "لَبَّيْكَ", "fr": "me voici (reponse repetee)", "cat": "expression", "note": "tableau : إجابة بعد إجابة"},
+        {"ar": "شُبْرُمَةُ", "fr": "Chubruma (nom d'homme)", "cat": "nom propre", "note": "imprime avec voyelles : شُبْرُمَة"},
+        {"ar": "شَخْصٌ", "fr": "personne", "cat": "nom", "note": "tableau : عن شخص اسمه شبرمة"},
+        {"ar": "الدِّقَّةُ", "fr": "la precision", "cat": "nom", "note": "tableau : هذا مثال للدقة عند الرواة"},
+        {"ar": "الرُّواةُ", "fr": "les rapporteurs", "cat": "pluriel", "note": "singulier : راوٍ ; question 6"},
+        {"ar": "أَدَّى", "fr": "il a accompli", "cat": "verbe", "note": "tableau : أأديت فريضة الحج"},
+        {"ar": "حَجَّةٌ", "fr": "pelerinage (une fois)", "cat": "nom", "note": "imprime : في حجته"},
+        {"ar": "اسْتَفْسَرَ", "fr": "il a demande des explications", "cat": "verbe", "note": "imprime : فاستفسر"},
+        {"ar": "حِوارٌ", "fr": "dialogue", "cat": "nom", "note": "question 5 : اكتب هذا الحديث بصورة حوار"}
+      ],
+      "exercices": [
+        {"n": 1, "type": "7 questions : qui a dit quoi a qui, statuts, doute de l'homme ou d'Ibn 'Abbas, inaccompli et imperatif de 3 verbes, ecrire le hadith en dialogue, singulier de « الرواة », sens de « لبيك » (pdf p. 43-44)", "items": 7}
+      ],
+      "a_verifier": []
+    },
+    {
+      "id": "T3-HADITH-19", "livre": "T3 hadith", "unite": "19",
+      "titre_ar": "الحَدِيثُ التّاسِعَ عَشَرَ : فِي فَضْلِ الجِهادِ فِي سَبِيلِ اللهِ", "titre_fr": "Hadith 19 : le merite du jihad dans la voie de Dieu",
+      "pages_pdf": [44, 46],
+      "forme": "hadith encadre (pdf 44) ; sens des mots et statuts (pdf 45) ; 5 questions (pdf 46)",
+      "notions": [
+        "hadith d'Abu Hurayra (Muslim) : celui qui meurt sans avoir combattu ni s'y etre engage en son ame meurt sur une branche d'hypocrisie",
+        "hypocrisie (« النفاق ») : montrer une chose et en cacher une autre ; deux sortes : doctrinale (montrer l'islam et cacher la mecreance : c'est l'hypocrite) et pratique ; le hadith ne vise pas l'hypocrisie doctrinale mais l'hypocrisie pratique",
+        "statuts : le jihad dans la voie de Dieu est l'une des obligations les plus importantes ; mise en garde contre son abandon ; l'abandonner ou le negliger fait partie des moeurs des hypocrites"
+      ],
+      "vocabulaire": [
+        {"ar": "غَزا العَدُوَّ", "fr": "il est alle combattre l'ennemi", "cat": "expression", "note": "tableau : سار إلى قتالهم ؛ المضارع : يغزو ؛ المصدر : غزو"},
+        {"ar": "الغَزْوُ", "fr": "l'expedition, le combat", "cat": "nom", "note": "tableau : المراد بالغزو هنا الجهاد في سبيل الله"},
+        {"ar": "حَدَّثَ نَفْسَهُ بِ", "fr": "il s'est incite a, a desire", "cat": "expression", "note": "tableau : رغّبها فيه"},
+        {"ar": "الشُّعْبَةُ", "fr": "la branche, la part", "cat": "nom", "note": "tableau : الطائفة ، وهي أيضا جانب الشيء"},
+        {"ar": "النِّفاقُ", "fr": "l'hypocrisie", "cat": "nom", "note": "tableau : هو أن يظهر الشخص شيئا ويخفي غيره"},
+        {"ar": "أَظْهَرَ", "fr": "il a montre", "cat": "verbe", "note": "tableau"},
+        {"ar": "أَخْفَى", "fr": "il a cache", "cat": "verbe", "note": "tableau"},
+        {"ar": "اعْتِقادِيٌّ", "fr": "doctrinal", "cat": "adjectif", "note": "tableau : اعتقادي"},
+        {"ar": "عَمَلِيٌّ", "fr": "pratique", "cat": "adjectif", "note": "tableau : وعملي"},
+        {"ar": "مُنافِقٌ", "fr": "hypocrite", "cat": "nom", "note": "tableau : وسمي صاحبه منافقا ; pluriel : المنافقون"},
+        {"ar": "التَّحْذِيرُ", "fr": "la mise en garde", "cat": "nom", "note": "imprime : التحذير من ترك الجهاد"},
+        {"ar": "الإِهْمالُ", "fr": "la negligence", "cat": "nom", "note": "imprime : أو الإهمال فيه"}
+      ],
+      "exercices": [
+        {"n": 1, "type": "5 questions : expliquer brievement, sens du combat ici, sens et sortes d'hypocrisie, laquelle est visee, inaccompli et imperatif de « غزا » (pdf p. 46)", "items": 5}
+      ],
+      "a_verifier": []
+    },
+    {
+      "id": "T3-HADITH-20", "livre": "T3 hadith", "unite": "20",
+      "titre_ar": "الحَدِيثُ العِشْرُونَ : فِي حُسْنِ مُعامَلَةِ الخَدَمِ", "titre_fr": "Hadith 20 : bien traiter les serviteurs",
+      "pages_pdf": [46, 49],
+      "forme": "hadith encadre (pdf 46) ; sens des mots (pdf 47) ; remarques de grammaire et sens (pdf 48) ; statuts et 7 questions (pdf 49) ; formule de cloture « تم بعون الله تعالى »",
+      "notions": [
+        "hadith d'Abu Dharr (متفق عليه) : vos serviteurs sont vos freres, que Dieu a places sous votre autorite ; que celui qui a son frere sous sa main le nourrisse de ce qu'il mange et l'habille de ce qu'il porte ; ne les chargez pas de ce qui les depasse, et si vous le faites, aidez-les",
+        "grammaire : dans « إخوانكم خولكم », le sujet est « خولكم » et le predicat « إخوانكم », avance pour l'importance ; « جعل » au sens de « صيّر » regit deux complements (« هم » et « تحت أيديكم ») ; « فليطعمه » prend « ف » car c'est un verbe de demande en reponse de condition ; « مما » = « من » partitif + « ما » relatif",
+        "sens : serviteurs et esclaves sont nos freres : en religion s'ils sont musulmans (Al-Hujurat 10), en humanite seulement sinon ; les traiter comme un frere (nourriture et vetements du meme genre), ne pas leur imposer ce qu'ils ne peuvent faire ou qui leur est penible, et les aider si c'est inevitable",
+        "statuts : l'islam enseigne la compassion et la fraternite ; il incite a la bonte envers ceux qui sont sous notre autorite (serviteurs, employes), a la douceur et a l'absence d'arrogance"
+      ],
+      "vocabulaire": [
+        {"ar": "الخَدَمُ", "fr": "les serviteurs", "cat": "pluriel", "note": "singulier : خادِمٌ ; imprime : في حسن معاملة الخدم"},
+        {"ar": "الخَوَلُ", "fr": "les serviteurs", "cat": "nom", "note": "tableau : الخدم ؛ قيل : هو جمع خائل بمعنى الراعي للشيء والمصلح له"},
+        {"ar": "خائِلٌ", "fr": "celui qui prend soin d'une chose", "cat": "nom", "note": "tableau"},
+        {"ar": "تَحْتَ أَيْدِيكُمْ", "fr": "sous votre autorite", "cat": "expression", "note": "tableau : أي أعطاكم الله القدرة عليهم فتأمرونهم بالخدمة"},
+        {"ar": "إِطْعامٌ", "fr": "le fait de nourrir", "cat": "nom", "note": "tableau : أطعمه : قدم له طعاما ليأكله ؛ المصدر : إطعام"},
+        {"ar": "لُبْسٌ", "fr": "le fait de porter (un vetement)", "cat": "nom", "note": "tableau : لبس الثوب : استتر به ؛ المصدر : لبس"},
+        {"ar": "أَلْبَسَ", "fr": "il a habille", "cat": "verbe", "note": "tableau : قدم له الثوب ليلبسه ؛ المضارع : يلبس ؛ المصدر : إلباس"},
+        {"ar": "إِلْباسٌ", "fr": "le fait d'habiller", "cat": "nom", "note": "tableau"},
+        {"ar": "كَلَّفَ", "fr": "il a charge (de), impose", "cat": "verbe", "note": "tableau : أوجبه عليه ؛ المضارع : يكلف ؛ المصدر : تكليف"},
+        {"ar": "تَكْلِيفٌ", "fr": "charge, obligation", "cat": "nom", "note": "tableau"},
+        {"ar": "غَلَبَهُ الأَمْرُ", "fr": "la chose l'a depasse", "cat": "expression", "note": "tableau : قهره ؛ المضارع : يغلب ؛ المصدر : غلب وغلبة"},
+        {"ar": "قَهَرَ", "fr": "il a domine, vaincu", "cat": "verbe", "note": "tableau"},
+        {"ar": "صُعُوبَةٌ", "fr": "difficulte", "cat": "nom", "note": "tableau : لصعوبته"},
+        {"ar": "مَشَقَّةٌ", "fr": "peine, difficulte", "cat": "nom", "note": "tableau : أو بما فيه مشقة عليهم"},
+        {"ar": "أَعانَ", "fr": "il a aide", "cat": "verbe", "note": "tableau : ساعده ؛ المضارع : يعين ؛ المصدر : إعانة"},
+        {"ar": "إِعانَةٌ", "fr": "aide", "cat": "nom", "note": "tableau"},
+        {"ar": "الاهْتِمامُ", "fr": "l'importance accordee", "cat": "nom", "note": "imprime : إشارة إلى الاهتمام به"},
+        {"ar": "صَيَّرَ", "fr": "il a rendu, transforme en", "cat": "verbe", "note": "imprime : هنا بمعنى صيّر"},
+        {"ar": "مِنَ التَّبْعِيضِيَّةُ", "fr": "le « min » partitif", "cat": "expression", "note": "imprime : أصله (من) التبعيضية"},
+        {"ar": "ما المَوْصُولَةُ", "fr": "le « ma » relatif", "cat": "expression", "note": "imprime : دخلت عليها (ما) الموصولة"},
+        {"ar": "الأَرِقّاءُ", "fr": "les esclaves", "cat": "pluriel", "note": "singulier : رَقِيقٌ ; imprime : إن الخدم والأرقاء إخوانكم"},
+        {"ar": "الإِنْسانِيَّةُ", "fr": "l'humanite (le fait d'etre humain)", "cat": "nom", "note": "imprime : إخوان في الإنسانية فقط"},
+        {"ar": "المَأْكَلُ", "fr": "la nourriture", "cat": "nom", "note": "imprime : في المأكل والملبس"},
+        {"ar": "العَطْفُ", "fr": "la compassion", "cat": "nom", "note": "imprime : يعلمنا الإسلام العطف والأخوة"},
+        {"ar": "الأُخُوَّةُ", "fr": "la fraternite", "cat": "nom", "note": "imprime avec voyelles : والأُخُوَّة"},
+        {"ar": "أُجَراءُ", "fr": "employes, salaries", "cat": "pluriel", "note": "singulier : أَجِيرٌ ; imprime : من خدم وأجراء"},
+        {"ar": "الرِّفْقُ", "fr": "la douceur", "cat": "nom", "note": "imprime : والرفق بهم"},
+        {"ar": "التَّكَبُّرُ", "fr": "l'arrogance", "cat": "nom", "note": "imprime : وعدم التكبر عليهم"}
+      ],
+      "exercices": [
+        {"n": 1, "type": "7 questions : expliquer, ce qu'on en tire, citer un hadith sur la bonte envers les serviteurs, pourquoi le predicat est avance, sens de « الخول », sens d'une expression, employer 5 verbes dans une phrase (pdf p. 49)", "items": 7}
+      ],
+      "a_verifier": ["pdf p. 48 : verset Al-Hujurat 10 cite ; non recopie"]
+    }
+  ]
+}

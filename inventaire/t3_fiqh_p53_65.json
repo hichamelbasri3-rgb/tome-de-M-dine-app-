@@ -1,0 +1,826 @@
+{
+ "_description": "Livre « fiqh » du Tome 3, pdf 53-65 : livre de la zakat (definition, statut, sur qui, biens et seuils, zakat al-fitr, beneficiaires, 11 questions). Numero imprime = numero pdf. Regles et baremes reformules en francais ; versets non recopies ; hadiths : compagnon et reference + sens (le bareme tire de la lettre d'Abu Bakr est reformule, pas recopie).",
+ "fiches": [
+  {
+   "id": "T3-FIQH-ZAKAT",
+   "livre": "T3 fiqh",
+   "unite": "zakat",
+   "titre_ar": "كِتابُ الزَّكاةِ",
+   "titre_fr": "La zakat : definition, statut, biens et seuils, zakat al-fitr, beneficiaires",
+   "pages_pdf": [
+    53,
+    65
+   ],
+   "forme": "expose en cinq parties avec preuves (pdf 53-64), un tableau de vocabulaire des ages des chameaux (pdf 56), notes de bas de page (pdf 55, 57, 58, 59, 61) ; 11 questions (pdf 64-65)",
+   "notions": [
+    "definition : au sens linguistique, croissance et augmentation ; le mot designe aussi l'eloge (An-Najm 32), la purification (Ach-Chams 9) et la droiture (« رجل زكي » : qui augmente en bien) ; techniquement : droit du dans un bien atteignant le seuil (« نصاب »), au profit des huit categories citees dans le Coran",
+    "statut : l'un des cinq piliers, le troisieme apres les deux temoignages et la priere ; obligation etablie par le Coran (An-Nur 56, At-Tawba 103, Al-An'am 141, Al-Ma'arij 24-25), la Sunna (hadith d'Ibn 'Abbas, al-Jama'a : Mu'adh envoye au Yemen : appeler au temoignage, puis aux cinq prieres, puis a une aumone prise aux riches et rendue aux pauvres ; hadith chez Muslim sur le combat jusqu'au temoignage, la priere et la zakat) et le consensus ; celui qui la nie en connaissance de cause est mecreant apostat",
+    "sur qui : le musulman libre qui possede le seuil ; condition : une annee lunaire entiere (« الحول ») sur le seuil, sauf les cultures (dues a la recolte : Al-An'am 141) ; le bien doit exceder les besoins essentiels (logement, nourriture, habillement, moyen de transport)",
+    "betail paissant (« السائمة » : qui broute les paturages sans qu'on lui achete de fourrage, note) : chameaux, bovins, ovins-caprins",
+    "chameaux (lettre d'Abu Bakr aux gens de Bahrein, rapportee par Anas chez al-Bukhari ; bareme reformule) : moins de 5 : rien (sauf volonte du proprietaire) ; de 5 a 24 : un mouton par tranche de 5 ; 25-35 : une chamelle d'un an (« بنت مخاض ») ; 36-45 : une chamelle de deux ans (« بنت لبون ») ; 46-60 : une chamelle de trois ans (« حقة ») ; 61-75 : une chamelle de quatre ans (« جذعة ») ; 76-90 : deux « بنت لبون » ; 91-120 : deux « حقة » ; au-dela de 120 : une « بنت لبون » par 40 et une « حقة » par 50 ; tableau imprime du sens des mots (« على وجهها », « فوقها », « شاة », « بنت مخاض », « بنت لبون », « حقة », « طروقة الجمل », « جذعة »)",
+    "bovins (hadith de Mu'adh rapporte par Ahmad via Yahya ibn al-Hakam ; bareme reformule) : moins de 30 : rien ; 30-39 : un veau d'un an (« تبيع » ou « تبيعة ») ; 40 : une vache de deux ans (« مسنة ») ; 60 : deux « تبيع » ; 70 : une « مسنة » et un « تبيع » ; 80 : deux « مسنة » ; 90 : trois « تبيع » ; 100 : une « مسنة » et deux « تبيع » ; 110 : deux « مسنة » et un « تبيع » ; 120 : trois « مسنة » ou quatre « تبيع » ; rien dans les « أوقاص » (moins de 30, ou entre deux paliers ; pluriel de « وقص », note) ; les buffles sont comptes comme des bovins",
+    "ovins-caprins (hadith d'Anas, al-Bukhari ; bareme reformule) : moins de 40 : rien ; 40-120 : un mouton ; 121-200 : deux ; 201-300 : trois ; au-dela : un par centaine",
+    "cereales et fruits (verset imprime avec la reference « الأنعام ١٤٤ » ; hadith متفق عليه : rien en dessous de cinq « وسق » de dattes ; Ibn 'Umar : al-Bukhari, Abu Dawud, at-Tirmidhi ; Jabir : Muslim, Abu Dawud) : un dixieme pour ce qui est arrose par la pluie, les sources ou par ses racines (« عثري », note) ; un vingtieme pour ce qui est arrose avec effort (irrigation) ; cinq especes par texte et consensus : orge, ble, « سلت » (orge sans enveloppe, ou sorte de ble, note), raisins secs, dattes ; par analogie, tout aliment de base mesure et stocke (riz, mais, lentilles, feves) ; seuil : cinq « وسق », un « وسق » = soixante « صاع » du Prophete, soit 300 « صاع » (Abu Sa'id : Ahmad, Ibn Maja) ; due quand le grain durcit et quand la maturite du fruit apparait, a la recolte",
+    "or et argent (At-Tawba 34 ; Abu Hurayra chez Muslim : menace pour qui ne s'acquitte pas de leur droit ; consensus) : or : seuil de 20 mithqals, soit environ 85 grammes, avec une annee ; argent : 200 dirhams avec une annee (Abu Sa'id chez al-Bukhari : rien en dessous de cinq « أوقية » ; une « أوقية » = 40 dirhams ; 'Ali chez Abu Dawud : 5 dirhams sur 200 ; un demi-dinar sur 20 dinars) ; la monnaie papier est assimilee a l'or et a l'argent ; taux : un quart de dixieme (2,5 %)",
+    "marchandises de commerce (« عروض التجارة ») : Samura ibn Jundub (Abu Dawud, al-Bayhaqi) et Abu Dharr (ad-Daraqutni, al-Bayhaqi ; « البز » = vetements, note) ; on estime en fin d'annee la valeur des marchandises atteignant le seuil et on verse un quart de dixieme de leur valeur",
+    "zakat al-fitr : obligation (Ibn 'Umar, متفق عليه ; Abu Sa'id, متفق عليه) ; elle doit son nom a la rupture du jeune de Ramadan ; sagesse : bienfait envers les pauvres, les dispenser de mendier les jours de fete pour qu'ils partagent la joie, et purifier le jeuneur de ses manques, de ses paroles futiles et de ses fautes (Ibn 'Abbas : Abu Dawud, Ibn Maja, chaine hasan) ; due par tout musulman, homme ou femme, libre ou esclave, petit ou grand ; montant : un « صاع » par personne de dattes, de lait caille seche (« أقط »), de raisins secs, d'orge ou de nourriture ; temps : obligatoire au coucher du soleil du dernier jour de Ramadan ; recommande de la retarder jusqu'avant la priere de la fete ; valable un ou deux jours avant (Ibn 'Umar : la verser avant que les gens sortent pour la priere)",
+    "les huit beneficiaires (At-Tawba 60) : (1) les pauvres (« الفقراء », sans aucun bien) ; (2) les necessiteux (« المساكين », ont un bien insuffisant) ; (3) les agents de la zakat, meme riches, comme salaire (Abu Sa'id : Ahmad, Abu Dawud, Ibn Maja, al-Hakim : l'aumone n'est permise a un riche que dans cinq cas) ; (4) ceux dont on gagne les coeurs (pour qu'ils embrassent l'islam, l'ameliorent, s'y affermissent, ou cessent de nuire) ; (5) l'affranchissement des esclaves (l'esclave sous contrat d'affranchissement, l'achat d'esclaves a affranchir) ; (6) les endettes (celui qui a pris en charge une compensation ou garanti une dette, celui qui doit payer sa dette ou une expiation d'un peche dont il s'est repenti) ; (7) dans la voie de Dieu (depenses pour le jihad) ; (8) le voyageur en difficulte (« ابن السبيل »), a qui l'on donne de quoi rentrer chez lui"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "الزَّكاةُ",
+     "fr": "l'aumone legale (zakat)",
+     "cat": "nom",
+     "note": "imprime : كتاب الزكاة"
+    },
+    {
+     "ar": "النَّماءُ",
+     "fr": "la croissance",
+     "cat": "nom",
+     "note": "imprime : الزكاة في اللغة : النماء والزيادة"
+    },
+    {
+     "ar": "الزِّيادَةُ",
+     "fr": "l'augmentation",
+     "cat": "nom",
+     "note": "imprime avec voyelles : والزِّيادة"
+    },
+    {
+     "ar": "المَدْحُ",
+     "fr": "l'eloge",
+     "cat": "nom",
+     "note": "imprime : وتطلق على المدح"
+    },
+    {
+     "ar": "الصَّلاحُ",
+     "fr": "la droiture",
+     "cat": "nom",
+     "note": "imprime : على الصلاح"
+    },
+    {
+     "ar": "زَكِيٌّ",
+     "fr": "pur, vertueux",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : رجل زَكِيٌّ أي زائد في الخير"
+    },
+    {
+     "ar": "النِّصابُ",
+     "fr": "le seuil d'imposition",
+     "cat": "nom",
+     "note": "imprime avec voyelles : للنِّصاب ; نصاباً"
+    },
+    {
+     "ar": "الأَصْنافُ الثَّمانِيَةُ",
+     "fr": "les huit categories",
+     "cat": "expression",
+     "note": "imprime : للأصناف الثمانية"
+    },
+    {
+     "ar": "مُنْكِرٌ",
+     "fr": "celui qui nie",
+     "cat": "nom",
+     "note": "imprime avec voyelles : فَمُنْكِرُ وُجُوبِها"
+    },
+    {
+     "ar": "مُعاذٌ",
+     "fr": "Mu'adh (ibn Jabal, compagnon)",
+     "cat": "nom propre",
+     "note": "imprime : لما بعث معاذاً إلى اليمن"
+    },
+    {
+     "ar": "اليَمَنُ",
+     "fr": "le Yemen",
+     "cat": "nom propre",
+     "note": "imprime : إلى اليمن"
+    },
+    {
+     "ar": "أَهْلُ كِتابٍ",
+     "fr": "gens du Livre",
+     "cat": "expression",
+     "note": "imprime : قوما أهل كتاب"
+    },
+    {
+     "ar": "افْتَرَضَ",
+     "fr": "il a impose",
+     "cat": "verbe",
+     "note": "imprime : افترض عليهم"
+    },
+    {
+     "ar": "الأَغْنِياءُ",
+     "fr": "les riches",
+     "cat": "pluriel",
+     "note": "singulier : غَنِيٌّ ; imprime : من أغنيائهم"
+    },
+    {
+     "ar": "عَصَمَ",
+     "fr": "il a protege (sang et biens)",
+     "cat": "verbe",
+     "note": "imprime : فإذا فعلوا عصموا مني دماءهم"
+    },
+    {
+     "ar": "جاحِدٌ",
+     "fr": "celui qui nie",
+     "cat": "nom",
+     "note": "imprime avec voyelles : جاحِدِها"
+    },
+    {
+     "ar": "الحُرُّ",
+     "fr": "le libre",
+     "cat": "nom",
+     "note": "imprime : المسلم الحر"
+    },
+    {
+     "ar": "المالِكُ",
+     "fr": "le proprietaire",
+     "cat": "nom",
+     "note": "imprime avec voyelles : المالِك للنِّصاب"
+    },
+    {
+     "ar": "الحَوْلُ",
+     "fr": "l'annee (lunaire ecoulee)",
+     "cat": "nom",
+     "note": "imprime : أن يحول عليه الحول"
+    },
+    {
+     "ar": "الزَّرْعُ",
+     "fr": "les cultures",
+     "cat": "nom",
+     "note": "imprime : إلا في الزرع"
+    },
+    {
+     "ar": "الحَصادُ",
+     "fr": "la recolte, la moisson",
+     "cat": "nom",
+     "note": "imprime avec voyelles : وقت جَنْيِه ; وقت الحصاد"
+    },
+    {
+     "ar": "الجَنْيُ",
+     "fr": "la cueillette",
+     "cat": "nom",
+     "note": "imprime avec voyelles : وقت جَنْيِه"
+    },
+    {
+     "ar": "فاضِلٌ عَنْ",
+     "fr": "excedant (au-dela de)",
+     "cat": "adjectif",
+     "note": "imprime : أن يكون فاضلا عن الحاجات الضرورية"
+    },
+    {
+     "ar": "الحاجاتُ الضَّرُورِيَّةُ",
+     "fr": "les besoins essentiels",
+     "cat": "expression",
+     "note": "imprime : الحاجات الضرورية"
+    },
+    {
+     "ar": "المَسْكَنُ",
+     "fr": "le logement",
+     "cat": "nom",
+     "note": "imprime : كالمسكن"
+    },
+    {
+     "ar": "المَطْعَمُ",
+     "fr": "la nourriture",
+     "cat": "nom",
+     "note": "imprime : والمطعم"
+    },
+    {
+     "ar": "المَلْبَسُ",
+     "fr": "l'habillement",
+     "cat": "nom",
+     "note": "imprime : والملبس"
+    },
+    {
+     "ar": "المَرْكَبُ",
+     "fr": "la monture, le moyen de transport",
+     "cat": "nom",
+     "note": "imprime : والمركب"
+    },
+    {
+     "ar": "السّائِمَةُ",
+     "fr": "le betail qui paît librement",
+     "cat": "nom",
+     "note": "imprime : السائمة ; note : هي التي ترعى الكلأ ولا يشترى لها طعام"
+    },
+    {
+     "ar": "بَهِيمَةُ الأَنْعامِ",
+     "fr": "le betail (chameaux, bovins, ovins)",
+     "cat": "expression",
+     "note": "imprime : من بهيمة الأنعام"
+    },
+    {
+     "ar": "الإِبِلُ",
+     "fr": "les chameaux",
+     "cat": "nom",
+     "note": "imprime : الإبل"
+    },
+    {
+     "ar": "البَقَرُ",
+     "fr": "les bovins",
+     "cat": "nom",
+     "note": "imprime : والبقر"
+    },
+    {
+     "ar": "الكَلَأُ",
+     "fr": "l'herbe des paturages",
+     "cat": "nom",
+     "note": "note de bas de page"
+    },
+    {
+     "ar": "البَحْرَيْنُ",
+     "fr": "Bahrein",
+     "cat": "nom propre",
+     "note": "imprime : لما وجهه إلى البحرين"
+    },
+    {
+     "ar": "شاةٌ",
+     "fr": "un mouton ou une chevre",
+     "cat": "nom",
+     "note": "tableau : واحدة الغنم والمقصود هنا من الضأن أو المعز"
+    },
+    {
+     "ar": "الضَّأْنُ",
+     "fr": "les moutons",
+     "cat": "nom",
+     "note": "tableau"
+    },
+    {
+     "ar": "المَعْزُ",
+     "fr": "les chevres",
+     "cat": "nom",
+     "note": "tableau"
+    },
+    {
+     "ar": "بِنْتُ مَخاضٍ",
+     "fr": "chamelle d'un an",
+     "cat": "expression",
+     "note": "tableau : ما لها سنة"
+    },
+    {
+     "ar": "بِنْتُ لَبُونٍ",
+     "fr": "chamelle de deux ans",
+     "cat": "expression",
+     "note": "tableau : التي لها سنتان"
+    },
+    {
+     "ar": "حِقَّةٌ",
+     "fr": "chamelle de trois ans",
+     "cat": "nom",
+     "note": "tableau : التي لها ثلاث سنين"
+    },
+    {
+     "ar": "طَرُوقَةُ الجَمَلِ",
+     "fr": "chamelle en age d'etre saillie",
+     "cat": "expression",
+     "note": "tableau : أي استحقت أن يلقحها الذكر من الإبل"
+    },
+    {
+     "ar": "جَذَعَةٌ",
+     "fr": "chamelle de quatre ans",
+     "cat": "nom",
+     "note": "tableau : التي بلغت أربع سنوات"
+    },
+    {
+     "ar": "عَلَى وَجْهِها",
+     "fr": "selon le montant indique",
+     "cat": "expression",
+     "note": "tableau : على القدر الموضح"
+    },
+    {
+     "ar": "مِقْدارٌ",
+     "fr": "montant, quantite",
+     "cat": "nom",
+     "note": "imprime : في مقدار نصاب الإبل"
+    },
+    {
+     "ar": "تَبِيعٌ",
+     "fr": "veau d'un an",
+     "cat": "nom",
+     "note": "note : التبيع الذي له سنة ودخل في الثانية ; feminin : تَبِيعَةٌ ; pluriel : أَتْباعٌ (imprime : تِباع / أتباع)"
+    },
+    {
+     "ar": "مُسِنَّةٌ",
+     "fr": "vache de deux ans",
+     "cat": "nom",
+     "note": "note : المسنة التي لها سنتان وهي الثنية"
+    },
+    {
+     "ar": "يَحْيَى بْنُ الحَكَمِ",
+     "fr": "Yahya ibn al-Hakam",
+     "cat": "nom propre",
+     "note": "imprime : عن يحيى بن الحكم"
+    },
+    {
+     "ar": "صَدَّقَ",
+     "fr": "il a percu la zakat",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : أُصْدِّقُ أهل اليمن"
+    },
+    {
+     "ar": "الأَوْقاصُ",
+     "fr": "les tranches non imposables (entre deux paliers)",
+     "cat": "pluriel",
+     "note": "singulier : وَقَصٌ ; note : الأوقاص من البقر ما دون الثلاثين أو ما بين الفريضتين"
+    },
+    {
+     "ar": "الجَوامِيسُ",
+     "fr": "les buffles",
+     "cat": "pluriel",
+     "note": "singulier : جامُوسٌ ; imprime : والجواميس كغيرها من البقر"
+    },
+    {
+     "ar": "الحُبُوبُ",
+     "fr": "les cereales, grains",
+     "cat": "pluriel",
+     "note": "singulier : حَبٌّ ; imprime : زكاة الحبوب والثمار"
+    },
+    {
+     "ar": "الثِّمارُ",
+     "fr": "les fruits",
+     "cat": "pluriel",
+     "note": "imprime : والثمار"
+    },
+    {
+     "ar": "أَوْسُقٌ",
+     "fr": "charges (unite de mesure)",
+     "cat": "pluriel",
+     "note": "singulier : وَسْقٌ ; imprime avec voyelles : خمسة أَوْسُقٍ"
+    },
+    {
+     "ar": "الوَسْقُ",
+     "fr": "charge (soixante sa')",
+     "cat": "nom",
+     "note": "imprime avec voyelles : والوَسْقُ ستون صاعاً"
+    },
+    {
+     "ar": "التَّمْرُ",
+     "fr": "les dattes",
+     "cat": "nom",
+     "note": "imprime avec voyelles : من التَّمْر"
+    },
+    {
+     "ar": "سَقَتْ",
+     "fr": "elle a arrose",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : فيما سَقَتِ السماء"
+    },
+    {
+     "ar": "العُيُونُ",
+     "fr": "les sources",
+     "cat": "pluriel",
+     "note": "singulier : عَيْنٌ ; imprime : والعيون"
+    },
+    {
+     "ar": "عَثَرِيٌّ",
+     "fr": "qui boit par ses racines (sans irrigation)",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : عَثَرِيّاً ; note : العثري الذي يشرب بعروقه من غير سقي"
+    },
+    {
+     "ar": "العُشْرُ",
+     "fr": "le dixieme",
+     "cat": "nom",
+     "note": "imprime : العشر ; نصف العشر"
+    },
+    {
+     "ar": "النَّضْحُ",
+     "fr": "l'irrigation (par puisage)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : بالنَّضْح"
+    },
+    {
+     "ar": "الغَيْمُ",
+     "fr": "les nuages",
+     "cat": "nom",
+     "note": "imprime avec voyelles : والغَيْم"
+    },
+    {
+     "ar": "العُشُورُ",
+     "fr": "les dixiemes",
+     "cat": "pluriel",
+     "note": "imprime avec voyelles : العُشُور ; note : العشور بضم العين : جمع عشر"
+    },
+    {
+     "ar": "السّانِيَةُ",
+     "fr": "la noria, la bete qui tire l'eau",
+     "cat": "nom",
+     "note": "imprime : بالسانية"
+    },
+    {
+     "ar": "الشَّعِيرُ",
+     "fr": "l'orge",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الشَّعير"
+    },
+    {
+     "ar": "الحِنْطَةُ",
+     "fr": "le ble",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الحِنطة"
+    },
+    {
+     "ar": "السُّلْتُ",
+     "fr": "orge sans enveloppe (ou sorte de ble)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : السُّلْت ; note : نوع من الشعير لا قشر له وقيل نوع من الحنطة"
+    },
+    {
+     "ar": "الزَّبِيبُ",
+     "fr": "les raisins secs",
+     "cat": "nom",
+     "note": "imprime : الزبيب"
+    },
+    {
+     "ar": "قُوتٌ",
+     "fr": "aliment de base",
+     "cat": "nom",
+     "note": "imprime : من كونها قوتا مكيلا مدخرا"
+    },
+    {
+     "ar": "مَكِيلٌ",
+     "fr": "mesure (au volume)",
+     "cat": "adjectif",
+     "note": "imprime : مكيلا"
+    },
+    {
+     "ar": "مُدَّخَرٌ",
+     "fr": "stocke",
+     "cat": "adjectif",
+     "note": "imprime : مدخرا"
+    },
+    {
+     "ar": "الأَرُزُّ",
+     "fr": "le riz",
+     "cat": "nom",
+     "note": "imprime avec voyelles : كالأُرُزِّ"
+    },
+    {
+     "ar": "الذُّرَةُ",
+     "fr": "le mais",
+     "cat": "nom",
+     "note": "imprime avec voyelles : والذُّرة"
+    },
+    {
+     "ar": "العَدَسُ",
+     "fr": "les lentilles",
+     "cat": "nom",
+     "note": "imprime avec voyelles : والعَدَس"
+    },
+    {
+     "ar": "الفُولُ",
+     "fr": "les feves",
+     "cat": "nom",
+     "note": "imprime : والفول"
+    },
+    {
+     "ar": "صاعٌ",
+     "fr": "sa' (mesure de volume)",
+     "cat": "nom",
+     "note": "imprime : ستون صاعاً بصاع النبي"
+    },
+    {
+     "ar": "اشْتَدَّ الحَبُّ",
+     "fr": "le grain a durci",
+     "cat": "expression",
+     "note": "imprime avec voyelles : إذا اشْتَدَّ"
+    },
+    {
+     "ar": "بَدا صَلاحُها",
+     "fr": "sa maturite est apparue",
+     "cat": "expression",
+     "note": "imprime : إذا بدا صلاحها"
+    },
+    {
+     "ar": "الذَّهَبُ",
+     "fr": "l'or",
+     "cat": "nom",
+     "note": "imprime : زكاة الذهب والفضة"
+    },
+    {
+     "ar": "الفِضَّةُ",
+     "fr": "l'argent (metal)",
+     "cat": "nom",
+     "note": "imprime : والفضة"
+    },
+    {
+     "ar": "كَنَزَ",
+     "fr": "il a thesaurise",
+     "cat": "verbe",
+     "note": "imprime : يكنزون (verset, non recopie)"
+    },
+    {
+     "ar": "صَفائِحُ",
+     "fr": "plaques",
+     "cat": "pluriel",
+     "note": "singulier : صَفِيحَةٌ ; hadith non recopie"
+    },
+    {
+     "ar": "مِثْقالٌ",
+     "fr": "mithqal (unite de poids)",
+     "cat": "nom",
+     "note": "imprime : عشرين مثقالا"
+    },
+    {
+     "ar": "جِرامٌ",
+     "fr": "gramme",
+     "cat": "nom",
+     "note": "imprime : ٨٥ جراما تقريبا"
+    },
+    {
+     "ar": "تَقْرِيباً",
+     "fr": "environ",
+     "cat": "adverbe",
+     "note": "imprime : تقريبا"
+    },
+    {
+     "ar": "دِرْهَمٌ",
+     "fr": "dirham",
+     "cat": "nom",
+     "note": "imprime : مائتي درهم"
+    },
+    {
+     "ar": "أَواقٍ",
+     "fr": "onces (pluriel de « أوقية »)",
+     "cat": "pluriel",
+     "note": "singulier : أُوقِيَّةٌ ; imprime : خمس أواق ; الأوقية أربعون درهما"
+    },
+    {
+     "ar": "دِينارٌ",
+     "fr": "dinar",
+     "cat": "nom",
+     "note": "imprime : عشرون دينارا ; نصف دينار"
+    },
+    {
+     "ar": "أُلْحِقَ بِ",
+     "fr": "il a ete assimile a",
+     "cat": "verbe",
+     "note": "passif ; imprime : ويلحق بالذهب والفضة"
+    },
+    {
+     "ar": "العُمُلاتُ الوَرَقِيَّةُ",
+     "fr": "la monnaie papier",
+     "cat": "expression",
+     "note": "imprime : العملات الورقية"
+    },
+    {
+     "ar": "رُبْعُ العُشْرِ",
+     "fr": "le quart du dixieme (2,5 %)",
+     "cat": "expression",
+     "note": "imprime : هو ربع العشر"
+    },
+    {
+     "ar": "عُرُوضُ التِّجارَةِ",
+     "fr": "les marchandises de commerce",
+     "cat": "expression",
+     "note": "imprime avec voyelles : عُرُوض التجارة"
+    },
+    {
+     "ar": "سَمُرَةُ بْنُ جُنْدُبٍ",
+     "fr": "Samura ibn Jundub (compagnon)",
+     "cat": "nom propre",
+     "note": "rapporteur (Abu Dawud, al-Bayhaqi)"
+    },
+    {
+     "ar": "أَبُو ذَرٍّ",
+     "fr": "Abu Dharr (compagnon)",
+     "cat": "nom propre",
+     "note": "rapporteur (ad-Daraqutni, al-Bayhaqi)"
+    },
+    {
+     "ar": "البَزُّ",
+     "fr": "les tissus, vetements",
+     "cat": "nom",
+     "note": "imprime avec voyelles : البَزّ ; note : البز : الثياب ، جمع ثوب"
+    },
+    {
+     "ar": "قَوَّمَ",
+     "fr": "il a estime la valeur",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : قوَّمه آخر الحول"
+    },
+    {
+     "ar": "قِيمَةٌ",
+     "fr": "valeur",
+     "cat": "nom",
+     "note": "imprime : ربع عشر قيمته"
+    },
+    {
+     "ar": "زَكاةُ الفِطْرِ",
+     "fr": "la zakat de la rupture du jeune",
+     "cat": "expression",
+     "note": "imprime : زكاة الفطر"
+    },
+    {
+     "ar": "أَقِطٌ",
+     "fr": "lait caille seche",
+     "cat": "nom",
+     "note": "imprime avec voyelles : أو صاعاً من أَقِطٍ"
+    },
+    {
+     "ar": "الفِطْرُ",
+     "fr": "la rupture du jeune",
+     "cat": "nom",
+     "note": "imprime : لأنها تجب بالفطر من رمضان"
+    },
+    {
+     "ar": "الحِكْمَةُ",
+     "fr": "la sagesse, la raison d'etre",
+     "cat": "nom",
+     "note": "imprime : حكمتها"
+    },
+    {
+     "ar": "كَفٌّ عَنْ",
+     "fr": "le fait d'epargner (de)",
+     "cat": "expression",
+     "note": "imprime : وكف لهم عن السؤال"
+    },
+    {
+     "ar": "السُّؤالُ",
+     "fr": "la mendicite",
+     "cat": "nom",
+     "note": "imprime : عن السؤال في أيام العيد"
+    },
+    {
+     "ar": "العِيدُ",
+     "fr": "la fete",
+     "cat": "nom",
+     "note": "imprime : أيام العيد ; صلاة العيد"
+    },
+    {
+     "ar": "اللَّغْوُ",
+     "fr": "les paroles futiles",
+     "cat": "nom",
+     "note": "imprime : من نقص أو لغوا أو إثم"
+    },
+    {
+     "ar": "الإِثْمُ",
+     "fr": "le peche",
+     "cat": "nom",
+     "note": "imprime : أو إثم"
+    },
+    {
+     "ar": "الرَّفَثُ",
+     "fr": "les propos obscenes",
+     "cat": "nom",
+     "note": "imprime : من اللغو والرفث"
+    },
+    {
+     "ar": "طُهْرَةٌ",
+     "fr": "purification",
+     "cat": "nom",
+     "note": "imprime avec voyelles : طُهْرَةً للصائم"
+    },
+    {
+     "ar": "طُعْمَةٌ",
+     "fr": "nourriture (donnee)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : وطعمةً للمساكين"
+    },
+    {
+     "ar": "غُرُوبٌ",
+     "fr": "coucher (du soleil)",
+     "cat": "nom",
+     "note": "imprime : بغروب شمس آخر يوم"
+    },
+    {
+     "ar": "مَصارِفُ الزَّكاةِ",
+     "fr": "les beneficiaires de la zakat",
+     "cat": "expression",
+     "note": "imprime : مصارف الزكاة"
+    },
+    {
+     "ar": "المَساكِينُ",
+     "fr": "les necessiteux",
+     "cat": "pluriel",
+     "note": "singulier : مِسْكِينٌ ; imprime : جمع مسكين"
+    },
+    {
+     "ar": "العامِلُونَ عَلَيْها",
+     "fr": "les agents (collecteurs) de la zakat",
+     "cat": "expression",
+     "note": "imprime : العاملون عليها"
+    },
+    {
+     "ar": "غارِمٌ",
+     "fr": "endette",
+     "cat": "nom",
+     "note": "imprime : أو غارم ; pluriel : الغارمون"
+    },
+    {
+     "ar": "غازٍ",
+     "fr": "combattant",
+     "cat": "nom",
+     "note": "imprime : أو غاز في سبيل الله"
+    },
+    {
+     "ar": "أَهْدَى",
+     "fr": "il a offert",
+     "cat": "verbe",
+     "note": "imprime : فأهدى منها لغني"
+    },
+    {
+     "ar": "المُؤَلَّفَةُ قُلُوبُهُمْ",
+     "fr": "ceux dont on gagne les coeurs",
+     "cat": "expression",
+     "note": "imprime : المؤلفة قلوبهم"
+    },
+    {
+     "ar": "الرِّقابُ",
+     "fr": "les esclaves (a affranchir)",
+     "cat": "pluriel",
+     "note": "singulier : رَقَبَةٌ ; imprime : في الرقاب"
+    },
+    {
+     "ar": "فَكُّ الرِّقابِ",
+     "fr": "l'affranchissement",
+     "cat": "expression",
+     "note": "imprime : أي في فك الرقاب"
+    },
+    {
+     "ar": "عِتْقٌ",
+     "fr": "affranchissement",
+     "cat": "nom",
+     "note": "imprime : وعتق الرقيق"
+    },
+    {
+     "ar": "الرَّقِيقُ",
+     "fr": "les esclaves",
+     "cat": "nom",
+     "note": "imprime : الرقيق"
+    },
+    {
+     "ar": "المُكاتَبُ",
+     "fr": "l'esclave sous contrat d'affranchissement",
+     "cat": "nom",
+     "note": "imprime : يعطى المكاتب"
+    },
+    {
+     "ar": "كِتابَةٌ",
+     "fr": "contrat d'affranchissement",
+     "cat": "nom",
+     "note": "imprime : بأداء كتابته"
+    },
+    {
+     "ar": "حَمالَةٌ",
+     "fr": "charge financiere assumee (compensation)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : مثل من تحمَّل حَمَالَةً"
+    },
+    {
+     "ar": "ضَمِنَ",
+     "fr": "il a garanti",
+     "cat": "verbe",
+     "note": "imprime : أو ضمن دينا"
+    },
+    {
+     "ar": "دَيْنٌ",
+     "fr": "dette",
+     "cat": "nom",
+     "note": "imprime avec voyelles : دَيْنا"
+    },
+    {
+     "ar": "غَرِمَ",
+     "fr": "il s'est endette, a du payer",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : أو غَرِمَ"
+    },
+    {
+     "ar": "كَفّارَةٌ",
+     "fr": "expiation",
+     "cat": "nom",
+     "note": "imprime : أو في كفارة معصية"
+    },
+    {
+     "ar": "الإِنْفاقُ",
+     "fr": "la depense",
+     "cat": "nom",
+     "note": "imprime : الإنفاق على الجهاد"
+    },
+    {
+     "ar": "ابْنُ السَّبِيلِ",
+     "fr": "le voyageur en difficulte",
+     "cat": "expression",
+     "note": "imprime : ابن السبيل"
+    },
+    {
+     "ar": "المُجْتازُ",
+     "fr": "de passage",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : المسافر المُجْتازُ"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "11 questions de cours : definition, statut, negation, seuil des chameaux, montants dus dans 6 cas (chameaux, bovins, ovins), preuve pour les cultures, moment, especes, seuils or et argent, commerce, zakat al-fitr, beneficiaires (pdf p. 64-65)",
+     "items": 11
+    }
+   ],
+   "a_verifier": [
+    "NOTE (references imprimees ; textes non recopies) : versets cites et non recopies : An-Najm 32, Ach-Chams 9, An-Nur 56, At-Tawba 103, Al-An'am 141, Al-Ma'arij 24-25, Al-An'am 144 (references telles qu'imprimees)",
+    "VERIFIE AU ZOOM : pdf p. 58 a 200 dpi : imprime « (الأنعام ١٤٤) » pour le verset long ; pdf p. 55 imprime « (الأنعام ١٤١) » pour l'extrait « وآتوا حقه يوم حصاده » ; les deux references sont gardees telles qu'imprimees (notion corrigee)",
+    "hadiths cites et non recopies : Ibn 'Abbas (al-Jama'a) ; Muslim (combat) ; Anas / lettre d'Abu Bakr (al-Bukhari) ; Mu'adh via Yahya ibn al-Hakam (Ahmad) ; متفق عليه (cinq wasq) ; Ibn 'Umar (al-Bukhari, Abu Dawud, at-Tirmidhi) ; Jabir (Muslim, Abu Dawud) ; Abu Sa'id (Ahmad, Ibn Maja) ; Abu Hurayra (Muslim) ; Abu Sa'id (al-Bukhari) ; 'Ali (Abu Dawud) ; Samura ibn Jundub (Abu Dawud, al-Bayhaqi) ; Abu Dharr (ad-Daraqutni, al-Bayhaqi) ; Ibn 'Umar (متفق عليه ; al-Bukhari) ; Abu Sa'id (متفق عليه) ; Ibn 'Abbas (Abu Dawud, Ibn Maja) ; Ibn 'Umar ; Abu Sa'id (Ahmad, Abu Dawud, Ibn Maja, al-Hakim)",
+    "VERIFIE AU ZOOM : pdf pp. 55-56 a 200 dpi : bareme compare chiffre par chiffre (moins de 5 ; 5-24 ; 25-35 ; 36-45 ; 46-60 ; 61-75 ; 76-90 ; 91-120 ; au-dela : par 40 / par 50) et tableau des ages (بنت مخاض 1 an ; بنت لبون 2 ; حقة 3 ; جذعة 4) : conforme ; ovins p. 58 (40-120 : 1 ; 121-200 : 2 ; 201-300 : 3 ; puis 1 par 100) : conforme"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2202 @@
+{
+  "_description": "Exercices audio T2 (التدريبات الصوتية, Arabic Lessons in Sound Drills Level 2, Universite Islamique de Medine), pdf 1-24 : page de titre et avant-propos (pdf 1-3), voyelles breves et longues (pdf 4-11), sukun (pdf 12-13), tanwin (pdf 13-15), chadda (pdf 15-19), liste des 28 lettres (pdf 19), puis les lettres alif (pdf 20), ba (21), ta (22), tha (23), jim (24). Le livre est un manuel de phonetique : pour chaque lettre, quatre sons (fatha, kasra, damma, sukun) avec phrase d'exemple, une difficulte courante, des exercices d'ecoute et de lecture. Les passages de Coran et de hadith cites dans les exercices ne sont pas recopies ; seuls des mots isoles sont releves. Les textes d'ecoute sont resumes en francais. Aucun corrige n'est imprime. Pages lues a 100 dpi sans zoom ; voyelles imprimees reprises, voyelles non imprimees ajoutees par moi. Le livre a un titre en anglais ; il est ecrit par le compilateur du programme, avec un avant-propos signe du Dr Abdelmaqsoud Chalqami.",
+  "fiches": [
+    {
+      "id": "T2-AUDIO-INTRO",
+      "livre": "T2 audio",
+      "unite": "avant-propos",
+      "titre_ar": "تَقْدِيمٌ",
+      "titre_fr": "Page de titre et avant-propos du livre des exercices audio T2",
+      "pages_pdf": [
+        1,
+        3
+      ],
+      "forme": "pdf p. 1 : page de titre (titre التَّدْرِيباتُ الصَّوْتِيَّةُ, pour non-arabophones, programmes de l'institut d'enseignement de l'arabe de l'Universite Islamique de Medine, niveau 2, coordonne par un preparateur) ; pdf pp. 2-3 : avant-propos en prose avec six principes ; pas d'exercice",
+      "notions": [
+        "l'avant-propos pose que tout apprenant d'une langue nouvelle doit passer par une periode d'exposition aux sons de cette langue",
+        "le livre est une serie de sons arabes destines a entrainer les apprenants et a corriger leurs fautes de prononciation, pour que leurs langues se redressent, que leurs oreilles s'habituent et qu'ils se debarrassent de l'accent etranger",
+        "six principes de composition : 1) eviter autant que possible les etudes theoriques et laisser la place a l'entrainement pratique direct ; 2) expliquer et definir les voyelles breves et longues, puis ajouter le sukun, le tanwin et la chadda ; 3) donner pour chaque lettre quatre sons : avec kasra, fatha, damma et sukun ; 4) presenter la lettre seule, puis dans un mot, puis dans une phrase ou elle se repete au moins trois fois ; 5) faire suivre chaque lettre de plusieurs exercices, avec une certaine intonation qui aide l'oreille de l'apprenant a se familiariser avec la langue arabe ; 6) etablir des comparaisons pratiques entre des paires de sons proches par leur articulation, a cause des erreurs courantes chez les apprenants, pour fixer les differences et lever la confusion",
+        "le livre est une breve selection de lecons d'arabe centree sur l'entrainement pratique ; il a ete compose par le Dr Abdelmaqsoud Chalqami pour les etudiants de la section d'enseignement de l'arabe de l'Universite Islamique de Medine ; apres plusieurs annees d'enseignement, on a juge bon de ne garder de la version initiale que ce qui touche a l'application pratique, loin de la description theorique, pour s'adapter au niveau linguistique des etudiants"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "التَّدْرِيباتُ الصَّوْتِيَّةُ",
+          "fr": "les exercices phonetiques",
+          "cat": "expression"
+        },
+        {
+          "ar": "الصَّوْتُ",
+          "fr": "le son",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَصْواتٌ",
+          "fr": "sons",
+          "cat": "pluriel",
+          "note": "singulier : صَوْتٌ ; imprime : الأَصْواتِ"
+        },
+        {
+          "ar": "المَخْرَجُ",
+          "fr": "le point d'articulation",
+          "cat": "nom"
+        },
+        {
+          "ar": "النُّطْقُ",
+          "fr": "la prononciation",
+          "cat": "nom"
+        },
+        {
+          "ar": "اللِّسانُ",
+          "fr": "la langue (organe)",
+          "cat": "nom",
+          "note": "imprime au pluriel : أَلْسِنَتُهُمْ"
+        },
+        {
+          "ar": "أَلْسِنَةٌ",
+          "fr": "langues (organes)",
+          "cat": "pluriel",
+          "note": "singulier : لِسانٌ"
+        },
+        {
+          "ar": "الأُذُنُ",
+          "fr": "l'oreille",
+          "cat": "nom",
+          "note": "imprime : أُذُنَ الدّارِسِ"
+        },
+        {
+          "ar": "الدّارِسُ",
+          "fr": "l'apprenant, l'etudiant",
+          "cat": "nom"
+        },
+        {
+          "ar": "العُجْمَةُ",
+          "fr": "le fait de ne pas etre arabophone (accent etranger)",
+          "cat": "nom",
+          "note": "sens de mon cru"
+        },
+        {
+          "ar": "غُرْبَةُ اللِّسانِ",
+          "fr": "l'etrangete de la langue (de la prononciation)",
+          "cat": "expression",
+          "note": "sens de mon cru"
+        },
+        {
+          "ar": "التَّنْغِيمُ الصَّوْتِيُّ",
+          "fr": "l'intonation (melodie de la voix)",
+          "cat": "expression"
+        },
+        {
+          "ar": "المِرانُ",
+          "fr": "l'exercice, la pratique repetee",
+          "cat": "nom"
+        },
+        {
+          "ar": "التَّدْرِيبُ",
+          "fr": "l'entrainement",
+          "cat": "nom"
+        },
+        {
+          "ar": "الأَخْطاءُ الشّائِعَةُ",
+          "fr": "les erreurs courantes",
+          "cat": "expression"
+        },
+        {
+          "ar": "الثُّنائِيّاتُ المُتَشابِهَةُ",
+          "fr": "les paires de sons proches",
+          "cat": "expression"
+        },
+        {
+          "ar": "المُقارَنَةُ",
+          "fr": "la comparaison",
+          "cat": "nom",
+          "note": "imprime au pluriel : مُقارَناتٌ"
+        },
+        {
+          "ar": "الفَرْقُ",
+          "fr": "la difference",
+          "cat": "nom",
+          "note": "imprime au pluriel : الفُرُوقُ الصَّوْتِيَّةُ"
+        },
+        {
+          "ar": "الخَلْطُ",
+          "fr": "la confusion",
+          "cat": "nom"
+        },
+        {
+          "ar": "التَّشابُهُ",
+          "fr": "la ressemblance",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَرْسِيخٌ",
+          "fr": "fixation, enracinement",
+          "cat": "nom",
+          "note": "imprime : لِتَرْسِيخِ"
+        },
+        {
+          "ar": "الحَرَكَةُ",
+          "fr": "la voyelle breve",
+          "cat": "nom"
+        },
+        {
+          "ar": "قَصِيرٌ",
+          "fr": "court",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "طَوِيلٌ",
+          "fr": "long",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "السُّكُونُ",
+          "fr": "le sukun",
+          "cat": "nom"
+        },
+        {
+          "ar": "التَّنْوِينُ",
+          "fr": "le tanwin",
+          "cat": "nom"
+        },
+        {
+          "ar": "التَّشْدِيدُ",
+          "fr": "la chadda (gemination)",
+          "cat": "nom"
+        },
+        {
+          "ar": "جُمْلَةٌ",
+          "fr": "phrase",
+          "cat": "nom"
+        },
+        {
+          "ar": "ثَلاثُ مَرّاتٍ",
+          "fr": "trois fois",
+          "cat": "expression"
+        },
+        {
+          "ar": "عَلَى الأَقَلِّ",
+          "fr": "au moins",
+          "cat": "expression"
+        },
+        {
+          "ar": "نَظَرِيٌّ",
+          "fr": "theorique",
+          "cat": "adjectif",
+          "note": "imprime : الدِّراساتِ النَّظَرِيَّةِ"
+        },
+        {
+          "ar": "الوَصْفُ",
+          "fr": "la description",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَطْبِيقٌ",
+          "fr": "application",
+          "cat": "nom"
+        },
+        {
+          "ar": "عَمَلِيٌّ",
+          "fr": "pratique",
+          "cat": "adjectif"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : avant-propos lu a 100 dpi ; resume en francais ; formules d'eloge non recopiees ; voyelles ajoutees par moi (le texte imprime est peu voyelle)",
+        "NOTE (pdf p. 2 a 200 dpi : « وتبرأ من العجمة وغربة اللسان » imprime sans voyelles ; voyelles et traductions de moi) : 'العُجْمَةُ', 'غُرْبَةُ اللِّسانِ' : sens de mon cru ; a confirmer",
+        "l'avant-propos nomme un auteur initial (Dr Abdelmaqsoud Chalqami) et un preparateur du texte ; je ne releve pas les noms au-dela de cette fiche"
+      ]
+    },
+    {
+      "id": "T2-AUDIO-VOYELLES",
+      "livre": "T2 audio",
+      "unite": "1",
+      "titre_ar": "الحَرَكاتُ القَصِيرَةُ وَالطَّوِيلَةُ",
+      "titre_fr": "Les voyelles breves et longues (fatha, kasra, damma)",
+      "pages_pdf": [
+        4,
+        11
+      ],
+      "forme": "sous chaque voyelle (fatha, kasra, damma) : une rubrique « ecoute et observe » decrivant la position des levres, une « experience » devant un miroir, des listes d'exemples, puis la voyelle longue avec la meme structure ; apres chaque voyelle, des « exercices » d'ecoute, de relecture et d'identification ; une remarque sur les lettres de prolongation (pdf p. 11)",
+      "notions": [
+        "il y a trois voyelles breves en arabe : la fatha (الفَتْحُ), la kasra (الكَسْرُ), la damma (الضَّمُّ) ; viennent ensuite le sukun, le tanwin et la chadda (tableau recapitulatif pdf p. 4)",
+        "la fatha : le professeur prononce lentement chaque syllabe separee ; l'etudiant observe les levres : elles sont ouvertes vers l'avant ; la voyelle est une fatha breve ; exemple : كَتَبَ ; experience : prononcer devant un miroir « كَتَبَ » puis « عَلِمُوا » : les levres sont ouvertes vers l'avant pour toute la premiere syllabe seulement",
+        "la fatha longue : la voyelle est plus longue qu'avant ; on la note par l'alif ; exemple : كاتَبَ ; difficulte : certains inclinent vers la damma en arrondissant un peu les levres dans la fatha longue, ce qui donne un son proche du alif du pluriel persan ; exemples : جاءَ, مُسافِرٌ, سَلامٌ, إِخْراجٌ, اِبْتِسامٌ",
+        "la kasra : exemple عَلِمَ ; les levres sont ouvertes mais abaissees vers le bas, puis la bouche s'ouvre vers le bas ; definition : incliner l'ouverture de la bouche (les levres) vers le bas pendant la prononciation ; une lettre qui porte cette voyelle est dite « kasrie » ; exemples en deux lots : (a) عِنَبٌ, عِوَجٌ, قِدَمٌ, بِدَعٌ, ضِعافٌ, كِبارٌ ; (b) أَثِمَ, لَعِبَ, نَدِمَ, فَهِمَ, رَكِبَ, فَرِحَ",
+        "la kasra longue : sur l'exemple عَلِيمٌ, la levre inferieure est ouverte vers le bas et son ouverture est plus longue ; on la note par le ya ; la kasra longue est le prolongement de la kasra breve et on la note par le ya de prolongation ; exemples : سَمِيعٌ, بَصِيرٌ, القاضِي, الدّاعِي, رَبِيعٌ, قَلِيلٌ, كَثِيرٌ, رَفِيعٌ, قَدِيرٌ, فِي",
+        "la damma : exemple عُمَرُ ; les levres sont ouvertes vers le haut, rapprochees l'une de l'autre et arrondies ; pour عُمَرُ : le premier et le troisieme segment ont les levres arrondies ; exemples : زُفَرُ, مُهَجٌ, مُعِزٌّ, مُذِلٌّ, صُمْ, قُلْ, قُمْ, كُلْ, كَرُمَ, شَرُفَ, عَظُمَ, حَسُنَ",
+        "la damma longue : sur l'exemple جُوعٌ ; les levres sont arrondies et leur mouvement est plus long ; on la note par le waw de prolongation ; exemples : قُرُونٌ, عُيُونٌ, كافِرُونَ, تَعْبُدُونَ, مُؤْمِنُونَ, يَكْتُبُونَ, يَعْلَمُونَ, يُفْلِحُونَ, يَأْمُرُونَ, حافِظُونَ",
+        "avertissement (pdf p. 11) : les signes des voyelles longues (alif, ya, waw) ne se decrivent ni par une voyelle ni par un sukun ; s'ils portent une voyelle ou un sukun, ils ne sont plus des voyelles longues mais des lettres a part entiere ou des consonnes",
+        "exercice 1 (pdf p. 6) : ecouter un recit (un compagnon part au Yemen pour appeler a la religion et juger entre les gens) ; exercice 2 : relire ; exercice 3 : reperer les fatha breves et longues dans le texte lu",
+        "exercice 1 (pdf p. 8) : ecouter une courte maxime sur la generosite et l'avarice ; exercices suivants : relire, reperer les kasra breves et longues",
+        "exercice 1 (pdf p. 11) : ecouter deux vers sur l'etat d'esprit au crepuscule (texte non recopie) ; exercice 2 : les relire a une vitesse convenable ; exercice 3 : reperer les voyelles longues et breves dans les deux vers et donner le type de chacune ; exercice 4 : ajouter a chaque mot de la liste (لَمَعَ, حَجَرٌ, بَسَطَ, أَسَدٌ, زَلْزَلَ, عُرْسٌ, عَمَلٌ, قَرْنٌ, كَتَبَ, يَسْمَعُ) une voyelle longue convenable et dire son type en changeant ce qui est necessaire"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "الحَرَكاتُ القَصِيرَةُ",
+          "fr": "les voyelles breves",
+          "cat": "expression"
+        },
+        {
+          "ar": "الحَرَكاتُ الطَّوِيلَةُ",
+          "fr": "les voyelles longues",
+          "cat": "expression"
+        },
+        {
+          "ar": "الفَتْحُ",
+          "fr": "la fatha",
+          "cat": "nom"
+        },
+        {
+          "ar": "الكَسْرُ",
+          "fr": "la kasra",
+          "cat": "nom"
+        },
+        {
+          "ar": "الضَّمُّ",
+          "fr": "la damma",
+          "cat": "nom"
+        },
+        {
+          "ar": "الفَتْحَةُ الطَّوِيلَةُ",
+          "fr": "la fatha longue",
+          "cat": "expression"
+        },
+        {
+          "ar": "الكَسْرَةُ الطَّوِيلَةُ",
+          "fr": "la kasra longue",
+          "cat": "expression"
+        },
+        {
+          "ar": "الضَّمَّةُ الطَّوِيلَةُ",
+          "fr": "la damma longue",
+          "cat": "expression"
+        },
+        {
+          "ar": "اِسْمَعْ وَلاحِظْ",
+          "fr": "ecoute et observe",
+          "cat": "consigne"
+        },
+        {
+          "ar": "تَجْرِبَةٌ",
+          "fr": "experience",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَدْرِيبٌ",
+          "fr": "exercice, entrainement",
+          "cat": "nom"
+        },
+        {
+          "ar": "اِسْتَمِعْ",
+          "fr": "ecoute",
+          "cat": "consigne"
+        },
+        {
+          "ar": "أَعِدْ قِراءَةَ ما سَبَقَ",
+          "fr": "relis ce qui precede",
+          "cat": "consigne"
+        },
+        {
+          "ar": "عَيِّنِ",
+          "fr": "determine, identifie",
+          "cat": "consigne"
+        },
+        {
+          "ar": "اِقْرَأْ",
+          "fr": "lis",
+          "cat": "consigne"
+        },
+        {
+          "ar": "الشَّفَتانِ",
+          "fr": "les deux levres",
+          "cat": "nom",
+          "note": "duel ; singulier : شَفَةٌ"
+        },
+        {
+          "ar": "الشَّفَةُ السُّفْلَى",
+          "fr": "la levre inferieure",
+          "cat": "expression"
+        },
+        {
+          "ar": "الفَمُ",
+          "fr": "la bouche",
+          "cat": "nom"
+        },
+        {
+          "ar": "مِرْآةٌ",
+          "fr": "miroir",
+          "cat": "nom",
+          "note": "imprime : المِرْآةِ"
+        },
+        {
+          "ar": "مَقْطَعٌ",
+          "fr": "syllabe",
+          "cat": "nom",
+          "note": "imprime au pluriel : مَقاطِعُ"
+        },
+        {
+          "ar": "مَقاطِعُ",
+          "fr": "syllabes",
+          "cat": "pluriel",
+          "note": "singulier : مَقْطَعٌ"
+        },
+        {
+          "ar": "مَفْتُوحٌ",
+          "fr": "ouvert",
+          "cat": "adjectif",
+          "note": "imprime : مَفْتُوحَتانِ (duel)"
+        },
+        {
+          "ar": "مُسْتَقِيمٌ",
+          "fr": "droit, rectiligne",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "مُنْخَفِضٌ",
+          "fr": "abaisse",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "مَكْسُورٌ",
+          "fr": "avec kasra",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "اِسْتِدارَةٌ",
+          "fr": "arrondissement",
+          "cat": "nom"
+        },
+        {
+          "ar": "اِنْضِمامٌ",
+          "fr": "rapprochement (des levres)",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَمِيلُ",
+          "fr": "elle incline",
+          "cat": "verbe",
+          "note": "verbe : مالَ ; present : يَمِيلُ"
+        },
+        {
+          "ar": "رَمْزٌ",
+          "fr": "symbole, signe",
+          "cat": "nom",
+          "note": "imprime : رُمُوزُ الحَرَكاتِ الطَّوِيلَةِ"
+        },
+        {
+          "ar": "كَتَبَ",
+          "fr": "il a ecrit",
+          "cat": "verbe"
+        },
+        {
+          "ar": "كاتَبَ",
+          "fr": "il a correspondu avec",
+          "cat": "verbe",
+          "note": "present : يُكاتِبُ"
+        },
+        {
+          "ar": "عَلِمَ",
+          "fr": "il a su",
+          "cat": "verbe"
+        },
+        {
+          "ar": "عَلِيمٌ",
+          "fr": "qui sait, savant",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "عُمَرُ",
+          "fr": "Omar (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "جُوعٌ",
+          "fr": "faim",
+          "cat": "nom"
+        },
+        {
+          "ar": "جاءَ",
+          "fr": "il est venu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "مُسافِرٌ",
+          "fr": "voyageur",
+          "cat": "nom"
+        },
+        {
+          "ar": "سَلامٌ",
+          "fr": "paix, salut",
+          "cat": "nom"
+        },
+        {
+          "ar": "إِخْراجٌ",
+          "fr": "le fait de faire sortir",
+          "cat": "nom"
+        },
+        {
+          "ar": "اِبْتِسامٌ",
+          "fr": "sourire",
+          "cat": "nom"
+        },
+        {
+          "ar": "عِنَبٌ",
+          "fr": "raisin",
+          "cat": "nom"
+        },
+        {
+          "ar": "عِوَجٌ",
+          "fr": "tortuosite, courbure",
+          "cat": "nom"
+        },
+        {
+          "ar": "قِدَمٌ",
+          "fr": "anciennete",
+          "cat": "nom"
+        },
+        {
+          "ar": "بِدَعٌ",
+          "fr": "innovations",
+          "cat": "pluriel",
+          "note": "singulier : بِدْعَةٌ"
+        },
+        {
+          "ar": "ضِعافٌ",
+          "fr": "faibles",
+          "cat": "pluriel",
+          "note": "singulier : ضَعِيفٌ"
+        },
+        {
+          "ar": "كِبارٌ",
+          "fr": "grands",
+          "cat": "pluriel",
+          "note": "singulier : كَبِيرٌ"
+        },
+        {
+          "ar": "أَثِمَ",
+          "fr": "il a peche",
+          "cat": "verbe",
+          "note": "present : يَأْثَمُ"
+        },
+        {
+          "ar": "لَعِبَ",
+          "fr": "il a joue",
+          "cat": "verbe",
+          "note": "present : يَلْعَبُ"
+        },
+        {
+          "ar": "نَدِمَ",
+          "fr": "il a regrette",
+          "cat": "verbe",
+          "note": "present : يَنْدَمُ"
+        },
+        {
+          "ar": "فَهِمَ",
+          "fr": "il a compris",
+          "cat": "verbe",
+          "note": "present : يَفْهَمُ"
+        },
+        {
+          "ar": "رَكِبَ",
+          "fr": "il a monte (un vehicule)",
+          "cat": "verbe",
+          "note": "present : يَرْكَبُ"
+        },
+        {
+          "ar": "فَرِحَ",
+          "fr": "il s'est rejoui",
+          "cat": "verbe",
+          "note": "present : يَفْرَحُ"
+        },
+        {
+          "ar": "سَمِيعٌ",
+          "fr": "qui entend bien",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "بَصِيرٌ",
+          "fr": "qui voit bien",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "القاضِي",
+          "fr": "le juge",
+          "cat": "nom"
+        },
+        {
+          "ar": "الدّاعِي",
+          "fr": "celui qui appelle (le predicateur)",
+          "cat": "nom"
+        },
+        {
+          "ar": "رَبِيعٌ",
+          "fr": "printemps",
+          "cat": "nom"
+        },
+        {
+          "ar": "قَلِيلٌ",
+          "fr": "peu, rare",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "كَثِيرٌ",
+          "fr": "beaucoup, nombreux",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "رَفِيعٌ",
+          "fr": "eleve, fin",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "قَدِيرٌ",
+          "fr": "puissant",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans, en",
+          "cat": "preposition"
+        },
+        {
+          "ar": "زُفَرُ",
+          "fr": "Zufar (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "مُهَجٌ",
+          "fr": "ames, cœurs (pluriel de مُهْجَةٌ)",
+          "cat": "pluriel",
+          "note": "sens de mon cru ; imprime sans voyelles completes"
+        },
+        {
+          "ar": "مُعِزٌّ",
+          "fr": "celui qui rend puissant",
+          "cat": "nom"
+        },
+        {
+          "ar": "مُذِلٌّ",
+          "fr": "celui qui humilie",
+          "cat": "nom"
+        },
+        {
+          "ar": "صُمْ",
+          "fr": "jeune",
+          "cat": "verbe",
+          "note": "imperatif ; verbe : صامَ ; present : يَصُومُ"
+        },
+        {
+          "ar": "قُلْ",
+          "fr": "dis",
+          "cat": "verbe",
+          "note": "imperatif ; verbe : قالَ"
+        },
+        {
+          "ar": "قُمْ",
+          "fr": "leve-toi",
+          "cat": "verbe",
+          "note": "imperatif ; verbe : قامَ"
+        },
+        {
+          "ar": "كُلْ",
+          "fr": "mange",
+          "cat": "verbe",
+          "note": "imperatif ; verbe : أَكَلَ"
+        },
+        {
+          "ar": "كَرُمَ",
+          "fr": "il a ete genereux",
+          "cat": "verbe",
+          "note": "present : يَكْرُمُ"
+        },
+        {
+          "ar": "شَرُفَ",
+          "fr": "il a ete noble",
+          "cat": "verbe",
+          "note": "present : يَشْرُفُ"
+        },
+        {
+          "ar": "عَظُمَ",
+          "fr": "il a ete grand",
+          "cat": "verbe",
+          "note": "present : يَعْظُمُ"
+        },
+        {
+          "ar": "حَسُنَ",
+          "fr": "il a ete beau",
+          "cat": "verbe",
+          "note": "present : يَحْسُنُ"
+        },
+        {
+          "ar": "قُرُونٌ",
+          "fr": "siecles",
+          "cat": "pluriel",
+          "note": "singulier : قَرْنٌ"
+        },
+        {
+          "ar": "عُيُونٌ",
+          "fr": "yeux, sources",
+          "cat": "pluriel",
+          "note": "singulier : عَيْنٌ"
+        },
+        {
+          "ar": "كافِرُونَ",
+          "fr": "mecreants",
+          "cat": "pluriel",
+          "note": "singulier : كافِرٌ"
+        },
+        {
+          "ar": "تَعْبُدُونَ",
+          "fr": "vous adorez",
+          "cat": "verbe",
+          "note": "verbe : عَبَدَ"
+        },
+        {
+          "ar": "مُؤْمِنُونَ",
+          "fr": "croyants",
+          "cat": "pluriel",
+          "note": "singulier : مُؤْمِنٌ"
+        },
+        {
+          "ar": "يَكْتُبُونَ",
+          "fr": "ils ecrivent",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يَعْلَمُونَ",
+          "fr": "ils savent",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يُفْلِحُونَ",
+          "fr": "ils reussissent",
+          "cat": "verbe",
+          "note": "verbe : أَفْلَحَ"
+        },
+        {
+          "ar": "يَأْمُرُونَ",
+          "fr": "ils ordonnent",
+          "cat": "verbe",
+          "note": "verbe : أَمَرَ"
+        },
+        {
+          "ar": "حافِظُونَ",
+          "fr": "gardiens, ceux qui apprennent par cœur",
+          "cat": "pluriel",
+          "note": "singulier : حافِظٌ"
+        },
+        {
+          "ar": "لَمَعَ",
+          "fr": "il a brille",
+          "cat": "verbe"
+        },
+        {
+          "ar": "حَجَرٌ",
+          "fr": "pierre",
+          "cat": "nom"
+        },
+        {
+          "ar": "بَسَطَ",
+          "fr": "il a etendu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "أَسَدٌ",
+          "fr": "lion",
+          "cat": "nom"
+        },
+        {
+          "ar": "زَلْزَلَ",
+          "fr": "il a secoue",
+          "cat": "verbe"
+        },
+        {
+          "ar": "عُرْسٌ",
+          "fr": "noces",
+          "cat": "nom"
+        },
+        {
+          "ar": "عَمَلٌ",
+          "fr": "travail",
+          "cat": "nom"
+        },
+        {
+          "ar": "قَرْنٌ",
+          "fr": "siecle ; corne",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَسْمَعُ",
+          "fr": "il entend",
+          "cat": "verbe"
+        },
+        {
+          "ar": "سَعِيدٌ",
+          "fr": "heureux",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "كَرِيمٌ",
+          "fr": "genereux",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "البَخِيلُ",
+          "fr": "l'avare",
+          "cat": "nom"
+        },
+        {
+          "ar": "حَبِيبٌ",
+          "fr": "bien-aime",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "بَغِيضٌ",
+          "fr": "deteste",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "سافَرَ",
+          "fr": "il a voyage",
+          "cat": "verbe",
+          "note": "present : يُسافِرُ"
+        },
+        {
+          "ar": "اليَمَنُ",
+          "fr": "le Yemen",
+          "cat": "nom propre",
+          "note": "imprime : إِلَى اليَمَنِ ; recit d'ecoute"
+        },
+        {
+          "ar": "قاضِياً",
+          "fr": "en tant que juge",
+          "cat": "adverbe",
+          "note": "imprime au recit d'ecoute"
+        },
+        {
+          "ar": "الكِتابُ وَالسُّنَّةُ",
+          "fr": "le Livre et la tradition",
+          "cat": "expression",
+          "note": "imprime dans le recit d'ecoute"
+        },
+        {
+          "ar": "اجْتَهَدَ",
+          "fr": "il s'est applique, il a fait un effort de jugement",
+          "cat": "verbe",
+          "note": "present : يَجْتَهِدُ ; imprime : يَجْتَهِدُ"
+        },
+        {
+          "ar": "المَسائِلُ",
+          "fr": "les questions, les cas",
+          "cat": "pluriel",
+          "note": "singulier : مَسْأَلَةٌ"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "ecouter un recit puis le relire et reperer les fatha breves et longues (pdf p. 6)",
+          "items": 3
+        },
+        {
+          "n": 2,
+          "type": "ecouter une maxime puis la relire et reperer les kasra breves et longues (pdf pp. 8-9)",
+          "items": 3
+        },
+        {
+          "n": 3,
+          "type": "ecouter deux vers puis les relire et reperer les voyelles longues et breves ; ajouter une voyelle longue a 10 mots (pdf p. 11)",
+          "items": 4
+        }
+      ],
+      "a_verifier": [
+        "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : section lue a 100 dpi sans zoom ; texte non recopie ; recit et vers d'ecoute resumes ; voyelles imprimees reprises, voyelles non imprimees ajoutees par moi",
+        "'مُهَجٌ' : imprime 'مُهج' sans voyelle complete ; sens de mon cru",
+        "VERIFIE AU ZOOM : nom propre : la grammaire du Tome 2 (L16, p. 114) imprime aussi « زُفَرُ » parmi les prenoms diptotes ; entree confirmee",
+        "VERIFIE AU ZOOM : pdf p. 11 a 200 dpi : deux vers (non recopies : poesie) suivis de 4 consignes (ecouter, lire, reperer voyelles longues/breves, ajouter une voyelle longue a 10 mots : لمع، حجر، بسط، أسد، زلزل، عرس، عمل، قرن، كتب، يسمع)",
+        "'عُرْسٌ' : lu dans la liste de l'exercice 4 ; imprime 'عرس' ; voyelle de mon cru",
+        "VERIFIE AU ZOOM : pdf p. 11 a 200 dpi : « تنبيه » : les signes des voyelles longues (alif, ya, waw) ne portent ni voyelle ni soukoun ; s'ils en portent, ce sont des lettres ; traduction conforme"
+      ]
+    },
+    {
+      "id": "T2-AUDIO-SUKUN-TANWIN",
+      "livre": "T2 audio",
+      "unite": "2",
+      "titre_ar": "السُّكُونُ وَالتَّنْوِينُ",
+      "titre_fr": "Le sukun et le tanwin",
+      "pages_pdf": [
+        12,
+        15
+      ],
+      "forme": "sukun (pdf pp. 12-13) : exemples يَكْتُبُ, يَبْلُغُ, يَظْهَرُ avec description des levres et de la langue ; tanwin (pdf pp. 13-15) : trois exemples (damma, fatha, kasra) puis la regle ; pas d'exercice autonome dans cette section",
+      "notions": [
+        "le sukun : dans يَكْتُبُ, la derniere syllabe sonne avec le ba ; la levre reste sur sa position quand on prononce « kaf » sans voyelle : le point d'articulation du kaf s'arrete un instant, car il faut que la lettre s'etablisse a son point d'articulation ; on ne quitte ce silence que lorsqu'on passe a une autre lettre, le ta",
+        "dans يَبْلُغُ, le sukun du ba est observe : les levres sont arretees dans leur position pendant un renforcement de contact (talahum) ; le gha porte la damma",
+        "dans يَظْهَرُ, le sukun du dha est ressenti : la pointe de la langue passe entre les incisives superieures ; l'air sort entre la pointe de la langue et les bords des incisives superieures ; on ne quitte ce silence qu'apres avoir passe au ha",
+        "definition : quand le point d'articulation d'une lettre reste immobile (sans voyelle), on parle de sukun, et on dit de cette lettre qu'elle est sans voyelle (ساكِنٌ)",
+        "tanwin : le tanwin a un son et une forme ; le son : une nun sans voyelle a la fin du nom ; la forme : une voyelle supplementaire du meme genre que la voyelle finale du nom ; avec la fatha, on ajoute un alif",
+        "exemples de tanwin avec damma (إِعْرابُ المُبْتَدَإِ) : « أَنا سَعِيدٌ بِلِقائِكَ » : dans سَعِيدٌ, on entend la nun sans voyelle apres le dal ; la premiere damma est la marque du nominatif parce que سَعِيدٌ est un predicat de « أَنا » ; la seconde damma est le signe de la nun",
+        "exemples avec fatha : « صِرْتُ سَعِيداً بِلِقائِكَ » : on entend la nun sans voyelle apres le dal ; la premiere fatha est la marque de l'accusatif (سَعِيداً est le predicat d'un verbe de transformation, صارَ) ; la seconde fatha, avec l'alif, remplace la nun sans voyelle entendue",
+        "exemples avec kasra : « لَسْتُ بِسَعِيدٍ إِنْ ذَهَبْتَ » : on entend la nun sans voyelle apres le dal ; on observe deux kasra sous le dal ; la premiere est la marque du genitif ; la seconde remplace la nun sans voyelle entendue",
+        "exemples coraniques : le livre cite trois passages pour illustrer le tanwin avec damma, fatha et kasra ; ils ne sont pas recopies",
+        "le tanwin n'est un son qu'en liaison ; a l'arret, le son disparait et la forme demeure ; l'arret sur un mot avec tanwin se fait par un sukun, sauf pour le tanwin de la fatha, ou l'on s'arrete par une fatha longue ; un exemple coranique est cite et non recopie"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "السُّكُونُ",
+          "fr": "le sukun",
+          "cat": "nom"
+        },
+        {
+          "ar": "ساكِنٌ",
+          "fr": "sans voyelle",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "التَّنْوِينُ",
+          "fr": "le tanwin",
+          "cat": "nom"
+        },
+        {
+          "ar": "الوَصْلُ",
+          "fr": "la liaison (continuation de la lecture)",
+          "cat": "nom",
+          "note": "imprime : فِي حالَةِ الوَصْلِ"
+        },
+        {
+          "ar": "الوَقْفُ",
+          "fr": "l'arret, la pause",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَكْتُبُ",
+          "fr": "il ecrit",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يَبْلُغُ",
+          "fr": "il atteint",
+          "cat": "verbe",
+          "note": "verbe : بَلَغَ"
+        },
+        {
+          "ar": "يَظْهَرُ",
+          "fr": "il apparait",
+          "cat": "verbe",
+          "note": "verbe : ظَهَرَ"
+        },
+        {
+          "ar": "سَعِيدٌ",
+          "fr": "heureux",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "لِقاءٌ",
+          "fr": "rencontre",
+          "cat": "nom",
+          "note": "imprime : بِلِقائِكَ"
+        },
+        {
+          "ar": "ذَهَبَ",
+          "fr": "il est parti",
+          "cat": "verbe",
+          "note": "imprime : ذَهَبْتَ"
+        },
+        {
+          "ar": "صارَ",
+          "fr": "il est devenu",
+          "cat": "verbe",
+          "note": "imprime : صِرْتُ"
+        },
+        {
+          "ar": "لَيْسَ",
+          "fr": "ne pas etre",
+          "cat": "verbe",
+          "note": "imprime : لَسْتُ"
+        },
+        {
+          "ar": "المُبْتَدَأُ",
+          "fr": "le sujet (de la phrase nominale)",
+          "cat": "nom"
+        },
+        {
+          "ar": "الخَبَرُ",
+          "fr": "le predicat",
+          "cat": "nom"
+        },
+        {
+          "ar": "عَلامَةُ الرَّفْعِ",
+          "fr": "la marque du nominatif",
+          "cat": "expression"
+        },
+        {
+          "ar": "عَلامَةُ النَّصْبِ",
+          "fr": "la marque de l'accusatif",
+          "cat": "expression"
+        },
+        {
+          "ar": "عَلامَةُ الجَرِّ",
+          "fr": "la marque du genitif",
+          "cat": "expression"
+        },
+        {
+          "ar": "فِعْلٌ ناسِخٌ",
+          "fr": "un verbe modifiant la phrase nominale (comme « devenir »)",
+          "cat": "expression"
+        },
+        {
+          "ar": "نُونٌ ساكِنَةٌ",
+          "fr": "une nun sans voyelle",
+          "cat": "expression"
+        },
+        {
+          "ar": "آخِرُ الاسْمِ",
+          "fr": "la fin du nom",
+          "cat": "expression"
+        },
+        {
+          "ar": "جِنْسٌ",
+          "fr": "genre, espece",
+          "cat": "nom",
+          "note": "imprime : مِنْ جِنْسِ حَرَكَةِ آخِرِ الاسْمِ"
+        },
+        {
+          "ar": "زائِدَةٌ",
+          "fr": "supplementaire",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "المَخْرَجُ",
+          "fr": "le point d'articulation",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَطْرافُ الثَّنايا العُلْيا",
+          "fr": "les bords des incisives superieures",
+          "cat": "expression"
+        },
+        {
+          "ar": "طَرَفُ اللِّسانِ",
+          "fr": "la pointe de la langue",
+          "cat": "expression"
+        },
+        {
+          "ar": "خُرُوجُ الهَواءِ",
+          "fr": "la sortie de l'air",
+          "cat": "expression"
+        },
+        {
+          "ar": "الهَواءُ",
+          "fr": "l'air",
+          "cat": "nom"
+        },
+        {
+          "ar": "الثَّنايا",
+          "fr": "les incisives",
+          "cat": "pluriel",
+          "note": "singulier : ثَنِيَّةٌ"
+        },
+        {
+          "ar": "العُلْيا",
+          "fr": "superieures (f.)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "اِنْتَقَلَ",
+          "fr": "il est passe, il s'est deplace",
+          "cat": "verbe",
+          "note": "present : يَنْتَقِلُ"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : section lue a 100 dpi sans zoom ; texte non recopie ; passages coraniques cites pour le tanwin non recopies ; voyelles imprimees reprises, voyelles non imprimees ajoutees par moi",
+        "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : pdf p. 12 : la description des levres et de la langue est traduite librement ; plusieurs details anatomiques sont lus a 100 dpi ; a confirmer au zoom",
+        "VERIFIE AU ZOOM : pdf p. 13 a 200 dpi : imprime « أطراف الثنايا العليا » sans voyelles ; voyelles et sens (incisives) de moi ; singulier ثَنِيَّةٌ de moi",
+        "pdf p. 14 : le livre cite trois versets pour illustrer les trois tanwin ; non recopies",
+        "la regle de l'arret sur le tanwin de la fatha avec alif : l'arret se fait par une fatha longue ; le livre cite un verset ; non recopie"
+      ]
+    },
+    {
+      "id": "T2-AUDIO-CHADDA",
+      "livre": "T2 audio",
+      "unite": "3",
+      "titre_ar": "التَّشْدِيدُ",
+      "titre_fr": "La chadda (gemination)",
+      "pages_pdf": [
+        15,
+        19
+      ],
+      "forme": "definition (pdf p. 15) puis quatre rubriques : chadda avec fatha (pdf pp. 15-16), avec kasra (pdf pp. 16-17), avec damma (pdf pp. 17-18), chaque fois courte puis longue ; exercices d'identification a la fin de chaque rubrique ; puis « succession de chaddas » (pdf p. 19) et liste des 28 lettres en tete des lecons suivantes (pdf p. 19)",
+      "notions": [
+        "definition : quand deux lettres de meme type se suivent, la premiere sans voyelle et la seconde voyellee, elles sont fusionnees en une seule lettre et on place sur cette lettre le signe de la chadda (ّ) pour indiquer cette fusion (idgham)",
+        "chadda avec fatha : قَدَّمَ, dont l'origine est قَدْدَمَ : le premier dal est sans voyelle et le second a la fatha, on les fond en un dal et on met la chadda ; de meme عَلَّمَ (origine عَلْلَمَ), تَقَدَّمَ (origine تَقَدْدُمٌ (origine de تَقَدُّمٌ)), تَوَطَّنَ (origine تَوَطْطَنَ)",
+        "exemples de chadda avec fatha breve : رَحَّبَ, أَمَّرَ, شَرَّفَ, إِنَّ, تَوَضَّأَ, تَقَدَّمَ, كَأَنَّ, مَرَّ, صَدَّ",
+        "exemples de chadda avec fatha longue : وَهّابٌ, عَلّامٌ, قُدّامَ, النّاسُ, السّاعِي, حَلّافٌ, هَمّازٌ, الثّالِثُ, التّاسِعُ, الشّاطِئُ, تَزَكَّى, تَرَدَّى",
+        "exercice : relever la chadda avec fatha breve et longue dans un passage tire du Coran (non recopie)",
+        "chadda avec kasra : يُقَدِّمُ, dont l'origine est يُقَدْدِمُ : le premier dal est sans voyelle et le second a la kasra ; de meme يُرَتِّبُ (origine يُرَتْتِبُ)",
+        "exemples avec kasra breve : يُعَلِّمُ, يُرَحِّبُ, يُهَنِّئُ, يُدَبِّرُ, طَيِّبٌ, مَيِّتٌ, هَيِّنٌ, يُؤَيِّدُ, سَيِّدٌ",
+        "exemples avec kasra longue : التِّينُ, الدِّينُ, الدِّيكُ, الدِّيوانُ, الرِّيحُ, جِدِّي, عَمِّي, عَنِّي, إِنِّي, تَرُدِّينَ, تَصُدِّينَ",
+        "exercice (pdf p. 17) : relever les chadda avec kasra breve et longue dans un petit texte : l'auteur s'ennuie un jour de chaleur, emmene son cousin au jardin de son grand-pere ou ils s'entretiennent entre figuiers et oliviers, et ils reviennent a leurs travaux une fois le vent calme et le souci passe",
+        "chadda avec damma : تَقَدُّمٌ, dont l'origine est تَقَدْدُمٌ ; تَوَطُّنٌ (origine تَوَطْطُنٌ)",
+        "exemples avec damma breve : التُّراثُ, التُّحْفَةُ, الثُّرَيّا, الشُّعْلَةُ, تَمَدُّنٌ, تَعَلُّمٌ, تَحَضُّرٌ, يَرُدُّ, يَظُنُّ, الضُّحَى",
+        "exemples avec damma longue : الرُّوحُ, الرُّومُ, الدُّودُ, السُّودانُ, السُّوءُ, يَصُدُّونَ, تَسُرُّونَ, تَحاضُّونَ, يَمُنُّونَ, يَمُرُّونَ",
+        "exercice (pdf p. 18) : relever la chadda avec damma breve et longue dans deux phrases : « les sciences progressent et les pays se civilisent » ; « je suis alle au pays de Nubie, puis au Soudan et en Somalie »",
+        "succession de chaddas : plusieurs chaddas dans un meme mot, par exemple dans les mots en yaa de relation (nisba) ou en ta marbouta (النَّبِيُّ, الأُمِّيُّ, الشَّهِيُّ, الطّامَّةُ, الصّاخَّةُ) et (ذُرِّيَّةٌ, حُرِّيَّةٌ, بَرِّيَّةٌ, سِرِّيَّةٌ, بَيَّنّاهُ)",
+        "pdf p. 19 : tableau en colonnes des 28 lettres introduites par « حَرْفُ » : أ ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن هـ و ي"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "التَّشْدِيدُ",
+          "fr": "la gemination (chadda)",
+          "cat": "nom"
+        },
+        {
+          "ar": "الإِدْغامُ",
+          "fr": "l'assimilation, la fusion de deux lettres",
+          "cat": "nom"
+        },
+        {
+          "ar": "قَدَّمَ",
+          "fr": "il a presente, il a avance",
+          "cat": "verbe",
+          "note": "present : يُقَدِّمُ"
+        },
+        {
+          "ar": "عَلَّمَ",
+          "fr": "il a enseigne",
+          "cat": "verbe",
+          "note": "present : يُعَلِّمُ"
+        },
+        {
+          "ar": "تَقَدَّمَ",
+          "fr": "il a avance, il a progresse",
+          "cat": "verbe",
+          "note": "present : يَتَقَدَّمُ ; nom d'action : تَقَدُّمٌ"
+        },
+        {
+          "ar": "تَقَدُّمٌ",
+          "fr": "progres",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَوَطَّنَ",
+          "fr": "il s'est etabli (dans un pays)",
+          "cat": "verbe",
+          "note": "nom d'action : تَوَطُّنٌ"
+        },
+        {
+          "ar": "تَوَطُّنٌ",
+          "fr": "etablissement, installation",
+          "cat": "nom"
+        },
+        {
+          "ar": "رَتَّبَ",
+          "fr": "il a range",
+          "cat": "verbe",
+          "note": "present : يُرَتِّبُ"
+        },
+        {
+          "ar": "رَحَّبَ",
+          "fr": "il a souhaite la bienvenue",
+          "cat": "verbe",
+          "note": "present : يُرَحِّبُ"
+        },
+        {
+          "ar": "أَمَّرَ",
+          "fr": "il a nomme chef",
+          "cat": "verbe",
+          "note": "sens de mon cru"
+        },
+        {
+          "ar": "شَرَّفَ",
+          "fr": "il a honore",
+          "cat": "verbe",
+          "note": "present : يُشَرِّفُ"
+        },
+        {
+          "ar": "إِنَّ",
+          "fr": "certes, en verite",
+          "cat": "particule"
+        },
+        {
+          "ar": "تَوَضَّأَ",
+          "fr": "il a fait ses ablutions",
+          "cat": "verbe"
+        },
+        {
+          "ar": "كَأَنَّ",
+          "fr": "comme si",
+          "cat": "particule"
+        },
+        {
+          "ar": "مَرَّ",
+          "fr": "il est passe",
+          "cat": "verbe",
+          "note": "present : يَمُرُّ"
+        },
+        {
+          "ar": "صَدَّ",
+          "fr": "il a detourne, il a empeche",
+          "cat": "verbe",
+          "note": "present : يَصُدُّ"
+        },
+        {
+          "ar": "وَهّابٌ",
+          "fr": "grand donateur",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "عَلّامٌ",
+          "fr": "tres savant",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "قُدّامَ",
+          "fr": "devant",
+          "cat": "preposition"
+        },
+        {
+          "ar": "النّاسُ",
+          "fr": "les gens",
+          "cat": "nom"
+        },
+        {
+          "ar": "السّاعِي",
+          "fr": "celui qui s'efforce ; le messager",
+          "cat": "nom"
+        },
+        {
+          "ar": "حَلّافٌ",
+          "fr": "grand jureur",
+          "cat": "adjectif",
+          "note": "sens de mon cru"
+        },
+        {
+          "ar": "هَمّازٌ",
+          "fr": "calomniateur",
+          "cat": "adjectif",
+          "note": "sens de mon cru ; imprime dans un passage coranique non recopie"
+        },
+        {
+          "ar": "الثّالِثُ",
+          "fr": "le troisieme",
+          "cat": "ordinal"
+        },
+        {
+          "ar": "التّاسِعُ",
+          "fr": "le neuvieme",
+          "cat": "ordinal"
+        },
+        {
+          "ar": "الشّاطِئُ",
+          "fr": "la rive, le rivage",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَزَكَّى",
+          "fr": "il s'est purifie",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَرَدَّى",
+          "fr": "il est tombe, il a chute",
+          "cat": "verbe",
+          "note": "sens de mon cru"
+        },
+        {
+          "ar": "يُرَتِّبُ",
+          "fr": "il range",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يُعَلِّمُ",
+          "fr": "il enseigne",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يُرَحِّبُ",
+          "fr": "il souhaite la bienvenue",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يُهَنِّئُ",
+          "fr": "il felicite",
+          "cat": "verbe",
+          "note": "verbe : هَنَّأَ"
+        },
+        {
+          "ar": "يُدَبِّرُ",
+          "fr": "il organise, il gere",
+          "cat": "verbe",
+          "note": "verbe : دَبَّرَ"
+        },
+        {
+          "ar": "طَيِّبٌ",
+          "fr": "bon, agreable",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "مَيِّتٌ",
+          "fr": "mort",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "هَيِّنٌ",
+          "fr": "facile",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "يُؤَيِّدُ",
+          "fr": "il soutient",
+          "cat": "verbe",
+          "note": "verbe : أَيَّدَ"
+        },
+        {
+          "ar": "سَيِّدٌ",
+          "fr": "seigneur, monsieur",
+          "cat": "nom"
+        },
+        {
+          "ar": "التِّينُ",
+          "fr": "la figue",
+          "cat": "nom"
+        },
+        {
+          "ar": "الدِّينُ",
+          "fr": "la religion",
+          "cat": "nom"
+        },
+        {
+          "ar": "الدِّيكُ",
+          "fr": "le coq",
+          "cat": "nom"
+        },
+        {
+          "ar": "الدِّيوانُ",
+          "fr": "le recueil, le bureau, l'administration",
+          "cat": "nom"
+        },
+        {
+          "ar": "الرِّيحُ",
+          "fr": "le vent",
+          "cat": "nom"
+        },
+        {
+          "ar": "جَدِّي",
+          "fr": "mon grand-pere",
+          "cat": "expression"
+        },
+        {
+          "ar": "عَمِّي",
+          "fr": "mon oncle paternel",
+          "cat": "expression"
+        },
+        {
+          "ar": "عَنِّي",
+          "fr": "de moi",
+          "cat": "expression"
+        },
+        {
+          "ar": "إِنِّي",
+          "fr": "certes, moi",
+          "cat": "expression"
+        },
+        {
+          "ar": "تَرُدِّينَ",
+          "fr": "tu repousses, tu reponds (f.)",
+          "cat": "verbe",
+          "note": "verbe : رَدَّ"
+        },
+        {
+          "ar": "تَصُدِّينَ",
+          "fr": "tu detournes, tu empeches (f.)",
+          "cat": "verbe",
+          "note": "verbe : صَدَّ"
+        },
+        {
+          "ar": "الضِّيقُ",
+          "fr": "l'ennui, la gene",
+          "cat": "nom",
+          "note": "imprime : أَصابَنِي الضِّيقُ"
+        },
+        {
+          "ar": "حارٌّ",
+          "fr": "chaud",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "حَدِيقَةٌ",
+          "fr": "jardin",
+          "cat": "nom"
+        },
+        {
+          "ar": "الشِّعْرُ",
+          "fr": "la poesie",
+          "cat": "nom"
+        },
+        {
+          "ar": "اعْتَدَلَتِ الرِّيحُ",
+          "fr": "le vent s'est calme",
+          "cat": "expression"
+        },
+        {
+          "ar": "هَمٌّ",
+          "fr": "souci, tracas",
+          "cat": "nom"
+        },
+        {
+          "ar": "التُّراثُ",
+          "fr": "le patrimoine",
+          "cat": "nom"
+        },
+        {
+          "ar": "التُّحْفَةُ",
+          "fr": "le bibelot, l'objet precieux",
+          "cat": "nom"
+        },
+        {
+          "ar": "الثُّرَيّا",
+          "fr": "les Pleiades",
+          "cat": "nom",
+          "note": "sens de mon cru"
+        },
+        {
+          "ar": "الشُّعْلَةُ",
+          "fr": "la flamme",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَمَدُّنٌ",
+          "fr": "civilisation (urbanisation)",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَعَلُّمٌ",
+          "fr": "apprentissage",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَحَضُّرٌ",
+          "fr": "civilisation (devenir civilise)",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَرُدُّ",
+          "fr": "il repond, il repousse",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يَظُنُّ",
+          "fr": "il pense, il suppose",
+          "cat": "verbe"
+        },
+        {
+          "ar": "الضُّحَى",
+          "fr": "le matin (heure)",
+          "cat": "nom"
+        },
+        {
+          "ar": "الرُّوحُ",
+          "fr": "l'esprit, l'âme",
+          "cat": "nom"
+        },
+        {
+          "ar": "الرُّومُ",
+          "fr": "les Romains, les Byzantins",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "الدُّودُ",
+          "fr": "les vers",
+          "cat": "pluriel",
+          "note": "singulier : دُودَةٌ"
+        },
+        {
+          "ar": "السُّودانُ",
+          "fr": "le Soudan",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "السُّوءُ",
+          "fr": "le mal",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَصُدُّونَ",
+          "fr": "ils detournent, ils empechent",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَسُرُّونَ",
+          "fr": "vous rejouissez",
+          "cat": "verbe",
+          "note": "verbe : سَرَّ"
+        },
+        {
+          "ar": "تَحاضُّونَ",
+          "fr": "vous vous encouragez mutuellement",
+          "cat": "verbe",
+          "note": "verbe : تَحاضَّ ; sens de mon cru ; mot isole d'un passage non recopie"
+        },
+        {
+          "ar": "يَمُنُّونَ",
+          "fr": "ils font valoir leurs bienfaits",
+          "cat": "verbe",
+          "note": "verbe : مَنَّ"
+        },
+        {
+          "ar": "يَمُرُّونَ",
+          "fr": "ils passent",
+          "cat": "verbe"
+        },
+        {
+          "ar": "العُلُومُ",
+          "fr": "les sciences",
+          "cat": "pluriel",
+          "note": "singulier : عِلْمٌ"
+        },
+        {
+          "ar": "البِلادُ",
+          "fr": "les pays",
+          "cat": "pluriel",
+          "note": "singulier : بَلَدٌ"
+        },
+        {
+          "ar": "النُّوبَةُ",
+          "fr": "la Nubie",
+          "cat": "nom propre",
+          "note": "imprime : بِلادِ النُّوبَةِ"
+        },
+        {
+          "ar": "الصُّومالُ",
+          "fr": "la Somalie",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "النَّبِيُّ",
+          "fr": "le prophete",
+          "cat": "nom"
+        },
+        {
+          "ar": "الأُمِّيُّ",
+          "fr": "l'illettre (qui n'a pas appris a lire)",
+          "cat": "nom"
+        },
+        {
+          "ar": "الشَّهِيُّ",
+          "fr": "appetissant, savoureux",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "الطّامَّةُ",
+          "fr": "la calamite",
+          "cat": "nom"
+        },
+        {
+          "ar": "الصّاخَّةُ",
+          "fr": "le fracas (cri assourdissant)",
+          "cat": "nom",
+          "note": "mot isole de la liste ; sens de mon cru"
+        },
+        {
+          "ar": "ذُرِّيَّةٌ",
+          "fr": "descendance",
+          "cat": "nom"
+        },
+        {
+          "ar": "حُرِّيَّةٌ",
+          "fr": "liberte",
+          "cat": "nom"
+        },
+        {
+          "ar": "بَرِّيَّةٌ",
+          "fr": "desert, steppe",
+          "cat": "nom"
+        },
+        {
+          "ar": "سِرِّيَّةٌ",
+          "fr": "secret, confidentialite",
+          "cat": "nom"
+        },
+        {
+          "ar": "بَيَّنّاهُ",
+          "fr": "nous l'avons explique",
+          "cat": "verbe",
+          "note": "verbe : بَيَّنَ"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "relever la chadda avec fatha breve et longue dans un passage (pdf p. 16)",
+          "items": 1
+        },
+        {
+          "n": 2,
+          "type": "relever la chadda avec kasra breve et longue dans un petit texte (pdf p. 17)",
+          "items": 1
+        },
+        {
+          "n": 3,
+          "type": "relever la chadda avec damma breve et longue dans deux phrases (pdf p. 18)",
+          "items": 2
+        }
+      ],
+      "a_verifier": [
+        "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : section lue a 100 dpi sans zoom ; texte non recopie ; passage coranique de l'exercice sur la fatha non recopie ; voyelles imprimees reprises, voyelles non imprimees ajoutees par moi",
+        "VERIFIE AU ZOOM : pdf pp. 15-18 a 200 dpi : imprime « قَدْدَمَ، عَلْلَمَ، يُقَدْدِمُ، يُرَتْتِبُ، تَقَدْدُم (origine de تَقَدُّم, nom), توطْطُن » ; la forme 'تَقَدْدَمَ' (verbe) etait fautive : corrigee en تَقَدْدُم",
+        "'أَمَّرَ' : sens de mon cru (nommer chef) ; verbe imprime sans voyelles completes",
+        "'تَحاضُّونَ', 'تَرَدَّى', 'هَمّازٌ', 'حَلّافٌ' : mots isoles d'un passage coranique non recopie ; sens de mon cru",
+        "VERIFIE AU ZOOM : pdf p. 17 a 200 dpi : imprime « تردِّين – تصدِّين » (exemples de chadda + kasra longue) ; conformes (damma de moi)",
+        "VERIFIE AU ZOOM : pdf p. 19 a 200 dpi : imprime « بيّنّاه » (deux chaddas, sans voyelles) ; voyelles de l'entree de moi",
+        "VERIFIE AU ZOOM : pdf p. 19 a 200 dpi : 4 colonnes de 7, lues de droite a gauche : أ-خ, د-ص, ض-ق, ك-ي ; ordre alphabetique confirme",
+        "VERIFIE AU ZOOM : pdf p. 17 a 200 dpi : imprime « بين أشجارِ التينِ والزينةِ » : le second mot est الزِّينَة (arbres d'ornement), pas الزيتون ; non releve"
+      ]
+    },
+    {
+      "id": "T2-AUDIO-LETTRES-1",
+      "livre": "T2 audio",
+      "unite": "4",
+      "titre_ar": "حَرْفُ الأَلِفِ وَالباءِ وَالتّاءِ وَالثّاءِ وَالجِيمِ",
+      "titre_fr": "Les lettres alif, ba, ta, tha, jim : sons et exercices",
+      "pages_pdf": [
+        20,
+        24
+      ],
+      "forme": "pour chaque lettre : rubrique « ses sons » (la lettre avec fatha, kasra, damma, sukun, chacune avec une phrase d'exemple), parfois une difficulte courante, puis « exercices » : 1) ecouter un texte (verset ou texte court), 2) le relire a une vitesse convenable",
+      "notions": [
+        "alif / hamza (pdf p. 20) : quatre sons : أَ avec fatha ; إِ avec kasra ; أُ avec damma ; أْ avec sukun ; exemples de phrases : j'ai vu ton frere qui a pose une question ; votre Dieu est un Dieu unique ; on nous a donne des ordres de la part de notre professeur ; l'avis du croyant vient utile",
+        "ba (pdf p. 21) : بَ avec fatha (le portail de la maison est ouvert) ; بِ avec kasra (j'ai vendu le batiment mille dinars) ; بُ avec damma (nous adorons Dieu dans des maisons batties pour la priere) ; بْ avec sukun (les fils commencent le travail sans retard) ; difficulte : le ba peut se confondre avec le mim",
+        "exercice 1 (pdf p. 21) : ecouter un conseil d'un pere a son fils : il a bati une maison, a bien soigne sa construction, puis lui dit que cette maison doit rester un refuge pour les proches, l'etranger et le voyageur et qu'on ne ferme pas la porte au nez de l'hote, et qu'on ne l'interroge pas sur les motifs de son depart ou de son absence",
+        "ta (pdf p. 22) : تَ avec fatha (qui se repent d'un repentir sincere) ; تِ avec kasra (un tue parmi les combattants dans les maisons des injustes) ; تُ avec damma (dans les textes des livres, la beaute de l'expression litteraire) ; تْ avec sukun (nos disciples recitent le Coran comme nous le recitons)",
+        "exercice 1 (pdf p. 22) : ecouter un passage tire du Coran (non recopie) ; exercice 2 : relire",
+        "tha (pdf p. 23) : ثَ avec fatha (trois ont tenu bon dans une ruse) ; ثِ avec kasra (beaucoup de mes recherches portent sur le hadith relatif aux predicateurs) ; ثُ avec damma (le volcan entre en eruption puis disperse la lave) ; ثْ avec sukun (il a envoye Othman avec des vetements neufs) ; difficulte : le tha peut se confondre avec le sin",
+        "exercice 1 (pdf p. 23) : ecouter un texte : mon pere avait un jardin qui donnait chaque annee plus que l'annee precedente, il faisait l'aumone avec le prix des fruits, en consacrait un tiers a l'entretien du jardin et en gardait le reste ; apres notre heritage, nous avons prefere garder tous ses fruits, puis il s'est reduit jusqu'a ce que les sables du desert l'engloutissent ; exercice 2 : relire",
+        "jim (pdf p. 24) : جَ avec fatha (les hommes sont venus en groupes et sont repartis en hate) ; جِ avec kasra (je suis surpris de celui qui repond comme il est repondu) ; جُ avec damma (les soldats ont releve leurs visages) ; جْ avec sukun (les reunis se sont mis d'accord sur le combat contre les criminels) ; difficulte : le jim peut se confondre avec le chin ou le zay",
+        "exercice 1 (pdf p. 24) : ecouter un texte historique : des armees musulmanes se rassemblent pres du fleuve Yarmouk, les soldats se trouvent face a l'ennemi, ils l'attaquent comme des lions jusqu'a vaincre les Byzantins, et les gens du Cham entrent en foule dans la religion de Dieu ; exercice 2 : relire"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "حَرْفُ الأَلِفِ",
+          "fr": "la lettre alif (hamza)",
+          "cat": "expression"
+        },
+        {
+          "ar": "حَرْفُ البَاءِ",
+          "fr": "la lettre ba",
+          "cat": "expression"
+        },
+        {
+          "ar": "حَرْفُ التَّاءِ",
+          "fr": "la lettre ta",
+          "cat": "expression"
+        },
+        {
+          "ar": "حَرْفُ الثَّاءِ",
+          "fr": "la lettre tha",
+          "cat": "expression"
+        },
+        {
+          "ar": "حَرْفُ الجِيمِ",
+          "fr": "la lettre jim",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَصْواتُهُ",
+          "fr": "ses sons",
+          "cat": "expression"
+        },
+        {
+          "ar": "مَفْتُوحاً",
+          "fr": "avec fatha",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "مَكْسُوراً",
+          "fr": "avec kasra",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "مَضْمُوماً",
+          "fr": "avec damma",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "ساكِناً",
+          "fr": "avec sukun",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "مِنْ مَشاكِلِ هَذَا الحَرْفِ",
+          "fr": "parmi les difficultes de cette lettre",
+          "cat": "expression"
+        },
+        {
+          "ar": "يَلْتَبِسُ بِـ",
+          "fr": "il se confond avec",
+          "cat": "verbe",
+          "note": "verbe : اِلْتَبَسَ"
+        },
+        {
+          "ar": "رَأَيْتُ",
+          "fr": "j'ai vu",
+          "cat": "verbe",
+          "note": "verbe : رَأَى ; present : يَرَى"
+        },
+        {
+          "ar": "أَلْقَى",
+          "fr": "il a lance, il a pose",
+          "cat": "verbe"
+        },
+        {
+          "ar": "سُؤالٌ",
+          "fr": "question",
+          "cat": "nom"
+        },
+        {
+          "ar": "إِلَهٌ",
+          "fr": "dieu, divinite",
+          "cat": "nom",
+          "note": "imprime : إِلَهُكُمْ"
+        },
+        {
+          "ar": "واحِدٌ",
+          "fr": "un, unique",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "أُمِرْنا",
+          "fr": "on nous a ordonne",
+          "cat": "verbe",
+          "note": "passif ; verbe : أَمَرَ"
+        },
+        {
+          "ar": "أُمُورٌ",
+          "fr": "affaires, choses",
+          "cat": "pluriel",
+          "note": "singulier : أَمْرٌ"
+        },
+        {
+          "ar": "قِبَلُ",
+          "fr": "cote, de la part de",
+          "cat": "preposition",
+          "note": "imprime : مِنْ قِبَلِ"
+        },
+        {
+          "ar": "أُسْتاذُنا",
+          "fr": "notre professeur",
+          "cat": "expression"
+        },
+        {
+          "ar": "رَأْيٌ",
+          "fr": "avis, opinion",
+          "cat": "nom"
+        },
+        {
+          "ar": "المُؤْمِنُ",
+          "fr": "le croyant",
+          "cat": "nom"
+        },
+        {
+          "ar": "نافِعٌ",
+          "fr": "utile",
+          "cat": "adjectif",
+          "note": "imprime : نافِعاً"
+        },
+        {
+          "ar": "البابُ",
+          "fr": "la porte",
+          "cat": "nom",
+          "note": "imprime : بابَ البَيْتِ"
+        },
+        {
+          "ar": "البَيْتُ",
+          "fr": "la maison",
+          "cat": "nom"
+        },
+        {
+          "ar": "بِعْتُ",
+          "fr": "j'ai vendu",
+          "cat": "verbe",
+          "note": "verbe : باعَ ; present : يَبِيعُ"
+        },
+        {
+          "ar": "البِناءُ",
+          "fr": "le batiment, la construction",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَلْفُ دِينارٍ",
+          "fr": "mille dinars",
+          "cat": "expression"
+        },
+        {
+          "ar": "دِينارٌ",
+          "fr": "dinar",
+          "cat": "nom"
+        },
+        {
+          "ar": "نَعْبُدُ",
+          "fr": "nous adorons",
+          "cat": "verbe",
+          "note": "verbe : عَبَدَ"
+        },
+        {
+          "ar": "بُيُوتٌ",
+          "fr": "maisons",
+          "cat": "pluriel",
+          "note": "singulier : بَيْتٌ"
+        },
+        {
+          "ar": "بُنِيَتْ",
+          "fr": "elle a ete bâtie",
+          "cat": "verbe",
+          "note": "passif ; verbe : بَنَى"
+        },
+        {
+          "ar": "يَبْدَأُ",
+          "fr": "il commence",
+          "cat": "verbe",
+          "note": "verbe : بَدَأَ"
+        },
+        {
+          "ar": "الأَبْناءُ",
+          "fr": "les fils",
+          "cat": "pluriel",
+          "note": "singulier : اِبْنٌ"
+        },
+        {
+          "ar": "إِبْطاءٌ",
+          "fr": "lenteur, retard",
+          "cat": "nom",
+          "note": "imprime : فِي غَيْرِ إِبْطاءٍ"
+        },
+        {
+          "ar": "مَأْوًى",
+          "fr": "refuge, abri",
+          "cat": "nom"
+        },
+        {
+          "ar": "الغَرِيبُ",
+          "fr": "l'etranger",
+          "cat": "nom"
+        },
+        {
+          "ar": "اِبْنُ السَّبِيلِ",
+          "fr": "le voyageur (en route)",
+          "cat": "expression"
+        },
+        {
+          "ar": "لا تُغْلِقَنَّ",
+          "fr": "ne ferme certainement pas",
+          "cat": "expression",
+          "note": "verbe : أَغْلَقَ ; imprime dans l'exercice d'ecoute"
+        },
+        {
+          "ar": "الضَّيْفُ",
+          "fr": "l'invite, l'hote",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَسْبابُ ذَهابِهِ وَغِيابِهِ",
+          "fr": "les raisons de son depart et de son absence",
+          "cat": "expression"
+        },
+        {
+          "ar": "تابَ",
+          "fr": "il s'est repenti",
+          "cat": "verbe",
+          "note": "present : يَتُوبُ"
+        },
+        {
+          "ar": "تَوْبَةٌ",
+          "fr": "repentir",
+          "cat": "nom"
+        },
+        {
+          "ar": "خالِصَةٌ",
+          "fr": "sincere, pure (f.)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "الجَنَّةُ",
+          "fr": "le paradis",
+          "cat": "nom"
+        },
+        {
+          "ar": "قَتِيلٌ",
+          "fr": "tue",
+          "cat": "nom"
+        },
+        {
+          "ar": "المُجاهِدُونَ",
+          "fr": "les combattants (dans la voie de Dieu)",
+          "cat": "pluriel",
+          "note": "imprime : المُجاهِدِينَ"
+        },
+        {
+          "ar": "الظّالِمُونَ",
+          "fr": "les injustes",
+          "cat": "pluriel",
+          "note": "imprime : الظّالِمِينَ"
+        },
+        {
+          "ar": "مُتُونٌ",
+          "fr": "textes (pluriel de مَتْنٌ)",
+          "cat": "pluriel"
+        },
+        {
+          "ar": "الكُتُبُ",
+          "fr": "les livres",
+          "cat": "pluriel"
+        },
+        {
+          "ar": "عِبارَةٌ",
+          "fr": "expression, formulation",
+          "cat": "nom"
+        },
+        {
+          "ar": "الأَدَبُ",
+          "fr": "la litterature ; la bonne education",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَتْباعٌ",
+          "fr": "disciples, adeptes",
+          "cat": "pluriel",
+          "note": "singulier : تابِعٌ"
+        },
+        {
+          "ar": "يَتْلُونَ",
+          "fr": "ils recitent",
+          "cat": "verbe",
+          "note": "verbe : تَلا"
+        },
+        {
+          "ar": "نَتْلُو",
+          "fr": "nous recitons",
+          "cat": "verbe"
+        },
+        {
+          "ar": "ثَلاثَةٌ",
+          "fr": "trois",
+          "cat": "nombre"
+        },
+        {
+          "ar": "ثَبَتُوا",
+          "fr": "ils ont tenu bon",
+          "cat": "verbe",
+          "note": "verbe : ثَبَتَ ; present : يَثْبُتُ"
+        },
+        {
+          "ar": "مُحْتالٌ",
+          "fr": "escroc, rusé",
+          "cat": "nom",
+          "note": "imprime sans voyelles : على محتال (p. 23) ; voyelles de moi"
+        },
+        {
+          "ar": "بُحُوثٌ",
+          "fr": "recherches",
+          "cat": "pluriel",
+          "note": "singulier : بَحْثٌ"
+        },
+        {
+          "ar": "الدُّعاةُ",
+          "fr": "les predicateurs",
+          "cat": "pluriel",
+          "note": "singulier : داعٍ"
+        },
+        {
+          "ar": "يَثُورُ",
+          "fr": "il entre en eruption, il se souleve",
+          "cat": "verbe",
+          "note": "verbe : ثارَ"
+        },
+        {
+          "ar": "البُرْكانُ",
+          "fr": "le volcan",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَنْثُرُ",
+          "fr": "il disperse",
+          "cat": "verbe",
+          "note": "verbe : نَثَرَ"
+        },
+        {
+          "ar": "الحُمَمُ",
+          "fr": "les cendres, la lave",
+          "cat": "pluriel",
+          "note": "imprime : الحُمَمَ"
+        },
+        {
+          "ar": "بَعَثَ",
+          "fr": "il a envoye",
+          "cat": "verbe",
+          "note": "present : يَبْعَثُ"
+        },
+        {
+          "ar": "عُثْمانُ",
+          "fr": "Othman (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "أَثْوابٌ",
+          "fr": "vetements",
+          "cat": "pluriel",
+          "note": "singulier : ثَوْبٌ"
+        },
+        {
+          "ar": "ثِمارٌ",
+          "fr": "fruits",
+          "cat": "pluriel",
+          "note": "singulier : ثَمَرَةٌ ; imprime : ثِمارِها"
+        },
+        {
+          "ar": "تُثْمِرُ",
+          "fr": "elle porte des fruits",
+          "cat": "verbe",
+          "note": "verbe : أَثْمَرَ"
+        },
+        {
+          "ar": "ثُلُثٌ",
+          "fr": "un tiers",
+          "cat": "nom",
+          "note": "imprime : الثُّلُثِ"
+        },
+        {
+          "ar": "يَدَّخِرُ",
+          "fr": "il economise, il met de cote",
+          "cat": "verbe",
+          "note": "verbe : اِدَّخَرَ"
+        },
+        {
+          "ar": "الباقِي",
+          "fr": "le reste",
+          "cat": "nom"
+        },
+        {
+          "ar": "وَرِثَ",
+          "fr": "il a herite",
+          "cat": "verbe",
+          "note": "imprime : وَرِثْناها"
+        },
+        {
+          "ar": "اِسْتَأْثَرَ بِ",
+          "fr": "il a garde pour lui",
+          "cat": "verbe",
+          "note": "imprime : اِسْتَأْثَرْنا"
+        },
+        {
+          "ar": "الصَّحْراءُ",
+          "fr": "le desert",
+          "cat": "nom"
+        },
+        {
+          "ar": "رِمالٌ",
+          "fr": "sables",
+          "cat": "pluriel",
+          "note": "singulier : رَمْلٌ"
+        },
+        {
+          "ar": "تَراجَعَ",
+          "fr": "il a recule",
+          "cat": "verbe",
+          "note": "imprime : فَتَراجَعَتْ"
+        },
+        {
+          "ar": "جاءَ",
+          "fr": "il est venu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "الرِّجالُ",
+          "fr": "les hommes",
+          "cat": "pluriel",
+          "note": "singulier : رَجُلٌ"
+        },
+        {
+          "ar": "جَماعاتٌ",
+          "fr": "groupes",
+          "cat": "pluriel",
+          "note": "singulier : جَماعَةٌ"
+        },
+        {
+          "ar": "رَجَعُوا",
+          "fr": "ils sont revenus",
+          "cat": "verbe"
+        },
+        {
+          "ar": "عَجَلٌ",
+          "fr": "hate",
+          "cat": "nom",
+          "note": "imprime : عَلَى عَجَلٍ"
+        },
+        {
+          "ar": "عَجِبَ",
+          "fr": "il s'est etonne",
+          "cat": "verbe",
+          "note": "imprime : عَجِبْتُ"
+        },
+        {
+          "ar": "يُجِيبُ",
+          "fr": "il repond",
+          "cat": "verbe",
+          "note": "verbe : أَجابَ"
+        },
+        {
+          "ar": "أُجِيبُ",
+          "fr": "on repond (passif)",
+          "cat": "verbe",
+          "note": "imprime : كَما أُجِيبُ"
+        },
+        {
+          "ar": "الجُنُودُ",
+          "fr": "les soldats",
+          "cat": "pluriel",
+          "note": "singulier : جُنْدِيٌّ"
+        },
+        {
+          "ar": "رَفَعَ",
+          "fr": "il a leve",
+          "cat": "verbe"
+        },
+        {
+          "ar": "وُجُوهٌ",
+          "fr": "visages",
+          "cat": "pluriel",
+          "note": "singulier : وَجْهٌ"
+        },
+        {
+          "ar": "أَجْمَعَ",
+          "fr": "ils se sont mis d'accord (sur)",
+          "cat": "verbe",
+          "note": "imprime : أجْمعَ المجْتمعون على قتالِ المجْرمين (p. 24)"
+        },
+        {
+          "ar": "المُجْتَمِعُونَ",
+          "fr": "les reunis",
+          "cat": "pluriel",
+          "note": "singulier : مُجْتَمِعٌ"
+        },
+        {
+          "ar": "قِتالٌ",
+          "fr": "combat",
+          "cat": "nom"
+        },
+        {
+          "ar": "المُجْرِمُونَ",
+          "fr": "les criminels",
+          "cat": "pluriel",
+          "note": "singulier : مُجْرِمٌ ; imprime : المُجْرِمِينَ"
+        },
+        {
+          "ar": "اجْتَمَعَ",
+          "fr": "il s'est reuni",
+          "cat": "verbe",
+          "note": "imprime : اجْتَمَعَتْ"
+        },
+        {
+          "ar": "جُيُوشٌ",
+          "fr": "armees",
+          "cat": "pluriel",
+          "note": "singulier : جَيْشٌ"
+        },
+        {
+          "ar": "المُسْلِمُونَ",
+          "fr": "les musulmans",
+          "cat": "pluriel",
+          "note": "imprime : المُسْلِمِينَ"
+        },
+        {
+          "ar": "نَهْرٌ",
+          "fr": "fleuve",
+          "cat": "nom"
+        },
+        {
+          "ar": "اليَرْمُوكُ",
+          "fr": "le Yarmouk (cours d'eau)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "العَدُوُّ",
+          "fr": "l'ennemi",
+          "cat": "nom"
+        },
+        {
+          "ar": "هَجَمَ",
+          "fr": "il a attaque",
+          "cat": "verbe",
+          "note": "imprime : فَهَجَمُوا هُجُومَ الأُسُودِ"
+        },
+        {
+          "ar": "هُجُومٌ",
+          "fr": "attaque",
+          "cat": "nom"
+        },
+        {
+          "ar": "الأُسُودُ",
+          "fr": "les lions",
+          "cat": "pluriel",
+          "note": "singulier : أَسَدٌ"
+        },
+        {
+          "ar": "اِنْتَصَرَ",
+          "fr": "il a remporte la victoire",
+          "cat": "verbe",
+          "note": "imprime : اِنْتَصَرُوا"
+        },
+        {
+          "ar": "الشّامُ",
+          "fr": "le Cham (la Syrie)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "أَفْواجٌ",
+          "fr": "troupes, foules",
+          "cat": "pluriel",
+          "note": "singulier : فَوْجٌ ; imprime : أَفْواجاً"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "alif : ecouter un verset et le relire (pdf p. 20)",
+          "items": 2
+        },
+        {
+          "n": 2,
+          "type": "ba : ecouter un conseil d'un pere et le relire (pdf p. 21)",
+          "items": 2
+        },
+        {
+          "n": 3,
+          "type": "ta : ecouter un passage coranique et le relire (pdf p. 22)",
+          "items": 2
+        },
+        {
+          "n": 4,
+          "type": "tha : ecouter un texte et le relire (pdf p. 23)",
+          "items": 2
+        },
+        {
+          "n": 5,
+          "type": "jim : ecouter un texte historique et le relire (pdf p. 24)",
+          "items": 2
+        }
+      ],
+      "a_verifier": [
+        "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : section lue a 100 dpi sans zoom ; texte non recopie ; passages coraniques non recopies (alif, ta) ; textes d'ecoute resumes en francais ; voyelles imprimees reprises, voyelles non imprimees ajoutees par moi",
+        "VERIFIE AU ZOOM : pdf pp. 21-24 a 200 dpi : « الحمم » imprime sans voyelles (voyelles de moi), « ويدَّخر »، « استأثرنا »، « فتراجَعَتْ » imprimes ; « محال » corrige en محتال",
+        "VERIFIE AU ZOOM : pdf p. 23 a 200 dpi : le livre imprime « ثلاثة وثبوا على محتال » (sans voyelles) : le mot est مُحْتال (escroc), pas محال ; entree corrigee (voyelles de moi)",
+        "VERIFIE AU ZOOM : pdf p. 21 a 200 dpi : imprime « للقريب والغريب وابن السبيل » sans voyelles ; voyelles et sens (voyageur) de moi",
+        "VERIFIE AU ZOOM : pdf p. 24 a 200 dpi : imprime « أجْمعَ المجْتمعون على قتالِ المجْرمين » (actif, sujet المجتمعون) ; entree corrigee en أَجْمَعَ",
+        "'اليَرْمُوكُ' : imprime 'نَهْرِ اليَرْمُوكِ' ; releve au nominatif",
+        "exercices d'ecoute : les textes sont des enregistrements non fournis ; seul le texte ecrit est releve ; l'ecoute est a rendre par la voix synthetique de l'appli",
+        "la suite (lettres ha, kha, dal, etc.) commence a pdf p. 25"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1717 @@
+{
+ "_description": "Orthographe T2 (الإملاء, Dictation/Penmanship Level 2, Universite Islamique de Medine), pdf 1-16 : page de titre et avant-propos (pdf 1-2), lecon 1 la ponctuation (pdf 3-8), lecon 2 les signes de vocalisation (pdf 8-11), lecon 3 le lam lunaire et le lam solaire (pdf 11-13), lecon 4 le ta marbouta (pdf 14-16). Chaque lecon donne une definition, des positions ou regles avec exemples, puis des exercices et une dictee. Les passages de Coran et de hadith presents dans les exemples et exercices ne sont pas recopies ; seuls des mots isoles et des notions sont releves. Aucun corrige n'est imprime. Pages lues a 100 dpi sans zoom ; voyelles imprimees reprises, voyelles non imprimees ajoutees par moi.",
+ "fiches": [
+  {
+   "id": "T2-ORTH-INTRO",
+   "livre": "T2 orthographe",
+   "unite": "avant-propos",
+   "titre_ar": "المُقَدِّمَةُ",
+   "titre_fr": "Page de titre et avant-propos du livre d'orthographe T2",
+   "pages_pdf": [
+    1,
+    2
+   ],
+   "forme": "pdf p. 1 : page de titre (titre الإملاء, pour non-arabophones, programmes de l'institut d'enseignement de l'arabe de l'Universite Islamique de Medine, niveau 2, coordonne par un preparateur) ; pdf p. 2 : avant-propos en prose ; pas d'exercice",
+   "notions": [
+    "l'avant-propos presente le livre comme le manuel de dictee (الإملاء) du niveau 2 : il contient quelques sujets d'orthographe exposes dans une langue simple",
+    "methode pour le professeur en cinq temps : 1) expliquer le sujet sans regarder le livre, en s'aidant de tableaux ; 2) lire le sujet dans le livre et expliquer les structures et le vocabulaire ; 3) les etudiants lisent le sujet ; 4) les etudiants resolvent quelques exercices au tableau ; 5) ils resolvent tous les exercices dans leurs cahiers hors de la classe",
+    "deux objectifs de la matiere : apprendre aux etudiants les regles d'orthographe ; les entrainer a ecrire ce qu'ils entendent a une vitesse raisonnable",
+    "pour le second objectif, le professeur dicte : (a) les phrases qui figurent dans les exercices ; (b) des passages du livre de lecture etendue, choisis parmi les lecons deja etudiees par les etudiants"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "الإِمْلاءُ",
+     "fr": "la dictee ; l'orthographe",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُقَرَّرٌ",
+     "fr": "manuel, programme (livre au programme)",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُقَدِّمَةُ",
+     "fr": "l'avant-propos",
+     "cat": "nom"
+    },
+    {
+     "ar": "لُوحَةٌ",
+     "fr": "planche, tableau mural",
+     "cat": "nom",
+     "note": "imprime au pluriel : لُوحات"
+    },
+    {
+     "ar": "لَوْحاتٌ",
+     "fr": "planches, tableaux",
+     "cat": "pluriel",
+     "note": "singulier : لَوْحَةٌ"
+    },
+    {
+     "ar": "السَّبُّورَةُ",
+     "fr": "le tableau (noir)",
+     "cat": "nom"
+    },
+    {
+     "ar": "الدَّفاتِرُ",
+     "fr": "les cahiers",
+     "cat": "pluriel",
+     "note": "singulier : دَفْتَرٌ"
+    },
+    {
+     "ar": "الطُّلّابُ",
+     "fr": "les etudiants",
+     "cat": "pluriel",
+     "note": "singulier : طالِبٌ"
+    },
+    {
+     "ar": "قَواعِدُ الإِمْلاءِ",
+     "fr": "les regles d'orthographe",
+     "cat": "expression"
+    },
+    {
+     "ar": "المَسْمُوعُ",
+     "fr": "ce qui est entendu",
+     "cat": "nom",
+     "note": "imprime : كِتابَةُ المَسْمُوعِ"
+    },
+    {
+     "ar": "الخارِجَ",
+     "fr": "en dehors de",
+     "cat": "adverbe",
+     "note": "imprime : خارِجَ الفَصْلِ"
+    },
+    {
+     "ar": "القِراءَةُ المُوَسَّعَةُ",
+     "fr": "la lecture etendue",
+     "cat": "expression",
+     "note": "imprime : مُقَرَّرُ القِراءَةِ المُوَسَّعَةِ"
+    }
+   ],
+   "exercices": [],
+   "a_verifier": [
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : avant-propos lu a 100 dpi ; resume en francais ; formules d'eloge non recopiees ; voyelles ajoutees par moi (le texte imprime est peu voyelle)",
+    "VERIFIE AU ZOOM : pdf p. 2 a 200 dpi : imprime « لوحات » sans voyelles : voyelles du pluriel de moi ; page de titre : « تنسيق : أبو سليمان محمد عبد العظيم بن بيكر الأمريكي » (pour la page de credits)",
+    "la page de titre mentionne un preparateur du texte ; non releve ici"
+   ]
+  },
+  {
+   "id": "T2-ORTH-L1",
+   "livre": "T2 orthographe",
+   "unite": "1",
+   "titre_ar": "الدَّرْسُ الأَوَّلُ : عَلاماتُ التَّرْقِيمِ",
+   "titre_fr": "Lecon 1 : les signes de ponctuation",
+   "pages_pdf": [
+    3,
+    8
+   ],
+   "forme": "definition + neuf signes avec regles et exemples (pdf pp. 3-5), puis « modeles d'application » : 4 exercices (pdf pp. 5-7), puis une dictee intitulee « la visite au malade » (pdf p. 8) ; la lecon 2 commence au milieu de pdf p. 8",
+   "notions": [
+    "definition : التَّرْقِيمُ consiste a placer des signes entre les parties d'un texte ecrit pour les distinguer les unes des autres",
+    "1) le point (النُّقْطَةُ, .) : arret complet ; a la fin d'une phrase complete",
+    "2) les deux points (النُّقْطَتانِ, :) : introduisent ce qui explique ce qui precede ; cas : entre le verbe « dire » et la citation ; entre une chose et ses especes ; avant un exemple ; avant une explication ; avant un proverbe cite",
+    "3) la virgule (الفاصِلَةُ, ،) : separe des phrases ou des parties de phrase liees par le sens ; le lecteur s'arrete un court instant",
+    "4) les parentheses (القَوْسانِ, ( )) : on y place les mots d'explication, les mots de precaution (ex. preciser la vocalisation d'un mot), les expressions sur lesquelles on veut attirer l'attention (ex. nom du sujet) et les noms propres etrangers",
+    "5) les guillemets (عَلامَةُ التَّنْصِيصِ, « » ou \" \") : on y place toute parole citee mot pour mot",
+    "6) les deux tirets (الشَّرْطَتانِ, — —) : encadrent une proposition incise",
+    "7) le point d'exclamation (عَلامَةُ التَّأَثُّرِ, !) : a la fin d'une phrase exprimant l'etonnement, la joie, la tristesse ou l'appel",
+    "8) le point d'interrogation (عَلامَةُ الاسْتِفْهامِ, ؟) : a la fin d'une question",
+    "9) les points de suspension (عَلامَةُ الحَذْفِ, ...) : a la place d'un passage omis, par concision ou pour ne pas le citer en entier",
+    "exercice 1 : reperer les signes de ponctuation dans 6 phrases : visite a un ami malade, prix d'un dictionnaire, hadith (non recopie), liste des matieres d'une section d'arabe (exercices de langue, lecture, regles d'orthographe, expression ; matieres religieuses : Coran, exegese, hadith, unicite, jurisprudence), date de diplome en annees hegirienne et gregorienne, hadith sur un aveugle (non recopie)",
+    "exercice 2 : mettre les signes de ponctuation dans 3 phrases (parole de l'etudiant a son professeur, compliment sur une recitation (surate non recopiee), nom d'une capitale entre parentheses)",
+    "exercice 3 : donner le nom des signes ou les ecrire : 8 signes a ecrire (exclamation, interrogation, guillemets, point, virgule, tirets, suspension, deux points)",
+    "exercice 4 : produire 5 phrases : une terminee par un point d'interrogation, une avec deux points et guillemets, une terminee par une exclamation, une terminee par une virgule, une terminee par des points de suspension",
+    "exercice 5 : dictee « la visite au malade » : le professeur demande des nouvelles d'un camarade absent ; les etudiants disent qu'il a une colique et un mal de tete et qu'il est alle a l'hopital ; le professeur souhaite sa guerison ; les etudiants demandent s'ils pourront lui rendre visite ; texte non recopie"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "التَّرْقِيمُ",
+     "fr": "la ponctuation",
+     "cat": "nom"
+    },
+    {
+     "ar": "عَلاماتُ التَّرْقِيمِ",
+     "fr": "les signes de ponctuation",
+     "cat": "expression"
+    },
+    {
+     "ar": "عَلامَةٌ",
+     "fr": "signe, marque",
+     "cat": "nom"
+    },
+    {
+     "ar": "النُّقْطَةُ",
+     "fr": "le point",
+     "cat": "nom"
+    },
+    {
+     "ar": "النُّقْطَتانِ",
+     "fr": "les deux points",
+     "cat": "expression"
+    },
+    {
+     "ar": "الفاصِلَةُ",
+     "fr": "la virgule",
+     "cat": "nom"
+    },
+    {
+     "ar": "القَوْسانِ",
+     "fr": "les parentheses",
+     "cat": "expression"
+    },
+    {
+     "ar": "عَلامَةُ التَّنْصِيصِ",
+     "fr": "les guillemets",
+     "cat": "expression"
+    },
+    {
+     "ar": "الشَّرْطَتانِ",
+     "fr": "les deux tirets",
+     "cat": "expression"
+    },
+    {
+     "ar": "عَلامَةُ التَّأَثُّرِ",
+     "fr": "le point d'exclamation",
+     "cat": "expression"
+    },
+    {
+     "ar": "عَلامَةُ الاسْتِفْهامِ",
+     "fr": "le point d'interrogation",
+     "cat": "expression"
+    },
+    {
+     "ar": "عَلامَةُ الحَذْفِ",
+     "fr": "les points de suspension",
+     "cat": "expression"
+    },
+    {
+     "ar": "وَقْفٌ تامٌّ",
+     "fr": "arret complet",
+     "cat": "expression"
+    },
+    {
+     "ar": "الجُمْلَةُ المُعْتَرِضَةُ",
+     "fr": "la proposition incise",
+     "cat": "expression"
+    },
+    {
+     "ar": "المَقُولُ",
+     "fr": "ce qui est dit (parole citee)",
+     "cat": "nom"
+    },
+    {
+     "ar": "نَصٌّ",
+     "fr": "texte, citation textuelle",
+     "cat": "nom",
+     "note": "imprime : يُنْقَلُ بِنَصِّهِ"
+    },
+    {
+     "ar": "كَلامٌ",
+     "fr": "parole, discours",
+     "cat": "nom"
+    },
+    {
+     "ar": "الجِنانُ",
+     "fr": "les jardins (pluriel de جَنَّةٌ)",
+     "cat": "pluriel",
+     "note": "exemple de parentheses ; avec kasra ; singulier : جَنَّةٌ"
+    },
+    {
+     "ar": "الجَنانُ",
+     "fr": "le coeur",
+     "cat": "nom",
+     "note": "exemple de parentheses ; avec fatha ; imprime : الْقَلْبُ"
+    },
+    {
+     "ar": "القَلْبُ",
+     "fr": "le coeur",
+     "cat": "nom"
+    },
+    {
+     "ar": "عاصِمَةُ الصِّينِ",
+     "fr": "la capitale de la Chine",
+     "cat": "expression",
+     "note": "exemple de nom etranger entre parentheses : بِكِينُ"
+    },
+    {
+     "ar": "بِكِينُ",
+     "fr": "Pekin",
+     "cat": "nom propre",
+     "note": "imprime : (بكين)"
+    },
+    {
+     "ar": "كابُلُ",
+     "fr": "Kaboul",
+     "cat": "nom propre",
+     "note": "capitale de l'Afghanistan ; imprime dans l'exercice 2"
+    },
+    {
+     "ar": "أَفْغانِسْتانُ",
+     "fr": "l'Afghanistan",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الكَلِمَةُ ثَلاثَةُ أَقْسامٍ",
+     "fr": "le mot a trois categories : nom, verbe, particule",
+     "cat": "expression",
+     "note": "exemple de deux points"
+    },
+    {
+     "ar": "اِسْمٌ",
+     "fr": "nom",
+     "cat": "nom"
+    },
+    {
+     "ar": "فِعْلٌ",
+     "fr": "verbe",
+     "cat": "nom"
+    },
+    {
+     "ar": "حَرْفٌ",
+     "fr": "particule ; lettre",
+     "cat": "nom"
+    },
+    {
+     "ar": "غابَ",
+     "fr": "il s'est absente",
+     "cat": "verbe",
+     "note": "present : يَغِيبُ ; imprime : يَغِيبانِ ; فَغابَ"
+    },
+    {
+     "ar": "كَثِيرُ التَّأَخُّرِ",
+     "fr": "qui arrive souvent en retard",
+     "cat": "expression"
+    },
+    {
+     "ar": "قَلِيلُ الاهْتِمامِ",
+     "fr": "qui s'interesse peu",
+     "cat": "expression"
+    },
+    {
+     "ar": "الغِيابُ",
+     "fr": "l'absence",
+     "cat": "nom",
+     "note": "imprime : إِلَى الغِيابِ (par annexion)"
+    },
+    {
+     "ar": "دَخَلَ عَلَى",
+     "fr": "il est entre chez, il a rendu visite a",
+     "cat": "expression",
+     "note": "imprime : دَخَلْتُ عَلَى إِبْراهِيمَ"
+    },
+    {
+     "ar": "مَرِيضٌ",
+     "fr": "malade",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "اِشْتَرَى",
+     "fr": "il a achete",
+     "cat": "verbe",
+     "note": "imprime : اِشْتَرَيْتَ"
+    },
+    {
+     "ar": "مُعْجَمٌ",
+     "fr": "dictionnaire",
+     "cat": "nom"
+    },
+    {
+     "ar": "صُورَةٌ",
+     "fr": "image",
+     "cat": "nom",
+     "note": "imprime au pluriel : صُوَرٌ"
+    },
+    {
+     "ar": "صُوَرٌ",
+     "fr": "images",
+     "cat": "pluriel",
+     "note": "singulier : صُورَةٌ"
+    },
+    {
+     "ar": "رُسُومٌ",
+     "fr": "dessins, illustrations",
+     "cat": "pluriel",
+     "note": "singulier : رَسْمٌ"
+    },
+    {
+     "ar": "التَّدْرِيباتُ اللُّغَوِيَّةُ",
+     "fr": "les exercices de langue",
+     "cat": "expression"
+    },
+    {
+     "ar": "المَوادُّ اللُّغَوِيَّةُ",
+     "fr": "les matieres linguistiques",
+     "cat": "expression"
+    },
+    {
+     "ar": "المَوادُّ الشَّرْعِيَّةُ",
+     "fr": "les matieres religieuses",
+     "cat": "expression"
+    },
+    {
+     "ar": "التَّفْسِيرُ",
+     "fr": "l'exegese (du Coran)",
+     "cat": "nom"
+    },
+    {
+     "ar": "الحَدِيثُ النَّبَوِيُّ الشَّرِيفُ",
+     "fr": "le hadith prophetique noble",
+     "cat": "expression"
+    },
+    {
+     "ar": "التَّوْحِيدُ",
+     "fr": "l'unicite (de Dieu)",
+     "cat": "nom"
+    },
+    {
+     "ar": "الفِقْهُ",
+     "fr": "la jurisprudence islamique",
+     "cat": "nom"
+    },
+    {
+     "ar": "الطّالِبُ",
+     "fr": "l'etudiant",
+     "cat": "nom",
+     "note": "imprime : أَطالِبٌ أَنْتَ"
+    },
+    {
+     "ar": "عامٌ",
+     "fr": "annee",
+     "cat": "nom",
+     "note": "imprime : عام ١٤٠٤ هـ (١٩٨٤ م)"
+    },
+    {
+     "ar": "تَخَرَّجَ",
+     "fr": "il a obtenu son diplome",
+     "cat": "verbe",
+     "note": "present : يَتَخَرَّجُ ; imprime : تَخَرَّجَ عُثْمانُ"
+    },
+    {
+     "ar": "أَعْمَى",
+     "fr": "aveugle",
+     "cat": "adjectif",
+     "note": "imprime : رَجُلٌ أَعْمَى (dans un hadith non recopie)"
+    },
+    {
+     "ar": "قائِدٌ",
+     "fr": "guide, accompagnateur",
+     "cat": "nom",
+     "note": "imprime dans un hadith non recopie"
+    },
+    {
+     "ar": "مُدِيرُ مَدْرَسَةٍ",
+     "fr": "directeur d'ecole",
+     "cat": "expression",
+     "note": "imprime dans l'exemple de tirets : وَهُوَ مُدِيرُ مَدْرَسَةٍ"
+    },
+    {
+     "ar": "العُطْلَةُ",
+     "fr": "les vacances",
+     "cat": "nom",
+     "note": "imprime : أَنَّ العُطْلَةَ سَتَبْدَأُ"
+    },
+    {
+     "ar": "الشَّهْرُ القادِمُ",
+     "fr": "le mois prochain",
+     "cat": "expression"
+    },
+    {
+     "ar": "أُسْتاذِي",
+     "fr": "mon professeur",
+     "cat": "expression",
+     "note": "imprime dans l'exemple de la lecon sur les tirets"
+    },
+    {
+     "ar": "عالِمٌ جَدِيرٌ بِالاحْتِرامِ",
+     "fr": "un savant digne de respect",
+     "cat": "expression"
+    },
+    {
+     "ar": "الاحْتِرامُ",
+     "fr": "le respect",
+     "cat": "nom"
+    },
+    {
+     "ar": "ما شاءَ اللهُ",
+     "fr": "ce que Dieu veut (exclamation d'admiration)",
+     "cat": "expression"
+    },
+    {
+     "ar": "ما أَحْسَنَ",
+     "fr": "que c'est beau (exclamation)",
+     "cat": "expression",
+     "note": "imprime : ما أَحْسَنَ هَذَا المَسْجِدَ"
+    },
+    {
+     "ar": "الحَمْدُ لِلَّهِ",
+     "fr": "louange a Dieu",
+     "cat": "expression"
+    },
+    {
+     "ar": "نَجَحْتُ",
+     "fr": "j'ai reussi",
+     "cat": "verbe",
+     "note": "imprime : نَجَحْتُ !"
+    },
+    {
+     "ar": "المَسْجِدُ",
+     "fr": "la mosquee",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَنْ جَدَّ وَجَدَ",
+     "fr": "qui s'applique trouve (proverbe)",
+     "cat": "expression",
+     "note": "imprime comme exemple de proverbe cite apres deux points"
+    },
+    {
+     "ar": "المَثَلُ",
+     "fr": "le proverbe",
+     "cat": "nom",
+     "note": "imprime : مِنَ الأَمْثالِ العَرَبِيَّةِ"
+    },
+    {
+     "ar": "الجارُ قَبْلَ الدّارِ",
+     "fr": "le voisin avant la maison (proverbe)",
+     "cat": "expression"
+    },
+    {
+     "ar": "بِكَمْ",
+     "fr": "pour combien ?",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "الْمُعَلِّمُ",
+     "fr": "le maitre, l'instituteur",
+     "cat": "nom",
+     "note": "imprime dans la dictee : قالَ المُعَلِّمُ"
+    },
+    {
+     "ar": "عَبْدُ اللهِ",
+     "fr": "Abdallah (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أَحَسَّ بِ",
+     "fr": "il a ressenti",
+     "cat": "verbe",
+     "note": "imprime : لَقَدْ أَحَسَّ بِمَغْصٍ"
+    },
+    {
+     "ar": "مَغْصٌ",
+     "fr": "colique",
+     "cat": "nom"
+    },
+    {
+     "ar": "صُداعٌ",
+     "fr": "mal de tete",
+     "cat": "nom"
+    },
+    {
+     "ar": "الرَّأْسُ",
+     "fr": "la tete",
+     "cat": "nom",
+     "note": "imprime : فِي رَأْسِهِ"
+    },
+    {
+     "ar": "البَطْنُ",
+     "fr": "le ventre",
+     "cat": "nom",
+     "note": "imprime : فِي بَطْنِهِ"
+    },
+    {
+     "ar": "المُسْتَشْفَى",
+     "fr": "l'hopital",
+     "cat": "nom"
+    },
+    {
+     "ar": "شَفاهُ اللهُ",
+     "fr": "que Dieu le guerisse",
+     "cat": "expression"
+    },
+    {
+     "ar": "سالِماً",
+     "fr": "sain et sauf",
+     "cat": "adverbe",
+     "note": "imprime : وَأَعادَهُ سالِماً"
+    },
+    {
+     "ar": "زِيارَةٌ",
+     "fr": "visite",
+     "cat": "nom",
+     "note": "imprime : لِزِيارَتِهِ"
+    },
+    {
+     "ar": "إِنْ شاءَ اللهُ",
+     "fr": "si Dieu le veut",
+     "cat": "expression"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "reperer les signes de ponctuation dans 6 phrases (pdf pp. 5-6)",
+     "items": 6
+    },
+    {
+     "n": 2,
+     "type": "mettre les signes de ponctuation dans 3 phrases (pdf p. 6)",
+     "items": 3
+    },
+    {
+     "n": 3,
+     "type": "ecrire 8 signes de ponctuation a partir de leur nom (pdf p. 7)",
+     "items": 8
+    },
+    {
+     "n": 4,
+     "type": "produire 5 phrases avec une ponctuation donnee (pdf p. 7)",
+     "items": 5
+    },
+    {
+     "n": 5,
+     "type": "dictee « la visite au malade » (pdf p. 8)",
+     "items": 1
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : lecon lue a 100 dpi sans zoom ; texte non recopie ; hadiths et versets des exemples et exercices non recopies ; voyelles imprimees reprises, voyelles non imprimees ajoutees par moi",
+    "VERIFIE AU ZOOM : pdf pp. 5-6 a 200 dpi : 6 items dans cet ordre (1 visite au malade, 2 question sur le dictionnaire, 3 hadith, 4 matieres de la section, 5 date de fin d'etudes 1404 H / 1984, 6 hadith) ; ordre confirme",
+    "VERIFIE AU ZOOM : pdf p. 8 a 200 dpi : la dictee « عيادة المريض » imprime « قال المعلم » sans voyelles ; voyelles de moi",
+    "VERIFIE AU ZOOM : pdf pp. 4 et 6 a 200 dpi : imprime « (بكينُ) » (seule la damma finale) et « كَابُلُ بِضَمِّ الْباءِ » ; voyelles internes de بكين de moi ; كابُلُ confirme",
+    "'أُسْتاذِي', 'عالِمٌ جَدِيرٌ بِالاحْتِرامِ' : mots d'un exemple pour les tirets ; formule d'eloge qui l'accompagne non recopiee",
+    "VERIFIE AU ZOOM : pdf p. 4 a 200 dpi : imprime « الجِنانُ (بالكسر) جمعُ الجنّة، والجَنانُ (بالفتح) القلبُ » ; sens confirme",
+    "exercice 3 : 8 signes a ecrire a partir des noms ; les noms sont releves tels qu'imprimes",
+    "la dictee de pdf p. 8 est intitulee « عيادة المريض » ; son texte n'est pas recopie ; la lecon 2 commence au milieu de pdf p. 8 (confirme)"
+   ]
+  },
+  {
+   "id": "T2-ORTH-L2",
+   "livre": "T2 orthographe",
+   "unite": "2",
+   "titre_ar": "الدَّرْسُ الثّانِي : الشَّكْلُ",
+   "titre_fr": "Lecon 2 : les signes de vocalisation (le chakl)",
+   "pages_pdf": [
+    8,
+    11
+   ],
+   "forme": "definition et sept signes avec exemples (pdf pp. 8-9), puis « questions et exercices » : 4 groupes (pdf pp. 10-11) ; pas de dictee ; la lecon 3 commence au milieu de pdf p. 11",
+   "notions": [
+    "definition : الشَّكْلُ designe des signes places au-dessus ou au-dessous des lettres pour indiquer les voyelles breves, le sukun et d'autres phenomenes",
+    "1) la fatha (الفَتْحَةُ, ـَ) : placee au-dessus de la lettre ; 2) la kasra (الكَسْرَةُ, ـِ) : placee au-dessous de la lettre ; 3) la damma (الضَّمَّةُ, ـُ) : placee au-dessus de la lettre",
+    "le tanwin (التَّنْوِينُ) : doublement de la voyelle brève devant la nunation : ـً (fatha), ـٍ (kasra), ـٌ (damma) ; la double damma s'ecrit ـٌ ou ـُـُ (le livre donne les deux graphies)",
+    "4) le sukun (السُّكُونُ, ـْ) : place au-dessus de la lettre ; dans le Coran il s'ecrit aussi comme un petit cercle ; un petit signe de forme differente indique dans le Coran une lettre non lue (par exemple le alif qui suit le waw de pluriel dans « قالوا »)",
+    "5) la madda (المَدَّةُ, ـٓ) : placee au-dessus du alif (آ) ; elle remplace une hamza suivie d'un alif (آ = ءا) ; la hamza madda s'ecrit dans le Coran sous la forme ءا, par exemple « القرءان » pour « القرآن » ; dans le Coran, le signe ~ indique aussi un allongement supplementaire de la lettre de prolongation (alif, waw, ya) lorsqu'elle est suivie d'une hamza ou d'un sukun : exemples سَماء, سُوء, جِيء, الضّالّين, les lettres isolees ق, يس, الم",
+    "6) la chadda (الشَّدَّةُ, ـّ) : placee au-dessus d'une lettre redoublee ; indique une lettre doublee dont la premiere est sukun et la seconde voyellee ; exemples : مَدَّ (origine مَدَدَ), مَكَّةُ (origine مَكْكَةُ) ; quand chadda et kasra se rencontrent sur une lettre, la kasra se place sous la chadda (قَدِّمْ) ; quand ce sont chadda et fatha, la fatha se place au-dessus (قَدَّمَ)",
+    "7) la silah ou wasla (الصِّلَةُ / الوَصْلَةُ) : placee au-dessus de la hamza de liaison (همزة الوصل) ; exemples : نَحْنُ نَدْرُسُ بِالجامِعَةِ ; أَخَذْتُ الكِتابَ والقَلَمَ ; اُدْخُلْ وَاجْلِسْ",
+    "exercice (a) : vocaliser 4 phrases (une salutation ; une formule d'adoration en deux phrases ; un echange entre un professeur et un etudiant ; un dialogue de salutation entre camarades) ; textes coraniques et formules non recopies",
+    "exercice (b) : vocaliser 7 phrases en respectant la regle de placement de la kasra avec la chadda : que dit Izza a sa mere ? mes freres ont fait le pelerinage cette annee ; range ces papiers ; cette sourate est mecquoise ; qui a range ces livres ? ou est l'escalier ? les vetements sont laves et repasses",
+    "exercice (c) : expliquer pourquoi la madda est placee sur 5 mots tires du Coran (exemples : جاءَ, دابّة, نّ, سيئت, راجعون) ; references de versets non recopiees",
+    "exercice (d) : vocaliser 9 mots selon les regles de la vocalisation du Coran : سُوء, ق, القُرآن, شاءَ, المُسيء, اعمَلوا, آدَم, دابّة, ماء ; reponses non imprimees"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "الشَّكْلُ",
+     "fr": "la vocalisation (signes de voyelles)",
+     "cat": "nom"
+    },
+    {
+     "ar": "الفَتْحَةُ",
+     "fr": "la fatha",
+     "cat": "nom"
+    },
+    {
+     "ar": "الكَسْرَةُ",
+     "fr": "la kasra",
+     "cat": "nom"
+    },
+    {
+     "ar": "الضَّمَّةُ",
+     "fr": "la damma",
+     "cat": "nom"
+    },
+    {
+     "ar": "التَّنْوِينُ",
+     "fr": "le tanwin (nunation)",
+     "cat": "nom"
+    },
+    {
+     "ar": "السُّكُونُ",
+     "fr": "le sukun",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَدَّةُ",
+     "fr": "la madda",
+     "cat": "nom"
+    },
+    {
+     "ar": "الشَّدَّةُ",
+     "fr": "la chadda (gemination)",
+     "cat": "nom"
+    },
+    {
+     "ar": "الصِّلَةُ",
+     "fr": "la silah (signe de liaison)",
+     "cat": "nom"
+    },
+    {
+     "ar": "الوَصْلَةُ",
+     "fr": "la wasla (signe de liaison)",
+     "cat": "nom"
+    },
+    {
+     "ar": "هَمْزَةُ الوَصْلِ",
+     "fr": "la hamza de liaison",
+     "cat": "expression"
+    },
+    {
+     "ar": "هَمْزَةٌ مَمْدُودَةٌ",
+     "fr": "hamza allongee (madda)",
+     "cat": "expression"
+    },
+    {
+     "ar": "حَرْفُ المَدِّ",
+     "fr": "lettre de prolongation (alif, waw, ya)",
+     "cat": "expression",
+     "note": "imprime au pluriel : أَحْرُفُ المَدِّ الثَّلاثَةِ"
+    },
+    {
+     "ar": "الأَلِفُ",
+     "fr": "l'alif",
+     "cat": "nom"
+    },
+    {
+     "ar": "الواوُ",
+     "fr": "le waw",
+     "cat": "nom"
+    },
+    {
+     "ar": "الياءُ",
+     "fr": "le ya",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُصْحَفُ",
+     "fr": "le Mushaf (le livre du Coran)",
+     "cat": "nom"
+    },
+    {
+     "ar": "غَيْرُ مَقْرُوءٍ",
+     "fr": "non lu (lettre non prononcee)",
+     "cat": "expression"
+    },
+    {
+     "ar": "اِجْتِماعٌ",
+     "fr": "la rencontre, la reunion (de deux signes)",
+     "cat": "nom",
+     "note": "imprime : اجْتِماعِ الفَتْحَةِ والشَّدَّةِ"
+    },
+    {
+     "ar": "فَوْقَ",
+     "fr": "au-dessus de",
+     "cat": "preposition"
+    },
+    {
+     "ar": "تَحْتَ",
+     "fr": "au-dessous de",
+     "cat": "preposition"
+    },
+    {
+     "ar": "مُكَرَّرٌ",
+     "fr": "redouble, repete",
+     "cat": "adjectif",
+     "note": "imprime : حَرْفٍ مُكَرَّرٍ"
+    },
+    {
+     "ar": "مُتَحَرِّكٌ",
+     "fr": "voyelle (porteur d'une voyelle)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "ساكِنٌ",
+     "fr": "sans voyelle (sukun)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "أَصْلٌ",
+     "fr": "origine, forme originelle",
+     "cat": "nom",
+     "note": "imprime : أَصْلُهُ مَدَدَ"
+    },
+    {
+     "ar": "مَدَّ",
+     "fr": "il a etendu",
+     "cat": "verbe",
+     "note": "present : يَمُدُّ ; exemple de chadda ; forme originelle : مَدَدَ"
+    },
+    {
+     "ar": "مَكَّةُ",
+     "fr": "la Mecque",
+     "cat": "nom propre",
+     "note": "exemple de chadda ; forme originelle selon le livre : مَكْكَةُ"
+    },
+    {
+     "ar": "قَدَّمَ",
+     "fr": "il a presente",
+     "cat": "verbe",
+     "note": "exemple de fatha avec chadda"
+    },
+    {
+     "ar": "عِزَّةُ",
+     "fr": "Izza (prenom feminin)",
+     "cat": "nom propre",
+     "note": "imprime dans l'exercice (b) 1"
+    },
+    {
+     "ar": "حَجَّ",
+     "fr": "il a fait le pelerinage",
+     "cat": "verbe",
+     "note": "imprime : حَجُّوا"
+    },
+    {
+     "ar": "رَتَّبَ",
+     "fr": "il a range",
+     "cat": "verbe",
+     "note": "present : يُرَتِّبُ ; imprime : رَتِّبْ, رَتَّبَ"
+    },
+    {
+     "ar": "الأَوْراقُ",
+     "fr": "les papiers",
+     "cat": "pluriel",
+     "note": "singulier : وَرَقَةٌ"
+    },
+    {
+     "ar": "الكُتُبُ",
+     "fr": "les livres",
+     "cat": "pluriel",
+     "note": "singulier : كِتابٌ"
+    },
+    {
+     "ar": "سُورَةٌ مَكِّيَّةٌ",
+     "fr": "une sourate mecquoise (revelee a la Mecque)",
+     "cat": "expression"
+    },
+    {
+     "ar": "السُّلَّمُ",
+     "fr": "l'escalier",
+     "cat": "nom"
+    },
+    {
+     "ar": "الثِّيابُ",
+     "fr": "les vetements",
+     "cat": "pluriel",
+     "note": "singulier : ثَوْبٌ"
+    },
+    {
+     "ar": "مَغْسُولَةٌ",
+     "fr": "lavee (f.)",
+     "cat": "adjectif",
+     "note": "imprime : مَغْسُولَةٌ وَمَكْوِيَّةٌ"
+    },
+    {
+     "ar": "مَكْوِيَّةٌ",
+     "fr": "repassee (f.)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "دابَّةٌ",
+     "fr": "bete, animal qui marche",
+     "cat": "nom",
+     "note": "mot pour illustrer la madda ; releve dans l'exercice (c)"
+    },
+    {
+     "ar": "سِيئَتْ",
+     "fr": "elle a ete rendue mauvaise (verbe passif)",
+     "cat": "verbe",
+     "note": "forme passive imprimee dans l'exercice (c) ; verbe : ساءَ ; releve sans citation du verset"
+    },
+    {
+     "ar": "راجِعُونَ",
+     "fr": "qui reviennent",
+     "cat": "pluriel",
+     "note": "singulier : راجِعٌ ; releve dans l'exercice (c) sans la phrase"
+    },
+    {
+     "ar": "المُسِيءُ",
+     "fr": "celui qui fait le mal",
+     "cat": "nom",
+     "note": "exercice (d)"
+    },
+    {
+     "ar": "شاءَ",
+     "fr": "il a voulu",
+     "cat": "verbe",
+     "note": "present : يَشاءُ ; exercice (d)"
+    },
+    {
+     "ar": "سُوءٌ",
+     "fr": "mal, mauvaise chose",
+     "cat": "nom",
+     "note": "exercice (d)"
+    },
+    {
+     "ar": "ماءٌ",
+     "fr": "eau",
+     "cat": "nom",
+     "note": "exercice (d)"
+    },
+    {
+     "ar": "آدَمُ",
+     "fr": "Adam",
+     "cat": "nom propre",
+     "note": "exercice (d)"
+    },
+    {
+     "ar": "اِعْمَلُوا",
+     "fr": "faites (impératif pluriel)",
+     "cat": "verbe",
+     "note": "exercice (d) ; verbe : عَمِلَ"
+    },
+    {
+     "ar": "القُرْآنُ",
+     "fr": "le Coran",
+     "cat": "nom propre",
+     "note": "mot seul ; graphie du livre : الْقُرْءانُ ; aucun verset recopie"
+    },
+    {
+     "ar": "سَلَّمَ عَلَى",
+     "fr": "il a salue",
+     "cat": "verbe",
+     "note": "imprime : سَلَّمْتُ عَلَيْكُمْ"
+    },
+    {
+     "ar": "هاتِ",
+     "fr": "apporte",
+     "cat": "verbe",
+     "note": "imprime dans l'exercice (a) 3 : هاتِ دَفْتَرَكَ وَدَفاتِرَ زُمَلائِكَ"
+    },
+    {
+     "ar": "زَمِيلٌ",
+     "fr": "camarade",
+     "cat": "nom",
+     "note": "imprime au pluriel : زُمَلائِكَ"
+    },
+    {
+     "ar": "سَمِعَ",
+     "fr": "il a entendu",
+     "cat": "verbe",
+     "note": "present : يَسْمَعُ ; imprime : لَمْ تَسْمَعُوا"
+    },
+    {
+     "ar": "قُلْنا",
+     "fr": "nous avons dit",
+     "cat": "verbe",
+     "note": "verbe : قالَ"
+    },
+    {
+     "ar": "وَعَلَيْكُمُ السَّلامُ",
+     "fr": "et sur vous la paix (reponse a la salutation)",
+     "cat": "expression"
+    },
+    {
+     "ar": "ألا تُسَلِّمُ",
+     "fr": "ne salues-tu pas ?",
+     "cat": "expression",
+     "note": "imprime : أَلا تُسَلِّمُ ؟"
+    },
+    {
+     "ar": "رَحْمَةُ اللهِ وَبَرَكاتُهُ",
+     "fr": "la misericorde de Dieu et ses benedictions (formule de salutation)",
+     "cat": "expression"
+    },
+    {
+     "ar": "حَجٌّ",
+     "fr": "pelerinage",
+     "cat": "nom"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "(a) vocaliser 4 phrases (pdf p. 10)",
+     "items": 4
+    },
+    {
+     "n": 2,
+     "type": "(b) vocaliser 7 phrases en respectant la regle de la kasra avec la chadda (pdf p. 10)",
+     "items": 7
+    },
+    {
+     "n": 3,
+     "type": "(c) expliquer le placement de la madda sur 5 mots du Coran (pdf p. 11)",
+     "items": 5
+    },
+    {
+     "n": 4,
+     "type": "(d) vocaliser 9 mots selon les regles du Mushaf (pdf p. 11)",
+     "items": 9
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : lecon lue a 100 dpi sans zoom ; texte non recopie ; versets et formules non recopies ; voyelles imprimees reprises, voyelles non imprimees ajoutees par moi",
+    "VERIFIE AU ZOOM : pdf p. 9 a 200 dpi : l'exemple imprime est « (قَدِّمْ) » (fatha sur le qaf, kasra sous la chadda) ; notion corrigee (la lecture 'قِدِّم' etait fautive)",
+    "'سِيئَتْ' : forme passive de 'ساءَ' ; imprimee dans l'exercice (c) sans verset ; sens de mon cru",
+    "'راجِعُونَ' : releve dans l'exercice (c) ; la phrase coranique qui la contient n'est pas recopiee",
+    "les mots 'دابَّةٌ', 'سُوءٌ', 'ماءٌ', 'آدَمُ' sont repris de l'exercice (d) ; les voyelles sont de mon cru",
+    "'اِجْتِماعٌ' : mot de la regle de la chadda ; deja releve dans T2 grammaire L23 ; doublon a fusionner",
+    "VERIFIE AU ZOOM : pdf p. 9 a 200 dpi : le livre donne « ـٌ » puis « وتكتب الضمتان هكذا أيضاً » avec deux dammas l'une sur l'autre ; notion precisee",
+    "'ألا تُسَلِّمُ' : forme de l'exercice (a) 4 ; deux phrases de salutation de cet exercice sont parmi des formules religieuses ; non recopiees",
+    "la lecon 3 commence au milieu de pdf p. 11 (confirme)"
+   ]
+  },
+  {
+   "id": "T2-ORTH-L3",
+   "livre": "T2 orthographe",
+   "unite": "3",
+   "titre_ar": "الدَّرْسُ الثّالِثُ : اللّامُ القَمَرِيَّةُ وَاللّامُ الشَّمْسِيَّةُ",
+   "titre_fr": "Lecon 3 : le lam lunaire et le lam solaire",
+   "pages_pdf": [
+    11,
+    13
+   ],
+   "forme": "definitions et listes de lettres (pdf pp. 11-12), puis « exercices » : 4 exercices (pdf pp. 12-13) dont une dictee « la langue arabe » ; la lecon 4 commence au milieu de pdf p. 14",
+   "notions": [
+    "le lam lunaire (اللّامُ القَمَرِيَّةُ) : celui qui n'est pas assimile a la lettre suivante ; il s'ecrit et se prononce ; exemples : الإِنْسانُ, المُدَرِّسُ, الجَبَلُ, الخُبْزُ, القَمَرُ",
+    "le lam lunaire est suivi de l'une de ces 14 lettres (« lunaires ») : أ ب ج ح خ ع غ ف ق ك م هـ و ي",
+    "le lam solaire (اللّامُ الشَّمْسِيَّةُ) : celui qui est assimile a la lettre suivante ; il s'ecrit mais ne se prononce pas ; exemples : الصَّلاةُ, الثَّوْبُ, الدُّنْيا, السُّكَّرُ, الشَّمْسُ",
+    "le lam solaire est suivi de l'une de ces 14 lettres (« solaires ») : ت ث د ذ ر ز س ش ص ض ط ظ ل ن",
+    "les lettres solaires partagent avec le lam le point d'articulation : la pointe de la langue participe a leur prononciation",
+    "exercice 1 : reperer le lam lunaire et le lam solaire dans 7 phrases : tracer un trait sous le lam lunaire et deux traits sous le lam solaire ; les phrases comprennent des versets du Coran, un hadith et une formule sur les piliers de l'islam (non recopies) ; cinq piliers : les deux attestations, la priere, le jeune, l'aumone, le pelerinage ; une phrase d'instruction : lire maintenant la troisieme lecon du livre",
+    "exercice 2 : donner cinq mots portant le lam lunaire",
+    "exercice 3 : donner cinq autres mots portant le lam solaire",
+    "exercice 4 : dictee « la langue arabe » : l'arabe est une langue d'une expression correcte et d'un sens vaste ; le Coran a ete revele en cette langue ce qui l'a rehaussee en dignite et en noblesse ; il faut s'y tenir dans la conversation et l'ecriture ; il faut apprendre la grammaire et la morphologie pour eviter les fautes ; l'arabe est le seul moyen de comprendre le Coran et le hadith ; texte non recopie"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "اللّامُ القَمَرِيَّةُ",
+     "fr": "le lam lunaire (lam non assimile)",
+     "cat": "expression"
+    },
+    {
+     "ar": "اللّامُ الشَّمْسِيَّةُ",
+     "fr": "le lam solaire (lam assimile)",
+     "cat": "expression"
+    },
+    {
+     "ar": "الحُرُوفُ القَمَرِيَّةُ",
+     "fr": "les lettres lunaires",
+     "cat": "expression"
+    },
+    {
+     "ar": "الحُرُوفُ الشَّمْسِيَّةُ",
+     "fr": "les lettres solaires",
+     "cat": "expression"
+    },
+    {
+     "ar": "الإِدْغامُ",
+     "fr": "l'assimilation, la fusion de deux lettres",
+     "cat": "nom",
+     "note": "imprime : تُدْغَمُ"
+    },
+    {
+     "ar": "طَرَفُ اللِّسانِ",
+     "fr": "la pointe de la langue",
+     "cat": "expression"
+    },
+    {
+     "ar": "النُّطْقُ",
+     "fr": "la prononciation",
+     "cat": "nom"
+    },
+    {
+     "ar": "الإِنْسانُ",
+     "fr": "l'etre humain ; l'homme",
+     "cat": "nom",
+     "note": "exemple de lam lunaire ; aussi dans l'exercice 1"
+    },
+    {
+     "ar": "المُدَرِّسُ",
+     "fr": "le professeur",
+     "cat": "nom",
+     "note": "exemple de lam lunaire"
+    },
+    {
+     "ar": "الجَبَلُ",
+     "fr": "la montagne",
+     "cat": "nom",
+     "note": "exemple de lam lunaire"
+    },
+    {
+     "ar": "الخُبْزُ",
+     "fr": "le pain",
+     "cat": "nom",
+     "note": "exemple de lam lunaire"
+    },
+    {
+     "ar": "القَمَرُ",
+     "fr": "la lune",
+     "cat": "nom",
+     "note": "exemple de lam lunaire"
+    },
+    {
+     "ar": "الصَّلاةُ",
+     "fr": "la priere",
+     "cat": "nom",
+     "note": "exemple de lam solaire"
+    },
+    {
+     "ar": "الثَّوْبُ",
+     "fr": "le vetement",
+     "cat": "nom",
+     "note": "exemple de lam solaire"
+    },
+    {
+     "ar": "الدُّنْيا",
+     "fr": "ce bas monde",
+     "cat": "nom",
+     "note": "exemple de lam solaire"
+    },
+    {
+     "ar": "السُّكَّرُ",
+     "fr": "le sucre",
+     "cat": "nom",
+     "note": "exemple de lam solaire"
+    },
+    {
+     "ar": "الشَّمْسُ",
+     "fr": "le soleil",
+     "cat": "nom",
+     "note": "exemple de lam solaire"
+    },
+    {
+     "ar": "أَرْكانُ الإِسْلامِ",
+     "fr": "les piliers de l'islam",
+     "cat": "expression"
+    },
+    {
+     "ar": "الشَّهادَتانِ",
+     "fr": "les deux attestations de foi",
+     "cat": "expression"
+    },
+    {
+     "ar": "الصَّوْمُ",
+     "fr": "le jeune",
+     "cat": "nom"
+    },
+    {
+     "ar": "الزَّكاةُ",
+     "fr": "l'aumone obligatoire",
+     "cat": "nom"
+    },
+    {
+     "ar": "الحَجُّ",
+     "fr": "le pelerinage",
+     "cat": "nom"
+    },
+    {
+     "ar": "الحَمْدُ",
+     "fr": "la louange",
+     "cat": "nom",
+     "note": "mot isole releve dans l'exercice 1 ; verset non recopie"
+    },
+    {
+     "ar": "الدِّينُ",
+     "fr": "la religion",
+     "cat": "nom",
+     "note": "mot isole ; verset non recopie"
+    },
+    {
+     "ar": "الإِسْلامُ",
+     "fr": "l'islam",
+     "cat": "nom"
+    },
+    {
+     "ar": "المالُ",
+     "fr": "la richesse",
+     "cat": "nom",
+     "note": "mot isole ; verset non recopie"
+    },
+    {
+     "ar": "البَنُونَ",
+     "fr": "les fils",
+     "cat": "pluriel",
+     "note": "mot isole ; verset non recopie ; singulier : اِبْنٌ"
+    },
+    {
+     "ar": "الحَياةُ الدُّنْيا",
+     "fr": "la vie d'ici-bas",
+     "cat": "expression"
+    },
+    {
+     "ar": "الشَّمْسُ وَالقَمَرُ",
+     "fr": "le soleil et la lune",
+     "cat": "expression",
+     "note": "mots isoles ; verset non recopie"
+    },
+    {
+     "ar": "النَّجْمُ",
+     "fr": "l'etoile",
+     "cat": "nom",
+     "note": "mot isole ; verset non recopie"
+    },
+    {
+     "ar": "الشَّجَرُ",
+     "fr": "les arbres",
+     "cat": "nom",
+     "note": "mot isole ; verset non recopie"
+    },
+    {
+     "ar": "السَّماءُ",
+     "fr": "le ciel",
+     "cat": "nom",
+     "note": "mot isole ; verset non recopie"
+    },
+    {
+     "ar": "المِيزانُ",
+     "fr": "la balance",
+     "cat": "nom",
+     "note": "mot isole ; verset non recopie"
+    },
+    {
+     "ar": "المُؤْمِنُ القَوِيُّ",
+     "fr": "le croyant fort",
+     "cat": "expression",
+     "note": "mots isoles ; hadith non recopie"
+    },
+    {
+     "ar": "الضَّعِيفُ",
+     "fr": "le faible",
+     "cat": "adjectif",
+     "note": "mot isole ; hadith non recopie"
+    },
+    {
+     "ar": "الدَّرْسُ الثّالِثُ",
+     "fr": "la troisieme lecon",
+     "cat": "expression"
+    },
+    {
+     "ar": "اللُّغَةُ العَرَبِيَّةُ",
+     "fr": "la langue arabe",
+     "cat": "expression"
+    },
+    {
+     "ar": "فَصِيحٌ",
+     "fr": "eloquent, correct (langue)",
+     "cat": "adjectif",
+     "note": "imprime : فَصِيحَةُ اللَّفْظِ"
+    },
+    {
+     "ar": "اللَّفْظُ",
+     "fr": "le mot, la prononciation",
+     "cat": "nom"
+    },
+    {
+     "ar": "واسِعٌ",
+     "fr": "vaste, large",
+     "cat": "adjectif",
+     "note": "imprime : واسِعَةُ المَعْنَى"
+    },
+    {
+     "ar": "المَعْنَى",
+     "fr": "le sens",
+     "cat": "nom"
+    },
+    {
+     "ar": "نَزَلَ بِ",
+     "fr": "il a ete revele en (une langue)",
+     "cat": "expression",
+     "note": "imprime : نَزَلَ بِها القُرْآنُ"
+    },
+    {
+     "ar": "عِزَّةٌ",
+     "fr": "dignite, noblesse",
+     "cat": "nom"
+    },
+    {
+     "ar": "شَرَفٌ",
+     "fr": "honneur",
+     "cat": "nom",
+     "note": "imprime : شَرَفاً"
+    },
+    {
+     "ar": "تَمَسَّكَ بِ",
+     "fr": "il s'est tenu a",
+     "cat": "verbe",
+     "note": "present : يَتَمَسَّكُ ; nom d'action : تَمَسُّكٌ ; imprime : التَّمَسُّكُ بِها"
+    },
+    {
+     "ar": "الحَدِيثُ",
+     "fr": "la conversation, le discours",
+     "cat": "nom",
+     "note": "emploi courant ; imprime : فِي الحَدِيثِ"
+    },
+    {
+     "ar": "الكِتابَةُ",
+     "fr": "l'ecriture",
+     "cat": "nom"
+    },
+    {
+     "ar": "تَعَلَّمَ",
+     "fr": "il a appris",
+     "cat": "verbe",
+     "note": "present : يَتَعَلَّمُ ; imprime : تَتَعَلَّمَ"
+    },
+    {
+     "ar": "قَواعِدُ",
+     "fr": "regles",
+     "cat": "pluriel",
+     "note": "singulier : قاعِدَةٌ"
+    },
+    {
+     "ar": "النَّحْوُ",
+     "fr": "la grammaire (syntaxe)",
+     "cat": "nom"
+    },
+    {
+     "ar": "الصَّرْفُ",
+     "fr": "la morphologie",
+     "cat": "nom"
+    },
+    {
+     "ar": "سَلِمَ مِنْ",
+     "fr": "il a ete preserve de",
+     "cat": "verbe",
+     "note": "present : يَسْلَمُ ; imprime : تَسْلَمَ مِنَ الخَطَأِ"
+    },
+    {
+     "ar": "الخَطَأُ",
+     "fr": "la faute, l'erreur",
+     "cat": "nom"
+    },
+    {
+     "ar": "قِراءَةٌ",
+     "fr": "lecture",
+     "cat": "nom",
+     "note": "imprime : قِراءَتِكَ"
+    },
+    {
+     "ar": "طَرِيقٌ",
+     "fr": "voie, moyen",
+     "cat": "nom"
+    },
+    {
+     "ar": "الوَحِيدُ",
+     "fr": "le seul, l'unique",
+     "cat": "adjectif",
+     "note": "imprime « طريقُك الوحيدُ » (espace manquant dans le livre, p. 13)"
+    },
+    {
+     "ar": "فَهْمٌ",
+     "fr": "comprehension",
+     "cat": "nom",
+     "note": "imprime : لِفَهْمِ القُرْآنِ الكَرِيمِ"
+    },
+    {
+     "ar": "أَيُّ",
+     "fr": "quel ?",
+     "cat": "interrogatif",
+     "note": "imprime dans un hadith non recopie"
+    },
+    {
+     "ar": "أَفْضَلُ",
+     "fr": "meilleur, le plus meritant",
+     "cat": "adjectif",
+     "note": "mot isole d'un hadith non recopie"
+    },
+    {
+     "ar": "بِرُّ الوالِدَيْنِ",
+     "fr": "la pieté filiale",
+     "cat": "expression",
+     "note": "expression isolee d'un hadith non recopie"
+    },
+    {
+     "ar": "الجِهادُ",
+     "fr": "l'effort, le jihad",
+     "cat": "nom",
+     "note": "mot isole d'un hadith non recopie"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "reperer le lam lunaire (un trait) et le lam solaire (deux traits) dans 7 phrases (pdf p. 12)",
+     "items": 7
+    },
+    {
+     "n": 2,
+     "type": "donner cinq mots avec lam lunaire (pdf p. 13)",
+     "items": 5
+    },
+    {
+     "n": 3,
+     "type": "donner cinq mots avec lam solaire (pdf p. 13)",
+     "items": 5
+    },
+    {
+     "n": 4,
+     "type": "dictee « la langue arabe » (pdf p. 13)",
+     "items": 1
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : lecon lue a 100 dpi sans zoom ; texte non recopie ; versets, hadiths et formules non recopies ; voyelles imprimees reprises, voyelles non imprimees ajoutees par moi",
+    "VERIFIE AU ZOOM : pdf p. 12 a 200 dpi : 7 items (2 versets, 1 hadith, 4 phrases) ; « البَنُونَ » et « الحَياةِ الدُّنْيا » sont dans le verset de la sourate Al-Kahf (46), non recopie ; mots isoles conformes",
+    "'الإِنْسانُ' deux fois : doublon a fusionner",
+    "VERIFIE AU ZOOM : pdf p. 13 a 200 dpi : imprime « فَصِيحةُ اللَّفْظِ »، « التَّمَسُّكُ »، et « طريقُكالوحيدُ » (espace manquant : « طريقُكَ الوحيدُ » = ta seule voie) ; la lecture 'كَالْوَحِيدِ' etait fautive : note de l'entree corrigee",
+    "'عِزَّةٌ' : le livre imprime 'عِزَّةً' (accusatif) dans le texte ; releve ici au nominatif",
+    "'الحَجُّ', 'الزَّكاةُ', 'الصَّوْمُ' : mots deja releves dans d'autres livres ; doublons a fusionner",
+    "la lecon 4 commence au milieu de pdf p. 14 (confirme)"
+   ]
+  },
+  {
+   "id": "T2-ORTH-L4",
+   "livre": "T2 orthographe",
+   "unite": "4",
+   "titre_ar": "الدَّرْسُ الرّابِعُ : التّاءُ المَرْبُوطَةُ",
+   "titre_fr": "Lecon 4 : le ta marbouta (ة)",
+   "pages_pdf": [
+    14,
+    16
+   ],
+   "forme": "forme, definition et trois emplois (pdf p. 14), puis « exercices » : 4 exercices (pdf pp. 14-16) dont une dictee qui consiste a recopier des versets ; la lecon 5 commence au milieu de pdf p. 16",
+   "notions": [
+    "forme : ة",
+    "definition : c'est celle qui se prononce « ha » quand on s'arrete sur le mot (au pausal) ; exemples : أَيْنَ سَيّارَةُ المُدِيرِ ؟ / أَيْنَ السَّيّارَةْ ؟ ; elle ne se trouve qu'a la fin d'un nom ; exemples : آمِنَةُ, مَكْتَبَةٌ, إِخْوَةٌ, صَلاةٌ, قُضاةٌ",
+    "emplois : 1) a la fin des noms feminins singuliers : النّافِذَةُ, الجامِعَةُ, الحَمامَةُ",
+    "2) a la fin des pluriels brises dont le singulier n'est pas termine par un ta ouvert : قُضاةٌ (pluriel de قاضٍ), مُشاةٌ (pluriel de ماشٍ), كَفَرَةٌ (pluriel de كافِرٍ), أَسْوِرَةٌ (pluriel de سِوارٍ), أَحْذِيَةٌ (pluriel de حِذاءٍ)",
+    "3) dans l'adverbe de lieu ثَمَّةَ, pour le distinguer de ثُمَّتَ (particule de coordination avec ta ouvert)",
+    "exercice 1 : reperer le ta marbouta dans 3 phrases : universite de Medine avec ses etudiants de nombreux pays qui y apprennent l'arabe et les sciences islamiques (exegese, hadith, unicite, jurisprudence, biographie) ; a qui est cette voiture arretee la-bas ? ; nous devons avoir de la compassion pour les pieds nus et les denues et leur offrir ce que nous pouvons comme aide",
+    "exercice 2 : lire 12 phrases en respectant la regle de l'arret sur le ta marbouta : a qui est cette voiture ? ; ouvre la fenetre ; j'ai besoin d'aide ; qui a pris la regle ? ; ou est la gomme ? ; donne le taille-crayon ; pries sur la priere ; ou est l'ecole des filles ? ; les etoiles sont belles ; ; la lecture se fait avec arret",
+    "exercice 3 : lire des versets en respectant la regle de l'arret sur le ta marbouta (versets non recopies)",
+    "exercice 4 : dictee : recopier les versets de l'exercice precedent ; texte non recopie"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "التّاءُ المَرْبُوطَةُ",
+     "fr": "le ta marbouta (ة)",
+     "cat": "expression"
+    },
+    {
+     "ar": "الوَقْفُ",
+     "fr": "la pause, l'arret (a la fin d'un mot)",
+     "cat": "nom"
+    },
+    {
+     "ar": "هاءٌ",
+     "fr": "la lettre ha",
+     "cat": "nom"
+    },
+    {
+     "ar": "الاسْمُ المُفْرَدُ المُؤَنَّثُ",
+     "fr": "le nom feminin singulier",
+     "cat": "expression"
+    },
+    {
+     "ar": "جَمْعُ التَّكْسِيرِ",
+     "fr": "le pluriel brise",
+     "cat": "expression",
+     "note": "imprime : جُمُوعِ التَّكْسِيرِ"
+    },
+    {
+     "ar": "آخِرُ الاسْمِ",
+     "fr": "la fin du nom",
+     "cat": "expression"
+    },
+    {
+     "ar": "ثَمَّةَ",
+     "fr": "la-bas, y a-t-il",
+     "cat": "adverbe",
+     "note": "adverbe de lieu ; imprime : ثَمَّةَ"
+    },
+    {
+     "ar": "ثُمَّتَ",
+     "fr": "puis (particule de coordination)",
+     "cat": "particule",
+     "note": "forme avec ta ouvert ; imprime : ثُمَّتَ"
+    },
+    {
+     "ar": "الظَّرْفِيَّةُ",
+     "fr": "la valeur d'adverbe",
+     "cat": "nom"
+    },
+    {
+     "ar": "العاطِفَةُ",
+     "fr": "la particule de coordination",
+     "cat": "nom"
+    },
+    {
+     "ar": "قاضٍ",
+     "fr": "juge",
+     "cat": "nom"
+    },
+    {
+     "ar": "قُضاةٌ",
+     "fr": "juges",
+     "cat": "pluriel",
+     "note": "singulier : قاضٍ"
+    },
+    {
+     "ar": "ماشٍ",
+     "fr": "qui marche, pieton",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "مُشاةٌ",
+     "fr": "pietons",
+     "cat": "pluriel",
+     "note": "singulier : ماشٍ"
+    },
+    {
+     "ar": "كافِرٌ",
+     "fr": "mecreant",
+     "cat": "nom"
+    },
+    {
+     "ar": "كَفَرَةٌ",
+     "fr": "mecreants",
+     "cat": "pluriel",
+     "note": "singulier : كافِرٌ"
+    },
+    {
+     "ar": "سِوارٌ",
+     "fr": "bracelet",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَسْوِرَةٌ",
+     "fr": "bracelets",
+     "cat": "pluriel",
+     "note": "singulier : سِوارٌ"
+    },
+    {
+     "ar": "حِذاءٌ",
+     "fr": "chaussure",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَحْذِيَةٌ",
+     "fr": "chaussures",
+     "cat": "pluriel",
+     "note": "singulier : حِذاءٌ"
+    },
+    {
+     "ar": "نافِذَةٌ",
+     "fr": "fenetre",
+     "cat": "nom"
+    },
+    {
+     "ar": "الجامِعَةُ",
+     "fr": "l'universite",
+     "cat": "nom"
+    },
+    {
+     "ar": "حَمامَةٌ",
+     "fr": "pigeon, colombe",
+     "cat": "nom"
+    },
+    {
+     "ar": "آمِنَةُ",
+     "fr": "Amina (prenom feminin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "مَكْتَبَةٌ",
+     "fr": "bibliotheque",
+     "cat": "nom"
+    },
+    {
+     "ar": "إِخْوَةٌ",
+     "fr": "freres (et sœurs)",
+     "cat": "pluriel"
+    },
+    {
+     "ar": "صَلاةٌ",
+     "fr": "priere",
+     "cat": "nom"
+    },
+    {
+     "ar": "سَيّارَةٌ",
+     "fr": "voiture",
+     "cat": "nom"
+    },
+    {
+     "ar": "المِسْطَرَةُ",
+     "fr": "la regle (instrument)",
+     "cat": "nom",
+     "note": "imprime : المِسْطَرَةَ"
+    },
+    {
+     "ar": "المِمْحاةُ",
+     "fr": "la gomme",
+     "cat": "nom",
+     "note": "imprime : المِمْحاةُ"
+    },
+    {
+     "ar": "المِبْراةُ",
+     "fr": "le taille-crayon",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَدْرَسَةُ",
+     "fr": "l'ecole",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَدْرَسَةُ البَناتِ",
+     "fr": "l'ecole des filles",
+     "cat": "expression"
+    },
+    {
+     "ar": "النُّجُومُ",
+     "fr": "les etoiles",
+     "cat": "pluriel",
+     "note": "singulier : نَجْمٌ"
+    },
+    {
+     "ar": "جَمِيلَةٌ",
+     "fr": "belle (f.)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "حَيَّ عَلَى الصَّلاةِ",
+     "fr": "venez a la priere (formule de l'appel)",
+     "cat": "expression",
+     "note": "expression courte de l'appel a la priere ; releve sans citation du reste"
+    },
+    {
+     "ar": "تَقِفُ",
+     "fr": "elle est arretee",
+     "cat": "verbe",
+     "note": "verbe : وَقَفَ ; imprime : الَّتِي تَقِفُ ثَمَّةَ"
+    },
+    {
+     "ar": "نُشْفِقُ",
+     "fr": "nous avons de la compassion",
+     "cat": "verbe",
+     "note": "verbe : أَشْفَقَ ; present : يُشْفِقُ ; imprime : أَنْ نُشْفِقَ عَلَى الحُفاةِ"
+    },
+    {
+     "ar": "الحُفاةُ",
+     "fr": "les va-nu-pieds",
+     "cat": "pluriel",
+     "note": "singulier : حافٍ"
+    },
+    {
+     "ar": "العُراةُ",
+     "fr": "les gens denues",
+     "cat": "pluriel",
+     "note": "singulier : عارٍ"
+    },
+    {
+     "ar": "نَسْتَطِيعُ",
+     "fr": "nous pouvons",
+     "cat": "verbe",
+     "note": "verbe : اِسْتَطاعَ"
+    },
+    {
+     "ar": "مُساعَدَةٌ",
+     "fr": "aide",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَحْتاجُ إِلَى",
+     "fr": "j'ai besoin de",
+     "cat": "verbe",
+     "note": "verbe : اِحْتاجَ ; present : يَحْتاجُ"
+    },
+    {
+     "ar": "اِفْتَحْ",
+     "fr": "ouvre",
+     "cat": "verbe",
+     "note": "imperatif ; imprime : اِفْتَحِ النّافِذَةَ"
+    },
+    {
+     "ar": "هاتِ",
+     "fr": "apporte",
+     "cat": "verbe",
+     "note": "imprime : هاتِ المِبْراةَ"
+    },
+    {
+     "ar": "أَخَذَ",
+     "fr": "il a pris",
+     "cat": "verbe",
+     "note": "imprime : أَخَذَ المِسْطَرَةَ"
+    },
+    {
+     "ar": "المَدِينَةُ المُنَوَّرَةُ",
+     "fr": "Medine l'illuminee",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الإِسْلامِيَّةُ",
+     "fr": "islamique (f.)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "العُلُومُ الإِسْلامِيَّةُ",
+     "fr": "les sciences islamiques",
+     "cat": "expression"
+    },
+    {
+     "ar": "السِّيرَةُ",
+     "fr": "la biographie (du Prophete)",
+     "cat": "nom"
+    },
+    {
+     "ar": "التَّفْسِيرُ",
+     "fr": "l'exegese",
+     "cat": "nom"
+    },
+    {
+     "ar": "الحَدِيثُ",
+     "fr": "le hadith",
+     "cat": "nom"
+    },
+    {
+     "ar": "التَّوْحِيدُ",
+     "fr": "l'unicite (de Dieu)",
+     "cat": "nom"
+    },
+    {
+     "ar": "الفِقْهُ",
+     "fr": "la jurisprudence",
+     "cat": "nom"
+    },
+    {
+     "ar": "بِلادٌ كَثِيرَةٌ",
+     "fr": "de nombreux pays",
+     "cat": "expression",
+     "note": "imprime : مِنْ بِلادٍ كَثِيرَةٍ"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "reperer le ta marbouta dans 3 phrases (pdf pp. 14-15)",
+     "items": 3
+    },
+    {
+     "n": 2,
+     "type": "lire 12 phrases en respectant la regle de l'arret sur le ta marbouta (pdf p. 15)",
+     "items": 12
+    },
+    {
+     "n": 3,
+     "type": "lire des versets en respectant la regle de l'arret sur le ta marbouta (pdf p. 15)",
+     "items": 1
+    },
+    {
+     "n": 4,
+     "type": "dictee : recopier les versets de l'exercice 3 (pdf p. 16)",
+     "items": 1
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : lecon lue a 100 dpi sans zoom ; texte non recopie ; versets non recopies ; voyelles imprimees reprises, voyelles non imprimees ajoutees par moi",
+    "VERIFIE AU ZOOM : pdf p. 15 a 200 dpi : 12 items, deux par ligne ; item 12 « النُّجُومُ جَمِيلَةٌ » ; conforme",
+    "VERIFIE AU ZOOM : pdf p. 15 a 200 dpi : imprime « اِفْتَحِ النّافِذَةَ » ; conforme",
+    "VERIFIE AU ZOOM : pdf p. 15 a 200 dpi : imprime « الحُفاةِ العُراةِ » ; singuliers حافٍ / عارٍ : de moi",
+    "'حَيَّ عَلَى الصَّلاةِ' : formule de l'appel a la priere ; expression courte relevee isolement",
+    "VERIFIE AU ZOOM : pdf p. 15 a 200 dpi : imprime « مُساعَدَةٍ » ; entree conforme",
+    "VERIFIE AU ZOOM : pdf p. 14 a 200 dpi : imprime « (ثَمَّةَ) الظرفية للتمييز بينها وبين (ثُمَّتَ) العاطفة » ; conforme",
+    "'إِخْوَةٌ' : exemple deja releve dans T2 grammaire ; doublon a fusionner",
+    "la lecon 5 commence au milieu de pdf p. 16 (confirme)"
+   ]
+  }
+ ]
+}

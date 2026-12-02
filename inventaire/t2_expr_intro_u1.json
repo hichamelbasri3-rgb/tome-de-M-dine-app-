@@ -1,0 +1,818 @@
+{
+  "_description": "Expression T2 (التعبير, niveau 2, Dr V. Abdur-Raheem, Universite Islamique de Medine), pdf 1-10 : couverture, avant-propos methodologique (pdf 2-3) et unite 1 « ecris une lettre a ton pere pour l'informer de ton admission a l'Universite Islamique » (pdf 4-10). Le livre est un cahier d'exercices : questions-reponses, phrases a trous, reordonnancement, appariement, redaction guidee, puis composition ; chaque unite se termine par une liste de mots (noms avec pluriel, verbes avec present, mots d'aide). Aucun corrige n'est imprime. Les pages sont lues a 100 dpi sans zoom ; les voyelles que le livre n'imprime pas sont ajoutees par moi.",
+  "fiches": [
+    {
+      "id": "T2-EXPR-INTRO",
+      "livre": "T2 expression",
+      "unite": "avant-propos",
+      "titre_ar": "المُقَدِّمَةُ",
+      "titre_fr": "Couverture et avant-propos de methode du livre d'expression T2",
+      "pages_pdf": [
+        1,
+        3
+      ],
+      "forme": "pdf p. 1 : page de titre (titre التعبير, pour non-arabophones, programmes de l'institut d'enseignement de l'arabe de l'Universite Islamique de Medine, niveau 2, auteur et preparateur du texte, date de redaction) ; pdf pp. 2-3 : avant-propos en prose ; pas d'exercice",
+      "notions": [
+        "l'avant-propos rappelle que l'arabe est la langue de l'islam et du Coran, d'ou le devoir de l'apprendre et de l'enseigner ; l'enseignement des langues est un domaine a part entiere, qui consiste a faire acquerir des competences appelees les quatre habiletes linguistiques : ecouter (الاستماع), lire (القراءة), s'exprimer a l'oral (التعبير الشفوي), s'exprimer a l'ecrit (التعبير الكتابي)",
+        "l'expression orale et ecrite compte parmi les habiletes les plus importantes dans l'enseignement de l'arabe aux non-arabophones ; trois etapes de l'expression : guidee ou contrainte (التعبير المقيد : completer des blancs, remettre des phrases dans l'ordre), dirigee (التعبير الموجه : repondre aux questions de chaque lecon), libre (التعبير الحر)",
+        "l'eleve commence par l'expression guidee puis passe progressivement a l'expression dirigee en repondant aux questions ; apres avoir repondu, il possede un stock de mots et de tournures qui l'habilite a passer a l'expression libre",
+        "moyens d'entrainement du livre : 1) questions et reponses ; 2) construction de phrases ; 3) redaction d'un paragraphe, remplissage de blancs, et enfin redaction du sujet avec l'aide des questions",
+        "consignes pour le professeur (pdf p. 3) : 1) presenter le sujet et en expliquer le sens ; 2) citer quelques elements du sujet et les completer avec la participation des eleves ; 3) citer les versets, hadiths et vers en rapport avec le sujet ; 4) fournir les mots et tournures dont l'eleve a besoin : pour un verbe, donner le passe, le present, le masdar et la categorie ; pour un nom, donner son pluriel ; 5) aider a traiter le sujet sous tous ses angles apres lecture des exercices ; 6) laisser l'eleve parler debout devant ses camarades ; 7) noter ses erreurs pendant qu'il parle et les lui signaler apres ; 8) faire ecrire le sujet dans les cahiers",
+        "remarque du livre : ces elements sont de l'ordre de l'audition (سماعية) : l'eleve ne peut les connaitre que par le professeur ; il ne peut bien s'exprimer que s'il dispose du vocabulaire du sujet"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "التَّعْبِيرُ",
+          "fr": "l'expression (orale ou ecrite)",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَهارَةٌ",
+          "fr": "competence, habilete",
+          "cat": "nom",
+          "note": "imprime au pluriel : المَهاراتِ اللُّغَوِيَّةِ"
+        },
+        {
+          "ar": "مَهاراتٌ",
+          "fr": "competences",
+          "cat": "pluriel",
+          "note": "singulier : مَهارَةٌ"
+        },
+        {
+          "ar": "الاسْتِماعُ",
+          "fr": "l'ecoute",
+          "cat": "nom"
+        },
+        {
+          "ar": "القِراءَةُ",
+          "fr": "la lecture",
+          "cat": "nom"
+        },
+        {
+          "ar": "التَّعْبِيرُ الشَّفَوِيُّ",
+          "fr": "l'expression orale",
+          "cat": "expression"
+        },
+        {
+          "ar": "التَّعْبِيرُ الكِتابِيُّ",
+          "fr": "l'expression ecrite",
+          "cat": "expression"
+        },
+        {
+          "ar": "التَّعْبِيرُ المُقَيَّدُ",
+          "fr": "l'expression guidee (contrainte)",
+          "cat": "expression"
+        },
+        {
+          "ar": "التَّعْبِيرُ المُوَجَّهُ",
+          "fr": "l'expression dirigee",
+          "cat": "expression"
+        },
+        {
+          "ar": "التَّعْبِيرُ الحُرُّ",
+          "fr": "l'expression libre",
+          "cat": "expression"
+        },
+        {
+          "ar": "المُدَرِّسُ",
+          "fr": "le professeur",
+          "cat": "nom"
+        },
+        {
+          "ar": "المُفْرَداتُ",
+          "fr": "le vocabulaire (les mots isoles)",
+          "cat": "pluriel",
+          "note": "singulier : مُفْرَدَةٌ"
+        },
+        {
+          "ar": "التَّراكِيبُ",
+          "fr": "les tournures, les structures",
+          "cat": "pluriel",
+          "note": "singulier : تَرْكِيبٌ"
+        },
+        {
+          "ar": "الجُمْلَةُ",
+          "fr": "la phrase",
+          "cat": "nom",
+          "note": "imprime au pluriel : الجُمَلُ"
+        },
+        {
+          "ar": "الفِقْرَةُ",
+          "fr": "le paragraphe",
+          "cat": "nom"
+        },
+        {
+          "ar": "المَوْضُوعُ",
+          "fr": "le sujet, le theme",
+          "cat": "nom"
+        },
+        {
+          "ar": "الفَراغُ",
+          "fr": "le vide, le blanc (a completer)",
+          "cat": "nom"
+        },
+        {
+          "ar": "اللُّغَةُ العَرَبِيَّةُ",
+          "fr": "la langue arabe",
+          "cat": "expression"
+        },
+        {
+          "ar": "النّاطِقُونَ بِالعَرَبِيَّةِ",
+          "fr": "les arabophones",
+          "cat": "expression",
+          "note": "imprime : لِغَيْرِ النّاطِقِينَ بِاللُّغَةِ العَرَبِيَّةِ (pour les non-arabophones)"
+        },
+        {
+          "ar": "المُسْتَوَى الثّانِي",
+          "fr": "le deuxieme niveau",
+          "cat": "expression"
+        },
+        {
+          "ar": "الجامِعَةُ الإِسْلامِيَّةُ",
+          "fr": "l'Universite Islamique",
+          "cat": "expression"
+        },
+        {
+          "ar": "الصَّلاةُ وَالسَّلامُ",
+          "fr": "la priere et le salut (formule d'eloge du Prophete)",
+          "cat": "expression",
+          "note": "formule de l'avant-propos ; texte non recopie"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : avant-propos lu a 100 dpi ; non recopie ; resume en francais ; voyelles de ma fiche ajoutees par moi (le texte imprime n'est pas voyelle)",
+        "la page de titre mentionne un preparateur du texte et une date ; non releves ici",
+        "'مُفْرَدَةٌ', 'تَرْكِيبٌ' : singuliers ajoutes par moi",
+        "l'avant-propos cite un verset et des formules d'eloge ; texte non recopie"
+      ]
+    },
+    {
+      "id": "T2-EXPR-U1",
+      "livre": "T2 expression",
+      "unite": "1",
+      "titre_ar": "اُكْتُبْ رِسالَةً إِلَى والِدِكَ تُخْبِرُهُ بِالْتِحاقِكَ بِالجامِعَةِ الإِسْلامِيَّةِ",
+      "titre_fr": "Unite 1 : ecris une lettre a ton pere pour l'informer de ton admission a l'Universite Islamique",
+      "pages_pdf": [
+        4,
+        10
+      ],
+      "forme": "7 exercices (pdf pp. 4-9) puis liste de mots (pdf pp. 9-10) : noms avec pluriel, verbes avec present, mots d'aide du domaine de la poste et de l'administration",
+      "notions": [
+        "type de tache : ecrire une lettre a son pere pour lui annoncer son arrivee a Medine et son inscription ; elements de la lettre : formule d'adresse (والِدِي العَزِيزُ), salut islamique (السَّلامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكاتُهُ), recit de l'arrivee et des demarches, description de la vie sur le campus, fin de lettre ; le livre pose la question « par quoi termines-tu ta lettre ? » (ex. 6 n° 9) sans corrige imprime",
+        "exercice 1 : repondre a 3 questions : quand es-tu venu a Medine et pourquoi ? qui as-tu rencontre en premier a l'universite ? avais-tu appris l'arabe avant de venir ?",
+        "exercice 2 : completer dix phrases a l'aide d'un mot a choisir parmi deux donnes (المدينة – الجامعة ; الأوراق – رحّبوا ; شعبة – الطلاب ; لجنة – مستوى ; للدراسة – مهاجع ; أسبوع – يومان ; الشريف – حافلة ; أحياناً – نزور ; الوجبات – مطعم ; الدروس – العشاء) ; vocabulaire de la vie universitaire : arriver a Medine, deposer les dossiers, etre accueilli, section d'enseignement de l'arabe, comite d'evaluation du niveau, logement, deux jours de repos par semaine, bus de l'universite, mosquee du Prophete, sorties, repas au restaurant, revision apres la priere du soir",
+        "exercice 3 : apparier six phrases du groupe (أ) avec six phrases du groupe (ب) (par exemple le salut, la mosquee du Prophete, la Kaaba, la proximite des dortoirs, la lecture du Coran) puis ecrire les reponses (corrige non imprime)",
+        "exercice 4 : remettre six phrases dans l'ordre pour former un paragraphe : ils nous ont accueillis ; puis nous avons rencontre les responsables du decanat des affaires etudiantes ; nous avons remis les dossiers ; ils nous ont diriges vers la section d'enseignement de l'arabe ; nous sommes arrives a Medine ; nous avons loge chez des amis ; ordre non imprime",
+        "exercice 5 : ecrire deux phrases sur chacun de trois sujets : la faculte que tu veux rejoindre apres la section ; le premier jour d'etude a l'universite ; la premiere fois que tu rencontres quelqu'un qui ne connait pas ta langue",
+        "exercice 6 : repondre a neuf questions : par quoi commences-tu ta lettre ? quand es-tu arrive et ta famille te manque-t-elle ? qui as-tu rencontre parmi les responsables et qui t'a envoye a la section ? dans quel niveau etudies-tu et combien de niveaux la section compte-t-elle ? qu'apprends-tu a la section ? ou prends-tu ton repas ? quand reviens-tu sur tes cours ? as-tu du temps de repos et quand ? par quoi termines-tu ta lettre ?",
+        "exercice 7 : ecrire la lettre complete au pere pour annoncer l'arrivee a Medine et l'admission a l'universite, en s'aidant des reponses precedentes",
+        "formes verbales imprimees dans les exercices : قَدَّمْتُ (j'ai presente), رَحَّبُوا (ils ont accueilli), الْتَقَيْنا (nous avons rencontre), وَجَّهُونا (ils nous ont diriges), تُحَدِّدُ (elle determine), أُؤَدِّي ... أَدَّيْتُ الْعُمْرَةَ (j'ai accompli la omra), نُصَلِّي الصَّلَواتِ الخَمْسَ, نَزَلْنا ضُيُوفاً عَلَى أَصْدِقائِنا",
+        "mots d'aide : poste et courrier : مَكْتَبُ البَرِيدِ, صُنْدُوقُ البَرِيدِ, المُرْسِلُ والمُرْسَلُ إِلَيْهِ, البَرِيدُ العادِيُّ / المُسَجَّلُ / المُمْتازُ, البَرْقِيَّةُ ; fonctions : مُدِيرُ المَدْرَسَةِ, مُدِيرُ الجامِعَةِ, عَمِيدُ الكُلِّيَّةِ, المُوَظَّفُ ; services : العِمادَةُ, الإِدارَةُ ; voyage : المَطارُ الدُّوَلِيُّ, سافَرَ, وَصَلَ, أَقْلَعَتِ الطّائِرَةُ"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "رِسالَةٌ",
+          "fr": "lettre, message",
+          "cat": "nom"
+        },
+        {
+          "ar": "والِدٌ",
+          "fr": "pere",
+          "cat": "nom",
+          "note": "imprime : والِدِي العَزِيزُ ; والِدِكَ"
+        },
+        {
+          "ar": "عَزِيزٌ",
+          "fr": "cher",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "أَخْبَرَ",
+          "fr": "il a informe",
+          "cat": "verbe",
+          "note": "present : يُخْبِرُ ; imprime : تُخْبِرُهُ"
+        },
+        {
+          "ar": "الْتِحاقٌ",
+          "fr": "inscription, admission",
+          "cat": "nom",
+          "note": "imprime : بِالْتِحاقِكَ"
+        },
+        {
+          "ar": "الْتَحَقَ بِ",
+          "fr": "il s'est inscrit a, il a rejoint",
+          "cat": "verbe",
+          "note": "present : يَلْتَحِقُ ; imprime : تَلْتَحِقُ بِها"
+        },
+        {
+          "ar": "الجامِعَةُ",
+          "fr": "l'universite",
+          "cat": "nom"
+        },
+        {
+          "ar": "المَدِينَةُ",
+          "fr": "la ville (Medine)",
+          "cat": "nom"
+        },
+        {
+          "ar": "جاءَ",
+          "fr": "il est venu",
+          "cat": "verbe",
+          "note": "imprime : جِئْتَ ; مَجِيئِكَ"
+        },
+        {
+          "ar": "مَجِيءٌ",
+          "fr": "venue, arrivee",
+          "cat": "nom",
+          "note": "masdar de جاءَ ; imprime : قَبْلَ مَجِيئِكَ"
+        },
+        {
+          "ar": "قابَلَ",
+          "fr": "il a rencontre",
+          "cat": "verbe",
+          "note": "present : يُقابِلُ ; imprime : قابَلْتَ, قابَلْتُ"
+        },
+        {
+          "ar": "أَوَّلُ مَنْ",
+          "fr": "le premier qui",
+          "cat": "expression"
+        },
+        {
+          "ar": "تَعَلَّمَ",
+          "fr": "il a appris",
+          "cat": "verbe",
+          "note": "present : يَتَعَلَّمُ ; imprime : تَتَعَلَّمُ"
+        },
+        {
+          "ar": "وَصَلَ",
+          "fr": "il est arrive",
+          "cat": "verbe",
+          "note": "present : يَصِلُ ; imprime : وَصَلْتُ, وَصَلْنا"
+        },
+        {
+          "ar": "الأَوْراقُ",
+          "fr": "les papiers, le dossier",
+          "cat": "pluriel",
+          "note": "singulier : وَرَقَةٌ"
+        },
+        {
+          "ar": "قَدَّمَ",
+          "fr": "il a presente, il a remis",
+          "cat": "verbe",
+          "note": "present : يُقَدِّمُ ; imprime : قَدَّمْتُ, قَدَّمْنا"
+        },
+        {
+          "ar": "المَسْؤُولُونَ",
+          "fr": "les responsables",
+          "cat": "pluriel",
+          "note": "singulier : مَسْؤُولٌ"
+        },
+        {
+          "ar": "رَحَّبَ بِ",
+          "fr": "il a accueilli",
+          "cat": "verbe",
+          "note": "present : يُرَحِّبُ ; imprime : رَحَّبُوا بِنا, رَحِّبْ بِهِ ; ecrit dans la liste : رَحَّبَ بِهِ"
+        },
+        {
+          "ar": "شُعْبَةُ تَعْلِيمِ اللُّغَةِ العَرَبِيَّةِ",
+          "fr": "la section d'enseignement de la langue arabe",
+          "cat": "expression"
+        },
+        {
+          "ar": "شُعْبَةٌ",
+          "fr": "section, branche",
+          "cat": "nom"
+        },
+        {
+          "ar": "الطُّلّابُ",
+          "fr": "les etudiants",
+          "cat": "pluriel",
+          "note": "singulier : طالِبٌ"
+        },
+        {
+          "ar": "لَجْنَةٌ",
+          "fr": "comite, commission",
+          "cat": "nom"
+        },
+        {
+          "ar": "اللِّجانُ",
+          "fr": "les comites",
+          "cat": "pluriel",
+          "note": "singulier : لَجْنَةٌ"
+        },
+        {
+          "ar": "حَدَّدَ",
+          "fr": "il a determine, il a fixe",
+          "cat": "verbe",
+          "note": "present : يُحَدِّدُ ; imprime : تُحَدِّدُ"
+        },
+        {
+          "ar": "مُسْتَوًى",
+          "fr": "niveau",
+          "cat": "nom",
+          "note": "imprime : مُسْتَوى, أَيِّ مُسْتَوىً"
+        },
+        {
+          "ar": "سَكَنَ",
+          "fr": "il a habite",
+          "cat": "verbe",
+          "note": "present : يَسْكُنُ ; imprime : أَسْكُنُ"
+        },
+        {
+          "ar": "مَهاجِعُ",
+          "fr": "dortoirs",
+          "cat": "pluriel",
+          "note": "singulier : مَهْجَعٌ"
+        },
+        {
+          "ar": "حَضَرَ",
+          "fr": "il est venu en cours, il a assiste",
+          "cat": "verbe",
+          "note": "present : يَحْضُرُ ; imprime : أَحْضُرُ"
+        },
+        {
+          "ar": "ماشِياً",
+          "fr": "a pied",
+          "cat": "adverbe",
+          "note": "imprime : أَحْضُرُ لِلدِّراسَةِ ماشِياً"
+        },
+        {
+          "ar": "اِسْتَراحَ",
+          "fr": "il s'est repose",
+          "cat": "verbe",
+          "note": "present : يَسْتَرِيحُ ; imprime : نَسْتَرِيحُ"
+        },
+        {
+          "ar": "يَوْمانِ",
+          "fr": "deux jours",
+          "cat": "expression",
+          "note": "imprime : فِي كُلِّ أُسْبُوعٍ يَوْمانِ"
+        },
+        {
+          "ar": "أُسْبُوعٌ",
+          "fr": "semaine",
+          "cat": "nom"
+        },
+        {
+          "ar": "المَسْجِدُ النَّبَوِيُّ الشَّرِيفُ",
+          "fr": "la mosquee noble du Prophete",
+          "cat": "expression"
+        },
+        {
+          "ar": "حافِلَةٌ",
+          "fr": "bus, autocar",
+          "cat": "nom",
+          "note": "imprime : حافِلَةُ الجامِعَةِ"
+        },
+        {
+          "ar": "أَحْياناً",
+          "fr": "parfois",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "زارَ",
+          "fr": "il a rendu visite",
+          "cat": "verbe",
+          "note": "present : يَزُورُ ; imprime : نَزُورُ"
+        },
+        {
+          "ar": "الأَصْدِقاءُ",
+          "fr": "les amis",
+          "cat": "pluriel",
+          "note": "singulier : صَدِيقٌ"
+        },
+        {
+          "ar": "خَرَجَ",
+          "fr": "il est sorti",
+          "cat": "verbe",
+          "note": "present : يَخْرُجُ ; imprime : نَخْرُجُ لِلنُّزْهَةِ"
+        },
+        {
+          "ar": "تَناوَلَ",
+          "fr": "il a pris (un repas)",
+          "cat": "verbe",
+          "note": "present : يَتَناوَلُ ; imprime : نَتَناوَلُ"
+        },
+        {
+          "ar": "الوَجَباتُ الثَّلاثُ",
+          "fr": "les trois repas",
+          "cat": "expression"
+        },
+        {
+          "ar": "مَطْعَمٌ",
+          "fr": "restaurant",
+          "cat": "nom"
+        },
+        {
+          "ar": "اِسْتَذْكَرَ",
+          "fr": "il a revise (ses cours)",
+          "cat": "verbe",
+          "note": "present : يَسْتَذْكِرُ ; imprime : نَسْتَذْكِرُ"
+        },
+        {
+          "ar": "الدُّرُوسُ",
+          "fr": "les cours, les lecons",
+          "cat": "pluriel",
+          "note": "singulier : دَرْسٌ"
+        },
+        {
+          "ar": "العِشاءُ",
+          "fr": "la priere du soir ; le diner",
+          "cat": "nom"
+        },
+        {
+          "ar": "الجُمُعَةُ",
+          "fr": "le vendredi",
+          "cat": "nom",
+          "note": "imprime : نُصَلِّي الجُمُعَةَ فِي مَسْجِدِ الرَّسُولِ"
+        },
+        {
+          "ar": "الكَعْبَةُ المُشَرَّفَةُ",
+          "fr": "la Kaaba noble",
+          "cat": "expression"
+        },
+        {
+          "ar": "دَعا",
+          "fr": "il a invoque, il a prie pour",
+          "cat": "verbe",
+          "note": "present : يَدْعُو ; imprime : دَعَوْتُ لَكُمْ"
+        },
+        {
+          "ar": "عِنْدَ",
+          "fr": "pres de, chez, a",
+          "cat": "preposition"
+        },
+        {
+          "ar": "قَرِيبٌ مِنْ",
+          "fr": "proche de",
+          "cat": "expression",
+          "note": "imprime : قَرِيبَةٌ مِنَ الشُّعْبَةِ"
+        },
+        {
+          "ar": "أَجادَ",
+          "fr": "il a bien maitrise",
+          "cat": "verbe",
+          "note": "present : يُجِيدُ ; imprime : لا يُجِيدُ اللُّغَةَ العَرَبِيَّةَ"
+        },
+        {
+          "ar": "تَكَلَّمَ",
+          "fr": "il a parle",
+          "cat": "verbe",
+          "note": "present : يَتَكَلَّمُ ; imprime : لا يَتَكَلَّمُها"
+        },
+        {
+          "ar": "أَدَّى",
+          "fr": "il a accompli",
+          "cat": "verbe",
+          "note": "present : يُؤَدِّي ; imprime : أَدَّيْتُ العُمْرَةَ"
+        },
+        {
+          "ar": "العُمْرَةُ",
+          "fr": "la omra (petit pelerinage)",
+          "cat": "nom"
+        },
+        {
+          "ar": "نَزَلَ",
+          "fr": "il est descendu ; il a loge ; il a ete revele",
+          "cat": "verbe",
+          "note": "present : يَنْزِلُ ; imprime : نَزَلْنا ضُيُوفاً عَلَى أَصْدِقائِنا ; نَزَلَ بِها القُرْآنُ"
+        },
+        {
+          "ar": "ضَيْفٌ",
+          "fr": "invite, hote",
+          "cat": "nom",
+          "note": "imprime au pluriel : ضُيُوفاً"
+        },
+        {
+          "ar": "ضُيُوفٌ",
+          "fr": "invites",
+          "cat": "pluriel",
+          "note": "singulier : ضَيْفٌ"
+        },
+        {
+          "ar": "عِمادَةُ شُؤُونِ الطُّلّابِ",
+          "fr": "le decanat des affaires etudiantes",
+          "cat": "expression"
+        },
+        {
+          "ar": "وَجَّهَ",
+          "fr": "il a dirige, il a oriente",
+          "cat": "verbe",
+          "note": "present : يُوَجِّهُ ; imprime : وَجَّهُونا ; يُوَجَّهُ (passif)"
+        },
+        {
+          "ar": "اِلْتَقَى",
+          "fr": "il a rencontre (reciproque)",
+          "cat": "verbe",
+          "note": "present : يَلْتَقِي ; imprime : الْتَقَيْنا, تَلْتَقِي"
+        },
+        {
+          "ar": "أَوَّلُ يَوْمٍ دِراسِيٍّ",
+          "fr": "le premier jour d'etude",
+          "cat": "expression"
+        },
+        {
+          "ar": "دِراسِيٌّ",
+          "fr": "scolaire, d'etude",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "الكُلِّيَّةُ",
+          "fr": "la faculte",
+          "cat": "nom"
+        },
+        {
+          "ar": "مُشْتاقٌ إِلَى",
+          "fr": "qui s'ennuie de, qui a hate de revoir",
+          "cat": "expression",
+          "note": "imprime : مُشْتاقٌ إِلَى أَهْلِكَ"
+        },
+        {
+          "ar": "أَهْلٌ",
+          "fr": "famille, proches",
+          "cat": "nom"
+        },
+        {
+          "ar": "خَتَمَ",
+          "fr": "il a termine, il a conclu",
+          "cat": "verbe",
+          "note": "present : يَخْتِمُ ; imprime : تَخْتِمُ رِسالَتَكَ"
+        },
+        {
+          "ar": "تَبْدَأُ",
+          "fr": "tu commences",
+          "cat": "verbe",
+          "note": "imprime : بِمَ تَبْدَأُ رِسالَتَكَ ; verbe : بَدَأَ"
+        },
+        {
+          "ar": "راحَةٌ",
+          "fr": "repos",
+          "cat": "nom",
+          "note": "imprime : وَقْتٌ لِلرّاحَةِ"
+        },
+        {
+          "ar": "وَقْتٌ",
+          "fr": "temps, moment",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَرْسَلَ",
+          "fr": "il a envoye",
+          "cat": "verbe",
+          "note": "present : يُرْسِلُ ; imprime : أَرْسَلَكَ إِلَى الشُّعْبَةِ"
+        },
+        {
+          "ar": "الطّابَعُ",
+          "fr": "le timbre (poste)",
+          "cat": "nom",
+          "note": "imprime « الطَابعٌ » sans voyelle sur le ba (p. 9) : fatha du ba de moi"
+        },
+        {
+          "ar": "الطَّوابِعُ",
+          "fr": "les timbres",
+          "cat": "pluriel",
+          "note": "singulier : الطّابَعُ ; imprime : ج الطَّوابِعُ"
+        },
+        {
+          "ar": "الظَّرْفُ",
+          "fr": "l'enveloppe",
+          "cat": "nom"
+        },
+        {
+          "ar": "ظُرُوفٌ",
+          "fr": "enveloppes",
+          "cat": "pluriel",
+          "note": "singulier : ظَرْفٌ"
+        },
+        {
+          "ar": "العُنْوانُ",
+          "fr": "l'adresse ; le titre",
+          "cat": "nom"
+        },
+        {
+          "ar": "عَناوِينُ",
+          "fr": "adresses ; titres",
+          "cat": "pluriel",
+          "note": "singulier : عُنْوانٌ"
+        },
+        {
+          "ar": "نُزْهَةٌ",
+          "fr": "promenade, sortie",
+          "cat": "nom",
+          "note": "pluriel imprime : نُزَهٌ"
+        },
+        {
+          "ar": "نُزَهٌ",
+          "fr": "promenades",
+          "cat": "pluriel",
+          "note": "singulier : نُزْهَةٌ"
+        },
+        {
+          "ar": "وَجْبَةٌ",
+          "fr": "repas",
+          "cat": "nom"
+        },
+        {
+          "ar": "وَجَباتٌ",
+          "fr": "repas",
+          "cat": "pluriel",
+          "note": "singulier : وَجْبَةٌ"
+        },
+        {
+          "ar": "الفَطُورُ",
+          "fr": "le petit-dejeuner",
+          "cat": "nom"
+        },
+        {
+          "ar": "الغَداءُ",
+          "fr": "le dejeuner",
+          "cat": "nom"
+        },
+        {
+          "ar": "العَشاءُ",
+          "fr": "le diner",
+          "cat": "nom"
+        },
+        {
+          "ar": "ساعِي البَرِيدِ",
+          "fr": "le facteur",
+          "cat": "expression"
+        },
+        {
+          "ar": "الطَّوابِعُ البَرِيدِيَّةُ",
+          "fr": "les timbres-poste",
+          "cat": "expression"
+        },
+        {
+          "ar": "إِلَى اللِّقاءِ",
+          "fr": "au revoir (a la prochaine rencontre)",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَهْلاً وَسَهْلاً",
+          "fr": "bienvenue",
+          "cat": "expression"
+        },
+        {
+          "ar": "سَلَّمَ",
+          "fr": "il a salue",
+          "cat": "verbe",
+          "note": "present : يُسَلِّمُ"
+        },
+        {
+          "ar": "مَكْتَبُ البَرِيدِ",
+          "fr": "le bureau de poste",
+          "cat": "expression"
+        },
+        {
+          "ar": "البَرِيدُ",
+          "fr": "la poste, le courrier",
+          "cat": "nom"
+        },
+        {
+          "ar": "صُنْدُوقُ البَرِيدِ",
+          "fr": "la boite postale",
+          "cat": "expression"
+        },
+        {
+          "ar": "المُرْسِلُ",
+          "fr": "l'expediteur",
+          "cat": "nom"
+        },
+        {
+          "ar": "المُرْسَلُ إِلَيْهِ",
+          "fr": "le destinataire",
+          "cat": "expression"
+        },
+        {
+          "ar": "بِالبَرِيدِ العادِيِّ",
+          "fr": "par courrier ordinaire",
+          "cat": "expression"
+        },
+        {
+          "ar": "المُسَجَّلُ",
+          "fr": "recommande (courrier)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "المُمْتازُ",
+          "fr": "express (courrier)",
+          "cat": "adjectif",
+          "note": "litteralement : excellent ; releve dans la liste postale"
+        },
+        {
+          "ar": "البَرْقِيَّةُ",
+          "fr": "le telegramme",
+          "cat": "nom"
+        },
+        {
+          "ar": "المَطارُ الدُّوَلِيُّ",
+          "fr": "l'aeroport international",
+          "cat": "expression"
+        },
+        {
+          "ar": "مُدِيرُ المَدْرَسَةِ",
+          "fr": "le directeur d'ecole",
+          "cat": "expression"
+        },
+        {
+          "ar": "مُدِيرُ الجامِعَةِ",
+          "fr": "le recteur de l'universite",
+          "cat": "expression"
+        },
+        {
+          "ar": "عَمِيدُ الكُلِّيَّةِ",
+          "fr": "le doyen de la faculte",
+          "cat": "expression"
+        },
+        {
+          "ar": "المُوَظَّفُ",
+          "fr": "l'employe, le fonctionnaire",
+          "cat": "nom"
+        },
+        {
+          "ar": "العِمادَةُ",
+          "fr": "le decanat",
+          "cat": "nom"
+        },
+        {
+          "ar": "الإِدارَةُ",
+          "fr": "l'administration",
+          "cat": "nom"
+        },
+        {
+          "ar": "سافَرَ",
+          "fr": "il a voyage",
+          "cat": "verbe",
+          "note": "present : يُسافِرُ"
+        },
+        {
+          "ar": "أَقْلَعَتِ الطّائِرَةُ",
+          "fr": "l'avion a decolle",
+          "cat": "expression",
+          "note": "present : تُقْلِعُ"
+        },
+        {
+          "ar": "الطّائِرَةُ",
+          "fr": "l'avion",
+          "cat": "nom"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre a 3 questions (arrivee a Medine, premiere rencontre, arabe appris avant la venue) (pdf p. 4)",
+          "items": 3
+        },
+        {
+          "n": 2,
+          "type": "completer 10 phrases avec le mot convenable choisi entre deux (pdf pp. 4-5)",
+          "items": 10
+        },
+        {
+          "n": 3,
+          "type": "apparier 6 phrases du groupe (أ) a 6 phrases du groupe (ب) puis ecrire les reponses (pdf p. 6)",
+          "items": 6
+        },
+        {
+          "n": 4,
+          "type": "remettre 6 phrases dans l'ordre pour former un paragraphe (pdf pp. 6-7)",
+          "items": 6
+        },
+        {
+          "n": 5,
+          "type": "ecrire deux phrases sur chacun de 3 sujets (pdf p. 7)",
+          "items": 3
+        },
+        {
+          "n": 6,
+          "type": "repondre a 9 questions (pdf pp. 8-9)",
+          "items": 9
+        },
+        {
+          "n": 7,
+          "type": "ecrire la lettre complete au pere en s'aidant des reponses precedentes (pdf p. 9)",
+          "items": 1
+        },
+        {
+          "n": 8,
+          "type": "liste de mots : 10 noms (avec pluriel), 4 verbes (avec present) et mots d'aide (poste, administration, voyage) (pdf pp. 9-10)",
+          "items": 30
+        }
+      ],
+      "a_verifier": [
+        "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : unite lue a 100 dpi sans zoom ; texte non recopie ; resumes en francais ; voyelles non imprimees ajoutees par moi",
+        "exercice 2 : le livre numerote les blancs en lettres ; les dix paires sont relevees telles qu'imprimees ; l'ordre exact des lettres n'est pas confirme",
+        "exercice 3 : correspondance (أ)-(ب) non imprimee ; la lecture associee (par exemple pour le salut et la mosquee du Prophete) est de mon cru et n'est pas reprise dans les fiches",
+        "VERIFIE AU ZOOM : pdf p. 9 a 300 dpi : imprime « الطَابعٌ » (fatha sur le ta, aucune voyelle sur le ba) et « ج الطَوابِعُ » ; la voyelle du ba de l'entree (fatha, forme classique طابَع) est de moi",
+        "'المُمْتازُ' : releve dans la ligne 'بِالبَرِيدِ العادِيِّ / المُسَجَّلِ / المُمْتازِ' ; sens 'express' de mon cru",
+        "VERIFIE AU ZOOM : pdf p. 9 a 300 dpi : imprime « ج نزَهٌ » (fatha sur le zay, tanwin de damma un peu decale ; pas de chadda) ; entree نُزَهٌ conforme (damma du nun de moi)",
+        "'مَهاجِعُ' : pluriel de 'مَهْجَعٌ' ; le livre imprime 'المَهاجِعُ' (v. T2 grammaire L30)",
+        "'عِنْدَ' : releve dans 'عِنْدَ الكَعْبَةِ المُشَرَّفَةِ' ; categorie preposition",
+        "'أُؤَدِّي' : forme non imprimee ; seule 'أَدَّيْتُ' l'est",
+        "fin de l'unite 1 : la liste de mots se termine a pdf p. 10 ; l'unite 2 commence a pdf p. 11 (confirme)"
+      ]
+    }
+  ]
+}

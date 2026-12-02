@@ -1,0 +1,10 @@
+# Livres sources : protégés par le droit d'auteur, ne jamais les publier
+src_t1/
+src_t2/
+src_t3/
+src_t4/
+*.pdf
+# Images de travail, recréables
+render/
+out/
+__pycache__/

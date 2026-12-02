@@ -1,0 +1,1199 @@
+{
+  "_description": "Tome 4, pdf 99-100 : annexe 2, schemas du pluriel brise. Numeros pdf. Tableau releve integralement ; singuliers nouveaux ajoutes en entrees.",
+  "fiches": [
+    {
+      "id": "T4-ANNEXE-2",
+      "livre": "T4",
+      "unite": "annexe 2",
+      "titre_ar": "أَوْزانُ جَمْعِ التَّكْسِيرِ",
+      "titre_fr": "Annexe 2 : schemas du pluriel brise",
+      "pages_pdf": [
+        99,
+        100
+      ],
+      "forme": "tableau : 4 schemas de paucite, 23 schemas d'abondance, avec exemples",
+      "notions": [
+        "titre : « أوزان جمع التكسير » (annexe 2)",
+        "le pluriel brise est de deux sortes : pluriel de paucite (« جمع القلة », de trois a dix) et pluriel d'abondance (« جمع الكثرة », plus de dix, sans limite) ; chacun peut s'employer a la place de l'autre au sens figure",
+        "schemas de paucite : 4 (أفعل ، أفعال ، أفعلة ، فعلة) ; schemas d'abondance : 23 numerotes (certains avec une variante : فعالى / فعالى ، فعالل / فعاليل ، شبه فعالل / شبه فعاليل)",
+        "paucite أَفْعُل : حَرْفٌ : أَحْرُفٌ ; شَهْرٌ : أَشْهُرٌ ; نَجْمٌ : أَنْجُمٌ ; عَيْنٌ : أَعْيُنٌ ; وَجْهٌ : أَوْجُهٌ ; كَفٌّ : أَكُفٌّ",
+        "paucite أَفْعال : عِنَبٌ : أَعْنابٌ ; ثَوْبٌ : أَثْوابٌ ; سَيْفٌ : أَسْيافٌ ; قُفْلٌ : أَقْفالٌ",
+        "paucite أَفْعِلة : رَغِيفٌ : أَرْغِفَةٌ ; عَمُودٌ : أَعْمِدَةٌ ; سِلاحٌ : أَسْلِحَةٌ ; طَعامٌ : أَطْعِمَةٌ",
+        "paucite فِعْلة : فَتًى : فِتْيَةٌ ; غُلامٌ : غِلْمَةٌ ; صَبِيٌّ : صِبْيَةٌ",
+        "abondance فُعْل : أَحْمَرُ / حَمْراءُ : حُمْرٌ ; أَعْمَى / عَمْياءُ : عُمْيٌ ; أَبْيَضُ / بَيْضاءُ : بِيضٌ",
+        "abondance فُعُل : كِتابٌ : كُتُبٌ ; حِمارٌ : حُمُرٌ ; سَرِيرٌ : سُرُرٌ ; جَدِيدٌ : جُدُدٌ ; رَسُولٌ : رُسُلٌ ; مَدِينَةٌ : مُدُنٌ ; صَحِيفَةٌ : صُحُفٌ",
+        "abondance فُعَل : غُرْفَةٌ : غُرَفٌ ; سُورَةٌ : سُوَرٌ ; مُدْيَةٌ : مُدًى ; قَرْيَةٌ : قُرًى ; لِحْيَةٌ : لُحًى ; كُبْرَى : كُبَرُ",
+        "abondance فِعَل : إِبْرَةٌ : إِبَرٌ ; عِبْرَةٌ : عِبَرٌ ; حُجَّةٌ : حُجَجٌ ; مِرْيَةٌ : مِرًى",
+        "abondance فُعَلة : ماشٍ : مُشاةٌ ; قاضٍ : قُضاةٌ ; رامٍ : رُماةٌ",
+        "abondance فَعَلة : طالِبٌ : طَلَبَةٌ ; كافِرٌ : كَفَرَةٌ ; فاجِرٌ : فَجَرَةٌ ; سَيِّدٌ : سادَةٌ ; باعٌ : باعَةٌ",
+        "abondance فَعْلى : مَرِيضٌ : مَرْضَى ; قَتِيلٌ : قَتْلَى ; مَيِّتٌ : مَوْتَى ; جَرِيحٌ : جَرْحَى ; أَحْمَقُ : حَمْقَى",
+        "abondance فِعَلة : دِيكٌ : دِيَكَةٌ ; فِيلٌ : فِيَلَةٌ ; قِرْدٌ : قِرَدَةٌ ; دُبٌّ : دِبَبَةٌ",
+        "abondance فُعَّل : راكِعٌ : رُكَّعٌ ; ساجِدٌ : سُجَّدٌ ; صائِمٌ : صُوَّمٌ",
+        "abondance فُعّال : طالِبٌ : طُلّابٌ ; راكِبٌ : رُكّابٌ ; قارِئٌ : قُرّاءٌ",
+        "abondance فِعال : كَبِيرٌ / كَبِيرَةٌ : كِبارٌ ; ثَوْبٌ : ثِيابٌ ; ذِئْبٌ : ذِئابٌ ; جَبَلٌ : جِبالٌ ; رَقَبَةٌ : رِقابٌ ; ثَمَرٌ : ثِمارٌ ; غَضْبانُ / غَضْبَى : غِضابٌ ; جَوْعانُ / جَوْعَى : جِياعٌ ; نائِمٌ : نِيامٌ ; أُنْثَى : إِناثٌ ; أَعْجَفُ : عِجافٌ",
+        "abondance فُعول : بَيْتٌ : بُيُوتٌ ; نَجْمٌ : نُجُومٌ ; أَسَدٌ : أُسُودٌ ; ذَكَرٌ : ذُكُورٌ ; ساجِدٌ : سُجُودٌ ; شاهِدٌ : شُهُودٌ",
+        "abondance فِعْلان : غُلامٌ : غِلْمانٌ ; نارٌ : نِيرانٌ ; جارٌ : جِيرانٌ ; تاجٌ : تِيجانٌ ; خَرُوفٌ : خِرْفانٌ ; غَزالٌ : غِزْلانٌ ; أَخٌ : إِخْوانٌ ; نِسْوَةٌ : نِسْوانٌ",
+        "abondance فُعْلان : شابٌّ : شُبّانٌ ; راكِبٌ : رُكْبانٌ ; أَسْوَدُ : سُودانٌ ; أَعْمَى : عُمْيانٌ ; ذَكَرٌ : ذُكْرانٌ ; قَضِيبٌ : قُضْبانٌ ; رَغِيفٌ : رُغْفانٌ",
+        "abondance فُعَلاء : فَقِيرٌ : فُقَراءُ ; بَخِيلٌ : بُخَلاءُ ; كَرِيمٌ : كُرَماءُ ; جَلِيسٌ : جُلَساءُ ; شاعِرٌ : شُعَراءُ ; خَلِيفَةٌ : خُلَفاءُ",
+        "abondance أَفْعِلاء : طَبِيبٌ : أَطِبّاءُ ; شَدِيدٌ : أَشِدّاءُ ; عَزِيزٌ : أَعِزّاءُ ; قَوِيٌّ : أَقْوِياءُ ; وَلِيٌّ : أَوْلِياءُ ; غَنِيٌّ : أَغْنِياءُ ; صَدِيقٌ : أَصْدِقاءُ",
+        "abondance فَواعِل : كافِرَةٌ : كَوافِرُ ; كاذِبَةٌ : كَواذِبُ ; زَوْبَعَةٌ : زَوابِعُ ; طابَعٌ : طَوابِعُ ; فارِسٌ : فَوارِسُ",
+        "abondance فَعائِل : رِسالَةٌ : رَسائِلُ ; صَحِيفَةٌ : صَحائِفُ ; عَجُوزٌ : عَجائِزُ",
+        "abondance فَعالٍ : فَتْوَى : فَتاوٍ ; صَحْراءُ : صَحارٍ",
+        "abondance فَعالَى : يَتِيمٌ : يَتامَى ; أَيِّمٌ : أَيامَى ; طاهِرٌ : طَهارَى",
+        "abondance فُعالَى : قَدِيمٌ : قُدامَى ; أَسِيرٌ : أُسارَى ; كَسْلانُ : كُسالَى ; سَكْرانُ : سُكارَى",
+        "abondance فَعالِيّ : كُرْسِيٌّ : كَراسِيُّ ; بُخْتِيٌّ : بَخاتِيُّ ; قُمْرِيٌّ : قَمارِيُّ",
+        "abondance فَعالِل : فُنْدُقٌ : فَنادِقُ ; بُرْثُنٌ : بَراثِنُ ; بُرْعُمٌ : بَراعِمُ ; جَوْهَرٌ : جَواهِرُ",
+        "abondance فَعالِيل : قِنْدِيلٌ : قَنادِيلُ ; قِرْطاسٌ : قَراطِيسُ ; عُصْفُورٌ : عَصافِيرُ ; فِنْجانٌ : فَناجِينُ ; تِلْمِيذٌ : تَلامِيذُ ; تِلْمِيذٌ : تَلامِذَةٌ ; أُسْتاذٌ : أَساتِيذُ ; أُسْتاذٌ : أَساتِذَةٌ",
+        "abondance شبه فعالل : مَسْجِدٌ : مَساجِدُ ; مِنْبَرٌ : مَنابِرُ ; أَفْضَلُ : أَفاضِلُ",
+        "abondance شبه فعاليل : أُسْبُوعٌ : أَسابِيعُ ; مِفْتاحٌ : مَفاتِيحُ"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "أَحْرُفٌ",
+          "fr": "lettres",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel de paucite de حَرْفٌ, schema أَفْعُل"
+        },
+        {
+          "ar": "أَشْهُرٌ",
+          "fr": "mois",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel de paucite de شَهْرٌ, schema أَفْعُل"
+        },
+        {
+          "ar": "أَنْجُمٌ",
+          "fr": "etoiles",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel de paucite de نَجْمٌ, schema أَفْعُل"
+        },
+        {
+          "ar": "أَعْيُنٌ",
+          "fr": "yeux",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel de paucite de عَيْنٌ, schema أَفْعُل"
+        },
+        {
+          "ar": "أَوْجُهٌ",
+          "fr": "visages ; aspects",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel de paucite de وَجْهٌ, schema أَفْعُل"
+        },
+        {
+          "ar": "أَكُفٌّ",
+          "fr": "paumes",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel de paucite de كَفٌّ, schema أَفْعُل"
+        },
+        {
+          "ar": "أَعْنابٌ",
+          "fr": "raisins, vignes",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel de paucite de عِنَبٌ, schema أَفْعال"
+        },
+        {
+          "ar": "أَثْوابٌ",
+          "fr": "vetements",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel de paucite de ثَوْبٌ, schema أَفْعال"
+        },
+        {
+          "ar": "أَسْيافٌ",
+          "fr": "epees",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel de paucite de سَيْفٌ, schema أَفْعال"
+        },
+        {
+          "ar": "أَقْفالٌ",
+          "fr": "cadenas",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel de paucite de قُفْلٌ, schema أَفْعال"
+        },
+        {
+          "ar": "أَرْغِفَةٌ",
+          "fr": "galettes de pain",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel de paucite de رَغِيفٌ, schema أَفْعِلة"
+        },
+        {
+          "ar": "أَعْمِدَةٌ",
+          "fr": "colonnes",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel de paucite de عَمُودٌ, schema أَفْعِلة"
+        },
+        {
+          "ar": "أَسْلِحَةٌ",
+          "fr": "armes",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel de paucite de سِلاحٌ, schema أَفْعِلة"
+        },
+        {
+          "ar": "أَطْعِمَةٌ",
+          "fr": "aliments",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel de paucite de طَعامٌ, schema أَفْعِلة"
+        },
+        {
+          "ar": "فِتْيَةٌ",
+          "fr": "jeunes gens",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel de paucite de فَتًى, schema فِعْلة"
+        },
+        {
+          "ar": "غِلْمَةٌ",
+          "fr": "garcons",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel de paucite de غُلامٌ, schema فِعْلة"
+        },
+        {
+          "ar": "صِبْيَةٌ",
+          "fr": "enfants, garcons",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel de paucite de صَبِيٌّ, schema فِعْلة"
+        },
+        {
+          "ar": "حُمْرٌ",
+          "fr": "rouges",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de أَحْمَرُ / حَمْراءُ, schema فُعْل"
+        },
+        {
+          "ar": "عُمْيٌ",
+          "fr": "aveugles",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de أَعْمَى / عَمْياءُ, schema فُعْل"
+        },
+        {
+          "ar": "بِيضٌ",
+          "fr": "blancs (a l'origine بُيض)",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de أَبْيَضُ / بَيْضاءُ, schema فُعْل"
+        },
+        {
+          "ar": "كُتُبٌ",
+          "fr": "livres",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de كِتابٌ, schema فُعُل"
+        },
+        {
+          "ar": "حُمُرٌ",
+          "fr": "anes",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de حِمارٌ, schema فُعُل"
+        },
+        {
+          "ar": "سُرُرٌ",
+          "fr": "lits",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de سَرِيرٌ, schema فُعُل"
+        },
+        {
+          "ar": "جُدُدٌ",
+          "fr": "nouveaux",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de جَدِيدٌ, schema فُعُل"
+        },
+        {
+          "ar": "رُسُلٌ",
+          "fr": "messagers",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de رَسُولٌ, schema فُعُل"
+        },
+        {
+          "ar": "مُدُنٌ",
+          "fr": "villes",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de مَدِينَةٌ, schema فُعُل"
+        },
+        {
+          "ar": "صُحُفٌ",
+          "fr": "feuillets, journaux",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de صَحِيفَةٌ, schema فُعُل"
+        },
+        {
+          "ar": "غُرَفٌ",
+          "fr": "chambres",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de غُرْفَةٌ, schema فُعَل"
+        },
+        {
+          "ar": "سُوَرٌ",
+          "fr": "sourates",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de سُورَةٌ, schema فُعَل"
+        },
+        {
+          "ar": "مُدًى",
+          "fr": "couteaux",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de مُدْيَةٌ, schema فُعَل"
+        },
+        {
+          "ar": "قُرًى",
+          "fr": "villages",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de قَرْيَةٌ, schema فُعَل"
+        },
+        {
+          "ar": "لُحًى",
+          "fr": "barbes",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de لِحْيَةٌ, schema فُعَل"
+        },
+        {
+          "ar": "كُبَرُ",
+          "fr": "grandes (feminin)",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de كُبْرَى, schema فُعَل"
+        },
+        {
+          "ar": "إِبَرٌ",
+          "fr": "aiguilles",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de إِبْرَةٌ, schema فِعَل"
+        },
+        {
+          "ar": "عِبَرٌ",
+          "fr": "lecons, exemples",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de عِبْرَةٌ, schema فِعَل"
+        },
+        {
+          "ar": "حُجَجٌ",
+          "fr": "preuves, arguments",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de حُجَّةٌ, schema فِعَل"
+        },
+        {
+          "ar": "مِرًى",
+          "fr": "doutes",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de مِرْيَةٌ, schema فِعَل"
+        },
+        {
+          "ar": "مُشاةٌ",
+          "fr": "pietons (a l'origine مشية)",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de ماشٍ, schema فُعَلة"
+        },
+        {
+          "ar": "قُضاةٌ",
+          "fr": "juges",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de قاضٍ, schema فُعَلة"
+        },
+        {
+          "ar": "رُماةٌ",
+          "fr": "tireurs",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de رامٍ, schema فُعَلة"
+        },
+        {
+          "ar": "طَلَبَةٌ",
+          "fr": "etudiants",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de طالِبٌ, schema فَعَلة"
+        },
+        {
+          "ar": "كَفَرَةٌ",
+          "fr": "mecreants",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de كافِرٌ, schema فَعَلة"
+        },
+        {
+          "ar": "فَجَرَةٌ",
+          "fr": "debauches",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de فاجِرٌ, schema فَعَلة"
+        },
+        {
+          "ar": "سادَةٌ",
+          "fr": "maitres, seigneurs (a l'origine سودة)",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de سَيِّدٌ, schema فَعَلة"
+        },
+        {
+          "ar": "باعَةٌ",
+          "fr": "vendeurs (a l'origine بيعة)",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de باعٌ, schema فَعَلة"
+        },
+        {
+          "ar": "مَرْضَى",
+          "fr": "malades",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de مَرِيضٌ, schema فَعْلى"
+        },
+        {
+          "ar": "قَتْلَى",
+          "fr": "tues",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de قَتِيلٌ, schema فَعْلى"
+        },
+        {
+          "ar": "مَوْتَى",
+          "fr": "morts",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de مَيِّتٌ, schema فَعْلى"
+        },
+        {
+          "ar": "جَرْحَى",
+          "fr": "blesses",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de جَرِيحٌ, schema فَعْلى"
+        },
+        {
+          "ar": "حَمْقَى",
+          "fr": "sots",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de أَحْمَقُ, schema فَعْلى"
+        },
+        {
+          "ar": "دِيَكَةٌ",
+          "fr": "coqs",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de دِيكٌ, schema فِعَلة"
+        },
+        {
+          "ar": "فِيَلَةٌ",
+          "fr": "elephants",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de فِيلٌ, schema فِعَلة"
+        },
+        {
+          "ar": "قِرَدَةٌ",
+          "fr": "singes",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de قِرْدٌ, schema فِعَلة"
+        },
+        {
+          "ar": "دِبَبَةٌ",
+          "fr": "ours",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de دُبٌّ, schema فِعَلة"
+        },
+        {
+          "ar": "رُكَّعٌ",
+          "fr": "qui s'inclinent",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de راكِعٌ, schema فُعَّل"
+        },
+        {
+          "ar": "سُجَّدٌ",
+          "fr": "prosternes",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de ساجِدٌ, schema فُعَّل"
+        },
+        {
+          "ar": "صُوَّمٌ",
+          "fr": "jeuneurs",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de صائِمٌ, schema فُعَّل"
+        },
+        {
+          "ar": "طُلّابٌ",
+          "fr": "etudiants",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de طالِبٌ, schema فُعّال"
+        },
+        {
+          "ar": "رُكّابٌ",
+          "fr": "passagers",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de راكِبٌ, schema فُعّال"
+        },
+        {
+          "ar": "قُرّاءٌ",
+          "fr": "lecteurs, recitateurs",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de قارِئٌ, schema فُعّال"
+        },
+        {
+          "ar": "كِبارٌ",
+          "fr": "grands",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de كَبِيرٌ / كَبِيرَةٌ, schema فِعال"
+        },
+        {
+          "ar": "ثِيابٌ",
+          "fr": "vetements",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de ثَوْبٌ, schema فِعال"
+        },
+        {
+          "ar": "ذِئابٌ",
+          "fr": "loups",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de ذِئْبٌ, schema فِعال"
+        },
+        {
+          "ar": "جِبالٌ",
+          "fr": "montagnes",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de جَبَلٌ, schema فِعال"
+        },
+        {
+          "ar": "رِقابٌ",
+          "fr": "cous ; esclaves",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de رَقَبَةٌ, schema فِعال"
+        },
+        {
+          "ar": "ثِمارٌ",
+          "fr": "fruits",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de ثَمَرٌ, schema فِعال"
+        },
+        {
+          "ar": "غِضابٌ",
+          "fr": "en colere",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de غَضْبانُ / غَضْبَى, schema فِعال"
+        },
+        {
+          "ar": "جِياعٌ",
+          "fr": "affames",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de جَوْعانُ / جَوْعَى, schema فِعال"
+        },
+        {
+          "ar": "نِيامٌ",
+          "fr": "dormeurs",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de نائِمٌ, schema فِعال"
+        },
+        {
+          "ar": "إِناثٌ",
+          "fr": "femelles",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de أُنْثَى, schema فِعال"
+        },
+        {
+          "ar": "عِجافٌ",
+          "fr": "maigres",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de أَعْجَفُ, schema فِعال"
+        },
+        {
+          "ar": "بُيُوتٌ",
+          "fr": "maisons",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de بَيْتٌ, schema فُعول"
+        },
+        {
+          "ar": "نُجُومٌ",
+          "fr": "etoiles",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de نَجْمٌ, schema فُعول"
+        },
+        {
+          "ar": "أُسُودٌ",
+          "fr": "lions",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de أَسَدٌ, schema فُعول"
+        },
+        {
+          "ar": "ذُكُورٌ",
+          "fr": "males",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de ذَكَرٌ, schema فُعول"
+        },
+        {
+          "ar": "سُجُودٌ",
+          "fr": "prosternes",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de ساجِدٌ, schema فُعول"
+        },
+        {
+          "ar": "شُهُودٌ",
+          "fr": "temoins",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de شاهِدٌ, schema فُعول"
+        },
+        {
+          "ar": "غِلْمانٌ",
+          "fr": "garcons",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de غُلامٌ, schema فِعْلان"
+        },
+        {
+          "ar": "نِيرانٌ",
+          "fr": "feux",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de نارٌ, schema فِعْلان"
+        },
+        {
+          "ar": "جِيرانٌ",
+          "fr": "voisins",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de جارٌ, schema فِعْلان"
+        },
+        {
+          "ar": "تِيجانٌ",
+          "fr": "couronnes",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de تاجٌ, schema فِعْلان"
+        },
+        {
+          "ar": "خِرْفانٌ",
+          "fr": "moutons",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de خَرُوفٌ, schema فِعْلان"
+        },
+        {
+          "ar": "غِزْلانٌ",
+          "fr": "gazelles",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de غَزالٌ, schema فِعْلان"
+        },
+        {
+          "ar": "إِخْوانٌ",
+          "fr": "freres",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de أَخٌ, schema فِعْلان"
+        },
+        {
+          "ar": "نِسْوانٌ",
+          "fr": "femmes",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de نِسْوَةٌ, schema فِعْلان"
+        },
+        {
+          "ar": "شُبّانٌ",
+          "fr": "jeunes gens",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de شابٌّ, schema فُعْلان"
+        },
+        {
+          "ar": "رُكْبانٌ",
+          "fr": "cavaliers",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de راكِبٌ, schema فُعْلان"
+        },
+        {
+          "ar": "سُودانٌ",
+          "fr": "noirs",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de أَسْوَدُ, schema فُعْلان"
+        },
+        {
+          "ar": "عُمْيانٌ",
+          "fr": "aveugles",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de أَعْمَى, schema فُعْلان"
+        },
+        {
+          "ar": "ذُكْرانٌ",
+          "fr": "males",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de ذَكَرٌ, schema فُعْلان"
+        },
+        {
+          "ar": "قُضْبانٌ",
+          "fr": "barres, tiges",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de قَضِيبٌ, schema فُعْلان"
+        },
+        {
+          "ar": "رُغْفانٌ",
+          "fr": "galettes de pain",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de رَغِيفٌ, schema فُعْلان"
+        },
+        {
+          "ar": "فُقَراءُ",
+          "fr": "pauvres",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de فَقِيرٌ, schema فُعَلاء"
+        },
+        {
+          "ar": "بُخَلاءُ",
+          "fr": "avares",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de بَخِيلٌ, schema فُعَلاء"
+        },
+        {
+          "ar": "كُرَماءُ",
+          "fr": "genereux",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de كَرِيمٌ, schema فُعَلاء"
+        },
+        {
+          "ar": "جُلَساءُ",
+          "fr": "compagnons d'assemblee",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de جَلِيسٌ, schema فُعَلاء"
+        },
+        {
+          "ar": "شُعَراءُ",
+          "fr": "poetes",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de شاعِرٌ, schema فُعَلاء"
+        },
+        {
+          "ar": "خُلَفاءُ",
+          "fr": "califes",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de خَلِيفَةٌ, schema فُعَلاء"
+        },
+        {
+          "ar": "أَطِبّاءُ",
+          "fr": "medecins",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de طَبِيبٌ, schema أَفْعِلاء"
+        },
+        {
+          "ar": "أَشِدّاءُ",
+          "fr": "forts, durs",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de شَدِيدٌ, schema أَفْعِلاء"
+        },
+        {
+          "ar": "أَعِزّاءُ",
+          "fr": "chers, puissants",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de عَزِيزٌ, schema أَفْعِلاء"
+        },
+        {
+          "ar": "أَقْوِياءُ",
+          "fr": "forts",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de قَوِيٌّ, schema أَفْعِلاء"
+        },
+        {
+          "ar": "أَوْلِياءُ",
+          "fr": "allies, proches",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de وَلِيٌّ, schema أَفْعِلاء"
+        },
+        {
+          "ar": "أَغْنِياءُ",
+          "fr": "riches",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de غَنِيٌّ, schema أَفْعِلاء"
+        },
+        {
+          "ar": "أَصْدِقاءُ",
+          "fr": "amis",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de صَدِيقٌ, schema أَفْعِلاء"
+        },
+        {
+          "ar": "كَوافِرُ",
+          "fr": "mecreantes",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de كافِرَةٌ, schema فَواعِل"
+        },
+        {
+          "ar": "كَواذِبُ",
+          "fr": "menteuses",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de كاذِبَةٌ, schema فَواعِل"
+        },
+        {
+          "ar": "زَوابِعُ",
+          "fr": "tourbillons",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de زَوْبَعَةٌ, schema فَواعِل"
+        },
+        {
+          "ar": "طَوابِعُ",
+          "fr": "timbres",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de طابَعٌ, schema فَواعِل"
+        },
+        {
+          "ar": "فَوارِسُ",
+          "fr": "cavaliers",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de فارِسٌ, schema فَواعِل"
+        },
+        {
+          "ar": "رَسائِلُ",
+          "fr": "lettres",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de رِسالَةٌ, schema فَعائِل"
+        },
+        {
+          "ar": "صَحائِفُ",
+          "fr": "feuillets",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de صَحِيفَةٌ, schema فَعائِل"
+        },
+        {
+          "ar": "عَجائِزُ",
+          "fr": "vieilles femmes",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de عَجُوزٌ, schema فَعائِل"
+        },
+        {
+          "ar": "فَتاوٍ",
+          "fr": "avis juridiques",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de فَتْوَى, schema فَعالٍ"
+        },
+        {
+          "ar": "صَحارٍ",
+          "fr": "deserts",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de صَحْراءُ, schema فَعالٍ"
+        },
+        {
+          "ar": "يَتامَى",
+          "fr": "orphelins",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de يَتِيمٌ, schema فَعالَى"
+        },
+        {
+          "ar": "أَيامَى",
+          "fr": "personnes sans conjoint",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de أَيِّمٌ, schema فَعالَى"
+        },
+        {
+          "ar": "طَهارَى",
+          "fr": "purs",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de طاهِرٌ, schema فَعالَى"
+        },
+        {
+          "ar": "قُدامَى",
+          "fr": "anciens",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de قَدِيمٌ, schema فُعالَى"
+        },
+        {
+          "ar": "أُسارَى",
+          "fr": "prisonniers",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de أَسِيرٌ, schema فُعالَى"
+        },
+        {
+          "ar": "كُسالَى",
+          "fr": "paresseux",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de كَسْلانُ, schema فُعالَى"
+        },
+        {
+          "ar": "سُكارَى",
+          "fr": "ivres",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de سَكْرانُ, schema فُعالَى"
+        },
+        {
+          "ar": "كَراسِيُّ",
+          "fr": "chaises",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de كُرْسِيٌّ, schema فَعالِيّ"
+        },
+        {
+          "ar": "بَخاتِيُّ",
+          "fr": "chameaux de Bactriane",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de بُخْتِيٌّ, schema فَعالِيّ"
+        },
+        {
+          "ar": "قَمارِيُّ",
+          "fr": "tourterelles",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de قُمْرِيٌّ, schema فَعالِيّ"
+        },
+        {
+          "ar": "فَنادِقُ",
+          "fr": "hotels",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de فُنْدُقٌ, schema فَعالِل"
+        },
+        {
+          "ar": "بَراثِنُ",
+          "fr": "griffes",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de بُرْثُنٌ, schema فَعالِل"
+        },
+        {
+          "ar": "بَراعِمُ",
+          "fr": "bourgeons",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de بُرْعُمٌ, schema فَعالِل"
+        },
+        {
+          "ar": "جَواهِرُ",
+          "fr": "joyaux",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de جَوْهَرٌ, schema فَعالِل"
+        },
+        {
+          "ar": "قَنادِيلُ",
+          "fr": "lampes",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de قِنْدِيلٌ, schema فَعالِيل"
+        },
+        {
+          "ar": "قَراطِيسُ",
+          "fr": "feuilles de papier",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de قِرْطاسٌ, schema فَعالِيل"
+        },
+        {
+          "ar": "عَصافِيرُ",
+          "fr": "moineaux",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de عُصْفُورٌ, schema فَعالِيل"
+        },
+        {
+          "ar": "فَناجِينُ",
+          "fr": "tasses",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de فِنْجانٌ, schema فَعالِيل"
+        },
+        {
+          "ar": "تَلامِيذُ",
+          "fr": "eleves",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de تِلْمِيذٌ, schema فَعالِيل"
+        },
+        {
+          "ar": "تَلامِذَةٌ",
+          "fr": "eleves",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de تِلْمِيذٌ, schema فَعالِيل"
+        },
+        {
+          "ar": "أَساتِيذُ",
+          "fr": "professeurs",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de أُسْتاذٌ, schema فَعالِيل"
+        },
+        {
+          "ar": "أَساتِذَةٌ",
+          "fr": "professeurs",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de أُسْتاذٌ, schema فَعالِيل"
+        },
+        {
+          "ar": "مَساجِدُ",
+          "fr": "mosquees",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de مَسْجِدٌ, schema شبه فعالل"
+        },
+        {
+          "ar": "مَنابِرُ",
+          "fr": "chaires",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de مِنْبَرٌ, schema شبه فعالل"
+        },
+        {
+          "ar": "أَفاضِلُ",
+          "fr": "gens de merite",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de أَفْضَلُ, schema شبه فعالل"
+        },
+        {
+          "ar": "أَسابِيعُ",
+          "fr": "semaines",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de أُسْبُوعٌ, schema شبه فعاليل"
+        },
+        {
+          "ar": "مَفاتِيحُ",
+          "fr": "cles",
+          "cat": "pluriel",
+          "note": "annexe 2 : pluriel d'abondance de مِفْتاحٌ, schema شبه فعاليل"
+        },
+        {
+          "ar": "زَوْبَعَةٌ",
+          "fr": "tourbillon",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "طابَعٌ",
+          "fr": "timbre",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "بُخْتِيٌّ",
+          "fr": "chameau de Bactriane",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "قُمْرِيٌّ",
+          "fr": "tourterelle",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "بُرْثُنٌ",
+          "fr": "griffe",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "بُرْعُمٌ",
+          "fr": "bourgeon",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "قِنْدِيلٌ",
+          "fr": "lampe",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "قِرْطاسٌ",
+          "fr": "feuille de papier",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "عُصْفُورٌ",
+          "fr": "moineau",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "أَيِّمٌ",
+          "fr": "personne sans conjoint",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "أَعْجَفُ",
+          "fr": "maigre",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "قَضِيبٌ",
+          "fr": "barre, tige",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "خَرُوفٌ",
+          "fr": "mouton",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "تاجٌ",
+          "fr": "couronne",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "غَزالٌ",
+          "fr": "gazelle",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "ذِئْبٌ",
+          "fr": "loup",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "رَقَبَةٌ",
+          "fr": "cou",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "دِيكٌ",
+          "fr": "coq",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "فِيلٌ",
+          "fr": "elephant",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "قِرْدٌ",
+          "fr": "singe",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "دُبٌّ",
+          "fr": "ours",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "إِبْرَةٌ",
+          "fr": "aiguille",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "عِبْرَةٌ",
+          "fr": "lecon, exemple",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "حُجَّةٌ",
+          "fr": "preuve",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "مُدْيَةٌ",
+          "fr": "couteau",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "لِحْيَةٌ",
+          "fr": "barbe",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "كُبْرَى",
+          "fr": "la plus grande",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "عِنَبٌ",
+          "fr": "raisin",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "سَيْفٌ",
+          "fr": "epee",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "قُفْلٌ",
+          "fr": "cadenas",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "عَمُودٌ",
+          "fr": "colonne",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "غُلامٌ",
+          "fr": "garcon",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "صَبِيٌّ",
+          "fr": "enfant, garcon",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "فاجِرٌ",
+          "fr": "debauche",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "عَجُوزٌ",
+          "fr": "vieille femme",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "بَخِيلٌ",
+          "fr": "avare",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "جَلِيسٌ",
+          "fr": "compagnon d'assemblee",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "مِنْبَرٌ",
+          "fr": "chaire",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "أَفْضَلُ",
+          "fr": "meilleur",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "طاهِرٌ",
+          "fr": "pur",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "أُنْثَى",
+          "fr": "femelle",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "تِلْمِيذٌ",
+          "fr": "eleve",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "جَوْهَرٌ",
+          "fr": "joyau",
+          "cat": "nom",
+          "note": "annexe 2 : singulier du tableau des pluriels"
+        },
+        {
+          "ar": "جَمْعُ التَّكْسِيرِ",
+          "fr": "le pluriel brise",
+          "cat": "expression",
+          "note": "titre : أوزان جمع التكسير"
+        },
+        {
+          "ar": "جَمْعُ القِلَّةِ",
+          "fr": "le pluriel de paucite (de 3 a 10)",
+          "cat": "expression",
+          "note": "imprime : يدل على ثلاثة فما فوقها إلى العشرة"
+        },
+        {
+          "ar": "جَمْعُ الكَثْرَةِ",
+          "fr": "le pluriel d'abondance (plus de 10)",
+          "cat": "expression",
+          "note": "imprime : يدل على ما فوق العشرة إلى غير نهاية"
+        },
+        {
+          "ar": "مَجازاً",
+          "fr": "au sens figure",
+          "cat": "adverbe",
+          "note": "imprime : ويستعمل كل منهما في موضع الآخر مجازا"
+        },
+        {
+          "ar": "أَوْزانٌ",
+          "fr": "schemas",
+          "cat": "pluriel",
+          "note": "singulier : وَزْنٌ ; titre"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "VERIFIE AU ZOOM : pdf p. 99 a 200 dpi : le singulier est imprime de facon deformee (lettres etirees « بـــاح ») ; le pluriel « بَاعَــةٌ (أصله بَيَعَةٌ) » montre que le singulier attendu est بائِعٌ : forme de moi",
+        "VERIFIE AU ZOOM : pdf p. 99 a 200 dpi : imprime « كُبْرَى كُبَر » (scheme فُعَل) ; voyelles confirmees"
+      ]
+    }
+  ]
+}

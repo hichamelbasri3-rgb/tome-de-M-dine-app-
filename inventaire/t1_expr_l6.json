@@ -1,0 +1,809 @@
+{
+ "_description": "Expression T1, lecon 6 'المستشفى' (pdf 80-93). 2 dialogues (chez le medecin : mal de tete ; service ORL : douleur a l'oreille) + 12 exercices (numerotation continue ajoutee par moi) + un recapitulatif du vocabulaire (المفردات والتراكيب, pdf p. 93) : les entrees de ce recapitulatif portent note 'boite'. La lecon 7 (unite d'activite et de revision) commence en haut de page 94.",
+ "fiches": [
+  {
+   "id": "T1-EXPR-L6",
+   "livre": "T1 expression",
+   "unite": "6",
+   "titre_ar": "المُسْتَشْفَى",
+   "titre_fr": "A l'hopital",
+   "pages_pdf": [
+    80,
+    93
+   ],
+   "forme": "2 dialogues entre un medecin et un patient (1 : maux de tete, rhume et fievre legere ; 2 : douleur d'oreille et inflammation) ; 6 + 6 exercices ; une liste recapitulative du vocabulaire en 10 lignes en fin de lecon ; 14 pages",
+   "notions": [
+    "dire ce que l'on ressent chez le medecin : أَشْعُرُ بِصُداعٍ, أَشْعُرُ بِأَلَمٍ فِي عَيْنِي اليُسْرَى, بِي أَلَمٌ فِي الأُذُنِ ; questions du medecin : بِمَ تَشْعُرُ ؟ ماذا بِكَ ؟ مُنْذُ مَتَى ؟ هَلْ تَناوَلْتَ دَواءً ؟",
+    "dire depuis quand on souffre : أَمْسِ فَقَطْ ; مُنْذُ مَتَى ؟ ; dire que c'est la premiere fois : هَذِهِ أَوَّلُ مَرَّةٍ",
+    "consignes du medecin a l'imperatif : اُرْقُدْ عَلَى هَذا السَّرِيرِ لِلْفَحْصِ, اِذْهَبْ إِلى الصَّيْدَلِيَّةِ, خُذْ هَذا الدَّواءَ, اِرْجِعْ بَعْدَ أُسْبُوعٍ, قَطِّرْها فِي أُذُنَيْكَ",
+    "diagnostic : بِكَ زُكامٌ وَحُمَّى خَفِيفَةٌ ; فِي أُذُنِكَ الْتِهابٌ",
+    "formules de politesse medicale : شُكْراً لَكَ يا دُكْتُورُ ; لا شُكْرَ عَلَى واجِبٍ ; جَزاكَ اللهُ خَيْراً ; عَفْواً ; شَفاكَ اللهُ ; لا بَأْسَ عَلَيْكَ ; إِنْ شاءَ اللهُ",
+    "les prepositions de la douleur et du mouvement : ذَهَبْتُ إِلى / شَكَوْتُ مِنْ أَلَمِي لِـ / فَحَصَ الطَّبِيبُ ... بِـ / دَخَلْتُ عَلَى (exercice 2 : choisir parmi مِنْ, عَنْ, إِلى, عَلى, فِي, بِـ)",
+    "parties du corps : رَأْسٌ, عَيْنٌ, أُذُنٌ, أَنْفٌ, حَنْجَرَةٌ, صَدْرٌ, بَطْنٌ, ضِرْسٌ ; la gauche et la droite d'un organe : اليُمْنَى / اليُسْرَى (dialogue 2)",
+    "deux noms d'instruments medicaux : مِقْياسُ الحَرارَةِ (thermometre), مِنْظارٌ (otoscope), السَّمّاعَةُ (stethoscope)",
+    "proverbes de la sante donnes en observation : الوِقايَةُ خَيْرٌ مِنَ العِلاجِ ; لِكُلِّ داءٍ دَواءٌ ; الشِّفاءُ مِنَ اللهِ",
+    "le recapitulatif de fin de lecon (pdf p. 93) rassemble 10 lignes de mots et d'expressions du domaine medical : service, specialites, symptomes, instruments, maladies courantes",
+    "types d'exercices : completer des phrases, choisir la preposition, ordonner des mots, employer des mots dans ses phrases, ecouter / repeter / copier, apparier un mot et sa definition, apparier deux colonnes de phrases, observer 14 phrases, completer un dialogue",
+    "consignes nouvelles : ضَعِ الحَرْفَ المُناسِبَ مِمّا بَيْنَ القَوْسَيْنِ فِي المَكانِ الخالِي, اُعْطِ لِكُلِّ عِبارَةٍ رَقْمَ الكَلِمَةِ الَّتِي تُناسِبُها كَما فِي المِثالِ, تَخَيَّرْ مِنْ (أ) ما يُناسِبُ (ب) ثُمَّ اكْتُبِ الجُمْلَةَ صَحِيحَةً فِي دَفْتَرِكَ, اِسْتَخْدِمِ الأَلْفاظَ فِي جُمَلٍ مِنْ عِنْدِكَ, أَكْمِلِ الحِوارَ"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "مُسْتَشْفًى",
+     "fr": "hopital",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "فَحَصَ",
+     "fr": "il a examine",
+     "cat": "verbe",
+     "note": "boite"
+    },
+    {
+     "ar": "يَفْحَصُ",
+     "fr": "il examine",
+     "cat": "verbe",
+     "note": "boite"
+    },
+    {
+     "ar": "فَحْصٌ",
+     "fr": "examen medical",
+     "cat": "nom"
+    },
+    {
+     "ar": "سَرِيرٌ",
+     "fr": "lit",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "طَبِيبٌ",
+     "fr": "medecin",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "دُكْتُورٌ",
+     "fr": "docteur",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَرِيضٌ",
+     "fr": "malade, patient",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "مَرْضَى",
+     "fr": "malades (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : مَرِيضٌ"
+    },
+    {
+     "ar": "مُمَرِّضَةٌ",
+     "fr": "infirmiere",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "مُمَرِّضٌ",
+     "fr": "infirmier",
+     "cat": "nom"
+    },
+    {
+     "ar": "عِلاجٌ",
+     "fr": "traitement",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "دَواءٌ",
+     "fr": "medicament",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "شِفاءٌ",
+     "fr": "guerison",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "مِقْياسُ الحَرارَةِ",
+     "fr": "thermometre",
+     "cat": "expression",
+     "note": "boite"
+    },
+    {
+     "ar": "حَرارَةٌ",
+     "fr": "chaleur, temperature",
+     "cat": "nom"
+    },
+    {
+     "ar": "دَرَجَةُ الحَرارَةِ",
+     "fr": "la temperature (le degre de chaleur)",
+     "cat": "expression"
+    },
+    {
+     "ar": "مُرْتَفِعَةٌ",
+     "fr": "elevee (feminin)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "دَمٌ",
+     "fr": "sang",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "مِقْياسُ ضَغْطِ الدَّمِ",
+     "fr": "tensiometre",
+     "cat": "expression",
+     "note": "boite"
+    },
+    {
+     "ar": "بَوْلٌ",
+     "fr": "urine",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "سَيّارَةُ الإِسْعافِ",
+     "fr": "ambulance",
+     "cat": "expression",
+     "note": "boite"
+    },
+    {
+     "ar": "جِسْمُ الإِنْسانِ",
+     "fr": "le corps humain",
+     "cat": "expression",
+     "note": "boite"
+    },
+    {
+     "ar": "عِيادَةٌ",
+     "fr": "consultation, cabinet medical",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "حُقْنَةٌ",
+     "fr": "piqure, injection",
+     "cat": "nom"
+    },
+    {
+     "ar": "حُقَنٌ",
+     "fr": "piqures (pluriel)",
+     "cat": "pluriel",
+     "note": "boite ; singulier : حُقْنَةٌ"
+    },
+    {
+     "ar": "شَفاكَ اللهُ",
+     "fr": "qu'Allah te guerisse",
+     "cat": "expression",
+     "note": "boite"
+    },
+    {
+     "ar": "لا بَأْسَ عَلَيْكَ",
+     "fr": "ce n'est rien, que ca aille mieux",
+     "cat": "expression",
+     "note": "boite"
+    },
+    {
+     "ar": "مَلارِيا",
+     "fr": "paludisme",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "صَيْدَلِيَّةٌ",
+     "fr": "pharmacie",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "صَيْدَلِيٌّ",
+     "fr": "pharmacien",
+     "cat": "nom"
+    },
+    {
+     "ar": "زُكامٌ",
+     "fr": "rhume",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "قُرْصٌ",
+     "fr": "comprime",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَقْراصٌ",
+     "fr": "comprimes (pluriel)",
+     "cat": "pluriel",
+     "note": "boite ; singulier : قُرْصٌ"
+    },
+    {
+     "ar": "مَغْصٌ",
+     "fr": "colique, crampes",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "الْتِهابٌ",
+     "fr": "inflammation",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "صُورَةُ أَشِعَّةٍ",
+     "fr": "radiographie",
+     "cat": "expression",
+     "note": "boite"
+    },
+    {
+     "ar": "أَشِعَّةٌ",
+     "fr": "rayons",
+     "cat": "pluriel",
+     "note": "singulier : شُعاعٌ"
+    },
+    {
+     "ar": "حُمَّى",
+     "fr": "fievre",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "نَزْلَةُ بَرْدٍ",
+     "fr": "refroidissement, rhume",
+     "cat": "expression",
+     "note": "boite"
+    },
+    {
+     "ar": "إِمْساكٌ",
+     "fr": "constipation",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "إِسْهالٌ",
+     "fr": "diarrhee",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "صُداعٌ",
+     "fr": "mal de tete",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "العُيُونُ",
+     "fr": "les yeux",
+     "cat": "pluriel",
+     "note": "boite ; singulier : عَيْنٌ"
+    },
+    {
+     "ar": "عَيْنٌ",
+     "fr": "oeil",
+     "cat": "nom"
+    },
+    {
+     "ar": "طَبِيبٌ عامٌّ",
+     "fr": "medecin generaliste",
+     "cat": "expression",
+     "note": "boite"
+    },
+    {
+     "ar": "أَخِصّائِيٌّ",
+     "fr": "specialiste",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "أَنْفٌ وَأُذُنٌ وَحَنْجَرَةٌ",
+     "fr": "nez, oreille et gorge (ORL)",
+     "cat": "expression",
+     "note": "boite"
+    },
+    {
+     "ar": "أَنْفٌ",
+     "fr": "nez",
+     "cat": "nom"
+    },
+    {
+     "ar": "أُذُنٌ",
+     "fr": "oreille",
+     "cat": "nom"
+    },
+    {
+     "ar": "حَنْجَرَةٌ",
+     "fr": "gorge, larynx",
+     "cat": "nom"
+    },
+    {
+     "ar": "طَبِيبُ العُيُونِ",
+     "fr": "ophtalmologue",
+     "cat": "expression",
+     "note": "boite"
+    },
+    {
+     "ar": "غُرْفَةُ الطَّبِيبِ",
+     "fr": "le cabinet du medecin",
+     "cat": "expression",
+     "note": "boite"
+    },
+    {
+     "ar": "الاِسْتِقْبالُ",
+     "fr": "l'accueil",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "الاِنْتِظارُ",
+     "fr": "l'attente",
+     "cat": "nom"
+    },
+    {
+     "ar": "قِسْمٌ",
+     "fr": "service, section",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَمْراضٌ",
+     "fr": "maladies (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : مَرَضٌ"
+    },
+    {
+     "ar": "أَلَمٌ",
+     "fr": "douleur",
+     "cat": "nom"
+    },
+    {
+     "ar": "رَأْسٌ",
+     "fr": "tete",
+     "cat": "nom"
+    },
+    {
+     "ar": "بَطْنٌ",
+     "fr": "ventre",
+     "cat": "nom"
+    },
+    {
+     "ar": "صَدْرٌ",
+     "fr": "poitrine",
+     "cat": "nom"
+    },
+    {
+     "ar": "ضِرْسٌ",
+     "fr": "molaire",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَسْنانٌ",
+     "fr": "dents (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : سِنٌّ"
+    },
+    {
+     "ar": "طَبِيبُ الأَسْنانِ",
+     "fr": "dentiste",
+     "cat": "expression"
+    },
+    {
+     "ar": "شَرابٌ",
+     "fr": "sirop, boisson",
+     "cat": "nom"
+    },
+    {
+     "ar": "قَطْرَةٌ",
+     "fr": "goutte, collyre",
+     "cat": "nom"
+    },
+    {
+     "ar": "مِنْظارٌ",
+     "fr": "otoscope, lunette d'examen",
+     "cat": "nom"
+    },
+    {
+     "ar": "سَمّاعَةٌ",
+     "fr": "stethoscope",
+     "cat": "nom"
+    },
+    {
+     "ar": "سائِلٌ",
+     "fr": "liquide",
+     "cat": "nom"
+    },
+    {
+     "ar": "رائِحَةٌ",
+     "fr": "odeur",
+     "cat": "nom"
+    },
+    {
+     "ar": "كَرِيهَةٌ",
+     "fr": "desagreable (feminin)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "خَفِيفَةٌ",
+     "fr": "legere (feminin)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "داءٌ",
+     "fr": "maladie, mal",
+     "cat": "nom"
+    },
+    {
+     "ar": "وِقايَةٌ",
+     "fr": "prevention",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَقْعَدٌ",
+     "fr": "siege",
+     "cat": "nom"
+    },
+    {
+     "ar": "طَرِيقَةٌ",
+     "fr": "facon, methode",
+     "cat": "nom"
+    },
+    {
+     "ar": "بِانْتِظامٍ",
+     "fr": "regulierement",
+     "cat": "expression"
+    },
+    {
+     "ar": "بِوُضُوحٍ",
+     "fr": "clairement",
+     "cat": "expression"
+    },
+    {
+     "ar": "مِنْ قَبْلُ",
+     "fr": "auparavant",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَوَّلُ مَرَّةٍ",
+     "fr": "la premiere fois",
+     "cat": "expression"
+    },
+    {
+     "ar": "فَقَطْ",
+     "fr": "seulement",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "أَمْسِ",
+     "fr": "hier",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "مُنْذُ مَتَى",
+     "fr": "depuis quand ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "بِمَ تَشْعُرُ",
+     "fr": "qu'est-ce que tu ressens ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "ماذا بِكَ",
+     "fr": "qu'est-ce que tu as ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "بِي أَلَمٌ",
+     "fr": "j'ai mal",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَشْعُرُ",
+     "fr": "je ressens",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَشْعُرُ",
+     "fr": "il ressent",
+     "cat": "verbe"
+    },
+    {
+     "ar": "شَعَرْتَ",
+     "fr": "tu as ressenti (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَناوَلْتَ",
+     "fr": "tu as pris (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَناوَلْتُ",
+     "fr": "j'ai pris",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَتَناوَلُ",
+     "fr": "il prend",
+     "cat": "verbe"
+    },
+    {
+     "ar": "جَسَّ",
+     "fr": "il a palpe, il a pris le pouls",
+     "cat": "verbe"
+    },
+    {
+     "ar": "وَضَعَ",
+     "fr": "il a pose",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يُمْسِكُ",
+     "fr": "il tient",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَنامُ",
+     "fr": "il dort",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَخْرُجُ",
+     "fr": "il sort",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَجْلِسُ",
+     "fr": "il s'assoit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يُحْضِرُ",
+     "fr": "il apporte",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يُجَهِّزُ",
+     "fr": "il prepare",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يُساعِدُ",
+     "fr": "il aide",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَقِيسُ",
+     "fr": "il mesure",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَكْتُبُ",
+     "fr": "il ecrit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "كَتَبَ",
+     "fr": "il a ecrit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "سَأَلَ",
+     "fr": "il a demande",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مَكَثَ",
+     "fr": "il est reste",
+     "cat": "verbe"
+    },
+    {
+     "ar": "خَلَعَ",
+     "fr": "il a arrache, enleve",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَعْطَى",
+     "fr": "il a donne",
+     "cat": "verbe"
+    },
+    {
+     "ar": "شَكَوْتُ",
+     "fr": "je me suis plaint",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اشْتَكَى",
+     "fr": "il s'est plaint",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مَرِضْتُ",
+     "fr": "je suis tombe malade",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَشْفِينِ",
+     "fr": "il me guerit",
+     "cat": "verbe",
+     "note": "forme imprimee dans une phrase d'observation ; mot releve seulement"
+    },
+    {
+     "ar": "اُرْقُدْ",
+     "fr": "allonge-toi !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اِذْهَبْ",
+     "fr": "va !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "خُذْ",
+     "fr": "prends !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اِرْجِعْ",
+     "fr": "reviens !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "قَطِّرْها",
+     "fr": "mets-en des gouttes !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "شُكْراً لَكَ",
+     "fr": "merci a toi",
+     "cat": "expression"
+    },
+    {
+     "ar": "لا شُكْرَ عَلَى واجِبٍ",
+     "fr": "pas de remerciement pour un devoir",
+     "cat": "expression"
+    },
+    {
+     "ar": "جَزاكَ اللهُ خَيْراً",
+     "fr": "qu'Allah te recompense par le bien",
+     "cat": "expression"
+    },
+    {
+     "ar": "عَفْواً",
+     "fr": "de rien",
+     "cat": "expression"
+    },
+    {
+     "ar": "الشِّفاءُ مِنَ اللهِ",
+     "fr": "la guerison vient d'Allah",
+     "cat": "expression"
+    },
+    {
+     "ar": "الوِقايَةُ خَيْرٌ مِنَ العِلاجِ",
+     "fr": "mieux vaut prevenir que guerir",
+     "cat": "expression"
+    },
+    {
+     "ar": "لِكُلِّ داءٍ دَواءٌ",
+     "fr": "a chaque maladie son remede",
+     "cat": "expression"
+    },
+    {
+     "ar": "ثَلاثَةُ أَيّامٍ",
+     "fr": "trois jours",
+     "cat": "expression"
+    },
+    {
+     "ar": "راحَةٌ",
+     "fr": "repos",
+     "cat": "nom",
+     "note": "dans لِلراحَةِ"
+    },
+    {
+     "ar": "عادَ",
+     "fr": "il est revenu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مَكْتَبٌ",
+     "fr": "bureau",
+     "cat": "nom",
+     "note": "dans فِي مَكْتَبِهِ"
+    },
+    {
+     "ar": "ضَرْسٌ",
+     "fr": "molaire (variante imprimee : ضِرْسِي)",
+     "cat": "nom"
+    },
+    {
+     "ar": "يُمْنَى",
+     "fr": "droite",
+     "cat": "adjectif",
+     "note": "dans فِي اليُمْنَى"
+    },
+    {
+     "ar": "يُسْرَى",
+     "fr": "gauche",
+     "cat": "adjectif",
+     "note": "dans فِي اليُسْرَى"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "dialogue 1, exercice 1 : completer 5 phrases avec des mots appropries (hopital, pharmacie, thermometre, etc.)",
+     "items": 5
+    },
+    {
+     "n": 2,
+     "type": "dialogue 1, exercice 2 : choisir la preposition entre parentheses pour 5 phrases (مِنْ/عَنْ/إِلى ; إِلى/عَلى/فِي ; عَنْ/مِنْ/إِلى ; عَلى/إِلى/بِـ ; مِنْ/فِي/بِـ)",
+     "items": 5
+    },
+    {
+     "n": 3,
+     "type": "dialogue 1, exercice 3 : employer 4 mots dans des phrases utiles (يفحص, الطبيب, أشعر, زكام)",
+     "items": 4
+    },
+    {
+     "n": 4,
+     "type": "dialogue 1, exercice 4 : ecouter, repeter et copier 7 phrases (le medecin examine, tient la montre, le malade prend le medicament, dort sur le lit, sort de l'hopital, ressent la fievre, le medecin est a son bureau)",
+     "items": 7
+    },
+    {
+     "n": 5,
+     "type": "dialogue 1, exercice 5 : donner a chaque expression le numero du mot qui lui correspond (7 mots : الصداع, المغص, الطبيب, الصيدلي, الممرض, الدواء, الصيدلية)",
+     "items": 7
+    },
+    {
+     "n": 6,
+     "type": "dialogue 1, exercice 6 : choisir dans la colonne (أ) ce qui convient dans la colonne (ب) puis ecrire la phrase correcte ; 7 couples",
+     "items": 7
+    },
+    {
+     "n": 7,
+     "type": "dialogue 2, exercice 1 : observer (تَأَمَّلْ) 14 phrases modeles sur le medecin, le malade, les medicaments et les proverbes de la sante ; aucune consigne de reponse",
+     "items": 14
+    },
+    {
+     "n": 8,
+     "type": "dialogue 2, exercice 2 : completer 5 phrases par le mot qui convient parmi deux (العين/الرأس, الصيدلي/الساعة, الدواء/خير, المكتبة/الانتظار, قرصاً/طعاماً)",
+     "items": 5
+    },
+    {
+     "n": 9,
+     "type": "dialogue 2, exercice 3 : remettre dans l'ordre les mots de 7 phrases",
+     "items": 7
+    },
+    {
+     "n": 10,
+     "type": "dialogue 2, exercice 4 : employer 7 mots dans des phrases de son invention (يشعر, يفحص, الطبيب, الأسنان, المستشفى, قطرة, الممرض)",
+     "items": 7
+    },
+    {
+     "n": 11,
+     "type": "dialogue 2, exercice 5 : remplir 5 phrases avec un mot parmi 6 donnes (أذنيه, الطبيب, كريهة, سائل, المنظار, قطرة)",
+     "items": 5
+    },
+    {
+     "n": 12,
+     "type": "dialogue 2, exercice 6 : completer un dialogue (medecin / patient avec 4 repliques a ecrire)",
+     "items": 4
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : dialogue 1 (pdf pp. 80-81) et dialogue 2 (pdf p. 87) lus a 100 dpi sans zoom : voyelles non recopiees ligne par ligne",
+    "pdf p. 83, haut : un bloc 'استمع وردد واكتب في دفترك' (4 phrases) est imprime sans titre d'exercice avant le 'التدريب الثالث' ; il semble etre un doublon des 4 premieres phrases du 'التدريب الرابع' de la page 84 ; je ne l'ai pas compte comme un exercice",
+    "exercice 4 (pdf p. 84) : 7 phrases imprimees ; a cote de la phrase 7 le texte 'يَجْلِس !الطَّبِيبُ' montre un point d'exclamation mal place",
+    "exercice 5 (pdf p. 85) : le modele est donne en haut de colonne ('الكلمة ===== العبارة') ; l'appariement exact des 7 couples est deduit de la mise en page ; aucun corrige imprime",
+    "exercice 6 (pdf p. 86) : titre 'تدريب السادس' (sans article) ; les 7 couples (أ) / (ب) sont imprimes dans deux colonnes",
+    "exercice 12 (pdf p. 92) : les 4 repliques sont a ecrire (2 du patient, 2 du medecin) ; deux repliques fixes : 'السلام عليكم' et 'أشعر بألم في عيني اليسرى' ; 'منذ متى؟' ; 'هذه قطرة للعين' ; 'شكراً لك يا دكتور وجزاك الله خيراً'",
+    "VERIFIE AU ZOOM : pdf p. 93 a 200 dpi : liste relue en entier ; tous les mots figurent dans les entrees « boite » ; le livre imprime « صُدَعٌ » (coquille pour صُداعٌ)",
+    "NOTE (mots imprimes sans voyelles : voyelles de moi, a signaler comme telles dans l'application) : voyelles non imprimees ajoutees par moi : مُمَرِّض, سَمّاعَة, حُقَن, أَخِصّائِيّ ; a confirmer",
+    "j'ai note ضِرْسٌ et ضَرْسٌ : le livre imprime ضِرْسِي dans la phrase 14 de l'exercice 7 ; la forme ضَرْسٌ est une variante a trancher"
+   ]
+  }
+ ]
+}

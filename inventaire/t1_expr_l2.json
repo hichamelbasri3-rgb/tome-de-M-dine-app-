@@ -1,0 +1,664 @@
+{
+ "_description": "Expression T1, lecon 2 'شعبة تعليم اللغة العربية' (pdf 31-42). 2 dialogues, 11 blocs d'exercices (numerotation continue ajoutee par moi). Pas d'encadre.",
+ "fiches": [
+  {
+   "id": "T1-EXPR-L2",
+   "livre": "T1 expression",
+   "unite": "2",
+   "titre_ar": "شُعْبَةُ تَعْلِيمِ اللُّغَةِ العَرَبِيَّةِ",
+   "titre_fr": "La section d'enseignement de la langue arabe",
+   "pages_pdf": [
+    31,
+    42
+   ],
+   "forme": "2 dialogues : (1) avec un nouvel etudiant (la classe et ses objets), (2) l'emploi du temps d'etude (heures, jours, seances) ; chaque dialogue est suivi d'exercices (6 puis 5) ; 12 pages",
+   "notions": [
+    "dialogue 1 : decrire une salle de classe (la porte, les murs, le tableau-craie, le bureau du professeur, les objets sur le bureau) avec des phrases a predicat avance : فِي الفَصْلِ جَدْوَلٌ, عَلَى المَكْتَبِ كُتُبٌ وَأَقْلامٌ",
+    "question de choix avec أَ ... أَمْ ... : أَمُغْلَقٌ بابُ الفَصْلِ أَمْ مَفْتُوحٌ؟",
+    "accord de l'adjectif jadid avec le genre et le nombre : طالِبٌ جَدِيدٌ / طالِبَةٌ جَدِيدَةٌ / طُلّابٌ جُدُدٌ / طالِباتٌ جُدُدٌ (exercice 1)",
+    "tous les pronoms personnels separes sont travailles en miroir masculin/feminin : أَنا, أَنْتَ / أَنْتِ, نَحْنُ, هُمْ / هُنَّ, أَنْتُمْ / أَنْتُنَّ",
+    "formule de remerciement et reponse : أَحْسَنَ اللهُ إِلَيْكَ — وَإِلَيْكَ",
+    "dialogue 2 : demander et dire l'heure d'un evenement quotidien avec فِي السّاعَةِ + ordinal feminin (السّابِعَةِ, الواحِدَةِ, الثّانِيَةِ, العاشِرَةِ) ; moments de la journee a l'accusatif indefini : صَباحاً, ظُهْراً, لَيْلاً",
+    "كَمْ + nom singulier a l'accusatif pour interroger un nombre : كَمْ يَوْماً ؟ كَمْ حِصَّةً ؟ كَمْ كِتاباً ؟ كَمْ صَلاةً ؟ كَمْ رَكْعَةً ؟",
+    "reponse chiffree : خَمْسَةَ أَيّامٍ (nombre a l'accusatif, nom pluriel au genitif) et خَمْسَ حِصَصٍ (le nombre est inversé en genre par rapport au nom compte) ; le livre ne l'explique pas en regle, il le fait entendre",
+    "verbes au present a la 1re et 2e personne : أَذْهَبُ / تَذْهَبُ, أَعُودُ / تَعُودُ, أَدْرُسُ / تَدْرُسُ, أَسْكُنُ / تَسْكُنُ, أَنامُ, أَتَناوَلُ, تَحْمِلُ, تَقْرَأُ, تُصَلِّي",
+    "lire l'heure sur une horloge : كَمِ السّاعَةُ ؟ — السّاعَةُ الواحِدَةُ ... السّاعَةُ السّادِسَةُ (exercice 4, dessins)",
+    "types d'exercices : ecouter et repeter, remettre des mots dans l'ordre, completer un texte a trous, souligner la bonne reponse dans un tableau, dire ce que fait chaque personne, questions de conversation, repondre a des questions personnelles, lire l'heure",
+    "consignes nouvelles de cette lecon : اِسْتَمِعْ وَرَدِّدْ, ضَعْ خَطّاً تَحْتَ الإِجابَةِ الصَّحِيحَةِ, ماذا يَعْمَلُ كُلُّ واحِدٍ مِنْ هؤُلاءِ, لِلْمُحادَثَةِ, اِقْرَأْ : كَمِ السّاعَةُ ؟"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "شُعْبَةٌ",
+     "fr": "section, departement",
+     "cat": "nom"
+    },
+    {
+     "ar": "تَعْلِيمٌ",
+     "fr": "enseignement",
+     "cat": "nom"
+    },
+    {
+     "ar": "كُلِّيَّةٌ",
+     "fr": "faculte",
+     "cat": "nom"
+    },
+    {
+     "ar": "الدِّراسَةُ فِي الشُّعْبَةِ",
+     "fr": "les etudes a la section",
+     "cat": "expression"
+    },
+    {
+     "ar": "طُلّابٌ",
+     "fr": "etudiants (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : طالِبٌ"
+    },
+    {
+     "ar": "طالِباتٌ",
+     "fr": "etudiantes (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : طالِبَةٌ"
+    },
+    {
+     "ar": "طالِبَةٌ",
+     "fr": "etudiante",
+     "cat": "nom"
+    },
+    {
+     "ar": "جُدُدٌ",
+     "fr": "nouveaux, nouvelles (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : جَدِيدٌ"
+    },
+    {
+     "ar": "جَدِيدٌ",
+     "fr": "nouveau",
+     "cat": "adjectif",
+     "note": "feminin : جَدِيدَةٌ"
+    },
+    {
+     "ar": "فَصْلٌ",
+     "fr": "salle de classe, classe",
+     "cat": "nom"
+    },
+    {
+     "ar": "الفَصْلُ",
+     "fr": "la classe, la salle",
+     "cat": "nom"
+    },
+    {
+     "ar": "جَدْوَلٌ",
+     "fr": "tableau, emploi du temps",
+     "cat": "nom"
+    },
+    {
+     "ar": "حِصَّةٌ",
+     "fr": "seance, heure de cours",
+     "cat": "nom"
+    },
+    {
+     "ar": "حِصَصٌ",
+     "fr": "seances (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : حِصَّةٌ"
+    },
+    {
+     "ar": "جِدارٌ",
+     "fr": "mur",
+     "cat": "nom"
+    },
+    {
+     "ar": "جُدْرانٌ",
+     "fr": "murs (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : جِدارٌ"
+    },
+    {
+     "ar": "صُورَةٌ",
+     "fr": "image, photo",
+     "cat": "nom"
+    },
+    {
+     "ar": "صُوَرٌ",
+     "fr": "images (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : صُورَةٌ"
+    },
+    {
+     "ar": "خارِطَةٌ",
+     "fr": "carte (geographique)",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُغْلَقٌ",
+     "fr": "ferme",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "مَفْتُوحٌ",
+     "fr": "ouvert",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "بابُ الفَصْلِ",
+     "fr": "la porte de la classe",
+     "cat": "expression"
+    },
+    {
+     "ar": "طَباشِيرُ",
+     "fr": "craie",
+     "cat": "nom"
+    },
+    {
+     "ar": "مِمْحاةٌ",
+     "fr": "gomme, efface-tableau",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَكْتَبٌ",
+     "fr": "bureau (meuble)",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَكْتَبُ المُدَرِّسِ",
+     "fr": "le bureau du professeur",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَكاتِبُ",
+     "fr": "bureaux (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : مَكْتَبٌ"
+    },
+    {
+     "ar": "كُرْسِيٌّ",
+     "fr": "chaise",
+     "cat": "nom"
+    },
+    {
+     "ar": "كَراسِيُّ",
+     "fr": "chaises (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : كُرْسِيٌّ"
+    },
+    {
+     "ar": "كِتابٌ",
+     "fr": "livre",
+     "cat": "nom"
+    },
+    {
+     "ar": "كُتُبٌ",
+     "fr": "livres (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : كِتابٌ"
+    },
+    {
+     "ar": "قَلَمٌ",
+     "fr": "stylo",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَقْلامٌ",
+     "fr": "stylos (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : قَلَمٌ"
+    },
+    {
+     "ar": "مُدَرِّسٌ",
+     "fr": "professeur, enseignant",
+     "cat": "nom"
+    },
+    {
+     "ar": "تِلْمِيذٌ",
+     "fr": "eleve",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُراقِبٌ",
+     "fr": "surveillant",
+     "cat": "nom"
+    },
+    {
+     "ar": "جَرَسٌ",
+     "fr": "sonnerie, cloche",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَرِنُّ",
+     "fr": "il sonne",
+     "cat": "verbe"
+    },
+    {
+     "ar": "زَمِيلٌ",
+     "fr": "camarade, collegue",
+     "cat": "nom"
+    },
+    {
+     "ar": "بِجانِبِكَ",
+     "fr": "a cote de toi",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَجْلِسُ",
+     "fr": "il est assis, il s'assoit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَجْلِسُونَ",
+     "fr": "ils s'assoient",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَيْضاً",
+     "fr": "aussi",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "عَلَى",
+     "fr": "sur",
+     "cat": "preposition"
+    },
+    {
+     "ar": "أَحْسَنَ اللهُ إِلَيْكَ",
+     "fr": "qu'Allah te fasse du bien (remerciement)",
+     "cat": "expression"
+    },
+    {
+     "ar": "هُنَّ",
+     "fr": "elles",
+     "cat": "pronom"
+    },
+    {
+     "ar": "هُمْ",
+     "fr": "ils",
+     "cat": "pronom"
+    },
+    {
+     "ar": "أَنْتُنَّ",
+     "fr": "vous (feminin pluriel)",
+     "cat": "pronom"
+    },
+    {
+     "ar": "أَنْتُمْ",
+     "fr": "vous (masculin pluriel)",
+     "cat": "pronom"
+    },
+    {
+     "ar": "أَنْتِ",
+     "fr": "tu (feminin)",
+     "cat": "pronom"
+    },
+    {
+     "ar": "أَنْتَ",
+     "fr": "tu (masculin)",
+     "cat": "pronom"
+    },
+    {
+     "ar": "نَحْنُ",
+     "fr": "nous",
+     "cat": "pronom"
+    },
+    {
+     "ar": "نَظِيفٌ",
+     "fr": "propre",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "مُخْتَلِفَةٌ",
+     "fr": "differentes (feminin)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "يَذْهَبُ",
+     "fr": "il va",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَحْمِلُ",
+     "fr": "il porte",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَعُودُ",
+     "fr": "il revient",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَعْمَلُ",
+     "fr": "il fait, il travaille",
+     "cat": "verbe"
+    },
+    {
+     "ar": "انْتِهاءٌ",
+     "fr": "fin, achevement",
+     "cat": "nom",
+     "note": "dans بَعْدَ انْتِهاءِ ..."
+    },
+    {
+     "ar": "مَلابِسُ",
+     "fr": "vetements",
+     "cat": "pluriel",
+     "note": "dans مَلابِسَهُمْ"
+    },
+    {
+     "ar": "أَحْذِيَةٌ",
+     "fr": "chaussures",
+     "cat": "pluriel",
+     "note": "dans أَحْذِيَتَهُمْ ; singulier : حِذاءٌ"
+    },
+    {
+     "ar": "صَباحاً",
+     "fr": "le matin",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "مَساءً",
+     "fr": "le soir",
+     "cat": "adverbe",
+     "note": "forme imprimee : فِي المَساءِ"
+    },
+    {
+     "ar": "ظُهْراً",
+     "fr": "a midi",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "مَغْرِباً",
+     "fr": "au coucher du soleil",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "لَيْلاً",
+     "fr": "la nuit",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "عُمّالٌ",
+     "fr": "ouvriers (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : عامِلٌ"
+    },
+    {
+     "ar": "مَتَى",
+     "fr": "quand ?",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "ماذا",
+     "fr": "que ? quoi ?",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "لِماذا",
+     "fr": "pourquoi ?",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "كَمْ",
+     "fr": "combien ?",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "كَمْ فَصْلاً",
+     "fr": "combien de classes ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "كَمْ يَوْماً",
+     "fr": "combien de jours ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "كَمْ حِصَّةً",
+     "fr": "combien de seances ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "كَمْ كِتاباً",
+     "fr": "combien de livres ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "كَمْ صَلاةً",
+     "fr": "combien de prieres ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "كَمْ رَكْعَةً",
+     "fr": "combien de rak'a ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "رَكْعَةٌ",
+     "fr": "rak'a (unite de la priere)",
+     "cat": "nom"
+    },
+    {
+     "ar": "صَلاةُ الصُّبْحِ",
+     "fr": "la priere du matin",
+     "cat": "expression"
+    },
+    {
+     "ar": "صَلاةٌ",
+     "fr": "priere",
+     "cat": "nom"
+    },
+    {
+     "ar": "أُصَلِّي",
+     "fr": "je prie",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تُصَلِّي",
+     "fr": "tu pries (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَقْرَأُ",
+     "fr": "tu lis (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَتَعَلَّمُ",
+     "fr": "tu apprends (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يُدَرِّسُكَ",
+     "fr": "il t'enseigne",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تُحِبُّ",
+     "fr": "tu aimes (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الأُسْبُوعُ",
+     "fr": "la semaine",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَوْمٌ",
+     "fr": "jour",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَيّامٌ",
+     "fr": "jours (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : يَوْمٌ"
+    },
+    {
+     "ar": "خَمْسَةُ أَيّامٍ",
+     "fr": "cinq jours",
+     "cat": "expression",
+     "note": "nombre masculin devant le pluriel d'un nom masculin"
+    },
+    {
+     "ar": "خَمْسُ حِصَصٍ",
+     "fr": "cinq seances",
+     "cat": "expression",
+     "note": "nombre feminin sans ta marbuta devant un nom feminin"
+    },
+    {
+     "ar": "بَيْتٌ",
+     "fr": "maison, chez soi",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَهْجَعٌ",
+     "fr": "pavillon d'hebergement",
+     "cat": "nom"
+    },
+    {
+     "ar": "غَداءٌ",
+     "fr": "dejeuner",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَتَناوَلُ",
+     "fr": "je prends (un repas)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَنامُ",
+     "fr": "je dors",
+     "cat": "verbe"
+    },
+    {
+     "ar": "كَمِ السّاعَةُ ؟",
+     "fr": "quelle heure est-il ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "السّاعَةُ",
+     "fr": "l'heure",
+     "cat": "nom"
+    },
+    {
+     "ar": "الواحِدَةُ",
+     "fr": "une heure (ordinal feminin)",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "الثّانِيَةُ",
+     "fr": "deux heures",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "الثّالِثَةُ",
+     "fr": "trois heures",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "الرّابِعَةُ",
+     "fr": "quatre heures",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "الخامِسَةُ",
+     "fr": "cinq heures",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "السّادِسَةُ",
+     "fr": "six heures",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "السّابِعَةُ",
+     "fr": "sept heures",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "العاشِرَةُ",
+     "fr": "dix heures",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "بَعْدَ",
+     "fr": "apres",
+     "cat": "preposition"
+    },
+    {
+     "ar": "قَبْلَ",
+     "fr": "avant",
+     "cat": "preposition"
+    },
+    {
+     "ar": "مِنْ",
+     "fr": "de",
+     "cat": "preposition"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "dialogue 1, exercice 1 : ecouter et repeter 5 couples de phrases masculin / feminin (أنا, أنتَ/أنتِ, نحن, هم/هنّ, أنتم/أنتنّ + طالب جديد)",
+     "items": 5
+    },
+    {
+     "n": 2,
+     "type": "dialogue 1, exercice 2 : remettre dans l'ordre les mots de 5 phrases",
+     "items": 5
+    },
+    {
+     "n": 3,
+     "type": "dialogue 1, exercice 3 : completer 3 courts textes (أ, ب, ج) par le mot qui convient",
+     "items": 3
+    },
+    {
+     "n": 4,
+     "type": "dialogue 1, exercice 4 : souligner la bonne reponse dans un tableau de 4 questions avec 3 choix chacune",
+     "items": 4
+    },
+    {
+     "n": 5,
+     "type": "dialogue 1, exercice 5 : dire ce que fait chaque personne dans la section (المدرس, التلميذ, المراقب)",
+     "items": 3
+    },
+    {
+     "n": 6,
+     "type": "dialogue 1, exercice 6 (pour la conversation) : 8 questions orales (ou tu apprends, combien de classes, qui t'enseigne le Coran, quand tu vas a la section, pourquoi, si tu l'aimes, quand sonne la cloche, nom de ton voisin)",
+     "items": 8
+    },
+    {
+     "n": 7,
+     "type": "dialogue 2, exercice 1 : repondre a 8 questions personnelles sur ses horaires et ses seances d'etude",
+     "items": 8
+    },
+    {
+     "n": 8,
+     "type": "dialogue 2, exercice 2 : completer 5 phrases par un ou plusieurs mots (horaires, matieres, nombre de jours / seances)",
+     "items": 5
+    },
+    {
+     "n": 9,
+     "type": "dialogue 2, exercice 3 : remettre dans l'ordre les mots de 5 phrases",
+     "items": 5
+    },
+    {
+     "n": 10,
+     "type": "dialogue 2, exercice 4 : lire l'heure sur 6 horloges dessinees (1 h a 6 h)",
+     "items": 6
+    },
+    {
+     "n": 11,
+     "type": "dialogue 2, exercice 5 : ecouter et repeter 4 phrases (aller a la section a 7 h, rentrer a 13 h, dejeuner a 14 h, dormir a 22 h)",
+     "items": 4
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : dialogue 1 (pdf pp. 31-32) lu a 100 dpi sans zoom : voyelles non recopiees ligne par ligne",
+    "VERIFIE AU ZOOM : pdf p. 31 a 200 dpi : le livre imprime bien « عَلا » (coquille) ; l'entree garde la forme correcte عَلَى",
+    "VERIFIE AU ZOOM : pdf p. 31 a 200 dpi : le livre imprime bien « عَلا » (coquille) ; l'entree garde la forme correcte عَلَى",
+    "exercice 4 (pdf p. 35) : les 4 questions sont dans le tableau ; les mots proposes (الطلاب/الكتب/العمال ; في المساء/صباحاً/ليلاً ; كتبهم/ملابسهم/أحذيتهم ; صباحاً/مغرباً/ظهراً) sont releves ; pas de cle de reponse",
+    "exercice 5 (pdf pp. 35-36) : les 3 questions imprimees sont (1) المدرس (2) التلميذ (3) المراقب",
+    "NOTE (texte non repris dans l'application ; sans effet sur les entrees) : exercice 10 (pdf p. 41) : les 6 heures sont indiquees par des dessins ; legendes imprimees السّاعة الواحدة ... السّادسة ; le dessin de l'heure 6 montre une aiguille unique : lecture a confirmer",
+    "VERIFIE AU ZOOM : pdf p. 36 a 200 dpi : imprime « الْمُراقِبُ » ; voyelles conformes",
+    "numerotation continue des exercices (1 a 11) ajoutee par moi ; le livre numerote de 1 a 6 puis de 1 a 5"
+   ]
+  }
+ ]
+}

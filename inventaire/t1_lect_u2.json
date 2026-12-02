@@ -1,0 +1,585 @@
+{
+ "_description": "Lecture T1, unite 2 (pdf 9-15). 'boite' = encadre. Pas d'encadre dans cette unite.",
+ "fiches": [
+  {
+   "id": "T1-LECT-U2-L1",
+   "livre": "T1 lecture",
+   "unite": "2",
+   "titre_ar": "في عِمادَةِ القَبُولِ",
+   "titre_fr": "Au bureau d'admission",
+   "pages_pdf": [
+    9,
+    11
+   ],
+   "forme": "dialogue entre un etudiant et un employe + 3 exercices",
+   "notions": [
+    "premier contact administratif : saluer, se presenter comme nouvel etudiant et dire son pays",
+    "formules de politesse : أَهْلاً وَسَهْلاً, شُكْراً جَزِيلاً, عَفْواً, وَفَّقَكَ اللهُ",
+    "impératif masculin singulier : اذْهَبْ إِلى ..., إِمْلَأْ هذِهِ الاسْتِمارَةَ",
+    "demander la direction d'un service : أَيْنَ قِسْمُ الإِسْكانِ؟ ; reponse : فِي عِمادَةِ شُؤُونِ الطُّلّابِ",
+    "annexion (إضافة) : قِسْمُ الإِسْكانِ, عِمادَةُ القَبُولِ, عِمادَةُ شُؤُونِ الطُّلّابِ",
+    "questions avec مِنْ أَيْنَ, ماذا, أَيْنَ, هَلْ",
+    "passe : مَلأَ حَسَنٌ (il a rempli), ذَهَبْتَ (tu es alle) ; present : يَمْلَأُ"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "عِمادَةُ القَبُولِ",
+     "fr": "bureau d'admission",
+     "cat": "expression",
+     "note": "عِمادَةٌ = doyennat, direction d'un service universitaire ; imprime « عِمادَةِ القَبُولِ » (p. 9)"
+    },
+    {
+     "ar": "عِمادَةُ شُؤُونِ الطُّلّابِ",
+     "fr": "bureau des affaires etudiantes",
+     "cat": "expression"
+    },
+    {
+     "ar": "مُوَظَّفٌ",
+     "fr": "employe, fonctionnaire",
+     "cat": "nom"
+    },
+    {
+     "ar": "قَبُولٌ",
+     "fr": "admission, acceptation",
+     "cat": "nom"
+    },
+    {
+     "ar": "شُؤُونٌ",
+     "fr": "affaires, services",
+     "cat": "nom",
+     "note": "pluriel ; singulier : شَأْنٌ"
+    },
+    {
+     "ar": "قِسْمٌ",
+     "fr": "section, departement",
+     "cat": "nom"
+    },
+    {
+     "ar": "إِسْكانٌ",
+     "fr": "logement, hebergement",
+     "cat": "nom"
+    },
+    {
+     "ar": "قِسْمُ الإِسْكانِ",
+     "fr": "service du logement",
+     "cat": "expression"
+    },
+    {
+     "ar": "اسْتِمارَةٌ",
+     "fr": "formulaire",
+     "cat": "nom"
+    },
+    {
+     "ar": "هذِهِ",
+     "fr": "celle-ci, cette (feminin)",
+     "cat": "demonstratif"
+    },
+    {
+     "ar": "إِمْلَأْ",
+     "fr": "remplis ! (imperatif)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَمْلَأُ",
+     "fr": "il remplit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مَلَأَ",
+     "fr": "il a rempli",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اذْهَبْ",
+     "fr": "va ! (imperatif)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "ذَهَبْتَ",
+     "fr": "tu es alle (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الآنَ",
+     "fr": "maintenant",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "جَمِيلٌ",
+     "fr": "beau ; (ici) tres bien, parfait",
+     "cat": "adjectif",
+     "note": "sens ici « tres bien » (verifie au zoom)"
+    },
+    {
+     "ar": "أَهْلاً وَسَهْلاً",
+     "fr": "bienvenue",
+     "cat": "expression"
+    },
+    {
+     "ar": "شُكْراً جَزِيلاً",
+     "fr": "merci beaucoup",
+     "cat": "expression"
+    },
+    {
+     "ar": "عَفْواً",
+     "fr": "de rien, je vous en prie",
+     "cat": "expression"
+    },
+    {
+     "ar": "وَفَّقَكَ اللهُ",
+     "fr": "qu'Allah te donne la reussite",
+     "cat": "expression"
+    },
+    {
+     "ar": "ماذا",
+     "fr": "que ? quoi ?",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "هَلْ",
+     "fr": "est-ce que (question oui / non)",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "مَعَ",
+     "fr": "avec",
+     "cat": "preposition"
+    },
+    {
+     "ar": "جارٌ",
+     "fr": "voisin",
+     "cat": "nom",
+     "note": "dans مَعَ جارِكَ"
+    },
+    {
+     "ar": "فَصْلٌ",
+     "fr": "classe, salle de classe",
+     "cat": "nom"
+    },
+    {
+     "ar": "بَلَدٌ",
+     "fr": "pays",
+     "cat": "nom"
+    },
+    {
+     "ar": "كُلِّيَّةٌ",
+     "fr": "faculte",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَسْجِدٌ",
+     "fr": "mosquee",
+     "cat": "nom"
+    },
+    {
+     "ar": "جامِعَةٌ",
+     "fr": "universite",
+     "cat": "nom"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "repondre a 4 questions sur le dialogue (reponse complete)",
+     "items": 4
+    },
+    {
+     "n": 2,
+     "type": "substitution : remplacer 'قِسْمِ الإِسْكانِ' par un mot donne (modele : اذْهَبْ إِلى الفَصْلِ) ; 4 mots : الجامعة, البلد, الكلية, المسجد",
+     "items": 4
+    },
+    {
+     "n": 3,
+     "type": "dialogue a deux voix avec un voisin (roles ط١ et ط٢) : se presenter, demander le service du logement, remercier",
+     "items": 1
+    }
+   ],
+   "a_verifier": [
+    "VERIFIE AU ZOOM : pdf p. 9 a 200 dpi : imprime « جَمِيلٌ اذهَبِ الآن إلى قسم الإسكان » : employe comme approbation (« tres bien, parfait »)",
+    "VERIFIE AU ZOOM : pdf p. 9 a 300 dpi : le livre imprime « عِمادَةِ القَبُولِ » et « عِمادَةِ شُؤُونِ الطُّلّابِ » (mim, pas ya) : lecture 'عِيادَة' corrigee partout dans la fiche (titre, notions, entrees)",
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : texte lu a 100 dpi sans zoom"
+   ]
+  },
+  {
+   "id": "T1-LECT-U2-L2",
+   "livre": "T1 lecture",
+   "unite": "2",
+   "titre_ar": "المُسْلِمُ أَخُو المُسْلِمِ",
+   "titre_fr": "Le musulman est le frere du musulman",
+   "pages_pdf": [
+    12,
+    15
+   ],
+   "forme": "texte court d'environ 6 lignes (un etudiant et ses colocataires, avec un verset et deux hadiths) + 6 exercices (vrai / faux, questions, choix, singulier, ordinaux a ecouter, remise en ordre)",
+   "notions": [
+    "un nouvel etudiant presente son logement : residence universitaire, batiment, etage, numero de chambre",
+    "le texte cite un verset coranique et deux hadiths ; les sources des hadiths sont donnees en bas de page (le Sahih d'al-Bukhari ; al-Bukhari et Muslim)",
+    "fraternite en islam : نَحْنُ إِخْوَةٌ فِي الإِسْلامِ ; le musulman aime pour son frere ce qu'il aime pour lui-meme",
+    "annexion avec 'frere' : أَخُو المُسْلِمِ (أَخٌ devient أَخُو devant un complement)",
+    "pluriel masculin sain : مُؤْمِنُونَ, مُسْلِمُونَ ; pluriel irregulier : إِخْوَةٌ, مَهاجِعُ, غُرَفٌ",
+    "nombres ordinaux masculins 1 a 8 (pour مَهْجَعٌ) et 1 a 5 (pour دَوْرٌ), feminins 1 a 12 (pour غُرْفَةٌ) ; l'ordinal s'accorde avec le nom et suit le nom",
+    "verbe au present 3e personne : يَسْكُنُ, يَدْرُسُ ; negation avec لا + present dans le hadith : لا يُؤْمِنُ",
+    "exercice 6 : remettre dans l'ordre des mots pour former une phrase (4 phrases)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "يَدْرُسُ",
+     "fr": "il etudie",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَسْكُنُ",
+     "fr": "il habite",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَسْكُنُ",
+     "fr": "j'habite",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَسْكُنُ",
+     "fr": "tu habites (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "سَكَنٌ",
+     "fr": "logement, residence",
+     "cat": "nom",
+     "note": "dans سَكَنُ الجامِعَةِ"
+    },
+    {
+     "ar": "مَهْجَعٌ",
+     "fr": "dortoir, pavillon d'hebergement",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَهاجِعُ",
+     "fr": "dortoirs (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : مَهْجَعٌ"
+    },
+    {
+     "ar": "دَوْرٌ",
+     "fr": "etage",
+     "cat": "nom"
+    },
+    {
+     "ar": "غُرْفَةٌ",
+     "fr": "chambre",
+     "cat": "nom"
+    },
+    {
+     "ar": "غُرَفٌ",
+     "fr": "chambres (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : غُرْفَةٌ"
+    },
+    {
+     "ar": "مَعِي",
+     "fr": "avec moi",
+     "cat": "preposition"
+    },
+    {
+     "ar": "نَحْنُ",
+     "fr": "nous",
+     "cat": "pronom"
+    },
+    {
+     "ar": "أَخٌ",
+     "fr": "frere",
+     "cat": "nom"
+    },
+    {
+     "ar": "إِخْوَةٌ",
+     "fr": "freres (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : أَخٌ"
+    },
+    {
+     "ar": "الحَمْدُ لِلَّهِ",
+     "fr": "louange a Allah",
+     "cat": "expression"
+    },
+    {
+     "ar": "بِلادُنا",
+     "fr": "nos pays",
+     "cat": "nom",
+     "note": "بِلادٌ = pays (pluriel de بَلَدٌ) + ـنا"
+    },
+    {
+     "ar": "مُخْتَلِفَةٌ",
+     "fr": "differents, divers",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "الإِسْلامُ",
+     "fr": "l'islam",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُؤْمِنٌ",
+     "fr": "croyant",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُؤْمِنُونَ",
+     "fr": "croyants (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : مُؤْمِنٌ"
+    },
+    {
+     "ar": "مُسْلِمٌ",
+     "fr": "musulman",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُسْلِمُونَ",
+     "fr": "musulmans (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : مُسْلِمٌ"
+    },
+    {
+     "ar": "قالَ",
+     "fr": "il a dit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اللهُ تَعالى",
+     "fr": "Allah, le Tres-Haut",
+     "cat": "expression"
+    },
+    {
+     "ar": "رَسُولُ اللهِ",
+     "fr": "le Messager d'Allah",
+     "cat": "expression"
+    },
+    {
+     "ar": "صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+     "fr": "qu'Allah le comble de ses eloges et le salue (formule apres le nom du Prophete)",
+     "cat": "expression",
+     "note": "ecrite aussi sous la forme du symbole ﷺ"
+    },
+    {
+     "ar": "عَلَيْهِ الصَّلاةُ وَالسَّلامُ",
+     "fr": "sur lui la priere et la paix",
+     "cat": "expression"
+    },
+    {
+     "ar": "لا يُؤْمِنُ",
+     "fr": "il ne croit pas (pleinement)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَحَدُكُمْ",
+     "fr": "l'un de vous",
+     "cat": "expression"
+    },
+    {
+     "ar": "حَتَّى",
+     "fr": "jusqu'a ce que, afin que",
+     "cat": "conjonction"
+    },
+    {
+     "ar": "يُحِبُّ",
+     "fr": "il aime",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أُحِبُّ",
+     "fr": "j'aime",
+     "cat": "verbe"
+    },
+    {
+     "ar": "لِأَخِيهِ",
+     "fr": "pour son frere",
+     "cat": "expression"
+    },
+    {
+     "ar": "لِنَفْسِهِ",
+     "fr": "pour lui-meme",
+     "cat": "expression"
+    },
+    {
+     "ar": "نَفْسٌ",
+     "fr": "soi, ame, personne",
+     "cat": "nom"
+    },
+    {
+     "ar": "ما",
+     "fr": "ce que (relatif)",
+     "cat": "particule",
+     "note": "dans لِأَخِيهِ ما يُحِبُّ"
+    },
+    {
+     "ar": "صَدِيقٌ",
+     "fr": "ami",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَبٌ",
+     "fr": "pere",
+     "cat": "nom"
+    },
+    {
+     "ar": "ابْنٌ",
+     "fr": "fils",
+     "cat": "nom"
+    },
+    {
+     "ar": "أُمٌّ",
+     "fr": "mere",
+     "cat": "nom"
+    },
+    {
+     "ar": "غانا",
+     "fr": "Ghana",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أَمْرِيكا",
+     "fr": "Amerique",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الأَوَّلُ",
+     "fr": "le premier (m.)",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "الثّانِي",
+     "fr": "le deuxieme (m.)",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "الثّالِثُ",
+     "fr": "le troisieme (m.)",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "الرّابِعُ",
+     "fr": "le quatrieme (m.)",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "الخامِسُ",
+     "fr": "le cinquieme (m.)",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "السّادِسُ",
+     "fr": "le sixieme (m.)",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "السّابِعُ",
+     "fr": "le septieme (m.)",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "الثّامِنُ",
+     "fr": "le huitieme (m.)",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "الأُولى",
+     "fr": "la premiere (f.)",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "الثّانِيَةُ",
+     "fr": "la deuxieme (f.)",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "الثّالِثَةُ",
+     "fr": "la troisieme (f.)",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "الرّابِعَةُ",
+     "fr": "la quatrieme (f.)",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "الخامِسَةُ",
+     "fr": "la cinquieme (f.)",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "السّادِسَةُ",
+     "fr": "la sixieme (f.)",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "السّابِعَةُ",
+     "fr": "la septieme (f.)",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "الثّامِنَةُ",
+     "fr": "la huitieme (f.)",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "التّاسِعَةُ",
+     "fr": "la neuvieme (f.)",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "العاشِرَةُ",
+     "fr": "la dixieme (f.)",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "الحادِيَةَ عَشْرَةَ",
+     "fr": "la onzieme (f.)",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "الثّانِيَةَ عَشْرَةَ",
+     "fr": "la douzieme (f.)",
+     "cat": "ordinal"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "vrai / faux (صحيح أو خطأ) : phrases dictees par le professeur (مرشد المعلم), non imprimees",
+     "items": 0
+    },
+    {
+     "n": 2,
+     "type": "repondre a 4 questions sur le texte (reponse complete)",
+     "items": 4
+    },
+    {
+     "n": 3,
+     "type": "choisir la bonne fin de phrase parmi 3 propositions et la marquer (صح) ; 3 phrases",
+     "items": 3
+    },
+    {
+     "n": 4,
+     "type": "donner le singulier de 5 mots (إخوة, مؤمنون, مسلمون, مهاجع, غرف)",
+     "items": 5
+    },
+    {
+     "n": 5,
+     "type": "ecouter et repeter les nombres ordinaux (batiment, etage, chambre) : exercice audio",
+     "items": 3
+    },
+    {
+     "n": 6,
+     "type": "remettre en ordre les mots de 4 phrases",
+     "items": 4
+    }
+   ],
+   "a_verifier": [
+    "exercice 1 : le livre renvoie au guide du professeur ; les phrases vrai / faux ne sont pas imprimees dans le livre de l'eleve",
+    "ordinaux masculins imprimes seulement jusqu'a 8 (batiment) et 5 (etage) ; les ordinaux feminins vont jusqu'a 12 et la liste se termine par des points de suspension",
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : texte lu a 100 dpi sans zoom : voyelles des citations (verset, hadiths) a confirmer",
+    "NOTE (proposition d'exercice relevee telle qu'imprimee) : item 3 de l'exercice 3 : une des 3 propositions parait mal formee (الأم لأخيه) : a verifier"
+   ]
+  }
+ ]
+}

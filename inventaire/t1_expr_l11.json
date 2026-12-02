@@ -1,0 +1,524 @@
+{
+ "_description": "Expression T1, lecon 11 'نشاط ومراجعة' (activite et revision finale), pdf 129-134. Derniere unite du livre ; le PDF se termine a la page 134 sur l'item 10 de 'أتعرف من أنا ؟'. Pas de dialogue. Pas d'encadre.",
+ "fiches": [
+  {
+   "id": "T1-EXPR-L11",
+   "livre": "T1 expression",
+   "unite": "11",
+   "titre_ar": "نَشاطٌ وَمُراجَعَةٌ",
+   "titre_fr": "Activite et revision finale",
+   "pages_pdf": [
+    129,
+    134
+   ],
+   "forme": "pas de dialogue ; 6 rubriques de revision : mimer 12 actions (أنا أفعل), 12 questions de reflexion (فكر), 7 reponses a transformer en questions, un dialogue a completer chez le medecin (تخيل), un exercice de substitution avec pronoms (10 phrases), 10 devinettes de metiers (أتعرف من أنا ؟) ; 6 pages",
+   "notions": [
+    "rubrique 'أنا أفعل' : lire une phrase puis la mimer devant les etudiants ; 12 actions : essuyer et ecrire au tableau, lire, jouer au ballon, nager, examiner un malade, regarder le ciel, prendre un repas, parler avec un camarade, s'asseoir, dormir, conduire",
+    "rubrique 'فكر ... فكر واعرف الإجابة' : 12 definitions ou questions de culture generale a deviner (la priere en groupe, la salutation de l'islam, la formule avant le repas, a l'entree de la mosquee, en rencontrant un ami, au revoir, le mois avant l'Aid al-Fitr, l'oncle paternel, le grand-pere, la montre, la priere de ramadan)",
+    "rubrique 'هات أسئلة لإجابات التالية' : former des questions pour 7 reponses (heure de voyage, profession, prix, lieu du repas, possession, position, qui soigne le malade)",
+    "rubrique 'تخيل' : imaginer qu'on est malade et repondre aux questions du medecin (ce que l'on ressent, depuis quand, ce qu'on a mange au diner, si l'on a dormi juste apres)",
+    "rubrique 'أعد الجمل' : remplacer le sujet et le complement selon un modele (أنا أشعر بالبرد / أنا أشعر بالحر / نحن نشعر بالحر / نحن نشعر بالسعادة) ; avec أنا, نحن, أنت, هو, هي",
+    "rubrique 'أتعرف من أنا ؟' : 10 devinettes de metiers dont la reponse est : le muezzin, le medecin, l'imam, l'enseignant, l'infirmier, le paysan, le juge, l'epicier, le macon, le pilote (les reponses ne sont pas imprimees)",
+    "la revision recouvre les lecons 1 a 10 : salutations, heures, prieres, voyages, repas, sante, poste, librairie",
+    "consignes nouvelles : اِقْرَأِ الجُمْلَةَ ثُمَّ حاوِلْ تَطْبِيقَهُ أَمامَ الطُّلّابِ, فَكِّرْ وَاعْرِفِ الإِجابَةَ, هاتِ أَسْئِلَةً لِإِجاباتٍ التّالِيَةِ, تَخَيَّلْ, أَعِدِ الجُمَلَ الآتِيَةَ مُسْتَعْمِلاً الكَلِماتِ الَّتِي بَيْنَ القَوْسَيْنِ كَما فِي المِثالِ, أَتَعْرِفُ مَنْ أَنا ؟"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "نَشاطٌ",
+     "fr": "activite",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُراجَعَةٌ",
+     "fr": "revision",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَنا أَفْعَلُ",
+     "fr": "moi, je fais",
+     "cat": "expression"
+    },
+    {
+     "ar": "تَطْبِيقٌ",
+     "fr": "mise en pratique",
+     "cat": "nom",
+     "note": "forme imprimee : تَطْبِيقَهُ"
+    },
+    {
+     "ar": "أَمْسَحُ",
+     "fr": "j'essuie",
+     "cat": "verbe"
+    },
+    {
+     "ar": "السَّبُّورَةُ",
+     "fr": "le tableau",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَكْتُبُ",
+     "fr": "j'ecris",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَقْرَأُ",
+     "fr": "je lis",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَلْعَبُ",
+     "fr": "je joue",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الكُرَةُ",
+     "fr": "le ballon",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَسْبَحُ",
+     "fr": "je nage",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الماءُ",
+     "fr": "l'eau",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَفْحَصُ",
+     "fr": "j'examine",
+     "cat": "verbe"
+    },
+    {
+     "ar": "المَرِيضُ",
+     "fr": "le malade",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَنْظُرُ",
+     "fr": "je regarde",
+     "cat": "verbe"
+    },
+    {
+     "ar": "السَّماءُ",
+     "fr": "le ciel",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَتَناوَلُ",
+     "fr": "je prends (un repas)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الطَّعامُ",
+     "fr": "la nourriture",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَتَكَلَّمُ",
+     "fr": "je parle",
+     "cat": "verbe"
+    },
+    {
+     "ar": "زَمِيلٌ",
+     "fr": "camarade",
+     "cat": "nom",
+     "note": "dans زَمِيلِي : mon camarade"
+    },
+    {
+     "ar": "أَجْلِسُ",
+     "fr": "je m'assois",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الكُرْسِيُّ",
+     "fr": "la chaise",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَنامُ",
+     "fr": "je dors",
+     "cat": "verbe"
+    },
+    {
+     "ar": "السَّرِيرُ",
+     "fr": "le lit",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَقُودُ",
+     "fr": "je conduis",
+     "cat": "verbe"
+    },
+    {
+     "ar": "السَّيّارَةُ",
+     "fr": "la voiture",
+     "cat": "nom"
+    },
+    {
+     "ar": "فَكِّرْ",
+     "fr": "reflechis !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اعْرِفِ الإِجابَةَ",
+     "fr": "trouve la reponse !",
+     "cat": "expression"
+    },
+    {
+     "ar": "يُؤَدِّيها",
+     "fr": "il l'accomplit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "المُسْلِمُونَ",
+     "fr": "les musulmans",
+     "cat": "pluriel",
+     "note": "singulier : مُسْلِمٌ"
+    },
+    {
+     "ar": "جَماعَةً",
+     "fr": "en groupe",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "تَحِيَّةُ الإِسْلامِ",
+     "fr": "la salutation de l'islam",
+     "cat": "expression"
+    },
+    {
+     "ar": "ماذا أَقُولُ قَبْلَ أَنْ أَتَناوَلَ الطَّعامَ",
+     "fr": "que dis-je avant de prendre le repas ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "ماذا تَقُولُ إِذا دَخَلْتَ المَسْجِدَ",
+     "fr": "que dis-tu en entrant a la mosquee ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "ماذا تَقُولُ فِي الوَداعِ",
+     "fr": "que dis-tu en te quittant ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَتَى تَقُولُ السَّلامُ عَلَيْكُمْ",
+     "fr": "quand dis-tu 'as-salamu 'alaykum' ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "الشَّهْرُ الَّذِي قَبْلَ عِيدِ الفِطْرِ",
+     "fr": "le mois qui precede l'Aid al-Fitr",
+     "cat": "expression"
+    },
+    {
+     "ar": "عِيدُ الفِطْرِ",
+     "fr": "l'Aid al-Fitr (fete de la fin du jeune)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أَخُو الأَبِ",
+     "fr": "le frere du pere (oncle paternel)",
+     "cat": "expression"
+    },
+    {
+     "ar": "والِدُ الأَبِ",
+     "fr": "le pere du pere (grand-pere)",
+     "cat": "expression"
+    },
+    {
+     "ar": "الأُمُّ",
+     "fr": "la mere",
+     "cat": "nom"
+    },
+    {
+     "ar": "الأَبُ",
+     "fr": "le pere",
+     "cat": "nom"
+    },
+    {
+     "ar": "نَعْرِفُ بِها الوَقْتَ",
+     "fr": "nous connaissons l'heure grace a elle",
+     "cat": "expression"
+    },
+    {
+     "ar": "الوَقْتُ",
+     "fr": "le temps, l'heure",
+     "cat": "nom"
+    },
+    {
+     "ar": "نُصَلِّيها فِي رَمَضانَ فَقَطْ",
+     "fr": "nous la faisons seulement en ramadan",
+     "cat": "expression"
+    },
+    {
+     "ar": "رَمَضانُ",
+     "fr": "Ramadan",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أُسافِرُ فِي السّاعَةِ السّابِعَةِ صَباحاً",
+     "fr": "je voyage a sept heures du matin",
+     "cat": "expression"
+    },
+    {
+     "ar": "هُوَ طالِبٌ",
+     "fr": "il est etudiant",
+     "cat": "expression"
+    },
+    {
+     "ar": "هَذا القَلَمُ بِرِيالَيْنِ",
+     "fr": "ce stylo coute deux riyals",
+     "cat": "expression"
+    },
+    {
+     "ar": "سَأَتَناوَلُ طَعامَ الغَداءِ فِي المَطْعَمِ",
+     "fr": "je prendrai le repas du midi au restaurant",
+     "cat": "expression"
+    },
+    {
+     "ar": "هَذا كِتابِي",
+     "fr": "voici mon livre",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَمامَ المَسْجِدِ",
+     "fr": "devant la mosquee",
+     "cat": "expression"
+    },
+    {
+     "ar": "الطَّبِيبُ يُعالِجُ المَرِيضَ",
+     "fr": "le medecin soigne le malade",
+     "cat": "expression"
+    },
+    {
+     "ar": "تَخَيَّلْ",
+     "fr": "imagine !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَصْبَحْتَ",
+     "fr": "tu es devenu (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَلَمٌ شَدِيدٌ",
+     "fr": "une forte douleur",
+     "cat": "expression"
+    },
+    {
+     "ar": "بَطْنٌ",
+     "fr": "ventre",
+     "cat": "nom",
+     "note": "dans بَطْنِكَ : ton ventre"
+    },
+    {
+     "ar": "فِيمَ تُجِيبُ",
+     "fr": "que reponds-tu ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "بِماذا تَشْعُرُ",
+     "fr": "qu'est-ce que tu ressens ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَتَى شَعَرْتَ بِالأَلَمِ",
+     "fr": "quand as-tu senti la douleur ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "ماذا تَناوَلْتَ أَمْسِ فِي العَشاءِ",
+     "fr": "qu'as-tu mange hier soir ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "هَلْ نِمْتَ بَعْدَ الأَكْلِ مُباشَرَةً",
+     "fr": "as-tu dormi juste apres le repas ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "مُباشَرَةً",
+     "fr": "directement, aussitot",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "أَشْعُرُ بِالبَرْدِ",
+     "fr": "j'ai froid",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَشْعُرُ بِالحَرِّ",
+     "fr": "j'ai chaud",
+     "cat": "expression"
+    },
+    {
+     "ar": "نَشْعُرُ بِالسَّعادَةِ",
+     "fr": "nous nous sentons heureux",
+     "cat": "expression"
+    },
+    {
+     "ar": "السَّعادَةُ",
+     "fr": "le bonheur",
+     "cat": "nom"
+    },
+    {
+     "ar": "الفَرَحُ",
+     "fr": "la joie",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَرَضُ",
+     "fr": "la maladie",
+     "cat": "nom"
+    },
+    {
+     "ar": "الأَلَمُ",
+     "fr": "la douleur",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَتَعْرِفُ مَنْ أَنا",
+     "fr": "sais-tu qui je suis ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "أُنادِي النّاسَ لِلصَّلاةِ وَالفَلاحِ",
+     "fr": "j'appelle les gens a la priere et au succes (muezzin)",
+     "cat": "expression"
+    },
+    {
+     "ar": "أُعالِجُ المَرْضَى وَأَصِفُ لَهُمُ العِلاجَ",
+     "fr": "je soigne les malades et leur prescris le traitement (medecin)",
+     "cat": "expression"
+    },
+    {
+     "ar": "أُصَلِّي بِالنّاسِ",
+     "fr": "je dirige la priere des gens (imam)",
+     "cat": "expression"
+    },
+    {
+     "ar": "أُعَلِّمُ الطُّلّابَ",
+     "fr": "j'enseigne aux etudiants (professeur)",
+     "cat": "expression"
+    },
+    {
+     "ar": "أُساعِدُ الطَّبِيبَ فِي عَمَلِهِ",
+     "fr": "j'aide le medecin dans son travail (infirmier)",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَفْلَحُ الأَرْضَ وَأَرْوِي الزَّرْعَ",
+     "fr": "je laboure la terre et j'irrigue les cultures (paysan)",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَحْكُمُ بَيْنَ النّاسِ بِالعَدْلِ",
+     "fr": "je juge entre les gens avec justice (juge)",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَعْمَلُ فِي البِقالَةِ",
+     "fr": "je travaille a l'epicerie (epicier)",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَبْنِي المَنازِلَ",
+     "fr": "je construis des maisons (macon)",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَقُودُ الطّائِرَةَ",
+     "fr": "je pilote l'avion (pilote)",
+     "cat": "expression"
+    },
+    {
+     "ar": "النّاسُ",
+     "fr": "les gens",
+     "cat": "nom"
+    },
+    {
+     "ar": "الفَلاحُ",
+     "fr": "le succes, le salut",
+     "cat": "nom"
+    },
+    {
+     "ar": "عَدْلٌ",
+     "fr": "justice",
+     "cat": "nom"
+    },
+    {
+     "ar": "زَرْعٌ",
+     "fr": "culture, plantation",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَنْزِلٌ",
+     "fr": "maison",
+     "cat": "nom",
+     "note": "pluriel imprime : مَنازِلُ"
+    },
+    {
+     "ar": "أَنْتَ",
+     "fr": "tu (masculin)",
+     "cat": "pronom"
+    },
+    {
+     "ar": "هُوَ",
+     "fr": "il",
+     "cat": "pronom"
+    },
+    {
+     "ar": "هِيَ",
+     "fr": "elle",
+     "cat": "pronom"
+    },
+    {
+     "ar": "نَحْنُ",
+     "fr": "nous",
+     "cat": "pronom"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "rubrique 'أنا أفعل' (pdf pp. 129-130) : lire chaque phrase puis la mimer devant les etudiants (12 actions)",
+     "items": 12
+    },
+    {
+     "n": 2,
+     "type": "rubrique 'فكر ... فكر واعرف الإجابة' (pdf pp. 130-131) : trouver la reponse a 12 definitions ou questions (aucune reponse imprimee)",
+     "items": 12
+    },
+    {
+     "n": 3,
+     "type": "rubrique 'هات أسئلة لإجابات التالية' (pdf pp. 131-132) : ecrire la question correspondant a chacune des 7 reponses (س1 a س7)",
+     "items": 7
+    },
+    {
+     "n": 4,
+     "type": "rubrique 'تخيل' (pdf pp. 132-133) : imaginer qu'on est malade et ecrire 4 reponses du malade a un medecin dans un dialogue (replique du medecin imprimees)",
+     "items": 4
+    },
+    {
+     "n": 5,
+     "type": "rubrique 'أعد الجمل' (pdf pp. 133-134) : reecrire la phrase 'أنا أشعر بـ ...' avec les mots entre parentheses (modele : 3 exemples ; 8 lignes a remplir : الألم, نحن, الفرح, نحن, المرض, أنت, هو, هي)",
+     "items": 8
+    },
+    {
+     "n": 6,
+     "type": "rubrique 'أتعرف من أنا ؟' (pdf p. 134) : deviner le metier a partir de 10 phrases a la premiere personne",
+     "items": 10
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : pdf pp. 129-134 lus a 100 dpi sans zoom : voyelles non recopiees ligne par ligne",
+    "le PDF se termine en bas de pdf p. 134 sur l'item 10 'أَقُودُ الطّائِرَةَ' de la derniere rubrique ; aucune autre page",
+    "VERIFIE AU ZOOM : pdf p. 134 a 200 dpi : imprime « أَفْلَحُ الأَرْضَ وأَروِي الزَّرْعَ » ; voyelles conformes",
+    "numerotation de la rubrique 'فكر' : 12 items, de pdf p. 130 (items 1 a 5) a pdf p. 131 (items 6 a 12)",
+    "rubrique 5 : le tableau a 3 lignes modeles et 8 lignes a remplir ; la consigne se termine par 'كما في المثال'",
+    "mots a voyelles non imprimees ajoutes par moi : مَنْزِلٌ, مُباشَرَةً, الفَلاحُ"
+   ]
+  }
+ ]
+}

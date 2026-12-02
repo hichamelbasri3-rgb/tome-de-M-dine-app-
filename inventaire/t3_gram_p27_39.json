@@ -1,0 +1,1490 @@
+{
+ "_description": "Livre « grammaire » du Tome 3, pdf 27-39 : lecon 3 (dialogue de classe sur le passif « mabni lil-majhul », suivi de 25 exercices et notes : passif, pronoms, vocatif, relatif (nisba), mois, « إمّا », nombres a centaines, noms collectifs). Le numero imprime en bas de page vaut le numero pdf + 1. Le dialogue n'est pas recopie : il est resume en francais ; les phrases d'exemple et les versets (references At-Takwir 8-9, Al-Baqara 154, Al-Baqara 134, Al-Anbiya 23, Al-Ghashiya 17-20, Al-Baqara 184, An-Nahl 20) ne sont pas recopies ; seuls des mots isoles sont releves. La parole rapportee citee en exemple (reference imprimee « رواه البخاري ومسلم ») est notee par son sens. Les corriges ne sont pas imprimes ; toute reponse attendue ajoutee par moi est marquee. Voyelles : dialogue partiellement voyelle ; voyelles imprimees reprises, voyelles non imprimees ajoutees par moi.",
+ "fiches": [
+  {
+   "id": "T3-GRAM-L3",
+   "livre": "T3 grammaire",
+   "unite": "3",
+   "titre_ar": "الدَّرْسُ الثّالِثُ : الفِعْلُ المَبْنِيُّ لِلْمَجْهُولِ",
+   "titre_fr": "Lecon 3 : le verbe au passif (mabni lil-majhul)",
+   "pages_pdf": [
+    27,
+    39
+   ],
+   "forme": "dialogue de classe (pdf 27-30) en trois temps : retard au cours et vol d'objets, dates de naissance (du Prophete et des eleves), explication du passif avec exemples donnes par les eleves ; vingt-cinq exercices et notes (pdf 30-39) : questions, observation de passifs, tableaux de formation du passif au passe et a l'inaccompli, transformations, passif avec pronom objet (deux tableaux), analyse de versets, vocatif des noms propres, relatif (nisba), mois du calendrier, « إمّا », nombres a centaines, noms collectifs",
+   "notions": [
+    "resume du dialogue : un eleve arrive en retard parce que le restaurant a ouvert tard ; l'enseignant demande a quelle heure le restaurant ouvre chaque jour (a six heures moins le quart) ; un autre eleve dit qu'on lui a vole son livre (et d'autres affaires) la veille pendant son absence, l'enseignant lui souhaite une compensation ; l'enseignant interroge ensuite sur la date de naissance du Prophete (mois, annee de naissance : 570 apres J.-C. donnee par un eleve), puis sur celles des eleves (l'un ne en 1385 de l'Hegire, un autre en 1967, au Pakistan) ; il explique alors la regle du passif",
+    "definition : le verbe est « mabni lil-ma'lum » (actif : le sujet est connu) ou « mabni lil-majhul » (passif : le sujet n'est pas nomme) ; le sujet est supprime avec un verbe au passif et le complement d'objet prend sa place au nominatif ; il est appele « na'ib fa'il » (suppleant du sujet) ; modeles : « qatala » -> « qutila » ; « yasma'u an-nasu al-adhana » -> « yusma'u al-adhanu »",
+    "formation du passif au passe : on casse la voyelle de la lettre qui precede la derniere (kasra) et on met damma sur toute lettre vocalisee qui precede, nom: « kataba » -> « kutiba » (exercice 4)",
+    "formation du passif a l'inaccompli : on met damma sur la premiere lettre et fatha sur la lettre qui precede la derniere, ex. « yaktubu » -> « yuktabu » (exercice 5) ; pour un verbe a premiere lettre « waw » (« muthal »), la lettre « waw » n'est pas supprimee a l'inaccompli passif (note de l'exercice 5 : « yulad » de « walada »)",
+    "le sujet du passif (na'ib fa'il) est au nominatif et s'accorde avec le verbe en genre ; le verbe passif precede le na'ib fa'il, sans repetition du sujet actif (exercices 2 et 3)",
+    "passif avec un pronom comme complement d'objet (exercice 7) : le pronom d'accusatif est remplace par le pronom de nominatif qui lui correspond (« talaka » -> « su'iltu » ; « sa'alaka » -> « su'ilta », etc.), avec deux tableaux imprimes : passe et inaccompli, avec le « na'ib fa'il » a la 3e, 2e et 1re personnes au singulier, au duel/pluriel, au masculin et au feminin ; au present, la marque du sujet apparait par waw (pluriel), ya' (feminin 2e personne), nun (feminin pluriel) ou un pronom cache",
+    "vocatif des noms propres (exercice 12) : l'article et le lam sont supprimes du nom propre quand on l'appelle (« al-hasanu » -> « ya hasanu ») ; quatre prenoms a mettre au vocatif",
+    "relatif (nisba) (exercice 13) : on ajoute un « ya' » double a la fin du nom pour exprimer l'appartenance (« hind » -> « hindi » ; « 'iraq » -> « 'iraqi ») ; modeles pour « nabi » (-> « nabawi ») et « akh » (-> « akhawi ») ; six noms a mettre au relatif",
+    "diptote (exercice 15) : « ukhar » (pluriel de « ukhra ») est un diptote ; un verset est cite en exemple (reference Al-Baqara 184) non recopie",
+    "conjugaison (exercices 16, 17) : formes du verbe « istata'a » (pouvoir) aux trois personnes ; formes du verbe « salla » (prier) au passe, a l'inaccompli et a l'imperatif, avec cinq phrases d'observation",
+    "calendrier (exercice 18) : douze mois du calendrier de l'Hegire dans l'ordre : Muharram, Safar, Rabi' al-awwal, Rabi' al-akhir, Jumada al-ula, Jumada al-akhira, Rajab, Sha'ban, Ramadan, Shawwal, Dhu l-qa'da, Dhu l-hijja",
+    "grammaire (exercice 19) : « imma ... wa imma » (« soit ... soit ») introduit deux possibilites ; trois exemples imprimes (nom masculin ou feminin ; visiter ou etre visite ; malade ou voyageur) ; trois phrases a composer",
+    "grammaire (exercice 20) : « harb » (guerre) est feminin : « la premiere guerre mondiale / la seconde ; la guerre civile »",
+    "grammaire (exercice 24) : les centaines composees (« thalathu mi'a » a « tis'u mi'a ») : « mi'a » est au genitif d'annexion, la partie « thalath » se decline selon son role (nominatif comme sujet, accusatif comme objet, genitif apres preposition) ; cinq phrases a lire",
+    "grammaire (exercice 25) : le nom collectif (« ism jins jam'i ») est un nom dont on distingue le singulier par un « ya' » (« yahud » -> « yahudi » ; « 'arab » -> « 'arabi ») ou par un « ta' » (« samak » -> « samaka » ; « shajar » -> « shajara »)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "الفِعْلُ المَبْنِيُّ لِلْمَعْلُومِ",
+     "fr": "le verbe a l'actif",
+     "cat": "expression",
+     "note": "imprime avec voyelles : المَبْنِيُّ لِلْمَعْلُومِ"
+    },
+    {
+     "ar": "الفِعْلُ المَبْنِيُّ لِلْمَجْهُولِ",
+     "fr": "le verbe au passif",
+     "cat": "expression",
+     "note": "imprime avec voyelles : المَبْنِيُّ لِلْمَجْهُولِ"
+    },
+    {
+     "ar": "نائِبُ الفاعِلِ",
+     "fr": "le suppleant du sujet (sujet du passif)",
+     "cat": "expression",
+     "note": "imprime avec voyelles : نائِبُ فاعِلٍ"
+    },
+    {
+     "ar": "قاعِدَةٌ نَحْوِيَّةٌ",
+     "fr": "regle de grammaire",
+     "cat": "expression",
+     "note": "imprime avec voyelles : قاعِدَةً نَحْوِيَّةً مُهِمَّةً ; pluriel de « قاعِدَةٌ » : قَواعِدُ (exercice 22)"
+    },
+    {
+     "ar": "مُهِمٌّ",
+     "fr": "important",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : مُهِمَّةً"
+    },
+    {
+     "ar": "مَطْعَمٌ",
+     "fr": "restaurant",
+     "cat": "nom",
+     "note": "imprime : المطعم"
+    },
+    {
+     "ar": "تَأَخَّرَ",
+     "fr": "il est arrive en retard",
+     "cat": "verbe",
+     "note": "imprime : لِمَ تأخّرتم ؟"
+    },
+    {
+     "ar": "مُتَأَخِّرٌ",
+     "fr": "en retard",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : مُتَأَخِّراً"
+    },
+    {
+     "ar": "فُتِحَ",
+     "fr": "il a ete ouvert",
+     "cat": "verbe",
+     "note": "passif ; imprime avec voyelles : فُتِحَ ; present : يُفْتَحُ"
+    },
+    {
+     "ar": "يُفْتَحُ",
+     "fr": "il est ouvert",
+     "cat": "verbe",
+     "note": "passif ; imprime avec voyelles : يُفْتَحُ"
+    },
+    {
+     "ar": "رُبْعٌ",
+     "fr": "quart",
+     "cat": "nom",
+     "note": "imprime avec voyelles : رُبْعاً ; imprime : السادسة إلا ربعاً"
+    },
+    {
+     "ar": "اِجْلِسُوا",
+     "fr": "asseyez-vous (pluriel)",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : اِجْلِسُوا"
+    },
+    {
+     "ar": "اِفْتَحُوا",
+     "fr": "ouvrez (pluriel)",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : افْتَحُوا"
+    },
+    {
+     "ar": "سُرِقَ",
+     "fr": "il a ete vole",
+     "cat": "verbe",
+     "note": "passif ; imprime avec voyelles : سُرِقَ"
+    },
+    {
+     "ar": "البارِحَةُ",
+     "fr": "hier soir, la veille",
+     "cat": "adverbe",
+     "note": "imprime avec voyelles : البارِحَةَ"
+    },
+    {
+     "ar": "غائِبٌ",
+     "fr": "absent",
+     "cat": "adjectif",
+     "note": "imprime : وأنا غائب عنها"
+    },
+    {
+     "ar": "أُخَرُ",
+     "fr": "autres (pluriel feminin)",
+     "cat": "pluriel",
+     "note": "imprime avec voyelles : أُخَرُ ; diptote ; singulier : أُخْرَى ; exercice 15"
+    },
+    {
+     "ar": "ساعَةٌ",
+     "fr": "montre, heure",
+     "cat": "nom",
+     "note": "imprime avec voyelles : ساعَتِي"
+    },
+    {
+     "ar": "حِذاءٌ",
+     "fr": "chaussure",
+     "cat": "nom",
+     "note": "imprime avec voyelles : وحِذائِي ; exercice 22 : pluriel attendu : أَحْذِيَةٌ (de moi)"
+    },
+    {
+     "ar": "مُعْظَمٌ",
+     "fr": "la plupart de",
+     "cat": "nom",
+     "note": "imprime avec voyelles : ومُعْظَمُ ; exercice 23"
+    },
+    {
+     "ar": "مَلابِسُ",
+     "fr": "vetements",
+     "cat": "pluriel",
+     "note": "singulier : مَلْبَسٌ ; imprime avec voyelles : مَلابِسِي"
+    },
+    {
+     "ar": "عَوَّضَكَ اللهُ",
+     "fr": "que Dieu te dedommage",
+     "cat": "expression",
+     "note": "imprime avec voyelles : عَوَّضَكَ اللهُ مِنْها ; voeu au passe"
+    },
+    {
+     "ar": "شَهْرٌ",
+     "fr": "mois",
+     "cat": "nom",
+     "note": "imprime avec voyelles : شَهْرٍ"
+    },
+    {
+     "ar": "وُلِدَ",
+     "fr": "il est ne",
+     "cat": "verbe",
+     "note": "passif ; imprime avec voyelles : وُلِدَ"
+    },
+    {
+     "ar": "وُلِدْتَ",
+     "fr": "tu es ne",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : وُلِدْتَ"
+    },
+    {
+     "ar": "وُلِدْتُ",
+     "fr": "je suis ne",
+     "cat": "verbe",
+     "note": "imprime : وُلدتُ ; reponse des eleves dans le dialogue"
+    },
+    {
+     "ar": "ما أَدْرِي",
+     "fr": "je ne sais pas",
+     "cat": "expression",
+     "note": "imprime : ما أدري"
+    },
+    {
+     "ar": "بَلَى",
+     "fr": "mais si (reponse a une question negative)",
+     "cat": "particule",
+     "note": "imprime : بلى"
+    },
+    {
+     "ar": "دَرَسْناهُ",
+     "fr": "nous l'avons etudie",
+     "cat": "verbe",
+     "note": "imprime : درسناه"
+    },
+    {
+     "ar": "نَسِيتُ",
+     "fr": "j'ai oublie",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : نَسِيتُ"
+    },
+    {
+     "ar": "الهِجْرَةُ",
+     "fr": "l'Hegire",
+     "cat": "nom",
+     "note": "imprime : للهجرة"
+    },
+    {
+     "ar": "المِيلادُ",
+     "fr": "l'ere chretienne, la naissance",
+     "cat": "nom",
+     "note": "imprime avec voyelles : للميلاد"
+    },
+    {
+     "ar": "باكِسْتانُ",
+     "fr": "Pakistan",
+     "cat": "nom propre",
+     "note": "imprime : باكستان"
+    },
+    {
+     "ar": "باكِسْتانِيٌّ",
+     "fr": "pakistanais",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : باكِسْتانِيٌّ"
+    },
+    {
+     "ar": "الجُنْدِيُّ",
+     "fr": "le soldat",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الجُنْدِيُّ"
+    },
+    {
+     "ar": "الجاسُوسُ",
+     "fr": "l'espion",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الجاسُوسُ ; exercice 22 : pluriel attendu : جَواسِيسُ (de moi)"
+    },
+    {
+     "ar": "وُضُوحٌ",
+     "fr": "clarte",
+     "cat": "nom",
+     "note": "imprime avec voyelles : بِوُضُوحٍ"
+    },
+    {
+     "ar": "يَسْمَعُ",
+     "fr": "il entend",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : يَسْمَعُ"
+    },
+    {
+     "ar": "الأَذانُ",
+     "fr": "l'appel a la priere",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الأَذانَ"
+    },
+    {
+     "ar": "خُلِقَ",
+     "fr": "il a ete cree",
+     "cat": "verbe",
+     "note": "passif ; imprime avec voyelles : خُلِقَ"
+    },
+    {
+     "ar": "عُمَرُ",
+     "fr": "Umar (compagnon)",
+     "cat": "nom propre",
+     "note": "imprime : عمر رضي الله عنه"
+    },
+    {
+     "ar": "قُتِلَ",
+     "fr": "il a ete tue",
+     "cat": "verbe",
+     "note": "passif ; imprime avec voyelles : قُتِلَ"
+    },
+    {
+     "ar": "آلافٌ",
+     "fr": "milliers",
+     "cat": "pluriel",
+     "note": "singulier : أَلْفٌ ; imprime avec voyelles : آلافٌ"
+    },
+    {
+     "ar": "الحُرُوبُ",
+     "fr": "les guerres",
+     "cat": "pluriel",
+     "note": "singulier : حَرْبٌ ; imprime avec voyelles : الحُرُوبِ"
+    },
+    {
+     "ar": "رَكْعَةٌ",
+     "fr": "unite de priere",
+     "cat": "nom",
+     "note": "imprime avec voyelles : رَكْعَةٍ"
+    },
+    {
+     "ar": "يُلْدَغُ",
+     "fr": "il est pique",
+     "cat": "verbe",
+     "note": "passif ; imprime avec voyelles : يُلْدَغُ ; mot de la parole rapportee citee"
+    },
+    {
+     "ar": "جُحْرٌ",
+     "fr": "trou (d'animal)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : جُحْرٍ ; exercice 22 : pluriel attendu : أَجْحارٌ ou جِحَرَةٌ (de moi)"
+    },
+    {
+     "ar": "مَرَّتانِ",
+     "fr": "deux fois",
+     "cat": "nom",
+     "note": "imprime avec voyelles : مَرَّتَيْنِ"
+    },
+    {
+     "ar": "رَواهُ البُخارِيُّ وَمُسْلِمٌ",
+     "fr": "rapporte par Bukhari et Muslim",
+     "cat": "expression",
+     "note": "reference imprimee du hadith cite par l'eleve ; sens du hadith : le croyant ne doit pas etre pique deux fois du meme trou, c'est-a-dire ne pas se laisser tromper deux fois par la meme chose ; compagnon non imprime"
+    },
+    {
+     "ar": "أُسْبُوعانِ",
+     "fr": "deux semaines",
+     "cat": "nom",
+     "note": "imprime avec voyelles : أُسْبُوعَيْنِ ; imprime : منذ أسبوعين أو أكثر"
+    },
+    {
+     "ar": "مُنْذُ",
+     "fr": "depuis",
+     "cat": "preposition",
+     "note": "imprime avec voyelles : مُنْذُ متى ؟"
+    },
+    {
+     "ar": "الجَرَسُ",
+     "fr": "la sonnerie",
+     "cat": "nom",
+     "note": "imprime : صوت الجرس"
+    },
+    {
+     "ar": "صَوْتٌ",
+     "fr": "son, voix",
+     "cat": "nom"
+    },
+    {
+     "ar": "بُنِيَ",
+     "fr": "il a ete edifie",
+     "cat": "verbe",
+     "note": "passif ; imprime avec voyelles : بُنِيَ"
+    },
+    {
+     "ar": "الإِسْلامُ",
+     "fr": "l'islam",
+     "cat": "nom propre",
+     "note": "mot isole d'une parole rapportee citee en exemple (exercice 2, item 1) ; la liste des cinq piliers n'est pas recopiee"
+    },
+    {
+     "ar": "الكُوفَةُ",
+     "fr": "Kufa (ville)",
+     "cat": "nom propre",
+     "note": "imprime avec voyelles : بالكُوفَةِ ; exercice 2"
+    },
+    {
+     "ar": "عَلِيٌّ",
+     "fr": "Ali (compagnon)",
+     "cat": "nom propre",
+     "note": "imprime : علي رضي الله عنه ; exercice 2"
+    },
+    {
+     "ar": "المَكْتَبَةُ",
+     "fr": "la bibliotheque",
+     "cat": "nom",
+     "note": "imprime avec voyelles : المَكْتَبَةُ ; exercice 2"
+    },
+    {
+     "ar": "يَوْمُ الجُمُعَةِ",
+     "fr": "le vendredi",
+     "cat": "expression",
+     "note": "imprime avec voyelles : يَوْمَ الجُمُعَةِ"
+    },
+    {
+     "ar": "وُجِدَ",
+     "fr": "il a ete trouve",
+     "cat": "verbe",
+     "note": "passif ; imprime avec voyelles : وُجِدَ ; exercice 2"
+    },
+    {
+     "ar": "قَلَمٌ",
+     "fr": "stylo",
+     "cat": "nom",
+     "note": "imprime avec voyelles : القَلَمُ"
+    },
+    {
+     "ar": "مَكْتَبٌ",
+     "fr": "bureau (meuble)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : المَكْتَبِ"
+    },
+    {
+     "ar": "تُقْطَعُ",
+     "fr": "elle est coupee",
+     "cat": "verbe",
+     "note": "passif ; imprime avec voyelles : تُقْطَعُ يَدُ السّارِقِ ; exercice 2"
+    },
+    {
+     "ar": "السّارِقُ",
+     "fr": "le voleur",
+     "cat": "nom",
+     "note": "imprime avec voyelles : السّارِقِ"
+    },
+    {
+     "ar": "العُنْوانُ",
+     "fr": "l'adresse, le titre",
+     "cat": "nom",
+     "note": "imprime avec voyelles : العُنْوانُ"
+    },
+    {
+     "ar": "خَطٌّ واضِحٌ",
+     "fr": "ecriture lisible",
+     "cat": "expression",
+     "note": "imprime : بخطٍّ واضحٍ"
+    },
+    {
+     "ar": "قُبِضَ",
+     "fr": "il a ete rappele (a Dieu)",
+     "cat": "verbe",
+     "note": "passif ; imprime avec voyelles : قُبِضَ ; exercice 2, item 8 : « قُبض النبيّ ﷺ وهو ابن ثلاثٍ وستّين سنةً »"
+    },
+    {
+     "ar": "ضَرَبَ",
+     "fr": "il a frappe",
+     "cat": "verbe",
+     "note": "exercice 4 ; passif attendu : ضُرِبَ (de moi)"
+    },
+    {
+     "ar": "شَرِبَ",
+     "fr": "il a bu",
+     "cat": "verbe",
+     "note": "exercice 4 ; passif attendu : شُرِبَ (de moi)"
+    },
+    {
+     "ar": "سَمِعَ",
+     "fr": "il a entendu",
+     "cat": "verbe",
+     "note": "exercice 4 ; passif attendu : سُمِعَ (de moi)"
+    },
+    {
+     "ar": "غَسَلَ",
+     "fr": "il a lave",
+     "cat": "verbe",
+     "note": "exercice 4 ; passif attendu : غُسِلَ (de moi)"
+    },
+    {
+     "ar": "ذَبَحَ",
+     "fr": "il a egorge",
+     "cat": "verbe",
+     "note": "exercice 4 ; passif attendu : ذُبِحَ (de moi)"
+    },
+    {
+     "ar": "أَخَذَ",
+     "fr": "il a pris",
+     "cat": "verbe",
+     "note": "exercice 4 ; passif attendu : أُخِذَ (de moi)"
+    },
+    {
+     "ar": "بَنَى",
+     "fr": "il a construit",
+     "cat": "verbe",
+     "note": "exercice 4 ; passif attendu : بُنِيَ (de moi)"
+    },
+    {
+     "ar": "حَفِظَ",
+     "fr": "il a garde, appris par coeur",
+     "cat": "verbe",
+     "note": "exercice 4 ; passif attendu : حُفِظَ (de moi)"
+    },
+    {
+     "ar": "وَلَدَ",
+     "fr": "il a enfante",
+     "cat": "verbe",
+     "note": "exercice 4 ; passif attendu : وُلِدَ (de moi)"
+    },
+    {
+     "ar": "سَأَلَ",
+     "fr": "il a demande",
+     "cat": "verbe",
+     "note": "exercice 4 ; passif attendu : سُئِلَ (de moi) ; imprime dans les tableaux de l'exercice 7"
+    },
+    {
+     "ar": "وَجَدَ",
+     "fr": "il a trouve",
+     "cat": "verbe",
+     "note": "exercice 4 ; passif attendu : وُجِدَ (de moi)"
+    },
+    {
+     "ar": "قَرَأَ",
+     "fr": "il a lu",
+     "cat": "verbe",
+     "note": "exercice 4 ; passif attendu : قُرِئَ (de moi)"
+    },
+    {
+     "ar": "يَشْرَبُ",
+     "fr": "il boit",
+     "cat": "verbe",
+     "note": "exercice 5 ; passif attendu : يُشْرَبُ (de moi)"
+    },
+    {
+     "ar": "يَعْبُدُ",
+     "fr": "il adore",
+     "cat": "verbe",
+     "note": "exercice 5 ; passif attendu : يُعْبَدُ (de moi)"
+    },
+    {
+     "ar": "يَقْطَعُ",
+     "fr": "il coupe",
+     "cat": "verbe",
+     "note": "exercice 5 ; passif attendu : يُقْطَعُ (de moi)"
+    },
+    {
+     "ar": "يَبْنِي",
+     "fr": "il construit",
+     "cat": "verbe",
+     "note": "exercice 5 ; passif attendu : يُبْنَى (de moi)"
+    },
+    {
+     "ar": "يَكْوِي",
+     "fr": "il repasse, il cautérise",
+     "cat": "verbe",
+     "note": "exercice 5 ; passif attendu : يُكْوَى (de moi)"
+    },
+    {
+     "ar": "يَدْعُو",
+     "fr": "il invite",
+     "cat": "verbe",
+     "note": "exercice 5 ; passif attendu : يُدْعَى (de moi)"
+    },
+    {
+     "ar": "يَفْهَمُ",
+     "fr": "il comprend",
+     "cat": "verbe",
+     "note": "exercice 5 ; passif attendu : يُفْهَمُ (de moi)"
+    },
+    {
+     "ar": "يَخْلُقُ",
+     "fr": "il cree",
+     "cat": "verbe",
+     "note": "exercice 5 ; passif attendu : يُخْلَقُ (de moi)"
+    },
+    {
+     "ar": "يَشْرَحُ",
+     "fr": "il explique",
+     "cat": "verbe",
+     "note": "exercice 5 ; passif attendu : يُشْرَحُ (de moi)"
+    },
+    {
+     "ar": "يَأْخُذُ",
+     "fr": "il prend",
+     "cat": "verbe",
+     "note": "exercice 5 ; passif attendu : يُؤْخَذُ (de moi)"
+    },
+    {
+     "ar": "يَلِدُ",
+     "fr": "il enfante",
+     "cat": "verbe",
+     "note": "exercice 5 : passif imprime : يُولَدُ (le seul prerempli)"
+    },
+    {
+     "ar": "يَجِدُ",
+     "fr": "il trouve",
+     "cat": "verbe",
+     "note": "exercice 5 ; passif attendu : يُوجَدُ (de moi)"
+    },
+    {
+     "ar": "يَحْزَنُ",
+     "fr": "il est triste",
+     "cat": "verbe",
+     "note": "exercice 5 ; forme passive attendue : de moi"
+    },
+    {
+     "ar": "البَوّابُ",
+     "fr": "le portier",
+     "cat": "nom",
+     "note": "imprime avec voyelles : البَوّابُ ; exercice 6"
+    },
+    {
+     "ar": "اللِّصُّ",
+     "fr": "le voleur",
+     "cat": "nom",
+     "note": "imprime avec voyelles : اللِّصُّ ; pluriel : لُصُوصٌ ; exercice 6 et 22"
+    },
+    {
+     "ar": "التُّجّارُ",
+     "fr": "les commercants",
+     "cat": "pluriel",
+     "note": "singulier : تاجِرٌ ; imprime avec voyelles : التُّجّارُ ; exercice 6"
+    },
+    {
+     "ar": "الدُّكّانُ",
+     "fr": "la boutique",
+     "cat": "nom",
+     "note": "pluriel : دَكاكِينُ ; imprime avec voyelles : الدَّكاكِينَ ; exercice 6"
+    },
+    {
+     "ar": "صَلَبَ",
+     "fr": "il a crucifie",
+     "cat": "verbe",
+     "note": "imprime : ما صلب اليهودُ المسيحَ ; exercice 6 et 21"
+    },
+    {
+     "ar": "المَسِيحُ",
+     "fr": "le Messie",
+     "cat": "nom propre",
+     "note": "imprime avec voyelles : المَسِيحَ"
+    },
+    {
+     "ar": "الأَوْثانُ",
+     "fr": "les idoles",
+     "cat": "pluriel",
+     "note": "singulier : وَثَنٌ ; imprime avec voyelles : الأَوْثانَ ; exercice 22"
+    },
+    {
+     "ar": "بِلادٌ",
+     "fr": "pays",
+     "cat": "pluriel",
+     "note": "imprime : كثير من البلاد"
+    },
+    {
+     "ar": "حُكُومَةٌ",
+     "fr": "gouvernement",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الحُكُومَةُ"
+    },
+    {
+     "ar": "حَيٌّ",
+     "fr": "quartier",
+     "cat": "nom",
+     "note": "imprime avec voyelles : حَيِّنا"
+    },
+    {
+     "ar": "صَبَّ",
+     "fr": "il a verse",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : صَبَّ الرَّجُلُ القَهْوَةَ"
+    },
+    {
+     "ar": "القَهْوَةُ",
+     "fr": "le cafe",
+     "cat": "nom",
+     "note": "imprime avec voyelles : القَهْوَةَ"
+    },
+    {
+     "ar": "فِنْجانٌ",
+     "fr": "tasse a cafe",
+     "cat": "nom",
+     "note": "pluriel : فَناجِينُ ; imprime avec voyelles : الفَناجِينِ"
+    },
+    {
+     "ar": "السَّمَكُ",
+     "fr": "le poisson",
+     "cat": "nom",
+     "note": "imprime avec voyelles : السَّمَكَ"
+    },
+    {
+     "ar": "المُتَأَخِّرُونَ",
+     "fr": "les retardataires",
+     "cat": "pluriel",
+     "note": "imprime avec voyelles : المُتَأَخِّرِينَ"
+    },
+    {
+     "ar": "الدُّخُولُ",
+     "fr": "l'entree",
+     "cat": "nom",
+     "note": "imprime : من الدخول"
+    },
+    {
+     "ar": "مَنَعَ",
+     "fr": "il a empeche",
+     "cat": "verbe",
+     "note": "imprime : منع المدير الطلاب"
+    },
+    {
+     "ar": "الغِيابُ",
+     "fr": "l'absence",
+     "cat": "nom",
+     "note": "imprime : عن الغياب ; exercice 7"
+    },
+    {
+     "ar": "المُجْرِمُ",
+     "fr": "le criminel",
+     "cat": "nom",
+     "note": "imprime avec voyelles : المُجْرِمُ ; exercice 9"
+    },
+    {
+     "ar": "المُسَدَّسُ",
+     "fr": "le pistolet",
+     "cat": "nom",
+     "note": "imprime avec voyelles : بالمُسَدَّسِ ; exercice 9"
+    },
+    {
+     "ar": "المُراقِبُ",
+     "fr": "le surveillant",
+     "cat": "nom",
+     "note": "imprime avec voyelles : المُراقِبُ ; exercice 9"
+    },
+    {
+     "ar": "العَصا",
+     "fr": "le baton",
+     "cat": "nom",
+     "note": "imprime : بالعصا ; exercice 9"
+    },
+    {
+     "ar": "سَرَّ",
+     "fr": "il a rejoui",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : سَرَّنِي ; exercice 9 et 21 ; present attendu : يَسُرُّ (de moi)"
+    },
+    {
+     "ar": "خَبَرٌ",
+     "fr": "nouvelle",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الخَبَرُ"
+    },
+    {
+     "ar": "عَيِّنْ",
+     "fr": "identifie",
+     "cat": "consigne",
+     "note": "imprime : عيّن نائب الفاعل فيما يأتي ; exercice 8"
+    },
+    {
+     "ar": "المَوْءُودَةُ",
+     "fr": "la fillette enterree vivante",
+     "cat": "nom",
+     "note": "mot isole du verset At-Takwir 8-9 ; verset non recopie ; exercice 8, item 1"
+    },
+    {
+     "ar": "الإِبِلُ",
+     "fr": "les chameaux",
+     "cat": "pluriel",
+     "note": "mot isole du verset Al-Ghashiya ; verset non recopie ; exercice 8, item 5"
+    },
+    {
+     "ar": "الجِبالُ",
+     "fr": "les montagnes",
+     "cat": "pluriel",
+     "note": "mot isole du verset Al-Ghashiya ; singulier : جَبَلٌ"
+    },
+    {
+     "ar": "أَمْواتٌ",
+     "fr": "morts",
+     "cat": "pluriel",
+     "note": "mot isole du verset Al-Baqara 154 ; singulier : مَيِّتٌ"
+    },
+    {
+     "ar": "بادِئاً",
+     "fr": "en commencant par",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : بادِئاً بِالعَدَدِ الأَدْنَى ; exercice 11"
+    },
+    {
+     "ar": "الأَدْنَى",
+     "fr": "le plus petit, le plus bas",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : الأَدْنَى ; exercice 11 (nombres : on commence par les unites)"
+    },
+    {
+     "ar": "عامَ",
+     "fr": "l'annee de",
+     "cat": "nom",
+     "note": "imprime : ولدتُ عامَ كذا ; exercice 11"
+    },
+    {
+     "ar": "النِّداءُ",
+     "fr": "le vocatif",
+     "cat": "nom",
+     "note": "imprime avec voyelles : النِّداءِ ; exercice 12"
+    },
+    {
+     "ar": "العَلَمُ",
+     "fr": "le nom propre",
+     "cat": "nom",
+     "note": "imprime avec voyelles : العَلَمِ ; pluriel : أَعْلامٌ"
+    },
+    {
+     "ar": "المُقْتَرِنُ بِها",
+     "fr": "qui est accompagne d'elle (l'article)",
+     "cat": "expression",
+     "note": "imprime avec voyelles : المُقْتَرِنِ بِها"
+    },
+    {
+     "ar": "الحُسَيْنُ",
+     "fr": "al-Husayn (prenom)",
+     "cat": "nom propre",
+     "note": "exercice 12 ; vocatif attendu : يا حُسَيْنُ (de moi)"
+    },
+    {
+     "ar": "الزُّبَيْرُ",
+     "fr": "az-Zubayr (prenom)",
+     "cat": "nom propre",
+     "note": "exercice 12 ; vocatif attendu : يا زُبَيْرُ (de moi)"
+    },
+    {
+     "ar": "الحارِثُ",
+     "fr": "al-Harith (prenom)",
+     "cat": "nom propre",
+     "note": "exercice 12 ; vocatif attendu : يا حارِثُ (de moi)"
+    },
+    {
+     "ar": "البَراءُ",
+     "fr": "al-Bara' (prenom)",
+     "cat": "nom propre",
+     "note": "exercice 12 ; vocatif attendu : يا بَراءُ (de moi)"
+    },
+    {
+     "ar": "النَّسَبُ",
+     "fr": "la nisba (adjectif de relation)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : النَّسَبُ"
+    },
+    {
+     "ar": "إِلْحاقٌ",
+     "fr": "l'ajout, le rattachement",
+     "cat": "nom",
+     "note": "imprime avec voyelles : إِلْحاقُ ياءٍ مُشَدَّدَةٍ"
+    },
+    {
+     "ar": "هِنْدٌ",
+     "fr": "l'Inde",
+     "cat": "nom propre",
+     "note": "imprime avec voyelles : الهِنْدُ ; relatif : هِنْدِيٌّ"
+    },
+    {
+     "ar": "هِنْدِيٌّ",
+     "fr": "indien",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : هِنْدِيٌّ"
+    },
+    {
+     "ar": "العِراقُ",
+     "fr": "l'Irak",
+     "cat": "nom propre",
+     "note": "imprime avec voyelles : العِراقُ ; relatif : عِراقِيٌّ"
+    },
+    {
+     "ar": "عِراقِيٌّ",
+     "fr": "irakien",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : عِراقِيٌّ"
+    },
+    {
+     "ar": "السُّودانُ",
+     "fr": "le Soudan",
+     "cat": "nom propre",
+     "note": "exercice 13 ; relatif attendu : سُودانِيٌّ (de moi)"
+    },
+    {
+     "ar": "الكُوَيْتُ",
+     "fr": "le Koweit",
+     "cat": "nom propre",
+     "note": "imprime avec voyelles : الكُوَيْتُ ; exercice 13 ; relatif attendu : كُوَيْتِيٌّ (de moi)"
+    },
+    {
+     "ar": "اليابانُ",
+     "fr": "le Japon",
+     "cat": "nom propre",
+     "note": "exercice 13 ; relatif attendu : يابانِيٌّ (de moi)"
+    },
+    {
+     "ar": "الدِّينُ",
+     "fr": "la religion",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الدِّيْنُ ; exercice 13 ; relatif attendu : دِينِيٌّ (de moi)"
+    },
+    {
+     "ar": "التّارِيخُ",
+     "fr": "l'histoire, la date",
+     "cat": "nom",
+     "note": "imprime avec voyelles : التّارِيْخُ ; exercice 13 ; relatif attendu : تارِيخِيٌّ (de moi)"
+    },
+    {
+     "ar": "النَّحْوُ",
+     "fr": "la syntaxe",
+     "cat": "nom",
+     "note": "imprime avec voyelles : النَّحْوُ ; exercice 13 ; relatif attendu : نَحْوِيٌّ (de moi)"
+    },
+    {
+     "ar": "النَّبِيُّ",
+     "fr": "le Prophete",
+     "cat": "nom",
+     "note": "exercice 13 (modele) : نَبَوِيٌّ"
+    },
+    {
+     "ar": "نَبَوِيٌّ",
+     "fr": "prophetique",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : نَبَوِيٌّ ; exercice 13 (modele)"
+    },
+    {
+     "ar": "أَخَوِيٌّ",
+     "fr": "fraternel",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : أَخَوِيٌّ ; exercice 13 (modele)"
+    },
+    {
+     "ar": "يَسْتَطِيعُ",
+     "fr": "il peut",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : يَسْتَطِيعُ ; exercice 16 : formes : يَسْتَطِيعُ, تَسْتَطِيعُ, أَسْتَطِيعُ"
+    },
+    {
+     "ar": "شاحِنَةٌ",
+     "fr": "camion",
+     "cat": "nom",
+     "note": "imprime avec voyelles : شاحِنَةً ; exercice 16 et 22 ; pluriel attendu : شاحِناتٌ (de moi)"
+    },
+    {
+     "ar": "يَسُوقُ",
+     "fr": "il conduit (un vehicule)",
+     "cat": "verbe",
+     "note": "imprime : تسوق شاحنة ; exercice 16"
+    },
+    {
+     "ar": "رَدِيءٌ",
+     "fr": "mauvais, de mauvaise qualite",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : رَدِيْءٍ ; exercice 16"
+    },
+    {
+     "ar": "رِسالَةٌ",
+     "fr": "lettre",
+     "cat": "nom",
+     "note": "imprime : هذه الرسالة ; exercice 16"
+    },
+    {
+     "ar": "تَغْسِلِينَ",
+     "fr": "tu laves (feminin)",
+     "cat": "verbe",
+     "note": "imprime : أتستطيعين أن تغسلي ; exercice 16"
+    },
+    {
+     "ar": "لَيْلَى",
+     "fr": "Layla (prenom)",
+     "cat": "nom propre",
+     "note": "imprime avec voyelles : يالَيْلَى ; exercice 16"
+    },
+    {
+     "ar": "صَلَّى",
+     "fr": "il a prie",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : صَلَّى ; present : يُصَلِّي ; imperatif : صَلِّ ; exercice 17"
+    },
+    {
+     "ar": "يُصَلِّي",
+     "fr": "il prie",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : يُصَلِّي ; exercice 17"
+    },
+    {
+     "ar": "صَلِّ",
+     "fr": "prie",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : صَلِّ ; imperatif ; exercice 17"
+    },
+    {
+     "ar": "المَسْجِدُ الحَرامُ",
+     "fr": "la Mosquee sacree",
+     "cat": "nom propre",
+     "note": "imprime avec voyelles : المَسْجِدِ الحَرَامِ ; exercice 17"
+    },
+    {
+     "ar": "المَسْجِدُ الأَقْصَى",
+     "fr": "la Mosquee lointaine (al-Aqsa)",
+     "cat": "nom propre",
+     "note": "imprime avec voyelles : المَسْجِدِ الأَقْصَى ; exercice 17"
+    },
+    {
+     "ar": "بِإِذْنِ اللهِ",
+     "fr": "avec la permission de Dieu",
+     "cat": "expression",
+     "note": "imprime : بإذن الله ; exercice 17"
+    },
+    {
+     "ar": "الفَرائِضُ",
+     "fr": "les prieres obligatoires, les obligations",
+     "cat": "pluriel",
+     "note": "singulier : فَرِيضَةٌ ; imprime avec voyelles : الفَرائِضَ ; exercice 17"
+    },
+    {
+     "ar": "العَصْرُ",
+     "fr": "la priere de l'apres-midi",
+     "cat": "nom",
+     "note": "imprime avec voyelles : العَصْرَ ; exercice 17"
+    },
+    {
+     "ar": "لَمّا",
+     "fr": "pas encore / lorsque",
+     "cat": "particule",
+     "note": "imprime avec voyelles : لَمّا أُصَلِّ ; exercice 17 : « لمّا » negatif du present"
+    },
+    {
+     "ar": "المُحَرَّمُ",
+     "fr": "Muharram (mois)",
+     "cat": "nom propre",
+     "note": "imprime avec voyelles : المُحَرَّمُ ; exercice 18"
+    },
+    {
+     "ar": "صَفَرُ",
+     "fr": "Safar (mois)",
+     "cat": "nom propre",
+     "note": "imprime avec voyelles : صَفَرُ ; diptote"
+    },
+    {
+     "ar": "رَبِيعٌ الأَوَّلُ",
+     "fr": "Rabi' al-awwal (mois)",
+     "cat": "nom propre",
+     "note": "imprime avec voyelles : رَبِيعُ الأَوَّلُ ; forme d'entree normalisee (nom + adjectif) ; le livre peut vocaliser en annexion (ربيعُ الأولِ) : les deux usages existent"
+    },
+    {
+     "ar": "رَبِيعٌ الآخِرُ",
+     "fr": "Rabi' al-akhir (mois)",
+     "cat": "nom propre",
+     "note": "imprime avec voyelles : رَبِيعُ الآخِرُ ; forme d'entree normalisee (nom + adjectif) ; le livre peut vocaliser en annexion (ربيعُ الأولِ) : les deux usages existent"
+    },
+    {
+     "ar": "جُمادَى الأُولَى",
+     "fr": "Jumada al-ula (mois)",
+     "cat": "nom propre",
+     "note": "imprime avec voyelles : جُمادَى الأُولَى"
+    },
+    {
+     "ar": "جُمادَى الآخِرَةُ",
+     "fr": "Jumada al-akhira (mois)",
+     "cat": "nom propre",
+     "note": "imprime avec voyelles : جُمادَى الآخِرَةُ"
+    },
+    {
+     "ar": "رَجَبٌ",
+     "fr": "Rajab (mois)",
+     "cat": "nom propre",
+     "note": "imprime avec voyelles : رَجَبٌ"
+    },
+    {
+     "ar": "شَعْبانُ",
+     "fr": "Sha'ban (mois)",
+     "cat": "nom propre",
+     "note": "imprime avec voyelles : شَعْبانُ"
+    },
+    {
+     "ar": "رَمَضانُ",
+     "fr": "Ramadan (mois)",
+     "cat": "nom propre",
+     "note": "imprime avec voyelles : رَمَضانُ"
+    },
+    {
+     "ar": "شَوّالٌ",
+     "fr": "Shawwal (mois)",
+     "cat": "nom propre",
+     "note": "imprime avec voyelles : شَوّالٌ"
+    },
+    {
+     "ar": "ذُو القَعْدَةِ",
+     "fr": "Dhu l-qa'da (mois)",
+     "cat": "nom propre",
+     "note": "imprime avec voyelles : ذُو القَعْدَةِ"
+    },
+    {
+     "ar": "ذُو الحِجَّةِ",
+     "fr": "Dhu l-hijja (mois)",
+     "cat": "nom propre",
+     "note": "imprime avec voyelles : ذو الحِجَّةِ"
+    },
+    {
+     "ar": "إِمّا",
+     "fr": "soit (... soit)",
+     "cat": "conjonction",
+     "note": "imprime avec voyelles : إِمّا ... وإِمّا ; exercice 19"
+    },
+    {
+     "ar": "مُذَكَّرٌ",
+     "fr": "masculin",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : مُذَكَّرٌ ; exercice 19"
+    },
+    {
+     "ar": "مُؤَنَّثٌ",
+     "fr": "feminin",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : مُؤَنَّثٌ ; exercice 19"
+    },
+    {
+     "ar": "مُسافِرٌ",
+     "fr": "voyageur",
+     "cat": "nom",
+     "note": "imprime avec voyelles : مسافرٌ ; exercice 19"
+    },
+    {
+     "ar": "زارَ",
+     "fr": "il a rendu visite",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : تَزُورُنِي, أَزُورُكَ ; exercice 19"
+    },
+    {
+     "ar": "الحَرْبُ",
+     "fr": "la guerre",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الحَرْبُ ; feminin ; exercice 20"
+    },
+    {
+     "ar": "العالَمِيَّةُ",
+     "fr": "mondiale",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : العالَمِيَّةُ ; exercice 20"
+    },
+    {
+     "ar": "الأَهْلِيَّةُ",
+     "fr": "civile",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : الأَهْلِيَّةُ ; exercice 20"
+    },
+    {
+     "ar": "حَوَى",
+     "fr": "il a contenu",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : حَوَى ; exercice 21 ; present attendu : يَحْوِي (de moi)"
+    },
+    {
+     "ar": "قَبَضَ",
+     "fr": "il a saisi",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : قَبَضَ ; exercice 21 ; present attendu : يَقْبِضُ (de moi)"
+    },
+    {
+     "ar": "لَدَغَ",
+     "fr": "il a pique",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : لَدَغَ ; exercice 21 ; present attendu : يَلْدَغُ (de moi)"
+    },
+    {
+     "ar": "نَصَبَ",
+     "fr": "il a dresse",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : نَصَبَ ; exercice 21 ; present attendu : يَنْصِبُ (de moi)"
+    },
+    {
+     "ar": "وَثَنٌ",
+     "fr": "idole",
+     "cat": "nom",
+     "note": "exercice 22 ; pluriel : أَوْثانٌ"
+    },
+    {
+     "ar": "دَيْنٌ",
+     "fr": "dette",
+     "cat": "nom",
+     "note": "imprime avec voyelles : دَيْنٌ ; exercice 22 ; pluriel attendu : دُيُونٌ (de moi)"
+    },
+    {
+     "ar": "ثَلاثُمِائَةٍ",
+     "fr": "trois cents",
+     "cat": "nombre",
+     "note": "imprime avec voyelles : ثَلاثُمِائَةِ ; exercice 24 ; la partie « ثلاث » se decline selon sa fonction, « مائة » reste au genitif"
+    },
+    {
+     "ar": "أَرْبَعُمِائَةٍ",
+     "fr": "quatre cents",
+     "cat": "nombre",
+     "note": "imprime avec voyelles : أَرْبَعُمِائَةٍ"
+    },
+    {
+     "ar": "خَمْسُمِائَةٍ",
+     "fr": "cinq cents",
+     "cat": "nombre",
+     "note": "imprime avec voyelles : خَمْسُمِائَةٍ"
+    },
+    {
+     "ar": "تِسْعُمِائَةٍ",
+     "fr": "neuf cents",
+     "cat": "nombre",
+     "note": "imprime avec voyelles : تِسْعُمِائَةٍ"
+    },
+    {
+     "ar": "سَبْعُمِائَةٍ",
+     "fr": "sept cents",
+     "cat": "nombre",
+     "note": "imprime avec voyelles : سَبْعُمِائَةٍ"
+    },
+    {
+     "ar": "سِتُّمِائَةٍ",
+     "fr": "six cents",
+     "cat": "nombre",
+     "note": "imprime : ستمائة"
+    },
+    {
+     "ar": "ثَمَنٌ",
+     "fr": "prix",
+     "cat": "nom",
+     "note": "imprime avec voyelles : ثَمَنُ التَّذْكِرَةِ ; exercice 24"
+    },
+    {
+     "ar": "تَذْكِرَةٌ",
+     "fr": "billet, ticket",
+     "cat": "nom",
+     "note": "imprime avec voyelles : التَّذْكِرَةِ ; exercice 24"
+    },
+    {
+     "ar": "صَفْحَةٌ",
+     "fr": "page",
+     "cat": "nom",
+     "note": "imprime : صفحة ; exercice 24"
+    },
+    {
+     "ar": "دُولارٌ",
+     "fr": "dollar",
+     "cat": "nom",
+     "note": "imprime avec voyelles : دُولارٍ ; exercice 24"
+    },
+    {
+     "ar": "سِوارٌ",
+     "fr": "bracelet",
+     "cat": "nom",
+     "note": "imprime avec voyelles : السِّوارَ ; exercice 24"
+    },
+    {
+     "ar": "جُنَيْهٌ",
+     "fr": "livre (monnaie)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : جُنَيْهٍ ; exercice 24"
+    },
+    {
+     "ar": "كُلِّيَّةٌ",
+     "fr": "faculte",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الكُلِّيَّةِ ; exercice 24"
+    },
+    {
+     "ar": "اِسْمُ جِنْسٍ جَمْعِيٌّ",
+     "fr": "nom collectif",
+     "cat": "expression",
+     "note": "imprime avec voyelles : اسْمُ جِنْسٍ جَمْعِيٌّ ; exercice 25"
+    },
+    {
+     "ar": "يَهُودٌ",
+     "fr": "juifs",
+     "cat": "nom",
+     "note": "imprime : يهود ; nom collectif ; singulier : يَهُودِيٌّ ; exercice 25"
+    },
+    {
+     "ar": "يَهُودِيٌّ",
+     "fr": "juif (singulier)",
+     "cat": "adjectif",
+     "note": "imprime : يهوديّ"
+    },
+    {
+     "ar": "عَرَبٌ",
+     "fr": "Arabes",
+     "cat": "nom",
+     "note": "imprime avec voyelles : عَرَبٌ ; singulier : عَرَبِيٌّ"
+    },
+    {
+     "ar": "رُومٌ",
+     "fr": "Byzantins, Romains",
+     "cat": "nom",
+     "note": "imprime avec voyelles : رُومٌ ; singulier : رُومِيٌّ"
+    },
+    {
+     "ar": "تُرْكٌ",
+     "fr": "Turcs",
+     "cat": "nom",
+     "note": "imprime avec voyelles : تُرْكٌ ; singulier : تُرْكِيٌّ"
+    },
+    {
+     "ar": "إِنْكِلِيزٌ",
+     "fr": "Anglais",
+     "cat": "nom",
+     "note": "imprime avec voyelles : إِنْكِلِيزٌ ; singulier : إِنْكِلِيزِيٌّ"
+    },
+    {
+     "ar": "سَمَكَةٌ",
+     "fr": "un poisson",
+     "cat": "nom",
+     "note": "imprime avec voyelles : سَمَكَةٌ ; nom d'unite de « سَمَكٌ »"
+    },
+    {
+     "ar": "شَجَرٌ",
+     "fr": "arbres",
+     "cat": "nom",
+     "note": "imprime avec voyelles : شَجَرٌ ; nom d'unite : شَجَرَةٌ"
+    },
+    {
+     "ar": "شَجَرَةٌ",
+     "fr": "un arbre",
+     "cat": "nom",
+     "note": "imprime avec voyelles : شَجَرَةٌ"
+    },
+    {
+     "ar": "تُفّاحٌ",
+     "fr": "pommes",
+     "cat": "nom",
+     "note": "imprime avec voyelles : تُفّاحٌ ; nom d'unite : تُفّاحَةٌ"
+    },
+    {
+     "ar": "تُفّاحَةٌ",
+     "fr": "une pomme",
+     "cat": "nom",
+     "note": "imprime avec voyelles : تُفّاحَةٌ"
+    },
+    {
+     "ar": "عِنَبٌ",
+     "fr": "raisin",
+     "cat": "nom",
+     "note": "imprime avec voyelles : عِنَبٌ ; nom d'unite : عِنَبَةٌ"
+    },
+    {
+     "ar": "عِنَبَةٌ",
+     "fr": "un grain de raisin",
+     "cat": "nom",
+     "note": "imprime avec voyelles : عِنَبَةٌ"
+    },
+    {
+     "ar": "مَوْزٌ",
+     "fr": "bananes",
+     "cat": "nom",
+     "note": "imprime avec voyelles : مَوْزٌ ; nom d'unite : مَوْزَةٌ"
+    },
+    {
+     "ar": "مَوْزَةٌ",
+     "fr": "une banane",
+     "cat": "nom",
+     "note": "imprime avec voyelles : مَوْزَةٌ"
+    },
+    {
+     "ar": "حَبٌّ",
+     "fr": "grains",
+     "cat": "nom",
+     "note": "imprime avec voyelles : حَبٌّ ; nom d'unite : حَبَّةٌ"
+    },
+    {
+     "ar": "حَبَّةٌ",
+     "fr": "un grain",
+     "cat": "nom",
+     "note": "imprime avec voyelles : حَبَّةٌ"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "repondre a 8 questions sur le dialogue (pdf p. 30)",
+     "items": 8
+    },
+    {
+     "n": 2,
+     "type": "observer 8 phrases au passif et indiquer le na'ib fa'il de chacune (pdf p. 30-31)",
+     "items": 8
+    },
+    {
+     "n": 3,
+     "type": "observation : difference entre sujet et na'ib fa'il, avec deux phrases modeles (pdf p. 31)",
+     "items": 2
+    },
+    {
+     "n": 4,
+     "type": "construire le passif au passe de 12 verbes d'apres la regle (pdf p. 31)",
+     "items": 12
+    },
+    {
+     "n": 5,
+     "type": "construire le passif a l'inaccompli de 14 verbes d'apres la regle ; un item prerempli (يُولَدُ) avec note de bas de page (pdf p. 32)",
+     "items": 14
+    },
+    {
+     "n": 6,
+     "type": "observer 4 transformations actif -> passif puis transformer 10 phrases au passif (pdf p. 32-33)",
+     "items": 14
+    },
+    {
+     "n": 7,
+     "type": "observation : passif avec pronom objet, deux tableaux (passe et inaccompli) de 10 formes chacun (pdf p. 33-34)",
+     "items": 20
+    },
+    {
+     "n": 8,
+     "type": "determiner le na'ib fa'il dans 5 versets (references imprimees ; non recopies) (pdf p. 35)",
+     "items": 5
+    },
+    {
+     "n": 9,
+     "type": "mettre au passif 6 phrases (pdf p. 35)",
+     "items": 6
+    },
+    {
+     "n": 10,
+     "type": "extraire du dialogue les verbes au passif et indiquer leur na'ib fa'il (pdf p. 35)",
+     "items": 1
+    },
+    {
+     "n": 11,
+     "type": "consigne orale : chaque eleve dit sa date de naissance en commencant par les unites (pdf p. 35)",
+     "items": 1
+    },
+    {
+     "n": 12,
+     "type": "mettre au vocatif 4 noms propres (pdf p. 35-36)",
+     "items": 4
+    },
+    {
+     "n": 13,
+     "type": "former le relatif (nisba) de 6 noms d'apres 2 modeles (+ 2 modeles supplementaires) (pdf p. 36)",
+     "items": 6
+    },
+    {
+     "n": 14,
+     "type": "extraire du dialogue des exemples de nisba (pdf p. 36)",
+     "items": 1
+    },
+    {
+     "n": 15,
+     "type": "note : « أُخَر » diptote, avec un verset en exemple (pdf p. 36)",
+     "items": 1
+    },
+    {
+     "n": 16,
+     "type": "observation : le verbe « استطاع » a trois personnes, avec 4 phrases (pdf p. 36-37)",
+     "items": 4
+    },
+    {
+     "n": 17,
+     "type": "observation : le verbe « صلّى » au passe, a l'inaccompli et a l'imperatif, avec 5 phrases (pdf p. 37)",
+     "items": 5
+    },
+    {
+     "n": 18,
+     "type": "liste des douze mois de l'Hegire (pdf p. 37)",
+     "items": 12
+    },
+    {
+     "n": 19,
+     "type": "observation : « إمّا ... وإمّا » avec 3 exemples, puis 3 phrases a composer (pdf p. 37-38)",
+     "items": 6
+    },
+    {
+     "n": 20,
+     "type": "note : « الحَرْب » est feminin (pdf p. 38)",
+     "items": 1
+    },
+    {
+     "n": 21,
+     "type": "donner l'inaccompli de 8 verbes (pdf p. 38)",
+     "items": 8
+    },
+    {
+     "n": 22,
+     "type": "donner le pluriel de 12 noms (pdf p. 38)",
+     "items": 12
+    },
+    {
+     "n": 23,
+     "type": "composer une phrase avec chacune de 7 expressions (pdf p. 38)",
+     "items": 7
+    },
+    {
+     "n": 24,
+     "type": "regle sur les centaines composees et lecture de 5 phrases contenant des nombres (pdf p. 38-39)",
+     "items": 5
+    },
+    {
+     "n": 25,
+     "type": "note sur le nom collectif (« ism jins jam'i »), avec exemples de singulier en « ya' » et en « ta' » (pdf p. 39)",
+     "items": 11
+    }
+   ],
+   "a_verifier": [
+    "pdf p. 27-30 : le dialogue est lu en grandes parties ; les noms des interlocuteurs (الزبير, جابر, إدريس, أحمد, معاوية, الحسن) viennent des etiquettes imprimees",
+    "pdf p. 30 : le hadith « لا يُلدغ المؤمن ... » est cite par un eleve avec la reference imprimee « رواه البخاري ومسلم » ; le compagnon n'est pas imprime ; non recopie, sens seulement",
+    "pdf p. 30-31 : exercice 2, item 1 : une parole rapportee sur les piliers de l'islam est utilisee comme exemple de passif ; sans compagnon ni reference imprimes ; non recopiee",
+    "pdf p. 32 : exercice 5 : le tableau a deux colonnes (actif / passif) repetees deux fois ; un seul item est prerempli (يُولَدُ) avec une note de bas de page ; 14 verbes",
+    "VERIFIE AU ZOOM : pdf p. 34 (livre p. 35) a 200 dpi : cellules « نائب الفاعل » relues : passe (التاء، تُم، التاء، تُنّ، التاء، نا) ; inaccompli (ضمير مستتر، الواو، ضمير مستتر، النون، ضمير مستتر، الواو، الياء، النون، ضمير مستتر، ضمير مستتر) ; conformes",
+    "pdf p. 35-36 : exercice 8 : les 5 versets sont cites avec leurs references (At-Takwir 8-9, Al-Baqara 154, Al-Baqara 134, Al-Anbiya 23, Al-Ghashiya 17-20) ; non recopies",
+    "pdf p. 36 : exercice 13 : la liste est imprimee sur deux colonnes ; 6 noms a transformer et 2 modeles (النبيّ ← نبويّ, الأخ ← أخويّ) ; un des noms (« الدين ») est imprime « الدِّيْنُ »",
+    "pdf p. 37 : exercice 16 : le dernier item (« أتستطيعين أن تغسلي ... يا ليلى ») est sur la page suivante",
+    "pdf p. 37 : exercice 17 : cinq phrases sur « صلّى » dont la derniere contient « لمّا أُصَلِّ » (pdf p. 38)",
+    "pdf p. 39 : exercice 24 : le debut est sur pdf p. 38 (« ثلاثمائة » et « ثلاث ») ; les trois emplois sont illustres par trois phrases d'exemple (non recopiees)",
+    "exemples : les phrases d'exemple ne sont pas recopiees ; seuls des mots isoles sont releves ; plusieurs reponses attendues (passifs, pluriels, relatifs) sont de moi et non imprimees",
+    "texte partiellement voyelle ; voyelles ajoutees par moi pour les mots non imprimes avec voyelles"
+   ]
+  }
+ ]
+}

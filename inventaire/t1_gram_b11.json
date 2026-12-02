@@ -1,0 +1,387 @@
+{
+  "_description": "Grammaire T1, lecon 21 (pdf 111-113). Texte de lecture suivie. 'boite' = encadre 'mots nouveaux'.",
+  "fiches": [
+    {
+      "id": "T1-GRAM-L21",
+      "livre": "T1 grammaire",
+      "unite": "-",
+      "titre_ar": "الدرس الحادي والعشرون: مدرستي",
+      "titre_fr": "Lecon 21 : « Mon ecole », texte suivi de revision",
+      "pages_pdf": [
+        111,
+        113
+      ],
+      "forme": "texte suivi d'environ 20 lignes + 3 exercices + encadre de mots nouveaux",
+      "notions": [
+        "premier texte suivi du livre : description de l'ecole (portes, classes, fenetres, bureaux, chaises, tableau)",
+        "revision : هذا / هذه / ذاك / تلك, possessifs ـها, ـهم, ـنا, nombres 3 a 10, adjectifs avec pluriels de choses (فُصُول كَثِيرَة, أَبْوابُها مَفْتُوحَة)",
+        "اسم الإشارة ذاك : variante de ذلك (encadre)",
+        "presentation des camarades : هذا مُحَمَّدٌ وَهُوَ مِنَ اليابانِ (nom + هو + origine), meme tour repete pour 10 etudiants",
+        "pluriels d'objets accordes au feminin : كَراسِيُّ, مَكاتِبُ, أَلْوانُ ; مَكاتِبُ الطُّلّابِ صَغِيرَةٌ",
+        "ولكنْ : mais (contraste final : pays, langues et couleurs differents, mais religion, Seigneur, prophete et qibla identiques)",
+        "pronom attache a un verbe au present : نُحِبُّهُ كَثِيراً (nous l'aimons beaucoup)",
+        "exercice 2 : juger vrai (✓) ou faux (✗) 10 phrases d'apres le texte",
+        "exercice 3 : classer par continent les pays cites (آسيا, إفريقيا, أوروبا)",
+        "duel au nominatif : نافِذَتانِ كَبِيرَتانِ (deux grandes fenetres)",
+        "pluriel de choses accorde au feminin singulier : فُصُولٌ كَثِيرَةٌ, أَبْوابُها مَفْتُوحَةٌ",
+        "l'encadre donne la variante ذاك pour ذلك et la qibla (القِبْلَة)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "واسِعٌ",
+          "fr": "spacieux, vaste",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "فُصُولٌ",
+          "fr": "classes (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : فَصْلٌ"
+        },
+        {
+          "ar": "مَكْتَبٌ",
+          "fr": "bureau (meuble)",
+          "cat": "nom",
+          "note": "boite ; pluriel مَكاتِبُ"
+        },
+        {
+          "ar": "كُرْسِيٌّ",
+          "fr": "chaise",
+          "cat": "nom",
+          "note": "boite ; pluriel كَراسِيُّ"
+        },
+        {
+          "ar": "كَراسِيُّ",
+          "fr": "chaises (pluriel)",
+          "cat": "pluriel",
+          "note": "boite ; singulier : كُرْسِيٌّ"
+        },
+        {
+          "ar": "لَوْنٌ",
+          "fr": "couleur",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "أَلْوانٌ",
+          "fr": "couleurs (pluriel)",
+          "cat": "pluriel",
+          "note": "boite ; singulier : لَوْنٌ"
+        },
+        {
+          "ar": "ذاكَ",
+          "fr": "celui-la (variante de ذلِكَ)",
+          "cat": "demonstratif",
+          "note": "boite"
+        },
+        {
+          "ar": "صالِحٌ",
+          "fr": "pieux, vertueux, bon",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "نُحِبُّهُ",
+          "fr": "nous l'aimons",
+          "cat": "verbe"
+        },
+        {
+          "ar": "وَلكِنْ",
+          "fr": "mais",
+          "cat": "conjonction"
+        },
+        {
+          "ar": "آسِيا",
+          "fr": "Asie",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "إِفْرِيقِيا",
+          "fr": "Afrique",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "غانا",
+          "fr": "Ghana",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "نَيْجِيرِيا",
+          "fr": "Nigeria",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "أَحْمَدُ",
+          "fr": "Ahmad (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "يُوسُفُ",
+          "fr": "Yusuf (Joseph)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "بَيْرَمُ",
+          "fr": "Bayram (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "أَبُو بَكْرٍ",
+          "fr": "Abu Bakr (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "مَكاتِبُ",
+          "fr": "bureaux (pluriel)",
+          "cat": "pluriel",
+          "note": "boite ; singulier : مَكْتَبٌ"
+        },
+        {
+          "ar": "قِبْلَةٌ",
+          "fr": "qibla, direction de la priere",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "فَصْلٌ",
+          "fr": "classe, salle de classe",
+          "cat": "nom"
+        },
+        {
+          "ar": "بابٌ",
+          "fr": "porte",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَبْوابٌ",
+          "fr": "portes (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : بابٌ"
+        },
+        {
+          "ar": "نافِذَةٌ",
+          "fr": "fenetre",
+          "cat": "nom",
+          "note": "duel dans le texte : نافِذَتانِ"
+        },
+        {
+          "ar": "سَبُّورَةٌ",
+          "fr": "tableau (de classe)",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَفْتُوحَةٌ",
+          "fr": "ouverte",
+          "cat": "adjectif",
+          "note": "accorde au pluriel de choses (أَبْوابُها مَفْتُوحَةٌ)"
+        },
+        {
+          "ar": "مُخْتَلِفَةٌ",
+          "fr": "different, divers",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "بِلادٌ",
+          "fr": "pays, contrees (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : بَلَدٌ"
+        },
+        {
+          "ar": "لُغَةٌ",
+          "fr": "langue",
+          "cat": "nom"
+        },
+        {
+          "ar": "لُغاتٌ",
+          "fr": "langues (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : لُغَةٌ"
+        },
+        {
+          "ar": "دِينٌ",
+          "fr": "religion",
+          "cat": "nom"
+        },
+        {
+          "ar": "رَبٌّ",
+          "fr": "Seigneur",
+          "cat": "nom"
+        },
+        {
+          "ar": "نَبِيٌّ",
+          "fr": "prophete",
+          "cat": "nom"
+        },
+        {
+          "ar": "مُسْلِمٌ",
+          "fr": "musulman",
+          "cat": "nom"
+        },
+        {
+          "ar": "مُسْلِمُونَ",
+          "fr": "musulmans (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : مُسْلِمٌ"
+        },
+        {
+          "ar": "إِخْوَةٌ",
+          "fr": "freres (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : أَخٌ"
+        },
+        {
+          "ar": "شَيْخٌ",
+          "fr": "cheikh",
+          "cat": "nom"
+        },
+        {
+          "ar": "رَجُلٌ",
+          "fr": "homme",
+          "cat": "nom"
+        },
+        {
+          "ar": "الآنَ",
+          "fr": "maintenant",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "واحِدٌ",
+          "fr": "un, unique",
+          "cat": "nombre"
+        },
+        {
+          "ar": "قَرِيبٌ",
+          "fr": "proche",
+          "cat": "adjectif",
+          "note": "feminin dans le texte : قَرِيبَةٌ مِنَ المَسْجِدِ"
+        },
+        {
+          "ar": "مَسْجِدٌ",
+          "fr": "mosquee",
+          "cat": "nom"
+        },
+        {
+          "ar": "عَشَرَةٌ",
+          "fr": "dix (devant un nom masculin)",
+          "cat": "nombre",
+          "note": "graphie du livre : عشرة ; عَشَرَةُ طُلّابٍ"
+        },
+        {
+          "ar": "طُلّابٌ",
+          "fr": "etudiants, eleves (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : طالِبٌ"
+        },
+        {
+          "ar": "سُورِيا",
+          "fr": "Syrie",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "الهِنْدُ",
+          "fr": "Inde",
+          "cat": "nom propre",
+          "note": "imprime sans voyelles"
+        },
+        {
+          "ar": "الصِّينُ",
+          "fr": "Chine",
+          "cat": "nom propre",
+          "note": "imprime sans voyelles"
+        },
+        {
+          "ar": "اليابانُ",
+          "fr": "Japon",
+          "cat": "nom propre",
+          "note": "imprime sans voyelles"
+        },
+        {
+          "ar": "إِنْكِلْتِرا",
+          "fr": "Angleterre",
+          "cat": "nom propre",
+          "note": "imprime sans voyelles : إنكلترا"
+        },
+        {
+          "ar": "تُرْكِيا",
+          "fr": "Turquie",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "أَمْرِيكا",
+          "fr": "Amerique",
+          "cat": "nom propre",
+          "note": "imprime sans voyelles"
+        },
+        {
+          "ar": "مالِيزِيا",
+          "fr": "Malaisie",
+          "cat": "nom propre",
+          "note": "imprime sans voyelles"
+        },
+        {
+          "ar": "يُوغُسْلافِيا",
+          "fr": "Yougoslavie",
+          "cat": "nom propre",
+          "note": "imprime sans voyelles"
+        },
+        {
+          "ar": "مُحَمَّدٌ",
+          "fr": "Muhammad (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "خالِدٌ",
+          "fr": "Khalid (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "إِبْراهِيمُ",
+          "fr": "Ibrahim (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "إِسْماعِيلُ",
+          "fr": "Ismail (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "عَمّارٌ",
+          "fr": "Ammar (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "عَلِيٌّ",
+          "fr": "Ali (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "بِلالٌ",
+          "fr": "Bilal (prenom masculin)",
+          "cat": "nom propre"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre a 12 questions sur le texte",
+          "items": 12
+        },
+        {
+          "n": 2,
+          "type": "marquer vrai (✓) ou faux (✗) 10 phrases d'apres le texte",
+          "items": 10
+        },
+        {
+          "n": 3,
+          "type": "citer les pays du texte par continent (3 listes : Asie, Afrique, Europe)",
+          "items": 3
+        }
+      ],
+      "a_verifier": [
+        "VERIFIE AU ZOOM : pdf p. 111 (livre p. 114) a 200 dpi : imprime « بَيْرَمُ » (de Turquie), « نَيْجيريا », « أبوبَكْرٍ » (en un mot) ; entrees conformes (أَبُو بَكْرٍ ecrit en deux mots, voyelles de moi pour أبو)",
+        "encadre (livre p. 116) : القِبْلَة et 'ذاك : ذلك' ; le sens 'variante de' est deduit du signe ':' de l'encadre",
+        "les noms de pays du texte sont presque tous imprimes sans voyelles (الصين, الهند, اليابان, إنجلترا, أمريكا, ماليزيا, يوغسلافيا) : les voyelles sont de moi",
+        "exercice 2 : 6 phrases sur le livre p. 115 + 4 sur la p. 116 = 10, compte visuellement"
+      ]
+    }
+  ]
+}

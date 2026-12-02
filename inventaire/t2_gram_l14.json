@@ -1,0 +1,839 @@
+{
+ "_description": "Grammaire T2, lecon 14 (pdf 95-102) : l'imperatif (الأَمْرُ) a la 2e personne (masculin singulier, masculin pluriel, feminin singulier, feminin pluriel), formation a partir du present (suppression de la lettre du present, sukun final, hamza de liaison avec damma ou kasra), imperatifs irreguliers كُلْ et خُذْ, regles de liaison devant ال, les trois divisions du verbe (passe, present, imperatif). Dialogue de classe (arrivee d'un nouvel eleve, un scorpion, la lecon de Coran) : texte et versets non recopies ; seuls les mots utiles et les noms de sourates sont releves ; pas de corriges imprimes.",
+ "fiches": [
+  {
+   "id": "T2-GRAM-L14",
+   "livre": "T2 grammaire",
+   "unite": "14",
+   "titre_ar": "الدَّرْسُ الرّابِعَ عَشَرَ",
+   "titre_fr": "Lecon 14 : l'imperatif, hamza de liaison, les trois divisions du verbe",
+   "pages_pdf": [
+    95,
+    102
+   ],
+   "forme": "dialogue de classe (pdf pp. 95-96) + 8 exercices (pdf pp. 96-101) + liste de 24 mots nouveaux (pdf p. 102) ; la lecon 15 commence a pdf p. 103",
+   "notions": [
+    "dialogue de classe : un nouvel eleve se presente et ecrit son nom ; les eleves signalent un scorpion sous un bureau ; le professeur ordonne de le tuer, un eleve le tue avec sa chaussure ; un eleve recite le debut d'une sourate et reçoit l'ordre d'en apprendre une autre ; le professeur demande a un eleve somnolent d'aller se laver le visage et a un autre d'ouvrir les fenetres parce que la salle est sombre et chaude",
+    "l'imperatif (الأَمْرُ) se forme a partir de la 2e personne du present : أَنْتَ تَكْتُبُ -> تَكْتُبُ -> كْتُبْ -> اُكْتُبْ ; la lettre du present est supprimee, la finale prend le sukun, on ajoute une hamza de liaison au debut",
+    "voyelle de la hamza de liaison : damma si la voyelle de la 2e radicale du present est damma (تَكْتُبُ -> اُكْتُبْ, تَدْخُلُ -> اُدْخُلْ) ; kasra si elle est kasra (تَجْلِسُ -> اِجْلِسْ, تَغْسِلُ -> اِغْسِلْ) ; kasra aussi si elle est fatha (تَذْهَبُ -> اِذْهَبْ, تَفْتَحُ -> اِفْتَحْ)",
+    "exercice 3 (a) : 9 phrases avec imperatif en اُـ (اُخْرُجْ, اُكْتُبْ, اُسْجُدْ, اُنْظُرْ, اُقْتُلْ, اُدْخُلْ, اُشْكُرْ, اُسْكُتْ, اُكْنُسْ) ; (b) 5 phrases avec imperatif en اِـ de type تَجْلِسُ ; (c) 12 phrases avec imperatif en اِـ de type تَذْهَبُ",
+    "imperatifs irreguliers : أَنْتَ تَأْكُلُ -> كُلْ ; أَنْتَ تَأْخُذُ -> خُذْ (le verbe commençant par hamza perd la hamza et la hamza de liaison)",
+    "exercice 4 : ecrire l'imperatif de 32 verbes (le passe et le present sont imprimes ; l'imperatif est a ecrire) ; la remarque imprimee dit que la hamza de l'imperatif est une hamza de liaison : on n'ecrit pas le signe de la hamza sauf pour le verbe a quatre lettres (type أَفْعَلَ)",
+    "exercice 5 : sukun + ال : la finale de l'imperatif prend la kasra devant l'article : اُكْتُبِ الدَّرْسَ ; اِقْرَأِ القُرْآنَ ; اِشْرَبِ القَهْوَةَ ; اِلْعَبِ الآنَ ; sans article la finale reste en sukun : اُكْتُبْ, اِجْلِسْ, اُدْخُلْ وَاجْلِسْ, اِفْهَمْ ; exercice 6 : lire 11 phrases en tenant compte de la hamza de liaison et du sukun devant ال",
+    "imperatif au pluriel et au feminin : يا حامِدُ اِذْهَبْ ; يا إِخْوانُ اِذْهَبُوا ; يا آمِنَةُ اِذْهَبِي ; يا أَخَواتُ اِذْهَبْنَ ; exercice 7 : lire 11 phrases (اِدْخُلُوا, اِجْلِسُوا, اُكْتُبُوا, اُخْرُجِي, اِلْعَبِي, كُلُوا, اِشْرَبُوا, اِشْرَبْنَ, تَعالَيْ, اِفْتَحِي, اِغْسِلُوا, اُعْبُدْنَ, اُسْجُدْنَ, اِلْعَبُوا, خُذِي ; 2 phrases citent des versets de Coran (non recopies))",
+    "exercice 8 : choisir un imperatif adapte dans 11 phrases (sujets : مريم, أولاد, موسى, النساء, عمار, زكريا, عبد الرحمن, الطالبات, خديجة, أبي)",
+    "les trois divisions du verbe (أَقْسامُ الفِعْلِ ثَلاثَةٌ) : ماضٍ, مُضارِعٌ, أَمْرٌ : ذَهَبَ ; يَذْهَبُ ; اِذْهَبْ",
+    "exercice 2 : 'تَأَمَّلْ' : أَبُو بَكْرٍ -> لِأَبِي بَكْرٍ (le nom 'abu' prend ي au genitif apres la preposition لِـ)",
+    "formules coraniques : l'invocation contre le diable (الاسْتِعاذَةُ) et la formule d'ouverture (البَسْمَلَةُ) sont citees dans le dialogue ; non recopiees",
+    "vocabulaire des corps et objets : يَدٌ (ج أَيْدٍ / الأَيْدِي), حِذاءٌ (ج أَحْذِيَةٌ), زَوْجٌ (m. et f.), كُوبٌ (ج أَكْوابٌ), صَوْتٌ (ج أَصْواتٌ)",
+    "adjectifs a deux genres : نَعْسانُ (f. نَعْسَى), غَرِيبٌ (ج غُرَباءُ)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "مَنْ بِالبابِ",
+     "fr": "qui est a la porte ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "اُدْخُلْ",
+     "fr": "entre !",
+     "cat": "verbe",
+     "note": "impératif de دَخَلَ"
+    },
+    {
+     "ar": "هُمايُونُ",
+     "fr": "Humayun (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الاسْمُ",
+     "fr": "le nom",
+     "cat": "nom"
+    },
+    {
+     "ar": "وَرَقَةٌ",
+     "fr": "feuille de papier",
+     "cat": "nom",
+     "note": "imprime : الوَرَقَةِ"
+    },
+    {
+     "ar": "عَقْرَبٌ",
+     "fr": "scorpion",
+     "cat": "nom"
+    },
+    {
+     "ar": "عَقارِبُ",
+     "fr": "scorpions",
+     "cat": "pluriel",
+     "note": "singulier : عَقْرَبٌ"
+    },
+    {
+     "ar": "تَحْتَ",
+     "fr": "sous",
+     "cat": "preposition"
+    },
+    {
+     "ar": "اُنْظُرْ",
+     "fr": "regarde !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اُقْتُلُوها",
+     "fr": "tuez-la !",
+     "cat": "expression"
+    },
+    {
+     "ar": "بِحِذائِكَ",
+     "fr": "avec ta chaussure",
+     "cat": "expression"
+    },
+    {
+     "ar": "حِذاءٌ",
+     "fr": "chaussure",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَحْذِيَةٌ",
+     "fr": "chaussures",
+     "cat": "pluriel",
+     "note": "singulier : حِذاءٌ"
+    },
+    {
+     "ar": "ماتَتْ",
+     "fr": "elle est morte",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اِجْلِسُوا",
+     "fr": "asseyez-vous !",
+     "cat": "verbe",
+     "note": "meme forme que dans le dialogue"
+    },
+    {
+     "ar": "اِقْرَأْ",
+     "fr": "lis !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "سُورَةُ التِّينِ",
+     "fr": "sourate at-Tin",
+     "cat": "nom propre",
+     "note": "nom de sourate uniquement"
+    },
+    {
+     "ar": "سُورَةُ العَلَقِ",
+     "fr": "sourate al-Alaq",
+     "cat": "nom propre",
+     "note": "nom de sourate uniquement"
+    },
+    {
+     "ar": "سُورَةُ النَّبَأِ",
+     "fr": "sourate an-Naba",
+     "cat": "nom propre",
+     "note": "nom de sourate uniquement"
+    },
+    {
+     "ar": "سُورَةُ البَقَرَةِ",
+     "fr": "sourate al-Baqara",
+     "cat": "nom propre",
+     "note": "nom de sourate uniquement ; verset non recopie"
+    },
+    {
+     "ar": "سُورَةُ الحَجِّ",
+     "fr": "sourate al-Hajj",
+     "cat": "nom propre",
+     "note": "nom de sourate uniquement ; verset non recopie"
+    },
+    {
+     "ar": "خُذْ",
+     "fr": "prends !",
+     "cat": "verbe",
+     "note": "imperatif irregulier de أَخَذَ"
+    },
+    {
+     "ar": "كُلْ",
+     "fr": "mange !",
+     "cat": "verbe",
+     "note": "imperatif irregulier de أَكَلَ"
+    },
+    {
+     "ar": "دَفْتَرٌ",
+     "fr": "cahier",
+     "cat": "nom",
+     "note": "imprime : دَفْتَرَكَ"
+    },
+    {
+     "ar": "نَعْسانُ",
+     "fr": "somnolent",
+     "cat": "adjectif",
+     "note": "feminin : نَعْسَى"
+    },
+    {
+     "ar": "نَعْسَى",
+     "fr": "somnolente",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "الحَمّامُ",
+     "fr": "la salle de bains",
+     "cat": "nom"
+    },
+    {
+     "ar": "اِغْسِلْ",
+     "fr": "lave !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "وَجْهٌ",
+     "fr": "visage",
+     "cat": "nom",
+     "note": "imprime : وَجْهَكَ"
+    },
+    {
+     "ar": "اِفْتَحْ",
+     "fr": "ouvre !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "النَّوافِذُ",
+     "fr": "les fenetres",
+     "cat": "pluriel",
+     "note": "singulier : نافِذَةٌ"
+    },
+    {
+     "ar": "الغُرْفَةُ",
+     "fr": "la chambre",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُظْلِمٌ",
+     "fr": "sombre",
+     "cat": "adjectif",
+     "note": "imprime au feminin : مُظْلِمَةٌ"
+    },
+    {
+     "ar": "الجَوُّ",
+     "fr": "le temps, l'atmosphere",
+     "cat": "nom"
+    },
+    {
+     "ar": "حارٌّ",
+     "fr": "chaud",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "اِقْتُلْ",
+     "fr": "tue !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اِحْفَظْ",
+     "fr": "apprends par coeur !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اِذْهَبْ",
+     "fr": "va !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اُكْتُبْ",
+     "fr": "ecris !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اُخْرُجْ",
+     "fr": "sors !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اُسْجُدْ",
+     "fr": "prosterne-toi !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اُشْكُرْ",
+     "fr": "remercie !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اُسْكُتْ",
+     "fr": "tais-toi !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اُكْنُسْ",
+     "fr": "balaie !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اِجْلِسْ",
+     "fr": "assieds-toi !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اِرْجِعْ",
+     "fr": "reviens !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اِنْزِلْ",
+     "fr": "descends !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اِرْكَبْ",
+     "fr": "monte (dans un vehicule ou sur une monture) !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اِلْعَبْ",
+     "fr": "joue !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اِقْرَأْ الدَّرْسَ",
+     "fr": "lis la lecon",
+     "cat": "expression"
+    },
+    {
+     "ar": "اِشْرَبْ",
+     "fr": "bois !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اِرْفَعْ",
+     "fr": "leve !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اِسْأَلْ",
+     "fr": "demande !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَنا لا أَدْرِي",
+     "fr": "je ne sais pas",
+     "cat": "expression"
+    },
+    {
+     "ar": "غَرِيبٌ",
+     "fr": "etranger",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "غُرَباءُ",
+     "fr": "etrangers",
+     "cat": "pluriel",
+     "note": "singulier : غَرِيبٌ"
+    },
+    {
+     "ar": "رَأْسٌ",
+     "fr": "tete",
+     "cat": "nom"
+    },
+    {
+     "ar": "صَوْتٌ",
+     "fr": "voix, son",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَصْواتٌ",
+     "fr": "voix, sons",
+     "cat": "pluriel",
+     "note": "singulier : صَوْتٌ"
+    },
+    {
+     "ar": "مَكْتَبُ البَرِيدِ",
+     "fr": "le bureau de poste",
+     "cat": "expression"
+    },
+    {
+     "ar": "ماءٌ بارِدٌ",
+     "fr": "de l'eau froide",
+     "cat": "expression"
+    },
+    {
+     "ar": "اِذْهَبْ وَارْجِعْ بَعْدَ ثُلْثِ ساعَةٍ",
+     "fr": "va et reviens dans vingt minutes",
+     "cat": "expression"
+    },
+    {
+     "ar": "ثُلْثٌ",
+     "fr": "tiers",
+     "cat": "nom"
+    },
+    {
+     "ar": "المِذْياعُ",
+     "fr": "la radio (poste)",
+     "cat": "nom"
+    },
+    {
+     "ar": "الأَخْبارُ",
+     "fr": "les nouvelles",
+     "cat": "pluriel"
+    },
+    {
+     "ar": "الحَقِيبَةُ",
+     "fr": "le sac, la valise",
+     "cat": "nom"
+    },
+    {
+     "ar": "الكُوبُ",
+     "fr": "le verre, le gobelet",
+     "cat": "nom"
+    },
+    {
+     "ar": "كُوبٌ",
+     "fr": "verre, gobelet",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَكْوابٌ",
+     "fr": "verres, gobelets",
+     "cat": "pluriel",
+     "note": "singulier : كُوبٌ"
+    },
+    {
+     "ar": "الجَنَّةُ",
+     "fr": "le paradis",
+     "cat": "nom"
+    },
+    {
+     "ar": "جَنَّةٌ",
+     "fr": "jardin, paradis",
+     "cat": "nom"
+    },
+    {
+     "ar": "جَنّاتٌ",
+     "fr": "jardins, paradis",
+     "cat": "pluriel",
+     "note": "singulier : جَنَّةٌ"
+    },
+    {
+     "ar": "يا أَيُّها الطُّلّابُ",
+     "fr": "o etudiants",
+     "cat": "expression"
+    },
+    {
+     "ar": "اُدْخُلُوا",
+     "fr": "entrez !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اُكْتُبُوا",
+     "fr": "ecrivez !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اُخْرُجِي",
+     "fr": "sors ! (f.)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اِلْعَبِي",
+     "fr": "joue ! (f.)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "كُلُوا",
+     "fr": "mangez !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اِشْرَبُوا",
+     "fr": "buvez !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اِشْرَبْنَ",
+     "fr": "buvez ! (f.)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَعالَيْ",
+     "fr": "viens ! (f.)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اِفْتَحِي",
+     "fr": "ouvre ! (f.)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اِغْسِلُوا",
+     "fr": "lavez !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اُعْبُدْنَ",
+     "fr": "adorez ! (f.)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اُسْجُدْنَ",
+     "fr": "prosternez-vous ! (f.)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اِلْعَبُوا",
+     "fr": "jouez !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "خُذِي",
+     "fr": "prends ! (f.)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الجَدُّ",
+     "fr": "le grand-pere",
+     "cat": "nom"
+    },
+    {
+     "ar": "خَدِيجَةُ",
+     "fr": "Khadija (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "عَمّارٌ",
+     "fr": "Ammar (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "المُوسَى",
+     "fr": "le rasoir",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُوسًى",
+     "fr": "rasoir",
+     "cat": "nom"
+    },
+    {
+     "ar": "السِّكِّينُ",
+     "fr": "le couteau",
+     "cat": "nom"
+    },
+    {
+     "ar": "الحادُّ",
+     "fr": "tranchant",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "اللَّحْمُ",
+     "fr": "la viande",
+     "cat": "nom"
+    },
+    {
+     "ar": "المِنْدِيلُ",
+     "fr": "le mouchoir",
+     "cat": "nom",
+     "note": "imprime : مِنْدِيلُكَ"
+    },
+    {
+     "ar": "وَسِخٌ",
+     "fr": "sale",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "الخُبْزُ",
+     "fr": "le pain",
+     "cat": "nom"
+    },
+    {
+     "ar": "القَهْوَةُ",
+     "fr": "le cafe",
+     "cat": "nom"
+    },
+    {
+     "ar": "الصُّحُفُ",
+     "fr": "les journaux",
+     "cat": "pluriel"
+    },
+    {
+     "ar": "المَجَلّاتُ",
+     "fr": "les revues",
+     "cat": "pluriel"
+    },
+    {
+     "ar": "نِصْفُ ساعَةٍ",
+     "fr": "une demi-heure",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَدٌ",
+     "fr": "main",
+     "cat": "nom",
+     "note": "pluriel imprime : أَيْدٍ / الأَيْدِي"
+    },
+    {
+     "ar": "أَيْدٍ",
+     "fr": "mains",
+     "cat": "pluriel",
+     "note": "singulier : يَدٌ"
+    },
+    {
+     "ar": "زَوْجٌ",
+     "fr": "epoux, epouse",
+     "cat": "nom",
+     "note": "imprime : للمذكر والمؤنث"
+    },
+    {
+     "ar": "كَنَسَ",
+     "fr": "il a balaye",
+     "cat": "verbe",
+     "note": "present : يَكْنُسُ"
+    },
+    {
+     "ar": "نَظَرَ",
+     "fr": "il a regarde",
+     "cat": "verbe",
+     "note": "present : يَنْظُرُ"
+    },
+    {
+     "ar": "سَكَتَ",
+     "fr": "il s'est tu",
+     "cat": "verbe",
+     "note": "present : يَسْكُتُ"
+    },
+    {
+     "ar": "جَمَعَ",
+     "fr": "il a rassemble",
+     "cat": "verbe",
+     "note": "present : يَجْمَعُ"
+    },
+    {
+     "ar": "طَبَخَ",
+     "fr": "il a cuisine",
+     "cat": "verbe",
+     "note": "present : يَطْبُخُ"
+    },
+    {
+     "ar": "قَطَعَ",
+     "fr": "il a coupe",
+     "cat": "verbe",
+     "note": "present : يَقْطَعُ"
+    },
+    {
+     "ar": "حَلَقَ",
+     "fr": "il a rase",
+     "cat": "verbe",
+     "note": "present : يَحْلِقُ"
+    },
+    {
+     "ar": "عَلِمَ",
+     "fr": "il a su",
+     "cat": "verbe",
+     "note": "present : يَعْلَمُ"
+    },
+    {
+     "ar": "عَبَدَ",
+     "fr": "il a adore",
+     "cat": "verbe",
+     "note": "present : يَعْبُدُ"
+    },
+    {
+     "ar": "عاذَ",
+     "fr": "il s'est refugie",
+     "cat": "verbe",
+     "note": "present : يَعُوذُ"
+    },
+    {
+     "ar": "مَنَعَ",
+     "fr": "il a empeche, il a interdit",
+     "cat": "verbe",
+     "note": "present : يَمْنَعُ"
+    },
+    {
+     "ar": "قَتَلَ",
+     "fr": "il a tue",
+     "cat": "verbe"
+    },
+    {
+     "ar": "ذَهَبَ",
+     "fr": "il est alle",
+     "cat": "verbe"
+    },
+    {
+     "ar": "جَلَسَ",
+     "fr": "il s'est assis",
+     "cat": "verbe"
+    },
+    {
+     "ar": "فَهِمَ",
+     "fr": "il a compris",
+     "cat": "verbe"
+    },
+    {
+     "ar": "حَفِظَ",
+     "fr": "il a appris par coeur",
+     "cat": "verbe"
+    },
+    {
+     "ar": "سَجَدَ",
+     "fr": "il s'est prosterne",
+     "cat": "verbe"
+    },
+    {
+     "ar": "رَكَعَ",
+     "fr": "il s'est incline",
+     "cat": "verbe"
+    },
+    {
+     "ar": "شَكَرَ",
+     "fr": "il a remercie",
+     "cat": "verbe"
+    },
+    {
+     "ar": "سَمِعَ",
+     "fr": "il a entendu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "رَفَعَ",
+     "fr": "il a leve",
+     "cat": "verbe"
+    },
+    {
+     "ar": "دَرَسَ",
+     "fr": "il a etudie",
+     "cat": "verbe"
+    },
+    {
+     "ar": "شَرِبَ",
+     "fr": "il a bu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "كَسَرَ",
+     "fr": "il a casse",
+     "cat": "verbe"
+    },
+    {
+     "ar": "غَسَلَ",
+     "fr": "il a lave",
+     "cat": "verbe"
+    },
+    {
+     "ar": "نَزَلَ",
+     "fr": "il est descendu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "عَرَفَ",
+     "fr": "il a su, il a connu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَكَلَ",
+     "fr": "il a mange",
+     "cat": "verbe"
+    },
+    {
+     "ar": "فَعَلَ",
+     "fr": "il a fait",
+     "cat": "verbe"
+    },
+    {
+     "ar": "فَتَحَ",
+     "fr": "il a ouvert",
+     "cat": "verbe"
+    },
+    {
+     "ar": "ضَرَبَ",
+     "fr": "il a frappe",
+     "cat": "verbe"
+    },
+    {
+     "ar": "كَتَبَ",
+     "fr": "il a ecrit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "سَأَلَ",
+     "fr": "il a demande",
+     "cat": "verbe"
+    },
+    {
+     "ar": "ضَحِكَ",
+     "fr": "il a ri",
+     "cat": "verbe"
+    },
+    {
+     "ar": "رَكِبَ",
+     "fr": "il est monte",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَخَذَ",
+     "fr": "il a pris",
+     "cat": "verbe"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "repondre a 5 questions sur le dialogue (pdf p. 96)",
+     "items": 5
+    },
+    {
+     "n": 2,
+     "type": "corriger 4 phrases fausses avec imperatif ; remarque : أبو بكر -> لأبي بكر (pdf p. 96)",
+     "items": 5
+    },
+    {
+     "n": 3,
+     "type": "lire l'imperatif : (a) type اُكْتُبْ avec 2 modeles et 9 phrases ; (b) type اِجْلِسْ avec 2 modeles et 5 phrases (la 5e cite un verset) ; (c) type اِذْهَبْ avec 2 modeles et 12 phrases (les phrases 11 et 12 citent des versets) ; puis imperatifs irreguliers كل et خذ (pdf pp. 97-98)",
+     "items": 26
+    },
+    {
+     "n": 4,
+     "type": "ecrire l'imperatif de 32 verbes dont le passe et le present sont imprimes (pdf pp. 98-99)",
+     "items": 32
+    },
+    {
+     "n": 5,
+     "type": "observer sukun + ال : اكتب الدرس, اقرأ القرآن, اشرب القهوة, العب الآن (pdf p. 99)",
+     "items": 4
+    },
+    {
+     "n": 6,
+     "type": "lire 11 phrases a l'imperatif en tenant compte de la hamza de liaison ; 2 phrases citent des versets (pdf pp. 99-100)",
+     "items": 11
+    },
+    {
+     "n": 7,
+     "type": "observer l'imperatif aux 4 formes puis lire 11 phrases ; 2 phrases citent des versets (pdf p. 100)",
+     "items": 15
+    },
+    {
+     "n": 8,
+     "type": "completer 11 phrases avec un imperatif adapte (pdf p. 101)",
+     "items": 11
+    },
+    {
+     "n": 9,
+     "type": "observer les trois divisions du verbe : ذهب, يذهب, اذهب (pdf p. 101)",
+     "items": 3
+    },
+    {
+     "n": 10,
+     "type": "liste de 24 mots nouveaux (الكلمات الجديدة) : عقرب (ج عقارب), حذاء (ج أحذية), جنة (ج جنات), نعسان (مؤنث نعسى), كوب (ج أكواب), صوت (ج أصوات), يد (ج أيد / الأيدي), زوج (للمذكر والمؤنث), غريب (ج غرباء), جو, مذياع, موسى, مظلم, كنس (يكنس), نظر (ينظر), سكت (يسكت), جمع (يجمع), طبخ (يطبخ), قطع (يقطع), حلق (يحلق), عبد (يعبد), علم (يعلم), منع (يمنع), عاذ (يعوذ) (pdf p. 102)",
+     "items": 24
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale ; les points precis de la lecon ont ete verifies a part) : dialogue et exercices lus a 100 dpi sans zoom ; versets non recopies ; seuls les noms de sourates sont notes (التين, العلق, النبأ, البقرة, الحج)",
+    "exercice 3 : les numeros des items du groupe (c) vont de 1 a 12 selon la lecture de pdf pp. 97-98 ; les items 11 et 12 sont des citations coraniques",
+    "exercice 4 : la liste de 32 verbes est lue en 4 colonnes sur pdf pp. 98-99 (8 lignes par page) ; les formes de l'imperatif ne sont pas imprimees",
+    "l'ordre des deux exercices numerotes 6 et 7 sur pdf p. 99-100 est lu tel qu'imprime ; le numero 8 est en pdf p. 101 ; le paragraphe final sur les trois divisions du verbe n'est pas numerote",
+    "'مُوسًى' (rasoir) : lu avec tanwin et alif maqsura ; ne pas confondre avec le prenom مُوسَى",
+    "VERIFIE AU ZOOM : pdf p. 102 a 200 dpi : imprime « يَدٌ (ج أَيْدٍ / الأَيْدِيْ) » ; entree 'يَدٌّ' corrigee en يَدٌ (pas de chadda)",
+    "'ثُلْثُ ساعَةٍ' : lu 'ثُلْث' sans voyelle imprimee ; sens 'un tiers d'heure'",
+    "VERIFIE AU ZOOM : pdf p. 102 a 200 dpi : « جَوٌّ » est imprime voyelle a la liste (entree conforme) ; 'الحَمّامُ' reste voyelle par moi",
+    "fin de la lecon 14 confirmee : la liste de 24 mots nouveaux occupe la page pdf p. 102 et la lecon 15 s'ouvre a pdf p. 103"
+   ]
+  }
+ ]
+}

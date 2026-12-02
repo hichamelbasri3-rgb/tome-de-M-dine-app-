@@ -1,0 +1,1576 @@
+{
+ "_description": "Livre « grammaire » du Tome 3 (cours de langue arabe du Dr. V. Abdur-Raheem, 3e livre), pdf 1-18. Le numero imprime en bas de page vaut le numero pdf + 1 (pdf 4 = page imprimee 5). Contenu : couverture et notice (pdf 1-2), preface de l'auteur (pdf 3), lecon 1 « declinaison et invariabilite » (pdf 4-18 : noms, puis verbes). Les regles sont reformulees en francais ; les phrases d'exemple ne sont pas recopiees (seuls des mots isoles sont releves dans le vocabulaire). Les corriges ne sont pas imprimes ; toute reponse attendue ajoutee par moi est marquee. Voyelles : titres et regles voyelles dans l'imprime, exemples en partie voyelles ; voyelles imprimees reprises, voyelles non imprimees ajoutees par moi.",
+ "fiches": [
+  {
+   "id": "T3-GRAM-INTRO",
+   "livre": "T3 grammaire",
+   "unite": "0",
+   "titre_ar": "مُقَدِّمَةٌ",
+   "titre_fr": "Couverture, notice et preface de l'auteur",
+   "pages_pdf": [
+    1,
+    3
+   ],
+   "forme": "couverture (institut de langue arabe de l'universite islamique de Medine), notice de catalogage de la bibliotheque nationale (pdf 2), note en anglais sur des notes d'etude personnelles disponibles gratuitement (pdf 2, hors contenu), preface de l'auteur en quatre recommandations pour l'enseignant (pdf 3)",
+   "notions": [
+    "la couverture annonce « Lecons de langue arabe pour les non-arabophones », troisieme partie, de l'auteur « le docteur V. Abdur-Raheem » ; mention imprimee « diffusion gratuite » et l'annee 1422 de l'Hegire ; institut d'enseignement de l'arabe de l'universite islamique de Medine",
+    "preface (resume) : l'auteur precise que ce troisieme volume n'est pas un simple livre de syntaxe mais un cours complet d'enseignement de la langue arabe (syntaxe, morphologie, vocabulaire et autres aspects) ; l'enseignant doit donc s'occuper de tous ces aspects lors de l'explication ; la preface est datee du debut de Muharram 1414 de l'Hegire, Medine",
+    "recommandation 1 : l'enseignant prepare d'abord les questions principales de la lecon sans se referer au livre",
+    "recommandation 2 : l'enseignant fait lire la lecon ; pendant la lecture il renvoie aux questions deja expliquees, explique les questions secondaires non traitees dans la preparation, et pose aux eleves des questions pour verifier leur comprehension",
+    "recommandation 3 : des groupes d'eleves jouent la lecon (mise en scene du dialogue)",
+    "recommandation 4 : les eleves participent oralement a la resolution de tous les exercices et les font par ecrit hors de la classe",
+    "credit : l'auteur est le « docteur V. Abdur-Raheem » (initiale imprimee « ف. » pour son prenom), de l'universite islamique de Medine ; ce credit est a faire figurer sur la page des credits de l'application avant toute publication (voir a_verifier)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "مُقَدِّمَةٌ",
+     "fr": "preface, introduction",
+     "cat": "nom",
+     "note": "imprime avec voyelles : مقدمة"
+    },
+    {
+     "ar": "الجُزْءُ الثّالِثُ",
+     "fr": "la troisieme partie (le troisieme volume)",
+     "cat": "expression",
+     "note": "imprime avec voyelles : الجُزْءُ الثَّالِثُ"
+    },
+    {
+     "ar": "لِغَيْرِ النّاطِقِينَ بِها",
+     "fr": "pour les non-locuteurs (de l'arabe)",
+     "cat": "expression",
+     "note": "imprime avec voyelles : لِغَيْرِ النَّاطِقِينَ بِهَا"
+    },
+    {
+     "ar": "نَحْوٌ",
+     "fr": "syntaxe",
+     "cat": "nom",
+     "note": "imprime : نحو ; sens a distinguer de « نحو » = « par exemple » (vocabulaire de la preface)"
+    },
+    {
+     "ar": "صَرْفٌ",
+     "fr": "morphologie",
+     "cat": "nom",
+     "note": "imprime : وصرفها"
+    },
+    {
+     "ar": "مُفْرَداتٌ",
+     "fr": "vocabulaire (mots isoles)",
+     "cat": "nom",
+     "note": "imprime : ومفرداتها"
+    },
+    {
+     "ar": "جَوانِبُ",
+     "fr": "aspects, cotes",
+     "cat": "pluriel",
+     "note": "singulier : جانِبٌ ; imprime : وجوانبها الأخرى"
+    },
+    {
+     "ar": "مُعَلِّمٌ",
+     "fr": "enseignant",
+     "cat": "nom",
+     "note": "imprime : المعلم ; imprime : أن يراعي المعلم الأمور الآتية"
+    },
+    {
+     "ar": "يُراعِي",
+     "fr": "il tient compte de",
+     "cat": "verbe",
+     "note": "imprime : أن يراعي"
+    },
+    {
+     "ar": "تَدْرِيسٌ",
+     "fr": "enseignement",
+     "cat": "nom",
+     "note": "imprime : عند تدريس هذا الكتاب"
+    },
+    {
+     "ar": "يُمَهِّدُ",
+     "fr": "il prepare le terrain",
+     "cat": "verbe",
+     "note": "imprime : يمهّد للمسائل"
+    },
+    {
+     "ar": "مَسْأَلَةٌ",
+     "fr": "question, point",
+     "cat": "nom",
+     "note": "pluriel : مَسائِلُ ; imprime : المسائل"
+    },
+    {
+     "ar": "رَئِيسِيٌّ",
+     "fr": "principal",
+     "cat": "adjectif",
+     "note": "imprime : الرئيسة"
+    },
+    {
+     "ar": "يُشِيرُ",
+     "fr": "il renvoie a",
+     "cat": "verbe",
+     "note": "imprime : يشير إلى المسائل"
+    },
+    {
+     "ar": "يُوَجِّهُ",
+     "fr": "il adresse (des questions)",
+     "cat": "verbe",
+     "note": "imprime : ويوجّه إلى الطلاب أسئلة"
+    },
+    {
+     "ar": "تَمْثِيلٌ",
+     "fr": "mise en scene, jeu de role",
+     "cat": "nom",
+     "note": "imprime : بتمثيل الدرس"
+    },
+    {
+     "ar": "مَجْمُوعَةٌ",
+     "fr": "groupe",
+     "cat": "nom",
+     "note": "pluriel : مَجْمُوعاتٌ ; imprime : مجموعات من الطلاب"
+    },
+    {
+     "ar": "يَشْتَرِكُ",
+     "fr": "il participe",
+     "cat": "verbe",
+     "note": "imprime : يشترك الطلاب في حلّ جميع التمارين"
+    },
+    {
+     "ar": "شَفَوِيٌّ",
+     "fr": "oral",
+     "cat": "adjectif",
+     "note": "imprime : شفويّاً"
+    },
+    {
+     "ar": "تَحْرِيرِيٌّ",
+     "fr": "ecrit",
+     "cat": "adjectif",
+     "note": "imprime : تحريرياً"
+    },
+    {
+     "ar": "خارِجَ الفَصْلِ",
+     "fr": "hors de la classe",
+     "cat": "expression",
+     "note": "imprime : خارج الفصل"
+    },
+    {
+     "ar": "يُوَفِّقُ",
+     "fr": "il accorde la reussite",
+     "cat": "verbe",
+     "note": "imprime : أن يوفقنا جميعاً"
+    },
+    {
+     "ar": "فِهْرِسَةٌ",
+     "fr": "catalogage",
+     "cat": "nom",
+     "note": "imprime : فهرسة مكتبة الملك فهد الوطنية أثناء النشر (pdf 2)"
+    },
+    {
+     "ar": "الجامِعَةُ الإِسْلامِيَّةُ",
+     "fr": "l'universite islamique",
+     "cat": "expression",
+     "note": "imprime : الجامعة الإسلامية"
+    },
+    {
+     "ar": "مَعْهَدٌ",
+     "fr": "institut",
+     "cat": "nom",
+     "note": "imprime : معهد تعليم اللغة العربية (couverture, pdf 1)"
+    },
+    {
+     "ar": "تَعْلِيمٌ",
+     "fr": "enseignement",
+     "cat": "nom",
+     "note": "imprime : تعليم اللغة العربية"
+    },
+    {
+     "ar": "المَدِينَةُ المُنَوَّرَةُ",
+     "fr": "Medine la lumineuse",
+     "cat": "nom propre",
+     "note": "imprime : المدينة المنورة (pdf 2)"
+    },
+    {
+     "ar": "يُوزَّعُ مَجّاناً",
+     "fr": "distribue gratuitement",
+     "cat": "expression",
+     "note": "imprime : يوزع مجاناً (couverture, pdf 1)"
+    }
+   ],
+   "exercices": [],
+   "a_verifier": [
+    "pdf p. 1-2 : la couverture et la notice de catalogage (pdf 2, ecriture manuscrite stylisee) ne sont pas lues en detail ; les mentions de bibliotheque (ISBN, numeros de classement) ne sont pas notees ; le pdf comporte aussi une note en anglais sur des notes d'etude personnelles du livre, disponibles sur un site (hors contenu du cours)",
+    "pdf p. 3 : la preface se termine par une invocation et la signature de l'auteur avec la date ; le nom imprime est « ف. عبد الرحيم » (initiale) ; le nom complet de l'auteur sur la couverture est « الدكتور ف. عبد الرحيم » ; verifier le nom exact et les droits de reproduction avant toute publication ; a mentionner sur la page de credits",
+    "pdf p. 3 : preface non recopiee ; seules ses quatre recommandations sont resumees",
+    "voyelles : la preface est imprimee sans voyelles ; voyelles ajoutees par moi",
+    "NOTE (pour la page de credits) : chaque page du PDF de grammaire du Tome 3 porte en pied « Courtesy of Fatwa-Online.Com (eFatwa.Com), and by kind permission of Shaykh Dr. V. 'Abdur-Raheem » et en tete « Lessons in Arabic Language, Book 3 – Shaykh Dr. V. 'Abdur-Raheem, Islaamic University of Madeenah »"
+   ]
+  },
+  {
+   "id": "T3-GRAM-L1",
+   "livre": "T3 grammaire",
+   "unite": "1",
+   "titre_ar": "الإِعْرابُ وَالبِناءُ",
+   "titre_fr": "Lecon 1 : declinaison (i'rab) et invariabilite (bina') des noms et des verbes",
+   "pages_pdf": [
+    4,
+    18
+   ],
+   "forme": "cours de grammaire en deux parties : (a) les noms (pdf 4-16) avec deux tableaux (signes de la declinaison, pdf 10 imprime en travers ; declinaison estimee, pdf 11), liste des fonctions des noms au nominatif, a l'accusatif, au genitif et des « suiveurs » (pdf 14-16) ; (b) les verbes (pdf 16-18) ; dix exercices apres la partie noms (pdf 12-13) et sept apres la partie verbes (pdf 18)",
+   "notions": [
+    "definition : un nom est soit « mu'rab » (declinable : la finale change selon le gouverneur, qui le met au nominatif, a l'accusatif ou au genitif) soit « mabni » (invariable : la finale ne change pas) ; pour un nom invariable on dit qu'il est « en position de nominatif / d'accusatif / de genitif » (fi mahalli rafʿ / nasb / jarr)",
+    "les noms invariables : tous les noms sont declinables sauf sept categories : (1) les pronoms personnels (de nominatif, d'accusatif, de genitif) ; (2) les demonstratifs (sauf les duels « hadhani » et « hatani », declinables) ; (3) les relatifs (sauf les duels « allhadhani » et « allatani », declinables) ; (4) les interrogatifs ; (5) certains adverbes (« idha », « al-an », « haythu », « amsi ») ; (6) les noms de verbe (« amin », « uffin », « ah ») ; (7) les nombres composes de 11 a 19 (le premier element de « douze » est declinable : « ithna 'ashara » ; en cas d'accusatif ou de genitif « ithnay 'ashara »)",
+    "signes originels de la declinaison des noms : la damma pour le nominatif, la fatha pour l'accusatif, la kasra pour le genitif",
+    "signes secondaires de la declinaison des noms : (1) pluriel feminin sain : la kasra remplace la fatha a l'accusatif ; (2) diptote (mamnu' min as-sarf) : la fatha remplace la kasra au genitif ; (3) les cinq noms (« abuka », « akhuka », « hamuka », « fuka », « dhu ») : waw au nominatif, alif a l'accusatif, ya' au genitif ; (4) pluriel masculin sain : waw au nominatif, ya' a l'accusatif et au genitif ; (5) duel : alif au nominatif, ya' a l'accusatif et au genitif",
+    "les cinq noms prennent ces signes secondaires s'ils sont annexes a un nom autre que le « ya' » du locuteur ; sinon (annexion au « ya' » du locuteur ou emploi sans annexion) ils prennent les signes originels",
+    "declinaison estimee (ta'diri) : la damma, la fatha ou la kasra n'apparait pas mais est estimee dans trois sortes de noms : le « maqsur » (nom declinable qui se termine par un alif invariable : trois signes estimes ; en cas d'elision a la rencontre de deux sukuns l'alif disparait a la prononciation mais les signes restent estimes sur lui) ; le « manqus » (nom declinable qui se termine par un ya' invariable precede d'une kasra : la damma et la kasra sont estimees, la fatha apparait ; le ya' peut tomber a l'indetermine au nominatif et au genitif ; il se maintient dans trois cas : avec l'article, a l'annexion, a l'accusatif) ; le nom annexe au « ya' » du locuteur (les trois signes sont estimes car le « ya' » appelle une kasra sur la lettre precedente)",
+    "modele d'analyse : « fa'il marfu', 'alamat rafʿihi damma muqaddara » ; « maf'ul bihi mansub, 'alamat nasbihi fatha muqaddara (ou : zahira) » ; « majrur bi-... (preposition), 'alamat jarrihi kasra muqaddara » ; pour le nom annexe au ya' : on ajoute « et le ya' est mudaf ilayh »",
+    "fonctions des noms au nominatif : le debut de la phrase nominale (mubtada') et son predicat (khabar), le sujet de « kana » (ism kana), le predicat de « inna » (khabar inna), le sujet (fa'il), le sujet du passif (na'ib al-fa'il) ; a l'accusatif : le sujet de « inna » (ism inna), le predicat de « kana » (khabar kana), le complement d'objet (maf'ul bihi), le complement de lieu ou de temps (maf'ul fihi), le complement de cause (maf'ul li-ajlihi), le complement d'accompagnement (maf'ul ma'ahu), l'absolu (maf'ul mutlaq), le circonstanciel (hal), la specification (tamyiz), l'excepte (mustathna), l'apostrophe (munada) ; au genitif : le second terme d'annexion (mudaf ilayh) et le nom precede d'une preposition",
+    "les suiveurs (tawabi') : un suiveur est un nom qui partage avec ce qui le precede son i'rab de maniere absolue ; il y en a quatre : l'epithete (na't), le renforcement (tawkid), la coordination (ʿatf) et l'apposition (badal) ; chacun suit le cas du mot precedent (nominatif, accusatif ou genitif) ; la note precise que la coordination est de deux sortes (ʿatf nasaq et ʿatf bayan) et que ʿatf bayan ressemble au badal",
+    "les verbes : le passe et l'imperatif sont invariables (mabni) ; l'inaccompli est declinable (mu'rab), sauf quand il est suivi de la marque du feminin pluriel (« nun an-niswa ») : il est alors invariable ; la note ajoute que l'inaccompli est aussi invariable quand le « nun » d'insistance (tawkid) s'y ajoute directement",
+    "declinaison de l'inaccompli : nominatif (damma), accusatif apres « an » (fatha), jussif apres « lam » (sukun) ; signes secondaires : les cinq verbes (« al-af'al al-khamsa ») au nominatif par maintien du « nun », a l'accusatif et au jussif par chute du « nun » ; le verbe defectif (nasiq) au jussif par chute de sa derniere lettre",
+    "declinaison estimee des verbes : le nominatif du verbe defectif (« yamshi », « yad'u », « yansa ») est estime ; l'accusatif du verbe defectif dont la derniere lettre est un alif est estime ; le jussif du verbe redouble (« muda''af », ex. « lam ahujja ») est estime : le signe est un sukun estime",
+    "exercices (noms) : (1) distinguer declinable et invariable parmi vingt mots ; (2) signes originels ; (3) signes secondaires des cinq noms, du pluriel masculin sain et du duel ; (4) signe du genitif du diptote ; (5) signe de l'accusatif du pluriel feminin sain ; (6) a (9) composer trois phrases pour le maqsur, le manqus avec ya', le manqus sans ya' et le nom annexe au ya' (nominatif, accusatif, genitif) ; (10) analyser dix mots soulignes ; (verbes) sept questions de reconnaissance et de signes"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "إِعْرابٌ",
+     "fr": "declinaison (marques de cas et de mode)",
+     "cat": "nom",
+     "note": "imprime : الإعراب والبناء"
+    },
+    {
+     "ar": "بِناءٌ",
+     "fr": "invariabilite",
+     "cat": "nom",
+     "note": "imprime : والبناء"
+    },
+    {
+     "ar": "مُعْرَبٌ",
+     "fr": "declinable",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : مُعرَبٌ"
+    },
+    {
+     "ar": "مَبْنِيٌّ",
+     "fr": "invariable",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : مَبْنِيٌّ"
+    },
+    {
+     "ar": "عامِلٌ",
+     "fr": "gouverneur (mot qui regit le cas)",
+     "cat": "nom",
+     "note": "imprime : بسبب العامل"
+    },
+    {
+     "ar": "تَغَيَّرَ",
+     "fr": "il a change",
+     "cat": "verbe",
+     "note": "imprime : ما تغيّر آخره"
+    },
+    {
+     "ar": "آخِرٌ",
+     "fr": "fin, finale (d'un mot)",
+     "cat": "nom",
+     "note": "imprime : آخره"
+    },
+    {
+     "ar": "مَرْفُوعٌ",
+     "fr": "au nominatif",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : مَرْفُوعٌ"
+    },
+    {
+     "ar": "مَنْصُوبٌ",
+     "fr": "a l'accusatif",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : مَنْصُوبٌ"
+    },
+    {
+     "ar": "مَجْرُورٌ",
+     "fr": "au genitif",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : مَجْرُورٌ"
+    },
+    {
+     "ar": "فِي مَحَلِّ رَفْعٍ",
+     "fr": "en position de nominatif",
+     "cat": "expression",
+     "note": "imprime avec voyelles : في مَحَلِّ رَفْعٍ"
+    },
+    {
+     "ar": "فِي مَحَلِّ نَصْبٍ",
+     "fr": "en position d'accusatif",
+     "cat": "expression",
+     "note": "imprime avec voyelles : في مَحَلِّ نَصْبٍ"
+    },
+    {
+     "ar": "فِي مَحَلِّ جَرٍّ",
+     "fr": "en position de genitif",
+     "cat": "expression",
+     "note": "imprime avec voyelles : في مَحَلِّ جَرٍّ"
+    },
+    {
+     "ar": "ضَمِيرٌ",
+     "fr": "pronom",
+     "cat": "nom",
+     "note": "pluriel : ضَمائِرُ ; imprime : الضمائر"
+    },
+    {
+     "ar": "ضَمائِرُ الرَّفْعِ",
+     "fr": "pronoms de nominatif (sujets)",
+     "cat": "expression",
+     "note": "imprime avec voyelles : ضَمائِرُ الرَّفْعِ"
+    },
+    {
+     "ar": "ضَمائِرُ النَّصْبِ",
+     "fr": "pronoms d'accusatif (complements)",
+     "cat": "expression",
+     "note": "imprime avec voyelles : ضَمائِرُ النَّصْبِ"
+    },
+    {
+     "ar": "ضَمائِرُ الجَرِّ",
+     "fr": "pronoms de genitif",
+     "cat": "expression",
+     "note": "imprime avec voyelles : ضَمائِرُ الجَرِّ"
+    },
+    {
+     "ar": "أَسْماءُ الإِشارَةِ",
+     "fr": "les demonstratifs",
+     "cat": "expression",
+     "note": "imprime : أسماء الإشارة"
+    },
+    {
+     "ar": "الأَسْماءُ المَوْصُولَةُ",
+     "fr": "les relatifs",
+     "cat": "expression",
+     "note": "imprime : الأسماء الموصولة"
+    },
+    {
+     "ar": "أَسْماءُ الاِسْتِفْهامِ",
+     "fr": "les interrogatifs",
+     "cat": "expression",
+     "note": "imprime : أسماء الاستفهام"
+    },
+    {
+     "ar": "ظَرْفٌ",
+     "fr": "adverbe (de temps ou de lieu)",
+     "cat": "nom",
+     "note": "pluriel : ظُرُوفٌ ; imprime : بعض الظروف"
+    },
+    {
+     "ar": "أَسْماءُ الأَفْعالِ",
+     "fr": "les noms de verbe",
+     "cat": "expression",
+     "note": "imprime : أسماء الأفعال"
+    },
+    {
+     "ar": "الأَعْدادُ المُرَكَّبَةُ",
+     "fr": "les nombres composes",
+     "cat": "expression",
+     "note": "imprime : الأعداد المركبة"
+    },
+    {
+     "ar": "هذا",
+     "fr": "ce (masculin)",
+     "cat": "demonstratif",
+     "note": "imprime : هذا"
+    },
+    {
+     "ar": "هذِهِ",
+     "fr": "cette",
+     "cat": "demonstratif",
+     "note": "imprime : هذه"
+    },
+    {
+     "ar": "ذلِكَ",
+     "fr": "cela",
+     "cat": "demonstratif"
+    },
+    {
+     "ar": "أُولئِكَ",
+     "fr": "ceux-la",
+     "cat": "demonstratif"
+    },
+    {
+     "ar": "هذانِ",
+     "fr": "ces deux (masculin)",
+     "cat": "demonstratif",
+     "note": "imprime avec voyelles : هذانِ ; declinable"
+    },
+    {
+     "ar": "هاتانِ",
+     "fr": "ces deux (feminin)",
+     "cat": "demonstratif",
+     "note": "imprime avec voyelles : هاتانِ ; declinable"
+    },
+    {
+     "ar": "هَؤُلاءِ",
+     "fr": "ceux-ci",
+     "cat": "demonstratif",
+     "note": "imprime avec voyelles : هؤلاءِ ; exemple du invariable en position de nominatif, accusatif et genitif"
+    },
+    {
+     "ar": "الَّذِي",
+     "fr": "qui (relatif masculin)",
+     "cat": "pronom"
+    },
+    {
+     "ar": "الَّتِي",
+     "fr": "qui (relatif feminin)",
+     "cat": "pronom"
+    },
+    {
+     "ar": "الَّذِينَ",
+     "fr": "qui (relatif pluriel masculin)",
+     "cat": "pronom"
+    },
+    {
+     "ar": "اللَّذانِ",
+     "fr": "qui (relatif duel masculin)",
+     "cat": "pronom",
+     "note": "imprime : اللذان ; declinable"
+    },
+    {
+     "ar": "اللَّتانِ",
+     "fr": "qui (relatif duel feminin)",
+     "cat": "pronom",
+     "note": "imprime : اللتان ; declinable"
+    },
+    {
+     "ar": "مَنْ",
+     "fr": "qui",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "أَيْنَ",
+     "fr": "ou",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "ما",
+     "fr": "quoi, que",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "مَتَى",
+     "fr": "quand",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "كَيْفَ",
+     "fr": "comment",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "إِذا",
+     "fr": "quand, si",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "الآنَ",
+     "fr": "maintenant",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "حَيْثُ",
+     "fr": "la ou",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "أَمْسِ",
+     "fr": "hier",
+     "cat": "adverbe",
+     "note": "imprime avec voyelles : أمسِ"
+    },
+    {
+     "ar": "آمِينْ",
+     "fr": "amen (exauce)",
+     "cat": "expression",
+     "note": "imprime avec voyelles : آمينْ ; nom de verbe"
+    },
+    {
+     "ar": "أُفٍّ",
+     "fr": "ouf ! (marque d'ennui)",
+     "cat": "expression",
+     "note": "imprime avec voyelles : أُفٍّ ; nom de verbe"
+    },
+    {
+     "ar": "آهِ",
+     "fr": "ah !",
+     "cat": "expression",
+     "note": "imprime avec voyelles : آهِ ; nom de verbe"
+    },
+    {
+     "ar": "أَحَدَ عَشَرَ",
+     "fr": "onze",
+     "cat": "nombre",
+     "note": "imprime avec voyelles : أَحَدَ عَشَرَ"
+    },
+    {
+     "ar": "تِسْعَةَ عَشَرَ",
+     "fr": "dix-neuf",
+     "cat": "nombre",
+     "note": "imprime avec voyelles : تِسْعَةَ عَشَرَ"
+    },
+    {
+     "ar": "الثّالِثَ عَشَرَ",
+     "fr": "le treizieme",
+     "cat": "ordinal",
+     "note": "imprime avec voyelles : الثالثَ عَشَرَ"
+    },
+    {
+     "ar": "اِثْنا عَشَرَ",
+     "fr": "douze (masculin)",
+     "cat": "nombre",
+     "note": "imprime avec voyelles : اثنا عَشَرَ ; premier element declinable (nominatif : اثنا ; accusatif et genitif : اثنيْ)"
+    },
+    {
+     "ar": "أَرْبَعَةَ عَشَرَ",
+     "fr": "quatorze",
+     "cat": "nombre",
+     "note": "imprime : أربعة عشر (exercice 1)"
+    },
+    {
+     "ar": "أَرْبَعَةٌ",
+     "fr": "quatre",
+     "cat": "nombre",
+     "note": "imprime : أربعة (exercice 1)"
+    },
+    {
+     "ar": "خَمْسَةَ عَشَرَ",
+     "fr": "quinze",
+     "cat": "nombre",
+     "note": "imprime avec voyelles : بخَمْسَةَ عَشَرَ ريالاً (exercice 10)"
+    },
+    {
+     "ar": "ريالٌ",
+     "fr": "riyal (monnaie)",
+     "cat": "nom",
+     "note": "imprime : ريالاً"
+    },
+    {
+     "ar": "ضَمَّةٌ",
+     "fr": "damma",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الضَّمَّةُ"
+    },
+    {
+     "ar": "فَتْحَةٌ",
+     "fr": "fatha",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الفَتْحَةُ"
+    },
+    {
+     "ar": "كَسْرَةٌ",
+     "fr": "kasra",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الكَسْرَةُ"
+    },
+    {
+     "ar": "سُكُونٌ",
+     "fr": "sukun",
+     "cat": "nom",
+     "note": "imprime avec voyelles : السُّكُونُ"
+    },
+    {
+     "ar": "عَلامَةٌ",
+     "fr": "signe, marque",
+     "cat": "nom",
+     "note": "imprime : علامة"
+    },
+    {
+     "ar": "أَصْلِيٌّ",
+     "fr": "originel",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : الأصْلِيَّةُ"
+    },
+    {
+     "ar": "فَرْعِيٌّ",
+     "fr": "secondaire",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : الفَرْعِيَّةُ"
+    },
+    {
+     "ar": "ظاهِرٌ",
+     "fr": "apparent",
+     "cat": "adjectif",
+     "note": "imprime : الظاهرة"
+    },
+    {
+     "ar": "مُقَدَّرٌ",
+     "fr": "estime (non prononce)",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : مُقَدَّرَةٌ"
+    },
+    {
+     "ar": "جَمْعُ المُؤَنَّثِ السّالِمُ",
+     "fr": "pluriel feminin sain",
+     "cat": "expression",
+     "note": "imprime avec voyelles : جَمْعُ المُؤَنَّثِ السَّالِمُ"
+    },
+    {
+     "ar": "المَمْنُوعُ مِنَ الصَّرْفِ",
+     "fr": "le diptote",
+     "cat": "expression",
+     "note": "imprime avec voyelles : المَمْنُوعُ مِنَ الصَّرْفِ"
+    },
+    {
+     "ar": "الأَسْماءُ الخَمْسَةُ",
+     "fr": "les cinq noms",
+     "cat": "expression",
+     "note": "imprime : الأسماء الخمسة"
+    },
+    {
+     "ar": "جَمْعُ المُذَكَّرِ السّالِمُ",
+     "fr": "pluriel masculin sain",
+     "cat": "expression",
+     "note": "imprime : جمع المذكر السالم"
+    },
+    {
+     "ar": "المُثَنَّى",
+     "fr": "le duel",
+     "cat": "nom",
+     "note": "imprime avec voyelles : المُثَنَّى"
+    },
+    {
+     "ar": "أَبُوكَ",
+     "fr": "ton pere",
+     "cat": "nom",
+     "note": "imprime avec voyelles : أَبُوكَ ; les cinq noms"
+    },
+    {
+     "ar": "أَخُوكَ",
+     "fr": "ton frere",
+     "cat": "nom",
+     "note": "imprime avec voyelles : أَخُوكَ ; les cinq noms"
+    },
+    {
+     "ar": "حَمُوكَ",
+     "fr": "ton beau-pere (pere de l'epoux ou de l'epouse)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : حَمُوكَ"
+    },
+    {
+     "ar": "فُوكَ",
+     "fr": "ta bouche",
+     "cat": "nom",
+     "note": "imprime avec voyelles : فُوكَ"
+    },
+    {
+     "ar": "ذُو",
+     "fr": "possesseur de",
+     "cat": "nom",
+     "note": "imprime avec voyelles : ذُو ; toujours annexe"
+    },
+    {
+     "ar": "فِرْعَوْنُ",
+     "fr": "Pharaon (diptote)",
+     "cat": "nom propre",
+     "note": "imprime avec voyelles : فِرْعَوْنَ"
+    },
+    {
+     "ar": "إِبْراهِيمُ",
+     "fr": "Ibrahim (diptote)",
+     "cat": "nom propre",
+     "note": "imprime avec voyelles : إبراهيمَ"
+    },
+    {
+     "ar": "أَبْناءٌ",
+     "fr": "fils, enfants",
+     "cat": "pluriel",
+     "note": "singulier : اِبْنٌ ; imprime : الأبناء"
+    },
+    {
+     "ar": "بَناتٌ",
+     "fr": "filles",
+     "cat": "pluriel",
+     "note": "singulier : بِنْتٌ ; imprime avec voyelles : البَناتُ"
+    },
+    {
+     "ar": "والِدانِ",
+     "fr": "les parents (pere et mere)",
+     "cat": "nom",
+     "note": "duel ; imprime avec voyelles : الوالدانِ"
+    },
+    {
+     "ar": "الأَقْرَبُونَ",
+     "fr": "les proches",
+     "cat": "pluriel",
+     "note": "imprime avec voyelles : الأقربونَ"
+    },
+    {
+     "ar": "المُدَرِّسُونَ",
+     "fr": "les enseignants",
+     "cat": "pluriel",
+     "note": "imprime avec voyelles : المُدَرِّسُونَ"
+    },
+    {
+     "ar": "طالِبانِ",
+     "fr": "deux etudiants",
+     "cat": "nom",
+     "note": "duel ; imprime avec voyelles : طالِبانِ"
+    },
+    {
+     "ar": "مُسْلِمانِ",
+     "fr": "deux musulmans",
+     "cat": "nom",
+     "note": "duel ; imprime : مسلمان (exercice 1)"
+    },
+    {
+     "ar": "مُسْلِماتٌ",
+     "fr": "musulmanes",
+     "cat": "pluriel",
+     "note": "pluriel feminin sain ; imprime : مسلمات (exercice 1)"
+    },
+    {
+     "ar": "الإِعْرابُ التَّقْدِيرِيُّ",
+     "fr": "la declinaison estimee",
+     "cat": "expression",
+     "note": "imprime avec voyelles : الإِعْرَابُ التَّقْدِيرِيُّ"
+    },
+    {
+     "ar": "المَقْصُورُ",
+     "fr": "le nom a finale en alif (maqsur)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : المَقْصُورُ : هو الاسم المعرب الذي آخره ألفٌ لازمةٌ"
+    },
+    {
+     "ar": "المَنْقُوصُ",
+     "fr": "le nom a finale en ya' precede de kasra (manqus)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : المَنْقُوصُ"
+    },
+    {
+     "ar": "المُضافُ إِلَى يَاءِ المُتَكَلِّمِ",
+     "fr": "le nom annexe au ya' du locuteur",
+     "cat": "expression",
+     "note": "imprime avec voyelles : المُضافُ إلى ياءِ المُتَكَلِّمِ"
+    },
+    {
+     "ar": "أَلِفٌ لازِمَةٌ",
+     "fr": "alif invariable (qui reste)",
+     "cat": "expression",
+     "note": "imprime avec voyelles : أَلِفٌ لازِمَةٌ"
+    },
+    {
+     "ar": "مُسْتَشْفًى",
+     "fr": "hopital",
+     "cat": "nom",
+     "note": "imprime avec voyelles : المُسْتَشْفَى ; exemple de maqsur"
+    },
+    {
+     "ar": "فَتًى",
+     "fr": "jeune homme",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الفَتَى ; exemple de maqsur"
+    },
+    {
+     "ar": "عَصًا",
+     "fr": "baton",
+     "cat": "nom",
+     "note": "imprime avec voyelles : العَصَا ; exemple de maqsur"
+    },
+    {
+     "ar": "قَتَلَ",
+     "fr": "il a tue",
+     "cat": "verbe",
+     "note": "imprime : قتل الفتى الأفعى بالعصا"
+    },
+    {
+     "ar": "أَفْعَى",
+     "fr": "vipere",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الأَفْعَى ; exemple de maqsur"
+    },
+    {
+     "ar": "مُصْطَفًى",
+     "fr": "Mustafa (nom propre ; elu)",
+     "cat": "nom propre",
+     "note": "imprime avec voyelles : مُصْطَفًى (note de bas de page) ; exemple de maqsur"
+    },
+    {
+     "ar": "ضُحًى",
+     "fr": "matinee",
+     "cat": "nom",
+     "note": "imprime avec voyelles : ضُحًى (note de bas de page)"
+    },
+    {
+     "ar": "القاضِي",
+     "fr": "le juge",
+     "cat": "nom",
+     "note": "imprime avec voyelles : القاضِي ; exemple de manqus"
+    },
+    {
+     "ar": "المُحامِي",
+     "fr": "l'avocat",
+     "cat": "nom",
+     "note": "imprime avec voyelles : المُحامِي ; exemple de manqus"
+    },
+    {
+     "ar": "الجانِي",
+     "fr": "le delinquant, le coupable",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الجانِي ; exemple de manqus"
+    },
+    {
+     "ar": "الثّانِي",
+     "fr": "le second",
+     "cat": "ordinal",
+     "note": "imprime avec voyelles : الثَّانِي ; exemple de manqus"
+    },
+    {
+     "ar": "الماضِي",
+     "fr": "le passe",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الماضِي ; exemple de manqus"
+    },
+    {
+     "ar": "الوادِي",
+     "fr": "la vallee",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الوادِي ; exemple de manqus"
+    },
+    {
+     "ar": "المَعانِي",
+     "fr": "les sens, les significations",
+     "cat": "pluriel",
+     "note": "imprime avec voyelles : المَعانِي ; exemple de manqus"
+    },
+    {
+     "ar": "سَأَلَ",
+     "fr": "il a demande",
+     "cat": "verbe",
+     "note": "imprime : سأل القاضي المحامي عن الجاني"
+    },
+    {
+     "ar": "قاضٍ",
+     "fr": "juge (sans article, finale non prononcee)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : قاضٍ ; exemple de manqus sans « ya' »"
+    },
+    {
+     "ar": "مُحامٍ",
+     "fr": "avocat (sans article)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : مُحامٍ ; exemple de manqus sans « ya' »"
+    },
+    {
+     "ar": "زَمِيلٌ",
+     "fr": "camarade, collegue",
+     "cat": "nom",
+     "note": "pluriel : زُمَلاءُ ; imprime : زميلي ; imprime avec voyelles : زُمَلائِي (pluriel annexe)"
+    },
+    {
+     "ar": "زُمَلاءُ",
+     "fr": "camarades, collegues",
+     "cat": "pluriel",
+     "note": "singulier : زَمِيلٌ ; imprime avec voyelles : زُمَلائِي ; l'imprime note une analyse alternative de la kasra (apparente selon certains grammairiens)"
+    },
+    {
+     "ar": "أُسْتاذٌ",
+     "fr": "professeur",
+     "cat": "nom",
+     "note": "imprime avec voyelles : أُسْتاذِي"
+    },
+    {
+     "ar": "جَدٌّ",
+     "fr": "grand-pere",
+     "cat": "nom",
+     "note": "imprime avec voyelles : جَدِّي"
+    },
+    {
+     "ar": "دَعا",
+     "fr": "il a invite",
+     "cat": "verbe",
+     "note": "imprime : دعا جدّي أستاذي مع زملائي"
+    },
+    {
+     "ar": "صَدِيقٌ",
+     "fr": "ami",
+     "cat": "nom",
+     "note": "imprime avec voyelles : صَدِيقِي ; pluriel : أَصْدِقاءُ"
+    },
+    {
+     "ar": "المُرْتَضَى",
+     "fr": "Murtada (nom propre ; celui qui est agree)",
+     "cat": "nom propre",
+     "note": "imprime avec voyelles : المُرْتَضَى ; exemple de maqsur"
+    },
+    {
+     "ar": "أَخٌ",
+     "fr": "frere",
+     "cat": "nom",
+     "note": "imprime avec voyelles : أَخٌ ; pluriel : إِخْوَةٌ ; exemple d'annexion au ya' du locuteur"
+    },
+    {
+     "ar": "حَضَرَ",
+     "fr": "il est venu, il etait present",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : حَضَرَ"
+    },
+    {
+     "ar": "دَعَوْتُ",
+     "fr": "j'ai invite",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : دَعَوْتُ"
+    },
+    {
+     "ar": "اِتَّصَلْتُ بِ",
+     "fr": "je me suis mis en rapport avec",
+     "cat": "expression",
+     "note": "imprime avec voyelles : اتَّصَلْتُ بِ"
+    },
+    {
+     "ar": "الجَرْحَى",
+     "fr": "les blesses",
+     "cat": "pluriel",
+     "note": "imprime : الجرحى ; singulier : جَرِيحٌ"
+    },
+    {
+     "ar": "حَقِيبَةٌ",
+     "fr": "sac, valise",
+     "cat": "nom",
+     "note": "imprime : حقيبتي"
+    },
+    {
+     "ar": "سَيّارَةٌ",
+     "fr": "voiture",
+     "cat": "nom",
+     "note": "imprime : سيارة أبيك"
+    },
+    {
+     "ar": "سُورَةٌ",
+     "fr": "sourate",
+     "cat": "nom",
+     "note": "duel : سورتين ; imprime : سورتين"
+    },
+    {
+     "ar": "حَفِظَ",
+     "fr": "il a appris par coeur, il a garde",
+     "cat": "verbe",
+     "note": "imprime : حفظت سورتين"
+    },
+    {
+     "ar": "اِشْتَرَى",
+     "fr": "il a achete",
+     "cat": "verbe",
+     "note": "imprime : اشتريت هذا"
+    },
+    {
+     "ar": "أَخَذَ",
+     "fr": "il a pris",
+     "cat": "verbe",
+     "note": "imprime : أخذ صديقي كتابي من حقيبتي"
+    },
+    {
+     "ar": "خَرَجَ",
+     "fr": "il est sorti",
+     "cat": "verbe",
+     "note": "imprime : خرج الجرحى"
+    },
+    {
+     "ar": "المُتَّقُونَ",
+     "fr": "ceux qui craignent Dieu",
+     "cat": "pluriel",
+     "note": "imprime : المتقين (accusatif) ; exercice 10"
+    },
+    {
+     "ar": "غَفُورٌ",
+     "fr": "tres clement",
+     "cat": "adjectif",
+     "note": "imprime : غفور"
+    },
+    {
+     "ar": "طِينٌ",
+     "fr": "argile",
+     "cat": "nom",
+     "note": "imprime : من طين"
+    },
+    {
+     "ar": "لَذِيذٌ",
+     "fr": "delicieux",
+     "cat": "adjectif",
+     "note": "imprime : لذيذاً"
+    },
+    {
+     "ar": "طَعامٌ",
+     "fr": "nourriture",
+     "cat": "nom"
+    },
+    {
+     "ar": "فَهِمَ",
+     "fr": "il a compris",
+     "cat": "verbe",
+     "note": "imprime : فهمت الدرس"
+    },
+    {
+     "ar": "سافَرَ",
+     "fr": "il a voyage",
+     "cat": "verbe",
+     "note": "imprime : سافر أبي ليلاً"
+    },
+    {
+     "ar": "لَيْلاً",
+     "fr": "de nuit",
+     "cat": "adverbe",
+     "note": "imprime : ليلاً"
+    },
+    {
+     "ar": "جَلَسَ",
+     "fr": "il s'est assis",
+     "cat": "verbe",
+     "note": "imprime : جلس المدرس عند المدير"
+    },
+    {
+     "ar": "عِنْدَ",
+     "fr": "chez, aupres de",
+     "cat": "preposition",
+     "note": "imprime avec voyelles : عِنْدَ"
+    },
+    {
+     "ar": "خَوْفٌ",
+     "fr": "peur",
+     "cat": "nom",
+     "note": "imprime avec voyelles : خَوْفاً"
+    },
+    {
+     "ar": "الحَرُّ",
+     "fr": "la chaleur",
+     "cat": "nom",
+     "note": "imprime : الحرّ"
+    },
+    {
+     "ar": "بِلالٌ",
+     "fr": "Bilal (nom propre, diptote)",
+     "cat": "nom propre",
+     "note": "imprime : وبلالاً"
+    },
+    {
+     "ar": "قِراءَةٌ",
+     "fr": "lecture",
+     "cat": "nom",
+     "note": "imprime avec voyelles : قِراءَةً"
+    },
+    {
+     "ar": "جَيِّدٌ",
+     "fr": "bon",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : جَيِّدَةً"
+    },
+    {
+     "ar": "قاعِدٌ",
+     "fr": "assis",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : قاعِداً"
+    },
+    {
+     "ar": "أَكْبَرُ",
+     "fr": "plus grand",
+     "cat": "adjectif",
+     "note": "imprime : أكبر منك سنّاً"
+    },
+    {
+     "ar": "سِنٌّ",
+     "fr": "age, dent",
+     "cat": "nom",
+     "note": "imprime avec voyelles : سِنّاً"
+    },
+    {
+     "ar": "إِلّا",
+     "fr": "sauf, excepte",
+     "cat": "particule",
+     "note": "imprime : إلا"
+    },
+    {
+     "ar": "كُلُّهُمْ",
+     "fr": "eux tous",
+     "cat": "expression",
+     "note": "imprime avec voyelles : كلُّهم"
+    },
+    {
+     "ar": "نَفْسُهُ",
+     "fr": "lui-meme",
+     "cat": "expression",
+     "note": "imprime avec voyelles : نَفْسُه"
+    },
+    {
+     "ar": "هاشِمٌ",
+     "fr": "Hashim (nom propre, adaptable)",
+     "cat": "nom propre",
+     "note": "imprime : هاشم"
+    },
+    {
+     "ar": "غُرْفَةٌ",
+     "fr": "chambre, salle",
+     "cat": "nom",
+     "note": "imprime : غرفة أخيك"
+    },
+    {
+     "ar": "نَجَحَ",
+     "fr": "il a reussi",
+     "cat": "verbe",
+     "note": "imprime : أنجح أخوك هاشم؟"
+    },
+    {
+     "ar": "دَفْتَرٌ",
+     "fr": "cahier",
+     "cat": "nom",
+     "note": "imprime : هذا دفتر الطالب الجديد"
+    },
+    {
+     "ar": "جَدِيدٌ",
+     "fr": "nouveau",
+     "cat": "adjectif",
+     "note": "imprime avec voyelles : الجَدِيدُ"
+    },
+    {
+     "ar": "الفِعْلُ الماضِي",
+     "fr": "le verbe au passe",
+     "cat": "expression",
+     "note": "imprime : الفعل الماضي"
+    },
+    {
+     "ar": "فِعْلُ الأَمْرِ",
+     "fr": "le verbe a l'imperatif",
+     "cat": "expression",
+     "note": "imprime avec voyelles : فِعْلُ الأَمْرِ"
+    },
+    {
+     "ar": "الفِعْلُ المُضارِعُ",
+     "fr": "le verbe a l'inaccompli",
+     "cat": "expression",
+     "note": "imprime : والفعل المضارع"
+    },
+    {
+     "ar": "نُونُ النِّسْوَةِ",
+     "fr": "le nun du feminin pluriel (marque de personne)",
+     "cat": "expression",
+     "note": "imprime avec voyelles : نُونُ النِّسْوَةِ"
+    },
+    {
+     "ar": "نُونُ التَّوْكِيدِ",
+     "fr": "le nun d'insistance",
+     "cat": "expression",
+     "note": "imprime avec voyelles : نُونُ التَّوْكِيدِ (note de bas de page)"
+    },
+    {
+     "ar": "مَجْزُومٌ",
+     "fr": "au jussif",
+     "cat": "adjectif",
+     "note": "imprime : مجزوم"
+    },
+    {
+     "ar": "الجَزْمُ",
+     "fr": "le jussif",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الجَزْمِ"
+    },
+    {
+     "ar": "الأَفْعالُ الخَمْسَةُ",
+     "fr": "les cinq verbes",
+     "cat": "expression",
+     "note": "imprime : الأفعال الخمسة"
+    },
+    {
+     "ar": "ثُبُوتُ النُّونِ",
+     "fr": "le maintien du nun",
+     "cat": "expression",
+     "note": "imprime avec voyelles : ثُبُوتُ النُّونِ"
+    },
+    {
+     "ar": "حَذْفُ النُّونِ",
+     "fr": "la chute du nun",
+     "cat": "expression",
+     "note": "imprime avec voyelles : حَذْفُ النُّونِ"
+    },
+    {
+     "ar": "الفِعْلُ النّاقِصُ",
+     "fr": "le verbe defectif (a finale faible)",
+     "cat": "expression",
+     "note": "imprime avec voyelles : الفِعْلُ النّاقِصُ"
+    },
+    {
+     "ar": "الفِعْلُ المُضَعَّفُ",
+     "fr": "le verbe redouble",
+     "cat": "expression",
+     "note": "imprime avec voyelles : الفِعْلِ المُضَعَّفِ"
+    },
+    {
+     "ar": "المَفْتُوحُ العَيْنِ",
+     "fr": "dont la lettre mediane est a fatha",
+     "cat": "expression",
+     "note": "imprime avec voyelles : المفتوح العين"
+    },
+    {
+     "ar": "يَمْشِي",
+     "fr": "il marche",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : يَمْشِي ; verbe defectif"
+    },
+    {
+     "ar": "يَدْعُو",
+     "fr": "il invite, il appelle",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : يَدْعُو ; verbe defectif"
+    },
+    {
+     "ar": "يَنْسَى",
+     "fr": "il oublie",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : يَنْسَى ; verbe defectif a alif"
+    },
+    {
+     "ar": "أَنْسَى",
+     "fr": "j'oublie",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : لن أَنْسَى"
+    },
+    {
+     "ar": "حَجَّ",
+     "fr": "il a fait le pelerinage",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : لم أَحُجَّ ; verbe redouble au jussif"
+    },
+    {
+     "ar": "أَفْهَمُ",
+     "fr": "je comprends",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : أفهمُ"
+    },
+    {
+     "ar": "أُرِيدُ",
+     "fr": "je veux",
+     "cat": "verbe",
+     "note": "imprime : أريد أن أفهمَ"
+    },
+    {
+     "ar": "تُرِيدُونَ",
+     "fr": "vous voulez",
+     "cat": "verbe",
+     "note": "imprime : أتريدون أن تذهبوا؟"
+    },
+    {
+     "ar": "تَذْهَبُوا",
+     "fr": "que vous alliez",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : تَذْهَبُوا ; un des cinq verbes au subjonctif"
+    },
+    {
+     "ar": "تَذْهَبِي",
+     "fr": "que tu ailles (feminin)",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : تَذْهَبِي ; un des cinq verbes au jussif"
+    },
+    {
+     "ar": "مَرْيَمُ",
+     "fr": "Maryam (nom propre, diptote)",
+     "cat": "nom propre",
+     "note": "imprime : يا مريمُ"
+    },
+    {
+     "ar": "يَشْرَبُونَ",
+     "fr": "ils boivent",
+     "cat": "verbe",
+     "note": "exercice 1 (verbes) : تشربين"
+    },
+    {
+     "ar": "دَخَلَ",
+     "fr": "il est entre",
+     "cat": "verbe",
+     "note": "exercice 1 (verbes)"
+    },
+    {
+     "ar": "اِجْلِسْ",
+     "fr": "assieds-toi",
+     "cat": "verbe",
+     "note": "imprime : اجلس (exercice 1, verbes ; imperatif invariable)"
+    },
+    {
+     "ar": "عَيِّنْ",
+     "fr": "determine, identifie",
+     "cat": "consigne",
+     "note": "imprime : عيّن المعرب والمبني فيما يأتي"
+    },
+    {
+     "ar": "هاتِ مِثالاً",
+     "fr": "donne un exemple",
+     "cat": "consigne",
+     "note": "imprime : هات مثالاً للمقصور"
+    },
+    {
+     "ar": "أَدْخِلْهُ",
+     "fr": "introduis-le (dans)",
+     "cat": "consigne",
+     "note": "imprime : وأدخله في ثلاث جمل"
+    },
+    {
+     "ar": "أَعْرِبْ",
+     "fr": "analyse grammaticalement",
+     "cat": "consigne",
+     "note": "imprime : أعرب ما تحته خط"
+    },
+    {
+     "ar": "المُبْتَدَأُ",
+     "fr": "le sujet de la phrase nominale (inchoatif)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : المُبْتَدَأُ"
+    },
+    {
+     "ar": "الخَبَرُ",
+     "fr": "le predicat",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الخَبَرُ"
+    },
+    {
+     "ar": "اِسْمُ كانَ",
+     "fr": "le sujet de « kana »",
+     "cat": "expression",
+     "note": "imprime avec voyelles : اِسْمُ كانَ"
+    },
+    {
+     "ar": "خَبَرُ إِنَّ",
+     "fr": "le predicat de « inna »",
+     "cat": "expression",
+     "note": "imprime avec voyelles : خَبَرُ إِنَّ"
+    },
+    {
+     "ar": "الفاعِلُ",
+     "fr": "le sujet (de verbe actif)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الفاعِلُ"
+    },
+    {
+     "ar": "نائِبُ الفاعِلِ",
+     "fr": "le sujet du passif",
+     "cat": "expression",
+     "note": "imprime avec voyelles : نائِبُ الفاعِلِ"
+    },
+    {
+     "ar": "اِسْمُ إِنَّ",
+     "fr": "le sujet de « inna »",
+     "cat": "expression",
+     "note": "imprime avec voyelles : اِسْمُ إِنَّ"
+    },
+    {
+     "ar": "خَبَرُ كانَ",
+     "fr": "le predicat de « kana »",
+     "cat": "expression",
+     "note": "imprime avec voyelles : خَبَرُ كانَ"
+    },
+    {
+     "ar": "المَفْعُولُ بِهِ",
+     "fr": "le complement d'objet",
+     "cat": "expression",
+     "note": "imprime avec voyelles : المَفْعُولُ بِهِ"
+    },
+    {
+     "ar": "المَفْعُولُ فِيهِ",
+     "fr": "le complement de lieu ou de temps",
+     "cat": "expression",
+     "note": "imprime avec voyelles : المَفْعُولُ فِيهِ"
+    },
+    {
+     "ar": "المَفْعُولُ لِأَجْلِهِ",
+     "fr": "le complement de cause",
+     "cat": "expression",
+     "note": "imprime avec voyelles : المَفْعُولُ لأَجْلِهِ"
+    },
+    {
+     "ar": "المَفْعُولُ مَعَهُ",
+     "fr": "le complement d'accompagnement",
+     "cat": "expression",
+     "note": "imprime avec voyelles : المَفْعُولُ مَعَهُ"
+    },
+    {
+     "ar": "المَفْعُولُ المُطْلَقُ",
+     "fr": "l'absolu (complement d'intensite)",
+     "cat": "expression",
+     "note": "imprime avec voyelles : المَفْعُولُ المُطْلَقُ"
+    },
+    {
+     "ar": "الحالُ",
+     "fr": "le circonstanciel d'etat",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الحَالُ"
+    },
+    {
+     "ar": "التَّمْيِيزُ",
+     "fr": "la specification",
+     "cat": "nom",
+     "note": "imprime avec voyelles : التَّمْيِيزُ"
+    },
+    {
+     "ar": "المُسْتَثْنَى",
+     "fr": "l'excepte",
+     "cat": "nom",
+     "note": "imprime avec voyelles : المُسْتَثْنَى"
+    },
+    {
+     "ar": "المُنادَى",
+     "fr": "l'interpelle (apostrophe)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : المُنَادَى"
+    },
+    {
+     "ar": "المُضافُ إِلَيْهِ",
+     "fr": "le second terme d'annexion",
+     "cat": "expression",
+     "note": "imprime avec voyelles : المُضافُ إِلَيْهِ"
+    },
+    {
+     "ar": "المَسْبُوقُ بِحَرْفِ جَرٍّ",
+     "fr": "ce qui est precede d'une preposition",
+     "cat": "expression",
+     "note": "imprime avec voyelles : المَسْبُوقُ بِحَرْفِ جَرٍّ"
+    },
+    {
+     "ar": "التَّوابِعُ",
+     "fr": "les suiveurs (epithete, renforcement, coordination, apposition)",
+     "cat": "pluriel",
+     "note": "imprime avec voyelles : التَّوابِعُ"
+    },
+    {
+     "ar": "التّابِعُ",
+     "fr": "le suiveur",
+     "cat": "nom",
+     "note": "imprime avec voyelles : التَّابِعُ هو الاسمُ المُشارِكُ لِما قَبْلَهُ في إِعْرَابِهِ مُطْلَقاً"
+    },
+    {
+     "ar": "النَّعْتُ",
+     "fr": "l'epithete",
+     "cat": "nom",
+     "note": "imprime avec voyelles : النَّعْتُ"
+    },
+    {
+     "ar": "التَّوْكِيدُ",
+     "fr": "le renforcement",
+     "cat": "nom",
+     "note": "imprime avec voyelles : التَّوْكِيدُ"
+    },
+    {
+     "ar": "العَطْفُ",
+     "fr": "la coordination",
+     "cat": "nom",
+     "note": "imprime avec voyelles : العَطْفُ"
+    },
+    {
+     "ar": "عَطْفُ النَّسَقِ",
+     "fr": "la coordination par particule",
+     "cat": "expression",
+     "note": "imprime : عطف النسق (note de bas de page)"
+    },
+    {
+     "ar": "عَطْفُ البَيانِ",
+     "fr": "la coordination explicative (apposition)",
+     "cat": "expression",
+     "note": "imprime : عطف البيان (note de bas de page)"
+    },
+    {
+     "ar": "البَدَلُ",
+     "fr": "l'apposition (substitut)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : البَدَلُ"
+    },
+    {
+     "ar": "المُشارِكُ",
+     "fr": "celui qui partage",
+     "cat": "nom",
+     "note": "imprime avec voyelles : المُشارِكُ"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "distinguer le mot declinable de l'invariable parmi 20 mots (pdf p. 12)",
+     "items": 20
+    },
+    {
+     "n": 2,
+     "type": "question : quels sont les signes originels de la declinaison du nom ? (pdf p. 12)",
+     "items": 1
+    },
+    {
+     "n": 3,
+     "type": "question : quels sont les signes secondaires pour les cinq noms, le pluriel masculin sain et le duel ? (pdf p. 12)",
+     "items": 3
+    },
+    {
+     "n": 4,
+     "type": "question : quel est le signe du genitif du diptote ? (pdf p. 12)",
+     "items": 1
+    },
+    {
+     "n": 5,
+     "type": "question : quel est le signe de l'accusatif du pluriel feminin sain ? (pdf p. 12)",
+     "items": 1
+    },
+    {
+     "n": 6,
+     "type": "donner un exemple de maqsur et l'employer dans trois phrases (nominatif, accusatif, genitif) (pdf p. 12)",
+     "items": 3
+    },
+    {
+     "n": 7,
+     "type": "meme consigne pour un manqus dont le ya' est maintenu (pdf p. 12)",
+     "items": 3
+    },
+    {
+     "n": 8,
+     "type": "meme consigne pour un manqus dont le ya' est supprime (pdf p. 12)",
+     "items": 3
+    },
+    {
+     "n": 9,
+     "type": "meme consigne pour un nom annexe au ya' du locuteur (pdf p. 13)",
+     "items": 3
+    },
+    {
+     "n": 10,
+     "type": "analyser grammaticalement le mot souligne dans 10 phrases (pdf p. 13)",
+     "items": 10
+    },
+    {
+     "n": 11,
+     "type": "(verbes) distinguer le declinable de l'invariable parmi 7 verbes (pdf p. 18)",
+     "items": 7
+    },
+    {
+     "n": 12,
+     "type": "(verbes) question : signes originels de la declinaison de l'inaccompli (pdf p. 18)",
+     "items": 1
+    },
+    {
+     "n": 13,
+     "type": "(verbes) question : signes secondaires de la declinaison des cinq verbes (pdf p. 18)",
+     "items": 1
+    },
+    {
+     "n": 14,
+     "type": "(verbes) question : signe secondaire du jussif du verbe defectif (pdf p. 18)",
+     "items": 1
+    },
+    {
+     "n": 15,
+     "type": "(verbes) question : signe du nominatif du verbe defectif (pdf p. 18)",
+     "items": 1
+    },
+    {
+     "n": 16,
+     "type": "(verbes) question : signe de l'accusatif du verbe defectif a finale en fatha (pdf p. 18)",
+     "items": 1
+    },
+    {
+     "n": 17,
+     "type": "(verbes) question : signe du jussif du verbe redouble (pdf p. 18)",
+     "items": 1
+    }
+   ],
+   "a_verifier": [
+    "pdf p. 10 : le tableau recapitulatif des signes de declinaison (noms) est imprime en travers (pivote) ; je n'ai pas lu chaque cellule ; le contenu est celui des regles du cours ; a relire apres rotation si on veut en tirer des exemples",
+    "pdf p. 9 : une note de bas de page decrit les trois cas ou le ya' du manqus est maintenu (avec l'article, annexe, a l'accusatif) ; une deuxieme note (pdf p. 9) mentionne l'avis de certains grammairiens sur la kasra de « زملائي »",
+    "VERIFIE AU ZOOM : pdf p. 17 a 200 dpi : note 1 « العطف نوعان : عطف النَّسَق وعطف البَيان » (exemple non recopie ; le second ressemble au badal, a etudier plus tard) ; note 2 « وكذلك يُبْنَى المضارعُ إذا باشرته نونُ التوكيد » ; conformes au resume",
+    "pdf p. 13 : exercice 10 : les dix phrases ne sont pas recopiees ; reponses non imprimees",
+    "pdf p. 12 : exercice 1 : la liste imprimee compte 20 mots (dont « كتاب، هذا، حامد، مساجد، هو، أنا، سيارة، الذي، أمس، الجامعة ... ») ; reponses non imprimees",
+    "pdf p. 18 : la numerotation des exercices des verbes repart de 1 ; renumerotee 11 a 17 ici",
+    "exemples : les phrases d'exemple ne sont pas recopiees ; seuls des mots isoles sont releves dans le vocabulaire ; les mots relevés sont en partie voyelles dans l'imprime et en partie voyelles par moi",
+    "pdf p. 4-18 : l'imprime porte en bas de page un numero (5 a 19) egal au numero pdf + 1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,654 @@
+{
+  "_description": "Tome 4, pdf 92-96 : lecon 17. Numeros pdf. Dialogue resume ; versets non recopies ; seuls les mots sont releves. Deux notes de bas de page (pdf 96).",
+  "fiches": [
+    {
+      "id": "T4-L17",
+      "livre": "T4",
+      "unite": "17",
+      "titre_ar": "الدَّرْسُ السّابِعَ عَشَرَ",
+      "titre_fr": "Lecon 17 : les diptotes (al-mamnu' min as-sarf) ; les sens de « in »",
+      "pages_pdf": [
+        92,
+        96
+      ],
+      "forme": "dialogue de classe (pdf 92-93) ; regles (pdf 93-94) ; exercices (pdf 94-95) ; notes (pdf 96)",
+      "notions": [
+        "resume : Wiliam est parti a La Mecque avec des proches venus de Londres ; Jurj avait de la fievre et va mieux ; Talha, Yazid, 'Umar et Ma'dikarib ecrivent dans leurs cahiers des questions religieuses ou grammaticales entendues des savants : le professeur conseille des cahiers separes ; Marwan recite des versets ; « إنْ » a plusieurs sens : condition, negation, et forme allegee de « إنّ » (« وإن كنت » = « وإنك كنت ») ; l'arc-en-ciel (« قوس قزح ») : arc de lumiere ou l'on voit les couleurs du spectre ; « زحل » : Saturne, une planete ; un nouvel eleve afghan, Shah, de Balkh ; il faut trois pupitres de plus ; Wiliam est parmi les meilleurs eleves ; la classe va au laboratoire de langue, deux par deux et dans le calme",
+        "le diptote (« الممنوع من الصرف ») : nom declinable qui ne prend pas le tanwin ; il l'est pour une cause ou pour deux",
+        "une cause suffit : 1) nom termine par alif de feminin bref ou long (مرضى ، دنيا ، حبلى ، فتاوى ، هدايا ، صحراء ، حمراء ، فقراء ، أصدقاء) ; 2) pluriel de forme finale « مفاعل / مفاعيل » (مساجد ، مفاتيح ، فنادق ، شوارع ، رسائل ، فناجين ، أسابيع ، ثعابين), et le singulier qui a cette forme (طماطم ، بطاطس ، طباشير ، سراويل)",
+        "deux causes : nom propre ou adjectif ; le nom propre est diptote s'il est : 1) feminin (آمنة ، زينب ، حمزة ; feminin trilitere a voyelle mediane absente comme هند ، دعد ، ريم : les deux sont permis, la declinaison est preferable) ; 2) etranger (إبراهيم ، باكستان ، لندن ; mais un nom etranger masculin trilitere a mediane quiescente est declinable : نوح ، شيث ، لوط ، جرج ، خان ، شاه ; feminin de ce type : diptote : بلخ ، حمص ، نيس ، موش) ; 3) devie sur « فُعَل » (عمر ، زفر ، زحل ، هبل) ; 4) termine par « ان » ajoute (مروان ، رمضان ، شعبان ، عثمان) ; 5) sur un schema verbal (أحمد ، يزيد ، يعرب) ; 6) compose par fusion (معديكرب ، حضرموت)",
+        "l'adjectif est diptote s'il est : 1) sur « أفعل » sans feminin en « ة » (أكبر ، أحسن ، أحمر ; mais أرمل / أرملة est declinable) ; 2) sur « فعلان » (جوعان ، شبعان ، عطشان ، ملآن) ; 3) devie : nombres sur « فُعال » et « مَفْعَل » (ثلاث ، رباع ، مثنى ، مثلث : « ثلاث » = trois par trois) et « أُخَر »",
+        "regles : pas de tanwin ; au genitif il prend la fatha, sauf s'il est annexe ou a l'article (alors la kasra) ; le pluriel final a derniere radicale ya (« معان ») se traite comme un nom defectueux declinable : ya supprime au nominatif et au genitif avec tanwin, ya garde a l'accusatif",
+        "notes : un nom commun etranger entre dans la langue puis devenu nom propre n'est pas diptote (« جوهر ») ; « أخر » est pluriel de « أخرى », feminin de « آخر », devie du schema d'elatif ; « أشياء » est diptote car on considere qu'il suit le schema « أفعلاء »"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "لَنْدَنُ",
+          "fr": "Londres",
+          "cat": "nom propre",
+          "note": "imprime : أقربائه الذين جاءوا من لندن"
+        },
+        {
+          "ar": "أَقْرِباءُ",
+          "fr": "proches parents",
+          "cat": "pluriel",
+          "note": "singulier : قَرِيبٌ ; imprime"
+        },
+        {
+          "ar": "جُرْجُ",
+          "fr": "Jurj (George, prenom)",
+          "cat": "nom propre",
+          "note": "imprime : كيف حال جرج اليوم ؟"
+        },
+        {
+          "ar": "حُمَّى",
+          "fr": "fievre",
+          "cat": "nom",
+          "note": "imprime : كانت به حمى"
+        },
+        {
+          "ar": "يَزِيدُ",
+          "fr": "Yazid (prenom)",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "مَعْدِيكَرِبُ",
+          "fr": "Ma'dikarib (prenom)",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "صِلَةٌ",
+          "fr": "lien, rapport",
+          "cat": "nom",
+          "note": "imprime : أشياء لا صلة لها بالدرس"
+        },
+        {
+          "ar": "مَسائِلُ شَرْعِيَّةٌ",
+          "fr": "questions religieuses (juridiques)",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "خَصَّصَ",
+          "fr": "il a reserve, consacre",
+          "cat": "verbe",
+          "note": "imprime : الأحسن أن تخصصوا لهذه المسائل دفاتر مستقلة"
+        },
+        {
+          "ar": "مُسْتَقِلٌّ",
+          "fr": "separe, independant",
+          "cat": "adjectif",
+          "note": "imprime"
+        },
+        {
+          "ar": "اليَتامَى",
+          "fr": "les orphelins",
+          "cat": "pluriel",
+          "note": "verset cite ; singulier : يَتِيمٌ"
+        },
+        {
+          "ar": "أَسِفٌ",
+          "fr": "afflige",
+          "cat": "adjectif",
+          "note": "verset cite"
+        },
+        {
+          "ar": "مَثْنَى",
+          "fr": "deux par deux",
+          "cat": "adverbe",
+          "note": "imprime : وامشوا مثنى مثنى ; nombre devie"
+        },
+        {
+          "ar": "ثُلاثُ",
+          "fr": "trois par trois",
+          "cat": "adverbe",
+          "note": "imprime : ثلاث معدولة عن ثلاثة ثلاثة"
+        },
+        {
+          "ar": "رُباعُ",
+          "fr": "quatre par quatre",
+          "cat": "adverbe",
+          "note": "imprime : رباع معدولة عن أربعة أربعة"
+        },
+        {
+          "ar": "مَثْلَثُ",
+          "fr": "trois par trois",
+          "cat": "adverbe",
+          "note": "imprime"
+        },
+        {
+          "ar": "إِنْ",
+          "fr": "si ; ne... pas ; forme allegee de inna",
+          "cat": "particule",
+          "note": "imprime : تأتي إن لمعان ، منها الشرط... ومنها النفي... وتأتي مخففة من إن"
+        },
+        {
+          "ar": "قَوْسُ قُزَحَ",
+          "fr": "l'arc-en-ciel",
+          "cat": "expression",
+          "note": "imprime : هو قوس من نور يظهر في السماء ترى فيه ألوان الطيف متتابعة"
+        },
+        {
+          "ar": "الطَّيْفُ",
+          "fr": "le spectre (de la lumiere)",
+          "cat": "nom",
+          "note": "imprime : ألوان الطيف"
+        },
+        {
+          "ar": "مُتَتابِعٌ",
+          "fr": "successif",
+          "cat": "adjectif",
+          "note": "imprime"
+        },
+        {
+          "ar": "نُوحٌ",
+          "fr": "Nuh (prenom)",
+          "cat": "nom propre",
+          "note": "imprime : eleve ; aussi exemple de nom etranger declinable"
+        },
+        {
+          "ar": "زُحَلُ",
+          "fr": "Saturne (planete)",
+          "cat": "nom propre",
+          "note": "imprime : هو أحد الكواكب"
+        },
+        {
+          "ar": "الكَواكِبُ",
+          "fr": "les planetes",
+          "cat": "pluriel",
+          "note": "singulier : كَوْكَبٌ ; imprime"
+        },
+        {
+          "ar": "أَفْغانِسْتانُ",
+          "fr": "l'Afghanistan",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "شاهٌ",
+          "fr": "Shah (prenom)",
+          "cat": "nom propre",
+          "note": "imprime : واسمي شاه"
+        },
+        {
+          "ar": "مُدُنٌ",
+          "fr": "villes",
+          "cat": "pluriel",
+          "note": "singulier : مَدِينَةٌ ; imprime"
+        },
+        {
+          "ar": "بَلْخُ",
+          "fr": "Balkh (ville)",
+          "cat": "nom propre",
+          "note": "imprime : أنا من بلخ"
+        },
+        {
+          "ar": "كَراسِيُّ",
+          "fr": "chaises",
+          "cat": "pluriel",
+          "note": "singulier : كُرْسِيٌّ ; imprime"
+        },
+        {
+          "ar": "مَكاتِبُ",
+          "fr": "bureaux, pupitres",
+          "cat": "pluriel",
+          "note": "singulier : مَكْتَبٌ ; imprime"
+        },
+        {
+          "ar": "كافٍ",
+          "fr": "suffisant",
+          "cat": "adjectif",
+          "note": "imprime : كراسي ومكاتب كافية"
+        },
+        {
+          "ar": "أُخَرُ",
+          "fr": "autres (feminin pluriel)",
+          "cat": "pluriel",
+          "note": "imprime : ثلاثة مكاتب أخر ; diptote"
+        },
+        {
+          "ar": "مَعْمَلُ اللُّغَةِ",
+          "fr": "le laboratoire de langue",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "بِهُدُوءٍ",
+          "fr": "calmement",
+          "cat": "adverbe",
+          "note": "imprime : اخرجوا بهدوء"
+        },
+        {
+          "ar": "المَمْنُوعُ مِنَ الصَّرْفِ",
+          "fr": "le diptote",
+          "cat": "expression",
+          "note": "imprime : الاسم المعرب الذي لا يلحقه التنوين"
+        },
+        {
+          "ar": "عِلَّةٌ",
+          "fr": "cause",
+          "cat": "nom",
+          "note": "imprime : لعلة واحدة ، لعلتين"
+        },
+        {
+          "ar": "أَلِفُ التَّأْنِيثِ المَقْصُورَةُ",
+          "fr": "l'alif de feminin bref",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "أَلِفُ التَّأْنِيثِ المَمْدُودَةُ",
+          "fr": "l'alif de feminin long",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "مَرْضَى",
+          "fr": "malades",
+          "cat": "pluriel",
+          "note": "imprime"
+        },
+        {
+          "ar": "حُبْلَى",
+          "fr": "enceinte",
+          "cat": "adjectif",
+          "note": "imprime"
+        },
+        {
+          "ar": "فَتاوَى",
+          "fr": "avis juridiques",
+          "cat": "pluriel",
+          "note": "singulier : فَتْوَى ; imprime"
+        },
+        {
+          "ar": "هَدايا",
+          "fr": "cadeaux",
+          "cat": "pluriel",
+          "note": "imprime"
+        },
+        {
+          "ar": "صَحْراءُ",
+          "fr": "desert",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "حَمْراءُ",
+          "fr": "rouge (feminin)",
+          "cat": "adjectif",
+          "note": "imprime"
+        },
+        {
+          "ar": "فُقَراءُ",
+          "fr": "pauvres",
+          "cat": "pluriel",
+          "note": "imprime"
+        },
+        {
+          "ar": "أَصْدِقاءُ",
+          "fr": "amis",
+          "cat": "pluriel",
+          "note": "imprime"
+        },
+        {
+          "ar": "مَفاتِيحُ",
+          "fr": "cles",
+          "cat": "pluriel",
+          "note": "singulier : مِفْتاحٌ ; imprime"
+        },
+        {
+          "ar": "فَنادِقُ",
+          "fr": "hotels",
+          "cat": "pluriel",
+          "note": "singulier : فُنْدُقٌ ; imprime"
+        },
+        {
+          "ar": "شَوارِعُ",
+          "fr": "rues",
+          "cat": "pluriel",
+          "note": "singulier : شارِعٌ ; imprime"
+        },
+        {
+          "ar": "فَناجِينُ",
+          "fr": "tasses",
+          "cat": "pluriel",
+          "note": "singulier : فِنْجانٌ ; imprime"
+        },
+        {
+          "ar": "أَسابِيعُ",
+          "fr": "semaines",
+          "cat": "pluriel",
+          "note": "singulier : أُسْبُوعٌ ; imprime"
+        },
+        {
+          "ar": "ثَعابِينُ",
+          "fr": "serpents",
+          "cat": "pluriel",
+          "note": "singulier : ثُعْبانٌ ; imprime"
+        },
+        {
+          "ar": "طَماطِمُ",
+          "fr": "tomates",
+          "cat": "nom",
+          "note": "imprime : singulier de forme finale"
+        },
+        {
+          "ar": "بَطاطِسُ",
+          "fr": "pommes de terre",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "طَباشِيرُ",
+          "fr": "craie",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "سَراوِيلُ",
+          "fr": "pantalon",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "عَلَمٌ",
+          "fr": "nom propre",
+          "cat": "nom",
+          "note": "imprime : وهو إما علم وإما صفة"
+        },
+        {
+          "ar": "صِفَةٌ",
+          "fr": "adjectif",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "مُؤَنَّثٌ",
+          "fr": "feminin",
+          "cat": "adjectif",
+          "note": "imprime"
+        },
+        {
+          "ar": "آمِنَةُ",
+          "fr": "Amina (prenom feminin)",
+          "cat": "nom propre",
+          "note": "imprime : feminin par la forme et le sens"
+        },
+        {
+          "ar": "زَيْنَبُ",
+          "fr": "Zaynab (prenom feminin)",
+          "cat": "nom propre",
+          "note": "imprime : feminin par le sens"
+        },
+        {
+          "ar": "هِنْدٌ",
+          "fr": "Hind (prenom feminin)",
+          "cat": "nom propre",
+          "note": "imprime : declinable ou diptote"
+        },
+        {
+          "ar": "دَعْدٌ",
+          "fr": "Da'd (prenom feminin)",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "رِيمُ",
+          "fr": "Rim (prenom feminin)",
+          "cat": "nom propre",
+          "note": "imprime « وريم » sans voyelles (p. 93) : voyelles de moi"
+        },
+        {
+          "ar": "أَعْجَمِيٌّ",
+          "fr": "etranger (non arabe)",
+          "cat": "adjectif",
+          "note": "imprime"
+        },
+        {
+          "ar": "شِيثُ",
+          "fr": "Shith (Seth)",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "لُوطٌ",
+          "fr": "Lut (prophete)",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "خانُ",
+          "fr": "Khan (nom)",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "حِمْصُ",
+          "fr": "Homs (ville)",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "نِيسُ",
+          "fr": "Nice (ville en France)",
+          "cat": "nom propre",
+          "note": "imprime : مدينة في فرنسا"
+        },
+        {
+          "ar": "مُوشُ",
+          "fr": "Mus (ville en Turquie)",
+          "cat": "nom propre",
+          "note": "imprime : مدينة في تركية"
+        },
+        {
+          "ar": "مَعْدُولٌ",
+          "fr": "devie (d'une autre forme)",
+          "cat": "adjectif",
+          "note": "imprime"
+        },
+        {
+          "ar": "زُفَرُ",
+          "fr": "Zufar (prenom)",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "هُبَلُ",
+          "fr": "Hubal (idole preislamique)",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "رَمَضانُ",
+          "fr": "Ramadan",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "شَعْبانُ",
+          "fr": "Cha'ban",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "يَعْرُبُ",
+          "fr": "Ya'rub (nom)",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "مُرَكَّبٌ تَرْكِيباً مَزْجِيّاً",
+          "fr": "compose par fusion",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "حَضْرَمَوْتُ",
+          "fr": "Hadramaout",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "أَرْمَلُ",
+          "fr": "veuf",
+          "cat": "adjectif",
+          "note": "imprime : فإن مؤنثه أرملة"
+        },
+        {
+          "ar": "أَرْمَلَةٌ",
+          "fr": "veuve",
+          "cat": "adjectif",
+          "note": "imprime"
+        },
+        {
+          "ar": "جَوْعانُ",
+          "fr": "affame",
+          "cat": "adjectif",
+          "note": "imprime"
+        },
+        {
+          "ar": "شَبْعانُ",
+          "fr": "rassasie",
+          "cat": "adjectif",
+          "note": "imprime"
+        },
+        {
+          "ar": "عَطْشانُ",
+          "fr": "assoiffe",
+          "cat": "adjectif",
+          "note": "imprime"
+        },
+        {
+          "ar": "مَلْآنُ",
+          "fr": "plein",
+          "cat": "adjectif",
+          "note": "imprime"
+        },
+        {
+          "ar": "حُلِّيَ بِأَلْ",
+          "fr": "pourvu de l'article",
+          "cat": "expression",
+          "note": "imprime : إذا أضيف أو حلي بال جر بالكسرة"
+        },
+        {
+          "ar": "المَمْلَكَةُ",
+          "fr": "le royaume",
+          "cat": "nom",
+          "note": "imprime : درست في مدارس المملكة"
+        },
+        {
+          "ar": "المَنْقُوصُ",
+          "fr": "le nom defectueux (a ya final)",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "مَعانٍ",
+          "fr": "sens, significations",
+          "cat": "pluriel",
+          "note": "imprime : هذه الكلمة لها معان كثيرة ; singulier : مَعْنًى"
+        },
+        {
+          "ar": "جَوارٍ",
+          "fr": "navires ; jeunes filles",
+          "cat": "pluriel",
+          "note": "exercice 5 : أدخل كلمة جوار"
+        },
+        {
+          "ar": "أَرْنَبٌ",
+          "fr": "lapin, lievre",
+          "cat": "nom",
+          "note": "exercice 7 : لم يمنع من الصرف مع أنه على وزن أفعل"
+        },
+        {
+          "ar": "عائِشَةُ",
+          "fr": "'A'icha (prenom)",
+          "cat": "nom propre",
+          "note": "exercice 6 : عائشة عائشة"
+        },
+        {
+          "ar": "جَوْهَرٌ",
+          "fr": "joyau ; Jawhar (nom)",
+          "cat": "nom",
+          "note": "note 1 (pdf 96) : nom commun etranger devenu nom propre : declinable"
+        },
+        {
+          "ar": "أَشْياءُ",
+          "fr": "choses",
+          "cat": "pluriel",
+          "note": "note 2 (pdf 96) : diptote ; singulier : شَيْءٌ"
+        },
+        {
+          "ar": "فِضَّةٌ",
+          "fr": "argent (metal)",
+          "cat": "nom",
+          "note": "verset cite (non recopie)"
+        },
+        {
+          "ar": "شُهَداءُ",
+          "fr": "temoins ; martyrs",
+          "cat": "pluriel",
+          "note": "verset cite"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "relever les diptotes de la lecon et la cause de chacun (pdf p. 94)",
+          "items": 1
+        },
+        {
+          "n": 2,
+          "type": "relever les diptotes au genitif avec kasra et dire pourquoi (pdf p. 94)",
+          "items": 1
+        },
+        {
+          "n": 3,
+          "type": "identifier le diptote et sa cause, et pourquoi il prend la kasra le cas echeant (pdf p. 94-95)",
+          "items": 5
+        },
+        {
+          "n": 4,
+          "type": "mettre le diptote au genitif avec kasra (pdf p. 95)",
+          "items": 1
+        },
+        {
+          "n": 5,
+          "type": "employer « جوار » au nominatif, a l'accusatif et au genitif (pdf p. 95)",
+          "items": 3
+        },
+        {
+          "n": 6,
+          "type": "pourquoi « عائشة » diptote puis declinable dans « عائشة عائشة » (pdf p. 95)",
+          "items": 1
+        },
+        {
+          "n": 7,
+          "type": "pourquoi « أرنب » n'est pas diptote (pdf p. 95)",
+          "items": 1
+        },
+        {
+          "n": 8,
+          "type": "exemple de diptote au genitif avec kasra par annexion ; puis par l'article (pdf p. 95)",
+          "items": 2
+        },
+        {
+          "n": 9,
+          "type": "donner un exemple de 14 categories (pdf p. 95)",
+          "items": 14
+        },
+        {
+          "n": 10,
+          "type": "questions de reflexion : إبراهيم / لوط ; جرج / بلخ ; quel nom peut etre declinable ou diptote (pdf p. 95)",
+          "items": 3
+        }
+      ],
+      "a_verifier": [
+        "versets cites non recopies ; references imprimees : Al-An'am 152, Ta-Ha 86, An-Nisa 3 et 43, Al-Muddaththir 25, Yusuf 3, At-Tin 8, Al-Insan 21, Al-Ma'arij 40, Al-Baqara 133",
+        "VERIFIE AU ZOOM : pdf p. 93 (bas de la meme page rendue) a 200 dpi : imprime « كـ هِنْد، ودَعْد، وريم جاز صرفُها ومنعُها » ; prenom feminin ريم confirme (voyelles de moi)"
+      ]
+    }
+  ]
+}

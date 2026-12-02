@@ -1,0 +1,786 @@
+{
+ "_description": "Grammaire T2, lecon 21 (pdf 144-152) : la negation du passe avec لَمْ + jussif (المُضارِعُ المَجْزُومُ) a toutes les personnes, لَمّا (« pas encore »), أَلَمْ + jussif avec la reponse بَلى, les definitions de la phrase nominale et de la phrase verbale (mubtada, khabar, fa'il, marfu'), les trois parties du discours (nom, verbe, particule), اللائي = اللاتي, le passe des verbes creux (قال, قام, زار), les signes de la voyelle breve (ضمة, فتحة, كسرة). Dialogue en classe entre un professeur et ses eleves. Texte non recopie ; seuls les mots utiles sont releves ; pas de corriges imprimes.",
+ "fiches": [
+  {
+   "id": "T2-GRAM-L21",
+   "livre": "T2 grammaire",
+   "unite": "21",
+   "titre_ar": "الدَّرْسُ الحادِي وَالعِشْرُونَ",
+   "titre_fr": "Lecon 21 : لَمْ et لَمّا + jussif, phrase nominale et phrase verbale, trois parties du discours",
+   "pages_pdf": [
+    144,
+    152
+   ],
+   "forme": "dialogue en classe (pdf pp. 144-146) + 12 exercices (pdf pp. 147-152) + liste de 12 mots nouveaux (pdf p. 152) ; la lecon 22 commence a pdf p. 153",
+   "notions": [
+    "dialogue : le professeur constate l'absence de Haroun et de ses trois amis (partis a l'aeroport accueillir leur chef venu visiter la mosquee du Prophete a Medine) ; un eleve n'a pas fait ses devoirs car il n'a pas compris la difference entre phrase nominale et phrase verbale ; le professeur la reexplique ; un eleve a oublie les trois parties du discours et un autre les cite avec des exemples ; pause ; le directeur reviendra de La Mecque dans deux jours ; les eleves demandent d'attendre pour finir de copier le tableau",
+    "la negation du passe avec لَمْ + jussif : لَمْ يَذْهَبْ = ما ذَهَبَ (exercice 2) ; exemples : لَمْ أَذْهَبْ, لَمْ نَلْعَبْ, لَمْ نَفْهَمْ, لَمْ يَسْمَحْ, لَمْ آكُلْ, لَمْ تَسْمَعْ, لَمْ نَدْرُسْ, لَمْ يَفْتَحْ, لَمْ أَشْرَبْ, لَمْ أَغْسِلْ",
+    "exercice 3 : repondre par la negation avec لَمْ a 6 questions (أَدَرَسْتَ ..., أَكَسَرْتَ ..., أَذَهَبْتُمْ ..., أَدَخَلْتَ ..., أَسَأَلَكَ ..., أَفَتَحْتَ ...)",
+    "exercice 4 : repondre par la negation avec لَمّا : لَمّا أَكْتُبْ = لَمْ أَكْتُبْ بَعْدُ (sens : je n'ai pas ecrit jusqu'a maintenant) ; 7 questions ; on peut repondre par لَمّا seul (omission du verbe) ; le livre recommande لَمّا a la place du mot dialectal pour « pas encore »",
+    "أَلَمْ + jussif : question negative ; reponse affirmative par بَلى (exercice 2, item 6) : أَلَمْ تَسْمَعِ الأَذانَ ؟ بَلى سَمِعْتُ",
+    "لِمَ لَمْ + jussif : pourquoi n'as-tu pas ... ? (dialogue) ; exercice 7 items 7 et 10 : لِمَ لَمْ ... ?",
+    "exercice 5 : les marques du jussif : (أ) la damma de l'indicatif devient sukun (هو يَذْهَبُ -> هو لَمْ يَذْهَبْ ; هي ; أنت ; أنا ; نحن) ; (ب) pour هم, أنتم et أنتِ, le nun disparait (يَذْهَبُونَ -> لَمْ يَذْهَبُوا ; تَذْهَبُونَ -> لَمْ تَذْهَبُوا ; تَذْهَبِينَ -> لَمْ تَذْهَبِي) ; (ج) au feminin pluriel le verbe est invariable, construit sur le sukun (هُنَّ لَمْ يَذْهَبْنَ ; أَنْتُنَّ لَمْ تَذْهَبْنَ)",
+    "exercice 6 : mettre لَمْ devant 9 formes de ذَهَبَ ; exercice 7 : completer 11 phrases avec un verbe adequat apres لَمْ ou لَمّا (verbes attendus non imprimes)",
+    "la phrase nominale (الجُمْلَةُ الاسْمِيَّةُ) commence par un nom ; ses deux parties sont le sujet (المُبْتَدَأُ) et le predicat (الخَبَرُ), tous deux a l'etat marfou' ; exemples : phrases avec السَّيّارَةُ جَمِيلَةٌ, حامِدٌ مَرِيضٌ, آمِنَةُ مُجْتَهِدَةٌ",
+    "le marfou' (المَرْفُوعُ) est le nom dont la derniere lettre porte la damma ; exemples : المُدَرِّسُ, الكِتابُ, البابُ",
+    "la phrase verbale (الجُمْلَةُ الفِعْلِيَّةُ) commence par un verbe ; le nom qui suit le verbe est le sujet (الفاعِلُ), marfou' ; exemples : دَخَلَ المُدَرِّسُ ; قالَ المُدِيرُ ; يَكْتُبُ الطّالِبُ",
+    "les trois parties du discours (أَقْسامُ الكَلِمَةِ) : le nom (الاسْمُ), le verbe (الفِعْلُ) et la particule (الحَرْفُ) ; noms : كِتابٌ, قَلَمٌ, طالِبٌ, رَجُلٌ, مُدَرِّسٌ ; verbes : خَرَجَ, سَجَدَ (passe) ; يَجْلِسُ, يَغْسِلُ (present) ; اِكْتُبْ, اِقْرَأْ (imperatif) ; particules : فِي, إِلَى, مِنْ, نَعَمْ, لا, لَنْ, لَمْ, وَالسِّينُ كَما فِي سَآكُلُ",
+    "exercice 8 : souligner d'un trait le mubtada et de deux traits le khabar et ecrire leurs voyelles finales (7 phrases : الماءُ قَلِيلٌ, سُعادُ مُمَرِّضَةٌ, القَهْوَةُ بارِدَةٌ, النُّجُومُ جَمِيلَةٌ, الدُّخُولُ مَمْنُوعٌ, البابُ مُغْلَقٌ, هاشِمٌ ذَكِيٌّ)",
+    "exercice 9 : distinguer la phrase nominale de la phrase verbale (6 phrases : خَرَجَ المُدَرِّسُ ; المُدَرِّسُ خَرَجَ ; ضَحِكَ الوَلَدُ ; الزَّهْرَةُ جَمِيلَةٌ ; دَخَلَ الطّالِبُ ; اللهُ أَكْبَرُ)",
+    "exercice 10 : reperer le nom, le verbe et la particule dans 9 phrases",
+    "exercice 11 : اللائِي = اللاتِي : pronom relatif du feminin pluriel, deux formes equivalentes ; exemple : les etudiantes qui viennent de sortir de la classe sont des Philippines",
+    "exercice 12 : le passe des verbes creux : حامِدٌ قالَ / أَنْتَ قُلْتَ / أَنا قُلْتُ / نَحْنُ قُلْنا ; حامِدٌ قامَ / أَنْتَ قُمْتَ / أَنا قُمْتُ / نَحْنُ قُمْنا ; حامِدٌ زارَ / أَنْتَ ... / أَنا ... / نَحْنُ ... (a completer, non imprime) ; la voyelle longue du verbe devient breve devant la terminaison qui commence par un sukun",
+    "ما + present : negation du present dans le dialogue (أَنا ما أَرَى هارُونَ) ; ما عِنْدِي قَلَمٌ وَلا كِتابٌ (exercice 10, item 8) ; verbe a pronom suffixe : فَهِمْناهُ ; نَسِيتُها",
+    "la liste de mots nouveaux (pdf p. 152) donne les noms des trois voyelles breves : الضَّمَّةُ, الفَتْحَةُ, الكَسْرَةُ"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "هارُونُ",
+     "fr": "Haroun (prenom)",
+     "cat": "nom propre",
+     "note": "diptote"
+    },
+    {
+     "ar": "عَلِيٌّ",
+     "fr": "Ali (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "عَبّاسٌ",
+     "fr": "Abbas (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الحُسَيْنُ",
+     "fr": "al-Husayn (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "هاشِمٌ",
+     "fr": "Hachim (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "عَمْرٌو",
+     "fr": "Amr (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "زَيْنَبُ",
+     "fr": "Zaynab (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "دِمَشْقُ",
+     "fr": "Damas",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الطّائِفُ",
+     "fr": "Taif (ville)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "لَنْدَنُ",
+     "fr": "Londres",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الفِلِبِّينُ",
+     "fr": "les Philippines",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "كَيْفَ حالُكَ",
+     "fr": "comment vas-tu ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "يا أُسْتاذَنا",
+     "fr": "o notre professeur",
+     "cat": "expression"
+    },
+    {
+     "ar": "بِخَيْرٍ",
+     "fr": "bien (en bonne sante)",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَحْمَدُ اللهَ",
+     "fr": "je loue Dieu",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَشْكُرُهُ",
+     "fr": "je Le remercie",
+     "cat": "expression"
+    },
+    {
+     "ar": "الحَمْدُ لِلّهِ",
+     "fr": "louange a Dieu",
+     "cat": "expression"
+    },
+    {
+     "ar": "إِنْ شاءَ اللهُ",
+     "fr": "si Dieu le veut",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَحْسَنْتَ",
+     "fr": "bravo, tu as bien fait",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَهْلاً",
+     "fr": "doucement, attendez",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "هاتِ",
+     "fr": "donne, apporte",
+     "cat": "verbe",
+     "note": "imperatif ; imprime : هاتِ مِثالاً"
+    },
+    {
+     "ar": "اِسْتَرِحْ",
+     "fr": "repose-toi",
+     "cat": "verbe",
+     "note": "imperatif ; pluriel imprime : اِسْتَرِيحُوا"
+    },
+    {
+     "ar": "اِسْتَرِيحُوا",
+     "fr": "reposez-vous",
+     "cat": "verbe",
+     "note": "pluriel de اِسْتَرِحْ"
+    },
+    {
+     "ar": "حَضَرَ",
+     "fr": "il est venu, il etait present",
+     "cat": "verbe",
+     "note": "present : يَحْضُرُ"
+    },
+    {
+     "ar": "أَتَى",
+     "fr": "il est venu",
+     "cat": "verbe",
+     "note": "present : يَأْتِي"
+    },
+    {
+     "ar": "رَأَى",
+     "fr": "il a vu",
+     "cat": "verbe",
+     "note": "imprime : أَرَى (je vois)"
+    },
+    {
+     "ar": "ظَنَّ",
+     "fr": "il a pense, il a cru",
+     "cat": "verbe",
+     "note": "imprime : أَظُنُّ"
+    },
+    {
+     "ar": "فَهِمَ",
+     "fr": "il a compris",
+     "cat": "verbe",
+     "note": "imprime : فَهِمْتُ, فَهِمْناهُ, لَمْ أَفْهَمْ"
+    },
+    {
+     "ar": "نَسِيَ",
+     "fr": "il a oublie",
+     "cat": "verbe",
+     "note": "imprime : نَسِيتُها"
+    },
+    {
+     "ar": "بَدَأَ",
+     "fr": "il a commence",
+     "cat": "verbe",
+     "note": "imprime : نَبْدَأُ (nous commencons)"
+    },
+    {
+     "ar": "اِسْمَعُوا",
+     "fr": "ecoutez",
+     "cat": "verbe",
+     "note": "imperatif pluriel"
+    },
+    {
+     "ar": "سَمِعَ",
+     "fr": "il a entendu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "عَرَفَ",
+     "fr": "il a su, il a connu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "كَتَبَ",
+     "fr": "il a ecrit",
+     "cat": "verbe",
+     "note": "imprime : كَتَبْنا, لَمْ تَكْتُبْ"
+    },
+    {
+     "ar": "خَرَجَ",
+     "fr": "il est sorti",
+     "cat": "verbe"
+    },
+    {
+     "ar": "سَجَدَ",
+     "fr": "il s'est prosterne",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَجْلِسُ",
+     "fr": "il s'assoit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَغْسِلُ",
+     "fr": "il lave",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اِكْتُبْ",
+     "fr": "ecris",
+     "cat": "verbe",
+     "note": "imperatif"
+    },
+    {
+     "ar": "اِقْرَأْ",
+     "fr": "lis",
+     "cat": "verbe",
+     "note": "imperatif"
+    },
+    {
+     "ar": "قالَ",
+     "fr": "il a dit",
+     "cat": "verbe",
+     "note": "imprime : قُلْتَ, قُلْتُ, قُلْنا"
+    },
+    {
+     "ar": "قامَ",
+     "fr": "il s'est leve",
+     "cat": "verbe",
+     "note": "imprime : قُمْتَ, قُمْتُ, قُمْنا"
+    },
+    {
+     "ar": "زارَ",
+     "fr": "il a rendu visite",
+     "cat": "verbe"
+    },
+    {
+     "ar": "ضَحِكَ",
+     "fr": "il a ri",
+     "cat": "verbe"
+    },
+    {
+     "ar": "بَحَثَ",
+     "fr": "il a cherche",
+     "cat": "verbe",
+     "note": "imprime : يَبْحَثُ عَنِ المِفْتاحِ"
+    },
+    {
+     "ar": "دَخَلَ",
+     "fr": "il est entre",
+     "cat": "verbe"
+    },
+    {
+     "ar": "رَجَعَ",
+     "fr": "il est revenu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "شَرَحَ",
+     "fr": "il a explique",
+     "cat": "verbe",
+     "note": "imprime : سَأَشْرَحُ"
+    },
+    {
+     "ar": "كَسَرَ",
+     "fr": "il a casse",
+     "cat": "verbe",
+     "note": "voyelles ajoutees par moi"
+    },
+    {
+     "ar": "رَنَّ",
+     "fr": "il a sonne (cloche)",
+     "cat": "verbe",
+     "note": "imprime : رَنَّ الجَرَسُ"
+    },
+    {
+     "ar": "لَمْ",
+     "fr": "ne ... pas (negation du passe, + jussif)",
+     "cat": "particule"
+    },
+    {
+     "ar": "لَمّا",
+     "fr": "ne ... pas encore (+ jussif)",
+     "cat": "particule"
+    },
+    {
+     "ar": "أَلَمْ",
+     "fr": "n'est-ce pas que ... ne ... pas ? (question negative)",
+     "cat": "particule"
+    },
+    {
+     "ar": "بَلى",
+     "fr": "si (reponse affirmative a une question negative)",
+     "cat": "particule"
+    },
+    {
+     "ar": "لِمَ",
+     "fr": "pourquoi ?",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "ما الَّذِي",
+     "fr": "qu'est-ce qui, ce que",
+     "cat": "expression"
+    },
+    {
+     "ar": "اللّائِي",
+     "fr": "celles qui (f. pl.)",
+     "cat": "pronom",
+     "note": "variante de اللّاتِي ; imprime « اللائِي = اللاتِي » (p. 151) ; chadda de moi"
+    },
+    {
+     "ar": "قَبْلَ يَوْمَيْنِ",
+     "fr": "il y a deux jours",
+     "cat": "expression"
+    },
+    {
+     "ar": "بَعْدَ يَوْمَيْنِ",
+     "fr": "dans deux jours",
+     "cat": "expression"
+    },
+    {
+     "ar": "بَعْدَ خَمْسِ دَقائِقَ",
+     "fr": "apres cinq minutes",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَرَّةً أُخْرَى",
+     "fr": "une autre fois, encore une fois",
+     "cat": "expression"
+    },
+    {
+     "ar": "الحِصَّةُ القادِمَةُ",
+     "fr": "la prochaine heure de cours",
+     "cat": "expression"
+    },
+    {
+     "ar": "قَلِيلاً",
+     "fr": "un peu",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "جَيِّداً",
+     "fr": "bien",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "كَثِيرٌ مِنَ الطُّلّابِ",
+     "fr": "beaucoup d'etudiants",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَصْدِقاءُ",
+     "fr": "amis",
+     "cat": "pluriel",
+     "note": "singulier : صَدِيقٌ ; imprime : أَصْدِقاؤُهُ"
+    },
+    {
+     "ar": "الواجِباتُ",
+     "fr": "les devoirs",
+     "cat": "pluriel",
+     "note": "singulier : واجِبٌ"
+    },
+    {
+     "ar": "يا بُنَيَّ",
+     "fr": "o mon fils",
+     "cat": "expression"
+    },
+    {
+     "ar": "يا أَبْنائِي",
+     "fr": "o mes enfants (garcons)",
+     "cat": "expression"
+    },
+    {
+     "ar": "رَئِيسٌ",
+     "fr": "chef, president",
+     "cat": "nom"
+    },
+    {
+     "ar": "رُؤَساءُ",
+     "fr": "chefs, presidents",
+     "cat": "pluriel",
+     "note": "singulier : رَئِيسٌ"
+    },
+    {
+     "ar": "اِسْتِقْبالٌ",
+     "fr": "accueil, reception",
+     "cat": "nom",
+     "note": "imprime : لاِسْتِقْبالِ رَئِيسِهِمْ"
+    },
+    {
+     "ar": "مَسْجِدُ الرَّسُولِ",
+     "fr": "la mosquee du Messager",
+     "cat": "expression"
+    },
+    {
+     "ar": "فَرْقٌ",
+     "fr": "difference",
+     "cat": "nom"
+    },
+    {
+     "ar": "فُرُوقٌ",
+     "fr": "differences",
+     "cat": "pluriel",
+     "note": "singulier : فَرْقٌ"
+    },
+    {
+     "ar": "مِثالٌ",
+     "fr": "exemple",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَمْثِلَةٌ",
+     "fr": "exemples",
+     "cat": "pluriel",
+     "note": "singulier : مِثالٌ"
+    },
+    {
+     "ar": "قِسْمٌ",
+     "fr": "partie, division",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَقْسامٌ",
+     "fr": "parties",
+     "cat": "pluriel",
+     "note": "singulier : قِسْمٌ"
+    },
+    {
+     "ar": "الجُمْلَةُ",
+     "fr": "la phrase",
+     "cat": "nom"
+    },
+    {
+     "ar": "الجُمْلَةُ الاسْمِيَّةُ",
+     "fr": "la phrase nominale",
+     "cat": "expression"
+    },
+    {
+     "ar": "الجُمْلَةُ الفِعْلِيَّةُ",
+     "fr": "la phrase verbale",
+     "cat": "expression"
+    },
+    {
+     "ar": "المُبْتَدَأُ",
+     "fr": "le sujet de la phrase nominale",
+     "cat": "nom"
+    },
+    {
+     "ar": "الخَبَرُ",
+     "fr": "le predicat de la phrase nominale ; la nouvelle",
+     "cat": "nom"
+    },
+    {
+     "ar": "الفاعِلُ",
+     "fr": "le sujet du verbe",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَرْفُوعُ",
+     "fr": "le marfou' (cas nominatif)",
+     "cat": "nom"
+    },
+    {
+     "ar": "الاسْمُ",
+     "fr": "le nom",
+     "cat": "nom"
+    },
+    {
+     "ar": "الفِعْلُ",
+     "fr": "le verbe",
+     "cat": "nom"
+    },
+    {
+     "ar": "الحَرْفُ",
+     "fr": "la particule, la lettre",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَقْسامُ الكَلِمَةِ",
+     "fr": "les parties du discours",
+     "cat": "expression"
+    },
+    {
+     "ar": "نَحْوُ",
+     "fr": "par exemple",
+     "cat": "particule"
+    },
+    {
+     "ar": "السِّينُ",
+     "fr": "la lettre sin (particule du futur)",
+     "cat": "nom"
+    },
+    {
+     "ar": "الضَّمَّةُ",
+     "fr": "la damma (voyelle brève u)",
+     "cat": "nom"
+    },
+    {
+     "ar": "الفَتْحَةُ",
+     "fr": "la fatha (voyelle brève a)",
+     "cat": "nom"
+    },
+    {
+     "ar": "الكَسْرَةُ",
+     "fr": "la kasra (voyelle brève i)",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُجْتَهِدٌ",
+     "fr": "travailleur, assidu",
+     "cat": "adjectif",
+     "note": "imprime au feminin : مُجْتَهِدَةٌ"
+    },
+    {
+     "ar": "مَرِيضٌ",
+     "fr": "malade",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "مُمَرِّضَةٌ",
+     "fr": "infirmiere",
+     "cat": "nom"
+    },
+    {
+     "ar": "بارِدٌ",
+     "fr": "froid",
+     "cat": "adjectif",
+     "note": "imprime au feminin : بارِدَةٌ"
+    },
+    {
+     "ar": "قَلِيلٌ",
+     "fr": "peu, en petite quantite",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "مَمْنُوعٌ",
+     "fr": "interdit",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "مُغْلَقٌ",
+     "fr": "ferme",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "ذَكِيٌّ",
+     "fr": "intelligent",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "النُّجُومُ",
+     "fr": "les etoiles",
+     "cat": "pluriel",
+     "note": "singulier : نَجْمٌ"
+    },
+    {
+     "ar": "الزَّهْرَةُ",
+     "fr": "la fleur",
+     "cat": "nom"
+    },
+    {
+     "ar": "الماءُ",
+     "fr": "l'eau",
+     "cat": "nom"
+    },
+    {
+     "ar": "القَهْوَةُ",
+     "fr": "le cafe",
+     "cat": "nom"
+    },
+    {
+     "ar": "كُرَةُ السَّلَّةِ",
+     "fr": "le basket-ball",
+     "cat": "expression"
+    },
+    {
+     "ar": "الأَذانُ",
+     "fr": "l'appel a la priere",
+     "cat": "nom"
+    },
+    {
+     "ar": "صَلاةُ الفَجْرِ",
+     "fr": "la priere de l'aube",
+     "cat": "expression"
+    },
+    {
+     "ar": "البَقّالُ",
+     "fr": "l'epicier",
+     "cat": "nom"
+    },
+    {
+     "ar": "نَظّارَةٌ",
+     "fr": "lunettes",
+     "cat": "nom",
+     "note": "imprime : نَظّارَةَ الحَسَنِ"
+    },
+    {
+     "ar": "المَتْحَفُ",
+     "fr": "le musee",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَكْتَبَةُ",
+     "fr": "la bibliotheque, la librairie",
+     "cat": "nom"
+    },
+    {
+     "ar": "غُرْفَةُ المُدِيرِ",
+     "fr": "le bureau du directeur",
+     "cat": "expression"
+    },
+    {
+     "ar": "الجَرَسُ",
+     "fr": "la cloche, la sonnerie",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَناديلُ",
+     "fr": "les mouchoirs",
+     "cat": "pluriel",
+     "note": "singulier : مِنْدِيلٌ"
+    },
+    {
+     "ar": "القُمْصانُ",
+     "fr": "les chemises",
+     "cat": "pluriel",
+     "note": "singulier : قَمِيصٌ"
+    },
+    {
+     "ar": "الصّابُونُ",
+     "fr": "le savon",
+     "cat": "nom"
+    },
+    {
+     "ar": "المِفْتاحُ",
+     "fr": "la cle",
+     "cat": "nom"
+    },
+    {
+     "ar": "السَّبُّورَةُ",
+     "fr": "le tableau noir",
+     "cat": "nom"
+    },
+    {
+     "ar": "الوَزِيرُ",
+     "fr": "le ministre",
+     "cat": "nom"
+    },
+    {
+     "ar": "الفَواكِهُ",
+     "fr": "les fruits",
+     "cat": "pluriel"
+    },
+    {
+     "ar": "الثّانَوِيَّةُ",
+     "fr": "le lycee, le secondaire",
+     "cat": "nom",
+     "note": "imprime : المَدْرَسَةِ الثّانَوِيَّةِ"
+    },
+    {
+     "ar": "مَدْرَسَةٌ",
+     "fr": "ecole",
+     "cat": "nom"
+    },
+    {
+     "ar": "الدَّرْسُ الرّابِعُ",
+     "fr": "la quatrieme lecon",
+     "cat": "expression"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "repondre a 4 questions sur le dialogue (pdf p. 147)",
+     "items": 4
+    },
+    {
+     "n": 2,
+     "type": "observer لَمْ + jussif = ما + passe : 10 phrases (pdf p. 147)",
+     "items": 10
+    },
+    {
+     "n": 3,
+     "type": "repondre par la negation avec لَمْ a 6 questions (pdf p. 148)",
+     "items": 6
+    },
+    {
+     "n": 4,
+     "type": "repondre par la negation avec لَمّا a 7 questions ; note sur l'omission du verbe et la recommandation de لَمّا (pdf pp. 148-149)",
+     "items": 7
+    },
+    {
+     "n": 5,
+     "type": "observer les formes du jussif : (a) 5 couples, (b) 3 couples, (c) 2 couples (pdf p. 149)",
+     "items": 10
+    },
+    {
+     "n": 6,
+     "type": "mettre لَمْ devant 9 formes du verbe ذَهَبَ (pdf p. 150)",
+     "items": 9
+    },
+    {
+     "n": 7,
+     "type": "completer 11 phrases avec des verbes adequats (l'item 7 : لِمَ لَمْ ; l'item 10 : لِمَ لَمْ ; item 11 : لَمْ ...) (pdf p. 150)",
+     "items": 11
+    },
+    {
+     "n": 8,
+     "type": "souligner le mubtada (un trait) et le khabar (deux traits) et ecrire les voyelles finales : 7 phrases (pdf pp. 150-151)",
+     "items": 7
+    },
+    {
+     "n": 9,
+     "type": "distinguer phrases nominales et verbales : 6 phrases (pdf p. 151)",
+     "items": 6
+    },
+    {
+     "n": 10,
+     "type": "reperer nom, verbe et particule dans 9 phrases (pdf p. 151)",
+     "items": 9
+    },
+    {
+     "n": 11,
+     "type": "observer اللائي = اللاتي avec une phrase d'exemple (pdf p. 151)",
+     "items": 1
+    },
+    {
+     "n": 12,
+     "type": "completer le tableau du passe des verbes creux قال, قام, زار pour 4 personnes (la ligne de زار est a completer) (pdf p. 152)",
+     "items": 12
+    },
+    {
+     "n": 13,
+     "type": "liste de 12 mots nouveaux (الكلمات الجديدة) : استقبال, رئيس (ج رؤساء), فرق (ج فروق), مثال (ج أمثلة), مهلا, قسم (ج أقسام), الضمة, الفتحة, الكسرة, حضر (يحضر), استرح (ج استريحوا), أتى (يأتي) (pdf p. 152)",
+     "items": 12
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale ; les points precis de la lecon ont ete verifies a part) : dialogue et exercices lus a 100 dpi sans zoom ; texte non recopie ; les voyelles des mots d'exercice non imprimees (par exemple les verbes de l'exercice 6 sont voyelles dans le livre, mais d'autres mots non) sont ajoutees par moi",
+    "'كَسَرَ' : verbe lu dans l'exercice 3 (أَكَسَرْتَ نَظّارَةَ الحَسَنِ) ; voyelles ajoutees par moi",
+    "VERIFIE AU ZOOM : pdf p. 151 a 200 dpi : imprime « اللائِي = اللاتِي » (hamza sur ya) ; l'entree mal ecrite 'الَّلائِي' (chadda sur le premier lam) est corrigee en اللّائِي",
+    "'مِنْدِيلٌ' (singulier) : ajoute par moi, le livre n'imprime que le pluriel 'المَناديل'",
+    "'نَجْمٌ', 'صَدِيقٌ', 'قَمِيصٌ', 'واجِبٌ' : singuliers ajoutes par moi, le pluriel seul etant imprime",
+    "'الفِلِبِّينُ' : orthographe lue 'الفلبين' sans voyelles dans l'exercice 11 ; voyelles ajoutees par moi",
+    "exercice 7 : 11 phrases a completer ; formes attendues non imprimees ; les 11 phrases n'ont pas ete relues une a une pour le vocabulaire",
+    "VERIFIE AU ZOOM : pdf p. 151 a 200 dpi : une phrase d'exemple (non recopiee) avec اللاتي (اللائي) ; conforme",
+    "'مَهْلاً' : sens (doucement, attendez) deduit du contexte ; traduction non imprimee",
+    "exercice 12 : trois personnes de la ligne de زار sont a completer et leurs reponses ne sont pas imprimees",
+    "fin de la lecon 21 : la liste de 12 mots nouveaux occupe pdf p. 152 ; la lecon 22 s'ouvre a pdf p. 153 (confirme)"
+   ]
+  }
+ ]
+}

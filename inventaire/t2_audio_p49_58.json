@@ -1,0 +1,1725 @@
+{
+ "_description": "Exercices audio T2 (التدريبات الصوتية), pdf 49-58 : les onze paires de sons proches (الثنائيات المتشابهة) : hamza/ayn (pdf 49), tha/sin (50), ha emphatique/ha doux (51), zay/dha emphatique (51-52), ta emphatique/ta (52-53), sad/sin (53), sin/chin (54), qaf/kaf (55), kha/ghayn (55-56), jim/chin (56-57), dal/dad (57-58). Pour chaque paire : trois couples de mots proches, chacun illustre par deux phrases d'exemple, puis un exercice « prononce chaque couple de mots voisins et compare » (liste de couples de mots). Le livre se termine a pdf p. 58 par une formule de cloture. Aucun corrige n'est imprime. Pages lues a 100 dpi sans zoom ; les listes de couples sont souvent imprimees sans voyelles : voyelles ajoutees par moi et signalees.",
+ "fiches": [
+  {
+   "id": "T2-AUDIO-PAIRES",
+   "livre": "T2 audio",
+   "unite": "9",
+   "titre_ar": "الثُّنائِيّاتُ المُتَشابِهَةُ : الهَمْزَةُ وَالعَيْنُ ... الدّالُ وَالضّادُ",
+   "titre_fr": "Les onze paires de sons proches : comparaison par couples de mots",
+   "pages_pdf": [
+    49,
+    58
+   ],
+   "forme": "onze rubriques ; chacune : trois couples de mots (modeles avec phrases d'exemple a gauche et a droite), puis un « exercice » : prononcer chaque couple de mots voisins et comparer (huit a dix couples)",
+   "notions": [
+    "hamza et ayn : couples modeles : أَنْ / عَنْ (que / de) ; سَأَلَ / سَعَلَ (il a demande / il a tousse) ; شاءَ / شاعَ (il a voulu / il s'est repandu) ; couples d'exercice : أَمَلٌ / عَمَلٌ, أَلَقٌ / عَلَقٌ, أَرَقٌ / عَرَقٌ, مُتَأَلِّمٌ / مُتَعَلِّمٌ, رَأَى / رَعَى, بَراءَةٌ / بَراعَةٌ, قَرَأَ / قَرَعَ, بَرَأَ / بَرَعَ, اِبْتَدَأَ / اِبْتَدَعَ",
+    "tha et sin : modeles : ثابَ / سابَ ; ثَمِينٌ / سَمِينٌ ; تَكْثِيرٌ / تَكْسِيرٌ ; exercice : ثَلاثَةٌ / سَلاسَةٌ, ثَرَى / سَرَى, أَثاثٌ / أَساسٌ, نَثْرٌ / نَسْرٌ, حارِثٌ / حارِسٌ, لَبِثَ / لَبِسَ",
+    "ha emphatique et ha doux : modeles : حامِدٌ / هامِدٌ ; نَحَرَ / نَهَرَ ; أَشْباحٌ / أَشْباهٌ ; exercice : حَرَسٌ / هَرَسٌ, حَرَمٌ / هَرَمٌ, أَحَلَّ / أَهَلَّ, ساحِرٌ / ساهِرٌ, تاحَ / تاهَ, بَلَحٌ / بَلَهٌ",
+    "zay et dha emphatique : modeles : زَلَّ / ظَلَّ ; مَزاهِرُ / مَظاهِرُ ; حافِزٌ / حافِظٌ ; exercice : زَهْرٌ / ظَهْرٌ, عَزِيمَةٌ / عَظِيمَةٌ, حَزٌّ / حَظٌّ, زَنَّ / ظَنَّ",
+    "ta emphatique et ta : modeles : طابَ / تابَ ; سَطَرَ / سَتَرَ ; رَبَطَ / رَبَتَ ; exercice : طِينٌ / تِينٌ, طابِعٌ / تابِعٌ, طامِرٌ / تامِرٌ, فاطِنٌ / فاتِنٌ, قَطَمَ / قَتَمَ, تَقْطِيرٌ / تَقْتِيرٌ, أَماطَ / أَماتَ, شَطَّ / شَتَّ, حَطَّ / حَتَّ",
+    "sad et sin : modeles : صَبَّ / سَبَّ ; فَصَدَ / فَسَدَ ; مَصَّ / مَسَّ ; exercice : صُورَةٌ / سُورَةٌ, صَفَحَ / سَفَحَ, صَعِيدٌ / سَعِيدٌ, عَصِيرٌ / عَسِيرٌ, بَصْمَةٌ / بَسْمَةٌ, يُصارِعُ / يُسارِعُ, حَرَصَ / حَرَسَ, فَرائِصُ / فَرائِسُ",
+    "sin et chin : modeles : سَبَّ / شَبَّ ; يَسْرِي / يَشْرِي ; اِفْتَرَسَ / اِفْتَرَشَ ; exercice : سَطَرَ / شَطَرَ, سالَ / شالَ, سَدِيدٌ / شَدِيدٌ, مَحْسُورٌ / مَحْشُورٌ, نُسُورٌ / نُشُورٌ, أَسْرارٌ / أَشْرارٌ, عَرَّسَ / عَرَّشَ, رَمْسٌ / رَمْشٌ",
+    "qaf et kaf : modeles : قَفَلَ / كَفَلَ ; رَقَدَ / رَكَدَ ; سَلَقَ / سَلَكَ ; exercice : قَبَسَ / كَبَسَ, قُلْ / كُلْ, نَقَبَ / نَكَبَ, مَنْقُوبٌ / مَنْكُوبٌ, شَقَّ / شَكَّ, رَقِيقٌ / رَكِيكٌ",
+    "kha et ghayn : modeles : خابَ / غابَ ; أَخْبَرَ / أَغْبَرَ ; أَفْرَخَ / أَفْرَغَ ; exercice : خَيْرٌ / غَيْرٌ, خَمْسَةٌ / غَمْسَةٌ, خَلِيلٌ / غَلِيلٌ, يَخِيبُ / يَغِيبُ, أَخْرَقَ / أَغْرَقَ, أَخْفَى / أَغْفَى, ساخَ / ساغَ, تَفْرِيخٌ / تَفْرِيغٌ",
+    "jim et chin : modeles : جَرَحَ / شَرَحَ ; يَجْرِي / يَشْرِي ; رَجَّ / رَشَّ ; exercice : جَمالٌ / شَمالٌ, جُمُوعٌ / شُمُوعٌ, مَجْهُودٌ / مَشْهُودٌ, يُجاهِدُ / يُشاهِدُ, نَهَجَ / نَهَشَ, عَرَّجَ / عَرَّشَ",
+    "dal et dad : modeles : دَرْبٌ / ضَرْبٌ ; نادِرٌ / ناضِرٌ ; عَدَّ / عَضَّ ; exercice : دَلَّ / ضَلَّ, دَلالٌ / ضَلالٌ, رَدَعَ / رَضَعَ, نَدَبَ / نَضَبَ, قُرُودٌ / قُرُوضٌ, فَرْدٌ / فَرْضٌ",
+    "formule de cloture (pdf p. 58) : fin du programme des exercices audio, avec une formule de benediction sur le Prophete ; le livre se termine ici"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "أَنْ",
+     "fr": "que (particule)",
+     "cat": "particule"
+    },
+    {
+     "ar": "عَنْ",
+     "fr": "de, au sujet de",
+     "cat": "preposition"
+    },
+    {
+     "ar": "سَأَلَ",
+     "fr": "il a demande",
+     "cat": "verbe",
+     "note": "present : يَسْأَلُ"
+    },
+    {
+     "ar": "سَعَلَ",
+     "fr": "il a tousse",
+     "cat": "verbe",
+     "note": "present : يَسْعُلُ"
+    },
+    {
+     "ar": "شاءَ",
+     "fr": "il a voulu",
+     "cat": "verbe",
+     "note": "present : يَشاءُ"
+    },
+    {
+     "ar": "شاعَ",
+     "fr": "il s'est repandu (nouvelle)",
+     "cat": "verbe",
+     "note": "present : يَشِيعُ"
+    },
+    {
+     "ar": "الخَبَرُ",
+     "fr": "la nouvelle",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَرِيضُ",
+     "fr": "le malade",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "أَمَلٌ",
+     "fr": "espoir",
+     "cat": "nom"
+    },
+    {
+     "ar": "عَمَلٌ",
+     "fr": "travail, action",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَلَقٌ",
+     "fr": "eclat, brillance",
+     "cat": "nom",
+     "note": "sens de mon cru"
+    },
+    {
+     "ar": "عَلَقٌ",
+     "fr": "sangsue ; caillot de sang",
+     "cat": "nom",
+     "note": "sens de mon cru"
+    },
+    {
+     "ar": "أَرَقٌ",
+     "fr": "insomnie",
+     "cat": "nom"
+    },
+    {
+     "ar": "عَرَقٌ",
+     "fr": "sueur",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُتَأَلِّمٌ",
+     "fr": "souffrant",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "مُتَعَلِّمٌ",
+     "fr": "apprenant",
+     "cat": "nom"
+    },
+    {
+     "ar": "رَأَى",
+     "fr": "il a vu",
+     "cat": "verbe",
+     "note": "present : يَرَى"
+    },
+    {
+     "ar": "رَعَى",
+     "fr": "il a fait paitre, il a veille sur",
+     "cat": "verbe",
+     "note": "present : يَرْعَى"
+    },
+    {
+     "ar": "بَراءَةٌ",
+     "fr": "innocence",
+     "cat": "nom"
+    },
+    {
+     "ar": "بَراعَةٌ",
+     "fr": "habilete, maitrise",
+     "cat": "nom"
+    },
+    {
+     "ar": "قَرَأَ",
+     "fr": "il a lu",
+     "cat": "verbe",
+     "note": "present : يَقْرَأُ"
+    },
+    {
+     "ar": "قَرَعَ",
+     "fr": "il a frappe (a la porte)",
+     "cat": "verbe",
+     "note": "present : يَقْرَعُ"
+    },
+    {
+     "ar": "بَرَأَ",
+     "fr": "il a gueri",
+     "cat": "verbe",
+     "note": "present : يَبْرَأُ"
+    },
+    {
+     "ar": "بَرَعَ",
+     "fr": "il a excelle",
+     "cat": "verbe",
+     "note": "present : يَبْرَعُ"
+    },
+    {
+     "ar": "اِبْتَدَأَ",
+     "fr": "il a commence",
+     "cat": "verbe",
+     "note": "present : يَبْتَدِئُ"
+    },
+    {
+     "ar": "اِبْتَدَعَ",
+     "fr": "il a invente, il a innove",
+     "cat": "verbe",
+     "note": "present : يَبْتَدِعُ"
+    },
+    {
+     "ar": "ثابَ",
+     "fr": "il est revenu a (la raison)",
+     "cat": "verbe",
+     "note": "present : يَثُوبُ"
+    },
+    {
+     "ar": "سابَ",
+     "fr": "il a erre librement (animal)",
+     "cat": "verbe",
+     "note": "sens de mon cru"
+    },
+    {
+     "ar": "العاقِلُ",
+     "fr": "le sage, l'homme raisonnable",
+     "cat": "nom"
+    },
+    {
+     "ar": "رُشْدٌ",
+     "fr": "raison, droiture",
+     "cat": "nom",
+     "note": "imprime : رُشْدِهِ"
+    },
+    {
+     "ar": "الجَمَلُ",
+     "fr": "le chameau",
+     "cat": "nom"
+    },
+    {
+     "ar": "الوادِي",
+     "fr": "la vallee",
+     "cat": "nom"
+    },
+    {
+     "ar": "ثَمِينٌ",
+     "fr": "precieux, de valeur",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "سَمِينٌ",
+     "fr": "gras",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "خاتَمٌ",
+     "fr": "bague",
+     "cat": "nom"
+    },
+    {
+     "ar": "لَحْمٌ",
+     "fr": "viande",
+     "cat": "nom"
+    },
+    {
+     "ar": "خَرُوفٌ",
+     "fr": "agneau, mouton",
+     "cat": "nom",
+     "note": "imprime : خُرُوفٌ"
+    },
+    {
+     "ar": "تَكْثِيرٌ",
+     "fr": "multiplication",
+     "cat": "nom"
+    },
+    {
+     "ar": "تَكْسِيرٌ",
+     "fr": "brisement",
+     "cat": "nom"
+    },
+    {
+     "ar": "كَثَّرَ",
+     "fr": "il a multiplie",
+     "cat": "verbe",
+     "note": "present : يُكَثِّرُ"
+    },
+    {
+     "ar": "كُسِّرَتْ",
+     "fr": "elles ont ete brisees",
+     "cat": "verbe",
+     "note": "passif ; verbe : كَسَّرَ"
+    },
+    {
+     "ar": "الأَصْنامُ",
+     "fr": "les idoles",
+     "cat": "pluriel",
+     "note": "singulier : صَنَمٌ"
+    },
+    {
+     "ar": "التِّجارَةُ",
+     "fr": "le commerce",
+     "cat": "nom"
+    },
+    {
+     "ar": "ثَلاثَةٌ",
+     "fr": "trois",
+     "cat": "nombre"
+    },
+    {
+     "ar": "سَلاسَةٌ",
+     "fr": "fluidite, aisance",
+     "cat": "nom"
+    },
+    {
+     "ar": "ثَرَى",
+     "fr": "sol humide, terre",
+     "cat": "nom",
+     "note": "sens de mon cru"
+    },
+    {
+     "ar": "سَرَى",
+     "fr": "il a voyage de nuit",
+     "cat": "verbe",
+     "note": "present : يَسْرِي"
+    },
+    {
+     "ar": "أَثاثٌ",
+     "fr": "mobilier",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَساسٌ",
+     "fr": "fondement, base",
+     "cat": "nom"
+    },
+    {
+     "ar": "نَثْرٌ",
+     "fr": "prose",
+     "cat": "nom"
+    },
+    {
+     "ar": "نَسْرٌ",
+     "fr": "aigle, vautour",
+     "cat": "nom"
+    },
+    {
+     "ar": "حارِثٌ",
+     "fr": "laboureur ; Harith (prenom)",
+     "cat": "nom"
+    },
+    {
+     "ar": "حارِسٌ",
+     "fr": "gardien",
+     "cat": "nom"
+    },
+    {
+     "ar": "لَبِثَ",
+     "fr": "il est reste, il a sejourne",
+     "cat": "verbe",
+     "note": "present : يَلْبَثُ"
+    },
+    {
+     "ar": "لَبِسَ",
+     "fr": "il a porte (un vetement)",
+     "cat": "verbe",
+     "note": "present : يَلْبَسُ"
+    },
+    {
+     "ar": "حامِدٌ",
+     "fr": "qui loue ; Hamid (prenom)",
+     "cat": "nom"
+    },
+    {
+     "ar": "هامِدٌ",
+     "fr": "inerte, sans vie",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "مُزارِعٌ",
+     "fr": "agriculteur",
+     "cat": "nom"
+    },
+    {
+     "ar": "نَشِيطٌ",
+     "fr": "actif, energique",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "جِسْمٌ",
+     "fr": "corps",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَيِّتُ",
+     "fr": "le mort",
+     "cat": "nom"
+    },
+    {
+     "ar": "حَرَكَةٌ",
+     "fr": "mouvement",
+     "cat": "nom"
+    },
+    {
+     "ar": "نَحَرَ",
+     "fr": "il a egorge",
+     "cat": "verbe",
+     "note": "present : يَنْحَرُ"
+    },
+    {
+     "ar": "نَهَرَ",
+     "fr": "il a reprimande",
+     "cat": "verbe",
+     "note": "present : يَنْهَرُ"
+    },
+    {
+     "ar": "الجَزّارُ",
+     "fr": "le boucher",
+     "cat": "nom"
+    },
+    {
+     "ar": "ابْنٌ",
+     "fr": "fils",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَدَّبَ",
+     "fr": "il a eduque",
+     "cat": "verbe",
+     "note": "imprime : لِيُؤَدِّبَهُ"
+    },
+    {
+     "ar": "أَشْباحٌ",
+     "fr": "fantomes, silhouettes",
+     "cat": "pluriel",
+     "note": "singulier : شَبَحٌ"
+    },
+    {
+     "ar": "أَشْباهٌ",
+     "fr": "semblables",
+     "cat": "pluriel",
+     "note": "singulier : شِبْهٌ"
+    },
+    {
+     "ar": "مُخِيفٌ",
+     "fr": "effrayant",
+     "cat": "adjectif",
+     "note": "imprime : مُخِيفَةٌ"
+    },
+    {
+     "ar": "زُمَلاءُ",
+     "fr": "camarades",
+     "cat": "pluriel",
+     "note": "singulier : زَمِيلٌ"
+    },
+    {
+     "ar": "هَرَسَ",
+     "fr": "ecrasement, broyage",
+     "cat": "verbe",
+     "note": "imprime « حَرَسَ – هَرَسَ » (p. 51) ; sens de moi"
+    },
+    {
+     "ar": "حَرَمٌ",
+     "fr": "sanctuaire",
+     "cat": "nom"
+    },
+    {
+     "ar": "هَرَمٌ",
+     "fr": "pyramide ; vieillesse",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَحَلَّ",
+     "fr": "il a declare licite",
+     "cat": "verbe",
+     "note": "present : يُحِلُّ"
+    },
+    {
+     "ar": "أَهَلَّ",
+     "fr": "il a fait apparaitre, il a crie",
+     "cat": "verbe",
+     "note": "sens de mon cru"
+    },
+    {
+     "ar": "ساحِرٌ",
+     "fr": "sorcier, magicien",
+     "cat": "nom"
+    },
+    {
+     "ar": "ساهِرٌ",
+     "fr": "qui veille",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "تاحَ",
+     "fr": "il a ete offert, il s'est presente",
+     "cat": "verbe",
+     "note": "sens de mon cru"
+    },
+    {
+     "ar": "تاهَ",
+     "fr": "il s'est egare",
+     "cat": "verbe",
+     "note": "present : يَتِيهُ"
+    },
+    {
+     "ar": "بَلَحٌ",
+     "fr": "dattes vertes",
+     "cat": "nom",
+     "note": "sens de mon cru"
+    },
+    {
+     "ar": "بَلَهٌ",
+     "fr": "naivete, simplicite d'esprit",
+     "cat": "nom",
+     "note": "sens de mon cru"
+    },
+    {
+     "ar": "زَلَّ",
+     "fr": "il a glisse",
+     "cat": "verbe",
+     "note": "present : يَزِلُّ"
+    },
+    {
+     "ar": "ظَلَّ",
+     "fr": "il est reste (a faire)",
+     "cat": "verbe",
+     "note": "present : يَظَلُّ"
+    },
+    {
+     "ar": "قَدَمٌ",
+     "fr": "pied",
+     "cat": "nom",
+     "note": "imprime : قَدَمُ الطِّفْلِ"
+    },
+    {
+     "ar": "الطِّفْلُ",
+     "fr": "l'enfant",
+     "cat": "nom"
+    },
+    {
+     "ar": "سَقَطَ",
+     "fr": "il est tombe",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مُحَمَّدٌ",
+     "fr": "Mohammed (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "دارٌ",
+     "fr": "maison",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَظاهِرُ",
+     "fr": "manifestations, signes exterieurs",
+     "cat": "pluriel",
+     "note": "singulier : مَظْهَرٌ"
+    },
+    {
+     "ar": "مَزاهِرُ",
+     "fr": "vases a fleurs",
+     "cat": "pluriel",
+     "note": "sens de mon cru ; imprime : هَذِهِ المَزاهِرُ نَضَعُ فِيها الزُّهُورَ"
+    },
+    {
+     "ar": "الابْتِسامُ",
+     "fr": "le sourire",
+     "cat": "nom"
+    },
+    {
+     "ar": "الفَرَحُ",
+     "fr": "la joie",
+     "cat": "nom"
+    },
+    {
+     "ar": "الزُّهُورُ",
+     "fr": "les fleurs",
+     "cat": "pluriel",
+     "note": "singulier : زَهْرَةٌ"
+    },
+    {
+     "ar": "حافِزٌ",
+     "fr": "stimulant, motivation",
+     "cat": "nom"
+    },
+    {
+     "ar": "حافِظٌ",
+     "fr": "qui apprend par cœur",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُكافَأَةُ",
+     "fr": "la recompense",
+     "cat": "nom"
+    },
+    {
+     "ar": "النَّجاحُ",
+     "fr": "la reussite",
+     "cat": "nom"
+    },
+    {
+     "ar": "زَهْرٌ",
+     "fr": "fleurs",
+     "cat": "nom"
+    },
+    {
+     "ar": "ظَهْرٌ",
+     "fr": "dos",
+     "cat": "nom"
+    },
+    {
+     "ar": "عَزِيمَةٌ",
+     "fr": "resolution",
+     "cat": "nom"
+    },
+    {
+     "ar": "عَظِيمَةٌ",
+     "fr": "grande (f.)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "حَزٌّ",
+     "fr": "entaille",
+     "cat": "nom",
+     "note": "sens de mon cru"
+    },
+    {
+     "ar": "حَظٌّ",
+     "fr": "chance, part",
+     "cat": "nom"
+    },
+    {
+     "ar": "زَنَّ",
+     "fr": "il a bourdonne",
+     "cat": "verbe",
+     "note": "sens de mon cru"
+    },
+    {
+     "ar": "ظَنَّ",
+     "fr": "il a pense",
+     "cat": "verbe",
+     "note": "present : يَظُنُّ"
+    },
+    {
+     "ar": "طابَ",
+     "fr": "il a ete bon",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تابَ",
+     "fr": "il s'est repenti",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الهَواءُ",
+     "fr": "l'air",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُذْنِبُ",
+     "fr": "le pecheur",
+     "cat": "nom"
+    },
+    {
+     "ar": "سَطَرَ",
+     "fr": "il a ecrit en lignes",
+     "cat": "verbe",
+     "note": "present : يَسْطُرُ"
+    },
+    {
+     "ar": "سَتَرَ",
+     "fr": "il a couvert, il a cache",
+     "cat": "verbe",
+     "note": "present : يَسْتُرُ"
+    },
+    {
+     "ar": "الصَّفْحَةُ",
+     "fr": "la page",
+     "cat": "nom"
+    },
+    {
+     "ar": "عُيُوبٌ",
+     "fr": "defauts",
+     "cat": "pluriel",
+     "note": "singulier : عَيْبٌ"
+    },
+    {
+     "ar": "رَبَطَ",
+     "fr": "il a attache",
+     "cat": "verbe",
+     "note": "present : يَرْبِطُ"
+    },
+    {
+     "ar": "رَبَتَ",
+     "fr": "il a tapote",
+     "cat": "verbe",
+     "note": "sens de mon cru ; present : يَرْبِتُ"
+    },
+    {
+     "ar": "إِصْبَعٌ",
+     "fr": "doigt",
+     "cat": "nom"
+    },
+    {
+     "ar": "كَتِفٌ",
+     "fr": "epaule",
+     "cat": "nom"
+    },
+    {
+     "ar": "الوالِدُ",
+     "fr": "le pere",
+     "cat": "nom"
+    },
+    {
+     "ar": "عُثْمانُ",
+     "fr": "Othman (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "طِينٌ",
+     "fr": "argile, boue",
+     "cat": "nom"
+    },
+    {
+     "ar": "تِينٌ",
+     "fr": "figue",
+     "cat": "nom"
+    },
+    {
+     "ar": "طابِعٌ",
+     "fr": "timbre, empreinte",
+     "cat": "nom"
+    },
+    {
+     "ar": "تابِعٌ",
+     "fr": "qui suit, suiveur",
+     "cat": "nom"
+    },
+    {
+     "ar": "طامِرٌ",
+     "fr": "(mot de la liste, sens a verifier)",
+     "cat": "nom",
+     "note": "mot rare ; sens de moi"
+    },
+    {
+     "ar": "تامِرٌ",
+     "fr": "vendeur de dattes (sens de mon cru)",
+     "cat": "nom",
+     "note": "mot rare ; sens de moi"
+    },
+    {
+     "ar": "فاطِنٌ",
+     "fr": "perspicace",
+     "cat": "adjectif",
+     "note": "sens de mon cru"
+    },
+    {
+     "ar": "فاتِنٌ",
+     "fr": "seduisant",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "قَطَمَ",
+     "fr": "(verbe de la liste, sens a verifier)",
+     "cat": "verbe",
+     "note": "mot rare ; sens de moi"
+    },
+    {
+     "ar": "قَتَمَ",
+     "fr": "(verbe de la liste, sens a verifier)",
+     "cat": "verbe",
+     "note": "mot rare ; sens de moi"
+    },
+    {
+     "ar": "تَقْطِيرٌ",
+     "fr": "distillation",
+     "cat": "nom"
+    },
+    {
+     "ar": "تَقْتِيرٌ",
+     "fr": "avarice, parcimonie",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَماطَ",
+     "fr": "il a ecarte",
+     "cat": "verbe",
+     "note": "present : يُمِيطُ"
+    },
+    {
+     "ar": "أَماتَ",
+     "fr": "il a fait mourir",
+     "cat": "verbe",
+     "note": "present : يُمِيتُ"
+    },
+    {
+     "ar": "شَطَّ",
+     "fr": "il s'est eloigne",
+     "cat": "verbe",
+     "note": "present : يَشِطُّ"
+    },
+    {
+     "ar": "شَتَّ",
+     "fr": "il s'est disperse",
+     "cat": "verbe",
+     "note": "present : يَشِتُّ"
+    },
+    {
+     "ar": "حَطَّ",
+     "fr": "il a pose, il s'est pose",
+     "cat": "verbe",
+     "note": "present : يَحُطُّ"
+    },
+    {
+     "ar": "حَتَّ",
+     "fr": "il a gratte, il a effrite",
+     "cat": "verbe",
+     "note": "present : يَحُتُّ"
+    },
+    {
+     "ar": "صَبَّ",
+     "fr": "il a verse",
+     "cat": "verbe",
+     "note": "present : يَصُبُّ"
+    },
+    {
+     "ar": "سَبَّ",
+     "fr": "il a injurie",
+     "cat": "verbe",
+     "note": "present : يَسُبُّ"
+    },
+    {
+     "ar": "الزَّيْتُ",
+     "fr": "l'huile",
+     "cat": "nom"
+    },
+    {
+     "ar": "اللَّئِيمُ",
+     "fr": "l'homme vil",
+     "cat": "nom"
+    },
+    {
+     "ar": "الكَرِيمُ",
+     "fr": "l'homme genereux",
+     "cat": "nom"
+    },
+    {
+     "ar": "فَصَدَ",
+     "fr": "il a incise (pour saigner)",
+     "cat": "verbe",
+     "note": "present : يَفْصِدُ"
+    },
+    {
+     "ar": "فَسَدَ",
+     "fr": "il s'est gate",
+     "cat": "verbe",
+     "note": "present : يَفْسُدُ"
+    },
+    {
+     "ar": "الوَرَمُ",
+     "fr": "la tumeur, l'enflure",
+     "cat": "nom"
+    },
+    {
+     "ar": "الأَعْداءُ",
+     "fr": "les ennemis",
+     "cat": "pluriel"
+    },
+    {
+     "ar": "مَصَّ",
+     "fr": "il a suce",
+     "cat": "verbe",
+     "note": "present : يَمَصُّ"
+    },
+    {
+     "ar": "مَسَّ",
+     "fr": "il a touche",
+     "cat": "verbe",
+     "note": "present : يَمَسُّ"
+    },
+    {
+     "ar": "القارُورَةُ",
+     "fr": "la bouteille",
+     "cat": "nom"
+    },
+    {
+     "ar": "الطَّبِيبُ",
+     "fr": "le medecin",
+     "cat": "nom"
+    },
+    {
+     "ar": "صُورَةٌ",
+     "fr": "image",
+     "cat": "nom"
+    },
+    {
+     "ar": "سُورَةٌ",
+     "fr": "sourate",
+     "cat": "nom"
+    },
+    {
+     "ar": "صَفَحَ",
+     "fr": "il a pardonne",
+     "cat": "verbe",
+     "note": "present : يَصْفَحُ"
+    },
+    {
+     "ar": "سَفَحَ",
+     "fr": "il a verse (du sang)",
+     "cat": "verbe",
+     "note": "present : يَسْفَحُ"
+    },
+    {
+     "ar": "صَعِيدٌ",
+     "fr": "terre, sol",
+     "cat": "nom"
+    },
+    {
+     "ar": "سَعِيدٌ",
+     "fr": "heureux",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "عَصِيرٌ",
+     "fr": "jus",
+     "cat": "nom"
+    },
+    {
+     "ar": "عَسِيرٌ",
+     "fr": "difficile",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "بَصْمَةٌ",
+     "fr": "empreinte",
+     "cat": "nom"
+    },
+    {
+     "ar": "بَسْمَةٌ",
+     "fr": "sourire",
+     "cat": "nom"
+    },
+    {
+     "ar": "يُصارِعُ",
+     "fr": "il lutte",
+     "cat": "verbe",
+     "note": "verbe : صارَعَ"
+    },
+    {
+     "ar": "يُسارِعُ",
+     "fr": "il se hate",
+     "cat": "verbe",
+     "note": "verbe : سارَعَ"
+    },
+    {
+     "ar": "حَرَصَ",
+     "fr": "il a tenu a",
+     "cat": "verbe",
+     "note": "present : يَحْرِصُ"
+    },
+    {
+     "ar": "حَرَسَ",
+     "fr": "il a garde",
+     "cat": "verbe",
+     "note": "present : يَحْرُسُ"
+    },
+    {
+     "ar": "فَرائِصُ",
+     "fr": "muscles de l'epaule (frissons)",
+     "cat": "pluriel",
+     "note": "sens de mon cru"
+    },
+    {
+     "ar": "فَرائِسُ",
+     "fr": "proies",
+     "cat": "pluriel",
+     "note": "singulier : فَرِيسَةٌ"
+    },
+    {
+     "ar": "شَبَّ",
+     "fr": "il s'est embrase",
+     "cat": "verbe",
+     "note": "imprime : شَبَّتِ النّارُ ; present : يَشِبُّ"
+    },
+    {
+     "ar": "النّارُ",
+     "fr": "le feu",
+     "cat": "nom"
+    },
+    {
+     "ar": "الحَطَبُ",
+     "fr": "le bois de chauffage",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَسْرِي",
+     "fr": "il voyage de nuit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَشْرِي",
+     "fr": "il achete",
+     "cat": "verbe",
+     "note": "verbe : شَرَى"
+    },
+    {
+     "ar": "الدُّكّانُ",
+     "fr": "la boutique",
+     "cat": "nom"
+    },
+    {
+     "ar": "اِفْتَرَسَ",
+     "fr": "il a devore",
+     "cat": "verbe",
+     "note": "present : يَفْتَرِسُ"
+    },
+    {
+     "ar": "اِفْتَرَشَ",
+     "fr": "il s'est etendu sur (le sol)",
+     "cat": "verbe",
+     "note": "present : يَفْتَرِشُ"
+    },
+    {
+     "ar": "الأَسَدُ",
+     "fr": "le lion",
+     "cat": "nom"
+    },
+    {
+     "ar": "ظَبْيٌ",
+     "fr": "gazelle",
+     "cat": "nom"
+    },
+    {
+     "ar": "الفَقِيرُ",
+     "fr": "le pauvre",
+     "cat": "nom"
+    },
+    {
+     "ar": "التُّرابُ",
+     "fr": "la terre, la poussiere",
+     "cat": "nom"
+    },
+    {
+     "ar": "شَطَرَ",
+     "fr": "il a divise en deux",
+     "cat": "verbe",
+     "note": "sens de mon cru"
+    },
+    {
+     "ar": "سالَ",
+     "fr": "il a coule",
+     "cat": "verbe",
+     "note": "present : يَسِيلُ"
+    },
+    {
+     "ar": "شالَ",
+     "fr": "il a souleve",
+     "cat": "verbe",
+     "note": "present : يَشِيلُ"
+    },
+    {
+     "ar": "سَدِيدٌ",
+     "fr": "juste, adequat",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "شَدِيدٌ",
+     "fr": "fort, severe",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "مَحْسُورٌ",
+     "fr": "epuise",
+     "cat": "adjectif",
+     "note": "sens de mon cru"
+    },
+    {
+     "ar": "مَحْشُورٌ",
+     "fr": "entasse",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "نُسُورٌ",
+     "fr": "vautours",
+     "cat": "pluriel",
+     "note": "singulier : نَسْرٌ"
+    },
+    {
+     "ar": "نُشُورٌ",
+     "fr": "resurrection",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَسْرارٌ",
+     "fr": "secrets",
+     "cat": "pluriel",
+     "note": "singulier : سِرٌّ"
+    },
+    {
+     "ar": "أَشْرارٌ",
+     "fr": "mechants",
+     "cat": "pluriel",
+     "note": "singulier : شِرِّيرٌ"
+    },
+    {
+     "ar": "عَرَّسَ",
+     "fr": "il a passe la nuit (en voyage)",
+     "cat": "verbe",
+     "note": "sens de mon cru"
+    },
+    {
+     "ar": "عَرَّشَ",
+     "fr": "il a fait une treille",
+     "cat": "verbe",
+     "note": "sens de mon cru"
+    },
+    {
+     "ar": "رَمْسٌ",
+     "fr": "tombe",
+     "cat": "nom",
+     "note": "sens de mon cru"
+    },
+    {
+     "ar": "رَمْشٌ",
+     "fr": "cil",
+     "cat": "nom",
+     "note": "sens de mon cru"
+    },
+    {
+     "ar": "قَفَلَ",
+     "fr": "il a ferme a cle",
+     "cat": "verbe",
+     "note": "present : يَقْفِلُ"
+    },
+    {
+     "ar": "كَفَلَ",
+     "fr": "il a pris en charge",
+     "cat": "verbe",
+     "note": "present : يَكْفُلُ"
+    },
+    {
+     "ar": "البابُ",
+     "fr": "la porte",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُحْسِنُ",
+     "fr": "le bienfaiteur",
+     "cat": "nom"
+    },
+    {
+     "ar": "اليَتِيمُ",
+     "fr": "l'orphelin",
+     "cat": "nom"
+    },
+    {
+     "ar": "رَقَدَ",
+     "fr": "il s'est couche, il a dormi",
+     "cat": "verbe",
+     "note": "present : يَرْقُدُ"
+    },
+    {
+     "ar": "رَكَدَ",
+     "fr": "il a stagne",
+     "cat": "verbe",
+     "note": "present : يَرْكُدُ"
+    },
+    {
+     "ar": "السَّرِيرُ",
+     "fr": "le lit",
+     "cat": "nom"
+    },
+    {
+     "ar": "الماءُ",
+     "fr": "l'eau",
+     "cat": "nom"
+    },
+    {
+     "ar": "البِرْكَةُ",
+     "fr": "la mare, le bassin",
+     "cat": "nom"
+    },
+    {
+     "ar": "سَلَقَ",
+     "fr": "il a fait bouillir",
+     "cat": "verbe",
+     "note": "present : يَسْلُقُ"
+    },
+    {
+     "ar": "سَلَكَ",
+     "fr": "il a suivi (une route)",
+     "cat": "verbe",
+     "note": "present : يَسْلُكُ"
+    },
+    {
+     "ar": "الطَّبّاخُ",
+     "fr": "le cuisinier",
+     "cat": "nom"
+    },
+    {
+     "ar": "الطَّعامُ",
+     "fr": "la nourriture",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُسافِرُ",
+     "fr": "le voyageur",
+     "cat": "nom"
+    },
+    {
+     "ar": "طَرِيقُ البَرِّ",
+     "fr": "la route de terre",
+     "cat": "expression"
+    },
+    {
+     "ar": "قَبَسَ",
+     "fr": "il a pris (une flamme)",
+     "cat": "verbe",
+     "note": "present : يَقْبِسُ"
+    },
+    {
+     "ar": "كَبَسَ",
+     "fr": "il a presse, il a tasse",
+     "cat": "verbe",
+     "note": "present : يَكْبِسُ"
+    },
+    {
+     "ar": "قُلْ",
+     "fr": "dis",
+     "cat": "verbe",
+     "note": "imperatif"
+    },
+    {
+     "ar": "كُلْ",
+     "fr": "mange",
+     "cat": "verbe",
+     "note": "imperatif"
+    },
+    {
+     "ar": "نَقَبَ",
+     "fr": "il a perce",
+     "cat": "verbe",
+     "note": "present : يَنْقُبُ"
+    },
+    {
+     "ar": "نَكَبَ",
+     "fr": "il a frappe d'un malheur",
+     "cat": "verbe",
+     "note": "sens de mon cru"
+    },
+    {
+     "ar": "مَنْقُوبٌ",
+     "fr": "perce",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "مَنْكُوبٌ",
+     "fr": "sinistre, frappe d'un malheur",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "شَقَّ",
+     "fr": "il a fendu",
+     "cat": "verbe",
+     "note": "present : يَشُقُّ"
+    },
+    {
+     "ar": "شَكَّ",
+     "fr": "il a doute",
+     "cat": "verbe",
+     "note": "present : يَشُكُّ"
+    },
+    {
+     "ar": "رَقِيقٌ",
+     "fr": "fin, delicat",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "رَكِيكٌ",
+     "fr": "faible, maladroit (style)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "خابَ",
+     "fr": "il a echoue, il a ete decu",
+     "cat": "verbe",
+     "note": "present : يَخِيبُ"
+    },
+    {
+     "ar": "غابَ",
+     "fr": "il s'est absente",
+     "cat": "verbe",
+     "note": "present : يَغِيبُ"
+    },
+    {
+     "ar": "الكافِرُ",
+     "fr": "le mecreant",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَخْبَرَ",
+     "fr": "il a informe",
+     "cat": "verbe",
+     "note": "present : يُخْبِرُ"
+    },
+    {
+     "ar": "أَغْبَرَ",
+     "fr": "il est devenu poussiereux",
+     "cat": "verbe",
+     "note": "imprime « أَغْبَرَ المسافرُ عن القرية » (p. 55) ; sens de moi"
+    },
+    {
+     "ar": "أَفْرَخَ",
+     "fr": "il a eclos, il a eu des poussins",
+     "cat": "verbe",
+     "note": "present : يُفْرِخُ"
+    },
+    {
+     "ar": "أَفْرَغَ",
+     "fr": "il a vide",
+     "cat": "verbe",
+     "note": "present : يُفْرِغُ"
+    },
+    {
+     "ar": "الدَّجاجَةُ",
+     "fr": "la poule",
+     "cat": "nom"
+    },
+    {
+     "ar": "زَيْنَبُ",
+     "fr": "Zaynab (prenom feminin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "حَقِيبَةٌ",
+     "fr": "sac, valise",
+     "cat": "nom"
+    },
+    {
+     "ar": "خَيْرٌ",
+     "fr": "bien",
+     "cat": "nom"
+    },
+    {
+     "ar": "غَيْرٌ",
+     "fr": "autre que",
+     "cat": "nom"
+    },
+    {
+     "ar": "خَمْسَةٌ",
+     "fr": "cinq",
+     "cat": "nombre"
+    },
+    {
+     "ar": "غَمْسَةٌ",
+     "fr": "trempage",
+     "cat": "nom",
+     "note": "sens de mon cru"
+    },
+    {
+     "ar": "خَلِيلٌ",
+     "fr": "ami intime",
+     "cat": "nom"
+    },
+    {
+     "ar": "غَلِيلٌ",
+     "fr": "soif ardente",
+     "cat": "nom",
+     "note": "sens de mon cru"
+    },
+    {
+     "ar": "يَخِيبُ",
+     "fr": "il echoue",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَغِيبُ",
+     "fr": "il s'absente",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَخْرَقُ",
+     "fr": "plus maladroit",
+     "cat": "adjectif",
+     "note": "sens de mon cru ; peut etre un verbe : أَخْرَقَ"
+    },
+    {
+     "ar": "أَغْرَقَ",
+     "fr": "il a noye",
+     "cat": "verbe",
+     "note": "present : يُغْرِقُ"
+    },
+    {
+     "ar": "أَخْفَى",
+     "fr": "il a cache",
+     "cat": "verbe",
+     "note": "present : يُخْفِي"
+    },
+    {
+     "ar": "أَغْفَى",
+     "fr": "il a somnole",
+     "cat": "verbe",
+     "note": "present : يُغْفِي"
+    },
+    {
+     "ar": "ساخَ",
+     "fr": "il s'est enfonce (dans le sol)",
+     "cat": "verbe",
+     "note": "present : يَسُوخُ"
+    },
+    {
+     "ar": "ساغَ",
+     "fr": "il s'est avale facilement, il a ete admis",
+     "cat": "verbe",
+     "note": "present : يَسُوغُ"
+    },
+    {
+     "ar": "تَفْرِيخٌ",
+     "fr": "eclosion, incubation",
+     "cat": "nom"
+    },
+    {
+     "ar": "تَفْرِيغٌ",
+     "fr": "vidage",
+     "cat": "nom"
+    },
+    {
+     "ar": "جَرَحَ",
+     "fr": "il a blesse",
+     "cat": "verbe",
+     "note": "present : يَجْرَحُ"
+    },
+    {
+     "ar": "شَرَحَ",
+     "fr": "il a explique, il a ouvert (le cœur)",
+     "cat": "verbe",
+     "note": "present : يَشْرَحُ"
+    },
+    {
+     "ar": "صُدُورٌ",
+     "fr": "poitrines, cœurs",
+     "cat": "pluriel",
+     "note": "singulier : صَدْرٌ ; imprime : صُدُورَنا"
+    },
+    {
+     "ar": "يَجْرِي",
+     "fr": "il coule, il court",
+     "cat": "verbe"
+    },
+    {
+     "ar": "سَرِيعٌ",
+     "fr": "rapide",
+     "cat": "adjectif",
+     "note": "imprime : سَرِيعاً"
+    },
+    {
+     "ar": "ثَوْبٌ",
+     "fr": "vetement",
+     "cat": "nom",
+     "note": "imprime : ثَوْباً"
+    },
+    {
+     "ar": "رَجَّ",
+     "fr": "il a secoue",
+     "cat": "verbe",
+     "note": "present : يَرُجُّ"
+    },
+    {
+     "ar": "رَشَّ",
+     "fr": "il a asperge",
+     "cat": "verbe",
+     "note": "present : يَرُشُّ"
+    },
+    {
+     "ar": "الدَّواءُ",
+     "fr": "le medicament",
+     "cat": "nom"
+    },
+    {
+     "ar": "العامِلُ",
+     "fr": "l'ouvrier",
+     "cat": "nom"
+    },
+    {
+     "ar": "جَمالٌ",
+     "fr": "beaute",
+     "cat": "nom"
+    },
+    {
+     "ar": "شَمالٌ",
+     "fr": "nord",
+     "cat": "nom"
+    },
+    {
+     "ar": "جُمُوعٌ",
+     "fr": "foules",
+     "cat": "pluriel",
+     "note": "singulier : جَمْعٌ"
+    },
+    {
+     "ar": "شُمُوعٌ",
+     "fr": "bougies",
+     "cat": "pluriel",
+     "note": "singulier : شَمْعَةٌ"
+    },
+    {
+     "ar": "مَجْهُودٌ",
+     "fr": "effort",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَشْهُودٌ",
+     "fr": "temoigne, atteste",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "يُجاهِدُ",
+     "fr": "il fait effort, il combat",
+     "cat": "verbe",
+     "note": "verbe : جاهَدَ"
+    },
+    {
+     "ar": "يُشاهِدُ",
+     "fr": "il regarde",
+     "cat": "verbe",
+     "note": "verbe : شاهَدَ"
+    },
+    {
+     "ar": "نَهَجَ",
+     "fr": "il a suivi une voie",
+     "cat": "verbe",
+     "note": "present : يَنْهَجُ"
+    },
+    {
+     "ar": "نَهَشَ",
+     "fr": "il a mordu",
+     "cat": "verbe",
+     "note": "present : يَنْهَشُ"
+    },
+    {
+     "ar": "عَرَّجَ",
+     "fr": "il a fait halte",
+     "cat": "verbe",
+     "note": "sens de mon cru"
+    },
+    {
+     "ar": "دَرْبٌ",
+     "fr": "voie, ruelle",
+     "cat": "nom"
+    },
+    {
+     "ar": "ضَرْبٌ",
+     "fr": "coup",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَسْدُودٌ",
+     "fr": "bouche, ferme",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "السِّياطُ",
+     "fr": "les fouets",
+     "cat": "pluriel",
+     "note": "singulier : سَوْطٌ"
+    },
+    {
+     "ar": "يَلْسَعُ",
+     "fr": "il pique, il brule",
+     "cat": "verbe",
+     "note": "verbe : لَسَعَ"
+    },
+    {
+     "ar": "نادِرٌ",
+     "fr": "rare",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "ناضِرٌ",
+     "fr": "radieux, eclatant",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "الوَجْهُ",
+     "fr": "le visage",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُؤْمِنُ",
+     "fr": "le croyant",
+     "cat": "nom"
+    },
+    {
+     "ar": "عَدَّ",
+     "fr": "il a compte",
+     "cat": "verbe",
+     "note": "present : يَعُدُّ"
+    },
+    {
+     "ar": "عَضَّ",
+     "fr": "il a mordu",
+     "cat": "verbe",
+     "note": "present : يَعَضُّ"
+    },
+    {
+     "ar": "التّاجِرُ",
+     "fr": "le commercant",
+     "cat": "nom"
+    },
+    {
+     "ar": "نُقُودٌ",
+     "fr": "argent, pieces",
+     "cat": "pluriel",
+     "note": "singulier : نَقْدٌ"
+    },
+    {
+     "ar": "الثُّعْبانُ",
+     "fr": "le serpent",
+     "cat": "nom"
+    },
+    {
+     "ar": "دَلَّ",
+     "fr": "il a indique",
+     "cat": "verbe",
+     "note": "present : يَدُلُّ"
+    },
+    {
+     "ar": "ضَلَّ",
+     "fr": "il s'est egare",
+     "cat": "verbe",
+     "note": "present : يَضِلُّ"
+    },
+    {
+     "ar": "دَلالٌ",
+     "fr": "coquetterie, courtage",
+     "cat": "nom",
+     "note": "sens de mon cru"
+    },
+    {
+     "ar": "ضَلالٌ",
+     "fr": "egarement",
+     "cat": "nom"
+    },
+    {
+     "ar": "رَدَعَ",
+     "fr": "il a dissuade, il a repousse",
+     "cat": "verbe",
+     "note": "present : يَرْدَعُ"
+    },
+    {
+     "ar": "رَضَعَ",
+     "fr": "il a tete",
+     "cat": "verbe",
+     "note": "present : يَرْضَعُ"
+    },
+    {
+     "ar": "نَدَبَ",
+     "fr": "il a designe, il a pleure un mort",
+     "cat": "verbe",
+     "note": "present : يَنْدُبُ"
+    },
+    {
+     "ar": "نَضَبَ",
+     "fr": "il s'est tari",
+     "cat": "verbe",
+     "note": "present : يَنْضُبُ"
+    },
+    {
+     "ar": "قُرُودٌ",
+     "fr": "singes",
+     "cat": "pluriel",
+     "note": "singulier : قِرْدٌ"
+    },
+    {
+     "ar": "قُرُوضٌ",
+     "fr": "prets, emprunts",
+     "cat": "pluriel",
+     "note": "singulier : قَرْضٌ"
+    },
+    {
+     "ar": "فَرْدٌ",
+     "fr": "individu",
+     "cat": "nom"
+    },
+    {
+     "ar": "فَرْضٌ",
+     "fr": "obligation",
+     "cat": "nom"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "hamza / ayn : prononcer neuf couples et comparer (pdf p. 49)",
+     "items": 9
+    },
+    {
+     "n": 2,
+     "type": "tha / sin : prononcer six couples et comparer (pdf p. 50)",
+     "items": 6
+    },
+    {
+     "n": 3,
+     "type": "ha emphatique / ha doux : prononcer six couples et comparer (pdf p. 51)",
+     "items": 6
+    },
+    {
+     "n": 4,
+     "type": "zay / dha emphatique : prononcer quatre couples et comparer (pdf p. 52)",
+     "items": 4
+    },
+    {
+     "n": 5,
+     "type": "ta emphatique / ta : prononcer neuf couples et comparer (pdf p. 53)",
+     "items": 9
+    },
+    {
+     "n": 6,
+     "type": "sad / sin : prononcer huit couples et comparer (pdf pp. 53-54)",
+     "items": 8
+    },
+    {
+     "n": 7,
+     "type": "sin / chin : prononcer huit couples et comparer (pdf p. 54)",
+     "items": 8
+    },
+    {
+     "n": 8,
+     "type": "qaf / kaf : prononcer six couples et comparer (pdf p. 55)",
+     "items": 6
+    },
+    {
+     "n": 9,
+     "type": "kha / ghayn : prononcer huit couples et comparer (pdf p. 56)",
+     "items": 8
+    },
+    {
+     "n": 10,
+     "type": "jim / chin : prononcer six couples et comparer (pdf p. 57)",
+     "items": 6
+    },
+    {
+     "n": 11,
+     "type": "dal / dad : prononcer six couples et comparer (pdf pp. 57-58)",
+     "items": 6
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : section lue a 100 dpi sans zoom ; les listes de couples sont imprimees sans voyelles ; toutes les voyelles ajoutees par moi ; plusieurs sens ajoutes de mon cru et signales par 'sens de mon cru'",
+    "VERIFIE AU ZOOM : pdf p. 49 a 200 dpi : imprime « (أن) – عَنْ : أُمِرْنا أَنْ نَأْمُرَ بالمعروف، وننهى عن المنكر » : une seule phrase contient les deux mots ; conforme",
+    "VERIFIE AU ZOOM : pdf p. 51 a 200 dpi : imprime « حَرَسَ – هَرَسَ » (verbes), « أَحَلَّ – أَهَلَّ »، « تاحَ – تاهَ »، « بَلَح – بَلَه » ; l'entree 'هَرَسٌ' est corrigee en هَرَسَ et 'حَرَسٌ' retiree (حَرَسَ existe) ; sens de moi",
+    "NOTE (mots rares : ils resteront sans traduction dans l'application, ou avec un sens marque « de moi ») : paire 5 : 'طامِرٌ / تامِرٌ', 'قَطَمَ / قَتَمَ' : mots rares ; sens non determines ; a verifier",
+    "VERIFIE AU ZOOM : pdf p. 55 a 200 dpi : imprime « أَخْبَرَنِي محمّدٌ بنجاحه – أَغْبَرَ المسافرُ عن القرية » et l'exercice « أَخْرق – أَغْرق » (sans voyelle finale) ; voyelles finales de moi",
+    "paire 10 : 'شَرَحَ' dans la phrase d'exemple est tiree d'une expression religieuse courante ; releve sans citation",
+    "'مَزاهِرُ' : mot rare ; sens (vases a fleurs) de mon cru ; la phrase imprimee dit « ces ... ou nous plaçons les fleurs »",
+    "VERIFIE AU ZOOM : pdf p. 54 a 200 dpi : exercice sin/shin imprime « مَحْسور – مَحْشور »، « عَرَّسَ – عَرَّشَ »، « رَمْسٌ – رَمْشٌ » ; formes conformes ; sens de moi",
+    "pdf p. 58 : formule de cloture (fin du livre) ; non recopiee"
+   ]
+  }
+ ]
+}

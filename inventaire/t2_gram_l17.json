@@ -1,0 +1,738 @@
+{
+  "_description": "Grammaire T2, lecon 17 (pdf 119-126) : le subjonctif apres أَنْ (أُرِيدُ أَنْ أَذْهَبَ), le but avec لِـ + subjonctif (لام التعليل), يُمْكِنُ + pronom + أَنْ, أَرْجُو أَنْ تَسْمَحَ ... بِـ, قَبْلَ أَنْ, مُنْذُ + genitif, le present de رَأَى (يَرَى), les quatre saisons. Dialogue de classe (pourquoi sortir, ou aller en vacances d'ete, choix de la faculte) : texte non recopie ; seuls les mots utiles sont releves ; pas de corriges imprimes.",
+  "fiches": [
+    {
+      "id": "T2-GRAM-L17",
+      "livre": "T2 grammaire",
+      "unite": "17",
+      "titre_ar": "الدَّرْسُ السّابِعَ عَشَرَ",
+      "titre_fr": "Lecon 17 : أن + subjonctif, le but avec لِـ, يُمْكِنُ, مُنْذُ, رأى, les saisons",
+      "pages_pdf": [
+        119,
+        126
+      ],
+      "forme": "dialogue de classe (pdf pp. 119-120) + 14 exercices (pdf pp. 121-125) + liste de 17 mots nouveaux (pdf p. 126) ; la lecon 18 commence a pdf p. 127",
+      "notions": [
+        "dialogue de classe : le professeur demande pourquoi deux eleves sont sortis ; un nouvel eleve demande a changer de place pour mieux voir le tableau ; le professeur interroge les eleves sur leurs projets de vacances d'ete et sur la faculte choisie pour l'annee suivante ; un eleve malade doit aller se faire soigner ; a l'approche de la sonnerie, les eleves demandent la permission de sortir",
+        "le subjonctif (الفِعْلُ المَنْصُوبُ) apres أَنْ : le present prend la fatha finale : أُرِيدُ أَنْ أَذْهَبَ ; أَنْ تَجْلِسَ ; أَنْ يَخْرُجَ ; أَنْ نَذْهَبَ ; أَنْ تَدْرُسَ ; l'exercice 6 propose 9 phrases avec أَنْ",
+        "lam du but (لامُ التَّعْلِيلِ) : لِـ + present au subjonctif : خَرَجْتُ لِأَشْرَبَ الماءَ ; خَرَجَ لِيَغْسِلَ وَجْهَهُ ; نَدْرُسُ لِنَفْهَمَ ; قامَ لِيَكْتُبَ ; la remarque imprimee dit que le verbe est obligatoirement a l'accusatif (subjonctif) apres cette particule ; exercices 5, 8 et 9",
+        "exercice 9 : repondre a 10 questions en commencant par لِـ + verbe a mettre au subjonctif (verbes indiques entre parentheses)",
+        "يُمْكِنُ + pronom suffixe + أَنْ + subjonctif : يُمْكِنُكَ أَنْ تَجْلِسَ ; لا يُمْكِنُنِي ذلِكَ ; لا يُمْكِنُهُ أَنْ يَذْهَبَ ; يُمْكِنُكُمُ الخُرُوجُ ; en question : أَيُمْكِنُنِي ؟ ; exercice 10 : 5 phrases ; أَمْكَنَ / يُمْكِنُ : 'etre possible'",
+        "demande de permission : أَرْجُو أَنْ تَسْمَحَ + لِـ + pronom ou nom + بِـ + nom verbal : أَرْجُو أَنْ تَسْمَحَ لِي بِالجُلُوسِ ; لَنا بِالدُّخُولِ ; لِحامِدٍ بِزِيارَتِكَ ; exercice 13",
+        "قَبْلَ أَنْ + subjonctif : قَبْلَ أَنْ يَخْرُجَ الطُّلّابُ الآخَرُونَ",
+        "مُنْذُ + genitif (exercice 11) : مُنْذُ يَوْمِ الجُمُعَةِ ; مُنْذُ أُسْبُوعٍ ; مُنْذُ سَنَةٍ ; مُنْذُ رُجُوعِهِ مِنْ بَلَدِهِ ; مُنْذُ خَمْسِ سَنَواتٍ (le point de depart dans le temps)",
+        "le present de رَأَى (exercice 12) : هُوَ يَرَى ; أَنْتَ تَرَى ; أَنا أَرَى ; نَحْنُ نَرَى ; activite : le professeur place des objets sur son bureau ou dessine au tableau et demande : ماذا تَرَى عَلَى المَكْتَبِ ؟ ; l'eleve repond : أَرَى قَلَماً وَكِتاباً وَساعَةً ...",
+        "les saisons (فُصُولُ السَّنَةِ) : الشِّتاءُ, الرَّبِيعُ, الصَّيْفُ, الخَرِيفُ (exercice 14)",
+        "expression de cause : ذلِكَ لِأَنَّ ... : ذلِكَ لِأَنَّنِي مَرِيضٌ ; لِأَنَّ أَهْلَ بَلَدِي يَدْرُسُونَ اللُّغَةَ الفَرَنْسِيَّةَ",
+        "voeux : شَفاكَ اللهُ (que Dieu te guerisse)",
+        "pays et lieux d'etudes nommes : مِصْرُ, لَنْدَنُ, الوِلاياتُ المُتَّحِدَةُ, جامِعَةُ الأَزْهَرِ, كُلِّيَّةُ الشَّرِيعَةِ, جُدَّةُ, المَدِينَةُ المُنَوَّرَةُ"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "خَرَجْتُ لِأَشْرَبَ الماءَ",
+          "fr": "je suis sorti pour boire de l'eau",
+          "cat": "expression"
+        },
+        {
+          "ar": "لِأَشْرَبَ",
+          "fr": "pour boire",
+          "cat": "expression"
+        },
+        {
+          "ar": "لِيَغْسِلَ",
+          "fr": "pour laver",
+          "cat": "expression"
+        },
+        {
+          "ar": "لِنَفْهَمَ",
+          "fr": "pour que nous comprenions",
+          "cat": "expression"
+        },
+        {
+          "ar": "لِيَكْتُبَ",
+          "fr": "pour qu'il ecrive",
+          "cat": "expression"
+        },
+        {
+          "ar": "لِأَزُورَ",
+          "fr": "pour rendre visite",
+          "cat": "expression"
+        },
+        {
+          "ar": "لِأَدْرُسَ",
+          "fr": "pour etudier",
+          "cat": "expression"
+        },
+        {
+          "ar": "لِنَعْبُدَهُ",
+          "fr": "pour que nous l'adorions",
+          "cat": "expression"
+        },
+        {
+          "ar": "لِيَشْتَرِيَ",
+          "fr": "pour acheter",
+          "cat": "expression"
+        },
+        {
+          "ar": "لِيَدْخُلَ",
+          "fr": "pour que (qqch) entre",
+          "cat": "expression"
+        },
+        {
+          "ar": "عَمّارٌ",
+          "fr": "Ammar (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "ياسِرٌ",
+          "fr": "Yasir (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "هُمايُونُ",
+          "fr": "Humayun (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "هاشِمٌ",
+          "fr": "Hachim (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "مَرْوانُ",
+          "fr": "Marwan (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "عَمْرٌو",
+          "fr": "Amr (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "حَمْزَةُ",
+          "fr": "Hamza (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "عُثْمانُ",
+          "fr": "Uthman (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "أُرِيدُ أَنْ",
+          "fr": "je veux (que)",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَنْ",
+          "fr": "que (introduit un verbe au subjonctif)",
+          "cat": "particule"
+        },
+        {
+          "ar": "بَعِيدٌ",
+          "fr": "loin",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "بَعِيدٌ عَنْكَ",
+          "fr": "loin de toi",
+          "cat": "expression"
+        },
+        {
+          "ar": "لا أَرَى",
+          "fr": "je ne vois pas",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَرَى",
+          "fr": "je vois",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَرَى",
+          "fr": "tu vois ; elle voit",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يَرَى",
+          "fr": "il voit",
+          "cat": "verbe"
+        },
+        {
+          "ar": "نَرَى",
+          "fr": "nous voyons",
+          "cat": "verbe"
+        },
+        {
+          "ar": "ما تَكْتُبُ",
+          "fr": "ce que tu ecris",
+          "cat": "expression"
+        },
+        {
+          "ar": "يُمْكِنُكَ",
+          "fr": "il t'est possible",
+          "cat": "expression"
+        },
+        {
+          "ar": "يُمْكِنُ",
+          "fr": "il est possible",
+          "cat": "verbe",
+          "note": "passe : أَمْكَنَ"
+        },
+        {
+          "ar": "أَمْكَنَ",
+          "fr": "il a ete possible",
+          "cat": "verbe"
+        },
+        {
+          "ar": "لا يُمْكِنُنِي",
+          "fr": "il ne m'est pas possible",
+          "cat": "expression"
+        },
+        {
+          "ar": "لا يُمْكِنُهُ",
+          "fr": "il ne lui est pas possible",
+          "cat": "expression"
+        },
+        {
+          "ar": "يُمْكِنُكُمُ الخُرُوجُ",
+          "fr": "vous pouvez sortir",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَيُمْكِنُنِي",
+          "fr": "m'est-il possible ?",
+          "cat": "expression"
+        },
+        {
+          "ar": "مُنْذُ",
+          "fr": "depuis",
+          "cat": "preposition"
+        },
+        {
+          "ar": "مُنْذُ أُسْبُوعٍ",
+          "fr": "depuis une semaine",
+          "cat": "expression"
+        },
+        {
+          "ar": "مُنْذُ سَنَةٍ",
+          "fr": "depuis un an",
+          "cat": "expression"
+        },
+        {
+          "ar": "مُنْذُ يَوْمِ الجُمُعَةِ",
+          "fr": "depuis vendredi",
+          "cat": "expression"
+        },
+        {
+          "ar": "مُنْذُ خَمْسِ سَنَواتٍ",
+          "fr": "depuis cinq ans",
+          "cat": "expression"
+        },
+        {
+          "ar": "مُنْذُ رُجُوعِهِ",
+          "fr": "depuis son retour",
+          "cat": "expression"
+        },
+        {
+          "ar": "رُجُوعٌ",
+          "fr": "retour",
+          "cat": "nom"
+        },
+        {
+          "ar": "بَلَدٌ",
+          "fr": "pays, ville natale",
+          "cat": "nom",
+          "note": "imprime : بَلَدِكَ, بَلَدِي"
+        },
+        {
+          "ar": "بِلادٌ",
+          "fr": "pays",
+          "cat": "pluriel",
+          "note": "singulier : بَلَدٌ ; imprime : بِلادِنا"
+        },
+        {
+          "ar": "عُطْلَةٌ",
+          "fr": "vacances",
+          "cat": "nom"
+        },
+        {
+          "ar": "عُطْلَةُ الصَّيْفِ",
+          "fr": "les vacances d'ete",
+          "cat": "expression"
+        },
+        {
+          "ar": "العامُ المُقْبِلُ",
+          "fr": "l'annee prochaine",
+          "cat": "expression"
+        },
+        {
+          "ar": "الصَّيْفُ",
+          "fr": "l'ete",
+          "cat": "nom"
+        },
+        {
+          "ar": "الشِّتاءُ",
+          "fr": "l'hiver",
+          "cat": "nom"
+        },
+        {
+          "ar": "الرَّبِيعُ",
+          "fr": "le printemps",
+          "cat": "nom"
+        },
+        {
+          "ar": "الخَرِيفُ",
+          "fr": "l'automne",
+          "cat": "nom"
+        },
+        {
+          "ar": "فُصُولُ السَّنَةِ",
+          "fr": "les saisons de l'annee",
+          "cat": "expression"
+        },
+        {
+          "ar": "فَصْلٌ",
+          "fr": "saison ; classe",
+          "cat": "nom",
+          "note": "pluriel imprime : فُصُولٌ"
+        },
+        {
+          "ar": "مِصْرُ",
+          "fr": "l'Egypte",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "جامِعَةُ الأَزْهَرِ",
+          "fr": "l'universite d'al-Azhar",
+          "cat": "expression"
+        },
+        {
+          "ar": "كُلِّيَّةُ الشَّرِيعَةِ",
+          "fr": "la faculte de la charia",
+          "cat": "expression"
+        },
+        {
+          "ar": "الشَّرِيعَةُ",
+          "fr": "la loi islamique",
+          "cat": "nom"
+        },
+        {
+          "ar": "الوِلاياتُ المُتَّحِدَةُ",
+          "fr": "les Etats-Unis",
+          "cat": "expression"
+        },
+        {
+          "ar": "لَنْدَنُ",
+          "fr": "Londres",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "جُدَّةُ",
+          "fr": "Djeddah",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "المَدِينَةُ المُنَوَّرَةُ",
+          "fr": "Medine la lumineuse",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَهْلٌ",
+          "fr": "gens, famille, habitants",
+          "cat": "nom",
+          "note": "imprime : أَهْلَ بَلَدِي"
+        },
+        {
+          "ar": "الإِنْكِلِيزِيَّةُ",
+          "fr": "l'anglais (langue)",
+          "cat": "nom"
+        },
+        {
+          "ar": "الفَرَنْسِيَّةُ",
+          "fr": "le francais (langue)",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَرِيضٌ",
+          "fr": "malade",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "العِلاجُ",
+          "fr": "le traitement, les soins",
+          "cat": "nom"
+        },
+        {
+          "ar": "عِلاجٌ",
+          "fr": "traitement, soins",
+          "cat": "nom"
+        },
+        {
+          "ar": "شَفاكَ اللهُ",
+          "fr": "que Dieu te guerisse",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَرْجُو",
+          "fr": "j'espere, je te prie",
+          "cat": "verbe"
+        },
+        {
+          "ar": "أَرْجُو أَنْ تَسْمَحَ لَنا بِالخُرُوجِ",
+          "fr": "je te prie de nous permettre de sortir",
+          "cat": "expression"
+        },
+        {
+          "ar": "سَمَحَ",
+          "fr": "il a permis",
+          "cat": "verbe",
+          "note": "present : يَسْمَحُ"
+        },
+        {
+          "ar": "الخُرُوجُ",
+          "fr": "la sortie",
+          "cat": "nom"
+        },
+        {
+          "ar": "الدُّخُولُ",
+          "fr": "l'entree",
+          "cat": "nom"
+        },
+        {
+          "ar": "الجُلُوسُ",
+          "fr": "le fait de s'asseoir",
+          "cat": "nom"
+        },
+        {
+          "ar": "قَبْلَ أَنْ",
+          "fr": "avant que",
+          "cat": "conjonction"
+        },
+        {
+          "ar": "الطُّلّابُ الآخَرُونَ",
+          "fr": "les autres etudiants",
+          "cat": "expression"
+        },
+        {
+          "ar": "بَقِيَ",
+          "fr": "il est reste",
+          "cat": "verbe",
+          "note": "present : يَبْقَى"
+        },
+        {
+          "ar": "ثَلاثُ دَقائِقَ",
+          "fr": "trois minutes",
+          "cat": "expression"
+        },
+        {
+          "ar": "بِهُدُوءٍ",
+          "fr": "calmement",
+          "cat": "expression"
+        },
+        {
+          "ar": "هُدُوءٌ",
+          "fr": "calme",
+          "cat": "nom"
+        },
+        {
+          "ar": "ضَوْضاءُ",
+          "fr": "bruit, tapage",
+          "cat": "nom"
+        },
+        {
+          "ar": "سَبَبُ الضَّوْضاءِ",
+          "fr": "la cause du bruit",
+          "cat": "expression"
+        },
+        {
+          "ar": "الذُّبابُ",
+          "fr": "les mouches",
+          "cat": "nom"
+        },
+        {
+          "ar": "ذُبّانٌ",
+          "fr": "mouches (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : ذُبابَةٌ (ajoute par moi)"
+        },
+        {
+          "ar": "الهَواءُ",
+          "fr": "l'air",
+          "cat": "nom"
+        },
+        {
+          "ar": "إِعْلانٌ",
+          "fr": "annonce, affiche",
+          "cat": "nom",
+          "note": "imprime : الإِعْلانَ"
+        },
+        {
+          "ar": "ظَرْفٌ",
+          "fr": "enveloppe",
+          "cat": "nom"
+        },
+        {
+          "ar": "ظُرُوفٌ",
+          "fr": "enveloppes",
+          "cat": "pluriel",
+          "note": "singulier : ظَرْفٌ"
+        },
+        {
+          "ar": "عَشاءٌ",
+          "fr": "diner",
+          "cat": "nom",
+          "note": "imprime : العَشاءِ"
+        },
+        {
+          "ar": "زارَ",
+          "fr": "il a rendu visite",
+          "cat": "verbe",
+          "note": "present : يَزُورُ"
+        },
+        {
+          "ar": "بَدَأَ",
+          "fr": "il a commence",
+          "cat": "verbe",
+          "note": "present : يَبْدَأُ"
+        },
+        {
+          "ar": "بَصَقَ",
+          "fr": "il a crache",
+          "cat": "verbe",
+          "note": "present : يَبْصُقُ"
+        },
+        {
+          "ar": "أَبْصُقُ",
+          "fr": "je crache",
+          "cat": "verbe"
+        },
+        {
+          "ar": "المِرْحاضُ",
+          "fr": "les toilettes",
+          "cat": "nom"
+        },
+        {
+          "ar": "الشَّمْسُ",
+          "fr": "le soleil",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَجْلِسُ فِي الشَّمْسِ",
+          "fr": "je m'assois au soleil",
+          "cat": "expression"
+        },
+        {
+          "ar": "مِفْتاحِي",
+          "fr": "ma cle",
+          "cat": "expression"
+        },
+        {
+          "ar": "مُدَرِّسُ الفِقْهِ",
+          "fr": "le professeur de fiqh",
+          "cat": "expression"
+        },
+        {
+          "ar": "الفِقْهُ",
+          "fr": "le fiqh (droit islamique)",
+          "cat": "nom"
+        },
+        {
+          "ar": "المُسْتَوْصَفُ",
+          "fr": "le dispensaire",
+          "cat": "nom"
+        },
+        {
+          "ar": "القُرْآنُ الكَرِيمُ",
+          "fr": "le Coran noble",
+          "cat": "expression"
+        },
+        {
+          "ar": "لُغَةُ القُرْآنِ",
+          "fr": "la langue du Coran",
+          "cat": "expression"
+        },
+        {
+          "ar": "الحَدِيثُ النَّبَوِيُّ الشَّرِيفُ",
+          "fr": "le hadith prophetique noble",
+          "cat": "expression"
+        },
+        {
+          "ar": "الجامِعَةُ الإِسْلامِيَّةُ",
+          "fr": "l'universite islamique",
+          "cat": "expression"
+        },
+        {
+          "ar": "العُنْوانُ",
+          "fr": "l'adresse",
+          "cat": "nom"
+        },
+        {
+          "ar": "البَرْقِيَّةُ",
+          "fr": "le telegramme",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَكْتَبُ البَرِيدِ",
+          "fr": "le bureau de poste",
+          "cat": "expression"
+        },
+        {
+          "ar": "دَفاتِرُ",
+          "fr": "cahiers",
+          "cat": "pluriel",
+          "note": "singulier : دَفْتَرٌ"
+        },
+        {
+          "ar": "أَقْلامٌ",
+          "fr": "stylos",
+          "cat": "pluriel",
+          "note": "singulier : قَلَمٌ"
+        },
+        {
+          "ar": "الحَمّامُ",
+          "fr": "la salle de bains",
+          "cat": "nom"
+        },
+        {
+          "ar": "المَطْعَمُ",
+          "fr": "le restaurant",
+          "cat": "nom"
+        },
+        {
+          "ar": "قَرْيَةٌ",
+          "fr": "village",
+          "cat": "nom",
+          "note": "imprime : قَرْيَتِكَ"
+        },
+        {
+          "ar": "زِيارَةٌ",
+          "fr": "visite",
+          "cat": "nom",
+          "note": "imprime : بِزِيارَتِكَ"
+        },
+        {
+          "ar": "الشَّيْخُ",
+          "fr": "le cheikh, le vieil homme",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَقْعَدُ حَمْزَةَ",
+          "fr": "la place de Hamza",
+          "cat": "expression"
+        },
+        {
+          "ar": "غائِبٌ مُنْذُ أُسْبُوعٍ",
+          "fr": "absent depuis une semaine",
+          "cat": "expression"
+        },
+        {
+          "ar": "ذلِكَ لِأَنَّنِي مَرِيضٌ",
+          "fr": "cela, parce que je suis malade",
+          "cat": "expression"
+        },
+        {
+          "ar": "ذلِكَ",
+          "fr": "cela",
+          "cat": "demonstratif"
+        },
+        {
+          "ar": "لِأَنَّ",
+          "fr": "parce que",
+          "cat": "conjonction"
+        },
+        {
+          "ar": "هَلْ",
+          "fr": "est-ce que (question)",
+          "cat": "interrogatif"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre a 4 questions sur le dialogue (pdf p. 121)",
+          "items": 4
+        },
+        {
+          "n": 2,
+          "type": "lire une phrase sur Humayun et completer les blancs (pdf p. 121)",
+          "items": 6
+        },
+        {
+          "n": 3,
+          "type": "le professeur interroge chaque eleve : أين تريد أن تذهب في عطلة الصيف ؟ (pdf p. 121)",
+          "items": 1
+        },
+        {
+          "n": 4,
+          "type": "le professeur interroge chaque eleve : في أي كلية تريد أن تدرس ؟ (pdf p. 121)",
+          "items": 1
+        },
+        {
+          "n": 5,
+          "type": "le professeur interroge chaque eleve : لماذا خرجت من الفصل ؟ ; l'eleve repond 'خرجت لـ ...' en choisissant parmi 11 raisons ecrites au tableau (pdf pp. 121-122)",
+          "items": 12
+        },
+        {
+          "n": 6,
+          "type": "lire 9 phrases avec أن + subjonctif (pdf p. 122)",
+          "items": 9
+        },
+        {
+          "n": 7,
+          "type": "repondre a 8 questions en employant أن (pdf pp. 122-123)",
+          "items": 8
+        },
+        {
+          "n": 8,
+          "type": "lire 9 phrases avec لام التعليل (pdf p. 123)",
+          "items": 9
+        },
+        {
+          "n": 9,
+          "type": "repondre a 10 questions avec لام التعليل et un verbe indique (pdf pp. 123-124)",
+          "items": 10
+        },
+        {
+          "n": 10,
+          "type": "observer يمكن sur 5 phrases (pdf p. 124)",
+          "items": 5
+        },
+        {
+          "n": 11,
+          "type": "observer منذ sur 5 phrases (pdf pp. 124-125)",
+          "items": 5
+        },
+        {
+          "n": 12,
+          "type": "observer le present de رأى aux 4 personnes puis activite orale (pdf p. 125)",
+          "items": 4
+        },
+        {
+          "n": 13,
+          "type": "observer أرجو أن تسمح ... ب sur 4 phrases (pdf p. 125)",
+          "items": 4
+        },
+        {
+          "n": 14,
+          "type": "lire les noms des 4 saisons (pdf p. 125)",
+          "items": 4
+        },
+        {
+          "n": 15,
+          "type": "liste de 17 mots nouveaux (الكلمات الجديدة) : عطلة, العام المقبل, الذباب (ج ذبّان), مصر, هدوء, إعلان, أهل, ظرف (ج ظروف), ضوضاء, عشاء, علاج, سمح (يسمح), زار (يزور), بدأ (يبدأ), أمكن (يمكن), بقي (يبقى), بصق (يبصق) (pdf p. 126)",
+          "items": 17
+        }
+      ],
+      "a_verifier": [
+        "VERIFIE AU ZOOM : pp. 119-122 et 126 relues a 200 dpi ; conforme aux entrees",
+        "VERIFIE AU ZOOM : pdf p. 122 a 200 dpi : imprime « أَدْخُلُ المِرْحاضَ » (kasra sous le mim) ; entree conforme",
+        "'ذُبّانٌ' : pluriel imprime a la liste ; singulier 'ذُبابَةٌ' ajoute par moi",
+        "'هَلْ' : releve ici sans l'avoir vu dans cette lecon ; a retirer si absent apres verification",
+        "exercice 9 : les 10 questions sont lues dans l'ordre pdf pp. 123-124 (1 sur p. 123, 2-10 sur p. 124) ; les verbes entre parentheses sont (نشرب) (أشتري) (أزور) (نقرأ) (يدرس) (يغسل) (نعبد) (يكتب) (آخذ) (نفهم)",
+        "exercice 12 : l'exemple oral 'أرى قلماً وكتاباً وساعة' est imprime avec des points de suspension",
+        "fin de la lecon 17 confirmee : la liste de 17 mots nouveaux occupe pdf p. 126 et la lecon 18 s'ouvre a pdf p. 127"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "_description": "Grammaire T2, lecon 24 (pdf 161-166) : les nombres cardinaux (العَدَدُ) de 1 a 400 000, presentes en tableaux avec un nom masculin (طالِبٌ) et un nom feminin (طالِبَةٌ), puis deux listes de regles : (1) l'accord du nombre avec le nom compte (أَحْوالُ العَدَدِ) et (2) la forme du nom compte (أَحْوالُ المَعْدُودِ). Pas de dialogue, pas d'exercice, pas de mots nouveaux. Le contenu est un reference ; les formes sont releves telles qu'imprimees.",
+  "fiches": [
+    {
+      "id": "T2-GRAM-L24",
+      "livre": "T2 grammaire",
+      "unite": "24",
+      "titre_ar": "الدَّرْسُ الرّابِعُ وَالعِشْرُونَ : العَدَدُ",
+      "titre_fr": "Lecon 24 : les nombres (العدد), accord du nombre et forme du nom compte",
+      "pages_pdf": [
+        161,
+        166
+      ],
+      "forme": "tableaux de nombres avec طالِب / طالِبَة (pdf pp. 161-165, de 1 a 10 000, puis 20 000 a 400 000, plus un exemple 6543 avec ريال et روبية) + deux listes de regles (pdf pp. 165-166) ; la lecon 25 commence a pdf p. 167",
+      "notions": [
+        "tableau 1 a 10 (pdf p. 161) : 1 طالِبٌ واحِدٌ / طالِبَةٌ واحِدَةٌ ; 2 طالِبانِ اثْنانِ / طالِبَتانِ اثْنَتانِ ; 3 ثَلاثَةُ طُلّابٍ / ثَلاثُ طالِباتٍ ; 4 أَرْبَعَةُ / أَرْبَعُ ; 5 خَمْسَةُ / خَمْسُ ; 6 سِتَّةُ / سِتُّ ; 7 سَبْعَةُ / سَبْعُ ; 8 ثَمانِيَةُ / ثَمانِي ; 9 تِسْعَةُ / تِسْعُ ; 10 عَشَرَةُ / عَشْرُ",
+        "tableau 11 a 19 (pdf pp. 161-162) : 11 أَحَدَ عَشَرَ طالِباً / إِحْدَى عَشْرَةَ طالِبَةً ; 12 اثْنا عَشَرَ طالِباً / اثْنَتا عَشْرَةَ طالِبَةً ; 13 ثَلاثَةَ عَشَرَ / ثَلاثَ عَشْرَةَ ; 14 أَرْبَعَةَ عَشَرَ / أَرْبَعَ عَشْرَةَ ; 15 خَمْسَةَ عَشَرَ / خَمْسَ عَشْرَةَ ; 16 سِتَّةَ عَشَرَ / سِتَّ عَشْرَةَ ; 17 سَبْعَةَ عَشَرَ / سَبْعَ عَشْرَةَ ; 18 ثَمانِيَةَ عَشَرَ / ثَمانِيَ عَشْرَةَ ; 19 تِسْعَةَ عَشَرَ / تِسْعَ عَشْرَةَ",
+        "tableau 20 a 30 (pdf pp. 162) : 20 عِشْرُونَ طالِباً / طالِبَةً ; 21 واحِدٌ وَعِشْرُونَ طالِباً / إِحْدَى وَعِشْرُونَ طالِبَةً ; 22 اثْنانِ وَعِشْرُونَ / اثْنَتانِ وَعِشْرُونَ ; 23 ثَلاثَةٌ وَعِشْرُونَ / ثَلاثٌ وَعِشْرُونَ ; ... ; 30 ثَلاثُونَ طالِباً / طالِبَةً ; l'unite precede la dizaine avec وَ et suit la meme regle d'accord qu'aux unites",
+        "tableau des dizaines et du cent (pdf p. 163) : 40 أَرْبَعُونَ, 50 خَمْسُونَ, 60 سِتُّونَ, 70 سَبْعُونَ, 80 ثَمانُونَ, 90 تِسْعُونَ (tous suivis de طالِباً / طالِبَةً) ; 100 مِائَةُ طالِبٍ / طالِبَةٍ ; 101 مِائَةُ طالِبٍ وَطالِبٌ / مِائَةُ طالِبَةٍ وَطالِبَةٌ ; 102 مِائَةُ طالِبٍ وَطالِبانِ ; 103 مِائَةٌ وَثَلاثَةُ طُلّابٍ / مِائَةٌ وَثَلاثُ طالِباتٍ ; jusqu'a 110 مِائَةٌ وَعَشَرَةُ طُلّابٍ / مِائَةٌ وَعَشْرُ طالِباتٍ",
+        "tableau des centaines et des milliers (pdf p. 164) : 111 مِائَةٌ وَأَحَدَ عَشَرَ طالِباً / مِائَةٌ وَإِحْدَى عَشْرَةَ طالِبَةً ; 200 مِائَتانِ (مِائَتا طالِبٍ) ; 300 ثَلاثُمِائَةِ طالِبٍ ; 400 أَرْبَعُمِائَةِ ; 500 خَمْسُمِائَةِ ; 600 سِتُّمِائَةِ ; 700 سَبْعُمِائَةِ ; 800 ثَمانُمِائَةِ ; 900 تِسْعُمِائَةِ ; 1000 أَلْفُ طالِبٍ ; 2000 أَلْفانِ (أَلْفا طالِبٍ) ; 3000 ثَلاثَةُ آلافِ طالِبٍ ; 4000 أَرْبَعَةُ آلافِ ; 5000 خَمْسَةُ ; 6000 سِتَّةُ ; 7000 سَبْعَةُ ; 8000 ثَمانِيَةُ ; 9000 تِسْعَةُ ; 10 000 عَشَرَةُ آلافِ طالِبٍ (avec طالِبَةٍ pour le feminin)",
+        "tableau des dizaines de milliers et des centaines de milliers (pdf p. 165) : 20 000 عِشْرُونَ أَلْفَ طالِبٍ ; 30 000 ثَلاثُونَ أَلْفَ ; 40 000 أَرْبَعُونَ أَلْفَ ; 50 000 خَمْسُونَ أَلْفَ ; 100 000 مِائَةُ أَلْفِ طالِبٍ ; 200 000 مِائَتا أَلْفِ ; 300 000 ثَلاثُمِائَةِ أَلْفِ ; 400 000 أَرْبَعُمِائَةِ أَلْفِ طالِبٍ",
+        "exemple de nombre complexe (6543) : ثَلاثَةٌ وَأَرْبَعُونَ وَخَمْسُمِائَةٍ وَسِتَّةُ آلافِ رِيالٍ (nom masculin) / ثَلاثٌ وَأَرْبَعُونَ وَخَمْسُمِائَةٍ وَسِتَّةُ آلافِ رُوبِيَّةٍ (nom feminin) ; ordre : unites, dizaines, centaines, milliers",
+        "regles (1) أَحْوالُ العَدَدِ (pdf p. 165) : (a) les deux nombres 1 et 2 (واحِدٌ وَاثْنانِ) s'accordent avec le nom compte (signe ✓) ; (b) les nombres de 3 a 10 prennent le genre contraire du nom compte (signe ✗) ; (c) les nombres 11 et 12 (أَحَدَ عَشَرَ et اثْنا عَشَرَ) : les deux parties s'accordent avec le nom compte (✓✓) ; (d) les nombres de 13 a 19 : la premiere partie est de genre contraire au nom compte, la seconde s'accorde avec lui (✗ ✓)",
+        "regles (2) أَحْوالُ المَعْدُودِ (pdf p. 166) : (a) de 3 a 10 : le nom compte est un pluriel au genitif (جَمْعٌ مَجْرُورٌ) ; (b) de 11 a 99 : le nom compte est un singulier a l'accusatif (مُفْرَدٌ مَنْصُوبٌ) ; (c) 100 et 1000 : le nom compte est un singulier au genitif (مُفْرَدٌ مَجْرُورٌ)",
+        "le nom compte pour 1 et 2 s'accorde (طالِبٌ واحِدٌ, طالِبانِ اثْنانِ) : le nombre se place apres le nom et fonctionne comme adjectif ; au-dela de 2 le nombre precede le nom et fonctionne comme annexion"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "العَدَدُ",
+          "fr": "le nombre",
+          "cat": "nom"
+        },
+        {
+          "ar": "المَعْدُودُ",
+          "fr": "le nom compte (ce qui est compte)",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَحْوالُ العَدَدِ",
+          "fr": "les regles du nombre",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَحْوالُ المَعْدُودِ",
+          "fr": "les regles du nom compte",
+          "cat": "expression"
+        },
+        {
+          "ar": "عَلَى وَفْقِ المَعْدُودِ",
+          "fr": "en accord avec le nom compte",
+          "cat": "expression"
+        },
+        {
+          "ar": "عَلَى عَكْسِ المَعْدُودِ",
+          "fr": "en sens contraire du nom compte",
+          "cat": "expression"
+        },
+        {
+          "ar": "الجُزْءُ الأَوَّلُ",
+          "fr": "la premiere partie",
+          "cat": "expression"
+        },
+        {
+          "ar": "الجُزْءُ الثّانِي",
+          "fr": "la seconde partie",
+          "cat": "expression"
+        },
+        {
+          "ar": "جَمْعٌ مَجْرُورٌ",
+          "fr": "pluriel au genitif",
+          "cat": "expression"
+        },
+        {
+          "ar": "مُفْرَدٌ مَنْصُوبٌ",
+          "fr": "singulier a l'accusatif",
+          "cat": "expression"
+        },
+        {
+          "ar": "مُفْرَدٌ مَجْرُورٌ",
+          "fr": "singulier au genitif",
+          "cat": "expression"
+        },
+        {
+          "ar": "طُلّابٌ",
+          "fr": "etudiants",
+          "cat": "pluriel",
+          "note": "singulier : طالِبٌ"
+        },
+        {
+          "ar": "طالِبٌ",
+          "fr": "etudiant",
+          "cat": "nom"
+        },
+        {
+          "ar": "طالِبَةٌ",
+          "fr": "etudiante",
+          "cat": "nom"
+        },
+        {
+          "ar": "طالِباتٌ",
+          "fr": "etudiantes",
+          "cat": "pluriel",
+          "note": "singulier : طالِبَةٌ"
+        },
+        {
+          "ar": "واحِدٌ",
+          "fr": "un (m.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "واحِدَةٌ",
+          "fr": "une (f.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "اثْنانِ",
+          "fr": "deux (m.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "اثْنَتانِ",
+          "fr": "deux (f.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "ثَلاثَةٌ",
+          "fr": "trois (m.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "ثَلاثٌ",
+          "fr": "trois (f.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "أَرْبَعَةٌ",
+          "fr": "quatre (m.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "أَرْبَعٌ",
+          "fr": "quatre (f.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "خَمْسَةٌ",
+          "fr": "cinq (m.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "خَمْسٌ",
+          "fr": "cinq (f.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "سِتَّةٌ",
+          "fr": "six (m.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "سِتٌّ",
+          "fr": "six (f.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "سَبْعَةٌ",
+          "fr": "sept (m.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "سَبْعٌ",
+          "fr": "sept (f.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "ثَمانِيَةٌ",
+          "fr": "huit (m.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "ثَمانٍ",
+          "fr": "huit (f.)",
+          "cat": "nombre",
+          "note": "imprime « ثمانٍ وعشرون » (p. 159) et « ثماني طالباتٍ » (p. 161)"
+        },
+        {
+          "ar": "تِسْعَةٌ",
+          "fr": "neuf (m.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "تِسْعٌ",
+          "fr": "neuf (f.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "عَشَرَةٌ",
+          "fr": "dix (m.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "عَشْرٌ",
+          "fr": "dix (f.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "أَحَدَ عَشَرَ",
+          "fr": "onze (m.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "إِحْدَى عَشْرَةَ",
+          "fr": "onze (f.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "اثْنا عَشَرَ",
+          "fr": "douze (m.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "اثْنَتا عَشْرَةَ",
+          "fr": "douze (f.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "ثَلاثَةَ عَشَرَ",
+          "fr": "treize (m.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "ثَلاثَ عَشْرَةَ",
+          "fr": "treize (f.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "أَرْبَعَةَ عَشَرَ",
+          "fr": "quatorze (m.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "أَرْبَعَ عَشْرَةَ",
+          "fr": "quatorze (f.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "خَمْسَةَ عَشَرَ",
+          "fr": "quinze (m.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "خَمْسَ عَشْرَةَ",
+          "fr": "quinze (f.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "سِتَّةَ عَشَرَ",
+          "fr": "seize (m.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "سِتَّ عَشْرَةَ",
+          "fr": "seize (f.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "سَبْعَةَ عَشَرَ",
+          "fr": "dix-sept (m.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "سَبْعَ عَشْرَةَ",
+          "fr": "dix-sept (f.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "ثَمانِيَةَ عَشَرَ",
+          "fr": "dix-huit (m.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "ثَمانِيَ عَشْرَةَ",
+          "fr": "dix-huit (f.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "تِسْعَةَ عَشَرَ",
+          "fr": "dix-neuf (m.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "تِسْعَ عَشْرَةَ",
+          "fr": "dix-neuf (f.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "عِشْرُونَ",
+          "fr": "vingt",
+          "cat": "nombre"
+        },
+        {
+          "ar": "ثَلاثُونَ",
+          "fr": "trente",
+          "cat": "nombre"
+        },
+        {
+          "ar": "أَرْبَعُونَ",
+          "fr": "quarante",
+          "cat": "nombre"
+        },
+        {
+          "ar": "خَمْسُونَ",
+          "fr": "cinquante",
+          "cat": "nombre"
+        },
+        {
+          "ar": "سِتُّونَ",
+          "fr": "soixante",
+          "cat": "nombre"
+        },
+        {
+          "ar": "سَبْعُونَ",
+          "fr": "soixante-dix",
+          "cat": "nombre"
+        },
+        {
+          "ar": "ثَمانُونَ",
+          "fr": "quatre-vingts",
+          "cat": "nombre"
+        },
+        {
+          "ar": "تِسْعُونَ",
+          "fr": "quatre-vingt-dix",
+          "cat": "nombre"
+        },
+        {
+          "ar": "مِائَةٌ",
+          "fr": "cent",
+          "cat": "nombre"
+        },
+        {
+          "ar": "مِائَتانِ",
+          "fr": "deux cents",
+          "cat": "nombre",
+          "note": "forme en annexion imprimee : مِائَتا"
+        },
+        {
+          "ar": "ثَلاثُمِائَةٍ",
+          "fr": "trois cents",
+          "cat": "nombre",
+          "note": "imprime : ثَلاثُمِائَةِ طالِبٍ"
+        },
+        {
+          "ar": "أَرْبَعُمِائَةٍ",
+          "fr": "quatre cents",
+          "cat": "nombre"
+        },
+        {
+          "ar": "خَمْسُمِائَةٍ",
+          "fr": "cinq cents",
+          "cat": "nombre"
+        },
+        {
+          "ar": "سِتُّمِائَةٍ",
+          "fr": "six cents",
+          "cat": "nombre"
+        },
+        {
+          "ar": "سَبْعُمِائَةٍ",
+          "fr": "sept cents",
+          "cat": "nombre"
+        },
+        {
+          "ar": "ثَمانُمِائَةٍ",
+          "fr": "huit cents",
+          "cat": "nombre"
+        },
+        {
+          "ar": "تِسْعُمِائَةٍ",
+          "fr": "neuf cents",
+          "cat": "nombre"
+        },
+        {
+          "ar": "أَلْفٌ",
+          "fr": "mille",
+          "cat": "nombre"
+        },
+        {
+          "ar": "أَلْفانِ",
+          "fr": "deux mille",
+          "cat": "nombre",
+          "note": "forme en annexion imprimee : أَلْفا"
+        },
+        {
+          "ar": "آلافٌ",
+          "fr": "milliers",
+          "cat": "pluriel",
+          "note": "singulier : أَلْفٌ ; imprime : ثَلاثَةُ آلافِ طالِبٍ"
+        },
+        {
+          "ar": "رِيالٌ",
+          "fr": "riyal",
+          "cat": "nom"
+        },
+        {
+          "ar": "رُوبِيَّةٌ",
+          "fr": "roupie",
+          "cat": "nom"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "VERIFIE AU ZOOM : pdf pp. 161 et 165 a 200 dpi : voyelles finales des deux colonnes imprimees (masc. ثلاثةُ طلّابٍ ... fem. ثلاثُ طالباتٍ ...) ; conformes aux entrees",
+        "VERIFIE AU ZOOM : pdf p. 161 : imprime « ثماني طالباتٍ » (avec complement) ; pdf p. 159 (lecon 23) : « ثمانٍ وعشرونَ طالبةً » ; les deux formes sont dans le livre ; entree ثَمانٍ conservee",
+        "VERIFIE AU ZOOM : pdf p. 161 a 200 dpi : imprime « عَشَرَةُ طلّابٍ » (fatha sur le shin) et « عَشْرُ طالباتٍ » (soukoun) ; entrees conformes",
+        "'ثَلاثُمِائَةٍ' et suivants : forme imprimee en annexion avec genitif ; la citation avec tanwin est mon choix",
+        "VERIFIE AU ZOOM : pdf p. 165 a 200 dpi : imprime « ثلاثةٌ وأربعونَ وخمسمائةٍ وستّةُ آلافِ ريالٍ » et « ثلاثٌ وأربعونَ وخمسمائةٍ وستّةُ آلافِ روبيّةٍ »",
+        "les signes ✓ et ✗ et la notation ✓✓ / ✗ ✓ sont ceux du livre ; leur interpretation (accord / contraire) est consignee dans les notions d'apres le texte imprime",
+        "lecon sans dialogue, sans exercice et sans liste de mots nouveaux ; la lecon 25 s'ouvre a pdf p. 167 (confirme)"
+      ]
+    }
+  ]
+}

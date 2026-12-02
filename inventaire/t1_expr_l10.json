@@ -1,0 +1,429 @@
+{
+ "_description": "Expression T1, lecon 10 'في المكتبة' (pdf 114-129). 1 dialogue (achat de fournitures) + 6 exercices. ATTENTION : cette lecon figure DEUX FOIS dans le PDF : premiere copie pdf 114-121, seconde copie pdf 122-129 (contenu identique sauf quelques ecarts notes dans a_verifier). Un seul fiche est donc cree ; les exercices sont comptes une fois. Pas d'encadre. Numerotation des exercices : celle du livre (1 a 6).",
+ "fiches": [
+  {
+   "id": "T1-EXPR-L10",
+   "livre": "T1 expression",
+   "unite": "10",
+   "titre_ar": "فِي المَكْتَبَةِ",
+   "titre_fr": "A la librairie",
+   "pages_pdf": [
+    114,
+    129
+   ],
+   "forme": "un dialogue entre un etudiant et le libraire (acheter des cahiers et des regles, prix et total) + 6 exercices (dont une consigne a base d'images : demander le prix d'objets dessines) ; lecon imprimee en double dans ce PDF (pdf 114-121 puis 122-129)",
+   "notions": [
+    "demander et donner un prix avec بِكَمْ : بِكَمِ الدَّفْتَرُ ؟ — الدَّفْتَرُ الصَّغِيرُ بِثَلاثَةِ رِيالاتٍ ; وَبِكَمِ المِسْطَرَةُ ؟ — المِسْطَرَةُ بِرِيالَيْنِ",
+    "dire ce que l'on veut acheter avec les nombres : أُرِيدُ خَمْسَةَ دَفاتِرَ صَغِيرَةٍ وَمِسْطَرَتَيْنِ",
+    "deux unites au duel : مِسْطَرَتانِ (nominatif), مِسْطَرَتَيْنِ (accusatif) ; deux riyals : رِيالانِ / بِرِيالَيْنِ",
+    "nombres de 3 a 10 avec un nom pluriel au genitif et un nom compte de genre inverse : خَمْسَةُ دَفاتِرَ, ثَلاثَةُ رِيالاتٍ, أَرْبَعَةُ رِيالاتٍ",
+    "nombres de 11 a 19 avec un nom au singulier accusatif : خَمْسَةَ عَشَرَ رِيالاً (15), تِسْعَةَ عَشَرَ رِيالاً (19)",
+    "l'addition : المَجْمُوعُ تِسْعَةَ عَشَرَ رِيالاً ; (15 + 4 = 19)",
+    "poser une question sur le prix d'un objet en s'aidant d'une image (exercice 1) : بِكَمِ القَلَمُ ؟ الدَّفْتَرُ, الكِتابُ, المِسْطَرَةُ, المِبْراةُ, المِلَفُّ, الحَقِيبَةُ",
+    "repondre aux questions d'origine : مِنْ أَيْنَ تَشْتَرِي الكُتُبَ ؟ — مِنَ المَكْتَبَةِ ; مِنْ أَيْنَ تَشْتَرِي الخُبْزَ ؟ — مِنَ المَخْبَزِ",
+    "mots de sens contraire (exercice 4) : غالٍ / رَخِيصٌ, اِشْتَرَى / باعَ, قَدِيمٌ / جَدِيدٌ, جَمِيلٌ / قَبِيحٌ, مُغْلَقَةٌ / مَفْتُوحَةٌ",
+    "relier deux phrases simples par 'وَ' dans une phrase demonstrative : هَذِهِ الحَقِيبَةُ جَمِيلَةٌ وَثَمَنُها مَعْقُولٌ ; هَذِهِ الغُرْفَةُ صَغِيرَةٌ وَبابُها كَبِيرٌ (exercice 5, deux modeles puis 5 items)",
+    "types d'exercices : repondre en s'aidant d'images, relier question et reponse, repondre avec les mots entre parentheses, relier les mots de sens contraire, relier deux phrases selon deux modeles, ecrire la question correspondant a une reponse",
+    "consignes nouvelles : أَجِبْ عَنِ الأَسْئِلَةِ الآتِيَةِ مُسْتَعِيناً بِالصُّوَرِ, صِلْ بَيْنَ السُّؤالِ وَالجَوابِ المُناسِبِ, صِلِ الكَلِماتِ المُضادَّةَ فِي المَعْنَى, اِرْبِطْ بَيْنَ الجُمْلَتَيْنِ كَما فِي المِثالَيْنِ التّالِيَيْنِ, هاتِ أَسْئِلَةً مُناسِبَةً لِلأَجْوِبَةِ الآتِيَةِ"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "مَكْتَبَةٌ",
+     "fr": "librairie, papeterie, bibliotheque",
+     "cat": "nom"
+    },
+    {
+     "ar": "صاحِبُ المَكْتَبَةِ",
+     "fr": "le libraire, le proprietaire de la librairie",
+     "cat": "expression"
+    },
+    {
+     "ar": "بِكَمْ",
+     "fr": "a combien ? a quel prix ?",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "دَفْتَرٌ",
+     "fr": "cahier",
+     "cat": "nom"
+    },
+    {
+     "ar": "دَفاتِرُ",
+     "fr": "cahiers (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : دَفْتَرٌ ; forme imprimee : دَفاتِرَ"
+    },
+    {
+     "ar": "صَغِيرٌ",
+     "fr": "petit",
+     "cat": "adjectif",
+     "note": "feminin : صَغِيرَةٌ"
+    },
+    {
+     "ar": "كَبِيرٌ",
+     "fr": "grand",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "مِسْطَرَةٌ",
+     "fr": "regle (instrument)",
+     "cat": "nom"
+    },
+    {
+     "ar": "مِسْطَرَتانِ",
+     "fr": "deux regles",
+     "cat": "nom",
+     "note": "duel ; accusatif : مِسْطَرَتَيْنِ"
+    },
+    {
+     "ar": "رِيالٌ",
+     "fr": "riyal",
+     "cat": "nom"
+    },
+    {
+     "ar": "رِيالاتٌ",
+     "fr": "riyals (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : رِيالٌ"
+    },
+    {
+     "ar": "رِيالانِ",
+     "fr": "deux riyals",
+     "cat": "nom",
+     "note": "duel ; accusatif : رِيالَيْنِ"
+    },
+    {
+     "ar": "ثَلاثَةُ رِيالاتٍ",
+     "fr": "trois riyals",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَرْبَعَةُ رِيالاتٍ",
+     "fr": "quatre riyals",
+     "cat": "expression"
+    },
+    {
+     "ar": "خَمْسَةُ دَفاتِرَ",
+     "fr": "cinq cahiers",
+     "cat": "expression"
+    },
+    {
+     "ar": "خَمْسَةَ عَشَرَ رِيالاً",
+     "fr": "quinze riyals",
+     "cat": "expression"
+    },
+    {
+     "ar": "تِسْعَةَ عَشَرَ رِيالاً",
+     "fr": "dix-neuf riyals",
+     "cat": "expression"
+    },
+    {
+     "ar": "المَجْمُوعُ",
+     "fr": "le total",
+     "cat": "nom"
+    },
+    {
+     "ar": "أُرِيدُ",
+     "fr": "je veux",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَفَضَّلْ",
+     "fr": "tiens, je t'en prie",
+     "cat": "expression"
+    },
+    {
+     "ar": "شُكْراً",
+     "fr": "merci",
+     "cat": "expression"
+    },
+    {
+     "ar": "مِنْ فَضْلِكَ",
+     "fr": "s'il te plait",
+     "cat": "expression"
+    },
+    {
+     "ar": "قَلَمٌ",
+     "fr": "stylo",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَقْلامٌ",
+     "fr": "stylos (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : قَلَمٌ"
+    },
+    {
+     "ar": "كِتابٌ",
+     "fr": "livre",
+     "cat": "nom"
+    },
+    {
+     "ar": "كُتُبٌ",
+     "fr": "livres (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : كِتابٌ"
+    },
+    {
+     "ar": "مِبْراةٌ",
+     "fr": "taille-crayon",
+     "cat": "nom"
+    },
+    {
+     "ar": "مِلَفٌّ",
+     "fr": "classeur, dossier",
+     "cat": "nom"
+    },
+    {
+     "ar": "حَقِيبَةٌ",
+     "fr": "sac, cartable",
+     "cat": "nom"
+    },
+    {
+     "ar": "ما هَذا ؟",
+     "fr": "qu'est-ce que c'est ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "هَذا جَرَسٌ",
+     "fr": "c'est une sonnette",
+     "cat": "expression"
+    },
+    {
+     "ar": "جَرَسٌ",
+     "fr": "sonnette, cloche",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَخْبَزٌ",
+     "fr": "boulangerie",
+     "cat": "nom"
+    },
+    {
+     "ar": "خُبْزٌ",
+     "fr": "pain",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَكْتَبُ البَرِيدِ",
+     "fr": "bureau de poste",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَكْتَبَةُ طَيْبَةَ",
+     "fr": "la librairie Taiba (nom propre de librairie)",
+     "cat": "nom propre",
+     "note": "forme imprimee : مَكْتَبَةُ طَيْبَةَ"
+    },
+    {
+     "ar": "غالٍ",
+     "fr": "cher",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "رَخِيصٌ",
+     "fr": "bon marche",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "قَدِيمٌ",
+     "fr": "ancien",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "جَدِيدٌ",
+     "fr": "neuf, nouveau",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "جَمِيلٌ",
+     "fr": "beau",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "قَبِيحٌ",
+     "fr": "laid",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "مَفْتُوحَةٌ",
+     "fr": "ouverte",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "مُغْلَقَةٌ",
+     "fr": "fermee",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "اشْتَرَى",
+     "fr": "il a achete",
+     "cat": "verbe"
+    },
+    {
+     "ar": "بَاعَ",
+     "fr": "il a vendu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَشْتَرِي",
+     "fr": "j'achete",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَشْتَرِي",
+     "fr": "tu achetes (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اشْتَرَيْتُ",
+     "fr": "j'ai achete",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَذْهَبُ",
+     "fr": "tu vas (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "ثَمَنٌ",
+     "fr": "prix",
+     "cat": "nom"
+    },
+    {
+     "ar": "ثَمَنُ القَلَمِ",
+     "fr": "le prix du stylo",
+     "cat": "expression"
+    },
+    {
+     "ar": "سِعْرٌ",
+     "fr": "tarif, cours",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَعْقُولٌ",
+     "fr": "raisonnable",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "مُناسِبٌ",
+     "fr": "convenable, approprie",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "لَوْنٌ",
+     "fr": "couleur",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَصْفَرُ",
+     "fr": "jaune",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "قَمِيصٌ",
+     "fr": "chemise",
+     "cat": "nom"
+    },
+    {
+     "ar": "غُرْفَةٌ",
+     "fr": "chambre, piece",
+     "cat": "nom"
+    },
+    {
+     "ar": "بابٌ",
+     "fr": "porte",
+     "cat": "nom"
+    },
+    {
+     "ar": "كَثِيرَةٌ",
+     "fr": "nombreuses (feminin)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "الأَدَواتُ المَكْتَبِيَّةُ",
+     "fr": "les fournitures de bureau",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَداةٌ",
+     "fr": "outil, article",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَدَواتٌ",
+     "fr": "outils, articles (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : أَداةٌ"
+    },
+    {
+     "ar": "مَكْتَبِيٌّ",
+     "fr": "de bureau",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "لِأَشْتَرِيَ",
+     "fr": "afin d'acheter",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَمامَ",
+     "fr": "devant",
+     "cat": "preposition"
+    },
+    {
+     "ar": "هِنْدِيٌّ",
+     "fr": "indien",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "سُعُودِيٌّ",
+     "fr": "saoudien",
+     "cat": "adjectif"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "exercice 1 : repondre aux questions en s'aidant des images (7 objets dessines : stylo, cahier, livre, regle, taille-crayon, classeur, cartable ; formule 'X بـ ...' a completer)",
+     "items": 7
+    },
+    {
+     "n": 2,
+     "type": "exercice 2 : relier chaque question a la reponse qui convient (5 paires dans la premiere copie, 4 dans la seconde)",
+     "items": 5
+    },
+    {
+     "n": 3,
+     "type": "exercice 3 : repondre aux 4 questions avec les mots entre parentheses (المكتبة ; لأشتري قلماً كتاباً ; ريالان ; مكتب البريد)",
+     "items": 4
+    },
+    {
+     "n": 4,
+     "type": "exercice 4 : relier chaque mot de la colonne (أ) a son contraire dans la colonne (ب) ; 5 paires",
+     "items": 5
+    },
+    {
+     "n": 5,
+     "type": "exercice 5 : relier les deux phrases de chaque ligne selon deux modeles (هذه الحقيبة جميلة وثمنها معقول ; هذه الغرفة صغيرة وبابها كبير) ; 5 items",
+     "items": 5
+    },
+    {
+     "n": 6,
+     "type": "exercice 6 : ecrire la question correspondant a chacune des 7 reponses donnees",
+     "items": 7
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : dialogue (pdf pp. 114 et 122) lu a 100 dpi sans zoom ; les deux copies semblent identiques",
+    "la lecon est imprimee deux fois dans ce PDF (pdf 114-121 et 122-129) : pour l'application, il suffira d'une seule copie ; je note ici les ecarts constates entre les deux copies",
+    "ecart 1 : exercice 1, item 7 : numerote ٧ dans la premiere copie (pdf p. 116) et ٦ dans la seconde (pdf p. 124, numerotation en double)",
+    "ecart 2 : exercice 2 : 5 paires dans la premiere copie (pdf p. 117) et 4 dans la seconde (pdf p. 124) : la paire 'بِكَمِ القَلَمُ ؟ / لا، هَذا دَفْتَرٌ' ne figure pas dans la seconde",
+    "VERIFIE AU ZOOM : pdf p. 116 a 200 dpi : la question imprime « آلمِبْراة » (coquille avec madda), la reponse « المِبْراةُ » ; entree conforme",
+    "exercice 4 (pdf p. 118 / 126) : les paires sont lisibles ; l'appariement n'a pas de corrige imprime",
+    "exercice 6 (pdf pp. 120-121 / 128-129) : les 7 reponses sont imprimees ; aucune question n'est donnee",
+    "mots a voyelles non imprimees ajoutes par moi : مِبْراةٌ, مِلَفٌّ, مَعْقُولٌ"
+   ]
+  }
+ ]
+}

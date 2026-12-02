@@ -1,0 +1,760 @@
+{
+  "_description": "Tome 4, pdf 44-50 : lecon 8 (pdf 50 : page de navigation sans contenu). Numeros pdf. Dialogue resume ; hadith qudsi et versets non recopies ; seuls les mots sont releves.",
+  "fiches": [
+    {
+      "id": "T4-L8",
+      "livre": "T4",
+      "unite": "8",
+      "titre_ar": "الدَّرْسُ الثّامِنُ",
+      "titre_fr": "Lecon 8 : la forme istaf'ala ; kay, idhan ; ja'ala ; particules du subjonctif",
+      "pages_pdf": [
+        44,
+        50
+      ],
+      "forme": "dialogue de classe (pdf 44-45) ; exercices et regles (pdf 45-49)",
+      "notions": [
+        "resume : Zakariyya, fatigue, s'est allonge sur le dos apres la priere pour se reposer et s'est endormi jusqu'a neuf heures ; il n'a ni pris de bain ni dejeune ; ses camarades etaient partis a l'aeroport accueillir leur chef ; Marwan lit un hadith qudsi rapporte par Abu Dharr (Muslim) : Dieu S'est interdit l'injustice et l'a interdite entre Ses serviteurs ; tous sont egares sauf ceux qu'Il guide, affames sauf ceux qu'Il nourrit, nus sauf ceux qu'Il habille ; ils pechent nuit et jour et Il pardonne tous les peches : qu'ils Lui demandent guidance, nourriture, vetement et pardon ; 'Abd al-Malik arrive tard : le medecin du dispensaire l'a envoye a l'hopital ; Hamid, intimide, demande au professeur de lui preter de l'argent ; le professeur accepte et l'attend apres l'asr ; il vient d'emmenager dans une nouvelle maison",
+        "la forme « اسْتَفْعَلَ » (hamza, sin et ta ajoutes au debut) : inaccompli « يستفعل », imperatif « استفعل », nom d'action « استفعال » (verbes concaves : « استراحة », « استقالة »)",
+        "« كي » : particule du subjonctif (« حرف مصدرية ونصب واستقبال ») ; elle donne un nom d'action (« لكي أستريح » = « للاستراحة ») ; elle est le plus souvent precedee du lam de cause, sinon il est sous-entendu ; avec « لا » on ecrit « لكيلا »",
+        "« إذن » : particule de reponse et de consequence qui met l'inaccompli au subjonctif si elle est en tete, non separee du verbe (sauf par un serment ou « لا ») et si le verbe est au futur",
+        "accompli nie par « لا » : la repetition est obligatoire (لا استحممت ولا أفطرت)",
+        "waw de circonstance + phrase verbale a l'accompli affirmatif : on ajoute « قد »",
+        "« جعل » : verbe de transformation (= « صيّر »), deux complements a l'origine sujet et predicat ; au sens de « ظن » (verbes de probabilite) ; verbe de commencement (« أفعال الشروع ») agissant comme « كان » ; au sens de « أوجد » (creer), verbe complet a un seul complement",
+        "le ya du locuteur porte un fatha apres un nom termine par alif ou ya quiescent (عصايَ ، فتايَ ، دنيايَ ، يدايَ ، يديَّ)",
+        "les quatre particules du subjonctif : « أن » (nom d'action, subjonctif, futur), « لن » (negation, subjonctif, futur), « كي », « إذن »",
+        "pluriel « فُعَلة » des noms d'agent a derniere radicale faible : عارٍ → عُراة"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "زَكَرِيّا",
+          "fr": "Zakariyya (prenom)",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "أَخَّرَ",
+          "fr": "il a retarde",
+          "cat": "verbe",
+          "note": "imprime : ما الذي أخرك ؟"
+        },
+        {
+          "ar": "مُتْعَبٌ",
+          "fr": "fatigue",
+          "cat": "adjectif",
+          "note": "imprime : كنت متعبا"
+        },
+        {
+          "ar": "اسْتَلْقَى",
+          "fr": "il s'est allonge",
+          "cat": "verbe",
+          "note": "imprime : فاستلقيت على قفاي"
+        },
+        {
+          "ar": "القَفا",
+          "fr": "la nuque, le dos",
+          "cat": "nom",
+          "note": "imprime : على قفاي ; exercice 13 (pluriel a donner)"
+        },
+        {
+          "ar": "غَلَبَ",
+          "fr": "il a vaincu, l'a emporte",
+          "cat": "verbe",
+          "note": "imprime : فغلبني النوم ; exercice 11"
+        },
+        {
+          "ar": "اسْتَيْقَظَ",
+          "fr": "il s'est reveille",
+          "cat": "verbe",
+          "note": "imprime : وما استيقظت إلا الساعة التاسعة"
+        },
+        {
+          "ar": "اسْتَحَمَّ",
+          "fr": "il s'est lave (bain)",
+          "cat": "verbe",
+          "note": "imprime : لا استحممت ولا أفطرت"
+        },
+        {
+          "ar": "أَفْطَرَ",
+          "fr": "il a pris son petit dejeuner ; il a rompu le jeune",
+          "cat": "verbe",
+          "note": "imprime ; exercice 11"
+        },
+        {
+          "ar": "أَيْقَظَ",
+          "fr": "il a reveille",
+          "cat": "verbe",
+          "note": "imprime : ألم يوقظك زملاؤك ؟"
+        },
+        {
+          "ar": "المَطارُ",
+          "fr": "l'aeroport",
+          "cat": "nom",
+          "note": "imprime : ذهبوا إلى المطار"
+        },
+        {
+          "ar": "اسْتِقْبالٌ",
+          "fr": "accueil",
+          "cat": "nom",
+          "note": "imprime : لاستقبال رئيسهم"
+        },
+        {
+          "ar": "رَئِيسٌ",
+          "fr": "chef, president",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "مَرْوانُ",
+          "fr": "Marwan (prenom)",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "أَبُو ذَرٍّ",
+          "fr": "Abu Dharr (compagnon)",
+          "cat": "nom propre",
+          "note": "rapporteur du hadith qudsi (Muslim)"
+        },
+        {
+          "ar": "الحَدِيثُ القُدْسِيُّ",
+          "fr": "le hadith qudsi (paroles de Dieu rapportees par le Prophete)",
+          "cat": "expression",
+          "note": "exercice 14 : ورد في الحديث القدسي"
+        },
+        {
+          "ar": "الظُّلْمُ",
+          "fr": "l'injustice",
+          "cat": "nom",
+          "note": "hadith (non recopie)"
+        },
+        {
+          "ar": "مُحَرَّمٌ",
+          "fr": "interdit",
+          "cat": "adjectif",
+          "note": "hadith ; imprime : وجعلته محرما"
+        },
+        {
+          "ar": "تَظالَمَ",
+          "fr": "ils se sont fait du tort mutuellement",
+          "cat": "verbe",
+          "note": "exercice 14 : فلا تظالموا (origine a donner)"
+        },
+        {
+          "ar": "ضالٌّ",
+          "fr": "egare",
+          "cat": "adjectif",
+          "note": "hadith"
+        },
+        {
+          "ar": "اسْتَهْدَى",
+          "fr": "il a demande d'etre guide",
+          "cat": "verbe",
+          "note": "hadith"
+        },
+        {
+          "ar": "جائِعٌ",
+          "fr": "affame",
+          "cat": "adjectif",
+          "note": "hadith"
+        },
+        {
+          "ar": "اسْتَطْعَمَ",
+          "fr": "il a demande a manger",
+          "cat": "verbe",
+          "note": "hadith"
+        },
+        {
+          "ar": "عارٍ",
+          "fr": "nu",
+          "cat": "adjectif",
+          "note": "hadith ; pluriel : عُراة (exercice 15)"
+        },
+        {
+          "ar": "كَسا",
+          "fr": "il a habille",
+          "cat": "verbe",
+          "note": "hadith ; exercice 11"
+        },
+        {
+          "ar": "اسْتَكْسَى",
+          "fr": "il a demande a etre habille",
+          "cat": "verbe",
+          "note": "hadith"
+        },
+        {
+          "ar": "أَخْطَأَ",
+          "fr": "il a commis une faute",
+          "cat": "verbe",
+          "note": "hadith : إنكم تخطئون"
+        },
+        {
+          "ar": "عَبْدُ المَلِكِ",
+          "fr": "'Abd al-Malik (prenom)",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "كادَ",
+          "fr": "il a failli",
+          "cat": "verbe",
+          "note": "imprime : وقد انتهى الدرس أو كاد"
+        },
+        {
+          "ar": "المُسْتَوْصَفُ",
+          "fr": "le dispensaire",
+          "cat": "nom",
+          "note": "imprime : ذهبت إلى مستوصف الجامعة"
+        },
+        {
+          "ar": "حَوَّلَ",
+          "fr": "il a transfere, oriente",
+          "cat": "verbe",
+          "note": "imprime : فحولني الطبيب إلى المستشفى العام"
+        },
+        {
+          "ar": "طَهُورٌ",
+          "fr": "purification (formule de reconfort au malade)",
+          "cat": "nom",
+          "note": "imprime : لا بأس عليك ، طهور إن شاء الله"
+        },
+        {
+          "ar": "اسْتَأْذَنَ",
+          "fr": "il a demande la permission",
+          "cat": "verbe",
+          "note": "imprime : استأذنت المدير ؟"
+        },
+        {
+          "ar": "أَذِنَ لِ",
+          "fr": "il a permis a",
+          "cat": "verbe",
+          "note": "imprime : فأذن لي"
+        },
+        {
+          "ar": "تَبِعَ",
+          "fr": "il a suivi",
+          "cat": "verbe",
+          "note": "imprime : ويتبعه حامد"
+        },
+        {
+          "ar": "أَسَرَّ",
+          "fr": "il a confie en secret",
+          "cat": "verbe",
+          "note": "imprime : ويسر إليه حديثا ; exercice 11"
+        },
+        {
+          "ar": "فَضِيلَةُ الشَّيْخِ",
+          "fr": "Votre excellence (formule de respect)",
+          "cat": "expression",
+          "note": "imprime : يا فضيلة الشيخ"
+        },
+        {
+          "ar": "اسْتَحْيا",
+          "fr": "il a eu honte, ete intimide",
+          "cat": "verbe",
+          "note": "imprime : لكني أستحيي ; قل ولا تستحي"
+        },
+        {
+          "ar": "احْتاجَ إِلَى",
+          "fr": "il a eu besoin de",
+          "cat": "verbe",
+          "note": "imprime : أحتاج إلى مبلغ من المال"
+        },
+        {
+          "ar": "مَبْلَغٌ",
+          "fr": "somme (d'argent)",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "اسْتَقْرَضَ",
+          "fr": "il a demande un pret",
+          "cat": "verbe",
+          "note": "imprime : استقرضت من زملاء لي"
+        },
+        {
+          "ar": "أَقْرَضَ",
+          "fr": "il a prete",
+          "cat": "verbe",
+          "note": "imprime : فلم يقرضوني ; exercice 11"
+        },
+        {
+          "ar": "اقْتَرَضَ",
+          "fr": "il a emprunte",
+          "cat": "verbe",
+          "note": "imprime : فهل يمكنني أن أقترض منك ؟ ; exercice 11"
+        },
+        {
+          "ar": "إِذَنْ",
+          "fr": "alors, dans ce cas",
+          "cat": "particule",
+          "note": "imprime : إذن أنتظرك"
+        },
+        {
+          "ar": "مُسْتَرِيحٌ",
+          "fr": "a l'aise, repose",
+          "cat": "adjectif",
+          "note": "imprime : عسى أن تكون مستريحا فيه"
+        },
+        {
+          "ar": "اسْتَقْبَلَ",
+          "fr": "il a accueilli",
+          "cat": "verbe",
+          "note": "imprime : استقبل ، يستقبل ، استقبل ، استقبال"
+        },
+        {
+          "ar": "اسْتَمَرَّ",
+          "fr": "il a continue, dure",
+          "cat": "verbe",
+          "note": "imprime : يستمر الامتحان أكثر من يومين"
+        },
+        {
+          "ar": "اسْتَعَدَّ",
+          "fr": "il s'est prepare",
+          "cat": "verbe",
+          "note": "exercice 3 ; imprime : استعدوا للامتحان"
+        },
+        {
+          "ar": "اسْتِراحَةٌ",
+          "fr": "repos, pause",
+          "cat": "nom",
+          "note": "imprime : استراح ، استراحة"
+        },
+        {
+          "ar": "اسْتَقالَ",
+          "fr": "il a demissionne",
+          "cat": "verbe",
+          "note": "exercice 3"
+        },
+        {
+          "ar": "اسْتَفادَ",
+          "fr": "il a profite",
+          "cat": "verbe",
+          "note": "exercice 3"
+        },
+        {
+          "ar": "البارِدُ",
+          "fr": "froid",
+          "cat": "adjectif",
+          "note": "imprime : أستحم بالماء البارد"
+        },
+        {
+          "ar": "اسْتَأْجَرَ",
+          "fr": "il a loue (pris en location)",
+          "cat": "verbe",
+          "note": "imprime : استأجرت هذه الشقة"
+        },
+        {
+          "ar": "الشَّقَّةُ",
+          "fr": "l'appartement",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "رِيالٌ",
+          "fr": "riyal (monnaie)",
+          "cat": "nom",
+          "note": "imprime : ألف ريال"
+        },
+        {
+          "ar": "اسْتَسْلَمَ",
+          "fr": "il s'est rendu",
+          "cat": "verbe",
+          "note": "imprime : استسلم المجرم للشرطة"
+        },
+        {
+          "ar": "المُجْرِمُ",
+          "fr": "le criminel",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "الشُّرْطَةُ",
+          "fr": "la police",
+          "cat": "nom",
+          "note": "imprime ; exercice 13 (singulier a donner)"
+        },
+        {
+          "ar": "يُسْتَحَبُّ",
+          "fr": "il est recommande",
+          "cat": "verbe",
+          "note": "imprime : يستحب الغسل للإحرام"
+        },
+        {
+          "ar": "الغُسْلُ",
+          "fr": "le grand lavage rituel",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "مُسْتَعِدٌّ",
+          "fr": "pret",
+          "cat": "adjectif",
+          "note": "imprime : أنا مستعد للسفر"
+        },
+        {
+          "ar": "مُسْتَقْبَلٌ",
+          "fr": "avenir",
+          "cat": "nom",
+          "note": "imprime : أرجو لك مستقبلا زاهرا"
+        },
+        {
+          "ar": "زاهِرٌ",
+          "fr": "brillant, florissant",
+          "cat": "adjectif",
+          "note": "imprime"
+        },
+        {
+          "ar": "إِبْلِيسُ",
+          "fr": "Iblis",
+          "cat": "nom propre",
+          "note": "exemple coranique (non recopie)"
+        },
+        {
+          "ar": "اسْتَكْبَرَ",
+          "fr": "il s'est enorgueilli",
+          "cat": "verbe",
+          "note": "exemple coranique (non recopie)"
+        },
+        {
+          "ar": "كَيْ",
+          "fr": "afin que",
+          "cat": "particule",
+          "note": "imprime : لكي أستريح"
+        },
+        {
+          "ar": "لِكَيْلا",
+          "fr": "afin que ne... pas",
+          "cat": "particule",
+          "note": "imprime : أسرع لكيلا تتأخر عن الدرس"
+        },
+        {
+          "ar": "نَواصِبُ المُضارِعِ",
+          "fr": "les particules du subjonctif",
+          "cat": "expression",
+          "note": "imprime : من نواصب المضارع"
+        },
+        {
+          "ar": "التَّعْلِيلُ",
+          "fr": "l'expression de la cause",
+          "cat": "nom",
+          "note": "imprime : لام الجر التي تفيد التعليل"
+        },
+        {
+          "ar": "مُقَدَّرٌ",
+          "fr": "sous-entendu",
+          "cat": "adjectif",
+          "note": "imprime : فهي مقدرة"
+        },
+        {
+          "ar": "عُلُومُ الدِّينِ",
+          "fr": "les sciences religieuses",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "الحَوائِجُ",
+          "fr": "les affaires, les courses",
+          "cat": "pluriel",
+          "note": "imprime : لكي يشتروا الحوائج ; exercice 13 (singulier a donner)"
+        },
+        {
+          "ar": "اسْتَفْسَرَ عَنْ",
+          "fr": "il s'est renseigne sur",
+          "cat": "verbe",
+          "note": "imprime : يستفسرون عن شروط القبول"
+        },
+        {
+          "ar": "شُرُوطُ القَبُولِ",
+          "fr": "les conditions d'admission",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "الرِّحْلَةُ",
+          "fr": "le voyage, l'excursion",
+          "cat": "nom",
+          "note": "imprime : كان موعد الرحلة"
+        },
+        {
+          "ar": "نَصْرانِيٌّ",
+          "fr": "chretien",
+          "cat": "adjectif",
+          "note": "imprime : يظن الناس أنك نصراني"
+        },
+        {
+          "ar": "مُبَكِّرٌ",
+          "fr": "matinal, tot",
+          "cat": "adjectif",
+          "note": "imprime : استيقظي مبكرة"
+        },
+        {
+          "ar": "حَرْفُ جَوابٍ وَجَزاءٍ",
+          "fr": "particule de reponse et de consequence",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "طَوَى",
+          "fr": "il a plie ; il a retire (le nom)",
+          "cat": "verbe",
+          "note": "imprime : أخشى أن يطوى قيدك"
+        },
+        {
+          "ar": "قَيْدٌ",
+          "fr": "inscription (registre)",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "غِيابٌ",
+          "fr": "absence",
+          "cat": "nom",
+          "note": "imprime : فإن غيابك كثير"
+        },
+        {
+          "ar": "مُتَصَدِّرٌ",
+          "fr": "place en tete",
+          "cat": "adjectif",
+          "note": "imprime : أن تكون متصدرة"
+        },
+        {
+          "ar": "مَفْصُولٌ",
+          "fr": "separe",
+          "cat": "adjectif",
+          "note": "imprime : غير مفصولة عن الفعل"
+        },
+        {
+          "ar": "واوُ الحالِ",
+          "fr": "le waw de circonstance",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "كَبَّرَ",
+          "fr": "il a dit « Allahu akbar »",
+          "cat": "verbe",
+          "note": "exercice 8 : والإمام يكبر"
+        },
+        {
+          "ar": "المُؤَذِّنُ",
+          "fr": "le muezzin",
+          "cat": "nom",
+          "note": "exercice 8"
+        },
+        {
+          "ar": "أَقامَ الصَّلاةَ",
+          "fr": "il a fait le second appel (iqama)",
+          "cat": "expression",
+          "note": "exercice 8 : والمؤذن يقيم"
+        },
+        {
+          "ar": "هَبَطَ",
+          "fr": "il est descendu, a atterri",
+          "cat": "verbe",
+          "note": "exercice 8 : والطائرة تهبط ; exercice 11"
+        },
+        {
+          "ar": "أَفْعالُ التَّحْوِيلِ",
+          "fr": "les verbes de transformation",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "صَيَّرَ",
+          "fr": "il a rendu, transforme en",
+          "cat": "verbe",
+          "note": "imprime : وهي بمعنى صير"
+        },
+        {
+          "ar": "الخَمْرُ",
+          "fr": "le vin, l'alcool",
+          "cat": "nom",
+          "note": "imprime : جعل الله الخمر حراما"
+        },
+        {
+          "ar": "أَفْعالُ الرُّجْحانِ",
+          "fr": "les verbes de probabilite",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "أَفْعالُ الشُّرُوعِ",
+          "fr": "les verbes de commencement",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "أَوْجَدَ",
+          "fr": "il a fait exister, cree",
+          "cat": "verbe",
+          "note": "imprime : وتأتي بمعنى أوجد"
+        },
+        {
+          "ar": "شُعُوبٌ",
+          "fr": "peuples",
+          "cat": "pluriel",
+          "note": "exemple coranique ; singulier : شَعْبٌ"
+        },
+        {
+          "ar": "قَبائِلُ",
+          "fr": "tribus",
+          "cat": "pluriel",
+          "note": "exemple coranique ; singulier : قَبِيلَةٌ"
+        },
+        {
+          "ar": "عَصايَ",
+          "fr": "mon baton",
+          "cat": "expression",
+          "note": "imprime : ya du locuteur avec fatha"
+        },
+        {
+          "ar": "فَتايَ",
+          "fr": "mon jeune homme",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "دُنْيايَ",
+          "fr": "ma vie d'ici-bas",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "يَدايَ",
+          "fr": "mes deux mains (nominatif)",
+          "cat": "expression",
+          "note": "imprime ; accusatif-genitif : يديّ"
+        },
+        {
+          "ar": "ماشٍ",
+          "fr": "pieton, qui marche",
+          "cat": "nom",
+          "note": "exercice 15"
+        },
+        {
+          "ar": "قاضٍ",
+          "fr": "juge",
+          "cat": "nom",
+          "note": "exercice 15"
+        },
+        {
+          "ar": "هادٍ",
+          "fr": "guide",
+          "cat": "nom",
+          "note": "exercice 15"
+        },
+        {
+          "ar": "رامٍ",
+          "fr": "tireur, lanceur",
+          "cat": "nom",
+          "note": "exercice 15"
+        },
+        {
+          "ar": "والٍ",
+          "fr": "gouverneur",
+          "cat": "nom",
+          "note": "exercice 15"
+        },
+        {
+          "ar": "غازٍ",
+          "fr": "combattant (en expedition)",
+          "cat": "nom",
+          "note": "exercice 15"
+        },
+        {
+          "ar": "حافٍ",
+          "fr": "pieds nus",
+          "cat": "adjectif",
+          "note": "exercice 15"
+        },
+        {
+          "ar": "لَنْ",
+          "fr": "ne... pas (futur)",
+          "cat": "particule",
+          "note": "imprime : حرف نفي ونصب واستقبال"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "questions sur le texte (pdf p. 45)",
+          "items": 3
+        },
+        {
+          "n": 2,
+          "type": "relever les verbes de forme استفعل dans la lecon (pdf p. 45)",
+          "items": 1
+        },
+        {
+          "n": 3,
+          "type": "inaccompli, imperatif et nom d'action de 6 verbes (pdf p. 45-46)",
+          "items": 6
+        },
+        {
+          "n": 4,
+          "type": "identifier la forme استفعل et ses derives dans 10 exemples (pdf p. 46)",
+          "items": 10
+        },
+        {
+          "n": 5,
+          "type": "completer avec « لكي » ou « لكيلا » et corriger le verbe (pdf p. 46-47)",
+          "items": 5
+        },
+        {
+          "n": 6,
+          "type": "trois exemples avec « إذن » ; exercice oral avec « إذن » (pdf p. 47)",
+          "items": 2
+        },
+        {
+          "n": 7,
+          "type": "nier les deux verbes de chaque phrase avec « لا » (pdf p. 47)",
+          "items": 4
+        },
+        {
+          "n": 8,
+          "type": "transformer avec « و + قد + accompli » (pdf p. 48)",
+          "items": 5
+        },
+        {
+          "n": 9,
+          "type": "identifier le sens de « جعل » (pdf p. 49)",
+          "items": 4
+        },
+        {
+          "n": 10,
+          "type": "exercice oral : « متى استيقظت ؟ ومن أيقظك ؟ » (pdf p. 49)",
+          "items": 1
+        },
+        {
+          "n": 11,
+          "type": "inaccompli de 7 verbes (pdf p. 49)",
+          "items": 7
+        },
+        {
+          "n": 12,
+          "type": "formes des verbes du hadith d'Abu Dharr (pdf p. 49)",
+          "items": 1
+        },
+        {
+          "n": 13,
+          "type": "singulier de 2 pluriels et pluriel de « القفا » (pdf p. 49)",
+          "items": 3
+        },
+        {
+          "n": 14,
+          "type": "origine de « تظالموا » (pdf p. 49)",
+          "items": 1
+        },
+        {
+          "n": 15,
+          "type": "pluriel sur « فُعَلة » de 7 noms (pdf p. 49)",
+          "items": 7
+        }
+      ],
+      "a_verifier": [
+        "hadith qudsi d'Abu Dharr (Muslim) non recopie ; versets cites (Al-Baqara 34, Al-Qiyama 31, Nuh 15-16 et 19, Hud 118, Az-Zukhruf 19, Al-Hujurat 13, An-Nisa 27, Al-Kahf 67, Ta-Ha 33, et un verset sans reference imprimee) non recopies",
+        "exercice 12 : porte sur le hadith d'Abu Dharr, que l'application ne reproduit pas : prevoir une liste de verbes extraite par l'auteur de l'application, sans le texte"
+      ]
+    }
+  ]
+}

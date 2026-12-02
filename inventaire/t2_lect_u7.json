@@ -1,0 +1,933 @@
+{
+  "_description": "Lecture T2, unite 7 (pdf 67-76) : le temps qu'il fait (dialogue), l'eau (texte), exercices ecrits. Un verset cite dans le texte sur l'eau n'est pas recopie. Pas de corriges imprimes ; les singuliers de l'exercice 4 de la lecon 2 sont ajoutes par moi.",
+  "fiches": [
+    {
+      "id": "T2-LECT-U7-L1",
+      "livre": "T2 lecture",
+      "unite": "7.1",
+      "titre_ar": "الطَّقْسُ",
+      "titre_fr": "Le temps (meteo)",
+      "pages_pdf": [
+        67,
+        70
+      ],
+      "forme": "dialogue entre Hasan et Muhammad sur le printemps et la diversite des saisons + 4 exercices ; la lecon commence en milieu de pdf p. 67 apres le titre 'الوحدة السابعة'",
+      "notions": [
+        "exclamation avec ما أَفْعَلَ : ما أَجْمَلَ الطَّقْسَ هَذا اليَوْمَ !",
+        "sujet de l'eloge : فَصْلُ الرَّبِيعِ, الخُضْرَةُ وَالأَزْهارُ ; invitation a regarder : اُنْظُرْ إِلَى الخُضْرَةِ",
+        "but avec لِـ + subjonctif : خَرَجَ النّاسُ لِيَنْظُرُوا إِلَى الزُّهُورِ المُتَفَتِّحَةِ وَلِيَجْلِسُوا تَحْتَ الأَشْجارِ",
+        "formule de souhait impossible ou lointain avec لَيْتَ + nom a l'accusatif : لَيْتَ الرَّبِيعَ يَدُومُ ; modele : الرَّبِيعُ دائِمٌ -> لَيْتَ الرَّبِيعَ دائِمٌ",
+        "إِنَّ + nom a l'accusatif : إِنَّ فِي اخْتِلافِ الفُصُولِ رَحْمَةً ; modele : فِي اخْتِلافِ الفُصُولِ رَحْمَةٌ -> إِنَّ فِي اخْتِلافِ الفُصُولِ رَحْمَةً (attribut anteposee)",
+        "propositions d'etat (حال) avec وَ + pronom + participe pluriel : خَرَجَ النّاسُ وَهُمْ فَرِحُونَ ; substitution par ضاحِكُونَ, مَسْرُورُونَ, مُبْتَسِمُونَ, خائِفُونَ",
+        "les quatre saisons et leur climat : الرَّبِيعُ, الصَّيْفُ (حَرٌّ), الخَرِيفُ (مَطَرٌ), الشِّتاءُ (بَرْدٌ)",
+        "types d'exercices : repondre (6 questions dont une d'opinion), former des phrases avec لَيْتَ, substituer un etat, introduire إِنَّ"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "الطَّقْسُ",
+          "fr": "le temps (meteo)",
+          "cat": "nom"
+        },
+        {
+          "ar": "حَسَنٌ",
+          "fr": "Hasan (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "مُحَمَّدٌ",
+          "fr": "Muhammad (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "ما أَجْمَلَ",
+          "fr": "que c'est beau !",
+          "cat": "expression"
+        },
+        {
+          "ar": "فَصْلُ الرَّبِيعِ",
+          "fr": "la saison du printemps",
+          "cat": "expression"
+        },
+        {
+          "ar": "الرَّبِيعُ",
+          "fr": "le printemps",
+          "cat": "nom"
+        },
+        {
+          "ar": "الصَّيْفُ",
+          "fr": "l'ete",
+          "cat": "nom"
+        },
+        {
+          "ar": "الخَرِيفُ",
+          "fr": "l'automne",
+          "cat": "nom"
+        },
+        {
+          "ar": "الشِّتاءُ",
+          "fr": "l'hiver",
+          "cat": "nom"
+        },
+        {
+          "ar": "فَصْلٌ",
+          "fr": "saison, classe",
+          "cat": "nom"
+        },
+        {
+          "ar": "فُصُولٌ",
+          "fr": "saisons (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : فَصْلٌ"
+        },
+        {
+          "ar": "الخُضْرَةُ",
+          "fr": "la verdure",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَزْهارٌ",
+          "fr": "fleurs (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : زَهْرَةٌ ; imprime : الأَزْهارِ"
+        },
+        {
+          "ar": "زُهُورٌ",
+          "fr": "fleurs (pluriel)",
+          "cat": "pluriel",
+          "note": "imprime : الزُّهُورِ"
+        },
+        {
+          "ar": "فِي كُلِّ مَكانٍ",
+          "fr": "partout",
+          "cat": "expression"
+        },
+        {
+          "ar": "خَرَجَ",
+          "fr": "il est sorti",
+          "cat": "verbe"
+        },
+        {
+          "ar": "النّاسُ",
+          "fr": "les gens",
+          "cat": "nom"
+        },
+        {
+          "ar": "فَرِحُونَ",
+          "fr": "joyeux (pluriel)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "لِيَنْظُرُوا",
+          "fr": "pour qu'ils regardent",
+          "cat": "expression"
+        },
+        {
+          "ar": "المُتَفَتِّحَةُ",
+          "fr": "epanouies",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "لِيَجْلِسُوا",
+          "fr": "pour qu'ils s'asseyent",
+          "cat": "expression"
+        },
+        {
+          "ar": "تِلْكَ",
+          "fr": "celle-la",
+          "cat": "demonstratif"
+        },
+        {
+          "ar": "أَشْجارٌ",
+          "fr": "arbres (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : شَجَرَةٌ"
+        },
+        {
+          "ar": "الخَضْراءُ",
+          "fr": "les vertes",
+          "cat": "adjectif",
+          "note": "masculin : أَخْضَرُ"
+        },
+        {
+          "ar": "لَيْتَ",
+          "fr": "si seulement",
+          "cat": "particule"
+        },
+        {
+          "ar": "يَدُومُ",
+          "fr": "il dure",
+          "cat": "verbe"
+        },
+        {
+          "ar": "إِنَّ",
+          "fr": "certes",
+          "cat": "particule"
+        },
+        {
+          "ar": "اخْتِلافٌ",
+          "fr": "difference, diversite",
+          "cat": "nom"
+        },
+        {
+          "ar": "رَحْمَةٌ",
+          "fr": "misericorde",
+          "cat": "nom"
+        },
+        {
+          "ar": "بَرْدٌ",
+          "fr": "froid",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَطَرٌ",
+          "fr": "pluie",
+          "cat": "nom"
+        },
+        {
+          "ar": "حَرٌّ",
+          "fr": "chaleur",
+          "cat": "nom"
+        },
+        {
+          "ar": "فاكِهَةٌ",
+          "fr": "fruit",
+          "cat": "nom"
+        },
+        {
+          "ar": "خَضْرَواتٌ",
+          "fr": "legumes",
+          "cat": "pluriel"
+        },
+        {
+          "ar": "مُخْتَلِفٌ",
+          "fr": "different",
+          "cat": "adjectif",
+          "note": "imprime : مُخْتَلِفَةٌ"
+        },
+        {
+          "ar": "خَلَقَ",
+          "fr": "il a cree",
+          "cat": "verbe"
+        },
+        {
+          "ar": "الجَمالُ",
+          "fr": "la beaute",
+          "cat": "nom"
+        },
+        {
+          "ar": "عَمَّ",
+          "fr": "au sujet de quoi ?",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "يَتَحَدَّثُ",
+          "fr": "il parle",
+          "cat": "verbe"
+        },
+        {
+          "ar": "فُصُولُ السَّنَةِ",
+          "fr": "les saisons de l'annee",
+          "cat": "expression"
+        },
+        {
+          "ar": "كَيْفَ تَكُونُ الأَرْضُ",
+          "fr": "comment est la terre ?",
+          "cat": "expression"
+        },
+        {
+          "ar": "فائِدَةٌ",
+          "fr": "utilite, avantage",
+          "cat": "nom"
+        },
+        {
+          "ar": "الشَّبابُ",
+          "fr": "la jeunesse",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَعُودُ",
+          "fr": "il revient",
+          "cat": "verbe"
+        },
+        {
+          "ar": "العُمْرُ",
+          "fr": "la vie, l'age",
+          "cat": "nom"
+        },
+        {
+          "ar": "طَوِيلٌ",
+          "fr": "long",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "ماءُ البَحْرِ",
+          "fr": "l'eau de la mer",
+          "cat": "expression"
+        },
+        {
+          "ar": "عَذْبٌ",
+          "fr": "doux (se dit de l'eau)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "القَمَرُ",
+          "fr": "la lune",
+          "cat": "nom"
+        },
+        {
+          "ar": "قَرِيبٌ",
+          "fr": "proche",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "الشَّمْسُ",
+          "fr": "le soleil",
+          "cat": "nom"
+        },
+        {
+          "ar": "بارِدَةٌ",
+          "fr": "froide",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "ضاحِكُونَ",
+          "fr": "riant (pluriel)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "مَسْرُورُونَ",
+          "fr": "contents (pluriel)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "مُبْتَسِمُونَ",
+          "fr": "souriant (pluriel)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "خائِفُونَ",
+          "fr": "effrayes (pluriel)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "رَجُلٌ",
+          "fr": "homme",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَسْجِدٌ",
+          "fr": "mosquee",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَصْنَعٌ",
+          "fr": "usine",
+          "cat": "nom"
+        },
+        {
+          "ar": "ساعَةٌ",
+          "fr": "montre, heure",
+          "cat": "nom"
+        },
+        {
+          "ar": "سَيّارَةٌ",
+          "fr": "voiture",
+          "cat": "nom"
+        },
+        {
+          "ar": "الشّارِعُ",
+          "fr": "la rue",
+          "cat": "nom"
+        },
+        {
+          "ar": "الطَّرِيقُ",
+          "fr": "la route",
+          "cat": "nom"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre en phrase complete a 6 questions sur le dialogue (la derniere : preference d'une saison et pourquoi) (pdf p. 68)",
+          "items": 6
+        },
+        {
+          "n": 2,
+          "type": "introduire لَيْتَ devant 5 phrases (modele : الربيع دائم -> ليت الربيع دائم) : العمر طويل ; الشباب يعود ; ماء البحر عذب ; القمر قريب ; الشمس باردة (pdf pp. 68-69)",
+          "items": 5
+        },
+        {
+          "n": 3,
+          "type": "substituer l'etat (modele : خرج الناس وهم فرحون -> ضاحكون) avec مسرورون, مبتسمون, فرحون, خائفون (pdf p. 69)",
+          "items": 4
+        },
+        {
+          "n": 4,
+          "type": "introduire إنَّ devant 5 phrases (في الطريق رجل ; في المدرسة مسجد ; في المدينة مصنع ; في يدي ساعة ; في الشارع سيارة) (pdf p. 70)",
+          "items": 5
+        }
+      ],
+      "a_verifier": [
+        "VERIFIE AU ZOOM : pdf p. 67 a 200 dpi : imprime « فاكِهَةٌ وخَضْرواتٌ مُخْتَلِفَةٌ » ; conforme",
+        "exercice 1, question 6 : 'ماذا تحب من الفصول ولماذا ؟' (question d'opinion, pas de reponse type)",
+        "exercice 2 : les phrases a transformer sont imprimees sans voyelles ; le modele donne la voyelle de l'accusatif apres لَيْتَ"
+      ]
+    },
+    {
+      "id": "T2-LECT-U7-L2",
+      "livre": "T2 lecture",
+      "unite": "7.2",
+      "titre_ar": "الماءُ",
+      "titre_fr": "L'eau",
+      "pages_pdf": [
+        71,
+        73
+      ],
+      "forme": "texte scientifique simple (2 paragraphes) sur les proprietes de l'eau, ses types (douce, salee) et ses etats (glace, vapeur), avec un verset cite (non recopie) + 4 exercices ; la lecon commence en haut de pdf p. 71 et se termine en bas de pdf p. 73",
+      "notions": [
+        "description d'un liquide : السّائِلُ الشَّفّافُ، العَدِيمُ اللَّوْنِ وَالطَّعْمِ وَالرّائِحَةِ ; Allah l'a rendu necessaire a la vie",
+        "eau douce (عَذْبٌ : rivieres, sources, la plupart des lacs) et eau salee (مِلْحٌ : mers, certains puits) ; construction avec أَمّا ... فَـ pour opposer deux sujets : أَمّا ماءُ الأَنْهارِ فَعَذْبٌ وَأَمّا ماءُ البِحارِ فَمِلْحٌ",
+        "etats de l'eau : si la temperature descend a zero degre ou moins, l'eau devient glace (ثَلْجٌ) ; si elle monte beaucoup, l'eau devient vapeur (بُخارٌ) ; verbe تَحَوَّلَ إِلَى",
+        "types d'exercices : vrai ou faux, repondre, transformer avec أَمّا ... فَـ, donner le singulier de pluriels brises"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "الماءُ",
+          "fr": "l'eau",
+          "cat": "nom"
+        },
+        {
+          "ar": "سائِلٌ",
+          "fr": "liquide",
+          "cat": "nom"
+        },
+        {
+          "ar": "شَفّافٌ",
+          "fr": "transparent",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "عَدِيمُ اللَّوْنِ",
+          "fr": "sans couleur",
+          "cat": "expression"
+        },
+        {
+          "ar": "لَوْنٌ",
+          "fr": "couleur",
+          "cat": "nom"
+        },
+        {
+          "ar": "طَعْمٌ",
+          "fr": "gout",
+          "cat": "nom"
+        },
+        {
+          "ar": "رائِحَةٌ",
+          "fr": "odeur",
+          "cat": "nom"
+        },
+        {
+          "ar": "جَعَلَ",
+          "fr": "il a rendu, il a fait",
+          "cat": "verbe"
+        },
+        {
+          "ar": "مُهِمٌّ لِلْحَياةِ",
+          "fr": "important pour la vie",
+          "cat": "expression"
+        },
+        {
+          "ar": "الحَياةُ",
+          "fr": "la vie",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَقُولُ",
+          "fr": "il dit",
+          "cat": "verbe"
+        },
+        {
+          "ar": "آيَةٌ",
+          "fr": "verset",
+          "cat": "nom"
+        },
+        {
+          "ar": "عَذْبٌ",
+          "fr": "doux (eau)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "مِلْحٌ",
+          "fr": "sale",
+          "cat": "adjectif",
+          "note": "aussi : sel"
+        },
+        {
+          "ar": "نَهْرٌ",
+          "fr": "fleuve, riviere",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَنْهارٌ",
+          "fr": "fleuves (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : نَهْرٌ"
+        },
+        {
+          "ar": "عُيُونٌ",
+          "fr": "sources (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : عَيْنٌ"
+        },
+        {
+          "ar": "مُعْظَمُ",
+          "fr": "la plupart de",
+          "cat": "nom"
+        },
+        {
+          "ar": "بُحَيْراتٌ",
+          "fr": "lacs (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : بُحَيْرَةٌ"
+        },
+        {
+          "ar": "بِحارٌ",
+          "fr": "mers (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : بَحْرٌ"
+        },
+        {
+          "ar": "آبارٌ",
+          "fr": "puits (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : بِئْرٌ"
+        },
+        {
+          "ar": "فَأَمّا",
+          "fr": "quant a",
+          "cat": "particule"
+        },
+        {
+          "ar": "الحَرارَةُ",
+          "fr": "la chaleur",
+          "cat": "nom"
+        },
+        {
+          "ar": "مُنْخَفِضَةٌ",
+          "fr": "basse",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "دَرَجَةٌ",
+          "fr": "degre",
+          "cat": "nom"
+        },
+        {
+          "ar": "الصِّفْرُ",
+          "fr": "zero",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَقَلُّ مِنْ ذلِكَ",
+          "fr": "moins que cela",
+          "cat": "expression"
+        },
+        {
+          "ar": "تَحَوَّلَ",
+          "fr": "il s'est transforme",
+          "cat": "verbe"
+        },
+        {
+          "ar": "ثَلْجٌ",
+          "fr": "glace, neige",
+          "cat": "nom"
+        },
+        {
+          "ar": "ثُلُوجٌ",
+          "fr": "glaces, neiges (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : ثَلْجٌ (ajoute par moi)"
+        },
+        {
+          "ar": "مُرْتَفِعَةٌ",
+          "fr": "elevee",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "بُخارٌ",
+          "fr": "vapeur",
+          "cat": "nom"
+        },
+        {
+          "ar": "بَرَدَ",
+          "fr": "il s'est refroidi",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَبَخَّرَ",
+          "fr": "il s'est evapore",
+          "cat": "verbe"
+        },
+        {
+          "ar": "ما الآيَةُ",
+          "fr": "quel verset ?",
+          "cat": "expression"
+        },
+        {
+          "ar": "هَلْ ماءُ البُحَيْراتِ عَذْبٌ",
+          "fr": "l'eau des lacs est-elle douce ?",
+          "cat": "expression"
+        },
+        {
+          "ar": "مَتَى يَصِيرُ الماءُ ثَلْجاً",
+          "fr": "quand l'eau devient-elle glace ?",
+          "cat": "expression"
+        },
+        {
+          "ar": "يَصِيرُ",
+          "fr": "il devient",
+          "cat": "verbe"
+        },
+        {
+          "ar": "عَلِيٌّ",
+          "fr": "Ali (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "فَيْصَلٌ",
+          "fr": "Fayçal (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "أَمِينٌ",
+          "fr": "Amin (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "عادِلٌ",
+          "fr": "Adil (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "حُسَيْنٌ",
+          "fr": "Hussein (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "صالِحٌ",
+          "fr": "Salih (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "واسِعٌ",
+          "fr": "spacieux",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "ضَيِّقٌ",
+          "fr": "etroit",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "قَصِيرٌ",
+          "fr": "court, petit",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "مِسْطَرَةٌ",
+          "fr": "regle",
+          "cat": "nom"
+        },
+        {
+          "ar": "سَوائِلُ",
+          "fr": "liquides (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : سائِلٌ (ajoute par moi)"
+        },
+        {
+          "ar": "رَوائِحُ",
+          "fr": "odeurs (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : رائِحَةٌ (ajoute par moi)"
+        },
+        {
+          "ar": "أَلْوانٌ",
+          "fr": "couleurs (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : لَوْنٌ (ajoute par moi)"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "dire 'صحيح' ou 'خطأ' pour 5 phrases sur le texte (pdf pp. 71-72)",
+          "items": 5
+        },
+        {
+          "n": 2,
+          "type": "repondre en phrase complete a 3 questions sur le texte (pdf p. 72)",
+          "items": 3
+        },
+        {
+          "n": 3,
+          "type": "transformer avec أمّا ... فـ selon le modele (ماء الأنهار عذب وماء البحار ملح -> أمّا ماء الأنهار فعذب وأمّا ماء البحار فملح) ; 5 phrases (pdf pp. 72-73)",
+          "items": 5
+        },
+        {
+          "n": 4,
+          "type": "donner le singulier de 8 pluriels : ثلوج, آبار, بحار, بحيرات, عيون, روائح, سوائل, ألوان (pdf p. 73)",
+          "items": 8
+        }
+      ],
+      "a_verifier": [
+        "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : texte lu a 100 dpi sans zoom ; le verset n'est pas recopie",
+        "exercice 3 : la phrase 5 'مسطرة حسين طويلة ومسطرة صالح قصيرة' porte des voyelles partielles",
+        "'ثُلُوجٌ' etc. : singuliers ajoutes par moi, non imprimes"
+      ]
+    },
+    {
+      "id": "T2-LECT-U7-L3",
+      "livre": "T2 lecture",
+      "unite": "7.3",
+      "titre_ar": "التَّدْرِيباتُ الكِتابِيَّةُ",
+      "titre_fr": "Exercices ecrits (unite 7)",
+      "pages_pdf": [
+        74,
+        76
+      ],
+      "forme": "4 exercices ecrits : completer avec une liste, ordonner des mots, relier des contraires, transformer des phrases nominales en phrases verbales avec un verbe donne ; la page 74 comporte un trait de separation en haut puis 'الدرس الثالث' ; l'unite 8 commence a la page 77",
+      "notions": [
+        "completer avec un mot de la liste : مَفْتُوحَة, الحَرّ, الصَّيْف, مُتَفَتِّحَة, الرَّبِيع (5 phrases)",
+        "ordonner des mots de 4 lignes pour former une phrase utile",
+        "contraires : مُرْتَفِعَة / مُنْخَفِضَة ; بَعِيد / قَرِيب ; عَذْب / مِلْح ; واسِع / ضَيِّق",
+        "transformer une phrase nominale en phrase verbale : الطُّلّابُ يَسْتَمِعُونَ إِلَى الدَّرْسِ (جَلَسَ) -> جَلَسَ الطُّلّابُ لِيَسْتَمِعُوا إِلَى الدَّرْسِ (5 phrases avec خَرَجَ / جَلَسَ)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "لَبِسْتُ",
+          "fr": "j'ai mis (un vetement)",
+          "cat": "verbe"
+        },
+        {
+          "ar": "المَلابِسُ الخَفِيفَةُ",
+          "fr": "les vetements legers",
+          "cat": "expression"
+        },
+        {
+          "ar": "الحَرُّ",
+          "fr": "la chaleur",
+          "cat": "nom"
+        },
+        {
+          "ar": "كانَ شَدِيداً",
+          "fr": "il etait fort",
+          "cat": "expression"
+        },
+        {
+          "ar": "مُعْتَدِلٌ",
+          "fr": "temperé",
+          "cat": "adjectif",
+          "note": "imprime : مُعْتَدِلاً"
+        },
+        {
+          "ar": "دَرَجَةُ الحَرارَةِ",
+          "fr": "la temperature",
+          "cat": "expression"
+        },
+        {
+          "ar": "عالِيَةٌ",
+          "fr": "elevee",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "النَّوافِذُ",
+          "fr": "les fenetres",
+          "cat": "pluriel",
+          "note": "singulier : نافِذَةٌ"
+        },
+        {
+          "ar": "مَفْتُوحَةٌ",
+          "fr": "ouvertes",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "مُتَفَتِّحَةٌ",
+          "fr": "epanouies",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "الأَزْهارُ",
+          "fr": "les fleurs",
+          "cat": "pluriel"
+        },
+        {
+          "ar": "جَمِيلٌ",
+          "fr": "beau",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "فُصُولَ",
+          "fr": "saisons",
+          "cat": "pluriel",
+          "note": "imprime : فُصُولَ السَّنَةِ"
+        },
+        {
+          "ar": "مُخْتَلِفَةٌ",
+          "fr": "differentes",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "عَلِمْتُ",
+          "fr": "j'ai su",
+          "cat": "verbe"
+        },
+        {
+          "ar": "مَسْرُورٌ",
+          "fr": "content",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "رَجَعَ",
+          "fr": "il est revenu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "المَدْرَسَةُ",
+          "fr": "l'ecole",
+          "cat": "nom"
+        },
+        {
+          "ar": "البَرْدُ",
+          "fr": "le froid",
+          "cat": "nom"
+        },
+        {
+          "ar": "ثَلْجٌ",
+          "fr": "glace",
+          "cat": "nom",
+          "note": "imprime : ثَلْجاً"
+        },
+        {
+          "ar": "صارَ",
+          "fr": "il est devenu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "مُرْتَفِعَةٌ",
+          "fr": "elevee",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "مُنْخَفِضَةٌ",
+          "fr": "basse",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "الأَشْجارُ",
+          "fr": "les arbres",
+          "cat": "pluriel",
+          "note": "singulier : شَجَرَةٌ"
+        },
+        {
+          "ar": "يَشْرَبُونَ",
+          "fr": "ils boivent",
+          "cat": "verbe"
+        },
+        {
+          "ar": "الشّايُ",
+          "fr": "le the",
+          "cat": "nom"
+        },
+        {
+          "ar": "جَلَسَ",
+          "fr": "il s'est assis",
+          "cat": "verbe"
+        },
+        {
+          "ar": "الأَوْلادُ",
+          "fr": "les garcons, les enfants",
+          "cat": "pluriel",
+          "note": "singulier : وَلَدٌ"
+        },
+        {
+          "ar": "يَلْعَبُونَ",
+          "fr": "ils jouent",
+          "cat": "verbe"
+        },
+        {
+          "ar": "كُرَةُ القَدَمِ",
+          "fr": "le football",
+          "cat": "expression"
+        },
+        {
+          "ar": "الضُّيُوفُ",
+          "fr": "les invites",
+          "cat": "pluriel",
+          "note": "singulier : ضَيْفٌ"
+        },
+        {
+          "ar": "يَتَجَوَّلُونَ",
+          "fr": "ils se promenent",
+          "cat": "verbe"
+        },
+        {
+          "ar": "حَوْلَ",
+          "fr": "autour de",
+          "cat": "preposition"
+        },
+        {
+          "ar": "المَدِينَةُ",
+          "fr": "la ville",
+          "cat": "nom"
+        },
+        {
+          "ar": "الأَبْناءُ",
+          "fr": "les fils, les enfants",
+          "cat": "pluriel"
+        },
+        {
+          "ar": "يَسْتَمِعُونَ",
+          "fr": "ils ecoutent",
+          "cat": "verbe"
+        },
+        {
+          "ar": "القِصَّةُ",
+          "fr": "l'histoire",
+          "cat": "nom"
+        },
+        {
+          "ar": "النَّوْمُ",
+          "fr": "le sommeil",
+          "cat": "nom"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "completer 5 phrases avec un mot de la liste (pdf p. 74)",
+          "items": 5
+        },
+        {
+          "n": 2,
+          "type": "ordonner les mots de 4 lignes pour former une phrase utile (pdf p. 75)",
+          "items": 4
+        },
+        {
+          "n": 3,
+          "type": "relier chaque mot de (أ) a son contraire de (ب) : مرتفعة / منخفضة, بعيد / قريب, عذب / ملح, واسع / ضيق (pdf p. 75)",
+          "items": 4
+        },
+        {
+          "n": 4,
+          "type": "transformer la phrase nominale en phrase verbale avec le verbe entre parentheses (خرج, جلس) selon le modele ; 5 phrases (pdf pp. 75-76)",
+          "items": 5
+        }
+      ],
+      "a_verifier": [
+        "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : exercice 1 : la liste est dans la colonne de gauche ; les phrases sont lues a 100 dpi",
+        "exercice 4 : chaque item est suivi de points de suspension pour la reponse ; reponses non imprimees",
+        "'مُعْتَدِلٌ' : forme ajoutee par moi (imprime : مُعْتَدِلاً)"
+      ]
+    }
+  ]
+}

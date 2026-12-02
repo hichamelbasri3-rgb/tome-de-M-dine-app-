@@ -1,0 +1,474 @@
+{
+ "_description": "Grammaire T1, lecons 14 et 15 (pdf 79-88). Pluriels releves comme entrees separees (cat 'pluriel') ; 'boite' = encadre 'mots nouveaux'.",
+ "fiches": [
+  {
+   "id": "T1-GRAM-L14",
+   "livre": "T1 grammaire",
+   "unite": "-",
+   "titre_ar": "الدرس الرابع عشر",
+   "titre_fr": "Lecon 14 : أنتم et نحن, suffixes ـكم et ـنا, le passe a la 2e personne du pluriel et a la 1re du pluriel, أيّ",
+   "pages_pdf": [
+    79,
+    83
+   ],
+   "forme": "dialogue entre un groupe de jeunes et Hamid + 6 exercices + encadre de mots nouveaux",
+   "notions": [
+    "salutation complete et reponse : السَّلامُ عَلَيْكُمْ — وَعَلَيْكُمُ السَّلامُ وَرَحْمَةُ اللهِ وَبَرَكاتُهُ",
+    "formule d'accueil : أَهْلاً وَسَهْلاً وَمَرْحَباً",
+    "souhait pour un malade : شَفاهُ اللهُ",
+    "pronoms sujets : أَنْتُمْ (vous, masculin pluriel) et نَحْنُ (nous)",
+    "suffixes possessifs : ـكُمْ (votre) et ـنا (notre) : بَيْتُنا, بَيْتُكُمْ, أُمُّنا, عَمُّكُمْ, لُغَتُنا, دِينُنا",
+    "passe a la 2e personne du pluriel : ذَهَبْتُمْ (vous etes alles) ; a la 1re personne du pluriel : ذَهَبْنا (nous sommes alles)",
+    "le mot interrogatif أَيّ (quel ?) suivi d'un nom indefini au genitif : أَيُّ يَوْمٍ ؟ أَيُّ شَهْرٍ ؟ أَيُّ كُلِّيَّةٍ ؟ فِي أَيِّ مَدْرَسَةٍ ؟ مِنْ أَيِّ بَلَدٍ ؟",
+    "noms des facultes : كُلِّيَّةُ الطِّبِّ, الهَنْدَسَةِ, الشَّرِيعَةِ, التِّجارَةِ",
+    "jours et mois : يَوْمُ السَّبْتِ, شَهْرُ رَجَب",
+    "pluriels irreguliers : إِخْوَة / إِخْوان (de أَخ), حَفَدَة (de حَفِيد), كُلِّيّات, نَصارَى",
+    "exercice 6 : passer du singulier au pluriel pour le sujet pronominal (أَنْتَ ← أَنْتُمْ)",
+    "lecture de noms propres : villes, pays et noms de prophetes et d'anges en graphie arabe"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "أَنْتُمْ",
+     "fr": "vous (masculin pluriel)",
+     "cat": "pronom"
+    },
+    {
+     "ar": "نَحْنُ",
+     "fr": "nous",
+     "cat": "pronom"
+    },
+    {
+     "ar": "ـكُمْ",
+     "fr": "votre, vos (suffixe)",
+     "cat": "suffixe possessif"
+    },
+    {
+     "ar": "ـنا",
+     "fr": "notre, nos (suffixe)",
+     "cat": "suffixe possessif"
+    },
+    {
+     "ar": "ذَهَبْتُمْ",
+     "fr": "vous etes alles",
+     "cat": "verbe"
+    },
+    {
+     "ar": "ذَهَبْنا",
+     "fr": "nous sommes alles",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَيّ",
+     "fr": "quel, quelle ?",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "أَهْلاً وَسَهْلاً وَمَرْحَباً",
+     "fr": "bienvenue (formule d'accueil)",
+     "cat": "expression",
+     "note": "boite"
+    },
+    {
+     "ar": "السَّلامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكاتُهُ",
+     "fr": "que la paix, la misericorde d'Allah et ses benedictions soient sur vous (salutation complete)",
+     "cat": "expression"
+    },
+    {
+     "ar": "شَفاهُ اللهُ",
+     "fr": "qu'Allah le guerisse (souhait pour un malade)",
+     "cat": "expression"
+    },
+    {
+     "ar": "حَفِيدٌ",
+     "fr": "petit-fils (fils du fils ou de la fille)",
+     "cat": "nom",
+     "note": "boite ; pluriel حَفَدَةٌ"
+    },
+    {
+     "ar": "حَفَدَةٌ",
+     "fr": "petits-enfants (pluriel)",
+     "cat": "pluriel",
+     "note": "boite ; singulier : حَفِيدٌ"
+    },
+    {
+     "ar": "كُلِّيَّةٌ",
+     "fr": "faculte",
+     "cat": "nom",
+     "note": "boite ; pluriel كُلِّيّاتٌ"
+    },
+    {
+     "ar": "كُلِّيّاتٌ",
+     "fr": "facultes (pluriel)",
+     "cat": "pluriel",
+     "note": "boite ; singulier : كُلِّيَّةٌ"
+    },
+    {
+     "ar": "كُلِّيَّةُ الطِّبِّ",
+     "fr": "faculte de medecine",
+     "cat": "expression",
+     "note": "boite"
+    },
+    {
+     "ar": "كُلِّيَّةُ الهَنْدَسَةِ",
+     "fr": "faculte d'ingenierie",
+     "cat": "expression",
+     "note": "boite"
+    },
+    {
+     "ar": "كُلِّيَّةُ الشَّرِيعَةِ",
+     "fr": "faculte de droit islamique (charia)",
+     "cat": "expression",
+     "note": "boite"
+    },
+    {
+     "ar": "كُلِّيَّةُ التِّجارَةِ",
+     "fr": "faculte de commerce",
+     "cat": "expression",
+     "note": "boite"
+    },
+    {
+     "ar": "دُسْتُورٌ",
+     "fr": "constitution, charte",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "إِخْوانٌ",
+     "fr": "freres (pluriel, variante de إِخْوَة)",
+     "cat": "pluriel",
+     "note": "boite ; singulier : أَخٌ"
+    },
+    {
+     "ar": "اليُونانُ",
+     "fr": "la Grece",
+     "cat": "nom propre",
+     "note": "boite"
+    },
+    {
+     "ar": "نَصْرانِيٌّ",
+     "fr": "chretien",
+     "cat": "adjectif",
+     "note": "boite ; pluriel نَصارَى"
+    },
+    {
+     "ar": "نَصارَى",
+     "fr": "chretiens (pluriel)",
+     "cat": "pluriel",
+     "note": "boite ; singulier : نَصْرانِيٌّ"
+    },
+    {
+     "ar": "دِينٌ",
+     "fr": "religion",
+     "cat": "nom"
+    },
+    {
+     "ar": "رَبٌّ",
+     "fr": "Seigneur",
+     "cat": "nom"
+    },
+    {
+     "ar": "إِسْلامٌ",
+     "fr": "islam",
+     "cat": "nom"
+    },
+    {
+     "ar": "قِبْلَةٌ",
+     "fr": "qibla (direction de la priere)",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَحْكَمَةٌ",
+     "fr": "tribunal",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَطارٌ",
+     "fr": "aeroport",
+     "cat": "nom"
+    },
+    {
+     "ar": "زِيارَةٌ",
+     "fr": "visite",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَوْمُ السَّبْتِ",
+     "fr": "le samedi",
+     "cat": "expression"
+    },
+    {
+     "ar": "شَهْرٌ",
+     "fr": "mois",
+     "cat": "nom"
+    },
+    {
+     "ar": "رَجَبٌ",
+     "fr": "Rajab (septieme mois du calendrier musulman)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "لَنْدَنُ",
+     "fr": "Londres",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "بارِيسُ",
+     "fr": "Paris",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "باكِسْتانُ",
+     "fr": "Pakistan",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "إِصْطَنْبُولُ",
+     "fr": "Istanbul",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "وِلْيَمُ",
+     "fr": "William (prenom masculin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "إِدْوَرْدُ",
+     "fr": "Edward (prenom masculin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "إِبْراهِيمُ",
+     "fr": "Ibrahim (Abraham)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "إِسْماعِيلُ",
+     "fr": "Ismail (Ismael)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "إِسْحاقُ",
+     "fr": "Ishaq (Isaac)",
+     "cat": "nom propre",
+     "note": "graphie imprimee إسحـق"
+    },
+    {
+     "ar": "يَعْقُوبُ",
+     "fr": "Yaqub (Jacob)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أَيُّوبُ",
+     "fr": "Ayyub (Job)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "سُلَيْمانُ",
+     "fr": "Sulayman (Salomon)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "داوُدُ",
+     "fr": "Dawud (David)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "يُونُسُ",
+     "fr": "Yunus (Jonas)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "إِدْرِيسُ",
+     "fr": "Idris",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "جِبْرِيلُ",
+     "fr": "Jibril (l'ange Gabriel)",
+     "cat": "nom propre",
+     "note": "graphie imprimee جَبْرَئِيل"
+    },
+    {
+     "ar": "مِيكائِيلُ",
+     "fr": "Mikail (l'ange Michel)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "فِرْعَوْنُ",
+     "fr": "Pharaon",
+     "cat": "nom propre"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "repondre a 10 questions ecrites au 'vous' (qui etes-vous, ou est votre maison, votre langue, votre ecole...)",
+     "items": 10
+    },
+    {
+     "n": 2,
+     "type": "lire et ecrire 11 phrases au 'nous' et 'vous' (religion, Coran, Kaaba...) plus la phrase 12 isolee (إخواني، ذهبنا)",
+     "items": 12
+    },
+    {
+     "n": 3,
+     "type": "ajouter un nom a un pronom suffixe ـنا ou ـكم (modele بيت → بيتنا / بيتكم ; 9 mots)",
+     "items": 9
+    },
+    {
+     "n": 4,
+     "type": "lire 5 questions-reponses avec أيّ (jour, mois, faculte, ecole, pays)",
+     "items": 5
+    },
+    {
+     "n": 5,
+     "type": "lire et ecrire 18 noms propres (villes, pays, prophetes, anges)",
+     "items": 18
+    },
+    {
+     "n": 6,
+     "type": "lire le modele et transformer 5 phrases du 'tu' au 'vous' (ذهبتَ → ذهبتم)",
+     "items": 5
+    }
+   ],
+   "a_verifier": [
+    "NOTE (texte non repris dans l'application ; sans effet sur les entrees) : dialogue p. 79-80 : orthographe de 'اختبار' (non present ici) ; la fin du dialogue (Hamid / Yusuf) est lue a 100 dpi",
+    "les phrases de salutations sont des formules figees ; elles sont relevees comme expressions",
+    "'جَبْرَئِيل' : le livre imprime une hamza sur le ya ; on garde جِبْرِيل comme forme de reference et on note la variante"
+   ]
+  },
+  {
+   "id": "T1-GRAM-L15",
+   "livre": "T1 grammaire",
+   "unite": "-",
+   "titre_ar": "الدرس الخامس عشر",
+   "titre_fr": "Lecon 15 : أنتنّ, suffixe ـكنّ, tableau des pronoms isoles, le passe a toutes les personnes (1re, 2e)",
+   "pages_pdf": [
+    84,
+    88
+   ],
+   "forme": "dialogue de jeunes filles + 7 exercices + encadre de mots nouveaux + tableau des pronoms isoles",
+   "notions": [
+    "pronom sujet feminin pluriel : أَنْتُنَّ (vous, feminin pluriel)",
+    "suffixe feminin pluriel : ـكُنَّ (votre) et ـهُنَّ (leur, fem.) : أُمُّكُنَّ, بَيْتُكُنَّ, حالُكُنَّ",
+    "tableau des pronoms isoles (الضَّمائِرُ المُنْفَصِلَةُ) : هُوَ, هِيَ, هُمْ, هُنَّ, أَنْتَ, أَنْتِ, أَنْتُمْ, أَنْتُنَّ, أَنا, نَحْنُ",
+    "exemples du tableau : هُوَ طالِبٌ, هِيَ طالِبَةٌ, هُمْ طُلّابٌ, هُنَّ طالِباتٌ, أَنْتَ طالِبٌ, أَنْتِ طالِبَةٌ, أَنْتُمْ طُلّابٌ, أَنْتُنَّ طالِباتٌ, أَنا طالِبٌ / طالِبَةٌ, نَحْنُ طُلّابٌ / طالِباتٌ",
+    "passe : ذَهَبْتَ, ذَهَبْتِ, ذَهَبْتُمْ, ذَهَبْتُنَّ, ذَهَبْتُ, ذَهَبْنا (tableau de la page 88)",
+    "suffixes d'interlocuteur (ضَمِيرٌ مُتَّصِلٌ لِلْمُخاطَب) : ـكَ, ـكِ, ـكُمْ, ـكُنَّ (exercice 5)",
+    "suffixes du locuteur : ـي, ـنا (exercice 6)",
+    "question de temps : مَتَى ... ؟ ; reponse avec قَبْلَ et بَعْدَ : قَبْلَ أُسْبُوعٍ, بَعْدَ شَهْرٍ, قَبْلَ الأَذانِ, بَعْدَ الصَّلاةِ",
+    "verbe de retour : رَجَعْنا (nous sommes revenus)",
+    "إِحْدَى + pronom feminin pluriel : إِحْداهُنَّ (l'une d'elles)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "أَنْتُنَّ",
+     "fr": "vous (feminin pluriel)",
+     "cat": "pronom"
+    },
+    {
+     "ar": "ـكُنَّ",
+     "fr": "votre (feminin pluriel) (suffixe)",
+     "cat": "suffixe possessif"
+    },
+    {
+     "ar": "ذَهَبْتِ",
+     "fr": "tu es allee (feminin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "ذَهَبْتُنَّ",
+     "fr": "vous etes allees (feminin pluriel)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "رَجَعَ",
+     "fr": "il est revenu",
+     "cat": "verbe",
+     "note": "boite"
+    },
+    {
+     "ar": "رَجَعْنا",
+     "fr": "nous sommes revenus",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مَتَى",
+     "fr": "quand ?",
+     "cat": "interrogatif",
+     "note": "boite"
+    },
+    {
+     "ar": "قَبْلَ",
+     "fr": "avant",
+     "cat": "preposition",
+     "note": "boite"
+    },
+    {
+     "ar": "أُسْبُوعٌ",
+     "fr": "semaine",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "أَذانٌ",
+     "fr": "appel a la priere",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "اخْتِبارٌ",
+     "fr": "examen, epreuve",
+     "cat": "nom"
+    },
+    {
+     "ar": "إِحْدَى",
+     "fr": "l'une (feminin)",
+     "cat": "nom"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "repondre a 6 questions ecrites au 'vous' feminin pluriel",
+     "items": 6
+    },
+    {
+     "n": 2,
+     "type": "mettre au feminin pluriel le sujet de 7 questions 'أأنتم ... ؟' (modele donne)",
+     "items": 7
+    },
+    {
+     "n": 3,
+     "type": "changer le pronom de 6 phrases du masculin pluriel au feminin pluriel (modele donne)",
+     "items": 6
+    },
+    {
+     "n": 4,
+     "type": "completer 7 questions avec le pronom qui convient (أنتَ, أنتِ, أنتم, أنتنّ)",
+     "items": 7
+    },
+    {
+     "n": 5,
+     "type": "completer 8 phrases avec un suffixe d'interlocuteur (ـكَ, ـكُمْ, ـكِ, ـكُنَّ)",
+     "items": 8
+    },
+    {
+     "n": 6,
+     "type": "completer 8 phrases avec un pronom de locuteur (أنا ou نحن)",
+     "items": 8
+    },
+    {
+     "n": 7,
+     "type": "lire et ecrire 5 phrases avec قبل et بعد (mot souligne dans le livre)",
+     "items": 5
+    }
+   ],
+   "a_verifier": [
+    "VERIFIE AU ZOOM : pdf p. 88 a 200 dpi : imprime « ذَهَبْتُنَّ » ; conforme",
+    "l'encadre 'الكلمات الجديدة' (p. 88) et le tableau des pronoms isoles sont sur la meme page 88",
+    "exercice 5 : le premier mot de chaque phrase est donne sans voyelles, a rapprocher du suffixe attendu"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+  "_description": "Grammaire T1, lecon 18 (pdf 97-101). 'boite' = encadre 'mots nouveaux'. Les duels reguliers ne sont pas des entrees de vocabulaire (formes derivees) ; seuls les duels irreguliers sont releves.",
+  "fiches": [
+    {
+      "id": "T1-GRAM-L18",
+      "livre": "T1 grammaire",
+      "unite": "-",
+      "titre_ar": "الدرس الثامن عشر",
+      "titre_fr": "Lecon 18 : كَمْ (combien ?) et le duel (المثنّى)",
+      "pages_pdf": [
+        97,
+        101
+      ],
+      "forme": "dialogue professeur / eleves + 6 exercices + encadre de mots nouveaux",
+      "notions": [
+        "كَمْ + nom singulier indefini a l'accusatif (التَّمْيِيز) : كَمْ أَخاً لَكَ ؟ كَمْ قَلَماً عِنْدَكَ ؟ كَمْ سَيّارَةً فِي الجامِعَةِ ؟",
+        "le nom apres كَمْ prend le tanwin fatha ; le livre demande de mettre la voyelle finale (exercice 3)",
+        "reponse avec واحِد (un) ou avec le duel : لِي أَخٌ واحِدٌ, لِي أُخْتانِ",
+        "duel masculin en ـانِ (au nominatif) : كِتابانِ, قَلَمانِ, كَلْبانِ, دَفْتَرانِ, مِفْتاحانِ, مَسْجِدانِ",
+        "duel feminin en ـتانِ : أُخْتانِ, عَجَلَتانِ, سَيّارَتانِ, نافِذَتانِ, مِسْطَرَتانِ, غُرْفَتانِ, رَكْعَتانِ, بَقَرَتانِ",
+        "accord de l'adjectif au duel : سَيّارَتانِ كَبِيرَتانِ وَسَيّارَتانِ صَغِيرَتانِ ; طِفْلانِ صَغِيرانِ",
+        "demonstratifs du duel : هذانِ (masculin) et هاتانِ (feminin) ; pronom : هُما",
+        "duels irreguliers a retenir : أَخَوانِ (de أَخ, indique dans le livre : الأَخُ مُثَنَّاةٌ : أَخَوانِ), ابْنانِ, امْرَأَتانِ",
+        "organes pairs au duel : عَيْنانِ, أُذُنانِ, يَدانِ, رِجْلانِ",
+        "exercice 6 : former le duel de 12 mots (سيارة, طبيبة, ولد, لغة, صديق, تاجر, ملعقة, مدرس, باب, اسم, هذا, هذه)",
+        "l'annee compte deux fetes : عِيدُ الفِطْرِ et عِيدُ الأَضْحَى ; la priere de l'aube : رَكْعَتانِ"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "كَمْ",
+          "fr": "combien ?",
+          "cat": "interrogatif",
+          "note": "boite"
+        },
+        {
+          "ar": "عِيدٌ",
+          "fr": "fete (religieuse)",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "عَجَلَةٌ",
+          "fr": "roue",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "عَجَلاتٌ",
+          "fr": "roues (pluriel)",
+          "cat": "pluriel",
+          "note": "boite ; singulier : عَجَلَةٌ"
+        },
+        {
+          "ar": "حَيٌّ",
+          "fr": "quartier",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "أَحْياءُ",
+          "fr": "quartiers (pluriel)",
+          "cat": "pluriel",
+          "note": "boite ; singulier : حَيٌّ"
+        },
+        {
+          "ar": "رِيالٌ",
+          "fr": "riyal (monnaie)",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "رِيالاتٌ",
+          "fr": "riyals (pluriel)",
+          "cat": "pluriel",
+          "note": "boite ; singulier : رِيالٌ"
+        },
+        {
+          "ar": "رَكْعَةٌ",
+          "fr": "rak'a (unite de la priere)",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "رَكَعاتٌ",
+          "fr": "rak'at (pluriel)",
+          "cat": "pluriel",
+          "note": "boite ; singulier : رَكْعَةٌ"
+        },
+        {
+          "ar": "مِسْطَرَةٌ",
+          "fr": "regle (instrument)",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "مَساطِرُ",
+          "fr": "regles (pluriel)",
+          "cat": "pluriel",
+          "note": "boite ; singulier : مِسْطَرَةٌ"
+        },
+        {
+          "ar": "سَنَةٌ",
+          "fr": "annee",
+          "cat": "nom"
+        },
+        {
+          "ar": "عِيدُ الفِطْرِ",
+          "fr": "fete de la rupture du jeune",
+          "cat": "expression"
+        },
+        {
+          "ar": "عِيدُ الأَضْحَى",
+          "fr": "fete du sacrifice",
+          "cat": "expression"
+        },
+        {
+          "ar": "هذانِ",
+          "fr": "ces deux (masculin)",
+          "cat": "demonstratif"
+        },
+        {
+          "ar": "هاتانِ",
+          "fr": "ces deux (feminin)",
+          "cat": "demonstratif"
+        },
+        {
+          "ar": "هُما",
+          "fr": "eux deux, elles deux",
+          "cat": "pronom"
+        },
+        {
+          "ar": "أَخَوانِ",
+          "fr": "deux freres (duel irregulier)",
+          "cat": "duel",
+          "note": "de أَخٌ"
+        },
+        {
+          "ar": "ابْنانِ",
+          "fr": "deux fils (duel)",
+          "cat": "duel",
+          "note": "de ابْنٌ"
+        },
+        {
+          "ar": "امْرَأَتانِ",
+          "fr": "deux femmes (duel)",
+          "cat": "duel",
+          "note": "de امْرَأَةٌ"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre a 11 questions en utilisant le duel ('كم قلماً عندك ؟', ...) ; l'enonce rappelle 'الأخ مثناة : أخوان'",
+          "items": 11
+        },
+        {
+          "n": 2,
+          "type": "lire et ecrire 10 phrases au duel",
+          "items": 10
+        },
+        {
+          "n": 3,
+          "type": "lire les exemples puis completer 8 phrases 'كم ... ؟' avec un nom a l'accusatif",
+          "items": 8
+        },
+        {
+          "n": 4,
+          "type": "mettre le sujet au duel (10 phrases, modele donne)",
+          "items": 10
+        },
+        {
+          "n": 5,
+          "type": "lire et ecrire 8 duels avec voyelles finales (كلبان, مكتبان, قميصان, أخوان, منديلان, مسطرتان, أختان, امرأتان)",
+          "items": 8
+        },
+        {
+          "n": 6,
+          "type": "former le duel de 12 mots",
+          "items": 12
+        }
+      ],
+      "a_verifier": [
+        "VERIFIE AU ZOOM : pdf p. 97 (livre p. 100) a 200 dpi : imprime « كم عَجَلَةً للدرّاجة » et « لها عَجَلَتانِ » ; مِسْطَرَة est imprime « مِسْطَرَةً » dans le livre de lecture (U11, p. 63) ; conformes",
+        "le bas de la page 97 repete des repliques qui debordent sur p. 98 (pdf p. 98 haut) : decoupage entre les pages controle",
+        "exercice 1, item 11 : le livre note entre parentheses la regle sur le duel de أخ"
+      ]
+    }
+  ]
+}

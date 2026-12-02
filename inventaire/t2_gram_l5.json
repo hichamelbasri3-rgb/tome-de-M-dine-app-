@@ -1,0 +1,497 @@
+{
+  "_description": "Grammaire T2, lecon 5 (pdf 30-35) : le sujet (الفاعل) et le complement d'objet (المفعول به) du verbe au passe, accord du verbe selon sa place, verbe + pronom complement. Dialogue de classe entre un professeur et ses eleves. Regles deduites des exercices ; textes non recopies ; pas de corriges imprimes.",
+  "fiches": [
+    {
+      "id": "T2-GRAM-L5",
+      "livre": "T2 grammaire",
+      "unite": "5",
+      "titre_ar": "الدَّرْسُ الخامِسُ",
+      "titre_fr": "Lecon 5 : le sujet et le complement d'objet ; verbe avant ou apres le sujet",
+      "pages_pdf": [
+        30,
+        35
+      ],
+      "forme": "dialogue de classe (qui a ouvert la porte, qui a casse le bureau, devoirs non faits) + 11 exercices + liste de 12 mots nouveaux (pdf p. 35)",
+      "notions": [
+        "dans la phrase verbale, l'ordre normal est : le verbe (الفِعْلُ), le sujet (الفاعِلُ, au nominatif), le complement d'objet (المَفْعُولُ بِهِ, a l'accusatif) : قَرَأَ الطّالِبُ القُرْآنَ ; كَتَبَ المُدَرِّسُ الدَّرْسَ ; فَتَحَتْ آمِنَةُ البابَ ; le verbe s'accorde en genre avec le sujet (فَتَحَتْ, شَرِبَ)",
+        "exercice d'analyse (exercice 4) : souligner une fois le sujet et deux fois l'objet et marquer la voyelle finale de chaque mot ; 10 phrases",
+        "complement d'objet a l'accusatif : changer en maf'ul bih 6 mots (القرآن, التفاح, الدرس, القهوة, الباب, القميص) avec la fatha finale ; sujets et objets definis pris dans la vie quotidienne",
+        "place du verbe : quand le verbe est avant le sujet il reste au singulier meme si le sujet est pluriel (ذَهَبَ الطُّلّابُ إِلَى المَلْعَبِ ; ذَهَبَتِ الطّالِباتُ إِلَى المَكْتَبَةِ) ; quand le sujet est avant le verbe (الطُّلّابُ ذَهَبُوا) le verbe s'accorde en genre et en nombre : exercices 7 et 8 (inversion de l'ordre dans 10 phrases)",
+        "deux verbes de suite avec un seul sujet : le premier verbe reste au singulier devant le sujet, le second prend le pronom pluriel : خَرَجَ الطُّلّابُ وَذَهَبُوا ; قَرَأَ الطُّلّابُ وَكَتَبُوا ; أَكَلَ النّاسُ وَشَرِبُوا (exercice 9)",
+        "verbe au passe + pronom complement suffixe : فَتَحْتُ + هُ = فَتَحْتُهُ ; فَتَحْتُ + ها = فَتَحْتُها ; forme de reponse a une question qui, qui a ... ? : أَنا فَتَحْتُهُ ; أَنا كَسَرْتُهُ ; lu a la 1re personne avec complement masculin ou feminin",
+        "reponse negative au passe avec ما : ما كَسَرْتُهُ ; ما رَجَعُوا ; ما كَتَبْتُها ; ما فَهِمْتُ الأَسْئِلَةَ",
+        "question avec أَ + passe a la 2e personne : أَفَهِمْتَ الدَّرْسَ ؟ أَكَتَبْتَ الأَجْوِبَةَ ؟",
+        "exercice de production : former une phrase avec chacun des 12 verbes (أَكَلَ, غَسَلَ, قَرَأَ, كَتَبَ, ضَرَبَ, قَتَلَ, دَخَلَ, خَرَجَ, حَفِظَ, شَرِبَ, فَهِمَ, سَمِعَ) ; former des phrases avec deux verbes et un sujet donne (exercice 9, 4 items)",
+        "verbes a deuxieme radical voyelle differente : فَتَحَ / كَسَرَ / ضَرَبَ (a, i ou fatha), شَرِبَ / فَهِمَ / حَفِظَ / سَمِعَ (kasra au 2e radical) ; premiere radical : voyelle du passe a la 3e pers. m. sg."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "مَنْ",
+          "fr": "qui",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "فَتَحَ",
+          "fr": "il a ouvert",
+          "cat": "verbe"
+        },
+        {
+          "ar": "بابٌ",
+          "fr": "porte",
+          "cat": "nom"
+        },
+        {
+          "ar": "نافِذَةٌ",
+          "fr": "fenetre",
+          "cat": "nom",
+          "note": "pluriel imprime : النَّوافِذُ"
+        },
+        {
+          "ar": "كَسَرَ",
+          "fr": "il a casse",
+          "cat": "verbe"
+        },
+        {
+          "ar": "مَكْتَبٌ",
+          "fr": "bureau (meuble)",
+          "cat": "nom"
+        },
+        {
+          "ar": "هاشِمٌ",
+          "fr": "Hachim (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "زَكَرِيّا",
+          "fr": "Zakariya (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "حَمْزَةُ",
+          "fr": "Hamza (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "عُثْمانُ",
+          "fr": "Uthman (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "عَبّاسٌ",
+          "fr": "Abbas (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "طَلْحَةُ",
+          "fr": "Talha (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "فَيْصَلُ",
+          "fr": "Fayçal (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "إِبْراهِيمُ",
+          "fr": "Ibrahim (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "الطُّلّابُ الجُدُدُ",
+          "fr": "les nouveaux etudiants",
+          "cat": "expression"
+        },
+        {
+          "ar": "المُدِيرُ",
+          "fr": "le directeur",
+          "cat": "nom"
+        },
+        {
+          "ar": "فَهِمَ",
+          "fr": "il a compris",
+          "cat": "verbe"
+        },
+        {
+          "ar": "كَتَبَ",
+          "fr": "il a ecrit",
+          "cat": "verbe"
+        },
+        {
+          "ar": "جَوابٌ",
+          "fr": "reponse",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَجْوِبَةٌ",
+          "fr": "reponses (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : جَوابٌ"
+        },
+        {
+          "ar": "سُؤالٌ",
+          "fr": "question",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَسْئِلَةٌ",
+          "fr": "questions (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : سُؤالٌ"
+        },
+        {
+          "ar": "حَفِظَ",
+          "fr": "il a appris par coeur",
+          "cat": "verbe"
+        },
+        {
+          "ar": "سُورَةٌ",
+          "fr": "sourate",
+          "cat": "nom"
+        },
+        {
+          "ar": "الفَجْرُ",
+          "fr": "l'aube",
+          "cat": "nom",
+          "note": "nom d'une sourate dans la phrase du dialogue (non recopie)"
+        },
+        {
+          "ar": "التِّينُ",
+          "fr": "la figue",
+          "cat": "nom",
+          "note": "nom d'une sourate dans la phrase du dialogue (non recopie)"
+        },
+        {
+          "ar": "أَيْضاً",
+          "fr": "aussi",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "الدَّرْسُ",
+          "fr": "la lecon",
+          "cat": "nom"
+        },
+        {
+          "ar": "جَيِّداً",
+          "fr": "bien",
+          "cat": "adverbe",
+          "note": "imprime : جَيِّداً"
+        },
+        {
+          "ar": "قَرَأَ",
+          "fr": "il a lu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "القُرْآنُ",
+          "fr": "le Coran",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "شَرِبَ",
+          "fr": "il a bu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "القَهْوَةُ",
+          "fr": "le cafe",
+          "cat": "nom"
+        },
+        {
+          "ar": "الضَّيْفُ",
+          "fr": "l'invite",
+          "cat": "nom"
+        },
+        {
+          "ar": "المُدَرِّسُ",
+          "fr": "le professeur",
+          "cat": "nom"
+        },
+        {
+          "ar": "الطِّفْلُ",
+          "fr": "l'enfant",
+          "cat": "nom"
+        },
+        {
+          "ar": "القَلَمُ",
+          "fr": "le stylo",
+          "cat": "nom"
+        },
+        {
+          "ar": "غَسَلَ",
+          "fr": "il a lave",
+          "cat": "verbe"
+        },
+        {
+          "ar": "مِنْدِيلٌ",
+          "fr": "mouchoir",
+          "cat": "nom",
+          "note": "imprime : المِنْدِيلَ ; ومِنْدِيلَكَ"
+        },
+        {
+          "ar": "أَكَلَ",
+          "fr": "il a mange",
+          "cat": "verbe"
+        },
+        {
+          "ar": "العِنَبُ",
+          "fr": "le raisin",
+          "cat": "nom"
+        },
+        {
+          "ar": "المَوْزُ",
+          "fr": "la banane",
+          "cat": "nom"
+        },
+        {
+          "ar": "زَوْجَةٌ",
+          "fr": "epouse",
+          "cat": "nom",
+          "note": "imprime : زَوْجَتُهُ"
+        },
+        {
+          "ar": "البَقَرَةُ",
+          "fr": "la vache",
+          "cat": "nom"
+        },
+        {
+          "ar": "الماءُ",
+          "fr": "l'eau",
+          "cat": "nom"
+        },
+        {
+          "ar": "ضَرَبَ",
+          "fr": "il a frappe",
+          "cat": "verbe"
+        },
+        {
+          "ar": "بِنْتٌ",
+          "fr": "fille",
+          "cat": "nom",
+          "note": "imprime : بِنْتَها"
+        },
+        {
+          "ar": "قَتَلَ",
+          "fr": "il a tue",
+          "cat": "verbe"
+        },
+        {
+          "ar": "حَيَّةٌ",
+          "fr": "serpent",
+          "cat": "nom"
+        },
+        {
+          "ar": "حَيّاتٌ",
+          "fr": "serpents (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : حَيَّةٌ"
+        },
+        {
+          "ar": "الحَجَرُ",
+          "fr": "la pierre",
+          "cat": "nom",
+          "note": "imprime : بِالحَجَرِ"
+        },
+        {
+          "ar": "العَصا",
+          "fr": "le baton",
+          "cat": "nom",
+          "note": "imprime : بِالعَصا"
+        },
+        {
+          "ar": "سَمِعَ",
+          "fr": "il a entendu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "الأَذانُ",
+          "fr": "l'appel a la priere",
+          "cat": "nom"
+        },
+        {
+          "ar": "المَسْجِدُ",
+          "fr": "la mosquee",
+          "cat": "nom"
+        },
+        {
+          "ar": "السَّبُّورَةُ",
+          "fr": "le tableau",
+          "cat": "nom",
+          "note": "imprime : عَلَى السَّبُّورَةِ"
+        },
+        {
+          "ar": "بَقّالٌ",
+          "fr": "epicier",
+          "cat": "nom",
+          "note": "imprime : البَقّالُ"
+        },
+        {
+          "ar": "دُكّانٌ",
+          "fr": "boutique",
+          "cat": "nom",
+          "note": "pluriel imprime : الدَّكاكِينَ"
+        },
+        {
+          "ar": "الساعَةُ الثّامِنَةُ",
+          "fr": "huit heures",
+          "cat": "expression"
+        },
+        {
+          "ar": "قَمِيصٌ",
+          "fr": "chemise",
+          "cat": "nom",
+          "note": "pluriel imprime : القُمْصانَ"
+        },
+        {
+          "ar": "قُمْصانٌ",
+          "fr": "chemises (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : قَمِيصٌ"
+        },
+        {
+          "ar": "الطَّبِيباتُ",
+          "fr": "les medecins (f.)",
+          "cat": "pluriel",
+          "note": "singulier : طَبِيبَةٌ"
+        },
+        {
+          "ar": "المُسْتَشْفَى",
+          "fr": "l'hopital",
+          "cat": "nom"
+        },
+        {
+          "ar": "التُّفّاحُ",
+          "fr": "la pomme",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَكْسُورٌ",
+          "fr": "casse",
+          "cat": "adjectif",
+          "note": "imprime : قَلَمُهُ مَكْسُورٌ"
+        },
+        {
+          "ar": "فَتَحْتُهُ",
+          "fr": "je l'ai ouvert",
+          "cat": "expression"
+        },
+        {
+          "ar": "فَتَحْتُها",
+          "fr": "je l'ai ouverte",
+          "cat": "expression"
+        },
+        {
+          "ar": "الأَوْلادُ",
+          "fr": "les enfants",
+          "cat": "pluriel",
+          "note": "singulier : وَلَدٌ"
+        },
+        {
+          "ar": "النّاسُ",
+          "fr": "les gens",
+          "cat": "nom"
+        },
+        {
+          "ar": "الطّالِباتُ",
+          "fr": "les etudiantes",
+          "cat": "pluriel"
+        },
+        {
+          "ar": "المُدَرِّسُونَ",
+          "fr": "les professeurs",
+          "cat": "pluriel"
+        },
+        {
+          "ar": "الفُصُولُ",
+          "fr": "les classes",
+          "cat": "pluriel"
+        },
+        {
+          "ar": "زُمَلاءُ",
+          "fr": "camarades",
+          "cat": "pluriel",
+          "note": "imprime : زُمَلائِي"
+        },
+        {
+          "ar": "أَخَواتٌ",
+          "fr": "sœurs",
+          "cat": "pluriel",
+          "note": "imprime : أَخَواتِي"
+        },
+        {
+          "ar": "التُّجّارُ",
+          "fr": "les commercants",
+          "cat": "pluriel"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre a 4 questions sur le dialogue (ou sont alles les nouveaux etudiants ; Talha a-t-il compris la lecon ; quelle sourate Ibrahim a apprise ; qui a ouvert les fenetres) (pdf p. 31)",
+          "items": 4
+        },
+        {
+          "n": 2,
+          "type": "cocher les phrases justes et marquer les fausses : 4 phrases (pdf p. 31)",
+          "items": 4
+        },
+        {
+          "n": 3,
+          "type": "observer le schema verbe / sujet / complement d'objet a partir de 4 exemples (القرآن, القهوة, الدرس, الباب) (pdf p. 32)",
+          "items": 4
+        },
+        {
+          "n": 4,
+          "type": "identifier le sujet et le complement d'objet dans 10 phrases ; un trait sous le sujet, deux sous l'objet, et mettre la voyelle finale (pdf p. 32)",
+          "items": 10
+        },
+        {
+          "n": 5,
+          "type": "completer 10 phrases avec des mots adaptes et les mettre en voyelles (pdf p. 33)",
+          "items": 10
+        },
+        {
+          "n": 6,
+          "type": "mettre 6 mots a l'accusatif comme complement d'objet : القرآن, التفاح, الدرس, القهوة, الباب, القميص (pdf p. 33)",
+          "items": 6
+        },
+        {
+          "n": 7,
+          "type": "observer l'inversion verbe-sujet dans 2 exemples (الطلاب ذهبوا -> ذهب الطلاب ; الطالبات ذهبن -> ذهبت الطالبات) (pdf p. 33)",
+          "items": 2
+        },
+        {
+          "n": 8,
+          "type": "mettre le verbe avant le sujet dans 10 phrases (modele : الأولاد شربوا القهوة -> شرب الأولاد القهوة) (pdf p. 34)",
+          "items": 10
+        },
+        {
+          "n": 9,
+          "type": "observer 3 exemples de deux verbes dont le second porte le pronom pluriel puis former des phrases semblables avec 4 couples de verbes (دخل/جلس ; ضرب/قتل ; قرأ/فهم ; سمع/ذهب) et les sujets/complements donnes (pdf pp. 34-35)",
+          "items": 7
+        },
+        {
+          "n": 10,
+          "type": "former une phrase avec chacun des 12 verbes (أكل, غسل, قرأ, كتب, ضرب, قتل, دخل, خرج, حفظ, شرب, فهم, سمع) (pdf p. 35)",
+          "items": 12
+        },
+        {
+          "n": 11,
+          "type": "observer la reponse avec pronom complement : من فتح الباب ؟ أنا فتحته (فتحتُ + هُ) ; من فتح النوافذ ؟ أنا فتحتها (فتحتُ + ها) (pdf p. 35)",
+          "items": 2
+        },
+        {
+          "n": 12,
+          "type": "liste de 12 mots nouveaux (الكلمات الجديدة) : العنب, الموز, التين, الفجر, جواب (ج أجوبة), سؤال (ج أسئلة), البقال, العصا, حية (ج حيات), سمع, فهم, شرب (pdf p. 35)",
+          "items": 12
+        }
+      ],
+      "a_verifier": [
+        "VERIFIE AU ZOOM : pdf pp. 34-35 a 200 dpi : exercice 9 (3 exemples, p. 34) se poursuit en haut de p. 35 sans nouveau numero (« كوّن جملا مثل هذه ... », 4 items), puis exercices 10 et 11 ; liste de mots nouveaux en fin de p. 35",
+        "exercice 5 : les mots a ajouter sont en pointilles, reponses non imprimees",
+        "'الفَجْرُ' et 'التِّينُ' : noms de sourates mentionnes dans le dialogue ; pas de verset recopie",
+        "exercice 4 : item 3 'أَكَلَ أُسامَةُ العِنَبَ وَأَكَلَتْ زَوْجَتُهُ المَوْزَ' ; item 8 'سمع بلال الأذان وذهب إلى المسجد' : deux verbes",
+        "VERIFIE AU ZOOM : pdf p. 30 a 200 dpi : imprime « فَهِمْتُه جَيِّداً » ; meme forme que l'entree"
+      ]
+    }
+  ]
+}

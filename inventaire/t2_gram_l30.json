@@ -1,0 +1,530 @@
+{
+  "_description": "Grammaire T2, lecon 30 (pdf 213-217) : le duel des verbes et des pronoms : passe (ذَهَبا, ذَهَبَتا), present (يَذْهَبانِ, تَذْهَبانِ) et imperatif (اِذْهَبا) au duel ; les pronoms duels (هُما, أَنْتُما, كُما, هُما) ; les « cinq verbes » (الأَفْعالُ الخَمْسَةُ) et leur regle : ils sont au rafa' par le maintien du nun et au nasb et au jazm par la chute du nun. Dialogue en classe : deux freres jumeaux nouvellement arrives (chinois) parlent de leur famille et de leurs projets d'etudes. Texte non recopie ; seuls les mots utiles sont releves ; pas de corriges imprimes.",
+  "fiches": [
+    {
+      "id": "T2-GRAM-L30",
+      "livre": "T2 grammaire",
+      "unite": "30",
+      "titre_ar": "الدَّرْسُ الثَّلاثُونَ",
+      "titre_fr": "Lecon 30 : le duel du verbe et des pronoms, les cinq verbes (الأفعال الخمسة)",
+      "pages_pdf": [
+        213,
+        217
+      ],
+      "forme": "dialogue en classe entre un professeur et deux jumeaux (pdf pp. 213-214) + 8 exercices (pdf pp. 214-217) ; pas de liste de mots nouveaux ; la lecon 31 commence a pdf p. 218",
+      "notions": [
+        "dialogue : deux garcons se tiennent a la porte ; le professeur les accueille et leur demande d'ou ils viennent (de Chine) et quand ils sont arrives (hier) ; il devine qu'ils sont jumeaux a leur ressemblance ; ils donnent leur nom (al-Hasan et al-Husayn) ; ils ont deux freres qui travaillent dans un bureau de compagnie aerienne et deux sœurs qui etudient dans le secondaire ; deux autres sœurs sont mortes en bas age ; ils veulent etudier ensuite a la faculte de droit religieux et a la faculte du Coran ; le professeur leur souhaite reussite et leur dit d'attendre la fin du cours pour aller voir le surveillant, et de prendre les livres au programme a la bibliotheque",
+        "le passe au duel : ذَهَبا (m.), ذَهَبَتا (f.) ; presents au duel : يَذْهَبانِ, تَذْهَبانِ (rafa' avec nun) ; au nasb et au jazm : لَنْ يَذْهَبا, لَمْ يَذْهَبا (chute du nun) ; imperatif au duel : اِذْهَبا ; exemples du dialogue : وَصَلْتُما, وَصَلْنا, مَرْحَباً بِكُما, ما أَسْماؤُكُما ?, أَلَكُما إِخْوَةٌ ?, دَرَسا, تَدْرُسانِ, ماتَتا",
+        "le dialogue illustre l'accord duel : أَنْتُما, هُما, نَحْنُ طالِبانِ جَدِيدانِ, أَخْرَيانِ (f. duel, apres أُخْتانِ), أَخَوانِ وَأُخْتانِ, الأَخَوانِ فَيَعْمَلانِ, الأُخْتانِ فَتَدْرُسانِ ; le pronom suffixe duel ـكُما (« de vous deux »)",
+        "exercice 2 : mettre ذَهَبَ au passe avec le pronom qui convient (4 phrases ; formes attendues non imprimees : ذَهَبا, ذَهَبَتا, ذَهَبْتُما, ذَهَبْتُما) ; exercice 3 : mettre يَذْهَبُ au present (4 phrases : يَذْهَبانِ, تَذْهَبانِ, تَذْهَبانِ, تَذْهَبانِ) ; exercice 4 : imperatif اِذْهَبْ (2 phrases : اِذْهَبا)",
+        "exercice 5 : le livre donne 5 phrases « يُرِيدانِ أَنْ ... » ; entre parentheses, un present au rafa' (يَذْهَبانِ, يَلْعَبانِ, يَشْرَبانِ, يَسْمَعانِ, يَجْلِسانِ) ; consigne : completer la phrase avec ce verbe en changeant ce qu'il faut, c'est-a-dire le mettre au nasb apres أَنْ (chute du nun : يَذْهَبا, يَلْعَبا, يَشْرَبا, يَسْمَعا, يَجْلِسا) ; formes attendues non imprimees ; exercice 6 : completer 4 phrases avec un pronom suffixe convenable (رَأَيْتُهُما, قَرَأْتُهُما, رَأَيْتُكُما, أَسْأَلُكُما عَنْ بَلَدِكُما)",
+        "exercice 7 : repondre a 5 questions avec un verbe au duel (خَرَجا, ...)",
+        "les cinq verbes (الأَفْعالُ الخَمْسَةُ) : exercice 8 : tableau rafa' / nasb / jazm de 5 formes : يَذْهَبانِ (لَنْ يَذْهَبا, لَمْ يَذْهَبا), يَذْهَبُونَ (لَنْ يَذْهَبُوا, لَمْ يَذْهَبُوا), تَذْهَبانِ (لَنْ تَذْهَبا, لَمْ تَذْهَبا), تَذْهَبُونَ (لَنْ تَذْهَبُوا, لَمْ تَذْهَبُوا), تَذْهَبِينَ (لَنْ تَذْهَبِي, لَمْ تَذْهَبِي) ; regle imprimee : « ces verbes se mettent au rafa' par le maintien du nun, et au nasb et au jazm par la chute du nun »",
+        "formules : وَفَّقَكُمَا اللهُ (que Dieu vous donne la reussite) ; مَرْحَباً بِكُما (bienvenue a vous deux) ; نَحْنُ مِنَ الصِّينِ ; مِنْ أَيْنَ أَنْتُما ? ; أَتَوْأَمانِ أَنْتُما ? ; عَرَفْتُ مِنَ الشَّبَهِ ; فِي الصِّغَرِ",
+        "emploi de يُمْكِنُكُما أَنْ + subjonctif au duel (يُمْكِنُكُما أَنْ تَذْهَبا) ; de بَعْدَ انْتِهاءِ الحِصَّةِ ; l'adjectif au duel : جَدِيدانِ, الكُتُبَ المُقَرَّرَةَ"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "فَتًى",
+          "fr": "garcon, jeune homme",
+          "cat": "nom",
+          "note": "imprime au duel : فَتَيانِ / الفَتَيانِ"
+        },
+        {
+          "ar": "اِدْخُلا",
+          "fr": "entrez (a deux)",
+          "cat": "verbe",
+          "note": "imperatif duel"
+        },
+        {
+          "ar": "مَنْ أَنْتُما",
+          "fr": "qui etes-vous (tous deux) ?",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَنْتُما",
+          "fr": "vous deux",
+          "cat": "pronom"
+        },
+        {
+          "ar": "هُما",
+          "fr": "eux deux",
+          "cat": "pronom"
+        },
+        {
+          "ar": "طالِبانِ جَدِيدانِ",
+          "fr": "deux nouveaux etudiants",
+          "cat": "expression"
+        },
+        {
+          "ar": "مَرْحَباً بِكُما",
+          "fr": "bienvenue a vous deux",
+          "cat": "expression"
+        },
+        {
+          "ar": "مِنْ أَيْنَ أَنْتُما",
+          "fr": "d'ou etes-vous tous deux ?",
+          "cat": "expression"
+        },
+        {
+          "ar": "الصِّينُ",
+          "fr": "la Chine",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "مَتَى وَصَلْتُما",
+          "fr": "quand etes-vous arrives ?",
+          "cat": "expression"
+        },
+        {
+          "ar": "وَصَلْنا أَمْسِ",
+          "fr": "nous sommes arrives hier",
+          "cat": "expression"
+        },
+        {
+          "ar": "تَوْأَمٌ",
+          "fr": "jumeau",
+          "cat": "nom",
+          "note": "imprime au duel : أَتَوْأَمانِ أَنْتُما"
+        },
+        {
+          "ar": "الشَّبَهُ",
+          "fr": "la ressemblance",
+          "cat": "nom"
+        },
+        {
+          "ar": "بَيْنَكُما",
+          "fr": "entre vous deux",
+          "cat": "expression"
+        },
+        {
+          "ar": "ما أَسْماؤُكُما",
+          "fr": "quels sont vos noms ?",
+          "cat": "expression"
+        },
+        {
+          "ar": "اسْمٌ",
+          "fr": "nom",
+          "cat": "nom",
+          "note": "imprime : اسْمِي, اسْمُهُ"
+        },
+        {
+          "ar": "أَسْماءٌ",
+          "fr": "noms",
+          "cat": "pluriel",
+          "note": "singulier : اسْمٌ"
+        },
+        {
+          "ar": "الحَسَنُ",
+          "fr": "al-Hasan (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "الحُسَيْنُ",
+          "fr": "al-Husayn (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "إِخْوَةٌ",
+          "fr": "freres (et sœurs)",
+          "cat": "pluriel"
+        },
+        {
+          "ar": "أَخَواتٌ",
+          "fr": "sœurs",
+          "cat": "pluriel",
+          "note": "singulier : أُخْتٌ"
+        },
+        {
+          "ar": "أَخَوانِ",
+          "fr": "deux freres",
+          "cat": "expression"
+        },
+        {
+          "ar": "أُخْتانِ",
+          "fr": "deux sœurs",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَلَكُما إِخْوَةٌ وَأَخَواتٌ",
+          "fr": "avez-vous des freres et des sœurs ?",
+          "cat": "expression"
+        },
+        {
+          "ar": "مَكْتَبُ خُطُوطٍ جَوِّيَّةٍ",
+          "fr": "bureau de compagnie aerienne",
+          "cat": "expression"
+        },
+        {
+          "ar": "خُطُوطٌ جَوِّيَّةٌ",
+          "fr": "lignes aeriennes",
+          "cat": "expression"
+        },
+        {
+          "ar": "مَعْهَدُ اللُّغَةِ",
+          "fr": "l'institut de langue",
+          "cat": "expression"
+        },
+        {
+          "ar": "مَعْهَدٌ",
+          "fr": "institut",
+          "cat": "nom"
+        },
+        {
+          "ar": "قَبْلَ سَنَواتٍ",
+          "fr": "il y a des annees",
+          "cat": "expression"
+        },
+        {
+          "ar": "المَدْرَسَةُ الثّانَوِيَّةُ",
+          "fr": "l'ecole secondaire",
+          "cat": "expression"
+        },
+        {
+          "ar": "أُخْرَى",
+          "fr": "autre (f.)",
+          "cat": "adjectif",
+          "note": "imprime au duel : أُخْرَيانِ"
+        },
+        {
+          "ar": "ماتَتا",
+          "fr": "elles (deux) sont mortes",
+          "cat": "verbe"
+        },
+        {
+          "ar": "فِي الصِّغَرِ",
+          "fr": "dans la petite enfance",
+          "cat": "expression"
+        },
+        {
+          "ar": "كُلِّيَّةٌ",
+          "fr": "faculte",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَيُّ كُلِّيَّةٍ",
+          "fr": "quelle faculte ?",
+          "cat": "expression"
+        },
+        {
+          "ar": "دِراسَةٌ",
+          "fr": "etude",
+          "cat": "nom"
+        },
+        {
+          "ar": "بَعْدَ دِراسَةِ اللُّغَةِ العَرَبِيَّةِ",
+          "fr": "apres l'etude de la langue arabe",
+          "cat": "expression"
+        },
+        {
+          "ar": "كُلِّيَّةُ الشَّرِيعَةِ",
+          "fr": "la faculte de charia (droit religieux)",
+          "cat": "expression"
+        },
+        {
+          "ar": "كُلِّيَّةُ القُرْآنِ الكَرِيمِ",
+          "fr": "la faculte du Coran noble",
+          "cat": "expression"
+        },
+        {
+          "ar": "وَفَّقَكُما اللهُ",
+          "fr": "que Dieu vous donne la reussite (a vous deux)",
+          "cat": "expression"
+        },
+        {
+          "ar": "المُراقِبُ",
+          "fr": "le surveillant",
+          "cat": "nom"
+        },
+        {
+          "ar": "لا تَذْهَبا",
+          "fr": "n'allez pas (a deux)",
+          "cat": "expression"
+        },
+        {
+          "ar": "مَشْغُولٌ",
+          "fr": "occupe",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "يُمْكِنُكُما أَنْ تَذْهَبا",
+          "fr": "vous pouvez aller",
+          "cat": "expression"
+        },
+        {
+          "ar": "اِنْتِهاءُ الحِصَّةِ",
+          "fr": "la fin du cours",
+          "cat": "expression"
+        },
+        {
+          "ar": "الكُتُبُ المُقَرَّرَةُ",
+          "fr": "les livres au programme",
+          "cat": "expression"
+        },
+        {
+          "ar": "خُذا",
+          "fr": "prenez (a deux)",
+          "cat": "verbe",
+          "note": "imperatif duel"
+        },
+        {
+          "ar": "اِذْهَبا",
+          "fr": "allez (a deux)",
+          "cat": "verbe",
+          "note": "imperatif duel"
+        },
+        {
+          "ar": "ذَهَبَتا",
+          "fr": "elles (deux) sont allees",
+          "cat": "verbe"
+        },
+        {
+          "ar": "عِيادَةُ أُمِّهِما",
+          "fr": "la visite a leur mere (malade)",
+          "cat": "expression"
+        },
+        {
+          "ar": "المُصَلَّى",
+          "fr": "le lieu de priere",
+          "cat": "nom"
+        },
+        {
+          "ar": "الصَّيْدَلِيَّةُ",
+          "fr": "la pharmacie",
+          "cat": "nom"
+        },
+        {
+          "ar": "الطَّبِيبَةُ",
+          "fr": "la doctoresse",
+          "cat": "nom"
+        },
+        {
+          "ar": "المَهْجَعُ",
+          "fr": "le dortoir",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَلْعَبانِ كُرَةَ السَّلَّةِ",
+          "fr": "ils jouent au basket-ball",
+          "cat": "expression"
+        },
+        {
+          "ar": "يَشْرَبانِ القَهْوَةَ",
+          "fr": "ils boivent du cafe",
+          "cat": "expression"
+        },
+        {
+          "ar": "يَسْمَعانِ الأَخْبارَ",
+          "fr": "ils ecoutent les nouvelles",
+          "cat": "expression"
+        },
+        {
+          "ar": "يَجْلِسانِ أَمامَ المُدَرِّسِ",
+          "fr": "ils sont assis devant le professeur",
+          "cat": "expression"
+        },
+        {
+          "ar": "الأَفْعالُ الخَمْسَةُ",
+          "fr": "les cinq verbes (formes a nun)",
+          "cat": "expression"
+        },
+        {
+          "ar": "ثُبُوتُ النُّونِ",
+          "fr": "le maintien du nun",
+          "cat": "expression"
+        },
+        {
+          "ar": "حَذْفُ النُّونِ",
+          "fr": "la chute du nun",
+          "cat": "expression"
+        },
+        {
+          "ar": "إِعْرابٌ",
+          "fr": "analyse grammaticale, declinaison",
+          "cat": "nom",
+          "note": "imprime : إِعْرابُ الأَفْعالِ الخَمْسَةِ"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre a 5 questions sur le dialogue (pdf p. 214)",
+          "items": 5
+        },
+        {
+          "n": 2,
+          "type": "mettre ذهب au passe avec le pronom convenable : 4 phrases (pdf p. 215)",
+          "items": 4
+        },
+        {
+          "n": 3,
+          "type": "mettre يذهب au present avec le pronom convenable : 4 phrases (pdf p. 215)",
+          "items": 4
+        },
+        {
+          "n": 4,
+          "type": "mettre اذهب a l'imperatif avec le pronom convenable : 2 phrases (pdf p. 215)",
+          "items": 2
+        },
+        {
+          "n": 5,
+          "type": "mettre au nasb (apres أن) 5 verbes au present du duel donnes entre parentheses (pdf p. 216)",
+          "items": 5
+        },
+        {
+          "n": 6,
+          "type": "completer 4 phrases avec un pronom suffixe convenable (pdf p. 216)",
+          "items": 4
+        },
+        {
+          "n": 7,
+          "type": "repondre a 5 questions avec un verbe au duel (pdf p. 216)",
+          "items": 5
+        },
+        {
+          "n": 8,
+          "type": "tableau des 5 verbes avec rafa' / nasb / jazm ; regle d'analyse imprimee (pdf p. 217)",
+          "items": 15
+        }
+      ],
+      "a_verifier": [
+        "VERIFIE AU ZOOM : pp. 213-214 relues a 200 dpi ; une entree retiree (فِتْيانٌ)",
+        "VERIFIE AU ZOOM : pdf pp. 213-214 a 200 dpi : seul le duel est imprime (« يقف بالباب فتيان » = deux jeunes gens ; « من الفَتَيان؟ ») ; le pluriel فِتْيانٌ n'est pas imprime : entree retiree",
+        "'تَوْأَمٌ' : singulier ajoute par moi ; le livre imprime 'أَتَوْأَمانِ'",
+        "VERIFIE AU ZOOM : pdf p. 213 a 200 dpi : imprime « فيعملان في مكتب خطوط جَوِّيَّة » ; conforme (voyelles finales de moi)",
+        "VERIFIE AU ZOOM : pdf p. 214 a 200 dpi : « نريد أن نذهب إلى المراقب » / « لا تذهبا إليه الآن فإنه مشغول » : une personne (surveillant) ; traduction de moi",
+        "'المُصَلَّى' : lu dans l'exercice 3 ; voyelles ajoutees par moi",
+        "exercices 2 a 7 : formes attendues non imprimees ; les resumes de notions en donnent la lecture probable",
+        "VERIFIE AU ZOOM : pdf p. 217 a 200 dpi : 5 lignes (يذهبان، يذهبون، تذهبان، تذهبون، تذهبين) x 3 etats + regle « ترفع بثبوت النون وتنصب وتجزم بحذف النون » ; conforme",
+        "fin de la lecon 30 : le tableau des cinq verbes et la regle occupent la partie haute de pdf p. 217 ; la lecon 31 s'ouvre a pdf p. 218 (confirme)"
+      ]
+    },
+    {
+      "id": "T2-GRAM-TAB-VERBES",
+      "livre": "T2 grammaire",
+      "unite": "tableau",
+      "titre_ar": "أَقْسامُ الفِعْلِ",
+      "titre_fr": "Tableau recapitulatif : les categories de verbes",
+      "pages_pdf": [
+        212,
+        212
+      ],
+      "forme": "tableau recapitulatif pleine page (pdf p. 212, ecriture calligraphiee) entre la lecon 29 et la lecon 30 ; 6 colonnes : الفِعْلُ, الماضِي, المُضارِعُ المَرْفُوعُ, المُضارِعُ المَنْصُوبُ, المُضارِعُ المَجْزُومُ, الأَمْرُ ; pas d'exercice",
+      "notions": [
+        "classement des verbes : السّالِمُ (regulier) : كَتَبَ / يَكْتُبُ / لَنْ يَكْتُبَ / لَمْ يَكْتُبْ / اُكْتُبْ",
+        "المَهْمُوزُ (a hamza) : أَكَلَ / يَأْكُلُ / لَنْ يَأْكُلَ / لَمْ يَأْكُلْ / كُلْ ; سَأَلَ / يَسْأَلُ / لَنْ يَسْأَلَ / لَمْ يَسْأَلْ / اِسْأَلْ ; قَرَأَ / يَقْرَأُ / لَنْ يَقْرَأَ / لَمْ يَقْرَأْ / اِقْرَأْ",
+        "المُضَعَّفُ (redouble) : عَدَّ / يَعُدُّ / لَنْ يَعُدَّ / لَمْ يَعُدَّ / عُدَّ ; شَمَّ / يَشُمُّ / لَنْ يَشُمَّ / لَمْ يَشُمَّ / شُمَّ ; جَدَّ / يَجِدُّ / لَنْ يَجِدَّ / لَمْ يَجِدَّ / جِدَّ",
+        "المُعْتَلُّ الفاءِ (المِثالُ : assimile) : وَقَفَ / يَقِفُ / لَنْ يَقِفَ / لَمْ يَقِفْ / قِفْ",
+        "المُعْتَلُّ العَيْنِ (الأَجْوَفُ : creux) : قالَ / يَقُولُ / لَنْ يَقُولَ / لَمْ يَقُلْ / قُلْ ; باعَ / يَبِيعُ / لَنْ يَبِيعَ / لَمْ يَبِعْ / بِعْ ; نامَ / يَنامُ / لَنْ يَنامَ / لَمْ يَنَمْ / نَمْ",
+        "المُعْتَلُّ اللّامِ (النّاقِصُ : defectif) : مَشَى / يَمْشِي / لَنْ يَمْشِيَ / لَمْ يَمْشِ / اِمْشِ ; نَسِيَ / يَنْسَى / لَنْ يَنْسَى / لَمْ يَنْسَ / اِنْسَ ; نَهَى / يَنْهَى / لَنْ يَنْهَى / لَمْ يَنْهَ / اِنْهَ ; دَعا / يَدْعُو / لَنْ يَدْعُوَ / لَمْ يَدْعُ / اُدْعُ",
+        "اللَّفِيفُ المَقْرُونُ (deux radicales faibles adjacentes) : كَوَى / يَكْوِي / لَنْ يَكْوِيَ / لَمْ يَكْوِ / اِكْوِ",
+        "اللَّفِيفُ المَفْرُوقُ (deux radicales faibles separees) : وَقَى / يَقِي / لَنْ يَقِيَ / لَمْ يَقِ / قِ"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "أَقْسامُ الفِعْلِ",
+          "fr": "les categories de verbes",
+          "cat": "expression"
+        },
+        {
+          "ar": "السّالِمُ",
+          "fr": "le verbe regulier (sain)",
+          "cat": "nom"
+        },
+        {
+          "ar": "المَهْمُوزُ",
+          "fr": "le verbe a hamza",
+          "cat": "nom"
+        },
+        {
+          "ar": "المُضَعَّفُ",
+          "fr": "le verbe redouble",
+          "cat": "nom"
+        },
+        {
+          "ar": "المُعْتَلُّ الفاءِ",
+          "fr": "le verbe assimile (premiere radicale faible)",
+          "cat": "expression",
+          "note": "aussi appele المِثالُ"
+        },
+        {
+          "ar": "المِثالُ",
+          "fr": "le verbe assimile",
+          "cat": "nom"
+        },
+        {
+          "ar": "المُعْتَلُّ العَيْنِ",
+          "fr": "le verbe creux (deuxieme radicale faible)",
+          "cat": "expression",
+          "note": "aussi appele الأَجْوَفُ"
+        },
+        {
+          "ar": "الأَجْوَفُ",
+          "fr": "le verbe creux",
+          "cat": "nom"
+        },
+        {
+          "ar": "المُعْتَلُّ اللّامِ",
+          "fr": "le verbe defectif (troisieme radicale faible)",
+          "cat": "expression",
+          "note": "aussi appele النّاقِصُ"
+        },
+        {
+          "ar": "النّاقِصُ",
+          "fr": "le verbe defectif",
+          "cat": "nom"
+        },
+        {
+          "ar": "اللَّفِيفُ المَقْرُونُ",
+          "fr": "le verbe lafif maqroun (deux radicales faibles adjacentes)",
+          "cat": "expression"
+        },
+        {
+          "ar": "اللَّفِيفُ المَفْرُوقُ",
+          "fr": "le verbe lafif mafrouq (deux radicales faibles separees)",
+          "cat": "expression"
+        },
+        {
+          "ar": "المُضارِعُ",
+          "fr": "le present (l'inaccompli)",
+          "cat": "nom"
+        },
+        {
+          "ar": "الماضِي",
+          "fr": "le passe (l'accompli)",
+          "cat": "nom"
+        },
+        {
+          "ar": "الأَمْرُ",
+          "fr": "l'imperatif",
+          "cat": "nom"
+        },
+        {
+          "ar": "جَدَّ",
+          "fr": "il s'est applique, il a ete serieux",
+          "cat": "verbe",
+          "note": "present : يَجِدُّ ; imperatif : جِدَّ "
+        },
+        {
+          "ar": "نَهَى",
+          "fr": "il a interdit",
+          "cat": "verbe",
+          "note": "present : يَنْهَى ; imperatif : اِنْهَ"
+        },
+        {
+          "ar": "وَقَى",
+          "fr": "il a protege",
+          "cat": "verbe",
+          "note": "present : يَقِي ; imperatif : قِ"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "tableau en ecriture calligraphiee, relu a 150 dpi : toutes les formes (6 colonnes x 14 verbes) sont confirmees ; les voyelles courtes et shadda sont lisibles",
+        "'جَدَّ / يَجِدُّ / لَنْ يَجِدَّ / لَمْ يَجِدَّ / جِدَّ' : confirme a 150 dpi",
+        "'وَقَى / يَقِي / لَنْ يَقِيَ / لَمْ يَقِ / قِ' : confirme a 150 dpi",
+        "page sans leçon propre : le tableau est un resume des categories etudiees aux lecons 26 a 29 ; il est place avant la lecon 30"
+      ]
+    }
+  ]
+}

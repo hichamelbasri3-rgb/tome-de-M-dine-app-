@@ -1,0 +1,445 @@
+{
+  "_description": "Expression T1, lecon 7 'وحدة النشاط والمراجعة' (unite d'activite et de revision), pdf 94-102 (la lecon 8 commence en milieu de page 102). Aucun dialogue : 7 rubriques d'exercices numerotees 'اولا' a 'سابعا' + une liste de 16 expressions importantes (تعبيرات هامة) : ces expressions portent note 'boite'. Numerotation des exercices continue ajoutee par moi.",
+  "fiches": [
+    {
+      "id": "T1-EXPR-L7",
+      "livre": "T1 expression",
+      "unite": "7",
+      "titre_ar": "وَحْدَةُ النَّشاطِ وَالمُراجَعَةِ",
+      "titre_fr": "Unite d'activite et de revision",
+      "pages_pdf": [
+        94,
+        102
+      ],
+      "forme": "pas de dialogue ; 7 rubriques (أولاً a سابعاً) de revision des lecons 1 a 6 : questions de reflexion, expressions importantes a repeter, questions generales, ecrire les questions correspondant a des reponses, repondre avec les mots indiques, former des phrases a partir d'un tableau, copier des maximes, employer des mots ; 9 pages",
+      "notions": [
+        "rubrique 1 : formules sociales a connaitre — saluer un ami, dire au revoir, salutation de l'islam, voeux d'Aid, visite a un malade, entree a la mosquee, formule d'engagement pour l'avenir (إِنْ شاءَ اللهُ)",
+        "rubrique 2 : seize expressions de communication a ecouter et repeter : كَيْفَ حالُكَ ؟ / بِخَيْرٍ الحَمْدُ لِلَّهِ ; مَرْحَباً ; أَهْلاً وَسَهْلاً / أَهْلاً بِكُمْ ; كُلَّ عامٍ وَأَنْتُمْ بِخَيْرٍ ; عِيدٌ سَعِيدٌ ; مِنْ فَضْلِكَ ; تَهانِينا ; لا أَسْتَطِيعُ ; مُناسَبَةٌ طَيِّبَةٌ ; لا أُصَدِّقُ ; أَلَيْسَ كَذلِكَ ؟ ; وَداعاً ; إِلى اللِّقاءِ ; بِكُلِّ سُرُورٍ ; شُكْراً جَزِيلاً ; وَفَّقَكَ اللهُ",
+        "rubrique 3 : sept questions generales sur sa vie d'etudiant (pavillon, priere du vendredi, sante du pere, lieu de dejeuner, qui soigne le malade, ou acheter des fruits, sa langue)",
+        "rubrique 4 : produire la question qui correspond a une reponse (7 reponses courtes : lieu, possession, position avec على et أمام, moyen de transport avec بـ, origine avec من)",
+        "rubrique 5 : repondre par une phrase complete en utilisant l'indication entre parentheses (heure, origine, moment du voyage, but avec لِـ + subjonctif, nombre avec باب واحد, symptome)",
+        "rubrique 6 : former cinq phrases avec un mot par colonne dans un tableau a cinq colonnes (أ a هـ) ; 8 lignes de reponse sont imprimees alors que la consigne annonce cinq phrases",
+        "rubrique 7 : employer sept noms dans des phrases de son invention (المستشفى, الطلاب, الجامعة, الفصل, الشعبة, الصلاة, الأذان) — 5 lignes sont imprimees pour 7 mots",
+        "maximes a copier : العِلْمُ نُورٌ ; اللهُ أَكْبَرُ ; الصَّبْرُ ضِياءٌ",
+        "l'heure de dire : فِي السّاعَةِ السّابِعَةِ والنِّصْفِ (7 h 30)",
+        "le but avec لِـ + subjonctif : لِأَتَعَلَّمَ اللُّغَةَ العَرَبِيَّةَ",
+        "consignes nouvelles : فَكِّرْ ثُمَّ أَجِبْ, اكْتُبْ أَسْئِلَةً لِهَذِهِ الأَجْوِبَةِ, أَجِبْ عَنِ الأَسْئِلَةِ الآتِيَةِ بِجُمَلٍ مُفِيدَةٍ مُسْتَعِيناً بِما بَيْنَ القَوْسَيْنِ, اخْتَرْ كَلِمَةً واحِدَةً مِنْ كُلِّ عَمُودٍ لِتُكَوِّنَ خَمْسَ جُمَلٍ مُفِيدَةٍ, اِنْسَخْ, اِسْتَعْمِلِ الأَسْماءَ الآتِيَةَ فِي جُمَلٍ مِنْ إِنْشائِكَ"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "تَحِيَّةُ الإِسْلامِ",
+          "fr": "la salutation de l'islam",
+          "cat": "expression"
+        },
+        {
+          "ar": "تَحِيَّةُ العِيدِ",
+          "fr": "la salutation de l'Aid",
+          "cat": "expression"
+        },
+        {
+          "ar": "وَداعٌ",
+          "fr": "adieu, congé",
+          "cat": "nom"
+        },
+        {
+          "ar": "عِنْدَ الوَداعِ",
+          "fr": "au moment de se quitter",
+          "cat": "expression"
+        },
+        {
+          "ar": "عِيادَةُ المَرِيضِ",
+          "fr": "visite a un malade",
+          "cat": "expression"
+        },
+        {
+          "ar": "كَيْفَ حالُكَ ؟",
+          "fr": "comment vas-tu ?",
+          "cat": "expression",
+          "note": "boite"
+        },
+        {
+          "ar": "بِخَيْرٍ، الحَمْدُ لِلَّهِ",
+          "fr": "bien, louange a Allah",
+          "cat": "expression",
+          "note": "boite"
+        },
+        {
+          "ar": "مَرْحَباً",
+          "fr": "bienvenue, bonjour",
+          "cat": "expression",
+          "note": "boite"
+        },
+        {
+          "ar": "أَهْلاً وَسَهْلاً",
+          "fr": "bienvenue",
+          "cat": "expression",
+          "note": "boite"
+        },
+        {
+          "ar": "أَهْلاً بِكُمْ",
+          "fr": "bienvenue a vous",
+          "cat": "expression",
+          "note": "boite"
+        },
+        {
+          "ar": "كُلَّ عامٍ وَأَنْتُمْ بِخَيْرٍ",
+          "fr": "que chaque annee vous trouve en bonne sante (voeux)",
+          "cat": "expression",
+          "note": "boite"
+        },
+        {
+          "ar": "عِيدٌ سَعِيدٌ",
+          "fr": "bonne fete",
+          "cat": "expression",
+          "note": "boite"
+        },
+        {
+          "ar": "مِنْ فَضْلِكَ",
+          "fr": "s'il te plait",
+          "cat": "expression",
+          "note": "boite"
+        },
+        {
+          "ar": "تَهانِينا",
+          "fr": "nos felicitations",
+          "cat": "expression",
+          "note": "boite"
+        },
+        {
+          "ar": "لا أَسْتَطِيعُ",
+          "fr": "je ne peux pas",
+          "cat": "expression",
+          "note": "boite"
+        },
+        {
+          "ar": "مُناسَبَةٌ طَيِّبَةٌ",
+          "fr": "belle occasion",
+          "cat": "expression",
+          "note": "boite"
+        },
+        {
+          "ar": "لا أُصَدِّقُ",
+          "fr": "je n'en crois pas mes yeux",
+          "cat": "expression",
+          "note": "boite"
+        },
+        {
+          "ar": "أَلَيْسَ كَذلِكَ ؟",
+          "fr": "n'est-ce pas ?",
+          "cat": "expression",
+          "note": "boite"
+        },
+        {
+          "ar": "وَداعاً",
+          "fr": "adieu",
+          "cat": "expression",
+          "note": "boite"
+        },
+        {
+          "ar": "إِلى اللِّقاءِ",
+          "fr": "au revoir",
+          "cat": "expression",
+          "note": "boite"
+        },
+        {
+          "ar": "بِكُلِّ سُرُورٍ",
+          "fr": "avec grand plaisir",
+          "cat": "expression",
+          "note": "boite"
+        },
+        {
+          "ar": "شُكْراً جَزِيلاً",
+          "fr": "merci beaucoup",
+          "cat": "expression",
+          "note": "boite"
+        },
+        {
+          "ar": "وَفَّقَكَ اللهُ",
+          "fr": "qu'Allah te donne la reussite",
+          "cat": "expression",
+          "note": "boite"
+        },
+        {
+          "ar": "إِنْ شاءَ اللهُ",
+          "fr": "si Allah le veut",
+          "cat": "expression"
+        },
+        {
+          "ar": "يُعالِجُ",
+          "fr": "il soigne",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَشْتَرِي",
+          "fr": "tu achetes (masculin)",
+          "cat": "verbe"
+        },
+        {
+          "ar": "الفاكِهَةُ",
+          "fr": "les fruits",
+          "cat": "nom"
+        },
+        {
+          "ar": "والِدٌ",
+          "fr": "pere",
+          "cat": "nom",
+          "note": "dans والِدُكَ : ton pere"
+        },
+        {
+          "ar": "حالُ",
+          "fr": "etat de",
+          "cat": "nom",
+          "note": "dans كَيْفَ حالُ والِدِكَ ؟"
+        },
+        {
+          "ar": "حَقِيبَةٌ",
+          "fr": "valise, sac",
+          "cat": "nom",
+          "note": "dans حَقِيبَتُهُ : son sac"
+        },
+        {
+          "ar": "دَفْتَرٌ",
+          "fr": "cahier",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَكْتَبٌ",
+          "fr": "bureau",
+          "cat": "nom"
+        },
+        {
+          "ar": "كُرْسِيٌّ",
+          "fr": "chaise",
+          "cat": "nom"
+        },
+        {
+          "ar": "عَلَى",
+          "fr": "sur",
+          "cat": "preposition"
+        },
+        {
+          "ar": "أَمامَ",
+          "fr": "devant",
+          "cat": "preposition"
+        },
+        {
+          "ar": "بُلْغارْيا",
+          "fr": "Bulgarie",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "تَحْضُرُ",
+          "fr": "tu viens, tu assistes (masculin)",
+          "cat": "verbe"
+        },
+        {
+          "ar": "أَحْضُرُ",
+          "fr": "je viens, j'assiste",
+          "cat": "verbe"
+        },
+        {
+          "ar": "النِّصْفُ",
+          "fr": "la moitie",
+          "cat": "nom"
+        },
+        {
+          "ar": "فِي السّاعَةِ السّابِعَةِ وَالنِّصْفِ",
+          "fr": "a sept heures et demie",
+          "cat": "expression"
+        },
+        {
+          "ar": "بِلادٌ مُخْتَلِفَةٌ",
+          "fr": "des pays differents",
+          "cat": "expression"
+        },
+        {
+          "ar": "عُطْلَةٌ",
+          "fr": "vacances, conge",
+          "cat": "nom",
+          "note": "forme imprimee : العُطْلَةُ"
+        },
+        {
+          "ar": "لِأَتَعَلَّمَ",
+          "fr": "afin que j'apprenne",
+          "cat": "expression"
+        },
+        {
+          "ar": "بابٌ واحِدٌ",
+          "fr": "une seule porte",
+          "cat": "expression"
+        },
+        {
+          "ar": "صُداعٌ",
+          "fr": "mal de tete",
+          "cat": "nom"
+        },
+        {
+          "ar": "سِفارَةٌ",
+          "fr": "ambassade",
+          "cat": "nom"
+        },
+        {
+          "ar": "أُصَلِّي",
+          "fr": "je prie",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يَفْحَصُ",
+          "fr": "il examine",
+          "cat": "verbe"
+        },
+        {
+          "ar": "أَعْمَلُ",
+          "fr": "je travaille",
+          "cat": "verbe"
+        },
+        {
+          "ar": "الفَجْرُ",
+          "fr": "l'aube",
+          "cat": "nom"
+        },
+        {
+          "ar": "الطَّبِيبُ",
+          "fr": "le medecin",
+          "cat": "nom"
+        },
+        {
+          "ar": "المَرِيضُ",
+          "fr": "le malade",
+          "cat": "nom"
+        },
+        {
+          "ar": "مُدَرِّسٌ",
+          "fr": "professeur",
+          "cat": "nom"
+        },
+        {
+          "ar": "الفَرَنْسِيَّةُ",
+          "fr": "le francais",
+          "cat": "nom"
+        },
+        {
+          "ar": "العِلْمُ نُورٌ",
+          "fr": "la science est une lumiere",
+          "cat": "expression"
+        },
+        {
+          "ar": "عِلْمٌ",
+          "fr": "science, savoir",
+          "cat": "nom"
+        },
+        {
+          "ar": "نُورٌ",
+          "fr": "lumiere",
+          "cat": "nom"
+        },
+        {
+          "ar": "الصَّبْرُ ضِياءٌ",
+          "fr": "la patience est une clarte",
+          "cat": "expression"
+        },
+        {
+          "ar": "صَبْرٌ",
+          "fr": "patience",
+          "cat": "nom"
+        },
+        {
+          "ar": "ضِياءٌ",
+          "fr": "clarte, lumiere vive",
+          "cat": "nom"
+        },
+        {
+          "ar": "اللهُ أَكْبَرُ",
+          "fr": "Allah est le plus grand",
+          "cat": "expression"
+        },
+        {
+          "ar": "المُصَلُّونَ",
+          "fr": "les fideles",
+          "cat": "pluriel",
+          "note": "forme imprimee : المُصَلِّينَ"
+        },
+        {
+          "ar": "الأَذانُ",
+          "fr": "l'appel a la priere",
+          "cat": "nom"
+        },
+        {
+          "ar": "الطُّلّابُ",
+          "fr": "les etudiants",
+          "cat": "pluriel"
+        },
+        {
+          "ar": "الشُّعْبَةُ",
+          "fr": "la section",
+          "cat": "nom"
+        },
+        {
+          "ar": "الجامِعَةُ",
+          "fr": "l'universite",
+          "cat": "nom"
+        },
+        {
+          "ar": "الفَصْلُ",
+          "fr": "la classe",
+          "cat": "nom"
+        },
+        {
+          "ar": "المُسْتَشْفَى",
+          "fr": "l'hopital",
+          "cat": "nom"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "rubrique أولاً (pdf p. 94) : reflechir puis repondre a 7 questions sur les formules sociales (salut, adieu, salutation de l'islam, voeux de l'Aid, visite a un malade, entree a la mosquee, engagement pour l'avenir)",
+          "items": 7
+        },
+        {
+          "n": 2,
+          "type": "rubrique ثانياً (pdf pp. 95-96) : ecouter et repeter 16 expressions importantes de communication",
+          "items": 16
+        },
+        {
+          "n": 3,
+          "type": "rubrique ثالثاً (pdf pp. 96-97) : repondre a 7 questions generales",
+          "items": 7
+        },
+        {
+          "n": 4,
+          "type": "rubrique رابعاً (pdf pp. 97-98) : ecrire la question correspondant a chacune des 7 reponses donnees",
+          "items": 7
+        },
+        {
+          "n": 5,
+          "type": "rubrique خامساً (pdf pp. 98-99) : repondre par une phrase en s'aidant de l'indication entre parentheses (6 questions)",
+          "items": 6
+        },
+        {
+          "n": 6,
+          "type": "rubrique سادساً (pdf pp. 100-102) : former des phrases avec un mot par colonne d'un tableau (أ, ب, ج, د, هـ) ; consigne : 5 phrases ; 8 lignes de reponse imprimees",
+          "items": 8
+        },
+        {
+          "n": 7,
+          "type": "rubrique copie (pdf p. 101) : copier trois maximes (العلم نور, الله أكبر, الصبر ضياء)",
+          "items": 3
+        },
+        {
+          "n": 8,
+          "type": "rubrique سابعاً (pdf p. 101) : employer 7 noms dans des phrases de son invention (5 lignes imprimees)",
+          "items": 7
+        }
+      ],
+      "a_verifier": [
+        "pdf p. 94 : 'ثانياً' (liste des 16 expressions) commence a la fin de p. 95 et finit en haut de p. 96 ; le point 13 (إلى اللقاء) ouvre la page 96",
+        "rubrique 6 (pdf pp. 100-102) : la consigne dit 'خمس جمل' mais le livre imprime 8 lignes de reponse ; le tableau de 5 colonnes a 5 lignes de mots ; typo probable du livre",
+        "rubrique 8 (pdf p. 101) : 7 mots pour 5 lignes imprimees ; le livre ne precise pas",
+        "la rubrique 'اِنْسَخْ' (copie) est soulignee ; elle n'est pas numerotee",
+        "VERIFIE AU ZOOM : pdf p. 98 a 200 dpi : imprime « أَنا مِنْ بُلْغارْيـا » (soukoun sur le ra) ; entree corrigee en بُلْغارْيا",
+        "mots avec voyelles non imprimees ajoutees par moi : تَشْتَرِي, أَحْضُرُ, تَهانِينا, سِفارَة"
+      ]
+    }
+  ]
+}

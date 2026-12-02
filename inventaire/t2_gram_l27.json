@@ -1,0 +1,834 @@
+{
+ "_description": "Grammaire T2, lecon 27 (pdf 180-192) : les verbes creux (المُعْتَلُّ العَيْنِ) en trois familles (قالَ / يَقُولُ, باعَ / يَبِيعُ, نامَ / يَنامُ) : conjugaison complete au passe (voyelle longue raccourcie devant les terminaisons ت, ن), au present (feminin pluriel sans voyelle longue), au jussif et a l'imperatif (« deux sukun ne se rencontrent pas »), avec لا النّاهِيَة et لَمّا ; كادَ ; ecriture de la hamza dans يَجِيءُ / لَمْ يَجِئْ. Dialogue en classe : retours de voyage, absences, fatigue. Deux exercices citent des versets (non recopies) ; texte non recopie ; seuls les mots utiles sont releves ; pas de corriges imprimes.",
+ "fiches": [
+  {
+   "id": "T2-GRAM-L27",
+   "livre": "T2 grammaire",
+   "unite": "27",
+   "titre_ar": "الدَّرْسُ السّابِعُ وَالعِشْرُونَ",
+   "titre_fr": "Lecon 27 : les verbes creux (قال, باع, نام), jussif, imperatif et لا النّاهية",
+   "pages_pdf": [
+    180,
+    192
+   ],
+   "forme": "dialogue en classe (pdf pp. 180-181) + 34 exercices (pdf pp. 182-191) + liste de 22 mots nouveaux (pdf p. 192) ; la lecon 28 commence a pdf p. 193",
+   "notions": [
+    "dialogue : le professeur interroge un eleve sur son retour de Djeddah et sur un camarade pas encore arrive ; un eleve absent deux semaines etait a l'hopital et a failli mourir ; le professeur ne l'avait pas su ; un autre eleve est tres souvent absent et pretend ne l'etre qu'un jour ; le professeur le reprend et rappelle qu'un etudiant ne doit pas beaucoup s'absenter ; un eleve s'est endormi en classe parce qu'il a mal dormi (mal de tete) ; la cloche sonne ; un eleve propose une visite apres la priere de l'apres-midi, le professeur la remet a demain",
+    "trois familles de verbes creux (exercice 2) : (أ) deuxieme radicale و : قالَ / يَقُولُ, كانَ / يَكُونُ, زارَ / يَزُورُ, قامَ / يَقُومُ, ذاقَ / يَذُوقُ, طافَ / يَطُوفُ, صامَ / يَصُومُ, دارَ / يَدُورُ, تابَ / يَتُوبُ, بالَ / يَبُولُ ; (ب) deuxieme radicale ي : جاءَ / يَجِيءُ, باعَ / يَبِيعُ, سارَ / يَسِيرُ, عاشَ / يَعِيشُ, كالَ / يَكِيلُ ; (ج) deuxieme radicale ا (type فَعِلَ) : نامَ / يَنامُ, خافَ / يَخافُ, كادَ / يَكادُ, ما زالَ / لا يَزالُ",
+    "conjugaison de قالَ au passe (exercices 3-5) : حامِدٌ قالَ, الطُّلّابُ قالُوا, آمِنَةُ قالَتْ, الطّالِباتُ قُلْنَ, أَنْتَ قُلْتَ, أَنْتُمْ قُلْتُمْ, أَنْتِ قُلْتِ, أَنْتُنَّ قُلْتُنَّ, أَنا قُلْتُ, نَحْنُ قُلْنا ; devant une terminaison qui commence par une consonne sans voyelle (ـتُ, ـنا, ـنَ), la voyelle longue disparait et la premiere radicale prend la damma",
+    "conjugaison de قالَ au present (exercice 6) : حامِدٌ يَقُولُ, الطُّلّابُ يَقُولُونَ, آمِنَةُ تَقُولُ, الطّالِباتُ يَقُلْنَ, أَنْتَ تَقُولُ, أَنْتُمْ تَقُولُونَ, أَنْتِ تَقُولِينَ, أَنْتُنَّ تَقُلْنَ, أَنا أَقُولُ, نَحْنُ نَقُولُ ; au feminin pluriel la voyelle longue disparait",
+    "conjugaison de باعَ au passe (exercice 18) : باعَ, باعُوا, باعَتْ, بِعْنَ, بِعْتَ, بِعْتُمْ, بِعْتِ, بِعْتُنَّ, بِعْتُ, بِعْنا ; au present (exercice 21) : يَبِيعُ, يَبِيعُونَ, تَبِيعُ, يَبِعْنَ, تَبِيعُ, تَبِيعُونَ, تَبِيعِينَ, تَبِعْنَ, أَبِيعُ, نَبِيعُ ; la premiere radicale prend la kasra devant ـتُ / ـنا / ـنَ",
+    "conjugaison de نامَ au passe (exercice 26) : نامَ, ناموا, نامَتْ, نِمْنَ, نِمْتَ, نِمْتُمْ, نِمْتِ, نِمْتُنَّ, نِمْتُ, نِمْنا ; au present (exercice 29) : يَنامُ, يَنامُونَ, تَنامُ, يَنَمْنَ, تَنامُ, تَنامُونَ, تَنامِينَ, تَنَمْنَ, أَنامُ, نَنامُ",
+    "exercices 4, 7, 19, 22, 27, 30 : conjuguer a toutes les personnes les verbes قامَ, زارَ, كانَ (passe) ; يَقُومُ, يَطُوفُ (present) ; جاءَ, سارَ (passe) ; يَسِيرُ, يَعِيشُ (present) ; خافَ, كادَ (passe) ; يَخافُ, يَشاءُ (present) ; formes attendues non imprimees",
+    "le jussif des verbes creux (exercices 9, 24, 32) : la voyelle longue est supprimee quand le verbe se termine par un sukun : يَقُولُ -> لَمْ يَقُلْ ; يَبِيعُ -> لَمْ يَبِعْ ; يَنامُ -> لَمْ يَنَمْ ; raison donnee par le livre : deux sukun ne se rencontrent pas (لا يَلْتَقِي ساكِنانِ) ; exercice 10 : mettre لَمْ devant 6 verbes (يَكُونُ, يَقُومُ, يَبُولُ, يَزُورُ, يَصُومُ, يَتُوبُ) ; exercice 11 : repondre par la negation avec لَمْ a 11 questions",
+    "l'imperatif (exercices 12, 24, 32, 34) : تَقُولُ -> قُولْ -> قُلْ ; تَبِيعُ -> بِيعْ -> بِعْ ; تَنامُ -> نامْ -> نَمْ ; exercice 13 : former l'imperatif de تَصُومُ, تَقُومُ, تَكُونُ, تَزُورُ, تَطُوفُ, تَعُودُ, تَتُوبُ, تَذُوقُ ; exercice 34 : lire et voyeller la premiere lettre de قُلْ, بِعْ, زُرْ, ذُقْ, خَفْ, قُمْ, نَمْ, صُمْ, سِرْ, كُنْ ; resume : قالَ / يَقُولُ : أَنْتَ قُلْتَ, أَنا قُلْتُ (ـُ) ; الأَمْرُ قُلْ ; باعَ / يَبِيعُ : بِعْتَ, بِعْتُ (ـِ) ; الأَمْرُ بِعْ ; نامَ / يَنامُ : نِمْتَ, نِمْتُ (ـِ) ; الأَمْرُ نَمْ",
+    "لا النّاهِيَة + jussif (exercices 15-17) : لا تَقُولُ -> لا تَقُلْ ; exercice 16 : mettre لا النّاهِيَة devant تَزُورُ, تَقُومُ, تَصُومُ, تَطُوفُ, تَبُولُ ; exercice 17 : 6 phrases (لا تَقُلْ هكَذا ; لا تَزُرْنِي فِي المَساءِ ; لا تَطُفْ بِالقُبُورِ ; لا تَصُمْ يَوْمَ العِيدِ ; لا تَكُنْ كَسْلانَ يا وَلَدُ ; لا تَقُمْ مِنْ هُنا) ; autres : لا تَبِعْ, لا تَغِبْ, لا تَنَمْ, لا تَخَفْ",
+    "لَمّا + jussif : لَمّا يَجِئْ (« pas encore venu ») ; exercice 25 : 4 phrases avec لَمّا يَجِئْ, لا تَبِعْ, لا تَغِبْ, لَمْ أَبِعْها ; note d'orthographe : la hamza de يَجِيءُ s'ecrit apres le ya ; dans لَمْ يَجِئْ elle s'ecrit sur le ya",
+    "كادَ + present : « presque, faillir » : كِدْتُ أَبْكِي ; كِدْتُ أَكْتُبُ ; كِدْتُ أَمُوتُ ; خِفْتُ البَرْدَ فَلَمْ أَخْرُجْ ; نِمْتُ البارِحَةَ مُبَكِّراً",
+    "emplois lexicaux : حَيْثُ تَشاءُ (la ou tu veux) ; ما زالَ / لا يَزالُ (verbe-sœur de كان) ; لا يَنْبَغِي لـ + nom + أَنْ + subjonctif (il ne convient pas que) ; أَلا تَخافُ اللهَ ؟ بَلَى أَخافُهُ ; هُوَ يَخافُنِي ; والله لَقَدْ (serment) ; إِنَّما ... فَقَطْ",
+    "exercice 23 : lire 7 phrases de la vie courante (l'epicier vend ..., le lion vit dans la foret, le train roule a la vapeur, etc.)",
+    "exercices 31 (6) et 14 (9) citent des versets (non recopies) ; seuls des mots isoles sont releves : يَخْلُقُ, يَشاءُ, المَشْرِقُ, المَغْرِبُ, مُلْكٌ, السَّماواتُ, الأَرْضُ"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "خالِدٌ",
+     "fr": "Khalid (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "إِبْراهِيمُ",
+     "fr": "Ibrahim (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "عَدْنانُ",
+     "fr": "Adnan (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "عُثْمانُ",
+     "fr": "Othman (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "آدَمُ",
+     "fr": "Adam (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "سَعِيدٌ",
+     "fr": "Said (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "خَدِيجَةُ",
+     "fr": "Khadija (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "مَتَى جِئْتَ",
+     "fr": "quand es-tu venu ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "جاءَ",
+     "fr": "il est venu",
+     "cat": "verbe",
+     "note": "present : يَجِيءُ ; imprime : جِئْتَ, جِئْنَ, سَيَجِيءُ, لَمْ يَجِئْ"
+    },
+    {
+     "ar": "لَمّا يَجِئْ",
+     "fr": "il n'est pas encore venu",
+     "cat": "expression"
+    },
+    {
+     "ar": "بَعْدُ",
+     "fr": "encore",
+     "cat": "adverbe",
+     "note": "imprime : لَمْ يَجِئْ بَعْدُ"
+    },
+    {
+     "ar": "زارَ",
+     "fr": "il a rendu visite",
+     "cat": "verbe",
+     "note": "present : يَزُورُ ; imperatif : زُرْ"
+    },
+    {
+     "ar": "السَّفِيرُ",
+     "fr": "l'ambassadeur",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَكْتَبُهُ",
+     "fr": "son bureau",
+     "cat": "expression"
+    },
+    {
+     "ar": "ذاكَ اليَوْمَ",
+     "fr": "ce jour-la",
+     "cat": "expression"
+    },
+    {
+     "ar": "غابَ",
+     "fr": "il s'est absente",
+     "cat": "verbe",
+     "note": "present : يَغِيبُ ; imprime : غِبْتَ, لَمْ أَغِبْ, لا تَغِبْ"
+    },
+    {
+     "ar": "أَسْبُوعانِ",
+     "fr": "deux semaines",
+     "cat": "expression",
+     "note": "imprime au cas oblique : أُسْبُوعَيْنِ"
+    },
+    {
+     "ar": "المُسْتَشْفَى",
+     "fr": "l'hopital",
+     "cat": "nom"
+    },
+    {
+     "ar": "كُنْتُ مَرِيضاً جِدًّا",
+     "fr": "j'etais tres malade",
+     "cat": "expression"
+    },
+    {
+     "ar": "كِدْتُ أَمُوتُ",
+     "fr": "j'ai failli mourir",
+     "cat": "expression"
+    },
+    {
+     "ar": "ماتَ",
+     "fr": "il est mort",
+     "cat": "verbe",
+     "note": "present : يَمُوتُ ; imprime : أَمُوتُ"
+    },
+    {
+     "ar": "كادَ",
+     "fr": "il a failli, il etait sur le point de",
+     "cat": "verbe",
+     "note": "present : يَكادُ ; imprime : كِدْتُ, كِدْتُ أَبْكِي"
+    },
+    {
+     "ar": "والله ما عَرَفْتُ",
+     "fr": "par Dieu, je ne le savais pas",
+     "cat": "expression"
+    },
+    {
+     "ar": "لَعَلَّكَ",
+     "fr": "peut-etre es-tu",
+     "cat": "expression"
+    },
+    {
+     "ar": "ضَعِيفٌ",
+     "fr": "faible",
+     "cat": "adjectif",
+     "note": "imprime : ضَعِيفاً"
+    },
+    {
+     "ar": "شَفاكَ اللهُ",
+     "fr": "que Dieu te guerisse",
+     "cat": "expression"
+    },
+    {
+     "ar": "شِفاءٌ",
+     "fr": "guerison",
+     "cat": "nom",
+     "note": "imprime : شِفاءً كامِلاً"
+    },
+    {
+     "ar": "كامِلٌ",
+     "fr": "complet",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "إِنَّكَ تَغِيبُ كَثِيراً",
+     "fr": "tu t'absentes beaucoup",
+     "cat": "expression"
+    },
+    {
+     "ar": "ثَلاثَةُ أَيّامٍ",
+     "fr": "trois jours",
+     "cat": "expression"
+    },
+    {
+     "ar": "الأُسْبُوعُ الماضِي",
+     "fr": "la semaine derniere",
+     "cat": "expression"
+    },
+    {
+     "ar": "لا يَنْبَغِي",
+     "fr": "il ne convient pas",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَنْبَغِي",
+     "fr": "il convient",
+     "cat": "verbe"
+    },
+    {
+     "ar": "كَذَبَ",
+     "fr": "il a menti",
+     "cat": "verbe",
+     "note": "present : يَكْذِبُ ; imprime : لا تَكْذِبْ"
+    },
+    {
+     "ar": "غَلَبَ",
+     "fr": "il a vaincu, il a surpris",
+     "cat": "verbe",
+     "note": "present : يَغْلِبُ ; imprime : غَلَبَنِي النَّوْمُ"
+    },
+    {
+     "ar": "يَوْمُ السَّبْتِ",
+     "fr": "le samedi",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَوْمُ الثُّلاثاءِ",
+     "fr": "le mardi",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَوْمُ الأَرْبِعاءِ",
+     "fr": "le mercredi",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَوْمُ الاثْنَيْنِ",
+     "fr": "le lundi",
+     "cat": "expression"
+    },
+    {
+     "ar": "فِي المُسْتَقْبَلِ",
+     "fr": "dans l'avenir",
+     "cat": "expression"
+    },
+    {
+     "ar": "نامَ",
+     "fr": "il a dormi",
+     "cat": "verbe",
+     "note": "present : يَنامُ ; imperatif : نَمْ"
+    },
+    {
+     "ar": "النَّوْمُ",
+     "fr": "le sommeil",
+     "cat": "nom"
+    },
+    {
+     "ar": "كانَ بِي صُداعٌ شَدِيدٌ",
+     "fr": "j'avais un fort mal de tete",
+     "cat": "expression"
+    },
+    {
+     "ar": "صُداعٌ",
+     "fr": "mal de tete",
+     "cat": "nom"
+    },
+    {
+     "ar": "بِسَبَبِهِ",
+     "fr": "a cause de cela",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَرِنُّ الجَرَسُ",
+     "fr": "la cloche sonne",
+     "cat": "expression"
+    },
+    {
+     "ar": "زُرْنِي غَداً",
+     "fr": "rends-moi visite demain",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَشْغُولٌ",
+     "fr": "occupe",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "قالَ",
+     "fr": "il a dit",
+     "cat": "verbe",
+     "note": "present : يَقُولُ ; imperatif : قُلْ"
+    },
+    {
+     "ar": "كانَ",
+     "fr": "il etait",
+     "cat": "verbe",
+     "note": "present : يَكُونُ ; imperatif : كُنْ"
+    },
+    {
+     "ar": "قامَ",
+     "fr": "il s'est leve",
+     "cat": "verbe",
+     "note": "present : يَقُومُ ; imperatif : قُمْ"
+    },
+    {
+     "ar": "ذاقَ",
+     "fr": "il a goute",
+     "cat": "verbe",
+     "note": "present : يَذُوقُ ; imperatif : ذُقْ"
+    },
+    {
+     "ar": "طافَ",
+     "fr": "il a fait le tour",
+     "cat": "verbe",
+     "note": "present : يَطُوفُ ; imperatif : طُفْ"
+    },
+    {
+     "ar": "صامَ",
+     "fr": "il a jeune",
+     "cat": "verbe",
+     "note": "present : يَصُومُ ; imperatif : صُمْ"
+    },
+    {
+     "ar": "دارَ",
+     "fr": "il a tourne",
+     "cat": "verbe",
+     "note": "present : يَدُورُ"
+    },
+    {
+     "ar": "تابَ",
+     "fr": "il s'est repenti",
+     "cat": "verbe",
+     "note": "present : يَتُوبُ ; imperatif : تُبْ"
+    },
+    {
+     "ar": "بالَ",
+     "fr": "il a urine",
+     "cat": "verbe",
+     "note": "present : يَبُولُ"
+    },
+    {
+     "ar": "باعَ",
+     "fr": "il a vendu",
+     "cat": "verbe",
+     "note": "present : يَبِيعُ ; imperatif : بِعْ"
+    },
+    {
+     "ar": "سارَ",
+     "fr": "il a marche, il s'est deplace",
+     "cat": "verbe",
+     "note": "present : يَسِيرُ ; imperatif : سِرْ"
+    },
+    {
+     "ar": "عاشَ",
+     "fr": "il a vecu",
+     "cat": "verbe",
+     "note": "present : يَعِيشُ"
+    },
+    {
+     "ar": "كالَ",
+     "fr": "il a mesure (au volume)",
+     "cat": "verbe",
+     "note": "present : يَكِيلُ"
+    },
+    {
+     "ar": "خافَ",
+     "fr": "il a eu peur",
+     "cat": "verbe",
+     "note": "present : يَخافُ ; imperatif : خَفْ"
+    },
+    {
+     "ar": "ما زالَ",
+     "fr": "il est toujours",
+     "cat": "verbe",
+     "note": "present : لا يَزالُ"
+    },
+    {
+     "ar": "شاءَ",
+     "fr": "il a voulu",
+     "cat": "verbe",
+     "note": "present : يَشاءُ ; imprime : حَيْثُ تَشاءُ"
+    },
+    {
+     "ar": "عادَ",
+     "fr": "il est revenu",
+     "cat": "verbe",
+     "note": "present : يَعُودُ ; imprime : عُدْ"
+    },
+    {
+     "ar": "حَيْثُ",
+     "fr": "la ou",
+     "cat": "conjonction"
+    },
+    {
+     "ar": "الكَعْبَةُ",
+     "fr": "la Kaaba",
+     "cat": "nom"
+    },
+    {
+     "ar": "الحُجّاجُ",
+     "fr": "les pelerins",
+     "cat": "pluriel",
+     "note": "singulier : حاجٌّ"
+    },
+    {
+     "ar": "ثَوْبٌ",
+     "fr": "vetement, robe",
+     "cat": "nom",
+     "note": "imprime : فِي ثَوْبِي"
+    },
+    {
+     "ar": "الطَّعامُ",
+     "fr": "la nourriture",
+     "cat": "nom"
+    },
+    {
+     "ar": "الغَداءُ",
+     "fr": "le dejeuner",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُنْتَصَفُ اللَّيْلِ",
+     "fr": "le milieu de la nuit, minuit",
+     "cat": "expression"
+    },
+    {
+     "ar": "مُبَكِّراً",
+     "fr": "tot",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "العِيدُ",
+     "fr": "la fete",
+     "cat": "nom"
+    },
+    {
+     "ar": "القُبُورُ",
+     "fr": "les tombes",
+     "cat": "pluriel",
+     "note": "singulier : قَبْرٌ"
+    },
+    {
+     "ar": "كَسْلانُ",
+     "fr": "paresseux",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "نَعْسانُ",
+     "fr": "somnolent",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "الاِمْتِحانُ",
+     "fr": "l'examen",
+     "cat": "nom"
+    },
+    {
+     "ar": "سَهْلٌ",
+     "fr": "facile",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "رَبُّكَ",
+     "fr": "ton Seigneur",
+     "cat": "expression"
+    },
+    {
+     "ar": "بِلُغَتِهِ",
+     "fr": "dans sa langue",
+     "cat": "expression"
+    },
+    {
+     "ar": "الكَلامُ",
+     "fr": "le propos, la parole",
+     "cat": "nom"
+    },
+    {
+     "ar": "اللَّيْلُ",
+     "fr": "la nuit",
+     "cat": "nom"
+    },
+    {
+     "ar": "ذُو القَعْدَةِ",
+     "fr": "Dhou al-qa'da (onzieme mois du calendrier)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "كِيلُومَتْرٌ",
+     "fr": "kilometre",
+     "cat": "nom"
+    },
+    {
+     "ar": "ثَمانِيَةُ آلافِ رِيالٍ",
+     "fr": "huit mille riyals",
+     "cat": "expression"
+    },
+    {
+     "ar": "الجامِعَةُ",
+     "fr": "l'universite",
+     "cat": "nom"
+    },
+    {
+     "ar": "رَسُولُ اللهِ",
+     "fr": "le Messager de Dieu",
+     "cat": "expression"
+    },
+    {
+     "ar": "بِمَكَّةَ",
+     "fr": "a La Mecque",
+     "cat": "expression"
+    },
+    {
+     "ar": "بِالمَدِينَةِ المُنَوَّرَةِ",
+     "fr": "a Medine la lumineuse",
+     "cat": "expression"
+    },
+    {
+     "ar": "الأَسَدُ",
+     "fr": "le lion",
+     "cat": "nom"
+    },
+    {
+     "ar": "الغابَةُ",
+     "fr": "la foret",
+     "cat": "nom"
+    },
+    {
+     "ar": "القِطارُ",
+     "fr": "le train",
+     "cat": "nom"
+    },
+    {
+     "ar": "البُخارُ",
+     "fr": "la vapeur",
+     "cat": "nom"
+    },
+    {
+     "ar": "الفاكِهانِيُّ",
+     "fr": "le marchand de fruits",
+     "cat": "nom"
+    },
+    {
+     "ar": "الفَواكِهُ",
+     "fr": "les fruits",
+     "cat": "pluriel"
+    },
+    {
+     "ar": "البَقّالُ",
+     "fr": "l'epicier",
+     "cat": "nom"
+    },
+    {
+     "ar": "السُّكَّرُ",
+     "fr": "le sucre",
+     "cat": "nom"
+    },
+    {
+     "ar": "المِلْحُ",
+     "fr": "le sel",
+     "cat": "nom"
+    },
+    {
+     "ar": "الزَّيْتُ",
+     "fr": "l'huile",
+     "cat": "nom"
+    },
+    {
+     "ar": "البَيْضُ",
+     "fr": "les œufs",
+     "cat": "pluriel",
+     "note": "singulier : بَيْضَةٌ"
+    },
+    {
+     "ar": "بَيْضَةٌ",
+     "fr": "œuf",
+     "cat": "nom"
+    },
+    {
+     "ar": "الزُّبْدُ",
+     "fr": "le beurre",
+     "cat": "nom"
+    },
+    {
+     "ar": "الجُبْنُ",
+     "fr": "le fromage",
+     "cat": "nom"
+    },
+    {
+     "ar": "الدَّقِيقُ",
+     "fr": "la farine",
+     "cat": "nom"
+    },
+    {
+     "ar": "العَدَسُ",
+     "fr": "les lentilles",
+     "cat": "nom"
+    },
+    {
+     "ar": "وَما إِلَى ذلِكَ",
+     "fr": "et ainsi de suite",
+     "cat": "expression"
+    },
+    {
+     "ar": "ظَنَنْتُهُ",
+     "fr": "je l'ai pris pour, j'ai cru que c'etait",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَبْكِي",
+     "fr": "je pleure",
+     "cat": "verbe",
+     "note": "imprime : كِدْتُ أَبْكِي"
+    },
+    {
+     "ar": "اِسْمِي",
+     "fr": "mon nom",
+     "cat": "expression"
+    },
+    {
+     "ar": "المَشْرِقُ",
+     "fr": "l'orient, l'est",
+     "cat": "nom",
+     "note": "mot isole releve dans un verset non recopie"
+    },
+    {
+     "ar": "المَغْرِبُ",
+     "fr": "l'occident, l'ouest",
+     "cat": "nom",
+     "note": "mot isole releve dans un verset non recopie"
+    },
+    {
+     "ar": "يَخْلُقُ",
+     "fr": "il cree",
+     "cat": "verbe",
+     "note": "mot isole releve dans un verset non recopie"
+    },
+    {
+     "ar": "يَشاءُ",
+     "fr": "il veut",
+     "cat": "verbe",
+     "note": "mot isole releve dans un verset non recopie"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "repondre a 4 questions sur le dialogue (pdf p. 182)",
+     "items": 4
+    },
+    {
+     "n": 2,
+     "type": "observer 3 familles de verbes creux avec leur present (pdf p. 182)",
+     "items": 19
+    },
+    {
+     "n": 3,
+     "type": "observer la conjugaison de قال au passe (10 personnes) (pdf pp. 182-183)",
+     "items": 10
+    },
+    {
+     "n": 4,
+     "type": "conjuguer قام, زار, كان au passe comme dans l'exercice precedent (pdf p. 183)",
+     "items": 3
+    },
+    {
+     "n": 5,
+     "type": "lire 10 phrases avec des verbes creux au passe (pdf p. 183)",
+     "items": 10
+    },
+    {
+     "n": 6,
+     "type": "observer la conjugaison de يقول au present (10 personnes) (pdf pp. 183-184)",
+     "items": 10
+    },
+    {
+     "n": 7,
+     "type": "conjuguer يقوم et يطوف comme dans l'exercice precedent (pdf p. 184)",
+     "items": 2
+    },
+    {
+     "n": 8,
+     "type": "lire 6 phrases avec des verbes creux au present (pdf p. 184)",
+     "items": 6
+    },
+    {
+     "n": 9,
+     "type": "observer le jussif : يقول -> لم يقل (pdf p. 184)",
+     "items": 1
+    },
+    {
+     "n": 10,
+     "type": "mettre لم devant 6 verbes et les voyeller (pdf p. 184)",
+     "items": 6
+    },
+    {
+     "n": 11,
+     "type": "repondre par la negation avec لم a 11 questions (pdf p. 185)",
+     "items": 11
+    },
+    {
+     "n": 12,
+     "type": "observer l'imperatif : تقول -> قول -> قل (pdf p. 185)",
+     "items": 1
+    },
+    {
+     "n": 13,
+     "type": "former l'imperatif de 8 verbes (pdf p. 185)",
+     "items": 8
+    },
+    {
+     "n": 14,
+     "type": "lire 9 phrases a l'imperatif ; la 9e cite un verset non recopie (pdf p. 186)",
+     "items": 9
+    },
+    {
+     "n": 15,
+     "type": "observer لا الناهية : لا تقول -> لا تقل (pdf p. 186)",
+     "items": 1
+    },
+    {
+     "n": 16,
+     "type": "mettre لا الناهية devant 5 verbes (pdf p. 186)",
+     "items": 5
+    },
+    {
+     "n": 17,
+     "type": "lire 6 phrases avec لا الناهية (pdf p. 186)",
+     "items": 6
+    },
+    {
+     "n": 18,
+     "type": "observer la conjugaison de باع au passe (10 personnes) (pdf p. 187)",
+     "items": 10
+    },
+    {
+     "n": 19,
+     "type": "conjuguer جاء et سار comme dans l'exercice precedent (pdf p. 187)",
+     "items": 2
+    },
+    {
+     "n": 20,
+     "type": "lire 7 phrases avec des verbes creux au passe (pdf p. 187)",
+     "items": 7
+    },
+    {
+     "n": 21,
+     "type": "observer la conjugaison de يبيع au present (10 personnes) (pdf pp. 187-188)",
+     "items": 10
+    },
+    {
+     "n": 22,
+     "type": "conjuguer يسير et يعيش comme dans l'exercice precedent (pdf p. 188)",
+     "items": 2
+    },
+    {
+     "n": 23,
+     "type": "lire 7 phrases de la vie courante (pdf p. 188)",
+     "items": 7
+    },
+    {
+     "n": 24,
+     "type": "observer le jussif et l'imperatif de يبيع (pdf p. 188)",
+     "items": 3
+    },
+    {
+     "n": 25,
+     "type": "lire 4 phrases avec لما يجئ, لا تبع, لا تغب, لم أبعها ; note sur la hamza (pdf p. 189)",
+     "items": 4
+    },
+    {
+     "n": 26,
+     "type": "observer la conjugaison de نام au passe (10 personnes) (pdf p. 189)",
+     "items": 10
+    },
+    {
+     "n": 27,
+     "type": "conjuguer خاف et كاد comme dans l'exercice precedent (pdf p. 189)",
+     "items": 2
+    },
+    {
+     "n": 28,
+     "type": "lire 7 phrases avec نام, خاف, كاد au passe (pdf p. 189)",
+     "items": 7
+    },
+    {
+     "n": 29,
+     "type": "observer la conjugaison de ينام au present (10 personnes) (pdf p. 190)",
+     "items": 10
+    },
+    {
+     "n": 30,
+     "type": "conjuguer يخاف et يشاء comme dans l'exercice precedent (pdf p. 190)",
+     "items": 2
+    },
+    {
+     "n": 31,
+     "type": "lire 7 phrases avec ينام, يخاف ; la 6e cite un verset non recopie (pdf pp. 190-191)",
+     "items": 7
+    },
+    {
+     "n": 32,
+     "type": "observer le jussif et l'imperatif de ينام (pdf p. 191)",
+     "items": 3
+    },
+    {
+     "n": 33,
+     "type": "lire 5 phrases avec نم, لا تنم, خف, لا تخف (pdf p. 191)",
+     "items": 5
+    },
+    {
+     "n": 34,
+     "type": "lire 10 imperatifs et voyeller la premiere lettre ; tableau recapitulatif de 3 familles (pdf p. 191)",
+     "items": 13
+    },
+    {
+     "n": 35,
+     "type": "liste de 22 mots nouveaux (الكلمات الجديدة) : كامل, صداع, مشغول, ذو القعدة, الملح, الزيت, الجبن, الدقيق, العدس, البقال, بيضة (ج بيض), الغابة, القطار, البخار, الفاكهاني, الغداء, منتصف الليل, حيث, ينبغي, لا ينبغي, غلب (يغلب), كذب (يكذب) (pdf p. 192)",
+     "items": 22
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale ; les points precis de la lecon ont ete verifies a part) : dialogue et exercices lus a 100 dpi sans zoom ; texte non recopie ; les voyelles des mots d'exercice non imprimees ajoutees par moi",
+    "formes de conjugaison : la plupart des formes (passe et present de قال, باع, نام) sont imprimees ; les formes des exercices 4, 7, 19, 22, 27, 30 ne le sont pas",
+    "VERIFIE AU ZOOM : pdf p. 182 a 200 dpi : (أ) 10 verbes (قال ... بال), (ب) 5 (جاء ... كال), (ج) 4 (نام، خاف، كاد، مازال) ; conforme",
+    "VERIFIE AU ZOOM : confirme lors de la saisie (formes قُلْ ، بِعْ ، نَمْ)",
+    "'أُسْبُوعانِ' : forme imprimee au cas oblique 'أُسْبُوعَيْنِ' dans le dialogue ; la forme du nominatif est mon ajout",
+    "'الأُسْبُوعُ المُنْقَضِي' : forme ajoutee par erreur dans la liste ; le livre imprime 'الأُسْبُوعِ الماضِي' ; a supprimer a la fusion",
+    "'الحُجّاجُ' : singulier 'حاجٌّ' ajoute par moi",
+    "'كِيلُومَتْرٌ' : graphie lue 'كيلومتر' (kilometre) dans l'exercice 20 ; voyelles ajoutees par moi",
+    "'ثَوْبٌ' : lu dans 'فِي ثَوْبِي' (exercice 5) ; voyelles ajoutees par moi",
+    "les versets des exercices 14 (9) et 31 (6) ne sont pas recopies ; seuls des mots isoles sont releves",
+    "fin de la lecon 27 : la liste de 22 mots nouveaux occupe pdf p. 192 ; la lecon 28 s'ouvre a pdf p. 193 (confirme)"
+   ]
+  }
+ ]
+}

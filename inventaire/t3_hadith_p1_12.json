@@ -1,0 +1,168 @@
+{
+  "_description": "Livre « hadith » du Tome 3, pdf 1-12 : couverture, presentation, introduction a la science du hadith, hadiths 1 a 3. Numero imprime = numero pdf. Credits : programme de l'Institut d'enseignement de la langue arabe, Universite islamique de Medine, niveau 3 ; mise en page : Abu Sulayman Muhammad 'Abd al-'Azim ibn Bikr al-Amriki. Texte des hadiths non recopie : compagnon, reference imprimee et sens en francais ; les tableaux de vocabulaire du livre sont repris mot a mot uniquement pour les mots (le sens est reformule en francais) ; les explications sont reformulees ; versets non recopies.",
+  "fiches": [
+    {
+      "id": "T3-HADITH-INTRO", "livre": "T3 hadith", "unite": "introduction",
+      "titre_ar": "الحَدِيثُ : تَقْدِيمٌ وَمُقَدِّمَةٌ فِي عِلْمِ الحَدِيثِ", "titre_fr": "Le hadith : presentation et introduction a la science du hadith",
+      "pages_pdf": [1, 5],
+      "forme": "couverture (pdf 1) ; presentation (pdf 2-3) ; introduction en cinq points (pdf 3-5)",
+      "notions": [
+        "presentation : 20 hadiths, pour la plupart des hadiths de statuts legaux (« أحاديث الأحكام ») ; chacun est suivi d'une breve explication, des statuts, comportements et moeurs qu'on en tire, du sens des mots et tournures, de remarques de grammaire et de questions variees (comprehension, langue, grammaire) a traiter oralement puis par ecrit ; une introduction explique quelques termes techniques (« المتفق عليه », « واللفظ لفلان »)",
+        "conseils a l'enseignant : faire lire les hadiths de nombreuses fois jusqu'a une prononciation et une flexion sans faute ; ne pas dicter de commentaires, mais lier les etudiants aux hadiths eux-memes pour qu'ils en connaissent le vocabulaire et les tournures",
+        "definition : le hadith designe les paroles, actes, approbations et qualites physiques et morales du Prophete ; c'est aussi ce qu'on appelle la Sunna ; approbation (« تقرير ») : ce qu'il a approuve chez ses compagnons sans le desapprouver (ex. : Khalid mangeant du lezard « ضب » a sa table) ; qualites physiques : blancheur du visage, noirceur des cheveux ; qualites morales : veracite, honnetete, generosite, courage",
+        "utilite : suivre le Prophete dans ses paroles et ses actes ; savoir tirer les statuts legaux de leurs preuves dans la Sunna ; parler un arabe correct ; connaitre les paroles concises et riches (« جوامع الكلم ») donnees au Prophete",
+        "rang de la Sunna : le Coran est la premiere source des statuts legaux, la Sunna la deuxieme ; la Sunna explique le Coran (An-Nahl 44) ; obeir au Prophete est ordonne (Al-Hachr 7, An-Nisa' 80)",
+        "preservation : les compagnons ont preserve tout ce qui venait du Prophete et l'ont transmis avec veracite et honnetete aux successeurs, puis ceux-ci aux suivants, jusqu'aux imams memorisateurs qui l'ont rassemble, en ont etabli les chaines et l'ont consigne ; compagnon (« الصحابي ») : celui qui a rencontre le Prophete, a cru en lui et est mort musulman ; successeur (« التابعي ») : celui qui a rencontre un compagnon en etant musulman et est mort musulman",
+        "imams memorisateurs, parmi eux : Malik ibn Anas, auteur d'al-Muwatta' (93-179 H) ; Ahmad ibn Hanbal, auteur d'al-Musnad (164-241 H) ; Muhammad ibn Isma'il al-Bukhari, auteur d'al-Jami' as-Sahih (194-256 H)"
+      ],
+      "vocabulaire": [
+        {"ar": "الحَدِيثُ", "fr": "le hadith (parole rapportee du Prophete)", "cat": "nom", "note": "titre du livre"},
+        {"ar": "تَقْدِيمٌ", "fr": "presentation, avant-propos", "cat": "nom", "note": "imprime : تقديم"},
+        {"ar": "مُقَرَّرٌ", "fr": "programme (de cours)", "cat": "nom", "note": "imprime : فهذا مقرر الحديث النبوي"},
+        {"ar": "أَحادِيثُ الأَحْكامِ", "fr": "les hadiths de statuts legaux", "cat": "expression", "note": "imprime : من أحاديث الأحكام"},
+        {"ar": "مُوجَزٌ", "fr": "bref, concis", "cat": "adjectif", "note": "imprime : شرحا موجزا"},
+        {"ar": "مُيَسَّرٌ", "fr": "simplifie", "cat": "adjectif", "note": "imprime : بلغة ميسرة"},
+        {"ar": "آدابٌ", "fr": "bonnes manieres, comportements", "cat": "pluriel", "note": "singulier : أَدَبٌ ; imprime : من أحكام وآداب وأخلاق"},
+        {"ar": "الاسْتِيعابُ", "fr": "la comprehension", "cat": "nom", "note": "imprime : بعضها في الاستيعاب"},
+        {"ar": "تَحْرِيراً", "fr": "par ecrit", "cat": "adverbe", "note": "imprime : شفويا ثم تحريرا في الدفاتر"},
+        {"ar": "المُصْطَلَحاتُ الحَدِيثِيَّةُ", "fr": "les termes techniques du hadith", "cat": "expression", "note": "imprime : بعض المصطلحات الحديثية"},
+        {"ar": "اللَّفْظُ لِفُلانٍ", "fr": "la formulation est celle d'un tel", "cat": "expression", "note": "imprime : (واللفظ لفلان)"},
+        {"ar": "عِلْمُ الحَدِيثِ", "fr": "la science du hadith", "cat": "expression", "note": "imprime : مقدمة في علم الحديث"},
+        {"ar": "أَتْقَنَ", "fr": "il a maitrise", "cat": "verbe", "note": "imprime : حتى يتقنوا قراءتها"},
+        {"ar": "إِمْلاءٌ", "fr": "dictee", "cat": "nom", "note": "imprime : عدم إملاء شروح على الطلاب"},
+        {"ar": "رَبْطٌ وَثِيقٌ", "fr": "lien etroit", "cat": "expression", "note": "imprime : ربطا وثيقا"},
+        {"ar": "تَقْوِيَةٌ", "fr": "renforcement", "cat": "nom", "note": "imprime : فإن تقويتهم في اللغة"},
+        {"ar": "تَقْرِيراتٌ", "fr": "approbations (tacites)", "cat": "pluriel", "note": "singulier : تَقْرِيرٌ ; imprime : وتقريراته"},
+        {"ar": "خَلْقِيٌّ", "fr": "physique (de constitution)", "cat": "adjectif", "note": "imprime avec voyelles : الخَلْقِيّة"},
+        {"ar": "خُلُقِيٌّ", "fr": "moral (de caractere)", "cat": "adjectif", "note": "imprime avec voyelles : والخُلُقِيّة"},
+        {"ar": "أَقَرَّ", "fr": "il a approuve", "cat": "verbe", "note": "imprime avec voyelles : أقرَّ أصحابه عليها"},
+        {"ar": "خالِدٌ", "fr": "Khalid (ibn al-Walid, compagnon)", "cat": "nom propre", "note": "imprime : كما أقر خالدا"},
+        {"ar": "الضَّبُّ", "fr": "le lezard du desert (dhabb)", "cat": "nom", "note": "imprime avec voyelles : على أكلِ الضبِّ"},
+        {"ar": "مائِدَةٌ", "fr": "table (repas)", "cat": "nom", "note": "imprime avec voyelles : على مائدتِهِ"},
+        {"ar": "أَنْكَرَ عَلَى", "fr": "il a desapprouve", "cat": "verbe", "note": "imprime : ولم يُنْكر عليه"},
+        {"ar": "جِسْمِيٌّ", "fr": "corporel", "cat": "adjectif", "note": "imprime : الصفات الجسمية"},
+        {"ar": "الشَّجاعَةُ", "fr": "le courage", "cat": "nom", "note": "imprime : والشجاعة"},
+        {"ar": "الاقْتِداءُ", "fr": "le fait de suivre l'exemple", "cat": "nom", "note": "imprime : الاقتداء برسول الله"},
+        {"ar": "اسْتِخْراجٌ", "fr": "extraction (deduction)", "cat": "nom", "note": "imprime : استخراج الأحكام الشرعية"},
+        {"ar": "جَوامِعُ الكَلِمِ", "fr": "les paroles concises et riches de sens", "cat": "expression", "note": "imprime : جوامع الكلم التي أوتيها"},
+        {"ar": "المَصْدَرُ", "fr": "la source", "cat": "nom", "note": "imprime : هو المصدر الأول"},
+        {"ar": "فَسَّرَ", "fr": "il a explique, commente", "cat": "verbe", "note": "imprime avec voyelles : والسنة تُفَسِّرُ القرآن"},
+        {"ar": "بَيَّنَ", "fr": "il a explicite", "cat": "verbe", "note": "imprime : وتبيّنه"},
+        {"ar": "صَدَرَ عَنْ", "fr": "il est emane de", "cat": "verbe", "note": "imprime : كلَّ ما صدر عن النبي"},
+        {"ar": "نَقَلَ", "fr": "il a transmis", "cat": "verbe", "note": "imprime avec voyelles : ثم نَقَلوه"},
+        {"ar": "حُفّاظُ الحَدِيثِ", "fr": "les memorisateurs du hadith", "cat": "expression", "note": "imprime avec voyelles : حُفَّاظِ الحديث"},
+        {"ar": "خَرَّجَ", "fr": "il a rapporte (avec chaines)", "cat": "verbe", "note": "imprime avec voyelles : وخَرَّجوها"},
+        {"ar": "دَوَّنَ", "fr": "il a consigne par ecrit", "cat": "verbe", "note": "imprime avec voyelles : ودوَّنوها في الكتب"},
+        {"ar": "الصَّحابِيُّ", "fr": "le compagnon", "cat": "nom", "note": "imprime avec voyelles : الصّحابيّ"},
+        {"ar": "التّابِعِيُّ", "fr": "le successeur", "cat": "nom", "note": "imprime avec voyelles : التَّابِعِيُّ"},
+        {"ar": "مالِكُ بْنُ أَنَسٍ", "fr": "l'imam Malik ibn Anas (93-179 H)", "cat": "nom propre", "note": "imprime : الإمام مالك بن أنس صاحب كتاب الموطأ"},
+        {"ar": "أَحْمَدُ بْنُ حَنْبَلٍ", "fr": "l'imam Ahmad ibn Hanbal (164-241 H)", "cat": "nom propre", "note": "imprime : صاحب كتاب المسند"},
+        {"ar": "المُسْنَدُ", "fr": "al-Musnad (recueil d'Ahmad)", "cat": "nom propre", "note": "imprime avec voyelles : المُسْنَد"},
+        {"ar": "الجامِعُ الصَّحِيحُ", "fr": "al-Jami' as-Sahih (recueil d'al-Bukhari)", "cat": "nom propre", "note": "imprime avec voyelles : الجَامِعِ الصَّحِيح"},
+        {"ar": "مُحَمَّدُ بْنُ إِسْماعِيلَ البُخارِيُّ", "fr": "l'imam al-Bukhari (194-256 H)", "cat": "nom propre", "note": "imprime : الإمام محمد بن إسماعيل البخاري"}
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "versets cites et non recopies : An-Nahl 44, Al-Hachr 7, An-Nisa' 80",
+        "credits a mentionner dans la page des sources : mise en page Abu Sulayman Muhammad 'Abd al-'Azim ibn Bikr al-Amriki ; Universite islamique de Medine, niveau 3"
+      ]
+    },
+    {
+      "id": "T3-HADITH-1", "livre": "T3 hadith", "unite": "1",
+      "titre_ar": "الحَدِيثُ الأَوَّلُ : فِي ماءِ البَحْرِ وَمَيْتَتِهِ", "titre_fr": "Hadith 1 : l'eau de mer et ses animaux morts",
+      "pages_pdf": [5, 7],
+      "forme": "hadith encadre (pdf 5) ; sens des mots (tableau), sens du hadith, ce qu'on en tire (pdf 6) ; 7 questions (pdf 6-7)",
+      "notions": [
+        "hadith d'Abu Hurayra, au sujet de la mer ; reference imprimee : les Quatre et Ibn Abi Chayba (termes de ce dernier), authentifie par Ibn Khuzayma et at-Tirmidhi ; sens : l'eau de mer est purifiante et ses animaux morts sont licites",
+        "sens : l'eau de mer est pure et purifiante, on peut faire avec elle ablutions et bain ; ses animaux morts sont licites a manger : il s'agit des animaux qui ne vivent que dans la mer, et non de tout ce qui y meurt ; les animaux terrestres morts restent interdits (Al-Ma'ida 3)",
+        "ce qu'on en tire : (1) on peut utiliser l'eau de mer pour le culte et l'usage courant (cuisine) ; (2) on peut manger les animaux marins morts (poissons, etc.) ; (3) pas d'egorgement pour les animaux marins"
+      ],
+      "vocabulaire": [
+        {"ar": "مَيْتَتُهُ", "fr": "ses animaux morts (de la mer)", "cat": "expression", "note": "imprime avec voyelles : مَيْتَتُهُ"},
+        {"ar": "الطَّهُورُ", "fr": "pur en soi et purifiant pour autre chose", "cat": "adjectif", "note": "tableau : الطاهر في نفسه والمطهر لغيره"},
+        {"ar": "الحِلُّ", "fr": "licite (contraire : interdit)", "cat": "nom", "note": "tableau : الحلال ، وضده الحرام"},
+        {"ar": "الحَلالُ", "fr": "le licite", "cat": "nom", "note": "imprime : الحلال"},
+        {"ar": "الأَرْبَعَةُ", "fr": "les Quatre (auteurs des Sunan)", "cat": "nom", "note": "imprime : أخرجه الأربعة"},
+        {"ar": "ابْنُ خُزَيْمَةَ", "fr": "Ibn Khuzayma", "cat": "nom propre", "note": "imprime : وصححه ابن خزيمة"},
+        {"ar": "التِّرْمِذِيُّ", "fr": "at-Tirmidhi", "cat": "nom propre", "note": "imprime : والترمذي"},
+        {"ar": "دَوابُّ", "fr": "animaux, betes", "cat": "pluriel", "note": "singulier : دابَّةٌ ; imprime : من دوابه"},
+        {"ar": "عاشَ", "fr": "il a vecu", "cat": "verbe", "note": "imprime : مما لا يعيش إلا فيه"},
+        {"ar": "مُطْلَقاً", "fr": "de facon absolue, tout", "cat": "adverbe", "note": "imprime : لا ما مات فيه مطلقا"},
+        {"ar": "البَرُّ", "fr": "la terre ferme", "cat": "nom", "note": "imprime : ميتة البر حرام"},
+        {"ar": "الدَّمُ", "fr": "le sang", "cat": "nom", "note": "verset Al-Ma'ida 3 (non recopie) ; hadith 3 : pluriel demande"},
+        {"ar": "الطَّبْخُ", "fr": "la cuisine, la cuisson", "cat": "nom", "note": "imprime : كالطبخ"},
+        {"ar": "السَّمَكُ", "fr": "le poisson", "cat": "nom", "note": "imprime : من سمك وغيره"},
+        {"ar": "حَيَوانٌ", "fr": "animal", "cat": "nom", "note": "imprime avec voyelles : مِنْ حَيَوانِه"},
+        {"ar": "الذَّكاةُ", "fr": "l'egorgement rituel", "cat": "nom", "note": "imprime : لا ذكاة لحيوان البحر"},
+        {"ar": "دَجاجَةٌ", "fr": "poule", "cat": "nom", "note": "imprime : لحم دجاجة ; question 2"},
+        {"ar": "ذَبَحَ", "fr": "il a egorge", "cat": "verbe", "note": "imprime : أيذبح السمك ؟ ; question 3"},
+        {"ar": "ضِدٌّ", "fr": "contraire", "cat": "nom", "note": "imprime : ما ضد الحلال ؟ ; question 7"}
+      ],
+      "exercices": [
+        {"n": 1, "type": "7 questions : formulation et authentification, poule morte en mer, poissons egorges ?, expliquer une partie du hadith, sens de 2 mots, statuts, contraire de « الحلال » (pdf p. 6-7)", "items": 7}
+      ],
+      "a_verifier": ["pdf p. 6 : verset Al-Ma'ida 3 cite ; non recopie"]
+    },
+    {
+      "id": "T3-HADITH-2", "livre": "T3 hadith", "unite": "2",
+      "titre_ar": "الحَدِيثُ الثّانِي : فِي تَطْهِيرِ الإِناءِ إِذا وَلَغَ فِيهِ الكَلْبُ", "titre_fr": "Hadith 2 : purifier un recipient ou un chien a lape",
+      "pages_pdf": [7, 9],
+      "forme": "hadith encadre (pdf 7) ; sens des mots (tableau, pdf 7-8) ; remarques de grammaire (pdf 8) ; sens et ce qu'on en tire (pdf 8-9) ; 6 questions (pdf 9)",
+      "notions": [
+        "hadith d'Abu Hurayra ; reference imprimee : Muslim (avec une variante chez lui : verser le contenu ; chez at-Tirmidhi : la derniere ou la premiere avec terre) ; sens : le recipient ou un chien a lape est purifie en le lavant sept fois, la premiere avec de la terre",
+        "remarques de grammaire : (1) le « ل » de l'ordre (deja vu en grammaire, L13) : il met l'inaccompli au jussif, porte la kasra et prend le soukoun apres « و », « ف » et « ثمّ » ; « فليرقه » vient de « فليريقه » dont le ya' tombe par rencontre de deux soukouns ; (2) « أولاهن » : on peut accorder au pluriel feminin ou au singulier feminin un pronom se rapportant a un pluriel de non-humains (deux possibilites)",
+        "ce qu'on en tire : la gueule et la salive du chien sont impures et rendent impur le recipient ; il faut laver sept fois, la premiere avec de la terre ; il faut verser ce que contient le recipient"
+      ],
+      "vocabulaire": [
+        {"ar": "الوِعاءُ", "fr": "recipient", "cat": "nom", "note": "tableau : الوعاء الذي يوضع فيه الطعام أو الشراب"},
+        {"ar": "آنِيَةٌ", "fr": "recipients (pluriel de « إناء »)", "cat": "pluriel", "note": "tableau : ج آنية ، وجمع الجمع : أوان"},
+        {"ar": "أَوانٍ", "fr": "recipients (pluriel de pluriel)", "cat": "pluriel", "note": "tableau : جمع الجمع أوان (الأواني)"},
+        {"ar": "يَلَغُ", "fr": "il lape (inaccompli de « وَلَغَ »)", "cat": "verbe", "note": "tableau : أدخل فيه لسانه فحركه وشرب ... ; المضارع : يلغ مثل وهب يهب ، وضع يضع ; المصدر : وُلُوغ"},
+        {"ar": "أَراقَ", "fr": "il a verse", "cat": "verbe", "note": "tableau : صبَّه ، والمضارع : يُريق ، المصدر : إراقة"},
+        {"ar": "إِراقَةٌ", "fr": "le fait de verser", "cat": "nom", "note": "tableau"},
+        {"ar": "إِيضاحاتٌ نَحْوِيَّةٌ", "fr": "remarques de grammaire", "cat": "expression", "note": "imprime avec voyelles : إِيضَاحَاتٌ نَحْوِيَّةٌ"},
+        {"ar": "جَوازِمُ المُضارِعِ", "fr": "les outils qui mettent l'inaccompli au jussif", "cat": "expression", "note": "imprime : من جوازم المضارع"},
+        {"ar": "الْتِقاءُ السّاكِنَيْنِ", "fr": "la rencontre de deux soukouns", "cat": "expression", "note": "imprime avec voyelles : لالْتِقاء السَّاكِنَيْن"},
+        {"ar": "الوَجْهانِ", "fr": "les deux possibilites (grammaticales)", "cat": "expression", "note": "imprime avec voyelles : يجوز فيه الوَجْهان"},
+        {"ar": "مُؤَنَّثٌ", "fr": "feminin", "cat": "adjectif", "note": "tableau : الأول مؤنثه الأولى"},
+        {"ar": "فَمٌ", "fr": "gueule, bouche", "cat": "nom", "note": "imprime : فمُ الكلب"},
+        {"ar": "نَجَّسَ", "fr": "il a rendu impur", "cat": "verbe", "note": "imprime avec voyelles : ويُنَجِّسُ الوعاء"}
+      ],
+      "exercices": [
+        {"n": 1, "type": "6 questions : purifier le recipient, statuts, sens de 3 mots, inaccompli de 4 verbes, pluriel de 3 noms, exemple de « لام الأمر » (pdf p. 9)", "items": 6}
+      ],
+      "a_verifier": []
+    },
+    {
+      "id": "T3-HADITH-3", "livre": "T3 hadith", "unite": "3",
+      "titre_ar": "الحَدِيثُ الثّالِثُ : فِي ما أُحِلَّ مِنَ المَيْتَةِ وَالدَّمِ", "titre_fr": "Hadith 3 : ce qui est licite parmi les animaux morts et le sang",
+      "pages_pdf": [10, 12],
+      "forme": "hadith encadre et sens des mots (pdf 10) ; sens et statuts (pdf 11) ; 7 questions (pdf 11-12)",
+      "notions": [
+        "hadith d'Ibn 'Umar ; reference imprimee : Ahmad, Ibn Maja ; sens : deux animaux morts et deux sangs sont licites : la sauterelle et le poisson ; le foie et la rate",
+        "sens : Dieu a interdit les animaux morts et le sang, et a excepte des premiers la sauterelle et le poisson, et du second le foie et la rate",
+        "ce qu'on en tire : on peut manger la sauterelle et le poisson morts ; pas d'egorgement pour eux ; on peut manger le foie et la rate"
+      ],
+      "vocabulaire": [
+        {"ar": "أَحَلَّ", "fr": "il a rendu licite (contraire : « حرّم »)", "cat": "verbe", "note": "tableau : جعله حلالا ؛ المضارع : يُحِلّ ؛ المبني للمجهول : أُحِلَّ يُحَلُّ ؛ ضده حرّم"},
+        {"ar": "حَرَّمَ", "fr": "il a interdit", "cat": "verbe", "note": "tableau"},
+        {"ar": "مَيْتَتانِ", "fr": "deux animaux morts", "cat": "nom", "note": "duel de « مَيْتَةٌ »"},
+        {"ar": "دَمانِ", "fr": "deux sangs", "cat": "nom", "note": "duel de « دَمٌ »"},
+        {"ar": "الجَرادُ", "fr": "les sauterelles", "cat": "nom", "note": "tableau : حشرة معروفة تغزو الزرع والأشجار فتأكلها وتتلفها"},
+        {"ar": "حَشَرَةٌ", "fr": "insecte", "cat": "nom", "note": "tableau"},
+        {"ar": "غَزا", "fr": "il a envahi", "cat": "verbe", "note": "tableau : تغزو الزرع"},
+        {"ar": "أَتْلَفَ", "fr": "il a detruit", "cat": "verbe", "note": "tableau : وتتلفها"},
+        {"ar": "الحُوتُ", "fr": "le poisson (grand poisson)", "cat": "nom", "note": "tableau : السمك ، الجمع : حيتان"},
+        {"ar": "حِيتانٌ", "fr": "poissons", "cat": "pluriel", "note": "singulier : حُوتٌ ; tableau"},
+        {"ar": "الكَبِدُ", "fr": "le foie", "cat": "nom", "note": "tableau : عضو في الجانب الأيمن من البطن"},
+        {"ar": "الطِّحالُ", "fr": "la rate", "cat": "nom", "note": "tableau : عضو في الجانب الأيسر من البطن"},
+        {"ar": "اسْتَثْنَى", "fr": "il a excepte", "cat": "verbe", "note": "imprime : واستثنى من الميتة"},
+        {"ar": "جِنْسٌ", "fr": "genre, espece", "cat": "nom", "note": "imprime : من جنس الدم"}
+      ],
+      "exercices": [
+        {"n": 1, "type": "7 questions : les deux animaux morts et les deux sangs, expliquer, statuts, sens de 5 mots, contraire de « أحلّ » et phrase, pluriel de « الدم » et « الحوت », completer une phrase de synthese (pdf p. 11-12)", "items": 7}
+      ],
+      "a_verifier": []
+    }
+  ]
+}

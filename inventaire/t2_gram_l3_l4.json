@@ -1,0 +1,969 @@
+{
+ "_description": "Grammaire T2, lecons 3 et 4 (pdf 18-29). Lecon 3 : le comparatif et le superlatif (اسم التفضيل), لكنَّ et كأنَّ (sœurs de إنَّ), nombres 11 a 20, ordinaux 1 a 10. Lecon 4 : le passe (ذهب, رجع) a toutes les personnes, accord verbe-sujet, négation de la phrase verbale avec ما, لأنَّ, reponse avec نعم / بلى. Regles deduites des exercices ; textes non recopies ; pas de corriges imprimes.",
+ "fiches": [
+  {
+   "id": "T2-GRAM-L3",
+   "livre": "T2 grammaire",
+   "unite": "3",
+   "titre_ar": "الدَّرْسُ الثّالِثُ",
+   "titre_fr": "Lecon 3 : comparatif et superlatif, لكنَّ, كأنَّ, nombres 11-20, ordinaux",
+   "pages_pdf": [
+    18,
+    25
+   ],
+   "forme": "dialogue entre Ahmad et Ali (effectif de la classe, ecriture, dortoirs) + 13 exercices + liste de 12 mots nouveaux (pdf p. 25)",
+   "notions": [
+    "question d'effectif : كَمْ طالِباً فِي فَصْلِكُمْ ؟ ; reponse : فِي فَصْلِنا أَرْبَعَةَ عَشَرَ طالِباً (nombre 11-19 + nom singulier a l'accusatif)",
+    "comparatif avec أَفْعَلُ مِنْ : هاشِمٌ طَوِيلٌ وَحامِدٌ أَطْوَلُ مِنْهُ ; آمِنَةُ صَغِيرَةٌ وَزَيْنَبُ أَصْغَرُ مِنْها ; l'adjectif de comparaison est invariable en genre et en nombre, sans tanwin (diptote) ; le terme de comparaison est introduit par مِنْ (مِنِّي, مِنْكَ, مِنْهُ, مِنْها, مِنّا)",
+    "formes de comparatif vues : أَطْوَلُ, أَصْغَرُ, أَكْبَرُ, أَجْمَلُ, أَحْسَنُ, أَسْهَلُ, أَرْخَصُ, أَنْظَفُ, أَبْعَدُ, أَوْسَعُ ; tamyiz de precision : أَكْبَرُ مِنِّي سِنّاً",
+    "superlatif : أَفْعَلُ + nom indefini au genitif + complement de lieu : مُحَمَّدٌ أَحْسَنُ طالِبٍ فِي الفَصْلِ ; هَذا أَجْمَلُ بَيْتٍ فِي الشّارِعِ ; آمِنَةُ أَصْغَرُ طالِبَةٍ فِي المَدْرَسَةِ (exercice 5, 10 phrases)",
+    "أَيُّهُما (lequel des deux) : أَيُّهُما أَطْوَلُ ؟ (devant deux elements, duel هذانِ) ; أَيُّها (lequel de plusieurs) : أَيُّها أَحْسَنُ ؟",
+    "لَكِنَّ (mais, sœur de إنَّ) : relie deux phrases de sens oppose ; meme regime que إنَّ : le nom a l'accusatif, l'attribut au nominatif : الطُّلّابُ كَثِيرٌ لَكِنَّ الفَصْلَ صَغِيرٌ ; حامِدٌ مُجْتَهِدٌ لَكِنَّ صَدِيقَهُ كَسْلانُ (exercice 6, 7 paires)",
+    "كَأَنَّ (comme si, sœur de إنَّ) : مَنْ هَذا الفَتَى ؟ كَأَنَّهُ أَخُوكَ ; avec suffixes : كَأَنَّهُ, كَأَنَّها, كَأَنَّكَ, ... (exercice 7, 6 items)",
+    "question de confirmation avec أَلَيْسَ كَذلِكَ ؟ reponse affirmative avec بَلَى (exercice 12) : on repond بَلَى (et non نَعَمْ) a une question negative pour affirmer",
+    "nombres 11-20 avec le nom au singulier accusatif : أَحَدَ عَشَرَ طالِباً, اثْنا عَشَرَ, ثَلاثَةَ عَشَرَ, أَرْبَعَةَ عَشَرَ, خَمْسَةَ عَشَرَ, سِتَّةَ عَشَرَ, سَبْعَةَ عَشَرَ, ثَمانِيَةَ عَشَرَ, تِسْعَةَ عَشَرَ, عِشْرُونَ طالِباً (masculin seulement dans cette lecon) ; les deux elements de 11-19 gardent la fatha (sauf 12 : اثْنا) ; exercice 9 : ecrire en lettres 9 phrases contenant des nombres",
+    "ordinaux 1-10 (masculin) : الأَوَّلُ, الثّانِي, الثّالِثُ, الرّابِعُ, الخامِسُ, السّادِسُ, السّابِعُ, الثّامِنُ, التّاسِعُ, العاشِرُ ; feminin de الأَوَّلُ : الأُولَى ; l'ordinal suit le nom comme adjectif et s'accorde en genre et determination (exercice 11 : 10 groupes)",
+    "هذانِ + nom au duel : هذانِ طالِبانِ ; هذانِ كِتابانِ (duel nominatif avec ـانِ)",
+    "المُفاضَلَةُ des lieux : أَبْعَدُ عَنْ المَدْرَسَةِ مِنْ ... ; le complement de lieu avec عَنْ"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "أَحْمَدُ",
+     "fr": "Ahmad (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "عَلِيٌّ",
+     "fr": "Ali (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أُسامَةُ",
+     "fr": "Oussama (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "إِبْراهِيمُ",
+     "fr": "Ibrahim (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "حامِدٌ",
+     "fr": "Hamid (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "زَيْنَبُ",
+     "fr": "Zaynab (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "حَمْزَةُ",
+     "fr": "Hamza (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "ياسِرٌ",
+     "fr": "Yasir (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "نُعْمانُ",
+     "fr": "Nouman (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "زَكَرِيّا",
+     "fr": "Zakariya (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "كَمْ طالِباً",
+     "fr": "combien d'etudiants ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَرْبَعَةَ عَشَرَ",
+     "fr": "quatorze",
+     "cat": "nombre"
+    },
+    {
+     "ar": "تِسْعَةَ عَشَرَ",
+     "fr": "dix-neuf",
+     "cat": "nombre"
+    },
+    {
+     "ar": "أَحَدَ عَشَرَ",
+     "fr": "onze",
+     "cat": "nombre"
+    },
+    {
+     "ar": "اثْنا عَشَرَ",
+     "fr": "douze",
+     "cat": "nombre",
+     "note": "imprime : اثْنا عَشَرَ طالِباً"
+    },
+    {
+     "ar": "ثَلاثَةَ عَشَرَ",
+     "fr": "treize",
+     "cat": "nombre"
+    },
+    {
+     "ar": "خَمْسَةَ عَشَرَ",
+     "fr": "quinze",
+     "cat": "nombre"
+    },
+    {
+     "ar": "سِتَّةَ عَشَرَ",
+     "fr": "seize",
+     "cat": "nombre"
+    },
+    {
+     "ar": "سَبْعَةَ عَشَرَ",
+     "fr": "dix-sept",
+     "cat": "nombre"
+    },
+    {
+     "ar": "ثَمانِيَةَ عَشَرَ",
+     "fr": "dix-huit",
+     "cat": "nombre"
+    },
+    {
+     "ar": "عِشْرُونَ",
+     "fr": "vingt",
+     "cat": "nombre"
+    },
+    {
+     "ar": "أَكْثَرُ",
+     "fr": "plus nombreux, davantage",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "أَلَيْسَ كَذلِكَ",
+     "fr": "n'est-ce pas ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "بَلَى",
+     "fr": "si (reponse affirmative a une question negative)",
+     "cat": "particule"
+    },
+    {
+     "ar": "لكِنَّ",
+     "fr": "mais",
+     "cat": "particule"
+    },
+    {
+     "ar": "كَأَنَّ",
+     "fr": "comme si",
+     "cat": "particule"
+    },
+    {
+     "ar": "ما شاءَ اللهُ",
+     "fr": "comme Allah l'a voulu (admiration)",
+     "cat": "expression"
+    },
+    {
+     "ar": "شُكْراً",
+     "fr": "merci",
+     "cat": "expression"
+    },
+    {
+     "ar": "خَطٌّ",
+     "fr": "ecriture, calligraphie",
+     "cat": "nom",
+     "note": "imprime : خَطَّكَ, خَطِّي, خُطُّكَ"
+    },
+    {
+     "ar": "دَفْتَرٌ",
+     "fr": "cahier",
+     "cat": "nom"
+    },
+    {
+     "ar": "فَتًى",
+     "fr": "jeune homme",
+     "cat": "nom",
+     "note": "imprime : الفَتَى"
+    },
+    {
+     "ar": "أَخٌ شَقِيقٌ",
+     "fr": "frere germain",
+     "cat": "expression"
+    },
+    {
+     "ar": "شَقِيقٌ",
+     "fr": "frere germain",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَشِقّاءُ",
+     "fr": "freres germains (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : شَقِيقٌ"
+    },
+    {
+     "ar": "أَصْغَرُ",
+     "fr": "plus petit",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "أَكْبَرُ",
+     "fr": "plus grand",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "أَطْوَلُ",
+     "fr": "plus long, plus grand en taille",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "أَجْمَلُ",
+     "fr": "plus beau",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "أَحْسَنُ",
+     "fr": "meilleur, plus beau",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "أَسْهَلُ",
+     "fr": "plus facile",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "أَرْخَصُ",
+     "fr": "moins cher",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "أَنْظَفُ",
+     "fr": "plus propre",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "أَبْعَدُ",
+     "fr": "plus loin",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "أَوْسَعُ",
+     "fr": "plus spacieux",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "مَهْجَعٌ",
+     "fr": "dortoir",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَهاجِعُ",
+     "fr": "dortoirs (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : مَهْجَعٌ"
+    },
+    {
+     "ar": "أَيُّ",
+     "fr": "quel",
+     "cat": "interrogatif",
+     "note": "imprime : فِي أَيِّ مَهْجَعٍ"
+    },
+    {
+     "ar": "أَيُّهُما",
+     "fr": "lequel des deux",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "أَيُّها",
+     "fr": "lequel (de plusieurs)",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "الخامِسُ",
+     "fr": "le cinquieme",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "الثّامِنُ",
+     "fr": "le huitieme",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "غُرْفَةٌ",
+     "fr": "chambre",
+     "cat": "nom",
+     "note": "pluriel imprime : غُرَفٌ ; imprime : غُرَفُهُ"
+    },
+    {
+     "ar": "نافِذَةٌ",
+     "fr": "fenetre",
+     "cat": "nom",
+     "note": "pluriel imprime : نَوافِذُ"
+    },
+    {
+     "ar": "مِرْحاضٌ",
+     "fr": "toilettes",
+     "cat": "nom",
+     "note": "pluriel imprime : مَراحِيضُ"
+    },
+    {
+     "ar": "سَرِيرٌ",
+     "fr": "lit",
+     "cat": "nom",
+     "note": "pluriel imprime : سُرُرٌ"
+    },
+    {
+     "ar": "هَذانِ",
+     "fr": "ces deux (m.)",
+     "cat": "demonstratif"
+    },
+    {
+     "ar": "كَوْكَبٌ",
+     "fr": "etoile, astre",
+     "cat": "nom"
+    },
+    {
+     "ar": "كَواكِبُ",
+     "fr": "etoiles (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : كَوْكَبٌ"
+    },
+    {
+     "ar": "فَرِيقٌ",
+     "fr": "equipe, groupe",
+     "cat": "nom"
+    },
+    {
+     "ar": "فُرَقاءُ",
+     "fr": "equipes (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : فَرِيقٌ"
+    },
+    {
+     "ar": "عالِمٌ",
+     "fr": "savant",
+     "cat": "nom"
+    },
+    {
+     "ar": "شَهِيرٌ",
+     "fr": "celebre",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "شَهْرٌ",
+     "fr": "mois",
+     "cat": "nom"
+    },
+    {
+     "ar": "شُهُورٌ",
+     "fr": "mois (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : شَهْرٌ"
+    },
+    {
+     "ar": "أَشْهُرٌ",
+     "fr": "mois (pluriel de peu)",
+     "cat": "pluriel",
+     "note": "singulier : شَهْرٌ"
+    },
+    {
+     "ar": "لاعِبٌ",
+     "fr": "joueur",
+     "cat": "nom"
+    },
+    {
+     "ar": "لاعِبُونَ",
+     "fr": "joueurs (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : لاعِبٌ"
+    },
+    {
+     "ar": "فِي المَنامِ",
+     "fr": "en songe",
+     "cat": "expression"
+    },
+    {
+     "ar": "ثَمَنٌ",
+     "fr": "prix",
+     "cat": "nom"
+    },
+    {
+     "ar": "الأَزْهَرُ",
+     "fr": "al-Azhar",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "واسِعٌ",
+     "fr": "spacieux",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "القاهِرَةُ",
+     "fr": "Le Caire",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "فُنْدُقٌ",
+     "fr": "hotel",
+     "cat": "nom"
+    },
+    {
+     "ar": "نَظِيفٌ",
+     "fr": "propre",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "اللُّغَةُ الفَرَنْسِيَّةُ",
+     "fr": "la langue francaise",
+     "cat": "expression"
+    },
+    {
+     "ar": "المَوْزُ",
+     "fr": "la banane",
+     "cat": "nom"
+    },
+    {
+     "ar": "العِنَبُ",
+     "fr": "le raisin",
+     "cat": "nom"
+    },
+    {
+     "ar": "اللَّبَنُ",
+     "fr": "le lait",
+     "cat": "nom"
+    },
+    {
+     "ar": "الشّايُ",
+     "fr": "le the",
+     "cat": "nom"
+    },
+    {
+     "ar": "الشَّمْسُ",
+     "fr": "le soleil",
+     "cat": "nom"
+    },
+    {
+     "ar": "القَمَرُ",
+     "fr": "la lune",
+     "cat": "nom"
+    },
+    {
+     "ar": "الدُّكْتُورُ",
+     "fr": "le docteur",
+     "cat": "nom"
+    },
+    {
+     "ar": "قَرْيَةٌ",
+     "fr": "village",
+     "cat": "nom",
+     "note": "imprime : قَرْيَتِنا"
+    },
+    {
+     "ar": "جارٌ",
+     "fr": "voisin",
+     "cat": "nom"
+    },
+    {
+     "ar": "جامِعَةٌ",
+     "fr": "universite",
+     "cat": "nom"
+    },
+    {
+     "ar": "كَسْلَى",
+     "fr": "paresseuse",
+     "cat": "adjectif",
+     "note": "feminin de كَسْلانُ"
+    },
+    {
+     "ar": "قَوِيٌّ",
+     "fr": "fort",
+     "cat": "adjectif",
+     "note": "imprime : قَوِيَّةٌ"
+    },
+    {
+     "ar": "عَمٌّ",
+     "fr": "oncle paternel",
+     "cat": "nom",
+     "note": "imprime : عَمُّهُ"
+    },
+    {
+     "ar": "سِنٌّ",
+     "fr": "age, dent",
+     "cat": "nom",
+     "note": "imprime : سِنًّا"
+    },
+    {
+     "ar": "العالَمُ",
+     "fr": "le monde",
+     "cat": "nom"
+    },
+    {
+     "ar": "الجُزْءُ",
+     "fr": "la partie, le volume",
+     "cat": "nom"
+    },
+    {
+     "ar": "الأَوَّلُ",
+     "fr": "le premier",
+     "cat": "ordinal",
+     "note": "feminin : الأُولَى"
+    },
+    {
+     "ar": "الثّانِي",
+     "fr": "le deuxieme",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "الثّالِثُ",
+     "fr": "le troisieme",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "الرّابِعُ",
+     "fr": "le quatrieme",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "السّادِسُ",
+     "fr": "le sixieme",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "السّابِعُ",
+     "fr": "le septieme",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "التّاسِعُ",
+     "fr": "le neuvieme",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "العاشِرُ",
+     "fr": "le dixieme",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "الصَّفْحَةُ",
+     "fr": "la page",
+     "cat": "nom"
+    },
+    {
+     "ar": "الدَّرْسُ",
+     "fr": "la lecon",
+     "cat": "nom"
+    },
+    {
+     "ar": "اليَوْمُ",
+     "fr": "le jour",
+     "cat": "nom"
+    },
+    {
+     "ar": "يُوسُفُ عَلَيْهِ السَّلامُ",
+     "fr": "Joseph (paix sur lui)",
+     "cat": "nom propre"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "repondre a 4 questions sur le dialogue (effectifs de classe, plus grand etudiant) (pdf p. 19)",
+     "items": 4
+    },
+    {
+     "n": 2,
+     "type": "cocher les phrases justes et marquer les fausses : 4 phrases sur le dialogue (pdf p. 19)",
+     "items": 4
+    },
+    {
+     "n": 3,
+     "type": "observer 2 exemples puis lire 10 phrases avec le comparatif (اسم التفضيل) (pdf p. 20)",
+     "items": 12
+    },
+    {
+     "n": 4,
+     "type": "former des phrases comparatives avec 3 mots donnes (nom A / adjectif / nom B) ; 10 items (pdf pp. 20-21)",
+     "items": 10
+    },
+    {
+     "n": 5,
+     "type": "transformer en superlatif sur le modele (3 exemples), 10 items avec complement de lieu entre parentheses (pdf pp. 21-22)",
+     "items": 10
+    },
+    {
+     "n": 6,
+     "type": "relier deux phrases avec لكنَّ (2 exemples, 7 items) (pdf p. 22)",
+     "items": 7
+    },
+    {
+     "n": 7,
+     "type": "introduire كأنَّ devant 6 phrases (2 exemples) (pdf p. 23)",
+     "items": 6
+    },
+    {
+     "n": 8,
+     "type": "lire les nombres 11 a 20 avec طالباً (pdf p. 23)",
+     "items": 10
+    },
+    {
+     "n": 9,
+     "type": "recopier 9 phrases avec les nombres ecrits en lettres (pdf pp. 23-24)",
+     "items": 9
+    },
+    {
+     "n": 10,
+     "type": "lire les ordinaux 1-10 (الدرس الأول ... العاشر) et la remarque sur الأول / الأولى (pdf p. 24)",
+     "items": 10
+    },
+    {
+     "n": 11,
+     "type": "qualifier 10 noms par l'ordinal derive du nombre indique (الجزء 1, الجزء 2, الطالب 3, في السنة 4, الغرفة 5, الطالبة 6, البيت 7, اليوم 8, الصفحة 9, الدرس 10) (pdf p. 24)",
+     "items": 10
+    },
+    {
+     "n": 12,
+     "type": "le professeur pose des questions en أَلَيْسَ كَذلِكَ ؟ ; les etudiants repondent بلى (2 exemples) (pdf p. 25)",
+     "items": 2
+    },
+    {
+     "n": 13,
+     "type": "jeu avec أيُّهما : montrer 2 etudiants ou 2 livres et demander lequel est le plus grand, le plus beau (pdf p. 25)",
+     "items": 2
+    },
+    {
+     "n": 14,
+     "type": "liste de 12 mots nouveaux (pdf p. 25)",
+     "items": 12
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale ; les points precis de la lecon ont ete verifies a part) : dialogue et exercices lus a 100 dpi sans zoom ; plusieurs voyelles ne sont pas imprimees",
+    "exercice 3 : 2 exemples + 10 phrases (premiere moitie en haut de pdf p. 20)",
+    "exercice 4, items 3 et 5 : 'هذا الفندق / نظيف / ذاك' ; 'أنا / كبير / هو' : le sens attendu est comparatif",
+    "exercice 5 : item 8 'الأستاذ نعمان مدرس حسن' ; 'حسن' sans voyelles",
+    "exercice 9, item 5 : 'فُنْدُقاً' ; numerotation des items 5 a 9 en haut de pdf p. 24 ; chiffres arabes de l'exercice 9 : 19, 15, 12, 11, 20, 13, 14, 17, 20, 12",
+    "exercice 11 : les chiffres arabes 1 a 10 sont a gauche de chaque nom",
+    "'عالِم' : voyelle du lam non imprimee ; 'شُهُور، أَشْهُر' : deux pluriels imprimes",
+    "VERIFIE AU ZOOM : pdf p. 24 a 200 dpi : imprime « الدرسُ الثّانيْ » (soukoun sur le ya) ; les ordinaux 1 a 10 et la note « الأوّل : مؤنّثه الأُولى » sont imprimes"
+   ]
+  },
+  {
+   "id": "T2-GRAM-L4",
+   "livre": "T2 grammaire",
+   "unite": "4",
+   "titre_ar": "الدَّرْسُ الرّابِعُ",
+   "titre_fr": "Lecon 4 : le passe a toutes les personnes, accord, negation avec ما, لأنَّ",
+   "pages_pdf": [
+    26,
+    29
+   ],
+   "forme": "dialogue entre Yusuf et Ibrahim (ou sont partis les membres de la famille, le retour de l'ecole malade) + 7 exercices ; pas de liste de mots nouveaux ; la lecon 5 commence a pdf p. 30",
+   "notions": [
+    "formules d'accueil : السَّلامُ عَلَيْكُمْ, أَهْلاً وَسَهْلاً وَمَرْحَباً بِكَ يا خالِي, كَيْفَ حالُكَ, لَعَلَّكَ بِخَيْرٍ",
+    "question de lieu : أَيْنَ أَبُوكَ ؟ — ذَهَبَ إِلَى السُّوقِ ; réponse avec verbe au passe a la 3e pers. singulier masculin, feminin, pluriel masculin, pluriel feminin : ذَهَبَ, ذَهَبَتْ, ذَهَبُوا, ذَهَبْنَ",
+    "passe de ذَهَبَ a toutes les personnes : ذَهَبَ, ذَهَبَتْ, ذَهَبُوا, ذَهَبْنَ, ذَهَبْتَ, ذَهَبْتِ, ذَهَبْتُمْ, ذَهَبْتُنَّ, ذَهَبْتُ, ذَهَبْنا ; meme tableau pour رَجَعَ",
+    "accord verbe-sujet : le verbe place avant son sujet reste au singulier (ذَهَبَ الأَوْلادُ) ; place apres son sujet il s'accorde en genre et en nombre (الأَوْلادُ ذَهَبُوا) ; correction de 6 phrases (exercice 4)",
+    "question fermee avec أَ + passe : أَذَهَبْتَ إِلَى الطَّبِيبِ ؟ ; reponse : نَعَمْ، ذَهَبْتُ",
+    "question negative avec أَما : أَما ذَهَبْتَ إِلَى المَدْرَسَةِ اليَوْمَ ؟ ; reponse affirmative avec بَلَى : بَلَى، ذَهَبْتُ ; reponse affirmative a une question positive avec نَعَمْ (exercice 7)",
+    "negation du passe avec ما : ما ذَهَبْتُ, ما كَتَبْتُهُ, ما رَجَعُوا ; ما + verbe au passe (exercice 5 : repondre par la negation avec ما)",
+    "لِأَنَّ = لِـ + أَنَّ ; أَنَّ est une sœur de إنَّ ; avec suffixes : لِأَنَّهُ, لِأَنَّها, لِأَنَّكَ, لِأَنَّنِي ; exemple : رَجَعَ حامِدٌ مِنَ المَدْرَسَةِ لِأَنَّهُ مَرِيضٌ",
+    "لا بَأْسَ (ce n'est pas grave) ; لِماذا (pourquoi) ; بَعْدَ الحِصَّةِ الأُولَى (apres la premiere seance de cours)",
+    "complements de parente : خالَتِي زَيْنَبُ, ابْنُ أُخْتِ يُوسُفَ (exercice 2)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "يُوسُفُ",
+     "fr": "Yusuf (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "إِبْراهِيمُ",
+     "fr": "Ibrahim (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "خالِي",
+     "fr": "mon oncle maternel",
+     "cat": "nom"
+    },
+    {
+     "ar": "خالَتِي",
+     "fr": "ma tante maternelle",
+     "cat": "nom"
+    },
+    {
+     "ar": "ذَهَبَ",
+     "fr": "il est alle",
+     "cat": "verbe"
+    },
+    {
+     "ar": "رَجَعَ",
+     "fr": "il est revenu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "السُّوقُ",
+     "fr": "le marche",
+     "cat": "nom"
+    },
+    {
+     "ar": "الجامِعَةُ",
+     "fr": "l'universite",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَدْرَسَةُ",
+     "fr": "l'ecole",
+     "cat": "nom"
+    },
+    {
+     "ar": "اليَوْمَ",
+     "fr": "aujourd'hui",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "الحِصَّةُ",
+     "fr": "la seance, l'heure de cours",
+     "cat": "nom"
+    },
+    {
+     "ar": "لِماذا",
+     "fr": "pourquoi",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "مَرِيضٌ",
+     "fr": "malade",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "لا بَأْسَ",
+     "fr": "ce n'est pas grave",
+     "cat": "expression"
+    },
+    {
+     "ar": "الطَّبِيبُ",
+     "fr": "le medecin",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَبُو إِبْراهِيمَ",
+     "fr": "le pere d'Ibrahim",
+     "cat": "expression"
+    },
+    {
+     "ar": "أُمُّهُ",
+     "fr": "sa mere",
+     "cat": "expression"
+    },
+    {
+     "ar": "عَمٌّ",
+     "fr": "oncle paternel",
+     "cat": "nom"
+    },
+    {
+     "ar": "ابْنُ أُخْتٍ",
+     "fr": "neveu (fils de sœur)",
+     "cat": "expression"
+    },
+    {
+     "ar": "المَكْتَبَةُ",
+     "fr": "la bibliotheque",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُسْتَشْفَى",
+     "fr": "l'hopital",
+     "cat": "nom"
+    },
+    {
+     "ar": "الأَوْلادُ",
+     "fr": "les garcons, les enfants",
+     "cat": "pluriel",
+     "note": "singulier : وَلَدٌ"
+    },
+    {
+     "ar": "المَلْعَبُ",
+     "fr": "le terrain de sport",
+     "cat": "nom"
+    },
+    {
+     "ar": "الطّالِباتُ",
+     "fr": "les etudiantes",
+     "cat": "pluriel",
+     "note": "singulier : طالِبَةٌ"
+    },
+    {
+     "ar": "المُدَرِّسُ",
+     "fr": "le professeur",
+     "cat": "nom"
+    },
+    {
+     "ar": "الفَصْلُ",
+     "fr": "la classe",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَطارُ",
+     "fr": "l'aeroport",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَطْبَخُ",
+     "fr": "la cuisine",
+     "cat": "nom"
+    },
+    {
+     "ar": "زُمَلاءُ",
+     "fr": "camarades (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : زَمِيلٌ ; imprime : زُمَلائِي"
+    },
+    {
+     "ar": "مَكَّةُ",
+     "fr": "La Mecque",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الرِّياضُ",
+     "fr": "Riyad",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أَمْسِ",
+     "fr": "hier",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "مَرْيَمُ",
+     "fr": "Maryam (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "بَناتُها",
+     "fr": "ses filles",
+     "cat": "expression"
+    },
+    {
+     "ar": "جُدَّةُ",
+     "fr": "Djeddah",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أُمِّي",
+     "fr": "ma mere",
+     "cat": "nom"
+    },
+    {
+     "ar": "قالَ",
+     "fr": "il a dit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "بَغْدادُ",
+     "fr": "Bagdad",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أُخْتُكَ",
+     "fr": "ta sœur",
+     "cat": "expression"
+    },
+    {
+     "ar": "لَيْلَى",
+     "fr": "Layla (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "نَعَمْ",
+     "fr": "oui",
+     "cat": "particule"
+    },
+    {
+     "ar": "بَلَى",
+     "fr": "si (affirmation a une question negative)",
+     "cat": "particule"
+    },
+    {
+     "ar": "أَما",
+     "fr": "n'est-ce pas ... (hamza + ما negatif)",
+     "cat": "particule"
+    },
+    {
+     "ar": "ما",
+     "fr": "ne ... pas (negation du passe)",
+     "cat": "particule"
+    },
+    {
+     "ar": "لِأَنَّ",
+     "fr": "parce que",
+     "cat": "conjonction"
+    },
+    {
+     "ar": "لِأَنَّهُ",
+     "fr": "parce qu'il",
+     "cat": "expression"
+    },
+    {
+     "ar": "لِأَنَّها",
+     "fr": "parce qu'elle",
+     "cat": "expression"
+    },
+    {
+     "ar": "لِأَنَّكَ",
+     "fr": "parce que tu (m.)",
+     "cat": "expression"
+    },
+    {
+     "ar": "لِأَنَّنِي",
+     "fr": "parce que je",
+     "cat": "expression"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "repondre a 3 questions sur le dialogue (ou le pere d'Ibrahim est parti ; ou la mere ; quand Ibrahim est rentre) (pdf p. 27)",
+     "items": 3
+    },
+    {
+     "n": 2,
+     "type": "cocher les phrases justes et marquer les fausses : 5 phrases sur la famille d'Ibrahim (pdf p. 27)",
+     "items": 5
+    },
+    {
+     "n": 3,
+     "type": "conjuguer ذَهَبَ selon le sujet dans 6 phrases a trous (الأولاد, الطالبات, المدرس, أنا, أختي, أنت) (pdf p. 28)",
+     "items": 6
+    },
+    {
+     "n": 4,
+     "type": "corriger 6 phrases ou le verbe et le sujet ne s'accordent pas (pdf p. 28)",
+     "items": 6
+    },
+    {
+     "n": 5,
+     "type": "repondre par la negation avec ما a 3 questions (pdf p. 28)",
+     "items": 3
+    },
+    {
+     "n": 6,
+     "type": "observer لأنَّ + pronom suffixe (لأنَّه, لأنَّها, لأنَّك) avec 3 phrases d'exemple (pdf p. 29)",
+     "items": 6
+    },
+    {
+     "n": 7,
+     "type": "repondre par نَعَمْ ou بَلَى a 4 questions sur le modele (pdf p. 29)",
+     "items": 4
+    }
+   ],
+   "a_verifier": [
+    "VERIFIE AU ZOOM : dialogue relu a 200 dpi (pp. 26-27) ; conforme aux entrees",
+    "VERIFIE AU ZOOM : pdf p. 28 a 200 dpi : 6 phrases fautives a corriger ; la 6e est bien « أُمي قال : أنا مريض » (faute volontaire)",
+    "VERIFIE AU ZOOM : pdf p. 29 a 200 dpi : imprime « رجعتُ من المدرسة لأنّني مريضة » (feminin) ; conforme",
+    "VERIFIE AU ZOOM : pdf pp. 26-27 a 200 dpi : imprime « مرحبا بك يا خالي » et exercice 2 (1) « إبراهيم ابنُ أختِ يوسفَ » : Youssouf est bien l'oncle maternel",
+    "mots non imprimes (المسْتَشْفَى, الطَّبِيبُ, المَطْبَخُ, المَلْعَبُ) : voyelles en partie ajoutees par moi"
+   ]
+  }
+ ]
+}

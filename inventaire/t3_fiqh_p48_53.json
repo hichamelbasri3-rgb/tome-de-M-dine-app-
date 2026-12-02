@@ -1,0 +1,74 @@
+{
+  "_description": "Livre « fiqh » du Tome 3, pdf 48-53 : la priere du voyageur (raccourcissement, regroupement, priere sur une monture) et les 14 questions de fin du livre de la priere. Numero imprime = numero pdf. Regles reformulees ; versets non recopies ; hadiths : compagnon et reference + sens.",
+  "fiches": [
+    {
+      "id": "T3-FIQH-SALAT-MUSAFIR", "livre": "T3 fiqh", "unite": "priere 4",
+      "titre_ar": "بابُ صَلاةِ المُسافِرِ : القَصْرُ ، الجَمْعُ ، الصَّلاةُ عَلَى الرّاحِلَةِ", "titre_fr": "La priere du voyageur : raccourcissement, regroupement, priere sur une monture",
+      "pages_pdf": [48, 53],
+      "forme": "expose avec preuves (pdf 48-51) ; 14 questions sur tout le livre de la priere (pdf 52-53)",
+      "notions": [
+        "la priere du voyageur comporte trois points : le raccourcissement, le regroupement, la priere sur une monture",
+        "raccourcissement (« القصر ») : etabli par le Coran (An-Nisa' 101), la Sunna (hadith de Ya'la ibn Umayya : il interroge 'Umar sur la condition de la peur ; 'Umar avait pose la meme question au Prophete : c'est une aumone que Dieu vous fait, acceptez-la ; al-Jama'a sauf al-Bukhari) et le consensus",
+        "statut : ne concerne que les prieres de quatre rak'as (pas l'aube ni le maghrib) ; sunna et facilite ; l'avis le plus fort : mieux que la priere complete, car le Prophete l'a toujours pratique ; la priere complete en voyage est valide, sauf si l'on se detourne de la pratique du Prophete, ce qui est un peche ; certains disent qu'il est obligatoire ; hadith d'Ibn 'Umar (Ahmad, Ibn Hibban, Ibn Khuzayma) : Dieu aime qu'on use de Ses facilites comme Il deteste qu'on Lui desobeisse",
+        "distance : ni le Coran ni la Sunna ne fixent de distance ; le critere : on raccourcit dans tout ce qu'on appelle « voyage »",
+        "debut et fin : on raccourcit des la sortie de sa localite (verset An-Nisa' 101 : « parcourir la terre ») ; cela cesse a la fin du voyage ; de retour chez soi, la priere doit etre complete",
+        "regroupement (« الجمع ») : facilite de l'islam pour le voyageur : dhuhr avec 'asr, maghrib avec 'icha ; hadith d'Anas (متفق عليه) : s'il partait avant le declin du soleil, il retardait le dhuhr au temps du 'asr et les regroupait ; si le soleil declinait avant son depart, il priait le dhuhr puis partait ; chez Muslim : presse en voyage, il retardait le maghrib jusqu'a le regrouper avec 'icha a la disparition du crepuscule",
+        "priere sur une monture : la monture est un bateau, un avion, une voiture, un train, etc., ou un animal (cheval, mulet, ane) ; sur un bateau et semblables, la station debout est obligatoire dans la priere obligatoire si l'on en est capable (Ibn 'Umar : ad-Daraqutni, al-Hakim : authentique selon les deux Cheikhs : debout, sauf crainte de la noyade) ; sur un animal, la priere obligatoire n'est valide qu'avec une excuse (pluie, boue) : hadith de Ya'la ibn Umayya (Ahmad, at-Tirmidhi : c'est la pratique selon les savants) : dans un passage etroit, sous la pluie, le sol humide, le Prophete a dirige la priere sur sa monture par gestes, la prosternation plus basse que l'inclinaison"
+      ],
+      "vocabulaire": [
+        {"ar": "صَلاةُ المُسافِرِ", "fr": "la priere du voyageur", "cat": "expression", "note": "imprime : باب صلاة المسافر"},
+        {"ar": "اشْتَمَلَ عَلَى", "fr": "il a comporte", "cat": "verbe", "note": "imprime : تشتمل صلاة المسافر على ثلاثة أمور"},
+        {"ar": "يَعْلَى بْنُ أُمَيَّةَ", "fr": "Ya'la ibn Umayya (compagnon)", "cat": "nom propre", "note": "rapporteur de hadiths (al-Jama'a sauf al-Bukhari ; Ahmad, at-Tirmidhi)"},
+        {"ar": "جُناحٌ", "fr": "faute, peche", "cat": "nom", "note": "imprime avec voyelles : جُناحٌ (verset, non recopie)"},
+        {"ar": "عَجِبَ مِنْ", "fr": "il s'est etonne de", "cat": "verbe", "note": "imprime avec voyelles : عَجِبْتَ ; عجبت منه"},
+        {"ar": "صَدَقَةٌ", "fr": "aumone, don", "cat": "nom", "note": "imprime : صدقة تصدّق الله بها عليكم"},
+        {"ar": "تَصَدَّقَ", "fr": "il a fait l'aumone", "cat": "verbe", "note": "imprime avec voyelles : تصدَّق الله بها"},
+        {"ar": "الرُّباعِيَّةُ", "fr": "la priere de quatre rak'as", "cat": "nom", "note": "imprime : والمراد بها الرباعية فقط"},
+        {"ar": "الفَجْرُ", "fr": "la priere de l'aube", "cat": "nom", "note": "imprime : فلا قصر في الفجر"},
+        {"ar": "رُخْصَةٌ", "fr": "facilite, dispense", "cat": "nom", "note": "imprime : وهو رخصة ; pluriel : رُخَص"},
+        {"ar": "الإِتْمامُ", "fr": "le fait de completer", "cat": "nom", "note": "imprime : أنه أفضل من الإتمام"},
+        {"ar": "مُداوَمَةٌ", "fr": "pratique constante", "cat": "nom", "note": "imprime : لمداومة الرسول"},
+        {"ar": "رَغِبَ عَنْ", "fr": "il s'est detourne de", "cat": "verbe", "note": "imprime : إلا أن يرغب عن هدي الرسول"},
+        {"ar": "أَثِمَ", "fr": "il a peche", "cat": "verbe", "note": "imprime : فيأثم بذلك"},
+        {"ar": "مَعْصِيَةٌ", "fr": "desobeissance, peche", "cat": "nom", "note": "imprime : أن تؤتى معصيته"},
+        {"ar": "عَزائِمُ", "fr": "commandements fermes", "cat": "pluriel", "note": "singulier : عَزِيمَةٌ ; imprime : أن تؤتى عزائمه"},
+        {"ar": "مَسافَةٌ", "fr": "distance", "cat": "nom", "note": "imprime : مسافة القصر"},
+        {"ar": "تَحْدِيدٌ", "fr": "delimitation", "cat": "nom", "note": "imprime : تحديد لمسافة السفر"},
+        {"ar": "الضّابِطُ", "fr": "le critere", "cat": "nom", "note": "imprime : والضابط في ذلك"},
+        {"ar": "قَرْيَةٌ", "fr": "localite, village", "cat": "nom", "note": "imprime : منذ خروجه من قريته"},
+        {"ar": "ضارِبٌ فِي الأَرْضِ", "fr": "qui parcourt la terre (voyageur)", "cat": "expression", "note": "imprime : لا يكون ضارباً في الأرض"},
+        {"ar": "انْتِهاءٌ", "fr": "fin", "cat": "nom", "note": "imprime : بانتهاء السفر"},
+        {"ar": "الجَمْعُ بَيْنَ الصَّلاتَيْنِ", "fr": "le regroupement de deux prieres", "cat": "expression", "note": "imprime : الجمع بين الصلاتين"},
+        {"ar": "يُسْرٌ", "fr": "facilite", "cat": "nom", "note": "imprime : من يسر الإسلام"},
+        {"ar": "رَخَّصَ", "fr": "il a accorde une facilite", "cat": "verbe", "note": "imprime : أن رخص للمسافر"},
+        {"ar": "العَصْرُ", "fr": "la priere de l'apres-midi", "cat": "nom", "note": "imprime : بين الظهر والعصر"},
+        {"ar": "ارْتَحَلَ", "fr": "il est parti (en voyage)", "cat": "verbe", "note": "imprime avec voyelles : إذا ارْتَحَل"},
+        {"ar": "زاغَتِ الشَّمْسُ", "fr": "le soleil a decline", "cat": "expression", "note": "imprime avec voyelles : قبل أن تَزِيغَ الشمس"},
+        {"ar": "عَجِلَ بِهِ السَّيْرُ", "fr": "il etait presse en route", "cat": "expression", "note": "imprime avec voyelles : إذا عَجَّل عليه السير"},
+        {"ar": "الشَّفَقُ", "fr": "le crepuscule", "cat": "nom", "note": "imprime avec voyelles : حين يغيب الشَّفَق"},
+        {"ar": "سَفِينَةٌ", "fr": "bateau", "cat": "nom", "note": "imprime : سفينة"},
+        {"ar": "دابَّةٌ", "fr": "bete de monture", "cat": "nom", "note": "imprime : دابَّة"},
+        {"ar": "فَرَسٌ", "fr": "cheval", "cat": "nom", "note": "imprime avec voyelles : من فَرَس"},
+        {"ar": "بَغْلٌ", "fr": "mulet", "cat": "nom", "note": "imprime avec voyelles : أو بَغْل"},
+        {"ar": "الفَرِيضَةُ", "fr": "la priere obligatoire", "cat": "nom", "note": "imprime : في الفريضة"},
+        {"ar": "الغَرَقُ", "fr": "la noyade", "cat": "nom", "note": "imprime : إلا أن تخاف الغرق"},
+        {"ar": "الدّارَقُطْنِيُّ", "fr": "ad-Daraqutni", "cat": "nom propre", "note": "imprime : رواه الدارقطني"},
+        {"ar": "المَكْتُوبَةُ", "fr": "la priere prescrite", "cat": "nom", "note": "imprime : الصلاة المكتوبة"},
+        {"ar": "الوَحْلُ", "fr": "la boue", "cat": "nom", "note": "imprime : كالمطر والوحل"},
+        {"ar": "مَضِيقٌ", "fr": "passage etroit", "cat": "nom", "note": "imprime avec voyelles : إلى مَضِيق"},
+        {"ar": "البِلَّةُ", "fr": "l'humidite", "cat": "nom", "note": "imprime avec voyelles : والبِلَّة من أسفل منهم"},
+        {"ar": "أَوْمَأَ", "fr": "il a fait des gestes (en priant)", "cat": "verbe", "note": "imprime avec voyelles : يُومِي إيماءً"},
+        {"ar": "أَخْفَضُ", "fr": "plus bas", "cat": "adjectif", "note": "imprime : يجعل السجود أخفض من الركوع"},
+        {"ar": "العَمَلُ عَلَيْهِ", "fr": "c'est la pratique (selon les savants)", "cat": "expression", "note": "imprime : العمل عليه عند أهل العلم"}
+      ],
+      "exercices": [
+        {"n": 1, "type": "14 questions sur tout le livre de la priere : definition et rang ; statut et sur qui ; distinguer condition, pilier, obligation (9 elements) ; orientation ; nudite ; prosternation ; sens de 5 textes ; sunnas ; 4 actes deconseilles ; 7 annulatifs ; raccourcissement ; distance ; regroupement ; priere sur monture (pdf p. 52-53)", "items": 14}
+      ],
+      "a_verifier": [
+        "versets cites et non recopies : An-Nisa' 101 (deux fois)",
+        "hadiths cites et non recopies : Ya'la ibn Umayya / 'Umar (al-Jama'a sauf al-Bukhari) ; Ibn 'Umar (Ahmad, Ibn Hibban, Ibn Khuzayma) ; Anas (متفق عليه ; Muslim) ; Ibn 'Umar (ad-Daraqutni, al-Hakim) ; Ya'la ibn Umayya (Ahmad, at-Tirmidhi)",
+        "pdf p. 52-53 : la question 7 cite 5 textes (hadiths et verset) a expliquer ; non recopies"
+      ]
+    }
+  ]
+}

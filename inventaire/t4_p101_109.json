@@ -1,0 +1,88 @@
+{
+  "_description": "Tome 4, pdf 101-109 : exercices generaux (pdf 102-108) et table des matieres (pdf 109). pdf 101 : page de navigation vide. Numeros pdf. Le hadith qudsi, les versets et les vers repris dans les exercices ne sont pas recopies.",
+  "fiches": [
+    {
+      "id": "T4-EXERCICES-GENERAUX", "livre": "T4", "unite": "exercices generaux",
+      "titre_ar": "تَمارِينُ عامَّةٌ", "titre_fr": "Exercices generaux de revision",
+      "pages_pdf": [102, 108],
+      "forme": "36 questions de revision (س 1 a س 36) portant sur tout le livre ; formule finale « تمت بعون الله »",
+      "notions": [
+        "revision de l'ensemble du livre : sens de « جعل », formes verbales et noms d'action, nom d'action a mim, flexion complete (« أعرب إعرابا كاملا »), « إما » et le nun d'insistance, sujet du nom verbal « أف », complement absolu, de cause, de specification, d'etat, pronoms separes, diptotes, exception, « كم », « أي », « ثلاث », types de « ما » et du « لام », exclamation, apposition, « عسى », « رأى » visuelle ou de savoir",
+        "la question 12 demande un exemple pour 34 notions vues dans le livre (particules d'impossibilite, specification, incitation, regret, predominance, pronom de separation, idha de surprise, min partitif, min explicatif, accord du kaf d'adresse, la de negation generique, lam d'ouverture, lam deplace, nudba, negation de l'accompli par la, complements, rapport, ra'a, mise en garde par nom d'action interprete, demonstratif epithete, vocatif defini, annexion non definissante, sujet du passif, quasi-phrase, noms d'action interpretes au nominatif, accusatif et genitif, phrase nominale a predicat nominal)",
+        "fin du livre : « تمت بعون الله »"
+      ],
+      "vocabulaire": [
+        {"ar": "تَمارِينُ عامَّةٌ", "fr": "exercices generaux", "cat": "expression", "note": "titre pdf 102"},
+        {"ar": "أَعْرِبْ إِعْراباً كامِلاً", "fr": "fais l'analyse grammaticale complete", "cat": "consigne", "note": "imprime (س1 et س22)"},
+        {"ar": "اسْتَشْهَدَ بِ", "fr": "il a cite comme preuve", "cat": "verbe", "note": "imprime : واستشهد لكل واحد منهما بآية"},
+        {"ar": "شاهِدٌ", "fr": "exemple probant (citation)", "cat": "nom", "note": "imprime : هات شاهدا من القرآن الكريم (س20)"},
+        {"ar": "النُّدْبَةُ", "fr": "la lamentation (vocatif de deuil)", "cat": "nom", "note": "س12 (16)"},
+        {"ar": "مُنادًى اكْتَسَبَ التَّعْرِيفَ بِالنِّداءِ", "fr": "vocatif devenu defini par l'appel", "cat": "expression", "note": "س12 (27)"},
+        {"ar": "مُضافٌ لَمْ يَكْتَسِبِ التَّعْرِيفَ بِالإِضافَةِ", "fr": "annexe qui ne devient pas defini par l'annexion", "cat": "expression", "note": "س12 (29)"},
+        {"ar": "مِنَ الزّائِدَةُ", "fr": "le « min » explicatif (redondant)", "cat": "expression", "note": "س12 (11)"},
+        {"ar": "يَهْوِي", "fr": "il s'abat, fond sur", "cat": "verbe", "note": "vers a analyser (س22), non recopie"},
+        {"ar": "نُقْصانٌ", "fr": "diminution, declin", "cat": "nom", "note": "exemple de س17 (10), non recopie"},
+        {"ar": "نَذَرَ", "fr": "il a fait le voeu de", "cat": "verbe", "note": "verset cite dans س32 (non recopie)"},
+        {"ar": "كَسَبَ", "fr": "il a acquis, gagne", "cat": "verbe", "note": "verset cite dans س17 (non recopie)"},
+        {"ar": "بِكَمْ", "fr": "combien (prix) ?", "cat": "interrogatif", "note": "imprime : بكم هذا ؟ (س9)"}
+      ],
+      "exercices": [
+        {"n": 1, "type": "س1 : hadith qudsi d'Abu Dharr (non recopie) puis 6 questions (sens de جعل, تظالموا, formes, nom d'action a mim, schemas de noms, analyse)", "items": 6},
+        {"n": 2, "type": "س2 : verset Al-Isra' 23 puis 3 questions (origine de إما, ف de لا تقل, analyse)", "items": 3},
+        {"n": 3, "type": "س3-س5 : analyser les mots soulignes (deux versets ; un hadith ; Al-Baqara 259)", "items": 4},
+        {"n": 4, "type": "س6 : vers du lion puis 7 questions", "items": 7},
+        {"n": 5, "type": "س7-س11 : flexion du demonstratif (4), de « خوفا » (4), de « كم » (5), de « أي » (4), de « ثلاث » (7)", "items": 24},
+        {"n": 6, "type": "س12 : un exemple pour chacune de 34 notions", "items": 34},
+        {"n": 7, "type": "س13 : exemples de verbes de chaque forme (trilitere nu, augmente d'1, 2, 3 lettres ; quadrilitere nu et augmente)", "items": 9},
+        {"n": 8, "type": "س14 : passer 3 verbes a la forme افتعل", "items": 3},
+        {"n": 9, "type": "س15 : un exemple de 4 schemas de nom d'action", "items": 4},
+        {"n": 10, "type": "س16 : introduire le hamza interrogatif", "items": 4},
+        {"n": 11, "type": "س17 : nature de « ما » dans 10 exemples", "items": 10},
+        {"n": 12, "type": "س18 : nature du « lam » dans 6 versets", "items": 6},
+        {"n": 13, "type": "س19-س21 : exclamation sur la beaute des etoiles ; exemple coranique de chaque forme d'exclamation ; noms d'action de « مات » (simple, de fois, de maniere, a mim)", "items": 8},
+        {"n": 14, "type": "س22 : analyse complete d'un vers", "items": 1},
+        {"n": 15, "type": "س23 : analyser les mots soulignes", "items": 3},
+        {"n": 16, "type": "س24 : un vers puis 3 questions (sens de قد, type de ما, analyse)", "items": 3},
+        {"n": 17, "type": "س25 : analyser Az-Zalzala 7", "items": 1},
+        {"n": 18, "type": "س26 : faire de chaque phrase un complement d'etat", "items": 3},
+        {"n": 19, "type": "س27 : pourquoi le pronom separe a l'accusatif dans 5 exemples", "items": 5},
+        {"n": 20, "type": "س28 : transformer le verbe en nom d'action", "items": 4},
+        {"n": 21, "type": "س29 : repondre avec des pronoms ; ou peut-on attacher ou separer", "items": 2},
+        {"n": 22, "type": "س30 : illustrer 4 sens de « جعل »", "items": 4},
+        {"n": 23, "type": "س31 : sens de « عسى » dans 2 versets", "items": 2},
+        {"n": 24, "type": "س32 : statut du nun d'insistance dans 4 exemples", "items": 4},
+        {"n": 25, "type": "س33 : faire de chaque phrase la reponse d'un serment", "items": 4},
+        {"n": 26, "type": "س34-س35 : deux exemples d'exception discontinue et deux d'exception vide (un coranique, un personnel)", "items": 4},
+        {"n": 27, "type": "س36 : ajouter « ما » explicatif a « إن » conditionnel et modifier la phrase", "items": 1}
+      ],
+      "a_verifier": [
+        "س1 et س2 reproduisent le hadith qudsi d'Abu Dharr et Al-Isra' 23 ; plusieurs questions citent des versets et des vers (lion, « حتى متى أنت في لهو »..., « وقد يجمع الله الشتيتين »...) : dans l'application, renvoyer au texte sans le reproduire",
+        "س20, س34, س35 demandent de citer un verset : prevoir une variante (choisir parmi des exemples fournis par reference)"
+      ]
+    },
+    {
+      "id": "T4-SOMMAIRE", "livre": "T4", "unite": "sommaire",
+      "titre_ar": "دُرُوسُ اللُّغَةِ العَرَبِيَّةِ لِغَيْرِ النّاطِقِينَ بِها : المُسْتَوَى الرّابِعُ", "titre_fr": "Table des matieres du Tome 4",
+      "pages_pdf": [109, 109],
+      "forme": "page de sommaire (ancienne page web de l'universite)",
+      "notions": [
+        "en-tete : Universite islamique de Medine, « عمادة البحث العلمي » ; chemin : programmes d'etudes → programmes de l'Institut d'enseignement de la langue arabe → niveau 4",
+        "contenu : introduction, lecons 1 a 17, annexe 1 (schemas des noms d'action du trilitere nu), annexe 2 (schemas du pluriel brise), exercices generaux",
+        "mention : « عمادة البحث العلمي - جميع الحقوق محفوظة ١٤٢٢ هـ / ٢٠٠٢ م »",
+        "le sommaire parle de « niveau 4 » alors que l'introduction parle de « troisieme partie » du livre : les deux numerotations sont a expliquer sur la page de credits"
+      ],
+      "vocabulaire": [
+        {"ar": "عِمادَةُ البَحْثِ العِلْمِيِّ", "fr": "le doyennat de la recherche scientifique", "cat": "expression", "note": "imprime pdf 109"},
+        {"ar": "المَناهِجُ الدِّراسِيَّةُ", "fr": "les programmes d'etudes", "cat": "expression", "note": "imprime"},
+        {"ar": "المُسْتَوَى الرّابِعُ", "fr": "le quatrieme niveau", "cat": "expression", "note": "imprime"},
+        {"ar": "المُلْحَقُ", "fr": "l'annexe", "cat": "nom", "note": "imprime : الملحق الأول ، الملحق الثاني"},
+        {"ar": "جَمِيعُ الحُقُوقِ مَحْفُوظَةٌ", "fr": "tous droits reserves", "cat": "expression", "note": "imprime"}
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "credits : Universite islamique de Medine, doyennat de la recherche scientifique, 1422 H / 2002 ; introduction signee « ف. عبد الرحيم » (1414 H)",
+        "suite du livre de tawhid du Tome 3 (« seconde partie » annoncee) : absente des archives du Tome 4 ; a signaler a l'utilisateur"
+      ]
+    }
+  ]
+}

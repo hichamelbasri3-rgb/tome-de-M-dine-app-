@@ -1,0 +1,542 @@
+{
+  "_description": "Grammaire T2, lecon 29 (pdf 205-211) : les verbes redoubles (المُضَعَّفُ : deuxieme et troisieme radicales identiques : حَجَّ, ظَنَّ, جَرَّ, مَرَّ, عَدَّ, سَبَّ, رَدَّ, صَبَّ, سَدَّ, شَمَّ, مَسَّ) : dedoublement devant les terminaisons du passe (حَجَجْتُ), jussif et imperatif avec fatha finale (لَمْ يَحُجَّ, جُرَّ), conjugaison de عَدَّ / يَعُدُّ, قَطُّ et أَبَداً, comparatif des adjectifs redoubles (لَيِّنٌ -> أَلْيَنُ, طَيِّبٌ -> أَطْيَبُ). Dialogue en classe : le pelerinage, une mauvaise odeur, un tableau a deplacer, un hadith dicte. Un hadith dicte dans le dialogue n'est pas recopie ; texte non recopie ; seuls les mots utiles sont releves ; pas de corriges imprimes.",
+  "fiches": [
+    {
+      "id": "T2-GRAM-L29",
+      "livre": "T2 grammaire",
+      "unite": "29",
+      "titre_ar": "الدَّرْسُ التّاسِعُ وَالعِشْرُونَ",
+      "titre_fr": "Lecon 29 : les verbes redoubles (المضعف), قط et أبداً, comparatif",
+      "pages_pdf": [
+        205,
+        211
+      ],
+      "forme": "dialogue en classe (pdf pp. 205-206) + 14 exercices (pdf pp. 207-211) + liste de 15 mots nouveaux (pdf p. 211) ; la page suivante (pdf p. 212) est un tableau recapitulatif des categories de verbes",
+      "notions": [
+        "dialogue : un eleve n'a pas fait le pelerinage cette annee car il etait malade ; le professeur le console (l'annee passe vite) ; le professeur dit avoir fait cinq fois le pelerinage avant cette annee ; une mauvaise odeur est sentie dans la classe, elle vient des toilettes dont la canalisation est bouchee par des ordures ; un eleve tire un tableau trop loin, le professeur le fait reculer ; un eleve a compte 25 exemplaires ; le professeur dicte un texte d'un compagnon du Prophete qu'ils copient ; un eleve ecrit une lettre au lieu du cours, le professeur l'avertit et l'eleve promet de ne plus recommencer",
+        "les verbes redoubles (exercice 2) : la deuxieme et la troisieme radicales sont identiques et se contractent : حَجَّ (origine حَجَجَ) / يَحُجُّ (origine يَحْجُجُ) ; ظَنَّ / يَظُنُّ ; جَرَّ / يَجُرُّ ; مَرَّ / يَمُرُّ ; عَدَّ / يَعُدُّ ; سَبَّ / يَسُبُّ ; رَدَّ / يَرُدُّ ; صَبَّ / يَصُبُّ ; سَدَّ / يَسُدُّ ; شَمَّ / يَشُمُّ (origine شَمِمَ / يَشْمُمُ) ; مَسَّ / يَمَسُّ (meme origine)",
+        "le passe devant les terminaisons (exercices 4 et 10) : la contraction disparait et les deux consonnes se separent : ظَنَّ -> ظَنَنْتُ ; عَدَّ -> عَدَدْتُ ; au masculin pluriel et au feminin singulier la contraction reste : عَدُّوا, عَدَّتْ ; au feminin pluriel : عَدَدْنَ ; tableau complet de عَدَّ (exercice 10) : عَدَّ, عَدُّوا, عَدَّتْ, عَدَدْنَ, عَدَدْتَ, عَدَدْتُمْ, عَدَدْتِ, عَدَدْتُنَّ, عَدَدْتُ, عَدَدْنا",
+        "le present de عَدَّ (exercice 11) : يَعُدُّ, يَعُدُّونَ, تَعُدُّ, يَعْدُدْنَ, تَعُدُّ, تَعُدُّونَ, تَعُدِّينَ, تَعْدُدْنَ, أَعُدُّ, نَعُدُّ ; au feminin pluriel les deux consonnes se separent",
+        "l'imperatif (exercices 5, 6, 12) : أَنْتَ تَجُرُّ (تَجْرُرُ) -> جُرُّ (جُرْرْ) -> جُرَّ (deux sukun ne se rencontrent pas, on met une fatha) ; exercice 5 : former l'imperatif de تَمُرُّ, تَحُجُّ, تَصُبُّ, تَشُمُّ, تَرُدُّ, تَظُنُّ, تَعُدُّ, تَمَسُّ ; exercice 6 : 4 phrases : جُرَّ هذا المَكْتَبَ ; صُبَّ القَهْوَةَ لِلضُّيُوفِ ; عُدَّ هذِهِ الكُتُبَ ; شُمَّ هذِهِ الزَّهْرَةَ ; exercice 12 : عُدَّ يا حامِدُ ; عُدُّوا يا أَوْلادُ ; عُدِّي يا آمِنَةُ ; أُعْدُدْنَ يا بَناتُ",
+        "le jussif (exercice 7) : يَحُجُّ -> لَمْ يَحْجُجْ -> لَمْ يَحُجَّ ; تَجُرُّ -> لا تَجْرُرْ -> لا تَجُرَّ ; on met une fatha pour eviter la rencontre de deux sukun ; exercice 8 : repondre par la negation avec لَمْ a 6 questions ; exercice 9 : mettre لا النّاهِيَة devant 6 verbes (تَصُبُّ, تَظُنُّ, تَسُبُّ, تَعُدُّ, تَمُرُّ, تَجُرُّ)",
+        "exercice 4 : mettre au passe a la 1re personne 9 verbes redoubles (عَدَّ, مَرَّ, جَرَّ, حَجَّ, رَدَّ, شَقَّ, شَمَّ, صَبَّ, مَسَّ) ; exemple : حامِدٌ ظَنَّ -> أَنا ظَنَنْتُ",
+        "قَطُّ et أَبَداً (exercice 13) : tous deux signifient « jamais » ; قَطُّ s'emploie pour le passe (ما فَعَلْتُ هذا قَطُّ ; لَمْ آكُلْ طَعاماً لَذِيذاً مِثْلَ هذا قَطُّ) ; أَبَداً s'emploie pour le futur (لَنْ أَتْرُكَها أَبَداً) ; la note du livre le dit explicitement",
+        "comparatif des adjectifs redoubles (exercice 14) : لَيِّنٌ -> أَلْيَنُ (هذا الحَرِيرُ لَيِّنٌ وَذلِكَ أَلْيَنُ مِنْ هذا) ; طَيِّبٌ -> أَطْيَبُ (هذا الطَّعامُ طَيِّبٌ وَذلِكَ أَطْيَبُ) ; le yaa shaddah s'ecrit avec yaa sakin dans le comparatif (أَلْيَنُ, أَطْيَبُ)",
+        "lexique du dialogue : أَحَجَجْتَ ؟ لا حَجَّ زُمَلائِي كُلُّهُمْ وَلكِنَّنِي ما حَجَجْتُ ; سَتَحُجُّ فِي العامِ المُقْبِلِ ; تَمُرُّ السَّنَةُ بِسُرْعَةٍ ; لَمْ أَحُجَّ هذا العامَ ; أَشُمُّ رائِحَةً كَرِيهَةً ; أَما تَشُمُّونَ رائِحَةً ؟ ; بَلَى نَشُمُّها ; سَدَّتِ البالُوعَةَ ; دَفَعَ السَّبُّورَةَ إِلَى الخَلْفِ ; جُرَّها إِلَى الأَمامِ ; اُتْرُكْها الآنَ ; أَعَدَدْتَها ؟ عَدَدْتُها ; ما مَسَسْتُ ... وَلا شَمِمْتُ ... قَطُّ (extrait d'un hadith non recopie) ; لا تَظُنَّ أَنِّي غافِلٌ عَمّا تَعْمَلُ ; رُدَّها فِي الحَقِيبَةِ ; لَنْ أَعُودَ لِمِثْلِهِ أَبَداً",
+        "emploi de مَزِيداً مِنْ : « davantage de » : أَأَصُبُّ لَكَ مَزِيداً مِنَ الشّايِ ؟ ; لا, وَشُكْراً"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "مَسْعُودٌ",
+          "fr": "Massoud (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "عُمَرُ",
+          "fr": "Omar (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "عَبْدُ اللهِ",
+          "fr": "Abdallah (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "سَعِيدٌ",
+          "fr": "Said (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "عَلِيٌّ",
+          "fr": "Ali (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "فاطِمَةُ",
+          "fr": "Fatima (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "سُعادُ",
+          "fr": "Souad (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "أَنَسٌ",
+          "fr": "Anas (compagnon du Prophete)",
+          "cat": "nom propre",
+          "note": "nom du rapporteur uniquement ; hadith non recopie"
+        },
+        {
+          "ar": "حَجَّ",
+          "fr": "il a fait le pelerinage",
+          "cat": "verbe",
+          "note": "present : يَحُجُّ ; imprime : حَجَجْتُ, حَجَجْتَ, لَمْ أَحُجَّ, سَتَحُجُّ"
+        },
+        {
+          "ar": "الحَجُّ",
+          "fr": "le pelerinage",
+          "cat": "nom",
+          "note": "imprime : أَيّامَ الحَجِّ"
+        },
+        {
+          "ar": "أَيّامُ الحَجِّ",
+          "fr": "les jours du pelerinage",
+          "cat": "expression"
+        },
+        {
+          "ar": "مَرِضْتُ",
+          "fr": "je suis tombe malade",
+          "cat": "verbe"
+        },
+        {
+          "ar": "بَقِيتُ هُنا",
+          "fr": "je suis reste ici",
+          "cat": "expression"
+        },
+        {
+          "ar": "لا تَحْزَنْ",
+          "fr": "ne sois pas triste",
+          "cat": "expression"
+        },
+        {
+          "ar": "العامُ المُقْبِلُ",
+          "fr": "l'annee prochaine",
+          "cat": "expression"
+        },
+        {
+          "ar": "تَمُرُّ السَّنَةُ بِسُرْعَةٍ",
+          "fr": "l'annee passe vite",
+          "cat": "expression"
+        },
+        {
+          "ar": "خَمْسُ مَرّاتٍ",
+          "fr": "cinq fois",
+          "cat": "expression"
+        },
+        {
+          "ar": "مَرَّةٌ",
+          "fr": "fois",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَرّاتٌ",
+          "fr": "fois",
+          "cat": "pluriel",
+          "note": "singulier : مَرَّةٌ"
+        },
+        {
+          "ar": "شَمَّ",
+          "fr": "il a senti (une odeur)",
+          "cat": "verbe",
+          "note": "present : يَشُمُّ ; imprime : أَشُمُّ, تَشُمُّونَ, نَشُمُّها, شَمَمْتُ, شَمِمْتَ"
+        },
+        {
+          "ar": "رائِحَةٌ",
+          "fr": "odeur",
+          "cat": "nom"
+        },
+        {
+          "ar": "كَرِيهَةٌ",
+          "fr": "desagreable, repugnante (f.)",
+          "cat": "adjectif",
+          "note": "imprime : رائِحَةً كَرِيهَةً"
+        },
+        {
+          "ar": "الحَمّامُ",
+          "fr": "les toilettes, la salle de bain",
+          "cat": "nom"
+        },
+        {
+          "ar": "القُمامَةُ",
+          "fr": "les ordures",
+          "cat": "nom"
+        },
+        {
+          "ar": "سَدَّ",
+          "fr": "il a bouche",
+          "cat": "verbe",
+          "note": "present : يَسُدُّ ; imprime : سَدَّتِ البالُوعَةَ"
+        },
+        {
+          "ar": "بالُوعَةٌ",
+          "fr": "canalisation, evacuation",
+          "cat": "nom"
+        },
+        {
+          "ar": "رَمَى",
+          "fr": "il a jete",
+          "cat": "verbe",
+          "note": "imprime : رَماها"
+        },
+        {
+          "ar": "أَحَدُ النّاسِ",
+          "fr": "quelqu'un",
+          "cat": "expression"
+        },
+        {
+          "ar": "دَفَعَ",
+          "fr": "il a pousse",
+          "cat": "verbe",
+          "note": "present : يَدْفَعُ ; imprime : اُدْفَعْها"
+        },
+        {
+          "ar": "الخَلْفُ",
+          "fr": "l'arriere",
+          "cat": "nom",
+          "note": "imprime : إِلَى الخَلْفِ"
+        },
+        {
+          "ar": "الأَمامُ",
+          "fr": "l'avant",
+          "cat": "nom",
+          "note": "imprime : إِلَى الأَمامِ"
+        },
+        {
+          "ar": "جَرَّ",
+          "fr": "il a tire",
+          "cat": "verbe",
+          "note": "present : يَجُرُّ ; imperatif : جُرَّ"
+        },
+        {
+          "ar": "السَّبُّورَةُ",
+          "fr": "le tableau",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَكْفِي",
+          "fr": "ca suffit",
+          "cat": "verbe"
+        },
+        {
+          "ar": "اُتْرُكْها",
+          "fr": "laisse-la",
+          "cat": "expression"
+        },
+        {
+          "ar": "الجُزْءُ الثّانِي مِنَ الكِتابِ",
+          "fr": "le deuxieme volume du livre",
+          "cat": "expression"
+        },
+        {
+          "ar": "نُسْخَةٌ",
+          "fr": "exemplaire, copie",
+          "cat": "nom"
+        },
+        {
+          "ar": "نُسَخٌ",
+          "fr": "exemplaires, copies",
+          "cat": "pluriel",
+          "note": "singulier : نُسْخَةٌ"
+        },
+        {
+          "ar": "عَدَّ",
+          "fr": "il a compte",
+          "cat": "verbe",
+          "note": "present : يَعُدُّ ; imperatif : عُدَّ ; imprime : عَدَدْتُها, أَعَدَدْتَها"
+        },
+        {
+          "ar": "كَمْ هِيَ",
+          "fr": "combien sont-elles ?",
+          "cat": "expression"
+        },
+        {
+          "ar": "خَمْسٌ وَعِشْرُونَ نُسْخَةً",
+          "fr": "vingt-cinq exemplaires",
+          "cat": "expression"
+        },
+        {
+          "ar": "حَدِيثٌ",
+          "fr": "hadith ; propos",
+          "cat": "nom"
+        },
+        {
+          "ar": "اُكْتُبْهُ عَلَى السَّبُّورَةِ",
+          "fr": "ecris-le au tableau",
+          "cat": "expression"
+        },
+        {
+          "ar": "فَاكْتُبُوهُ فِي دَفاتِرِكُمْ",
+          "fr": "ecrivez-le dans vos cahiers",
+          "cat": "expression"
+        },
+        {
+          "ar": "الدِّيباجُ",
+          "fr": "le brocart (sorte de soie)",
+          "cat": "nom",
+          "note": "le livre explique : نَوْعٌ مِنَ الحَرِيرِ"
+        },
+        {
+          "ar": "الحَرِيرُ",
+          "fr": "la soie",
+          "cat": "nom"
+        },
+        {
+          "ar": "كَفٌّ",
+          "fr": "paume de la main",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَكُفٌّ",
+          "fr": "paumes",
+          "cat": "pluriel",
+          "note": "singulier : كَفٌّ"
+        },
+        {
+          "ar": "مَسَّ",
+          "fr": "il a touche",
+          "cat": "verbe",
+          "note": "present : يَمَسُّ ; imprime : مَسَسْتُ"
+        },
+        {
+          "ar": "قَطُّ",
+          "fr": "jamais (pour le passe)",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "أَبَداً",
+          "fr": "jamais (pour le futur)",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "هُنَيْهَةٌ",
+          "fr": "un court instant",
+          "cat": "nom",
+          "note": "imprime : بَعْدَ هُنَيْهَةٍ"
+        },
+        {
+          "ar": "غافِلٌ",
+          "fr": "inattentif, negligent",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "رُدَّها فِي الحَقِيبَةِ",
+          "fr": "remets-la dans le cartable",
+          "cat": "expression"
+        },
+        {
+          "ar": "الحَقِيبَةُ",
+          "fr": "le cartable, le sac",
+          "cat": "nom"
+        },
+        {
+          "ar": "رَدَّ",
+          "fr": "il a remis, il a renvoye",
+          "cat": "verbe",
+          "note": "present : يَرُدُّ ; imperatif : رُدَّ"
+        },
+        {
+          "ar": "عادَ",
+          "fr": "il est revenu",
+          "cat": "verbe",
+          "note": "imprime : لَنْ أَعُودَ"
+        },
+        {
+          "ar": "ظَنَّ",
+          "fr": "il a pense",
+          "cat": "verbe",
+          "note": "present : يَظُنُّ ; imprime : ظَنَنْتُ, أَظُنُّكَ, لا تَظُنَّ"
+        },
+        {
+          "ar": "مَرَّ",
+          "fr": "il est passe",
+          "cat": "verbe",
+          "note": "present : يَمُرُّ ; imprime : يَمُرُّ المُدِيرُ عَلَى الفُصُولِ"
+        },
+        {
+          "ar": "سَبَّ",
+          "fr": "il a insulte",
+          "cat": "verbe",
+          "note": "present : يَسُبُّ ; imprime : لا تَسُبَّ أَخاكَ"
+        },
+        {
+          "ar": "صَبَّ",
+          "fr": "il a verse",
+          "cat": "verbe",
+          "note": "present : يَصُبُّ ; imperatif : صُبَّ"
+        },
+        {
+          "ar": "شَقَّ",
+          "fr": "il a fendu, il a dechire",
+          "cat": "verbe",
+          "note": "releve dans l'exercice 4 ; present non imprime"
+        },
+        {
+          "ar": "مَزِيدٌ",
+          "fr": "davantage",
+          "cat": "nom",
+          "note": "imprime : مَزِيداً مِنَ الشّايِ"
+        },
+        {
+          "ar": "الشّايُ",
+          "fr": "le the",
+          "cat": "nom"
+        },
+        {
+          "ar": "شُكْراً",
+          "fr": "merci",
+          "cat": "expression"
+        },
+        {
+          "ar": "الضُّيُوفُ",
+          "fr": "les invites",
+          "cat": "pluriel",
+          "note": "singulier : ضَيْفٌ"
+        },
+        {
+          "ar": "الزَّهْرَةُ",
+          "fr": "la fleur",
+          "cat": "nom"
+        },
+        {
+          "ar": "المَكْتَبُ",
+          "fr": "le bureau (meuble)",
+          "cat": "nom"
+        },
+        {
+          "ar": "الكُوبُ",
+          "fr": "le verre",
+          "cat": "nom"
+        },
+        {
+          "ar": "المُصَلِّي",
+          "fr": "celui qui prie",
+          "cat": "nom",
+          "note": "imprime : بَيْنَ يَدَيِ المُصَلِّي"
+        },
+        {
+          "ar": "بَيْنَ يَدَيِ",
+          "fr": "devant (litt. entre les mains de)",
+          "cat": "expression"
+        },
+        {
+          "ar": "الرِّيالاتُ",
+          "fr": "les riyals",
+          "cat": "pluriel",
+          "note": "singulier : رِيالٌ"
+        },
+        {
+          "ar": "لَيِّنٌ",
+          "fr": "doux, souple",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "أَلْيَنُ",
+          "fr": "plus doux",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "طَيِّبٌ",
+          "fr": "bon, agreable",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "أَطْيَبُ",
+          "fr": "meilleur",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "مَرِضَ",
+          "fr": "il est tombe malade",
+          "cat": "verbe",
+          "note": "present : يَمْرَضُ"
+        },
+        {
+          "ar": "حَزِنَ",
+          "fr": "il a ete triste",
+          "cat": "verbe",
+          "note": "present : يَحْزَنُ"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre a 4 questions sur le dialogue (pdf p. 207)",
+          "items": 4
+        },
+        {
+          "n": 2,
+          "type": "observer les verbes redoubles : 11 verbes avec leur present et l'origine de حج, شم, مس (pdf p. 207)",
+          "items": 11
+        },
+        {
+          "n": 3,
+          "type": "lire 7 phrases avec des verbes redoubles (pdf pp. 207-208)",
+          "items": 7
+        },
+        {
+          "n": 4,
+          "type": "mettre 9 verbes a la 1re personne ; un exemple fourni (pdf p. 208)",
+          "items": 9
+        },
+        {
+          "n": 5,
+          "type": "former l'imperatif de 8 verbes ; un exemple fourni (pdf p. 208)",
+          "items": 8
+        },
+        {
+          "n": 6,
+          "type": "lire 4 phrases a l'imperatif (pdf p. 209)",
+          "items": 4
+        },
+        {
+          "n": 7,
+          "type": "observer le jussif et l'imperatif avec fatha (pdf p. 209)",
+          "items": 2
+        },
+        {
+          "n": 8,
+          "type": "repondre par la negation avec لم a 6 questions ; un exemple fourni (pdf p. 209)",
+          "items": 6
+        },
+        {
+          "n": 9,
+          "type": "mettre لا الناهية devant 6 verbes et completer les phrases (pdf pp. 209-210)",
+          "items": 6
+        },
+        {
+          "n": 10,
+          "type": "conjuguer عدّ au passe (10 personnes) (pdf p. 210)",
+          "items": 10
+        },
+        {
+          "n": 11,
+          "type": "conjuguer يعدّ au present (10 personnes) (pdf p. 210)",
+          "items": 10
+        },
+        {
+          "n": 12,
+          "type": "conjuguer l'imperatif de عدّ (4 formes) (pdf p. 210)",
+          "items": 4
+        },
+        {
+          "n": 13,
+          "type": "observer l'emploi de قط et أبداً : 5 phrases avec une note de regle (pdf p. 211)",
+          "items": 5
+        },
+        {
+          "n": 14,
+          "type": "observer le comparatif de لين et طيب (pdf p. 211)",
+          "items": 2
+        },
+        {
+          "n": 15,
+          "type": "liste de 15 mots nouveaux (الكلمات الجديدة) : نسخة (ج نسخ), مرة (ج مرات), الديباج, كف (ج أكف), رائحة, هنيهة, كريهة, مزيد, بالوعة, لين, غافل, طيب, مرض (يمرض), دفع (يدفع), حزن (يحزن) (pdf p. 211)",
+          "items": 15
+        }
+      ],
+      "a_verifier": [
+        "VERIFIE AU ZOOM : pp. 205-208 et 210 relues a 200 dpi ; conforme aux entrees",
+        "le hadith dicte dans le dialogue n'est pas recopie ; seul le nom du rapporteur (انس) et quelques mots isoles (الدِّيباجُ, الحَرِيرُ, كَفٌّ) sont releves",
+        "'أُعْدُدْنَ' (exercice 12) : forme imprimee avec damma ; on attendrait 'اُعْدُدْنَ' ; releve tel quel",
+        "'شَقَّ' : verbe de l'exercice 4 ; present et sens de mon cru",
+        "VERIFIE AU ZOOM : pdf p. 208 a 200 dpi : modele « حامد ظَنَّ / أنا ظَنَنْتُ » ; p. 210 « أنا عَدَدْتُ » ; conformes",
+        "VERIFIE AU ZOOM : pdf p. 205 a 200 dpi : imprime « سَدَّت البَالُوعَةَ » ; la kasra de liaison sur le ta est de moi",
+        "'حَزِنَ' / 'مَرِضَ' : verbes de la liste de mots nouveaux ; presents imprimes 'يَحْزَنُ' / 'يَمْرَضُ'",
+        "'المُصَلِّي' : lu dans l'exercice 9 (5) ; voyelles ajoutees par moi",
+        "VERIFIE AU ZOOM : pdf p. 207 a 200 dpi : imprime « أأصبُّ لك مَزِيْداً من الشاي » ; entree conforme",
+        "fin de la lecon 29 : la liste de 15 mots nouveaux occupe pdf p. 211 ; pdf p. 212 contient un tableau recapitulatif intitule 'أَقْسامُ الفِعْلِ' (voir fiche suivante)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+# Projet : application d'arabe sur les « Tomes de Médine »
+
+## Qui, quoi
+- L'utilisateur est français et ne code pas. Réponds en français, simplement, sans jargon.
+- Il aime avancer bien plutôt que vite : « sans rien oublier ni omettre ».
+- Pendant un long travail, envoie un court « point d'étape » à chaque étape importante.
+- Objectif : une application web installable (PWA) fondée sur les quatre Tomes de Médine, avec :
+  - leçons, exercices et corrigés ;
+  - quiz ;
+  - répétition espacée (cartes de révision).
+- Pas d'API, pas d'IA dans l'application.
+- Le contenu est séparé du code ; la progression est enregistrée localement, sur l'appareil.
+- Usage personnel d'abord, publication possible ensuite. Style neutre et classique.
+
+## Règle de droit d'auteur (impérative)
+- Tout le contenu de l'application doit être **original**. Des livres, on ne reprend que les notions et les mots.
+- Ne jamais recopier les textes suivants :
+  - Coran, hadith, du'a, poésie ;
+  - phrases d'exemple ou textes de lecture des livres.
+- Pour les versets, on ne garde que les références imprimées.
+- Les PDF sources ne vont jamais dans un dépôt public.
+
+## Décisions déjà prises
+- Voyelles brèves toujours affichées.
+- Translittération réglable.
+- Voix de synthèse (celle de l'appareil).
+- Langue de l'interface choisie dans l'application.
+- Motivation sobre.
+- Rythme choisi par l'utilisateur ; l'application calcule le calendrier. Un jour manqué décale la suite, rien n'est perdu.
+- Plan modulaire en 395 séances de 30 min :
+
+  | Module | Séances |
+  |---|---|
+  | A | 15 |
+  | B | 55 |
+  | C | 135 |
+  | D | 130 |
+  | E | 40 |
+  | R | 20 |
+
+  Le détail est dans le document Claude « Programme annuel d'arabe — 54 semaines » (section « Version 2 — Plan modulaire »).
+
+## Décisions encore ouvertes (à demander à l'utilisateur avant de construire)
+1. L'unité pilote (première unité à construire entièrement pour valider le modèle).
+2. Le nom de l'application.
+3. La page de crédits. Les infos sont déjà relevées dans les champs `a_verifier` (« NOTE (pour la page de credits) ») :
+   - Université islamique de Médine, doyennat de la recherche scientifique, 1422 H / 2002 ;
+   - préparateur des PDF T2 : Abou Soulayman ... al-Amriki ;
+   - grammaire T3 : Dr V. 'Abdur-Raheem, via Fatwa-Online.
+4. L'ordre des langues.
+
+## État au 2 décembre 2026
+- Relevé terminé : les 4 tomes, tous les livres. Tout a été vérifié au zoom (200-300 dpi).
+- `inventaire/` contient 172 fichiers et 359 fiches (une fiche par leçon). Tous passent le contrôle.
+- `inventaire/banque_tout.json` :
+  - 11 568 mots voyellés uniques (T1 1 990 · T2 5 242 · T3 3 446 · T4 890) ;
+  - pour chaque mot : les fiches où il apparaît, les tomes, la fiche de première apparition.
+- `inventaire/banque_tout_a_revoir.json` : 690 groupes « même mot, voyelles différentes » et 212 cas « catégories différentes ». À trier avant la construction.
+- Manque connu : la « seconde partie » du tawhid T3, annoncée dans le livre, est absente des archives.
+- Trois références de versets imprimées paraissent douteuses : الإسراء ١١ (fiqh T3 p. 43), الأنعام ١٤٤ (p. 58), البقرة ٢٦٨ (p. 33). Les contrôler sur un mushaf avant tout usage.
+
+## Format d'une fiche (JSON)
+```
+{"_description": "...", "fiches": [{
+  "id", "livre", "unite", "titre_ar", "titre_fr", "pages_pdf": [a, b], "forme",
+  "notions": [...],
+  "vocabulaire": [{"ar", "fr", "cat", "note"}],
+  "exercices": [{"n", "type", "items"}],
+  "a_verifier": [...] }]}
+```
+- Pas de clé inconnue. Pas de mot `ar` en double dans une même fiche.
+- Conventions dans les textes :
+  - `VERIFIE AU ZOOM : ...` = point contrôlé sur la page ;
+  - `NOTE ...` = constat sans action ;
+  - « de moi » = voyelle, sens ou réponse **non imprimés** dans le livre. L'application doit pouvoir le signaler.
+- On n'invente jamais un mot : une entrée = un mot imprimé dans le livre.
+
+## Outils
+- Contrôler un fichier : `python3 -I scripts/check_fiches.py inventaire/<fichier>.json`. Résultat attendu : `problemes: aucun`.
+- Reconstruire la banque : `cd inventaire && python3 -I ../scripts/build_bank.py tout`.
+- Rendre une page de PDF pour la lire : `python3 -I scripts/zoom.py <pdf> <page> <dossier_sortie> 200 1`.
+- `work/resolve.py` et `work/note.py` : petits outils pour clore un point de `a_verifier`.
+- Lancer Python avec `-I`. Pour modifier un JSON contenant de l'arabe, passer par un petit script Python plutôt que par une édition texte.
+
+## Prochaine étape suggérée
+1. Faire trancher les décisions ouvertes (liste ci-dessus).
+2. Trier `banque_tout_a_revoir.json`.
+3. Concevoir le format du contenu de l'application (leçons, exercices, corrigés, cartes), généré à partir des fiches, avec du texte original.
+4. Construire l'unité pilote, la faire valider, puis étendre.

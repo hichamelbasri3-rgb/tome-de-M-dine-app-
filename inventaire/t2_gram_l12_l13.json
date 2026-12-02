@@ -1,0 +1,1011 @@
+{
+ "_description": "Grammaire T2, lecons 12 (pdf 84-90) et 13 (pdf 91-94) : conjugaison complete du present (2e personne feminin singulier تَذْهَبِينَ, 2e et 3e personne du pluriel), futur en سَـ, choix de la hamza d'إِنَّ / أَنَّ, jours de la semaine ; puis tableau recapitulatif du present de ذَهَبَ aux dix personnes et analyse des formes (lettre de present + racine + suffixe). Dialogues et phrases non recopies ; seuls les mots utiles sont releves ; pas de corriges imprimes.",
+ "fiches": [
+  {
+   "id": "T2-GRAM-L12",
+   "livre": "T2 grammaire",
+   "unite": "12",
+   "titre_ar": "الدَّرْسُ الثّانِي عَشَرَ",
+   "titre_fr": "Lecon 12 : le present a la 2e personne feminin et au pluriel, إنّ / أنّ, jours de la semaine",
+   "pages_pdf": [
+    84,
+    90
+   ],
+   "forme": "dialogue en famille (pdf pp. 84-85) + 7 exercices (pdf pp. 86-90) + liste de 12 mots nouveaux (pdf p. 90) ; la lecon 13 commence a pdf p. 91",
+   "notions": [
+    "dialogue familial : une mere cherche un medicament, parle de sa sante, de la medecin qu'elle connait ; un pere interroge ses fils puis ses filles sur leurs lecons, leurs devoirs et leurs sourates, puis sur une visite a une tante malade ; un voisin revient de La Mecque",
+    "present de la 2e personne du feminin singulier : تَذْهَبِينَ, تَفْعَلِينَ, تَعْرِفِينَ (la finale est ـِينَ) ; present de la 2e personne du masculin pluriel : تَفْعَلُونَ, تَفْهَمُونَ, تَحْفَظُونَ, تَلْعَبُونَ ; present de la 2e personne du feminin pluriel : تَفْعَلْنَ, تَلْعَبْنَ, تَقْرَأْنَ, تَكْتُبْنَ, تَذْهَبْنَ, تَعْرِفْنَ",
+    "present de la 1re personne du pluriel : نَكْتُبُ, نَفْهَمُ, نَلْعَبُ, نَعْرِفُ ; de la 1re du singulier : أَحْفَظُ, أَبْحَثُ ; de la 3e du pluriel masculin : يَحْفَظُونَ, يَرْجِعُونَ",
+    "futur avec سَـ : سَأَذْهَبُ, سَنَذْهَبُ, سَنَرْجِعُ, سَيَرْجِعُونَ",
+    "exercice 2 : mettre au feminin singulier 10 phrases adressees a un homme (أتعرف -> أتعرفين) ; exercice 3 : mettre au feminin pluriel 10 phrases adressees a des hommes (أين تذهبون -> أين تذهبن)",
+    "exercice 4 : mettre au pluriel (نحن) 5 phrases a la 1re personne (أنا أفهم -> نحن نفهم)",
+    "exercice 5 : choisir la bonne forme verbale parmi deux (تدرس / تدرسين ; تكتبون / تكتبن ; ألعب / نلعب ...) selon le sujet et completer les 10 phrases",
+    "regle de la hamza de إِنَّ / أَنَّ (exercice 6) : en debut de phrase = إِنَّ ; apres قالَ = إِنَّ ; apres les autres verbes = أَنَّ ; 3 exemples : سَمِعْتُ أَنَّها ..., يَقُولُونَ إِنَّها ..., إِنَّ القُرْآنَ كِتابُ اللهِ ; puis 14 phrases a lire en choisissant la forme (أَظُنُّ أَنَّهُ, قالَ المُدَرِّسُ إِنَّ, سَمِعْتُ أَنَّ, إِنَّ اللهَ, أَشْهَدُ أَنَّ, قَرَأْتُ أَنَّ, أَظُنُّ أَنَّكَ, قالَ لِي طَبِيبٌ إِنَّكَ, أَتَعْرِفِينَ أَنَّ, إِنَّ الدَّرْسَ, يَقُولُونَ إِنَّ, أَتَظُنُّ أَنِّي)",
+    "exercice 7 : jours de la semaine : يَوْمُ السَّبْتِ, يَوْمُ الأَحَدِ, يَوْمُ الاثْنَيْنِ, يَوْمُ الثُّلاثاءِ, يَوْمُ الأَرْبِعاءِ, يَوْمُ الخَمِيسِ, يَوْمُ الجُمُعَةِ (يَوْمٌ + genitif)",
+    "pronom relatif avec pronom de rappel apres preposition : الطَّبِيبَةَ الَّتِي ذَهَبْتِ إِلَيْها أَمْسِ (rappel avec إِلَيْها)",
+    "formules : الحَمْدُ للهِ ; إِنْ شاءَ اللهُ ; شَفاها اللهُ (que Dieu la guerisse) ; هكَذا تَفْعَلُ ... (c'est ainsi que font ...) ; أَحْسَنْتُنَّ (bravo, a elles)",
+    "questions avec أ + preposition : أَفِي وَقْتِ العَمَلِ تَلْعَبْنَ ؟ ; أَيَّ سُورَةٍ تَحْفَظُونَ الآنَ ؟ (أَيّ + nom indetermine)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "أُمُّ أَحْمَدَ",
+     "fr": "la mere d'Ahmad (kunya)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أَحْمَدُ",
+     "fr": "Ahmad (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "ماذا تَفْعَلِينَ",
+     "fr": "que fais-tu ? (a une femme)",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَبْحَثُ عَنْ",
+     "fr": "je cherche",
+     "cat": "expression"
+    },
+    {
+     "ar": "الدَّواءُ",
+     "fr": "le medicament",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَدْوِيَةٌ",
+     "fr": "medicaments",
+     "cat": "pluriel",
+     "note": "singulier : دَواءٌ"
+    },
+    {
+     "ar": "أَخَذَ",
+     "fr": "il a pris",
+     "cat": "verbe",
+     "note": "imprime : أَخَذْتُهُ"
+    },
+    {
+     "ar": "المُسْتَشْفَى",
+     "fr": "l'hopital",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَمْسِ",
+     "fr": "hier",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "المَكْتَبُ",
+     "fr": "le bureau (meuble)",
+     "cat": "nom"
+    },
+    {
+     "ar": "غُرْفَةٌ",
+     "fr": "chambre, piece",
+     "cat": "nom",
+     "note": "imprime : غُرْفَتِي"
+    },
+    {
+     "ar": "كَيْفَ حالُكَ",
+     "fr": "comment vas-tu ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "حالٌ",
+     "fr": "etat, situation",
+     "cat": "nom"
+    },
+    {
+     "ar": "لَعَلَّكَ",
+     "fr": "peut-etre que toi",
+     "cat": "expression"
+    },
+    {
+     "ar": "الحَمْدُ للهِ",
+     "fr": "louange a Dieu",
+     "cat": "expression"
+    },
+    {
+     "ar": "سَأَذْهَبُ بَعْدَ ساعَةٍ",
+     "fr": "j'irai dans une heure",
+     "cat": "expression"
+    },
+    {
+     "ar": "ساعَةٌ",
+     "fr": "heure, duree d'une heure",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَعَ مَنْ",
+     "fr": "avec qui ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "الطَّبِيبَةُ",
+     "fr": "la medecin (f.)",
+     "cat": "nom"
+    },
+    {
+     "ar": "الدُّكْتُورَةُ سُعادُ",
+     "fr": "le docteur Souad",
+     "cat": "expression"
+    },
+    {
+     "ar": "سُعادُ",
+     "fr": "Souad (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "يَقُولُونَ",
+     "fr": "ils disent",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الأَبْناءُ",
+     "fr": "les fils, les enfants",
+     "cat": "pluriel",
+     "note": "singulier : ابْنٌ"
+    },
+    {
+     "ar": "بَناتٌ",
+     "fr": "filles",
+     "cat": "pluriel",
+     "note": "singulier : بِنْتٌ"
+    },
+    {
+     "ar": "الواجِباتُ",
+     "fr": "les devoirs",
+     "cat": "pluriel",
+     "note": "singulier : واجِبٌ (ajoute par moi)"
+    },
+    {
+     "ar": "نَكْتُبُ",
+     "fr": "nous ecrivons",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَفْهَمُونَ",
+     "fr": "vous comprenez",
+     "cat": "verbe"
+    },
+    {
+     "ar": "نَفْهَمُها",
+     "fr": "nous la comprenons",
+     "cat": "expression"
+    },
+    {
+     "ar": "تَحْفَظُونَ",
+     "fr": "vous apprenez par coeur",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَحْفَظُ",
+     "fr": "j'apprends par coeur",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَحْفَظُونَ",
+     "fr": "ils apprennent par coeur",
+     "cat": "verbe"
+    },
+    {
+     "ar": "سُورَةُ المُلْكِ",
+     "fr": "sourate al-Mulk",
+     "cat": "nom propre",
+     "note": "nom de sourate uniquement"
+    },
+    {
+     "ar": "سُورَةُ القَلَمِ",
+     "fr": "sourate al-Qalam",
+     "cat": "nom propre",
+     "note": "nom de sourate uniquement"
+    },
+    {
+     "ar": "نَلْعَبُ",
+     "fr": "nous jouons",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَلْعَبْنَ",
+     "fr": "vous jouez (f.)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَقْرَأْنَ",
+     "fr": "vous lisez (f.)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَكْتُبْنَ",
+     "fr": "vous ecrivez (f.)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَذْهَبْنَ",
+     "fr": "vous allez (f.)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَعْرِفْنَ",
+     "fr": "vous savez (f.)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَذْهَبِينَ",
+     "fr": "tu vas (f.)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَعْرِفِينَ",
+     "fr": "tu sais (f.)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "وَقْتُ العَمَلِ",
+     "fr": "le temps de travail",
+     "cat": "expression"
+    },
+    {
+     "ar": "وَقْتٌ",
+     "fr": "temps, moment",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَوْقاتٌ",
+     "fr": "temps (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : وَقْتٌ"
+    },
+    {
+     "ar": "عَمَلٌ",
+     "fr": "travail",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَعْمالٌ",
+     "fr": "travaux, affaires",
+     "cat": "pluriel",
+     "note": "singulier : عَمَلٌ"
+    },
+    {
+     "ar": "التِّلْمِيذاتُ",
+     "fr": "les eleves (f.)",
+     "cat": "pluriel",
+     "note": "singulier : تِلْمِيذَةٌ"
+    },
+    {
+     "ar": "تِلْمِيذٌ",
+     "fr": "eleve",
+     "cat": "nom"
+    },
+    {
+     "ar": "تَلامِذَةٌ",
+     "fr": "eleves",
+     "cat": "pluriel",
+     "note": "singulier : تِلْمِيذٌ"
+    },
+    {
+     "ar": "تِلْمِيذَةٌ",
+     "fr": "eleve (f.)",
+     "cat": "nom"
+    },
+    {
+     "ar": "تِلْمِيذاتٌ",
+     "fr": "eleves (f.)",
+     "cat": "pluriel",
+     "note": "singulier : تِلْمِيذَةٌ"
+    },
+    {
+     "ar": "المُجْتَهِداتُ",
+     "fr": "les studieuses",
+     "cat": "pluriel",
+     "note": "singulier : مُجْتَهِدَةٌ"
+    },
+    {
+     "ar": "مُجْتَهِدٌ",
+     "fr": "studieux",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "أَحْسَنْتُنَّ",
+     "fr": "bravo (a vous, f.)",
+     "cat": "expression"
+    },
+    {
+     "ar": "هكَذا",
+     "fr": "ainsi",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "خالَةٌ",
+     "fr": "tante maternelle",
+     "cat": "nom",
+     "note": "imprime : خالَتِكُنَّ"
+    },
+    {
+     "ar": "مَرِيضَةٌ",
+     "fr": "malade (f.)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "شَفاها اللهُ",
+     "fr": "que Dieu la guerisse",
+     "cat": "expression"
+    },
+    {
+     "ar": "ذلِكَ",
+     "fr": "cela",
+     "cat": "demonstratif"
+    },
+    {
+     "ar": "هذا المَساءَ",
+     "fr": "ce soir",
+     "cat": "expression"
+    },
+    {
+     "ar": "الجِيرانُ",
+     "fr": "les voisins",
+     "cat": "pluriel",
+     "note": "singulier : جارٌ"
+    },
+    {
+     "ar": "جارٌ",
+     "fr": "voisin",
+     "cat": "nom"
+    },
+    {
+     "ar": "جِيرانٌ",
+     "fr": "voisins",
+     "cat": "pluriel",
+     "note": "singulier : جارٌ"
+    },
+    {
+     "ar": "الأُسْبُوعُ القادِمُ",
+     "fr": "la semaine prochaine",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَوْمُ السَّبْتِ",
+     "fr": "samedi",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَوْمُ الأَحَدِ",
+     "fr": "dimanche",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَوْمُ الاثْنَيْنِ",
+     "fr": "lundi",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَوْمُ الثُّلاثاءِ",
+     "fr": "mardi",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَوْمُ الأَرْبِعاءِ",
+     "fr": "mercredi",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَوْمُ الخَمِيسِ",
+     "fr": "jeudi",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَوْمُ الجُمُعَةِ",
+     "fr": "vendredi",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَسْماءُ أَيّامِ الأُسْبُوعِ",
+     "fr": "les noms des jours de la semaine",
+     "cat": "expression"
+    },
+    {
+     "ar": "المِفْتاحُ",
+     "fr": "la cle",
+     "cat": "nom"
+    },
+    {
+     "ar": "الزَّوْجُ",
+     "fr": "l'epoux",
+     "cat": "nom",
+     "note": "imprime : زَوْجِها"
+    },
+    {
+     "ar": "بَشِيرٌ",
+     "fr": "Bachir (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "رَقْمٌ",
+     "fr": "numero, chiffre",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَرْقامٌ",
+     "fr": "numeros",
+     "cat": "pluriel",
+     "note": "singulier : رَقْمٌ"
+    },
+    {
+     "ar": "هاتِفٌ",
+     "fr": "telephone",
+     "cat": "nom"
+    },
+    {
+     "ar": "هَواتِفُ",
+     "fr": "telephones",
+     "cat": "pluriel",
+     "note": "singulier : هاتِفٌ"
+    },
+    {
+     "ar": "رَقْمُ هاتِفِ الجامِعَةِ",
+     "fr": "le numero de telephone de l'universite",
+     "cat": "expression"
+    },
+    {
+     "ar": "وَزِيرُ الخارِجِيَّةِ",
+     "fr": "le ministre des Affaires etrangeres",
+     "cat": "expression"
+    },
+    {
+     "ar": "لَنْدَنُ",
+     "fr": "Londres",
+     "cat": "nom propre",
+     "note": "diptote : imprime « من لندنَ » (p. 89)"
+    },
+    {
+     "ar": "باكِسْتانُ",
+     "fr": "le Pakistan",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الوِلاياتُ المُتَّحِدَةُ",
+     "fr": "les Etats-Unis",
+     "cat": "expression"
+    },
+    {
+     "ar": "لُغَةٌ",
+     "fr": "langue",
+     "cat": "nom"
+    },
+    {
+     "ar": "لُغاتٌ",
+     "fr": "langues",
+     "cat": "pluriel",
+     "note": "singulier : لُغَةٌ"
+    },
+    {
+     "ar": "خَمْسُ لُغاتٍ",
+     "fr": "cinq langues",
+     "cat": "expression"
+    },
+    {
+     "ar": "ضَعِيفٌ",
+     "fr": "faible",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "الامْتِحانُ",
+     "fr": "l'examen",
+     "cat": "nom"
+    },
+    {
+     "ar": "شَهْرُ رَجَبٍ",
+     "fr": "le mois de Rajab",
+     "cat": "expression"
+    },
+    {
+     "ar": "شَهْرٌ",
+     "fr": "mois",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَشْهَدُ",
+     "fr": "je temoigne",
+     "cat": "verbe"
+    },
+    {
+     "ar": "شَهِدَ",
+     "fr": "il a temoigne",
+     "cat": "verbe",
+     "note": "present : يَشْهَدُ"
+    },
+    {
+     "ar": "ضَحِكَ",
+     "fr": "il a ri",
+     "cat": "verbe",
+     "note": "present : يَضْحَكُ ; imprime : تَضْحَكُونَ"
+    },
+    {
+     "ar": "رَسُولُ اللهِ",
+     "fr": "le messager de Dieu",
+     "cat": "expression"
+    },
+    {
+     "ar": "كِتابُ اللهِ",
+     "fr": "le livre de Dieu",
+     "cat": "expression"
+    },
+    {
+     "ar": "بَرْقِيَّةٌ",
+     "fr": "telegramme",
+     "cat": "nom"
+    },
+    {
+     "ar": "القَلَمُ الأَحْمَرُ",
+     "fr": "le stylo rouge",
+     "cat": "expression"
+    },
+    {
+     "ar": "الشَّوارِعُ",
+     "fr": "les rues",
+     "cat": "pluriel",
+     "note": "singulier : شارِعٌ (ajoute par moi)"
+    },
+    {
+     "ar": "الجامِعَةُ الإِسْلامِيَّةُ",
+     "fr": "l'universite islamique",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَوْلادٌ",
+     "fr": "garcons, enfants",
+     "cat": "pluriel",
+     "note": "singulier : وَلَدٌ"
+    },
+    {
+     "ar": "رِجالٌ",
+     "fr": "hommes",
+     "cat": "pluriel",
+     "note": "singulier : رَجُلٌ"
+    },
+    {
+     "ar": "لِماذا",
+     "fr": "pourquoi",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "يا سَيِّدِي",
+     "fr": "monsieur (appel)",
+     "cat": "expression"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "corriger 5 phrases fausses sur le dialogue (pdf p. 86)",
+     "items": 5
+    },
+    {
+     "n": 2,
+     "type": "mettre au feminin singulier 10 phrases (1 modele) (pdf p. 86)",
+     "items": 10
+    },
+    {
+     "n": 3,
+     "type": "mettre au feminin pluriel 10 phrases (1 modele) (pdf p. 87)",
+     "items": 10
+    },
+    {
+     "n": 4,
+     "type": "mettre au pluriel (نحن) 5 phrases (1 modele) (pdf p. 87)",
+     "items": 5
+    },
+    {
+     "n": 5,
+     "type": "choisir entre deux formes verbales et completer 10 phrases (pdf p. 88)",
+     "items": 10
+    },
+    {
+     "n": 6,
+     "type": "observer la regle de la hamza d'إن / أن sur 3 exemples (pdf p. 88) puis lire 14 phrases en choisissant la forme (pdf p. 89)",
+     "items": 17
+    },
+    {
+     "n": 7,
+     "type": "lire les noms des 7 jours de la semaine (pdf p. 90)",
+     "items": 7
+    },
+    {
+     "n": 8,
+     "type": "liste de 12 mots nouveaux (الكلمات الجديدة) : دواء (ج أدوية), واجبات, جار (ج جيران), تلميذ (تلامذة), تلميذة (ج تلميذات), رقم (ج أرقام), هاتف (ج هواتف), عمل (ج أعمال), وقت (ج أوقات), وزير الخارجية, شهد (يشهد), ضحك (يضحك) (pdf p. 90)",
+     "items": 12
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale ; les points precis de la lecon ont ete verifies a part) : dialogue et exercices lus a 100 dpi sans zoom ; texte et versets non recopies ; seuls les noms de sourates sont notes",
+    "exercice 6 : les 14 phrases sont imprimees sans voyelles sur la hamza d'إن / أن (c'est le travail de l'eleve) ; les formes entre parentheses dans le notions sont les reponses attendues, deduites de la regle imprimee",
+    "'أَرْبِعاءُ' : forme imprimee avec kasra ; 'الأَرْبِعاءِ' lu ainsi (ne pas confondre avec أَرْبَعاءُ)",
+    "VERIFIE AU ZOOM : pdf pp. 89-90 a 200 dpi : imprime « وزيرَ الخارِجيَّة سيرجع من لندنَ غداً » (لندن diptote, fatha au genitif) et, a la liste, « وَزِيرُ الخارِجِيَّة » ; entrees conformes",
+    "'شَهْرُ رَجَبٍ' : le nom du mois est imprime sans voyelles dans l'exercice 6, item 13",
+    "pluriel 'جِيرانٌ' : imprime a la liste 'جَارٌ (ج جِيرانٌ)'",
+    "'تَلامِذَةٌ' : imprime 'تِلْمِيذٌ (تَلامِذَةٌ)' ; le pluriel de تِلْمِيذَةٌ est 'تِلْمِيذاتٌ'",
+    "'مُجْتَهِدٌ' : imprime avec les voyelles sur la forme feminine plurielle dans le dialogue ; la forme masculine est lue dans l'exercice 6 sans voyelles"
+   ]
+  },
+  {
+   "id": "T2-GRAM-L13",
+   "livre": "T2 grammaire",
+   "unite": "13",
+   "titre_ar": "الدَّرْسُ الثّالِثَ عَشَرَ",
+   "titre_fr": "Lecon 13 : tableau du present de ذَهَبَ aux dix personnes et analyse des formes",
+   "pages_pdf": [
+    91,
+    94
+   ],
+   "forme": "tableau recapitulatif (pdf p. 91) + 4 exercices (pdf pp. 92-94) + 3 mots nouveaux (pdf p. 94) ; pas de dialogue ; la lecon 14 commence a pdf p. 95",
+   "notions": [
+    "tableau du present de ذَهَبَ : 3e personne (الغائب) masculin singulier يَذْهَبُ, masculin pluriel يَذْهَبُونَ, feminin singulier تَذْهَبُ, feminin pluriel يَذْهَبْنَ ; 2e personne (المخاطب) masculin singulier تَذْهَبُ, masculin pluriel تَذْهَبُونَ, feminin singulier تَذْهَبِينَ, feminin pluriel تَذْهَبْنَ ; 1re personne (المتكلم) masculin et feminin singulier أَذْهَبُ, pluriel نَذْهَبُ",
+    "les 4 lettres de present (حَرْفُ المُضارَعَةِ) : يـ (3e masculin singulier et pluriel, 3e feminin pluriel), تـ (3e feminin singulier, toute la 2e personne), أ (1re singulier), نـ (1re pluriel)",
+    "analyse : يَذْهَبُ = حَرْفُ المُضارَعَةِ + ذَهَبَ + ضَمِيرٌ مُسْتَتِرٌ ; يَذْهَبُونَ = حرف المضارعة + ذهب + و (فاعل) + ن (عَلامَةُ الرَّفْعِ) ; يَذْهَبْنَ = حرف المضارعة + ذهب + ن (فاعل) ; تَذْهَبِينَ = تـ + ذهب + ي (فاعل) + ن (علامة الرفع) ; تَذْهَبْنَ = تـ + ذهب + ن (فاعل) ; أَذْهَبُ et نَذْهَبُ = lettre + ذهب + ضمير مستتر",
+    "le pluriel masculin et le feminin singulier (2e personne) portent la marque de l'indicatif ن ; le feminin pluriel a un ن sujet (pronom)",
+    "exercice 1 : completer 10 phrases avec le present de ذَهَبَ selon le sujet (عائشة, الطلاب, أنا, إخوان, أمي, بناتي, عباس, نحن, أبي, أخواتي)",
+    "exercice 2 : completer 10 phrases avec un present adapte (أعرف, نلعب, تسكنون, يفتح/يغلق, يكتب, يدرسن, أحفظ, تنزل, تعرف, تسمعن)",
+    "exercice 3 : corriger 10 phrases contenant chacune une faute d'accord entre le sujet et le verbe (genre, nombre ou personne) ; corriges non imprimes",
+    "exercice 4 : lire l'analyse de 10 formes de ذَهَبَ (يذهب, يذهبون, تذهب, يذهبن, تذهب, تذهبون, تذهبين, تذهبن, أذهب, نذهب)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "الغائِبُ",
+     "fr": "la 3e personne",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُخاطَبُ",
+     "fr": "la 2e personne",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُتَكَلِّمُ",
+     "fr": "la 1re personne",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُفْرَدُ",
+     "fr": "le singulier",
+     "cat": "nom"
+    },
+    {
+     "ar": "الجَمْعُ",
+     "fr": "le pluriel",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُذَكَّرُ",
+     "fr": "le masculin",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُؤَنَّثُ",
+     "fr": "le feminin",
+     "cat": "nom"
+    },
+    {
+     "ar": "حَرْفُ المُضارَعَةِ",
+     "fr": "la lettre du present",
+     "cat": "expression"
+    },
+    {
+     "ar": "الفِعْلُ المُضارِعُ",
+     "fr": "le verbe au present",
+     "cat": "expression"
+    },
+    {
+     "ar": "ضَمِيرٌ مُسْتَتِرٌ",
+     "fr": "pronom cache",
+     "cat": "expression"
+    },
+    {
+     "ar": "عَلامَةُ الرَّفْعِ",
+     "fr": "la marque de l'indicatif",
+     "cat": "expression"
+    },
+    {
+     "ar": "الفاعِلُ",
+     "fr": "le sujet",
+     "cat": "nom"
+    },
+    {
+     "ar": "هاشِمٌ",
+     "fr": "Hachim (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "عَلِيٌّ",
+     "fr": "Ali (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "آمِنَةُ",
+     "fr": "Amina (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "مَرْيَمُ",
+     "fr": "Maryam (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "زَيْنَبُ",
+     "fr": "Zaynab (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "عائِشَةُ",
+     "fr": "Aicha (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "عَبّاسٌ",
+     "fr": "Abbas (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "حَمْزَةُ",
+     "fr": "Hamza (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "يَوْمُ الجُمُعَةِ",
+     "fr": "le vendredi",
+     "cat": "expression"
+    },
+    {
+     "ar": "الجُمُعَةُ",
+     "fr": "le vendredi",
+     "cat": "nom"
+    },
+    {
+     "ar": "فَقَطْ",
+     "fr": "seulement",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "لِزِيارَةِ المُدِيرِ",
+     "fr": "pour rendre visite au directeur",
+     "cat": "expression"
+    },
+    {
+     "ar": "لِأَنَّها مَرِيضَةٌ",
+     "fr": "parce qu'elle est malade",
+     "cat": "expression"
+    },
+    {
+     "ar": "المَطارُ",
+     "fr": "l'aeroport",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَعَنا",
+     "fr": "avec nous",
+     "cat": "expression"
+    },
+    {
+     "ar": "بِسَيّارَةِ الأُجْرَةِ",
+     "fr": "en taxi",
+     "cat": "expression"
+    },
+    {
+     "ar": "سَيّارَةُ الأُجْرَةِ",
+     "fr": "le taxi",
+     "cat": "expression"
+    },
+    {
+     "ar": "الأُجْرَةُ",
+     "fr": "le tarif, le salaire",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَصْنَعُ",
+     "fr": "l'usine",
+     "cat": "nom"
+    },
+    {
+     "ar": "العاشِرَةُ",
+     "fr": "dixieme (f.)",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "بِالحافِلَةِ",
+     "fr": "en autobus",
+     "cat": "expression"
+    },
+    {
+     "ar": "اللُّغَةُ العَرَبِيَّةُ",
+     "fr": "la langue arabe",
+     "cat": "expression"
+    },
+    {
+     "ar": "التُّجّارُ",
+     "fr": "les commercants",
+     "cat": "pluriel",
+     "note": "singulier : تاجِرٌ"
+    },
+    {
+     "ar": "دَكاكِينُ",
+     "fr": "boutiques",
+     "cat": "pluriel",
+     "note": "singulier : دُكّانٌ ; imprime : دَكاكِينُهُمْ"
+    },
+    {
+     "ar": "السَّبُّورَةُ",
+     "fr": "le tableau",
+     "cat": "nom"
+    },
+    {
+     "ar": "القُرْآنُ",
+     "fr": "le Coran",
+     "cat": "nom"
+    },
+    {
+     "ar": "ثَلاثُ لُغاتٍ",
+     "fr": "trois langues",
+     "cat": "expression"
+    },
+    {
+     "ar": "الأَخْبارُ",
+     "fr": "les nouvelles",
+     "cat": "pluriel"
+    },
+    {
+     "ar": "الإِذاعَةُ",
+     "fr": "la radio",
+     "cat": "nom"
+    },
+    {
+     "ar": "فَتَياتٌ",
+     "fr": "jeunes filles",
+     "cat": "pluriel",
+     "note": "singulier : فَتاةٌ"
+    },
+    {
+     "ar": "رَقْمُ هاتِفِ المُدِيرَةِ",
+     "fr": "le numero de telephone de la directrice",
+     "cat": "expression"
+    },
+    {
+     "ar": "الطَّبِيباتُ",
+     "fr": "les medecins (f.)",
+     "cat": "pluriel",
+     "note": "singulier : طَبِيبَةٌ"
+    },
+    {
+     "ar": "الصَّفُّ الأَخِيرُ",
+     "fr": "la derniere rangee",
+     "cat": "expression"
+    },
+    {
+     "ar": "الطّالِباتُ الجُدُدُ",
+     "fr": "les nouvelles etudiantes",
+     "cat": "expression"
+    },
+    {
+     "ar": "الأُسْبُوعُ القادِمُ",
+     "fr": "la semaine prochaine",
+     "cat": "expression"
+    },
+    {
+     "ar": "الرِّياضُ",
+     "fr": "Riyad",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الثّانَوِيَّةُ",
+     "fr": "le lycee",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُجْتَهِدُ",
+     "fr": "le studieux",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "صَفٌّ",
+     "fr": "rang, classe",
+     "cat": "nom"
+    },
+    {
+     "ar": "صُفُوفٌ",
+     "fr": "rangs, classes",
+     "cat": "pluriel",
+     "note": "singulier : صَفٌّ"
+    },
+    {
+     "ar": "أَخِيرٌ",
+     "fr": "dernier",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "يَذْهَبُ",
+     "fr": "il va",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَذْهَبُونَ",
+     "fr": "ils vont",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَذْهَبُ",
+     "fr": "elle va ; tu vas (m.)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَذْهَبْنَ",
+     "fr": "elles vont",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَذْهَبُونَ",
+     "fr": "vous allez (m.)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَذْهَبِينَ",
+     "fr": "tu vas (f.)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَذْهَبْنَ",
+     "fr": "vous allez (f.)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَذْهَبُ",
+     "fr": "je vais",
+     "cat": "verbe"
+    },
+    {
+     "ar": "نَذْهَبُ",
+     "fr": "nous allons",
+     "cat": "verbe"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 0,
+     "type": "tableau du present de ذهب : 10 formes (pdf p. 91)",
+     "items": 10
+    },
+    {
+     "n": 1,
+     "type": "completer 10 phrases avec le present de ذهب selon le sujet (pdf p. 92)",
+     "items": 10
+    },
+    {
+     "n": 2,
+     "type": "completer 10 phrases avec un verbe au present adapte (pdf pp. 92-93)",
+     "items": 10
+    },
+    {
+     "n": 3,
+     "type": "corriger 10 phrases (accord du verbe au present) (pdf p. 93)",
+     "items": 10
+    },
+    {
+     "n": 4,
+     "type": "lire l'analyse de 10 formes du present de ذهب (pdf p. 94)",
+     "items": 10
+    },
+    {
+     "n": 5,
+     "type": "liste de 3 mots nouveaux : سيارة الأجرة, صف (ج صفوف), أخير (pdf p. 94)",
+     "items": 3
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale ; les points precis de la lecon ont ete verifies a part) : tableau et exercices lus a 100 dpi sans zoom",
+    "fin de la lecon 13 confirmee : la liste des 3 mots nouveaux est en bas de pdf p. 94 et la lecon 14 s'ouvre a pdf p. 95",
+    "'تَذْهَبْنَ' / 'يَذْهَبْنَ' : le tableau imprime les formes du pluriel feminin avec sukun ; formes confirmees en pdf p. 94",
+    "exercice 2 : les 10 phrases sont lues dans l'ordre pdf p. 92 (1-4) et pdf p. 93 (5-10) ; les verbes attendus ne sont pas imprimes et ne sont pas devines ici",
+    "exercice 3 : les corrections ne sont pas imprimees ; les 10 phrases sont lues dans l'ordre de pdf p. 93",
+    "'أُجْرَةٌ' : imprime avec damma sur la hamza ; sens 'tarif' / 'salaire'"
+   ]
+  }
+ ]
+}

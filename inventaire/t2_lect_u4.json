@@ -1,0 +1,1028 @@
+{
+ "_description": "Lecture T2, unite 4 (pdf 38-48) : le jeune (dialogue), l'Aid al-Fitr (texte), exercices ecrits. Versets et hadiths cites dans le dialogue ne sont pas recopies ; seuls quelques mots sont releves (marques). Pas de corriges imprimes.",
+ "fiches": [
+  {
+   "id": "T2-LECT-U4-L1",
+   "livre": "T2 lecture",
+   "unite": "4.1",
+   "titre_ar": "الصَّوْمُ",
+   "titre_fr": "Le jeune",
+   "pages_pdf": [
+    38,
+    41
+   ],
+   "forme": "dialogue entre un professeur et trois eleves (Bilal, Hamid, Ahmad) sur le jeune de Ramadan, ses regles, le malade et le voyageur ; avec deux citations (un verset et un hadith) + 4 exercices ; la lecon commence en bas de pdf p. 38 apres le titre 'الوحدة الرابعة'",
+   "notions": [
+    "le jeune dans l'islam : mois de Ramadan, un des cinq piliers, dispense pour le malade et le voyageur avec rattrapage d'autres jours ; vocabulaire de base : صَوْمٌ, يَصُومُ, أَفْطَرَ, فَرِيضَةٌ",
+    "interrogation de forme أَ + present : أَيَصُومُ المَرِيضُ يا أُسْتاذُ ؟ ; question negative avec أَلا : أَلا يَجُوزُ لِلْمُسافِرِ أَنْ يَصُومَ ؟ ; reponse affirmative a une question negative : بَلَى",
+    "les cinq piliers (les mots : الشَّهادَةُ, إِقامُ الصَّلاةِ, إِيتاءُ الزَّكاةِ, حَجُّ البَيْتِ, صَوْمُ رَمَضانَ)",
+    "passif du passe : كُتِبَ (il a ete prescrit) ; verbe de sens 'etre obligatoire' لا يَجِبُ + عَلَى",
+    "verbe creux au passe : le radical perd la lettre faible devant le pronom sujet de 1re personne : صامَ -> صُمْتُ ; قامَ -> قُمْتُ ; كانَ -> كُنْتُ ; قالَ -> قُلْتُ ; طافَ -> طُفْتُ",
+    "passif du passe : فَتَحَ أَحْمَدُ البابَ -> فُتِحَ البابُ ; كَتَبَ المُدَرِّسُ الدَّرْسَ -> كُتِبَ الدَّرْسُ",
+    "expression de l'espoir : أَرْجُو أَنْ + subjonctif : تَشْرَبُ -> أَرْجُو أَنْ تَشْرَبَ",
+    "types d'exercices : repondre, completer en conjuguant un verbe creux a la 1re personne, mettre au passif, introduire أَرْجُو أَنْ devant 10 verbes au present"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "صَوْمٌ",
+     "fr": "jeune",
+     "cat": "nom"
+    },
+    {
+     "ar": "الصِّيامُ",
+     "fr": "le jeune",
+     "cat": "nom",
+     "note": "mot d'un verset ; releve seulement"
+    },
+    {
+     "ar": "يَصُومُ",
+     "fr": "il jeune",
+     "cat": "verbe"
+    },
+    {
+     "ar": "صامَ",
+     "fr": "il a jeune",
+     "cat": "verbe",
+     "note": "1re pers. : صُمْتُ"
+    },
+    {
+     "ar": "بِلالٌ",
+     "fr": "Bilal (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "حامِدٌ",
+     "fr": "Hamid (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أَحْمَدُ",
+     "fr": "Ahmad (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الطُّلّابُ",
+     "fr": "les etudiants",
+     "cat": "pluriel",
+     "note": "singulier : طالِبٌ"
+    },
+    {
+     "ar": "اقْتَرَبَ",
+     "fr": "il s'est approche",
+     "cat": "verbe"
+    },
+    {
+     "ar": "شَهْرُ رَمَضانَ المُبارَكُ",
+     "fr": "le mois beni de Ramadan",
+     "cat": "expression"
+    },
+    {
+     "ar": "المُبارَكُ",
+     "fr": "beni",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "دَرَسْنا",
+     "fr": "nous avons etudie",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اليَوْمَ",
+     "fr": "aujourd'hui",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "ماذا قالَ اللهُ تَعالَى",
+     "fr": "qu'a dit Allah le Tres-Haut ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "كُتِبَ",
+     "fr": "il a ete prescrit",
+     "cat": "verbe",
+     "note": "verset ; mot releve seulement"
+    },
+    {
+     "ar": "تَتَّقُونَ",
+     "fr": "vous craignez (Allah)",
+     "cat": "verbe",
+     "note": "verset ; mot releve seulement"
+    },
+    {
+     "ar": "السُّنَّةُ النَّبَوِيَّةُ",
+     "fr": "la Sunna du Prophete",
+     "cat": "expression"
+    },
+    {
+     "ar": "جاءَ",
+     "fr": "il est venu, il est rapporte",
+     "cat": "verbe"
+    },
+    {
+     "ar": "بُنِيَ",
+     "fr": "il a ete bati",
+     "cat": "verbe",
+     "note": "hadith ; mot releve seulement"
+    },
+    {
+     "ar": "عَلَى خَمْسٍ",
+     "fr": "sur cinq (piliers)",
+     "cat": "expression",
+     "note": "hadith ; mots releves seulement"
+    },
+    {
+     "ar": "شَهادَةٌ",
+     "fr": "attestation de foi",
+     "cat": "nom"
+    },
+    {
+     "ar": "إِقامُ الصَّلاةِ",
+     "fr": "l'accomplissement de la priere",
+     "cat": "expression"
+    },
+    {
+     "ar": "إِيتاءُ الزَّكاةِ",
+     "fr": "le fait de donner la zakat",
+     "cat": "expression"
+    },
+    {
+     "ar": "حَجُّ البَيْتِ",
+     "fr": "le pelerinage a la Maison (Kaaba)",
+     "cat": "expression"
+    },
+    {
+     "ar": "صَوْمُ رَمَضانَ",
+     "fr": "le jeune de Ramadan",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَيَصُومُ المَرِيضُ",
+     "fr": "le malade jeune-t-il ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "لا يَجِبُ",
+     "fr": "il n'est pas obligatoire",
+     "cat": "expression"
+    },
+    {
+     "ar": "مُسافِرٌ",
+     "fr": "voyageur",
+     "cat": "nom",
+     "note": "imprime : المُسافِرِ"
+    },
+    {
+     "ar": "عِدَّةٌ",
+     "fr": "nombre determine (de jours)",
+     "cat": "nom",
+     "note": "verset ; mot releve seulement"
+    },
+    {
+     "ar": "أَيّامٌ أُخَرُ",
+     "fr": "d'autres jours",
+     "cat": "expression",
+     "note": "verset ; mots releves seulement"
+    },
+    {
+     "ar": "ما مَعْنَى",
+     "fr": "quel est le sens de ... ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "إِذا أَفْطَرَ",
+     "fr": "s'il rompt le jeune",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَفْطَرَ",
+     "fr": "il a rompu le jeune",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مَثَلاً",
+     "fr": "par exemple",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "كَذلِكَ",
+     "fr": "de meme",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "أَلا يَجُوزُ",
+     "fr": "n'est-il pas permis ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَجُوزُ",
+     "fr": "il est permis",
+     "cat": "verbe"
+    },
+    {
+     "ar": "بَلَى",
+     "fr": "mais si (reponse a une question negative)",
+     "cat": "particule"
+    },
+    {
+     "ar": "الفِطْرُ",
+     "fr": "la rupture du jeune",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَرْكانُ الإِسْلامِ",
+     "fr": "les piliers de l'islam",
+     "cat": "expression"
+    },
+    {
+     "ar": "رُكْنٌ",
+     "fr": "pilier",
+     "cat": "nom"
+    },
+    {
+     "ar": "الشَّهْرُ",
+     "fr": "le mois",
+     "cat": "nom"
+    },
+    {
+     "ar": "زارَ",
+     "fr": "il a rendu visite",
+     "cat": "verbe",
+     "note": "1re pers. : زُرْتُ ; imprime : زارَنِي"
+    },
+    {
+     "ar": "يَوْمُ السَّبْتِ",
+     "fr": "samedi",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَوْمُ الخَمِيسِ",
+     "fr": "jeudi",
+     "cat": "expression"
+    },
+    {
+     "ar": "طافَ",
+     "fr": "il a fait le tour (de la Kaaba)",
+     "cat": "verbe",
+     "note": "1re pers. : طُفْتُ"
+    },
+    {
+     "ar": "الكَعْبَةُ",
+     "fr": "la Kaaba",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "مَساءً",
+     "fr": "le soir",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "كانَ",
+     "fr": "il etait",
+     "cat": "verbe",
+     "note": "1re pers. : كُنْتُ"
+    },
+    {
+     "ar": "المَهْجَعُ الثّانِي",
+     "fr": "le deuxieme pavillon",
+     "cat": "expression"
+    },
+    {
+     "ar": "قامَ",
+     "fr": "il s'est leve",
+     "cat": "verbe",
+     "note": "1re pers. : قُمْتُ"
+    },
+    {
+     "ar": "النَّوْمُ",
+     "fr": "le sommeil",
+     "cat": "nom"
+    },
+    {
+     "ar": "قالَ",
+     "fr": "il a dit",
+     "cat": "verbe",
+     "note": "1re pers. : قُلْتُ"
+    },
+    {
+     "ar": "صَحِيحٌ",
+     "fr": "correct",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "خَطَأٌ",
+     "fr": "erreur",
+     "cat": "nom"
+    },
+    {
+     "ar": "فَتَحَ",
+     "fr": "il a ouvert",
+     "cat": "verbe",
+     "note": "passif : فُتِحَ"
+    },
+    {
+     "ar": "قَرَأَ",
+     "fr": "il a lu",
+     "cat": "verbe",
+     "note": "passif : قُرِئَ"
+    },
+    {
+     "ar": "سَمِعَ",
+     "fr": "il a entendu",
+     "cat": "verbe",
+     "note": "passif : سُمِعَ"
+    },
+    {
+     "ar": "أَكَلَ",
+     "fr": "il a mange",
+     "cat": "verbe",
+     "note": "passif : أُكِلَ"
+    },
+    {
+     "ar": "شَرِبَ",
+     "fr": "il a bu",
+     "cat": "verbe",
+     "note": "passif : شُرِبَ"
+    },
+    {
+     "ar": "العَصِيرُ",
+     "fr": "le jus",
+     "cat": "nom"
+    },
+    {
+     "ar": "الطَّعامُ",
+     "fr": "la nourriture",
+     "cat": "nom"
+    },
+    {
+     "ar": "الأَذانُ",
+     "fr": "l'appel a la priere",
+     "cat": "nom"
+    },
+    {
+     "ar": "الطَّقْسُ",
+     "fr": "le temps (meteo)",
+     "cat": "nom"
+    },
+    {
+     "ar": "الفَواكِهُ",
+     "fr": "les fruits",
+     "cat": "pluriel",
+     "note": "singulier : فاكِهَةٌ"
+    },
+    {
+     "ar": "الحَدِيثُ",
+     "fr": "le hadith, la parole",
+     "cat": "nom"
+    },
+    {
+     "ar": "الغُرْفَةُ",
+     "fr": "la chambre",
+     "cat": "nom"
+    },
+    {
+     "ar": "هُنا",
+     "fr": "ici",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "مُبَكِّراً",
+     "fr": "tot",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "الكُرَةُ",
+     "fr": "le ballon",
+     "cat": "nom"
+    },
+    {
+     "ar": "تَحْفَظُ",
+     "fr": "tu apprends par coeur",
+     "cat": "verbe"
+    },
+    {
+     "ar": "السُّورَةُ",
+     "fr": "la sourate",
+     "cat": "nom"
+    },
+    {
+     "ar": "كَلامُ",
+     "fr": "parole de",
+     "cat": "nom",
+     "note": "imprime : كَلامَ المُدَرِّسِ"
+    },
+    {
+     "ar": "أَرْجُو أَنْ",
+     "fr": "j'espere que",
+     "cat": "expression"
+    },
+    {
+     "ar": "القَهْوَةُ",
+     "fr": "le cafe",
+     "cat": "nom"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "repondre en phrase complete a 4 questions sur le dialogue (pdf p. 39)",
+     "items": 4
+    },
+    {
+     "n": 2,
+     "type": "completer la 2e phrase avec le meme verbe creux a la 1re personne (modele : صام أخي أمس وأنا صمت اليوم) ; 5 phrases (pdf pp. 39-40)",
+     "items": 5
+    },
+    {
+     "n": 3,
+     "type": "mettre la phrase au passif (modele : كتب المدرس الدرس -> كتب الدرس) ; 5 phrases (pdf p. 40)",
+     "items": 5
+    },
+    {
+     "n": 4,
+     "type": "introduire أرجو أن devant 10 verbes au present en changeant la voyelle finale (modele : تشرب القهوة -> أرجو أن تشرب القهوة) (pdf p. 41)",
+     "items": 10
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : dialogue lu a 100 dpi sans zoom ; les notes de bas de page (1), (2), (3) renvoient au verset et au hadith ; les notes ne sont pas visibles sur le rendu (ligne de separation en bas de pdf p. 41)",
+    "les mots des deux citations sont releves a titre de vocabulaire (marques) ; les textes ne sont pas recopies",
+    "exercice 3 : 5 phrases sur un modele ; les passifs 'قُرِئَ', 'سُمِعَ', 'أُكِلَ', 'شُرِبَ' sont ajoutes par moi (non imprimes)",
+    "la phrase du hadith sur les cinq piliers est reconnue ; seuls les termes des piliers sont notes"
+   ]
+  },
+  {
+   "id": "T2-LECT-U4-L2",
+   "livre": "T2 lecture",
+   "unite": "4.2",
+   "titre_ar": "عِيدُ الفِطْرِ المُبارَكُ",
+   "titre_fr": "L'Aid al-Fitr beni",
+   "pages_pdf": [
+    42,
+    45
+   ],
+   "forme": "texte de lecture (3 paragraphes) sur la fete de la rupture du jeune : preparatifs, zakat al-fitr, priere de l'Aid, visites ; + 4 exercices ; 4 pages",
+   "notions": [
+    "les deux fetes de l'islam : عِيدُ الفِطْرِ (premier jour de شَوّال) et عِيدُ الأَضْحَى",
+    "preparatifs dans les derniers jours de Ramadan : تَهْيِئَةُ المَنازِلِ لِاسْتِقْبالِ الزُّوّارِ",
+    "matin de l'Aid : zakat al-fitr, sortie vers le lieu de priere (المُصَلَّى), priere puis sermon",
+    "echanges de visites et de voeux : يَتَبادَلُونَ الزِّياراتِ وَالتَّهانِي، فَيَزُورُونَ أَقْرِباءَهُمْ وَأَصْدِقاءَهُمْ وَيُهَنِّئُونَهُمْ بِحُلُولِ العِيدِ",
+    "le duel des noms au nominatif et a l'accusatif/genitif : عِيدانِ / عِيدَيْنِ, كِتابانِ, قَلَمانِ, نافِذَتانِ, مُدَرِّسانِ, طالِبانِ ; dans une phrase verbale le duel se met a l'accusatif/genitif apres un verbe + complement (modele : لِلْمُسْلِمِينَ عِيدانِ -> جَعَلَ اللهُ لِلْمُسْلِمِينَ عِيدَيْنِ)",
+    "relier deux phrases par ثُمَّ en passant le verbe de la 2e phrase au pluriel de la meme forme",
+    "substitution avec changement du pronom suffixe : هَنَّأْتُ صَدِيقِي بِزَواجِهِ -> نَحْنُ -> هَنَّأْنا صَدِيقَنا بِزَواجِهِ",
+    "types d'exercices : repondre, mettre au duel accusatif, relier avec ثُمَّ, substituer avec modification des suffixes"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "جَعَلَ",
+     "fr": "il a fait, il a etabli",
+     "cat": "verbe"
+    },
+    {
+     "ar": "عِيدٌ",
+     "fr": "fete",
+     "cat": "nom"
+    },
+    {
+     "ar": "عِيدانِ",
+     "fr": "deux fetes",
+     "cat": "nom",
+     "note": "duel ; accusatif : عِيدَيْنِ"
+    },
+    {
+     "ar": "عِيدُ الفِطْرِ",
+     "fr": "la fete de la rupture du jeune",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "عِيدُ الأَضْحَى",
+     "fr": "la fete du sacrifice",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "السَّنَةُ",
+     "fr": "l'annee",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَأْتِي",
+     "fr": "il vient, il arrive",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَوَّلُ يَوْمٍ",
+     "fr": "le premier jour",
+     "cat": "expression"
+    },
+    {
+     "ar": "شَوّالٌ",
+     "fr": "Chawwal (mois)",
+     "cat": "nom propre",
+     "note": "imprime : شَوّالٍ"
+    },
+    {
+     "ar": "يَفْرَحُ",
+     "fr": "il se rejouit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اسْتَطاعُوا",
+     "fr": "ils ont pu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "إِتْمامٌ",
+     "fr": "accomplissement, achevement",
+     "cat": "nom"
+    },
+    {
+     "ar": "فَرِيضَةٌ",
+     "fr": "obligation religieuse",
+     "cat": "nom"
+    },
+    {
+     "ar": "الأَيّامُ الأَخِيرَةُ",
+     "fr": "les derniers jours",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَسْتَعِدُّ",
+     "fr": "il se prepare",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَهْيِئَةٌ",
+     "fr": "preparation",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَنْزِلٌ",
+     "fr": "maison",
+     "cat": "nom",
+     "note": "pluriel imprime : مَنازِلُ"
+    },
+    {
+     "ar": "اسْتِقْبالٌ",
+     "fr": "accueil",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَزُورُ",
+     "fr": "il rend visite",
+     "cat": "verbe"
+    },
+    {
+     "ar": "صَباحٌ",
+     "fr": "matin",
+     "cat": "nom"
+    },
+    {
+     "ar": "صَلاةُ الفَجْرِ",
+     "fr": "la priere de l'aube",
+     "cat": "expression"
+    },
+    {
+     "ar": "يُؤَدِّي",
+     "fr": "il accomplit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "زَكاةُ الفِطْرِ",
+     "fr": "la zakat al-fitr",
+     "cat": "expression"
+    },
+    {
+     "ar": "عَمَلاً بِالسُّنَّةِ",
+     "fr": "en application de la Sunna",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَخْرُجُونَ",
+     "fr": "ils sortent",
+     "cat": "verbe"
+    },
+    {
+     "ar": "المُصَلَّى",
+     "fr": "le lieu de priere (de l'Aid)",
+     "cat": "nom"
+    },
+    {
+     "ar": "صَلاةُ العِيدِ",
+     "fr": "la priere de l'Aid",
+     "cat": "expression"
+    },
+    {
+     "ar": "الخُطْبَةُ",
+     "fr": "le sermon",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَتَبادَلُونَ",
+     "fr": "ils echangent",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الزِّياراتُ",
+     "fr": "les visites",
+     "cat": "pluriel",
+     "note": "singulier : زِيارَةٌ"
+    },
+    {
+     "ar": "التَّهانِي",
+     "fr": "les felicitations",
+     "cat": "pluriel",
+     "note": "singulier : تَهْنِئَةٌ"
+    },
+    {
+     "ar": "أَقْرِباءُ",
+     "fr": "proches, parents",
+     "cat": "pluriel",
+     "note": "singulier : قَرِيبٌ"
+    },
+    {
+     "ar": "أَصْدِقاءُ",
+     "fr": "amis",
+     "cat": "pluriel",
+     "note": "singulier : صَدِيقٌ"
+    },
+    {
+     "ar": "يُهَنِّئُونَ",
+     "fr": "ils felicitent",
+     "cat": "verbe"
+    },
+    {
+     "ar": "هَنَّأَ",
+     "fr": "il a felicite",
+     "cat": "verbe",
+     "note": "1re pers. : هَنَّأْتُ"
+    },
+    {
+     "ar": "حُلُولٌ",
+     "fr": "arrivee (d'une date)",
+     "cat": "nom",
+     "note": "imprime : بِحُلُولِ"
+    },
+    {
+     "ar": "كَمْ عِيداً",
+     "fr": "combien de fetes ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَتَى يَأْتِي",
+     "fr": "quand vient ... ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "بِمَ يَفْرَحُ",
+     "fr": "de quoi se rejouit-on ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "كَيْفَ يَسْتَعِدُّ",
+     "fr": "comment se prepare-t-on ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "ماذا نَفْعَلُ",
+     "fr": "que faisons-nous ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "كِتابٌ",
+     "fr": "livre",
+     "cat": "nom",
+     "note": "duel : كِتابانِ"
+    },
+    {
+     "ar": "حَقِيبَةٌ",
+     "fr": "sac",
+     "cat": "nom"
+    },
+    {
+     "ar": "قَلَمٌ",
+     "fr": "stylo",
+     "cat": "nom",
+     "note": "duel : قَلَمانِ"
+    },
+    {
+     "ar": "نافِذَةٌ",
+     "fr": "fenetre",
+     "cat": "nom",
+     "note": "duel : نافِذَتانِ"
+    },
+    {
+     "ar": "مُدَرِّسٌ",
+     "fr": "enseignant",
+     "cat": "nom",
+     "note": "duel : مُدَرِّسانِ"
+    },
+    {
+     "ar": "طالِبٌ",
+     "fr": "etudiant",
+     "cat": "nom",
+     "note": "duel : طالِبانِ"
+    },
+    {
+     "ar": "اشْتَرَى",
+     "fr": "il a achete",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَخْرَجَ",
+     "fr": "il a fait sortir",
+     "cat": "verbe"
+    },
+    {
+     "ar": "سَأَلَ",
+     "fr": "il a demande",
+     "cat": "verbe"
+    },
+    {
+     "ar": "رَأَى",
+     "fr": "il a vu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مَلْعَبٌ",
+     "fr": "terrain de sport",
+     "cat": "nom"
+    },
+    {
+     "ar": "كُرَةُ القَدَمِ",
+     "fr": "le football",
+     "cat": "expression"
+    },
+    {
+     "ar": "الفَصْلُ",
+     "fr": "la classe",
+     "cat": "nom"
+    },
+    {
+     "ar": "ثُمَّ",
+     "fr": "puis",
+     "cat": "conjonction"
+    },
+    {
+     "ar": "زَواجٌ",
+     "fr": "mariage",
+     "cat": "nom",
+     "note": "imprime : بِزَواجِهِ"
+    },
+    {
+     "ar": "نَجاحٌ",
+     "fr": "reussite",
+     "cat": "nom",
+     "note": "imprime : بِنَجاحِهِ"
+    },
+    {
+     "ar": "قَرِيبٌ",
+     "fr": "proche, parent",
+     "cat": "nom",
+     "note": "imprime : قَرِيبَنا"
+    },
+    {
+     "ar": "صَدِيقٌ",
+     "fr": "ami",
+     "cat": "nom",
+     "note": "imprime : صَدِيقَنا"
+    },
+    {
+     "ar": "عَوْدَةٌ",
+     "fr": "retour",
+     "cat": "nom",
+     "note": "imprime : عَوْدَتُهُ"
+    },
+    {
+     "ar": "كُتُبٌ",
+     "fr": "livres (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : كِتابٌ ; imprime : كُتُبَهُمْ"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "repondre en phrase complete a 5 questions sur le texte (pdf pp. 42-43)",
+     "items": 5
+    },
+    {
+     "n": 2,
+     "type": "mettre au duel apres 'جعل الله' selon le modele (للمسلمين عيدان -> جعل الله للمسلمين عيدين) ; 5 phrases : عندي كتابان, في حقيبتي قلمان, في فصلنا نافذتان, لنا مدرسان, في الفصل طالبان (pdf p. 43)",
+     "items": 5
+    },
+    {
+     "n": 3,
+     "type": "relier deux phrases avec ثم en adaptant le verbe, modele puis 5 paires (pdf pp. 43-44)",
+     "items": 5
+    },
+    {
+     "n": 4,
+     "type": "substitution avec changement des pronoms suffixes : 3 modeles puis 8 items (أنا, آخي [imprime ainsi, pour أخي], بعيد الفطر المبارك, نحن, نحن, صديق, عودته, أنا) (pdf pp. 44-45)",
+     "items": 8
+    }
+   ],
+   "a_verifier": [
+    "VERIFIE AU ZOOM : pdf p. 43 a 200 dpi : modele « لِلْمُسْلِمِينَ عِيدانِ → جَعَلَ اللهُ لِلْمُسْلِمِينَ عِيدَيْنِ » puis 5 phrases ; duels des autres mots : de moi",
+    "exercice 4 : les 8 items sont lisibles dans la page 45 ; les 3 modeles sont sur les pages 44-45",
+    "VERIFIE AU ZOOM : pdf p. 45 a 200 dpi : 8 items « (1) أنا (2) آخي [coquille pour أخي] (3) بعيد الفطر المبارك (4) نحن (5) نَحْنُ (6) صَدِيق (7) عَوْدَتُهُ (8) أَنَا » ; item 3 imprime sans voyelles ; le modele attendu (substitution) est de moi",
+    "'زائِرٌ' : forme non imprimee, ajoutee par moi pour memoire",
+    "entree(s) retiree(s) car non imprimee(s) : زائِرٌ"
+   ]
+  },
+  {
+   "id": "T2-LECT-U4-L3",
+   "livre": "T2 lecture",
+   "unite": "4.3",
+   "titre_ar": "التَّدْرِيباتُ الكِتابِيَّةُ",
+   "titre_fr": "Exercices ecrits (unite 4)",
+   "pages_pdf": [
+    46,
+    48
+   ],
+   "forme": "4 exercices ecrits : completer, ordonner, mettre les voyelles finales sur des noms propres (noms non declinables au tanwin), construire des phrases ; la lecon se termine en milieu de pdf p. 48, ou commence l'unite 5",
+   "notions": [
+    "completer avec un mot de la liste : الصَّوْمُ, يَصُومُ, لا, أَلا, اسْتِعْداداً, اسْتَطاعَ (6 phrases)",
+    "ordonner des mots de 3 lignes pour former une phrase",
+    "mettre les voyelles finales sur des noms propres soulignes : modele 'عُدْتُ فِي شَهْرِ شَعْبانَ' ; noms de mois et de personnes sans tanwin (diptotes) : رَجَبَ, شَعْبانَ, رَمَضانَ, شَوّالٍ ; مَرْوانَ, عُثْمانَ, عَدْنانَ, لُبْنانَ ; الجَزائِرِ, تُونِسَ",
+    "construire une phrase avec les deux mots donnes (5 paires)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "ابْنِي الصَّغِيرُ",
+     "fr": "mon petit garcon",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَجُوزُ الصَّوْمُ فِي السَّفَرِ",
+     "fr": "le jeune est permis en voyage",
+     "cat": "expression"
+    },
+    {
+     "ar": "السَّفَرُ",
+     "fr": "le voyage",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَلابِسُ",
+     "fr": "vetements",
+     "cat": "pluriel",
+     "note": "imprime : مَلابِسَ جَدِيدَةً"
+    },
+    {
+     "ar": "جَدِيدٌ",
+     "fr": "neuf, nouveau",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "العِيدُ",
+     "fr": "la fete",
+     "cat": "nom"
+    },
+    {
+     "ar": "اسْتِعْدادٌ",
+     "fr": "preparation",
+     "cat": "nom",
+     "note": "imprime : اسْتِعْداداً"
+    },
+    {
+     "ar": "اسْتَطاعَ",
+     "fr": "il a pu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَرْكانُ الإِسْلامِ",
+     "fr": "les piliers de l'islam",
+     "cat": "expression"
+    },
+    {
+     "ar": "بَعْضٌ",
+     "fr": "certains, l'un l'autre",
+     "cat": "nom",
+     "note": "imprime : بَعْضاً, بَعْضَهُمْ"
+    },
+    {
+     "ar": "أَوَّلُ",
+     "fr": "premier",
+     "cat": "ordinal"
+    },
+    {
+     "ar": "نِيجِيرِيا",
+     "fr": "Nigeria",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "رَجَبٌ",
+     "fr": "Rajab (mois)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "شَعْبانُ",
+     "fr": "Cha'ban (mois)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "مَرْوانُ",
+     "fr": "Marwan (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "عُثْمانُ",
+     "fr": "Othman (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "عَدْنانُ",
+     "fr": "Adnan (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الجَزائِرُ",
+     "fr": "l'Algerie",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "تُونُسُ",
+     "fr": "la Tunisie",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "لُبْنانُ",
+     "fr": "le Liban",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "العُطْلَةُ",
+     "fr": "les vacances",
+     "cat": "nom"
+    },
+    {
+     "ar": "سَلَّمَ",
+     "fr": "il a salue",
+     "cat": "verbe",
+     "note": "imprime : سَلَّمْتُ عَلَى"
+    },
+    {
+     "ar": "أَداءٌ",
+     "fr": "accomplissement",
+     "cat": "nom"
+    },
+    {
+     "ar": "زَكاةٌ",
+     "fr": "aumone obligatoire",
+     "cat": "nom"
+    },
+    {
+     "ar": "الصَّلاةُ",
+     "fr": "la priere",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَتَبادَلُ",
+     "fr": "il echange",
+     "cat": "verbe"
+    },
+    {
+     "ar": "لا يَجُوزُ",
+     "fr": "il n'est pas permis",
+     "cat": "expression"
+    },
+    {
+     "ar": "لِلْمُسْلِمِينَ",
+     "fr": "pour les musulmans",
+     "cat": "expression"
+    },
+    {
+     "ar": "يُبادِلُونَ",
+     "fr": "ils echangent (forme imprimee : يَتَبادَلُونَ)",
+     "cat": "verbe"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "completer 6 phrases avec un mot de la liste (pdf p. 46)",
+     "items": 6
+    },
+    {
+     "n": 2,
+     "type": "ordonner les mots de 3 lignes pour former une phrase utile (pdf pp. 46-47)",
+     "items": 3
+    },
+    {
+     "n": 3,
+     "type": "mettre les voyelles finales sur les mots soulignes (noms de mois et de personnes), un modele puis 5 phrases (pdf p. 47)",
+     "items": 5
+    },
+    {
+     "n": 4,
+     "type": "construire une phrase avec chacune des 5 paires de mots (pdf pp. 47-48)",
+     "items": 5
+    }
+   ],
+   "a_verifier": [
+    "exercice 2, ligne 1 : les mots ordonnes 'المسلمون - الزيارات - بعضا - يهنئ - و - يتبادلون - بعضهم' : forme imprimee partielle",
+    "VERIFIE AU ZOOM : pdf p. 47 a 200 dpi : mots soulignes : مروان ; عثمان ; عدنان ; شعبان، رمضان ; لبنان (شوال non souligne) ; modele « شهر شعبانَ » ; conforme",
+    "'يُبادِلُونَ' : entree ajoutee par erreur de lecture ; a retirer au controle (forme correcte : يَتَبادَلُونَ)"
+   ]
+  }
+ ]
+}

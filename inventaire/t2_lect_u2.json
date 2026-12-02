@@ -1,0 +1,943 @@
+{
+ "_description": "Lecture T2, unite 2 (pdf 16-26) : au bureau de poste (dialogue), lettre a mon pere (texte), exercices ecrits + note sur les nombres 27-30. Textes non recopies ; mots releves avec voyelles imprimees. Pas de corriges imprimes.",
+ "fiches": [
+  {
+   "id": "T2-LECT-U2-L1",
+   "livre": "T2 lecture",
+   "unite": "2.1",
+   "titre_ar": "فِي مَكْتَبِ البَرِيدِ",
+   "titre_fr": "Au bureau de poste",
+   "pages_pdf": [
+    16,
+    20
+   ],
+   "forme": "dialogue entre Hasan et l'employe de la poste (timbres, lettre recommandee, telegramme) + 4 exercices dont deux dialogues a jouer a deux et un exercice de substitution de monnaies ; la lecon commence en bas de pdf p. 16",
+   "notions": [
+    "achat de timbres : أُرِيدُ طَوابِعَ ; question sur la quantite كَمْ طابِعاً تُرِيدُ ؟ ; denomination : مِنْ فِئَةِ رِيالٍ وَنِصْفٍ",
+    "formules d'echange au guichet : تَفَضَّلْ هَذِهِ الطَّوابِعُ ; هَذا الباقِي ; أَتُرِيدُ شَيْئاً آخَرَ ؟",
+    "demande d'envoi : أُرِيدُ أَنْ أُرْسِلَ رِسالَةً مُسَجَّلَةً وَبَرْقِيَّةً",
+    "indication de lieu : شُبّاكُ الرَّسائِلِ المُسَجَّلَةِ هُناكَ ; المَكْتَبُ المُجاوِرُ",
+    "remerciement et reponse religieuse : جَزاكَ اللهُ خَيْراً / وَإِيّاكَ، لا شُكْرَ عَلَى الواجِبِ",
+    "nom + idafa dans les questions : أَيْنَ مَكْتَبُ البَرِيدِ ؟ ; غُرْفَةُ المُدِيرِ ; بَيْتُ المُدَرِّسِ ; سَيّارَةُ الطَّبِيبِ ; سُوقُ السَّمَكِ ; طَرِيقُ المَطارِ",
+    "dialogue a jouer avec un voisin : le client 1 demande ce qu'on veut, le client 2 repond par un achat (timbres, cahiers, stylos, chemises, enveloppes), le client 1 demande la quantite",
+    "substitution de monnaies : هَذِهِ عَشَرَةُ رِيالاتٍ -> هَذِهِ عَشَرَةُ دُولاراتٍ (jusqu'a 6 devises)",
+    "types d'exercices : repondre en phrase complete, former une question sur un modele, dialogue a deux, substitution de mot"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "حَسَنٌ",
+     "fr": "Hasan (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "مُوَظَّفٌ",
+     "fr": "employe",
+     "cat": "nom"
+    },
+    {
+     "ar": "طابِعٌ",
+     "fr": "timbre",
+     "cat": "nom"
+    },
+    {
+     "ar": "طَوابِعُ",
+     "fr": "timbres (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : طابِعٌ ; imprime : طَوابِعَ"
+    },
+    {
+     "ar": "كَمْ طابِعاً تُرِيدُ",
+     "fr": "combien de timbres veux-tu ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "فِئَةٌ",
+     "fr": "denomination, valeur faciale",
+     "cat": "nom"
+    },
+    {
+     "ar": "رِيالٌ",
+     "fr": "riyal",
+     "cat": "nom"
+    },
+    {
+     "ar": "نِصْفٌ",
+     "fr": "moitie, demi",
+     "cat": "nom"
+    },
+    {
+     "ar": "تَفَضَّلْ",
+     "fr": "tiens, voici",
+     "cat": "expression"
+    },
+    {
+     "ar": "الباقِي",
+     "fr": "le reste, la monnaie rendue",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَتُرِيدُ شَيْئاً آخَرَ",
+     "fr": "veux-tu autre chose ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "شَيْءٌ",
+     "fr": "chose",
+     "cat": "nom"
+    },
+    {
+     "ar": "آخَرُ",
+     "fr": "autre",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "نَعَمْ",
+     "fr": "oui",
+     "cat": "particule"
+    },
+    {
+     "ar": "رِسالَةٌ مُسَجَّلَةٌ",
+     "fr": "lettre recommandee",
+     "cat": "expression"
+    },
+    {
+     "ar": "مُسَجَّلٌ",
+     "fr": "enregistre, recommande",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "بَرْقِيَّةٌ",
+     "fr": "telegramme",
+     "cat": "nom"
+    },
+    {
+     "ar": "بَرْقِيّاتٌ",
+     "fr": "telegrammes (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : بَرْقِيَّةٌ"
+    },
+    {
+     "ar": "شُبّاكٌ",
+     "fr": "guichet, fenetre",
+     "cat": "nom"
+    },
+    {
+     "ar": "رَسائِلُ",
+     "fr": "lettres (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : رِسالَةٌ"
+    },
+    {
+     "ar": "هُناكَ",
+     "fr": "la-bas",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "المَكْتَبُ المُجاوِرُ",
+     "fr": "le bureau voisin",
+     "cat": "expression"
+    },
+    {
+     "ar": "مُجاوِرٌ",
+     "fr": "voisin, attenant",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "لِمَكْتَبِنا",
+     "fr": "de notre bureau",
+     "cat": "expression",
+     "note": "imprime « المجاوِر لِمَكْتَبِنا » (p. 17, verifie au zoom)"
+    },
+    {
+     "ar": "شُكْراً جَزِيلاً",
+     "fr": "merci beaucoup",
+     "cat": "expression"
+    },
+    {
+     "ar": "جَزاكَ اللهُ خَيْراً",
+     "fr": "qu'Allah te recompense",
+     "cat": "expression"
+    },
+    {
+     "ar": "وَإِيّاكَ",
+     "fr": "et toi aussi",
+     "cat": "expression"
+    },
+    {
+     "ar": "لا شُكْرَ عَلَى الواجِبِ",
+     "fr": "pas de remerciements pour un devoir",
+     "cat": "expression"
+    },
+    {
+     "ar": "الواجِبُ",
+     "fr": "le devoir",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَكْتَبُ البَرْقِيّاتِ",
+     "fr": "bureau des telegrammes",
+     "cat": "expression"
+    },
+    {
+     "ar": "اليَوْمَ",
+     "fr": "aujourd'hui",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "الآنَ",
+     "fr": "maintenant",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "أَعْطَى",
+     "fr": "il a donne",
+     "cat": "verbe"
+    },
+    {
+     "ar": "غُرْفَةٌ",
+     "fr": "chambre, bureau (piece)",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُدِيرٌ",
+     "fr": "directeur",
+     "cat": "nom"
+    },
+    {
+     "ar": "سَيّارَةٌ",
+     "fr": "voiture",
+     "cat": "nom"
+    },
+    {
+     "ar": "سُوقٌ",
+     "fr": "marche",
+     "cat": "nom"
+    },
+    {
+     "ar": "سَمَكٌ",
+     "fr": "poisson",
+     "cat": "nom"
+    },
+    {
+     "ar": "طَرِيقٌ",
+     "fr": "route, chemin",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَطارٌ",
+     "fr": "aeroport",
+     "cat": "nom"
+    },
+    {
+     "ar": "جامِعَةٌ",
+     "fr": "universite",
+     "cat": "nom"
+    },
+    {
+     "ar": "دَفْتَرٌ",
+     "fr": "cahier",
+     "cat": "nom"
+    },
+    {
+     "ar": "دَفاتِرُ",
+     "fr": "cahiers (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : دَفْتَرٌ"
+    },
+    {
+     "ar": "قَلَمٌ",
+     "fr": "stylo",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَقْلامٌ",
+     "fr": "stylos (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : قَلَمٌ"
+    },
+    {
+     "ar": "قَمِيصٌ",
+     "fr": "chemise",
+     "cat": "nom"
+    },
+    {
+     "ar": "قُمْصانٌ",
+     "fr": "chemises (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : قَمِيصٌ"
+    },
+    {
+     "ar": "ظَرْفٌ",
+     "fr": "enveloppe",
+     "cat": "nom"
+    },
+    {
+     "ar": "ظُرُوفٌ",
+     "fr": "enveloppes (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : ظَرْفٌ"
+    },
+    {
+     "ar": "دُولارٌ",
+     "fr": "dollar",
+     "cat": "nom",
+     "note": "pluriel imprime : دُولاراتٌ"
+    },
+    {
+     "ar": "جُنَيْهٌ",
+     "fr": "livre (monnaie)",
+     "cat": "nom",
+     "note": "pluriel imprime : جُنَيْهاتٌ"
+    },
+    {
+     "ar": "دِرْهَمٌ",
+     "fr": "dirham",
+     "cat": "nom",
+     "note": "pluriel imprime : دَراهِمُ"
+    },
+    {
+     "ar": "فَرَنْكٌ",
+     "fr": "franc",
+     "cat": "nom",
+     "note": "pluriel imprime : فَرَنْكاتٌ"
+    },
+    {
+     "ar": "قِرْشٌ",
+     "fr": "piastre",
+     "cat": "nom",
+     "note": "pluriel imprime : قُرُوشٌ (sans voyelles dans le livre)"
+    },
+    {
+     "ar": "رُوبِيَّةٌ",
+     "fr": "roupie",
+     "cat": "nom",
+     "note": "pluriel imprime : رُوبِيّاتٌ"
+    },
+    {
+     "ar": "عَشَرَةُ رِيالاتٍ",
+     "fr": "dix riyals",
+     "cat": "expression"
+    },
+    {
+     "ar": "رِيالاتٌ",
+     "fr": "riyals (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : رِيالٌ"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "repondre en phrase complete a 5 questions sur le dialogue (pdf p. 17)",
+     "items": 5
+    },
+    {
+     "n": 2,
+     "type": "former une question sur un modele (مكتب البريد -> أين مكتب البريد ؟) pour 6 groupes de mots (pdf pp. 17-18)",
+     "items": 6
+    },
+    {
+     "n": 3,
+     "type": "dialogue a jouer avec un voisin selon un modele ('ماذا تريد ؟ ... كم ... تريد ؟') : un modele avec les timbres puis 4 dialogues avec les cahiers, les stylos, les chemises, les enveloppes (pdf pp. 18-19)",
+     "items": 4
+    },
+    {
+     "n": 4,
+     "type": "substitution selon le modele (هذه عشرة ريالات -> دولارات) avec 6 monnaies (pdf p. 20)",
+     "items": 6
+    }
+   ],
+   "a_verifier": [
+    "VERIFIE AU ZOOM : pdf p. 17 a 200 dpi : imprime « في المكتب المجاوِر لِمَكْتَبِنا » ; lecture confirmee",
+    "exercice 3 : les repliques sont notees ط1 / ط2 (etudiant 1 / etudiant 2) ; les quatre dialogues sont a remplir, sans reponse imprimee",
+    "les pluriels des monnaies sont imprimes dans les consignes, pas dans le dialogue : je les ai relevés comme notes des singuliers (singuliers ajoutes par moi)",
+    "mots avec voyelles ajoutees par moi : جُنَيْهٌ, دِرْهَمٌ, فَرَنْكٌ, قِرْشٌ, رُوبِيَّةٌ, دُولارٌ"
+   ]
+  },
+  {
+   "id": "T2-LECT-U2-L2",
+   "livre": "T2 lecture",
+   "unite": "2.2",
+   "titre_ar": "رِسالَةٌ إِلَى أَبِي",
+   "titre_fr": "Lettre a mon pere",
+   "pages_pdf": [
+    21,
+    24
+   ],
+   "forme": "lettre d'un etudiant de l'Universite islamique de Medine a son pere (nouvelles, vie a l'universite, projet d'etudes) avec formules d'ouverture et de cloture + 4 exercices ; la lecon se termine en haut de pdf p. 24 ; 'الدرس الثالث' commence en milieu de cette page",
+   "notions": [
+    "structure d'une lettre : lieu et date en tete (Medine, mardi, date hegirienne), titre affectueux, salutation islamique complete, questions sur la sante de la famille, nouvelles, formule de cloture, salutations a la famille, signature 'ton fils respectueux'",
+    "demander des nouvelles : كَيْفَ حالُكَ ؟ وَكَيْفَ حالُ أُمِّي وَإِخْوَتِي وَأَخَواتِي ؟ ; souhait : أَرْجُو أَنْ تَكُونُوا بِخَيْرٍ وَعافِيَةٍ",
+    "donner de ses nouvelles : أَنَا بِخَيْرٍ وَصِحَّةٍ جَيِّدَةٍ، وَالحَمْدُ لِلَّهِ",
+    "exclamations avec ما أَفْعَلَ : ما أَعْظَمَ هَذِهِ الجامِعَةَ ! وَما أَسْعَدَ الطُّلّابَ ... ! (adjectif -> verbe d'etonnement a l'accusatif)",
+    "relatif الَّذِينَ + present : الطُّلّابَ الَّذِينَ يَدْرُسُونَ فِيها",
+    "expression de projet : بَعْدَ سَنَتَيْنِ سَأَدْرُسُ بِكُلِّيَّةِ الشَّرِيعَةِ إِنْ شاءَ اللهُ (futur avec سَـ et dual apres بَعْدَ)",
+    "narrer des voyages au passe : سافَرْتُ مِنْ جُدَّةَ إِلَى مَكَّةَ وَاعْتَمَرْتُ ثُمَّ سافَرْتُ إِلَى المَدِينَةِ فِي اليَوْمِ التّالِي",
+    "question avec أَ + passe pour verifier la reception : أَوَصَلَتْكَ البَرْقِيَّةُ ؟",
+    "formule de fin : أَخْتِمُ رِسالَتِي، أَنْتَظِرُ رَدَّكَ فِي وَقْتٍ قَرِيبٍ، تَحِيَّاتِي إِلَى ... ; signature : ابْنُكُمُ البارُّ",
+    "types d'exercices : vrai ou faux, repondre en phrase complete, transformer une phrase en exclamation, substituer un nom apres 'أنتظر' en changeant les voyelles finales (mots a l'accusatif avec pronom suffixe)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "رِسالَةٌ",
+     "fr": "lettre",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَبٌ",
+     "fr": "pere",
+     "cat": "nom",
+     "note": "imprime : أَبِي"
+    },
+    {
+     "ar": "والِدٌ",
+     "fr": "pere, parent",
+     "cat": "nom",
+     "note": "imprime : والِدِي ; pour l'ordre des mots voir fiche T2"
+    },
+    {
+     "ar": "الحَبِيبُ",
+     "fr": "le bien-aime, cher",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "حَفِظَكَ اللهُ وَرَعاكَ",
+     "fr": "qu'Allah te garde et te protege",
+     "cat": "expression"
+    },
+    {
+     "ar": "كَيْفَ حالُكَ",
+     "fr": "comment vas-tu ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "أُمٌّ",
+     "fr": "mere",
+     "cat": "nom",
+     "note": "imprime : أُمِّي"
+    },
+    {
+     "ar": "إِخْوَةٌ",
+     "fr": "freres (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : أَخٌ ; imprime : إِخْوَتِي"
+    },
+    {
+     "ar": "أَخَواتٌ",
+     "fr": "soeurs (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : أُخْتٌ ; imprime : أَخَواتِي"
+    },
+    {
+     "ar": "أَرْجُو أَنْ",
+     "fr": "j'espere que",
+     "cat": "expression"
+    },
+    {
+     "ar": "بِخَيْرٍ",
+     "fr": "en bonne sante, bien",
+     "cat": "expression"
+    },
+    {
+     "ar": "عافِيَةٌ",
+     "fr": "bonne sante",
+     "cat": "nom"
+    },
+    {
+     "ar": "صِحَّةٌ جَيِّدَةٌ",
+     "fr": "bonne sante",
+     "cat": "expression"
+    },
+    {
+     "ar": "الحَمْدُ لِلَّهِ",
+     "fr": "louange a Allah",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَكْتُبُ",
+     "fr": "j'ecris",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مَدِينَةُ رَسُولِ اللهِ",
+     "fr": "la ville du Messager d'Allah (Medine)",
+     "cat": "expression"
+    },
+    {
+     "ar": "الجامِعَةُ الإِسْلامِيَّةُ",
+     "fr": "l'Universite islamique",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "عَظِيمٌ",
+     "fr": "grand, magnifique",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "شَهِيرٌ",
+     "fr": "celebre",
+     "cat": "adjectif",
+     "note": "imprime : الشَّهِيرَةِ (feminin)"
+    },
+    {
+     "ar": "أَبْناءٌ",
+     "fr": "fils, enfants (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : ابْنٌ"
+    },
+    {
+     "ar": "المُسْلِمُونَ",
+     "fr": "les musulmans",
+     "cat": "pluriel",
+     "note": "singulier : مُسْلِمٌ ; imprime : المُسْلِمِينَ"
+    },
+    {
+     "ar": "جَمِيعاً",
+     "fr": "tous ensemble",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "يَدْرُسُ",
+     "fr": "il etudie",
+     "cat": "verbe"
+    },
+    {
+     "ar": "بِضْعَةُ",
+     "fr": "quelques (de trois a neuf)",
+     "cat": "nombre",
+     "note": "imprime : بِضْعَةُ آلافِ طالِبٍ"
+    },
+    {
+     "ar": "آلافٌ",
+     "fr": "milliers (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : أَلْفٌ"
+    },
+    {
+     "ar": "جَمِيعُ",
+     "fr": "tous les",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَنْحاءٌ",
+     "fr": "regions, coins (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : نَحْوٌ ; imprime : أَنْحاءِ العالَمِ"
+    },
+    {
+     "ar": "العالَمُ",
+     "fr": "le monde",
+     "cat": "nom"
+    },
+    {
+     "ar": "ما أَعْظَمَ",
+     "fr": "que c'est grand ! (exclamation)",
+     "cat": "expression"
+    },
+    {
+     "ar": "ما أَسْعَدَ",
+     "fr": "que sont heureux ... ! (exclamation)",
+     "cat": "expression"
+    },
+    {
+     "ar": "الَّذِينَ",
+     "fr": "ceux qui (masculin pluriel)",
+     "cat": "pronom"
+    },
+    {
+     "ar": "الآنَ",
+     "fr": "maintenant",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "أَتَعَلَّمُ",
+     "fr": "j'apprends",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اللُّغَةُ العَرَبِيَّةُ",
+     "fr": "la langue arabe",
+     "cat": "expression"
+    },
+    {
+     "ar": "لُغَةُ القُرْآنِ الكَرِيمِ",
+     "fr": "la langue du noble Coran",
+     "cat": "expression"
+    },
+    {
+     "ar": "الحَدِيثُ النَّبَوِيُّ الشَّرِيفُ",
+     "fr": "le noble hadith du Prophete",
+     "cat": "expression"
+    },
+    {
+     "ar": "بَعْدَ سَنَتَيْنِ",
+     "fr": "dans deux ans",
+     "cat": "expression"
+    },
+    {
+     "ar": "سَنَتانِ",
+     "fr": "deux ans",
+     "cat": "nom",
+     "note": "duel ; imprime : سَنَتَيْنِ"
+    },
+    {
+     "ar": "سَأَدْرُسُ",
+     "fr": "j'etudierai",
+     "cat": "verbe"
+    },
+    {
+     "ar": "كُلِّيَّةٌ",
+     "fr": "faculte",
+     "cat": "nom"
+    },
+    {
+     "ar": "الشَّرِيعَةُ",
+     "fr": "la charia (droit islamique)",
+     "cat": "nom"
+    },
+    {
+     "ar": "إِنْ شاءَ اللهُ",
+     "fr": "si Allah le veut",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَوَصَلَتْكَ",
+     "fr": "t'est-elle parvenue ?",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَرْسَلْتُها",
+     "fr": "je l'ai envoyee",
+     "cat": "verbe"
+    },
+    {
+     "ar": "جُدَّةُ",
+     "fr": "Djeddah",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "سافَرْتُ",
+     "fr": "j'ai voyage",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اعْتَمَرْتُ",
+     "fr": "j'ai accompli la 'umra (petit pelerinage)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "ثُمَّ",
+     "fr": "puis",
+     "cat": "conjonction"
+    },
+    {
+     "ar": "اليَوْمُ التّالِي",
+     "fr": "le lendemain",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَخْتِمُ",
+     "fr": "je termine",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَنْتَظِرُ",
+     "fr": "j'attends",
+     "cat": "verbe"
+    },
+    {
+     "ar": "رَدٌّ",
+     "fr": "reponse",
+     "cat": "nom",
+     "note": "imprime : رَدَّكَ"
+    },
+    {
+     "ar": "فِي وَقْتٍ قَرِيبٍ",
+     "fr": "bientot",
+     "cat": "expression"
+    },
+    {
+     "ar": "تَحِيَّةٌ",
+     "fr": "salutation",
+     "cat": "nom",
+     "note": "imprime : تَحِيَّاتِي"
+    },
+    {
+     "ar": "العَزِيزَةُ",
+     "fr": "la chere (feminin)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "الأَهْلُ",
+     "fr": "la famille, les proches",
+     "cat": "nom"
+    },
+    {
+     "ar": "الأَصْدِقاءُ",
+     "fr": "les amis",
+     "cat": "pluriel",
+     "note": "singulier : صَدِيقٌ"
+    },
+    {
+     "ar": "ابْنُكُمُ البارُّ",
+     "fr": "votre fils respectueux",
+     "cat": "expression"
+    },
+    {
+     "ar": "البارُّ",
+     "fr": "pieux envers ses parents",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "إِبْراهِيمُ",
+     "fr": "Ibrahim (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "ذَهَبَ",
+     "fr": "il est alle",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مَكَّةُ",
+     "fr": "La Mecque",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "كُلِّيَّةُ الدَّعْوَةِ",
+     "fr": "la faculte de la Da'wa (appel a l'islam)",
+     "cat": "expression"
+    },
+    {
+     "ar": "رَمَضانُ",
+     "fr": "Ramadan",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "شَهْرٌ",
+     "fr": "mois",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَسْهَلُ",
+     "fr": "plus facile",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "قِيادَةٌ",
+     "fr": "conduite (au volant)",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُكاتَبَةٌ",
+     "fr": "correspondance",
+     "cat": "nom",
+     "note": "imprime : مُكاتَبَتَكَ"
+    },
+    {
+     "ar": "زِيارَةٌ",
+     "fr": "visite",
+     "cat": "nom",
+     "note": "imprime : زِيارَتَكَ"
+    },
+    {
+     "ar": "عَوْدَةٌ",
+     "fr": "retour",
+     "cat": "nom",
+     "note": "imprime : عَوْدَتَكَ"
+    },
+    {
+     "ar": "وُصُولٌ",
+     "fr": "arrivee",
+     "cat": "nom",
+     "note": "imprime : وُصُولَكَ"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "dire 'صحيح' ou 'خطأ' pour 5 phrases sur la lettre (pdf p. 22)",
+     "items": 5
+    },
+    {
+     "n": 2,
+     "type": "repondre en phrase complete a 5 questions sur la lettre (pdf pp. 22-23)",
+     "items": 5
+    },
+    {
+     "n": 3,
+     "type": "transformer 5 phrases en exclamations selon le modele (الجامعة الإسلامية عظيمة جدا -> ما أعظم الجامعة الإسلامية !) (pdf p. 23)",
+     "items": 5
+    },
+    {
+     "n": 4,
+     "type": "substituer le mot apres 'أنتظر' (modele : أنتظر ردك / وصولك -> أنتظر وصولك), puis mettre le verbe 'انتظر' avec 3 mots en changeant les voyelles (مكاتبتك, زيارتك, عودتك) (pdf pp. 23-24)",
+     "items": 3
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : lettre lue a 100 dpi sans zoom ; la ligne de date en tete n'est pas recopiee",
+    "'والِدِي الحَبِيبُ' : note a corriger : l'entree 'والِدٌ' porte une note sans valeur, a nettoyer lors du controle",
+    "exercice 4 : la premiere ligne du bloc (modele) est comptee dans la consigne ; 3 mots a transformer",
+    "mots avec voyelles non imprimees ajoutees par moi : أَسْهَلُ (graphie imprimee 'أَسْهَلَ' dans un exercice), قِيادَةٌ, وُصُولٌ",
+    "date hegirienne et formule d'entete non recopiees"
+   ]
+  },
+  {
+   "id": "T2-LECT-U2-L3",
+   "livre": "T2 lecture",
+   "unite": "2.3",
+   "titre_ar": "التَّدْرِيباتُ الكِتابِيَّةُ",
+   "titre_fr": "Exercices ecrits (unite 2) et nombres 27 a 30",
+   "pages_pdf": [
+    24,
+    26
+   ],
+   "forme": "4 exercices ecrits + note de grammaire sur les nombres 27 a 30 ; commence en milieu de pdf p. 24 ; l'unite 3 commence a la page 27",
+   "notions": [
+    "completer avec un mot de la liste : فِئَة, مُسَجَّلَة, مُجاوِر, أَنْحاء, أَرْسَلْتُ, سَأُرْسِلُ (6 phrases)",
+    "ordonner des mots pour former une phrase (5 lignes)",
+    "completer un dialogue de 5 repliques (reponses imprimees, questions a ecrire)",
+    "former une phrase avec chaque paire de mots (6 paires)",
+    "nombres 27-30 : هَؤُلاءِ سَبْعَةٌ وَعِشْرُونَ طالِباً / سَبْعٌ وَعِشْرُونَ طالِبَةً ; ثَمانِيَةٌ / ثَمانٍ ; تِسْعَةٌ / تِسْعٌ ; ثَلاثُونَ (meme forme aux deux genres)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "سَبْعَةٌ وَعِشْرُونَ",
+     "fr": "vingt-sept (masculin)",
+     "cat": "nombre"
+    },
+    {
+     "ar": "سَبْعٌ وَعِشْرُونَ",
+     "fr": "vingt-sept (feminin)",
+     "cat": "nombre"
+    },
+    {
+     "ar": "ثَمانِيَةٌ وَعِشْرُونَ",
+     "fr": "vingt-huit (masculin)",
+     "cat": "nombre"
+    },
+    {
+     "ar": "ثَمانٍ وَعِشْرُونَ",
+     "fr": "vingt-huit (feminin)",
+     "cat": "nombre"
+    },
+    {
+     "ar": "تِسْعَةٌ وَعِشْرُونَ",
+     "fr": "vingt-neuf (masculin)",
+     "cat": "nombre"
+    },
+    {
+     "ar": "تِسْعٌ وَعِشْرُونَ",
+     "fr": "vingt-neuf (feminin)",
+     "cat": "nombre"
+    },
+    {
+     "ar": "ثَلاثُونَ",
+     "fr": "trente",
+     "cat": "nombre"
+    },
+    {
+     "ar": "الحُجّاجُ",
+     "fr": "les pelerins",
+     "cat": "pluriel",
+     "note": "singulier : حاجٌّ"
+    },
+    {
+     "ar": "تَسَلَّمْتُ",
+     "fr": "j'ai recu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "غَداً",
+     "fr": "demain",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "سَأُرْسِلُ",
+     "fr": "j'enverrai",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مُسَجَّلَةٌ",
+     "fr": "recommandee (feminin)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "وَصَلَتْنِي",
+     "fr": "elle m'est parvenue",
+     "cat": "verbe"
+    },
+    {
+     "ar": "هَلَلَةٌ",
+     "fr": "halala (centieme du riyal)",
+     "cat": "nom",
+     "note": "imprime : سَبْعِينَ هَلَلَةً"
+    },
+    {
+     "ar": "سَبْعُونَ",
+     "fr": "soixante-dix",
+     "cat": "nombre",
+     "note": "imprime : سَبْعِينَ"
+    },
+    {
+     "ar": "المَغْرِبُ",
+     "fr": "le coucher du soleil (priere du soir)",
+     "cat": "nom"
+    },
+    {
+     "ar": "سَأَكْتُبُ",
+     "fr": "j'ecrirai",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الدَّعْوَةُ",
+     "fr": "la da'wa (appel)",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَتَعَلَّمُ",
+     "fr": "j'apprends",
+     "cat": "verbe"
+    },
+    {
+     "ar": "ما أَسْهَلَ",
+     "fr": "que c'est facile !",
+     "cat": "expression"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "completer 6 phrases avec un mot de la liste (pdf p. 24)",
+     "items": 6
+    },
+    {
+     "n": 2,
+     "type": "ordonner les mots de 5 lignes pour former des phrases utiles (pdf p. 25)",
+     "items": 5
+    },
+    {
+     "n": 3,
+     "type": "completer un dialogue : ecrire la question qui precede chacune des 5 repliques imprimees (pdf p. 25)",
+     "items": 5
+    },
+    {
+     "n": 4,
+     "type": "former une phrase avec chacune des 6 paires de mots (pdf p. 26)",
+     "items": 6
+    },
+    {
+     "n": 5,
+     "type": "note de grammaire 'العدد' : nombres 27 a 30 (6 lignes modeles, pas d'exercice) (pdf p. 26)",
+     "items": 4
+    }
+   ],
+   "a_verifier": [
+    "VERIFIE AU ZOOM : pdf p. 25 a 200 dpi : ligne 3 imprime « يا – أ – رِسالةٌ – وَصَلَتْك – مُسَجَّلةٌ – محمد؟ » (hamza interrogative isolee) ; conforme",
+    "VERIFIE AU ZOOM : pdf p. 25 a 200 dpi : exercice 3 (dialogue a completer) imprime « من فئة سبعين هَلَلَةً » ; mot conforme ; l'appariement de l'exercice 1 n'est pas imprime (corrige de moi)",
+    "mots du bloc d'ordre : 'أسهل ما الكتاب هذا' : forme imprimee 'أَسْهَلَ' dans la phrase exclamative"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,683 @@
+{
+ "_description": "Expression T1, lecon 4 'في المطار' (pdf 60-71). Un texte d'ouverture + un dialogue (voyageur et employes) ; 11 blocs d'exercices (numerotation continue ajoutee par moi). Pas d'encadre. La lecon commence en milieu de page 60 et se termine en haut de page 71 ; la lecon 5 commence en milieu de page 71.",
+ "fiches": [
+  {
+   "id": "T1-EXPR-L4",
+   "livre": "T1 expression",
+   "unite": "4",
+   "titre_ar": "فِي المَطارِ",
+   "titre_fr": "A l'aeroport",
+   "pages_pdf": [
+    60,
+    71
+   ],
+   "forme": "texte descriptif de 4 lignes (le voyageur Anas a l'aeroport de Medine) + dialogue au comptoir d'enregistrement (7 repliques) ; 10 exercices + une invocation du voyageur a ecouter, repeter et copier ; 11 pages",
+   "notions": [
+    "decrire un lieu avec هَذا / هَذِهِ : هَذا مَطارُ ... ; هَذِهِ طائِرَةُ الخُطُوطِ السُّعُودِيَّةِ",
+    "annoncer un trajet avec le futur en سَـ : سَيُسافِرُ إِلى جُدَّةَ وَمِنْها إِلى اليابانِ ; سَأُسافِرُ بِالطَّائِرَةِ",
+    "le marqueur de futur سَـ s'attache au present ; exercice 1 : سَتُقْلِعُ, سَيُسافِرُ, سَيَصِلُ, تَصِلُ (present a valeur de futur), سَيَعُودُ",
+    "interroger sur le temps d'un depart ou d'une arrivee : مَتَى تُقْلِعُ الطّائِرَةُ؟ ; reponses avec بَعْدَ : بَعْدَ ساعَةٍ, بَعْدَ قَلِيلٍ, بَعْدَ شَهْرٍ, غَداً",
+    "dialogue au comptoir : demander les documents (التَّذْكِرَةَ وَجَوازَ السَّفَرِ مِنْ فَضْلِكَ), les bagages (أَيْنَ حَقائِبُكَ؟ — مَعِي حَقِيبَةٌ واحِدَةٌ), peser les bagages (ضَعْها فِي المِيزانِ), payer l'exces de poids a la caisse (ادْفَعْ مِائَةَ رِيالٍ فِي الخَزِينَةِ), remplir la carte de depart puis se rendre au salon des voyageurs",
+    "verbes a l'imperatif masculin dans la bouche de l'employe : ضَعْ, ادْفَعْ, امْلَأْ, اتَّجِهْ ; reponse du voyageur : تَفَضَّلْ, شُكْراً, إِنْ شاءَ اللهُ",
+    "exercice 2 : مَعِي / مَعَكَ / مَعَكِ / مَعَكُمْ / مَعَكُنَّ / مَعَهُ / مَعَها / مَعَهُمْ / مَعَهُنَّ حَقائِبُ — la preposition مَعَ suivie des pronoms suffixes pour les 9 pronoms",
+    "exercice 3 : modele ادْفَعْ خَمْسِينَ رِيالاً — les dizaines de 20 a 90 se mettent a l'accusatif/genitif en ـِينَ dans cette position (عِشْرِينَ, ثَلاثِينَ, أَرْبَعِينَ, خَمْسِينَ, سِتِّينَ, سَبْعِينَ, ثَمانِينَ, تِسْعِينَ) et le nom compte est au singulier accusatif رِيالاً",
+    "la preposition بِـ avec un moyen de transport : سَأُسافِرُ بِالطَّائِرَةِ ; أَبِالطَّائِرَةِ تُفَضِّلُ السَّفَرَ أَمْ بِالحافِلَةِ ؟",
+    "questions a un seul mot de reponse (exercice 8) : مِنْ أَيْنَ تَرْكَبُ الطّائِرَةَ ؟ ماذا تَرْكَبُ فِي البَحْرِ ؟ فِي الجَوِّ ؟ داخِلَ المَدِينَةِ ؟ ما اسْمُ المَكانِ الَّذِي تَهْبِطُ فِيهِ الطّائِراتُ ؟",
+    "types d'exercices : ecouter et repondre, repondre en suivant un modele, remplir avec des mots donnes, repondre a une liste de questions, ordonner des mots, employer des mots dans ses phrases, repondre en un seul mot, poser la question qui correspond a la reponse, ordonner des phrases pour faire un paragraphe, ecouter / repeter / copier une invocation",
+    "consignes nouvelles : أَجِبْ كَما فِي النَّمُوذَجِ, أَجِبْ فِي كَلِمَةٍ واحِدَةٍ فَقَطْ, ضَعْ أَسْئِلَةً لِلإِجاباتِ الآتِيَةِ, رَتِّبِ العِباراتِ التّالِيَةَ لِتُكَوِّنَ فِقْرَةً مُناسِبَةً, اِسْمَعْ وَرَدِّدْ ثُمَّ اكْتُبْ فِي دَفْتَرِكَ"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "مَطارٌ",
+     "fr": "aeroport",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَطارُ الأَمِيرِ مُحَمَّدِ بْنِ عَبْدِ العَزِيزِ",
+     "fr": "l'aeroport du prince Muhammad ibn 'Abd al-'Aziz (Medine)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "المَدِينَةُ المُنَوَّرَةُ",
+     "fr": "Medine la lumineuse",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "طائِرَةٌ",
+     "fr": "avion",
+     "cat": "nom"
+    },
+    {
+     "ar": "طائِراتٌ",
+     "fr": "avions (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : طائِرَةٌ"
+    },
+    {
+     "ar": "الخُطُوطُ السُّعُودِيَّةُ",
+     "fr": "les lignes aeriennes saoudiennes",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "خَطٌّ",
+     "fr": "ligne, trait",
+     "cat": "nom"
+    },
+    {
+     "ar": "خُطُوطٌ",
+     "fr": "lignes (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : خَطٌّ"
+    },
+    {
+     "ar": "الآنَ",
+     "fr": "maintenant",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "يُسافِرُ",
+     "fr": "il voyage",
+     "cat": "verbe"
+    },
+    {
+     "ar": "سَيُسافِرُ",
+     "fr": "il voyagera",
+     "cat": "verbe"
+    },
+    {
+     "ar": "سَأُسافِرُ",
+     "fr": "je voyagerai",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تُسافِرُ",
+     "fr": "tu voyages (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "سافَرَ",
+     "fr": "il a voyage",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مُسافِرٌ",
+     "fr": "voyageur",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُسافِرُونَ",
+     "fr": "les voyageurs",
+     "cat": "pluriel",
+     "note": "singulier : مُسافِرٌ ; forme imprimee : المُسافِرِينَ"
+    },
+    {
+     "ar": "جُدَّةُ",
+     "fr": "Djeddah",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "اليابانُ",
+     "fr": "le Japon",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "طُوكِيُو",
+     "fr": "Tokyo",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "القاهِرَةُ",
+     "fr": "Le Caire",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "حَقِيبَةٌ",
+     "fr": "valise, sac",
+     "cat": "nom"
+    },
+    {
+     "ar": "حَقائِبُ",
+     "fr": "valises (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : حَقِيبَةٌ"
+    },
+    {
+     "ar": "مُوَظَّفٌ",
+     "fr": "employe, fonctionnaire",
+     "cat": "nom",
+     "note": "forme correcte : مُوَظَّفٌ (voir a_verifier)"
+    },
+    {
+     "ar": "تَذْكِرَةٌ",
+     "fr": "billet",
+     "cat": "nom"
+    },
+    {
+     "ar": "تَذْكِرَةُ السَّفَرِ",
+     "fr": "billet de voyage",
+     "cat": "expression"
+    },
+    {
+     "ar": "جَوازُ السَّفَرِ",
+     "fr": "passeport",
+     "cat": "expression"
+    },
+    {
+     "ar": "جَوازٌ",
+     "fr": "laissez-passer, passeport",
+     "cat": "nom"
+    },
+    {
+     "ar": "سَفَرٌ",
+     "fr": "voyage",
+     "cat": "nom"
+    },
+    {
+     "ar": "مِنْ فَضْلِكَ",
+     "fr": "s'il te plait",
+     "cat": "expression"
+    },
+    {
+     "ar": "تَفَضَّلْ",
+     "fr": "tiens, je t'en prie",
+     "cat": "expression"
+    },
+    {
+     "ar": "مِيزانٌ",
+     "fr": "balance",
+     "cat": "nom"
+    },
+    {
+     "ar": "وَزْنٌ",
+     "fr": "poids",
+     "cat": "nom"
+    },
+    {
+     "ar": "الوَزْنُ الزّائِدُ",
+     "fr": "l'exces de poids",
+     "cat": "expression"
+    },
+    {
+     "ar": "زائِدٌ",
+     "fr": "en trop, excedentaire",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "كِيلُو جْرامٍ",
+     "fr": "kilogramme",
+     "cat": "nom"
+    },
+    {
+     "ar": "عَشَرَةُ كِيلُو جْراماتٍ",
+     "fr": "dix kilogrammes",
+     "cat": "expression"
+    },
+    {
+     "ar": "مِائَةُ رِيالٍ",
+     "fr": "cent riyals",
+     "cat": "expression"
+    },
+    {
+     "ar": "رِيالٌ",
+     "fr": "riyal",
+     "cat": "nom"
+    },
+    {
+     "ar": "خَزِينَةٌ",
+     "fr": "caisse, tresorerie",
+     "cat": "nom"
+    },
+    {
+     "ar": "ضَعْ",
+     "fr": "pose ! mets !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "ادْفَعْ",
+     "fr": "paie !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "دَفَعَ",
+     "fr": "il a paye",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَدْفَعُ",
+     "fr": "tu paies (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "امْلَأْ",
+     "fr": "remplis !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مَلَأْتُ",
+     "fr": "j'ai rempli",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اتَّجِهْ",
+     "fr": "dirige-toi !",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اتَّجَهْتُ",
+     "fr": "je me suis dirige",
+     "cat": "verbe"
+    },
+    {
+     "ar": "بِطاقَةُ الخُرُوجِ",
+     "fr": "carte de depart",
+     "cat": "expression"
+    },
+    {
+     "ar": "بِطاقَةٌ",
+     "fr": "carte",
+     "cat": "nom"
+    },
+    {
+     "ar": "خُرُوجٌ",
+     "fr": "sortie, depart",
+     "cat": "nom"
+    },
+    {
+     "ar": "صالَةٌ",
+     "fr": "salle, salon",
+     "cat": "nom"
+    },
+    {
+     "ar": "صالَةُ المُسافِرِينَ",
+     "fr": "le salon des voyageurs",
+     "cat": "expression"
+    },
+    {
+     "ar": "إِجْراءٌ",
+     "fr": "formalite, procedure",
+     "cat": "nom"
+    },
+    {
+     "ar": "إِجْراءاتُ السَّفَرِ",
+     "fr": "les formalites de voyage",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَكْمَلَ",
+     "fr": "il a acheve",
+     "cat": "verbe"
+    },
+    {
+     "ar": "صَعِدَ",
+     "fr": "il est monte",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مُتَّجِهٌ",
+     "fr": "qui se dirige vers",
+     "cat": "adjectif",
+     "note": "feminin : المُتَّجِهَةُ"
+    },
+    {
+     "ar": "تُقْلِعُ",
+     "fr": "elle decolle",
+     "cat": "verbe"
+    },
+    {
+     "ar": "سَتُقْلِعُ",
+     "fr": "elle decollera",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَقْلَعَتْ",
+     "fr": "elle a decolle",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَصِلُ",
+     "fr": "il arrive",
+     "cat": "verbe"
+    },
+    {
+     "ar": "سَيَصِلُ",
+     "fr": "il arrivera",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَصِلُ",
+     "fr": "elle arrive",
+     "cat": "verbe"
+    },
+    {
+     "ar": "وَصَلَ",
+     "fr": "il est arrive",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَهْبِطُ",
+     "fr": "elle atterrit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "هَبَطَتْ",
+     "fr": "elle a atterri",
+     "cat": "verbe"
+    },
+    {
+     "ar": "سَيَعُودُ",
+     "fr": "il reviendra",
+     "cat": "verbe"
+    },
+    {
+     "ar": "سَأَعُودُ",
+     "fr": "je reviendrai",
+     "cat": "verbe"
+    },
+    {
+     "ar": "بَعْدَ",
+     "fr": "apres",
+     "cat": "preposition"
+    },
+    {
+     "ar": "بَعْدَ قَلِيلٍ",
+     "fr": "dans un instant",
+     "cat": "expression"
+    },
+    {
+     "ar": "غَداً",
+     "fr": "demain",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "شَهْرٌ",
+     "fr": "mois",
+     "cat": "nom"
+    },
+    {
+     "ar": "ساعَةٌ",
+     "fr": "heure, une heure de temps",
+     "cat": "nom"
+    },
+    {
+     "ar": "الدُّوَلِيُّ",
+     "fr": "international",
+     "cat": "adjectif",
+     "note": "dans المَطارُ الدُّوَلِيُّ"
+    },
+    {
+     "ar": "بَيْتٌ",
+     "fr": "maison",
+     "cat": "nom"
+    },
+    {
+     "ar": "بَعِيدٌ",
+     "fr": "loin",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "عَنْ",
+     "fr": "loin de, de (eloignement)",
+     "cat": "preposition",
+     "note": "dans بَعِيدٌ عَنِ المَطارِ"
+    },
+    {
+     "ar": "كَيْفَ",
+     "fr": "comment ?",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "تُفَضِّلُ",
+     "fr": "tu preferes (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَمْ",
+     "fr": "ou (dans une question de choix)",
+     "cat": "particule"
+    },
+    {
+     "ar": "تَسْتَطِيعُ",
+     "fr": "tu peux (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَنْ",
+     "fr": "que (+ subjonctif)",
+     "cat": "particule"
+    },
+    {
+     "ar": "تَحْمِلُ",
+     "fr": "tu portes (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "حَمَلْتُ",
+     "fr": "j'ai porte",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اشْتَرَيْتُ",
+     "fr": "j'ai achete",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَرْكَبُ",
+     "fr": "tu montes (dans un vehicule)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "البَحْرُ",
+     "fr": "la mer",
+     "cat": "nom"
+    },
+    {
+     "ar": "الجَوُّ",
+     "fr": "l'air, le ciel",
+     "cat": "nom"
+    },
+    {
+     "ar": "داخِلَ",
+     "fr": "a l'interieur de",
+     "cat": "preposition"
+    },
+    {
+     "ar": "الحافِلَةُ",
+     "fr": "le bus",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَعِي",
+     "fr": "avec moi, j'ai",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَعَكَ",
+     "fr": "avec toi (masculin)",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَعَكِ",
+     "fr": "avec toi (feminin)",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَعَكُمْ",
+     "fr": "avec vous (masculin pluriel)",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَعَكُنَّ",
+     "fr": "avec vous (feminin pluriel)",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَعَهُ",
+     "fr": "avec lui",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَعَها",
+     "fr": "avec elle",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَعَهُمْ",
+     "fr": "avec eux",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَعَهُنَّ",
+     "fr": "avec elles",
+     "cat": "expression"
+    },
+    {
+     "ar": "عِشْرُونَ",
+     "fr": "vingt",
+     "cat": "nombre"
+    },
+    {
+     "ar": "ثَلاثُونَ",
+     "fr": "trente",
+     "cat": "nombre"
+    },
+    {
+     "ar": "أَرْبَعُونَ",
+     "fr": "quarante",
+     "cat": "nombre"
+    },
+    {
+     "ar": "خَمْسُونَ",
+     "fr": "cinquante",
+     "cat": "nombre"
+    },
+    {
+     "ar": "سِتُّونَ",
+     "fr": "soixante",
+     "cat": "nombre"
+    },
+    {
+     "ar": "سَبْعُونَ",
+     "fr": "soixante-dix",
+     "cat": "nombre"
+    },
+    {
+     "ar": "ثَمانُونَ",
+     "fr": "quatre-vingts",
+     "cat": "nombre"
+    },
+    {
+     "ar": "تِسْعُونَ",
+     "fr": "quatre-vingt-dix",
+     "cat": "nombre"
+    },
+    {
+     "ar": "سُبْحانَ",
+     "fr": "gloire a (Allah)",
+     "cat": "expression",
+     "note": "debut de l'invocation du voyageur, verset coranique : mot releve seulement"
+    },
+    {
+     "ar": "سَخَّرَ",
+     "fr": "il a mis au service, il a soumis",
+     "cat": "verbe",
+     "note": "verset coranique : mot releve seulement"
+    },
+    {
+     "ar": "يَقُولُ المُسافِرُ إِذا رَكِبَ",
+     "fr": "le voyageur dit quand il monte (dans un vehicule)",
+     "cat": "expression"
+    },
+    {
+     "ar": "هَذا",
+     "fr": "ceci, ce (masculin)",
+     "cat": "demonstratif"
+    },
+    {
+     "ar": "هَذِهِ",
+     "fr": "ceci, cette (feminin)",
+     "cat": "demonstratif"
+    },
+    {
+     "ar": "أَحْمَدُ",
+     "fr": "Ahmad (prenom masculin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "المُدَرِّسُ",
+     "fr": "le professeur",
+     "cat": "nom"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "exercice 1 : ecouter puis repondre ; 5 questions sur des departs / arrivees au futur (avec إِنْ شاءَ اللهُ)",
+     "items": 5
+    },
+    {
+     "n": 2,
+     "type": "exercice 2 : repondre selon le modele 'مَعَ ... حَقائِبُ (أَنا) → مَعِي حَقائِبُ' pour 9 pronoms (نحن, أنتِ, أنتَ, أنتم, أنتنّ, هو, هي, هم, هنّ)",
+     "items": 9
+    },
+    {
+     "n": 3,
+     "type": "exercice 3 : repondre selon le modele 'ادفع خمسين ريالاً (عشرون) → ادفع عشرين ريالاً' pour 7 dizaines (ثلاثون ... تسعون)",
+     "items": 7
+    },
+    {
+     "n": 4,
+     "type": "exercice 4 : completer 5 phrases avec un des mots donnes (الميزان, صالة, بطاقة, حقيبة, الوزن)",
+     "items": 5
+    },
+    {
+     "n": 5,
+     "type": "exercice 5 : repondre a 10 questions (moment du voyage vers son pays, moyen, avion ou bus, bagages, aeroport d'arrivee, remplir la carte en arabe, distance de la maison, combien de riyals pour l'exces de poids, ligne aerienne, nom de l'aeroport international de son pays)",
+     "items": 10
+    },
+    {
+     "n": 6,
+     "type": "exercice 6 : remettre dans l'ordre les mots de 6 phrases",
+     "items": 6
+    },
+    {
+     "n": 7,
+     "type": "exercice 7 : employer 10 mots dans des phrases de son invention (سافر, المطار, الطائرة, طوكيو, وصل, هبطت, دفع, بطاقة, التذكرة, الميزان)",
+     "items": 10
+    },
+    {
+     "n": 8,
+     "type": "exercice 8 : repondre par un seul mot a 5 questions (d'ou on prend l'avion, ce que l'on prend en ville, sur la mer, dans le ciel, nom du lieu d'atterrissage)",
+     "items": 5
+    },
+    {
+     "n": 9,
+     "type": "exercice 9 : poser la question qui correspond a 5 reponses donnees (tableau questions / reponses)",
+     "items": 5
+    },
+    {
+     "n": 10,
+     "type": "exercice 10 : remettre dans l'ordre 5 phrases pour obtenir un paragraphe (porter ses bagages et aller a l'aeroport, decollage a 10 h, achat du billet, remplir la carte de depart, aller au salon)",
+     "items": 5
+    },
+    {
+     "n": 11,
+     "type": "complement final : ecouter, repeter puis copier dans son cahier l'invocation que dit le voyageur quand il monte (verset coranique), pdf p. 71",
+     "items": 1
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : texte (pdf p. 60) et dialogue (pdf p. 61) lus a 100 dpi sans zoom : voyelles non recopiees ligne par ligne",
+    "VERIFIE AU ZOOM : pdf p. 110 a 200 dpi : imprime « المُوَظَّفُ » ; entree corrigee en مُوَظَّفٌ",
+    "le dialogue a deux employes etiquetes الموظف (1) et الموظف (2) ; reponse de l'employe a 'وماذا بعد ذلك؟' : lu 'املأ بطاقة الخروج واتجه إلى صالة المسافرين'",
+    "exercice 1 (pdf p. 62) : les 5 questions-reponses sont imprimees ; j'ai note les verbes سَتُقْلِعُ, سَيُسافِرُ, سَيَصِلُ, تَصِلُ, سَيَعُودُ ; les reponses se terminent toutes par إِنْ شاءَ اللهُ",
+    "exercice 2 (pdf pp. 62-63) : le modele est dans un cadre ('مع ......... حقائب / (أنا) / معي حقائب') ; les 9 pronoms sont a la page 63",
+    "exercice 3 (pdf pp. 63-64) : le modele est 'ادفع خمسين ريالاً (عشرون) / ادفع عشرين ريالاً' ; les 7 dizaines vont de 30 a 90 ; la dizaine 'ثلاثون' est imprimee 'ثَلاثُونَ' (nominatif) dans la consigne mais la reponse attendue est a l'accusatif",
+    "exercice 5 (pdf p. 65) : la 6e question demande si l'on sait remplir la carte de depart en arabe ; la 8e demande combien de riyals on paie pour l'exces de poids",
+    "exercice 9 (pdf p. 69) : les 5 reponses imprimees sont 'سأسافر بالطائرة', 'سأسافر غداً', 'لا، ليس معي حقائب', 'سأعود بعد شهر', 'من مطار المدينة' ; un modele de question n'est pas donne",
+    "exercice 10 (pdf p. 70) : le paragraphe attendu est dans la meme ligne : le livre donne les 5 phrases melangees et 5 lignes pour les copier dans l'ordre",
+    "pdf p. 71, haut : un verset coranique est imprime avec le texte 'اسمع وردد ثم اكتب في دفترك' ; la sourate et le numero du verset ne sont pas imprimes ; je n'ai pas recopie le verset",
+    "'كِيلُو جْرام' : le livre ecrit 'كيلو جرامات' ; voyelles ajoutees par moi"
+   ]
+  }
+ ]
+}

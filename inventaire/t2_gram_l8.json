@@ -1,0 +1,332 @@
+{
+ "_description": "Grammaire T2, lecon 8 (pdf 55-58) : lecon de synthese sans dialogue ni liste de mots : tableau du passe (ذَهَبَ) aux 10 personnes, analyse des terminaisons (suffixe = sujet), exercices de conjugaison. Regles deduites du tableau et des exercices ; pas de corriges imprimes.",
+ "fiches": [
+  {
+   "id": "T2-GRAM-L8",
+   "livre": "T2 grammaire",
+   "unite": "8",
+   "titre_ar": "الدَّرْسُ الثّامِنُ",
+   "titre_fr": "Lecon 8 : conjugaison du passe, terminaisons et pronoms sujets",
+   "pages_pdf": [
+    55,
+    58
+   ],
+   "forme": "tableau du passe de ذَهَبَ (masculin / feminin ; singulier / pluriel ; 3e, 2e, 1re personne), puis 6 exercices ; pas de dialogue ; la lecon 9 commence a pdf p. 59",
+   "notions": [
+    "tableau du passe de ذَهَبَ : 3e personne masculin singulier ذَهَبَ, pluriel ذَهَبُوا ; 3e personne feminin singulier ذَهَبَتْ, pluriel ذَهَبْنَ ; 2e personne masculin singulier ذَهَبْتَ, pluriel ذَهَبْتُمْ ; 2e personne feminin singulier ذَهَبْتِ, pluriel ذَهَبْتُنَّ ; 1re personne (m. et f.) singulier ذَهَبْتُ, pluriel ذَهَبْنا",
+    "analyse du suffixe : le sujet (الفاعل) est contenu dans la terminaison : ذَهَبَ = verbe + pronom sujet cache (ضَمِيرٌ مُسْتَتِرٌ) ; ذَهَبُوا = verbe + وا ; ذَهَبَتْ = verbe + تْ (marque du feminin) + pronom cache ; ذَهَبْنَ = verbe + نَ ; ذَهَبْتَ / ذَهَبْتِ / ذَهَبْتُ = verbe + تَ / تِ / تُ ; ذَهَبْتُمْ = verbe + تُ + مْ (marque du pluriel) ; ذَهَبْتُنَّ = verbe + تُ + نَّ (marque du pluriel) ; ذَهَبْنا = verbe + نا",
+    "pronoms suffixes (الضَّمائِرُ المُتَّصِلَةُ) : التاءُ (ذَهَبْتَ, ذَهَبْتِ, ذَهَبْتُ, ذَهَبْتُمْ, ذَهَبْتُنَّ), الواوُ (ذَهَبُوا), النُّونُ (ذَهَبْنَ), نا (ذَهَبْنا)",
+    "exercice 1 : completer 10 phrases avec ذَهَبَ conjugue selon le sujet (الطلاب, نحن, أنتم, أنتَ, أنا, أمي, أنتنّ, أخي, أخواتي, أنتِ)",
+    "exercice 2 : completer 14 phrases avec un verbe au passe de son choix selon le sujet",
+    "exercice 4 : reperer le sujet dans 14 formes verbales : خَرَجْتُ, جَلَسْنا, سَمِعْتِ, شَرِبْتُنَّ, دَخَلُوا, حَفِظْنَ, أَكَلْتُمْ, فَتَحَ, فَهِمْتُنَّ, كَتَبْتَ, غَسَلَتْ, لَعِبُوا, دَخَلَ, ضَرَبَتْ",
+    "exercice 6 : observer deux reponses a 'ou est ... ?' : أَيْنَ حامِدٌ ؟ خَرَجَ (pronom cache) ; أَيْنَ آمِنَةُ ؟ خَرَجَتْ (تْ = marque du feminin, pronom cache)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "أَيْنَ",
+     "fr": "ou",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "الطُّلّابُ الجُدُدُ",
+     "fr": "les nouveaux etudiants",
+     "cat": "expression"
+    },
+    {
+     "ar": "ذَهَبَ",
+     "fr": "il est alle",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اِلى المُدِيرِ",
+     "fr": "chez le directeur",
+     "cat": "expression"
+    },
+    {
+     "ar": "المَلْعَبُ",
+     "fr": "le terrain",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَطارُ",
+     "fr": "l'aeroport",
+     "cat": "nom"
+    },
+    {
+     "ar": "الكُلِّيَّةُ",
+     "fr": "la faculte",
+     "cat": "nom"
+    },
+    {
+     "ar": "عائِشَةُ",
+     "fr": "Aicha (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "زِيارَةُ خالاتِكُنَّ",
+     "fr": "la visite de vos tantes maternelles",
+     "cat": "expression"
+    },
+    {
+     "ar": "خالاتٌ",
+     "fr": "tantes maternelles",
+     "cat": "pluriel",
+     "note": "singulier : خالَةٌ"
+    },
+    {
+     "ar": "الأَذانُ",
+     "fr": "l'appel a la priere",
+     "cat": "nom"
+    },
+    {
+     "ar": "كُرَةُ السَّلَّةِ",
+     "fr": "le basket-ball",
+     "cat": "expression"
+    },
+    {
+     "ar": "قُمْصانٌ",
+     "fr": "chemises",
+     "cat": "pluriel",
+     "note": "singulier : قَمِيصٌ ; imprime : قُمْصانِي"
+    },
+    {
+     "ar": "مَناديلُ",
+     "fr": "mouchoirs",
+     "cat": "pluriel",
+     "note": "singulier : مِنْدِيلٌ ; imprime : مَناديلِي"
+    },
+    {
+     "ar": "السَّبُّورَةُ",
+     "fr": "le tableau",
+     "cat": "nom"
+    },
+    {
+     "ar": "بابُ الفَصْلِ",
+     "fr": "la porte de la classe",
+     "cat": "expression"
+    },
+    {
+     "ar": "النَّوافِذُ",
+     "fr": "les fenetres",
+     "cat": "pluriel",
+     "note": "singulier : نافِذَةٌ"
+    },
+    {
+     "ar": "بَحَثَ عَنْ",
+     "fr": "il a cherche",
+     "cat": "verbe",
+     "note": "imprime : عَنْ قَلَمِي"
+    },
+    {
+     "ar": "وَجَدَ",
+     "fr": "il a trouve",
+     "cat": "verbe",
+     "note": "imprime : ما وَجَدْتُهُ"
+    },
+    {
+     "ar": "الحَيَّةُ",
+     "fr": "le serpent",
+     "cat": "nom"
+    },
+    {
+     "ar": "القَهْوَةُ",
+     "fr": "le cafe",
+     "cat": "nom"
+    },
+    {
+     "ar": "الشَّمْسُ",
+     "fr": "le soleil",
+     "cat": "nom"
+    },
+    {
+     "ar": "العِنَبُ",
+     "fr": "le raisin",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَوْزُ",
+     "fr": "la banane",
+     "cat": "nom"
+    },
+    {
+     "ar": "العَصا",
+     "fr": "le baton",
+     "cat": "nom"
+    },
+    {
+     "ar": "بِنْتُها",
+     "fr": "sa fille",
+     "cat": "expression"
+    },
+    {
+     "ar": "لَعِبَ",
+     "fr": "il a joue",
+     "cat": "verbe"
+    },
+    {
+     "ar": "خَرَجَ",
+     "fr": "il est sorti",
+     "cat": "verbe"
+    },
+    {
+     "ar": "جَلَسَ",
+     "fr": "il s'est assis",
+     "cat": "verbe"
+    },
+    {
+     "ar": "سَمِعَ",
+     "fr": "il a entendu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "شَرِبَ",
+     "fr": "il a bu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "دَخَلَ",
+     "fr": "il est entre",
+     "cat": "verbe"
+    },
+    {
+     "ar": "حَفِظَ",
+     "fr": "il a appris par coeur",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَكَلَ",
+     "fr": "il a mange",
+     "cat": "verbe"
+    },
+    {
+     "ar": "فَتَحَ",
+     "fr": "il a ouvert",
+     "cat": "verbe"
+    },
+    {
+     "ar": "فَهِمَ",
+     "fr": "il a compris",
+     "cat": "verbe"
+    },
+    {
+     "ar": "كَتَبَ",
+     "fr": "il a ecrit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "غَسَلَ",
+     "fr": "il a lave",
+     "cat": "verbe"
+    },
+    {
+     "ar": "ضَرَبَ",
+     "fr": "il a frappe",
+     "cat": "verbe"
+    },
+    {
+     "ar": "ضَمِيرٌ مُسْتَتِرٌ",
+     "fr": "pronom cache (sujet sous-entendu)",
+     "cat": "expression"
+    },
+    {
+     "ar": "عَلامَةُ التَّأْنِيثِ",
+     "fr": "marque du feminin",
+     "cat": "expression"
+    },
+    {
+     "ar": "عَلامَةُ الجَمْعِ",
+     "fr": "marque du pluriel",
+     "cat": "expression"
+    },
+    {
+     "ar": "الفاعِلُ",
+     "fr": "le sujet (du verbe)",
+     "cat": "nom"
+    },
+    {
+     "ar": "الفِعْلُ",
+     "fr": "le verbe",
+     "cat": "nom"
+    },
+    {
+     "ar": "الضَّمائِرُ المُتَّصِلَةُ",
+     "fr": "les pronoms suffixes",
+     "cat": "expression"
+    },
+    {
+     "ar": "المُذَكَّرُ",
+     "fr": "le masculin",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُؤَنَّثُ",
+     "fr": "le feminin",
+     "cat": "nom"
+    },
+    {
+     "ar": "الغائِبُ",
+     "fr": "la 3e personne",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُخاطَبُ",
+     "fr": "la 2e personne",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُتَكَلِّمُ",
+     "fr": "la 1re personne",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُفْرَدُ",
+     "fr": "le singulier",
+     "cat": "nom"
+    },
+    {
+     "ar": "الجَمْعُ",
+     "fr": "le pluriel",
+     "cat": "nom"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "completer 10 phrases avec ذَهَبَ conjugue selon le sujet (pdf p. 56)",
+     "items": 10
+    },
+    {
+     "n": 2,
+     "type": "completer 14 phrases avec un verbe au passe adapte (pdf pp. 56-57)",
+     "items": 14
+    },
+    {
+     "n": 3,
+     "type": "observer l'analyse de 10 formes de ذَهَبَ : verbe + suffixe sujet (pdf pp. 57-58)",
+     "items": 10
+    },
+    {
+     "n": 4,
+     "type": "reperer le sujet dans 14 formes verbales (pdf p. 58)",
+     "items": 14
+    },
+    {
+     "n": 5,
+     "type": "lire la liste des pronoms suffixes : ت (ذهبتَ, ذهبتِ, ذهبتُ, ذهبتم, ذهبتن), و (ذهبوا), ن (ذهبنَ), نا (ذهبنا) (pdf p. 58)",
+     "items": 4
+    },
+    {
+     "n": 6,
+     "type": "observer 2 reponses a 'ou est ... ?' avec pronom cache (pdf p. 58)",
+     "items": 2
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale ; les points precis de la lecon ont ete verifies a part) : tableau et exercices lus a 100 dpi sans zoom ; la repartition des formes dans le tableau (pdf p. 55) est conforme a la lecture",
+    "exercice 2 : les 14 phrases sont a trous ; les verbes attendus ne sont pas imprimes (dependent de la phrase)",
+    "exercice 3 : l'analyse est partiellement imprimee en pdf p. 57-58 ; les cadres sont lus dans l'ordre du haut vers le bas",
+    "'اِلى' : alif non voyelle ; 'المَطارُ' et 'الكُلِّيَّةُ' sans voyelles dans l'impression"
+   ]
+  }
+ ]
+}

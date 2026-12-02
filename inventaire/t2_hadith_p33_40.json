@@ -1,0 +1,922 @@
+{
+ "_description": "Hadith T2, pdf 33-40 : lecons 14 a 17 (l'aveugle et l'appel a la priere ; toute boisson enivrante est interdite ; aimer pour son frere ce que l'on aime pour soi ; aimer le Prophete plus que ses proches). Meme structure : hadith encadre (voyelle) avec chaine et reference, notes de vocabulaire (asterisque) et de grammaire (« lamma », « hatta », « ajma'in ») avec phrases d'exemple, discussion (A comprehension et identification, B langue). Les textes des hadiths ne sont pas recopies. Aucun corrige n'est imprime. Pages lues a 100 dpi sans zoom ; voyelles imprimees reprises, voyelles non imprimees ajoutees par moi.",
+ "fiches": [
+  {
+   "id": "T2-HADITH-L14",
+   "livre": "T2 hadith",
+   "unite": "14",
+   "titre_ar": "الدَّرْسُ الرّابِعَ عَشَرَ",
+   "titre_fr": "Lecon 14 : l'homme aveugle et l'appel a la priere",
+   "pages_pdf": [
+    33,
+    35
+   ],
+   "forme": "un hadith encadre (voyelle) sous forme de recit avec dialogue ; notes de vocabulaire (ata, al-a'ma, qada, rakhkhasa, walla, ajaba, an-nida) ; grammaire de « lamma » avec exemples ; conjugaison de « sa'ala » ; « discussion » : (A) 7 questions, (B) 6 questions",
+   "notions": [
+    "hadith : rapporte par Abou Hourayra : un aveugle est venu trouver le Prophete et lui a dit qu'il n'avait personne pour le conduire a la mosquee ; il a demande au Prophete l'autorisation de prier chez lui ; le Prophete la lui a accordee ; quand l'homme s'est detourne, le Prophete l'a rappele et lui a demande s'il entendait l'appel a la priere ; l'homme a repondu oui et le Prophete a dit de repondre a l'appel ; reference : rapporte par Mouslim",
+    "vocabulaire : أَتَى : il est venu, present يَأْتِي, nom d'action إِتْيانٌ ; الأَعْمَى : celui qui ne voit pas de ses yeux, feminin عَمْياءُ, pluriel عُمْيٌ ; قادَ / يَقُودُ : imperatif قُدْ, nom d'action قِيادَةٌ, participe actif قائِدٌ ; رَخَّصَ لَهُ فِي : il lui a permis, apres l'avoir interdit, present يُرَخِّصُ, nom d'action تَرْخِيصٌ ; وَلَّى : il s'est detourne, present يُوَلِّي, imperatif وَلِّ ; أَجابَ : il a repondu, present يُجِيبُ, imperatif أَجِبْ, nom d'action إِجابَةٌ ; النِّداءُ : l'appel a la priere (adhan)",
+    "grammaire : لَمّا (« quand », conjonction de temps) : لَمّا سَمِعْتُ الأَذانَ ذَهَبْتُ إِلَى المَسْجِدِ ; لَمّا رَأَيْتُ النَّتِيجَةَ فَرِحْتُ ; لَمّا زارَ المُدَرِّسُ بَلَدِي دَعَوْتُهُ إِلَى بَيْتِي",
+    "conjugaison : سَأَلَ : il a demande (au sens de « il a sollicite »), present يَسْأَلُ, nom d'action سُؤالٌ ; exemple : سَأَلْتُ المُدَرِّسَ كِتاباً",
+    "discussion A : 1) qui a dit cela, et a qui : trois phrases du recit ; 2) que demande l'aveugle au Prophete ; pourquoi ; le Prophete lui a-t-il accorde ce qu'il desirait ; 3) que designe « النِّداء » dans le hadith ; 4) que signifie « فَأَجِبْ » ; 5) completer le hadith (debut donne) ; 6) que retires-tu de ce hadith ; 7) compagnon rapporteur et collecteur",
+    "discussion B : 1) present et nom d'action de أَتَى ; 2) passe et participe actif de يَقُودُ ; 3) sens de « رَخَّصَ لَهُ فِي كَذا » ; 4) present, nom d'action et imperatif de أَجابَ ; 5) employer « لَمّا » dans deux phrases ; 6) completer quatre phrases lacunaires avec « أَعْمَى » et ses autres formes (à accorder avec : هَؤُلاءِ النِّساءُ, هَذا الوَلَدُ, هَذِهِ المَرْأَةُ, هَؤُلاءِ الأَوْلادُ)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "الدَّرْسُ الرّابِعَ عَشَرَ",
+     "fr": "la quatorzieme lecon",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَتَى",
+     "fr": "il est venu",
+     "cat": "verbe",
+     "note": "present : يَأْتِي ; nom d'action : إِتْيانٌ"
+    },
+    {
+     "ar": "إِتْيانٌ",
+     "fr": "venue",
+     "cat": "nom"
+    },
+    {
+     "ar": "رَجُلٌ",
+     "fr": "homme",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَعْمَى",
+     "fr": "aveugle",
+     "cat": "adjectif",
+     "note": "feminin : عَمْياءُ ; pluriel : عُمْيٌ"
+    },
+    {
+     "ar": "عَمْياءُ",
+     "fr": "aveugle (f.)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "عُمْيٌ",
+     "fr": "aveugles",
+     "cat": "pluriel",
+     "note": "singulier : أَعْمَى"
+    },
+    {
+     "ar": "عَيْنٌ",
+     "fr": "oeil",
+     "cat": "nom",
+     "note": "imprime au duel : بِعَيْنَيْهِ"
+    },
+    {
+     "ar": "قائِدٌ",
+     "fr": "guide, conducteur",
+     "cat": "nom",
+     "note": "participe actif de قادَ"
+    },
+    {
+     "ar": "قادَ",
+     "fr": "il a conduit",
+     "cat": "verbe",
+     "note": "present : يَقُودُ ; imperatif : قُدْ ; nom d'action : قِيادَةٌ"
+    },
+    {
+     "ar": "قِيادَةٌ",
+     "fr": "conduite",
+     "cat": "nom"
+    },
+    {
+     "ar": "لَيْسَ لِي",
+     "fr": "je n'ai pas",
+     "cat": "expression"
+    },
+    {
+     "ar": "رَخَّصَ لَهُ فِي",
+     "fr": "il lui a permis de",
+     "cat": "expression",
+     "note": "present : يُرَخِّصُ ; nom d'action : تَرْخِيصٌ ; sens : permettre apres avoir interdit"
+    },
+    {
+     "ar": "تَرْخِيصٌ",
+     "fr": "autorisation",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَذِنَ لَهُ",
+     "fr": "il lui a donne la permission",
+     "cat": "expression"
+    },
+    {
+     "ar": "النَّهْيُ",
+     "fr": "l'interdiction",
+     "cat": "nom"
+    },
+    {
+     "ar": "كَذا",
+     "fr": "ceci, tel et tel",
+     "cat": "particule",
+     "note": "imprime : رَخَّصَ لَهُ فِي كَذا"
+    },
+    {
+     "ar": "وَلَّى",
+     "fr": "il s'est detourne, il est parti",
+     "cat": "verbe",
+     "note": "present : يُوَلِّي ; imperatif : وَلِّ"
+    },
+    {
+     "ar": "أَدْبَرَ",
+     "fr": "il a tourne le dos",
+     "cat": "verbe"
+    },
+    {
+     "ar": "دَعاهُ",
+     "fr": "il l'a appele",
+     "cat": "verbe",
+     "note": "imprime : دَعاهُ"
+    },
+    {
+     "ar": "هَلْ تَسْمَعُ",
+     "fr": "entends-tu ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "النِّداءُ",
+     "fr": "l'appel (a la priere)",
+     "cat": "nom"
+    },
+    {
+     "ar": "الأَذانُ",
+     "fr": "l'appel a la priere (adhan)",
+     "cat": "nom"
+    },
+    {
+     "ar": "نَعَمْ",
+     "fr": "oui",
+     "cat": "particule"
+    },
+    {
+     "ar": "أَجابَ",
+     "fr": "il a repondu",
+     "cat": "verbe",
+     "note": "present : يُجِيبُ ; imperatif : أَجِبْ ; nom d'action : إِجابَةٌ"
+    },
+    {
+     "ar": "رَدَّ",
+     "fr": "il a repondu, il a repousse",
+     "cat": "verbe"
+    },
+    {
+     "ar": "إِجابَةٌ",
+     "fr": "reponse",
+     "cat": "nom"
+    },
+    {
+     "ar": "لَمّا",
+     "fr": "quand, lorsque",
+     "cat": "conjonction"
+    },
+    {
+     "ar": "سَمِعْتُ",
+     "fr": "j'ai entendu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "رَأَيْتُ",
+     "fr": "j'ai vu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "النَّتِيجَةُ",
+     "fr": "le resultat",
+     "cat": "nom"
+    },
+    {
+     "ar": "فَرِحْتُ",
+     "fr": "je me suis rejoui",
+     "cat": "verbe"
+    },
+    {
+     "ar": "زارَ",
+     "fr": "il a rendu visite",
+     "cat": "verbe"
+    },
+    {
+     "ar": "دَعَوْتُهُ",
+     "fr": "je l'ai invite",
+     "cat": "verbe"
+    },
+    {
+     "ar": "سَأَلَ",
+     "fr": "il a demande, il a sollicite",
+     "cat": "verbe",
+     "note": "present : يَسْأَلُ ; nom d'action : سُؤالٌ"
+    },
+    {
+     "ar": "طَلَبَ",
+     "fr": "il a demande",
+     "cat": "verbe"
+    },
+    {
+     "ar": "كِتابٌ",
+     "fr": "livre",
+     "cat": "nom",
+     "note": "imprime : كِتاباً"
+    },
+    {
+     "ar": "ماذا طَلَبَ",
+     "fr": "qu'a-t-il demande",
+     "cat": "expression"
+    },
+    {
+     "ar": "لِماذا",
+     "fr": "pourquoi",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "حَقَّقَ",
+     "fr": "il a realise, il a exauce",
+     "cat": "verbe",
+     "note": "imprime : حَقَّقَ رَغْبَتَهُ"
+    },
+    {
+     "ar": "رَغْبَةٌ",
+     "fr": "desir",
+     "cat": "nom"
+    },
+    {
+     "ar": "ما المُرادُ بِـ",
+     "fr": "que veut-on dire par",
+     "cat": "expression"
+    },
+    {
+     "ar": "تَسْتَفِيدُ",
+     "fr": "tu retires un profit",
+     "cat": "verbe",
+     "note": "forme X ; imprime : ماذا تَسْتَفِيدُ مِنْ هَذا الحَدِيثِ"
+    },
+    {
+     "ar": "الجُمَلُ الآتِيَةُ",
+     "fr": "les phrases suivantes",
+     "cat": "expression"
+    },
+    {
+     "ar": "صِيَغٌ",
+     "fr": "formes",
+     "cat": "pluriel",
+     "note": "imprime : صِيغَتُها الأُخْرَى"
+    },
+    {
+     "ar": "هَؤُلاءِ",
+     "fr": "ceux-ci",
+     "cat": "demonstratif"
+    },
+    {
+     "ar": "النِّساءُ",
+     "fr": "les femmes",
+     "cat": "pluriel"
+    },
+    {
+     "ar": "الوَلَدُ",
+     "fr": "l'enfant",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَرْأَةُ",
+     "fr": "la femme",
+     "cat": "nom"
+    },
+    {
+     "ar": "الأَوْلادُ",
+     "fr": "les enfants",
+     "cat": "pluriel",
+     "note": "singulier : وَلَدٌ"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "A : qui a dit cela et a qui (3 phrases du recit) (pdf p. 34)",
+     "items": 3
+    },
+    {
+     "n": 2,
+     "type": "A : ce que demande l'aveugle, pourquoi, accorde-t-il (pdf p. 34)",
+     "items": 3
+    },
+    {
+     "n": 3,
+     "type": "A : que designe « النِّداء » (pdf p. 34)",
+     "items": 1
+    },
+    {
+     "n": 4,
+     "type": "A : que signifie « فَأَجِبْ » (pdf p. 35)",
+     "items": 1
+    },
+    {
+     "n": 5,
+     "type": "A : completer le hadith (debut donne) (pdf p. 35)",
+     "items": 1
+    },
+    {
+     "n": 6,
+     "type": "A : que retires-tu de ce hadith (pdf p. 35)",
+     "items": 1
+    },
+    {
+     "n": 7,
+     "type": "A : compagnon rapporteur et collecteur (pdf p. 35)",
+     "items": 1
+    },
+    {
+     "n": 8,
+     "type": "B : present et nom d'action de أَتَى (pdf p. 35)",
+     "items": 2
+    },
+    {
+     "n": 9,
+     "type": "B : passe et participe actif de يَقُودُ (pdf p. 35)",
+     "items": 2
+    },
+    {
+     "n": 10,
+     "type": "B : sens de « رَخَّصَ لَهُ فِي كَذا » (pdf p. 35)",
+     "items": 1
+    },
+    {
+     "n": 11,
+     "type": "B : present, nom d'action et imperatif de أَجابَ (pdf p. 35)",
+     "items": 3
+    },
+    {
+     "n": 12,
+     "type": "B : employer « لَمّا » dans deux phrases (pdf p. 35)",
+     "items": 2
+    },
+    {
+     "n": 13,
+     "type": "B : completer 4 phrases avec « أَعْمَى » et ses formes (pdf p. 35)",
+     "items": 4
+    }
+   ],
+   "a_verifier": [
+    "le hadith (encadre pdf p. 33) est un recit ; non recopie ; reference imprimee : 'رواه مسلم' ; sens resume",
+    "VERIFIE AU ZOOM : pdf p. 33 a 200 dpi : imprime « الأعمى : من لا يرى بعينيه. المؤنث : عَمْياءُ. والجمع : عُمْيٌ » ; conforme",
+    "VERIFIE AU ZOOM : pdf p. 34 a 200 dpi : imprime « سأل : أي طلب. المضارع : يسأل. المصدر : سؤال. تقول : سألتُ المدرسَ كتاباً » avant « مناقشة » ; conforme",
+    "exercice B6 : accord de 'أَعْمَى' avec le feminin et le pluriel : reponses a fournir par moi (non imprimees)",
+    "titre : le livre imprime 'الدَّرْسُ الرَّابِعُ عَشَرَ' (premier terme au nominatif) ; forme standard retenue ici"
+   ]
+  },
+  {
+   "id": "T2-HADITH-L15",
+   "livre": "T2 hadith",
+   "unite": "15",
+   "titre_ar": "الدَّرْسُ الخامِسَ عَشَرَ",
+   "titre_fr": "Lecon 15 : toute boisson enivrante est interdite",
+   "pages_pdf": [
+    36,
+    37
+   ],
+   "forme": "un hadith encadre (voyelle) avec chaine et reference ; notes de vocabulaire (sharab, askara) ; « discussion » : (A) 3 questions, (B) 2 questions",
+   "notions": [
+    "hadith : rapporte par 'A'icha (que Dieu l'agree) d'apres le Prophete : toute boisson qui enivre est interdite ; reference : d'accord entre les deux recueils",
+    "vocabulaire : الشَّرابُ : ce que l'on boit ; أَسْكَرَتْهُ الخَمْرُ : le vin l'a enivre, c'est-a-dire a fait partir son esprit et sa conscience ; present يُسْكِرُ ; participe actif مُسْكِرٌ",
+    "discussion A : 1) tout enivrant est interdit : citer un hadith dans ce sens ; 2) completer le hadith « toute boisson... » ; 3) compagnon rapporteur et collecteur ; discussion B : 1) sens de الشَّراب ; 2) employer أَسْكَرَ dans une phrase utile"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "الدَّرْسُ الخامِسَ عَشَرَ",
+     "fr": "la quinzieme lecon",
+     "cat": "expression"
+    },
+    {
+     "ar": "عائِشَةُ",
+     "fr": "'A'icha (epouse du Prophete)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الشَّرابُ",
+     "fr": "la boisson",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَشْرُوبُ",
+     "fr": "ce qui est bu",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَسْكَرَ",
+     "fr": "il a enivre",
+     "cat": "verbe",
+     "note": "forme IV ; present : يُسْكِرُ ; participe actif : مُسْكِرٌ"
+    },
+    {
+     "ar": "مُسْكِرٌ",
+     "fr": "enivrant",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "الخَمْرُ",
+     "fr": "le vin, l'alcool",
+     "cat": "nom"
+    },
+    {
+     "ar": "سَكْرانُ",
+     "fr": "ivre",
+     "cat": "adjectif",
+     "note": "imprime : سَكْرانَ"
+    },
+    {
+     "ar": "ذَهَبَ",
+     "fr": "il est parti, il a disparu",
+     "cat": "verbe",
+     "note": "imprime : أَيْ ذَهَبَ عَقْلُهُ"
+    },
+    {
+     "ar": "عَقْلٌ",
+     "fr": "esprit, raison",
+     "cat": "nom"
+    },
+    {
+     "ar": "إِدْراكٌ",
+     "fr": "conscience, perception",
+     "cat": "nom"
+    },
+    {
+     "ar": "كُلُّ",
+     "fr": "tout, chaque",
+     "cat": "nom"
+    },
+    {
+     "ar": "فَهُوَ حَرامٌ",
+     "fr": "alors c'est interdit",
+     "cat": "expression"
+    },
+    {
+     "ar": "ما مَعْنَى",
+     "fr": "quel est le sens de",
+     "cat": "expression"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "A : citer un hadith sur l'interdiction de tout enivrant (pdf p. 36)",
+     "items": 1
+    },
+    {
+     "n": 2,
+     "type": "A : completer le hadith (pdf p. 36)",
+     "items": 1
+    },
+    {
+     "n": 3,
+     "type": "A : compagnon rapporteur et collecteur (pdf pp. 36-37)",
+     "items": 1
+    },
+    {
+     "n": 4,
+     "type": "B : sens de الشَّراب (pdf p. 37)",
+     "items": 1
+    },
+    {
+     "n": 5,
+     "type": "B : employer أَسْكَرَ dans une phrase (pdf p. 37)",
+     "items": 1
+    }
+   ],
+   "a_verifier": [
+    "le hadith (encadre pdf p. 36) n'est pas recopie ; reference imprimee : 'متفق عليه' ; sens resume",
+    "VERIFIE AU ZOOM : pdf p. 36 a 200 dpi : imprime « جعلته سَكْرانَ » (accusatif, diptote) ; entree au nominatif سَكْرانُ conforme",
+    "terminologie sensible (vin, enivrant) : releve a l'identique de la forme imprimee, sans commentaire",
+    "titre : le livre imprime 'الدَّرْسُ الْخَامِسُ عَشَرَ' (premier terme au nominatif) ; forme standard retenue ici"
+   ]
+  },
+  {
+   "id": "T2-HADITH-L16",
+   "livre": "T2 hadith",
+   "unite": "16",
+   "titre_ar": "الدَّرْسُ السّادِسَ عَشَرَ",
+   "titre_fr": "Lecon 16 : aimer pour son frere ce que l'on aime pour soi",
+   "pages_pdf": [
+    37,
+    39
+   ],
+   "forme": "un hadith encadre (voyelle) avec chaine et reference ; notes de conjugaison de « amana » et « ahabba », grammaire de « hatta » (jusqu'a ce que) avec le subjonctif et des exemples ; « discussion » : (A) 4 questions, (B) 3 questions",
+   "notions": [
+    "hadith : rapporte par Anas (que Dieu l'agree) d'apres le Prophete : aucun de vous ne croit vraiment jusqu'a ce qu'il aime pour son frere ce qu'il aime pour lui-meme ; reference : d'accord entre les deux recueils",
+    "conjugaison : آمَنَ (racine hamza, forme IV : أَأْمَنَ) : present يُؤْمِنُ, imperatif آمِنْ, nom d'action إِيمانٌ, participe actif مُؤْمِنٌ ; أَحَبَّ / يُحِبُّ : exemples أُحِبُّ اللهَ وَرَسُولَهُ ; أُحِبُّ أُمِّي وَأَبِي",
+    "grammaire : حَتَّى (jusqu'a ce que, = إِلَى) suivi du present au subjonctif : اِجْلِسْ هُنا حَتَّى أَرْجِعَ ; اِنْتَظِرْ حَتَّى أَشْرَبَ القَهْوَةَ ; لا تَخْرُجْ مِنَ الفَصْلِ حَتَّى تَسْمَعَ الجَرَسَ (le verbe au present apres « hatta » est au subjonctif)",
+    "discussion A : 1) quand l'homme croit-il d'une foi complete ; 2) citer un hadith sur l'obligation pour le musulman d'aimer son frere musulman ; 3) completer le hadith « aucun de vous ne croit... » ; 4) compagnon rapporteur et collecteur",
+    "discussion B : 1) employer حَتَّى, آمَنَ, أَحَبَّ dans des phrases utiles ; 2) present, imperatif et nom d'action de آمَنَ ; 3) completer la phrase « nous ne croyons pas jusqu'a ... »"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "الدَّرْسُ السّادِسَ عَشَرَ",
+     "fr": "la seizieme lecon",
+     "cat": "expression"
+    },
+    {
+     "ar": "آمَنَ",
+     "fr": "il a cru",
+     "cat": "verbe",
+     "note": "present : يُؤْمِنُ ; imperatif : آمِنْ ; nom d'action : إِيمانٌ ; participe actif : مُؤْمِنٌ"
+    },
+    {
+     "ar": "أَأْمَنَ",
+     "fr": "forme d'origine de آمَنَ",
+     "cat": "verbe",
+     "note": "note du livre : أَصْلُهُ أَأْمَنَ"
+    },
+    {
+     "ar": "إِيمانٌ",
+     "fr": "foi",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُؤْمِنٌ",
+     "fr": "croyant",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَحَدٌ",
+     "fr": "quelqu'un, l'un de",
+     "cat": "nom",
+     "note": "imprime : أَحَدُكُمْ"
+    },
+    {
+     "ar": "حَتَّى",
+     "fr": "jusqu'a ce que",
+     "cat": "conjonction"
+    },
+    {
+     "ar": "أَحَبَّ",
+     "fr": "il a aime",
+     "cat": "verbe",
+     "note": "present : يُحِبُّ"
+    },
+    {
+     "ar": "أَخِيهِ",
+     "fr": "son frere",
+     "cat": "nom",
+     "note": "imprime : لِأَخِيهِ"
+    },
+    {
+     "ar": "نَفْسٌ",
+     "fr": "soi-meme, ame",
+     "cat": "nom",
+     "note": "imprime : لِنَفْسِهِ"
+    },
+    {
+     "ar": "اِجْلِسْ",
+     "fr": "assieds-toi",
+     "cat": "verbe",
+     "note": "imperatif"
+    },
+    {
+     "ar": "هُنا",
+     "fr": "ici",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "أَرْجِعُ",
+     "fr": "je reviens",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اِنْتَظِرْ",
+     "fr": "attends",
+     "cat": "verbe",
+     "note": "imperatif"
+    },
+    {
+     "ar": "القَهْوَةُ",
+     "fr": "le cafe",
+     "cat": "nom"
+    },
+    {
+     "ar": "الجَرَسُ",
+     "fr": "la cloche, la sonnerie",
+     "cat": "nom"
+    },
+    {
+     "ar": "تَسْمَعَ",
+     "fr": "que tu entendes",
+     "cat": "verbe",
+     "note": "subjonctif ; imprime : حَتَّى تَسْمَعَ"
+    },
+    {
+     "ar": "الفِعْلُ المُضارِعُ",
+     "fr": "le verbe a l'inaccompli (present)",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَنْصُوبٌ",
+     "fr": "au subjonctif / a l'accusatif",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "مَتَى",
+     "fr": "quand",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "كامِلٌ",
+     "fr": "complet",
+     "cat": "adjectif",
+     "note": "imprime : إِيماناً كامِلاً"
+    },
+    {
+     "ar": "وُجُوبُ حُبِّ",
+     "fr": "l'obligation d'aimer",
+     "cat": "expression"
+    },
+    {
+     "ar": "الحُبُّ",
+     "fr": "l'amour",
+     "cat": "nom"
+    },
+    {
+     "ar": "نُؤْمِنُ",
+     "fr": "nous croyons",
+     "cat": "verbe"
+    },
+    {
+     "ar": "المُسْلِمُ",
+     "fr": "le musulman",
+     "cat": "nom"
+    },
+    {
+     "ar": "أُحِبُّ",
+     "fr": "j'aime",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اللهُ",
+     "fr": "Dieu",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "رَسُولُهُ",
+     "fr": "son Messager",
+     "cat": "nom"
+    },
+    {
+     "ar": "أُمِّي",
+     "fr": "ma mere",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَبِي",
+     "fr": "mon pere",
+     "cat": "nom"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "A : quand l'homme croit-il d'une foi complete (pdf p. 38)",
+     "items": 1
+    },
+    {
+     "n": 2,
+     "type": "A : citer un hadith sur l'obligation d'aimer son frere musulman (pdf p. 38)",
+     "items": 1
+    },
+    {
+     "n": 3,
+     "type": "A : completer le hadith (pdf p. 38)",
+     "items": 1
+    },
+    {
+     "n": 4,
+     "type": "A : compagnon rapporteur et collecteur (pdf pp. 38-39)",
+     "items": 1
+    },
+    {
+     "n": 5,
+     "type": "B : employer 3 mots dans une phrase (pdf p. 39)",
+     "items": 3
+    },
+    {
+     "n": 6,
+     "type": "B : present, imperatif et nom d'action de آمَنَ (pdf p. 39)",
+     "items": 3
+    },
+    {
+     "n": 7,
+     "type": "B : completer la phrase (pdf p. 39)",
+     "items": 1
+    }
+   ],
+   "a_verifier": [
+    "le hadith (encadre pdf p. 37) n'est pas recopie ; compagnon : Anas ; reference imprimee : 'متفق عليه' ; sens resume",
+    "NOTE (choix de saisie ; les doublons entre fiches sont fusionnes par la banque) : doublons : 'أُحِبُّ', 'اللهُ', 'أُمِّي', 'أَبِي' sont des mots d'exemples ; 'أَحَدٌ' note comme nom ; a verifier",
+    "VERIFIE AU ZOOM : pdf p. 37 a 200 dpi : imprime « آمَنَ (أصله : أَأْمَنَ). المضارع : يؤمِنُ. الأمر : آمِنْ. المصدر : إيمانٌ. اسم الفاعل : مؤمِنٌ » ; conforme",
+    "pdf p. 38 : la regle 'الفعل المضارع بعد حتى منصوب' est imprimee entre parentheses ; reprise sous forme de notion",
+    "titre : le livre imprime sans voyelles 'الدرس السادس عشر' ; forme voyellee standard retenue ici"
+   ]
+  },
+  {
+   "id": "T2-HADITH-L17",
+   "livre": "T2 hadith",
+   "unite": "17",
+   "titre_ar": "الدَّرْسُ السّابِعَ عَشَرَ",
+   "titre_fr": "Lecon 17 : aimer le Prophete plus que son pere, son enfant et tous les gens",
+   "pages_pdf": [
+    39,
+    41
+   ],
+   "forme": "un hadith encadre (voyelle) avec chaine et reference ; notes de vocabulaire (al-walid, al-walad, ajma'in) ; grammaire du renforcement par « ajma'un/ajma'in » avec exemples ; « discussion » : (A) 4 questions, (B) 3 questions",
+   "notions": [
+    "hadith : rapporte par Anas : aucun de vous ne croit jusqu'a ce que je sois plus aime de lui que son pere, son enfant et tous les gens ; reference : d'accord entre les deux recueils",
+    "vocabulaire : الوالِدُ : le pere ; الوَلَدُ : toute personne nee de quelqu'un, petite ou grande ; le mot s'emploie pour le masculin, le feminin et le pluriel ; أَجْمَعِينَ : renforcement (« tous ») : حَضَرَ الطُّلّابُ أَجْمَعُونَ ; سَأَلَ المُدَرِّسُ الطُّلّابَ أَجْمَعِينَ (le livre precise que c'est un mot de renforcement, أَلْفاظُ التَّوْكِيدِ)",
+    "discussion A : 1) l'amour du Prophete fait partie de la foi : citer un hadith dans ce sens ; 2) completer le hadith « aucun de vous ne croit jusqu'a ce que je sois... » ; 3) completer une phrase lacunaire avec des mots convenables (nous ne croyons pas jusqu'a ce que le Prophete soit plus aime de nous que nos peres, nos enfants et ... tous) ; 4) compagnon rapporteur et collecteur",
+    "discussion B : 1) sens de « الوالِد » ; 2) employer « أَكُونَ » dans une phrase utile ; 3) remplir les blancs avec « أَجْمَعُونَ » et « أَجْمَعِينَ »",
+    "discussion B, suite (pdf p. 41) : les trois phrases lacunaires de l'exercice 3 portent sur la sortie des etudiants, une question posee aux collegues et une salutation adressee aux collegues ; a completer par le mot de renforcement qui convient (nominatif ou accusatif/genitif selon la fonction)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "الدَّرْسُ السّابِعَ عَشَرَ",
+     "fr": "la dix-septieme lecon",
+     "cat": "expression"
+    },
+    {
+     "ar": "الوالِدُ",
+     "fr": "le pere",
+     "cat": "nom"
+    },
+    {
+     "ar": "الأَبُ",
+     "fr": "le pere",
+     "cat": "nom"
+    },
+    {
+     "ar": "الوَلَدُ",
+     "fr": "l'enfant, le fils ou la fille",
+     "cat": "nom"
+    },
+    {
+     "ar": "وُلِدَ",
+     "fr": "il est ne",
+     "cat": "verbe",
+     "note": "passif ; imprime : كُلُّ مَنْ وُلِدَ لِأَحَدٍ"
+    },
+    {
+     "ar": "أَجْمَعُونَ",
+     "fr": "tous (renforcement, nominatif)",
+     "cat": "pronom"
+    },
+    {
+     "ar": "أَجْمَعِينَ",
+     "fr": "tous (renforcement, accusatif/genitif)",
+     "cat": "pronom"
+    },
+    {
+     "ar": "ألْفاظُ التَّوْكِيدِ",
+     "fr": "les mots de renforcement",
+     "cat": "expression",
+     "note": "imprime : هذا مِنْ أَلْفاظِ التَّوْكِيدِ"
+    },
+    {
+     "ar": "حَضَرَ",
+     "fr": "il est venu, il est present",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الطُّلّابُ",
+     "fr": "les etudiants",
+     "cat": "pluriel"
+    },
+    {
+     "ar": "سَأَلَ",
+     "fr": "il a demande",
+     "cat": "verbe"
+    },
+    {
+     "ar": "المُدَرِّسُ",
+     "fr": "l'enseignant",
+     "cat": "nom"
+    },
+    {
+     "ar": "النّاسُ",
+     "fr": "les gens",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَكُونَ",
+     "fr": "que je sois",
+     "cat": "verbe",
+     "note": "subjonctif ; imprime : حَتَّى أَكُونَ"
+    },
+    {
+     "ar": "أَحَبُّ إِلَيْهِ",
+     "fr": "plus aime de lui",
+     "cat": "expression"
+    },
+    {
+     "ar": "آباءُ",
+     "fr": "peres",
+     "cat": "pluriel",
+     "note": "singulier : أَبٌ ; imprime : آبائِنا"
+    },
+    {
+     "ar": "أَوْلادٌ",
+     "fr": "enfants",
+     "cat": "pluriel",
+     "note": "singulier : وَلَدٌ ; imprime : أَوْلادِنا"
+    },
+    {
+     "ar": "حُبُّ النَّبِيِّ",
+     "fr": "l'amour du Prophete",
+     "cat": "expression"
+    },
+    {
+     "ar": "مِنَ الإِيمانِ",
+     "fr": "une part de la foi",
+     "cat": "expression"
+    },
+    {
+     "ar": "ضَعْ",
+     "fr": "mets",
+     "cat": "consigne"
+    },
+    {
+     "ar": "كَلِماتٌ مُناسِبَةٌ",
+     "fr": "des mots convenables",
+     "cat": "expression"
+    },
+    {
+     "ar": "ما مَعْنَى",
+     "fr": "quel est le sens de",
+     "cat": "expression"
+    },
+    {
+     "ar": "فِيما يَلِي",
+     "fr": "dans ce qui suit",
+     "cat": "expression"
+    },
+    {
+     "ar": "زُمَلاءُ",
+     "fr": "collegues, camarades",
+     "cat": "pluriel",
+     "note": "singulier : زَمِيلٌ ; imprime sans voyelles : الزملاء ; voyelles ajoutees par moi"
+    },
+    {
+     "ar": "خَرَجَ",
+     "fr": "il est sorti",
+     "cat": "verbe",
+     "note": "imprime : خرج الطلابُ"
+    },
+    {
+     "ar": "سَلَّمَ عَلَى",
+     "fr": "il a salue",
+     "cat": "expression",
+     "note": "imprime : سلَّمت على الزملاءِ"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "A : l'amour du Prophete fait partie de la foi : citer un hadith (pdf p. 40)",
+     "items": 1
+    },
+    {
+     "n": 2,
+     "type": "A : completer le hadith (debut donne) (pdf p. 40)",
+     "items": 1
+    },
+    {
+     "n": 3,
+     "type": "A : completer une phrase lacunaire (pdf p. 40)",
+     "items": 1
+    },
+    {
+     "n": 4,
+     "type": "A : compagnon rapporteur et collecteur (pdf p. 40)",
+     "items": 1
+    },
+    {
+     "n": 5,
+     "type": "B : sens de « الوالِد » (pdf p. 40)",
+     "items": 1
+    },
+    {
+     "n": 6,
+     "type": "B : employer « أَكُونَ » dans une phrase (pdf p. 40)",
+     "items": 1
+    },
+    {
+     "n": 7,
+     "type": "B : remplir 3 phrases lacunaires avec « أَجْمَعُونَ » ou « أَجْمَعِينَ » (pdf pp. 40-41)",
+     "items": 3
+    }
+   ],
+   "a_verifier": [
+    "le hadith (encadre pdf p. 39) n'est pas recopie ; compagnon : Anas ; reference imprimee : 'متفق عليه' ; sens resume",
+    "VERIFIE AU ZOOM : pdf p. 40 a 200 dpi : imprime « (هذا من أَلْفاظِ التَّوْكِيدِ.) » en haut de page, suite de la note sur أجمعين ; conforme",
+    "exercice A3 : la phrase lacunaire est 'لا نُؤْمِنُ حَتَّى ........ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَحَبَّ ........ مِنْ آبائِنا وَأَوْلادِنا وَ........ أَجْمَعِينَ' ; reponse a fournir par moi",
+    "numerotation : la rubrique (ب) est imprimee '(١)', '(١)', '(٣)' (numerotation fautive du livre) ; verifie",
+    "titre : le livre imprime 'الدَّرْسُ السَّابِعُ عَشَرَ' (premier terme au nominatif) ; forme standard retenue ici",
+    "pdf p. 41 : les trois phrases de l'exercice B3 (fin) sont imprimees avec voyelles partielles ; verifie"
+   ]
+  }
+ ]
+}

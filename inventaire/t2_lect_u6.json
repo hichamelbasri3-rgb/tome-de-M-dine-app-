@@ -1,0 +1,757 @@
+{
+  "_description": "Lecture T2, unite 6 (pdf 57-66) : le voyage (dialogue), la priere du voyage (texte), exercices ecrits. Textes et invocations non recopies ; mots releves a titre de vocabulaire (marques). Pas de corriges imprimes. Remarque : les etiquettes de page des rendus 100 dpi (p57-p66) correspondent aux numeros imprimes ; les pages 57-60 etaient lues en une image.",
+  "fiches": [
+    {
+      "id": "T2-LECT-U6-L1",
+      "livre": "T2 lecture",
+      "unite": "6.1",
+      "titre_ar": "السَّفَرُ",
+      "titre_fr": "Le voyage",
+      "pages_pdf": [
+        57,
+        60
+      ],
+      "forme": "dialogue entre Ahmad et Bilal : Bilal part pour le Pakistan (reservation, billet, visas, heure du vol) + 4 exercices ; la lecon commence en milieu de pdf p. 57 apres le titre 'الوحدة السادسة'",
+      "notions": [
+        "salutation complete puis question sur une nouvelle : سَمِعْتُ أَنَّكَ مُسافِرٌ، أَصَحِيحٌ هَذا ؟ — نَعَمْ، أَنا مُسافِرٌ يَوْمَ السَّبْتِ إِنْ شاءَ اللهُ",
+        "question fermee avec أَ + passe : أَحَجَزْتَ ؟ ; أَأَخَذْتَ تَأْشِيرَةَ الخُرُوجِ وَالعَوْدَةِ ؟ — reponse : نَعَمْ، حَجَزْتُ وَاشْتَرَيْتُ التَّذْكِرَةَ",
+        "formalites du voyage : reservation, billet, visa de sortie et de retour, visa d'entree dans le pays de destination",
+        "demande de l'heure du depart : مَتَى مَوْعِدُ الرِّحْلَةِ ؟ — تُقْلِعُ الطّائِرَةُ السّاعَةَ الواحِدَةَ ظُهْراً",
+        "voeu au voyageur : رافَقَتْكَ السَّلامَةُ فِي الحَلِّ وَالتَّرْحالِ ; reponse : جَزاكَ اللهُ خَيْراً",
+        "أَنَّ + pronom suffixe : أَنَّكَ (m. tu), أَنَّكِ (f. tu), أَنَّها (elle), أَنَّهُ (il), أَنَّهُمْ (ils), أَنَّهُنَّ (elles) ; apres أَنَّ le sujet est a l'accusatif et l'attribut au nominatif : سَمِعْتُ أَنَّكَ مُسافِرٌ",
+        "types d'exercices : repondre, observer et appliquer أَنَّ + pronom (6 formes, 4 substitutions), relier une action a son complement (colonnes أ/ب), dialogue a deux sur le modele"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "سَفَرٌ",
+          "fr": "voyage",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَحْمَدُ",
+          "fr": "Ahmad (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "بِلالٌ",
+          "fr": "Bilal (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "سَمِعْتُ",
+          "fr": "j'ai entendu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "مُسافِرٌ",
+          "fr": "voyageur, qui voyage",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "أَصَحِيحٌ هَذا",
+          "fr": "est-ce vrai ?",
+          "cat": "expression"
+        },
+        {
+          "ar": "يَوْمُ السَّبْتِ",
+          "fr": "samedi",
+          "cat": "expression"
+        },
+        {
+          "ar": "باكِسْتانُ",
+          "fr": "Pakistan",
+          "cat": "nom propre",
+          "note": "imprime : باكِسْتانَ"
+        },
+        {
+          "ar": "حَجَزَ",
+          "fr": "il a reserve",
+          "cat": "verbe",
+          "note": "imprime : حَجَزْتَ, حَجَزْتُ"
+        },
+        {
+          "ar": "اشْتَرَيْتُ",
+          "fr": "j'ai achete",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَذْكِرَةٌ",
+          "fr": "billet",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَخَذَ",
+          "fr": "il a pris",
+          "cat": "verbe",
+          "note": "imprime : أَخَذْتَ, أَخَذْتُ"
+        },
+        {
+          "ar": "تَأْشِيرَةٌ",
+          "fr": "visa",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَأْشِيرَةُ الخُرُوجِ وَالعَوْدَةِ",
+          "fr": "visa de sortie et de retour",
+          "cat": "expression"
+        },
+        {
+          "ar": "تَأْشِيرَةُ الدُّخُولِ",
+          "fr": "visa d'entree",
+          "cat": "expression"
+        },
+        {
+          "ar": "خُرُوجٌ",
+          "fr": "sortie",
+          "cat": "nom"
+        },
+        {
+          "ar": "دُخُولٌ",
+          "fr": "entree",
+          "cat": "nom"
+        },
+        {
+          "ar": "عَوْدَةٌ",
+          "fr": "retour",
+          "cat": "nom"
+        },
+        {
+          "ar": "وَكَذلِكَ",
+          "fr": "et aussi",
+          "cat": "expression"
+        },
+        {
+          "ar": "مَوْعِدٌ",
+          "fr": "rendez-vous, horaire",
+          "cat": "nom"
+        },
+        {
+          "ar": "رِحْلَةٌ",
+          "fr": "vol, voyage",
+          "cat": "nom",
+          "note": "imprime : الرِّحْلَةِ"
+        },
+        {
+          "ar": "تُقْلِعُ",
+          "fr": "elle decolle",
+          "cat": "verbe"
+        },
+        {
+          "ar": "الطّائِرَةُ",
+          "fr": "l'avion",
+          "cat": "nom"
+        },
+        {
+          "ar": "السّاعَةُ الواحِدَةُ ظُهْراً",
+          "fr": "une heure de l'apres-midi",
+          "cat": "expression"
+        },
+        {
+          "ar": "ظُهْراً",
+          "fr": "a midi, l'apres-midi",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "رافَقَتْكَ السَّلامَةُ",
+          "fr": "que la securite t'accompagne",
+          "cat": "expression"
+        },
+        {
+          "ar": "الحَلُّ وَالتَّرْحالُ",
+          "fr": "le sejour et le voyage",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَنَّكَ",
+          "fr": "que tu (m.)",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَنَّكِ",
+          "fr": "que tu (f.)",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَنَّها",
+          "fr": "qu'elle",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَنَّهُ",
+          "fr": "qu'il",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَنَّهُمْ",
+          "fr": "qu'ils",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَنَّهُنَّ",
+          "fr": "qu'elles",
+          "cat": "expression"
+        },
+        {
+          "ar": "مُسافِرَةٌ",
+          "fr": "voyageuse",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "مُسافِرُونَ",
+          "fr": "voyageurs",
+          "cat": "pluriel",
+          "note": "singulier : مُسافِرٌ"
+        },
+        {
+          "ar": "مُسافِراتٌ",
+          "fr": "voyageuses",
+          "cat": "pluriel",
+          "note": "singulier : مُسافِرَةٌ"
+        },
+        {
+          "ar": "مَكْتَبُ الجَوازاتِ",
+          "fr": "le bureau des passeports",
+          "cat": "expression"
+        },
+        {
+          "ar": "جَوازٌ",
+          "fr": "passeport",
+          "cat": "nom",
+          "note": "pluriel imprime : الجَوازاتِ"
+        },
+        {
+          "ar": "السّاعَةُ العاشِرَةُ صَباحاً",
+          "fr": "dix heures du matin",
+          "cat": "expression"
+        },
+        {
+          "ar": "الذّاهِبَةُ إِلَى باكِسْتانَ",
+          "fr": "qui va vers le Pakistan (feminin)",
+          "cat": "expression"
+        },
+        {
+          "ar": "الخُطُوطُ السَّعُودِيَّةُ",
+          "fr": "les lignes aeriennes saoudiennes",
+          "cat": "nom propre",
+          "note": "imprime : الخُطُوطِ السَّعُودِيَّةِ"
+        },
+        {
+          "ar": "سَفارَةٌ",
+          "fr": "ambassade",
+          "cat": "nom",
+          "note": "imprime : سَفارَةِ باكِسْتانَ"
+        },
+        {
+          "ar": "أَقْلَعَتْ",
+          "fr": "elle a decolle",
+          "cat": "verbe",
+          "note": "imprime : أَقْلَعَتِ الطّائِرَةُ"
+        },
+        {
+          "ar": "ط ١ / ط ٢",
+          "fr": "etudiant 1 / etudiant 2 (marques de repliques)",
+          "cat": "consigne"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre en phrase complete a 4 questions sur le dialogue (pdf p. 58)",
+          "items": 4
+        },
+        {
+          "n": 2,
+          "type": "observation des formes أنّ + pronom (أنّك, أنّكِ, أنّها, أنّه, أنّهم, أنّهنّ) puis substitution selon le modele (أنت مسافر -> سمعت أنّك مسافر) avec 4 phrases (هي مسافرة, هو مسافر, هم مسافرون, هنّ مسافرات) (pdf pp. 58-59)",
+          "items": 10
+        },
+        {
+          "n": 3,
+          "type": "relier chaque expression de (أ) a ce qui lui convient dans (ب) (5 paires : اشتريت التذكرة, أخذت تأشيرة الدخول, أخذت تأشيرة الخروج والعودة, أقلعت الطائرة, حجزت في الرحلة) (pdf p. 60)",
+          "items": 5
+        },
+        {
+          "n": 4,
+          "type": "dialogue a jouer avec un voisin sur le modele (6 repliques) (pdf p. 60)",
+          "items": 6
+        }
+      ],
+      "a_verifier": [
+        "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : dialogue lu a 100 dpi sans zoom",
+        "exercice 3 : les 5 expressions de la colonne (أ) et les 5 de la colonne (ب) ; appariement non imprime",
+        "VERIFIE AU ZOOM : pdf p. 64 a 200 dpi : imprime « مَوْعِدُ » dans la liste de l'exercice 1 de la lecon 3 ; « أقلعت » de l'exercice 3 imprime sans voyelles : voyelles de moi"
+      ]
+    },
+    {
+      "id": "T2-LECT-U6-L2",
+      "livre": "T2 lecture",
+      "unite": "6.2",
+      "titre_ar": "دُعاءُ السَّفَرِ",
+      "titre_fr": "L'invocation du voyage",
+      "pages_pdf": [
+        61,
+        63
+      ],
+      "forme": "texte sur la maniere de dire l'invocation du voyage (trois takbir, deux versets, puis l'invocation) avec reference au rapporteur du hadith, sans recopie des textes + 4 exercices ; 3 pages",
+      "notions": [
+        "etapes de l'invocation du voyage : dire trois fois 'Allah est le plus grand' (tak-bir), reciter deux versets de la sourate az-Zukhruf, puis l'invocation du Prophete ; mots releves seulement (textes non recopies)",
+        "champ lexical de l'invocation : demander (نَسْأَلُكَ), faciliter (هَوِّنْ), raccourcir (اِطْوِ), le compagnon (الصّاحِبُ), le remplacant (الخَلِيفَةُ), chercher refuge (نَعُوذُ بِكَ) contre la fatigue du voyage, la tristesse du spectacle, le mauvais retour",
+        "questions de vocabulaire : synonymes (نَسْأَلُكَ = نَطْلُبُ مِنْكَ ; هَوِّنْ = سَهِّلْ ; وَعْثاءُ = تَعَبٌ ; كَآبَةٌ ; سُوءٌ)",
+        "question de preference avec أَيُّها تُفَضِّلُ ؟ وَلِماذا ؟ (voyage de jour ou de nuit, en avion ou en train, seul ou en famille, vacances dans son pays ou ailleurs)",
+        "exercice d'ecoute et de repetition de quatre invocations breves (mots clefs : نَسْتَغْفِرُكَ, نَتُوبُ, نَتَوَكَّلُ, نَسْتَعِينُ)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "دُعاءٌ",
+          "fr": "invocation",
+          "cat": "nom"
+        },
+        {
+          "ar": "عَلَّمَ",
+          "fr": "il a enseigne",
+          "cat": "verbe",
+          "note": "imprime : عَلَّمَنا"
+        },
+        {
+          "ar": "جَمِيلٌ",
+          "fr": "beau",
+          "cat": "adjectif",
+          "note": "imprime : جَمِيلاً"
+        },
+        {
+          "ar": "نَدْعُو",
+          "fr": "nous invoquons",
+          "cat": "verbe"
+        },
+        {
+          "ar": "قُبَيْلَ",
+          "fr": "juste avant",
+          "cat": "preposition"
+        },
+        {
+          "ar": "أَوَّلاً",
+          "fr": "d'abord",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "نُكَبِّرُ",
+          "fr": "nous disons 'Allahu akbar'",
+          "cat": "verbe"
+        },
+        {
+          "ar": "ثَلاثُ مَرّاتٍ",
+          "fr": "trois fois",
+          "cat": "expression"
+        },
+        {
+          "ar": "مَرَّةٌ",
+          "fr": "fois",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَكْبِيرَةٌ",
+          "fr": "takbir (dire 'Allahu akbar')",
+          "cat": "nom"
+        },
+        {
+          "ar": "نَقْرَأُ",
+          "fr": "nous lisons",
+          "cat": "verbe"
+        },
+        {
+          "ar": "آيَةٌ",
+          "fr": "verset",
+          "cat": "nom",
+          "note": "duel imprime : الآيَتَيْنِ"
+        },
+        {
+          "ar": "سُورَةٌ",
+          "fr": "sourate",
+          "cat": "nom"
+        },
+        {
+          "ar": "سُورَةُ الزُّخْرُفِ",
+          "fr": "la sourate az-Zukhruf",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "ثُمَّ",
+          "fr": "puis",
+          "cat": "conjonction"
+        },
+        {
+          "ar": "نَسْأَلُكَ",
+          "fr": "nous Te demandons",
+          "cat": "verbe"
+        },
+        {
+          "ar": "البِرُّ",
+          "fr": "la piete",
+          "cat": "nom"
+        },
+        {
+          "ar": "التَّقْوَى",
+          "fr": "la crainte pieuse",
+          "cat": "nom"
+        },
+        {
+          "ar": "العَمَلُ",
+          "fr": "l'action, l'oeuvre",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَرْضَى",
+          "fr": "Tu agrees",
+          "cat": "verbe"
+        },
+        {
+          "ar": "هَوِّنْ",
+          "fr": "facilite",
+          "cat": "verbe"
+        },
+        {
+          "ar": "سَفَرٌ",
+          "fr": "voyage",
+          "cat": "nom",
+          "note": "imprime : سَفَرَنا"
+        },
+        {
+          "ar": "اطْوِ",
+          "fr": "raccourcis (replie)",
+          "cat": "verbe"
+        },
+        {
+          "ar": "بُعْدٌ",
+          "fr": "eloignement, distance",
+          "cat": "nom",
+          "note": "imprime : بُعْدَهُ"
+        },
+        {
+          "ar": "الصّاحِبُ",
+          "fr": "le compagnon",
+          "cat": "nom"
+        },
+        {
+          "ar": "الخَلِيفَةُ",
+          "fr": "le remplacant",
+          "cat": "nom"
+        },
+        {
+          "ar": "الأَهْلُ",
+          "fr": "la famille",
+          "cat": "nom"
+        },
+        {
+          "ar": "نَعُوذُ",
+          "fr": "nous cherchons refuge",
+          "cat": "verbe"
+        },
+        {
+          "ar": "وَعْثاءُ السَّفَرِ",
+          "fr": "la fatigue du voyage",
+          "cat": "expression"
+        },
+        {
+          "ar": "كَآبَةُ المَنْظَرِ",
+          "fr": "la tristesse du spectacle",
+          "cat": "expression"
+        },
+        {
+          "ar": "كَآبَةٌ",
+          "fr": "tristesse",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَنْظَرٌ",
+          "fr": "spectacle, vue",
+          "cat": "nom"
+        },
+        {
+          "ar": "سُوءُ المُنْقَلَبِ",
+          "fr": "le mauvais retour",
+          "cat": "expression"
+        },
+        {
+          "ar": "سُوءٌ",
+          "fr": "mal, mauvais",
+          "cat": "nom"
+        },
+        {
+          "ar": "المالُ",
+          "fr": "les biens, l'argent",
+          "cat": "nom"
+        },
+        {
+          "ar": "رَواهُ مُسْلِمٌ",
+          "fr": "rapporte par Muslim",
+          "cat": "expression"
+        },
+        {
+          "ar": "الحَجُّ",
+          "fr": "le pelerinage",
+          "cat": "nom"
+        },
+        {
+          "ar": "المُرافِقُ",
+          "fr": "l'accompagnateur",
+          "cat": "nom"
+        },
+        {
+          "ar": "نَطْلُبُ مِنْكَ",
+          "fr": "nous Te demandons",
+          "cat": "expression"
+        },
+        {
+          "ar": "تَعَبٌ",
+          "fr": "fatigue",
+          "cat": "nom"
+        },
+        {
+          "ar": "سَهِّلْ",
+          "fr": "rends facile",
+          "cat": "verbe"
+        },
+        {
+          "ar": "السَّفَرُ بِالنَّهارِ",
+          "fr": "voyager de jour",
+          "cat": "expression"
+        },
+        {
+          "ar": "بِاللَّيْلِ",
+          "fr": "de nuit",
+          "cat": "expression"
+        },
+        {
+          "ar": "بِالقِطارِ",
+          "fr": "en train",
+          "cat": "expression"
+        },
+        {
+          "ar": "القِطارُ",
+          "fr": "le train",
+          "cat": "nom"
+        },
+        {
+          "ar": "وَحْدَكَ",
+          "fr": "tout seul",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "العائِلَةُ",
+          "fr": "la famille (foyer)",
+          "cat": "nom"
+        },
+        {
+          "ar": "قَضاءُ العُطْلَةِ",
+          "fr": "passer les vacances",
+          "cat": "expression"
+        },
+        {
+          "ar": "بَلَدٌ",
+          "fr": "pays",
+          "cat": "nom",
+          "note": "imprime : بَلَدِكَ"
+        },
+        {
+          "ar": "نَسْتَغْفِرُكَ",
+          "fr": "nous Te demandons pardon",
+          "cat": "verbe"
+        },
+        {
+          "ar": "نَتُوبُ",
+          "fr": "nous nous repentons",
+          "cat": "verbe"
+        },
+        {
+          "ar": "نَتَوَكَّلُ",
+          "fr": "nous nous en remettons",
+          "cat": "verbe"
+        },
+        {
+          "ar": "نَسْتَعِينُ",
+          "fr": "nous demandons aide",
+          "cat": "verbe"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre en phrase complete a 5 questions sur le texte (pdf p. 62)",
+          "items": 5
+        },
+        {
+          "n": 2,
+          "type": "relier chaque mot de (أ) a un synonyme de (ب) (5 paires) (pdf p. 62)",
+          "items": 5
+        },
+        {
+          "n": 3,
+          "type": "preferences : 'أيّها تفضّل ؟ ولماذا ؟' (4 choix de voyage) (pdf p. 63)",
+          "items": 4
+        },
+        {
+          "n": 4,
+          "type": "ecouter puis repeter quatre invocations breves (pdf p. 63)",
+          "items": 4
+        }
+      ],
+      "a_verifier": [
+        "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : texte lu a 100 dpi sans zoom ; l'invocation et les versets ne sont pas recopies ; seuls les mots les plus utiles sont releves",
+        "exercice 2 : colonnes (أ) نسألك, هوّن, الصاحب, وعثاء, كآبة ; colonne (ب) المرافق, نطلب منك, تعب, سهّل, سوء : appariement non imprime",
+        "exercice 4 : les 4 invocations sont imprimees avec voyelles"
+      ]
+    },
+    {
+      "id": "T2-LECT-U6-L3",
+      "livre": "T2 lecture",
+      "unite": "6.3",
+      "titre_ar": "التَّدْرِيباتُ الكِتابِيَّةُ",
+      "titre_fr": "Exercices ecrits (unite 6)",
+      "pages_pdf": [
+        64,
+        66
+      ],
+      "forme": "4 exercices ecrits : completer avec une liste de mots, ordonner des mots (5 lignes), construire des phrases avec des mots donnes (6 items), ordonner 5 phrases pour faire un recit puis les recopier ; la page 66 est presque vide (lignes pour le recit) ; l'unite 7 commence a la page 67",
+      "notions": [
+        "completer avec un mot de la liste : التَّرْحالِ, مَوْعِدُ, قُبَيْلَ, تَحْجِزَ, أَيُّها (5 phrases)",
+        "ordonner des mots de 5 lignes pour former une phrase utile (aeroport, visa, invocation, reservation, prix du billet)",
+        "construire une phrase avec chaque paire/triplet de mots (6 items)",
+        "reconstituer un petit recit en ordonnant 5 phrases : connaitre l'heure du vol, monter dans l'avion, acheter et reserver le billet, dire l'invocation du voyage, prendre le visa"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "يَجِبُ أَنْ",
+          "fr": "il faut que",
+          "cat": "expression"
+        },
+        {
+          "ar": "تَحْجِزَ",
+          "fr": "que tu reserves",
+          "cat": "verbe"
+        },
+        {
+          "ar": "أَيُّها",
+          "fr": "lequel d'entre eux",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "عَلِمْتُ",
+          "fr": "j'ai appris",
+          "cat": "verbe"
+        },
+        {
+          "ar": "وَصَلْتُ",
+          "fr": "je suis arrive",
+          "cat": "verbe"
+        },
+        {
+          "ar": "المَغْرِبُ",
+          "fr": "le coucher du soleil",
+          "cat": "nom"
+        },
+        {
+          "ar": "إِقْلاعٌ",
+          "fr": "decollage",
+          "cat": "nom"
+        },
+        {
+          "ar": "الطّائِرَةُ",
+          "fr": "l'avion",
+          "cat": "nom"
+        },
+        {
+          "ar": "المَطارُ",
+          "fr": "l'aeroport",
+          "cat": "nom"
+        },
+        {
+          "ar": "السِّفارَةُ",
+          "fr": "l'ambassade",
+          "cat": "nom",
+          "note": "forme imprimee : السِّفارَة"
+        },
+        {
+          "ar": "بِاللهِ",
+          "fr": "par Allah",
+          "cat": "expression"
+        },
+        {
+          "ar": "نَحْجِزُ",
+          "fr": "nous reservons",
+          "cat": "verbe"
+        },
+        {
+          "ar": "ثَمَنٌ",
+          "fr": "prix",
+          "cat": "nom"
+        },
+        {
+          "ar": "جُدَّةُ",
+          "fr": "Djeddah",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "الرِّياضُ",
+          "fr": "Riyad",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "كَمْ",
+          "fr": "combien",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "الثّانِيَةُ",
+          "fr": "deux heures (ordinal feminin)",
+          "cat": "ordinal"
+        },
+        {
+          "ar": "العَوْدَةُ",
+          "fr": "le retour",
+          "cat": "nom"
+        },
+        {
+          "ar": "عَرَفْتُ",
+          "fr": "j'ai appris, j'ai su",
+          "cat": "verbe"
+        },
+        {
+          "ar": "رَكِبْتُ",
+          "fr": "je suis monte (dans)",
+          "cat": "verbe"
+        },
+        {
+          "ar": "قُلْتُ",
+          "fr": "j'ai dit",
+          "cat": "verbe"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "completer 5 phrases avec un mot de la liste (pdf p. 64)",
+          "items": 5
+        },
+        {
+          "n": 2,
+          "type": "ordonner les mots de 5 lignes pour former une phrase utile (pdf pp. 64-65)",
+          "items": 5
+        },
+        {
+          "n": 3,
+          "type": "construire une phrase avec les mots donnes (6 items) (pdf p. 65)",
+          "items": 6
+        },
+        {
+          "n": 4,
+          "type": "ordonner 5 phrases pour former un recit puis les recopier dans l'ordre (5 lignes) (pdf pp. 65-66)",
+          "items": 5
+        }
+      ],
+      "a_verifier": [
+        "VERIFIE AU ZOOM : pdf p. 64 a 200 dpi : 5 phrases a trous et 5 mots en colonne : التَّرْحالِ، مَوْعِدُ، قُبَيْلَ، تَحْجِزَ، أَيُّهُما ; conforme",
+        "exercice 2 : ligne 5 imprimee en haut de pdf p. 65 ; formes sans voyelles pour une partie des mots",
+        "la page 66 ne contient que les lignes du recit 'القصة مرتبة' a remplir"
+      ]
+    }
+  ]
+}

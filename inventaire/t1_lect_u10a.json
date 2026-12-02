@@ -1,0 +1,249 @@
+{
+ "_description": "Lecture T1, unite 10, lecon 1 (pdf 58-60). La lecon 2 (pdf 61 a ...) est dans t1_lect_u10b.json.",
+ "fiches": [
+  {
+   "id": "T1-LECT-U10-L1",
+   "livre": "T1 lecture",
+   "unite": "10",
+   "titre_ar": "مَطْعَمُ الجامِعَةِ",
+   "titre_fr": "Le restaurant de l'universite",
+   "pages_pdf": [
+    58,
+    60
+   ],
+   "forme": "dialogue entre deux etudiants (10 repliques) + 3 exercices",
+   "notions": [
+    "exprimer la faim : أَشْعُرُ بِالجُوعِ ; je suis affame (m.) : جَوْعانُ ; et moi aussi : وَأَنا أَيْضاً",
+    "proposer d'aller manger : هَيّا بِنا إِلى مَطْعَمِ الجامِعَةِ",
+    "observer : اُنْظُرْ ! الطُّلّابُ يَتَناوَلُونَ الغَداءَ (verbe a la 3e personne du pluriel masculin au present)",
+    "les tickets de repas : أَعِنْدَكَ تَذاكِرُ الطَّعامِ؟ / نَعَمْ عِنْدِي",
+    "question de choix avec أَمْ : الدَّجاجَ تُفَضِّلُ أَمِ السَّمَكَ؟ ; reponse : أُفَضِّلُ الدَّجاجَ",
+    "exercice 2 : former une question de choix avec deux mots donnes comme dans le modele (3 paires de fruits et boissons)",
+    "exercice 3 : dialogue guide : proposer d'aller au bureau des affaires etudiantes pour acheter des tickets de repas ; utiliser لِـ + subjonctif pour le but, أُرِيدُ pour exprimer le souhait"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "مَطْعَمٌ",
+     "fr": "restaurant",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَطْعَمُ الجامِعَةِ",
+     "fr": "le restaurant de l'universite",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَشْعُرُ بِـ",
+     "fr": "je ressens",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَشْعُرُ بِـ",
+     "fr": "il ressent",
+     "cat": "verbe"
+    },
+    {
+     "ar": "جُوعٌ",
+     "fr": "faim",
+     "cat": "nom"
+    },
+    {
+     "ar": "بِالجُوعِ",
+     "fr": "de la faim",
+     "cat": "expression"
+    },
+    {
+     "ar": "جَوْعانُ",
+     "fr": "affame",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "هَيّا بِنا",
+     "fr": "allons-y",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَيْضاً",
+     "fr": "aussi",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "اُنْظُرْ",
+     "fr": "regarde ! (imperatif)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَتَناوَلُونَ",
+     "fr": "ils prennent (un repas)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "غَداءٌ",
+     "fr": "dejeuner",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَعِنْدَكَ",
+     "fr": "as-tu ? (أَ + عِنْدَكَ)",
+     "cat": "expression"
+    },
+    {
+     "ar": "عِنْدِي",
+     "fr": "j'ai",
+     "cat": "expression"
+    },
+    {
+     "ar": "تَذْكِرَةٌ",
+     "fr": "ticket, billet",
+     "cat": "nom"
+    },
+    {
+     "ar": "تَذاكِرُ",
+     "fr": "tickets (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : تَذْكِرَةٌ"
+    },
+    {
+     "ar": "طَعامٌ",
+     "fr": "nourriture, repas",
+     "cat": "nom"
+    },
+    {
+     "ar": "تَذاكِرُ الطَّعامِ",
+     "fr": "tickets de repas",
+     "cat": "expression"
+    },
+    {
+     "ar": "دَجاجٌ",
+     "fr": "poulet",
+     "cat": "nom"
+    },
+    {
+     "ar": "سَمَكٌ",
+     "fr": "poisson",
+     "cat": "nom"
+    },
+    {
+     "ar": "تُفَضِّلُ",
+     "fr": "tu preferes (masculin)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أُفَضِّلُ",
+     "fr": "je prefere",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يُفَضِّلُ",
+     "fr": "il prefere",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَمْ",
+     "fr": "ou (dans une question de choix)",
+     "cat": "particule"
+    },
+    {
+     "ar": "نَعَمْ",
+     "fr": "oui",
+     "cat": "particule"
+    },
+    {
+     "ar": "بُرْتُقالٌ",
+     "fr": "orange",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَوْزٌ",
+     "fr": "banane",
+     "cat": "nom"
+    },
+    {
+     "ar": "عَصِيرٌ",
+     "fr": "jus",
+     "cat": "nom"
+    },
+    {
+     "ar": "شايٌ",
+     "fr": "the",
+     "cat": "nom"
+    },
+    {
+     "ar": "تُفّاحٌ",
+     "fr": "pomme",
+     "cat": "nom"
+    },
+    {
+     "ar": "عِنَبٌ",
+     "fr": "raisin",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَتُحِبُّ",
+     "fr": "aimes-tu ? (أَ + تُحِبُّ)",
+     "cat": "expression"
+    },
+    {
+     "ar": "عِيادَةُ شُؤُونِ الطُّلّابِ",
+     "fr": "le bureau des affaires etudiantes",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَتَذْهَبُ مَعِي",
+     "fr": "viens-tu avec moi ? (litt. vas-tu avec moi ?)",
+     "cat": "expression",
+     "note": "exercice 3 (pdf p. 60) ; le ta n'est pas vocalise dans le livre : voyelle de moi"
+    },
+    {
+     "ar": "لِماذا",
+     "fr": "pourquoi ?",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "لِأَشْتَرِيَ",
+     "fr": "afin d'acheter",
+     "cat": "verbe",
+     "note": "لِـ + subjonctif"
+    },
+    {
+     "ar": "أُرِيدُ",
+     "fr": "je veux",
+     "cat": "verbe"
+    },
+    {
+     "ar": "قاسِمٌ",
+     "fr": "Qasim (prenom masculin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "فَيْصَلٌ",
+     "fr": "Faysal (prenom masculin)",
+     "cat": "nom propre"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "repondre a 4 questions sur le dialogue (reponse complete) : بم يشعر قاسم / ماذا يتناول الطلاب / ماذا يفضل قاسم / أتحب السمك",
+     "items": 4
+    },
+    {
+     "n": 2,
+     "type": "former une question de choix avec deux mots, comme dans l'exemple (الدجاج / السمك → الدجاج تفضل أم السمك؟) ; 3 paires : البرتقال/الموز, العصير/الشاي, التفاح/العنب",
+     "items": 3
+    },
+    {
+     "n": 3,
+     "type": "dialogue guide a deux voix (ط١ / ط٢) a jouer avec un voisin : proposer d'aller acheter des tickets de repas",
+     "items": 1
+    }
+   ],
+   "a_verifier": [
+    "VERIFIE AU ZOOM : pdf p. 58 a 200 dpi : imprime « أَشْعُرُ بالجُوعِ »، « جَوْعانُ »، « تَذاكِرُ الطَّعامِ » ; conformes",
+    "exercice 1 : question 1 est 'بِمَ يَشْعُرُ قاسِمٌ' (pdf p. 59)",
+    "l'exercice 2 ne donne pas les reponses ; les 3 paires sont des couples de fruits ou de boissons",
+    "VERIFIE AU ZOOM : pdf p. 60 a 200 dpi : imprime « أَتذهبُ مَعِي » : le ت n'est pas vocalise ; voyelle de l'entree : de moi (forme reguliere)"
+   ]
+  }
+ ]
+}

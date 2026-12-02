@@ -1,0 +1,2354 @@
+{
+ "meme_squelette_voyelles_differentes": [
+  {
+   "squelette": "الفلاح",
+   "formes": [
+    {
+     "ar": "الفَلّاحُ",
+     "fr": [
+      "l'agriculteur"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-ECR-L12"
+     ]
+    },
+    {
+     "ar": "الفَلاحُ",
+     "fr": [
+      "le succes, le salut"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-EXPR-L11"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "اسيا",
+   "formes": [
+    {
+     "ar": "آسْيا",
+     "fr": [
+      "Asie"
+     ],
+     "cat": [
+      "nom propre"
+     ],
+     "lecons": [
+      "T1-EXPR-L1"
+     ]
+    },
+    {
+     "ar": "آسِيا",
+     "fr": [
+      "Asie"
+     ],
+     "cat": [
+      "nom propre"
+     ],
+     "lecons": [
+      "T1-GRAM-L21"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "المانيا",
+   "formes": [
+    {
+     "ar": "ألمانِيا",
+     "fr": [
+      "Allemagne"
+     ],
+     "cat": [
+      "nom propre"
+     ],
+     "lecons": [
+      "T1-EXPR-L1"
+     ]
+    },
+    {
+     "ar": "أَلْمانِيا",
+     "fr": [
+      "Allemagne"
+     ],
+     "cat": [
+      "nom propre"
+     ],
+     "lecons": [
+      "T1-GRAM-L8"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "باريس",
+   "formes": [
+    {
+     "ar": "باريسُ",
+     "fr": [
+      "Paris"
+     ],
+     "cat": [
+      "nom propre"
+     ],
+     "lecons": [
+      "T1-EXPR-L1"
+     ]
+    },
+    {
+     "ar": "بارِيسُ",
+     "fr": [
+      "Paris"
+     ],
+     "cat": [
+      "nom propre"
+     ],
+     "lecons": [
+      "T1-GRAM-L14",
+      "T1-GRAM-L22",
+      "T1-GRAM-L23"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "طوكيو",
+   "formes": [
+    {
+     "ar": "طُوكْيُو",
+     "fr": [
+      "Tokyo"
+     ],
+     "cat": [
+      "nom propre"
+     ],
+     "lecons": [
+      "T1-EXPR-L1"
+     ]
+    },
+    {
+     "ar": "طُوكِيُو",
+     "fr": [
+      "Tokyo"
+     ],
+     "cat": [
+      "nom propre"
+     ],
+     "lecons": [
+      "T1-EXPR-L4"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "حال",
+   "formes": [
+    {
+     "ar": "حالٌ",
+     "fr": [
+      "etat, situation",
+      "etat, situation, sante"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-EXPR-L1",
+      "T1-GRAM-L12"
+     ]
+    },
+    {
+     "ar": "حالُ",
+     "fr": [
+      "etat de"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-EXPR-L7"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "درست",
+   "formes": [
+    {
+     "ar": "دَرَسْتُ",
+     "fr": [
+      "j'ai etudie"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L1",
+      "T1-LECT-U9-L2"
+     ]
+    },
+    {
+     "ar": "دَرَسْتَ",
+     "fr": [
+      "tu as etudie (masculin)"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L1"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "اي",
+   "formes": [
+    {
+     "ar": "أَيُّ",
+     "fr": [
+      "quel, quelle"
+     ],
+     "cat": [
+      "interrogatif"
+     ],
+     "lecons": [
+      "T1-EXPR-L1"
+     ]
+    },
+    {
+     "ar": "أَيّ",
+     "fr": [
+      "quel, quelle ?"
+     ],
+     "cat": [
+      "interrogatif"
+     ],
+     "lecons": [
+      "T1-GRAM-L14"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "جمل",
+   "formes": [
+    {
+     "ar": "جُمَلٌ",
+     "fr": [
+      "phrases (pluriel)"
+     ],
+     "cat": [
+      "pluriel"
+     ],
+     "lecons": [
+      "T1-EXPR-L1"
+     ]
+    },
+    {
+     "ar": "جَمَلٌ",
+     "fr": [
+      "chameau"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-GRAM-L1"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "مدرسة",
+   "formes": [
+    {
+     "ar": "مَدْرَسَةٌ",
+     "fr": [
+      "ecole"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-EXPR-L1",
+      "T1-GRAM-L4",
+      "T1-GRAM-L22"
+     ]
+    },
+    {
+     "ar": "مُدَرِّسَةٌ",
+     "fr": [
+      "enseignante"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-GRAM-L20"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "اسلمت",
+   "formes": [
+    {
+     "ar": "أَسْلَمْتُ",
+     "fr": [
+      "je suis devenu musulman (j'ai embrasse l'islam)"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L1"
+     ]
+    },
+    {
+     "ar": "أَسْلَمْتَ",
+     "fr": [
+      "tu es devenu musulman (masculin)"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L1"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "كتب",
+   "formes": [
+    {
+     "ar": "كُتُبٌ",
+     "fr": [
+      "livres (pluriel)"
+     ],
+     "cat": [
+      "pluriel"
+     ],
+     "lecons": [
+      "T1-EXPR-L2",
+      "T1-EXPR-L8",
+      "T1-EXPR-L10",
+      "T1-GRAM-L16",
+      "T1-GRAM-L20",
+      "T1-GRAM-L22",
+      "T1-LECT-U6-L1",
+      "T1-LECT-U7-L2"
+     ]
+    },
+    {
+     "ar": "كَتَبَ",
+     "fr": [
+      "il a ecrit"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L6",
+      "T1-LECT-U4-L1"
+     ]
+    },
+    {
+     "ar": "كُتِبَ",
+     "fr": [
+      "il a ete ecrit"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-LECT-U11-L2"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "انت",
+   "formes": [
+    {
+     "ar": "أَنْتِ",
+     "fr": [
+      "tu (feminin)",
+      "toi (feminin)"
+     ],
+     "cat": [
+      "pronom"
+     ],
+     "lecons": [
+      "T1-EXPR-L2",
+      "T1-GRAM-L12"
+     ]
+    },
+    {
+     "ar": "أَنْتَ",
+     "fr": [
+      "tu (masculin)",
+      "toi (masculin)"
+     ],
+     "cat": [
+      "pronom"
+     ],
+     "lecons": [
+      "T1-EXPR-L2",
+      "T1-EXPR-L11",
+      "T1-GRAM-L4",
+      "T1-LECT-U1-L1"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "كم",
+   "formes": [
+    {
+     "ar": "كَمْ",
+     "fr": [
+      "combien ?"
+     ],
+     "cat": [
+      "interrogatif"
+     ],
+     "lecons": [
+      "T1-EXPR-L2",
+      "T1-GRAM-L18",
+      "T1-GRAM-L20",
+      "T1-LECT-U8-L1"
+     ]
+    },
+    {
+     "ar": "كُمْ",
+     "fr": [
+      "votre, vos (suffixe)"
+     ],
+     "cat": [
+      "suffixe possessif"
+     ],
+     "lecons": [
+      "T1-GRAM-L14"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "من",
+   "formes": [
+    {
+     "ar": "مِنْ",
+     "fr": [
+      "de",
+      "de (provenance)",
+      "de (origine)"
+     ],
+     "cat": [
+      "preposition",
+      "particule"
+     ],
+     "lecons": [
+      "T1-EXPR-L2",
+      "T1-GRAM-L4",
+      "T1-LECT-U1-L1"
+     ]
+    },
+    {
+     "ar": "مَنْ",
+     "fr": [
+      "qui ?",
+      "celui qui (relatif) ; qui ?"
+     ],
+     "cat": [
+      "interrogatif",
+      "pronom"
+     ],
+     "lecons": [
+      "T1-GRAM-L23",
+      "T1-LECT-U4-L2"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "امام",
+   "formes": [
+    {
+     "ar": "إِمامٌ",
+     "fr": [
+      "imam, celui qui dirige la priere",
+      "imam"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-EXPR-L3",
+      "T1-GRAM-L2"
+     ]
+    },
+    {
+     "ar": "أَمامَ",
+     "fr": [
+      "devant"
+     ],
+     "cat": [
+      "preposition"
+     ],
+     "lecons": [
+      "T1-EXPR-L7",
+      "T1-EXPR-L10",
+      "T1-GRAM-L8",
+      "T1-LECT-U6-L1",
+      "T1-LECT-U8-L1",
+      "T1-LECT-U8-L2",
+      "T1-LECT-U11-L2"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "جماعة",
+   "formes": [
+    {
+     "ar": "جَماعَةٌ",
+     "fr": [
+      "groupe"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-EXPR-L3"
+     ]
+    },
+    {
+     "ar": "جَماعَةً",
+     "fr": [
+      "en groupe"
+     ],
+     "cat": [
+      "adverbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L11"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "العشاء",
+   "formes": [
+    {
+     "ar": "العِشاءُ",
+     "fr": [
+      "la soiree (priere du soir)",
+      "nuit, priere de la nuit",
+      "nuit"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-EXPR-L3",
+      "T1-LECT-U5-L2",
+      "T1-LECT-U6-L2"
+     ]
+    },
+    {
+     "ar": "العَشاءُ",
+     "fr": [
+      "le diner"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-EXPR-L5",
+      "T1-LECT-U4-L1"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "استيقظ",
+   "formes": [
+    {
+     "ar": "أَسْتَيْقِظُ",
+     "fr": [
+      "je me reveille"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L3",
+      "T1-EXPR-L8",
+      "T1-LECT-U5-L1",
+      "T1-LECT-U6-L1"
+     ]
+    },
+    {
+     "ar": "اسْتَيْقَظَ",
+     "fr": [
+      "il s'est reveille"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-LECT-U4-L1"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "افضل",
+   "formes": [
+    {
+     "ar": "أَفْضَلُ",
+     "fr": [
+      "meilleur, plus meritoire"
+     ],
+     "cat": [
+      "adjectif"
+     ],
+     "lecons": [
+      "T1-EXPR-L3"
+     ]
+    },
+    {
+     "ar": "أُفَضِّلُ",
+     "fr": [
+      "je prefere"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L5",
+      "T1-LECT-U10-L1"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "ذهبت",
+   "formes": [
+    {
+     "ar": "ذَهَبْتُ",
+     "fr": [
+      "je suis alle"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L3",
+      "T1-EXPR-L9",
+      "T1-GRAM-L10",
+      "T1-LECT-U8-L1"
+     ]
+    },
+    {
+     "ar": "ذَهَبْتَ",
+     "fr": [
+      "tu es alle",
+      "tu es alle (masculin)"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-GRAM-L10",
+      "T1-LECT-U2-L1"
+     ]
+    },
+    {
+     "ar": "ذَهَبَتْ",
+     "fr": [
+      "elle est allee"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-GRAM-L12"
+     ]
+    },
+    {
+     "ar": "ذَهَبْتِ",
+     "fr": [
+      "tu es allee (feminin)"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-GRAM-L15"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "سنة",
+   "formes": [
+    {
+     "ar": "سُنَّةٌ",
+     "fr": [
+      "tradition du Prophete (Sunna)"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-EXPR-L3"
+     ]
+    },
+    {
+     "ar": "سَنَةٌ",
+     "fr": [
+      "annee"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-GRAM-L18",
+      "T1-LECT-U3-L2",
+      "T1-LECT-U9-L2"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "امر",
+   "formes": [
+    {
+     "ar": "أَمْرٌ",
+     "fr": [
+      "ordre",
+      "ordre, commandement"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-EXPR-L3",
+      "T1-LECT-U8-L2"
+     ]
+    },
+    {
+     "ar": "أَمَرَ",
+     "fr": [
+      "il a ordonne"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-LECT-U3-L2",
+      "T1-LECT-U10-L2"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "رجل",
+   "formes": [
+    {
+     "ar": "رِجْلٌ",
+     "fr": [
+      "pied, jambe"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-EXPR-L3",
+      "T1-GRAM-L6"
+     ]
+    },
+    {
+     "ar": "رَجُلٌ",
+     "fr": [
+      "homme"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-GRAM-L20",
+      "T1-GRAM-L21",
+      "T1-LECT-U11-L2",
+      "T1-GRAM-L1"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "موظف",
+   "formes": [
+    {
+     "ar": "مَوَظَّفٌ",
+     "fr": [
+      "employe, fonctionnaire"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-EXPR-L4"
+     ]
+    },
+    {
+     "ar": "مُوَظَّفٌ",
+     "fr": [
+      "employe",
+      "employe, fonctionnaire"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-EXPR-L9",
+      "T1-LECT-U2-L1"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "تفضل",
+   "formes": [
+    {
+     "ar": "تَفَضَّلْ",
+     "fr": [
+      "tiens, je t'en prie",
+      "tiens, je t'en prie (en tendant un objet)"
+     ],
+     "cat": [
+      "expression"
+     ],
+     "lecons": [
+      "T1-EXPR-L4",
+      "T1-EXPR-L9",
+      "T1-EXPR-L10",
+      "T1-LECT-U11-L1"
+     ]
+    },
+    {
+     "ar": "تُفَضِّلُ",
+     "fr": [
+      "tu preferes (masculin)"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L4",
+      "T1-EXPR-L5",
+      "T1-LECT-U10-L1"
+     ]
+    },
+    {
+     "ar": "تَفْضُلُ",
+     "fr": [
+      "elle l'emporte, elle est meilleure"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-LECT-U6-L1"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "املا",
+   "formes": [
+    {
+     "ar": "امْلَأْ",
+     "fr": [
+      "remplis !"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L4"
+     ]
+    },
+    {
+     "ar": "إِمْلَأْ",
+     "fr": [
+      "remplis ! (imperatif)"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-LECT-U2-L1"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "عن",
+   "formes": [
+    {
+     "ar": "عَنْ",
+     "fr": [
+      "loin de, de (eloignement)"
+     ],
+     "cat": [
+      "preposition"
+     ],
+     "lecons": [
+      "T1-EXPR-L4"
+     ]
+    },
+    {
+     "ar": "عَنِ",
+     "fr": [
+      "au sujet de"
+     ],
+     "cat": [
+      "preposition"
+     ],
+     "lecons": [
+      "T1-LECT-U6-L1"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "ام",
+   "formes": [
+    {
+     "ar": "أَمْ",
+     "fr": [
+      "ou (dans une question de choix)"
+     ],
+     "cat": [
+      "particule"
+     ],
+     "lecons": [
+      "T1-EXPR-L4",
+      "T1-LECT-U10-L1"
+     ]
+    },
+    {
+     "ar": "أُمٌّ",
+     "fr": [
+      "mere"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-GRAM-L6",
+      "T1-LECT-U2-L2"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "اشتريت",
+   "formes": [
+    {
+     "ar": "اشْتَرَيْتُ",
+     "fr": [
+      "j'ai achete"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L4",
+      "T1-EXPR-L10"
+     ]
+    },
+    {
+     "ar": "اشْتَرَيْتَ",
+     "fr": [
+      "tu as achete (masculin)"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-LECT-U11-L1"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "معك",
+   "formes": [
+    {
+     "ar": "مَعَكَ",
+     "fr": [
+      "avec toi (masculin)"
+     ],
+     "cat": [
+      "expression"
+     ],
+     "lecons": [
+      "T1-EXPR-L4"
+     ]
+    },
+    {
+     "ar": "مَعَكِ",
+     "fr": [
+      "avec toi (feminin)"
+     ],
+     "cat": [
+      "expression"
+     ],
+     "lecons": [
+      "T1-EXPR-L4"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "هذا",
+   "formes": [
+    {
+     "ar": "هَذا",
+     "fr": [
+      "ceci, ce (masculin)"
+     ],
+     "cat": [
+      "demonstratif"
+     ],
+     "lecons": [
+      "T1-EXPR-L4"
+     ]
+    },
+    {
+     "ar": "هذا",
+     "fr": [
+      "ceci, ce (masculin proche)"
+     ],
+     "cat": [
+      "demonstratif"
+     ],
+     "lecons": [
+      "T1-GRAM-L1"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "هذه",
+   "formes": [
+    {
+     "ar": "هَذِهِ",
+     "fr": [
+      "ceci, cette (feminin)"
+     ],
+     "cat": [
+      "demonstratif"
+     ],
+     "lecons": [
+      "T1-EXPR-L4"
+     ]
+    },
+    {
+     "ar": "هذِهِ",
+     "fr": [
+      "ceci (feminin), celle-ci",
+      "celle-ci, cette (feminin)"
+     ],
+     "cat": [
+      "demonstratif"
+     ],
+     "lecons": [
+      "T1-GRAM-L6",
+      "T1-LECT-U2-L1"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "اكل",
+   "formes": [
+    {
+     "ar": "آكُلُ",
+     "fr": [
+      "je mange"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L5"
+     ]
+    },
+    {
+     "ar": "أَكَلَ",
+     "fr": [
+      "il a mange"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-LECT-U10-L2"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "الفطور",
+   "formes": [
+    {
+     "ar": "الفُطُورُ",
+     "fr": [
+      "le petit-dejeuner"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-EXPR-L5",
+      "T1-LECT-U4-L1"
+     ]
+    },
+    {
+     "ar": "الفَطُورُ",
+     "fr": [
+      "petit-dejeuner (variante imprimee)"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-EXPR-L5"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "قط",
+   "formes": [
+    {
+     "ar": "قَطُّ",
+     "fr": [
+      "jamais (dans le passe)",
+      "jamais (dans le passe, apres une negation)"
+     ],
+     "cat": [
+      "adverbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L5",
+      "T1-LECT-U10-L2"
+     ]
+    },
+    {
+     "ar": "قِطٌّ",
+     "fr": [
+      "chat"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-GRAM-L1"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "مستشفى",
+   "formes": [
+    {
+     "ar": "مُسْتَشْفًى",
+     "fr": [
+      "hopital"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-EXPR-L6",
+      "T1-GRAM-L8"
+     ]
+    },
+    {
+     "ar": "مُسْتَشْفى",
+     "fr": [
+      "hopital"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-GRAM-L20"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "فحص",
+   "formes": [
+    {
+     "ar": "فَحَصَ",
+     "fr": [
+      "il a examine"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L6"
+     ]
+    },
+    {
+     "ar": "فَحْصٌ",
+     "fr": [
+      "examen medical"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-EXPR-L6"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "ضرس",
+   "formes": [
+    {
+     "ar": "ضِرْسٌ",
+     "fr": [
+      "molaire"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-EXPR-L6"
+     ]
+    },
+    {
+     "ar": "ضَرْسٌ",
+     "fr": [
+      "molaire (variante imprimee : ضِرْسِي)"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-EXPR-L6"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "تناولت",
+   "formes": [
+    {
+     "ar": "تَناوَلْتَ",
+     "fr": [
+      "tu as pris (masculin)"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L6"
+     ]
+    },
+    {
+     "ar": "تَناوَلْتُ",
+     "fr": [
+      "j'ai pris"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L6"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "وضع",
+   "formes": [
+    {
+     "ar": "وَضَعَ",
+     "fr": [
+      "il a pose"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L6"
+     ]
+    },
+    {
+     "ar": "وَضْعٌ",
+     "fr": [
+      "action de poser"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-LECT-U6-L2"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "اذهب",
+   "formes": [
+    {
+     "ar": "اِذْهَبْ",
+     "fr": [
+      "va !"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L6",
+      "T1-EXPR-L8"
+     ]
+    },
+    {
+     "ar": "أَذْهَبُ",
+     "fr": [
+      "je vais"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L8",
+      "T1-LECT-U5-L1",
+      "T1-LECT-U9-L1"
+     ]
+    },
+    {
+     "ar": "اذْهَبْ",
+     "fr": [
+      "va ! (imperatif)"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-LECT-U2-L1"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "علم",
+   "formes": [
+    {
+     "ar": "عِلْمٌ",
+     "fr": [
+      "science, savoir",
+      "science"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-EXPR-L7",
+      "T1-LECT-U9-L1"
+     ]
+    },
+    {
+     "ar": "عَلَّمَ",
+     "fr": [
+      "il a enseigne"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-LECT-U4-L2"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "اجلس",
+   "formes": [
+    {
+     "ar": "أَجْلِسُ",
+     "fr": [
+      "je m'assois"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L8",
+      "T1-EXPR-L11"
+     ]
+    },
+    {
+     "ar": "اِجْلِسْ",
+     "fr": [
+      "assieds-toi !"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L8"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "افتح",
+   "formes": [
+    {
+     "ar": "اِفْتَحْ",
+     "fr": [
+      "ouvre !"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L8"
+     ]
+    },
+    {
+     "ar": "أَفْتَحُ",
+     "fr": [
+      "j'ouvre"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-LECT-U9-L1"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "كل",
+   "formes": [
+    {
+     "ar": "كُلْ",
+     "fr": [
+      "mange !"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L8"
+     ]
+    },
+    {
+     "ar": "كُلٌّ",
+     "fr": [
+      "tout, chacun"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-GRAM-L19"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "اكتب",
+   "formes": [
+    {
+     "ar": "اُكْتُبْ",
+     "fr": [
+      "ecris !"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L8"
+     ]
+    },
+    {
+     "ar": "أَكْتُبُ",
+     "fr": [
+      "j'ecris"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L9",
+      "T1-EXPR-L11",
+      "T1-LECT-U5-L1",
+      "T1-LECT-U5-L2"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "احيانا",
+   "formes": [
+    {
+     "ar": "أَحْيانا",
+     "fr": [
+      "il nous a rendu la vie"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L8"
+     ]
+    },
+    {
+     "ar": "أَحْياناً",
+     "fr": [
+      "parfois"
+     ],
+     "cat": [
+      "adverbe"
+     ],
+     "lecons": [
+      "T1-LECT-U7-L2"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "ارسل",
+   "formes": [
+    {
+     "ar": "أُرْسِلُ",
+     "fr": [
+      "j'envoie"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L9"
+     ]
+    },
+    {
+     "ar": "أَرْسَلَ",
+     "fr": [
+      "il a envoye"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L9"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "كتبت",
+   "formes": [
+    {
+     "ar": "كَتَبْتَ",
+     "fr": [
+      "tu as ecrit (masculin)"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L9",
+      "T1-LECT-U11-L2"
+     ]
+    },
+    {
+     "ar": "كَتَبْتُ",
+     "fr": [
+      "j'ai ecrit"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L9"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "السبورة",
+   "formes": [
+    {
+     "ar": "السَّبُّورَةُ",
+     "fr": [
+      "le tableau"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-EXPR-L11"
+     ]
+    },
+    {
+     "ar": "السَّبّورَةُ",
+     "fr": [
+      "le tableau"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-LECT-U11-L2"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "انظر",
+   "formes": [
+    {
+     "ar": "أَنْظُرُ",
+     "fr": [
+      "je regarde"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-EXPR-L11"
+     ]
+    },
+    {
+     "ar": "اُنْظُرْ",
+     "fr": [
+      "regarde ! (imperatif)",
+      "regarde !"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-LECT-U10-L1",
+      "T1-LECT-U11-L2"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "ذهب",
+   "formes": [
+    {
+     "ar": "ذَهَبٌ",
+     "fr": [
+      "or (metal)"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-GRAM-L3"
+     ]
+    },
+    {
+     "ar": "ذَهَبَ",
+     "fr": [
+      "il est alle"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-GRAM-L4",
+      "T1-GRAM-L23",
+      "T1-LECT-U3-L1"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "ملان",
+   "formes": [
+    {
+     "ar": "مَلْآنُ",
+     "fr": [
+      "plein, rempli"
+     ],
+     "cat": [
+      "adjectif"
+     ],
+     "lecons": [
+      "T1-GRAM-L9"
+     ]
+    },
+    {
+     "ar": "مَلآنُ",
+     "fr": [
+      "plein, rempli"
+     ],
+     "cat": [
+      "adjectif"
+     ],
+     "lecons": [
+      "T1-GRAM-L22"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "ك",
+   "formes": [
+    {
+     "ar": "كَ",
+     "fr": [
+      "ton, ta (masculin)"
+     ],
+     "cat": [
+      "suffixe possessif"
+     ],
+     "lecons": [
+      "T1-GRAM-L10"
+     ]
+    },
+    {
+     "ar": "كِ",
+     "fr": [
+      "ton, ta (feminin) (suffixe)"
+     ],
+     "cat": [
+      "suffixe possessif"
+     ],
+     "lecons": [
+      "T1-GRAM-L12"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "اخوان",
+   "formes": [
+    {
+     "ar": "إِخْوانٌ",
+     "fr": [
+      "freres (pluriel, variante de إِخْوَة)",
+      "freres (pluriel)"
+     ],
+     "cat": [
+      "pluriel"
+     ],
+     "lecons": [
+      "T1-GRAM-L14",
+      "T1-GRAM-L23"
+     ]
+    },
+    {
+     "ar": "أَخَوانِ",
+     "fr": [
+      "deux freres (duel irregulier)"
+     ],
+     "cat": [
+      "duel"
+     ],
+     "lecons": [
+      "T1-GRAM-L18"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "غسلت",
+   "formes": [
+    {
+     "ar": "غَسَلْتَ",
+     "fr": [
+      "tu as lave (masculin)"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-LECT-U4-L1"
+     ]
+    },
+    {
+     "ar": "غَسَلْتُ",
+     "fr": [
+      "j'ai lave"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-LECT-U4-L1"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "شرب",
+   "formes": [
+    {
+     "ar": "شَرِبَ",
+     "fr": [
+      "il a bu"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-LECT-U4-L1",
+      "T1-LECT-U10-L2"
+     ]
+    },
+    {
+     "ar": "شُرْبٌ",
+     "fr": [
+      "action de boire"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-LECT-U10-L2"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "مثل",
+   "formes": [
+    {
+     "ar": "مِثْلٌ",
+     "fr": [
+      "pareil, equivalent"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-LECT-U4-L2"
+     ]
+    },
+    {
+     "ar": "مِثْلُ",
+     "fr": [
+      "comme, tel que"
+     ],
+     "cat": [
+      "preposition"
+     ],
+     "lecons": [
+      "T1-LECT-U7-L1"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "ولد",
+   "formes": [
+    {
+     "ar": "وُلِدَ",
+     "fr": [
+      "il est ne"
+     ],
+     "cat": [
+      "verbe"
+     ],
+     "lecons": [
+      "T1-LECT-U8-L2"
+     ]
+    },
+    {
+     "ar": "وَلَدٌ",
+     "fr": [
+      "garcon"
+     ],
+     "cat": [
+      "nom"
+     ],
+     "lecons": [
+      "T1-GRAM-L1"
+     ]
+    }
+   ]
+  },
+  {
+   "squelette": "السنغال",
+   "formes": [
+    {
+     "ar": "السِّنِغالُ",
+     "fr": [
+      "Senegal"
+     ],
+     "cat": [
+      "nom propre"
+     ],
+     "lecons": [
+      "T1-LECT-U9-L2"
+     ]
+    },
+    {
+     "ar": "السَّنَغالُ",
+     "fr": [
+      "le Senegal"
+     ],
+     "cat": [
+      "nom propre"
+     ],
+     "lecons": [
+      "T1-LECT-U1-L1"
+     ]
+    }
+   ]
+  }
+ ],
+ "categories_differentes": [
+  {
+   "ar": "وَاحِدٌ",
+   "cat": [
+    "nombre",
+    "adjectif numeral"
+   ],
+   "fr": [
+    "un",
+    "un, seul",
+    "un, unique",
+    "un, unique (masculin)"
+   ],
+   "lecons": [
+    "T1-ECR-L3",
+    "T1-GRAM-L10",
+    "T1-GRAM-L21",
+    "T1-LECT-U3-L1"
+   ]
+  },
+  {
+   "ar": "الدَّرْسُ",
+   "cat": [
+    "nom",
+    "consigne"
+   ],
+   "fr": [
+    "la lecon"
+   ],
+   "lecons": [
+    "T1-ECR-L12",
+    "T1-LECT-CONSIGNES"
+   ]
+  },
+  {
+   "ar": "بِلادٌ",
+   "cat": [
+    "pluriel",
+    "nom"
+   ],
+   "fr": [
+    "pays (pluriel de بَلَدٌ)",
+    "pays (pluriel)",
+    "pays, contrees (pluriel)",
+    "pays"
+   ],
+   "lecons": [
+    "T1-EXPR-L1",
+    "T1-GRAM-L19",
+    "T1-GRAM-L21",
+    "T1-LECT-U1-L2"
+   ]
+  },
+  {
+   "ar": "اللُّغَةُ العَرَبِيَّةُ",
+   "cat": [
+    "expression",
+    "nom"
+   ],
+   "fr": [
+    "la langue arabe"
+   ],
+   "lecons": [
+    "T1-EXPR-L1",
+    "T1-LECT-U3-L1",
+    "T1-LECT-U1-L2"
+   ]
+  },
+  {
+   "ar": "القُرْآنُ الكَرِيمُ",
+   "cat": [
+    "expression",
+    "nom"
+   ],
+   "fr": [
+    "le noble Coran",
+    "le Coran noble"
+   ],
+   "lecons": [
+    "T1-EXPR-L1",
+    "T1-LECT-U4-L1",
+    "T1-LECT-U1-L2"
+   ]
+  },
+  {
+   "ar": "الحَدِيثُ الشَّرِيفُ",
+   "cat": [
+    "expression",
+    "nom"
+   ],
+   "fr": [
+    "le noble hadith",
+    "le hadith noble"
+   ],
+   "lecons": [
+    "T1-EXPR-L1",
+    "T1-LECT-U9-L1",
+    "T1-LECT-U1-L2"
+   ]
+  },
+  {
+   "ar": "جَدْوَلٌ",
+   "cat": [
+    "nom",
+    "consigne"
+   ],
+   "fr": [
+    "tableau",
+    "tableau, emploi du temps"
+   ],
+   "lecons": [
+    "T1-EXPR-L1",
+    "T1-EXPR-L2",
+    "T1-LECT-CONSIGNES"
+   ]
+  },
+  {
+   "ar": "عَمُودٌ",
+   "cat": [
+    "nom",
+    "consigne"
+   ],
+   "fr": [
+    "colonne"
+   ],
+   "lecons": [
+    "T1-EXPR-L1",
+    "T1-LECT-CONSIGNES"
+   ]
+  },
+  {
+   "ar": "جَمِيلٌ",
+   "cat": [
+    "adjectif",
+    "nom propre"
+   ],
+   "fr": [
+    "beau",
+    "Jamil (prenom)",
+    "beau, joli",
+    "bien, d'accord (reponse de l'employe)"
+   ],
+   "lecons": [
+    "T1-EXPR-L1",
+    "T1-EXPR-L8",
+    "T1-EXPR-L10",
+    "T1-GRAM-L3",
+    "T1-GRAM-L22",
+    "T1-LECT-U2-L1",
+    "T1-LECT-U11-L2"
+   ]
+  },
+  {
+   "ar": "نَعِيمٌ",
+   "cat": [
+    "nom propre",
+    "nom"
+   ],
+   "fr": [
+    "Naim (prenom masculin)",
+    "delices, bonheur"
+   ],
+   "lecons": [
+    "T1-EXPR-L1",
+    "T1-LECT-U4-L2"
+   ]
+  },
+  {
+   "ar": "طُلّابٌ",
+   "cat": [
+    "pluriel",
+    "nom"
+   ],
+   "fr": [
+    "etudiants (pluriel)",
+    "etudiants, eleves (pluriel)",
+    "etudiants"
+   ],
+   "lecons": [
+    "T1-EXPR-L2",
+    "T1-GRAM-L13",
+    "T1-GRAM-L21",
+    "T1-GRAM-L22",
+    "T1-LECT-U1-L2"
+   ]
+  },
+  {
+   "ar": "هُنَّ",
+   "cat": [
+    "pronom",
+    "suffixe possessif"
+   ],
+   "fr": [
+    "elles",
+    "leur (fem.) (suffixe)"
+   ],
+   "lecons": [
+    "T1-EXPR-L2",
+    "T1-GRAM-L13"
+   ]
+  },
+  {
+   "ar": "هُمْ",
+   "cat": [
+    "pronom",
+    "suffixe possessif"
+   ],
+   "fr": [
+    "ils",
+    "ils, eux",
+    "leur, leurs (suffixe)"
+   ],
+   "lecons": [
+    "T1-EXPR-L2",
+    "T1-GRAM-L13"
+   ]
+  },
+  {
+   "ar": "مِنْ",
+   "cat": [
+    "preposition",
+    "particule"
+   ],
+   "fr": [
+    "de",
+    "de (provenance)",
+    "de (origine)"
+   ],
+   "lecons": [
+    "T1-EXPR-L2",
+    "T1-GRAM-L4",
+    "T1-LECT-U1-L1"
+   ]
+  },
+  {
+   "ar": "فَقِيرٌ",
+   "cat": [
+    "nom",
+    "adjectif"
+   ],
+   "fr": [
+    "pauvre"
+   ],
+   "lecons": [
+    "T1-EXPR-L3",
+    "T1-GRAM-L3",
+    "T1-GRAM-L22"
+   ]
+  },
+  {
+   "ar": "الَّذِي",
+   "cat": [
+    "pronom",
+    "pronom relatif"
+   ],
+   "fr": [
+    "qui, que (relatif masculin)",
+    "qui, celui qui (relatif masculin)"
+   ],
+   "lecons": [
+    "T1-EXPR-L3",
+    "T1-GRAM-L9"
+   ]
+  },
+  {
+   "ar": "مَعِي",
+   "cat": [
+    "expression",
+    "preposition"
+   ],
+   "fr": [
+    "avec moi, j'ai",
+    "avec moi"
+   ],
+   "lecons": [
+    "T1-EXPR-L4",
+    "T1-LECT-U2-L2"
+   ]
+  },
+  {
+   "ar": "مَرِيضٌ",
+   "cat": [
+    "nom",
+    "adjectif"
+   ],
+   "fr": [
+    "malade, patient",
+    "malade"
+   ],
+   "lecons": [
+    "T1-EXPR-L6",
+    "T1-GRAM-L3",
+    "T1-GRAM-L23",
+    "T1-LECT-U6-L2",
+    "T1-LECT-U10-L2"
+   ]
+  },
+  {
+   "ar": "لِأَشْتَرِيَ",
+   "cat": [
+    "expression",
+    "verbe"
+   ],
+   "fr": [
+    "afin d'acheter"
+   ],
+   "lecons": [
+    "T1-EXPR-L10",
+    "T1-LECT-U10-L1"
+   ]
+  },
+  {
+   "ar": "عِيدُ الفِطْرِ",
+   "cat": [
+    "nom propre",
+    "expression"
+   ],
+   "fr": [
+    "l'Aid al-Fitr (fete de la fin du jeune)",
+    "fete de la rupture du jeune"
+   ],
+   "lecons": [
+    "T1-EXPR-L11",
+    "T1-GRAM-L18"
+   ]
+  },
+  {
+   "ar": "أَيْنَ",
+   "cat": [
+    "interrogatif",
+    "particule"
+   ],
+   "fr": [
+    "ou ?",
+    "ou"
+   ],
+   "lecons": [
+    "T1-GRAM-L4",
+    "T1-GRAM-L23",
+    "T1-LECT-U4-L1",
+    "T1-LECT-U1-L1"
+   ]
+  },
+  {
+   "ar": "مِنْ أَيْنَ",
+   "cat": [
+    "interrogatif",
+    "expression"
+   ],
+   "fr": [
+    "d'ou ?",
+    "d'ou"
+   ],
+   "lecons": [
+    "T1-GRAM-L4",
+    "T1-GRAM-L23",
+    "T1-LECT-U1-L1"
+   ]
+  },
+  {
+   "ar": "أَحَدٌ",
+   "cat": [
+    "pronom indefini",
+    "nom"
+   ],
+   "fr": [
+    "quelqu'un ; (apres negation) personne",
+    "quelqu'un, personne (apres negation)",
+    "quelqu'un, personne"
+   ],
+   "lecons": [
+    "T1-GRAM-L11",
+    "T1-LECT-U3-L2",
+    "T1-LECT-U4-L2"
+   ]
+  },
+  {
+   "ar": "صالِحٌ",
+   "cat": [
+    "adjectif",
+    "nom propre"
+   ],
+   "fr": [
+    "pieux, vertueux, bon",
+    "Salih (prenom masculin)"
+   ],
+   "lecons": [
+    "T1-GRAM-L21",
+    "T1-LECT-U4-L1",
+    "T1-LECT-U5-L1",
+    "T1-LECT-U7-L1"
+   ]
+  },
+  {
+   "ar": "مَنْ",
+   "cat": [
+    "interrogatif",
+    "pronom"
+   ],
+   "fr": [
+    "qui ?",
+    "celui qui (relatif) ; qui ?"
+   ],
+   "lecons": [
+    "T1-GRAM-L23",
+    "T1-LECT-U4-L2"
+   ]
+  },
+  {
+   "ar": "أَوَّلُ",
+   "cat": [
+    "adjectif",
+    "nom"
+   ],
+   "fr": [
+    "premier (devant un nom)",
+    "premier, debut"
+   ],
+   "lecons": [
+    "T1-LECT-U3-L2",
+    "T1-LECT-U10-L2"
+   ]
+  }
+ ]
+}

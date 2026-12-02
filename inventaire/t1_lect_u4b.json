@@ -1,0 +1,351 @@
+{
+ "_description": "Lecture T1, unite 4, lecon 2 (pdf 26-28). Pas d'encadre.",
+ "fiches": [
+  {
+   "id": "T1-LECT-U4-L2",
+   "livre": "T1 lecture",
+   "unite": "4",
+   "titre_ar": "القُرْآنُ الكَرِيمُ",
+   "titre_fr": "Le noble Coran",
+   "pages_pdf": [
+    26,
+    28
+   ],
+   "forme": "texte court d'environ 10 lignes (presentation du Coran, deux hadiths et une citation coranique, sources en notes) + 5 exercices",
+   "notions": [
+    "presentation du Coran : livre d'Allah, descendu par l'intermediaire de Jibril sur le Prophete, avertit du chatiment et annonce la recompense ; recits des nations passees et histoires des prophetes",
+    "le texte cite deux hadiths (sources en notes de bas de page : Sahih al-Bukhari, livre 66, chapitre 21 ; ad-Darimi, chapitre des merites du Coran) et deux versets de la sourate des djinns",
+    "idees : la meilleure personne est celle qui apprend et enseigne le Coran ; chaque lettre lue vaut une bonne action, multipliee par dix",
+    "verbes a l'inaccompli : يُنْذِرُ, يُبَشِّرُ, يَقْرَأُ, يَهْدِي",
+    "mots interrogatifs avec preposition : مِمَّ (de quoi ?), بِمَ (par quoi ? de quoi ?) ; ما جَزاءُ مَنْ ... ؟ (quelle est la recompense de celui qui ... ?)",
+    "pluriels irreguliers du vocabulaire coranique : أُمَمٌ, أَنْبِياءُ, قَصَصٌ, أَخْبارٌ, حَسَناتٌ, حُرُوفٌ",
+    "exercice 4 : antonymes (عَذابٌ / يَهْدِي / النّارُ)",
+    "exercice 5 : remettre en ordre 3 phrases sur le Coran"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "كِتابٌ",
+     "fr": "livre",
+     "cat": "nom"
+    },
+    {
+     "ar": "نَزَلَ",
+     "fr": "il est descendu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "جِبْرِيلُ",
+     "fr": "Jibril (Gabriel)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الأَمِينُ",
+     "fr": "le digne de confiance",
+     "cat": "nom"
+    },
+    {
+     "ar": "النَّبِيُّ الأُمِّيُّ",
+     "fr": "le Prophete illettre",
+     "cat": "expression"
+    },
+    {
+     "ar": "عَلَيْهِ السَّلامُ",
+     "fr": "paix sur lui",
+     "cat": "expression"
+    },
+    {
+     "ar": "يُنْذِرُ",
+     "fr": "il avertit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يُبَشِّرُ",
+     "fr": "il annonce une bonne nouvelle",
+     "cat": "verbe"
+    },
+    {
+     "ar": "النّاسُ",
+     "fr": "les gens",
+     "cat": "nom"
+    },
+    {
+     "ar": "عَذابٌ",
+     "fr": "chatiment",
+     "cat": "nom"
+    },
+    {
+     "ar": "جَهَنَّمُ",
+     "fr": "la Geenne, l'enfer",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "النّارُ",
+     "fr": "le feu",
+     "cat": "nom"
+    },
+    {
+     "ar": "نَعِيمٌ",
+     "fr": "delices, bonheur",
+     "cat": "nom"
+    },
+    {
+     "ar": "الجَنَّةُ",
+     "fr": "le Paradis",
+     "cat": "nom"
+    },
+    {
+     "ar": "خَبَرٌ",
+     "fr": "nouvelle, information",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَخْبارٌ",
+     "fr": "nouvelles (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : خَبَرٌ"
+    },
+    {
+     "ar": "أُمَّةٌ",
+     "fr": "communaute, nation",
+     "cat": "nom"
+    },
+    {
+     "ar": "أُمَمٌ",
+     "fr": "nations (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : أُمَّةٌ"
+    },
+    {
+     "ar": "سابِقٌ",
+     "fr": "passe, precedent",
+     "cat": "adjectif",
+     "note": "feminin pluriel dans le texte : السّابِقَةُ"
+    },
+    {
+     "ar": "قِصَّةٌ",
+     "fr": "histoire, recit",
+     "cat": "nom"
+    },
+    {
+     "ar": "قَصَصٌ",
+     "fr": "histoires, recits (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : قِصَّةٌ"
+    },
+    {
+     "ar": "نَبِيٌّ",
+     "fr": "prophete",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَنْبِياءُ",
+     "fr": "prophetes (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : نَبِيٌّ"
+    },
+    {
+     "ar": "مُرْسَلُونَ",
+     "fr": "envoyes (pluriel masculin)",
+     "cat": "pluriel",
+     "note": "dans الأَنْبِياءِ وَالمُرْسَلِينَ"
+    },
+    {
+     "ar": "خَيْرٌ",
+     "fr": "meilleur, bien",
+     "cat": "adjectif",
+     "note": "dans خَيْرُكُمْ"
+    },
+    {
+     "ar": "تَعَلَّمَ",
+     "fr": "il a appris",
+     "cat": "verbe"
+    },
+    {
+     "ar": "عَلَّمَ",
+     "fr": "il a enseigne",
+     "cat": "verbe"
+    },
+    {
+     "ar": "قَرَأَ",
+     "fr": "il a lu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَقْرَأُ",
+     "fr": "il lit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "حَرْفٌ",
+     "fr": "lettre",
+     "cat": "nom"
+    },
+    {
+     "ar": "حُرُوفٌ",
+     "fr": "lettres (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : حَرْفٌ"
+    },
+    {
+     "ar": "حَسَنَةٌ",
+     "fr": "bonne action",
+     "cat": "nom"
+    },
+    {
+     "ar": "حَسَناتٌ",
+     "fr": "bonnes actions (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : حَسَنَةٌ"
+    },
+    {
+     "ar": "عَشْرٌ",
+     "fr": "dix (devant un nom feminin)",
+     "cat": "nombre",
+     "note": "dans بِعَشْرِ أَمْثالِها"
+    },
+    {
+     "ar": "مِثْلٌ",
+     "fr": "pareil, equivalent",
+     "cat": "nom",
+     "note": "pluriel : أَمْثالٌ"
+    },
+    {
+     "ar": "أَمْثالٌ",
+     "fr": "equivalents (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : مِثْلٌ"
+    },
+    {
+     "ar": "جَزاءٌ",
+     "fr": "recompense, retribution",
+     "cat": "nom"
+    },
+    {
+     "ar": "مِمَّ",
+     "fr": "de quoi ?",
+     "cat": "interrogatif",
+     "note": "مِنْ + ما"
+    },
+    {
+     "ar": "بِمَ",
+     "fr": "par quoi ? de quoi ?",
+     "cat": "interrogatif",
+     "note": "بِ + ما"
+    },
+    {
+     "ar": "مَنْ",
+     "fr": "celui qui (relatif) ; qui ?",
+     "cat": "pronom"
+    },
+    {
+     "ar": "الجِنُّ",
+     "fr": "les djinns",
+     "cat": "nom"
+    },
+    {
+     "ar": "سَمِعَ",
+     "fr": "il a entendu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "سَمِعْنا",
+     "fr": "nous avons entendu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "عَجَبٌ",
+     "fr": "merveille, chose etonnante",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَهْدِي",
+     "fr": "il guide",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الرُّشْدُ",
+     "fr": "la droiture, le bon chemin",
+     "cat": "nom"
+    },
+    {
+     "ar": "آمَنَ",
+     "fr": "il a cru",
+     "cat": "verbe"
+    },
+    {
+     "ar": "آمَنّا",
+     "fr": "nous avons cru",
+     "cat": "verbe"
+    },
+    {
+     "ar": "نُشْرِكُ",
+     "fr": "nous associons (a Allah)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "رَبٌّ",
+     "fr": "Seigneur",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَحَدٌ",
+     "fr": "quelqu'un, personne",
+     "cat": "nom"
+    },
+    {
+     "ar": "عِنْدَما",
+     "fr": "lorsque",
+     "cat": "conjonction"
+    },
+    {
+     "ar": "قالَتِ",
+     "fr": "elle a dit (feminin ; sujet الجِنُّ)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "سُورَةٌ",
+     "fr": "sourate",
+     "cat": "nom"
+    },
+    {
+     "ar": "آيَةٌ",
+     "fr": "verset",
+     "cat": "nom"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "vrai / faux (صحيح أو خطأ) : phrases dictees par le professeur (مرشد المعلم), non imprimees",
+     "items": 0
+    },
+    {
+     "n": 2,
+     "type": "repondre a 4 questions sur le texte (reponse complete)",
+     "items": 4
+    },
+    {
+     "n": 3,
+     "type": "donner le pluriel de 6 singuliers : خبر, أمة, قصة, نبي, حسنة, حرف",
+     "items": 6
+    },
+    {
+     "n": 4,
+     "type": "donner un antonyme pour 3 mots : عذاب, يهدي, النار",
+     "items": 3
+    },
+    {
+     "n": 5,
+     "type": "remettre en ordre les mots de 3 phrases",
+     "items": 3
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : texte (pdf p. 26) lu a 100 dpi ; voyelles des deux hadiths et de la citation coranique non recopiees dans les fiches",
+    "NOTE (texte non repris dans l'application ; sans effet sur les entrees) : références en notes de bas de page (pdf p. 28) : 'كتاب ٦٦ باب ٢١' et 'الدارمي - باب فضائل القرآن' lues a 100 dpi",
+    "exercice 3 : le livre ne donne pas les reponses ; les pluriels attendus ne sont pas imprimes",
+    "VERIFIE AU ZOOM : pdf p. 26 a 200 dpi : imprime « قَالَتِ الجِنُّ » (verbe au feminin) ; conforme"
+   ]
+  }
+ ]
+}

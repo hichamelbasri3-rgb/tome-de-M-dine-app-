@@ -1,0 +1,566 @@
+{
+  "_description": "Lecture T1, unite 9 (pdf 52-58, haut de page). Pas d'encadre.",
+  "fiches": [
+    {
+      "id": "T1-LECT-U9-L1",
+      "livre": "T1 lecture",
+      "unite": "9",
+      "titre_ar": "لُغَةُ القُرْآنِ",
+      "titre_fr": "La langue du Coran",
+      "pages_pdf": [
+        52,
+        54
+      ],
+      "forme": "dialogue entre un enseignant et un etudiant (7 repliques) + 3 exercices",
+      "notions": [
+        "demander et dire ou l'on etudie : أَيْنَ تَدْرُسُ؟ / أَدْرُسُ فِي شُعْبَةِ اللُّغَةِ العَرَبِيَّةِ",
+        "exprimer le but avec لِـ + subjonctif : أَدْرُسُ اللُّغَةَ العَرَبِيَّةَ لِأَفْهَمَ لُغَةَ القُرْآنِ الكَرِيمِ والحَدِيثِ الشَّرِيفِ",
+        "la langue arabe est la langue des sciences islamiques et aujourd'hui une langue mondiale",
+        "reponse d'approbation : أَجَلْ ; souhait final : وَفَّقَكَ اللهُ",
+        "exercice 2 : relier deux phrases avec لِـ comme dans le modele (4 couples)",
+        "exercice 3 : dialogue libre : demander a son voisin le lieu, le type et la raison de ses etudes"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "تَدْرُسُ",
+          "fr": "tu etudies (masculin)",
+          "cat": "verbe"
+        },
+        {
+          "ar": "أَدْرُسُ",
+          "fr": "j'etudie",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يَدْرُسُ",
+          "fr": "il etudie",
+          "cat": "verbe"
+        },
+        {
+          "ar": "شُعْبَةُ اللُّغَةِ العَرَبِيَّةِ",
+          "fr": "la section de langue arabe",
+          "cat": "expression"
+        },
+        {
+          "ar": "لِماذا",
+          "fr": "pourquoi ?",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "لِأَفْهَمَ",
+          "fr": "afin de comprendre",
+          "cat": "verbe",
+          "note": "لِـ + subjonctif"
+        },
+        {
+          "ar": "أَفْهَمُ",
+          "fr": "je comprends",
+          "cat": "verbe"
+        },
+        {
+          "ar": "لُغَةٌ",
+          "fr": "langue",
+          "cat": "nom"
+        },
+        {
+          "ar": "لُغَةُ القُرْآنِ",
+          "fr": "la langue du Coran",
+          "cat": "expression"
+        },
+        {
+          "ar": "الحَدِيثُ الشَّرِيفُ",
+          "fr": "le noble hadith",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَجَلْ",
+          "fr": "oui, effectivement",
+          "cat": "particule"
+        },
+        {
+          "ar": "عِلْمٌ",
+          "fr": "science",
+          "cat": "nom"
+        },
+        {
+          "ar": "عُلُومٌ",
+          "fr": "sciences (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : عِلْمٌ"
+        },
+        {
+          "ar": "الإِسْلامِيَّةُ",
+          "fr": "islamiques (feminin)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "لُغَةُ العُلُومِ الإِسْلامِيَّةِ",
+          "fr": "la langue des sciences islamiques",
+          "cat": "expression"
+        },
+        {
+          "ar": "اليَوْمَ",
+          "fr": "aujourd'hui",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "عالَمِيٌّ",
+          "fr": "mondial",
+          "cat": "adjectif",
+          "note": "feminin dans le texte : عالَمِيَّةٌ"
+        },
+        {
+          "ar": "أُحِبُّ",
+          "fr": "j'aime",
+          "cat": "verbe"
+        },
+        {
+          "ar": "وَفَّقَكَ اللهُ",
+          "fr": "qu'Allah te donne la reussite",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَدْخُلُ",
+          "fr": "j'entre",
+          "cat": "verbe"
+        },
+        {
+          "ar": "المَكْتَبَةُ",
+          "fr": "la bibliotheque",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَقْرَأُ",
+          "fr": "je lis",
+          "cat": "verbe"
+        },
+        {
+          "ar": "الصَّحِيفَةُ",
+          "fr": "le journal",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَفْتَحُ",
+          "fr": "j'ouvre",
+          "cat": "verbe"
+        },
+        {
+          "ar": "البابُ",
+          "fr": "la porte",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَخْرُجُ",
+          "fr": "je sors",
+          "cat": "verbe"
+        },
+        {
+          "ar": "مِنَ الفَصْلِ",
+          "fr": "de la classe",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَرْكَبُ",
+          "fr": "je monte (dans un vehicule)",
+          "cat": "verbe"
+        },
+        {
+          "ar": "الطّائِرَةُ",
+          "fr": "l'avion",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَذْهَبُ",
+          "fr": "je vais",
+          "cat": "verbe"
+        },
+        {
+          "ar": "الرِّياضُ",
+          "fr": "Riyad",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "المُسْتَشْفى",
+          "fr": "l'hopital",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَزُورُ",
+          "fr": "je rends visite a",
+          "cat": "verbe"
+        },
+        {
+          "ar": "صَدِيقِي",
+          "fr": "mon ami",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَكانٌ",
+          "fr": "lieu",
+          "cat": "nom"
+        },
+        {
+          "ar": "دِراسَةٌ",
+          "fr": "etude",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَكانُ دِراسَتِهِ",
+          "fr": "le lieu de ses etudes",
+          "cat": "expression"
+        },
+        {
+          "ar": "نَوْعٌ",
+          "fr": "type, genre",
+          "cat": "nom"
+        },
+        {
+          "ar": "نَوْعُ دِراسَتِهِ",
+          "fr": "le type de ses etudes",
+          "cat": "expression"
+        },
+        {
+          "ar": "سَبَبٌ",
+          "fr": "cause, raison",
+          "cat": "nom"
+        },
+        {
+          "ar": "سَبَبُ دِراسَتِهِ",
+          "fr": "la raison de ses etudes",
+          "cat": "expression"
+        },
+        {
+          "ar": "مادَّةٌ",
+          "fr": "matiere (scolaire)",
+          "cat": "nom"
+        },
+        {
+          "ar": "تِلْكَ",
+          "fr": "celle-la",
+          "cat": "demonstratif"
+        },
+        {
+          "ar": "صَلاحٌ",
+          "fr": "Salah (prenom masculin)",
+          "cat": "nom propre"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre a 4 questions sur le dialogue (reponse complete) : أين يدرس صلاح / ماذا يدرس / لماذا يدرس اللغة العربية / لماذا تدرس اللغة العربية",
+          "items": 4
+        },
+        {
+          "n": 2,
+          "type": "relier deux phrases avec لِـ comme dans l'exemple (أَدْرُسُ العَرَبِيَّةَ + أَفْهَمُ القُرْآنَ → أَدْرُسُ العَرَبِيَّةَ لِأَفْهَمَ القُرْآنَ) ; 4 couples",
+          "items": 4
+        },
+        {
+          "n": 3,
+          "type": "poser a son voisin 3 questions (lieu, type, raison de ses etudes)",
+          "items": 3
+        }
+      ],
+      "a_verifier": [
+        "VERIFIE AU ZOOM : pdf p. 52 a 200 dpi : imprime « لِأَفْهَمَ » et « لُغَةٌ عالَمِيَّةٌ » ; conformes",
+        "'أَجَلْ' : imprime أَجَلْ، إِنَّ ... avec virgule ; sens 'oui, effectivement' d'apres le contexte",
+        "'الصَّحِيفَةُ' : imprime الصَّحِيفَةَ dans le couple ex. 2",
+        "exercice 2 : le modele est a la fois en pdf p. 53 (modele) et p. 54 (4 couples)"
+      ]
+    },
+    {
+      "id": "T1-LECT-U9-L2",
+      "livre": "T1 lecture",
+      "unite": "9",
+      "titre_ar": "اللُّغَةُ العَرَبِيَّةُ",
+      "titre_fr": "La langue arabe",
+      "pages_pdf": [
+        55,
+        58
+      ],
+      "forme": "texte court d'environ 9 lignes en 3 paragraphes (temoignage d'un etudiant malaisien) + 4 exercices",
+      "notions": [
+        "temoignage a la 1re personne : un etudiant malaisien arrive il y a quatre ans pour etudier l'arabe et les sciences islamiques",
+        "present de la 1re personne du singulier : أَتَكَلَّمُ, أَقْرَأُ, أَفْهَمُ, أَحْفَظُ ; passe de la 1re personne : جِئْتُ, دَرَسْتُ",
+        "branches de l'etude de la langue arabe : lecture, grammaire (النَّحْوُ), morphologie (الصَّرْفُ), expression (التَّعْبِيرُ), dictee (الإِمْلاءُ)",
+        "mots de liaison : كَذلِكَ (de meme), قَبْلَ + nombre + annees",
+        "adjectifs de relation (nisba) formes a partir de noms de pays : هِنْدِيٌّ, صِينِيٌّ, مالِيزِيٌّ",
+        "exercice 3 : remplacer un adjectif de nationalite en suivant deux modeles, avec 8 pays (الأردن, تركيا, السنغال, اليابان, الكمرون, فرنسا, باكستان, إندونيسيا)",
+        "exercice 4 : choisir le mot qui convient parmi trois propositions (4 phrases)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "يَقُولُ",
+          "fr": "il dit",
+          "cat": "verbe"
+        },
+        {
+          "ar": "مالِيزِيٌّ",
+          "fr": "malaisien",
+          "cat": "adjectif",
+          "note": "nisba de مالِيزِيا"
+        },
+        {
+          "ar": "جِئْتُ",
+          "fr": "je suis venu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "جاءَ",
+          "fr": "il est venu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "سَنَةٌ",
+          "fr": "annee",
+          "cat": "nom"
+        },
+        {
+          "ar": "سَنَواتٌ",
+          "fr": "annees (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : سَنَةٌ"
+        },
+        {
+          "ar": "قَبْلَ أَرْبَعِ سَنَواتٍ",
+          "fr": "il y a quatre ans",
+          "cat": "expression"
+        },
+        {
+          "ar": "لِأَدْرُسَ",
+          "fr": "afin d'etudier",
+          "cat": "verbe",
+          "note": "لِـ + subjonctif"
+        },
+        {
+          "ar": "الإِسْلامِيَّةُ",
+          "fr": "islamiques",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "أَتَكَلَّمُ",
+          "fr": "je parle",
+          "cat": "verbe"
+        },
+        {
+          "ar": "جَيِّداً",
+          "fr": "bien (adverbe)",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "الكُتُبُ العَرَبِيَّةُ",
+          "fr": "les livres arabes",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَحْفَظُ",
+          "fr": "je memorise",
+          "cat": "verbe"
+        },
+        {
+          "ar": "حَفِظَ",
+          "fr": "il a memorise",
+          "cat": "verbe"
+        },
+        {
+          "ar": "فَهِمَ",
+          "fr": "il a compris",
+          "cat": "verbe"
+        },
+        {
+          "ar": "حَدِيثٌ",
+          "fr": "hadith, propos",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَحادِيثُ",
+          "fr": "hadiths (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : حَدِيثٌ"
+        },
+        {
+          "ar": "كَذلِكَ",
+          "fr": "de meme, aussi",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "ذلِكَ",
+          "fr": "cela",
+          "cat": "demonstratif"
+        },
+        {
+          "ar": "تِلْكَ",
+          "fr": "celle-la",
+          "cat": "demonstratif"
+        },
+        {
+          "ar": "دَرَسْتُ",
+          "fr": "j'ai etudie",
+          "cat": "verbe"
+        },
+        {
+          "ar": "فَرْعٌ",
+          "fr": "branche",
+          "cat": "nom"
+        },
+        {
+          "ar": "فُرُوعٌ",
+          "fr": "branches (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : فَرْعٌ"
+        },
+        {
+          "ar": "قِراءَةٌ",
+          "fr": "lecture",
+          "cat": "nom"
+        },
+        {
+          "ar": "النَّحْوُ",
+          "fr": "la grammaire (syntaxe)",
+          "cat": "nom"
+        },
+        {
+          "ar": "الصَّرْفُ",
+          "fr": "la morphologie (conjugaison et derivation)",
+          "cat": "nom"
+        },
+        {
+          "ar": "التَّعْبِيرُ",
+          "fr": "l'expression",
+          "cat": "nom"
+        },
+        {
+          "ar": "الإِمْلاءُ",
+          "fr": "la dictee, l'orthographe",
+          "cat": "nom"
+        },
+        {
+          "ar": "الأُرْدُنُّ",
+          "fr": "Jordanie",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "تُرْكِيا",
+          "fr": "Turquie",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "السِّنِغالُ",
+          "fr": "Senegal",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "اليابانُ",
+          "fr": "Japon",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "الكَمِرُونُ",
+          "fr": "Cameroun",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "فَرَنْسا",
+          "fr": "France",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "باكِسْتانُ",
+          "fr": "Pakistan",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "إِنْدُونِيسِيا",
+          "fr": "Indonesie",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "الصِّينُ",
+          "fr": "Chine",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "مالِيزِيا",
+          "fr": "Malaisie",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "هِنْدِيٌّ",
+          "fr": "indien",
+          "cat": "adjectif",
+          "note": "nisba de الهِنْدُ"
+        },
+        {
+          "ar": "صِينِيٌّ",
+          "fr": "chinois",
+          "cat": "adjectif",
+          "note": "nisba de الصِّينُ"
+        },
+        {
+          "ar": "جِئْتُ إِلى هُنا",
+          "fr": "je suis venu ici",
+          "cat": "expression"
+        },
+        {
+          "ar": "ساعَةٌ",
+          "fr": "heure",
+          "cat": "nom"
+        },
+        {
+          "ar": "بَعْدَ",
+          "fr": "apres",
+          "cat": "preposition"
+        },
+        {
+          "ar": "قَبْلَ",
+          "fr": "avant",
+          "cat": "preposition"
+        },
+        {
+          "ar": "الآنَ",
+          "fr": "maintenant",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "مَتَى",
+          "fr": "quand ?",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "عَلِيٌّ",
+          "fr": "Ali (prenom masculin)",
+          "cat": "nom propre"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "dire 'صحيح' ou 'خطأ' pour des phrases dictees par le professeur (مرشد المعلم), non imprimees",
+          "items": 0
+        },
+        {
+          "n": 2,
+          "type": "repondre a 3 questions sur le texte (reponse complete) : متى جاء علي / هل فهم القرآن / ماذا درس من فروع اللغة",
+          "items": 3
+        },
+        {
+          "n": 3,
+          "type": "remplacer le pays dans 2 modeles (الصين → صيني ; ماليزيا → ماليزي) puis ecrire l'adjectif de nationalite pour 8 pays",
+          "items": 8
+        },
+        {
+          "n": 4,
+          "type": "choisir le(s) mot(s) correct(s) parmi trois propositions et le(s) marquer (صح) ; 4 phrases",
+          "items": 4
+        }
+      ],
+      "a_verifier": [
+        "VERIFIE AU ZOOM : pdf p. 55 a 200 dpi : imprime « طالبٌ ماليزِيٌّ » ; « الكمرون » est imprime sans voyelles (voyelles de l'entree : de moi)",
+        "exercice 3 : les 4 premiers pays (الأردن, تركيا, السنغال, اليابان) sont sur pdf p. 56-57 ; les 4 derniers sur pdf p. 57",
+        "exercice 4 : l'enonce des propositions de l'item 3 (ذلك / كذلك / تلك) est a cheval sur pdf pp. 57-58",
+        "les voyelles des noms de pays sont celles du livre (imprimees) ou de moi quand le livre les imprime sans voyelles"
+      ]
+    }
+  ]
+}

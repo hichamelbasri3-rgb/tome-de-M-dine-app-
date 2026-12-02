@@ -1,0 +1,1394 @@
+{
+  "_description": "Expression T2, unites 2 a 4 (pdf 11-26) : « comment passes-tu ton temps ? » (journee de l'etudiant), « le mois de Ramadan », « l'Aid ». Meme structure que l'unite 1 : questions-reponses, phrases a trous, reordonnancement de mots, appariement, mises en situation, redaction finale, puis liste de mots. Aucun corrige n'est imprime. Les pages sont lues a 100 dpi sans zoom ; les voyelles non imprimees sont ajoutees par moi ; textes non recopies.",
+  "fiches": [
+    {
+      "id": "T2-EXPR-U2",
+      "livre": "T2 expression",
+      "unite": "2",
+      "titre_ar": "كَيْفَ تَقْضِي وَقْتَكَ ؟",
+      "titre_fr": "Unite 2 : comment passes-tu ton temps ? (la journee de l'etudiant)",
+      "pages_pdf": [
+        11,
+        16
+      ],
+      "forme": "7 exercices (pdf pp. 11-14) puis liste de mots (pdf pp. 15-16) ; l'unite 3 s'ouvre au milieu de pdf p. 16",
+      "notions": [
+        "type de tache : decrire sa journee du matin au soir (horaires de priere, cours, repas, revision, sport) ; le sujet de la composition finale est « comment passes-tu ta journee du matin au soir ? »",
+        "exercice 1 : repondre a 4 questions : pourquoi as-tu quitte ton pays pour venir en Arabie saoudite ? que veux-tu etre dans l'avenir et comment atteindras-tu ton espoir ? ou habites-tu et comment vas-tu a ton lieu d'etude ? le temps est-il important dans la vie du musulman ?",
+        "exercice 2 : remettre dans l'ordre quatre series de mots pour former une phrase (dejeuner avec riz, viande ou poisson ; fruits et the apres le dejeuner ; une heure de sommeil au dortoir ; priere de l'apres-midi a la mosquee en groupe)",
+        "exercice 3 : completer sept phrases decrivant une journee-type : ablutions avant l'aube et priere du matin en groupe, retour au dortoir, lecture, petit-dejeuner, bus de l'universite, cours a une heure fixe, pause, bibliotheque, repas a midi, priere de l'apres-midi, revision, sommeil",
+        "exercice 4 : apparier 5 questions a 5 reponses : que fais-tu apres le petit-dejeuner ? quand entres-tu en classe ? comment vas-tu a l'universite ? que fais-tu en classe ? que fais-tu si tu n'as pas compris la lecon ? ; reponses non imprimees comme corrige ; l'appariement est a faire par l'eleve",
+        "exercice 5 : ecrire deux phrases sur chacun de quatre lieux : la mosquee, le restaurant, la pause, le dortoir",
+        "exercice 6 : repondre a 6 questions : quand te reveilles-tu et que fais-tu apres la priere du matin ? quand commencent les cours du matin et comment viens-tu a l'universite ? quand est la pause et quand finissent les cours du matin chaque jour ? ou pries-tu la priere de midi et ou prends-tu le dejeuner ? que fais-tu avant la priere de l'apres-midi et apres ? que fais-tu apres la priere du soir ?",
+        "exercice 7 : composition guidee « comment passes-tu ta journee du matin au soir ? » a partir des reponses precedentes",
+        "formes verbales imprimees : أَتَوَضَّأُ, أَطَّلِعُ ou أُطالِعُ (a confirmer), تَسْكُنُ, تَذْهَبُ, تَتَناوَلُ, تُصَلِّي, تَسْتَيْقِظُ, تَبْدَأُ, تَنْتَهِي, تَحْضُرُ ; une forme de l'ordre : أَنْتَبِهُ, أَدْخُلُ ; les moments : قُبَيْلَ الفَجْرِ, بُعَيْدَ أَذانِ الظُّهْرِ, بَعْدَ العَصْرِ",
+        "liste de mots : le temps : ماضٍ, حاضِرٌ, مُسْتَقْبَلٌ ; les moments de la journee : الفَجْرُ, الضُّحَى, الظُّهْرُ, المَغْرِبُ, العِشاءُ, السَّحَرُ ; les trois repas et leurs aliments : الزُّبْدُ, الجُبْنُ, الزَّيْتُونُ, البَيْضُ المَسْلُوقُ, البَيْضُ المَقْلِيُّ ; les sports : كُرَةُ السَّلَّةِ, كُرَةُ القَدَمِ, الكُرَةُ الطّائِرَةُ ; verbes de cuisine : طَبَخَ, سَلَقَ, شَوَى ; les verbes des repas : أَفْطَرَ, تَغَدَّى, تَعَشَّى ; tournure : تارَةً ... وَتارَةً"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "قَضَى",
+          "fr": "il a passe (du temps)",
+          "cat": "verbe",
+          "note": "present : يَقْضِي ; imprime : تَقْضِي وَقْتَكَ, تَقْضِي يَوْمَكَ"
+        },
+        {
+          "ar": "يَوْمٌ",
+          "fr": "jour",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَرَكَ",
+          "fr": "il a quitte, il a laisse",
+          "cat": "verbe",
+          "note": "present : يَتْرُكُ ; imprime : تَرَكْتَ بِلادَكَ"
+        },
+        {
+          "ar": "بَلَدٌ",
+          "fr": "pays, ville",
+          "cat": "nom"
+        },
+        {
+          "ar": "بُلْدانٌ",
+          "fr": "pays",
+          "cat": "pluriel",
+          "note": "singulier : بَلَدٌ ; imprime : ج بُلْدان, بِلاد"
+        },
+        {
+          "ar": "بِلادٌ",
+          "fr": "pays, contrees",
+          "cat": "pluriel",
+          "note": "singulier : بَلَدٌ ; imprime : بِلادَكَ"
+        },
+        {
+          "ar": "المَمْلَكَةُ العَرَبِيَّةُ السُّعُودِيَّةُ",
+          "fr": "le Royaume d'Arabie saoudite",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "مُسْتَقْبَلٌ",
+          "fr": "avenir",
+          "cat": "nom",
+          "note": "imprime : مُسْتَقْبَلِ حَياتِكَ"
+        },
+        {
+          "ar": "حَياةٌ",
+          "fr": "vie",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَمَلٌ",
+          "fr": "espoir, ambition",
+          "cat": "nom",
+          "note": "imprime : أَمَلِكَ"
+        },
+        {
+          "ar": "وَصَلَ إِلَى",
+          "fr": "il est parvenu a, il a atteint",
+          "cat": "expression",
+          "note": "imprime : كَيْفَ تَصِلُ إِلَى أَمَلِكَ"
+        },
+        {
+          "ar": "مَحَلٌّ",
+          "fr": "lieu, endroit",
+          "cat": "nom",
+          "note": "imprime : مَحَلِّ دِراسَتِكِ"
+        },
+        {
+          "ar": "الوَقْتُ",
+          "fr": "le temps",
+          "cat": "nom"
+        },
+        {
+          "ar": "مُهِمٌّ",
+          "fr": "important",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "الأُرُزُّ",
+          "fr": "le riz",
+          "cat": "nom"
+        },
+        {
+          "ar": "اللَّحْمُ",
+          "fr": "la viande",
+          "cat": "nom"
+        },
+        {
+          "ar": "السَّمَكُ",
+          "fr": "le poisson",
+          "cat": "nom"
+        },
+        {
+          "ar": "فاكِهَةٌ",
+          "fr": "fruit",
+          "cat": "nom",
+          "note": "imprime au pluriel : فَواكِهَ"
+        },
+        {
+          "ar": "فَواكِهُ",
+          "fr": "fruits",
+          "cat": "pluriel",
+          "note": "singulier : فاكِهَةٌ"
+        },
+        {
+          "ar": "الشّايُ",
+          "fr": "le the",
+          "cat": "nom"
+        },
+        {
+          "ar": "نامَ",
+          "fr": "il a dormi",
+          "cat": "verbe",
+          "note": "present : يَنامُ ; imprime : أَنامُ"
+        },
+        {
+          "ar": "الجَماعَةُ",
+          "fr": "le groupe ; la priere en groupe",
+          "cat": "nom",
+          "note": "imprime : إِلَى الجَماعَةِ ; مَعَ الجَماعَةِ"
+        },
+        {
+          "ar": "تَوَضَّأَ",
+          "fr": "il a fait ses ablutions",
+          "cat": "verbe",
+          "note": "present : يَتَوَضَّأُ ; imprime : أَتَوَضَّأُ"
+        },
+        {
+          "ar": "قُبَيْلَ",
+          "fr": "peu avant",
+          "cat": "preposition",
+          "note": "imprime : قُبَيْلَ الفَجْرِ"
+        },
+        {
+          "ar": "بُعَيْدَ",
+          "fr": "peu apres",
+          "cat": "preposition",
+          "note": "imprime : بُعَيْدَ أَذانِ الظُّهْرِ"
+        },
+        {
+          "ar": "الأَذانُ",
+          "fr": "l'appel a la priere",
+          "cat": "nom",
+          "note": "imprime : أَذان"
+        },
+        {
+          "ar": "الظُّهْرُ",
+          "fr": "midi ; la priere de midi",
+          "cat": "nom"
+        },
+        {
+          "ar": "العَصْرُ",
+          "fr": "l'apres-midi ; la priere de l'apres-midi",
+          "cat": "nom"
+        },
+        {
+          "ar": "الفَجْرُ",
+          "fr": "l'aube",
+          "cat": "nom"
+        },
+        {
+          "ar": "الضُّحَى",
+          "fr": "le milieu de la matinee",
+          "cat": "nom"
+        },
+        {
+          "ar": "المَغْرِبُ",
+          "fr": "le coucher du soleil ; la priere du soir",
+          "cat": "nom"
+        },
+        {
+          "ar": "السَّحَرُ",
+          "fr": "le petit matin avant l'aube",
+          "cat": "nom"
+        },
+        {
+          "ar": "المَقْصِفُ",
+          "fr": "la cafeteria",
+          "cat": "nom",
+          "note": "imprime « إلى المقصِف » (p. 12) ; fatha du mim de moi"
+        },
+        {
+          "ar": "طالَعَ",
+          "fr": "il a lu, il a consulte",
+          "cat": "verbe",
+          "note": "present : يُطالِعُ ; forme douteuse (أَطَّلِعُ ou أُطالِعُ) ; imprime : أُطالِعُ فِي ... مُفِيدٍ"
+        },
+        {
+          "ar": "مُفِيدٌ",
+          "fr": "utile",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "اِسْتَيْقَظَ",
+          "fr": "il s'est reveille",
+          "cat": "verbe",
+          "note": "present : يَسْتَيْقِظُ ; imprime : لِأَسْتَيْقِظَ ; تَسْتَيْقِظُ"
+        },
+        {
+          "ar": "تَوَجَّهَ",
+          "fr": "il s'est dirige vers",
+          "cat": "verbe",
+          "note": "present : يَتَوَجَّهُ"
+        },
+        {
+          "ar": "تَناوَلَ",
+          "fr": "il a pris (un repas)",
+          "cat": "verbe",
+          "note": "present : يَتَناوَلُ"
+        },
+        {
+          "ar": "اِنْتَبَهَ",
+          "fr": "il a fait attention",
+          "cat": "verbe",
+          "note": "present : يَنْتَبِهُ ; imprime : أَنْتَبِهُ إِلَى شَرْحِ المُدَرِّسِ"
+        },
+        {
+          "ar": "شَرْحٌ",
+          "fr": "explication",
+          "cat": "nom",
+          "note": "imprime : شَرْحُ المُدَرِّسِ"
+        },
+        {
+          "ar": "الزَّمَنُ",
+          "fr": "le temps (periode)",
+          "cat": "nom"
+        },
+        {
+          "ar": "ماضٍ",
+          "fr": "passe (adjectif)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "حاضِرٌ",
+          "fr": "present (adjectif)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "داعِيَةٌ إِلَى اللهِ",
+          "fr": "predicateur, celui qui appelle a Dieu",
+          "cat": "expression"
+        },
+        {
+          "ar": "اللَّيْلُ وَالنَّهارُ",
+          "fr": "la nuit et le jour",
+          "cat": "expression"
+        },
+        {
+          "ar": "وَقْتُ الفَراغِ",
+          "fr": "le temps libre",
+          "cat": "expression"
+        },
+        {
+          "ar": "هِوايَةٌ",
+          "fr": "passe-temps, loisir",
+          "cat": "nom",
+          "note": "imprime : الهِوايَةُ"
+        },
+        {
+          "ar": "المَكْتَبَةُ",
+          "fr": "la bibliotheque",
+          "cat": "nom"
+        },
+        {
+          "ar": "الفُسْحَةُ",
+          "fr": "la pause, la recreation",
+          "cat": "nom",
+          "note": "pluriel imprime : فُسَحٌ"
+        },
+        {
+          "ar": "فُسَحٌ",
+          "fr": "pauses",
+          "cat": "pluriel",
+          "note": "singulier : فُسْحَةٌ"
+        },
+        {
+          "ar": "مَهْجَعٌ",
+          "fr": "dortoir",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَهاجِعُ",
+          "fr": "dortoirs",
+          "cat": "pluriel",
+          "note": "singulier : مَهْجَعٌ"
+        },
+        {
+          "ar": "المَطاعِمُ",
+          "fr": "les restaurants",
+          "cat": "pluriel",
+          "note": "singulier : مَطْعَمٌ"
+        },
+        {
+          "ar": "الفُطُورُ",
+          "fr": "le petit-dejeuner",
+          "cat": "nom",
+          "note": "imprime : الفَطُور"
+        },
+        {
+          "ar": "الزُّبْدُ",
+          "fr": "le beurre",
+          "cat": "nom"
+        },
+        {
+          "ar": "الجُبْنُ",
+          "fr": "le fromage",
+          "cat": "nom"
+        },
+        {
+          "ar": "الزَّيْتُونُ",
+          "fr": "les olives",
+          "cat": "nom"
+        },
+        {
+          "ar": "البَيْضُ المَسْلُوقُ",
+          "fr": "les oeufs durs",
+          "cat": "expression"
+        },
+        {
+          "ar": "البَيْضُ المَقْلِيُّ",
+          "fr": "les oeufs frits",
+          "cat": "expression"
+        },
+        {
+          "ar": "المَلْعَبُ",
+          "fr": "le terrain de sport",
+          "cat": "nom"
+        },
+        {
+          "ar": "مُبارَاةٌ",
+          "fr": "match, rencontre sportive",
+          "cat": "nom",
+          "note": "pluriel imprime : مُبارَيات"
+        },
+        {
+          "ar": "مُبارَيَاتٌ",
+          "fr": "matchs",
+          "cat": "pluriel",
+          "note": "singulier : مُبارَاةٌ"
+        },
+        {
+          "ar": "كُرَةُ السَّلَّةِ",
+          "fr": "le basket-ball",
+          "cat": "expression"
+        },
+        {
+          "ar": "كُرَةُ القَدَمِ",
+          "fr": "le football",
+          "cat": "expression"
+        },
+        {
+          "ar": "الكُرَةُ الطّائِرَةُ",
+          "fr": "le volley-ball",
+          "cat": "expression"
+        },
+        {
+          "ar": "تارَةً ... وَتارَةً",
+          "fr": "tantot ... tantot",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَفْطَرَ",
+          "fr": "il a pris le petit-dejeuner (ou rompu le jeune)",
+          "cat": "verbe",
+          "note": "present : يُفْطِرُ"
+        },
+        {
+          "ar": "تَغَدَّى",
+          "fr": "il a dejeune",
+          "cat": "verbe",
+          "note": "present : يَتَغَدَّى"
+        },
+        {
+          "ar": "تَعَشَّى",
+          "fr": "il a dine",
+          "cat": "verbe",
+          "note": "present : يَتَعَشَّى"
+        },
+        {
+          "ar": "طَبَخَ",
+          "fr": "il a cuisine",
+          "cat": "verbe",
+          "note": "present : يَطْبُخُ"
+        },
+        {
+          "ar": "سَلَقَ",
+          "fr": "il a fait bouillir",
+          "cat": "verbe",
+          "note": "present : يَسْلُقُ"
+        },
+        {
+          "ar": "شَوَى",
+          "fr": "il a grille",
+          "cat": "verbe",
+          "note": "present : يَشْوِي"
+        },
+        {
+          "ar": "الدِّراسَةُ الصَّباحِيَّةُ",
+          "fr": "les cours du matin",
+          "cat": "expression"
+        },
+        {
+          "ar": "حَضَرَ",
+          "fr": "il est venu",
+          "cat": "verbe",
+          "note": "present : يَحْضُرُ ; imprime : تَحْضُرُ إِلَى الجامِعَةِ"
+        },
+        {
+          "ar": "عَمِلَ",
+          "fr": "il a fait, il a travaille",
+          "cat": "verbe",
+          "note": "present : يَعْمَلُ ; imprime : تَعْمَلُ فِي الفَصْلِ"
+        },
+        {
+          "ar": "فَهِمَ",
+          "fr": "il a compris",
+          "cat": "verbe",
+          "note": "present : يَفْهَمُ ; imprime : لَمْ تَفْهَمِ الدَّرْسَ"
+        },
+        {
+          "ar": "طَلَبَ مِنْ",
+          "fr": "il a demande a",
+          "cat": "expression",
+          "note": "imprime : أَطْلُبُ مِنَ المُدَرِّسِ أَنْ يَشْرَحَهُ مَرَّةً أُخْرَى"
+        },
+        {
+          "ar": "شَرَحَ",
+          "fr": "il a explique",
+          "cat": "verbe",
+          "note": "present : يَشْرَحُ"
+        },
+        {
+          "ar": "حَمَلَ",
+          "fr": "il a porte",
+          "cat": "verbe",
+          "note": "present : يَحْمِلُ ; imprime : أَحْمِلُ كُتُبِي"
+        },
+        {
+          "ar": "دَخَلَ",
+          "fr": "il est entre",
+          "cat": "verbe",
+          "note": "present : يَدْخُلُ ; imprime : أَدْخُلُ الفَصْلَ"
+        },
+        {
+          "ar": "الفَصْلُ",
+          "fr": "la classe",
+          "cat": "nom"
+        },
+        {
+          "ar": "الشُّعْبَةُ",
+          "fr": "la section",
+          "cat": "nom"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre a 4 questions (pdf p. 11)",
+          "items": 4
+        },
+        {
+          "n": 2,
+          "type": "remettre dans l'ordre 4 series de mots pour former des phrases (pdf p. 11)",
+          "items": 4
+        },
+        {
+          "n": 3,
+          "type": "completer 7 phrases a trous avec des mots proposes (pdf pp. 12)",
+          "items": 7
+        },
+        {
+          "n": 4,
+          "type": "apparier 5 questions a 5 reponses puis ecrire (pdf p. 13)",
+          "items": 5
+        },
+        {
+          "n": 5,
+          "type": "ecrire deux phrases sur chacun de 4 lieux (pdf pp. 13-14)",
+          "items": 4
+        },
+        {
+          "n": 6,
+          "type": "repondre a 6 questions (pdf p. 14)",
+          "items": 6
+        },
+        {
+          "n": 7,
+          "type": "composition « comment passes-tu ta journee ? » (pdf p. 14)",
+          "items": 1
+        },
+        {
+          "n": 8,
+          "type": "liste de mots : 5 noms (avec pluriel), 4 verbes, mots d'aide sur les repas, les sports et la cuisine (pdf pp. 15-16)",
+          "items": 30
+        }
+      ],
+      "a_verifier": [
+        "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : unite lue a 100 dpi sans zoom ; texte non recopie ; voyelles non imprimees ajoutees par moi",
+        "exercice 3 : certains mots entre parentheses sont partiellement voyelles dans le livre ; 'لَجْنَة – مُسْتَوى' (ex. 2 de l'unite 1) a ete releve dans l'unite 1 ; ici les blancs sont des mots de la routine d'un etudiant",
+        "VERIFIE AU ZOOM : pdf p. 12 a 200 dpi : imprime « المقصِف » (kasra sous le sad, pas de voyelle sur le mim) ; entree corrigee en المَقْصِفُ (fatha du mim de moi)",
+        "VERIFIE AU ZOOM : pdf p. 12 a 200 dpi : exercice 3 (d) imprime « وأُطالِعُ في ... » ; c'est أُطالِعُ (lire, consulter)",
+        "VERIFIE AU ZOOM : pdf p. 15 a 200 dpi : la liste imprime « ماضٍ، وحاضر، ومستقبل » sans voyelle sur le ba ; seul « مُسْتَقْبَلِ حَياتِكَ » est voyelle : l'entree 'مُسْتَقْبِلٌ' (lecture non imprimee) est retiree",
+        "exercice 4 : reponses presentees en colonne desordonnee ; correspondance non imprimee",
+        "'الفُطُورُ' : forme imprimee 'الفَطُور' (fatha) dans la liste de l'unite 1 ; fusionner et garder la forme voyellee confirmee",
+        "'اللَّحْمُ', 'الأُرُزُّ' : releves dans l'exercice 2 (1) ; voyelles ajoutees par moi",
+        "les noms de repas ('الفُطُورُ, الغَداءُ, العَشاءُ') sont repris des unites 1 et 2 ; doublon a fusionner"
+      ]
+    },
+    {
+      "id": "T2-EXPR-U3",
+      "livre": "T2 expression",
+      "unite": "3",
+      "titre_ar": "شَهْرُ رَمَضانَ",
+      "titre_fr": "Unite 3 : le mois de Ramadan",
+      "pages_pdf": [
+        16,
+        22
+      ],
+      "forme": "8 exercices (pdf pp. 16-21) puis liste de mots (pdf pp. 21-22) ; l'unite 4 s'ouvre au milieu de pdf p. 22",
+      "notions": [
+        "type de tache : parler du jeune et de la vie sociale et religieuse du mois de Ramadan ; la composition finale est intitulee « Ramadan, mois du jeune, de la benediction et de la solidarite »",
+        "exercice 1 : repondre a 3 questions : que ressens-tu quand le mois de Ramadan arrive ? quand les musulmans accomplissent-ils la priere des tarawih ? cite un verset et un hadith sur le merite de Ramadan (versets et hadiths non recopies)",
+        "exercice 2 : former 4 phrases a partir d'un tableau de mots en quatre colonnes (Ramadan / la famille / victoire / la rupture du jeune ; la nuit / plus grand / sur la table / l'adoration ; la bataille de Badr / mois / meilleur que / pour les musulmans ; se reunit / la Nuit du Destin / le jeune / mille mois) puis les ecrire (corrige non imprime)",
+        "exercice 3 : completer 7 phrases a trous avec des mots d'une liste de 16 (gafira, chawwal, thawab, cha'ban, nasara, badr, ramadan, al-'icha, le Coran, charabihi, sama, akhir, at-tarawih, ramadan, ta'amihi, al-fitr) : le mois ou le Coran a ete revele ; celui qui jeune Ramadan avec foi ; les tarawih apres la priere du soir ; la recompense du jeuneur qui laisse nourriture et boisson ; la victoire de Badr et la conquete de la Mecque ; le mois qui suit Ramadan (chawwal) ; la zakat al-fitr a la fin du mois",
+        "exercice 4 : citer deux bienfaits de chacune des trois adorations : le jeune, la zakat al-fitr, la priere",
+        "exercice 5 : ecrire deux phrases ou plus sur chacun de quatre sujets : le canon de la rupture du jeune, l'observation du croissant, la lecture du Coran en Ramadan, le repas de l'aube",
+        "exercice 6 : apparier 5 questions a 5 reponses : que prepare la mere pendant le Ramadan ? quel repas les jeuneurs prennent-ils en fin de nuit ? quel est le merite de la Nuit du Destin ? que font certains musulmans pendant les dix derniers jours ? par quoi se termine Ramadan ? ; reponses : se retirer dans les mosquees (i'tikaf), la mere prepare le repas de la rupture, le mois s'acheve avec la fete de la rupture, le repas de la fin de nuit est le suhur, la Nuit du Destin vaut mieux que mille mois ; appariement a faire par l'eleve",
+        "exercice 7 : repondre a 8 questions : aimes-tu Ramadan et pourquoi ? comment les musulmans accueillent-ils Ramadan ? comment passes-tu ton jour de jeune et ta nuit ? quelle est la premiere victoire des musulmans et quand ? par quoi Dieu a-t-il favorise le mois du jeune ? quels sont les bienfaits du jeune ? par quoi se termine Ramadan ? a qui donnes-tu la zakat al-fitr et quel est son effet ?",
+        "exercice 8 : composition « Ramadan, mois du jeune, de la benediction et de la bienveillance mutuelle »",
+        "liste de mots : شَهْرٌ (ج أَشْهُرٌ، شُهُورٌ) ; لَيْلَةٌ (ج لَيالٍ) ; مِدْفَعٌ (ج مَدافِعُ) ; رُؤْيَةُ الهِلالِ ; سُنَّةُ الاعْتِكافِ ; صَلاةُ التَّراوِيحِ ; زَكاةُ الفِطْرِ ; مِدْفَعُ الإِفْطارِ ; la liste des douze mois de l'annee hegirienne ; verbes : زَكَّى / يُزَكِّي, شَعَرَ / يَشْعُرُ ; mots d'aide : العَشْرُ الأَواخِرُ, السَّحُورُ, أَفْطَرَ / يُفْطِرُ, فَطَّرَ / يُفَطِّرُ, فَطَّرَ الصّائِمَ, اِعْتَكَفَ"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "رَمَضانُ",
+          "fr": "Ramadan (neuvieme mois)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "شَهْرٌ",
+          "fr": "mois",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَشْهُرٌ",
+          "fr": "mois",
+          "cat": "pluriel",
+          "note": "singulier : شَهْرٌ"
+        },
+        {
+          "ar": "شُهُورٌ",
+          "fr": "mois",
+          "cat": "pluriel",
+          "note": "singulier : شَهْرٌ"
+        },
+        {
+          "ar": "لَيْلَةٌ",
+          "fr": "nuit",
+          "cat": "nom"
+        },
+        {
+          "ar": "لَيالٍ",
+          "fr": "nuits",
+          "cat": "pluriel",
+          "note": "singulier : لَيْلَةٌ"
+        },
+        {
+          "ar": "مِدْفَعٌ",
+          "fr": "canon",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَدافِعُ",
+          "fr": "canons",
+          "cat": "pluriel",
+          "note": "singulier : مِدْفَعٌ"
+        },
+        {
+          "ar": "مِدْفَعُ الإِفْطارِ",
+          "fr": "le canon de la rupture du jeune",
+          "cat": "expression"
+        },
+        {
+          "ar": "الإِفْطارُ",
+          "fr": "la rupture du jeune",
+          "cat": "nom"
+        },
+        {
+          "ar": "الهِلالُ",
+          "fr": "le croissant de lune",
+          "cat": "nom"
+        },
+        {
+          "ar": "رُؤْيَةُ الهِلالِ",
+          "fr": "l'observation du croissant",
+          "cat": "expression"
+        },
+        {
+          "ar": "الاعْتِكافُ",
+          "fr": "la retraite spirituelle dans la mosquee",
+          "cat": "nom"
+        },
+        {
+          "ar": "سُنَّةُ الاعْتِكافِ",
+          "fr": "la tradition de la retraite spirituelle",
+          "cat": "expression"
+        },
+        {
+          "ar": "صَلاةُ التَّراوِيحِ",
+          "fr": "la priere des tarawih (nocturne de Ramadan)",
+          "cat": "expression"
+        },
+        {
+          "ar": "زَكاةُ الفِطْرِ",
+          "fr": "la zakat al-fitr (aumone de fin de jeune)",
+          "cat": "expression"
+        },
+        {
+          "ar": "زَكاةٌ",
+          "fr": "aumone obligatoire",
+          "cat": "nom"
+        },
+        {
+          "ar": "العَشْرُ الأَواخِرُ",
+          "fr": "les dix derniers jours (de Ramadan)",
+          "cat": "expression"
+        },
+        {
+          "ar": "السَّحُورُ",
+          "fr": "le repas de l'aube",
+          "cat": "nom"
+        },
+        {
+          "ar": "الفِطْرُ",
+          "fr": "la rupture du jeune",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَفْطَرَ",
+          "fr": "il a rompu le jeune",
+          "cat": "verbe",
+          "note": "present : يُفْطِرُ"
+        },
+        {
+          "ar": "فَطَّرَ",
+          "fr": "il a fait rompre le jeune (a quelqu'un)",
+          "cat": "verbe",
+          "note": "present : يُفَطِّرُ ; imprime : فَطَّرَ الصّائِمَ"
+        },
+        {
+          "ar": "الصّائِمُ",
+          "fr": "le jeuneur",
+          "cat": "nom"
+        },
+        {
+          "ar": "اِعْتَكَفَ",
+          "fr": "il s'est retire en retraite dans la mosquee",
+          "cat": "verbe",
+          "note": "present : يَعْتَكِفُ ; imprime : يَعْتَكِفُونَ"
+        },
+        {
+          "ar": "زَكَّى",
+          "fr": "il a purifie ; il a verse la zakat",
+          "cat": "verbe",
+          "note": "present : يُزَكِّي ; imperatif : زَكِّ"
+        },
+        {
+          "ar": "شَعَرَ",
+          "fr": "il a ressenti",
+          "cat": "verbe",
+          "note": "present : يَشْعُرُ ; imperatif : اُشْعُرْ"
+        },
+        {
+          "ar": "العِبادَةُ",
+          "fr": "l'adoration, l'acte de culte",
+          "cat": "nom"
+        },
+        {
+          "ar": "الأُسْرَةُ",
+          "fr": "la famille (noyau familial)",
+          "cat": "nom"
+        },
+        {
+          "ar": "نَصْرٌ",
+          "fr": "victoire",
+          "cat": "nom",
+          "note": "imprime : أَوَّلُ نَصْرٍ لِلْمُسْلِمِينَ"
+        },
+        {
+          "ar": "نَصَرَ",
+          "fr": "il a donne la victoire",
+          "cat": "verbe",
+          "note": "present : يَنْصُرُ ; imprime : نَصَرَ اللهُ المُسْلِمِينَ"
+        },
+        {
+          "ar": "مَوْقِعَةُ بَدْرٍ",
+          "fr": "la bataille de Badr",
+          "cat": "expression",
+          "note": "evenement historique ; nom propre de lieu"
+        },
+        {
+          "ar": "غَزْوَةٌ",
+          "fr": "expedition militaire",
+          "cat": "nom",
+          "note": "imprime : فِي غَزْوَةِ بَدْرٍ"
+        },
+        {
+          "ar": "فَتَحَ",
+          "fr": "il a ouvert ; il a conquis",
+          "cat": "verbe",
+          "note": "present : يَفْتَحُ ; imprime : فَتَحَ اللهُ عَلَيْهِمْ مَكَّةَ"
+        },
+        {
+          "ar": "مَكَّةُ",
+          "fr": "la Mecque",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "الكُفّارُ",
+          "fr": "les mecreants",
+          "cat": "pluriel",
+          "note": "singulier : كافِرٌ"
+        },
+        {
+          "ar": "شَعْبانُ",
+          "fr": "Cha'ban (huitieme mois)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "شَوّالٌ",
+          "fr": "Chawwal (dixieme mois)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "ذُو القَعْدَةِ",
+          "fr": "Dhou-l-Qa'da (onzieme mois)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "ذُو الحِجَّةِ",
+          "fr": "Dhou-l-Hijja (douzieme mois)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "المُحَرَّمُ",
+          "fr": "Muharram (premier mois)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "صَفَرٌ",
+          "fr": "Safar (deuxieme mois)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "رَبِيعٌ الأَوَّلُ",
+          "fr": "Rabi' al-awwal (troisieme mois)",
+          "cat": "nom propre",
+          "note": "forme d'entree normalisee (nom + adjectif) ; le livre peut vocaliser en annexion (ربيعُ الأولِ) : les deux usages existent"
+        },
+        {
+          "ar": "رَبِيعٌ الآخِرُ",
+          "fr": "Rabi' ath-thani (quatrieme mois)",
+          "cat": "nom propre",
+          "note": "forme d'entree normalisee (nom + adjectif) ; le livre peut vocaliser en annexion (ربيعُ الأولِ) : les deux usages existent"
+        },
+        {
+          "ar": "جُمادَى الأُولَى",
+          "fr": "Joumada al-oula (cinquieme mois)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "جُمادَى الآخِرَةُ",
+          "fr": "Joumada ath-thania (sixieme mois)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "رَجَبٌ",
+          "fr": "Rajab (septieme mois)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "غُفِرَ",
+          "fr": "il a ete pardonne",
+          "cat": "verbe",
+          "note": "passif ; verbe : غَفَرَ ; imprime : غُفِرَ لَهُ"
+        },
+        {
+          "ar": "ثَوابٌ",
+          "fr": "recompense (divine)",
+          "cat": "nom"
+        },
+        {
+          "ar": "صامَ",
+          "fr": "il a jeune",
+          "cat": "verbe",
+          "note": "present : يَصُومُ"
+        },
+        {
+          "ar": "الصَّوْمُ",
+          "fr": "le jeune",
+          "cat": "nom"
+        },
+        {
+          "ar": "فَضْلٌ",
+          "fr": "merite, faveur",
+          "cat": "nom",
+          "note": "imprime : فَضْلِ شَهْرِ رَمَضانَ"
+        },
+        {
+          "ar": "فَضَّلَ",
+          "fr": "il a favorise, il a prefere",
+          "cat": "verbe",
+          "note": "present : يُفَضِّلُ ; imprime : فَضَّلَ اللهُ شَهْرَ الصَّوْمِ عَلَى غَيْرِهِ"
+        },
+        {
+          "ar": "آيَةٌ",
+          "fr": "verset ; signe",
+          "cat": "nom",
+          "note": "mot seul, aucun texte recopie"
+        },
+        {
+          "ar": "حَدِيثٌ",
+          "fr": "hadith ; propos",
+          "cat": "nom"
+        },
+        {
+          "ar": "فائِدَةٌ",
+          "fr": "avantage, utilite",
+          "cat": "nom",
+          "note": "imprime au pluriel : فَوائِدُ الصَّوْمِ"
+        },
+        {
+          "ar": "فَوائِدُ",
+          "fr": "avantages",
+          "cat": "pluriel",
+          "note": "singulier : فائِدَةٌ"
+        },
+        {
+          "ar": "البَرَكَةُ",
+          "fr": "la benediction",
+          "cat": "nom"
+        },
+        {
+          "ar": "التَّراحُمُ",
+          "fr": "la misericorde mutuelle, l'entraide",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَثَرٌ",
+          "fr": "effet, trace",
+          "cat": "nom",
+          "note": "imprime : أَثَرُها"
+        },
+        {
+          "ar": "أَعْطَى",
+          "fr": "il a donne",
+          "cat": "verbe",
+          "note": "present : يُعْطِي ; imprime : تُعْطِي زَكاةَ الفِطْرِ"
+        },
+        {
+          "ar": "مائِدَةٌ",
+          "fr": "table (repas)",
+          "cat": "nom",
+          "note": "imprime : عَلَى مائِدَةٍ"
+        },
+        {
+          "ar": "اِجْتَمَعَ",
+          "fr": "il s'est reuni",
+          "cat": "verbe",
+          "note": "present : يَجْتَمِعُ ; imprime : تَجْتَمِعُ"
+        },
+        {
+          "ar": "أَعْظَمُ",
+          "fr": "plus grand",
+          "cat": "adjectif",
+          "note": "imprime dans le tableau de l'exercice 2"
+        },
+        {
+          "ar": "خَيْرٌ مِنْ",
+          "fr": "meilleur que",
+          "cat": "expression",
+          "note": "imprime : خَيْرٌ مِنْ أَلْفِ شَهْرٍ"
+        },
+        {
+          "ar": "لَيْلَةُ القَدْرِ",
+          "fr": "la Nuit du Destin",
+          "cat": "expression"
+        },
+        {
+          "ar": "هَيَّأَ",
+          "fr": "il a prepare",
+          "cat": "verbe",
+          "note": "present : يُهَيِّئُ ; imprime : تُهَيِّئُ الأُمُّ"
+        },
+        {
+          "ar": "عِيدُ الفِطْرِ",
+          "fr": "la fete de la rupture du jeune",
+          "cat": "expression"
+        },
+        {
+          "ar": "اِسْتَقْبَلَ",
+          "fr": "il a accueilli",
+          "cat": "verbe",
+          "note": "present : يَسْتَقْبِلُ ; imprime : يَسْتَقْبِلُ المُسْلِمُونَ شَهْرَ رَمَضانَ"
+        },
+        {
+          "ar": "طَعامُ الإِفْطارِ",
+          "fr": "le repas de rupture du jeune",
+          "cat": "expression"
+        },
+        {
+          "ar": "الوَجْبَةُ",
+          "fr": "le repas",
+          "cat": "nom"
+        },
+        {
+          "ar": "الشَّرابُ",
+          "fr": "la boisson",
+          "cat": "nom",
+          "note": "imprime : وَشَرابَهُ"
+        },
+        {
+          "ar": "الطَّعامُ",
+          "fr": "la nourriture",
+          "cat": "nom",
+          "note": "imprime : طَعامَهُ"
+        },
+        {
+          "ar": "ابْتِغاءَ مَرْضاةِ اللهِ",
+          "fr": "en recherchant l'agrement de Dieu",
+          "cat": "expression"
+        },
+        {
+          "ar": "مَرْضاةٌ",
+          "fr": "agrement, satisfaction",
+          "cat": "nom"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre a 3 questions (pdf p. 16)",
+          "items": 3
+        },
+        {
+          "n": 2,
+          "type": "former 4 phrases a partir d'un tableau de mots (pdf p. 17)",
+          "items": 4
+        },
+        {
+          "n": 3,
+          "type": "completer 7 phrases a trous avec des mots d'une liste de 16 (pdf pp. 17-18)",
+          "items": 7
+        },
+        {
+          "n": 4,
+          "type": "citer deux bienfaits de chacune des 3 adorations : le jeune, la zakat al-fitr, la priere (pdf p. 18)",
+          "items": 3
+        },
+        {
+          "n": 5,
+          "type": "ecrire deux phrases ou plus sur chacun de 4 sujets (pdf p. 19)",
+          "items": 4
+        },
+        {
+          "n": 6,
+          "type": "apparier 5 questions a 5 reponses puis ecrire dans les lignes vides (pdf pp. 19-20)",
+          "items": 5
+        },
+        {
+          "n": 7,
+          "type": "repondre a 8 questions (pdf pp. 20-21)",
+          "items": 8
+        },
+        {
+          "n": 8,
+          "type": "composition « Ramadan, mois du jeune, de la benediction et de la misericorde mutuelle » (pdf p. 21)",
+          "items": 1
+        },
+        {
+          "n": 9,
+          "type": "liste de mots : noms avec pluriel, les 12 mois, 2 verbes, mots d'aide (pdf pp. 21-22)",
+          "items": 25
+        }
+      ],
+      "a_verifier": [
+        "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : unite lue a 100 dpi sans zoom ; texte non recopie ; versets et hadith non recopies ; voyelles non imprimees ajoutees par moi",
+        "exercice 3 (liste de 16 mots) : certains mots (غُفِرَ, شوال, ثواب, شعبان, نَصَرَ, بَدْر, رمضان, العِشاء, القرآن, وشرابه, صامَ, آخِر, التراويح, رمضان, طعامه, الفِطْر) sont releves tels qu'imprimes ; les reponses ne sont pas imprimees",
+        "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : exercice 2 : le tableau est lu a 100 dpi ; les mots en colonnes sont a confirmer au zoom",
+        "VERIFIE AU ZOOM : pdf p. 21 a 200 dpi : imprime « ربيعٌ الأولُ – ربيعٌ الآخر » (nom + adjectif, tanwin sur ربيع) ; forme d'entree conforme au livre",
+        "noms de mois : voyelles tirees de l'impression de la liste (المُحَرَّمُ – صَفَرٌ – رَبِيعٌ الأَوَّلُ ...) ; certains mois sont imprimes avec voyelles partielles",
+        "VERIFIE AU ZOOM : pdf p. 21 a 200 dpi : imprime « مِدْفَع ج مَدَافِعُ » et « مِدْفع الإفطار » ; conforme",
+        "'أَعْظَمُ' : forme du tableau de l'exercice 2",
+        "exercice 6 : appariement a faire par l'eleve ; la lecture associee des reponses est de mon cru et ne figure pas dans les fiches",
+        "fin de l'unite 3 : les mots d'aide occupent le haut de pdf p. 22 ; l'unite 4 commence au milieu de pdf p. 22 (confirme)"
+      ]
+    },
+    {
+      "id": "T2-EXPR-U4",
+      "livre": "T2 expression",
+      "unite": "4",
+      "titre_ar": "العِيدُ",
+      "titre_fr": "Unite 4 : l'Aid (la fete)",
+      "pages_pdf": [
+        22,
+        26
+      ],
+      "forme": "7 exercices (pdf pp. 22-25) puis liste de mots (pdf p. 26) ; la suite s'ouvre apres pdf p. 26",
+      "notions": [
+        "type de tache : parler des fetes de l'islam (Aid al-Fitr et Aid al-Adha) : preparatifs, priere, visites, felicitations, joie des enfants, partage avec les pauvres ; la composition finale s'ouvre par le theme « le jour de l'Aid est arrive et les musulmans l'ont accueilli avec joie et bonheur »",
+        "exercice 1 : repondre a 2 questions : combien de fetes les musulmans ont-ils dans l'annee (les citer) ? aimes-tu le jour de l'Aid et pourquoi ?",
+        "exercice 2 : completer 5 phrases a trous a l'aide d'une liste de 10 mots (lieu de priere, visiter, pauvres, jeune, feliciter, sermon, faire du bien, pelerinage, Adha, priere) : l'Aid al-Fitr suit l'acte d'adoration du jeune ; l'Aid al-Adha suit le pelerinage ; au lever du soleil ils vont au lieu de priere pour accomplir la priere et ecouter le sermon ; chaque musulman visite ses proches, ses amis et ses voisins et les felicite ; le pauvre est heureux car les riches l'aident",
+        "exercice 3 : apparier 4 phrases (j'ai achete des vetements neufs ; a l'Aid al-Adha beni ; je rends visite a mes proches et amis ; les enfants se rejouissent) a 4 complements (ils me rendent aussi visite ; parce qu'ils y portent du neuf ; en preparation de la fete ; les musulmans sacrifient les betes) puis recopier les phrases completes",
+        "exercice 4 : remettre en ordre 4 series de mots pour former des phrases utiles : deux fetes, l'Adha et le Fitr, pour les musulmans ; porter les vetements neufs le jour de la fete ; accueillir le jour de l'Aid avec bonheur et joie ; la nuit de la fete avec le takbir comme tradition",
+        "exercice 5 : mises en situation : que dis-tu si tu rencontres ton ami le jour de l'Aid et veux le feliciter ? ton pere t'a achete des vetements neufs pour l'Aid et tu veux le remercier ; tu veux demander au marchand le prix d'un jouet pour ton petit frere",
+        "exercice 6 : repondre a 9 questions : en quel mois tombent l'Aid al-Fitr et l'Aid al-Adha ? comment t'es-tu prepare a la fete ? ou as-tu prie l'Aid et qu'as-tu entendu apres la priere ? par quoi les voix des musulmans s'elevaient-elles le jour de l'Aid ? que fais-tu au retour de la priere ? qui as-tu visite et qui t'a rendu visite ? comment etait l'etat des enfants a l'Aid ? que font les riches envers les pauvres a l'Aid ? qu'as-tu offert aux visiteurs le jour de l'Aid ?",
+        "exercice 7 : composition guidee sur le jour de l'Aid a partir des reponses precedentes (theme : le jour de l'Aid est arrive et les musulmans l'ont accueilli avec joie et bonheur)",
+        "liste de mots : عِيدٌ (ج أَعْيادٌ), خُطْبَةٌ (ج خُطَبٌ), قَرِيبٌ (ج أَقْرِباءُ), أُضْحِيَّةٌ (ج أَضاحٍ), صَدِيقٌ (ج أَصْدِقاءُ) ; voeux : « كُلُّ عامٍ وَأَنْتُمْ بِخَيْرٍ », « عِيدُكُمْ مُبارَكٌ », « تَقَبَّلَ اللهُ صالِحَ أَعْمالِنا » ; الفَرَحُ والسُّرُورُ ; les formules de takbir (non recopiees) ; verbes : هَيَّأَ / يُهَيِّئُ, هَنَّأَ / يُهَنِّئُ, اِتَّجَهَ / يَتَّجِهُ, زارَ / يَزُورُ ; mots d'aide : عَيَّدَ / يُعَيِّدُ, هَنَّأَهُ بِكَذا, مُصَلَّى العِيدِ"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "عِيدٌ",
+          "fr": "fete, Aid",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَعْيادٌ",
+          "fr": "fetes",
+          "cat": "pluriel",
+          "note": "singulier : عِيدٌ"
+        },
+        {
+          "ar": "عِيدُ الأَضْحَى",
+          "fr": "la fete du sacrifice",
+          "cat": "expression"
+        },
+        {
+          "ar": "خُطْبَةٌ",
+          "fr": "sermon, discours",
+          "cat": "nom",
+          "note": "imprime : الخُطْبَةَ"
+        },
+        {
+          "ar": "خُطَبٌ",
+          "fr": "sermons",
+          "cat": "pluriel",
+          "note": "singulier : خُطْبَةٌ"
+        },
+        {
+          "ar": "قَرِيبٌ",
+          "fr": "proche (parent)",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَقْرِباءُ",
+          "fr": "proches, parents",
+          "cat": "pluriel",
+          "note": "singulier : قَرِيبٌ"
+        },
+        {
+          "ar": "أُضْحِيَّةٌ",
+          "fr": "bete du sacrifice",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَضاحٍ",
+          "fr": "betes de sacrifice",
+          "cat": "pluriel",
+          "note": "singulier : أُضْحِيَّةٌ ; imprime : الأَضاحِي"
+        },
+        {
+          "ar": "صَدِيقٌ",
+          "fr": "ami",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَصْدِقاءُ",
+          "fr": "amis",
+          "cat": "pluriel",
+          "note": "singulier : صَدِيقٌ"
+        },
+        {
+          "ar": "كُلُّ عامٍ وَأَنْتُمْ بِخَيْرٍ",
+          "fr": "bonne fete (litt. chaque annee, que vous soyez bien)",
+          "cat": "expression"
+        },
+        {
+          "ar": "عِيدُكُمْ مُبارَكٌ",
+          "fr": "que votre fete soit benie",
+          "cat": "expression"
+        },
+        {
+          "ar": "تَقَبَّلَ اللهُ صالِحَ أَعْمالِنا",
+          "fr": "que Dieu accepte nos bonnes oeuvres (voeu de fete)",
+          "cat": "expression"
+        },
+        {
+          "ar": "الفَرَحُ",
+          "fr": "la joie",
+          "cat": "nom"
+        },
+        {
+          "ar": "السُّرُورُ",
+          "fr": "le bonheur",
+          "cat": "nom"
+        },
+        {
+          "ar": "التَّكْبِيرُ",
+          "fr": "le takbir (proclamation de la grandeur de Dieu)",
+          "cat": "nom",
+          "note": "formules de takbir non recopiees"
+        },
+        {
+          "ar": "هَنَّأَ",
+          "fr": "il a felicite",
+          "cat": "verbe",
+          "note": "present : يُهَنِّئُ ; imprime : تُهَنِّئُهُ ; يُهَنِّئُهُمْ"
+        },
+        {
+          "ar": "اِتَّجَهَ",
+          "fr": "il s'est dirige vers",
+          "cat": "verbe",
+          "note": "present : يَتَّجِهُ ; imprime : يَتَّجِهُ المُسْلِمُونَ إِلَى المُصَلَّى"
+        },
+        {
+          "ar": "زارَ",
+          "fr": "il a rendu visite",
+          "cat": "verbe",
+          "note": "present : يَزُورُ ; imprime : يَزُورُ ; زُرْتَ ; زارَكَ"
+        },
+        {
+          "ar": "عَيَّدَ",
+          "fr": "il a celebre la fete",
+          "cat": "verbe",
+          "note": "present : يُعَيِّدُ"
+        },
+        {
+          "ar": "مُصَلَّى",
+          "fr": "lieu de priere (esplanade)",
+          "cat": "nom",
+          "note": "imprime : مُصَلَّى العِيدِ"
+        },
+        {
+          "ar": "الفُقَراءُ",
+          "fr": "les pauvres",
+          "cat": "pluriel",
+          "note": "singulier : فَقِيرٌ"
+        },
+        {
+          "ar": "الأَغْنِياءُ",
+          "fr": "les riches",
+          "cat": "pluriel",
+          "note": "singulier : غَنِيٌّ"
+        },
+        {
+          "ar": "الجِيرانُ",
+          "fr": "les voisins",
+          "cat": "pluriel",
+          "note": "singulier : جارٌ ; imprime : جِيرانِهِ"
+        },
+        {
+          "ar": "الأَقارِبُ",
+          "fr": "les proches",
+          "cat": "pluriel",
+          "note": "singulier : قَرِيبٌ ; imprime : أَقارِبَهُ"
+        },
+        {
+          "ar": "أَحْسَنَ",
+          "fr": "il a bien agi",
+          "cat": "verbe",
+          "note": "present : يُحْسِنُ ; imprime : يُحْسِنُونَ"
+        },
+        {
+          "ar": "المَلابِسُ",
+          "fr": "les vetements",
+          "cat": "pluriel",
+          "note": "singulier : مَلْبَسٌ ; imprime : المَلابِسَ الجَدِيدَةَ"
+        },
+        {
+          "ar": "ثَوْبٌ",
+          "fr": "vetement, habit",
+          "cat": "nom",
+          "note": "imprime au pluriel : ثِيابٌ"
+        },
+        {
+          "ar": "ثِيابٌ",
+          "fr": "vetements",
+          "cat": "pluriel",
+          "note": "singulier : ثَوْبٌ"
+        },
+        {
+          "ar": "لَبِسَ",
+          "fr": "il a porte (un vetement)",
+          "cat": "verbe",
+          "note": "present : يَلْبَسُ"
+        },
+        {
+          "ar": "ذَبَحَ",
+          "fr": "il a egorge, il a sacrifie",
+          "cat": "verbe",
+          "note": "present : يَذْبَحُ"
+        },
+        {
+          "ar": "الأَطْفالُ",
+          "fr": "les enfants",
+          "cat": "pluriel",
+          "note": "singulier : طِفْلٌ"
+        },
+        {
+          "ar": "فَرِحَ بِ",
+          "fr": "il s'est rejoui de",
+          "cat": "verbe",
+          "note": "present : يَفْرَحُ ; imprime : يَفْرَحُ الأَطْفالُ بِالعِيدِ"
+        },
+        {
+          "ar": "الدُّكّانُ",
+          "fr": "la boutique",
+          "cat": "nom"
+        },
+        {
+          "ar": "صاحِبُ الدُّكّانِ",
+          "fr": "le boutiquier",
+          "cat": "expression"
+        },
+        {
+          "ar": "ثَمَنٌ",
+          "fr": "prix",
+          "cat": "nom"
+        },
+        {
+          "ar": "لُعْبَةٌ",
+          "fr": "jouet",
+          "cat": "nom"
+        },
+        {
+          "ar": "اِشْتَرَى",
+          "fr": "il a achete",
+          "cat": "verbe",
+          "note": "present : يَشْتَرِي ; imprime : اِشْتَرَى لَكَ والِدُكَ"
+        },
+        {
+          "ar": "شَكَرَ",
+          "fr": "il a remercie",
+          "cat": "verbe",
+          "note": "present : يَشْكُرُ ; imprime : أَنْ تَشْكُرَهُ"
+        },
+        {
+          "ar": "اِسْتَعَدَّ",
+          "fr": "il s'est prepare",
+          "cat": "verbe",
+          "note": "present : يَسْتَعِدُّ ; imprime : كَيْفَ اِسْتَعْدَدْتَ لِاسْتِقْبالِ العِيدِ"
+        },
+        {
+          "ar": "اِسْتِقْبالٌ",
+          "fr": "accueil",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَعالَى",
+          "fr": "il s'est eleve",
+          "cat": "verbe",
+          "note": "present : يَتَعالَى ; imprime : كانَتْ أَصْواتُ المُسْلِمِينَ تَتَعالَى"
+        },
+        {
+          "ar": "صَوْتٌ",
+          "fr": "voix, son",
+          "cat": "nom",
+          "note": "imprime au pluriel : أَصْواتُ"
+        },
+        {
+          "ar": "أَصْواتٌ",
+          "fr": "voix",
+          "cat": "pluriel",
+          "note": "singulier : صَوْتٌ"
+        },
+        {
+          "ar": "العَوْدَةُ",
+          "fr": "le retour",
+          "cat": "nom",
+          "note": "imprime : بَعْدَ العَوْدَةِ مِنْ صَلاةِ العِيدِ"
+        },
+        {
+          "ar": "الزّائِرُونَ",
+          "fr": "les visiteurs",
+          "cat": "pluriel",
+          "note": "singulier : زائِرٌ ; imprime : لِلزّائِرِينَ"
+        },
+        {
+          "ar": "حالٌ",
+          "fr": "etat, situation",
+          "cat": "nom",
+          "note": "imprime : كَيْفَ كانَتْ حالُ الأَطْفالِ"
+        },
+        {
+          "ar": "تُجاهَ",
+          "fr": "envers, face a",
+          "cat": "preposition",
+          "note": "imprime : تُجاهَ الفُقَراءِ"
+        },
+        {
+          "ar": "قَدَّمَ",
+          "fr": "il a offert",
+          "cat": "verbe",
+          "note": "present : يُقَدِّمُ ; imprime : ماذا قَدَّمْتَ لِلزّائِرِينَ"
+        },
+        {
+          "ar": "الفُقَرَاءُ",
+          "fr": "les pauvres",
+          "cat": "pluriel",
+          "note": "doublon de الفُقَراءُ ; graphie du livre"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre a 2 questions (pdf p. 22)",
+          "items": 2
+        },
+        {
+          "n": 2,
+          "type": "completer 5 phrases a trous a l'aide d'une liste de 10 mots (pdf p. 23)",
+          "items": 5
+        },
+        {
+          "n": 3,
+          "type": "apparier 4 phrases a 4 complements puis recopier (pdf p. 23)",
+          "items": 4
+        },
+        {
+          "n": 4,
+          "type": "remettre dans l'ordre 4 series de mots (pdf p. 24)",
+          "items": 4
+        },
+        {
+          "n": 5,
+          "type": "mises en situation : 3 cas (feliciter, remercier, demander un prix) (pdf p. 24)",
+          "items": 3
+        },
+        {
+          "n": 6,
+          "type": "repondre a 9 questions (pdf pp. 24-25)",
+          "items": 9
+        },
+        {
+          "n": 7,
+          "type": "composition sur le jour de l'Aid (pdf p. 25)",
+          "items": 1
+        },
+        {
+          "n": 8,
+          "type": "liste de mots : 5 noms (avec pluriel), voeux, 4 verbes, mots d'aide (pdf p. 26)",
+          "items": 20
+        }
+      ],
+      "a_verifier": [
+        "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : unite lue a 100 dpi sans zoom ; texte non recopie ; voyelles non imprimees ajoutees par moi",
+        "formules de takbir imprimees dans la liste (pdf p. 26) : non recopiees ; seul le mot التَّكْبِيرُ est releve",
+        "'الفُقَرَاءُ' : entree de doublon (graphie du livre avec hamza sur la ligne) a fusionner avec 'الفُقَراءُ'",
+        "exercice 2 : liste de 10 mots donnee entre parentheses ; reponses non imprimees",
+        "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : exercice 4 : les quatre series de mots sont lues a 100 dpi ; des mots peuvent manquer (tirets)",
+        "VERIFIE AU ZOOM : pdf p. 24 a 200 dpi : exercice 6 (b) imprime « كيف اِسْتَعْدَدْتَ لاستقبال العيد؟ » ; conforme",
+        "'تُجاهَ' : forme et categorie de mon cru ; imprime : تُجاهَ الفُقَراءِ",
+        "la suite du livre commence apres pdf p. 26 (unite 5 ; a lire ensuite)"
+      ]
+    }
+  ]
+}

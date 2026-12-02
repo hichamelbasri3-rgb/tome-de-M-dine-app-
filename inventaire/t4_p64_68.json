@@ -1,0 +1,541 @@
+{
+  "_description": "Tome 4, pdf 64-68 : lecon 11. Numeros pdf. Dialogue resume ; versets, hadith, proverbe et vers non recopies ; seuls les mots sont releves.",
+  "fiches": [
+    {
+      "id": "T4-L11",
+      "livre": "T4",
+      "unite": "11",
+      "titre_ar": "الدَّرْسُ الحادِي عَشَرَ",
+      "titre_fr": "Lecon 11 : le complement absolu ; noms d'action de fois, de maniere et a mim",
+      "pages_pdf": [
+        64,
+        68
+      ],
+      "forme": "dialogue de classe (pdf 64-65) ; exercices et regles (pdf 65-68)",
+      "notions": [
+        "resume : Hamid souhaite au professeur un bon retour de voyage ; le professeur demande a Hamza de bien fermer la porte et de baisser la vitesse du ventilateur, mais un peu seulement ; il a lu la nouvelle lecon deux fois mercredi (la premiere en s'attachant a l'analyse grammaticale, la seconde en expliquant brievement le vocabulaire) ; les eleves recitent les versets de la lecon ; Ahmad, mal assis, est invite a s'asseoir comme un etudiant ; le professeur fait une dictee",
+        "complement absolu (« المفعول المطلق ») : nom d'action de meme racine que le verbe, place apres lui pour en renforcer le sens, en indiquer le nombre ou la maniere ; il peut aussi remplacer son verbe (« مهلا » pour « أمهل »)",
+        "peuvent le remplacer (a l'accusatif) : 1) « كل », « بعض », « أي » annexes au nom d'action ; 2) son nombre ; 3) son qualificatif (« فهمت الدرس جيدا ») ; 4) le nom de nom d'action (« اسم المصدر » : meme sens avec moins de lettres : « الوضوء » / « التوضؤ », « القبلة » / « التقبيل ») ; 5) un nom d'action de meme racine mais d'une autre forme ; 6) un demonstratif ; 7) un pronom qui le reprend ; 8) un synonyme (« عشت حياة سعيدة ») ; le verbe d'un complement absolu de maniere ou de nombre peut etre omis (« قدوما مباركا »)",
+        "nom d'action de fois (« مصدر المرة ») : schema « فَعْلة » pour le trilitere nu (ضربة ، ضربتين) ; pour les autres verbes on ajoute « ة » au nom d'action (كبّر تكبيرة) ; si le nom d'action finit deja par « ة », on ajoute un mot de nombre (رحلة واحدة)",
+        "nom d'action de maniere (« مصدر الهيئة ») : schema « فِعْلة » (جلسة), seulement pour le trilitere nu",
+        "nom d'action a mim (« المصدر الميمي ») : commence par un mim ajoute (مضرب ، ممات ، معرفة ، مقدرة ، موعد) ; pour les autres verbes il a la forme du nom de patient (منقلب ، مقام ، مدخل ، مخرج)",
+        "nom d'action de meme racine qui remplace : soit d'une autre forme augmentee (« تبتيلا » de « فعّل » pour « تفعّل »), soit nu pour un verbe augmente (« علوا » pour « تعال » ; « أحب الله حبا »)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "قُدُوماً مُبارَكاً",
+          "fr": "bon retour (souhait a qui revient)",
+          "cat": "expression",
+          "note": "imprime ; أي قدمت قدوما مباركا"
+        },
+        {
+          "ar": "قَدِمَ مِنْ",
+          "fr": "il est revenu de",
+          "cat": "verbe",
+          "note": "imprime : متى قدمت من السفر ؟"
+        },
+        {
+          "ar": "بارَكَ اللهُ فِيكَ",
+          "fr": "que Dieu te benisse",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "حَمْزَةُ",
+          "fr": "Hamza (prenom)",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "إِغْلاقٌ",
+          "fr": "fermeture",
+          "cat": "nom",
+          "note": "imprime : أغلق الباب إغلاقا"
+        },
+        {
+          "ar": "خَفَّفَ",
+          "fr": "il a reduit, allege",
+          "cat": "verbe",
+          "note": "imprime : وخفف سرعة المروحة"
+        },
+        {
+          "ar": "المِرْوَحَةُ",
+          "fr": "le ventilateur",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "التَّخْفِيفُ",
+          "fr": "la reduction, l'allegement",
+          "cat": "nom",
+          "note": "imprime : خففتها كل التخفيف"
+        },
+        {
+          "ar": "طَفِيفٌ",
+          "fr": "leger, minime",
+          "cat": "adjectif",
+          "note": "imprime : زدها زيادة طفيفة"
+        },
+        {
+          "ar": "اهْتَمَّ بِ",
+          "fr": "il s'est interesse a",
+          "cat": "verbe",
+          "note": "imprime : اهتممت في القراءة الأولى بالإعراب"
+        },
+        {
+          "ar": "الإِعْرابُ",
+          "fr": "l'analyse grammaticale ; la flexion",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "المُفْرَداتُ",
+          "fr": "le vocabulaire",
+          "cat": "pluriel",
+          "note": "imprime : شرحت لكم المفردات الجديدة"
+        },
+        {
+          "ar": "شَرْحاً وَجِيزاً",
+          "fr": "une explication breve",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "مُفَصَّلٌ",
+          "fr": "detaille",
+          "cat": "adjectif",
+          "note": "imprime : شرحا مفصلا"
+        },
+        {
+          "ar": "الحارِثُ",
+          "fr": "al-Harith (prenom)",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "لَبَّيْكَ",
+          "fr": "me voici (reponse a un appel)",
+          "cat": "expression",
+          "note": "imprime : لبيك يا أستاذ"
+        },
+        {
+          "ar": "جِلْسَةٌ",
+          "fr": "maniere de s'asseoir",
+          "cat": "nom",
+          "note": "imprime : اجلس جلسة طالب علم"
+        },
+        {
+          "ar": "سَمْعاً وَطاعَةً",
+          "fr": "a vos ordres (j'ecoute et j'obeis)",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "أَمْلَى",
+          "fr": "il a dicte",
+          "cat": "verbe",
+          "note": "imprime : الآن أملي عليكم كلمات"
+        },
+        {
+          "ar": "إِمْلاءٌ",
+          "fr": "dictee",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "مَهْلاً",
+          "fr": "doucement, attendez",
+          "cat": "expression",
+          "note": "imprime : مهلا يا أستاذ ; nom d'action remplacant son verbe (أمهل)"
+        },
+        {
+          "ar": "أَمْهَلَ",
+          "fr": "il a accorde un delai",
+          "cat": "verbe",
+          "note": "imprime"
+        },
+        {
+          "ar": "المَفْعُولُ المُطْلَقُ",
+          "fr": "le complement absolu",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "تَأْكِيدٌ لِمَعْناهُ",
+          "fr": "renforcement de son sens",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "طَبْعَةٌ",
+          "fr": "edition, impression",
+          "cat": "nom",
+          "note": "imprime : طبع الكتاب طبعتين"
+        },
+        {
+          "ar": "طُبِعَ",
+          "fr": "il a ete imprime",
+          "cat": "verbe",
+          "note": "imprime"
+        },
+        {
+          "ar": "نائِبٌ عَنْ",
+          "fr": "qui remplace",
+          "cat": "adjectif",
+          "note": "imprime : وقد يكون نائبا عن فعله"
+        },
+        {
+          "ar": "آخَذَ",
+          "fr": "il a reproche, sanctionne",
+          "cat": "verbe",
+          "note": "imprime : آخذني المدير بعض المؤاخذة"
+        },
+        {
+          "ar": "المُؤاخَذَةُ",
+          "fr": "le reproche, la sanction",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "اسْمُ المَصْدَرِ",
+          "fr": "le nom de nom d'action",
+          "cat": "expression",
+          "note": "imprime : اسم يدل على ما يدل عليه المصدر ولكن حروفه أقل منه"
+        },
+        {
+          "ar": "التَّوَضُّؤُ",
+          "fr": "le fait de faire ses ablutions (nom d'action)",
+          "cat": "nom",
+          "note": "imprime : فالتوضؤ مصدر"
+        },
+        {
+          "ar": "الوُضُوءُ",
+          "fr": "les ablutions (nom de nom d'action)",
+          "cat": "nom",
+          "note": "imprime : والوضوء اسم مصدر"
+        },
+        {
+          "ar": "التَّقْبِيلُ",
+          "fr": "le fait d'embrasser (nom d'action)",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "القُبْلَةُ",
+          "fr": "le baiser (nom de nom d'action)",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "يُلاقِيهِ فِي الاشْتِقاقِ",
+          "fr": "de meme racine que lui",
+          "cat": "expression",
+          "note": "imprime : مصدر يلاقيه في الاشتقاق"
+        },
+        {
+          "ar": "مُرادِفٌ",
+          "fr": "synonyme",
+          "cat": "nom",
+          "note": "imprime : مرادفه : عشت حياة سعيدة"
+        },
+        {
+          "ar": "عامِلٌ",
+          "fr": "regissant (element qui gouverne)",
+          "cat": "nom",
+          "note": "imprime : يجوز حذف عامل المفعول المطلق"
+        },
+        {
+          "ar": "النَّحْوِيُّونَ",
+          "fr": "les grammairiens",
+          "cat": "pluriel",
+          "note": "imprime : سألني الطالب سؤال النحويين"
+        },
+        {
+          "ar": "المُفَسِّرُونَ",
+          "fr": "les exegetes",
+          "cat": "pluriel",
+          "note": "imprime : فأجبته إجابة المفسرين"
+        },
+        {
+          "ar": "سَجْدَةٌ",
+          "fr": "une prosternation",
+          "cat": "nom",
+          "note": "imprime : سجدت سجدتين"
+        },
+        {
+          "ar": "حَجّاً مَبْرُوراً",
+          "fr": "(que ce soit) un pelerinage agree",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "تَلا",
+          "fr": "il a recite",
+          "cat": "verbe",
+          "note": "imprime : تلا الإمام تلاوة جميلة"
+        },
+        {
+          "ar": "مُوَدِّعٌ",
+          "fr": "qui fait ses adieux",
+          "cat": "adjectif",
+          "note": "hadith cite (non recopie)"
+        },
+        {
+          "ar": "القارِئُ",
+          "fr": "le recitateur",
+          "cat": "nom",
+          "note": "imprime : يتلو هذا القارئ تلاوة"
+        },
+        {
+          "ar": "المُعامَلَةُ",
+          "fr": "le traitement, la conduite envers",
+          "cat": "nom",
+          "note": "imprime : أتعامل أخاك هذه المعاملة ؟"
+        },
+        {
+          "ar": "الشَّتِيتانِ",
+          "fr": "les deux (personnes) separees",
+          "cat": "nom",
+          "note": "vers cite (non recopie)"
+        },
+        {
+          "ar": "مَصْدَرُ المَرَّةِ",
+          "fr": "le nom d'action de fois",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "تَكْبِيرَةٌ",
+          "fr": "un « Allahu akbar »",
+          "cat": "nom",
+          "note": "imprime : كبر أربع تكبيرات في الصلاة على الميت"
+        },
+        {
+          "ar": "رِحْلَةٌ واحِدَةٌ",
+          "fr": "un seul voyage",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "إِقامَةٌ",
+          "fr": "sejour",
+          "cat": "nom",
+          "note": "imprime : أقمت إقامة واحدة"
+        },
+        {
+          "ar": "مَصْدَرُ الهَيْئَةِ",
+          "fr": "le nom d'action de maniere",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "هَيْئَةٌ",
+          "fr": "maniere, aspect",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "عِيشَةٌ",
+          "fr": "maniere de vivre, vie",
+          "cat": "nom",
+          "note": "exemple coranique (non recopie)"
+        },
+        {
+          "ar": "راضٍ",
+          "fr": "satisfait ; agreable",
+          "cat": "adjectif",
+          "note": "exemple coranique"
+        },
+        {
+          "ar": "مَوازِينُ",
+          "fr": "balances",
+          "cat": "pluriel",
+          "note": "exemple coranique ; singulier : مِيزانٌ"
+        },
+        {
+          "ar": "القِتْلَةُ",
+          "fr": "la maniere de tuer (d'abattre)",
+          "cat": "nom",
+          "note": "hadith cite (non recopie)"
+        },
+        {
+          "ar": "الأَمْثالُ",
+          "fr": "les proverbes",
+          "cat": "pluriel",
+          "note": "imprime : ومن الأمثال"
+        },
+        {
+          "ar": "الحَشَفُ",
+          "fr": "les dattes de pire qualite",
+          "cat": "nom",
+          "note": "imprime : الحشف : أرذأ التمر"
+        },
+        {
+          "ar": "كِيلَةٌ",
+          "fr": "maniere de mesurer",
+          "cat": "nom",
+          "note": "proverbe (non recopie) : celui qui reunit deux defauts"
+        },
+        {
+          "ar": "خَصْلَةٌ",
+          "fr": "trait, qualite",
+          "cat": "nom",
+          "note": "imprime : لمن يجمع خصلتين مكروهتين"
+        },
+        {
+          "ar": "مِشْيَةٌ",
+          "fr": "maniere de marcher",
+          "cat": "nom",
+          "note": "vers cite (non recopie)"
+        },
+        {
+          "ar": "اللَّيْثُ",
+          "fr": "le lion",
+          "cat": "nom",
+          "note": "imprime : الليث : الأسد ، ج ليوث"
+        },
+        {
+          "ar": "لُيُوثٌ",
+          "fr": "lions",
+          "cat": "pluriel",
+          "note": "imprime"
+        },
+        {
+          "ar": "المَصْدَرُ المِيمِيُّ",
+          "fr": "le nom d'action a mim",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "مَمات",
+          "fr": "mort (nom d'action a mim)",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "مَعْرِفَةٌ",
+          "fr": "connaissance",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "مَقْدِرَةٌ",
+          "fr": "capacite",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "مُنْقَلَبٌ",
+          "fr": "retour, lieu de retour",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "مُقامٌ",
+          "fr": "sejour",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "مُدْخَلٌ",
+          "fr": "entree",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "مُخْرَجٌ",
+          "fr": "sortie",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "مُمَزَّقٌ",
+          "fr": "dechirement, dispersion",
+          "cat": "nom",
+          "note": "exemple coranique (non recopie)"
+        },
+        {
+          "ar": "تَبْتِيلٌ",
+          "fr": "consecration totale",
+          "cat": "nom",
+          "note": "exemple coranique : تبتيلا (de فعّل) pour تبتّل (de تفعّل)"
+        },
+        {
+          "ar": "اسْتِعْجالٌ",
+          "fr": "precipitation",
+          "cat": "nom",
+          "note": "exemple coranique"
+        },
+        {
+          "ar": "تَبَسَّمَ",
+          "fr": "il a souri",
+          "cat": "verbe",
+          "note": "imprime : تبسمت ابتساما"
+        },
+        {
+          "ar": "عُلُوٌّ",
+          "fr": "elevation",
+          "cat": "nom",
+          "note": "exemple coranique : علوا pour تعاليا"
+        },
+        {
+          "ar": "عاجِلٌ",
+          "fr": "rapide, soudain",
+          "cat": "adjectif",
+          "note": "imprime : توفي فلان وفاة عاجلة"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "questions sur le texte (pdf p. 65)",
+          "items": 3
+        },
+        {
+          "n": 2,
+          "type": "relever les complements absolus et leurs substituts, avec leur type (pdf p. 66)",
+          "items": 1
+        },
+        {
+          "n": 3,
+          "type": "identifier le complement absolu et son type (pdf p. 66)",
+          "items": 9
+        },
+        {
+          "n": 4,
+          "type": "identifier le substitut du nom d'action (pdf p. 66-67)",
+          "items": 9
+        },
+        {
+          "n": 5,
+          "type": "completer « سجدت... » par un complement absolu de nombre, de maniere, de renforcement (pdf p. 67)",
+          "items": 3
+        },
+        {
+          "n": 6,
+          "type": "un exemple pour chaque substitut du complement absolu (pdf p. 67)",
+          "items": 8
+        },
+        {
+          "n": 7,
+          "type": "trois exemples de nom d'action remplacant son verbe (pdf p. 67)",
+          "items": 3
+        },
+        {
+          "n": 8,
+          "type": "nom d'action de fois de 4 verbes (pdf p. 67)",
+          "items": 4
+        },
+        {
+          "n": 9,
+          "type": "nom d'action de maniere de 4 verbes (pdf p. 67-68)",
+          "items": 4
+        }
+      ],
+      "a_verifier": [
+        "versets cites (An-Nisa 164 et 129, Al-Muzzammil 4 et 8, Al-Ahzab 56, 70-71, 33 et 41, 'Abasa 24-26, An-Nur 2, Nuh 17-18 et 9, Al-Fajr 19-20, Yusuf 3, Al-Qari'a 6-7, Saba' 7 et 19, Yunus 11, Al-Isra' 43 ; un verset sans reference imprimee) ; hadiths (« صبرا آل ياسر... », Ahmad et Ibn Maja ; « فإذا قتلتم... ») ; proverbe et deux vers : non recopies",
+        "pdf p. 64 : l'instruction « اجلس جلسة طالب علم » vise la posture en classe ; dans l'application, garder le sens « s'asseoir convenablement »"
+      ]
+    }
+  ]
+}

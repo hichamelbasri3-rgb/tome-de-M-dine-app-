@@ -1,0 +1,316 @@
+{
+  "_description": "Tome 4, pdf 59-63 : lecon 10. Numeros pdf. Dialogue resume ; versets non recopies ; seuls les mots sont releves.",
+  "fiches": [
+    {
+      "id": "T4-L10",
+      "livre": "T4",
+      "unite": "10",
+      "titre_ar": "الدَّرْسُ العاشِرُ",
+      "titre_fr": "Lecon 10 : les pronoms (separes et attaches)",
+      "pages_pdf": [
+        59,
+        63
+      ],
+      "forme": "dialogue de classe (pdf 59-60) ; exercices et regles (pdf 60-63)",
+      "notions": [
+        "resume : le surveillant demande Usama, qui veut emmener deux camarades car ils participent ensemble a une competition de natation ; Ibrahim a rendu le livre au directeur, les cahiers aux eleves et la revue au professeur (il l'avait posee dans le tiroir) ; nouvel eleve, 'Ukasha, arrive avec trois compatriotes inscrits dans une autre classe ; il parle bien arabe car son pere le lui a appris ; Hamid recite des versets contenant « إيّا » ; aujourd'hui les professeurs rendent visite aux eleves au dortoir apres l'asr",
+        "le pronom est attache (« متصل ») ou separe (« منفصل ») ; le separe peut commencer un enonce et venir apres « إلا », l'attache non",
+        "pronoms separes au nominatif : هو ، هما ، هم ، هي ، هما ، هن ، أنتَ ، أنتما ، أنتم ، أنتِ ، أنتما ، أنتن ، أنا ، نحن ; pronoms attaches au nominatif : ta du sujet (ذهبتُ...), alif du duel, waw du pluriel, ya de la 2e personne feminin, nun du feminin pluriel, « نا »",
+        "pronoms separes a l'accusatif : إياه ، إياهما ، إياهم ، إياها ، إياهن ، إياكَ ، إياكما ، إياكم ، إياكِ ، إياكن ، إياي ، إيانا ; attaches a l'accusatif : ـه ، ـهما ، ـهم ، ـها ، ـهن ، ـكَ ، ـكما ، ـكم ، ـكِ ، ـكن ، ـني ، ـنا ; pour la 1re personne c'est le ya seul, le nun sert a proteger la voyelle precedente (« نون الوقاية ») ; les pronoms au genitif sont toujours attaches",
+        "on emploie le pronom separe a l'accusatif : 1) complement place avant son verbe (« إياك نعبد ») ; 2) complement d'un nom d'action annexe a son sujet (« زيارة المدير إيانا ») ; 3) apres une conjonction ; 4) apres « إلا » ; 5) apres un pronom attache a l'accusatif (« أعطيته إياها ») ; si les deux pronoms sont de meme rang la separation est obligatoire, sinon on peut attacher ou separer (« أعطيتكه / أعطيتك إياه »)",
+        "trois rangs (« رتب ») de pronoms : 3e personne (« الغائب »), 2e personne (« المخاطب »), 1re personne (« المتكلم »)",
+        "nom d'action sur « فعيل » : « رنين » de « رنّ »"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "طَلَبَ",
+          "fr": "il a demande, fait appeler",
+          "cat": "verbe",
+          "note": "imprime : المراقب يطلبك في مكتبه"
+        },
+        {
+          "ar": "مُسابَقَةٌ",
+          "fr": "competition",
+          "cat": "nom",
+          "note": "imprime : في مسابقة السباحة"
+        },
+        {
+          "ar": "السِّباحَةُ",
+          "fr": "la natation",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "إِيّا",
+          "fr": "support des pronoms complements separes",
+          "cat": "pronom",
+          "note": "imprime : إياه ، إياها ، إياك..."
+        },
+        {
+          "ar": "الدُّرْجُ",
+          "fr": "le tiroir",
+          "cat": "nom",
+          "note": "imprime : ووضعتها في الدرج ; exercice 11 (pluriel a donner)"
+        },
+        {
+          "ar": "عُكّاشَةُ",
+          "fr": "'Ukasha (prenom)",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "بَلَدٌ",
+          "fr": "pays",
+          "cat": "nom",
+          "note": "imprime : ثلاثة طلاب من بلدي"
+        },
+        {
+          "ar": "رَنِينٌ",
+          "fr": "sonnerie, tintement",
+          "cat": "nom",
+          "note": "imprime : يسمع رنين الجرس ; masdar de رنّ sur فعيل"
+        },
+        {
+          "ar": "زِيارَةٌ",
+          "fr": "visite",
+          "cat": "nom",
+          "note": "imprime : هذا يوم زيارة المدرسين إيانا"
+        },
+        {
+          "ar": "الضَّمِيرُ المُتَّصِلُ",
+          "fr": "le pronom attache",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "الضَّمِيرُ المُنْفَصِلُ",
+          "fr": "le pronom separe",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "ضَمائِرُ الرَّفْعِ",
+          "fr": "les pronoms au nominatif",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "ضَمائِرُ النَّصْبِ",
+          "fr": "les pronoms a l'accusatif",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "ضَمائِرُ الجَرِّ",
+          "fr": "les pronoms au genitif",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "تاءُ الفاعِلِ",
+          "fr": "le ta du sujet",
+          "cat": "expression",
+          "note": "imprime : تاء الفاعل المتحركة"
+        },
+        {
+          "ar": "أَلِفُ الاثْنَيْنِ",
+          "fr": "l'alif du duel",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "واوُ الجَماعَةِ",
+          "fr": "le waw du pluriel",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "ياءُ المُخاطَبَةِ",
+          "fr": "le ya de la 2e personne du feminin",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "نُونُ النِّسْوَةِ",
+          "fr": "le nun du feminin pluriel",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "رُتْبَةٌ",
+          "fr": "rang (personne grammaticale)",
+          "cat": "nom",
+          "note": "imprime : الضمائر ثلاث رتب"
+        },
+        {
+          "ar": "الغائِبُ",
+          "fr": "la 3e personne (absent)",
+          "cat": "nom",
+          "note": "imprime : رتبة الغائب"
+        },
+        {
+          "ar": "المُخاطَبُ",
+          "fr": "la 2e personne (interlocuteur)",
+          "cat": "nom",
+          "note": "imprime : رتبة المخاطب"
+        },
+        {
+          "ar": "المُتَكَلِّمُ",
+          "fr": "la 1re personne (locuteur)",
+          "cat": "nom",
+          "note": "imprime : رتبة المتكلم"
+        },
+        {
+          "ar": "الوَصْلُ وَالفَصْلُ",
+          "fr": "le fait d'attacher ou de separer (les pronoms)",
+          "cat": "expression",
+          "note": "imprime : جاز الوصل والفصل"
+        },
+        {
+          "ar": "الوِقايَةُ",
+          "fr": "la protection",
+          "cat": "nom",
+          "note": "imprime : لوقاية ما قبلها من الكسر"
+        },
+        {
+          "ar": "عاقَبَ",
+          "fr": "il a puni",
+          "cat": "verbe",
+          "note": "exercice 5 : عاقبهم المدرس"
+        },
+        {
+          "ar": "المُدِيرَةُ",
+          "fr": "la directrice",
+          "cat": "nom",
+          "note": "exercice 4 : تطلبها المديرة"
+        },
+        {
+          "ar": "مَأْدُبَةٌ",
+          "fr": "banquet, repas offert",
+          "cat": "nom",
+          "note": "exercice 6 : إلى مأدبة"
+        },
+        {
+          "ar": "حَقِيبَةٌ",
+          "fr": "sac",
+          "cat": "nom",
+          "note": "exercice 7 : أين حقيبة أمي ؟"
+        },
+        {
+          "ar": "بَرْقِيَّةٌ",
+          "fr": "telegramme",
+          "cat": "nom",
+          "note": "exercice 7 : أين برقيتا حامد ?"
+        },
+        {
+          "ar": "رَسائِلُ",
+          "fr": "lettres",
+          "cat": "pluriel",
+          "note": "singulier : رِسالَةٌ ; exercice 7"
+        },
+        {
+          "ar": "قِيادَةُ السَّيّارَةِ",
+          "fr": "la conduite (automobile)",
+          "cat": "expression",
+          "note": "exercice 8 : من علمك قيادة السيارة ؟"
+        },
+        {
+          "ar": "الخاتَمُ",
+          "fr": "la bague",
+          "cat": "nom",
+          "note": "exercice 8 ; exercice 11 (pluriel a donner)"
+        },
+        {
+          "ar": "صَفَرَ",
+          "fr": "il a siffle",
+          "cat": "verbe",
+          "note": "exercice 10 : صفر يصفر (masdar sur فعيل)"
+        },
+        {
+          "ar": "صَهَلَ",
+          "fr": "il a henni",
+          "cat": "verbe",
+          "note": "exercice 10 : صهل يصهل"
+        },
+        {
+          "ar": "بَسْمَلَ",
+          "fr": "il a dit « bismillah »",
+          "cat": "verbe",
+          "note": "imprime : يستعيذ ويبسمل ; exercice 12"
+        },
+        {
+          "ar": "شَخَرَ",
+          "fr": "il a ronfle",
+          "cat": "verbe",
+          "note": "exercice 10 : شخر يشخر (masdar sur فعيل : شخير, cf. annexe 1)"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "questions sur le texte (pdf p. 60)",
+          "items": 3
+        },
+        {
+          "n": 2,
+          "type": "relever les pronoms de la lecon et leur type (pdf p. 61)",
+          "items": 1
+        },
+        {
+          "n": 3,
+          "type": "relever les pronoms separes a l'accusatif et la raison de leur emploi (pdf p. 61)",
+          "items": 1
+        },
+        {
+          "n": 4,
+          "type": "placer le complement avant le verbe (pdf p. 62)",
+          "items": 7
+        },
+        {
+          "n": 5,
+          "type": "transformer avec « إلا » (pdf p. 62)",
+          "items": 5
+        },
+        {
+          "n": 6,
+          "type": "completer par un pronom separe a l'accusatif du type indique (pdf p. 62)",
+          "items": 5
+        },
+        {
+          "n": 7,
+          "type": "repondre sur le modele « أعطيته إياه » (pdf p. 62-63)",
+          "items": 8
+        },
+        {
+          "n": 8,
+          "type": "repondre de deux facons : « علمنيها / علمني إياها » (pdf p. 63)",
+          "items": 4
+        },
+        {
+          "n": 9,
+          "type": "exercice oral : « أأعطيه إياه ؟ » (pdf p. 63)",
+          "items": 1
+        },
+        {
+          "n": 10,
+          "type": "nom d'action sur فعيل de 3 verbes (pdf p. 63)",
+          "items": 3
+        },
+        {
+          "n": 11,
+          "type": "pluriel de 2 noms (pdf p. 63)",
+          "items": 2
+        },
+        {
+          "n": 12,
+          "type": "inaccompli et imperatif de 3 verbes (pdf p. 63)",
+          "items": 3
+        }
+      ],
+      "a_verifier": [
+        "versets cites (Al-Fatiha 5, Al-Isra' 23, Al-Mumtahana 1, Saba' 24) non recopies",
+        "pdf p. 63, exercice 10 : le deuxieme verbe est « شخر يشخر » (ronfler), confirme par l'annexe 1 (pdf 98 : شخر يشخر : شخير)"
+      ]
+    }
+  ]
+}

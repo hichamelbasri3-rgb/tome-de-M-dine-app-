@@ -1,0 +1,1625 @@
+{
+ "_description": "Hadith T2 (الحديث للمستوى الثاني), pdf 1-14 : couverture, avant-propos (تقديم), puis les lecons 1 a 5. Structure de chaque lecon : le hadith dans un encadre (voyelle en entier, avec le nom du compagnon et la reference), puis des notes de vocabulaire (marquees d'un asterisque) et de grammaire avec phrases d'exemple, puis « discussion » (مناقشة) : (أ) questions de comprehension et d'identification (narrateur, collecteur), (ب) questions de langue. Les textes des hadiths ne sont pas recopies : seuls sont notes le compagnon rapporteur, la reference (collection) et le sens en francais. Les phrases d'exemple de grammaire du livre sont des phrases du manuel : je n'en recopie que les mots isoles et la regle. Aucun corrige n'est imprime. Pages lues a 100 dpi sans zoom ; voyelles imprimees reprises, voyelles non imprimees ajoutees par moi.",
+ "fiches": [
+  {
+   "id": "T2-HADITH-INTRO",
+   "livre": "T2 hadith",
+   "unite": "0",
+   "titre_ar": "الحَدِيثُ لِغَيْرِ النّاطِقِينَ بِاللُّغَةِ العَرَبِيَّةِ — تَقْدِيمٌ",
+   "titre_fr": "Le hadith pour non-arabophones, niveau 2 : couverture et avant-propos",
+   "pages_pdf": [
+    1,
+    3
+   ],
+   "forme": "couverture (titre, institut, niveau, preparateur), puis avant-propos en prose avec trois recommandations numerotees a l'enseignant et une formule finale",
+   "notions": [
+    "couverture : « le hadith pour les non-arabophones », curriculum de l'institut d'enseignement de l'arabe de l'Universite islamique de Medine, niveau 2, prepare par Abou Souleyman Mohammed Abdelazim ibn Bakr al-Amriki",
+    "avant-propos (precede d'une formule d'ouverture) : c'est le premier contact de l'etudiant avec l'etude du hadith ; un ensemble de hadiths a ete choisi en tenant compte de la facilite du mot, de la structure et du sens, et ordonnes de la meme maniere (le plus facile d'abord, puis le facile, puis le difficile)",
+    "methode : les mots expliquables a un niveau d'etudiant sont expliques ; les autres sont introduits dans une ou plusieurs phrases jusqu'a ce que leur sens apparaisse ; l'enseignant clarifie le sens des mots par des images, des objets, des gestes ; on s'est applique aux aspects grammaticaux et on a explique certains points par des exemples",
+    "trois recommandations a l'enseignant : 1) les hadiths sont faciles et l'etudiant peut les comprendre s'il comprend les mots et les structures ; l'enseignant se contente d'une explication orale et ne fournit pas d'explication ecrite qui detournerait l'etudiant du hadith ; 2) les etudiants memorisent ces hadiths, pour le grand profit religieux et linguistique ; 3) pour chaque hadith il y a deux groupes d'exercices : le premier sert a comprendre le sens du hadith, son rapporteur et son collecteur, le second est consacre aux aspects linguistiques et grammaticaux ; ils doivent etre resolus d'abord oralement puis par ecrit, avec participation des etudiants (par exemple un etudiant pose les questions a ses camarades) ; quelques exercices sont resolus au tableau",
+    "l'avant-propos se termine par une demande a Dieu de nous aider a servir la langue de Son livre noble (formule non recopiee)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "الحَدِيثُ",
+     "fr": "le hadith (propos du Prophete)",
+     "cat": "nom"
+    },
+    {
+     "ar": "تَقْدِيمٌ",
+     "fr": "avant-propos, presentation",
+     "cat": "nom"
+    },
+    {
+     "ar": "عَهْدٌ",
+     "fr": "premier contact, epoque",
+     "cat": "nom",
+     "note": "imprime : أَوَّلُ عَهْدٍ لِلطّالِبِ بِدِراسَةِ الحَدِيثِ"
+    },
+    {
+     "ar": "دِراسَةٌ",
+     "fr": "etude",
+     "cat": "nom"
+    },
+    {
+     "ar": "النَّبَوِيُّ",
+     "fr": "prophetique",
+     "cat": "adjectif",
+     "note": "imprime : الحَدِيثِ النَّبَوِيِّ"
+    },
+    {
+     "ar": "الشَّرِيفُ",
+     "fr": "noble",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "اِخْتَرْنا",
+     "fr": "nous avons choisi",
+     "cat": "verbe",
+     "note": "present : نَخْتارُ"
+    },
+    {
+     "ar": "مَجْمُوعَةٌ",
+     "fr": "ensemble, groupe",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَحادِيثُ",
+     "fr": "hadiths",
+     "cat": "pluriel",
+     "note": "singulier : حَدِيثٌ"
+    },
+    {
+     "ar": "راعَى",
+     "fr": "il a tenu compte de",
+     "cat": "verbe",
+     "note": "imprime : مُراعِينَ ; present : يُراعِي"
+    },
+    {
+     "ar": "سُهُولَةٌ",
+     "fr": "facilite",
+     "cat": "nom"
+    },
+    {
+     "ar": "اللَّفْظُ",
+     "fr": "le mot, l'expression",
+     "cat": "nom"
+    },
+    {
+     "ar": "التَّرْكِيبُ",
+     "fr": "la structure (de phrase)",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَعْنَى",
+     "fr": "le sens",
+     "cat": "nom"
+    },
+    {
+     "ar": "رَتَّبَ",
+     "fr": "il a ordonne",
+     "cat": "verbe",
+     "note": "imprime : رَتَّبْناها"
+    },
+    {
+     "ar": "الأَساسُ",
+     "fr": "la base, le principe",
+     "cat": "nom",
+     "note": "imprime : عَلَى هَذا الأَساسِ"
+    },
+    {
+     "ar": "قَدَّمَ",
+     "fr": "il a mis en premier",
+     "cat": "verbe",
+     "note": "imprime : قَدَّمْنا"
+    },
+    {
+     "ar": "الأَسْهَلُ",
+     "fr": "le plus facile",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "الصَّعْبُ",
+     "fr": "le difficile",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "شَرَحَ",
+     "fr": "il a explique",
+     "cat": "verbe",
+     "note": "imprime : شَرَحْنا"
+    },
+    {
+     "ar": "المُفْرَداتُ",
+     "fr": "le vocabulaire",
+     "cat": "pluriel"
+    },
+    {
+     "ar": "أَمْكَنَ",
+     "fr": "il a ete possible",
+     "cat": "verbe",
+     "note": "imprime : يُمْكِنُ"
+    },
+    {
+     "ar": "بِلُغَةٍ",
+     "fr": "dans une langue",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَدْخَلَ",
+     "fr": "il a introduit",
+     "cat": "verbe",
+     "note": "imprime : أَدْخَلْناهُ"
+    },
+    {
+     "ar": "جُمْلَةٌ",
+     "fr": "phrase",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَتَّضِحُ",
+     "fr": "il devient clair",
+     "cat": "verbe",
+     "note": "forme VIII"
+    },
+    {
+     "ar": "يُوَضِّحُ",
+     "fr": "il clarifie",
+     "cat": "verbe",
+     "note": "forme II"
+    },
+    {
+     "ar": "الصُّورَةُ",
+     "fr": "l'image",
+     "cat": "nom",
+     "note": "imprime au pluriel : بِصُوَرِها"
+    },
+    {
+     "ar": "الأَعْيانُ",
+     "fr": "les objets (concrets)",
+     "cat": "pluriel",
+     "note": "imprime : أَعْيانِها ; singulier : عَيْنٌ"
+    },
+    {
+     "ar": "الحَرَكاتُ",
+     "fr": "les gestes",
+     "cat": "pluriel",
+     "note": "imprime : حَرَكاتِها"
+    },
+    {
+     "ar": "النَّواحِي النَّحْوِيَّةُ",
+     "fr": "les aspects grammaticaux",
+     "cat": "expression",
+     "note": "singulier : ناحِيَةٌ"
+    },
+    {
+     "ar": "المَسائِلُ",
+     "fr": "les questions, les points",
+     "cat": "pluriel",
+     "note": "singulier : مَسْأَلَةٌ"
+    },
+    {
+     "ar": "طَرِيقَةُ التَّمْثِيلِ",
+     "fr": "la methode par exemples",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَشارَ",
+     "fr": "il a indique",
+     "cat": "verbe",
+     "note": "imprime : نُشِيرُ"
+    },
+    {
+     "ar": "أُمُورٌ",
+     "fr": "points, choses",
+     "cat": "pluriel",
+     "note": "singulier : أَمْرٌ"
+    },
+    {
+     "ar": "يَكْتَفِي بِـ",
+     "fr": "il se contente de",
+     "cat": "verbe"
+    },
+    {
+     "ar": "شَرْحٌ شَفَوِيٌّ",
+     "fr": "explication orale",
+     "cat": "expression"
+    },
+    {
+     "ar": "شَرْحٌ مَكْتُوبٌ",
+     "fr": "explication ecrite",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَشْغَلُ",
+     "fr": "il occupe, il detourne",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَحْفَظُ",
+     "fr": "il memorise",
+     "cat": "verbe"
+    },
+    {
+     "ar": "فائِدَةٌ كَبِيرَةٌ",
+     "fr": "un grand profit",
+     "cat": "expression"
+    },
+    {
+     "ar": "النّاحِيَتانِ",
+     "fr": "les deux aspects",
+     "cat": "nom",
+     "note": "imprime : الدِّينِيَّةِ وَاللُّغَوِيَّةِ"
+    },
+    {
+     "ar": "الدِّينِيَّةُ",
+     "fr": "religieux",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "وَضَعَ",
+     "fr": "il a mis, il a etabli",
+     "cat": "verbe",
+     "note": "imprime : وَضَعْنا"
+    },
+    {
+     "ar": "التَّمارِينُ",
+     "fr": "les exercices",
+     "cat": "pluriel"
+    },
+    {
+     "ar": "تَخْتَصُّ بِـ",
+     "fr": "elle est consacree a",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اِسْتِيعابُ المَعانِي",
+     "fr": "la saisie du sens",
+     "cat": "expression"
+    },
+    {
+     "ar": "رِوايَةٌ",
+     "fr": "narration, transmission",
+     "cat": "nom",
+     "note": "imprime : رِوايَتِهِ"
+    },
+    {
+     "ar": "إِخْراجٌ",
+     "fr": "collecte (d'un hadith)",
+     "cat": "nom",
+     "note": "imprime : إِخْراجِهِ"
+    },
+    {
+     "ar": "تَهْتَمُّ بِـ",
+     "fr": "elle s'interesse a",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تُساعِدُ",
+     "fr": "elle aide",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مُتَكامِلاً",
+     "fr": "complet, integral",
+     "cat": "adjectif",
+     "note": "imprime : فَهْماً مُتَكامِلاً"
+    },
+    {
+     "ar": "فَهْمٌ",
+     "fr": "comprehension",
+     "cat": "nom"
+    },
+    {
+     "ar": "يُكَلِّفُ",
+     "fr": "il charge (qqn de)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "شَفَوِيّاً",
+     "fr": "oralement",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "كِتابِيّاً",
+     "fr": "par ecrit",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "يُشارِكُ",
+     "fr": "il participe",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَتَقَدَّمُ",
+     "fr": "il se presente (devant la classe)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "السَّبّورَةُ",
+     "fr": "le tableau",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَحُلُّ",
+     "fr": "il resout",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الكِتابُ العَزِيزُ",
+     "fr": "le Livre noble (le Coran)",
+     "cat": "expression"
+    },
+    {
+     "ar": "يُوَفِّقُ",
+     "fr": "il donne la reussite",
+     "cat": "verbe"
+    },
+    {
+     "ar": "خِدْمَةٌ",
+     "fr": "service",
+     "cat": "nom"
+    }
+   ],
+   "exercices": [],
+   "a_verifier": [
+    "NOTE (texte non repris ; voyelles de moi) : avant-propos lu a 100 dpi sans zoom ; texte non recopie ; titre 'تَقْدِيمٌ' voyelle, le reste imprime sans voyelles : voyelles ajoutees par moi",
+    "le nom du preparateur est le meme que celui du livre de fiqh ; transcription de mon cru",
+    "la formule d'ouverture et de benediction n'est pas recopiee"
+   ]
+  },
+  {
+   "id": "T2-HADITH-L1",
+   "livre": "T2 hadith",
+   "unite": "1",
+   "titre_ar": "الدَّرْسُ الأَوَّلُ",
+   "titre_fr": "Lecon 1 : interdiction de manger de la main gauche",
+   "pages_pdf": [
+    4,
+    6
+   ],
+   "forme": "un hadith encadre (voyelle) avec chaine de rapporteur, des notes de vocabulaire (shimal, shaytan), une note de grammaire (la negation d'interdiction « la » avec le jussif et ses accords), deux regles supplementaires (preposition « bi- » d'instrument, particule « fa-inna » de cause), puis « discussion » : (A) 4 questions de comprehension, (B) 3 questions de langue",
+   "notions": [
+    "hadith : rapporte par le compagnon Jabir (que Dieu l'agree) : le Prophete a interdit de manger de la main gauche, car le diable mange de la main gauche ; reference : rapporte par Mouslim",
+    "note de bas de page sur « il l'a rapporte » (رَواهُ : il l'a porte et transmis) et « il l'a extrait » (أَخْرَجَهُ : il l'a montre et explique aux gens) ; le narrateur (الرّاوِي) est celui qui porte et transmet le hadith ; le collecteur (المُخَرِّجُ ou المُحَدِّثُ) est celui qui le presente avec ses chaines de transmission dans ses livres ; on peut appeler le collecteur « narrateur », mais pas l'inverse",
+    "vocabulaire : الشِّمالُ (kasra) : contraire de la droite ; الشَّمالُ (fatha) : contraire du sud ; الشَّيْطانُ : pluriel شَياطِينُ",
+    "grammaire : لا النّاهِيَةُ (la negation d'interdiction) devant un verbe au jussif : تَأْكُلُ → لا تَأْكُلْ ; تَشْرَبُ → لا تَشْرَبْ ; تَجْلِسُ → لا تَجْلِسْ ; selon la personne : يا خالِدُ لا تَأْكُلْ ; يا إِخْوانُ لا تَأْكُلُوا ; يا مَرْيَمُ لا تَأْكُلِي ; يا أَخَواتُ لا تَأْكُلْنَ",
+    "grammaire : la preposition بِـ exprimant le moyen ou l'instrument : نَأْكُلُ بِاليَمِينِ, أَكْتُبُ بِالقَلَمِ, أَذْهَبُ إِلَى الجامِعَةِ بِالدَّرّاجَةِ, ذَهَبْنا إِلَى مَكَّةَ بِالسَّيّارَةِ",
+    "grammaire : la particule فَإِنَّ introduit une cause apres un ordre ou une interdiction : لا تَشْرَبْ هَذا الشّايَ فَإِنَّهُ بارِدٌ ; لا تَأْكُلْ هَذا الطَّعامَ فَإِنَّهُ فاسِدٌ ; اِقْرَأْ هَذا الكِتابَ فَإِنَّهُ مُفِيدٌ ; لا تَنامُوا الآنَ فَإِنَّ وَقْتَ الصَّلاةِ قَرِيبٌ ; كُلْ هَذِهِ الفاكِهَةَ فَإِنَّها لَذِيذَةٌ",
+    "discussion A : 1) avec quelle main mange-t-on ; 2) avec quelle main mange le diable ; 3) citer un hadith sur les convenances du repas ; 4) qui est le compagnon rapporteur et le collecteur ; discussion B : 1) contraire de la droite, contraire du sud ; 2) pluriel de الشَّيْطان ; 3) employer dans une phrase utile : لا النّاهِيَة, بِـ, فَإِنَّ"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "الدَّرْسُ الأَوَّلُ",
+     "fr": "la premiere lecon",
+     "cat": "expression"
+    },
+    {
+     "ar": "جابِرٌ",
+     "fr": "Jabir (prenom du compagnon rapporteur)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "رَضِيَ اللهُ عَنْهُ",
+     "fr": "que Dieu l'agree",
+     "cat": "expression"
+    },
+    {
+     "ar": "رَسُولُ اللهِ",
+     "fr": "le Messager de Dieu",
+     "cat": "expression"
+    },
+    {
+     "ar": "صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+     "fr": "que Dieu le benisse et le salue",
+     "cat": "expression"
+    },
+    {
+     "ar": "قالَ",
+     "fr": "il a dit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "عَنْ",
+     "fr": "de (rapporte de)",
+     "cat": "preposition"
+    },
+    {
+     "ar": "لا تَأْكُلُوا",
+     "fr": "ne mangez pas",
+     "cat": "expression"
+    },
+    {
+     "ar": "رَواهُ مُسْلِمٌ",
+     "fr": "rapporte par Mouslim",
+     "cat": "expression"
+    },
+    {
+     "ar": "مُسْلِمٌ",
+     "fr": "Mouslim (collecteur de hadiths)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الشِّمالُ",
+     "fr": "la gauche, la main gauche",
+     "cat": "nom"
+    },
+    {
+     "ar": "الشَّمالُ",
+     "fr": "le nord",
+     "cat": "nom"
+    },
+    {
+     "ar": "الجَنُوبُ",
+     "fr": "le sud",
+     "cat": "nom"
+    },
+    {
+     "ar": "اليَمِينُ",
+     "fr": "la droite, la main droite",
+     "cat": "nom"
+    },
+    {
+     "ar": "ضِدٌّ",
+     "fr": "contraire",
+     "cat": "nom"
+    },
+    {
+     "ar": "الشَّيْطانُ",
+     "fr": "le diable",
+     "cat": "nom"
+    },
+    {
+     "ar": "شَياطِينُ",
+     "fr": "diables",
+     "cat": "pluriel",
+     "note": "singulier : شَيْطانٌ"
+    },
+    {
+     "ar": "جَمْعٌ",
+     "fr": "pluriel",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَأْكُلُ",
+     "fr": "il mange",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَشْرَبُ",
+     "fr": "il boit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَجْلِسُ",
+     "fr": "il s'assied",
+     "cat": "verbe"
+    },
+    {
+     "ar": "لا النّاهِيَةُ",
+     "fr": "le « la » d'interdiction",
+     "cat": "expression"
+    },
+    {
+     "ar": "خالِدٌ",
+     "fr": "Khalid (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "إِخْوانٌ",
+     "fr": "freres",
+     "cat": "pluriel",
+     "note": "singulier : أَخٌ"
+    },
+    {
+     "ar": "مَرْيَمُ",
+     "fr": "Maryam (prenom feminin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أَخَواتٌ",
+     "fr": "soeurs",
+     "cat": "pluriel",
+     "note": "singulier : أُخْتٌ"
+    },
+    {
+     "ar": "الباءُ",
+     "fr": "la preposition « bi- »",
+     "cat": "nom",
+     "note": "notion de mon cru"
+    },
+    {
+     "ar": "يَكْتُبُ",
+     "fr": "il ecrit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "القَلَمُ الأَحْمَرُ",
+     "fr": "le stylo rouge",
+     "cat": "expression"
+    },
+    {
+     "ar": "الدَّرّاجَةُ",
+     "fr": "la bicyclette",
+     "cat": "nom"
+    },
+    {
+     "ar": "السَّيّارَةُ",
+     "fr": "la voiture",
+     "cat": "nom"
+    },
+    {
+     "ar": "الجامِعَةُ",
+     "fr": "l'universite",
+     "cat": "nom"
+    },
+    {
+     "ar": "الشّايُ",
+     "fr": "le the",
+     "cat": "nom"
+    },
+    {
+     "ar": "بارِدٌ",
+     "fr": "froid",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "الطَّعامُ",
+     "fr": "la nourriture",
+     "cat": "nom"
+    },
+    {
+     "ar": "فاسِدٌ",
+     "fr": "gate, avarie",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "الكِتابُ",
+     "fr": "le livre",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُفِيدٌ",
+     "fr": "utile",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "الآنَ",
+     "fr": "maintenant",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "وَقْتُ الصَّلاةِ",
+     "fr": "l'heure de la priere",
+     "cat": "expression"
+    },
+    {
+     "ar": "قَرِيبٌ",
+     "fr": "proche",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "الفاكِهَةُ",
+     "fr": "le fruit",
+     "cat": "nom"
+    },
+    {
+     "ar": "لَذِيذٌ",
+     "fr": "delicieux",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "فَإِنَّ",
+     "fr": "car, parce que",
+     "cat": "conjonction"
+    },
+    {
+     "ar": "مُناقَشَةٌ",
+     "fr": "discussion, questions de revision",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَجِبْ عَمّا يَأْتِي",
+     "fr": "reponds a ce qui suit",
+     "cat": "consigne"
+    },
+    {
+     "ar": "بِأَيِّ يَدٍ",
+     "fr": "avec quelle main",
+     "cat": "expression"
+    },
+    {
+     "ar": "آدابُ الأَكْلِ",
+     "fr": "les convenances du repas",
+     "cat": "expression"
+    },
+    {
+     "ar": "الصَّحابِيُّ",
+     "fr": "le compagnon du Prophete",
+     "cat": "nom"
+    },
+    {
+     "ar": "رَوَى",
+     "fr": "il a rapporte",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الرّاوِي",
+     "fr": "le narrateur, celui qui rapporte",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُحَدِّثُ",
+     "fr": "le collecteur de hadiths, le traditionniste",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُخَرِّجُ",
+     "fr": "celui qui extrait et presente le hadith (collecteur)",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَخْرَجَهُ",
+     "fr": "il l'a extrait, il l'a collecte",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَسانِيدُ",
+     "fr": "chaines de transmission",
+     "cat": "pluriel",
+     "note": "singulier : إِسْنادٌ ; notion de bas de page"
+    },
+    {
+     "ar": "أَدْخِلْ كُلَّ كَلِمَةٍ فِي جُمْلَةٍ مُفِيدَةٍ",
+     "fr": "emploie chaque mot dans une phrase utile",
+     "cat": "consigne"
+    },
+    {
+     "ar": "جُمْلَةٌ مُفِيدَةٌ",
+     "fr": "une phrase utile (qui a du sens)",
+     "cat": "expression"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "A : avec quelle main mange-t-on ; avec quelle main mange le diable (pdf p. 5)",
+     "items": 2
+    },
+    {
+     "n": 2,
+     "type": "A : citer un hadith sur les convenances du repas (pdf p. 6)",
+     "items": 1
+    },
+    {
+     "n": 3,
+     "type": "A : compagnon rapporteur et collecteur (pdf p. 6)",
+     "items": 1
+    },
+    {
+     "n": 4,
+     "type": "B : contraire de la droite et du sud (pdf p. 6)",
+     "items": 2
+    },
+    {
+     "n": 5,
+     "type": "B : pluriel de الشَّيْطان (pdf p. 6)",
+     "items": 1
+    },
+    {
+     "n": 6,
+     "type": "B : employer 3 mots dans une phrase utile (pdf p. 6)",
+     "items": 3
+    }
+   ],
+   "a_verifier": [
+    "VERIFIE AU ZOOM : pdf p. 4 a 200 dpi : encadre « عن جابر رضي الله عنه ... رواه مسلم » (non recopie) ; compagnon et reference confirmes",
+    "VERIFIE AU ZOOM : pdf p. 4 a 200 dpi : notes : الشِّمال ضد اليمين (et الشَّمال ضد الجنوب), الشيطان ج شياطين, puis « لا تأكلْ (هذه لا الناهية) » avec تشرب / تجلس et 4 formes (يا خالد لا تأكل ...) ; conforme",
+    "pdf p. 5 : les phrases d'exemple de 'بـ' et de 'فَإِنَّ' sont reprises comme exemples de la regle ; non recopiees integralement ; seuls les mots isoles sont releves",
+    "VERIFIE AU ZOOM : pdf p. 5 a 200 dpi : « • (ب) تقول » (6 phrases avec ب) puis « • (فإنّ) تقول » (5 phrases), puis « مناقشة (أ) » ; aucune numerotation 4/5 : l'ordre des rubriques est celui-ci"
+   ]
+  },
+  {
+   "id": "T2-HADITH-L2",
+   "livre": "T2 hadith",
+   "unite": "2",
+   "titre_ar": "الدَّرْسُ الثّانِي",
+   "titre_fr": "Lecon 2 : le croyant fort est meilleur que le croyant faible",
+   "pages_pdf": [
+    7,
+    8
+   ],
+   "forme": "un hadith encadre (voyelle) avec chaine, notes de vocabulaire (qawi, da'if, khayr), note de grammaire sur l'elatif (ism at-tafdil) avec exemples, puis « discussion » : (A) 3 questions, (B) 5 questions",
+   "notions": [
+    "hadith : rapporte par le compagnon Abou Hourayra (que Dieu l'agree) : le croyant fort est meilleur et plus aime de Dieu que le croyant faible (suite non recopiee) ; reference : Mouslim",
+    "vocabulaire : القَوِيُّ : contraire de الضَّعِيف ; pluriel أَقْوِياءُ ; الضَّعِيفُ : pluriel ضُعَفاءُ et ضِعافٌ ; sens ici de « fort » : fort dans la foi et dans le corps",
+    "vocabulaire : خَيْرٌ : meilleur, plus beau ; son contraire : شَرٌّ",
+    "grammaire : أَحَبُّ est un elatif (اِسْمُ تَفْضِيلٍ) : أَخِي حَبِيبٌ إِلَيَّ وَأُخْتِي أَحَبُّ إِلَيَّ مِنْهُ ; أَحَبُّ النّاسِ إِلَى المُسْلِمِ رَسُولُ اللهِ ﷺ",
+    "grammaire : خَيْرٌ est aussi un elatif : الصَّلاةُ خَيْرٌ مِنَ النَّوْمِ ; المَدِينَةُ المُنَوَّرَةُ أَحَبُّ إِلَيَّ مِنْ بَلَدِي ; مَكَّةُ المُكَرَّمَةُ أَكْبَرُ مِنَ الطّائِفِ ; اللُّغَةُ العَرَبِيَّةُ أَسْهَلُ مِنْ لُغَتِي (comparatif : أَفْعَلُ مِنْ)",
+    "discussion A : 1) lequel est le plus aime de Dieu : le croyant fort ou le croyant faible ; 2) citer un hadith sur le merite du croyant fort ; 3) compagnon rapporteur et collecteur ; discussion B : 1) sens de خَيْر et contraire ; 2) contraire de القَوِيّ et pluriel ; 3) donner deux exemples d'elatif ; 4) employer خَيْر, أَحَبّ, قَوِيّ dans une phrase ; 5) completer une phrase lacunaire sur الطّالِبُ المُجْتَهِدُ أَحَبُّ ... المُدَرِّسِ ... الطّالِبِ ... (avec des mots convenables)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "الدَّرْسُ الثّانِي",
+     "fr": "la deuxieme lecon",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَبُو هُرَيْرَةَ",
+     "fr": "Abou Hourayra (compagnon)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "المُؤْمِنُ",
+     "fr": "le croyant",
+     "cat": "nom"
+    },
+    {
+     "ar": "القَوِيُّ",
+     "fr": "le fort",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "الضَّعِيفُ",
+     "fr": "le faible",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "أَقْوِياءُ",
+     "fr": "forts",
+     "cat": "pluriel",
+     "note": "singulier : قَوِيٌّ"
+    },
+    {
+     "ar": "ضُعَفاءُ",
+     "fr": "faibles",
+     "cat": "pluriel",
+     "note": "singulier : ضَعِيفٌ"
+    },
+    {
+     "ar": "ضِعافٌ",
+     "fr": "faibles",
+     "cat": "pluriel",
+     "note": "autre pluriel de ضَعِيفٌ"
+    },
+    {
+     "ar": "الإِيمانُ",
+     "fr": "la foi",
+     "cat": "nom"
+    },
+    {
+     "ar": "الجِسْمُ",
+     "fr": "le corps",
+     "cat": "nom"
+    },
+    {
+     "ar": "خَيْرٌ",
+     "fr": "meilleur ; bien",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "أَفْضَلُ",
+     "fr": "meilleur, plus excellent",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "أَحْسَنُ",
+     "fr": "plus beau, meilleur",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "شَرٌّ",
+     "fr": "mal, mauvais",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَحَبُّ",
+     "fr": "plus aime",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "اِسْمُ التَّفْضِيلِ",
+     "fr": "l'elatif (nom de preference)",
+     "cat": "expression"
+    },
+    {
+     "ar": "حَبِيبٌ",
+     "fr": "bien-aime",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "أَخِي",
+     "fr": "mon frere",
+     "cat": "nom"
+    },
+    {
+     "ar": "أُخْتِي",
+     "fr": "ma soeur",
+     "cat": "nom"
+    },
+    {
+     "ar": "النّاسُ",
+     "fr": "les gens",
+     "cat": "nom"
+    },
+    {
+     "ar": "النَّوْمُ",
+     "fr": "le sommeil",
+     "cat": "nom"
+    },
+    {
+     "ar": "بَلَدٌ",
+     "fr": "pays, ville",
+     "cat": "nom",
+     "note": "imprime : بَلَدِي"
+    },
+    {
+     "ar": "مَكَّةُ المُكَرَّمَةُ",
+     "fr": "la Mecque l'honoree",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الطّائِفُ",
+     "fr": "Taif (ville)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أَكْبَرُ",
+     "fr": "plus grand",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "أَسْهَلُ",
+     "fr": "plus facile",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "لُغَةٌ",
+     "fr": "langue",
+     "cat": "nom",
+     "note": "imprime : لُغَتِي"
+    },
+    {
+     "ar": "اللُّغَةُ العَرَبِيَّةُ",
+     "fr": "la langue arabe",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَيُّهُما",
+     "fr": "lequel des deux",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "أَمْ",
+     "fr": "ou (dans une alternative)",
+     "cat": "conjonction"
+    },
+    {
+     "ar": "فَضْلٌ",
+     "fr": "merite, excellence",
+     "cat": "nom",
+     "note": "imprime : فَضْلِ المُؤْمِنِ القَوِيِّ"
+    },
+    {
+     "ar": "ما مَعْنَى",
+     "fr": "quel est le sens de",
+     "cat": "expression"
+    },
+    {
+     "ar": "ما ضِدُّهُ",
+     "fr": "quel est son contraire",
+     "cat": "expression"
+    },
+    {
+     "ar": "هاتِ مِثالَيْنِ",
+     "fr": "donne deux exemples",
+     "cat": "consigne"
+    },
+    {
+     "ar": "اِمْلَأ الفَراغاتِ",
+     "fr": "remplis les blancs",
+     "cat": "consigne"
+    },
+    {
+     "ar": "بِكَلِماتٍ مُناسِبَةٍ",
+     "fr": "avec des mots convenables",
+     "cat": "expression"
+    },
+    {
+     "ar": "الطّالِبُ المُجْتَهِدُ",
+     "fr": "l'etudiant assidu",
+     "cat": "expression"
+    },
+    {
+     "ar": "المُدَرِّسُ",
+     "fr": "l'enseignant",
+     "cat": "nom"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "A : lequel est le plus aime de Dieu, le fort ou le faible (pdf p. 8)",
+     "items": 1
+    },
+    {
+     "n": 2,
+     "type": "A : citer un hadith sur le merite du croyant fort (pdf p. 8)",
+     "items": 1
+    },
+    {
+     "n": 3,
+     "type": "A : compagnon rapporteur et collecteur (pdf p. 8)",
+     "items": 1
+    },
+    {
+     "n": 4,
+     "type": "B : sens et contraire de خَيْر (pdf p. 8)",
+     "items": 1
+    },
+    {
+     "n": 5,
+     "type": "B : contraire et pluriel de القَوِيّ (pdf p. 8)",
+     "items": 1
+    },
+    {
+     "n": 6,
+     "type": "B : deux exemples d'elatif (pdf p. 8)",
+     "items": 1
+    },
+    {
+     "n": 7,
+     "type": "B : employer 3 mots dans une phrase (pdf p. 8)",
+     "items": 3
+    },
+    {
+     "n": 8,
+     "type": "B : completer un texte lacunaire avec des mots convenables (pdf p. 8)",
+     "items": 1
+    }
+   ],
+   "a_verifier": [
+    "le hadith (encadre pdf p. 7) est imprime avec la formule d'attribution ; non recopie ; sens : le croyant fort est meilleur et plus aime de Dieu que le croyant faible ; reference : Mouslim",
+    "VERIFIE AU ZOOM : pdf p. 8 a 200 dpi : imprime « الطّالب المجتهد أحبُّ ........ المدرس ........ الطالب ........ » ; conforme",
+    "NOTE (choix de saisie) : 'أَحْسَنُ' : le livre ecrit 'أَحْسَنُ' sans la marque 'ضِدُّهُ شَرٌّ' sur le meme mot ; ma segmentation est a verifier"
+   ]
+  },
+  {
+   "id": "T2-HADITH-L3",
+   "livre": "T2 hadith",
+   "unite": "3",
+   "titre_ar": "الدَّرْسُ الثّالِثُ",
+   "titre_fr": "Lecon 3 : l'ordre des salutations (petit sur grand, passant sur assis, petit nombre sur grand nombre)",
+   "pages_pdf": [
+    9,
+    11
+   ],
+   "forme": "un hadith encadre (voyelle) avec chaine et double reference ; notes de vocabulaire (sallama, al-marr, al-qa'id, al-qalil) ; une phrase d'exemple ; « discussion » : (A) 4 questions, (B) 5 questions",
+   "notions": [
+    "hadith : rapporte par Abou Hourayra : le petit salue le grand, le passant salue celui qui est assis, le petit nombre salue le grand nombre ; reference : d'accord entre les deux (c'est-a-dire rapporte par al-Boukhari et Mouslim)",
+    "vocabulaire : سَلَّمَ فُلانٌ عَلَى فُلانٍ : il lui a dit « que la paix soit sur vous » ; present يُسَلِّمُ, imperatif سَلِّمْ ; exemples : سَلَّمْتُ عَلَى المُدَرِّسِ ; لِمَ لا تُسَلِّمُ عَلَى زُمَلائِكَ",
+    "vocabulaire : المارُّ : celui qui marche et passe ; القاعِدُ : celui qui est assis ; القَلِيلُ : contraire de الكَثِير",
+    "discussion A : 1) qui commence a saluer ; 2) vrai ou faux (quatre phrases) : le petit salue le grand ; le grand nombre salue le petit nombre ; le passant salue l'assis ; l'assis salue le passant ; 3) citer un hadith sur les convenances du salut ; 4) compagnon rapporteur et collecteur ; discussion B : 1) contraire de الصَّغِير et الكَثِير ; 2) sens de المارّ ; 3) sens de القاعِد ; 4) employer سَلَّمَ, صَغِير, قَلِيل, كَثِير dans des phrases utiles ; 5) completer avec une preposition convenable : سَلَّمْتُ ... المُدِيرِ"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "الدَّرْسُ الثّالِثُ",
+     "fr": "la troisieme lecon",
+     "cat": "expression"
+    },
+    {
+     "ar": "يُسَلِّمُ",
+     "fr": "il salue",
+     "cat": "verbe",
+     "note": "forme II ; passe : سَلَّمَ ; imperatif : سَلِّمْ"
+    },
+    {
+     "ar": "الصَّغِيرُ",
+     "fr": "le petit, le jeune",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "الكَبِيرُ",
+     "fr": "le grand, l'aine",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "المارُّ",
+     "fr": "le passant",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَمُرُّ",
+     "fr": "il passe",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَمْشِي",
+     "fr": "il marche",
+     "cat": "verbe"
+    },
+    {
+     "ar": "القاعِدُ",
+     "fr": "celui qui est assis",
+     "cat": "nom"
+    },
+    {
+     "ar": "الجالِسُ",
+     "fr": "celui qui est assis",
+     "cat": "nom"
+    },
+    {
+     "ar": "القَلِيلُ",
+     "fr": "le peu nombreux",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "الكَثِيرُ",
+     "fr": "le nombreux",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "فُلانٌ",
+     "fr": "un tel",
+     "cat": "nom"
+    },
+    {
+     "ar": "السَّلامُ عَلَيْكُمْ",
+     "fr": "que la paix soit sur vous",
+     "cat": "expression"
+    },
+    {
+     "ar": "المُدَرِّسُ",
+     "fr": "l'enseignant",
+     "cat": "nom"
+    },
+    {
+     "ar": "لِمَ",
+     "fr": "pourquoi",
+     "cat": "interrogatif",
+     "note": "imprime : لِمَ لا تُسَلِّمُ عَلَى زُمَلائِكَ"
+    },
+    {
+     "ar": "زُمَلاءُ",
+     "fr": "camarades",
+     "cat": "pluriel",
+     "note": "singulier : زَمِيلٌ"
+    },
+    {
+     "ar": "مُتَّفَقٌ عَلَيْهِ",
+     "fr": "sur lequel on est d'accord (rapporte par les deux grands recueils)",
+     "cat": "expression"
+    },
+    {
+     "ar": "الْبُخارِيُّ",
+     "fr": "al-Boukhari (collecteur de hadiths)",
+     "cat": "nom propre",
+     "note": "imprime : البُخارِي"
+    },
+    {
+     "ar": "الَّذِي يَبْدَأُ",
+     "fr": "celui qui commence",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَبْدَأُ بِالسَّلامِ",
+     "fr": "il commence par le salut",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَصَحِيحٌ أَمْ خَطَأٌ",
+     "fr": "vrai ou faux",
+     "cat": "expression"
+    },
+    {
+     "ar": "صَحِيحٌ",
+     "fr": "vrai, correct",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "خَطَأٌ",
+     "fr": "faux, erreur",
+     "cat": "nom"
+    },
+    {
+     "ar": "آدابُ التَّحِيَّةِ",
+     "fr": "les convenances du salut",
+     "cat": "expression"
+    },
+    {
+     "ar": "التَّحِيَّةُ",
+     "fr": "le salut",
+     "cat": "nom"
+    },
+    {
+     "ar": "ما مَعْنَى",
+     "fr": "quel est le sens de",
+     "cat": "expression"
+    },
+    {
+     "ar": "حَرْفُ جَرٍّ",
+     "fr": "preposition",
+     "cat": "expression"
+    },
+    {
+     "ar": "اِمْلَأِ الفَراغَ",
+     "fr": "remplis le blanc",
+     "cat": "consigne"
+    },
+    {
+     "ar": "المُدِيرُ",
+     "fr": "le directeur",
+     "cat": "nom"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "A : qui commence a saluer (pdf p. 10)",
+     "items": 1
+    },
+    {
+     "n": 2,
+     "type": "A : vrai ou faux (4 phrases) (pdf p. 10)",
+     "items": 4
+    },
+    {
+     "n": 3,
+     "type": "A : citer un hadith sur le salut (pdf p. 10)",
+     "items": 1
+    },
+    {
+     "n": 4,
+     "type": "A : compagnon rapporteur et collecteur (pdf p. 10)",
+     "items": 1
+    },
+    {
+     "n": 5,
+     "type": "B : contraire de الصَّغِير et الكَثِير (pdf p. 10)",
+     "items": 2
+    },
+    {
+     "n": 6,
+     "type": "B : sens de المارّ et القاعِد (pdf pp. 10-11)",
+     "items": 2
+    },
+    {
+     "n": 7,
+     "type": "B : employer 4 mots dans une phrase (pdf p. 11)",
+     "items": 4
+    },
+    {
+     "n": 8,
+     "type": "B : completer avec une preposition convenable (pdf p. 11)",
+     "items": 1
+    }
+   ],
+   "a_verifier": [
+    "le hadith (encadre pdf p. 9) n'est pas recopie ; sens et reference notes ; reference imprimee : 'متفق عليه أي رواه البخاري ومسلم'",
+    "pdf p. 10 : les quatre phrases du 'vrai ou faux' sont imprimees sans voyelles ; non recopiees ici",
+    "l'entree 'الكَثِيرُ يُسَلِّمُ عَلَى القَلِيلِ' est une phrase d'exercice et non un mot ; a supprimer au nettoyage"
+   ]
+  },
+  {
+   "id": "T2-HADITH-L4",
+   "livre": "T2 hadith",
+   "unite": "4",
+   "titre_ar": "الدَّرْسُ الرّابِعُ",
+   "titre_fr": "Lecon 4 : trois suivent le defunt : la famille, la richesse, les actes ; seuls les actes restent",
+   "pages_pdf": [
+    11,
+    13
+   ],
+   "forme": "un hadith encadre (voyelle) avec chaine et reference ; notes de vocabulaire (tabi'a, al-mayyit, al-ahl, baqiya, yatba'u) ; « discussion » : (A) 6 questions, (B) 5 questions",
+   "notions": [
+    "hadith : rapporte par le compagnon Anas (que Dieu l'agree) d'apres le Prophete : trois suivent le defunt : sa famille, ses biens et ses actes ; deux reviennent et un reste : la famille et les biens reviennent, les actes restent ; reference : d'accord entre les deux grands recueils",
+    "vocabulaire : تَبِعَ حامِدٌ خالِداً : il a marche derriere lui ; present يَتْبَعُ ; المَيِّتُ : contraire de الحَيّ, pluriel أَمْواتٌ et مَوْتَى ; الأَهْلُ : les proches (parents) ; بَقِيَ : il n'est pas revenu, present يَبْقَى ; يَتْبَعُ المَيِّتَ : sa famille, ses biens et ses actes vont derriere lui jusqu'au cimetiere",
+    "discussion A : 1) qui suit le defunt et jusqu'ou ; 2) la famille reste-t-elle avec le defunt dans sa tombe ; 3) qu'est-ce qui reste avec le defunt ; 4) vrai ou faux (cinq phrases : les biens du defunt restent avec lui dans sa tombe ; sa famille reste avec lui ; ses actes restent ; l'acte revient ; la famille et les biens reviennent) ; 5) compagnon rapporteur et collecteur ; 6) completer le hadith (debut donne)",
+    "discussion B : 1) contraire de المَيِّت et son pluriel ; 2) sens de تَبِعَ ; 3) sens de الأَهْل ; 4) donner le passe de يَتْبَعُ, يَرْجِعُ, يَبْقَى ; 5) employer تَبِعَ, بَقِيَ, رَجَعَ, الأَهْل dans des phrases utiles"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "الدَّرْسُ الرّابِعُ",
+     "fr": "la quatrieme lecon",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَنَسٌ",
+     "fr": "Anas (compagnon)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "النَّبِيُّ",
+     "fr": "le Prophete",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَتْبَعُ",
+     "fr": "il suit, il marche derriere",
+     "cat": "verbe",
+     "note": "passe : تَبِعَ"
+    },
+    {
+     "ar": "المَيِّتُ",
+     "fr": "le defunt",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَمْواتٌ",
+     "fr": "morts",
+     "cat": "pluriel",
+     "note": "singulier : مَيِّتٌ"
+    },
+    {
+     "ar": "مَوْتَى",
+     "fr": "morts",
+     "cat": "pluriel",
+     "note": "singulier : مَيِّتٌ"
+    },
+    {
+     "ar": "الحَيُّ",
+     "fr": "le vivant",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "الأَهْلُ",
+     "fr": "la famille, les proches",
+     "cat": "nom"
+    },
+    {
+     "ar": "الأَقارِبُ",
+     "fr": "les proches, les parents",
+     "cat": "pluriel",
+     "note": "singulier : قَرِيبٌ"
+    },
+    {
+     "ar": "المالُ",
+     "fr": "les biens, l'argent",
+     "cat": "nom"
+    },
+    {
+     "ar": "العَمَلُ",
+     "fr": "l'acte, l'oeuvre",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَرْجِعُ",
+     "fr": "il revient",
+     "cat": "verbe",
+     "note": "passe : رَجَعَ"
+    },
+    {
+     "ar": "اِثْنانِ",
+     "fr": "deux",
+     "cat": "nombre"
+    },
+    {
+     "ar": "واحِدٌ",
+     "fr": "un",
+     "cat": "nombre"
+    },
+    {
+     "ar": "يَبْقَى",
+     "fr": "il reste",
+     "cat": "verbe",
+     "note": "passe : بَقِيَ"
+    },
+    {
+     "ar": "المَقْبَرَةُ",
+     "fr": "le cimetiere",
+     "cat": "nom"
+    },
+    {
+     "ar": "القَبْرُ",
+     "fr": "la tombe",
+     "cat": "nom"
+    },
+    {
+     "ar": "خَلْفَ",
+     "fr": "derriere",
+     "cat": "preposition"
+    },
+    {
+     "ar": "يَذْهَبُ",
+     "fr": "il va",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَبِعَ",
+     "fr": "il a suivi",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَكْمِلِ الحَدِيثَ",
+     "fr": "complete le hadith",
+     "cat": "consigne"
+    },
+    {
+     "ar": "هاتِ ماضِيَ",
+     "fr": "donne le passe de",
+     "cat": "consigne"
+    },
+    {
+     "ar": "مَنِ الصَّحابِيُّ",
+     "fr": "qui est le compagnon",
+     "cat": "expression"
+    },
+    {
+     "ar": "الَّذِينَ",
+     "fr": "ceux qui",
+     "cat": "pronom"
+    },
+    {
+     "ar": "إِلَى أَيْنَ",
+     "fr": "jusqu'ou",
+     "cat": "interrogatif"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "A : qui suit le defunt et jusqu'ou (pdf p. 12)",
+     "items": 1
+    },
+    {
+     "n": 2,
+     "type": "A : la famille reste-t-elle dans la tombe (pdf p. 12)",
+     "items": 1
+    },
+    {
+     "n": 3,
+     "type": "A : qu'est-ce qui reste avec le defunt (pdf p. 12)",
+     "items": 1
+    },
+    {
+     "n": 4,
+     "type": "A : vrai ou faux (5 phrases) (pdf p. 12)",
+     "items": 5
+    },
+    {
+     "n": 5,
+     "type": "A : compagnon rapporteur et collecteur (pdf p. 12)",
+     "items": 1
+    },
+    {
+     "n": 6,
+     "type": "A : completer le hadith (pdf p. 12)",
+     "items": 1
+    },
+    {
+     "n": 7,
+     "type": "B : contraire et pluriel de المَيِّت (pdf p. 13)",
+     "items": 1
+    },
+    {
+     "n": 8,
+     "type": "B : sens de تَبِعَ et de الأَهْل (pdf p. 13)",
+     "items": 2
+    },
+    {
+     "n": 9,
+     "type": "B : passe de 3 verbes (pdf p. 13)",
+     "items": 3
+    },
+    {
+     "n": 10,
+     "type": "B : employer 4 mots dans une phrase (pdf p. 13)",
+     "items": 4
+    }
+   ],
+   "a_verifier": [
+    "le hadith (encadre pdf p. 11) n'est pas recopie ; compagnon : Anas ; reference imprimee : 'متفق عليه' ; sens resume",
+    "'الأَقارِبُ' : le livre ecrit 'الأَقارِبُ' ; singulier ajoute par moi",
+    "VERIFIE AU ZOOM : pdf p. 12 a 200 dpi : question A1 « من الذين يتبعون الميت؟ وإلى أين؟ » ; conforme"
+   ]
+  },
+  {
+   "id": "T2-HADITH-L5",
+   "livre": "T2 hadith",
+   "unite": "5",
+   "titre_ar": "الدَّرْسُ الخامِسُ",
+   "titre_fr": "Lecon 5 : celui qui construit une mosquee pour Dieu",
+   "pages_pdf": [
+    13,
+    15
+   ],
+   "forme": "un hadith encadre (voyelle) avec chaine et reference ; notes de grammaire : verbe بَنَى / يَبْنِي (et son nom d'action), le futur avec « sa- », le « man » conditionnel ; « discussion » : (A) 4 questions, (B) 2 questions",
+   "notions": [
+    "hadith : rapporte par le compagnon 'Outhman (que Dieu l'agree) : celui qui construit une mosquee pour Dieu, Dieu lui construit une maison au Paradis ; reference : Mouslim",
+    "vocabulaire : بَنَى / يَبْنِي : construire ; nom d'action : بِناءٌ ; exemples : بَنَى أَبِي مَسْجِداً جَدِيداً فِي قَرْيَتِنا ; بَنَى إِبْراهِيمُ عَلَيْهِ الصَّلاةُ وَالسَّلامُ الكَعْبَةَ ; سَأَبْنِي لِي بَيْتاً إِنْ شاءَ اللهُ (futur avec « sa- »)",
+    "grammaire : مَنْ conditionnel (مَنِ الشَّرْطِيَّةُ) : مَنْ عَمِلَ صالِحاً دَخَلَ الجَنَّةَ ; مَنِ اجْتَهَدَ نَجَحَ ; مَنْ زارَنِي زُرْتُهُ",
+    "discussion A : 1) quelle est la recompense de celui qui construit une mosquee pour Dieu ; 2) citer un hadith qui incite a construire des mosquees ; 3) que construit Dieu pour celui qui construit une mosquee, et ou ; 4) compagnon rapporteur et collecteur ; discussion B : 1) present et nom d'action de بَنَى ; 2) employer بَنَى et مَنِ الشَّرْطِيَّة dans une phrase utile"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "الدَّرْسُ الخامِسُ",
+     "fr": "la cinquieme lecon",
+     "cat": "expression"
+    },
+    {
+     "ar": "عُثْمانُ",
+     "fr": "Outhman (compagnon)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "بَنَى",
+     "fr": "il a construit",
+     "cat": "verbe",
+     "note": "present : يَبْنِي ; nom d'action : بِناءٌ"
+    },
+    {
+     "ar": "يَبْنِي",
+     "fr": "il construit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "بِناءٌ",
+     "fr": "construction",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَسْجِدٌ",
+     "fr": "mosquee",
+     "cat": "nom"
+    },
+    {
+     "ar": "بَيْتٌ",
+     "fr": "maison",
+     "cat": "nom"
+    },
+    {
+     "ar": "الجَنَّةُ",
+     "fr": "le Paradis",
+     "cat": "nom"
+    },
+    {
+     "ar": "جَدِيدٌ",
+     "fr": "nouveau",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "قَرْيَةٌ",
+     "fr": "village",
+     "cat": "nom",
+     "note": "imprime : قَرْيَتِنا"
+    },
+    {
+     "ar": "إِبْراهِيمُ",
+     "fr": "Ibrahim (le prophete Abraham)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "عَلَيْهِ الصَّلاةُ وَالسَّلامُ",
+     "fr": "que la priere et la paix soient sur lui",
+     "cat": "expression"
+    },
+    {
+     "ar": "الكَعْبَةُ",
+     "fr": "la Ka'ba",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "سَـ",
+     "fr": "particule du futur proche (sa-)",
+     "cat": "particule",
+     "note": "imprime : سَأَبْنِي"
+    },
+    {
+     "ar": "إِنْ شاءَ اللهُ",
+     "fr": "si Dieu le veut",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَنْ",
+     "fr": "celui qui (conditionnel)",
+     "cat": "pronom"
+    },
+    {
+     "ar": "الشَّرْطِيَّةُ",
+     "fr": "conditionnelle",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "عَمِلَ صالِحاً",
+     "fr": "il a fait une bonne action",
+     "cat": "expression"
+    },
+    {
+     "ar": "دَخَلَ",
+     "fr": "il est entre",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اِجْتَهَدَ",
+     "fr": "il s'est applique",
+     "cat": "verbe"
+    },
+    {
+     "ar": "نَجَحَ",
+     "fr": "il a reussi",
+     "cat": "verbe"
+    },
+    {
+     "ar": "زارَ",
+     "fr": "il a rendu visite",
+     "cat": "verbe",
+     "note": "imprime : زارَنِي, زُرْتُهُ"
+    },
+    {
+     "ar": "جَزاءٌ",
+     "fr": "recompense",
+     "cat": "nom"
+    },
+    {
+     "ar": "الحَثُّ عَلَى",
+     "fr": "l'incitation a",
+     "cat": "expression",
+     "note": "imprime : فِي الحَثِّ عَلَى بِناءِ المَساجِدِ"
+    },
+    {
+     "ar": "المَساجِدُ",
+     "fr": "les mosquees",
+     "cat": "pluriel",
+     "note": "singulier : مَسْجِدٌ"
+    },
+    {
+     "ar": "ماذا",
+     "fr": "que",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "ما جَزاءُ",
+     "fr": "quelle est la recompense de",
+     "cat": "expression"
+    },
+    {
+     "ar": "ما مُضارِعُ",
+     "fr": "quel est le present de",
+     "cat": "expression"
+    },
+    {
+     "ar": "ما مَصْدَرُ",
+     "fr": "quel est le nom d'action de",
+     "cat": "expression"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "A : recompense de celui qui construit une mosquee (pdf p. 14)",
+     "items": 1
+    },
+    {
+     "n": 2,
+     "type": "A : citer un hadith qui incite a construire des mosquees (pdf p. 14)",
+     "items": 1
+    },
+    {
+     "n": 3,
+     "type": "A : que construit Dieu, et ou (pdf p. 14)",
+     "items": 1
+    },
+    {
+     "n": 4,
+     "type": "A : compagnon rapporteur et collecteur (pdf p. 14)",
+     "items": 1
+    },
+    {
+     "n": 5,
+     "type": "B : present et nom d'action de بَنَى (pdf p. 15)",
+     "items": 1
+    },
+    {
+     "n": 6,
+     "type": "B : employer 2 mots dans une phrase (pdf p. 15)",
+     "items": 2
+    }
+   ],
+   "a_verifier": [
+    "le hadith (encadre pdf p. 13) n'est pas recopie ; compagnon : Outhman ; reference : Mouslim ; sens resume",
+    "pdf p. 14 : la rubrique (ب) est imprimee en bas de page sans exercices ; les exercices (ب) 1 et 2 sont sur pdf p. 15 ; verifie",
+    "'سَـ' : la particule du futur est notee 'سَـ' avec un trait d'union de mon cru"
+   ]
+  }
+ ]
+}

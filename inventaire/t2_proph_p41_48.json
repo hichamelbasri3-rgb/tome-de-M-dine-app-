@@ -1,0 +1,1807 @@
+{
+  "_description": "Livre « histoires des prophetes » du Tome 2, pdf 41-48 : fin du recit de Yousouf (sections 23 a 25, avec les deux notes de bas de page de pdf p. 43), puis debut du troisieme recit, « l'arche de Nouh » : sommaire de 22 sections (pdf 44) et sections 1 a 6 (pdf 45-48, la section 6 est interrompue en bas de pdf p. 48). Meme principe que les fichiers precedents : aucun recit recopie (resume original en francais, structures observees, vocabulaire) ; les citations coraniques (caracteres ornementaux) et les formules de benediction ne sont pas recopiees, seuls des mots isoles en sont releves. Pas d'exercices. Voyelles imprimees reprises, voyelles non imprimees ajoutees par moi. Les ids de ce recit portent le prefixe N (Nouh) ; ceux du recit de Yousouf portent Y et ceux du recit d'Ibrahim S.",
+  "fiches": [
+    {
+      "id": "T2-PROPH-Y23",
+      "livre": "T2 prophetes",
+      "unite": "Y23",
+      "titre_ar": "يُوسُفُ يُرْسِلُ إِلَى يَعْقُوبَ",
+      "titre_fr": "Y23 - Yousouf envoie vers Ya'qub",
+      "pages_pdf": [
+        41,
+        41
+      ],
+      "forme": "recit court avec reflexion de Yousouf ; une phrase coranique imprimee en caracteres ornementaux (non recopiee) ; aucune note, aucun exercice",
+      "notions": [
+        "resume : Yousouf se languit de rencontrer Ya'qub, et comment ne le ferait-il pas apres une si longue separation ; pourquoi patienter maintenant que le secret est revele ; comment le boire et le manger lui seraient-ils agreables alors que son pere ne peut ni boire, ni manger, ni dormir agreablement ; le secret est decouvert et Dieu a voulu que l'oeil de Ya'qub se rejouisse ; Ya'qub etait devenu aveugle a force de pleurer et d'etre afflige ; Yousouf dit (citation non recopiee) d'aller avec sa chemise, de la jeter sur le visage de son pere pour qu'il recouvre la vue, et de lui amener toute leur famille",
+        "structure observee : « kayfa la yashtaqu ilayhi wa qad tala al-firaq ? » (question rhetorique + « wa qad » pour la circonstance) ; « li-madha yasbiru al-ana wa qad zahara as-sirr ? » ; « kayfa yatibu lahu ash-sharabu wa-t-ta'amu wa abuhu la yatibu lahu sharabun wa la ta'amun wa la manam ? » (anaphore de « la yatibu lahu ... wa la ... wa la ... »)",
+        "structure observee : « qad inkashafa as-sirr, wa qad zahara as-sirr, wa qad arada Allahu an taqarra 'ayni Ya'qub » (accumulation de « qad » + passe) ; « kana Ya'qubu qad 'amiya min kathrati al-buka'i wa-l-hazan » (causalite exprimee par « min kathrati »)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "اِشْتاقَ",
+          "fr": "il s'est languit de",
+          "cat": "verbe",
+          "note": "imprime : وَاشْتاقَ يُوسُفُ إِلَى لِقاءِ يَعْقُوبَ"
+        },
+        {
+          "ar": "لِقاءٌ",
+          "fr": "rencontre",
+          "cat": "nom"
+        },
+        {
+          "ar": "كَيْفَ لا يَشْتاقُ",
+          "fr": "comment ne se languirait-il pas",
+          "cat": "expression",
+          "note": "imprime : كَيْفَ لا يُشْتاقُ إِلَيْهِ"
+        },
+        {
+          "ar": "طالَ",
+          "fr": "il s'est prolonge",
+          "cat": "verbe",
+          "note": "imprime : وَقَدْ طالَ الفِراقُ"
+        },
+        {
+          "ar": "الفِراقُ",
+          "fr": "la separation",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَصْبِرُ",
+          "fr": "il patiente",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : يصبر الآن"
+        },
+        {
+          "ar": "الآنَ",
+          "fr": "maintenant",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "ظَهَرَ",
+          "fr": "il est apparu",
+          "cat": "verbe",
+          "note": "imprime : وَقَدْ ظَهَرَ السِّرُّ"
+        },
+        {
+          "ar": "السِّرُّ",
+          "fr": "le secret",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَطِيبُ",
+          "fr": "il est agreable",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : يطيب له الشراب"
+        },
+        {
+          "ar": "الشَّرابُ",
+          "fr": "la boisson",
+          "cat": "nom"
+        },
+        {
+          "ar": "الطَّعامُ",
+          "fr": "la nourriture",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَنامٌ",
+          "fr": "sommeil",
+          "cat": "nom",
+          "note": "imprime sans voyelles : ولا منام"
+        },
+        {
+          "ar": "اِنْكَشَفَ",
+          "fr": "il s'est devoile",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : قد انكشف السر"
+        },
+        {
+          "ar": "أَرادَ",
+          "fr": "il a voulu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَقَرَّ",
+          "fr": "qu'elle se rejouisse",
+          "cat": "verbe",
+          "note": "subjonctif ; imprime sans voyelles : أن تقر عين يعقوب"
+        },
+        {
+          "ar": "عَيْنٌ",
+          "fr": "oeil",
+          "cat": "nom"
+        },
+        {
+          "ar": "عَمِيَ",
+          "fr": "il est devenu aveugle",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : قد عمي"
+        },
+        {
+          "ar": "كَثْرَةُ البُكاءِ",
+          "fr": "l'abondance des pleurs",
+          "cat": "expression",
+          "note": "imprime sans voyelles"
+        },
+        {
+          "ar": "البُكاءُ",
+          "fr": "les pleurs",
+          "cat": "nom"
+        },
+        {
+          "ar": "الحُزْنُ",
+          "fr": "le chagrin",
+          "cat": "nom"
+        },
+        {
+          "ar": "اِذْهَبُوا",
+          "fr": "allez",
+          "cat": "verbe",
+          "note": "imperatif ; mot isole d'une citation coranique"
+        },
+        {
+          "ar": "قَمِيصٌ",
+          "fr": "chemise",
+          "cat": "nom",
+          "note": "mot isole d'une citation coranique ; imprime : بِقَمِيصِي"
+        },
+        {
+          "ar": "أَلْقُوهُ",
+          "fr": "jetez-le",
+          "cat": "verbe",
+          "note": "mot isole d'une citation coranique"
+        },
+        {
+          "ar": "وَجْهٌ",
+          "fr": "visage",
+          "cat": "nom",
+          "note": "mot isole d'une citation coranique"
+        },
+        {
+          "ar": "بَصِيرٌ",
+          "fr": "voyant",
+          "cat": "adjectif",
+          "note": "mot isole d'une citation coranique"
+        },
+        {
+          "ar": "أَهْلٌ",
+          "fr": "famille",
+          "cat": "nom",
+          "note": "mot isole d'une citation coranique"
+        },
+        {
+          "ar": "أَجْمَعُونَ",
+          "fr": "tous",
+          "cat": "pronom",
+          "note": "mot isole d'une citation coranique ; forme imprimee : أَجْمَعِينَ"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 41 : la phrase de Yousouf est imprimee en caracteres ornementaux (citation coranique) ; non recopiee ; seuls des mots isoles sont releves",
+        "VERIFIE AU ZOOM : pdf p. 41 a 200 dpi : imprime sans voyelles « وكيف لا يشتاق إليه وقد طال الفراق » ; sujet : Yusuf (actif يَشْتاقُ) ; voyelles de moi",
+        "pdf p. 41 : la section 23 commence au milieu de pdf p. 41 (apres la fin de la section 22) ; la section 24 commence en haut de pdf p. 42",
+        "texte presque entierement non voyelle : voyelles non imprimees ajoutees par moi"
+      ]
+    },
+    {
+      "id": "T2-PROPH-Y24",
+      "livre": "T2 prophetes",
+      "unite": "Y24",
+      "titre_ar": "يَعْقُوبُ عِنْدَ يُوسُفَ",
+      "titre_fr": "Y24 - Ya'qub chez Yousouf",
+      "pages_pdf": [
+        42,
+        42
+      ],
+      "forme": "recit avec dialogue ; plusieurs phrases coraniques imprimees en caracteres ornementaux (non recopiees) ; aucune note, aucun exercice",
+      "notions": [
+        "resume : quand les hommes partent avec la chemise de Yousouf vers Kan'an, Ya'qub sent le parfum de Yousouf et le dit (citation non recopiee) ; ses fils le contredisent (citation non recopiee) ; Ya'qub avait pourtant raison : quand le messager de bonne nouvelle arrive, il jette la chemise sur son visage et Ya'qub recouvre la vue, puis il dit (citation non recopiee) qu'il savait de Dieu ce qu'ils ne savaient pas ; ses fils lui demandent de demander pardon pour leurs peches (citations non recopiees) et il repond qu'il le fera ; quand Ya'qub arrive en Egypte, Yousouf l'accueille et ne demande pas quelle fut leur joie ; ce fut un jour memorable et beni en Egypte ; Yousouf fait monter ses parents sur le trone et tous se prosternent devant Yousouf ; Yousouf dit (citation non recopiee) que c'est l'interpretation de son ancien reve (citation non recopiee : les onze etoiles, le soleil et la lune) ; Yousouf loue Dieu abondamment et Le remercie grandement ; Ya'qub et sa famille restent longtemps en Egypte ; Ya'qub et son epouse meurent en Egypte",
+        "structure observee : « lamma sara ar-rijalu bi-qamisi Yusufa ila Kan'an ahassa Ya'qubu ra'ihata Yusuf » (« lamma » + passe + reponse au passe) ; « wa lamma wasala Ya'qubu ila Misra istaqbalahu Yusufu wa la tas'al 'an farhiha wa sururihim » (impératif negatif « la tas'al 'an » : ne demande pas, pour dire « inexprimable ») ; « wa rafa'a Yusufu abawayhi 'ala al-'arsh wa waqa'u kulluhum sujjadan li-Yusuf » (verbe « waqa'a » + hal pluriel)",
+        "structure observee : « wa lakin kana Ya'qubu sadiqan » (mais Ya'qub etait veridique : « lakin » + « kana ») ; « kana yawman mashhudan fi Misra wa kana yawman mubarakan » (deux attributs de « yawm ») ; « wa baqiya Ya'qubu wa ali Ya'qub fi Misra zamanan tawilan » ; « wa mata Ya'qubu wa zawjatuhu fi Misr » (mort)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "لَمّا",
+          "fr": "quand",
+          "cat": "conjonction"
+        },
+        {
+          "ar": "سارَ",
+          "fr": "il s'est mis en route",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : ولما سار الرجال"
+        },
+        {
+          "ar": "الرِّجالُ",
+          "fr": "les hommes",
+          "cat": "pluriel",
+          "note": "singulier : رَجُلٌ"
+        },
+        {
+          "ar": "أَحَسَّ",
+          "fr": "il a senti, il a percu",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : أحس يعقوب"
+        },
+        {
+          "ar": "رائِحَةٌ",
+          "fr": "parfum, odeur",
+          "cat": "nom",
+          "note": "imprime sans voyelles : رائحة يوسف"
+        },
+        {
+          "ar": "ضَلالٌ",
+          "fr": "egarement",
+          "cat": "nom",
+          "note": "mot isole d'une citation coranique"
+        },
+        {
+          "ar": "القَدِيمُ",
+          "fr": "ancien",
+          "cat": "adjectif",
+          "note": "mot isole d'une citation coranique"
+        },
+        {
+          "ar": "الْبَشِيرُ",
+          "fr": "le messager de bonne nouvelle",
+          "cat": "nom",
+          "note": "mot isole d'une citation coranique"
+        },
+        {
+          "ar": "اِرْتَدَّ",
+          "fr": "il est revenu a (la vue)",
+          "cat": "verbe",
+          "note": "mot isole d'une citation coranique"
+        },
+        {
+          "ar": "اِسْتَغْفِرْ",
+          "fr": "demande pardon",
+          "cat": "verbe",
+          "note": "imperatif ; mot isole d'une citation coranique"
+        },
+        {
+          "ar": "ذَنْبٌ",
+          "fr": "peche",
+          "cat": "nom",
+          "note": "pluriel : ذُنُوبٌ ; mot isole d'une citation coranique"
+        },
+        {
+          "ar": "خاطِئٌ",
+          "fr": "fautif",
+          "cat": "adjectif",
+          "note": "pluriel dans la citation coranique ; mot isole"
+        },
+        {
+          "ar": "الغَفُورُ",
+          "fr": "le Tres Pardonneur",
+          "cat": "nom propre",
+          "note": "nom divin ; mot isole d'une citation coranique"
+        },
+        {
+          "ar": "الرَّحِيمُ",
+          "fr": "le Tres Misericordieux",
+          "cat": "nom propre",
+          "note": "nom divin ; mot isole d'une citation coranique"
+        },
+        {
+          "ar": "لَكِنْ",
+          "fr": "mais",
+          "cat": "conjonction",
+          "note": "imprime : وَلَكِنْ كانَ يَعْقُوبُ صادِقاً"
+        },
+        {
+          "ar": "صادِقٌ",
+          "fr": "veridique",
+          "cat": "adjectif",
+          "note": "imprime : صادِقاً"
+        },
+        {
+          "ar": "وَصَلَ",
+          "fr": "il est arrive",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : ولما وصل يعقوب إلى مصر"
+        },
+        {
+          "ar": "اِسْتَقْبَلَ",
+          "fr": "il a accueilli",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : استقبله يوسف"
+        },
+        {
+          "ar": "لا تَسْأَلْ عَنْ",
+          "fr": "ne demande pas (se passe de dire)",
+          "cat": "expression",
+          "note": "imprime sans voyelles : ولا تسأل عن فرحها وسرورها"
+        },
+        {
+          "ar": "فَرَحٌ",
+          "fr": "joie",
+          "cat": "nom",
+          "note": "imprime sans voyelles : فرحها"
+        },
+        {
+          "ar": "سُرُورٌ",
+          "fr": "gaiete",
+          "cat": "nom",
+          "note": "imprime sans voyelles : وسرورهم"
+        },
+        {
+          "ar": "يَوْمٌ مَشْهُودٌ",
+          "fr": "un jour memorable",
+          "cat": "expression",
+          "note": "imprime sans voyelles : يوما مشهودا"
+        },
+        {
+          "ar": "مُبارَكٌ",
+          "fr": "beni",
+          "cat": "adjectif",
+          "note": "imprime sans voyelles : مباركا"
+        },
+        {
+          "ar": "رَفَعَ",
+          "fr": "il a fait monter, il a eleve",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : ورفع يوسف أبويه"
+        },
+        {
+          "ar": "أَبَوانِ",
+          "fr": "les deux parents",
+          "cat": "nom",
+          "note": "imprime au cas oblique : أَبَوَيْهِ ; duel irregulier de أَبٌ"
+        },
+        {
+          "ar": "العَرْشُ",
+          "fr": "le trone",
+          "cat": "nom",
+          "note": "imprime sans voyelles : على العرش"
+        },
+        {
+          "ar": "وَقَعَ",
+          "fr": "il est tombe",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : ووقعوا كلهم سجدا ليوسف"
+        },
+        {
+          "ar": "سُجَّدٌ",
+          "fr": "prosternes",
+          "cat": "pluriel",
+          "note": "singulier : ساجِدٌ ; imprime sans voyelles : سجدا"
+        },
+        {
+          "ar": "كُلُّهُمْ",
+          "fr": "tous",
+          "cat": "expression"
+        },
+        {
+          "ar": "تَأْوِيلٌ",
+          "fr": "interpretation",
+          "cat": "nom",
+          "note": "mot isole d'une citation coranique"
+        },
+        {
+          "ar": "رُؤْيا",
+          "fr": "reve",
+          "cat": "nom",
+          "note": "mot isole d'une citation coranique ; imprime : رُؤْيايَ"
+        },
+        {
+          "ar": "حَقًّا",
+          "fr": "en verite",
+          "cat": "adverbe",
+          "note": "mot isole d'une citation coranique"
+        },
+        {
+          "ar": "حَمِدَ",
+          "fr": "il a loue",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وحمد يوسف الله"
+        },
+        {
+          "ar": "حَمْدٌ طَيِّبٌ",
+          "fr": "une louange pure",
+          "cat": "expression",
+          "note": "imprime sans voyelles : حمدا طيبا كثيرا"
+        },
+        {
+          "ar": "شَكَرَ",
+          "fr": "il a remercie",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وشكر يوسف"
+        },
+        {
+          "ar": "شُكْرٌ",
+          "fr": "remerciement",
+          "cat": "nom",
+          "note": "imprime sans voyelles : شكرا عظيما"
+        },
+        {
+          "ar": "بَقِيَ",
+          "fr": "il est reste",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وبقي يعقوب وآل يعقوب في مصر"
+        },
+        {
+          "ar": "آلُ",
+          "fr": "famille de",
+          "cat": "nom"
+        },
+        {
+          "ar": "زَمَنٌ طَوِيلٌ",
+          "fr": "longtemps",
+          "cat": "expression",
+          "note": "imprime sans voyelles : زمنا طويلا"
+        },
+        {
+          "ar": "ماتَ",
+          "fr": "il est mort",
+          "cat": "verbe",
+          "note": "imprime : وَماتَ يَعْقُوبُ وَزَوْجَتُهُ فِي مِصْرَ"
+        },
+        {
+          "ar": "زَوْجَةٌ",
+          "fr": "epouse",
+          "cat": "nom",
+          "note": "imprime : وَزَوْجَتُهُ"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 42 : plusieurs phrases imprimees en caracteres ornementaux (citations coraniques : 'إني لأجد ريح يوسف', 'إنك لفي ضلالك القديم', 'فلما أن جاء البشير ...', 'يا أبانا استغفر لنا ذنوبنا', 'سوف أستغفر لكم ربي ...', 'هذا تأويل رؤياي ...', 'إني رأيت أحد عشر كوكبا ...') ; non recopiees ; seuls des mots isoles sont releves",
+        "pdf p. 42 : 'وَماتَ يَعْقُوبُ وَزَوْجَتُهُ فِي مِصْرَ' : l'imprime donne la mort de Ya'qub et de son epouse en Egypte ; releve tel quel",
+        "pdf p. 42 : 'لَكِنْ' : l'imprime ecrit 'وَلَكِنْ كانَ يَعْقُوبُ صادِقاً' ; releve sous forme de notion",
+        "pdf p. 41-42 : la section 24 commence en haut de pdf p. 42 et s'acheve en bas de la meme page ; la section 25 commence en haut de pdf p. 43",
+        "texte partiellement voyelle : voyelles non imprimees ajoutees par moi"
+      ]
+    },
+    {
+      "id": "T2-PROPH-Y25",
+      "livre": "T2 prophetes",
+      "unite": "Y25",
+      "titre_ar": "حُسْنُ العاقِبَةِ",
+      "titre_fr": "Y25 - La belle issue",
+      "pages_pdf": [
+        43,
+        43
+      ],
+      "forme": "conclusion du recit : portrait spirituel de Yousouf devenu puissant ; une invocation imprimee en caracteres ornementaux (non recopiee) ; une formule de benediction en fin de section (non recopiee) ; deux notes de bas de page numerotees (1) et (2) donnant des synonymes",
+      "notions": [
+        "resume : ce grand roi (Yousouf) ne se laisse pas detourner de Dieu et ne change pas : il se souvient de Dieu, L'adore et Le craint, juge selon le jugement de Dieu et applique Ses ordres ; Yousouf ne trouve pas le pouvoir grandiose et ne le tient pas pour une grande chose ; il n'aime pas l'idee de mourir en roi et d'etre ressuscite avec les rois, mais veut mourir en serviteur de Dieu et etre ressuscite avec les gens vertueux ; son invocation (citation non recopiee) ; Dieu le rappelle a Lui en musulman et le fait rejoindre ses peres Ibrahim, Ishaq et Ya'qub (formule de benediction non recopiee)",
+        "structure observee : « lam yashghal Yusufa hadha al-maliku al-'azimu 'an Allahi wa lam yughayyirhu » (« lam » + jussif : « ne l'occupa pas », « ne le changea pas ») ; « kana Yusufu yadhkuru Allaha wa ya'buduhu wa yakhafuhu » (trois verbes au present apres « kana ») ; « kana yahkumu bi-hukmi Allahi wa yunaffidhu awamira Allah » (« hukm » et « awamir » = decisions et ordres)",
+        "structure observee : « kana Yusufu la yara al-mulka kathiran » (negation du regard) ; « kana la yuhibbu an yamuta mawta malikin wa yuhshara ma'a al-muluk, bal kana yuhibbu an yamuta mawta 'abdin wa yuhshara ma'a as-salihin » (opposition « la ... bal ... » entre deux manieres de mourir)",
+        "notes de bas de page : (1) glose le mot « al-umara' » par « les gouverneurs et les detenteurs de l'autorite » ; (2) glose le mot « at-ta'am » par « les grains » ; ces deux notes se rapportent aux sections 16 et 17 (pdf pp. 32-33)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "شَغَلَ",
+          "fr": "il a occupe, il a detourne",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : ولم يشغل يوسف هذا الملك العظيم عن الله"
+        },
+        {
+          "ar": "المَلِكُ العَظِيمُ",
+          "fr": "le grand roi",
+          "cat": "expression"
+        },
+        {
+          "ar": "غَيَّرَ",
+          "fr": "il a change",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : ولم يغيره"
+        },
+        {
+          "ar": "يَذْكُرُ",
+          "fr": "il se souvient de",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : يذكر الله"
+        },
+        {
+          "ar": "يَعْبُدُ",
+          "fr": "il adore",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يَخافُ",
+          "fr": "il craint",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يَحْكُمُ",
+          "fr": "il juge, il gouverne",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : يحكم بحكم الله"
+        },
+        {
+          "ar": "حُكْمٌ",
+          "fr": "jugement, decision",
+          "cat": "nom"
+        },
+        {
+          "ar": "يُنَفِّذُ",
+          "fr": "il applique, il execute",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وينفذ أوامر الله"
+        },
+        {
+          "ar": "أَوامِرُ",
+          "fr": "ordres",
+          "cat": "pluriel",
+          "note": "singulier : أَمْرٌ"
+        },
+        {
+          "ar": "لا يَرَى",
+          "fr": "il ne considere pas comme",
+          "cat": "expression",
+          "note": "imprime sans voyelles : لا يرى الملك كثيرا"
+        },
+        {
+          "ar": "يَعُدُّ",
+          "fr": "il compte, il considere",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : ولا يعده شيئا كبيرا"
+        },
+        {
+          "ar": "لا يُحِبُّ أَنْ يَمُوتَ",
+          "fr": "il n'aime pas mourir",
+          "cat": "expression",
+          "note": "imprime sans voyelles"
+        },
+        {
+          "ar": "مَوْتٌ",
+          "fr": "mort",
+          "cat": "nom",
+          "note": "imprime sans voyelles : موت ملك ; موت عبد"
+        },
+        {
+          "ar": "يُحْشَرَ",
+          "fr": "qu'il soit rassemble (a la resurrection)",
+          "cat": "verbe",
+          "note": "subjonctif passif ; imprime sans voyelles : ويحشر مع الملوك"
+        },
+        {
+          "ar": "المُلُوكُ",
+          "fr": "les rois",
+          "cat": "pluriel"
+        },
+        {
+          "ar": "عَبْدٌ",
+          "fr": "serviteur",
+          "cat": "nom"
+        },
+        {
+          "ar": "الصّالِحُونَ",
+          "fr": "les gens vertueux",
+          "cat": "pluriel",
+          "note": "imprime sans voyelles : الصالحين"
+        },
+        {
+          "ar": "دُعاءٌ",
+          "fr": "invocation",
+          "cat": "nom",
+          "note": "imprime sans voyelles : وكان دعاء يوسف"
+        },
+        {
+          "ar": "آتَيْتَنِي",
+          "fr": "tu m'as donne",
+          "cat": "verbe",
+          "note": "mot isole d'une citation coranique"
+        },
+        {
+          "ar": "مُلْكٌ",
+          "fr": "pouvoir, royaume",
+          "cat": "nom",
+          "note": "mot isole d'une citation coranique"
+        },
+        {
+          "ar": "أَحادِيثُ",
+          "fr": "recits, paroles",
+          "cat": "pluriel",
+          "note": "mot isole d'une citation coranique ; singulier : حَدِيثٌ"
+        },
+        {
+          "ar": "فاطِرٌ",
+          "fr": "createur",
+          "cat": "nom",
+          "note": "mot isole d'une citation coranique"
+        },
+        {
+          "ar": "وَلِيٌّ",
+          "fr": "protecteur, allie",
+          "cat": "nom",
+          "note": "mot isole d'une citation coranique"
+        },
+        {
+          "ar": "الدُّنْيا",
+          "fr": "ce bas monde",
+          "cat": "nom",
+          "note": "mot isole d'une citation coranique"
+        },
+        {
+          "ar": "الآخِرَةُ",
+          "fr": "l'au-dela",
+          "cat": "nom",
+          "note": "mot isole d'une citation coranique"
+        },
+        {
+          "ar": "تَوَفَّى",
+          "fr": "il a rappele a Lui (la mort)",
+          "cat": "verbe",
+          "note": "imprime : وَتَوَفَّاهُ اللهُ ; mot isole d'une citation coranique"
+        },
+        {
+          "ar": "مُسْلِمٌ",
+          "fr": "musulman, soumis",
+          "cat": "nom",
+          "note": "imprime : مُسْلِماً"
+        },
+        {
+          "ar": "أَلْحَقَ",
+          "fr": "il a fait rejoindre",
+          "cat": "verbe",
+          "note": "imprime : وَأَلْحَقَهُ بِآبائِهِ"
+        },
+        {
+          "ar": "الوُلاةُ",
+          "fr": "les gouverneurs",
+          "cat": "pluriel",
+          "note": "singulier : وَالٍ ; imprime en note (1) : الولاة وأصحاب الأمر"
+        },
+        {
+          "ar": "أَصْحابُ الأَمْرِ",
+          "fr": "les detenteurs de l'autorite",
+          "cat": "expression",
+          "note": "imprime en note (1)"
+        },
+        {
+          "ar": "الحُبُوبُ",
+          "fr": "les grains",
+          "cat": "pluriel",
+          "note": "singulier : حَبَّةٌ ; imprime en note (2) : الحبوب"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 43 : l'invocation de Yousouf est imprimee en caracteres ornementaux (citation coranique) ; non recopiee ; seuls des mots isoles sont releves",
+        "pdf p. 43 : la derniere phrase ('وَتَوَفّاهُ اللهُ مُسْلِماً وَأَلْحَقَهُ بِآبائِهِ ... صَلَّى اللهُ عَلَيْهِمْ وَعَلَى نَبِيِّنا وَسَلَّمَ') comporte une formule de benediction ; non recopiee",
+        "pdf p. 43 : les notes de bas de page (1) et (2) glosent les mots 'الأمراء' (sections 16, pdf p. 32) et 'الطعام' (section 17, pdf p. 33) ; les renvois (١) et (٢) des fiches T2-PROPH-Y16 et T2-PROPH-Y17 sont donc resolus ; mise a jour de ces fiches faite",
+        "pdf p. 43 : la section 25 occupe la moitie superieure de la page ; fin du deuxieme recit",
+        "texte partiellement voyelle : voyelles non imprimees ajoutees par moi"
+      ]
+    },
+    {
+      "id": "T2-PROPH-N00",
+      "livre": "T2 prophetes",
+      "unite": "N0",
+      "titre_ar": "سَفِينَةُ نُوحٍ",
+      "titre_fr": "Sommaire du troisieme recit : l'arche de Nouh (22 sections)",
+      "pages_pdf": [
+        44,
+        44
+      ],
+      "forme": "page de sommaire avec un titre et 22 titres de sections numerotes, soulignes, sur trois colonnes",
+      "notions": [
+        "titre du recit : « safinat Nuh » (l'arche de Nouh)",
+        "sommaire de 22 sections : 1 apres Adam ; 2 la jalousie du diable ; 3 l'idee du diable ; 4 la ruse du diable ; 5 les images des gens vertueux ; 6 des images aux statues ; 7 des statues aux idoles ; 8 la colere de Dieu ; 9 le messager ; 10 un homme ou un ange ; 11 Nouh, les messagers ; 12 que lui a repondu le peuple ? ; 13 entre Nouh et son peuple ; 14 ils t'ont suivi, les plus vils ; 15 l'argument des riches ; 16 l'appel de Nouh ; 17 l'invocation de Nouh ; 18 l'arche ; 19 le deluge ; 20 le fils de Nouh ; 21 il n'est pas de ta famille ; 22 apres le deluge"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "سَفِينَةٌ",
+          "fr": "bateau, arche",
+          "cat": "nom"
+        },
+        {
+          "ar": "نُوحٌ",
+          "fr": "Nouh (Noe)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "بَعْدَ",
+          "fr": "apres",
+          "cat": "preposition"
+        },
+        {
+          "ar": "آدَمُ",
+          "fr": "Adam",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "حَسَدٌ",
+          "fr": "jalousie",
+          "cat": "nom"
+        },
+        {
+          "ar": "الشَّيْطانُ",
+          "fr": "le diable",
+          "cat": "nom"
+        },
+        {
+          "ar": "فِكْرَةٌ",
+          "fr": "idee",
+          "cat": "nom"
+        },
+        {
+          "ar": "حِيلَةٌ",
+          "fr": "ruse",
+          "cat": "nom"
+        },
+        {
+          "ar": "صُورَةٌ",
+          "fr": "image",
+          "cat": "nom",
+          "note": "pluriel : صُوَرٌ ; imprime : صُوَرُ الصّالِحِينَ"
+        },
+        {
+          "ar": "الصّالِحُونَ",
+          "fr": "les gens vertueux",
+          "cat": "pluriel",
+          "note": "imprime : الصالحين"
+        },
+        {
+          "ar": "تِمْثالٌ",
+          "fr": "statue",
+          "cat": "nom",
+          "note": "pluriel : تَماثِيلُ ; imprime : التماثيل"
+        },
+        {
+          "ar": "صَنَمٌ",
+          "fr": "idole",
+          "cat": "nom",
+          "note": "pluriel : أَصْنامٌ"
+        },
+        {
+          "ar": "غَضَبٌ",
+          "fr": "colere",
+          "cat": "nom",
+          "note": "imprime : غضب الله"
+        },
+        {
+          "ar": "الرَّسُولُ",
+          "fr": "le messager",
+          "cat": "nom"
+        },
+        {
+          "ar": "بَشَرٌ",
+          "fr": "etre humain",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَمْ",
+          "fr": "ou (dans une alternative)",
+          "cat": "conjonction"
+        },
+        {
+          "ar": "مَلَكٌ",
+          "fr": "ange",
+          "cat": "nom"
+        },
+        {
+          "ar": "الرُّسُلُ",
+          "fr": "les messagers",
+          "cat": "pluriel",
+          "note": "singulier : رَسُولٌ"
+        },
+        {
+          "ar": "أَجابَ",
+          "fr": "il a repondu",
+          "cat": "verbe",
+          "note": "imprime : ماذا أجابه القوم"
+        },
+        {
+          "ar": "القَوْمُ",
+          "fr": "le peuple",
+          "cat": "nom"
+        },
+        {
+          "ar": "بَيْنَ",
+          "fr": "entre",
+          "cat": "preposition"
+        },
+        {
+          "ar": "اِتَّبَعَ",
+          "fr": "il a suivi",
+          "cat": "verbe",
+          "note": "imprime : اتبعك"
+        },
+        {
+          "ar": "الأَرْذَلُونَ",
+          "fr": "les plus vils, les plus bas",
+          "cat": "pluriel",
+          "note": "singulier : أَرْذَلُ"
+        },
+        {
+          "ar": "حُجَّةٌ",
+          "fr": "argument",
+          "cat": "nom"
+        },
+        {
+          "ar": "الأَغْنِياءُ",
+          "fr": "les riches",
+          "cat": "pluriel",
+          "note": "singulier : غَنِيٌّ"
+        },
+        {
+          "ar": "دَعْوَةٌ",
+          "fr": "appel",
+          "cat": "nom"
+        },
+        {
+          "ar": "دُعاءٌ",
+          "fr": "invocation, supplication",
+          "cat": "nom"
+        },
+        {
+          "ar": "الطُّوفانُ",
+          "fr": "le deluge",
+          "cat": "nom"
+        },
+        {
+          "ar": "اِبْنٌ",
+          "fr": "fils",
+          "cat": "nom"
+        },
+        {
+          "ar": "لَيْسَ مِنْ أَهْلِكَ",
+          "fr": "il n'est pas de ta famille",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَهْلٌ",
+          "fr": "famille",
+          "cat": "nom"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "VERIFIE AU ZOOM : pdf p. 44 a 200 dpi : le sommaire de « سفينة نوح » imprime bien « ١١ – نوح الرسل » (22 sections) ; releve tel quel",
+        "pdf p. 44 : titres imprimes en trois colonnes, sans voyelles ; voyelles ajoutees par moi",
+        "pdf p. 44 : le sommaire annonce 22 sections ; seules les sections 1 a 6 ont ete lues jusqu'ici (pdf pp. 45-48)"
+      ]
+    },
+    {
+      "id": "T2-PROPH-N01",
+      "livre": "T2 prophetes",
+      "unite": "N1",
+      "titre_ar": "بَعْدَ آدَمَ",
+      "titre_fr": "N1 - Apres Adam",
+      "pages_pdf": [
+        45,
+        45
+      ],
+      "forme": "recit descriptif avec une exclamation d'Adam imaginee par le narrateur ; aucune note, aucun exercice",
+      "notions": [
+        "resume : Dieu a beni la descendance d'Adam, qui est devenue nombreuse en hommes et en femmes et s'est repandue ; si Adam revenait et voyait ses fils, il ne les reconnaitrait pas ; si on lui disait que c'est sa descendance, il s'etonnerait beaucoup et dirait : gloire a Dieu, tous ceux-la sont mes enfants ; la descendance d'Adam avait de nombreux villages et de nombreuses maisons, labourait la terre, semait et vivait ; les gens suivaient la religion de leur pere Adam, adoraient Dieu et ne Lui associaient rien ; ils formaient une seule communaute, dont le pere etait Adam et le Seigneur Dieu",
+        "structure observee : « law raja'a Adamu wa ra'a abna'ahu lama 'arafa » (condition irreelle avec « law » + passe + reponse avec « lama » + passe) ; « wa law qila lahu ... li-ta'ajjaba » (« law » + passif + reponse) ; « wa kanat li-dhurriyyati Adama quran kathiratun » (possession avec « li- » + « kanat ») ; « kana an-nasu 'ala dini abihim » (etat de la communaute)",
+        "structure observee : « wa kana an-nasu ummatan wahidatan abuhum Adamu wa rabbuhum Allah » (apposition de deux phrases nominales)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "بارَكَ",
+          "fr": "il a beni",
+          "cat": "verbe",
+          "note": "imprime : بارَكَ اللهُ فِي ذُرِّيَّةِ آدَمَ"
+        },
+        {
+          "ar": "ذُرِّيَّةٌ",
+          "fr": "descendance",
+          "cat": "nom",
+          "note": "imprime : ذُرِّيَّةَ آدَمَ"
+        },
+        {
+          "ar": "رِجالٌ",
+          "fr": "hommes",
+          "cat": "pluriel",
+          "note": "singulier : رَجُلٌ ; imprime sans voyelles : رجال كثير"
+        },
+        {
+          "ar": "نِساءٌ",
+          "fr": "femmes",
+          "cat": "pluriel",
+          "note": "imprime sans voyelles : ونساء"
+        },
+        {
+          "ar": "اِنْتَشَرَ",
+          "fr": "il s'est repandu",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وانتشرت ذرية آدم"
+        },
+        {
+          "ar": "كَثُرَ",
+          "fr": "il s'est multiplie",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وكثرت"
+        },
+        {
+          "ar": "رَجَعَ",
+          "fr": "il est revenu",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : فلو رجع آدم"
+        },
+        {
+          "ar": "رَأَى",
+          "fr": "il a vu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "أَبْناءٌ",
+          "fr": "fils",
+          "cat": "pluriel",
+          "note": "imprime sans voyelles : أبناءه"
+        },
+        {
+          "ar": "لَوْ",
+          "fr": "si (irreel)",
+          "cat": "particule"
+        },
+        {
+          "ar": "عَرَفَ",
+          "fr": "il a reconnu",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : لما عرف"
+        },
+        {
+          "ar": "قِيلَ",
+          "fr": "il a ete dit",
+          "cat": "verbe",
+          "note": "passif ; imprime sans voyelles : ولو قيل له"
+        },
+        {
+          "ar": "تَعَجَّبَ",
+          "fr": "il s'est etonne",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : لتعجب كثيرا"
+        },
+        {
+          "ar": "سُبْحانَ اللهِ",
+          "fr": "gloire a Dieu (exclamation)",
+          "cat": "expression",
+          "note": "imprime sans voyelles"
+        },
+        {
+          "ar": "هَؤُلاءِ",
+          "fr": "ceux-ci",
+          "cat": "demonstratif",
+          "note": "imprime sans voyelles"
+        },
+        {
+          "ar": "أَوْلادِي",
+          "fr": "mes enfants",
+          "cat": "pluriel",
+          "note": "singulier : وَلَدٌ"
+        },
+        {
+          "ar": "قَرْيَةٌ",
+          "fr": "village",
+          "cat": "nom",
+          "note": "pluriel : قُرًى ; imprime sans voyelles : قرى كثيرة"
+        },
+        {
+          "ar": "بَنَى",
+          "fr": "il a construit",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وبنوا بيوتا كثيرة"
+        },
+        {
+          "ar": "بُيُوتٌ",
+          "fr": "maisons",
+          "cat": "pluriel",
+          "note": "singulier : بَيْتٌ"
+        },
+        {
+          "ar": "يَحْرُثُ",
+          "fr": "il laboure",
+          "cat": "verbe",
+          "note": "imprime : يَحْرُثُونَ الأَرْضَ"
+        },
+        {
+          "ar": "الأَرْضُ",
+          "fr": "la terre",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَزْرَعُ",
+          "fr": "il seme",
+          "cat": "verbe",
+          "note": "imprime : وَيَزْرَعُونَ"
+        },
+        {
+          "ar": "يَعِيشُ",
+          "fr": "il vit",
+          "cat": "verbe",
+          "note": "imprime : وَيَعِيشُونَ"
+        },
+        {
+          "ar": "دِينٌ",
+          "fr": "religion",
+          "cat": "nom",
+          "note": "imprime : عَلَى دِينِ أَبِيهِمْ آدَمَ"
+        },
+        {
+          "ar": "أَبُوهُمْ",
+          "fr": "leur pere",
+          "cat": "expression",
+          "note": "imprime : أَبِيهِمْ"
+        },
+        {
+          "ar": "يَعْبُدُونَ",
+          "fr": "ils adorent",
+          "cat": "verbe",
+          "note": "imprime : يَعْبُدُونَ اللهَ"
+        },
+        {
+          "ar": "لا يُشْرِكُونَ",
+          "fr": "ils n'associent pas",
+          "cat": "expression",
+          "note": "imprime sans voyelles : ولا يشركون به شيئا"
+        },
+        {
+          "ar": "شَيْءٌ",
+          "fr": "chose",
+          "cat": "nom",
+          "note": "imprime : شَيْئاً"
+        },
+        {
+          "ar": "أُمَّةٌ",
+          "fr": "communaute",
+          "cat": "nom",
+          "note": "imprime : أُمَّةً وَاحِدَةً"
+        },
+        {
+          "ar": "واحِدٌ",
+          "fr": "un seul",
+          "cat": "adjectif",
+          "note": "imprime : واحِدَةً"
+        },
+        {
+          "ar": "رَبُّهُمْ",
+          "fr": "leur Seigneur",
+          "cat": "expression"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 45 : un point isole apparait en haut a gauche de la premiere phrase (artefact d'impression) ; sans consequence",
+        "pdf p. 45 : certaines phrases sont imprimees avec voyelles ('يَحْرُثُونَ الأَرْضَ وَيَزْرَعُونَ وَيَعِيشُونَ', 'أُمَّةً وَاحِدَةً') ; reprises telles quelles ; le reste est sans voyelles",
+        "pdf p. 45 : le texte de la section 1 est suivi du titre '٢ - حسد الشيطان' en milieu de page ; limite choisie par le titre",
+        "texte partiellement voyelle : voyelles non imprimees ajoutees par moi"
+      ]
+    },
+    {
+      "id": "T2-PROPH-N02",
+      "livre": "T2 prophetes",
+      "unite": "N2",
+      "titre_ar": "حَسَدُ الشَّيْطانِ",
+      "titre_fr": "N2 - La jalousie du diable",
+      "pages_pdf": [
+        45,
+        46
+      ],
+      "forme": "recit court de questions rhetoriques ; aucune note, aucun exercice",
+      "notions": [
+        "resume : comment Iblis et sa descendance pourraient-ils accepter cela ? les gens ne cessent-ils pas d'adorer Dieu, ne restent-ils pas une communaute unique sans divergence ? cela n'arrivera pas ; la descendance d'Adam entrerait-elle au Paradis et Iblis avec sa descendance dans le Feu ? cela n'arrivera pas ; lui qui a refuse de se prosterner devant Adam, Dieu l'a chasse et maudit ; ne se vengera-t-il pas des fils d'Adam pour qu'ils entrent avec lui dans le Feu ? il faut que cela arrive",
+        "structure observee : « kayfa yarda Iblisu wa dhurriyyatuhu bi-hadha ? » (question rhetorique avec « kayfa ») ; « a-la yazalu an-nasu ya'buduna Allah ? » (« la yazalu » + present : ne cessent de) ; « inna dhalika la yakunu ! » (cela n'arrivera pas : negation emphatique avec « inna ... la ») ; « hal yadkhulu dhurriyyatu Adama al-jannata wa yadkhulu Iblisu wa dhurriyyatuhu an-nar ? » (question alternative)",
+        "structure observee : « in lam yasjud li-Adam fa-tarada-hu Allahu wa la'anah » (rappel d'un fait passe avec « in lam » + jussif) ; « a-la yantaqimu min bani Adama fa-yadkhulu ma'ahu an-nar ? » (subjonctif apres « fa » de but) ; « la budda an yakuna dhalik » (il est inevitable que cela arrive)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "كَيْفَ يَرْضَى",
+          "fr": "comment accepterait-il",
+          "cat": "expression",
+          "note": "imprime : وَلَكِنْ كَيْفَ يَرْضَى إِبْلِيسُ"
+        },
+        {
+          "ar": "رَضِيَ",
+          "fr": "il a accepte",
+          "cat": "verbe"
+        },
+        {
+          "ar": "إِبْلِيسُ",
+          "fr": "Iblis (le diable)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "ذُرِّيَّتُهُ",
+          "fr": "sa descendance",
+          "cat": "expression"
+        },
+        {
+          "ar": "بِهَذا",
+          "fr": "avec cela",
+          "cat": "expression"
+        },
+        {
+          "ar": "لا يَزالُ",
+          "fr": "il ne cesse de",
+          "cat": "expression",
+          "note": "imprime : أَلا يَزالُ النّاسُ يَعْبُدُونَ اللهَ"
+        },
+        {
+          "ar": "يَخْتَلِفُ",
+          "fr": "il diverge",
+          "cat": "verbe",
+          "note": "imprime : لا يَخْتَلِفُونَ"
+        },
+        {
+          "ar": "أُمَّةٌ واحِدَةٌ",
+          "fr": "une communaute unique",
+          "cat": "expression",
+          "note": "imprime : أُمَّةً وَاحِدَةً"
+        },
+        {
+          "ar": "ذَلِكَ لا يَكُونُ",
+          "fr": "cela n'arrivera pas",
+          "cat": "expression",
+          "note": "imprime : إِنَّ ذَلِكَ لا يَكُونُ"
+        },
+        {
+          "ar": "هَلْ",
+          "fr": "est-ce que",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "يَدْخُلُ",
+          "fr": "il entre",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : هل يدخل ذرية آدم الجنة"
+        },
+        {
+          "ar": "الجَنَّةُ",
+          "fr": "le Paradis",
+          "cat": "nom"
+        },
+        {
+          "ar": "النّارُ",
+          "fr": "le Feu",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَسْجُدْ",
+          "fr": "il se prosterne",
+          "cat": "verbe",
+          "note": "jussif ; imprime sans voyelles : لم يسجد لآدم"
+        },
+        {
+          "ar": "طَرَدَ",
+          "fr": "il a chasse",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : فطرده الله"
+        },
+        {
+          "ar": "لَعَنَ",
+          "fr": "il a maudit",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : ولعنه"
+        },
+        {
+          "ar": "يَنْتَقِمُ",
+          "fr": "il se venge",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : ألا ينتقم من بني آدم"
+        },
+        {
+          "ar": "بَنُو آدَمَ",
+          "fr": "les fils d'Adam",
+          "cat": "expression",
+          "note": "imprime sans voyelles : بني آدم"
+        },
+        {
+          "ar": "لا بُدَّ أَنْ",
+          "fr": "il est inevitable que",
+          "cat": "expression",
+          "note": "imprime sans voyelles : لا بد أن يكون ذلك"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 45 : les mots 'إِنَّ ذَلِكَ لا يَكُونُ !' sont repetes trois fois dans la section ; releves une seule fois",
+        "pdf p. 45-46 : la section 2 commence en bas de pdf p. 45 et s'acheve en haut de pdf p. 46 ; la section 3 commence plus bas",
+        "VERIFIE AU ZOOM : pdf p. 45 a 200 dpi : imprime « ألا يزَال الناس يَعبدونَ الله » et « ألاَ يَزالُ الناسُ أمَّةً واحِدةً » ; lecture أَلا يَزالُ confirmee",
+        "texte partiellement voyelle : voyelles non imprimees ajoutees par moi"
+      ]
+    },
+    {
+      "id": "T2-PROPH-N03",
+      "livre": "T2 prophetes",
+      "unite": "N3",
+      "titre_ar": "فِكْرَةُ الشَّيْطانِ",
+      "titre_fr": "N3 - L'idee du diable",
+      "pages_pdf": [
+        46,
+        46
+      ],
+      "forme": "recit court avec reponse imaginee des gens ; une phrase imprimee en caracteres ornementaux (non recopiee) ; aucune note, aucun exercice",
+      "notions": [
+        "resume : le diable decide d'appeler les gens a l'adoration des idoles pour qu'ils entrent dans le Feu et n'entrent jamais au Paradis ; il sait que Dieu ne pardonne pas l'association mais pardonne toute autre faute s'Il le veut ; il veut donc les appeler a l'association ; mais comment faire alors que les gens adorent Dieu ? s'il allait leur dire (citation non recopiee) d'adorer les idoles et de ne pas adorer Dieu, ils l'insulteraient et le frapperaient ; ils disent : Dieu m'en garde, associerions-nous quelqu'un a notre Seigneur, adorerions-nous des idoles ? tu es un diable lapide, un diable mechant",
+        "structure observee : « ra'a ash-shaytanu an yad'uwa an-nasa ila 'ibadati al-asnami fa-yadkhulu an-nar wa la yadkhulu al-jannata abadan » (but avec « fa » + subjonctif) ; « kana ash-shaytanu ya'rifu anna Allaha la yaghfiru ash-shirk wa yaghfiru kulla shay'in idha arad » (principe en « anna » + negation puis affirmation) ; « fa-la yadkhulu al-jannata abadan » (resultat avec « fa » + « la » + present)",
+        "structure observee : « innahu law dhahaba ila an-nasi wa qala lahum ... la-shatamuhu wa darabuhu » (condition irreelle avec « law » + deux verbes) ; « ma'adha Allah ! a-nushriku bi-rabbina ? a-na'budu al-asnam ? » (questions rhetoriques commencant par « a- ») ; « innaka la-shaytanun rajim ! innaka la-shaytanun khabith ! » (insulte par « inna... la- »)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "رَأَى",
+          "fr": "il a decide, il a juge bon",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : ورأى الشيطان أن يدعو الناس"
+        },
+        {
+          "ar": "يَدْعُو",
+          "fr": "il appelle",
+          "cat": "verbe"
+        },
+        {
+          "ar": "عِبادَةُ الأَصْنامِ",
+          "fr": "l'adoration des idoles",
+          "cat": "expression",
+          "note": "imprime sans voyelles"
+        },
+        {
+          "ar": "يَدْخُلُ",
+          "fr": "il entre",
+          "cat": "verbe"
+        },
+        {
+          "ar": "أَبَداً",
+          "fr": "jamais",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "يَعْرِفُ",
+          "fr": "il sait",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وكان الشيطان يعرف"
+        },
+        {
+          "ar": "لا يَغْفِرُ",
+          "fr": "il ne pardonne pas",
+          "cat": "expression",
+          "note": "imprime sans voyelles : لا يغفر الشرك"
+        },
+        {
+          "ar": "الشِّرْكُ",
+          "fr": "l'association (d'autres a Dieu)",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَغْفِرُ",
+          "fr": "il pardonne",
+          "cat": "verbe"
+        },
+        {
+          "ar": "كُلُّ شَيْءٍ",
+          "fr": "toute chose",
+          "cat": "expression"
+        },
+        {
+          "ar": "إِذا أَرادَ",
+          "fr": "s'Il veut",
+          "cat": "expression",
+          "note": "imprime sans voyelles"
+        },
+        {
+          "ar": "الطَّرِيقُ",
+          "fr": "le chemin, le moyen",
+          "cat": "nom",
+          "note": "imprime sans voyelles : كيف الطريق إلى ذلك"
+        },
+        {
+          "ar": "ذَهَبَ",
+          "fr": "il est alle",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : لو ذهب إلى الناس"
+        },
+        {
+          "ar": "شَتَمَ",
+          "fr": "il a insulte",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : لشتمه الناس"
+        },
+        {
+          "ar": "ضَرَبَ",
+          "fr": "il a frappe",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وضربوه"
+        },
+        {
+          "ar": "مَعاذَ اللهِ",
+          "fr": "que Dieu m'en garde",
+          "cat": "expression",
+          "note": "imprime sans voyelles : معاذ الله"
+        },
+        {
+          "ar": "نُشْرِكُ",
+          "fr": "nous associons",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : أنشرك بربنا"
+        },
+        {
+          "ar": "رَبُّنا",
+          "fr": "notre Seigneur",
+          "cat": "expression",
+          "note": "imprime sans voyelles : بربنا"
+        },
+        {
+          "ar": "نَعْبُدُ",
+          "fr": "nous adorons",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : أنعبد الأصنام"
+        },
+        {
+          "ar": "رَجِيمٌ",
+          "fr": "lapide, maudit",
+          "cat": "adjectif",
+          "note": "imprime sans voyelles : شيطان رجيم"
+        },
+        {
+          "ar": "خَبِيثٌ",
+          "fr": "mechant, vil",
+          "cat": "adjectif",
+          "note": "imprime sans voyelles : خبيث"
+        },
+        {
+          "ar": "الأَصْنامُ",
+          "fr": "les idoles",
+          "cat": "pluriel",
+          "note": "singulier : صَنَمٌ"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 46 : une phrase ('اعبدوا الأصنام ولا تعبدوا الله') est imprimee en caracteres ornementaux ; non recopiee ; c'est un propos fictif attribue au diable dans le recit ; seuls des mots isoles de la section sont releves",
+        "pdf p. 46 : 'وكان الشيطان يعرف أن الله لا يغفر الشرك' : le propos est une affirmation theologique du narrateur ; releve a l'identique de la forme imprimee, sans commentaire",
+        "pdf p. 46 : la section 3 commence au milieu de pdf p. 46 et occupe la fin de la page ; la section 4 commence en haut de pdf p. 47",
+        "texte non voyelle : voyelles non imprimees ajoutees par moi"
+      ]
+    },
+    {
+      "id": "T2-PROPH-N04",
+      "livre": "T2 prophetes",
+      "unite": "N4",
+      "titre_ar": "حِيلَةُ الشَّيْطانِ",
+      "titre_fr": "N4 - La ruse du diable",
+      "pages_pdf": [
+        47,
+        47
+      ],
+      "forme": "recit avec dialogue entre le diable et les gens ; aucune note, aucun exercice",
+      "notions": [
+        "resume : le diable trouve une porte pour entrer dans la tete des gens : il y avait des hommes qui craignaient Dieu, L'adoraient nuit et jour et Le mentionnaient souvent ; ils aimaient Dieu, Dieu les aimait et leur repondait, et les gens les aimaient et les respectaient ; le diable le savait bien ; ces hommes sont morts et ont rejoint la misericorde de Dieu ; le diable va trouver les gens et leur parle de ces hommes : comment etait un tel et un tel parmi vous ? ils repondent : gloire a Dieu, c'etaient des hommes de Dieu et Ses amis, quand ils invoquaient Dieu les exaucait, quand ils demandaient Il leur donnait",
+        "structure observee : « wajada ash-shaytanu baban yadkhulu minhu ila ru'usi an-nas » (relative sans pronom explicite : « yadkhulu minhu ») ; « kana rijalun yakhafuna Allah, wa ya'budunahu laylan wa nahar » ; « wa kanu yuhibbuna Allah, wa kana Allahu yuhibbuhum wa yastajibu lahum » (reciprocite) ; « wa qad mata ha'ula'i wa-ntaqalu ila rahmati Allah ! » (circonstance avec « wa qad »)",
+        "structure observee : « kayfa kana fikum fulanun wa fulan ? » (interrogation avec « kayfa kana ») ; « ula'ika idha da'a ajabahum, wa idha sa'alu a'tahum » (deux conditions avec « idha » + reponse)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "وَجَدَ",
+          "fr": "il a trouve",
+          "cat": "verbe"
+        },
+        {
+          "ar": "بابٌ",
+          "fr": "porte",
+          "cat": "nom",
+          "note": "imprime : باباً"
+        },
+        {
+          "ar": "يَدْخُلُ",
+          "fr": "il entre",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : يدخل منه"
+        },
+        {
+          "ar": "رُؤُوسُ النّاسِ",
+          "fr": "les tetes des gens",
+          "cat": "expression",
+          "note": "imprime sans voyelles : رؤوس الناس"
+        },
+        {
+          "ar": "رِجالٌ",
+          "fr": "hommes",
+          "cat": "pluriel"
+        },
+        {
+          "ar": "يَخافُونَ اللهَ",
+          "fr": "ils craignent Dieu",
+          "cat": "expression",
+          "note": "imprime sans voyelles"
+        },
+        {
+          "ar": "يَعْبُدُونَهُ",
+          "fr": "ils L'adorent",
+          "cat": "verbe",
+          "note": "imprime sans voyelles"
+        },
+        {
+          "ar": "لَيْلاً وَنَهاراً",
+          "fr": "nuit et jour",
+          "cat": "expression",
+          "note": "imprime sans voyelles"
+        },
+        {
+          "ar": "يَذْكُرُونَهُ",
+          "fr": "ils Le mentionnent",
+          "cat": "verbe",
+          "note": "imprime sans voyelles"
+        },
+        {
+          "ar": "ذِكْرٌ كَثِيرٌ",
+          "fr": "une mention abondante",
+          "cat": "expression",
+          "note": "imprime sans voyelles : ذكرا كثيرا"
+        },
+        {
+          "ar": "يُحِبُّونَ",
+          "fr": "ils aiment",
+          "cat": "verbe",
+          "note": "imprime sans voyelles"
+        },
+        {
+          "ar": "يَسْتَجِيبُ",
+          "fr": "il repond (a l'invocation)",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : ويستجيب لهم"
+        },
+        {
+          "ar": "يُعَظِّمُونَهُمْ",
+          "fr": "ils les respectent",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : ويعظمونهم"
+        },
+        {
+          "ar": "جَيِّداً",
+          "fr": "bien",
+          "cat": "adverbe",
+          "note": "imprime sans voyelles : يعرف ذلك جيدا"
+        },
+        {
+          "ar": "ماتَ",
+          "fr": "il est mort",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وقد مات هؤلاء"
+        },
+        {
+          "ar": "اِنْتَقَلَ",
+          "fr": "il est passe (a)",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وانتقلوا إلى رحمة الله"
+        },
+        {
+          "ar": "رَحْمَةُ اللهِ",
+          "fr": "la misericorde de Dieu",
+          "cat": "expression"
+        },
+        {
+          "ar": "ذَكَرَ",
+          "fr": "il a mentionne",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وذكر هؤلاء الرجال"
+        },
+        {
+          "ar": "فُلانٌ",
+          "fr": "un tel",
+          "cat": "nom",
+          "note": "imprime sans voyelles : فلان وفلان"
+        },
+        {
+          "ar": "أَوْلِياءُ",
+          "fr": "amis proches, allies",
+          "cat": "pluriel",
+          "note": "singulier : وَلِيٌّ ; imprime sans voyelles : أولياؤه"
+        },
+        {
+          "ar": "دَعا",
+          "fr": "il a invoque",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : إذا دعوا"
+        },
+        {
+          "ar": "أَجابَ",
+          "fr": "il a exauce, il a repondu",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : أجابهم"
+        },
+        {
+          "ar": "سَأَلَ",
+          "fr": "il a demande",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وإذا سألوا"
+        },
+        {
+          "ar": "أَعْطَى",
+          "fr": "il a donne",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : أعطاهم"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 47 : le texte est imprime sans voyelles ; toutes les voyelles ajoutees par moi",
+        "VERIFIE AU ZOOM : pdf p. 47 a 200 dpi : imprime sans voyelles « رجال الله وأولياؤه » ; lecture أَوْلِياؤُهُ (voyelles de moi)",
+        "pdf p. 47 : la section 4 occupe la moitie superieure de pdf p. 47 ; la section 5 commence en dessous"
+      ]
+    },
+    {
+      "id": "T2-PROPH-N05",
+      "livre": "T2 prophetes",
+      "unite": "N5",
+      "titre_ar": "صُوَرُ الصّالِحِينَ",
+      "titre_fr": "N5 - Les images des gens vertueux",
+      "pages_pdf": [
+        47,
+        48
+      ],
+      "forme": "dialogue court entre le diable et les gens, puis commentaire du narrateur ; aucune note, aucun exercice",
+      "notions": [
+        "resume : le diable leur demande comment est leur chagrin pour eux ; ils disent qu'il est intense ; il demande comment est leur nostalgie ; ils disent qu'elle est grande ; il leur demande alors pourquoi ils ne les regardent pas chaque jour ; ils repondent : comment, puisqu'ils sont morts ? il leur dit de faire des images d'eux et de les regarder chaque matin ; les gens sont emerveilles par l'idee d'Iblis, representent les gens vertueux en images, les regardent chaque jour, et quand ils les voient ils se rappellent ces hommes vertueux",
+        "structure observee : questions du diable en « kayfa + nom + pronom suffixe » (« kayfa huznukum 'alayhim ? ») et reponses d'un seul mot (« shadid », « 'azim ») ; « wa-lima la tanzuruna ilayhim kulla yawm ? » (pourquoi ne les regardez-vous pas chaque jour ?) ; « wa kayfa as-sabilu ila dhalika wa qad matu ? » (comment, alors qu'ils sont morts ?)",
+        "structure observee : imperatif « i'malu lahum suran wa-nzuru ilayha kulla sabah » (fabriquez-leur des images et regardez-les chaque matin) ; « wa a'jaba an-nasa bi-ra'yi Iblis » ; « wa idha ra'awha dhakaru ula'ika as-salihin » (condition avec « idha » + passe)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "حُزْنٌ",
+          "fr": "chagrin",
+          "cat": "nom",
+          "note": "imprime sans voyelles : حزنكم"
+        },
+        {
+          "ar": "شَدِيدٌ",
+          "fr": "intense",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "اِشْتِياقٌ",
+          "fr": "nostalgie, desir de revoir",
+          "cat": "nom",
+          "note": "imprime sans voyelles : اشتياقكم"
+        },
+        {
+          "ar": "عَظِيمٌ",
+          "fr": "grand",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "تَنْظُرُونَ",
+          "fr": "vous regardez",
+          "cat": "verbe",
+          "note": "imprime : لِماذا لا تَنْظُرُونَ إِلَيْهِمْ كُلَّ يَوْمٍ"
+        },
+        {
+          "ar": "كُلَّ يَوْمٍ",
+          "fr": "chaque jour",
+          "cat": "expression"
+        },
+        {
+          "ar": "السَّبِيلُ",
+          "fr": "le moyen",
+          "cat": "nom"
+        },
+        {
+          "ar": "ماتُوا",
+          "fr": "ils sont morts",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وقد ماتوا"
+        },
+        {
+          "ar": "اِعْمَلُوا",
+          "fr": "faites",
+          "cat": "verbe",
+          "note": "imperatif ; imprime sans voyelles : اعملوا لهم صورا"
+        },
+        {
+          "ar": "صُورَةٌ",
+          "fr": "image",
+          "cat": "nom",
+          "note": "pluriel : صُوَرٌ ; imprime sans voyelles : صورا"
+        },
+        {
+          "ar": "كُلَّ صَباحٍ",
+          "fr": "chaque matin",
+          "cat": "expression",
+          "note": "imprime sans voyelles : كل صباح"
+        },
+        {
+          "ar": "أَعْجَبَ",
+          "fr": "il a plu, il a emerveille",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وأعجب الناس برأي إبليس"
+        },
+        {
+          "ar": "رَأْيٌ",
+          "fr": "avis, opinion",
+          "cat": "nom",
+          "note": "imprime sans voyelles"
+        },
+        {
+          "ar": "صَوَّرَ",
+          "fr": "il a represente en image",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وصوروا الصالحين"
+        },
+        {
+          "ar": "يَنْظُرُ إِلَى",
+          "fr": "il regarde",
+          "cat": "expression"
+        },
+        {
+          "ar": "رَأَى",
+          "fr": "il a vu",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وإذا رأوها"
+        },
+        {
+          "ar": "ذَكَرَ",
+          "fr": "il s'est rappele",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : ذكروا أولئك الصالحين"
+        },
+        {
+          "ar": "أُولَئِكَ",
+          "fr": "ceux-la",
+          "cat": "demonstratif",
+          "note": "imprime sans voyelles"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 47-48 : la section 5 commence en bas de pdf p. 47 et s'acheve en haut de pdf p. 48 ; la section 6 commence plus bas sur pdf p. 48",
+        "pdf p. 47 : certains mots de la premiere replique ('قَالَ') sont imprimes avec voyelles ; le reste est sans voyelles ; voyelles ajoutees par moi",
+        "pdf p. 48 : 'لِماذا لا تَنْظُرُونَ إِلَيْهِمْ كُلَّ يَوْمٍ' est imprime avec voyelles partielles ; repris tel quel",
+        "terminologie sensible (images et statues de personnes vertueuses, origine de l'idolatrie) : releve a l'identique de la forme imprimee, sans commentaire"
+      ]
+    },
+    {
+      "id": "T2-PROPH-N06",
+      "livre": "T2 prophetes",
+      "unite": "N6",
+      "titre_ar": "مِنَ الصُّوَرِ إِلَى التَّماثِيلِ",
+      "titre_fr": "N6 - Des images aux statues",
+      "pages_pdf": [
+        48,
+        48
+      ],
+      "forme": "recit descriptif ; la section s'acheve en bas de pdf p. 48 ; aucune note, aucun exercice",
+      "notions": [
+        "resume : les gens passent des images aux statues ; ils fabriquent de nombreuses statues des gens vertueux et les placent dans leurs maisons et leurs mosquees ; ils adorent Dieu sans rien Lui associer ; ils savent que ce sont des statues de gens vertueux et que ce sont des pierres qui ne servent ni ne nuisent ni ne nourrissent, mais ils cherchent la benediction par elles et les honorent parce que ce sont des statues de gens vertueux ; ces statues se multiplient chez eux et leur veneration augmente ; quand un homme vertueux meurt parmi eux, ils lui font une statue et la nomment de son nom",
+        "structure observee : « wa-ntaqalu mina as-suwari ila at-tamathil » (transition par « min ... ila ») ; « wa kanu ya'rifuna anna hadhihi tamathilu as-salihin » (savoir + anna + complement) ; « wa inna hadhihi hijaratun la tanfa'uhum wa la tadurruhum wa la tarzuquhum » (trois verbes negatifs apres « la ») ; « wa lakinnahum kanu yatabarrakuna biha wa yu'azzimunaha » (opposition par « wa lakinna » + deux verbes)",
+        "structure observee : « wa kathurat hadhihi at-tamathilu fihim wa kathura ta'zimuha » (parallelisme des deux sujets) ; « wa idha mata fihim rajulun salih 'amalu lahu timthalan wa sammawhu bi-ismihi » (condition et deux actions)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "اِنْتَقَلُوا",
+          "fr": "ils sont passes",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وانتقلوا من الصور إلى التماثيل"
+        },
+        {
+          "ar": "الصُّوَرُ",
+          "fr": "les images",
+          "cat": "pluriel",
+          "note": "singulier : صُورَةٌ"
+        },
+        {
+          "ar": "التَّماثِيلُ",
+          "fr": "les statues",
+          "cat": "pluriel",
+          "note": "singulier : تِمْثالٌ"
+        },
+        {
+          "ar": "عَمِلَ",
+          "fr": "il a fabrique",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وعملوا للصالحين تماثيل كثيرة"
+        },
+        {
+          "ar": "وَضَعَ",
+          "fr": "il a place",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : ووضعوها في بيوتهم"
+        },
+        {
+          "ar": "بُيُوتُهُمْ",
+          "fr": "leurs maisons",
+          "cat": "expression"
+        },
+        {
+          "ar": "مَساجِدُ",
+          "fr": "mosquees",
+          "cat": "pluriel",
+          "note": "singulier : مَسْجِدٌ ; imprime sans voyelles : مساجدهم"
+        },
+        {
+          "ar": "يَعْبُدُونَ اللهَ",
+          "fr": "ils adorent Dieu",
+          "cat": "expression"
+        },
+        {
+          "ar": "لا يُشْرِكُونَ بِهِ شَيْئاً",
+          "fr": "ils ne Lui associent rien",
+          "cat": "expression"
+        },
+        {
+          "ar": "يَعْرِفُونَ",
+          "fr": "ils savent",
+          "cat": "verbe",
+          "note": "imprime : كانُوا يَعْرِفُونَ أَنَّ هَذِهِ تَماثِيلُ الصّالِحِينَ"
+        },
+        {
+          "ar": "حِجارَةٌ",
+          "fr": "pierres",
+          "cat": "pluriel",
+          "note": "imprime sans voyelles : حجارة"
+        },
+        {
+          "ar": "لا تَنْفَعُهُمْ",
+          "fr": "elles ne leur sont pas utiles",
+          "cat": "expression",
+          "note": "imprime sans voyelles"
+        },
+        {
+          "ar": "لا تَضُرُّهُمْ",
+          "fr": "elles ne leur nuisent pas",
+          "cat": "expression"
+        },
+        {
+          "ar": "لا تَرْزُقُهُمْ",
+          "fr": "elles ne leur donnent pas de subsistance",
+          "cat": "expression"
+        },
+        {
+          "ar": "رَزَقَ",
+          "fr": "il a donne la subsistance",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَبَرَّكَ بِـ",
+          "fr": "il a cherche la benediction par",
+          "cat": "expression",
+          "note": "imprime sans voyelles : يتبركون بها"
+        },
+        {
+          "ar": "عَظَّمَ",
+          "fr": "il a honore",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : ويعظمونها"
+        },
+        {
+          "ar": "كَثُرَتْ",
+          "fr": "elles se sont multipliees (f.)",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وكثرت هذه التماثيل فيهم"
+        },
+        {
+          "ar": "تَعْظِيمٌ",
+          "fr": "veneration",
+          "cat": "nom",
+          "note": "imprime sans voyelles : وكثر تعظيمها"
+        },
+        {
+          "ar": "ماتَ",
+          "fr": "il est mort",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وإذا مات فيهم رجل صالح"
+        },
+        {
+          "ar": "رَجُلٌ صالِحٌ",
+          "fr": "un homme vertueux",
+          "cat": "expression"
+        },
+        {
+          "ar": "سَمَّى",
+          "fr": "il a nomme",
+          "cat": "verbe",
+          "note": "imprime sans voyelles : وسموه باسمه"
+        },
+        {
+          "ar": "اِسْمٌ",
+          "fr": "nom",
+          "cat": "nom",
+          "note": "imprime sans voyelles : باسمه"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "pdf p. 48 : 'وَكانُوا يَعْرِفُونَ أَنَّ هَذِهِ تَماثِيلُ الصّالِحِينَ' : seule cette phrase est imprimee avec voyelles ; le reste est sans voyelles ; voyelles ajoutees par moi",
+        "pdf p. 48 : 'لا تَرْزُقُهُمْ' : imprime sans voyelles 'ولا ترزقهم' ; lecture retenue",
+        "terminologie sensible (veneration de statues de gens vertueux) : releve a l'identique de la forme imprimee, sans commentaire",
+        "pdf p. 48 : la section 6 commence a mi-page de pdf p. 48 et se termine en bas de la meme page ; la section 7 commence sur pdf p. 49 ; fiche fermee"
+      ]
+    }
+  ]
+}

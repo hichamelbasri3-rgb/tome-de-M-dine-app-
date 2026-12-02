@@ -1,0 +1,895 @@
+{
+  "_description": "Livre « grammaire » du Tome 3, pdf 134-143 : lecon 17 (dialogue ; la forme « أفعل » et ses derives ; « أعطى » a deux complements ; « ولو » ; le « ل » d'insistance ; « أصبح » ; « أوشك » ; « ما » indefini vague ; suppression de la hamza de « ابن ») et table des matieres (pdf 143). Numero imprime = pdf + 7 jusqu'a pdf 142 (imprime 149) ; pdf 143 = imprime 151 (la page imprimee 150 manque, probablement blanche). Le dialogue est resume ; versets (At-Tawba 32-33, As-Saff 8, At-Tawba 18, Al-Baqara 201, An-Nahl 41, Al-'Ankabut 45, Az-Zumar 26, Al-Baqara 221, Al-Qasas 10, Al 'Imran 103) et hadiths non recopies. Toute reponse attendue ajoutee par moi est marquee « (de moi) ».",
+  "fiches": [
+    {
+      "id": "T3-GRAM-L17",
+      "livre": "T3 grammaire",
+      "unite": "17",
+      "titre_ar": "الدَّرْسُ السّابِعَ عَشَرَ : بابُ أَفْعَلَ ، لامُ الابْتِداءِ ، أَصْبَحَ ، أَوْشَكَ ، وَلَوْ ، حَذْفُ هَمْزَةِ ابْن ، أَعْطَى ، ما النَّكِرَةُ التّامَّةُ",
+      "titre_fr": "Lecon 17 : la forme « af'ala » ; le « la » d'insistance ; « asbaha » ; « awshaka » ; « wa law » ; « ibn » sans hamza ; « a'ta » ; « ma » indefini",
+      "pages_pdf": [
+        134,
+        143
+      ],
+      "forme": "dialogue de classe avec lecture de deux versets (pdf 134-136) ; 17 points numerotes : questions, morphologie de « أفعل » avec tableaux, regles et exercices (pdf 137-142) ; table des matieres du livre (pdf 143)",
+      "notions": [
+        "resume du dialogue : salutations du matin ; l'enseignant fait eteindre les lumieres et demande la feuille d'absences ; un etudiant est malade (diarrhee) ; la feuille est portee au surveillant (ou, si son bureau est ferme, au responsable des activites culturelles) ; un jeune homme entre : nouvel etudiant venu du Canada, converti a l'islam en 1981 ; sa mere s'est convertie, pas encore son pere, directeur de musee ; il remet une lettre du directeur qui fait son eloge ; il tient un beau mushaf offert par le directeur ; il dit admirer l'Universite islamique, ou etudient des musulmans de l'est et de l'ouest ; deux versets sont lus et commentes par questions et reponses (les mecreants veulent eteindre la lumiere de Dieu, c'est impossible ; Dieu veut parachever Sa lumiere ; Il a envoye Son messager avec la guidee et la religion de verite) ; un etudiant arrive en fin de cours : il etait a la poste envoyer un telegramme a son pere pour annoncer l'arrivee de son frere",
+        "la forme augmentee « أَفْعَلَ » : un hamza ajoute au debut ; tableau : accompli, inaccompli, nom d'action (« أرسل يرسل إرسال », « أسلم يسلم إسلام ») ; noms d'action a forme d'origine signalee : « إجابة » (origine « إجواب »), « إلقاء » (origine « إلقاي »), « إيمان » (origine « إئمان » ; « آمن » vient de « أأمن »), « إيجاب » (origine « إوجاب »)",
+        "inaccompli et imperatif de « أفعل » : « يُرْسِل » vient de « يُؤَرْسِل » dont le hamza a ete supprime ; l'imperatif se forme a partir de la forme d'origine : « تُؤَرْسِل » → « أَرْسِلْ »",
+        "derives de « أفعل » : participe actif (« مُسْلِم »), participe passif (« مُرْسَل »), noms de temps et de lieu sur le scheme du participe passif (« مُقام »)",
+        "« أعطى » prend deux complements d'objet (« مفعولين ») : « أعطيت حامداً كتاباً » ; avec pronoms : « أعطانيه » (« ني » = 1er complement, « ه » = 2e complement)",
+        "« ولو » (meme si) : modeles imprimes (achat d'une voiture vieille, examen malgre la maladie, dictionnaire cher, maison offerte gratuitement) et un verset (non recopie)",
+        "« لام الابتداء » (le « la » d'insistance, ex. « لَهذا مستحيل ») : il renforce le contenu de la phrase ; illustre par cinq versets et un hadith (al-Bukhari) non recopies",
+        "« أصبح » est une des « soeurs de كان » : « أصبح حامد مريضاً » = le matin l'a trouve malade ; il peut signifier « صار » (devenir) ; illustre par deux versets (Al-Qasas 10, Al 'Imran 103)",
+        "« أوشك » (= « قرب » : etre sur le point de) est une « soeur de كان » ; son predicat est obligatoirement « أن » + verbe (« أوشك الدرس أن ينتهي ») ; l'inaccompli « يوشك » s'emploie aussi",
+        "« ما » « النكرة التامة المبهمة » (indefini complet et vague) vient comme adjectif du nom qui precede : « لسبب ما » (pour une certaine raison), « كتاباً ما », « في مكان ما », « في صحيفة ما »",
+        "suppression du hamza de « ابن » : quand « ابن » est l'adjectif d'un nom propre et est annexe au nom du pere (« محمد بن عبد الله بن عبد المطلب »), a condition que les trois mots soient sur la meme ligne ; si « ابن » commence une nouvelle ligne, on l'ecrit avec hamza ; on ne le supprime pas si « ابن » n'est pas entre deux noms propres (« حامد ابن الشيخ إبراهيم »)",
+        "table des matieres (pdf 143) : 17 lecons ; elle confirme les debuts de lecon en pages imprimees (L1 5, L2 20, L3 28, L4 41, L5 49, L6 59, L7 64, L8 69, L9 74, L10 83, L11 89, L12 96, L13 104, L14 113, L15 118, L16 132, L17 141) et les intitules : (1) l'i'rab, marques principales et secondaires, i'rab sous-entendu ; (2) waw du hal, « لعلّ », « من » explétive, « لدى », nom verbal, diptote « أشياء », l'accompli de souhait et sa negation, « معانٍ » ; (3) le passif, le vocatif d'un nom avec « ال », la nisba, « أُخَر », noms des mois, « إمّا ... إمّا », nom collectif, i'rab de « ثلاثمائة » ; (4) participes du verbe sain, « ما » hijazi ; (5) participes du verbe non sain, passif du verbe concave ; (6) noms de lieu et de temps ; (7) nom d'instrument ; (8) defini et indefini ; (9) chute du noun du duel et du pluriel sain a l'annexion, « كلا / كلتا », « ذانك / تانك », imperatif de « أتى » ; (10) phrases nominale et verbale, infinitif interprete ; (11) sujet et predicat ; (12) complement de temps et de lieu, « لو », « من قبلُ / من بعدُ » ; (13) « ل » de l'ordre, jussif en reponse a une demande, lamentation, « آه », particules qui mettent un verbe au jussif ; (14) outils conditionnels sans jussif : « إذا », cas de « ف » ; (15) outils conditionnels avec jussif, suite des cas de « ف », « كم » assertif, sens de « حتى », « هاء », diminutif de « كتاب » ; (16) verbe nu et augmente, schemes du trilitere nu, forme « فعّل », pluriels « فَعَلة » et « فُعَل », noms d'action « فَعْل » et « فِعال » ; (17) le contenu de cette fiche"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "أَصْبَحَ",
+          "fr": "il s'est trouve au matin ; il est devenu",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : كَيْفَ أَصْبَحْتُمْ ؟ ; أَصْبَحْنا بِخَيْرٍ ; soeur de « كان » (point 11)"
+        },
+        {
+          "ar": "أَطْفَأَ",
+          "fr": "il a eteint",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : أَطْفِئِ الأَنْوارَ ; point 2"
+        },
+        {
+          "ar": "إِطْفاءٌ",
+          "fr": "extinction",
+          "cat": "nom",
+          "note": "imprime avec voyelles : إِطْفاءَ نُورِ اللهِ"
+        },
+        {
+          "ar": "الأَنْوارُ",
+          "fr": "les lumieres",
+          "cat": "pluriel",
+          "note": "singulier : نُورٌ ; imprime avec voyelles : الأَنْوارَ"
+        },
+        {
+          "ar": "إِدْرِيسُ",
+          "fr": "Idris (prenom)",
+          "cat": "nom propre",
+          "note": "imprime : ياإدريس"
+        },
+        {
+          "ar": "حاجَةٌ",
+          "fr": "besoin",
+          "cat": "nom",
+          "note": "imprime : فلا حاجة إليها"
+        },
+        {
+          "ar": "يَعْقُوبُ",
+          "fr": "Ya'qub (prenom)",
+          "cat": "nom propre",
+          "note": "imprime : يايعقوب"
+        },
+        {
+          "ar": "ورَقَةُ الغِيابِ",
+          "fr": "la feuille d'absences",
+          "cat": "expression",
+          "note": "imprime avec voyelles : وَرَقَةَ الغِيابِ"
+        },
+        {
+          "ar": "ها هِيَ ذي",
+          "fr": "la voici",
+          "cat": "expression",
+          "note": "imprime : هاهي ذي"
+        },
+        {
+          "ar": "عُثْمانُ",
+          "fr": "Uthman (prenom)",
+          "cat": "nom propre",
+          "note": "imprime : عثمان"
+        },
+        {
+          "ar": "مُصابٌ",
+          "fr": "atteint (d'une maladie)",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : مُصابٌ بِإِسْهالٍ ; participe passif de « أَصابَ »"
+        },
+        {
+          "ar": "إِسْهالٌ",
+          "fr": "diarrhee",
+          "cat": "nom",
+          "note": "imprime avec voyelles : بِإِسْهالٍ شَدِيدٍ"
+        },
+        {
+          "ar": "شَفاهُ اللهُ",
+          "fr": "que Dieu le guerisse",
+          "cat": "expression",
+          "note": "imprime : شفاه الله"
+        },
+        {
+          "ar": "تَسْجِيلٌ",
+          "fr": "enregistrement, inscription",
+          "cat": "nom",
+          "note": "imprime : بعد تسجيل أسماء الغائبين"
+        },
+        {
+          "ar": "الغائِبُونَ",
+          "fr": "les absents",
+          "cat": "pluriel",
+          "note": "singulier : غائِبٌ ; imprime : الغائبين"
+        },
+        {
+          "ar": "مُغْلَقٌ",
+          "fr": "ferme",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : مُغْلَقاً ; participe passif de « أَغْلَقَ »"
+        },
+        {
+          "ar": "المُشْرِفُ",
+          "fr": "le responsable, le superviseur",
+          "cat": "nom",
+          "note": "imprime avec voyelles : المُشْرِفِ"
+        },
+        {
+          "ar": "النَّشاطُ الثَّقافِيُّ",
+          "fr": "les activites culturelles",
+          "cat": "expression",
+          "note": "imprime avec voyelles : النَّشاطِ الثَّقافِيِّ ; point 15 : pluriel de « نَشاط »"
+        },
+        {
+          "ar": "هُنَيْهَةٌ",
+          "fr": "un court instant",
+          "cat": "nom",
+          "note": "imprime avec voyelles : بَعْدَ هُنَيْهَةٍ ; point 17"
+        },
+        {
+          "ar": "شابٌّ",
+          "fr": "jeune homme",
+          "cat": "nom",
+          "note": "imprime : شاب"
+        },
+        {
+          "ar": "رَدٌّ",
+          "fr": "reponse, le fait de rendre",
+          "cat": "nom",
+          "note": "imprime avec voyelles : بَعْدَ رَدِّ التَّحِيَّةِ"
+        },
+        {
+          "ar": "مَرْحَباً",
+          "fr": "bienvenue",
+          "cat": "expression",
+          "note": "imprime : أهلاً وسهلاً ومرحبا"
+        },
+        {
+          "ar": "أَغْلَقَ",
+          "fr": "il a ferme",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : وَأَغْلِقِ البابَ ; points 2, 5, 6"
+        },
+        {
+          "ar": "إِغْلاقٌ",
+          "fr": "fermeture",
+          "cat": "nom",
+          "note": "imprime avec voyelles : قَبْلَ إِغْلاقِ الغُرْفَةِ ; point 6"
+        },
+        {
+          "ar": "وِلْيَمُ",
+          "fr": "William",
+          "cat": "nom propre",
+          "note": "imprime avec voyelles : مُحَمَّدُ بْنُ وِلْيَمَ"
+        },
+        {
+          "ar": "كَنَدا",
+          "fr": "le Canada",
+          "cat": "nom propre",
+          "note": "imprime avec voyelles : كَنَدا"
+        },
+        {
+          "ar": "تَفَضَّلْ",
+          "fr": "je t'en prie (entre, assieds-toi)",
+          "cat": "expression",
+          "note": "imprime : تفضل واجلس هنا"
+        },
+        {
+          "ar": "هَدَى",
+          "fr": "il a guide",
+          "cat": "verbe",
+          "note": "imprime : الذي هدانا للإسلام ; هداه الله"
+        },
+        {
+          "ar": "أَسْلَمَ",
+          "fr": "il est devenu musulman",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : مَتَى أَسْلَمْتَ ؟ ; tableau : أَسْلَمَ يُسْلِمُ إِسْلامٌ"
+        },
+        {
+          "ar": "التَّقْوِيمُ المِيلادِيُّ",
+          "fr": "le calendrier gregorien",
+          "cat": "expression",
+          "note": "imprime avec voyelles : بِالتَّقْوِيمِ المِيلادِيِّ"
+        },
+        {
+          "ar": "أَبَوانِ",
+          "fr": "les parents (pere et mere)",
+          "cat": "nom",
+          "note": "imprime : أبواك"
+        },
+        {
+          "ar": "مُتْحَفٌ",
+          "fr": "musee",
+          "cat": "nom",
+          "note": "imprime avec voyelles : مُدِيرُ مُتْحَفٍ"
+        },
+        {
+          "ar": "خِطابٌ",
+          "fr": "lettre",
+          "cat": "nom",
+          "note": "imprime avec voyelles : خِطابَ المُدِيرِ"
+        },
+        {
+          "ar": "أَثْنَى عَلَى",
+          "fr": "il a fait l'eloge de",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : يُثْنِي عَلَيْكَ ; point 17"
+        },
+        {
+          "ar": "جَزاهُ اللهُ خَيْراً",
+          "fr": "que Dieu le recompense",
+          "cat": "expression",
+          "note": "imprime : جزاه الله خيراً"
+        },
+        {
+          "ar": "المُصْحَفُ",
+          "fr": "l'exemplaire du Coran",
+          "cat": "nom",
+          "note": "imprime avec voyelles : المُصْحَفُ ; point 15 (pluriel attendu : مَصاحِفُ, de moi)"
+        },
+        {
+          "ar": "أَعْطَى",
+          "fr": "il a donne",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : أَعْطانِيهِ ; verbe a deux complements (point 8)"
+        },
+        {
+          "ar": "سُرَّ",
+          "fr": "il a ete content",
+          "cat": "verbe",
+          "note": "passif ; imprime avec voyelles : سُرِرْتُ كَثِيراً"
+        },
+        {
+          "ar": "لِقاءٌ",
+          "fr": "rencontre",
+          "cat": "nom",
+          "note": "imprime avec voyelles : بِلِقائِكَ"
+        },
+        {
+          "ar": "مُعْجَبٌ بِ",
+          "fr": "admiratif de",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : مُعْجَبٌ بِكَ"
+        },
+        {
+          "ar": "أَعْجَبَ",
+          "fr": "il a plu a, il a fait l'admiration de",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : أَعْجَبَتْنِي ; points 5 et 17"
+        },
+        {
+          "ar": "فَرِيدٌ",
+          "fr": "unique",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : فَرِيدَةٌ"
+        },
+        {
+          "ar": "أَبْناءُ المُسْلِمِينَ",
+          "fr": "les enfants des musulmans",
+          "cat": "expression",
+          "note": "imprime : أبناء المسلمين"
+        },
+        {
+          "ar": "مَشارِقُ الأَرْضِ وَمَغارِبُها",
+          "fr": "l'est et l'ouest de la terre",
+          "cat": "expression",
+          "note": "imprime avec voyelles : مِنْ مَشارِقِ الأَرْضِ وَمَغارِبِها ; point 17"
+        },
+        {
+          "ar": "هارُونُ",
+          "fr": "Harun (prenom)",
+          "cat": "nom propre",
+          "note": "imprime : ياهارون"
+        },
+        {
+          "ar": "فَكَّرَ",
+          "fr": "il a reflechi",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : فَكِّرُوا"
+        },
+        {
+          "ar": "مُوَجَّهٌ",
+          "fr": "adresse (a)",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : المُوَجَّهَةِ إِلَيْكُمْ"
+        },
+        {
+          "ar": "الكُفّارُ",
+          "fr": "les mecreants",
+          "cat": "pluriel",
+          "note": "singulier : كافِرٌ ; imprime avec voyelles : الكُفّارُ"
+        },
+        {
+          "ar": "نُورٌ",
+          "fr": "lumiere",
+          "cat": "nom",
+          "note": "imprime : نور الله"
+        },
+        {
+          "ar": "أَمْكَنَ",
+          "fr": "il a ete possible",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : أَيُمْكِنُ ؟ ; point 4"
+        },
+        {
+          "ar": "مُسْتَحِيلٌ",
+          "fr": "impossible",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : لَهذا مُسْتَحِيلٌ"
+        },
+        {
+          "ar": "يُونُسُ",
+          "fr": "Yunus (prenom)",
+          "cat": "nom propre",
+          "note": "imprime : يايونس"
+        },
+        {
+          "ar": "إِتْمامٌ",
+          "fr": "achevement, parachevement",
+          "cat": "nom",
+          "note": "imprime avec voyelles : إِتْمامَ نُورِهِ ; nom d'action de « أَتَمَّ »"
+        },
+        {
+          "ar": "أَتَمَّ",
+          "fr": "il a acheve, complete",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : أَتَمَّ يُتِمُّ إِتْمامٌ ; points 2 et 4"
+        },
+        {
+          "ar": "شُعَيْبٌ",
+          "fr": "Shu'ayb (prenom)",
+          "cat": "nom propre",
+          "note": "imprime : ياشعيب"
+        },
+        {
+          "ar": "سُورَةُ الصَّفِّ",
+          "fr": "la sourate as-Saff",
+          "cat": "expression",
+          "note": "imprime : في سورة الصف"
+        },
+        {
+          "ar": "أَرْسَلَ",
+          "fr": "il a envoye",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : أَرْسَلَ يُرْسِلُ إِرْسالٌ ; points 2, 3, 4"
+        },
+        {
+          "ar": "الهُدَى",
+          "fr": "la guidee",
+          "cat": "nom",
+          "note": "imprime avec voyelles : بِالهُدَى"
+        },
+        {
+          "ar": "دِينُ الحَقِّ",
+          "fr": "la religion de verite",
+          "cat": "expression",
+          "note": "imprime : ودين الحق"
+        },
+        {
+          "ar": "إِسْحاقُ",
+          "fr": "Ishaq (prenom)",
+          "cat": "nom propre",
+          "note": "imprime : إسحق"
+        },
+        {
+          "ar": "أَوْشَكَ",
+          "fr": "il a ete sur le point de",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : أَوْشَكَ الدَّرْسُ أَنْ يَنْتَهِيَ ; يُوشِكُ ; point 12"
+        },
+        {
+          "ar": "مَعْذِرَةً",
+          "fr": "pardon, excusez-moi",
+          "cat": "expression",
+          "note": "imprime avec voyelles : مَعْذِرَةً"
+        },
+        {
+          "ar": "مَكْتَبُ البَرِيدِ",
+          "fr": "le bureau de poste",
+          "cat": "expression",
+          "note": "imprime : مكتب البريد"
+        },
+        {
+          "ar": "إِرْسالٌ",
+          "fr": "envoi",
+          "cat": "nom",
+          "note": "imprime avec voyelles : لِإِرْسالِ"
+        },
+        {
+          "ar": "أَخْبَرَ",
+          "fr": "il a informe",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : أُخْبِرُهُ ; point 2"
+        },
+        {
+          "ar": "سَلامَةٌ",
+          "fr": "le fait d'etre sain et sauf",
+          "cat": "nom",
+          "note": "imprime avec voyelles : بِسَلامَةِ وُصُولِهِ"
+        },
+        {
+          "ar": "وُصُولٌ",
+          "fr": "arrivee",
+          "cat": "nom",
+          "note": "imprime avec voyelles : وُصُولِهِ"
+        },
+        {
+          "ar": "لا بَأْسَ",
+          "fr": "pas de probleme",
+          "cat": "expression",
+          "note": "imprime avec voyelles : لا بَأْسَ"
+        },
+        {
+          "ar": "أَجابَ",
+          "fr": "il a repondu",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : أَجابَ يُجِيبُ إِجابَةٌ (أصله إِجْوابٌ) ; point 3 : تُجِيبُ"
+        },
+        {
+          "ar": "أَقامَ",
+          "fr": "il a reside ; il a accompli",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : أَقامَ ; أُقِيمُ (point 6)"
+        },
+        {
+          "ar": "أَعَدَّ",
+          "fr": "il a prepare",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : أَعَدَّ يُعِدُّ ; points 2, 3, 5"
+        },
+        {
+          "ar": "أَلْقَى",
+          "fr": "il a jete ; il a prononce",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : أَلْقَى يُلْقِي إِلْقاءٌ (أصله إِلْقايٌ) ; points 2 et 4"
+        },
+        {
+          "ar": "آمَنَ",
+          "fr": "il a cru",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : آمَنَ (أصله أَأْمَنَ) يُؤْمِنُ إِيمانٌ (أصله إِئْمانٌ)"
+        },
+        {
+          "ar": "أَوْجَبَ",
+          "fr": "il a rendu obligatoire",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : أَوْجَبَ ; إِيجابٌ (أصله إِوْجابٌ)"
+        },
+        {
+          "ar": "صَوْغٌ",
+          "fr": "formation (d'une forme)",
+          "cat": "nom",
+          "note": "imprime avec voyelles : طَرِيقَةَ صَوْغِ الأَمْرِ"
+        },
+        {
+          "ar": "الصِّيغَةُ الأَصْلِيَّةُ",
+          "fr": "la forme d'origine",
+          "cat": "expression",
+          "note": "imprime avec voyelles : الصِّيغَةِ الأَصْلِيَّةِ"
+        },
+        {
+          "ar": "أَدارَ",
+          "fr": "il a dirige ; il a fait tourner",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : أَدارَ يُدِيرُ ; point 4"
+        },
+        {
+          "ar": "أَحْرَمَ",
+          "fr": "il est entre en etat de sacralisation (ihram)",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : أَحْرَمَ يُحْرِمُ ; point 4"
+        },
+        {
+          "ar": "ابْنِ لِلْمَجْهُولِ",
+          "fr": "mets au passif",
+          "cat": "consigne",
+          "note": "imprime avec voyelles : ابْنِ الأَفْعالَ الآتِيَةَ لِلْمَجْهُولِ ; point 5"
+        },
+        {
+          "ar": "أَعْرَبَ",
+          "fr": "il a analyse ; il a decline (un mot)",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : أَعْرَبَ يُعْرِبُ ; point 5"
+        },
+        {
+          "ar": "أَكْرَهَ",
+          "fr": "il a contraint",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : أَكْرَهَ يُكْرِهُ ; أَكْرَهَنِي ; point 5 et 6"
+        },
+        {
+          "ar": "أَصابَ",
+          "fr": "il a atteint, touche",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : أَصابَ يُصِيبُ ; point 5"
+        },
+        {
+          "ar": "المُرْسَلُ إِلَيْهِ",
+          "fr": "le destinataire",
+          "cat": "expression",
+          "note": "imprime avec voyelles : اسْمُ المُرْسَلِ إِلَيْهِ ; point 6"
+        },
+        {
+          "ar": "المُرْسِلُ",
+          "fr": "l'expediteur",
+          "cat": "nom",
+          "note": "imprime avec voyelles : المُرْسِلِ ; point 6"
+        },
+        {
+          "ar": "عُنْوانٌ",
+          "fr": "adresse",
+          "cat": "nom",
+          "note": "imprime avec voyelles : وَعُنْوانُهُ ; point 6"
+        },
+        {
+          "ar": "الجانِبُ الأَيْمَنُ",
+          "fr": "le cote droit",
+          "cat": "expression",
+          "note": "imprime avec voyelles : فِي الجانِبِ الأَيْمَنِ ; point 6 ; point 15 : pluriel de « جانِب »"
+        },
+        {
+          "ar": "الأَيْسَرُ",
+          "fr": "gauche",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : الجانِبِ الأَيْسَرِ ; point 6"
+        },
+        {
+          "ar": "الظَّرْفُ",
+          "fr": "l'enveloppe",
+          "cat": "nom",
+          "note": "imprime avec voyelles : مِنَ الظَّرْفِ ; point 6 (sens « enveloppe » d'apres le contexte)"
+        },
+        {
+          "ar": "عَمٌّ",
+          "fr": "oncle paternel",
+          "cat": "nom",
+          "note": "imprime avec voyelles : عَمِّي ; point 6"
+        },
+        {
+          "ar": "تَرْكٌ",
+          "fr": "le fait de quitter",
+          "cat": "nom",
+          "note": "imprime avec voyelles : عَلَى تَرْكِ بَيْتِهِ ; point 6"
+        },
+        {
+          "ar": "نِكاحٌ",
+          "fr": "mariage",
+          "cat": "nom",
+          "note": "imprime avec voyelles : نِكاحُ المُكْرَهِ ; point 6"
+        },
+        {
+          "ar": "المُكْرَهُ",
+          "fr": "celui qui est contraint",
+          "cat": "nom",
+          "note": "imprime avec voyelles : المُكْرَهِ ; point 6"
+        },
+        {
+          "ar": "مُلْقًى",
+          "fr": "jete, abandonne",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : مُلْقًى ; point 6"
+        },
+        {
+          "ar": "فِناءٌ",
+          "fr": "cour",
+          "cat": "nom",
+          "note": "imprime avec voyelles : فِي فِناءِ المَعْهَدِ ; points 6 et 15"
+        },
+        {
+          "ar": "مُعْرَبٌ",
+          "fr": "declinable",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : مُعْرَبٌ ; point 6"
+        },
+        {
+          "ar": "مَبْنِيّانِ",
+          "fr": "indeclinables (deux)",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : مَبْنِيّانِ ; point 6"
+        },
+        {
+          "ar": "إِمْساكٌ",
+          "fr": "constipation",
+          "cat": "nom",
+          "note": "imprime avec voyelles : بِإِمْساكٍ شَدِيدٍ ; point 6"
+        },
+        {
+          "ar": "المُحْرِمُ",
+          "fr": "le pelerin en etat de sacralisation",
+          "cat": "nom",
+          "note": "imprime avec voyelles : المُحْرِمُ ; point 6"
+        },
+        {
+          "ar": "إِزارٌ",
+          "fr": "pagne (vetement d'ihram, bas)",
+          "cat": "nom",
+          "note": "imprime avec voyelles : إِزاراً ; point 6"
+        },
+        {
+          "ar": "رِداءٌ",
+          "fr": "manteau (vetement d'ihram, haut)",
+          "cat": "nom",
+          "note": "imprime avec voyelles : وَرِداءً ; point 6"
+        },
+        {
+          "ar": "المُجْتَهِدُ",
+          "fr": "travailleur, assidu",
+          "cat": "adjectif",
+          "note": "imprime : الطالب المجتهد ; point 6"
+        },
+        {
+          "ar": "اليابانُ",
+          "fr": "le Japon",
+          "cat": "nom propre",
+          "note": "imprime : من اليابان ; point 6"
+        },
+        {
+          "ar": "أَلْمانْيا",
+          "fr": "l'Allemagne",
+          "cat": "nom propre",
+          "note": "imprime : في ألمانيا ; point 6"
+        },
+        {
+          "ar": "مُقامٌ",
+          "fr": "sejour, demeure",
+          "cat": "nom",
+          "note": "imprime avec voyelles : مُقامَنا ; nom de lieu de « أَقامَ » (point 6)"
+        },
+        {
+          "ar": "مُشْتَقّاتٌ",
+          "fr": "derives",
+          "cat": "pluriel",
+          "note": "imprime avec voyelles : وَمُشْتَقّاتِها ; point 7"
+        },
+        {
+          "ar": "مَفْعُولانِ",
+          "fr": "deux complements d'objet",
+          "cat": "nom",
+          "note": "imprime avec voyelles : مَفْعُولَيْنِ ; المَفْعُولُ الأَوَّلُ ، المَفْعُولُ الثّانِي"
+        },
+        {
+          "ar": "خالٌ",
+          "fr": "oncle maternel",
+          "cat": "nom",
+          "note": "imprime : (خالي) ; point 8"
+        },
+        {
+          "ar": "وَلَوْ",
+          "fr": "meme si",
+          "cat": "particule",
+          "note": "imprime avec voyelles : وَلَوْ ; points 9 et 17"
+        },
+        {
+          "ar": "شَكْلٌ",
+          "fr": "forme",
+          "cat": "nom",
+          "note": "imprime avec voyelles : وَشَكْلُها ; point 9"
+        },
+        {
+          "ar": "قَدِيمٌ",
+          "fr": "vieux, ancien",
+          "cat": "adjectif",
+          "note": "imprime : فإنها قديمة ; point 9"
+        },
+        {
+          "ar": "غالٍ",
+          "fr": "cher",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : غالِياً ; point 9"
+        },
+        {
+          "ar": "مَجّاناً",
+          "fr": "gratuitement",
+          "cat": "adverbe",
+          "note": "imprime avec voyelles : مَجّاناً ; point 9"
+        },
+        {
+          "ar": "لامُ الابْتِداءِ",
+          "fr": "le « la » d'insistance (en tete de phrase)",
+          "cat": "expression",
+          "note": "imprime avec voyelles : لامُ الابْتِداءِ ; point 10"
+        },
+        {
+          "ar": "مَضْمُونٌ",
+          "fr": "contenu",
+          "cat": "nom",
+          "note": "imprime avec voyelles : تَوْكِيدَ مَضْمُونِ الجُمْلَةِ"
+        },
+        {
+          "ar": "أَخَواتُ كانَ",
+          "fr": "les « soeurs de kana » (verbes d'etat)",
+          "cat": "expression",
+          "note": "imprime avec voyelles : مِنْ أَخَواتِ (كانَ)"
+        },
+        {
+          "ar": "الصُّبْحُ",
+          "fr": "le matin",
+          "cat": "nom",
+          "note": "imprime avec voyelles : أَدْرَكَهُ الصُّبْحُ"
+        },
+        {
+          "ar": "صارَ",
+          "fr": "il est devenu",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : بِمَعْنَى (صارَ)"
+        },
+        {
+          "ar": "البَرْدُ",
+          "fr": "le froid",
+          "cat": "nom",
+          "note": "imprime avec voyelles : البَرْدُ شَدِيدٌ ; point 11"
+        },
+        {
+          "ar": "أَصْدِقاءُ",
+          "fr": "amis",
+          "cat": "pluriel",
+          "note": "singulier : صَدِيقٌ ; imprime avec voyelles : أَصْدِقاءُ ; point 11"
+        },
+        {
+          "ar": "قَرُبَ",
+          "fr": "il a ete proche",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : قَرُبَ ; sens de « أوشك »"
+        },
+        {
+          "ar": "الإِجازَةُ",
+          "fr": "les vacances",
+          "cat": "nom",
+          "note": "imprime avec voyelles : فِي الإِجازَةِ ; point 12"
+        },
+        {
+          "ar": "النَّكِرَةُ التّامَّةُ المُبْهَمَةُ",
+          "fr": "l'indefini complet et vague (« ma »)",
+          "cat": "expression",
+          "note": "imprime avec voyelles : النَّكِرَةُ التّامَّةُ المُبْهَمَةُ ; point 13"
+        },
+        {
+          "ar": "نَعْتٌ",
+          "fr": "adjectif epithete",
+          "cat": "nom",
+          "note": "imprime avec voyelles : نَعْتاً"
+        },
+        {
+          "ar": "صَحِيفَةٌ",
+          "fr": "journal",
+          "cat": "nom",
+          "note": "imprime avec voyelles : فِي صَحِيفَةٍ ما ; point 13"
+        },
+        {
+          "ar": "عَلَمٌ",
+          "fr": "nom propre",
+          "cat": "nom",
+          "note": "imprime avec voyelles : لِعَلَمٍ ; عَلَمَيْنِ ; point 14"
+        },
+        {
+          "ar": "عَبْدُ المُطَّلِبِ",
+          "fr": "Abd al-Muttalib",
+          "cat": "nom propre",
+          "note": "imprime avec voyelles : عَبْدِالمُطَّلِبِ ; point 14"
+        },
+        {
+          "ar": "سَطْرٌ",
+          "fr": "ligne",
+          "cat": "nom",
+          "note": "imprime avec voyelles : فِي سَطْرٍ واحِدٍ ; point 14"
+        },
+        {
+          "ar": "يُشْتَرَطُ",
+          "fr": "il est exige comme condition",
+          "cat": "verbe",
+          "note": "imprime : ويشترط ; point 14"
+        },
+        {
+          "ar": "نَشاطٌ",
+          "fr": "activite",
+          "cat": "nom",
+          "note": "imprime avec voyelles : نَشاط ; point 15 (pluriel attendu : أَنْشِطَةٌ / نَشاطاتٌ, de moi)"
+        },
+        {
+          "ar": "جانِبٌ",
+          "fr": "cote",
+          "cat": "nom",
+          "note": "imprime avec voyelles : جانِب ; point 15 (pluriel attendu : جَوانِبُ, de moi)"
+        },
+        {
+          "ar": "أَبَى",
+          "fr": "il a refuse",
+          "cat": "verbe",
+          "note": "inaccompli imprime avec voyelles : يَأْبَى ; point 16 (l'accompli « أَبَى » est la reponse attendue, de moi)"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre a 3 questions sur le dialogue (pdf p. 137)",
+          "items": 3
+        },
+        {
+          "n": 2,
+          "type": "forme « أفعل » : donner inaccompli et nom d'action de 8 verbes, d'apres deux modeles (pdf p. 137)",
+          "items": 8
+        },
+        {
+          "n": 3,
+          "type": "former l'imperatif de 5 inaccomplis de la forme « أفعل » (pdf p. 138)",
+          "items": 5
+        },
+        {
+          "n": 4,
+          "type": "former le participe actif de 8 verbes « أفعل » (pdf p. 138)",
+          "items": 8
+        },
+        {
+          "n": 5,
+          "type": "mettre 6 verbes au passif puis former leur participe passif (pdf p. 138-139)",
+          "items": 6
+        },
+        {
+          "n": 6,
+          "type": "dans 14 phrases (dont 2 versets : At-Tawba 18, Al-Baqara 201) identifier accompli, inaccompli, imperatif, participes, nom d'action, noms de lieu et de temps de la forme « أفعل » (pdf p. 139)",
+          "items": 14
+        },
+        {
+          "n": 7,
+          "type": "extraire du dialogue les verbes de la forme « أفعل » et leurs derives (pdf p. 140)",
+          "items": 1
+        },
+        {
+          "n": 8,
+          "type": "« أعطى » : repondre a 6 questions sur le modele et identifier les deux complements (pdf p. 140)",
+          "items": 6
+        },
+        {
+          "n": 9,
+          "type": "observer 5 exemples de « ولو » (pdf p. 140)",
+          "items": 5
+        },
+        {
+          "n": 10,
+          "type": "introduire « أصبح » dans 3 phrases (pdf p. 141)",
+          "items": 3
+        },
+        {
+          "n": 11,
+          "type": "donner le pluriel de 4 noms (pdf p. 142)",
+          "items": 4
+        },
+        {
+          "n": 12,
+          "type": "donner l'accompli de « يأبى » (pdf p. 142)",
+          "items": 1
+        },
+        {
+          "n": 13,
+          "type": "employer 9 mots ou tournures dans une phrase (pdf p. 142)",
+          "items": 9
+        }
+      ],
+      "a_verifier": [
+        "pdf p. 135 : deux versets (At-Tawba 32-33) lus dans le dialogue ; pdf p. 136 : un verset (As-Saff 8) ; non recopies",
+        "pdf p. 139 : deux versets dans l'exercice 6 ; non recopies",
+        "pdf p. 141 : point 10 : cinq versets et un hadith (al-Bukhari) ; point 11 : deux versets ; non recopies",
+        "pdf p. 137-139 : les tableaux a remplir (inaccompli, nom d'action, participes) ne sont imprimes que pour les modeles ; les reponses attendues ne sont pas ajoutees",
+        "pdf p. 136 : « الظرف » au sens d'enveloppe : deduit du contexte (point 6)",
+        "pagination : pdf 142 = imprime 149, pdf 143 = imprime 151 ; la page imprimee 150 n'est pas dans le pdf (probablement blanche)",
+        "table des matieres : elle donne L10 a l'imprime 83 et L11 a l'imprime 89 ; verifie : pdf 76 (imprime 83) appartient encore a L9 (exercices 14-17) et L10 commence a pdf 77 (imprime 84) ; le dialogue de L11 commence a pdf 80 (imprime 87) : la table est decalee pour ces deux lecons ; mes fiches suivent les pages reelles"
+      ]
+    }
+  ]
+}

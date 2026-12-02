@@ -1,0 +1,442 @@
+{
+  "_description": "Grammaire T1, lecons 6 a 8 (pdf 30-43). Mots sous forme indefinie ; 'boite' = encadre 'mots nouveaux' du livre.",
+  "fiches": [
+    {
+      "id": "T1-GRAM-L6",
+      "livre": "T1 grammaire",
+      "unite": "-",
+      "titre_ar": "الدرس السادس: هذه",
+      "titre_fr": "Lecon 6 : هذه (ceci, feminin), le feminin des noms et adjectifs, la preposition ل",
+      "pages_pdf": [
+        30,
+        35
+      ],
+      "forme": "scenes illustrees (personnes, objets, parties du corps) + 5 exercices + encadre de mots nouveaux",
+      "notions": [
+        "هذه : demonstratif de proximite au feminin, en face de هذا (masculin)",
+        "noms feminins : terminaison ة (مُهَنْدِسَة, طَبِيبَة, دَجاجَة), femmes et parentes (أُمّ, أُخْت), organes pairs (عَيْن, يَد, أُذُن, رِجْل)",
+        "accord de l'adjectif en genre : هذه سَيّارَةٌ جَدِيدَةٌ, هِيَ جَمِيلَةٌ جِدّاً",
+        "هِيَ (elle) renvoie a un nom feminin, هُوَ a un nom masculin",
+        "quantite et degre : جِدّاً (tres), أَيْضاً (aussi)",
+        "la preposition ل + nom propre : هذه لِياسِرٍ, لِخالِدٍ (lam suivi d'un kasra) ; لِمَنْ هذه ؟",
+        "question par أ + nom : أدَرّاجَةُ أَنَسٍ هذه ؟ — لا, هذه دَرّاجَةُ عَمّارٍ",
+        "reperer et corriger l'erreur d'accord (exercice 4)",
+        "formules a lire : الحَمْدُ لِلّهِ, لِلّهِ المَشْرِقُ وَالمَغْرِبُ"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "هذِهِ",
+          "fr": "ceci (feminin), celle-ci",
+          "cat": "demonstratif"
+        },
+        {
+          "ar": "مِكْواةٌ",
+          "fr": "fer a repasser",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "دَرّاجَةٌ",
+          "fr": "bicyclette",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "مِلْعَقَةٌ",
+          "fr": "cuillere",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "قِدْرٌ",
+          "fr": "marmite",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "بَقَرَةٌ",
+          "fr": "vache",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "فَلّاحٌ",
+          "fr": "agriculteur, paysan",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "أَنْفٌ",
+          "fr": "nez",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "أُذُنٌ",
+          "fr": "oreille",
+          "cat": "nom",
+          "note": "boite ; feminin"
+        },
+        {
+          "ar": "رِجْلٌ",
+          "fr": "pied, jambe",
+          "cat": "nom",
+          "note": "boite ; feminin"
+        },
+        {
+          "ar": "شايٌ",
+          "fr": "the (boisson)",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "أُمٌّ",
+          "fr": "mere",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "ثَلّاجَةٌ",
+          "fr": "refrigerateur",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "قَهْوَةٌ",
+          "fr": "cafe (boisson)",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "سَرِيعٌ",
+          "fr": "rapide",
+          "cat": "adjectif",
+          "note": "boite"
+        },
+        {
+          "ar": "نافِذَةٌ",
+          "fr": "fenetre",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "جِدّاً",
+          "fr": "tres",
+          "cat": "adverbe",
+          "note": "boite"
+        },
+        {
+          "ar": "دَجاجَةٌ",
+          "fr": "poule",
+          "cat": "nom"
+        },
+        {
+          "ar": "أُخْتٌ",
+          "fr": "soeur",
+          "cat": "nom"
+        },
+        {
+          "ar": "مُهَنْدِسَةٌ",
+          "fr": "ingenieure",
+          "cat": "nom"
+        },
+        {
+          "ar": "طَبِيبَةٌ",
+          "fr": "medecin (femme)",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَيْضاً",
+          "fr": "aussi, egalement",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "لِ",
+          "fr": "a, pour (appartenance)",
+          "cat": "preposition"
+        },
+        {
+          "ar": "لِمَنْ",
+          "fr": "a qui ?",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "حَمْدٌ",
+          "fr": "louange, remerciement",
+          "cat": "nom",
+          "note": "dans الحَمْدُ لِلّهِ"
+        },
+        {
+          "ar": "مَشْرِقٌ",
+          "fr": "orient, est",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَنَسٌ",
+          "fr": "Anas (prenom masculin)",
+          "cat": "nom propre"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "lire et ecrire 7 phrases courtes avec هذا / هذه",
+          "items": 7
+        },
+        {
+          "n": 2,
+          "type": "dire 'ما هذا ؟ / ما هذه ؟' sur ~20 objets dessines (images sans legende)",
+          "items": 20
+        },
+        {
+          "n": 3,
+          "type": "lire le modele, puis former 11 phrases semblables au feminin",
+          "items": 11
+        },
+        {
+          "n": 4,
+          "type": "corriger 5 phrases ou le genre est faux",
+          "items": 5
+        },
+        {
+          "n": 5,
+          "type": "lire et ecrire 4 phrases avec voyelles finales",
+          "items": 4
+        }
+      ],
+      "a_verifier": [
+        "la plupart des mots de l'exercice 2 sont des dessins sans legende : liste d'objets reconstituee depuis les images, nombre approximatif",
+        "la formule 'لله المشرق والمغرب' ressemble a un verset coranique : on la releve sans la rattacher a une sourate"
+      ]
+    },
+    {
+      "id": "T1-GRAM-L7",
+      "livre": "T1 grammaire",
+      "unite": "-",
+      "titre_ar": "الدرس السابع: تلك وذلك",
+      "titre_fr": "Lecon 7 : ذلك et تلك (demonstratifs d'eloignement)",
+      "pages_pdf": [
+        36,
+        38
+      ],
+      "forme": "scenes illustrees + 2 exercices + encadre de mots nouveaux + tableau des demonstratifs",
+      "notions": [
+        "ذلِكَ (masculin) et تِلْكَ (feminin) pour ce qui est loin, en face de هذا et هذه",
+        "tableau du livre : proximite (هذا مُحَمَّدٌ, هذِهِ آمِنَةُ) et eloignement (ذلِكَ حامِدٌ, تِلْكَ زَيْنَبُ)",
+        "question avec ما et من : ما تِلْكَ ؟ — تِلْكَ بَيْضَةٌ ; مَنْ ذلِكَ ؟ — ذلِكَ عَلِيٌّ",
+        "question par أ : أَتِلْكَ دَجاجَةٌ ؟ — لا, تِلْكَ بَطَّةٌ",
+        "opposer deux elements avec وَ : هذِهِ طَوِيلَةٌ وَتِلْكَ قَصِيرَةٌ",
+        "choisir ذلِكَ ou تِلْكَ selon le genre du nom (exercice 2)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "تِلْكَ",
+          "fr": "cela (feminin, loin)",
+          "cat": "demonstratif"
+        },
+        {
+          "ar": "مُمَرِّضَةٌ",
+          "fr": "infirmiere",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "حَدِيقَةٌ",
+          "fr": "jardin",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "بَطَّةٌ",
+          "fr": "canard, cane",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "مُؤَذِّنٌ",
+          "fr": "muezzin (celui qui fait l'appel a la priere)",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "ناقَةٌ",
+          "fr": "chamelle",
+          "cat": "nom",
+          "note": "boite"
+        },
+        {
+          "ar": "بَيْضَةٌ",
+          "fr": "oeuf",
+          "cat": "nom",
+          "note": "boite"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "lire et ecrire 7 phrases avec ذلك / تلك",
+          "items": 7
+        },
+        {
+          "n": 2,
+          "type": "designer 20 noms avec le demonstratif d'eloignement qui convient",
+          "items": 20
+        }
+      ],
+      "a_verifier": [
+        "VERIFIE AU ZOOM : pdf p. 38 (livre p. 41) a 200 dpi : en-tetes « أسماء الإشارة للقريب / للبعيد » ; lignes « هذا محمدٌ / ذلك حامدٌ » et « هذه آمنةُ / تلك زينبُ » ; conforme"
+      ]
+    },
+    {
+      "id": "T1-GRAM-L8",
+      "livre": "T1 grammaire",
+      "unite": "-",
+      "titre_ar": "الدرس الثامن",
+      "titre_fr": "Lecon 8 : la preposition ل (appartenance), أمام et خلف, noms de pays",
+      "pages_pdf": [
+        39,
+        43
+      ],
+      "forme": "texte court + 6 exercices (dont un tableau de conjugaison des prepositions)",
+      "notions": [
+        "ل + nom defini : هذا البَيْتُ لِلتَّاجِرِ (ل et ال se fondent : لِلْ…)",
+        "ل + nom propre ou nom indefini : هذا الكِتابُ لِمُحَمَّدٍ",
+        "لِمَنْ هذه السَّيّارَةُ ؟ — هذه السَّيّارَةُ لِلطَّبِيبِ",
+        "أَمامَ (devant) et خَلْفَ (derriere) suivis d'un genitif : بَيْتُ التّاجِرِ أَمامَ المَسْجِدِ",
+        "les noms de pays etrangers (أَمْرِيكا, أَلْمانِيا, إِنْكِلْتِرا, فَرَنْسا, سُوِيسْرا) prennent la fatha apres من et إلى, sans tanwin",
+        "tableau des trois prepositions avec quatre noms : في / من / إلى + البَيْت, المُسْتَشْفى, أَمْرِيكا, أَلْمانِيا",
+        "verbe au passe : جَلَسَ (il s'est assis), ذَهَبَ",
+        "hamza de liaison dans اسم : اِسْمُ التّاجِرِ مَحْمُودٌ (marque reprise du livre)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "أَمامَ",
+          "fr": "devant",
+          "cat": "preposition"
+        },
+        {
+          "ar": "خَلْفَ",
+          "fr": "derriere",
+          "cat": "preposition"
+        },
+        {
+          "ar": "الآنَ",
+          "fr": "maintenant",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "مُسْتَشْفًى",
+          "fr": "hopital",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَمْرِيكا",
+          "fr": "Amerique, Etats-Unis",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "أَلْمانِيا",
+          "fr": "Allemagne",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "إِنْكِلْتِرا",
+          "fr": "Angleterre",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "فَرَنْسا",
+          "fr": "France",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "سُوِيسْرا",
+          "fr": "Suisse",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "العِراقُ",
+          "fr": "l'Irak",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "سِكِّينٌ",
+          "fr": "couteau",
+          "cat": "nom"
+        },
+        {
+          "ar": "سَبُّورَةٌ",
+          "fr": "tableau (de classe)",
+          "cat": "nom"
+        },
+        {
+          "ar": "مِحْرابٌ",
+          "fr": "mihrab (niche de priere indiquant la qibla)",
+          "cat": "nom"
+        },
+        {
+          "ar": "جَلَسَ",
+          "fr": "il s'est assis",
+          "cat": "verbe"
+        },
+        {
+          "ar": "مَحْمُودٌ",
+          "fr": "Mahmud (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "عَبْدُ اللهِ",
+          "fr": "Abdallah (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "عِيسَى",
+          "fr": "Issa (prenom masculin)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "مُوسَى",
+          "fr": "Moussa (prenom masculin)",
+          "cat": "nom propre"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre a 7 questions ecrites (qui est-ce, nom du commercant, d'ou vient sa voiture, ou est sa maison)",
+          "items": 7
+        },
+        {
+          "n": 2,
+          "type": "lire et ecrire 12 phrases (ل, pays, prenoms)",
+          "items": 12
+        },
+        {
+          "n": 3,
+          "type": "lire le modele, puis transformer 10 phrases avec ل (liste de complements donnee)",
+          "items": 10
+        },
+        {
+          "n": 4,
+          "type": "lire le modele puis former questions et reponses sur 10 images ('لمن هذا ؟')",
+          "items": 10
+        },
+        {
+          "n": 5,
+          "type": "etudier le tableau des prepositions + lire et ecrire 6 phrases",
+          "items": 10
+        },
+        {
+          "n": 6,
+          "type": "lire 5 phrases avec أمام et خلف (preposition soulignee dans le livre)",
+          "items": 5
+        }
+      ],
+      "a_verifier": [
+        "p. 40 : la numerotation (١١) apparait deux fois dans l'exercice 2 (la deuxieme devrait etre 12) ; compte retenu : 12 phrases",
+        "pas d'encadre 'mots nouveaux' dans cette lecon : la liste ci-dessus vient des textes et exercices",
+        "VERIFIE AU ZOOM : pdf p. 26 (livre p. 29) a 200 dpi : le signe au-dessus de l'alif de « ابن / اسم » est la marque du hamza de liaison (il apparait aussi au milieu de phrase, ex. « وآسم », « ما آسمك » p. 117) : ce n'est pas un hamza interrogatif ; entrees ecrites avec alif simple"
+      ]
+    }
+  ]
+}

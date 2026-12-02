@@ -1,0 +1,1129 @@
+{
+  "_description": "Exercices audio T2 (التدريبات الصوتية), pdf 25-32 : les lettres ha (pdf 25), kha (26), dal (27), dhal (28), ra (29), zay (30), sin (31), chin (32). Meme structure que les lettres precedentes : quatre sons (fatha, kasra, damma, sukun) avec une phrase d'exemple, une difficulte courante, puis des exercices d'ecoute et de lecture. Les passages de Coran cites dans les exercices (ha, dal) ne sont pas recopies ; les textes d'ecoute sont resumes en francais. Aucun corrige n'est imprime. Pages lues a 100 dpi sans zoom ; voyelles imprimees reprises, voyelles non imprimees ajoutees par moi.",
+  "fiches": [
+    {
+      "id": "T2-AUDIO-LETTRES-2",
+      "livre": "T2 audio",
+      "unite": "5",
+      "titre_ar": "حَرْفُ الحاءِ وَالخاءِ وَالدّالِ وَالذّالِ وَالرّاءِ وَالزّايِ وَالسِّينِ وَالشِّينِ",
+      "titre_fr": "Les lettres ha, kha, dal, dhal, ra, zay, sin, chin : sons et exercices",
+      "pages_pdf": [
+        25,
+        32
+      ],
+      "forme": "pour chaque lettre : rubrique « ses sons » (quatre phrases d'exemple : fatha, kasra, damma, sukun), difficulte courante, puis « exercices » : 1) ecouter un texte, 2) le relire a une vitesse convenable",
+      "notions": [
+        "ha (ح) : حَ avec fatha (Hassan aime la vie future, grace a Dieu) ; حِ avec kasra (le Misericordieux aime les misericordieux) ; حُ avec damma (l'amour et la liberte font partie des droits de l'homme) ; حْ avec sukun (nous sommes des amis, pas des partis) ; difficulte : le ha se confond avec le ha doux (هـ) ou avec le kha",
+        "exercice 1 (pdf p. 25) : ecouter un passage tire du Coran (non recopie) ; exercice 2 : relire",
+        "kha (خ) : خَ avec fatha (une nouvelle grave a effraye ton frere) ; خِ avec kasra (mon frere Ali est avare avec moi et genereux avec d'autres) ; خُ avec damma (des chevaux traversent le fracas des evenements) ; خْ avec sukun (les freres nous ont informes de la date de l'examen) ; difficulte : le kha se confond avec le ghayn",
+        "exercice 1 (pdf p. 26) : ecouter un texte historique : le calife Abou Bakr choisit Khalid ibn al-Walid pour combattre ceux qui sortaient de l'islam et trahissaient leurs engagements ; Khalid prend l'elite des hommes, affronte avec eux les batailles les plus dangereuses, jusqu'a la victoire sur les apostats, et debarrasse l'islam et les musulmans de leurs maux ; exercice 2 : relire",
+        "dal (د) : دَ avec fatha (je t'ai invite a la table du dejeuner chez moi) ; دِ avec kasra (mes soldats sont comme des lions contre les ennemis) ; دُ avec damma (des epoques tournent dans un monde trompeur) ; دْ avec sukun (la pleine lune, le jour l'a rattrapee et elle s'est retiree)",
+        "exercice 1 (pdf p. 27) : ecouter un passage tire du Coran (non recopie) ; exercice 2 : relire",
+        "dhal (ذ) : ذَ avec fatha (il a goute le chatiment d'un jour et a fondu) ; ذِ avec kasra (ne t'excuse pas aupres de tout menteur) ; ذُ avec damma (les peches refusent le menteur, alors ne fond pas) ; ذْ avec sukun (va et prends la permission de ton pere) ; difficulte : le dhal se confond avec le zay",
+        "exercice 1 (pdf p. 28) : ecouter un texte : si tu te souviens de Dieu, ce souvenir te sauve du mal de Satan, de l'humiliation du chatiment et du souci de la vie ; tu goutes la douceur de la securite et de la stabilite, tu ressens le plaisir de la serenite et de l'espoir ; tiens-y et evite les peches de l'oubli ; exercice 2 : relire",
+        "ra (ر) : رَ avec fatha (j'ai vu la grotte de Hira) ; رِ avec kasra (un malade au bord de la route) ; رُ avec damma (la joie tourne et le mal passe) ; رْ avec sukun (le rangement de ta chambre est une obligation pour toi) ; difficulte : le ra se confond avec le lam",
+        "exercice 1 (pdf p. 29) : ecouter un texte : le directeur est venu et a prevenu les etudiants que l'examen est proche ; ils se sont rejouis de la satisfaction et de la joie et ont attendu du bien, car ils partiraient apres l'examen de fin d'annee vers leurs pays et leurs foyers, avant de revenir pour une nouvelle annee d'etudes ; exercice 2 : relire",
+        "zay (ز) : زَ avec fatha (Zayd m'a rendu visite et m'a rempli de joie) ; زِ avec kasra (la sincerite est un ornement et une resolution, le mensonge est une laideur et une defaite) ; زُ avec damma (un rhume a atteint Zouhair, je suis allee lui rendre visite avec les plus belles fleurs) ; زْ avec sukun (nous semons les fleurs dans notre terre et la resolution chez nos fils)",
+        "exercice 1 (pdf p. 30) : ecouter un texte : Zayd decide de visiter un ascete installe loin des habitations ; il rassemble ses affaires puis s'y rend ; l'ascete lui conseille de purifier ses biens par l'aumone, de renoncer a ce qu'ont les gens, de fuir les doutes et de s'attacher a la ferme resolution, qui est la fleur de l'espoir et l'esprit de l'action ; exercice 2 : relire",
+        "sin (س) : سَ avec fatha (je voyagerai a la Mecque dans sept jours) ; سِ avec kasra (il est difficile que les pervers marchent sur le pont) ; سُ avec damma (on a demande au Messager de Dieu et il a repondu a toute question) ; سْ avec sukun (le musulman s'efforce et ne se soumet qu'a Dieu) ; difficulte : le sin se confond avec le chin ou le tha",
+        "exercice 1 (pdf p. 31) : ecouter un texte : le soleil s'est leve et a envoye ses rayons ; l'auteur se sent heureux, sort marcher sur la plage ; un bateau de peche s'approche, son proprietaire l'appelle, il monte avec lui ; il reprend ensuite son travail, jette son filet pendant que les poissons sautent autour de lui, et rentre le soir heureux ; exercice 2 : relire",
+        "chin (ش) : شَ avec fatha (j'ai senti un mal qui repandait les troubles) ; شِ avec kasra (Bachir loue la poesie des sentences) ; شُ avec damma (mon sentiment serre mon cœur pour remercier des bienfaits) ; شْ avec sukun (elle aspire a la bonne nouvelle et n'a pas intercede pour celui qui l'a portee) ; difficulte : le chin se confond avec le sin",
+        "exercice 1 (pdf p. 32) : ecouter un texte : l'auteur voit un arbre dont les branches ont pousse et qui annonce ses fruits ; il se rejouit, marche vers lui, cueille un abricot, le regarde et le goute, comme une boisson dans un voile, comme un miel delicieux sur ses levres ; exercice 2 : relire"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "حَرْفُ الحاءِ",
+          "fr": "la lettre ha",
+          "cat": "expression"
+        },
+        {
+          "ar": "حَرْفُ الخاءِ",
+          "fr": "la lettre kha",
+          "cat": "expression"
+        },
+        {
+          "ar": "حَرْفُ الدّالِ",
+          "fr": "la lettre dal",
+          "cat": "expression"
+        },
+        {
+          "ar": "حَرْفُ الذّالِ",
+          "fr": "la lettre dhal",
+          "cat": "expression"
+        },
+        {
+          "ar": "حَرْفُ الرّاءِ",
+          "fr": "la lettre ra",
+          "cat": "expression"
+        },
+        {
+          "ar": "حَرْفُ الزّايِ",
+          "fr": "la lettre zay",
+          "cat": "expression"
+        },
+        {
+          "ar": "حَرْفُ السِّينِ",
+          "fr": "la lettre sin",
+          "cat": "expression"
+        },
+        {
+          "ar": "حَرْفُ الشِّينِ",
+          "fr": "la lettre chin",
+          "cat": "expression"
+        },
+        {
+          "ar": "حَسَنٌ",
+          "fr": "beau, bon ; Hassan (prenom)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "بِحَمْدِ اللهِ",
+          "fr": "grace a Dieu",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَحَبَّ",
+          "fr": "il a aime",
+          "cat": "verbe",
+          "note": "present : يُحِبُّ"
+        },
+        {
+          "ar": "الحَياةُ الآخِرَةُ",
+          "fr": "la vie future",
+          "cat": "expression"
+        },
+        {
+          "ar": "الرَّحِيمُ",
+          "fr": "le Misericordieux",
+          "cat": "nom propre",
+          "note": "nom de Dieu ; mot isole"
+        },
+        {
+          "ar": "الرّاحِمُونَ",
+          "fr": "les misericordieux",
+          "cat": "pluriel",
+          "note": "imprime : الرّاحِمِينَ ; singulier : راحِمٌ"
+        },
+        {
+          "ar": "الحُبُّ",
+          "fr": "l'amour",
+          "cat": "nom"
+        },
+        {
+          "ar": "الحُرِّيَّةُ",
+          "fr": "la liberte",
+          "cat": "nom"
+        },
+        {
+          "ar": "حُقُوقٌ",
+          "fr": "droits",
+          "cat": "pluriel",
+          "note": "singulier : حَقٌّ"
+        },
+        {
+          "ar": "الإِنْسانُ",
+          "fr": "l'etre humain",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَحْبابٌ",
+          "fr": "amis chers",
+          "cat": "pluriel",
+          "note": "singulier : حَبِيبٌ"
+        },
+        {
+          "ar": "أَحْزابٌ",
+          "fr": "partis, factions",
+          "cat": "pluriel",
+          "note": "singulier : حِزْبٌ"
+        },
+        {
+          "ar": "خَبَرٌ",
+          "fr": "nouvelle, information",
+          "cat": "nom"
+        },
+        {
+          "ar": "خَطِيرٌ",
+          "fr": "grave, dangereux",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "أَخافَ",
+          "fr": "il a effraye",
+          "cat": "verbe",
+          "note": "present : يُخِيفُ"
+        },
+        {
+          "ar": "أَخُوكَ",
+          "fr": "ton frere",
+          "cat": "expression",
+          "note": "imprime : أَخاكَ (accusatif)"
+        },
+        {
+          "ar": "بَخِيلٌ",
+          "fr": "avare",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "سَخِيٌّ",
+          "fr": "genereux",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "غَيْرِي",
+          "fr": "d'autres que moi",
+          "cat": "expression"
+        },
+        {
+          "ar": "خُيُولٌ",
+          "fr": "chevaux",
+          "cat": "pluriel",
+          "note": "singulier : خَيْلٌ"
+        },
+        {
+          "ar": "تَخُوضُ",
+          "fr": "elle traverse, elle s'enfonce dans",
+          "cat": "verbe",
+          "note": "verbe : خاضَ"
+        },
+        {
+          "ar": "غِمارٌ",
+          "fr": "flots, tourbillon",
+          "cat": "pluriel",
+          "note": "imprime : غِمارَ الخُطُوبِ"
+        },
+        {
+          "ar": "الخُطُوبُ",
+          "fr": "les evenements graves, les malheurs",
+          "cat": "pluriel",
+          "note": "singulier : خَطْبٌ"
+        },
+        {
+          "ar": "أَخْبَرَ",
+          "fr": "il a informe",
+          "cat": "verbe",
+          "note": "present : يُخْبِرُ ; imprime : أَخْبَرَنا"
+        },
+        {
+          "ar": "الإِخْوانُ",
+          "fr": "les freres",
+          "cat": "pluriel",
+          "note": "singulier : أَخٌ"
+        },
+        {
+          "ar": "مَوْعِدٌ",
+          "fr": "date, rendez-vous",
+          "cat": "nom"
+        },
+        {
+          "ar": "الاخْتِبارُ",
+          "fr": "l'examen, le test",
+          "cat": "nom"
+        },
+        {
+          "ar": "الخَلِيفَةُ",
+          "fr": "le calife",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَبُو بَكْرٍ",
+          "fr": "Abou Bakr (le premier calife)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "خالِدُ بْنُ الوَلِيدِ",
+          "fr": "Khalid ibn al-Walid (chef militaire)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "الخارِجُونَ عَلَى الإِسْلامِ",
+          "fr": "ceux qui sortent de l'islam",
+          "cat": "expression",
+          "note": "imprime : الخارِجِينَ"
+        },
+        {
+          "ar": "الخائِنُونَ",
+          "fr": "les traitres",
+          "cat": "pluriel",
+          "note": "imprime : الخائِنِينَ ; singulier : خائِنٌ"
+        },
+        {
+          "ar": "العَهْدُ",
+          "fr": "l'engagement, le pacte",
+          "cat": "nom",
+          "note": "imprime au pluriel : لِعُهُودِهِ"
+        },
+        {
+          "ar": "خِيرَةُ الرِّجالِ",
+          "fr": "l'elite des hommes",
+          "cat": "expression"
+        },
+        {
+          "ar": "خاضَ",
+          "fr": "il s'est engage dans (une bataille)",
+          "cat": "verbe"
+        },
+        {
+          "ar": "المَعارِكُ",
+          "fr": "les batailles",
+          "cat": "pluriel",
+          "note": "singulier : مَعْرَكَةٌ"
+        },
+        {
+          "ar": "المُرْتَدُّونَ",
+          "fr": "les apostats",
+          "cat": "pluriel",
+          "note": "imprime : المُرْتَدِّينَ ; singulier : مُرْتَدٌّ"
+        },
+        {
+          "ar": "خَلَّصَ",
+          "fr": "il a delivre",
+          "cat": "verbe",
+          "note": "present : يُخَلِّصُ"
+        },
+        {
+          "ar": "شُرُورٌ",
+          "fr": "maux",
+          "cat": "pluriel",
+          "note": "singulier : شَرٌّ ; imprime : شُرُورِهِمْ"
+        },
+        {
+          "ar": "دَعا",
+          "fr": "il a invite",
+          "cat": "verbe",
+          "note": "imprime : دَعَوْتُكَ"
+        },
+        {
+          "ar": "مائِدَةُ الغَداءِ",
+          "fr": "la table du dejeuner",
+          "cat": "expression"
+        },
+        {
+          "ar": "الغَداءُ",
+          "fr": "le dejeuner",
+          "cat": "nom"
+        },
+        {
+          "ar": "دارٌ",
+          "fr": "maison, demeure",
+          "cat": "nom"
+        },
+        {
+          "ar": "جُنُودِي",
+          "fr": "mes soldats",
+          "cat": "expression"
+        },
+        {
+          "ar": "الأَعادِي",
+          "fr": "les ennemis",
+          "cat": "pluriel",
+          "note": "singulier : عَدُوٌّ"
+        },
+        {
+          "ar": "دُهُورٌ",
+          "fr": "epoques, siecles",
+          "cat": "pluriel",
+          "note": "singulier : دَهْرٌ"
+        },
+        {
+          "ar": "تَدُورُ",
+          "fr": "elle tourne",
+          "cat": "verbe",
+          "note": "verbe : دارَ"
+        },
+        {
+          "ar": "غَرُورٌ",
+          "fr": "trompeur",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "البَدْرُ",
+          "fr": "la pleine lune",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَدْرَكَ",
+          "fr": "il a rattrape",
+          "cat": "verbe",
+          "note": "present : يُدْرِكُ"
+        },
+        {
+          "ar": "أَدْبَرَ",
+          "fr": "il s'est eloigne, il a tourne le dos",
+          "cat": "verbe",
+          "note": "present : يُدْبِرُ"
+        },
+        {
+          "ar": "ذاقَ",
+          "fr": "il a goute",
+          "cat": "verbe",
+          "note": "present : يَذُوقُ"
+        },
+        {
+          "ar": "العَذابُ",
+          "fr": "le chatiment, le supplice",
+          "cat": "nom"
+        },
+        {
+          "ar": "ذابَ",
+          "fr": "il a fondu",
+          "cat": "verbe",
+          "note": "present : يَذُوبُ ; imprime : فَذابَ"
+        },
+        {
+          "ar": "تَعْتَذِرُ",
+          "fr": "tu t'excuses",
+          "cat": "verbe",
+          "note": "verbe : اِعْتَذَرَ"
+        },
+        {
+          "ar": "كَذِبٌ",
+          "fr": "mensonge",
+          "cat": "nom"
+        },
+        {
+          "ar": "ذُنُوبٌ",
+          "fr": "peches",
+          "cat": "pluriel",
+          "note": "singulier : ذَنْبٌ"
+        },
+        {
+          "ar": "كَذُوبٌ",
+          "fr": "menteur",
+          "cat": "adjectif",
+          "note": "imprime : لِلْكَذُوبِ"
+        },
+        {
+          "ar": "تَأْبَى",
+          "fr": "elle refuse",
+          "cat": "verbe",
+          "note": "verbe : أَبَى"
+        },
+        {
+          "ar": "اِذْهَبْ",
+          "fr": "va",
+          "cat": "verbe",
+          "note": "imperatif"
+        },
+        {
+          "ar": "خُذْ",
+          "fr": "prends",
+          "cat": "verbe",
+          "note": "imperatif ; verbe : أَخَذَ"
+        },
+        {
+          "ar": "إِذْنٌ",
+          "fr": "permission",
+          "cat": "nom"
+        },
+        {
+          "ar": "ذِكْرُ اللهِ",
+          "fr": "le fait de se souvenir de Dieu",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَنْقَذَ",
+          "fr": "il a sauve",
+          "cat": "verbe",
+          "note": "present : يُنْقِذُ"
+        },
+        {
+          "ar": "أَذَى",
+          "fr": "nuisance, mal",
+          "cat": "nom"
+        },
+        {
+          "ar": "الشَّيْطانُ",
+          "fr": "Satan",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "ذُلٌّ",
+          "fr": "humiliation",
+          "cat": "nom",
+          "note": "imprime : ذُلِّ العَذابِ"
+        },
+        {
+          "ar": "هَمُّ الحَياةِ",
+          "fr": "le souci de la vie",
+          "cat": "expression"
+        },
+        {
+          "ar": "عُذُوبَةٌ",
+          "fr": "douceur (d'une eau)",
+          "cat": "nom",
+          "note": "imprime : عُذُوبَةَ الأَمْنِ"
+        },
+        {
+          "ar": "الأَمْنُ",
+          "fr": "la securite",
+          "cat": "nom"
+        },
+        {
+          "ar": "الاسْتِقْرارُ",
+          "fr": "la stabilite",
+          "cat": "nom"
+        },
+        {
+          "ar": "لَذَّةٌ",
+          "fr": "plaisir",
+          "cat": "nom"
+        },
+        {
+          "ar": "الطُّمَأْنِينَةُ",
+          "fr": "la serenite",
+          "cat": "nom"
+        },
+        {
+          "ar": "الرَّجاءُ",
+          "fr": "l'espoir",
+          "cat": "nom"
+        },
+        {
+          "ar": "اِحْرِصْ",
+          "fr": "tiens-y, veille a",
+          "cat": "verbe",
+          "note": "imperatif ; verbe : حَرَصَ"
+        },
+        {
+          "ar": "اِحْذَرْ",
+          "fr": "garde-toi de",
+          "cat": "verbe",
+          "note": "imperatif ; verbe : حَذِرَ"
+        },
+        {
+          "ar": "النِّسْيانُ",
+          "fr": "l'oubli",
+          "cat": "nom"
+        },
+        {
+          "ar": "رَأَى",
+          "fr": "il a vu",
+          "cat": "verbe",
+          "note": "imprime : رَأَيْتُ"
+        },
+        {
+          "ar": "غارٌ",
+          "fr": "grotte",
+          "cat": "nom"
+        },
+        {
+          "ar": "حِراءٌ",
+          "fr": "Hira (nom d'une montagne)",
+          "cat": "nom propre",
+          "note": "imprime : غارَ حِراءٍ"
+        },
+        {
+          "ar": "مَرِيضٌ",
+          "fr": "malade",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "قارِعَةُ الطَّرِيقِ",
+          "fr": "le bord de la route",
+          "cat": "expression"
+        },
+        {
+          "ar": "السُّرُورُ",
+          "fr": "la joie",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَمْضِي",
+          "fr": "elle passe",
+          "cat": "verbe",
+          "note": "verbe : مَضَى"
+        },
+        {
+          "ar": "الشُّرُورُ",
+          "fr": "les maux",
+          "cat": "pluriel"
+        },
+        {
+          "ar": "تَرْتِيبٌ",
+          "fr": "rangement, ordre",
+          "cat": "nom"
+        },
+        {
+          "ar": "غُرْفَةٌ",
+          "fr": "chambre, piece",
+          "cat": "nom"
+        },
+        {
+          "ar": "فَرْضٌ",
+          "fr": "obligation",
+          "cat": "nom"
+        },
+        {
+          "ar": "المُدِيرُ",
+          "fr": "le directeur",
+          "cat": "nom"
+        },
+        {
+          "ar": "حَضَرَ",
+          "fr": "il est venu",
+          "cat": "verbe",
+          "note": "present : يَحْضُرُ"
+        },
+        {
+          "ar": "قُرْبُ الاخْتِبارِ",
+          "fr": "la proximite de l'examen",
+          "cat": "expression"
+        },
+        {
+          "ar": "اِسْتَبْشَرَ",
+          "fr": "il s'est rejoui (d'une bonne nouvelle)",
+          "cat": "verbe",
+          "note": "imprime : اِسْتَبْشَرُوا"
+        },
+        {
+          "ar": "الرِّضا",
+          "fr": "la satisfaction",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَقْطارٌ",
+          "fr": "regions, pays",
+          "cat": "pluriel",
+          "note": "singulier : قُطْرٌ"
+        },
+        {
+          "ar": "دِيارٌ",
+          "fr": "demeures, pays",
+          "cat": "pluriel",
+          "note": "singulier : دارٌ"
+        },
+        {
+          "ar": "عامٌ دِراسِيٌّ",
+          "fr": "annee d'etudes",
+          "cat": "expression"
+        },
+        {
+          "ar": "زارَ",
+          "fr": "il a rendu visite",
+          "cat": "verbe",
+          "note": "present : يَزُورُ"
+        },
+        {
+          "ar": "زَيْدٌ",
+          "fr": "Zayd (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "زادَ",
+          "fr": "il a augmente",
+          "cat": "verbe",
+          "note": "present : يَزِيدُ ; imprime : فَزادَنِي"
+        },
+        {
+          "ar": "سُرُورٌ",
+          "fr": "joie",
+          "cat": "nom"
+        },
+        {
+          "ar": "الصِّدْقُ",
+          "fr": "la sincerite, la veracite",
+          "cat": "nom"
+        },
+        {
+          "ar": "زِينَةٌ",
+          "fr": "parure, ornement",
+          "cat": "nom"
+        },
+        {
+          "ar": "عَزِيمَةٌ",
+          "fr": "resolution, ferme volonte",
+          "cat": "nom"
+        },
+        {
+          "ar": "قُبْحٌ",
+          "fr": "laideur",
+          "cat": "nom"
+        },
+        {
+          "ar": "هَزِيمَةٌ",
+          "fr": "defaite",
+          "cat": "nom"
+        },
+        {
+          "ar": "زُكامٌ",
+          "fr": "rhume",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَصابَ",
+          "fr": "il a atteint",
+          "cat": "verbe",
+          "note": "present : يُصِيبُ"
+        },
+        {
+          "ar": "زُهَيْرٌ",
+          "fr": "Zouhair (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "أَبْهَى",
+          "fr": "le plus beau",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "زُهُورٌ",
+          "fr": "fleurs",
+          "cat": "pluriel",
+          "note": "singulier : زَهْرَةٌ"
+        },
+        {
+          "ar": "نَزْرَعُ",
+          "fr": "nous semons",
+          "cat": "verbe",
+          "note": "verbe : زَرَعَ"
+        },
+        {
+          "ar": "الأَزْهارُ",
+          "fr": "les fleurs",
+          "cat": "pluriel",
+          "note": "singulier : زَهْرَةٌ"
+        },
+        {
+          "ar": "الأَرْضُ",
+          "fr": "la terre",
+          "cat": "nom"
+        },
+        {
+          "ar": "العَزْمُ",
+          "fr": "la resolution",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَبْنائِنا",
+          "fr": "nos fils",
+          "cat": "expression",
+          "note": "imprime : والعَزْمَ في أَبْنائِنا (p. 30)"
+        },
+        {
+          "ar": "الزّاهِدُونَ",
+          "fr": "les ascetes",
+          "cat": "pluriel",
+          "note": "imprime : الزّاهِدِينَ ; singulier : زاهِدٌ"
+        },
+        {
+          "ar": "الزَّكاةُ",
+          "fr": "l'aumone obligatoire",
+          "cat": "nom"
+        },
+        {
+          "ar": "اِزْهَدْ",
+          "fr": "renonce, sois detache",
+          "cat": "verbe",
+          "note": "imperatif ; verbe : زَهِدَ"
+        },
+        {
+          "ar": "الشُّبُهاتُ",
+          "fr": "les doutes, les affaires douteuses",
+          "cat": "pluriel",
+          "note": "singulier : شُبْهَةٌ"
+        },
+        {
+          "ar": "زَهْرَةُ الأَمَلِ",
+          "fr": "la fleur de l'espoir",
+          "cat": "expression"
+        },
+        {
+          "ar": "رُوحُ العَمَلِ",
+          "fr": "l'esprit de l'action",
+          "cat": "expression"
+        },
+        {
+          "ar": "سَوْفَ",
+          "fr": "(particule du futur)",
+          "cat": "particule"
+        },
+        {
+          "ar": "أُسافِرُ",
+          "fr": "je voyage",
+          "cat": "verbe",
+          "note": "verbe : سافَرَ"
+        },
+        {
+          "ar": "مَكَّةُ",
+          "fr": "la Mecque",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "سَبْعَةُ أَيّامٍ",
+          "fr": "sept jours",
+          "cat": "expression"
+        },
+        {
+          "ar": "عَسِيرٌ",
+          "fr": "difficile",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "الفاسِقُونَ",
+          "fr": "les pervers",
+          "cat": "pluriel",
+          "note": "imprime : الفاسِقُونَ ; singulier : فاسِقٌ"
+        },
+        {
+          "ar": "الصِّراطُ",
+          "fr": "le chemin, le pont",
+          "cat": "nom"
+        },
+        {
+          "ar": "سُئِلَ",
+          "fr": "on lui a demande",
+          "cat": "verbe",
+          "note": "passif ; verbe : سَأَلَ"
+        },
+        {
+          "ar": "رَسُولُ اللهِ",
+          "fr": "le Messager de Dieu",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَجابَ",
+          "fr": "il a repondu",
+          "cat": "verbe",
+          "note": "present : يُجِيبُ"
+        },
+        {
+          "ar": "سُؤالٌ",
+          "fr": "question",
+          "cat": "nom"
+        },
+        {
+          "ar": "المُسْلِمُ",
+          "fr": "le musulman",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَسْعَى",
+          "fr": "il s'efforce",
+          "cat": "verbe"
+        },
+        {
+          "ar": "يَسْتَسْلِمُ",
+          "fr": "il se soumet",
+          "cat": "verbe",
+          "note": "verbe : اِسْتَسْلَمَ"
+        },
+        {
+          "ar": "أَشْرَقَتِ الشَّمْسُ",
+          "fr": "le soleil s'est leve",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَرْسَلَ",
+          "fr": "il a envoye",
+          "cat": "verbe",
+          "note": "imprime : أَرْسَلَتْ"
+        },
+        {
+          "ar": "أَشِعَّةٌ",
+          "fr": "rayons",
+          "cat": "pluriel",
+          "note": "singulier : شُعاعٌ"
+        },
+        {
+          "ar": "شَعَرَ بِـ",
+          "fr": "il a ressenti",
+          "cat": "verbe",
+          "note": "present : يَشْعُرُ ; imprime : شَعَرْتُ"
+        },
+        {
+          "ar": "السَّعادَةُ",
+          "fr": "le bonheur",
+          "cat": "nom"
+        },
+        {
+          "ar": "الشّاطِئُ",
+          "fr": "la plage, le rivage",
+          "cat": "nom"
+        },
+        {
+          "ar": "سَفِينَةُ صَيْدٍ",
+          "fr": "bateau de peche",
+          "cat": "expression"
+        },
+        {
+          "ar": "صاحِبٌ",
+          "fr": "proprietaire, compagnon",
+          "cat": "nom"
+        },
+        {
+          "ar": "رَكِبَ",
+          "fr": "il est monte",
+          "cat": "verbe",
+          "note": "imprime : فَرَكِبْتُ"
+        },
+        {
+          "ar": "اِسْتَأْنَفَ",
+          "fr": "il a repris",
+          "cat": "verbe",
+          "note": "imprime : اِسْتَأْنَفْتُ"
+        },
+        {
+          "ar": "شِباكٌ",
+          "fr": "filets",
+          "cat": "pluriel",
+          "note": "singulier : شَبَكَةٌ ; imprime : شِباكَهُ"
+        },
+        {
+          "ar": "الأَسْماكُ",
+          "fr": "les poissons",
+          "cat": "pluriel",
+          "note": "singulier : سَمَكَةٌ"
+        },
+        {
+          "ar": "تَقْفِزُ",
+          "fr": "elle saute",
+          "cat": "verbe",
+          "note": "verbe : قَفَزَ"
+        },
+        {
+          "ar": "المَساءُ",
+          "fr": "le soir",
+          "cat": "nom"
+        },
+        {
+          "ar": "عادَ",
+          "fr": "il est rentre",
+          "cat": "verbe",
+          "note": "imprime : عُدْتُ"
+        },
+        {
+          "ar": "مَسْرُورٌ",
+          "fr": "content",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "شَرٌّ",
+          "fr": "mal",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَشاعَ",
+          "fr": "il a repandu",
+          "cat": "verbe",
+          "note": "present : يُشِيعُ"
+        },
+        {
+          "ar": "الفِتَنُ",
+          "fr": "les troubles, les epreuves",
+          "cat": "pluriel",
+          "note": "singulier : فِتْنَةٌ"
+        },
+        {
+          "ar": "بَشِيرٌ",
+          "fr": "Bachir (prenom) ; porteur de bonne nouvelle",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "يُشِيدُ بِـ",
+          "fr": "il loue",
+          "cat": "verbe",
+          "note": "verbe : أَشادَ"
+        },
+        {
+          "ar": "الشِّعْرُ",
+          "fr": "la poesie",
+          "cat": "nom"
+        },
+        {
+          "ar": "الحِكَمُ",
+          "fr": "les sentences, les maximes",
+          "cat": "pluriel",
+          "note": "singulier : حِكْمَةٌ"
+        },
+        {
+          "ar": "شُعُورٌ",
+          "fr": "sentiment",
+          "cat": "nom"
+        },
+        {
+          "ar": "يَشُدُّ",
+          "fr": "il serre, il tend",
+          "cat": "verbe",
+          "note": "verbe : شَدَّ"
+        },
+        {
+          "ar": "فُؤادٌ",
+          "fr": "cœur",
+          "cat": "nom"
+        },
+        {
+          "ar": "شُكْرٌ",
+          "fr": "reconnaissance",
+          "cat": "nom"
+        },
+        {
+          "ar": "النِّعَمُ",
+          "fr": "les bienfaits",
+          "cat": "pluriel",
+          "note": "singulier : نِعْمَةٌ"
+        },
+        {
+          "ar": "تَشْتاقُ",
+          "fr": "elle aspire a",
+          "cat": "verbe",
+          "note": "verbe : اِشْتاقَ"
+        },
+        {
+          "ar": "البُشْرَى",
+          "fr": "la bonne nouvelle",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَشْفَعْ",
+          "fr": "elle intercede",
+          "cat": "verbe",
+          "note": "verbe : شَفَعَ ; imprime : لَمْ تَشْفَعْ"
+        },
+        {
+          "ar": "حامِلٌ",
+          "fr": "porteur",
+          "cat": "nom",
+          "note": "imprime : لِحامِلِها"
+        },
+        {
+          "ar": "شاهَدَ",
+          "fr": "il a vu, il a observe",
+          "cat": "verbe",
+          "note": "imprime : شاهَدْتُ"
+        },
+        {
+          "ar": "شَجَرَةٌ",
+          "fr": "arbre",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَغْصانٌ",
+          "fr": "branches",
+          "cat": "pluriel",
+          "note": "singulier : غُصْنٌ"
+        },
+        {
+          "ar": "أَشْرَعَتْ",
+          "fr": "elle a pousse (branches)",
+          "cat": "verbe",
+          "note": "sens de mon cru"
+        },
+        {
+          "ar": "بَشَّرَ",
+          "fr": "il a annonce",
+          "cat": "verbe",
+          "note": "imprime : وَبَشَّرَتْ بِثِمارِها"
+        },
+        {
+          "ar": "ثَمَراتٌ",
+          "fr": "fruits",
+          "cat": "pluriel",
+          "note": "singulier : ثَمَرَةٌ"
+        },
+        {
+          "ar": "المِشْمِشُ",
+          "fr": "l'abricot",
+          "cat": "nom"
+        },
+        {
+          "ar": "قَطَفَ",
+          "fr": "il a cueilli",
+          "cat": "verbe",
+          "note": "imprime : قَطَفْتُ"
+        },
+        {
+          "ar": "تَأَمَّلَ",
+          "fr": "il a contemple",
+          "cat": "verbe",
+          "note": "imprime : تَأَمَّلْتُها"
+        },
+        {
+          "ar": "تَذَوَّقَ",
+          "fr": "il a goute",
+          "cat": "verbe",
+          "note": "imprime : تَذَوَّقْتُها"
+        },
+        {
+          "ar": "شَرابٌ",
+          "fr": "boisson",
+          "cat": "nom"
+        },
+        {
+          "ar": "غِشاءٌ",
+          "fr": "voile, enveloppe",
+          "cat": "nom"
+        },
+        {
+          "ar": "شَهْدٌ",
+          "fr": "miel (en rayons)",
+          "cat": "nom"
+        },
+        {
+          "ar": "شَهِيٌّ",
+          "fr": "delicieux",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "شَفَتانِ",
+          "fr": "deux levres",
+          "cat": "nom",
+          "note": "imprime : شَفَتَيَّ"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "ha : ecouter un passage et le relire (pdf p. 25)",
+          "items": 2
+        },
+        {
+          "n": 2,
+          "type": "kha : ecouter un texte historique et le relire (pdf p. 26)",
+          "items": 2
+        },
+        {
+          "n": 3,
+          "type": "dal : ecouter un passage et le relire (pdf p. 27)",
+          "items": 2
+        },
+        {
+          "n": 4,
+          "type": "dhal : ecouter un texte et le relire (pdf p. 28)",
+          "items": 2
+        },
+        {
+          "n": 5,
+          "type": "ra : ecouter un texte et le relire (pdf p. 29)",
+          "items": 2
+        },
+        {
+          "n": 6,
+          "type": "zay : ecouter un texte et le relire (pdf p. 30)",
+          "items": 2
+        },
+        {
+          "n": 7,
+          "type": "sin : ecouter un texte et le relire (pdf p. 31)",
+          "items": 2
+        },
+        {
+          "n": 8,
+          "type": "chin : ecouter un texte et le relire (pdf p. 32)",
+          "items": 2
+        }
+      ],
+      "a_verifier": [
+        "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : section lue a 100 dpi sans zoom ; texte non recopie ; passages coraniques (ha, dal) non recopies ; textes d'ecoute resumes en francais ; voyelles imprimees reprises, voyelles non imprimees ajoutees par moi",
+        "VERIFIE AU ZOOM : pdf pp. 26-32 a 200 dpi : imprime « غِمار الخطوب »، « خِيرَةَ الرجال »، « الشّبهات »، « أشْرَعَتْ »، « المِشْمِشِ »، « غشاءٍ » ; conformes",
+        "'أَشْرَعَتْ' : sens (« avoir pousse ») de mon cru ; imprime 'أَشْرَعَتْ أَغْصانَها'",
+        "VERIFIE AU ZOOM : pdf p. 31 a 200 dpi : imprime « عَسِيْرٌ أَنْ يَسِيرَ الفَاسِقُونَ على الصِّراطِ » ; conforme",
+        "VERIFIE AU ZOOM : pdf p. 31 a 200 dpi : imprime « سفينةُ صيدٍ » (annexion) ; entree conforme",
+        "VERIFIE AU ZOOM : pdf p. 28 a 200 dpi : imprime « عذوبةَ الأمْنِ » et « بلذةِ الطمأنينةِ » ; voyelles internes de moi",
+        "VERIFIE AU ZOOM : pdf p. 30 a 200 dpi : imprime « والعَزْمَ في أَبْنائِنا » : entree corrigee en أَبْنائِنا (nos fils)",
+        "'حِراءٌ' : imprime 'غارَ حِراءٍ' ; releve au nominatif",
+        "la suite (lettres sad, dad, ta, etc.) commence a pdf p. 33"
+      ]
+    }
+  ]
+}

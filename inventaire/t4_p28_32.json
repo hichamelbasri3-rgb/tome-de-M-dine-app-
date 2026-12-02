@@ -1,0 +1,483 @@
+{
+  "_description": "Tome 4, pdf 28-32 : lecon 5. Numeros pdf. Dialogue resume ; hadiths et versets non recopies ; seuls les mots sont releves.",
+  "fiches": [
+    {
+      "id": "T4-L5",
+      "livre": "T4",
+      "unite": "5",
+      "titre_ar": "الدَّرْسُ الخامِسُ",
+      "titre_fr": "Lecon 5 : l'eclipse ; la forme infa'ala ; lawla",
+      "pages_pdf": [
+        28,
+        32
+      ],
+      "forme": "dialogue de classe (pdf 28-29) ; exercices et regles (pdf 29-32)",
+      "notions": [
+        "resume : al-Hasan n'a pas fait ses devoirs car ses lunettes se sont cassees ; Mu'awiya non plus : coupure d'electricite dans le dortoir de peu apres le maghrib jusqu'a minuit ; 'Adnan est en retard : une voiture s'est renversee dans le virage apres le pont et la circulation s'est arretee ; les passagers sont saufs grace a Dieu ; Talha lit un hadith (al-Bukhari) : le soleil s'est eclipse le jour de la mort d'Ibrahim ; les gens ont relie l'eclipse a sa mort ; le Prophete a enseigne que le soleil et la lune sont deux signes de Dieu, qui ne s'eclipsent pour la mort ni la vie de personne, et qu'il faut alors invoquer Dieu et prier jusqu'a la fin de l'eclipse ; Ibrahim est le fils du Prophete et de Mariya la Copte ; « إبراهيم » est diptote car nom propre etranger",
+        "la forme « انْفَعَلَ » (= ان + فعل) : inaccompli « ينفعل », nom d'agent « منفعل », nom d'action « انفعال » (انجلاء, a l'origine انجلاو) ; elle exprime l'effet subi (« المطاوعة ») : فتحت الباب فانفتح ; l'effet subi de « فعّل » est « تفعّل » : كسّرت الزجاج فتكسّر",
+        "quand le hamza interrogatif entre sur « انفعل », le hamza de liaison tombe (أانكسر → أنكسر)",
+        "une phrase peut etre complement d'annexion, en position de genitif (« يوم مات إبراهيم » = « يوم موت إبراهيم »)",
+        "« لولا » : particule d'impossibilite par existence : la reponse n'a pas lieu parce que la condition existe ; « لوما » a le meme sens ; le nom qui suit est un sujet dont le predicat est omis (« لولا الهواء [موجود] ») ; elle peut etre suivie de « أنّ » avec son nom et son predicat ; sa reponse affirmative prend « لَ »",
+        "le demonstratif est epithete s'il suit un nom propre ou un nom defini par annexion (« من إبراهيم هذا ؟ »)",
+        "« لِمَهْ » : ha de pause (« هاء السكت ») employe a la pause",
+        "accord avec le masculin pour un ensemble masculin et feminin (« التغليب ») : le soleil (feminin) et la lune (masculin) → verbe au masculin duel",
+        "etat sous-entendu (« الحال محذوفة ») et sujet pronom implicite renvoyant a ce que le contexte fait comprendre (« الكسوف »)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "سَلَّمَ",
+          "fr": "il a remis ; il a salue",
+          "cat": "verbe",
+          "note": "imprime : الطلاب يسلمون الدفاتر"
+        },
+        {
+          "ar": "الواجِباتُ",
+          "fr": "les devoirs (scolaires)",
+          "cat": "pluriel",
+          "note": "singulier : واجِبٌ ; imprime : أنا لم أكتب الواجبات"
+        },
+        {
+          "ar": "انْكَسَرَ",
+          "fr": "il s'est casse",
+          "cat": "verbe",
+          "note": "imprime : انكسرت نظارتي"
+        },
+        {
+          "ar": "نَظّارَةٌ",
+          "fr": "lunettes",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "عُذْرٌ",
+          "fr": "excuse",
+          "cat": "nom",
+          "note": "imprime : عذرك مقبول"
+        },
+        {
+          "ar": "مَقْبُولٌ",
+          "fr": "accepte, acceptable",
+          "cat": "adjectif",
+          "note": "imprime"
+        },
+        {
+          "ar": "انْقَطَعَ",
+          "fr": "il a ete coupe, s'est interrompu",
+          "cat": "verbe",
+          "note": "imprime : انقطعت الكهرباء"
+        },
+        {
+          "ar": "الكَهْرَباءُ",
+          "fr": "l'electricite",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الكهربا"
+        },
+        {
+          "ar": "اسْتَمَرَّ",
+          "fr": "il a continue, dure",
+          "cat": "verbe",
+          "note": "imprime : واستمر الانقطاع"
+        },
+        {
+          "ar": "الانْقِطاعُ",
+          "fr": "la coupure, l'interruption",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "انْفَتَحَ",
+          "fr": "il s'est ouvert",
+          "cat": "verbe",
+          "note": "imprime : ينفتح الباب"
+        },
+        {
+          "ar": "انْقَلَبَ",
+          "fr": "il s'est renverse",
+          "cat": "verbe",
+          "note": "imprime : انقلبت سيارة في الطريق"
+        },
+        {
+          "ar": "تَوَقَّفَ",
+          "fr": "il s'est arrete",
+          "cat": "verbe",
+          "note": "imprime : فتوقف المرور"
+        },
+        {
+          "ar": "المُرُورُ",
+          "fr": "la circulation",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "المُنْعَطَفُ",
+          "fr": "le virage",
+          "cat": "nom",
+          "note": "imprime : في المنعطف الذي بعد الجسر"
+        },
+        {
+          "ar": "الجِسْرُ",
+          "fr": "le pont",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "سَلِمَ",
+          "fr": "il a ete sain et sauf",
+          "cat": "verbe",
+          "note": "imprime : أسلم الركاب ؟"
+        },
+        {
+          "ar": "لَوْلا",
+          "fr": "n'eut ete, sans",
+          "cat": "particule",
+          "note": "imprime : لولا فضل الله عليهم لماتوا"
+        },
+        {
+          "ar": "عَنِيفٌ",
+          "fr": "violent",
+          "cat": "adjectif",
+          "note": "imprime : كان الانقلاب عنيفا"
+        },
+        {
+          "ar": "انْخَلَعَ",
+          "fr": "il s'est arrache, detache",
+          "cat": "verbe",
+          "note": "imprime : فقد انخلعت الأبواب"
+        },
+        {
+          "ar": "تَكَسَّرَ",
+          "fr": "il s'est brise en morceaux",
+          "cat": "verbe",
+          "note": "imprime : وتكسر الزجاج"
+        },
+        {
+          "ar": "الزُّجاجُ",
+          "fr": "le verre",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "طَلْحَةُ",
+          "fr": "Talha (prenom)",
+          "cat": "nom propre",
+          "note": "imprime : اقرأ الدرس يا طلحة"
+        },
+        {
+          "ar": "انْكَسَفَ",
+          "fr": "il s'est eclipse (soleil)",
+          "cat": "verbe",
+          "note": "imprime : انكسفت الشمس"
+        },
+        {
+          "ar": "الكُسُوفُ",
+          "fr": "l'eclipse (de soleil)",
+          "cat": "nom",
+          "note": "imprime : ضمير مستتر يعود على الكسوف"
+        },
+        {
+          "ar": "انْكِسافٌ",
+          "fr": "eclipse",
+          "cat": "nom",
+          "note": "question 6 : عند انكساف الشمس والقمر"
+        },
+        {
+          "ar": "انْجَلَى",
+          "fr": "il s'est dissipe (l'eclipse)",
+          "cat": "verbe",
+          "note": "hadith (non recopie) ; exercice 3 : masdar انجلاء (a l'origine انجلاو)"
+        },
+        {
+          "ar": "مارِيَةُ القِبْطِيَّةُ",
+          "fr": "Mariya la Copte (mere d'Ibrahim, fils du Prophete)",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "غَيْرُ مُنْصَرِفٍ",
+          "fr": "diptote",
+          "cat": "expression",
+          "note": "imprime : أغير منصرف هو ؟"
+        },
+        {
+          "ar": "عَلَمٌ أَعْجَمِيٌّ",
+          "fr": "nom propre etranger (non arabe)",
+          "cat": "expression",
+          "note": "imprime : لأنه علم أعجمي"
+        },
+        {
+          "ar": "انْصَرَفَ",
+          "fr": "il est parti",
+          "cat": "verbe",
+          "note": "exercice 3"
+        },
+        {
+          "ar": "انْشَقَّ",
+          "fr": "il s'est fendu",
+          "cat": "verbe",
+          "note": "exercice 3 : اسم الفاعل منشق"
+        },
+        {
+          "ar": "المُطاوَعَةُ",
+          "fr": "l'effet subi (sens reflechi-passif)",
+          "cat": "nom",
+          "note": "imprime : يفيد باب انفعل المطاوعة"
+        },
+        {
+          "ar": "الكُوبُ",
+          "fr": "le verre (gobelet)",
+          "cat": "nom",
+          "note": "exercice 4"
+        },
+        {
+          "ar": "الحَبْلُ",
+          "fr": "la corde",
+          "cat": "nom",
+          "note": "exercice 4"
+        },
+        {
+          "ar": "هَزَمَ",
+          "fr": "il a mis en deroute",
+          "cat": "verbe",
+          "note": "exercice 4"
+        },
+        {
+          "ar": "انْهَزَمَ",
+          "fr": "il a ete vaincu",
+          "cat": "verbe",
+          "note": "exercice 6 : انهزم المشركون"
+        },
+        {
+          "ar": "الكُفّارُ",
+          "fr": "les mecreants",
+          "cat": "pluriel",
+          "note": "singulier : كافِرٌ ; exercice 4"
+        },
+        {
+          "ar": "هَمْزَةُ الوَصْلِ",
+          "fr": "le hamza de liaison",
+          "cat": "expression",
+          "note": "imprime : حذفت همزة الوصل"
+        },
+        {
+          "ar": "المَطْعَمُ",
+          "fr": "le restaurant",
+          "cat": "nom",
+          "note": "exercice 6"
+        },
+        {
+          "ar": "وَقَعَ",
+          "fr": "il est tombe",
+          "cat": "verbe",
+          "note": "exercice 7 : وقع الكوب على الأرض"
+        },
+        {
+          "ar": "انْطَفَأَ",
+          "fr": "il s'est eteint",
+          "cat": "verbe",
+          "note": "exercice 7 : تنطفئ أنوار الشوارع"
+        },
+        {
+          "ar": "انْفِجارٌ",
+          "fr": "eclatement, explosion",
+          "cat": "nom",
+          "note": "exercice 7 : انفجار إحدى عجلاتها"
+        },
+        {
+          "ar": "عَجَلَةٌ",
+          "fr": "roue",
+          "cat": "nom",
+          "note": "exercice 7 ; pluriel : عجلات"
+        },
+        {
+          "ar": "غَزْوَةٌ",
+          "fr": "expedition militaire",
+          "cat": "nom",
+          "note": "exercice 7 : في غزوة بدر"
+        },
+        {
+          "ar": "مُنْصَرِمٌ",
+          "fr": "ecoule, passe",
+          "cat": "adjectif",
+          "note": "exercice 7 : العام المنصرم"
+        },
+        {
+          "ar": "بِضْعَةٌ",
+          "fr": "quelques (de 3 a 9)",
+          "cat": "nombre",
+          "note": "exercice 7 : بضعة وثلاثون طالبا"
+        },
+        {
+          "ar": "الفَرِيقُ",
+          "fr": "l'equipe",
+          "cat": "nom",
+          "note": "exercice 7 : الفريق المنهزم"
+        },
+        {
+          "ar": "مُضافٌ إِلَيْهِ",
+          "fr": "complement d'annexion",
+          "cat": "expression",
+          "note": "imprime : الجملة مضاف إليها"
+        },
+        {
+          "ar": "النَّتائِجُ",
+          "fr": "les resultats",
+          "cat": "pluriel",
+          "note": "singulier : نَتِيجَةٌ ; imprime : يوم ظهرت النتائج"
+        },
+        {
+          "ar": "الوَزِيرُ",
+          "fr": "le ministre",
+          "cat": "nom",
+          "note": "imprime : يوم زار الوزير الجامعة"
+        },
+        {
+          "ar": "جَدٌّ",
+          "fr": "grand-pere",
+          "cat": "nom",
+          "note": "imprime : يوم مات جدي"
+        },
+        {
+          "ar": "حَرْفُ امْتِناعٍ لِوُجُودٍ",
+          "fr": "particule d'impossibilite par existence",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "الهَواءُ",
+          "fr": "l'air",
+          "cat": "nom",
+          "note": "imprime : لولا الهواء لهلك الناس"
+        },
+        {
+          "ar": "هَلَكَ",
+          "fr": "il a peri",
+          "cat": "verbe",
+          "note": "imprime"
+        },
+        {
+          "ar": "لَوْما",
+          "fr": "n'eut ete (= lawla)",
+          "cat": "particule",
+          "note": "imprime : وتأتي (لوما) أيضا بهذا المعنى"
+        },
+        {
+          "ar": "الاخْتِبارُ",
+          "fr": "l'examen, le test",
+          "cat": "nom",
+          "note": "imprime : فلولا الاختبار ما حضرت اليوم"
+        },
+        {
+          "ar": "الحَياءُ",
+          "fr": "la pudeur",
+          "cat": "nom",
+          "note": "imprime : لولا الحياء لبكينا"
+        },
+        {
+          "ar": "مُسْتَعْجِلٌ",
+          "fr": "presse",
+          "cat": "adjectif",
+          "note": "imprime : لولا أنك مستعجل"
+        },
+        {
+          "ar": "البَرْدُ",
+          "fr": "le froid",
+          "cat": "nom",
+          "note": "exercice 9"
+        },
+        {
+          "ar": "نَعْتٌ",
+          "fr": "epithete",
+          "cat": "nom",
+          "note": "imprime : هنا (هذا) نعت لإبراهيم"
+        },
+        {
+          "ar": "مَفْتُوحٌ",
+          "fr": "ouvert",
+          "cat": "adjectif",
+          "note": "imprime : أمفتوحة غرفة المدرسين تلك ؟"
+        },
+        {
+          "ar": "هاءُ السَّكْتِ",
+          "fr": "le ha de pause",
+          "cat": "expression",
+          "note": "imprime : ويؤتى بها في الوقف"
+        },
+        {
+          "ar": "الوَقْفُ",
+          "fr": "la pause (en fin de mot)",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "التَّغْلِيبُ",
+          "fr": "la predominance (du masculin dans l'accord)",
+          "cat": "nom",
+          "note": "imprime : يغلب المذكر على المؤنث"
+        },
+        {
+          "ar": "السِّياقُ",
+          "fr": "le contexte",
+          "cat": "nom",
+          "note": "imprime : المفهوم من السياق"
+        },
+        {
+          "ar": "مُسْتَتِرٌ",
+          "fr": "implicite (pronom)",
+          "cat": "adjectif",
+          "note": "imprime : ضمير مستتر"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "questions sur le texte (pdf p. 29)",
+          "items": 6
+        },
+        {
+          "n": 2,
+          "type": "relever les verbes de forme انفعل dans la lecon (pdf p. 29)",
+          "items": 1
+        },
+        {
+          "n": 3,
+          "type": "inaccompli, nom d'agent et nom d'action de 6 verbes (pdf p. 29-30)",
+          "items": 6
+        },
+        {
+          "n": 4,
+          "type": "completer avec l'effet subi : « فتحت الباب فانفتح » (pdf p. 30)",
+          "items": 4
+        },
+        {
+          "n": 5,
+          "type": "effet subi de « فعّل » par « تفعّل » (pdf p. 30)",
+          "items": 1
+        },
+        {
+          "n": 6,
+          "type": "introduire le hamza interrogatif (pdf p. 30)",
+          "items": 4
+        },
+        {
+          "n": 7,
+          "type": "identifier accompli, inaccompli, nom d'agent et nom d'action de forme انفعل (pdf p. 30)",
+          "items": 7
+        },
+        {
+          "n": 8,
+          "type": "completer des phrases avec « لولا » (pdf p. 31)",
+          "items": 4
+        },
+        {
+          "n": 9,
+          "type": "employer 5 mots dans des phrases (pdf p. 32)",
+          "items": 5
+        }
+      ],
+      "a_verifier": [
+        "hadith de l'eclipse (al-Bukhari) et hadith « لعلي لا أحج بعد عامي هذا » non recopies ; versets cites (Al-Ma'ida 119, Saba' 31, An-Naml 28, et un verset sans reference imprimee) non recopies",
+        "numerotation des exercices : le livre numerote « 8 » la regle de l'annexion d'une phrase puis « 9 » et « 10 » ; ici renumerotes"
+      ]
+    }
+  ]
+}

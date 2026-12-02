@@ -1,0 +1,232 @@
+{
+  "_description": "Vocabulaire des consignes d'exercices du livre de lecture T1 (a completer au fil des unites ; premiere apparition = unites 1 a 4)",
+  "fiches": [
+    {
+      "id": "T1-LECT-CONSIGNES",
+      "livre": "T1 lecture",
+      "unite": "-",
+      "titre_ar": "عِباراتُ التَّدْرِيباتِ",
+      "titre_fr": "Vocabulaire des consignes d'exercices",
+      "pages_pdf": [
+        7,
+        70
+      ],
+      "forme": "liste de formules de consignes releves dans les exercices",
+      "notions": [
+        "les consignes sont a l'imperatif masculin singulier ; elles se repetent dans tout le livre"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "أَجِبْ عَنِ الأَسْئِلَةِ الآتِيَةِ إِجابَةً كامِلَةً",
+          "fr": "reponds aux questions suivantes par une reponse complete",
+          "cat": "consigne"
+        },
+        {
+          "ar": "اسْتَبْدِلْ كَما فِي المِثالِ",
+          "fr": "remplace comme dans l'exemple",
+          "cat": "consigne"
+        },
+        {
+          "ar": "الآنَ اسْتَبْدِلْ كَما فِي المِثالِ السّابِقِ",
+          "fr": "maintenant remplace comme dans l'exemple precedent",
+          "cat": "consigne"
+        },
+        {
+          "ar": "أَجْرِ الحِوارَ الآتِيَ مَعَ جارِكَ",
+          "fr": "mene le dialogue suivant avec ton voisin",
+          "cat": "consigne"
+        },
+        {
+          "ar": "صَحِيحٌ أَوْ خَطَأٌ (مُرْشِدُ المُعَلِّمِ)",
+          "fr": "vrai ou faux (guide du professeur)",
+          "cat": "consigne"
+        },
+        {
+          "ar": "اخْتَرِ العِبارَةَ الصَّحِيحَةَ الَّتِي تُكْمِلُ المَعْنَى ثُمَّ ضَعْ عَلامَةَ (صح) أَمامَها",
+          "fr": "choisis la bonne expression qui complete le sens puis marque (correct) devant",
+          "cat": "consigne"
+        },
+        {
+          "ar": "هاتِ مُفْرَدَ كُلِّ كَلِمَةٍ مِمّا يَأْتِي",
+          "fr": "donne le singulier de chaque mot suivant",
+          "cat": "consigne"
+        },
+        {
+          "ar": "هاتِ جَمْعَ كُلِّ مُفْرَدَةٍ مِمّا يَأْتِي",
+          "fr": "donne le pluriel de chaque mot suivant",
+          "cat": "consigne"
+        },
+        {
+          "ar": "ضَعْ عَلامَةَ (صح) أَمامَ المَعْنَى المُرادِفِ لِكُلِّ كَلِمَةٍ",
+          "fr": "marque (correct) devant le synonyme de chaque mot",
+          "cat": "consigne"
+        },
+        {
+          "ar": "اسْتَمِعْ ثُمَّ رَدِّدْ",
+          "fr": "ecoute puis repete",
+          "cat": "consigne"
+        },
+        {
+          "ar": "رَتِّبِ الكَلِماتِ لِتُكَوِّنَ جُمْلَةً مُفِيدَةً",
+          "fr": "ordonne les mots pour former une phrase correcte",
+          "cat": "consigne"
+        },
+        {
+          "ar": "كَوِّنْ سُؤالاً كَما فِي المِثالَيْنِ",
+          "fr": "forme une question comme dans les deux exemples",
+          "cat": "consigne"
+        },
+        {
+          "ar": "اِمْلَأِ الفَراغَ بِالكَلِمَةِ المُناسِبَةِ",
+          "fr": "remplis le blanc avec le mot qui convient",
+          "cat": "consigne"
+        },
+        {
+          "ar": "صِلْ بَيْنَ العِبارَةِ فِي القائِمَةِ (أ) وَالكَلِمَةِ فِي القائِمَةِ (ب)",
+          "fr": "relie l'expression de la liste (a) et le mot de la liste (b)",
+          "cat": "consigne"
+        },
+        {
+          "ar": "هاتِ سُؤالاً لِكُلِّ إِجابَةٍ مِمّا يَأْتِي",
+          "fr": "donne une question pour chacune des reponses suivantes",
+          "cat": "consigne"
+        },
+        {
+          "ar": "كَوِّنْ جُمَلاً مِنْ هذا الجَدْوَلِ",
+          "fr": "forme des phrases a partir de ce tableau",
+          "cat": "consigne"
+        },
+        {
+          "ar": "هاتِ كَلِمَةً مُضادَّةً فِي المَعْنَى لِكُلِّ كَلِمَةٍ مِمّا يَأْتِي",
+          "fr": "donne un mot de sens contraire pour chaque mot suivant",
+          "cat": "consigne"
+        },
+        {
+          "ar": "اِرْبِطْ بَيْنَ الجُمْلَتَيْنِ كَما فِي المِثالِ",
+          "fr": "relie les deux phrases comme dans l'exemple",
+          "cat": "consigne"
+        },
+        {
+          "ar": "الوِحْدَةُ",
+          "fr": "l'unite",
+          "cat": "consigne"
+        },
+        {
+          "ar": "الدَّرْسُ",
+          "fr": "la lecon",
+          "cat": "consigne"
+        },
+        {
+          "ar": "الحِوارُ",
+          "fr": "le dialogue",
+          "cat": "consigne"
+        },
+        {
+          "ar": "تَدْرِيباتٌ",
+          "fr": "les exercices",
+          "cat": "consigne"
+        },
+        {
+          "ar": "التَّدْرِيبُ الأَوَّلُ",
+          "fr": "l'exercice 1 (les numeros suivent les ordinaux : الثّانِي, الثّالِثُ, الرّابِعُ, الخامِسُ, السّادِسُ)",
+          "cat": "consigne"
+        },
+        {
+          "ar": "مِثالٌ",
+          "fr": "exemple",
+          "cat": "consigne"
+        },
+        {
+          "ar": "عَمُودٌ",
+          "fr": "colonne",
+          "cat": "consigne"
+        },
+        {
+          "ar": "جَدْوَلٌ",
+          "fr": "tableau",
+          "cat": "consigne"
+        },
+        {
+          "ar": "قائِمَةٌ",
+          "fr": "liste",
+          "cat": "consigne"
+        },
+        {
+          "ar": "مُرْشِدُ المُعَلِّمِ",
+          "fr": "guide du professeur",
+          "cat": "consigne"
+        },
+        {
+          "ar": "مَرَّةً واحِدَةً",
+          "fr": "une seule fois",
+          "cat": "consigne"
+        },
+        {
+          "ar": "قُلْ (صَحِيحٌ) إِذا كانَتِ الجُمْلَةُ صَحِيحَةً وَقُلْ (خَطَأٌ) إِذا كانَ فِيها خَطَأٌ",
+          "fr": "dis 'correct' si la phrase est juste et 'faux' si elle contient une erreur",
+          "cat": "consigne"
+        },
+        {
+          "ar": "كَوِّنْ سُؤالاً مُسْتَعْمِلاً الكَلِماتِ كَما فِي المِثالِ",
+          "fr": "forme une question en utilisant les mots comme dans l'exemple",
+          "cat": "consigne"
+        },
+        {
+          "ar": "اِسْأَلْ جارَكَ مُسْتَعْمِلاً عِبارَةَ (مِنْ فَضْلِكَ) عَنْ",
+          "fr": "demande a ton voisin en utilisant l'expression 'min fadlika' a propos de",
+          "cat": "consigne"
+        },
+        {
+          "ar": "اِسْأَلْ جارَكَ عَنْ",
+          "fr": "demande a ton voisin a propos de",
+          "cat": "consigne"
+        },
+        {
+          "ar": "ضَعْ عَلامَةَ (صح) أَمامَ الكَلِماتِ الصَّحِيحَةِ",
+          "fr": "mets (correct) devant les mots justes",
+          "cat": "consigne"
+        },
+        {
+          "ar": "أَدْخِلْ كُلَّ كَلِمَةٍ مِمّا يَأْتِي فِي جُمْلَةٍ مُفِيدَةٍ",
+          "fr": "place chaque mot suivant dans une phrase utile",
+          "cat": "consigne"
+        },
+        {
+          "ar": "حِوارٌ مُتَسَلْسِلٌ",
+          "fr": "dialogue en chaine",
+          "cat": "consigne"
+        },
+        {
+          "ar": "صِلْ بَيْنَ الكَلِماتِ المُتَضادَّةِ فِي المَعْنَى",
+          "fr": "relie les mots de sens contraire",
+          "cat": "consigne"
+        },
+        {
+          "ar": "اِسْتَبْدِلْ كَما فِي المِثالَيْنِ",
+          "fr": "remplace comme dans les deux exemples",
+          "cat": "consigne"
+        },
+        {
+          "ar": "حَوِّلِ الجُمْلَةَ كَما فِي المِثالِ",
+          "fr": "transforme la phrase comme dans l'exemple",
+          "cat": "consigne"
+        },
+        {
+          "ar": "أَجِبْ إِجابَةً كامِلَةً عَنِ الأَسْئِلَةِ الآتِيَةِ",
+          "fr": "reponds de facon complete aux questions suivantes",
+          "cat": "consigne"
+        },
+        {
+          "ar": "اِرْبِطْ بَيْنَ الجُمْلَتَيْنِ",
+          "fr": "relie les deux phrases",
+          "cat": "consigne"
+        }
+      ],
+      "exercices": [],
+      "a_verifier": [
+        "liste a completer avec les consignes des unites suivantes si elles different",
+        "consigne 'قُلْ (صَحِيحٌ)...' lue unite 8 (pdf pp. 50-51) et unite 9 ; formule voisine 'صَحِيحٌ أَوْ خَطَأٌ (مُرْشِدُ المُعَلِّمِ)' en unites 2 a 6"
+      ]
+    }
+  ]
+}

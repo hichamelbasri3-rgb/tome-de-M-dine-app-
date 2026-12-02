@@ -1,0 +1,1015 @@
+{
+ "_description": "Tome 4, pdf 1-10 : introduction et lecon 1. Le fichier ne porte pas de numeros de page imprimes ; on utilise les numeros pdf. Le livre se presente comme « الجزء الثالث من كتاب دروس اللغة العربية لغير الناطقين بها » ; introduction signee « ف. عبد الرحيم », Medine, 1er Muharram 1414 H. Dialogue resume ; phrases d'exemple, versets, hadiths et vers de poesie non recopies ; seuls les mots sont releves.",
+ "fiches": [
+  {
+   "id": "T4-INTRO",
+   "livre": "T4",
+   "unite": "introduction",
+   "titre_ar": "مُقَدِّمَةٌ",
+   "titre_fr": "Introduction du Tome 4",
+   "pages_pdf": [
+    1,
+    1
+   ],
+   "forme": "introduction d'une page",
+   "notions": [
+    "le livre se presente comme la troisieme partie de « دروس اللغة العربية لغير الناطقين بها » ; ce n'est pas seulement un livre de grammaire mais un livre complet pour enseigner l'arabe (syntaxe, morphologie, vocabulaire et autres aspects) : l'enseignant doit s'occuper de tous ces aspects",
+    "methode conseillee a l'enseignant : 1) introduire les points principaux de la lecon sans le livre ; 2) lire la lecon en rappelant les points deja expliques et expliquer les points secondaires, avec des questions de controle ; 3) faire jouer la lecon par des groupes d'eleves ; 4) faire tous les exercices a l'oral en classe, puis a l'ecrit hors de la classe",
+    "signature : « ف. عبد الرحيم », Medine, 1er Muharram 1414 H"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "الجُزْءُ الثّالِثُ",
+     "fr": "la troisieme partie (volume)",
+     "cat": "expression",
+     "note": "imprime : فهذا هو الجزء الثالث من كتاب..."
+    },
+    {
+     "ar": "شامِلٌ",
+     "fr": "complet, global",
+     "cat": "adjectif",
+     "note": "imprime : إنما هو كتاب شامل"
+    },
+    {
+     "ar": "النَّحْوُ",
+     "fr": "la syntaxe (grammaire)",
+     "cat": "nom",
+     "note": "imprime : بنحوها وصرفها"
+    },
+    {
+     "ar": "الصَّرْفُ",
+     "fr": "la morphologie",
+     "cat": "nom",
+     "note": "imprime"
+    },
+    {
+     "ar": "عُنِيَ بِ",
+     "fr": "il s'est occupe de",
+     "cat": "verbe",
+     "note": "imprime : فينبغي أن يعنى بهذه الجوانب"
+    },
+    {
+     "ar": "راعَى",
+     "fr": "il a tenu compte de",
+     "cat": "verbe",
+     "note": "imprime : أن يراعي المعلم الأمور الآتية"
+    },
+    {
+     "ar": "مَهَّدَ لِ",
+     "fr": "il a prepare, introduit",
+     "cat": "verbe",
+     "note": "imprime : يمهد للمسائل الرئيسة"
+    },
+    {
+     "ar": "المَسائِلُ",
+     "fr": "les questions, les points",
+     "cat": "pluriel",
+     "note": "singulier : مَسْأَلَةٌ ; imprime : المسائل الفرعية"
+    },
+    {
+     "ar": "فَرْعِيٌّ",
+     "fr": "secondaire",
+     "cat": "adjectif",
+     "note": "imprime"
+    },
+    {
+     "ar": "تَطَرَّقَ إِلَى",
+     "fr": "il a aborde",
+     "cat": "verbe",
+     "note": "imprime : التي لم يتطرق إليها في التمهيد"
+    },
+    {
+     "ar": "تَأَكَّدَ مِنْ",
+     "fr": "il s'est assure de",
+     "cat": "verbe",
+     "note": "imprime : للتأكد من فهمهم"
+    },
+    {
+     "ar": "تَمْثِيلُ الدَّرْسِ",
+     "fr": "le fait de jouer la lecon (en scene)",
+     "cat": "expression",
+     "note": "imprime : بتمثيل الدرس"
+    },
+    {
+     "ar": "شَفَوِيّاً",
+     "fr": "oralement",
+     "cat": "adverbe",
+     "note": "imprime : في حل جميع التمارين شفويا"
+    },
+    {
+     "ar": "تَحْرِيرِيّاً",
+     "fr": "par ecrit",
+     "cat": "adverbe",
+     "note": "imprime : ويحلونها تحريريا خارج الفصل"
+    },
+    {
+     "ar": "وَفَّقَ",
+     "fr": "il a accorde la reussite",
+     "cat": "verbe",
+     "note": "imprime : أن يوفقنا جميعا"
+    },
+    {
+     "ar": "غُرَّةُ الشَّهْرِ",
+     "fr": "le premier jour du mois",
+     "cat": "expression",
+     "note": "imprime : غرة المحرم"
+    }
+   ],
+   "exercices": [],
+   "a_verifier": [
+    "numerotation : le livre se dit « troisieme partie » de la serie ; dans le classement des archives c'est le Tome 4 : a expliquer sur la page de credits",
+    "credits : introduction signee « ف. عبد الرحيم » (Medine, 1414 H)"
+   ]
+  },
+  {
+   "id": "T4-L1",
+   "livre": "T4",
+   "unite": "1",
+   "titre_ar": "الدَّرْسُ الأَوَّلُ : بَعْدَ صَلاةِ العَصْرِ",
+   "titre_fr": "Lecon 1 : apres la priere de l'asr",
+   "pages_pdf": [
+    2,
+    10
+   ],
+   "forme": "dialogue de classe (pdf 2-3) ; exercices et regles (pdf 3-10)",
+   "notions": [
+    "resume : le professeur salue les eleves en fin d'apres-midi ; Usama a sorti le tableau pour le nettoyer ; le professeur felicite la classe pour sa brillante reussite a l'examen de mi-annee (97 %) ; il a voyage et enseigne dans beaucoup de pays sans voir de meilleurs eleves ; il veut montrer leurs cahiers de grammaire au directeur ; 'Amr recite un vers appris la veille ; le professeur rappelle de sortir le bout de la langue pour ث, ذ, ظ ; 'Ali demande a aller dans sa chambre a cause d'un fort mal de tete ; Ibrahim pretend qu'il ment ; le professeur le met en garde contre le soupcon (hadith et Al-Hujurat 12, non recopies)",
+    "verbe transitif (« المتعدي ») : son action depasse le sujet et atteint un complement d'objet ; il lui faut un sujet et un complement ; signe : il accepte le pronom « ـه » renvoyant au complement ; verbe intransitif (« اللازم ») : son effet ne depasse pas le sujet ; il peut devenir transitif par une preposition : le complement est alors « غير صريح », au genitif en apparence et a l'accusatif par sa position",
+    "l'intransitif devient transitif en passant aux formes « أفعل » et « فعّل » ; un verbe transitif a un complement en prend alors deux (« سمع » → « أسمع », « فهم » → « فهّم »)",
+    "« أُرِي » : « أرى » est la forme « أفعل » de « رأى » (a l'origine « أرأى », la deuxieme radicale tombe) ; inaccompli « يُرِي » ; imperatif « أَرِ » (أَرِنِي ، أَرُونِي ، أَرِينِي ، أَرِينَنِي)",
+    "la forme « فعّل » exprime aussi la multiplication ou l'intensite : « جوّل » (circuler beaucoup), « طوّف », « قتّل », « كسّر », « قطّع », « عدّد »",
+    "la mise en garde (« التحذير ») : avertir l'interlocuteur d'une chose detestable pour qu'il l'evite (« إياك و... », avec accord en genre et en nombre : إياكَ ، إياكِ ، إياكما ، إياكم ، إياكن)",
+    "« إنما » = « إنّ » + « ما » explicative (ما الكافة), qui empeche « إنّ » d'agir ; elle entre sur la phrase nominale et verbale et exprime la restriction : elle affirme le jugement pour ce qui est nomme et le nie pour le reste",
+    "reponse du serment : si c'est une phrase verbale affirmative commencant par un verbe accompli, on la renforce par « لَ » et « قد »",
+    "« أمسى » fait partie des soeurs de « كان » : se trouver dans un etat au soir",
+    "nom d'action sur le schema « فَعال » (ذهاب) ; pluriel du pluriel (« جمع الجمع ») : طريق → طرق → طرقات ; مكان → أمكنة → أماكن ; سوار → أسورة → أساور ; إناء → آنية → أوان ; يد → أيد → أياد"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "صَلاةُ العَصْرِ",
+     "fr": "la priere de l'asr (apres-midi)",
+     "cat": "expression",
+     "note": "titre"
+    },
+    {
+     "ar": "أَمْسَى",
+     "fr": "il s'est trouve (le soir) ; soeur de kana",
+     "cat": "verbe",
+     "note": "imprime : كيف أمسيتم ؟ ; أمسيت مريضا أي أدركني المساء وأنا مريض"
+    },
+    {
+     "ar": "السَّبُّورَةُ",
+     "fr": "le tableau (noir)",
+     "cat": "nom",
+     "note": "imprime avec voyelles : السبّورة"
+    },
+    {
+     "ar": "بِسُرْعَةٍ",
+     "fr": "rapidement",
+     "cat": "adverbe",
+     "note": "imprime : أدخلها بسرعة"
+    },
+    {
+     "ar": "نَظَّفَ",
+     "fr": "il a nettoye",
+     "cat": "verbe",
+     "note": "imprime : أخرجتها لأنظفها"
+    },
+    {
+     "ar": "تَنْظِيفٌ",
+     "fr": "nettoyage",
+     "cat": "nom",
+     "note": "imprime : بعد تنظيفها"
+    },
+    {
+     "ar": "هَنَّأَ",
+     "fr": "il a felicite",
+     "cat": "verbe",
+     "note": "imprime : أهنئكم بنجاحكم"
+    },
+    {
+     "ar": "باهِرٌ",
+     "fr": "brillant, eclatant",
+     "cat": "adjectif",
+     "note": "imprime : بنجاحكم الباهر"
+    },
+    {
+     "ar": "الامْتِحانُ النِّصْفِيُّ",
+     "fr": "l'examen de mi-annee",
+     "cat": "expression",
+     "note": "imprime : في الامتحان النصفي"
+    },
+    {
+     "ar": "نِسْبَةٌ مِئَوِيَّةٌ",
+     "fr": "pourcentage",
+     "cat": "expression",
+     "note": "imprime : النتيجة التي بلغت نسبتها 97 % ; question 2 : كم بلغت نسبة النجاح"
+    },
+    {
+     "ar": "فَرَّحَ",
+     "fr": "il a rendu heureux",
+     "cat": "verbe",
+     "note": "imprime : فرحك الله دائما"
+    },
+    {
+     "ar": "جَوَّلَ",
+     "fr": "il a beaucoup circule, parcouru",
+     "cat": "verbe",
+     "note": "imprime : إني جولت في مشارق الأرض ومغاربها ؛ أي جلت فيها كثيرا"
+    },
+    {
+     "ar": "مَشارِقُ الأَرْضِ وَمَغارِبُها",
+     "fr": "l'est et l'ouest de la terre (partout)",
+     "cat": "expression",
+     "note": "imprime"
+    },
+    {
+     "ar": "دَرَّسَ",
+     "fr": "il a enseigne",
+     "cat": "verbe",
+     "note": "imprime : ودرست في بلاد كثيرة"
+    },
+    {
+     "ar": "جَزاكَ اللهُ خَيْراً",
+     "fr": "que Dieu te recompense en bien",
+     "cat": "expression",
+     "note": "imprime"
+    },
+    {
+     "ar": "أَحْضَرَ",
+     "fr": "il a apporte",
+     "cat": "verbe",
+     "note": "imprime : لعلكم أحضرتم دفاتر النحو"
+    },
+    {
+     "ar": "دَفاتِرُ",
+     "fr": "cahiers",
+     "cat": "pluriel",
+     "note": "singulier : دَفْتَرٌ ; imprime : دفاتر النحو"
+    },
+    {
+     "ar": "أَرَى",
+     "fr": "il a montre",
+     "cat": "verbe",
+     "note": "imprime : أريد أن أريها المدير ; « أفعل » de « رأى » ; inaccompli : يُرِي ; imperatif : أَرِ"
+    },
+    {
+     "ar": "سُرَّ بِ",
+     "fr": "il a ete content de",
+     "cat": "verbe",
+     "note": "imprime : سيسر بها كثيرا"
+    },
+    {
+     "ar": "أَسْمَعَ",
+     "fr": "il a fait entendre",
+     "cat": "verbe",
+     "note": "imprime : أسمعني بيت الشعر"
+    },
+    {
+     "ar": "بَيْتُ الشِّعْرِ",
+     "fr": "le vers (de poesie)",
+     "cat": "expression",
+     "note": "imprime"
+    },
+    {
+     "ar": "المَعْرُوفُ",
+     "fr": "le bienfait",
+     "cat": "nom",
+     "note": "imprime dans le vers recite (non recopie)"
+    },
+    {
+     "ar": "مَذاقٌ",
+     "fr": "gout, saveur",
+     "cat": "nom",
+     "note": "imprime : قل (مذاقه)"
+    },
+    {
+     "ar": "حُلْوٌ",
+     "fr": "doux, sucre",
+     "cat": "adjectif",
+     "note": "imprime dans le vers"
+    },
+    {
+     "ar": "طَرَفُ اللِّسانِ",
+     "fr": "le bout de la langue",
+     "cat": "expression",
+     "note": "imprime : وأخرج طرف لسانك"
+    },
+    {
+     "ar": "النُّطْقُ",
+     "fr": "la prononciation",
+     "cat": "nom",
+     "note": "imprime : عند النطق بثلاثة أحرف"
+    },
+    {
+     "ar": "سَمَحَ لِ",
+     "fr": "il a permis a",
+     "cat": "verbe",
+     "note": "imprime : أرجو أن تسمح لي بالذهاب"
+    },
+    {
+     "ar": "صُداعٌ",
+     "fr": "mal de tete",
+     "cat": "nom",
+     "note": "imprime : فإن بي صداعا شديدا"
+    },
+    {
+     "ar": "شَفاكَ اللهُ",
+     "fr": "que Dieu te guerisse",
+     "cat": "expression",
+     "note": "imprime : اذهب شفاك الله"
+    },
+    {
+     "ar": "ما أَدْراكَ",
+     "fr": "qu'est-ce qui te fait savoir",
+     "cat": "expression",
+     "note": "imprime : وما أدراك أنه يكذب ؟ ; exercice oral (pdf 10)"
+    },
+    {
+     "ar": "الظَّنُّ",
+     "fr": "le soupcon, la supposition",
+     "cat": "nom",
+     "note": "imprime : إياك والظن"
+    },
+    {
+     "ar": "إِيّاكَ وَ",
+     "fr": "garde-toi de",
+     "cat": "expression",
+     "note": "formule de mise en garde"
+    },
+    {
+     "ar": "المُتَعَدِّي",
+     "fr": "(verbe) transitif",
+     "cat": "nom",
+     "note": "imprime : فالمتعدي ما تجاوز حدثه الفاعل إلى المفعول به"
+    },
+    {
+     "ar": "اللّازِمُ",
+     "fr": "(verbe) intransitif",
+     "cat": "nom",
+     "note": "imprime : واللازم ما لا يتعدى أثره فاعله"
+    },
+    {
+     "ar": "بِاعْتِبارِ",
+     "fr": "du point de vue de",
+     "cat": "expression",
+     "note": "imprime : ينقسم الفعل باعتبار معناه"
+    },
+    {
+     "ar": "حَدَثٌ",
+     "fr": "action (exprimee par le verbe)",
+     "cat": "nom",
+     "note": "imprime : ما تجاوز حدثه الفاعل"
+    },
+    {
+     "ar": "أَثَرٌ",
+     "fr": "effet",
+     "cat": "nom",
+     "note": "imprime : ما لا يتعدى أثره فاعله"
+    },
+    {
+     "ar": "تَعَدَّى",
+     "fr": "il a ete transitif, a depasse",
+     "cat": "verbe",
+     "note": "imprime : قد يتعدى الفعل اللازم بواسطة حرف الجر"
+    },
+    {
+     "ar": "بِواسِطَةِ",
+     "fr": "au moyen de",
+     "cat": "expression",
+     "note": "imprime"
+    },
+    {
+     "ar": "حَشَرَةٌ",
+     "fr": "insecte",
+     "cat": "nom",
+     "note": "imprime : رأيت حشرة سامة"
+    },
+    {
+     "ar": "سامٌّ",
+     "fr": "venimeux",
+     "cat": "adjectif",
+     "note": "imprime"
+    },
+    {
+     "ar": "الكَسْلانُ",
+     "fr": "le paresseux",
+     "cat": "adjectif",
+     "note": "imprime : غضب المدرس على الطالب الكسلان"
+    },
+    {
+     "ar": "رَغِبَ عَنْ",
+     "fr": "il s'est detourne de",
+     "cat": "verbe",
+     "note": "hadith cite (non recopie)"
+    },
+    {
+     "ar": "رَغِبَ فِي",
+     "fr": "il a desire",
+     "cat": "verbe",
+     "note": "imprime : لا أرغب في السفر هذا الأسبوع"
+    },
+    {
+     "ar": "اطَّلَعَ عَلَى",
+     "fr": "il a pris connaissance de",
+     "cat": "verbe",
+     "note": "imprime : أريد أن أطلع على منهج مدرستك"
+    },
+    {
+     "ar": "مَنْهَجٌ",
+     "fr": "programme (d'etudes)",
+     "cat": "nom",
+     "note": "imprime"
+    },
+    {
+     "ar": "مَفْعُولٌ بِهِ غَيْرُ صَرِيحٍ",
+     "fr": "complement d'objet indirect",
+     "cat": "expression",
+     "note": "imprime : مجرور لفظا بحرف الجر ، منصوب محلا"
+    },
+    {
+     "ar": "مَيَّزَ",
+     "fr": "il a distingue",
+     "cat": "verbe",
+     "note": "consigne : ميز اللازم من المتعدي"
+    },
+    {
+     "ar": "البارِحَةَ",
+     "fr": "hier (soir)",
+     "cat": "adverbe",
+     "note": "imprime : رجع أبي البارحة"
+    },
+    {
+     "ar": "مُتَأَخِّراً",
+     "fr": "en retard, tard",
+     "cat": "adverbe",
+     "note": "imprime : قمت من النوم متأخرا"
+    },
+    {
+     "ar": "العُمّالُ",
+     "fr": "les ouvriers",
+     "cat": "pluriel",
+     "note": "singulier : عامِلٌ ; imprime : تعب العمال"
+    },
+    {
+     "ar": "رَحَّبَ بِ",
+     "fr": "il a souhaite la bienvenue a",
+     "cat": "verbe",
+     "note": "imprime : رحبت بالضيوف"
+    },
+    {
+     "ar": "المُمَرِّضُونَ",
+     "fr": "les infirmiers",
+     "cat": "pluriel",
+     "note": "singulier : مُمَرِّضٌ ; imprime"
+    },
+    {
+     "ar": "الجَرِيحُ",
+     "fr": "le blesse",
+     "cat": "nom",
+     "note": "imprime : نزل الجريح من سيارة الإسعاف"
+    },
+    {
+     "ar": "سَيّارَةُ الإِسْعافِ",
+     "fr": "l'ambulance",
+     "cat": "expression",
+     "note": "imprime"
+    },
+    {
+     "ar": "الطّائِرَةُ",
+     "fr": "l'avion",
+     "cat": "nom",
+     "note": "imprime : نزل الطفل من الطائرة"
+    },
+    {
+     "ar": "نَوَّمَ",
+     "fr": "il a endormi",
+     "cat": "verbe",
+     "note": "imprime : نوم الدواء المريض"
+    },
+    {
+     "ar": "نَجَا",
+     "fr": "il a ete sauve",
+     "cat": "verbe",
+     "note": "imprime : نجا ركاب السيارة"
+    },
+    {
+     "ar": "نَجَّى",
+     "fr": "il a sauve",
+     "cat": "verbe",
+     "note": "imprime : نجى الله ركاب السيارة"
+    },
+    {
+     "ar": "رُكّابٌ",
+     "fr": "passagers",
+     "cat": "pluriel",
+     "note": "singulier : راكِبٌ ; imprime"
+    },
+    {
+     "ar": "انْقَلَبَ",
+     "fr": "il s'est renverse",
+     "cat": "verbe",
+     "note": "imprime : السيارة التي انقلبت"
+    },
+    {
+     "ar": "فَهَّمَ",
+     "fr": "il a fait comprendre",
+     "cat": "verbe",
+     "note": "imprime : فهّم المدرس الطالب الدرس ; أظن أني فهمتكم"
+    },
+    {
+     "ar": "هَمْزَةُ التَّعْدِيَةِ",
+     "fr": "le hamza qui rend transitif (forme af'ala)",
+     "cat": "expression",
+     "note": "consigne de l'exercice 1"
+    },
+    {
+     "ar": "المُراقِبُ",
+     "fr": "le surveillant",
+     "cat": "nom",
+     "note": "imprime : أخرج المراقب حامدا من الفصل ; سمعت المراقب يقول ذلك"
+    },
+    {
+     "ar": "تَضْعِيفٌ",
+     "fr": "redoublement (de la 2e radicale)",
+     "cat": "nom",
+     "note": "consigne de l'exercice 2 : بعد تضعيفه (أي نقله إلى باب فعّل)"
+    },
+    {
+     "ar": "جَفَّ",
+     "fr": "il a seche",
+     "cat": "verbe",
+     "note": "exercice 2"
+    },
+    {
+     "ar": "عُدِّيَ",
+     "fr": "il a ete rendu transitif",
+     "cat": "verbe",
+     "note": "consigne : كيف عديت الأفعال التي تحتها خط"
+    },
+    {
+     "ar": "أَبْكَى",
+     "fr": "il a fait pleurer",
+     "cat": "verbe",
+     "note": "imprime : من أبكى الطفل ؟"
+    },
+    {
+     "ar": "الجُوعُ",
+     "fr": "la faim",
+     "cat": "nom",
+     "note": "imprime : إنما يبكي من الجوع"
+    },
+    {
+     "ar": "أَجْلَسَ",
+     "fr": "il a fait asseoir",
+     "cat": "verbe",
+     "note": "imprime : أجلسني قريبا من السبورة"
+    },
+    {
+     "ar": "نَظَرٌ",
+     "fr": "vue",
+     "cat": "nom",
+     "note": "imprime : فإن نظري ضعيف"
+    },
+    {
+     "ar": "أَضْحَكَ",
+     "fr": "il a fait rire",
+     "cat": "verbe",
+     "note": "imprime : لا تضحكني وأنا أقرأ الدرس"
+    },
+    {
+     "ar": "الطَّبِيبُ",
+     "fr": "le medecin",
+     "cat": "nom",
+     "note": "imprime : قال لي الطبيب"
+    },
+    {
+     "ar": "المُحْرِمُ",
+     "fr": "celui qui est en etat de sacralisation",
+     "cat": "nom",
+     "note": "imprime : يحلق المحرم رأسه"
+    },
+    {
+     "ar": "حَلَقَ",
+     "fr": "il a rase",
+     "cat": "verbe",
+     "note": "imprime"
+    },
+    {
+     "ar": "قَصَّرَ",
+     "fr": "il a raccourci (les cheveux)",
+     "cat": "verbe",
+     "note": "imprime : أو يقصر شعره"
+    },
+    {
+     "ar": "حَبَّبَ",
+     "fr": "il a rendu aimable",
+     "cat": "verbe",
+     "note": "phrase d'invocation (non recopiee)"
+    },
+    {
+     "ar": "كَرَّهَ",
+     "fr": "il a rendu detestable",
+     "cat": "verbe",
+     "note": "phrase d'invocation (non recopiee)"
+    },
+    {
+     "ar": "الفُسُوقُ",
+     "fr": "la perversite",
+     "cat": "nom",
+     "note": "phrase d'invocation (non recopiee)"
+    },
+    {
+     "ar": "المَعاجِمُ",
+     "fr": "les dictionnaires",
+     "cat": "pluriel",
+     "note": "singulier : مُعْجَمٌ ; imprime : وأريكم المعاجم كلها"
+    },
+    {
+     "ar": "المَكْتَبَةُ العامَّةُ",
+     "fr": "la bibliotheque publique",
+     "cat": "expression",
+     "note": "imprime"
+    },
+    {
+     "ar": "جَوازُ السَّفَرِ",
+     "fr": "le passeport",
+     "cat": "expression",
+     "note": "imprime : أرني جواز سفرك"
+    },
+    {
+     "ar": "التَّنْزِيلُ",
+     "fr": "la Revelation (le Coran)",
+     "cat": "nom",
+     "note": "imprime : وفي التنزيل"
+    },
+    {
+     "ar": "التَّكْثِيرُ",
+     "fr": "la multiplication (sens de la forme fa''ala)",
+     "cat": "nom",
+     "note": "imprime : لمعان منها التكثير أو المبالغة"
+    },
+    {
+     "ar": "المُبالَغَةُ",
+     "fr": "l'intensite, l'exageration",
+     "cat": "nom",
+     "note": "imprime"
+    },
+    {
+     "ar": "طَوَّفَ",
+     "fr": "il a beaucoup tourne",
+     "cat": "verbe",
+     "note": "imprime : أي طاف كثيرا"
+    },
+    {
+     "ar": "قَتَّلَ",
+     "fr": "il a massacre",
+     "cat": "verbe",
+     "note": "imprime : أي بالغ في القتل"
+    },
+    {
+     "ar": "كَسَّرَ",
+     "fr": "il a brise (en morceaux, ou beaucoup)",
+     "cat": "verbe",
+     "note": "imprime : كسرت الأقلام (التكثير) ؛ كسرت القلم (المبالغة)"
+    },
+    {
+     "ar": "قَطَّعَ",
+     "fr": "il a coupe en morceaux",
+     "cat": "verbe",
+     "note": "imprime : أي بالغ في القطع"
+    },
+    {
+     "ar": "عَدَّدَ",
+     "fr": "il a compte et recompte",
+     "cat": "verbe",
+     "note": "imprime : أي عد كثيرا"
+    },
+    {
+     "ar": "غَلَّقَ",
+     "fr": "il a ferme (soigneusement)",
+     "cat": "verbe",
+     "note": "exemple coranique (non recopie)"
+    },
+    {
+     "ar": "مَزَّقَ",
+     "fr": "il a dechire, disperse",
+     "cat": "verbe",
+     "note": "exemple coranique (non recopie)"
+    },
+    {
+     "ar": "التَّحْذِيرُ",
+     "fr": "la mise en garde (construction)",
+     "cat": "nom",
+     "note": "imprime : وهو تنبيه المخاطب على أمر مكروه ليجتنبه"
+    },
+    {
+     "ar": "تَنْبِيهٌ",
+     "fr": "avertissement, rappel",
+     "cat": "nom",
+     "note": "imprime"
+    },
+    {
+     "ar": "مَكْرُوهٌ",
+     "fr": "detestable",
+     "cat": "adjectif",
+     "note": "imprime : على أمر مكروه"
+    },
+    {
+     "ar": "الكِلابُ",
+     "fr": "les chiens",
+     "cat": "pluriel",
+     "note": "singulier : كَلْبٌ ; imprime : إياك والكلاب"
+    },
+    {
+     "ar": "الكَسَلُ",
+     "fr": "la paresse",
+     "cat": "nom",
+     "note": "imprime : إياك والكسل"
+    },
+    {
+     "ar": "كَذّابٌ",
+     "fr": "grand menteur",
+     "cat": "adjectif",
+     "note": "imprime : فإنه كذاب"
+    },
+    {
+     "ar": "التَّدْخِينُ",
+     "fr": "le fait de fumer",
+     "cat": "nom",
+     "note": "imprime : إياكم والتدخين"
+    },
+    {
+     "ar": "مُهْلِكٌ",
+     "fr": "mortel, funeste",
+     "cat": "adjectif",
+     "note": "imprime : سبب أمراض مهلكة"
+    },
+    {
+     "ar": "المَحَلّاتُ",
+     "fr": "les magasins",
+     "cat": "pluriel",
+     "note": "singulier : مَحَلٌّ ; imprime : وهذه المحلات"
+    },
+    {
+     "ar": "الحَسَدُ",
+     "fr": "la jalousie, l'envie",
+     "cat": "nom",
+     "note": "hadith cite (non recopie) ; exercice"
+    },
+    {
+     "ar": "الطُّرُقاتُ",
+     "fr": "les rues (pluriel du pluriel)",
+     "cat": "pluriel",
+     "note": "imprime : طريق ، طرق ، طرقات"
+    },
+    {
+     "ar": "مُحْدَثاتُ الأُمُورِ",
+     "fr": "les innovations (dans la religion)",
+     "cat": "expression",
+     "note": "hadith cite (non recopie)"
+    },
+    {
+     "ar": "السُّفُورُ",
+     "fr": "le fait de se devoiler",
+     "cat": "nom",
+     "note": "exercice : السفور / يا أخواتي"
+    },
+    {
+     "ar": "النَّمِيمَةُ",
+     "fr": "la medisance qui seme la discorde",
+     "cat": "nom",
+     "note": "exercice"
+    },
+    {
+     "ar": "الحافِلَةُ",
+     "fr": "l'autobus",
+     "cat": "nom",
+     "note": "exercice : النزول من الحافلة وهي تسير"
+    },
+    {
+     "ar": "التَّبَرُّجُ",
+     "fr": "l'exhibition (de sa parure)",
+     "cat": "nom",
+     "note": "exercice"
+    },
+    {
+     "ar": "البِدْعَةُ",
+     "fr": "l'innovation blamable",
+     "cat": "nom",
+     "note": "exercice : البدعة / أيها المسلمون"
+    },
+    {
+     "ar": "ما الكافَّةُ",
+     "fr": "le « ma » qui annule l'action (de inna)",
+     "cat": "expression",
+     "note": "imprime : وتسمى هذه (ما الكافة) لأنها تكف (إن) عن العمل"
+    },
+    {
+     "ar": "ما الزّائِدَةُ",
+     "fr": "le « ma » explicatif",
+     "cat": "expression",
+     "note": "imprime : اتصلت بها ما الزائدة"
+    },
+    {
+     "ar": "التَّعْيِينُ",
+     "fr": "la determination, la restriction",
+     "cat": "nom",
+     "note": "imprime : تفيد (إنما) التعيين"
+    },
+    {
+     "ar": "مُهَنْدِسٌ",
+     "fr": "ingenieur",
+     "cat": "nom",
+     "note": "imprime : إنما هو مهندس"
+    },
+    {
+     "ar": "جَوابُ القَسَمِ",
+     "fr": "la reponse du serment",
+     "cat": "expression",
+     "note": "imprime : هنا (فرحت كثيرا) جواب القسم"
+    },
+    {
+     "ar": "مُثْبَتٌ",
+     "fr": "affirmatif",
+     "cat": "adjectif",
+     "note": "imprime : جملة فعلية مثبتة"
+    },
+    {
+     "ar": "مُصَدَّرٌ بِ",
+     "fr": "qui commence par",
+     "cat": "adjectif",
+     "note": "imprime : مصدرة بفعل ماض"
+    },
+    {
+     "ar": "الجَوُّ",
+     "fr": "le temps (meteo), l'air",
+     "cat": "nom",
+     "note": "imprime : الجو معتدل"
+    },
+    {
+     "ar": "مُعْتَدِلٌ",
+     "fr": "doux, tempere",
+     "cat": "adjectif",
+     "note": "imprime"
+    },
+    {
+     "ar": "مُتْعَبٌ",
+     "fr": "fatigue",
+     "cat": "adjectif",
+     "note": "imprime : نحن متعبون"
+    },
+    {
+     "ar": "عَلَى غِرارِ",
+     "fr": "sur le modele de",
+     "cat": "expression",
+     "note": "consigne : أجب عن الأسئلة الآتية على غرارها"
+    },
+    {
+     "ar": "زُكامٌ",
+     "fr": "rhume",
+     "cat": "nom",
+     "note": "exercice des maladies"
+    },
+    {
+     "ar": "مَغْصٌ",
+     "fr": "colique, crampe d'estomac",
+     "cat": "nom",
+     "note": "exercice"
+    },
+    {
+     "ar": "سُعالٌ",
+     "fr": "toux",
+     "cat": "nom",
+     "note": "exercice"
+    },
+    {
+     "ar": "إِسْهالٌ",
+     "fr": "diarrhee",
+     "cat": "nom",
+     "note": "exercice"
+    },
+    {
+     "ar": "دُوارٌ",
+     "fr": "vertige",
+     "cat": "nom",
+     "note": "exercice"
+    },
+    {
+     "ar": "نَفِدَ",
+     "fr": "il s'est epuise",
+     "cat": "verbe",
+     "note": "exercice : masdar sur فعال"
+    },
+    {
+     "ar": "ضَلَّ",
+     "fr": "il s'est egare",
+     "cat": "verbe",
+     "note": "exercice : masdar sur فعال"
+    },
+    {
+     "ar": "جَمْعُ الجَمْعِ",
+     "fr": "le pluriel du pluriel",
+     "cat": "expression",
+     "note": "imprime"
+    },
+    {
+     "ar": "أَماكِنُ",
+     "fr": "lieux (pluriel du pluriel)",
+     "cat": "pluriel",
+     "note": "imprime : مكان ، أمكنة ، أماكن"
+    },
+    {
+     "ar": "أَساوِرُ",
+     "fr": "bracelets (pluriel du pluriel)",
+     "cat": "pluriel",
+     "note": "imprime : سوار ، أسورة ، أساور"
+    },
+    {
+     "ar": "أَوانٍ",
+     "fr": "recipients (pluriel du pluriel)",
+     "cat": "pluriel",
+     "note": "imprime : إناء ، آنية ، أوان"
+    },
+    {
+     "ar": "أَيادٍ",
+     "fr": "mains ; bienfaits (pluriel du pluriel)",
+     "cat": "pluriel",
+     "note": "imprime : يد ، أيد ، أياد"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "questions sur le texte (pdf p. 3)",
+     "items": 4
+    },
+    {
+     "n": 2,
+     "type": "distinguer l'intransitif du transitif (pdf p. 4)",
+     "items": 13
+    },
+    {
+     "n": 3,
+     "type": "employer chaque verbe tel quel puis avec le hamza de transitivite (pdf p. 5)",
+     "items": 7
+    },
+    {
+     "n": 4,
+     "type": "employer chaque verbe tel quel puis a la forme فعّل (pdf p. 5)",
+     "items": 5
+    },
+    {
+     "n": 5,
+     "type": "dire comment les verbes soulignes ont ete rendus transitifs (pdf p. 5-6)",
+     "items": 12
+    },
+    {
+     "n": 6,
+     "type": "deux exercices oraux avec « أرني » (pdf p. 7)",
+     "items": 2
+    },
+    {
+     "n": 7,
+     "type": "former des mises en garde avec 7 mots (pdf p. 8)",
+     "items": 7
+    },
+    {
+     "n": 8,
+     "type": "faire de chaque phrase la reponse d'un serment (pdf p. 9)",
+     "items": 3
+    },
+    {
+     "n": 9,
+     "type": "introduire « أمسى » dans les phrases (pdf p. 9)",
+     "items": 3
+    },
+    {
+     "n": 10,
+     "type": "analyser « إن بي صداعا شديدا » puis repondre avec les noms de maladies (pdf p. 9)",
+     "items": 7
+    },
+    {
+     "n": 11,
+     "type": "nom d'action sur فَعال de 4 verbes (pdf p. 9)",
+     "items": 4
+    },
+    {
+     "n": 12,
+     "type": "employer 6 mots dans des phrases (pdf p. 10)",
+     "items": 6
+    },
+    {
+     "n": 13,
+     "type": "exercice oral : « وما أدراك أنه... ؟ » (pdf p. 10)",
+     "items": 1
+    }
+   ],
+   "a_verifier": [
+    "pdf p. 2 : vers de poesie recite par 'Amr ; non recopie (ancien, mais on ne recopie pas les exemples)",
+    "versets et hadiths cites dans les exemples (Al-Hujurat 12, An-Nahl 78, Al-Furqan 19, An-Naml 12, Ta-Ha 56, Ghafir 13, Al-Baqara 260 et 49, Luqman 11, Fussilat 29, Al-A'raf 40 et 127, Al-Humaza 2, Yusuf 23, Saba' 19, At-Tawba 60 et 18) ; un exemple coranique sans reference imprimee ; non recopies",
+    "NOTE (lecture generale ; les points precis du Tome 4 ont ete verifies a part) : scan de resolution moyenne : quelques voyelles a confirmer au zoom"
+   ]
+  }
+ ]
+}

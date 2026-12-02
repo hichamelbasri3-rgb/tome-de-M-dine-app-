@@ -1,0 +1,849 @@
+{
+ "_description": "Lecture T2, unite 5 (pdf 48-56) : le pelerinage (dialogue), l'Aid al-Adha (texte), exercices ecrits. Versets et hadith non recopies ; mots releves a titre de vocabulaire (marques). Pas de corriges imprimes ; les participes actifs de l'exercice 2 de la lecon 1 sont ajoutes par moi.",
+ "fiches": [
+  {
+   "id": "T2-LECT-U5-L1",
+   "livre": "T2 lecture",
+   "unite": "5.1",
+   "titre_ar": "الحَجُّ",
+   "titre_fr": "Le pelerinage",
+   "pages_pdf": [
+    48,
+    51
+   ],
+   "forme": "dialogue entre Muhammad et son pere sur les vetements du pelerin, la recompense du pelerinage et ses quatre piliers + 4 exercices ; la lecon commence en bas de pdf p. 48 (titre 'الوحدة الخامسة')",
+   "notions": [
+    "le pelerinage : vetements blancs d'ihram, mois de Dhu al-Hijja, recompense du hajj accepte (mots du hadith releves seulement), quatre piliers du hajj : l'ihram, la station a Arafat, le tawaf al-ifada, le sa'y entre Safa et Marwa",
+    "question avec لِمَ + present : لِمَ يَلْبَسُ هَذا الرَّجُلُ هَذِهِ المَلابِسَ البَيْضاءَ ؟",
+    "voeu : أَتَمَنَّى أَنْ أَحُجَّ العامَ القادِمَ — إِنْ شاءَ اللهُ ; interpellation du fils : يا بُنَيَّ",
+    "participe actif a la place du verbe : مُحَمَّدٌ ذَهَبَ لِلْحَجِّ -> مُحَمَّدٌ ذاهِبٌ لِلْحَجِّ",
+    "obligation avec عَلَى + sujet + أَنْ + subjonctif : عَلَى الحُجّاجِ أَنْ يَلْبَسُوا ثِيابَ الإِحْرامِ (modele puis 5 phrases avec changement des voyelles)",
+    "types d'exercices : repondre, transformer un verbe en participe actif, transformer en 'عَلَى ... أَنْ', construire une phrase avec أَتَمَنَّى أَنْ + 3 mots"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "مُحَمَّدٌ",
+     "fr": "Muhammad (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "لِمَ",
+     "fr": "pourquoi ?",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "يَلْبَسُ",
+     "fr": "il porte (un vetement)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الرَّجُلُ",
+     "fr": "l'homme",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَلابِسُ",
+     "fr": "vetements",
+     "cat": "pluriel"
+    },
+    {
+     "ar": "البَيْضاءُ",
+     "fr": "les blanches (feminin)",
+     "cat": "adjectif",
+     "note": "masculin : أَبْيَضُ ; imprime : البَيْضاءَ"
+    },
+    {
+     "ar": "ذاهِبٌ",
+     "fr": "qui va",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "الحَجُّ",
+     "fr": "le pelerinage",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَلابِسُ الإِحْرامِ",
+     "fr": "les vetements d'ihram",
+     "cat": "expression"
+    },
+    {
+     "ar": "إِحْرامٌ",
+     "fr": "ihram (etat de sacralisation)",
+     "cat": "nom"
+    },
+    {
+     "ar": "شَهْرُ ذِي الحِجَّةِ",
+     "fr": "le mois de Dhu al-Hijja",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أَجْرٌ",
+     "fr": "recompense",
+     "cat": "nom"
+    },
+    {
+     "ar": "عَظِيمٌ",
+     "fr": "grand",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "المَبْرُورُ",
+     "fr": "accepte (se dit du pelerinage)",
+     "cat": "adjectif",
+     "note": "hadith ; mots releves seulement"
+    },
+    {
+     "ar": "جَزاءٌ",
+     "fr": "retribution",
+     "cat": "nom",
+     "note": "hadith ; mot releve seulement"
+    },
+    {
+     "ar": "الجَنَّةُ",
+     "fr": "le paradis",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَرْكانُ الحَجِّ",
+     "fr": "les piliers du pelerinage",
+     "cat": "expression"
+    },
+    {
+     "ar": "الوُقُوفُ بِعَرَفَةَ",
+     "fr": "la station a Arafat",
+     "cat": "expression"
+    },
+    {
+     "ar": "عَرَفَةُ",
+     "fr": "Arafat",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "طَوافُ الإِفاضَةِ",
+     "fr": "le tawaf al-ifada",
+     "cat": "expression"
+    },
+    {
+     "ar": "السَّعْيُ بَيْنَ الصَّفا وَالمَرْوَةِ",
+     "fr": "le sa'y entre Safa et Marwa",
+     "cat": "expression"
+    },
+    {
+     "ar": "الصَّفا",
+     "fr": "Safa (colline)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "المَرْوَةُ",
+     "fr": "Marwa (colline)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أَتَمَنَّى",
+     "fr": "je souhaite",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَحُجُّ",
+     "fr": "j'accomplis le pelerinage",
+     "cat": "verbe"
+    },
+    {
+     "ar": "العامُ القادِمُ",
+     "fr": "l'annee prochaine",
+     "cat": "expression"
+    },
+    {
+     "ar": "يا بُنَيَّ",
+     "fr": "mon petit (mon fils)",
+     "cat": "expression",
+     "note": "imprime : يا بُنَيَّ"
+    },
+    {
+     "ar": "الحاجُّ",
+     "fr": "le pelerin",
+     "cat": "nom"
+    },
+    {
+     "ar": "الحُجّاجُ",
+     "fr": "les pelerins",
+     "cat": "pluriel",
+     "note": "singulier : حاجٌّ"
+    },
+    {
+     "ar": "ثِيابُ الإِحْرامِ",
+     "fr": "vetements d'ihram",
+     "cat": "expression",
+     "note": "forme imprimee : مَلابِسَ الإِحْرامِ"
+    },
+    {
+     "ar": "حَسَنٌ",
+     "fr": "Hasan (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "جَلَسَ",
+     "fr": "il s'est assis",
+     "cat": "verbe",
+     "note": "participe : جالِسٌ (ajoute par moi)"
+    },
+    {
+     "ar": "الكُرْسِيُّ",
+     "fr": "la chaise",
+     "cat": "nom"
+    },
+    {
+     "ar": "خَرَجَ",
+     "fr": "il est sorti",
+     "cat": "verbe",
+     "note": "participe : خارِجٌ (ajoute par moi)"
+    },
+    {
+     "ar": "نامَ",
+     "fr": "il a dormi",
+     "cat": "verbe",
+     "note": "participe : نائِمٌ (ajoute par moi)"
+    },
+    {
+     "ar": "نَزَلَ",
+     "fr": "il est descendu",
+     "cat": "verbe",
+     "note": "participe : نازِلٌ (ajoute par moi)"
+    },
+    {
+     "ar": "الفُنْدُقُ",
+     "fr": "l'hotel",
+     "cat": "nom"
+    },
+    {
+     "ar": "رَجَعَ",
+     "fr": "il est revenu",
+     "cat": "verbe",
+     "note": "participe : راجِعٌ (ajoute par moi)"
+    },
+    {
+     "ar": "يَطُوفُونَ",
+     "fr": "ils font le tour",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الكَعْبَةُ",
+     "fr": "la Kaaba",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "يَحْضُرُونَ",
+     "fr": "ils assistent",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَتْرُكُونَ",
+     "fr": "ils laissent",
+     "cat": "verbe"
+    },
+    {
+     "ar": "خارِجَ",
+     "fr": "a l'exterieur de",
+     "cat": "preposition"
+    },
+    {
+     "ar": "قاعَةٌ",
+     "fr": "salle",
+     "cat": "nom"
+    },
+    {
+     "ar": "الامْتِحانُ",
+     "fr": "l'examen",
+     "cat": "nom"
+    },
+    {
+     "ar": "الواجِباتُ",
+     "fr": "les devoirs",
+     "cat": "pluriel",
+     "note": "singulier : واجِبٌ ; imprime : الوَاجِباتِ"
+    },
+    {
+     "ar": "المُسافِرُونَ",
+     "fr": "les voyageurs",
+     "cat": "pluriel",
+     "note": "singulier : مُسافِرٌ"
+    },
+    {
+     "ar": "المَطارُ",
+     "fr": "l'aeroport",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُبَكِّرِينَ",
+     "fr": "tot (pluriel)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "أَنْجَحُ",
+     "fr": "je reussis",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الرِّياضُ",
+     "fr": "Riyad",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الخَيْرُ",
+     "fr": "le bien",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَفْعَلُ",
+     "fr": "je fais",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَزُورُ",
+     "fr": "je rends visite",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَلْعَبُ",
+     "fr": "je joue",
+     "cat": "verbe"
+    },
+    {
+     "ar": "كُرَةُ القَدَمِ",
+     "fr": "le football",
+     "cat": "expression"
+    },
+    {
+     "ar": "هَذِهِ السَّنَةُ",
+     "fr": "cette annee",
+     "cat": "expression",
+     "note": "imprime : هَذِهِ السَّنَةَ"
+    },
+    {
+     "ar": "ماذا يَتَمَنَّى",
+     "fr": "que souhaite-t-il ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "هَلْ تَحُجُّ هَذِهِ السَّنَةَ",
+     "fr": "pelerines-tu cette annee ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "ما أَجْرُ الحَجِّ المَبْرُورِ",
+     "fr": "quelle est la recompense du hajj accepte ?",
+     "cat": "expression"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "repondre en phrase complete a 5 questions sur le dialogue (pdf p. 49)",
+     "items": 5
+    },
+    {
+     "n": 2,
+     "type": "transformer le verbe en participe actif selon le modele (محمد ذهب للحج -> محمد ذاهب للحج) ; 5 phrases (pdf pp. 49-50)",
+     "items": 5
+    },
+    {
+     "n": 3,
+     "type": "transformer avec 'على ... أن' selon le modele (الحجاج يلبسون ملابس الإحرام -> على الحجاج أن يلبسوا ملابس الإحرام) ; 5 phrases (pdf p. 50)",
+     "items": 5
+    },
+    {
+     "n": 4,
+     "type": "construire une phrase avec trois mots (modele : أنا / أحج / هذه السنة -> أتمنى أن أحج هذه السنة) ; 5 items (pdf pp. 50-51)",
+     "items": 5
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : dialogue lu a 100 dpi sans zoom ; la fin du dialogue passe sur la page 49 (3 repliques)",
+    "exercice 2 : les 5 phrases partent de 'حسن جلس', 'الطالب خرج', 'أنس نام', 'خالد نزل', 'حامد رجع' ; participes non imprimes",
+    "note de bas de page de la page 51 : reference a un recueil de hadiths ; non recopiee"
+   ]
+  },
+  {
+   "id": "T2-LECT-U5-L2",
+   "livre": "T2 lecture",
+   "unite": "5.2",
+   "titre_ar": "عِيدُ الأَضْحَى المُبارَكُ",
+   "titre_fr": "L'Aid al-Adha beni",
+   "pages_pdf": [
+    52,
+    54
+   ],
+   "forme": "texte de lecture (un paragraphe) sur la fete du sacrifice et l'histoire d'Ibrahim et d'Ismael, avec deux citations coraniques (non recopiees) + 4 exercices ; la lecon commence en haut de pdf p. 52 et se termine en haut de pdf p. 54 ; 'الدرس الثالث' commence plus bas sur cette page",
+   "notions": [
+    "l'Aid al-Adha vient apres le pelerinage ; recit : Ibrahim recoit l'ordre de sacrifier son fils unique ; il obeit, le fils aussi ; Allah le rachete par un grand belier ; les musulmans ont pour tradition de sacrifier chaque annee en memoire de cet evenement",
+    "mots du recit : فَدَى (il a rachete), اسْتَجابَ (il a repondu), اخْتِباراً (comme epreuve), كَبْشٌ (belier), يُمْسِكُ (il tenait), بَدَلاً مِنْ (a la place de)",
+    "forme verbale X (اسْتَفْعَلَ) : اسْتَجابَ لِـ + nom : اسْتَجابَ الأَبُ وَالابْنُ لِأَمْرِ اللهِ",
+    "verbe a plusieurs prepositions : يَنُوبُ عَنْ, تُرِيدُ مِنْ, يَسْتَجِيبُ لِـ ; completer par لِـ, عَنْ, بِـ, مِنْ",
+    "regles d'ecriture de la hamza (observation, pdf p. 54) : hamza de coupure en tete de mot (أَمَرَ, إِلَى, إِنْ, أَيْضاً), hamza sur la ligne ou sur un support (إِسْماعِيل, إِبْراهِيم) ; hamza de liaison dans اِسْتَجابَ, اِبْنٌ ; on ecrit la hamza sur alif en debut de mot, differemment selon la voyelle",
+    "types d'exercices : vrai ou faux, repondre, completer par la preposition qui convient, observer l'ecriture de la hamza dans une serie de mots"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "يَجِيءُ",
+     "fr": "il vient",
+     "cat": "verbe",
+     "note": "imprime : يَجِيءُ عِيدُ الفِطْرِ"
+    },
+    {
+     "ar": "عِبادَةٌ",
+     "fr": "acte d'adoration",
+     "cat": "nom"
+    },
+    {
+     "ar": "عِبادَةٌ عَظِيمَةٌ",
+     "fr": "un grand acte d'adoration",
+     "cat": "expression"
+    },
+    {
+     "ar": "فَدَى",
+     "fr": "il a rachete",
+     "cat": "verbe"
+    },
+    {
+     "ar": "إِسْماعِيلُ",
+     "fr": "Ismael (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الذَّبْحُ",
+     "fr": "l'egorgement, le sacrifice",
+     "cat": "nom",
+     "note": "imprime : الذَّبْحِ"
+    },
+    {
+     "ar": "قِصَّةٌ",
+     "fr": "histoire",
+     "cat": "nom"
+    },
+    {
+     "ar": "ابْنٌ وَحِيدٌ",
+     "fr": "un fils unique",
+     "cat": "expression"
+    },
+    {
+     "ar": "اخْتِبارٌ",
+     "fr": "epreuve, test",
+     "cat": "nom",
+     "note": "imprime : اخْتِباراً"
+    },
+    {
+     "ar": "قُوَّةٌ",
+     "fr": "force",
+     "cat": "nom"
+    },
+    {
+     "ar": "إِيمانٌ",
+     "fr": "foi",
+     "cat": "nom",
+     "note": "imprime : إِيمانِهِ"
+    },
+    {
+     "ar": "اسْتَجابَ",
+     "fr": "il a repondu favorablement",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَبُو الأَنْبِياءِ",
+     "fr": "le pere des prophetes",
+     "cat": "expression"
+    },
+    {
+     "ar": "لِأَمْرِ رَبِّهِ",
+     "fr": "a l'ordre de son Seigneur",
+     "cat": "expression"
+    },
+    {
+     "ar": "رَبٌّ",
+     "fr": "Seigneur",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَخَذَ",
+     "fr": "il a pris",
+     "cat": "verbe"
+    },
+    {
+     "ar": "بَعِيداً",
+     "fr": "loin",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "لِيَذْبَحَهُ",
+     "fr": "pour l'egorger",
+     "cat": "expression"
+    },
+    {
+     "ar": "المُؤْمِنُ",
+     "fr": "le croyant",
+     "cat": "nom"
+    },
+    {
+     "ar": "البارُّ",
+     "fr": "pieux envers ses parents",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "أَيْضاً",
+     "fr": "aussi",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "أَرادَ",
+     "fr": "il a voulu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَرْسَلَ",
+     "fr": "il a envoye",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مَلَكٌ",
+     "fr": "ange",
+     "cat": "nom",
+     "note": "imprime : مَلَكاً"
+    },
+    {
+     "ar": "يُمْسِكُ",
+     "fr": "il tient",
+     "cat": "verbe"
+    },
+    {
+     "ar": "كَبْشٌ",
+     "fr": "belier",
+     "cat": "nom"
+    },
+    {
+     "ar": "لِيُذْبَحَ",
+     "fr": "pour etre sacrifie",
+     "cat": "expression"
+    },
+    {
+     "ar": "بَدَلاً مِنْ",
+     "fr": "a la place de",
+     "cat": "expression"
+    },
+    {
+     "ar": "سُنَّةٌ",
+     "fr": "tradition",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَمَرَ",
+     "fr": "il a ordonne",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَنْ يَجْعَلُوا",
+     "fr": "de faire de",
+     "cat": "expression"
+    },
+    {
+     "ar": "يا أَبَتِ",
+     "fr": "o mon pere",
+     "cat": "expression",
+     "note": "verset ; mot releve seulement"
+    },
+    {
+     "ar": "الصّابِرِينَ",
+     "fr": "les patients",
+     "cat": "pluriel",
+     "note": "verset ; mot releve seulement"
+    },
+    {
+     "ar": "فَصَلِّ",
+     "fr": "prie",
+     "cat": "verbe",
+     "note": "verset ; mot releve seulement"
+    },
+    {
+     "ar": "وَانْحَرْ",
+     "fr": "et sacrifie",
+     "cat": "verbe",
+     "note": "verset ; mot releve seulement"
+    },
+    {
+     "ar": "يُسَمَّى",
+     "fr": "il est appele",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَنُوبُ",
+     "fr": "il remplace",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الوَكِيلُ",
+     "fr": "le vice-directeur, le representant",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُدِيرُ",
+     "fr": "le directeur",
+     "cat": "nom"
+    },
+    {
+     "ar": "الهَمْزَةُ",
+     "fr": "la hamza",
+     "cat": "nom"
+    },
+    {
+     "ar": "كِتابَةُ الهَمْزَةِ",
+     "fr": "l'ecriture de la hamza",
+     "cat": "expression"
+    },
+    {
+     "ar": "نُطْقٌ",
+     "fr": "prononciation",
+     "cat": "nom",
+     "note": "imprime : نُطْقَها"
+    },
+    {
+     "ar": "أَبٌ",
+     "fr": "pere",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَمَرَ اللهُ",
+     "fr": "Allah a ordonne",
+     "cat": "expression"
+    },
+    {
+     "ar": "إِلى",
+     "fr": "vers",
+     "cat": "preposition"
+    },
+    {
+     "ar": "إِنْ",
+     "fr": "si",
+     "cat": "particule"
+    },
+    {
+     "ar": "إِلّا",
+     "fr": "sauf",
+     "cat": "particule"
+    },
+    {
+     "ar": "أَنْ",
+     "fr": "que (subjonctif)",
+     "cat": "particule"
+    },
+    {
+     "ar": "ذَبَحَ",
+     "fr": "il a egorge",
+     "cat": "verbe"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "dire 'صحيح' ou 'خطأ' pour 4 phrases sur le texte (pdf pp. 52-53)",
+     "items": 4
+    },
+    {
+     "n": 2,
+     "type": "repondre en phrase complete a 4 questions sur le texte (pdf p. 53)",
+     "items": 4
+    },
+    {
+     "n": 3,
+     "type": "completer 4 phrases avec une preposition parmi لِـ, عَنْ, بِـ, مِنْ (pdf p. 53)",
+     "items": 4
+    },
+    {
+     "n": 4,
+     "type": "observation : ecriture et prononciation de la hamza avec une serie de mots (إسماعيل, إبراهيم, أرسل, أب, أمر, أن, إلى, أيضا, إن, إلا) et 4 phrases a observer (pdf p. 54)",
+     "items": 10
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : texte lu a 100 dpi sans zoom ; le texte contient deux citations coraniques non recopiees (notes (1) et (2) en bas de pdf p. 51 renvoient aux references)",
+    "exercice 4 : la serie de mots 'إسماعيل - إبراهيم - أرسل - أب - أمر - أن - إلى - أيضا - إن - إلا' sert d'observation ; 3 phrases d'illustration sont imprimees (dont deux citations)",
+    "exercice 3, mots a placer : لـ, عن, بـ, من (colonne a gauche de la page 53)"
+   ]
+  },
+  {
+   "id": "T2-LECT-U5-L3",
+   "livre": "T2 lecture",
+   "unite": "5.3",
+   "titre_ar": "التَّدْرِيباتُ الكِتابِيَّةُ",
+   "titre_fr": "Exercices ecrits (unite 5)",
+   "pages_pdf": [
+    54,
+    56
+   ],
+   "forme": "4 exercices ecrits : completer, ordonner des mots, construire des phrases, remettre dans l'ordre 7 phrases pour reconstituer le recit du rachat ; commence en bas de pdf p. 54 ; l'unite 6 commence a la page 57",
+   "notions": [
+    "completer avec un mot de la liste : شاءَ, أَطُوفَ, يَدْخُلُوا, اسْتَجَبْتُ, الإِفاضَةِ (5 phrases ; une phrase a deux blancs)",
+    "ordonner des mots de 4 lignes pour former une phrase utile",
+    "construire une phrase avec chaque paire de mots (5 paires)",
+    "remettre dans l'ordre 7 phrases du recit du rachat (قِصَّةُ الفِداءِ) et les recopier"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "شاءَ",
+     "fr": "il a voulu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَطُوفَ",
+     "fr": "que je fasse le tour",
+     "cat": "verbe",
+     "note": "forme du subjonctif ; imprime sans voyelles dans la liste"
+    },
+    {
+     "ar": "يَدْخُلُوا",
+     "fr": "qu'ils entrent",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اسْتَجَبْتُ",
+     "fr": "j'ai repondu favorablement",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الإِفاضَةُ",
+     "fr": "l'ifada (affluence depuis Arafat)",
+     "cat": "nom"
+    },
+    {
+     "ar": "هَلْ أَنْتَ ذاهِبٌ إِلَى السُّوقِ",
+     "fr": "vas-tu au marche ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "ذِبْحٌ",
+     "fr": "sacrifice, victime",
+     "cat": "nom",
+     "note": "imprime : ذِبْحاً, ذِبْحٌ"
+    },
+    {
+     "ar": "عَظِيمٌ",
+     "fr": "grand",
+     "cat": "adjectif",
+     "note": "imprime : عَظِيماً"
+    },
+    {
+     "ar": "اللهُ سُبْحانَهُ وَتَعالَى",
+     "fr": "Allah, glorifie et exalte",
+     "cat": "expression"
+    },
+    {
+     "ar": "الحَجُّ المَبْرُورُ",
+     "fr": "le pelerinage accepte",
+     "cat": "expression"
+    },
+    {
+     "ar": "فَدَى",
+     "fr": "il a rachete",
+     "cat": "verbe"
+    },
+    {
+     "ar": "ذِبْحٌ عَظِيمٌ",
+     "fr": "un grand sacrifice",
+     "cat": "expression"
+    },
+    {
+     "ar": "عِيدُ الأَضْحَى",
+     "fr": "la fete du sacrifice",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "عِبادَةُ الحَجِّ",
+     "fr": "l'adoration du pelerinage",
+     "cat": "expression"
+    },
+    {
+     "ar": "عِنْدَما",
+     "fr": "lorsque",
+     "cat": "conjonction"
+    },
+    {
+     "ar": "ذَبْحٌ",
+     "fr": "egorgement",
+     "cat": "nom",
+     "note": "imprime : ذَبْحِ"
+    },
+    {
+     "ar": "الكَبْشُ",
+     "fr": "le belier",
+     "cat": "nom"
+    },
+    {
+     "ar": "ابْنٌ",
+     "fr": "fils",
+     "cat": "nom"
+    },
+    {
+     "ar": "الوَحِيدُ",
+     "fr": "l'unique",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "المَلَكُ",
+     "fr": "l'ange",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَخْبَرَ",
+     "fr": "il a informe",
+     "cat": "verbe",
+     "note": "imprime : أَخْبَرَ ابْنَهُ"
+    },
+    {
+     "ar": "ذَهَبَ",
+     "fr": "il est alle",
+     "cat": "verbe"
+    },
+    {
+     "ar": "بَعِيداً",
+     "fr": "loin",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "ذَبَحَ",
+     "fr": "il a egorge",
+     "cat": "verbe"
+    },
+    {
+     "ar": "ذلِكَ",
+     "fr": "cela",
+     "cat": "demonstratif"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "completer 5 phrases avec un mot de la liste (pdf pp. 54-55)",
+     "items": 5
+    },
+    {
+     "n": 2,
+     "type": "ordonner les mots de 4 lignes pour former une phrase utile (pdf p. 55)",
+     "items": 4
+    },
+    {
+     "n": 3,
+     "type": "former une phrase avec chacune des 5 paires de mots (الحج / المبرور ; الحج / أركان ; عيد / الأضحى ; استجاب / أيضا ; فدى / ذبح) (pdf p. 55)",
+     "items": 5
+    },
+    {
+     "n": 4,
+     "type": "remettre dans l'ordre 7 phrases pour former le recit du rachat et les recopier (pdf p. 56)",
+     "items": 7
+    }
+   ],
+   "a_verifier": [
+    "exercice 1 : la liste de 5 mots est dans la colonne de gauche ; l'item 5 comporte la liste complete 'الإفاضة'",
+    "exercice 4 : les 7 phrases sont imprimees en desordre ; l'ordre correct n'est pas imprime",
+    "'فَدَى / ذِبْحٌ' : formes imprimees avec voyelles partielles"
+   ]
+  }
+ ]
+}

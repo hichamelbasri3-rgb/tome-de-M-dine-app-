@@ -1,0 +1,1040 @@
+{
+  "_description": "Livre « grammaire » du Tome 3, pdf 80-88 : lecon 11 (dialogue de classe avec l'arrivee d'un nouvel eleve ; le sujet et le predicat de la phrase nominale : « المبتدأ والخبر » ; deux tableaux d'analyse de la page imprimee 94-95). Le numero imprime vaut pdf + 7. Le dialogue n'est pas recopie : il est resume en francais ; les phrases d'exemple (y compris celles des tableaux) ne sont pas recopiees ; les versets (references Al-Baqara 184 et Al-Baqara 237) ne sont pas recopies ; seuls des mots isoles sont releves. Les corriges ne sont pas imprimes ; toute reponse attendue ajoutee par moi est marquee « (de moi) ». Voyelles : textes partiellement voyelles ; voyelles imprimees reprises, voyelles non imprimees ajoutees par moi.",
+  "fiches": [
+    {
+      "id": "T3-GRAM-L11",
+      "livre": "T3 grammaire",
+      "unite": "11",
+      "titre_ar": "الدَّرْسُ الحادِي عَشَرَ : المُبْتَدَأُ وَالخَبَرُ",
+      "titre_fr": "Lecon 11 : le sujet (mubtada') et le predicat (khabar) de la phrase nominale",
+      "pages_pdf": [
+        80,
+        88
+      ],
+      "forme": "dialogue de classe (pdf 80-81) : des eleves absents, une question d'un eleve, un eleve qui apporte une boite, l'arrivee d'un nouvel eleve britannique ; quatre questions (pdf 81) ; un expose en deux parties : « من أحكام المبتدأ » (quatre points + deux notes de bas de page, pdf 82-84) et « من أحكام الخبر » (types, accord ; pdf 84-85) ; huit exercices (pdf 85-86) ; deux tableaux de synthese d'analyse (pdf 87-88)",
+      "notions": [
+        "resume du dialogue : l'enseignant constate que peu d'etudiants sont presents, on lui dit qui est absent, malade, chez le directeur ou aux toilettes ; deux etudiants entrent ; l'un demande s'il doit aller au club sportif ou rester, l'enseignant lui dit que rester est preferable et qu'il ira a la recreation ; un autre entre avec une boite de craies ; le surveillant presente un nouvel etudiant, Munir, qui salue et repond qu'il est britannique, qu'il a appris l'arabe dans une ecole islamique de son pays et qu'il y a de nombreuses ecoles islamiques en Grande-Bretagne",
+        "definition imprimee : le sujet (« المبتدأ ») est le nom dont on parle ; le predicat (« الخبر ») est l'enonce qui complete le sens ; modele : « القمر جميل » : « القمر » est sujet et « جميل » predicat ; le sujet et le predicat sont au nominatif",
+        "types de sujet (« أنواع المبتدأ ») : le sujet est soit un nom explicite (modeles : « الله ربنا », « القراءة مفيدة », « الجلوس هنا ممنوع », « نحن طلاب »), soit un infinitif interprete (« أن » + verbe ; modeles : deux versets, Al-Baqara 184 et 237, non recopies)",
+        "determination du sujet : le principe est que le sujet soit defini (modeles imprimes soulignes : « محمد رسول الله », « أنا مدرس », « هذا مسجد », « الذي يعبد غير الله مشرك », « القرآن كتاب الله », « مفتاح الجنة الصلاة ») ; le sujet peut etre indefini sous conditions : (a) le predicat est une semi-phrase (« شبه جملة » : adverbe, preposition + nom) placee avant le sujet (modeles : « عندنا سيارة », « لي أخ ») ; (b) le sujet est un mot interrogatif (les mots interrogatifs sont des indefinis ; modeles : « ما بك ؟ », « من مريض ؟ », « كم طالباً في الفصل ؟ »)",
+        "ordre du sujet et du predicat : le principe est que le sujet precede le predicat (modele : « أنت مدرس ») ; l'inverse est permis (« أمدرس أنت ؟ ») ; le sujet doit preceder si c'est un mot interrogatif (« ما بك ؟ », « من مريض ؟ ») ; le predicat doit preceder si c'est un mot interrogatif (« ما اسمك ؟ », « كيف حالك ؟ »)",
+        "suppression du sujet (notes de bas de page imprimees en petits caracteres) : le sujet peut etre supprime s'il est connu : a qui demande « ما اسمك ؟ », on repond « حامد » c'est-a-dire « اسمي حامد » ; suppression du predicat : le predicat peut etre supprime s'il est connu : a qui demande « من فاهم ؟ », on repond « أنا » ; suppression des deux : si les deux sont connus, on dit « نعم » a qui demande « أطالب أنت ؟ »",
+        "types de predicat (« أنواع الخبر ») : le predicat est soit un mot simple (« مفرد », c'est-a-dire qui n'est pas une phrase), soit une phrase, soit une semi-phrase ; modele du mot simple : « المؤمن مرآة المؤمن » ; modeles de phrase : (a) phrase nominale (« ما اسمه » dans « المدير ما اسمه ؟ ») : elle est au cas de nominatif par sa fonction (« في محل رفع ») ; (b) phrase verbale (« خلقكم » dans « والله خلقكم ») : meme remarque",
+        "predicat semi-phrase (pdf 84-85) : adverbe (« تحت » dans « الجنة تحت ظلال السيوف ») : il est a l'accusatif et en position de nominatif ; preposition + nom (« لله » dans « الحمد لله ») : en position de nominatif",
+        "accord du predicat avec le sujet : (a) en nombre : singulier, duel, pluriel (modeles : « المدرس واقف », « الطلاب جالسون », « بابا الفصل مغلقان » et « نافذتاه مفتوحتان ») ; (b) en genre : masculin, feminin (modeles : « حامد مهندس », « زوجته طبيبة », « أبناهما تاجران », « بنتاهما مدرستان »)",
+        "tableau 1 (pdf 87, imprime 94) : « أحوال المبتدأ » : 7 phrases analysees selon quatre colonnes : le sujet, son statut defini/indefini, son rang (avance ou retarde) et la raison de son rang ; raisons imprimees : « هو الأصل » ; « هذا جائز » ; « لكون المبتدأ نكرة والخبر شبه جملة » ; « لكون المبتدأ اسم استفهام » ; « لكون الخبر اسم استفهام » ; la derniere phrase est celle d'un infinitif interprete (« لأن التقدير صيامكم خير لكم »)",
+        "tableau 2 (pdf 88, imprime 95) : « أحوال الخبر » : 5 phrases dont on donne le type de predicat : mot simple, semi-phrase d'adverbe, semi-phrase de preposition + nom, phrase nominale, phrase verbale",
+        "exercices : (1) mettre 10 mots en sujet ; (2) mettre 12 mots en predicat ; (3) utiliser le mot « المدرس » comme sujet de 5 phrases dont le predicat est : un mot simple, un adverbe, une preposition + nom, une phrase verbale, une phrase nominale ; (4) donner trois phrases a predicat adverbe ; (5) trois phrases a predicat preposition + nom ; (6) faire de 5 mots des sujets a predicat phrase nominale en s'aidant du mot entre parentheses ; (7) tirer de la lecon des exemples de phrases nominales dont le sujet est supprime ; (8) extraire de la lecon les sujets et predicats et donner le type de predicat"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "قَلِيلُونَ",
+          "fr": "peu nombreux",
+          "cat": "adjectif",
+          "note": "imprime : الطلاب قليلون"
+        },
+        {
+          "ar": "الآخَرُونَ",
+          "fr": "les autres",
+          "cat": "pluriel",
+          "note": "imprime avec voyelles : الآخَرُونَ"
+        },
+        {
+          "ar": "غائِبٌ",
+          "fr": "absent",
+          "cat": "adjectif",
+          "note": "imprime : عمر غائب"
+        },
+        {
+          "ar": "عُمَرُ",
+          "fr": "Umar (prenom)",
+          "cat": "nom propre",
+          "note": "imprime : عمر"
+        },
+        {
+          "ar": "المِرْحاضُ",
+          "fr": "les toilettes",
+          "cat": "nom",
+          "note": "imprime avec voyelles : المِرْحاضِ"
+        },
+        {
+          "ar": "غُرْفَةُ المُراقِبِ",
+          "fr": "le bureau du surveillant",
+          "cat": "expression",
+          "note": "imprime : غرفة المراقب"
+        },
+        {
+          "ar": "الزُّبَيْرُ",
+          "fr": "az-Zubayr (prenom)",
+          "cat": "nom propre",
+          "note": "imprime : والزبير"
+        },
+        {
+          "ar": "اسْتَأْذَنَ",
+          "fr": "il a demande la permission",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : اسْتَأْذَنَ المُدِيرَ"
+        },
+        {
+          "ar": "المُسْتَشْفَى",
+          "fr": "l'hopital",
+          "cat": "nom",
+          "note": "imprime : المستشفى"
+        },
+        {
+          "ar": "مَغَصٌ",
+          "fr": "colique",
+          "cat": "nom",
+          "note": "imprime avec voyelles : مَغَصٌ"
+        },
+        {
+          "ar": "مَقْعَدٌ",
+          "fr": "siege",
+          "cat": "nom",
+          "note": "duel : مَقْعَدانِ ; imprime avec voyelles : مَقْعَدَيْهِما"
+        },
+        {
+          "ar": "كَأَنَّكَ",
+          "fr": "on dirait que tu",
+          "cat": "particule",
+          "note": "imprime avec voyelles : كَأَنَّكَ تُرِيدُ"
+        },
+        {
+          "ar": "سُؤالٌ",
+          "fr": "question",
+          "cat": "nom",
+          "note": "imprime avec voyelles : سُؤالٌ"
+        },
+        {
+          "ar": "مَطْلُوبٌ",
+          "fr": "demande, attendu",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : مَطْلُوبٌ ; participe passif de « طَلَبَ »"
+        },
+        {
+          "ar": "النّادِي الرِّياضِيُّ",
+          "fr": "le club sportif",
+          "cat": "expression",
+          "note": "imprime avec voyelles : النّادِي الرِّياضِيِّ"
+        },
+        {
+          "ar": "الفُسْحَةُ",
+          "fr": "la recreation",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الفُسْحَةِ"
+        },
+        {
+          "ar": "عُلْبَةٌ",
+          "fr": "boite",
+          "cat": "nom",
+          "note": "imprime avec voyelles : عُلْبَةٌ"
+        },
+        {
+          "ar": "طَباشِيرُ",
+          "fr": "craie",
+          "cat": "nom",
+          "note": "imprime avec voyelles : طَباشِيرُ ; pluriel de forme : طَباشِيرُ"
+        },
+        {
+          "ar": "كَيْفَ حالُكَ",
+          "fr": "comment vas-tu ?",
+          "cat": "expression",
+          "note": "imprime avec voyelles : كَيْفَ حالُكَ ؟"
+        },
+        {
+          "ar": "بِخَيْرٍ",
+          "fr": "bien",
+          "cat": "expression",
+          "note": "imprime : بخير والحمد لله"
+        },
+        {
+          "ar": "مُنِيرٌ",
+          "fr": "Munir (prenom)",
+          "cat": "nom propre",
+          "note": "imprime avec voyelles : مُنِير"
+        },
+        {
+          "ar": "أَلْمانِيٌّ",
+          "fr": "allemand",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : أَأَلْمانِيٌّ أَنْتَ ؟"
+        },
+        {
+          "ar": "بِرَيْطانِيٌّ",
+          "fr": "britannique",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : بِرَيْطانِيٌّ"
+        },
+        {
+          "ar": "بِرَيْطانِيَةُ",
+          "fr": "la Grande-Bretagne",
+          "cat": "nom propre",
+          "note": "imprime avec voyelles : بِرَيْطانِيَةَ"
+        },
+        {
+          "ar": "دَرَسْتَ",
+          "fr": "tu as etudie",
+          "cat": "verbe",
+          "note": "imprime : أين درست اللغة العربية ؟"
+        },
+        {
+          "ar": "مَدْرَسَةٌ إِسْلامِيَّةٌ",
+          "fr": "ecole islamique",
+          "cat": "expression",
+          "note": "imprime avec voyelles : مَدْرَسَةٍ إِسْلامِيَّةٍ"
+        },
+        {
+          "ar": "كَمْ",
+          "fr": "combien",
+          "cat": "interrogatif",
+          "note": "imprime : كم مدرسة هناك ؟"
+        },
+        {
+          "ar": "هُناكَ",
+          "fr": "la-bas",
+          "cat": "adverbe",
+          "note": "imprime avec voyelles : هُناكَ"
+        },
+        {
+          "ar": "لا أَدْرِي بِالضَّبْطِ",
+          "fr": "je ne sais pas exactement",
+          "cat": "expression",
+          "note": "imprime avec voyelles : لا أَدْرِي بِالضَّبْطِ"
+        },
+        {
+          "ar": "المُبْتَدَأُ",
+          "fr": "le sujet de la phrase nominale",
+          "cat": "nom",
+          "note": "imprime avec voyelles : المُبْتَدَأُ"
+        },
+        {
+          "ar": "الخَبَرُ",
+          "fr": "le predicat",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الخَبَرُ"
+        },
+        {
+          "ar": "الفائِدَةُ",
+          "fr": "le sens complet, l'utilite",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الفائِدَةُ"
+        },
+        {
+          "ar": "تَتِمُّ",
+          "fr": "elle se complete",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : تَتِمُّ ; sens de la phrase : le predicat est l'enonce qui complete le sens"
+        },
+        {
+          "ar": "نَتَحَدَّثُ",
+          "fr": "nous parlons de",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : نَتَحَدَّثُ عَنْهُ"
+        },
+        {
+          "ar": "القَمَرُ",
+          "fr": "la lune",
+          "cat": "nom",
+          "note": "imprime avec voyelles : القَمَرُ جَمِيلٌ"
+        },
+        {
+          "ar": "جَمِيلٌ",
+          "fr": "beau",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : جَمِيلٌ"
+        },
+        {
+          "ar": "مَرْفُوعٌ",
+          "fr": "au nominatif",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : مَرْفُوعانِ"
+        },
+        {
+          "ar": "أَحْكامٌ",
+          "fr": "regles, dispositions",
+          "cat": "pluriel",
+          "note": "singulier : حُكْمٌ ; imprime avec voyelles : أَحْكامِ"
+        },
+        {
+          "ar": "أَنْواعٌ",
+          "fr": "types",
+          "cat": "pluriel",
+          "note": "singulier : نَوْعٌ ; imprime avec voyelles : أَنْواعُ"
+        },
+        {
+          "ar": "اسْمٌ صَرِيحٌ",
+          "fr": "nom explicite",
+          "cat": "expression",
+          "note": "imprime avec voyelles : اسْمٌ صَرِيحٌ"
+        },
+        {
+          "ar": "مَصْدَرٌ مُؤَوَّلٌ",
+          "fr": "infinitif interprete",
+          "cat": "expression",
+          "note": "imprime avec voyelles : مَصْدَرٌ مُؤَوَّلٌ"
+        },
+        {
+          "ar": "رَبُّنا",
+          "fr": "notre Seigneur",
+          "cat": "nom",
+          "note": "imprime avec voyelles : رَبُّنا"
+        },
+        {
+          "ar": "القِراءَةُ",
+          "fr": "la lecture",
+          "cat": "nom",
+          "note": "imprime avec voyelles : القِراءَةُ"
+        },
+        {
+          "ar": "مُفِيدَةٌ",
+          "fr": "utile",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : مُفِيدَةٌ"
+        },
+        {
+          "ar": "الجُلُوسُ",
+          "fr": "le fait de s'asseoir",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الجُلُوسُ"
+        },
+        {
+          "ar": "مَمْنُوعٌ",
+          "fr": "interdit",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : مَمْنُوعٌ"
+        },
+        {
+          "ar": "طُلّابٌ",
+          "fr": "etudiants",
+          "cat": "pluriel",
+          "note": "singulier : طالِبٌ ; imprime avec voyelles : طُلّابٌ"
+        },
+        {
+          "ar": "تَعْرِيفٌ",
+          "fr": "determination (rendre defini)",
+          "cat": "nom",
+          "note": "imprime avec voyelles : تَعْرِيفُ المُبْتَدَأِ"
+        },
+        {
+          "ar": "تَنْكِيرٌ",
+          "fr": "indetermination",
+          "cat": "nom",
+          "note": "imprime avec voyelles : تَنْكِيرُهُ"
+        },
+        {
+          "ar": "الأَصْلُ",
+          "fr": "le principe, l'origine",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الأَصْلُ"
+        },
+        {
+          "ar": "مَعْرِفَةٌ",
+          "fr": "defini",
+          "cat": "nom",
+          "note": "imprime avec voyelles : مَعْرِفَةً"
+        },
+        {
+          "ar": "مُحَمَّدٌ",
+          "fr": "Muhammad",
+          "cat": "nom propre",
+          "note": "imprime : محمد رسول الله"
+        },
+        {
+          "ar": "رَسُولُ اللهِ",
+          "fr": "le Messager de Dieu",
+          "cat": "expression",
+          "note": "imprime avec voyelles : رَسُولُ اللَّهِ"
+        },
+        {
+          "ar": "مُدَرِّسٌ",
+          "fr": "enseignant",
+          "cat": "nom",
+          "note": "imprime avec voyelles : مُدَرِّسٌ"
+        },
+        {
+          "ar": "مَسْجِدٌ",
+          "fr": "mosquee",
+          "cat": "nom",
+          "note": "imprime avec voyelles : مَسْجِدٌ"
+        },
+        {
+          "ar": "مُشْرِكٌ",
+          "fr": "polytheiste",
+          "cat": "nom",
+          "note": "imprime avec voyelles : مُشْرِكٌ"
+        },
+        {
+          "ar": "يَعْبُدُ",
+          "fr": "il adore",
+          "cat": "verbe",
+          "note": "imprime : يعبد غير الله"
+        },
+        {
+          "ar": "كِتابُ اللهِ",
+          "fr": "le Livre de Dieu",
+          "cat": "expression",
+          "note": "imprime : كتاب الله"
+        },
+        {
+          "ar": "مِفْتاحُ الجَنَّةِ",
+          "fr": "la cle du paradis",
+          "cat": "expression",
+          "note": "imprime avec voyelles : مِفْتاحُ الجَنَّةِ"
+        },
+        {
+          "ar": "الصَّلاةُ",
+          "fr": "la priere",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الصَّلاةُ"
+        },
+        {
+          "ar": "شُرُوطٌ",
+          "fr": "conditions",
+          "cat": "pluriel",
+          "note": "singulier : شَرْطٌ ; imprime avec voyelles : بِشُرُوطٍ"
+        },
+        {
+          "ar": "شِبْهُ الجُمْلَةِ",
+          "fr": "semi-phrase (adverbe, ou preposition + nom)",
+          "cat": "expression",
+          "note": "imprime avec voyelles : شِبْهَ جُمْلَةٍ"
+        },
+        {
+          "ar": "الظَّرْفُ",
+          "fr": "l'adverbe (de temps ou de lieu)",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الظَّرْفُ"
+        },
+        {
+          "ar": "الجارُّ وَالمَجْرُورُ",
+          "fr": "la preposition et son complement",
+          "cat": "expression",
+          "note": "imprime avec voyelles : الجارُّ وَالمَجْرُورُ"
+        },
+        {
+          "ar": "يَتَقَدَّمَ",
+          "fr": "il precede",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : يَتَقَدَّمَ"
+        },
+        {
+          "ar": "عِنْدَنا",
+          "fr": "chez nous",
+          "cat": "expression",
+          "note": "imprime avec voyelles : عِنْدَنا"
+        },
+        {
+          "ar": "لِي",
+          "fr": "j'ai",
+          "cat": "expression",
+          "note": "imprime : لي أخ"
+        },
+        {
+          "ar": "اسْمُ اسْتِفْهامٍ",
+          "fr": "mot interrogatif",
+          "cat": "expression",
+          "note": "imprime avec voyelles : اسْمُ اسْتِفْهامٍ"
+        },
+        {
+          "ar": "نَكِراتٌ",
+          "fr": "indefinis",
+          "cat": "pluriel",
+          "note": "singulier : نَكِرَةٌ ; imprime avec voyelles : نَكِراتٌ"
+        },
+        {
+          "ar": "ما بِكَ",
+          "fr": "qu'as-tu ?",
+          "cat": "expression",
+          "note": "imprime avec voyelles : ما بِكَ ؟"
+        },
+        {
+          "ar": "مَنْ",
+          "fr": "qui",
+          "cat": "interrogatif",
+          "note": "imprime avec voyelles : مَنْ مَرِيضٌ ؟"
+        },
+        {
+          "ar": "مَرِيضٌ",
+          "fr": "malade",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : مَرِيضٌ"
+        },
+        {
+          "ar": "طالِبٌ",
+          "fr": "etudiant",
+          "cat": "nom",
+          "note": "imprime avec voyelles : طالِباً"
+        },
+        {
+          "ar": "الفَصْلُ",
+          "fr": "la classe",
+          "cat": "nom",
+          "note": "imprime : في الفصل"
+        },
+        {
+          "ar": "تَرْتِيبٌ",
+          "fr": "ordre",
+          "cat": "nom",
+          "note": "imprime avec voyelles : تَرْتِيبُ"
+        },
+        {
+          "ar": "يَجُوزُ",
+          "fr": "il est permis",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : يَجُوزُ"
+        },
+        {
+          "ar": "عَكْسٌ",
+          "fr": "inverse, contraire",
+          "cat": "nom",
+          "note": "imprime avec voyelles : عَكْسُهُ"
+        },
+        {
+          "ar": "يَجِبُ",
+          "fr": "il faut",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : يَجِبُ"
+        },
+        {
+          "ar": "اسْمُكَ",
+          "fr": "ton nom",
+          "cat": "expression",
+          "note": "imprime avec voyelles : ما اسْمُكَ ؟"
+        },
+        {
+          "ar": "حالُكَ",
+          "fr": "ton etat",
+          "cat": "expression",
+          "note": "imprime avec voyelles : حالُكَ"
+        },
+        {
+          "ar": "حَذْفٌ",
+          "fr": "suppression",
+          "cat": "nom",
+          "note": "imprime avec voyelles : حَذْفُ المُبْتَدَأِ"
+        },
+        {
+          "ar": "عُلِمَ",
+          "fr": "il a ete su",
+          "cat": "verbe",
+          "note": "passif ; imprime avec voyelles : عُلِمَ ; « إذا عُلِمَ » : s'il est connu"
+        },
+        {
+          "ar": "السّائِلُ",
+          "fr": "celui qui demande",
+          "cat": "nom",
+          "note": "imprime avec voyelles : للسّائِلِ"
+        },
+        {
+          "ar": "أَيْ",
+          "fr": "c'est-a-dire",
+          "cat": "particule",
+          "note": "imprime : أي"
+        },
+        {
+          "ar": "فاهِمٌ",
+          "fr": "qui comprend",
+          "cat": "nom",
+          "note": "imprime : من فاهم ؟"
+        },
+        {
+          "ar": "نَعَمْ",
+          "fr": "oui",
+          "cat": "particule",
+          "note": "imprime : نعم"
+        },
+        {
+          "ar": "سُئِلْتَ",
+          "fr": "on t'a demande",
+          "cat": "verbe",
+          "note": "passif ; imprime avec voyelles : سُئِلْتَ"
+        },
+        {
+          "ar": "مُفْرَدٌ",
+          "fr": "simple (mot seul, qui n'est pas une phrase)",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : مُفْرَدٌ"
+        },
+        {
+          "ar": "جُمْلَةٌ",
+          "fr": "phrase",
+          "cat": "nom",
+          "note": "imprime avec voyelles : جُمْلَةٌ"
+        },
+        {
+          "ar": "المُؤْمِنُ",
+          "fr": "le croyant",
+          "cat": "nom",
+          "note": "imprime avec voyelles : المُؤْمِنُ ; exemple de predicat simple (le texte est un propos rapporte ; non recopie)"
+        },
+        {
+          "ar": "مِرْآةٌ",
+          "fr": "miroir",
+          "cat": "nom",
+          "note": "imprime avec voyelles : مِرْآةُ"
+        },
+        {
+          "ar": "المُدِيرُ",
+          "fr": "le directeur",
+          "cat": "nom",
+          "note": "imprime avec voyelles : المُدِيرُ"
+        },
+        {
+          "ar": "مَحَلٌّ",
+          "fr": "emplacement, position",
+          "cat": "nom",
+          "note": "imprime avec voyelles : مَحَلِّ رَفْعٍ ; « في محل رفع » : en position de nominatif"
+        },
+        {
+          "ar": "رَفْعٌ",
+          "fr": "le nominatif",
+          "cat": "nom",
+          "note": "imprime avec voyelles : رَفْعٍ"
+        },
+        {
+          "ar": "خَلَقَ",
+          "fr": "il a cree",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : خَلَقَكُمْ"
+        },
+        {
+          "ar": "ظِلالٌ",
+          "fr": "ombres",
+          "cat": "pluriel",
+          "note": "singulier : ظِلٌّ ; imprime avec voyelles : ظِلالِ ; exemple de semi-phrase (le texte est un propos rapporte ; non recopie)"
+        },
+        {
+          "ar": "السُّيُوفُ",
+          "fr": "les epees",
+          "cat": "pluriel",
+          "note": "singulier : سَيْفٌ ; imprime avec voyelles : السُّيُوفِ"
+        },
+        {
+          "ar": "الحَمْدُ",
+          "fr": "la louange",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الحَمْدُ لِلَّهِ"
+        },
+        {
+          "ar": "مُطابَقَةٌ",
+          "fr": "accord",
+          "cat": "nom",
+          "note": "imprime avec voyelles : مُطابَقَتُهُ"
+        },
+        {
+          "ar": "الإِفْرادُ",
+          "fr": "le singulier",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الإِفْرادِ"
+        },
+        {
+          "ar": "التَّثْنِيَةُ",
+          "fr": "le duel",
+          "cat": "nom",
+          "note": "imprime avec voyelles : التَّثْنِيَةِ"
+        },
+        {
+          "ar": "الجَمْعُ",
+          "fr": "le pluriel",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الجَمْعِ"
+        },
+        {
+          "ar": "واقِفٌ",
+          "fr": "debout",
+          "cat": "adjectif",
+          "note": "imprime : المدرس واقف"
+        },
+        {
+          "ar": "جالِسُونَ",
+          "fr": "assis (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : جالِسٌ ; imprime : جالسون"
+        },
+        {
+          "ar": "بابا",
+          "fr": "deux portes de",
+          "cat": "nom",
+          "note": "duel de « بابٌ » a l'annexion ; imprime avec voyelles : بابا الفَصْلِ"
+        },
+        {
+          "ar": "مُغْلَقانِ",
+          "fr": "fermes (deux, masculin)",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : مُغْلَقانِ"
+        },
+        {
+          "ar": "نافِذَتاهُ",
+          "fr": "ses deux fenetres",
+          "cat": "nom",
+          "note": "duel de « نافِذَةٌ » ; imprime avec voyelles : نافِذَتاهُ"
+        },
+        {
+          "ar": "مَفْتُوحَتانِ",
+          "fr": "ouvertes (deux, feminin)",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : مَفْتُوحَتانِ"
+        },
+        {
+          "ar": "التَّذْكِيرُ",
+          "fr": "le masculin",
+          "cat": "nom",
+          "note": "imprime avec voyelles : التَّذْكِيرِ"
+        },
+        {
+          "ar": "التَّأْنِيثُ",
+          "fr": "le feminin",
+          "cat": "nom",
+          "note": "imprime avec voyelles : التَّأْنِيثِ"
+        },
+        {
+          "ar": "مُهَنْدِسٌ",
+          "fr": "ingenieur",
+          "cat": "nom",
+          "note": "imprime avec voyelles : مُهَنْدِسٌ"
+        },
+        {
+          "ar": "زَوْجَةٌ",
+          "fr": "epouse",
+          "cat": "nom",
+          "note": "imprime avec voyelles : وَزَوْجَتُهُ"
+        },
+        {
+          "ar": "طَبِيبَةٌ",
+          "fr": "medecin (femme)",
+          "cat": "nom",
+          "note": "imprime avec voyelles : طَبِيبَةٌ"
+        },
+        {
+          "ar": "ابْنانِ",
+          "fr": "deux fils",
+          "cat": "nom",
+          "note": "duel de « ابْنٌ » ; imprime avec voyelles : وَابْناهُما"
+        },
+        {
+          "ar": "تاجِرانِ",
+          "fr": "deux commercants",
+          "cat": "nom",
+          "note": "duel de « تاجِرٌ » ; imprime avec voyelles : تاجِرانِ"
+        },
+        {
+          "ar": "بِنْتانِ",
+          "fr": "deux filles",
+          "cat": "nom",
+          "note": "duel de « بِنْتٌ » ; imprime avec voyelles : وَبِنْتاهُما"
+        },
+        {
+          "ar": "مُدَرِّسَتانِ",
+          "fr": "deux enseignantes",
+          "cat": "nom",
+          "note": "duel de « مُدَرِّسَةٌ » ; imprime avec voyelles : مُدَرِّسَتانِ"
+        },
+        {
+          "ar": "أَرادَ",
+          "fr": "il a voulu",
+          "cat": "verbe",
+          "note": "imprime : أين أراد حامد أن يذهب ؟ ; exercice (questions)"
+        },
+        {
+          "ar": "أَتَى",
+          "fr": "il est venu avec",
+          "cat": "verbe",
+          "note": "imprime : بماذا أتى الحسن من غرفة المراقب ؟ ; exercice (questions)"
+        },
+        {
+          "ar": "مَنارَةٌ",
+          "fr": "minaret",
+          "cat": "nom",
+          "note": "duel : مَنارَتانِ ; imprime avec voyelles : مَنارَتا المَسْجِدِ ; exercice 1"
+        },
+        {
+          "ar": "الطّالِباتُ",
+          "fr": "les etudiantes",
+          "cat": "pluriel",
+          "note": "singulier : طالِبَةٌ ; imprime : الطالبات ; exercice 1"
+        },
+        {
+          "ar": "الكُتُبُ",
+          "fr": "les livres",
+          "cat": "pluriel",
+          "note": "singulier : كِتابٌ ; imprime : الكتب ; exercice 1"
+        },
+        {
+          "ar": "مُغْلَقَتانِ",
+          "fr": "fermees (deux, feminin)",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : مَغْلَقَتانِ ; exercice 2"
+        },
+        {
+          "ar": "ناجِحُونَ",
+          "fr": "qui reussissent",
+          "cat": "pluriel",
+          "note": "singulier : ناجِحٌ ; imprime : ناجحون ; exercice 2"
+        },
+        {
+          "ar": "مُتَحَجِّباتٌ",
+          "fr": "voilees (feminin pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : مُتَحَجِّبَةٌ ; imprime avec voyelles : مُتَحَجِّباتٌ ; exercice 2"
+        },
+        {
+          "ar": "كَيْفَ",
+          "fr": "comment",
+          "cat": "interrogatif",
+          "note": "imprime avec voyelles : كَيْفَ ; exercice 2"
+        },
+        {
+          "ar": "أَيْنَ",
+          "fr": "ou",
+          "cat": "interrogatif",
+          "note": "imprime avec voyelles : أَيْنَ ; exercice 2"
+        },
+        {
+          "ar": "ما",
+          "fr": "quoi, que",
+          "cat": "interrogatif",
+          "note": "imprime avec voyelles : مَا ; exercice 1 et 2"
+        },
+        {
+          "ar": "مَتَى",
+          "fr": "quand",
+          "cat": "interrogatif",
+          "note": "imprime avec voyelles : مَتَى ; exercice 2"
+        },
+        {
+          "ar": "عِنْدَ",
+          "fr": "chez, aupres de",
+          "cat": "preposition",
+          "note": "imprime avec voyelles : عِنْدَ ; exercice 2"
+        },
+        {
+          "ar": "فَوْقَ",
+          "fr": "au-dessus",
+          "cat": "preposition",
+          "note": "imprime avec voyelles : فَوْقَ ; exercice 2"
+        },
+        {
+          "ar": "ظَرْفٌ",
+          "fr": "adverbe",
+          "cat": "nom",
+          "note": "imprime avec voyelles : ظَرْفاً ; exercice 3"
+        },
+        {
+          "ar": "أَجْنَبِيٌّ",
+          "fr": "etranger",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : الأَجْنَبِيَّةُ ; exercice 6"
+        },
+        {
+          "ar": "لَوْنُها",
+          "fr": "sa couleur",
+          "cat": "nom",
+          "note": "imprime avec voyelles : لَوْنُها ; exercice 6"
+        },
+        {
+          "ar": "ثَمَنُها",
+          "fr": "son prix",
+          "cat": "nom",
+          "note": "imprime avec voyelles : ثَمَنُها ; exercice 6"
+        },
+        {
+          "ar": "فَضْلُهُ",
+          "fr": "sa grace",
+          "cat": "nom",
+          "note": "imprime avec voyelles : فَضْلُهُ ; exercice 6"
+        },
+        {
+          "ar": "الدِّينُ",
+          "fr": "la religion",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الدِّينُ ; tableau 2"
+        },
+        {
+          "ar": "يُسْرٌ",
+          "fr": "facilite",
+          "cat": "nom",
+          "note": "imprime avec voyelles : يُسْرٌ ; tableau 2"
+        },
+        {
+          "ar": "المَلْعَبُ",
+          "fr": "le terrain de jeu",
+          "cat": "nom",
+          "note": "imprime : الملعب ; tableau 2"
+        },
+        {
+          "ar": "النِّيَّةُ",
+          "fr": "l'intention",
+          "cat": "nom",
+          "note": "imprime avec voyelles : النِّيَّةُ ; tableau 2"
+        },
+        {
+          "ar": "الإِسْلامُ",
+          "fr": "l'islam",
+          "cat": "nom propre",
+          "note": "imprime avec voyelles : الإِسْلامُ ; tableau 2"
+        },
+        {
+          "ar": "يَجُبُّ",
+          "fr": "il efface, il coupe",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : يَجُبُّ ; tableau 2"
+        },
+        {
+          "ar": "عَجِيبٌ",
+          "fr": "etonnant",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : عَجِيبٌ ; tableau 1"
+        },
+        {
+          "ar": "كَلامٌ",
+          "fr": "parole",
+          "cat": "nom",
+          "note": "imprime avec voyelles : كَلامُهُ ; tableau 1"
+        },
+        {
+          "ar": "جائِزٌ",
+          "fr": "permis",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : جائِزٌ ; tableau 1"
+        },
+        {
+          "ar": "شَكٌّ",
+          "fr": "doute",
+          "cat": "nom",
+          "note": "imprime avec voyelles : شَكٌّ ; tableau 1"
+        },
+        {
+          "ar": "غَفُورٌ",
+          "fr": "pardonneur",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : غَفُورٌ ; tableau 1"
+        },
+        {
+          "ar": "مُقَدَّمٌ",
+          "fr": "avance, place avant",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : مُقَدَّمٌ ; tableau 1"
+        },
+        {
+          "ar": "مُؤَخَّرٌ",
+          "fr": "retarde, place apres",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : مُؤَخَّرٌ ; tableau 1"
+        },
+        {
+          "ar": "سَبَبٌ",
+          "fr": "raison, cause",
+          "cat": "nom",
+          "note": "imprime avec voyelles : سَبَبُ ; tableau 1"
+        },
+        {
+          "ar": "تَقْدِيمٌ",
+          "fr": "le fait de placer avant",
+          "cat": "nom",
+          "note": "imprime : تقدمه ; tableau 1"
+        },
+        {
+          "ar": "تَأْخِيرٌ",
+          "fr": "le fait de placer apres",
+          "cat": "nom",
+          "note": "imprime : تأخره ; tableau 1"
+        },
+        {
+          "ar": "التَّقْدِيرُ",
+          "fr": "l'equivalent, l'interpretation",
+          "cat": "nom",
+          "note": "imprime avec voyelles : التَّقْدِيرُ ; tableau 1"
+        },
+        {
+          "ar": "صِيامٌ",
+          "fr": "jeune",
+          "cat": "nom",
+          "note": "imprime avec voyelles : صِيامُكُمْ ; tableau 1"
+        },
+        {
+          "ar": "نَوْعُهُ",
+          "fr": "son type",
+          "cat": "nom",
+          "note": "imprime avec voyelles : نَوْعُهُ ; tableau 2"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre a 4 questions sur le dialogue (pdf p. 81)",
+          "items": 4
+        },
+        {
+          "n": 2,
+          "type": "expose : definition du sujet et du predicat, types de sujet, determination (conditions de l'indefini), ordre, suppression ; deux notes de bas de page (pdf p. 82-84)",
+          "items": 1
+        },
+        {
+          "n": 3,
+          "type": "expose : types de predicat, accord en nombre et en genre (pdf p. 84-85)",
+          "items": 1
+        },
+        {
+          "n": 4,
+          "type": "mettre chacun de 10 noms en sujet d'une phrase (pdf p. 85)",
+          "items": 10
+        },
+        {
+          "n": 5,
+          "type": "mettre chacun de 12 mots en predicat d'une phrase (pdf p. 85)",
+          "items": 12
+        },
+        {
+          "n": 6,
+          "type": "utiliser « المدرس » comme sujet de 5 phrases avec des predicats imposes (pdf p. 86)",
+          "items": 5
+        },
+        {
+          "n": 7,
+          "type": "donner trois phrases a predicat adverbe (pdf p. 86)",
+          "items": 3
+        },
+        {
+          "n": 8,
+          "type": "donner trois phrases a predicat preposition + nom (pdf p. 86)",
+          "items": 3
+        },
+        {
+          "n": 9,
+          "type": "faire de 5 noms des sujets dont le predicat est une phrase nominale, en s'aidant d'un nom entre parentheses (pdf p. 86)",
+          "items": 5
+        },
+        {
+          "n": 10,
+          "type": "tirer de la lecon des exemples de phrase nominale a sujet supprime (pdf p. 86)",
+          "items": 1
+        },
+        {
+          "n": 11,
+          "type": "extraire de la lecon les sujets et predicats et donner le type de chaque predicat (pdf p. 86)",
+          "items": 1
+        },
+        {
+          "n": 12,
+          "type": "lire le tableau d'analyse des 7 sujets (pdf p. 87)",
+          "items": 7
+        },
+        {
+          "n": 13,
+          "type": "lire le tableau d'analyse des 5 predicats (pdf p. 88)",
+          "items": 5
+        }
+      ],
+      "a_verifier": [
+        "pdf p. 80-81 : le dialogue est lu en grandes parties ; les noms des interlocuteurs (علي, عبدالرزاق, حامد, حسن, منير) viennent des etiquettes imprimees",
+        "VERIFIE AU ZOOM : pdf p. 84 (livre p. 91) a 200 dpi : (4) suppression du sujet si connu (« حامدٌ » = اسمي حامد) ; (5) suppression du predicat (« أنا » en reponse a « من فاهم؟ ») ; (6) suppression des deux (« نعم » en reponse a « أطالب أنت؟ ») ; types de predicat : simple, phrase, quasi-phrase ; conforme",
+        "pdf p. 82-83 : deux versets sont cites comme exemples d'infinitif interprete (Al-Baqara 184 et 237) ; non recopies",
+        "pdf p. 84-85 : « الجنة تحت ظلال السيوف » et « المؤمن مرآة المؤمن » sont des paroles rapportees citees comme exemples ; sans compagnon ni reference imprimes ; non recopiees ; seuls les mots sont releves",
+        "pdf p. 85-86 : les exercices sont numerotes de 1 a 8 sur la page imprimee ; la numerotation de ma fiche est decalee (j'ai compte l'expose comme exercices 2 et 3)",
+        "pdf p. 87-88 : les deux tableaux d'analyse (7 sujets, 5 predicats) ne sont pas recopies ; les phrases d'exemple sont de l'auteur",
+        "VERIFIE AU ZOOM : pdf p. 85 (livre p. 92) a 200 dpi : exercice 2 imprime « مفتوحتان. مغلَقتان. جميلة. ناجحون. مُتَحَجِّبَات. كيفَ. أين. مَا. مَن. مَتى. عندَ. فوقَ. » (12 mots) ; lecture confirmee",
+        "numero imprime = pdf + 7 ; voyelles ajoutees par moi pour les mots non imprimes avec voyelles"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "_description": "Livre « hadith » du Tome 3, pdf 12-20 : hadiths 4 a 6. Numero imprime = numero pdf. Texte des hadiths non recopie : compagnon, reference et sens ; vocabulaire des tableaux releve mot par mot avec sens reformule ; versets cites comme exemples de grammaire non recopies (references notees).",
+  "fiches": [
+    {
+      "id": "T3-HADITH-4", "livre": "T3 hadith", "unite": "4",
+      "titre_ar": "الحَدِيثُ الرّابِعُ : فِي حُكْمِ الأَكْلِ فِي آنِيَةِ أَهْلِ الكِتابِ", "titre_fr": "Hadith 4 : manger dans la vaisselle des gens du Livre",
+      "pages_pdf": [12, 14],
+      "forme": "hadith encadre et sens des mots (pdf 12) ; remarques de grammaire avec temoins coraniques, sens (pdf 13) ; statuts et 6 questions (pdf 14)",
+      "notions": [
+        "hadith d'Abu Tha'laba al-Khuchani (متفق عليه) : il demande s'ils peuvent manger dans la vaisselle des gens du Livre, sur la terre desquels ils vivent ; reponse : ne pas y manger, sauf s'ils ne trouvent rien d'autre : la laver alors et y manger",
+        "grammaire : quand le hamza interrogatif entre sur une phrase coordonnee par « و », « ف » ou « ثمّ », il se place avant la conjonction (« أَوَ », « أَفَ », « أَثُمَّ ») ; temoins coraniques : Ar-Rum 9, Al-Ghachiya 17, Yunus 51 ; les autres outils interrogatifs se placent apres la conjonction (Al 'Imran 101, At-Takwir 26, Al-Ma'ida 91)",
+        "ce qu'on en tire : il est deconseille de manger dans la vaisselle des juifs et des chretiens, car elle a pu servir au porc et au vin ; on peut y manger et boire apres l'avoir lavee, en cas de necessite"
+      ],
+      "vocabulaire": [
+        {"ar": "أَبُو ثَعْلَبَةَ الخُشَنِيُّ", "fr": "Abu Tha'laba al-Khuchani (compagnon)", "cat": "nom propre", "note": "rapporteur (متفق عليه)"},
+        {"ar": "آنِيَتُهُمْ", "fr": "leur vaisselle", "cat": "expression", "note": "imprime avec voyelles : في آنِيَتِهِم"},
+        {"ar": "أَهْلُ الكِتابِ", "fr": "les gens du Livre (juifs et chretiens)", "cat": "expression", "note": "tableau : اليهود والنصارى"},
+        {"ar": "اليَهُودُ", "fr": "les juifs", "cat": "nom", "note": "tableau"},
+        {"ar": "النَّصارَى", "fr": "les chretiens", "cat": "nom", "note": "tableau"},
+        {"ar": "هَمْزَةُ الاسْتِفْهامِ", "fr": "le hamza interrogatif", "cat": "expression", "note": "imprime : إذا دخلت همزة الاستفهام"},
+        {"ar": "العاطِفُ", "fr": "la conjonction de coordination", "cat": "nom", "note": "imprime : قدمت على العاطف"},
+        {"ar": "شَواهِدُ", "fr": "temoins, exemples probants", "cat": "pluriel", "note": "singulier : شاهِدٌ ; imprime : شواهد ذلك من القرآن الكريم"},
+        {"ar": "حُرُوفُ العَطْفِ", "fr": "les conjonctions de coordination", "cat": "expression", "note": "imprime : تتأخر عن حروف العطف"},
+        {"ar": "كَراهَةٌ", "fr": "caractere deconseille", "cat": "nom", "note": "imprime : كراهة الأكل في آنية اليهود"},
+        {"ar": "الضَّرُورَةُ", "fr": "la necessite", "cat": "nom", "note": "imprime : بعد غسلها للضرورة"},
+        {"ar": "هَلْ", "fr": "est-ce que (particule interrogative)", "cat": "interrogatif", "note": "question 6 : أدخل همزة الاستفهام و هل"}
+      ],
+      "exercices": [
+        {"n": 1, "type": "6 questions : qui l'a rapporte, sens de « متفق عليه », qui a pose la question, statut, singulier de « الآنية », introduire le hamza interrogatif et « هل » dans 2 phrases (pdf p. 14)", "items": 6}
+      ],
+      "a_verifier": ["versets cites comme exemples de grammaire, non recopies : Ar-Rum 9, Al-Ghachiya 17, Yunus 51, Al 'Imran 101, At-Takwir 26, Al-Ma'ida 91"]
+    },
+    {
+      "id": "T3-HADITH-5", "livre": "T3 hadith", "unite": "5",
+      "titre_ar": "الحَدِيثُ الخامِسُ : فِي حُبِّ النَّبِيِّ لِلتَّيَمُّنِ", "titre_fr": "Hadith 5 : le Prophete aimait commencer par la droite",
+      "pages_pdf": [15, 17],
+      "forme": "hadith encadre et sens des mots (pdf 15-16) ; sens, statuts (pdf 16) ; 7 questions (pdf 16-17)",
+      "notions": [
+        "hadith de 'A'icha (متفق عليه) : le Prophete aimait commencer par la droite pour se chausser, se peigner, se purifier et en toute chose",
+        "sens : il preferait commencer par la droite pour se chausser, se peigner, faire ses ablutions et son bain et en toutes ses affaires ; cela concerne les actes d'honneur et d'embellissement ; pour les actes contraires (entrer aux toilettes, se nettoyer, sortir de la mosquee) il est recommande de commencer par la gauche (« التياسر »)",
+        "ce qu'on en tire : commencer par la droite est recommande dans les actes d'honneur et d'embellissement ; le Prophete aimait les bonnes choses"
+      ],
+      "vocabulaire": [
+        {"ar": "أَعْجَبَهُ الشَّيْءُ", "fr": "la chose lui a plu", "cat": "expression", "note": "tableau : سُرَّ به ؛ المضارع : يُعْجِبُ ; exemples imprimes de l'auteur"},
+        {"ar": "تَيَمَّنَ", "fr": "il a commence par la droite", "cat": "verbe", "note": "tableau : ابتدأ في الأعمال باليد اليمنى والرجل اليمنى والجانب الأيمن ؛ المضارع : يتيمن ؛ المصدر : تيمّن ؛ ضده : تياسر"},
+        {"ar": "تَياسَرَ", "fr": "il a commence par la gauche", "cat": "verbe", "note": "tableau ; nom d'action : تَياسُرٌ"},
+        {"ar": "تَنَعَّلَ", "fr": "il a mis ses sandales", "cat": "verbe", "note": "tableau : لبس النعل ؛ المضارع : يتنعل ؛ المصدر : تنعّل"},
+        {"ar": "تَرَجَّلَ", "fr": "il s'est peigne", "cat": "verbe", "note": "tableau : رجّل شعره : سرحه وسواه بالمشط ؛ المصدر : ترجّل"},
+        {"ar": "رَجَّلَ", "fr": "il a peigne", "cat": "verbe", "note": "tableau : رجّلت شعري وسرّحته ومشّطته"},
+        {"ar": "سَرَّحَ", "fr": "il a demele (les cheveux)", "cat": "verbe", "note": "tableau"},
+        {"ar": "مَشَّطَ", "fr": "il a peigne", "cat": "verbe", "note": "tableau ; nom d'action imprime : تمشيط"},
+        {"ar": "المُشْطُ", "fr": "le peigne", "cat": "nom", "note": "tableau : بالمشط"},
+        {"ar": "شُؤُونٌ", "fr": "affaires", "cat": "pluriel", "note": "singulier : شَأْنٌ ; tableau : الشأن : الأمر ج شؤون"},
+        {"ar": "التَّكْرِيمُ", "fr": "l'honneur", "cat": "nom", "note": "imprime : من باب التكريم والتزين"},
+        {"ar": "التَّزَيُّنُ", "fr": "l'embellissement", "cat": "nom", "note": "imprime : والتزين"},
+        {"ar": "الخَلاءُ", "fr": "les toilettes", "cat": "nom", "note": "imprime : مثل دخول الخلاء"},
+        {"ar": "الطَّيِّباتُ", "fr": "les bonnes choses", "cat": "pluriel", "note": "imprime : حب النبي للطيبات"}
+      ],
+      "exercices": [
+        {"n": 1, "type": "7 questions : ce qu'il aimait, quand commencer par la gauche, expliquer, statuts, sens et contraire de « التيمن », 3 phrases avec « أعجب », pluriel de « شأن » (pdf p. 16-17)", "items": 7}
+      ],
+      "a_verifier": []
+    },
+    {
+      "id": "T3-HADITH-6", "livre": "T3 hadith", "unite": "6",
+      "titre_ar": "الحَدِيثُ السّادِسُ : فِي المَسْحِ عَلَى الخُفَّيْنِ", "titre_fr": "Hadith 6 : l'essuyage sur les chaussons",
+      "pages_pdf": [17, 20],
+      "forme": "hadith encadre et sens des mots (pdf 17-18) ; remarques de grammaire (pdf 18) ; sens, statuts, remarque utile (pdf 19) ; 6 questions (pdf 20)",
+      "notions": [
+        "hadith d'al-Mughira ibn Chu'ba (متفق عليه) : en voyage, alors qu'il versait l'eau des ablutions au Prophete, il se pencha pour lui retirer ses chaussons ; le Prophete lui dit de les laisser car il les avait mis en etat de purete, puis il les essuya",
+        "grammaire : (1) le hal (« الحال ») : qualificatif a l'accusatif qui indique l'etat de son sujet au moment de l'action et repond a « comment ? » ; il s'accorde en genre et en nombre (exemples imprimes de l'auteur : riant, ouverts, egorgee, contents, allant a l'ecole) ; (2) le noun du duel tombe a l'annexion (« خفّيه », « أخوا حامد », « أخويْ حامد ») ; (3) le hamza de « أدخل » rend le verbe transitif (« همزة التعدية » : entrer / faire entrer ; pleurer / faire pleurer ; descendre / faire descendre)",
+        "ce qu'on en tire : l'essuyage sur les chaussons est permis ; condition : les avoir mis apres une purification par l'eau ; il est permis de servir les gens de merite et ceux qui ont des droits sur nous (savants, parents)",
+        "remarque utile imprimee : la Sunna fixe une duree : le resident essuie un jour et une nuit, le voyageur trois jours et trois nuits ; l'essuyage vaut pour les ablutions, pas pour le bain de janaba (il faut alors les enlever et laver les pieds) ; sagesse : faciliter la vie des gens"
+      ],
+      "vocabulaire": [
+        {"ar": "أَهْوَى", "fr": "il a tendu la main en se baissant", "cat": "verbe", "note": "tableau : مدّ يده ونزل بجسمه إلى أسفل ؛ المضارع : يُهوي"},
+        {"ar": "نَزْعٌ", "fr": "le fait de retirer", "cat": "nom", "note": "tableau : نزع : جذبه ... المصدر : نزع"},
+        {"ar": "جَذَبَ", "fr": "il a tire", "cat": "verbe", "note": "tableau : جذبه"},
+        {"ar": "خَلَعَ", "fr": "il a enleve (un vetement)", "cat": "verbe", "note": "tableau : نزع الخف : خلعه"},
+        {"ar": "جِلْدٌ رَقِيقٌ", "fr": "cuir fin", "cat": "expression", "note": "tableau : الخف ما يلبس في الرجل من جلد رقيق"},
+        {"ar": "وَدَعَ", "fr": "il a laisse (accompli peu usite)", "cat": "verbe", "note": "tableau : تركه ؛ المضارع : يدع ؛ الأمر : دع (ماضيه قليل الاستعمال)"},
+        {"ar": "دَعْ", "fr": "laisse !", "cat": "verbe", "note": "imperatif de « ودع » ; imprime : دعهما"},
+        {"ar": "مَسَحَ عَلَى", "fr": "il a passe la main sur (essuye)", "cat": "verbe", "note": "tableau : أمرّ يده عليه ؛ المضارع : يمسح"},
+        {"ar": "أَدْخَلَ", "fr": "il a fait entrer", "cat": "verbe", "note": "tableau : جعله يدخل ؛ هذه الهمزة للتعدية"},
+        {"ar": "هَمْزَةُ التَّعْدِيَةِ", "fr": "le hamza qui rend transitif", "cat": "expression", "note": "imprime : هذه الهمزة للتعدية ; question 5"},
+        {"ar": "أَبْكَى", "fr": "il a fait pleurer", "cat": "verbe", "note": "tableau : من أبكى الطفل ؟"},
+        {"ar": "أَنْزَلَ", "fr": "il a fait descendre", "cat": "verbe", "note": "tableau : أنزلت المريض من السيارة"},
+        {"ar": "الحالُ", "fr": "le complement d'etat (hal)", "cat": "nom", "note": "imprime : والحال وصف منصوب يذكر لبيان هيئة صاحبه"},
+        {"ar": "هَيْئَةٌ", "fr": "etat, maniere d'etre", "cat": "nom", "note": "imprime : لبيان هيئة صاحبه"},
+        {"ar": "ضاحِكٌ", "fr": "riant", "cat": "adjectif", "note": "exemple imprime : جاء حامد ضاحكا"},
+        {"ar": "ساخِنٌ", "fr": "chaud", "cat": "adjectif", "note": "exemple imprime : أكلت الطعام ساخنا"},
+        {"ar": "مَذْبُوحٌ", "fr": "egorge", "cat": "adjectif", "note": "exemple imprime : اشتريت الدجاجة مذبوحة"},
+        {"ar": "صَبَّ", "fr": "il a verse", "cat": "verbe", "note": "imprime : وكان المغيرة يصب عليه الماء"},
+        {"ar": "طَهارَةٌ مائِيَّةٌ", "fr": "purification par l'eau", "cat": "expression", "note": "imprime : على طهارة مائية"},
+        {"ar": "خِدْمَةُ أَصْحابِ الفَضْلِ", "fr": "le service des gens de merite", "cat": "expression", "note": "imprime : جواز خدمة أصحاب الفضل"},
+        {"ar": "الأَبَوانِ", "fr": "les parents", "cat": "nom", "note": "imprime : مثل العلماء والأبوين"},
+        {"ar": "فائِدَةٌ", "fr": "remarque utile", "cat": "nom", "note": "imprime : فائدة"},
+        {"ar": "التَّوْقِيتُ", "fr": "la fixation d'une duree", "cat": "nom", "note": "imprime : ورد في السنة التوقيت للمسح"},
+        {"ar": "مُدَّةٌ", "fr": "duree", "cat": "nom", "note": "imprime : مدة يوم وليلة"},
+        {"ar": "التَّيْسِيرُ", "fr": "la facilitation", "cat": "nom", "note": "imprime : التيسير والتسهيل على الناس"},
+        {"ar": "التَّسْهِيلُ", "fr": "l'allegement", "cat": "nom", "note": "imprime : والتسهيل"}
+      ],
+      "exercices": [
+        {"n": 1, "type": "6 questions : pourquoi retirer les chaussons, qui a dit la phrase et pourquoi, inaccompli et imperatif de 7 verbes, mettre au duel 3 mots soulignes, 4 exemples de hamza de transitivite, 2 exemples de hal (pdf p. 20)", "items": 6}
+      ],
+      "a_verifier": []
+    }
+  ]
+}

@@ -1,0 +1,906 @@
+{
+ "_description": "Livre « histoires des prophetes » du Tome 2, pdf 57-61 (fin du livre) : fin du recit de l'arche de Nouh, sections 18 a 22 (l'arche ; le deluge ; le fils de Nouh ; il n'est pas de ta famille ; apres le deluge). La section 22 est la derniere du livre (pdf p. 61, page a moitie remplie, sans colophon). Meme principe que les fichiers precedents : aucun recit recopie (resume original en francais, structures observees, vocabulaire) ; les citations coraniques (caracteres ornementaux) et les invocations ne sont pas recopiees, seuls des mots isoles en sont releves ; pas d'exercices. CONVENTION DE CE FICHIER : sauf mention contraire dans « note », les mots sont imprimes sans voyelles et les voyelles sont ajoutees par moi ; quand une note dit « imprime avec voyelles », la forme voyellee a ete vue sur la page (rendus a 100 dpi : a confirmer au zoom).",
+ "fiches": [
+  {
+   "id": "T2-PROPH-N18",
+   "livre": "T2 prophetes",
+   "unite": "N18",
+   "titre_ar": "السَّفِينَةُ",
+   "titre_fr": "N18 - L'arche",
+   "pages_pdf": [
+    57,
+    58
+   ],
+   "forme": "recit avec moqueries du peuple ; une phrase en caracteres ornementaux (non recopiee) ; quelques mots voyelles ; aucune note, aucun exercice",
+   "notions": [
+    "resume : Dieu exauce l'appel de Nouh et veut noyer son peuple, mais veut aussi sauver Nouh et les croyants ; Il lui ordonne de construire un grand bateau, et Nouh se met a le construire ; son peuple le voit a ce travail et se met a se moquer de lui : depuis quand es-tu devenu charpentier ? ne t'avions-nous pas dit de ne pas t'asseoir avec ces gens vils ? tu n'as pas ecoute nos paroles, tu t'es assis avec les charpentiers et les forgerons et tu es devenu charpentier ; ou ira ce bateau, naviguera-t-il sur le sable ou montera-t-il la montagne ? la mer est tres loin d'ici, les djinns le porteront-ils ou des boeufs le tireront-ils ? Nouh entend tout cela et patiente ; il avait entendu pire et avait patiente ; il leur dit parfois (citation non recopiee) que s'ils se moquent d'eux, eux aussi se moqueront comme ils se moquent",
+    "structure observee : « ajaba Allahu da'wata Nuh wa arada an yughriqa qawmahu » (« arada an » + subjonctif ; complement du verbe « ajaba ») ; « amara Nuhan an yasna'a safinatan kabira » (verbe d'ordre + « an » + subjonctif) ; « bada'a Nuhun yasna'u safinatan » (verbe d'inchoation + verbe au present)",
+    "structure observee : « sara + sujet + verbe au present » (« wa saru yaskharuna minhu ») ; « min mata sirta najjaran ? » (« depuis quand es-tu devenu ... ? » : « min mata » + « sirta » + attribut) ; « a-tamshi hadhihi fi ar-raml am tas'adu al-jabal ? » (alternative avec « am ») ; « sabara wa qad sami'a ashadda min hadha » (circonstance avec « wa qad »)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "أَجابَ دَعْوَةَ",
+     "fr": "il a exauce l'invocation de",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَغْرَقَ",
+     "fr": "il a noye",
+     "cat": "verbe",
+     "note": "imprime : أن يغرق قومه ; verbe a l'actif a la forme IV"
+    },
+    {
+     "ar": "يَنْجُو",
+     "fr": "il est sauve",
+     "cat": "verbe",
+     "note": "imprime : أن ينجو نوح والمؤمنون"
+    },
+    {
+     "ar": "أَمَرَ",
+     "fr": "il a ordonne",
+     "cat": "verbe",
+     "note": "imprime : فأمر نوحا"
+    },
+    {
+     "ar": "صَنَعَ",
+     "fr": "il a fabrique",
+     "cat": "verbe"
+    },
+    {
+     "ar": "سَفِينَةٌ كَبِيرَةٌ",
+     "fr": "un grand bateau",
+     "cat": "expression",
+     "note": "imprime : سفينة كبيرة"
+    },
+    {
+     "ar": "بَدَأَ",
+     "fr": "il a commence",
+     "cat": "verbe",
+     "note": "imprime : وبدأ نوح يصنع"
+    },
+    {
+     "ar": "شُغْلٌ",
+     "fr": "travail, occupation",
+     "cat": "nom",
+     "note": "imprime : في هذا الشغل ; فوجدوا شغلا"
+    },
+    {
+     "ar": "سَخِرَ مِنْ",
+     "fr": "il s'est moque de",
+     "cat": "expression",
+     "note": "imprime : يسخرون منه"
+    },
+    {
+     "ar": "مِنْ مَتَى",
+     "fr": "depuis quand",
+     "cat": "expression"
+    },
+    {
+     "ar": "نَجّارٌ",
+     "fr": "charpentier",
+     "cat": "nom",
+     "note": "imprime avec voyelles : نَجَّارا ; pluriel imprime : النجارين"
+    },
+    {
+     "ar": "أَراذِلُ",
+     "fr": "gens vils",
+     "cat": "pluriel",
+     "note": "imprime : هؤلاء الأراذل"
+    },
+    {
+     "ar": "حَدّادٌ",
+     "fr": "forgeron",
+     "cat": "nom",
+     "note": "pluriel imprime : الحدادين"
+    },
+    {
+     "ar": "تَجْلِسُ إِلَى",
+     "fr": "tu t'assois avec",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَيْنَ",
+     "fr": "ou",
+     "cat": "interrogatif",
+     "note": "imprime : وأين تمشي هذه السفينة"
+    },
+    {
+     "ar": "تَمْشِي",
+     "fr": "il avance, il marche",
+     "cat": "verbe",
+     "note": "imprime : تمشي ; verbe applique a un bateau"
+    },
+    {
+     "ar": "أَمْرٌ عَجِيبٌ",
+     "fr": "une affaire etonnante",
+     "cat": "expression",
+     "note": "imprime : إن أمرك كله عجب"
+    },
+    {
+     "ar": "عَجَبٌ",
+     "fr": "chose etonnante",
+     "cat": "nom"
+    },
+    {
+     "ar": "الرَّمْلُ",
+     "fr": "le sable",
+     "cat": "nom"
+    },
+    {
+     "ar": "تَصْعَدُ",
+     "fr": "elle monte",
+     "cat": "verbe",
+     "note": "imprime : تصعد الجَبَلَ"
+    },
+    {
+     "ar": "الجَبَلُ",
+     "fr": "la montagne",
+     "cat": "nom",
+     "note": "imprime avec voyelles : الجَبَلَ"
+    },
+    {
+     "ar": "البَحْرُ",
+     "fr": "la mer",
+     "cat": "nom"
+    },
+    {
+     "ar": "بَعِيدٌ جِدّاً",
+     "fr": "tres loin",
+     "cat": "expression",
+     "note": "imprime avec voyelles : بعيد جداً"
+    },
+    {
+     "ar": "الجِنُّ",
+     "fr": "les djinns",
+     "cat": "pluriel"
+    },
+    {
+     "ar": "يَحْمِلُ",
+     "fr": "il porte",
+     "cat": "verbe",
+     "note": "imprime : يحملها الجن"
+    },
+    {
+     "ar": "تَجُرُّ",
+     "fr": "elles tirent",
+     "cat": "verbe",
+     "note": "imprime : تجرها الثيران"
+    },
+    {
+     "ar": "ثَوْرٌ",
+     "fr": "boeuf, taureau",
+     "cat": "nom",
+     "note": "pluriel : ثِيرانٌ ; imprime : الثيران"
+    },
+    {
+     "ar": "سَمِعَ",
+     "fr": "il a entendu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَشَدُّ",
+     "fr": "plus dur, plus violent",
+     "cat": "adjectif",
+     "note": "imprime : أشد من هذا"
+    },
+    {
+     "ar": "صَبَرَ",
+     "fr": "il a patiente",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : فصبرَ"
+    },
+    {
+     "ar": "أَحْياناً",
+     "fr": "parfois",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "نَسْخَرُ",
+     "fr": "nous nous moquons",
+     "cat": "verbe",
+     "note": "mot isole d'une citation coranique"
+    },
+    {
+     "ar": "تَسْخَرُونَ",
+     "fr": "vous vous moquez",
+     "cat": "verbe",
+     "note": "mot isole d'une citation coranique"
+    }
+   ],
+   "exercices": [],
+   "a_verifier": [
+    "VERIFIE AU ZOOM : pdf p. 57 a 200 dpi : imprime « ورآه قومه في هذا الشغل فوجدوا شغلا وصاروا يسخرون منه » ; sens « ils trouverent de quoi s'occuper (de lui) » ; conforme",
+    "pdf p. 57-58 : 'أتمشي هذه في الرمل أم تصعد الجَبَلَ ؟' : 'تمشي' applique a un bateau ; releve tel quel",
+    "pdf p. 58 : la phrase ('إن تسخروا منا فإنا نسخر منكم كما تسخرون') est imprimee en caracteres ornementaux ; non recopiee",
+    "pdf p. 57-58 : la section 18 commence a mi-page de pdf p. 57 et s'acheve en haut de pdf p. 58 ; la section 19 commence en dessous"
+   ]
+  },
+  {
+   "id": "T2-PROPH-N19",
+   "livre": "T2 prophetes",
+   "unite": "N19",
+   "titre_ar": "الطُّوفانُ",
+   "titre_fr": "N19 - Le deluge",
+   "pages_pdf": [
+    58,
+    59
+   ],
+   "forme": "recit de l'evenement ; plusieurs mots voyelles ; aucune citation coranique ornementale ; aucune note, aucun exercice",
+   "notions": [
+    "resume : l'echeance fixee par Dieu arrive (refuge en Dieu contre elle) ; le ciel envoie tant de pluie qu'il semble ne plus rien retenir ; l'eau jaillit de la terre et coule jusqu'a entourer les gens de toutes parts ; Dieu revele a Nouh d'embarquer avec lui ceux qui croient parmi son peuple, et sa famille, ainsi qu'un couple, male et femelle, de chaque espece d'animal et d'oiseau ; la raison est que le deluge est general : ni humain ni animal n'en reechappera ; Nouh fait ainsi, et avec lui dans le bateau se trouvent ceux de son peuple qui ont cru, ainsi qu'un couple de chaque animal et oiseau ; le bateau navigue avec eux au milieu de vagues hautes comme des montagnes ; les gens grimpent sur tous les lieux eleves et chaque colline pour fuir le chatiment de Dieu ; mais il n'y a de refuge devant Dieu qu'aupres de Lui",
+    "structure observee : « jaa wa'du Allah fa-l-'iyadhu billah ! » (exclamation de preservation) ; « amtarat as-sama'u » (le ciel pleut) ; « hatta ka'anna as-sama'a munkhilatun la tumsiku ma'a » (comparaison avec « ka'anna » ; negation du present) ; « nabaʿa al-ma'u wa sala hatta ahata bi-n-nasi min kulli janib » (verbes a la suite ; « hatta » + verbe au passe)",
+    "structure observee : « awha Allahu ila Nuhin an ya'khudha ma'ahu min kulli hayawanin wa ta'irin zawjan dhakaran wa untha » (discours indirect avec « an » + subjonctif ; « min kulli » + nom ; apposition a l'accusatif de specification) ; « li-anna at-tufana 'amm la yanju minhu insanun wa la hayawan » (cause avec « li-anna » ; negation par « la ... wa la ») ; « wa la malja'a min Allahi illa ilayh » (negation generique avec « la » + nom a l'accusatif, restriction par « illa »)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "وَعْدُ اللهِ",
+     "fr": "la promesse (l'echeance) de Dieu",
+     "cat": "expression",
+     "note": "imprime avec voyelles : وَعْدُ الله"
+    },
+    {
+     "ar": "وَعْدٌ",
+     "fr": "promesse",
+     "cat": "nom"
+    },
+    {
+     "ar": "العِياذُ بِاللهِ",
+     "fr": "que Dieu nous en preserve",
+     "cat": "expression",
+     "note": "imprime : فالعياذ بالله"
+    },
+    {
+     "ar": "أَمْطَرَتِ السَّماءُ",
+     "fr": "le ciel a envoye la pluie",
+     "cat": "expression",
+     "note": "imprime avec voyelles : أمطرت السَّمَاءُ وأمطرت وَأَمْطَرَتْ"
+    },
+    {
+     "ar": "أَمْطَرَ",
+     "fr": "il a plu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "كَأَنَّ",
+     "fr": "comme si",
+     "cat": "particule",
+     "note": "imprime avec voyelles : كأن"
+    },
+    {
+     "ar": "مُنْخُلَةٌ",
+     "fr": "tamis",
+     "cat": "nom",
+     "note": "imprime « منخلةٌ » (p. 58) ; voyelles internes et sens de moi"
+    },
+    {
+     "ar": "تُمْسِكُ",
+     "fr": "elle retient",
+     "cat": "verbe",
+     "note": "imprime : لا تمسك ماء"
+    },
+    {
+     "ar": "ماءٌ",
+     "fr": "eau",
+     "cat": "nom"
+    },
+    {
+     "ar": "نَبَعَ",
+     "fr": "il a jailli",
+     "cat": "verbe",
+     "note": "imprime : ونبع الماء"
+    },
+    {
+     "ar": "سالَ",
+     "fr": "il a coule",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَحاطَ بِـ",
+     "fr": "il a entoure",
+     "cat": "expression",
+     "note": "imprime : أحاط بالناس"
+    },
+    {
+     "ar": "مِنْ كُلِّ جانِبٍ",
+     "fr": "de toutes parts",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَوْحَى",
+     "fr": "il a revele",
+     "cat": "verbe"
+    },
+    {
+     "ar": "خُذْ مَعَكَ",
+     "fr": "prends avec toi",
+     "cat": "expression"
+    },
+    {
+     "ar": "حَيَوانٌ",
+     "fr": "animal",
+     "cat": "nom"
+    },
+    {
+     "ar": "طائِرٌ",
+     "fr": "oiseau",
+     "cat": "nom"
+    },
+    {
+     "ar": "زَوْجٌ",
+     "fr": "couple, paire",
+     "cat": "nom",
+     "note": "imprime : زوجا ; زوج"
+    },
+    {
+     "ar": "ذَكَرٌ",
+     "fr": "male",
+     "cat": "nom",
+     "note": "imprime « زوجاأذكرا » (p. 58, alif soude) = ذَكَراً ; verifie au zoom"
+    },
+    {
+     "ar": "أُنْثَى",
+     "fr": "femelle",
+     "cat": "nom"
+    },
+    {
+     "ar": "الطُّوفانُ",
+     "fr": "le deluge",
+     "cat": "nom"
+    },
+    {
+     "ar": "عامٌّ",
+     "fr": "general, qui touche tout",
+     "cat": "adjectif",
+     "note": "imprime : عام"
+    },
+    {
+     "ar": "فَعَلَ",
+     "fr": "il a fait",
+     "cat": "verbe",
+     "note": "imprime : وكذلك فعل نوح"
+    },
+    {
+     "ar": "سارَتْ",
+     "fr": "elle s'est mise en route, elle a navigue",
+     "cat": "verbe",
+     "note": "imprime : وسارت السفينة"
+    },
+    {
+     "ar": "تَجْرِي",
+     "fr": "elle court, elle navigue",
+     "cat": "verbe",
+     "note": "imprime : تجري بهم"
+    },
+    {
+     "ar": "مَوْجٌ",
+     "fr": "vagues",
+     "cat": "nom",
+     "note": "imprime : في موج كالجبال"
+    },
+    {
+     "ar": "كَالجِبالِ",
+     "fr": "comme des montagnes",
+     "cat": "expression",
+     "note": "pluriel : جِبالٌ ; singulier : جَبَلٌ"
+    },
+    {
+     "ar": "اِرْتَقَى",
+     "fr": "il est monte",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : وَارْتَقَى القَوْمُ"
+    },
+    {
+     "ar": "مَكانٌ عالٍ",
+     "fr": "un lieu eleve",
+     "cat": "expression",
+     "note": "imprime avec voyelles : كُل مَكَانٍ عَالٍ"
+    },
+    {
+     "ar": "رَبْوَةٌ",
+     "fr": "colline",
+     "cat": "nom",
+     "note": "imprime avec voyelles : رَبْوَةٍ"
+    },
+    {
+     "ar": "يَفِرُّ مِنْ",
+     "fr": "il fuit",
+     "cat": "expression",
+     "note": "imprime avec voyelles : يَفِرونَ مِنْ عَذَابِ الله"
+    },
+    {
+     "ar": "عَذابُ اللهِ",
+     "fr": "le chatiment de Dieu",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَلْجَأٌ",
+     "fr": "refuge",
+     "cat": "nom",
+     "note": "imprime : لا ملجأ"
+    }
+   ],
+   "exercices": [],
+   "a_verifier": [
+    "VERIFIE AU ZOOM : pdf p. 58 a 200 dpi : imprime « كأن السماء منخلةٌ لا تمسك ماء » (sans voyelles internes) ; forme du livre conservee ; sens « tamis » (de moi)",
+    "VERIFIE AU ZOOM : pdf p. 58 a 200 dpi : imprime « زوجاأذكرا وأنثى » (alif de tanwin soude) = زَوْجاً ذَكَراً وَأُنْثَى ; lecture confirmee",
+    "VERIFIE AU ZOOM : pdf p. 58 a 200 dpi : imprime « لأن الطوفان عام لا ينجو منها إنسان ولا حيوان » (pronom feminin, accord libre du livre) ; releve tel quel",
+    "pdf p. 58-59 : la section 19 commence a mi-page de pdf p. 58 et s'acheve en haut de pdf p. 59 ; la section 20 commence en dessous",
+    "pdf p. 58 : 'أمطرت' est repete trois fois dans la meme ligne ; releve une seule fois"
+   ]
+  },
+  {
+   "id": "T2-PROPH-N20",
+   "livre": "T2 prophetes",
+   "unite": "N20",
+   "titre_ar": "اِبْنُ نُوحٍ",
+   "titre_fr": "N20 - Le fils de Nouh",
+   "pages_pdf": [
+    59,
+    59
+   ],
+   "forme": "recit avec dialogues ; trois ou quatre phrases en caracteres ornementaux (non recopiees) ; aucune note, aucun exercice",
+   "notions": [
+    "resume : Nouh avait un fils qui etait avec les mecreants ; il le voit dans le deluge et l'appelle (citation non recopiee : monte avec nous) ; le fils repond (citation non recopiee) qu'il se refugiera sur une montagne qui le protegera de l'eau ; Nouh repond (citation non recopiee) qu'aujourd'hui rien ne protege de l'ordre de Dieu sauf celui a qui Il fait misericorde ; une vague s'interpose entre eux et le fils est parmi les noyes (citation non recopiee) ; Nouh s'attriste pour son fils : comment ne s'attristerait-il pas, c'est son fils ; il souhaite que son fils echappe au feu du jour de la resurrection puisqu'il n'a pas echappe a l'eau ; le feu est plus dur que l'eau et le chatiment de l'au-dela plus penible ; Dieu n'a-t-Il pas promis de sauver sa famille ? si, la promesse de Dieu est vraie ; il veut donc intercer aupres de Dieu pour son fils",
+    "structure observee : « wa kana li-Nuhin ibnun kana ma'a al-kafirin » (possession avec « li- » + « kana » ; relative sans pronom) ; « wa-ra'a Nuhun ibnahu fi at-tufani fa-qala » (verbe de vision + complement + verbe de parole) ; « wa kayfa la yahzanu wa huwa ibnuhu » (question rhetorique + proposition circonstancielle avec « wa huwa »)",
+    "structure observee : « arada an yanjuwa ibnuhu min an-nari yawma al-qiyamati idh lam yanju min al-ma'i amsi » (but + cause avec « idh » + « lam » + jussif) ; « inna an-nara ashaddu mina al-ma'i wa inna 'adhaba al-akhirati ashaqq » (comparatif de superiorite avec « min ») ; « a-ma wa'adahu Allahu annahu yunajji ahlahu ? bala » (question negative et reponse affirmative avec « bala ») ; « li-yashfa'a li-ibnihi 'inda Allah » (intercession : « shafa'a li- » + « 'inda »)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "اِبْنٌ",
+     "fr": "fils",
+     "cat": "nom"
+    },
+    {
+     "ar": "كافِرُونَ",
+     "fr": "mecreants",
+     "cat": "pluriel",
+     "note": "imprime : الكافرين ; singulier : كافِرٌ"
+    },
+    {
+     "ar": "رَأَى",
+     "fr": "il a vu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "رَكِبَ",
+     "fr": "il est monte (dans un vehicule)",
+     "cat": "verbe",
+     "note": "mot isole d'une citation coranique : اركب"
+    },
+    {
+     "ar": "جَبَلٌ",
+     "fr": "montagne",
+     "cat": "nom",
+     "note": "mot isole d'une citation coranique"
+    },
+    {
+     "ar": "يَعْصِمُ",
+     "fr": "il protege",
+     "cat": "verbe",
+     "note": "mot isole d'une citation coranique"
+    },
+    {
+     "ar": "عاصِمٌ",
+     "fr": "qui protege",
+     "cat": "nom",
+     "note": "mot isole d'une citation coranique"
+    },
+    {
+     "ar": "حالَ بَيْنَ",
+     "fr": "il s'est interpose entre",
+     "cat": "expression",
+     "note": "mots isoles d'une citation coranique"
+    },
+    {
+     "ar": "المُغْرَقُونَ",
+     "fr": "les noyes",
+     "cat": "pluriel",
+     "note": "mot isole d'une citation coranique"
+    },
+    {
+     "ar": "حَزِنَ عَلَى",
+     "fr": "il s'est attriste pour",
+     "cat": "expression",
+     "note": "imprime : وحزن نوح على ابنه"
+    },
+    {
+     "ar": "كَيْفَ لا يَحْزَنُ",
+     "fr": "comment ne s'attristerait-il pas",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَنْجُو مِنْ",
+     "fr": "il echappe a",
+     "cat": "expression"
+    },
+    {
+     "ar": "النّارُ",
+     "fr": "le feu, l'enfer",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَوْمُ القِيامَةِ",
+     "fr": "le jour de la resurrection",
+     "cat": "expression"
+    },
+    {
+     "ar": "الماءُ",
+     "fr": "l'eau",
+     "cat": "nom",
+     "note": "imprime : من الماء"
+    },
+    {
+     "ar": "أَمْسِ",
+     "fr": "hier",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "أَشَدُّ",
+     "fr": "plus dur",
+     "cat": "adjectif",
+     "note": "imprime : أشد من الماء"
+    },
+    {
+     "ar": "أَشَقُّ",
+     "fr": "plus penible",
+     "cat": "adjectif",
+     "note": "imprime : أشق"
+    },
+    {
+     "ar": "عَذابُ الآخِرَةِ",
+     "fr": "le chatiment de l'au-dela",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَنْجَى",
+     "fr": "il a sauve",
+     "cat": "verbe",
+     "note": "imprime : ينجي أهله"
+    },
+    {
+     "ar": "بَلَى",
+     "fr": "si (reponse affirmative a une question negative)",
+     "cat": "particule"
+    },
+    {
+     "ar": "حَقٌّ",
+     "fr": "vrai",
+     "cat": "adjectif",
+     "note": "imprime : إن وعد الله حق"
+    },
+    {
+     "ar": "شَفَعَ لِـ",
+     "fr": "il a intercede pour",
+     "cat": "expression",
+     "note": "imprime : أن يشفع لابنه"
+    },
+    {
+     "ar": "عِنْدَ اللهِ",
+     "fr": "aupres de Dieu",
+     "cat": "expression"
+    }
+   ],
+   "exercices": [],
+   "a_verifier": [
+    "pdf p. 59 : quatre phrases ('يا بني اركب معنا ...', 'سآوي إلى جبل ...', 'لا عاصم اليوم ...', 'وحال بينهما الموج ...') sont imprimees en caracteres ornementaux ; non recopiees ; seuls des mots isoles sont releves",
+    "VERIFIE AU ZOOM : pdf p. 59 a 200 dpi : imprime « أما وعده الله أنه ينجي أهله ؟ بلى ! » ; lecture confirmee",
+    "pdf p. 59 : la section 20 occupe la partie superieure droite de la page ; la section 21 commence en haut de pdf p. 60"
+   ]
+  },
+  {
+   "id": "T2-PROPH-N21",
+   "livre": "T2 prophetes",
+   "unite": "N21",
+   "titre_ar": "لَيْسَ مِنْ أَهْلِكَ",
+   "titre_fr": "N21 - Il n'est pas de ta famille",
+   "pages_pdf": [
+    60,
+    60
+   ],
+   "forme": "recit avec leçon morale ; trois phrases en caracteres ornementaux (non recopiees) ; aucune note, aucun exercice",
+   "notions": [
+    "resume : Nouh appelle son Seigneur (citation non recopiee : son fils fait partie de sa famille et la promesse de Dieu est vraie) ; mais Dieu ne regarde pas les lignees mais les actes, et n'accepte pas l'intercession en faveur des associateurs ; l'associateur n'est pas de la famille du prophete meme s'il est son fils ; Dieu attire l'attention de Nouh sur cela (citation non recopiee : il n'est pas de ta famille, il a eu une conduite non vertueuse, ne demande pas ce dont tu n'as pas connaissance) ; Nouh prend conscience, se repent a Dieu et dit (citation non recopiee) qu'il se refugie en Lui de demander ce dont il n'a pas connaissance",
+    "structure observee : « lakinna Allaha la yanzuru ila al-ansab bal yanzuru ila al-a'mal » (opposition « la ... bal » ; verbe « nazara ila ») ; « wa-llahu la yaqbalu ash-shafa'ata fi al-mushrikin » (negation + complement d'intercession) ; « laysa al-mushriku min ahli an-nabiyyi wa in kana ibnahu » (« laysa ... min » + concession avec « wa in kana »)",
+    "structure observee : « fa-nabbaha Allahu Nuhan 'ala dhalika wa qala » (verbe de mise en garde + « 'ala » + verbe de parole) ; « wa tanabbaha Nuhun wa taba ila Allah » (deux verbes en succession : prise de conscience, repentir)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "نادَى",
+     "fr": "il a appele",
+     "cat": "verbe",
+     "note": "mot isole d'une citation coranique : ونادى"
+    },
+    {
+     "ar": "أَهْلٌ",
+     "fr": "famille, proches",
+     "cat": "nom",
+     "note": "imprime : أهلي ; أهلك"
+    },
+    {
+     "ar": "وَعْدٌ",
+     "fr": "promesse",
+     "cat": "nom",
+     "note": "mot isole d'une citation coranique"
+    },
+    {
+     "ar": "أَحْكَمُ الحاكِمِينَ",
+     "fr": "le plus juste des juges",
+     "cat": "expression",
+     "note": "mots isoles d'une citation coranique"
+    },
+    {
+     "ar": "نَظَرَ إِلَى",
+     "fr": "il a regarde",
+     "cat": "expression",
+     "note": "imprime : لا ينظر إلى الأنساب بل ينظر إلى الأعمال"
+    },
+    {
+     "ar": "نَسَبٌ",
+     "fr": "lignee, filiation",
+     "cat": "nom",
+     "note": "pluriel : أَنْسابٌ ; imprime : الأنساب"
+    },
+    {
+     "ar": "عَمَلٌ",
+     "fr": "acte, oeuvre",
+     "cat": "nom",
+     "note": "pluriel : أَعْمالٌ ; imprime : الأعمال"
+    },
+    {
+     "ar": "قَبِلَ",
+     "fr": "il a accepte",
+     "cat": "verbe",
+     "note": "imprime : لا يقبل الشفاعة"
+    },
+    {
+     "ar": "الشَّفاعَةُ",
+     "fr": "l'intercession",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُشْرِكُونَ",
+     "fr": "les associateurs",
+     "cat": "pluriel",
+     "note": "imprime : المشركين ; singulier : مُشْرِكٌ"
+    },
+    {
+     "ar": "مُشْرِكٌ",
+     "fr": "associateur",
+     "cat": "nom",
+     "note": "imprime : وليس المشرك"
+    },
+    {
+     "ar": "النَّبِيُّ",
+     "fr": "le prophete",
+     "cat": "nom",
+     "note": "imprime : أهل النبي"
+    },
+    {
+     "ar": "نَبَّهَ عَلَى",
+     "fr": "il a attire l'attention sur",
+     "cat": "expression",
+     "note": "imprime : فنبه الله نوحا على ذلك"
+    },
+    {
+     "ar": "تَنَبَّهَ",
+     "fr": "il a pris conscience",
+     "cat": "verbe",
+     "note": "imprime : وتنبه نوح"
+    },
+    {
+     "ar": "تابَ إِلَى",
+     "fr": "il s'est repenti aupres de",
+     "cat": "expression",
+     "note": "imprime : وتاب إلى الله"
+    },
+    {
+     "ar": "عَمَلٌ غَيْرُ صالِحٍ",
+     "fr": "un acte non vertueux",
+     "cat": "expression",
+     "note": "mots isoles d'une citation coranique"
+    },
+    {
+     "ar": "عِلْمٌ",
+     "fr": "connaissance",
+     "cat": "nom",
+     "note": "mot isole d'une citation coranique"
+    },
+    {
+     "ar": "أَعِظُكَ",
+     "fr": "je t'exhorte",
+     "cat": "verbe",
+     "note": "mot isole d'une citation coranique"
+    },
+    {
+     "ar": "الجاهِلُونَ",
+     "fr": "les ignorants",
+     "cat": "pluriel",
+     "note": "mot isole d'une citation coranique"
+    },
+    {
+     "ar": "أَعُوذُ بِـ",
+     "fr": "je me refugie en",
+     "cat": "expression",
+     "note": "mots isoles d'une citation coranique"
+    },
+    {
+     "ar": "الخاسِرُونَ",
+     "fr": "les perdants",
+     "cat": "pluriel",
+     "note": "mot isole d'une citation coranique"
+    }
+   ],
+   "exercices": [],
+   "a_verifier": [
+    "pdf p. 60 : trois phrases ('ونادى نوح ربه ...', 'يا نوح إنه ليس من أهلك ...', 'رب إني أعوذ بك ...') sont imprimees en caracteres ornementaux ; non recopiees ; seuls des mots isoles sont releves",
+    "pdf p. 60 : 'ولكن الله لا ينظر إلى الأنساب بل ينظر إلى الأعمال' : le texte formule une affirmation de principe du narrateur ; resume en notion, sans commentaire",
+    "pdf p. 60 : la section 21 occupe la moitie superieure de la page ; la moitie inferieure est blanche ; la section 22 commence sur pdf p. 61"
+   ]
+  },
+  {
+   "id": "T2-PROPH-N22",
+   "livre": "T2 prophetes",
+   "unite": "N22",
+   "titre_ar": "بَعْدَ الطُّوفانِ",
+   "titre_fr": "N22 - Apres le deluge",
+   "pages_pdf": [
+    61,
+    61
+   ],
+   "forme": "conclusion du recit : fin du deluge, descente du bateau, descendance de Nouh ; plusieurs mots voyelles ; une phrase ornementale citee deux fois (non recopiee) ; page non remplie, derniere page du livre ; aucune note, aucun exercice",
+   "notions": [
+    "resume : quand ce que Dieu voulait est accompli et que les mecreants sont noyes, le ciel s'arrete, l'eau se retire, et le bateau se pose sur le mont al-Judi (suivi d'une citation non recopiee : malediction sur le peuple injuste) ; on dit a Nouh de descendre en paix ; Nouh et ceux du bateau descendent a terre en paix ; les mecreants du peuple de Nouh ont peri et ni le ciel ni la terre n'ont pleure sur eux ; Dieu a beni la descendance de Nouh, qui s'est repandue sur la terre et l'a remplie ; il y eut parmi elle des peuples, des prophetes et des rois ; la page se termine par une phrase de salut sur Nouh (citation non recopiee), imprimee deux fois",
+    "structure observee : « lamma kana ma aradahu Allahu ... amsakati as-sama'u wa gharat al-ma'u wa-stawat as-safinatu 'ala jabali al-Judi » (« lamma » + passe + reponse a l'accompli) ; « wa hataka al-kuffaru ... fa-ma bakat 'alayhim as-sama'u wa-l-ardu » (« fa-ma » + negation du passe pour exprimer l'indifference) ; « wa baraka Allahu fi dhurriyyati Nuhin fa-ntasharat fi al-ardi wa mala'at al-ard » (verbes d'expansion en « fa- » et « wa »)",
+    "structure observee : « wa kana fiha umamun wa kana fiha anbiya'u wa muluk » (« kana fi + pronom » + trois sujets postposes) ; « ihbit bi-salam » (imperatif + « bi- » + nom) ; « wa habata Nuhun wa ashabu as-safinati yamshuna 'ala al-barri bi-salam » (circonstance exprimee par un verbe au present)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "كانَ ما أَرادَهُ اللهُ",
+     "fr": "ce que Dieu voulait s'est accompli",
+     "cat": "expression",
+     "note": "imprime avec voyelles : وَلَمَا كَان ما أَرَادَه الله"
+    },
+    {
+     "ar": "غَرِقَ",
+     "fr": "il a ete noye",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : وغَرِقَ الكُفَّارُ"
+    },
+    {
+     "ar": "الكُفّارُ",
+     "fr": "les mecreants",
+     "cat": "pluriel",
+     "note": "singulier : كافِرٌ ; imprime avec voyelles : الكُفَّارُ"
+    },
+    {
+     "ar": "أَمْسَكَ",
+     "fr": "il s'est arrete (la pluie)",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : أمسَكَتِ السَّمَاءُ"
+    },
+    {
+     "ar": "غارَ",
+     "fr": "il s'est retire, il s'est enfonce",
+     "cat": "verbe",
+     "note": "imprime : وغار المَاءُ"
+    },
+    {
+     "ar": "اِسْتَوَتْ",
+     "fr": "elle s'est posee",
+     "cat": "verbe",
+     "note": "imprime : واستوت السفينة"
+    },
+    {
+     "ar": "الجُودِيُّ",
+     "fr": "al-Judi (nom de la montagne)",
+     "cat": "nom propre",
+     "note": "imprime : جبل الجودي ; voyelles imprimees partiellement"
+    },
+    {
+     "ar": "بُعْدٌ",
+     "fr": "eloignement (malediction)",
+     "cat": "nom",
+     "note": "mot isole d'une citation coranique : بعدا"
+    },
+    {
+     "ar": "الظّالِمُونَ",
+     "fr": "les injustes",
+     "cat": "pluriel",
+     "note": "mot isole d'une citation coranique ; imprime avec voyelles : الظَّالِمِينَ"
+    },
+    {
+     "ar": "اِهْبِطْ",
+     "fr": "descends",
+     "cat": "verbe",
+     "note": "imperatif ; imprime : اهبط بسلام"
+    },
+    {
+     "ar": "هَبَطَ",
+     "fr": "il est descendu",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : وَهَبَطَ نوح"
+    },
+    {
+     "ar": "بِسَلامٍ",
+     "fr": "en paix",
+     "cat": "expression",
+     "note": "imprime avec voyelles : بسَلاَمٍ"
+    },
+    {
+     "ar": "أَصْحابُ السَّفِينَةِ",
+     "fr": "ceux du bateau",
+     "cat": "expression",
+     "note": "imprime avec voyelles : وَأصْحَابُ السفينة"
+    },
+    {
+     "ar": "البَرُّ",
+     "fr": "la terre ferme",
+     "cat": "nom",
+     "note": "imprime avec voyelles : عَلَى الْبَر"
+    },
+    {
+     "ar": "هَلَكَ",
+     "fr": "il a peri",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : وَهَلَكَ الكُفَارُ"
+    },
+    {
+     "ar": "بَكَى",
+     "fr": "il a pleure",
+     "cat": "verbe",
+     "note": "imprime : فما بكت عليهم السماء والأرض"
+    },
+    {
+     "ar": "ذُرِّيَّةٌ",
+     "fr": "descendance",
+     "cat": "nom",
+     "note": "imprime avec voyelles : ذُرِيَةِ نوح"
+    },
+    {
+     "ar": "اِنْتَشَرَ",
+     "fr": "il s'est repandu",
+     "cat": "verbe",
+     "note": "imprime avec voyelles : فَانتَشَرَتْ فِي الأَرْضِ"
+    },
+    {
+     "ar": "مَلَأَ",
+     "fr": "il a rempli",
+     "cat": "verbe",
+     "note": "imprime : وملأت الأرض"
+    },
+    {
+     "ar": "أُمَّةٌ",
+     "fr": "peuple, communaute",
+     "cat": "nom",
+     "note": "pluriel : أُمَمٌ ; imprime : أمم"
+    },
+    {
+     "ar": "نَبِيٌّ",
+     "fr": "prophete",
+     "cat": "nom",
+     "note": "pluriel : أَنْبِياءُ ; imprime : أنبياء"
+    },
+    {
+     "ar": "مَلِكٌ",
+     "fr": "roi",
+     "cat": "nom",
+     "note": "pluriel : مُلُوكٌ ; imprime : ملوك"
+    },
+    {
+     "ar": "سَلامٌ",
+     "fr": "paix, salut",
+     "cat": "nom",
+     "note": "mot isole d'une citation coranique"
+    }
+   ],
+   "exercices": [],
+   "a_verifier": [
+    "pdf p. 61 : 'وقيل يا نوح اهبط بسلام' est imprime en prose ordinaire, sans caracteres ornementaux ; j'en resume le sens sans le recopier ; seuls les mots isoles 'اِهْبِطْ' et 'بِسَلامٍ' sont releves",
+    "VERIFIE AU ZOOM : pdf p. 61 a 200 dpi : imprime « و كان فيها أمم و كلن فيها أنبياء و ملوك » : coquille pour « وكان » confirmee",
+    "pdf p. 61 : 'وهلك الكفار ... فما بكت عليهم السماء والأرض' : le sens litteral est « le ciel et la terre ne les ont pas pleures » (indifference) ; releve tel quel, sans commentaire",
+    "pdf p. 61 : la phrase finale ('سلام على نوح في العالمين') est imprimee deux fois en caracteres ornementaux ; non recopiee",
+    "pdf p. 61 : derniere page du livre ; aucun colophon vu ; le livre compte 61 pages et 3 recits (Ibrahim : 16 sections ; Yousouf : 25 sections ; Nouh : 22 sections)"
+   ]
+  }
+ ]
+}

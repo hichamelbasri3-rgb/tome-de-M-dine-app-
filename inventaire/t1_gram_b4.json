@@ -1,0 +1,273 @@
+{
+ "_description": "Grammaire T1, lecons 11 et 12 (pdf 58-64). Mots sous forme indefinie ; 'boite' = encadre 'mots nouveaux' du livre.",
+ "fiches": [
+  {
+   "id": "T1-GRAM-L11",
+   "livre": "T1 grammaire",
+   "unite": "-",
+   "titre_ar": "الدرس الحادي عشر: بيتي",
+   "titre_fr": "Lecon 11 : « Ma maison », le suffixe ـي sur les noms, فيه / فيها, أُحِبُّ",
+   "pages_pdf": [
+    58,
+    59
+   ],
+   "forme": "texte descriptif suivi + 2 exercices (pas d'encadre de mots nouveaux)",
+   "notions": [
+    "texte continu a la 1re personne : هذا بَيْتِي, هذِهِ غُرْفَتِي, هذا سَرِيرِي وَهذا كُرْسِيٌّ وَهذا مَكْتَبِي",
+    "le suffixe ـي sur plusieurs noms de la maison : بَيْت, غُرْفَة, سَرِير, مَكْتَب, ساعَة, قَلَم, كِتاب, حَقِيبَة",
+    "nom en ـيّ + ـي : كُرْسِيّ (garde la forme)",
+    "annexion en chaine avec ـي : نافِذَةُ غُرْفَتِي, غُرْفَةُ أَخِي, غُرْفَةُ أُخْتِي",
+    "في + pronom suffixe : فِيهِ (masculin) et فِيها (feminin) renvoient au lieu mentionne",
+    "reponse a مَنْ فِي ... ؟ / ماذا فِي ... ؟ par فِيهِ / فِيها + nom",
+    "negation d'existence : ما فِيهِ أَحَدٌ (il n'y a personne)",
+    "presentation du verbe au present a la 1re personne : أَنا أُحِبُّ أَبِي وَأُمِّي",
+    "sentence-type 'أُحِبُّ + complement' avec Allah et le Prophete"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "أُحِبُّ",
+     "fr": "j'aime",
+     "cat": "verbe",
+     "note": "present, 1re personne"
+    },
+    {
+     "ar": "أَحَدٌ",
+     "fr": "quelqu'un ; (apres negation) personne",
+     "cat": "pronom indefini"
+    },
+    {
+     "ar": "نَبِيٌّ",
+     "fr": "prophete",
+     "cat": "nom",
+     "note": "ecrit 'النبيّ' avec la formule d'invocation"
+    },
+    {
+     "ar": "فِيهِ / فِيها",
+     "fr": "en lui, dedans (masc.) / en elle, dedans (fem.)",
+     "cat": "expression"
+    },
+    {
+     "ar": "سُعادُ",
+     "fr": "Souad (prenom feminin)",
+     "cat": "nom propre"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "lire et ecrire 5 phrases avec فيه / فيها (souligne dans le livre)",
+     "items": 5
+    },
+    {
+     "n": 2,
+     "type": "lire 7 phrases 'أحب + complement' (parents, freres, camarade, maitre, Allah, le Prophete, l'arabe)",
+     "items": 7
+    }
+   ],
+   "a_verifier": [
+    "les phrases ayant deja ete vues en lecture/ecriture sont comptees comme exercices de lecture seulement",
+    "l'ordre exact entre la fin de l'exercice 1 (p. 59) et le debut de la lecon 12 (p. 60) est celui des pages"
+   ]
+  },
+  {
+   "id": "T1-GRAM-L12",
+   "livre": "T1 grammaire",
+   "unite": "-",
+   "titre_ar": "الدرس الثاني عشر",
+   "titre_fr": "Lecon 12 : saluer et se presenter, le suffixe ـكِ (feminin), le passe a la 3e feminine, التي",
+   "pages_pdf": [
+    60,
+    64
+   ],
+   "forme": "dialogue illustre + 6 exercices numerotes + encadre de mots nouveaux",
+   "notions": [
+    "formules : كَيْفَ حالُكَ / حالُكِ ؟ — أَنا بِخَيْرٍ وَالحَمْدُ لِلّهِ ; السَّلامُ عَلَيْكَ يا أَبِي",
+    "suffixe de la 2e personne feminine ـكِ : أَبُوكِ, أُمُّكِ, أُخْتُكِ, زَمِيلَتُكِ, ألَكِ أُخْتٌ ؟ ; pronom أَنْتِ",
+    "vocatif + suffixe : يا أَبِي, يا أُمِّي, يا أَخِي, يا أُخْتِي, يا خالِي, يا خالَتِي, يا عَمِّي, يا عَمَّتِي, يا سَيِّدِي, يا سَيِّدَتِي",
+    "l'exercice 2 : remplacer l'interpele en changeant le suffixe selon le genre (قَلَمُكَ يا أَبِي ← قَلَمُكِ يا أُمِّي)",
+    "passe de la 3e personne feminine : خَرَجَتْ, ذَهَبَتْ, جَلَسَتْ (suffixe ـتْ)",
+    "exercice 3 : mettre le sujet au feminin (خَرَجَ مُحَمَّدٌ ← خَرَجَتْ آمِنَةُ)",
+    "regle des deux sukun : jalasat + ال → jalasati l-... (le sukun devient kasra devant ال), exercice 4",
+    "le relatif feminin الَّتِي apres un nom feminin defini : الفَتاةُ الَّتِي مَعَكِ",
+    "exercice 5 : lire des phrases avec الذي et التي soulignes",
+    "exercice 6 : choisir entre الذي et التي selon le genre du nom precedent",
+    "termes de famille : العَمّ (frere du pere), العَمَّة (soeur du pere), الخال (frere de la mere), الخالة (soeur de la mere)",
+    "niveaux scolaires : المَدْرَسَةُ المُتَوَسِّطَةُ, المَدْرَسَةُ الثّانَوِيَّةُ"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "كَيْفَ",
+     "fr": "comment ?",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "حالٌ",
+     "fr": "etat, situation, sante",
+     "cat": "nom"
+    },
+    {
+     "ar": "بِخَيْرٍ",
+     "fr": "en bonne sante, bien",
+     "cat": "expression"
+    },
+    {
+     "ar": "سُورِيا",
+     "fr": "Syrie",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "مالِيزِيا",
+     "fr": "Malaisie",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "مُفَتِّشٌ",
+     "fr": "inspecteur",
+     "cat": "nom"
+    },
+    {
+     "ar": "فَتاةٌ",
+     "fr": "jeune fille",
+     "cat": "nom"
+    },
+    {
+     "ar": "زَمِيلَةٌ",
+     "fr": "camarade, collegue (feminin)",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُتَوَسِّطٌ",
+     "fr": "moyen, intermediaire",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "الَّتِي",
+     "fr": "qui, celle qui (relatif feminin)",
+     "cat": "pronom relatif"
+    },
+    {
+     "ar": "أَنْتِ",
+     "fr": "toi (feminin)",
+     "cat": "pronom"
+    },
+    {
+     "ar": "ـكِ",
+     "fr": "ton, ta (feminin) (suffixe)",
+     "cat": "suffixe possessif"
+    },
+    {
+     "ar": "عَمَّةٌ",
+     "fr": "tante paternelle",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "خالَةٌ",
+     "fr": "tante maternelle",
+     "cat": "nom",
+     "note": "boite"
+    },
+    {
+     "ar": "سَيِّدٌ",
+     "fr": "monsieur, maitre",
+     "cat": "nom",
+     "note": "boite ; avec ـي : سَيِّدِي"
+    },
+    {
+     "ar": "سَيِّدَةٌ",
+     "fr": "madame, maitresse",
+     "cat": "nom",
+     "note": "boite ; avec ـي : سَيِّدَتِي"
+    },
+    {
+     "ar": "مُسْتَشْفَى الوِلادَةِ",
+     "fr": "maternite",
+     "cat": "expression",
+     "note": "boite"
+    },
+    {
+     "ar": "وِلادَةٌ",
+     "fr": "naissance, accouchement",
+     "cat": "nom"
+    },
+    {
+     "ar": "بِنْتُ عَمٍّ",
+     "fr": "cousine paternelle",
+     "cat": "expression"
+    },
+    {
+     "ar": "شَجَرَةٌ",
+     "fr": "arbre",
+     "cat": "nom"
+    },
+    {
+     "ar": "بَعْدَ",
+     "fr": "apres",
+     "cat": "preposition"
+    },
+    {
+     "ar": "سَعْدٌ",
+     "fr": "Saad (prenom masculin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "السَّلامُ عَلَيْكَ",
+     "fr": "que la paix soit sur toi (salutation)",
+     "cat": "expression"
+    },
+    {
+     "ar": "خَرَجَتْ",
+     "fr": "elle est sortie",
+     "cat": "verbe"
+    },
+    {
+     "ar": "ذَهَبَتْ",
+     "fr": "elle est allee",
+     "cat": "verbe"
+    },
+    {
+     "ar": "جَلَسَتْ",
+     "fr": "elle s'est assise",
+     "cat": "verbe"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "lire et ecrire 9 phrases (salutations, interpellation, relatif)",
+     "items": 9
+    },
+    {
+     "n": 2,
+     "type": "relire 10 phrases en changeant l'interpele selon le modele (masculin / feminin)",
+     "items": 10
+    },
+    {
+     "n": 3,
+     "type": "mettre le sujet au feminin dans 4 phrases (modele donne)",
+     "items": 4
+    },
+    {
+     "n": 4,
+     "type": "observer la regle ــْ ال ← ــِ ال avec l'exemple جَلَسَتِ الطَّالِبَةُ",
+     "items": 1
+    },
+    {
+     "n": 5,
+     "type": "lire 4 phrases avec الذي et التي soulignes",
+     "items": 4
+    },
+    {
+     "n": 6,
+     "type": "completer 10 phrases avec الذي ou التي",
+     "items": 10
+    }
+   ],
+   "a_verifier": [
+    "NOTE (texte non repris dans l'application ; sans effet sur les entrees) : dialogue p. 60-61 : la fin 'لا أنا في المدرسة المتوسطة' est lue a 100 dpi",
+    "p. 62 : la graphie 'يا خالتي' dans l'exercice 2 est a controler (bas de page 65)",
+    "encadre p. 67 : les definitions (العم : أخو الأب, etc.) sont des phrases du livre ; elles sont reformulees ici dans notre propre langage"
+   ]
+  }
+ ]
+}

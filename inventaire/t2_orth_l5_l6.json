@@ -1,0 +1,947 @@
+{
+ "_description": "Orthographe T2 (الإملاء, Dictation/Penmanship Level 2), pdf 16-21 : lecon 5 le ta ouvert (pdf 16-18), lecon 6 le lam de la preposition devant un nom defini (pdf 18-21). Chaque lecon donne une definition, des regles avec exemples, puis des exercices et une dictee. Les versets et hadiths presents dans les exemples ne sont pas recopies. Aucun corrige n'est imprime. Pages lues a 100 dpi sans zoom ; voyelles imprimees reprises, voyelles non imprimees ajoutees par moi.",
+ "fiches": [
+  {
+   "id": "T2-ORTH-L5",
+   "livre": "T2 orthographe",
+   "unite": "5",
+   "titre_ar": "الدَّرْسُ الخامِسُ : التّاءُ المَفْتُوحَةُ",
+   "titre_fr": "Lecon 5 : le ta ouvert (ت)",
+   "pages_pdf": [
+    16,
+    18
+   ],
+   "forme": "forme, definition et trois emplois (pdf p. 16), puis « exercices » : 3 exercices dont une dictee « la famille musulmane » (pdf pp. 16-18) ; la lecon 6 commence au milieu de pdf p. 18",
+   "notions": [
+    "forme : ت",
+    "definition : c'est celle qui se prononce « ta » aussi bien en liaison qu'a l'arret (a la pause)",
+    "emploi 1 : dans le nom triliteral dont la lettre mediane est sans voyelle : بِنْتٌ, بَيْتٌ, أُخْتٌ, وَقْتٌ, مَوْتٌ",
+    "emploi 2 : dans le pluriel feminin sain : مُسْلِماتٌ, سَيّاراتٌ, طالِباتٌ",
+    "emploi 3 : quand le ta (voyelle ou sans voyelle) s'ajoute a la fin du verbe, c'est-a-dire le ta du sujet de la conjugaison : formes du verbe « ecrire » avec le ta pour je, tu (m.), tu (f.), elle",
+    "exercice 1 : reperer le ta ouvert et le ta marbouta dans 10 phrases : l'universite a achete de nouveaux autobus ; fais tes ablutions, l'heure de la priere est venue ; c'est la maison de la fille de mon frere ; je suis venu a Medine il y a un an ; ces femmes medecins travaillent a la maternite ; Dieu a cree sept cieux (phrase isolee, sans verset) ; cet homme fait les cinq prieres a la mosquee du Prophete ; Amina est la sœur d'Aicha et l'epouse d'Abdelaziz ; qu'est-ce que ce bruit ? ; ecris les reponses, Hamza",
+    "exercice 2 : donner cinq noms triliteraux qui se terminent par le ta ouvert",
+    "exercice 3 : dictee « la famille musulmane » : la famille s'assoit a la table du repas ; Hamza dit que ce sont des mets delicieux, le pere confirme ; la mere rappelle que c'est un bienfait qui demande a Dieu reconnaissance ; Fatima dit avoir appris les bonnes manieres a table (dire le nom de Dieu avant de manger, manger de la main droite, louer Dieu apres le repas) ; la mere la felicite et interroge Talha ; Talha cite un enseignement du Prophete (texte non recopie) ; texte de la dictee non recopie"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "التّاءُ المَفْتُوحَةُ",
+     "fr": "le ta ouvert (ت)",
+     "cat": "expression"
+    },
+    {
+     "ar": "وَصْلاً",
+     "fr": "en liaison (en continuant la lecture)",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "وَقْفاً",
+     "fr": "a la pause",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "ثُلاثِيٌّ",
+     "fr": "triliteral",
+     "cat": "adjectif",
+     "note": "imprime : الاسْمِ الثُّلاثِيِّ"
+    },
+    {
+     "ar": "السّاكِنُ الوَسَطِ",
+     "fr": "dont la lettre mediane est sans voyelle",
+     "cat": "expression"
+    },
+    {
+     "ar": "بِنْتٌ",
+     "fr": "fille",
+     "cat": "nom"
+    },
+    {
+     "ar": "بَيْتٌ",
+     "fr": "maison, chambre",
+     "cat": "nom"
+    },
+    {
+     "ar": "أُخْتٌ",
+     "fr": "sœur",
+     "cat": "nom"
+    },
+    {
+     "ar": "وَقْتٌ",
+     "fr": "temps, heure",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَوْتٌ",
+     "fr": "mort",
+     "cat": "nom"
+    },
+    {
+     "ar": "جَمْعُ المُؤَنَّثِ السّالِمُ",
+     "fr": "le pluriel feminin sain",
+     "cat": "expression",
+     "note": "imprime : جَمْعُ المُؤَنَّثِ السّالِمِ"
+    },
+    {
+     "ar": "مُسْلِماتٌ",
+     "fr": "musulmanes",
+     "cat": "pluriel",
+     "note": "singulier : مُسْلِمَةٌ"
+    },
+    {
+     "ar": "سَيّاراتٌ",
+     "fr": "voitures",
+     "cat": "pluriel",
+     "note": "singulier : سَيّارَةٌ"
+    },
+    {
+     "ar": "طالِباتٌ",
+     "fr": "etudiantes",
+     "cat": "pluriel",
+     "note": "singulier : طالِبَةٌ"
+    },
+    {
+     "ar": "لَحِقَ",
+     "fr": "il s'est ajoute a, il a rejoint",
+     "cat": "verbe",
+     "note": "present : يَلْحَقُ ; imprime : إِذا لَحِقَتْ آخِرَ الفِعْلِ"
+    },
+    {
+     "ar": "الفِعْلُ",
+     "fr": "le verbe",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُتَحَرِّكَةُ",
+     "fr": "qui porte une voyelle (f.)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "السّاكِنَةُ",
+     "fr": "sans voyelle (f.)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "اِشْتَرَى",
+     "fr": "il a achete",
+     "cat": "verbe",
+     "note": "imprime : اِشْتَرَتْ"
+    },
+    {
+     "ar": "حافِلَةٌ",
+     "fr": "autobus",
+     "cat": "nom",
+     "note": "imprime : حافِلاتٍ جَدِيدَةً"
+    },
+    {
+     "ar": "حافِلاتٌ",
+     "fr": "autobus",
+     "cat": "pluriel",
+     "note": "singulier : حافِلَةٌ"
+    },
+    {
+     "ar": "جَدِيدٌ",
+     "fr": "nouveau",
+     "cat": "adjectif",
+     "note": "imprime : جَدِيدَةً"
+    },
+    {
+     "ar": "تَوَضَّأَ",
+     "fr": "il a fait ses ablutions",
+     "cat": "verbe",
+     "note": "present : يَتَوَضَّأُ ; imprime l'imperatif : تَوَضَّأْ"
+    },
+    {
+     "ar": "حانَ",
+     "fr": "il est venu (le moment)",
+     "cat": "verbe",
+     "note": "present : يَحِينُ ; imprime : فَقَدْ حانَ وَقْتُ الصَّلاةِ"
+    },
+    {
+     "ar": "جِئْتُ",
+     "fr": "je suis venu",
+     "cat": "verbe",
+     "note": "verbe : جاءَ ; present : يَجِيءُ"
+    },
+    {
+     "ar": "قَبْلَ سَنَةٍ",
+     "fr": "il y a un an",
+     "cat": "expression"
+    },
+    {
+     "ar": "هَؤُلاءِ",
+     "fr": "ces (personnes)",
+     "cat": "demonstratif"
+    },
+    {
+     "ar": "الطَّبِيباتُ",
+     "fr": "les femmes medecins",
+     "cat": "pluriel",
+     "note": "singulier : طَبِيبَةٌ"
+    },
+    {
+     "ar": "يَعْمَلْنَ",
+     "fr": "elles travaillent",
+     "cat": "verbe",
+     "note": "verbe : عَمِلَ ; present f. pluriel"
+    },
+    {
+     "ar": "مُسْتَشْفَى الوِلادَةِ",
+     "fr": "la maternite",
+     "cat": "expression"
+    },
+    {
+     "ar": "الوِلادَةُ",
+     "fr": "l'accouchement",
+     "cat": "nom"
+    },
+    {
+     "ar": "خَلَقَ",
+     "fr": "il a cree",
+     "cat": "verbe",
+     "note": "present : يَخْلُقُ"
+    },
+    {
+     "ar": "سَبْعٌ",
+     "fr": "sept (f.)",
+     "cat": "nombre",
+     "note": "imprime : سَبْعَ سَماواتٍ"
+    },
+    {
+     "ar": "سَماواتٌ",
+     "fr": "cieux",
+     "cat": "pluriel",
+     "note": "singulier : سَماءٌ"
+    },
+    {
+     "ar": "ذلِكَ",
+     "fr": "celui-la, cet (loin)",
+     "cat": "demonstratif"
+    },
+    {
+     "ar": "الصَّلَواتُ الخَمْسُ",
+     "fr": "les cinq prieres",
+     "cat": "expression",
+     "note": "imprime : الصَّلَواتِ الخَمْسَ"
+    },
+    {
+     "ar": "مَسْجِدُ الرَّسُولِ",
+     "fr": "la mosquee du Prophete",
+     "cat": "expression"
+    },
+    {
+     "ar": "الرَّسُولُ",
+     "fr": "le Messager",
+     "cat": "nom"
+    },
+    {
+     "ar": "صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+     "fr": "que Dieu le benisse et le salue (formule d'eloge apres le nom du Prophete)",
+     "cat": "expression"
+    },
+    {
+     "ar": "زَوْجَةٌ",
+     "fr": "epouse",
+     "cat": "nom"
+    },
+    {
+     "ar": "عائِشَةُ",
+     "fr": "Aicha (prenom feminin)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "عَبْدُ العَزِيزِ",
+     "fr": "Abdelaziz (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الصَّوْتُ",
+     "fr": "la voix, le bruit",
+     "cat": "nom"
+    },
+    {
+     "ar": "الأَجْوِبَةُ",
+     "fr": "les reponses",
+     "cat": "pluriel",
+     "note": "singulier : جَوابٌ"
+    },
+    {
+     "ar": "اُكْتُبْ",
+     "fr": "ecris",
+     "cat": "verbe",
+     "note": "imperatif ; present : يَكْتُبُ"
+    },
+    {
+     "ar": "حَمْزَةُ",
+     "fr": "Hamza (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الأُسْرَةُ",
+     "fr": "la famille",
+     "cat": "nom"
+    },
+    {
+     "ar": "جَلَسَ",
+     "fr": "il s'est assis",
+     "cat": "verbe",
+     "note": "present : يَجْلِسُ ; imprime : جَلَسَتِ الأُسْرَةُ"
+    },
+    {
+     "ar": "مائِدَةٌ",
+     "fr": "table (de repas)",
+     "cat": "nom",
+     "note": "imprime : مائِدَةِ الطَّعامِ"
+    },
+    {
+     "ar": "الطَّعامُ",
+     "fr": "la nourriture, le repas",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَنْواعٌ",
+     "fr": "sortes",
+     "cat": "pluriel",
+     "note": "singulier : نَوْعٌ"
+    },
+    {
+     "ar": "شَهِيَّةٌ",
+     "fr": "delicieuse, appetissante",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "يا أُمّاهُ",
+     "fr": "O maman",
+     "cat": "expression",
+     "note": "imprime : يا أُمّاهُ"
+    },
+    {
+     "ar": "الأَبُ",
+     "fr": "le pere",
+     "cat": "nom"
+    },
+    {
+     "ar": "نَعَمْ",
+     "fr": "oui",
+     "cat": "particule"
+    },
+    {
+     "ar": "نِعْمَةٌ",
+     "fr": "bienfait",
+     "cat": "nom",
+     "note": "imprime : نِعْمَةٌ كَبِيرَةٌ"
+    },
+    {
+     "ar": "كَبِيرٌ",
+     "fr": "grand",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "شُكْرٌ",
+     "fr": "reconnaissance, remerciement",
+     "cat": "nom",
+     "note": "imprime : شُكْرِ اللهِ"
+    },
+    {
+     "ar": "دامَ",
+     "fr": "il a dure",
+     "cat": "verbe",
+     "note": "present : يَدُومُ ; imprime : تَدُومُ النِّعْمَةُ"
+    },
+    {
+     "ar": "آدابُ الطَّعامِ",
+     "fr": "les bonnes manieres a table",
+     "cat": "expression"
+    },
+    {
+     "ar": "آدابٌ",
+     "fr": "bonnes manieres",
+     "cat": "pluriel",
+     "note": "singulier : أَدَبٌ"
+    },
+    {
+     "ar": "التَّسْمِيَةُ",
+     "fr": "le fait de dire le nom de Dieu (avant de manger)",
+     "cat": "nom"
+    },
+    {
+     "ar": "الأَكْلُ",
+     "fr": "le fait de manger",
+     "cat": "nom"
+    },
+    {
+     "ar": "اليَمِينُ",
+     "fr": "la main droite, la droite",
+     "cat": "nom",
+     "note": "imprime : بِاليَمِينِ"
+    },
+    {
+     "ar": "حَمِدَ",
+     "fr": "il a loue",
+     "cat": "verbe",
+     "note": "present : يَحْمَدُ ; imprime : أَنْ أَحْمَدَ اللهَ"
+    },
+    {
+     "ar": "بَعْدَ",
+     "fr": "apres",
+     "cat": "preposition"
+    },
+    {
+     "ar": "أَحْسَنْتِ",
+     "fr": "tu as bien fait (f.)",
+     "cat": "verbe",
+     "note": "verbe : أَحْسَنَ ; present : يُحْسِنُ"
+    },
+    {
+     "ar": "تَعَلَّمَ",
+     "fr": "il a appris",
+     "cat": "verbe",
+     "note": "imprime : تَعَلَّمْتُ, تَعَلَّمْتَ"
+    },
+    {
+     "ar": "الحَسَناتُ",
+     "fr": "les bonnes actions",
+     "cat": "pluriel",
+     "note": "mot isole ; singulier : حَسَنَةٌ ; phrase source non recopiee"
+    },
+    {
+     "ar": "السَّيِّئاتُ",
+     "fr": "les mauvaises actions",
+     "cat": "pluriel",
+     "note": "mot isole ; singulier : سَيِّئَةٌ ; phrase source non recopiee"
+    },
+    {
+     "ar": "طَلْحَةُ",
+     "fr": "Talha (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "فاطِمَةُ",
+     "fr": "Fatima (prenom feminin)",
+     "cat": "nom propre"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "reperer le ta ouvert et le ta marbouta dans 10 phrases (pdf pp. 16-17)",
+     "items": 10
+    },
+    {
+     "n": 2,
+     "type": "donner cinq noms triliteraux terminant par le ta ouvert (pdf p. 17)",
+     "items": 5
+    },
+    {
+     "n": 3,
+     "type": "dictee « la famille musulmane » (pdf pp. 17-18)",
+     "items": 1
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : lecon lue a 100 dpi sans zoom ; texte non recopie ; hadith et versets non recopies ; voyelles imprimees reprises, voyelles non imprimees ajoutees par moi",
+    "VERIFIE AU ZOOM : pdf p. 16 a 200 dpi : imprime « كَتَبْتُ، كَتَبْتَ، كَتَبْتِ، كَتَبَتْ » dans cet ordre",
+    "VERIFIE AU ZOOM : pdf p. 17 a 200 dpi : imprime « خَلَقَ اللهُ سَبْعَ سَماواتٍ » (phrase d'exercice simple) ; conforme",
+    "VERIFIE AU ZOOM : pdf p. 17 a 200 dpi : imprime « أُكْتُبِ الأَجْوِبَةَ يا حَمْزَةُ ؟ » avec le point d'interrogation (coquille du livre) ; releve sans",
+    "'أُمّاهُ' : imprime 'أُمَّاهُ' ; sens de mon cru (vocatif « maman »)",
+    "VERIFIE AU ZOOM : pdf pp. 17-18 a 200 dpi : imprime « آدابَ الطَّعامِ كالتَّسمِيَةِ، والأكلِ باليمين » ; conforme",
+    "VERIFIE AU ZOOM : pdf p. 17 a 200 dpi : imprime « يَعْمَلْنَ » (soukoun sur le mim) ; conforme",
+    "'سَبْعٌ' : imprime 'سَبْعَ' (accusatif devant le pluriel) ; releve au nominatif",
+    "la lecon 6 commence au milieu de pdf p. 18 (confirme)"
+   ]
+  },
+  {
+   "id": "T2-ORTH-L6",
+   "livre": "T2 orthographe",
+   "unite": "6",
+   "titre_ar": "الدَّرْسُ السّادِسُ : دُخُولُ لامِ الجَرِّ عَلَى الاسْمِ",
+   "titre_fr": "Lecon 6 : l'entree du lam de la preposition devant le nom",
+   "pages_pdf": [
+    18,
+    21
+   ],
+   "forme": "partie (a) : regle (pdf p. 18) puis exercices 1-2 (pdf pp. 18-19) ; partie (b) : regle (pdf p. 19) puis exercices 1-4 dont une dictee « notre maison » (pdf pp. 19-21) ; la lecon 7 commence au milieu de pdf p. 21",
+   "notions": [
+    "partie (a) : quand le lam de la preposition (لِـ) entre devant un nom defini par l'article (الـ), l'alif de l'article tombe a l'ecrit : لِـ + المُدَرِّسِ = لِلْمُدَرِّسِ",
+    "partie (b) : quand le nom commence lui-meme par un lam (nom defini ou non) et que le lam de la preposition s'y ajoute, seul l'alif de l'article tombe : لِـ + الله = لِلّهِ (et non « لِلِلّهِ » avec trois lam)",
+    "la difference d'ecriture entre un nom defini par l'article et le meme nom sans article, apres le lam de la preposition, est la seule presence de la chadda : لِـ + اللُّغَةِ = لِلُّغَةِ ; لِـ + لُغَةٍ = لِلُغَةٍ",
+    "exemples du livre : un nouveau dictionnaire pour la langue du Coran ; un nouveau dictionnaire pour la langue arabe",
+    "(a) exercice 1 : mettre le lam de la preposition devant 8 noms : الرَّجُلُ, مُحَمَّدٌ, المُدِيرُ, الدِّينُ, حامِدٌ, رَجُلٌ, الطّالِبُ, الطَّبِيبُ",
+    "(a) exercice 2 : reperer le lam de la preposition dans 2 phrases : j'ai dit au professeur : voici le cahier de Hamid ; un verset (non recopie)",
+    "(b) exercice 1 : lire 6 noms en vocalisant leur fin et ecrire pour chacun sa forme d'origine avant l'entree du lam de la preposition, comme dans les deux modeles (لِلِسانِ — لِسانٌ ; لِلِّسانِ — اللِّسانُ) : لِلَيْلٍ, لِلُغَةٍ, لِلَفْظٍ, لِلّهِ, etc.",
+    "(b) exercice 2 : mettre le lam de la preposition devant 17 noms puis les vocaliser ; couples avec et sans article : لُغَةٌ / اللُّغَةُ, لِسانٌ / اللِّسانُ, لُؤْلُؤٌ / اللُّؤْلُؤُ, لِباسٌ / اللِّباسُ, لِحْيَةٌ / اللِّحْيَةُ, لَيْمُونٌ / اللَّيْمُونُ, لَحْمٌ / اللَّحْمُ, لِجامٌ / اللِّجامُ, et الله",
+    "(b) exercice 3 : reperer le lam de la preposition dans 10 phrases : louange a Dieu ; le lait a de nombreux avantages ; la bibliotheque a une section de langues africaines ; une section de langues asiatiques ; ce medicament est pour la langue (organe) ; ce refrigerateur est pour la viande ; la perle a de l'eclat ; ce magasin est pour la viande de mouton et cet autre pour la viande de bœuf ; la bibliotheque a une section de langues de l'Inde ; as-tu une photo en couleur de la perle ?",
+    "(b) exercice 4 : dictee « notre maison » : le narrateur vit avec sa famille a Medine dans une maison spacieuse comprenant un salon pour les invites, a cote une salle a manger ; la famille a un espace prive avec une salle de sejour (pour la conversation et le the), une cuisine et trois chambres ; la maison a une cour avec un joli jardin pour jouer ; tous disent « louange et remerciement a Dieu » ; texte non recopie"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "لامُ الجَرِّ",
+     "fr": "le lam de la preposition",
+     "cat": "expression"
+    },
+    {
+     "ar": "اِسْمٌ مُحَلًّى بِـ (الـ)",
+     "fr": "un nom defini par l'article",
+     "cat": "expression"
+    },
+    {
+     "ar": "حُذِفَتْ",
+     "fr": "elle a ete supprimee",
+     "cat": "verbe",
+     "note": "verbe : حَذَفَ ; imprime : حُذِفَتْ أَلِفُ (الـ)"
+    },
+    {
+     "ar": "أَلِفُ الـ",
+     "fr": "l'alif de l'article",
+     "cat": "expression"
+    },
+    {
+     "ar": "المُبْتَدَأُ بِاللّامِ",
+     "fr": "commencant par un lam",
+     "cat": "expression"
+    },
+    {
+     "ar": "الشَّدَّةُ",
+     "fr": "la chadda",
+     "cat": "nom"
+    },
+    {
+     "ar": "خالٍ مِنْ",
+     "fr": "depourvu de",
+     "cat": "expression",
+     "note": "imprime : وَهُوَ خالٍ مِنْ (الـ)"
+    },
+    {
+     "ar": "الفَرْقُ",
+     "fr": "la difference",
+     "cat": "nom"
+    },
+    {
+     "ar": "صُورَةٌ",
+     "fr": "forme, aspect (graphique)",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُدَرِّسُ",
+     "fr": "le professeur",
+     "cat": "nom"
+    },
+    {
+     "ar": "الرَّجُلُ",
+     "fr": "l'homme",
+     "cat": "nom"
+    },
+    {
+     "ar": "رَجُلٌ",
+     "fr": "un homme",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُحَمَّدٌ",
+     "fr": "Mohammed (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "المُدِيرُ",
+     "fr": "le directeur",
+     "cat": "nom"
+    },
+    {
+     "ar": "الدِّينُ",
+     "fr": "la religion",
+     "cat": "nom"
+    },
+    {
+     "ar": "حامِدٌ",
+     "fr": "Hamid (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الطّالِبُ",
+     "fr": "l'etudiant",
+     "cat": "nom"
+    },
+    {
+     "ar": "الطَّبِيبُ",
+     "fr": "le medecin",
+     "cat": "nom"
+    },
+    {
+     "ar": "الدَّفْتَرُ",
+     "fr": "le cahier",
+     "cat": "nom"
+    },
+    {
+     "ar": "اللُّغَةُ",
+     "fr": "la langue",
+     "cat": "nom"
+    },
+    {
+     "ar": "لُغَةٌ",
+     "fr": "une langue",
+     "cat": "nom"
+    },
+    {
+     "ar": "اللُّغاتُ",
+     "fr": "les langues",
+     "cat": "pluriel",
+     "note": "singulier : لُغَةٌ"
+    },
+    {
+     "ar": "لِسانٌ",
+     "fr": "langue (organe) ; langue parlee",
+     "cat": "nom"
+    },
+    {
+     "ar": "اللِّسانُ",
+     "fr": "la langue (organe)",
+     "cat": "nom"
+    },
+    {
+     "ar": "لُؤْلُؤٌ",
+     "fr": "perle",
+     "cat": "nom"
+    },
+    {
+     "ar": "اللُّؤْلُؤُ",
+     "fr": "la perle",
+     "cat": "nom"
+    },
+    {
+     "ar": "لِباسٌ",
+     "fr": "vetement, habit",
+     "cat": "nom"
+    },
+    {
+     "ar": "اللِّباسُ",
+     "fr": "le vetement",
+     "cat": "nom"
+    },
+    {
+     "ar": "لِحْيَةٌ",
+     "fr": "barbe",
+     "cat": "nom"
+    },
+    {
+     "ar": "اللِّحْيَةُ",
+     "fr": "la barbe",
+     "cat": "nom"
+    },
+    {
+     "ar": "لَيْمُونٌ",
+     "fr": "citron",
+     "cat": "nom"
+    },
+    {
+     "ar": "اللَّيْمُونُ",
+     "fr": "le citron",
+     "cat": "nom"
+    },
+    {
+     "ar": "لَحْمٌ",
+     "fr": "viande",
+     "cat": "nom"
+    },
+    {
+     "ar": "اللَّحْمُ",
+     "fr": "la viande",
+     "cat": "nom"
+    },
+    {
+     "ar": "لِجامٌ",
+     "fr": "bride, mors",
+     "cat": "nom"
+    },
+    {
+     "ar": "اللِّجامُ",
+     "fr": "la bride",
+     "cat": "nom"
+    },
+    {
+     "ar": "لَيْلٌ",
+     "fr": "nuit",
+     "cat": "nom",
+     "note": "imprime : لِلَيْلٍ"
+    },
+    {
+     "ar": "لَفْظٌ",
+     "fr": "mot, expression",
+     "cat": "nom",
+     "note": "imprime : لِلَفْظٍ"
+    },
+    {
+     "ar": "مُعْجَمٌ",
+     "fr": "dictionnaire",
+     "cat": "nom"
+    },
+    {
+     "ar": "جَدِيدٌ",
+     "fr": "nouveau",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "لَبَنٌ",
+     "fr": "lait",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَنافِعُ",
+     "fr": "avantages, utilites",
+     "cat": "pluriel",
+     "note": "singulier : مَنْفَعَةٌ"
+    },
+    {
+     "ar": "كَثِيرَةٌ",
+     "fr": "nombreuses (f.)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "قِسْمٌ",
+     "fr": "section, rayon",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَكْتَبَةُ",
+     "fr": "la bibliotheque",
+     "cat": "nom"
+    },
+    {
+     "ar": "إِفْرِيقِيٌّ",
+     "fr": "africain",
+     "cat": "adjectif",
+     "note": "imprime : إِفْرِيقِيَّةٍ"
+    },
+    {
+     "ar": "آسِيَوِيٌّ",
+     "fr": "asiatique",
+     "cat": "adjectif",
+     "note": "imprime : الآسِيَوِيَّةِ"
+    },
+    {
+     "ar": "الهِنْدُ",
+     "fr": "l'Inde",
+     "cat": "nom propre",
+     "note": "imprime : لُغاتِ الهِنْدِ"
+    },
+    {
+     "ar": "الدَّواءُ",
+     "fr": "le medicament",
+     "cat": "nom"
+    },
+    {
+     "ar": "الثَّلّاجَةُ",
+     "fr": "le refrigerateur",
+     "cat": "nom"
+    },
+    {
+     "ar": "بَرِيقٌ",
+     "fr": "eclat, brillance",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَحَلُّ",
+     "fr": "le magasin, la boutique",
+     "cat": "nom"
+    },
+    {
+     "ar": "الغَنَمُ",
+     "fr": "les moutons",
+     "cat": "nom"
+    },
+    {
+     "ar": "البَقَرُ",
+     "fr": "les bovins",
+     "cat": "nom"
+    },
+    {
+     "ar": "ذاكَ",
+     "fr": "celui-la (loin)",
+     "cat": "demonstratif"
+    },
+    {
+     "ar": "صُورَةٌ مُلَوَّنَةٌ",
+     "fr": "une image en couleurs",
+     "cat": "expression"
+    },
+    {
+     "ar": "مُلَوَّنٌ",
+     "fr": "colore",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "أَعِنْدَكَ",
+     "fr": "as-tu ? (chez toi)",
+     "cat": "interrogatif",
+     "note": "imprime : أَعِنْدَكَ صُورَةٌ"
+    },
+    {
+     "ar": "الحَمْدُ لِلَّهِ",
+     "fr": "louange a Dieu",
+     "cat": "expression",
+     "note": "imprime : الحَمْدُ لله"
+    },
+    {
+     "ar": "المَنْزِلُ",
+     "fr": "la maison, le domicile",
+     "cat": "nom",
+     "note": "imprime : مَنْزِلُنا"
+    },
+    {
+     "ar": "عاشَ",
+     "fr": "il a vecu",
+     "cat": "verbe",
+     "note": "present : يَعِيشُ ; imprime : أَعِيشُ"
+    },
+    {
+     "ar": "سَكَنَ",
+     "fr": "il a habite",
+     "cat": "verbe",
+     "note": "present : يَسْكُنُ ; imprime : نَسْكُنُ"
+    },
+    {
+     "ar": "واسِعٌ",
+     "fr": "spacieux",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "الضُّيُوفُ",
+     "fr": "les invites",
+     "cat": "pluriel",
+     "note": "singulier : ضَيْفٌ"
+    },
+    {
+     "ar": "مَجْلِسٌ",
+     "fr": "salon (piece de reception)",
+     "cat": "nom"
+    },
+    {
+     "ar": "بِجِوارِ",
+     "fr": "a cote de",
+     "cat": "preposition",
+     "note": "imprime : بِجِوارِهِ"
+    },
+    {
+     "ar": "غُرْفَةٌ",
+     "fr": "chambre, piece",
+     "cat": "nom"
+    },
+    {
+     "ar": "غُرَفٌ",
+     "fr": "chambres, pieces",
+     "cat": "pluriel",
+     "note": "singulier : غُرْفَةٌ ; imprime : غُرَفٍ لِلنَّوْمِ"
+    },
+    {
+     "ar": "غُرْفَةُ المَعِيشَةِ",
+     "fr": "la salle de sejour",
+     "cat": "expression"
+    },
+    {
+     "ar": "خاصٌّ",
+     "fr": "prive, particulier",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "اجْتَمَعَ",
+     "fr": "il s'est reuni",
+     "cat": "verbe",
+     "note": "present : يَجْتَمِعُ ; imprime : نَجْتَمِعُ"
+    },
+    {
+     "ar": "المُحادَثَةُ",
+     "fr": "la conversation",
+     "cat": "nom",
+     "note": "imprime : لِلْمُحادَثَةِ"
+    },
+    {
+     "ar": "شَرِبَ",
+     "fr": "il a bu",
+     "cat": "verbe",
+     "note": "present : يَشْرَبُ ; imprime : نَشْرَبُ"
+    },
+    {
+     "ar": "الشّايُ",
+     "fr": "le the",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَطْبَخُ",
+     "fr": "la cuisine",
+     "cat": "nom"
+    },
+    {
+     "ar": "النَّوْمُ",
+     "fr": "le sommeil",
+     "cat": "nom"
+    },
+    {
+     "ar": "فِناءٌ",
+     "fr": "cour",
+     "cat": "nom"
+    },
+    {
+     "ar": "اللَّعِبُ",
+     "fr": "le jeu",
+     "cat": "nom",
+     "note": "imprime : لِلَّعِبِ"
+    },
+    {
+     "ar": "حَدِيقَةٌ",
+     "fr": "jardin",
+     "cat": "nom"
+    },
+    {
+     "ar": "جَمِيعاً",
+     "fr": "tous ensemble",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "الشُّكْرُ",
+     "fr": "la reconnaissance, le remerciement",
+     "cat": "nom"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "(a) mettre le lam de la preposition devant 8 noms (pdf p. 18)",
+     "items": 8
+    },
+    {
+     "n": 2,
+     "type": "(a) reperer le lam de la preposition dans 2 phrases (pdf p. 19)",
+     "items": 2
+    },
+    {
+     "n": 3,
+     "type": "(b) lire des noms avec leur fin vocalisee et ecrire leur origine (pdf pp. 19-20)",
+     "items": 6
+    },
+    {
+     "n": 4,
+     "type": "(b) mettre le lam de la preposition devant 17 noms et les vocaliser (pdf p. 20)",
+     "items": 17
+    },
+    {
+     "n": 5,
+     "type": "(b) reperer le lam de la preposition dans 10 phrases (pdf p. 20)",
+     "items": 10
+    },
+    {
+     "n": 6,
+     "type": "(b) dictee « notre maison » (pdf p. 21)",
+     "items": 1
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : lecon lue a 100 dpi sans zoom ; texte non recopie ; verset non recopie ; voyelles imprimees reprises, voyelles non imprimees ajoutees par moi",
+    "VERIFIE AU ZOOM : pdf pp. 19-20 a 200 dpi : 2 modeles (لِلِّسانِ – اللِّسانُ ; لِلِسانٍ – لِسانٌ) puis 4 items : لِلَيْلٍ، لِلُغَةٍ، لِلَفْظٍ، لِلّهِ ; releve complet",
+    "VERIFIE AU ZOOM : pdf p. 20 a 200 dpi : 4 items (et non 6) apres les 2 modeles",
+    "VERIFIE AU ZOOM : pdf p. 20 a 200 dpi : 17 noms dans cet ordre : الله، لُغَةٌ، اللُّغَةُ، لِسانٌ، اللِّسانُ، اللُّؤْلُؤُ، لُؤْلُؤٌ، لِباسٌ، اللِّباسُ، اللِّحْيَةُ، لِحْيَةٌ، لَيْمُونٌ، اللَّيْمُونُ، لَحْمٌ، اللَّحْمُ، اللِّجامُ، لِجامٌ",
+    "VERIFIE AU ZOOM : pdf p. 19 a 200 dpi : imprime « قُلْتُ لِلْمُدَرِّسِ : هَذَا الدَّفْتَرُ لِحامِدٍ » ; conforme",
+    "VERIFIE AU ZOOM : pdf p. 21 a 200 dpi : la dictee imprime « فِناءٌ لِلَّعِبِ » ; entree a l'etat defini conforme",
+    "VERIFIE AU ZOOM : pdf p. 20 a 200 dpi : exercice 3 phrase 10 « أَعِنْدَكَ صُورَةٌ مُلَوَّنَةٌ لِلُّؤْلُؤِ ؟ » ; sens « as-tu ... ? » (traduction de moi)",
+    "VERIFIE AU ZOOM : pdf p. 21 a 200 dpi : imprime « غُرْفةٌ » et « ثلاثُ غُرَف للنَّوم » ; conforme",
+    "la lecon 7 « همزتا الوصل والقطع » commence au milieu de pdf p. 21 (confirme)"
+   ]
+  }
+ ]
+}

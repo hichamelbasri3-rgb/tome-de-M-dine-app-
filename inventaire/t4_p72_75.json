@@ -1,0 +1,443 @@
+{
+  "_description": "Tome 4, pdf 72-75 : lecon 13. Numeros pdf. Dialogue resume ; versets et hadiths non recopies ; seuls les mots sont releves.",
+  "fiches": [
+    {
+      "id": "T4-L13",
+      "livre": "T4",
+      "unite": "13",
+      "titre_ar": "الدَّرْسُ الثّالِثَ عَشَرَ",
+      "titre_fr": "Lecon 13 : le complement de specification (tamyiz) ; l'exclamation",
+      "pages_pdf": [
+        72,
+        75
+      ],
+      "forme": "dialogue de classe (pdf 72) ; exercices et regles (pdf 72-75)",
+      "notions": [
+        "resume : Ahmad a achete deux metres de papier et quinze stylos de tailles et couleurs differentes pour fabriquer des panneaux de grammaire ; 'Ali laisse Ahmad ecrire les versets au tableau car il a la plus belle ecriture ; Zuhayr laisse Hamid les lire car il recite le mieux et a la plus belle voix ; le professeur le felicite ; 'Ali lit un hadith de Nafi' d'apres Ibn 'Umar (al-Bukhari, Muslim et d'autres) : le Prophete a prescrit l'aumone de la rupture du jeune, un sa' de dattes ou un sa' d'orge",
+        "complement de specification (« التمييز ») : nom indefini qui contient le sens de « من » et precise ce qui precede (« عندي متر حريرا » = « من حرير » ; « حسن حامد خلقا » = « من جهة خلقه ») ; deux sortes : specification d'une chose (« تمييز الذات ») et specification d'un rapport (« تمييز النسبة »)",
+        "specification d'une chose : apres une mesure ; quatre sortes : le nombre, les surfaces (« ذراع أرضا »), les mesures de capacite (« صاع تمرا »), les poids (« رطل سمنا ») ; s'y rattache ce qui ressemble a une mesure (« قدر راحة سحابا », « جرة ماء », « كيسا دقيقا ») ; il peut etre a l'accusatif, au genitif avec « من » ou au genitif par annexion (« متر حرير ») ; le mot de mesure peut aussi etre annexe a autre chose que le specificatif (« ملء الأرض ذهبا »)",
+        "specification d'un rapport : explique une phrase dont le rapport est vague (« حسن هذا الطالب خلقا ») ; il vient d'un sujet (« حسن خلق الطالب ») ou d'un complement (« فجرنا الأرض عيونا » = « عيون الأرض ») ; il est toujours a l'accusatif, jamais au genitif",
+        "l'exclamation (« التعجب ») a deux formes : « ما أفعله ! » et « أفعل به ! » (« ما أجمل السيارة ! أجمل بالسيارة ! »)",
+        "nom d'action sur « فُعْل » : « صُنْع » de « صنع »"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "صُنْعٌ",
+          "fr": "fabrication",
+          "cat": "nom",
+          "note": "imprime : لصنع اللوحات النحوية ; masdar de صنع sur فعل"
+        },
+        {
+          "ar": "اللَّوْحاتُ",
+          "fr": "les panneaux",
+          "cat": "pluriel",
+          "note": "singulier : لَوْحَةٌ ; imprime : اللوحات النحوية"
+        },
+        {
+          "ar": "مِتْرٌ",
+          "fr": "metre",
+          "cat": "nom",
+          "note": "imprime : اشتريت مترين ورقا"
+        },
+        {
+          "ar": "وَرَقٌ",
+          "fr": "papier",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "أَحْجامٌ",
+          "fr": "tailles, volumes",
+          "cat": "pluriel",
+          "note": "singulier : حَجْمٌ ; imprime : بأحجام وألوان مختلفة"
+        },
+        {
+          "ar": "خَطٌّ",
+          "fr": "ecriture (calligraphie)",
+          "cat": "nom",
+          "note": "imprime : فإنه أحسن مني خطا"
+        },
+        {
+          "ar": "ما شاءَ اللهُ",
+          "fr": "« ce que Dieu a voulu » (admiration)",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "أَحْسِنْ بِكَ قارِئاً",
+          "fr": "quel excellent recitateur tu es !",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "بَهْجَةٌ",
+          "fr": "joie, allegresse",
+          "cat": "nom",
+          "note": "imprime : كما ملأت قلوبنا بهجة وسرورا"
+        },
+        {
+          "ar": "سُرُورٌ",
+          "fr": "joie",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "نافِعٌ",
+          "fr": "Nafi' (rapporteur)",
+          "cat": "nom propre",
+          "note": "rapporteur d'apres Ibn 'Umar (hadith non recopie)"
+        },
+        {
+          "ar": "زَكاةُ الفِطْرِ",
+          "fr": "l'aumone de la rupture du jeune",
+          "cat": "expression",
+          "note": "hadith resume"
+        },
+        {
+          "ar": "صاعٌ",
+          "fr": "sa' (mesure de capacite)",
+          "cat": "nom",
+          "note": "hadith ; imprime : أعطيته صاعا تمرا"
+        },
+        {
+          "ar": "شَعِيرٌ",
+          "fr": "orge",
+          "cat": "nom",
+          "note": "hadith"
+        },
+        {
+          "ar": "التَّمْيِيزُ",
+          "fr": "le complement de specification",
+          "cat": "nom",
+          "note": "imprime : اسم نكرة متضمن معنى من لبيان ما قبله من إجمال"
+        },
+        {
+          "ar": "إِجْمالٌ",
+          "fr": "imprecision, caractere global",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "حَرِيرٌ",
+          "fr": "soie",
+          "cat": "nom",
+          "note": "imprime : عندي متر حريرا"
+        },
+        {
+          "ar": "خُلُقٌ",
+          "fr": "caractere, moralite",
+          "cat": "nom",
+          "note": "imprime : حسن حامد خلقا"
+        },
+        {
+          "ar": "تَمْيِيزُ الذّاتِ",
+          "fr": "specification d'une chose",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "تَمْيِيزُ النِّسْبَةِ",
+          "fr": "specification d'un rapport",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "المَقادِيرُ",
+          "fr": "les mesures",
+          "cat": "pluriel",
+          "note": "singulier : مِقْدارٌ ; imprime"
+        },
+        {
+          "ar": "كَوْكَبٌ",
+          "fr": "astre",
+          "cat": "nom",
+          "note": "exemple coranique (non recopie)"
+        },
+        {
+          "ar": "المَمْسُوحاتُ",
+          "fr": "les mesures de surface",
+          "cat": "pluriel",
+          "note": "imprime"
+        },
+        {
+          "ar": "ذِراعٌ",
+          "fr": "coudee",
+          "cat": "nom",
+          "note": "imprime : عندي ذراع أرضا"
+        },
+        {
+          "ar": "المَكِيلاتُ",
+          "fr": "les mesures de capacite",
+          "cat": "pluriel",
+          "note": "imprime"
+        },
+        {
+          "ar": "المَوْزُوناتُ",
+          "fr": "les mesures de poids",
+          "cat": "pluriel",
+          "note": "imprime"
+        },
+        {
+          "ar": "رِطْلٌ",
+          "fr": "livre (poids)",
+          "cat": "nom",
+          "note": "imprime : أعندك رطل سمنا ؟"
+        },
+        {
+          "ar": "سَمْنٌ",
+          "fr": "beurre clarifie",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "قَدْرُ راحَةٍ",
+          "fr": "la taille d'une paume",
+          "cat": "expression",
+          "note": "imprime : ما كان في السماء قدر راحة سحابا"
+        },
+        {
+          "ar": "سَحابٌ",
+          "fr": "nuages",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "جَرَّةٌ",
+          "fr": "jarre",
+          "cat": "nom",
+          "note": "imprime : عندي جرة ماء"
+        },
+        {
+          "ar": "كِيسٌ",
+          "fr": "sac",
+          "cat": "nom",
+          "note": "imprime : أريد كيسا دقيقا"
+        },
+        {
+          "ar": "دَقِيقٌ",
+          "fr": "farine",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "مِثْقالُ ذَرَّةٍ",
+          "fr": "le poids d'un atome",
+          "cat": "expression",
+          "note": "exemple coranique (non recopie)"
+        },
+        {
+          "ar": "مِلْءٌ",
+          "fr": "contenu (ce qui remplit)",
+          "cat": "nom",
+          "note": "imprime : أريد ملء كف سكرا ; exercice 9"
+        },
+        {
+          "ar": "كَفٌّ",
+          "fr": "paume, poignee",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "ذَهَبٌ",
+          "fr": "or",
+          "cat": "nom",
+          "note": "exemple coranique"
+        },
+        {
+          "ar": "مُبْهَمٌ",
+          "fr": "vague, ambigu",
+          "cat": "adjectif",
+          "note": "imprime : جملة مبهمة النسبة"
+        },
+        {
+          "ar": "احْتَمَلَ",
+          "fr": "il a pu signifier, admis",
+          "cat": "verbe",
+          "note": "imprime : تحتمل أمورا كثيرة"
+        },
+        {
+          "ar": "إِزالَةٌ",
+          "fr": "suppression",
+          "cat": "nom",
+          "note": "imprime : لإزالة هذا الإبهام"
+        },
+        {
+          "ar": "الإِبْهامُ",
+          "fr": "l'ambiguite",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "فَجَّرَ",
+          "fr": "il a fait jaillir",
+          "cat": "verbe",
+          "note": "exemple coranique (non recopie)"
+        },
+        {
+          "ar": "سِنٌّ",
+          "fr": "age",
+          "cat": "nom",
+          "note": "imprime : أنا أكبر منك سنا"
+        },
+        {
+          "ar": "كِيلُو غِراماً",
+          "fr": "kilogramme",
+          "cat": "expression",
+          "note": "imprime : اشتر كيلو غراما سكرا"
+        },
+        {
+          "ar": "سُكَّرٌ",
+          "fr": "sucre",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "لِتْرٌ",
+          "fr": "litre",
+          "cat": "nom",
+          "note": "imprime : ولترين لبنا"
+        },
+        {
+          "ar": "صَفْحَةٌ",
+          "fr": "page",
+          "cat": "nom",
+          "note": "imprime : قرأت عشرين صفحة"
+        },
+        {
+          "ar": "طابَ نَفْساً",
+          "fr": "il a ete content, de bonne humeur",
+          "cat": "expression",
+          "note": "imprime : طاب المدرس نفسا"
+        },
+        {
+          "ar": "غَرَسَ",
+          "fr": "il a plante",
+          "cat": "verbe",
+          "note": "imprime : غرست البلدية الشوارع شجرا"
+        },
+        {
+          "ar": "البَلَدِيَّةُ",
+          "fr": "la municipalite",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "رَفِيقٌ",
+          "fr": "compagnon",
+          "cat": "nom",
+          "note": "exemple coranique"
+        },
+        {
+          "ar": "بُرٌّ",
+          "fr": "ble",
+          "cat": "nom",
+          "note": "imprime : عندي صاع برا"
+        },
+        {
+          "ar": "زَهِدَ",
+          "fr": "il a renonce (par detachement)",
+          "cat": "verbe",
+          "note": "exercice 7"
+        },
+        {
+          "ar": "سَكِرَ",
+          "fr": "il s'est enivre",
+          "cat": "verbe",
+          "note": "exercice 7"
+        },
+        {
+          "ar": "وَدَّ",
+          "fr": "il a aime, souhaite",
+          "cat": "verbe",
+          "note": "exercice 7"
+        },
+        {
+          "ar": "التَّعَجُّبُ",
+          "fr": "l'exclamation",
+          "cat": "nom",
+          "note": "imprime : للتعجب صيغتان"
+        },
+        {
+          "ar": "ما أَجْمَلَ",
+          "fr": "comme est beau... !",
+          "cat": "expression",
+          "note": "imprime : ما أجمل السيارة !"
+        },
+        {
+          "ar": "أَجْمِلْ بِ",
+          "fr": "comme est beau... ! (seconde forme)",
+          "cat": "expression",
+          "note": "imprime : أجمل بالسيارة !"
+        },
+        {
+          "ar": "سُهُولَةٌ",
+          "fr": "facilite",
+          "cat": "nom",
+          "note": "exercice : سهولة اللغة العربية"
+        },
+        {
+          "ar": "بُعْدٌ",
+          "fr": "eloignement",
+          "cat": "nom",
+          "note": "exercice : بعد السماء"
+        },
+        {
+          "ar": "قُرْبٌ",
+          "fr": "proximite",
+          "cat": "nom",
+          "note": "exercice : قرب الامتحان"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "questions sur le texte (pdf p. 72)",
+          "items": 3
+        },
+        {
+          "n": 2,
+          "type": "relever les complements de specification de la lecon et leur type (pdf p. 74)",
+          "items": 1
+        },
+        {
+          "n": 3,
+          "type": "identifier le complement de specification et son type (pdf p. 74)",
+          "items": 8
+        },
+        {
+          "n": 4,
+          "type": "completer par un complement de specification (pdf p. 74)",
+          "items": 5
+        },
+        {
+          "n": 5,
+          "type": "mettre le specificatif au genitif avec « من » puis par annexion (pdf p. 74)",
+          "items": 2
+        },
+        {
+          "n": 6,
+          "type": "nom d'action sur فُعل de 5 verbes (pdf p. 75)",
+          "items": 5
+        },
+        {
+          "n": 7,
+          "type": "exercice oral : « زميلي أحسن الطلاب ... » avec un specificatif (pdf p. 75)",
+          "items": 1
+        },
+        {
+          "n": 8,
+          "type": "s'exclamer avec les deux formes de l'exclamation (pdf p. 75)",
+          "items": 5
+        },
+        {
+          "n": 9,
+          "type": "introduire « ملء » dans 5 phrases (pdf p. 75)",
+          "items": 5
+        }
+      ],
+      "a_verifier": [
+        "versets et hadiths cites non recopies ; references imprimees : Fussilat 33, Az-Zalzala 7-8, Al-Ma'ida 50, At-Tawba 69, An-Nisa 69, Al-Kahf 26, Maryam 38, Al-Baqara 175, al-Bukhari (Ahkam 9) ; hadith de Nafi' (al-Bukhari, Muslim) ; trois exemples coraniques sans reference imprimee : ne pas en ajouter"
+      ]
+    }
+  ]
+}

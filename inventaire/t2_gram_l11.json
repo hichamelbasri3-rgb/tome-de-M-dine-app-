@@ -1,0 +1,984 @@
+{
+  "_description": "Grammaire T2, lecon 11 (pdf 74-83) : le present a toutes les personnes (أَدْرُسُ, تَدْرُسُ, يَدْرُسُ, يَدْرُسُونَ, يَدْرُسْنَ, تَسْكُنُونَ), la negation du present (لا) et du passe (ما), le futur avec سـ, le nom verbal (المَصْدَرُ), أَمّا ... فـ, 'un de mes ...' avec لِي, les etudes et le logement. Dialogue entre deux voyageurs d'un autobus : texte non recopie ; seuls les mots utiles sont releves ; pas de corriges imprimes.",
+  "fiches": [
+    {
+      "id": "T2-GRAM-L11",
+      "livre": "T2 grammaire",
+      "unite": "11",
+      "titre_ar": "الدَّرْسُ الحادِي عَشَرَ",
+      "titre_fr": "Lecon 11 : le present a toutes les personnes, negation, futur en سـ, noms verbaux, أمّا ... فـ",
+      "pages_pdf": [
+        74,
+        83
+      ],
+      "forme": "dialogue dans l'autobus (pdf pp. 74-76) + 15 exercices (pdf pp. 76-83) + liste de 21 mots nouveaux (pdf p. 83) ; la lecon 12 commence a pdf p. 84",
+      "notions": [
+        "dialogue de presentation : se saluer, demander le nom, l'universite, la faculte, l'annee d'etudes, parler de ses freres et sœurs, de leur ecole, de son logement, dire qu'on n'est pas marie, donner son adresse (la carte), prendre conge et descendre a l'arret",
+        "le present aux trois personnes : أَدْرُسُ (je), تَدْرُسُ (tu m. ; elle), يَدْرُسُ (il), يَدْرُسُونَ (ils), يَدْرُسْنَ (elles), تَسْكُنُونَ (vous m.), أَسْكُنُ (j'habite) ; la 3e personne feminine du singulier a la meme forme que la 2e personne masculine du singulier (exercice 8 : أَنْتَ تَذْهَبُ / هِيَ تَذْهَبُ)",
+        "terminaisons du present : singulier ـُ ; pluriel masculin ـُونَ ; pluriel feminin ـْنَ ; le suffixe pluriel masculin est suivi du nun",
+        "exercice 4 : conjuguer le present de ذَهَبَ avec 6 sujets (أبي, الطلاب, أختي, آمنة وفاطمة وعائشة, أنت, أنا)",
+        "exercice 5 : choisir un present adapte dans 12 phrases (sujets varies : الطلاب, المدرس, أخواتي, أنا, أنت, الطالبات, النساء, المديرة, أختي)",
+        "exercice 6 : mettre le sujet de 10 phrases au pluriel et accorder le verbe (الطالب يدخل -> الطلاب يدخلون)",
+        "exercice 7 : mettre le sujet au feminin et accorder le verbe (يدرس أخوك -> تدرس أختك) : 5 phrases",
+        "exercice 9 : transformer 10 verbes du passe en verbes du present",
+        "negation : ما + passe (ما كَتَبَ أَحْمَدُ الدَّرْسَ) ; لا + present (لا يَكْتُبُ أَحْمَدُ الدَّرْسَ) ; exercice 10 : 5 phrases a mettre a la forme negative",
+        "le futur (حَرْفُ الاسْتِقْبالِ) : سَـ + present : سَيَرْجِعُ المُدِيرُ غَداً ; سَأَذْهَبُ إِلَى مَكَّةَ بَعْدَ أُسْبُوعٍ إِنْ شاءَ اللهُ ; سَأَذْهَبُ هذا المَساءَ إِلَى المَكْتَبَةِ ; exercice 11 : repondre a 6 questions avec سـ",
+        "le nom verbal (المَصْدَرُ) : دَخَلَ -> دُخُولٌ ; خَرَجَ -> خُرُوجٌ ; modele de ces deux exemples a appliquer a جلس, نزل, ركب, سجد, ركع, صعد (formes attendues non imprimees) ; exercice 13 : reperer les noms verbaux dans 7 phrases (دُخُول, خُرُوج, رُجُوع, جُلُوس, صُعُود, نُزُول, رُكُوب)",
+        "l'enonce 'le premier ... mais le deuxieme ...' : أَمّا + sujet + فـ + predicat : أَمّا أَنا فَأَسْكُنُ مَعَ قَرِيبٍ لِي ; أَمّا الكِتابُ فَهُوَ بِعَشَرَةِ رِيالاتٍ وَأَمّا المَجَلَّةُ فَهِيَ بِثَلاثَةِ رِيالاتٍ ; exercice 14 : repondre a 3 questions avec أمّا ... فـ",
+        "'un de mes ...' avec le nom indetermine + لِي : جاءَ أَخٌ لِي (= أَحَدُ إِخْوَتِي) ; زِيارَةِ صَدِيقٍ لِي (= أَحَدِ أَصْدِقائِي) ; مَعَ قَرِيبٍ لِي (= أَحَدِ أَقْرِبائِي) ; exercice 15",
+        "interrogation fermee avec أَ + nom puis pronom : أَطالِبٌ أَنْتَ ؟ ; أَمُتَزَوِّجٌ أَنْتَ ؟ ; reponse negative : لَسْتُ بِمُتَزَوِّجٍ (ليس + بـ + genitif)",
+        "interrogation sur la categorie : فِي أَيِّ كُلِّيَّةٍ ؟ ; فِي أَيِّ سَنَةٍ ؟ ; بِأَيِّ جامِعَةٍ ؟ (أَيّ + nom indetermine au genitif)",
+        "nombres avec denombre : أَرْبَعَةُ إِخْوَةٍ وَثَلاثُ أَخَواتٍ (nombre de genre oppose au nom compte, nom compte au pluriel genitif) ; prix : بِعَشَرَةِ رِيالاتٍ / بِثَلاثَةِ رِيالاتٍ",
+        "كُلُّهُمْ (tous) : أَمّا إِخْوَتِي فَكُلُّهُمْ يَدْرُسُونَ بِالجامِعَةِ ; comparatif : أَكْبَرُ مِنِّي, أَصْغَرُ مِنِّي, أَحْسَنُ مُدَرِّسٍ فِي الكُلِّيَّةِ",
+        "formules de politesse : أَشْكُرُكَ, أَنا مَسْرُورٌ بِلِقائِكَ, فِي أَمانِ اللهِ, إِلَى اللِّقاءِ, وَعَلَيْكُمُ السَّلامُ وَرَحْمَةُ اللهِ وَبَرَكاتُهُ"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "السَّلامُ عَلَيْكُمْ",
+          "fr": "que la paix soit sur vous (salutation)",
+          "cat": "expression"
+        },
+        {
+          "ar": "وَعَلَيْكُمُ السَّلامُ وَرَحْمَةُ اللهِ وَبَرَكاتُهُ",
+          "fr": "reponse a la salutation",
+          "cat": "expression"
+        },
+        {
+          "ar": "اِسْمٌ",
+          "fr": "nom, prenom",
+          "cat": "nom",
+          "note": "imprime : ما اسْمُكَ / اسْمِي"
+        },
+        {
+          "ar": "يا أَخِي",
+          "fr": "mon frere (appel)",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَخٌ",
+          "fr": "frere",
+          "cat": "nom"
+        },
+        {
+          "ar": "إِخْوَةٌ",
+          "fr": "freres",
+          "cat": "pluriel",
+          "note": "singulier : أَخٌ"
+        },
+        {
+          "ar": "أَخَواتٌ",
+          "fr": "sœurs",
+          "cat": "pluriel",
+          "note": "singulier : أُخْتٌ"
+        },
+        {
+          "ar": "أَخَوانِ",
+          "fr": "deux freres",
+          "cat": "expression"
+        },
+        {
+          "ar": "طالِبٌ",
+          "fr": "etudiant",
+          "cat": "nom"
+        },
+        {
+          "ar": "الرِّياضُ",
+          "fr": "Riyad",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "جامِعَةُ الرِّياضِ",
+          "fr": "l'universite de Riyad",
+          "cat": "expression"
+        },
+        {
+          "ar": "كُلِّيَّةٌ",
+          "fr": "faculte",
+          "cat": "nom"
+        },
+        {
+          "ar": "الهَنْدَسَةُ",
+          "fr": "l'ingenierie",
+          "cat": "nom"
+        },
+        {
+          "ar": "كُلِّيَّةُ الهَنْدَسَةِ",
+          "fr": "la faculte d'ingenierie",
+          "cat": "expression"
+        },
+        {
+          "ar": "الطِّبُّ",
+          "fr": "la medecine",
+          "cat": "nom"
+        },
+        {
+          "ar": "كُلِّيَّةُ الطِّبِّ",
+          "fr": "la faculte de medecine",
+          "cat": "expression"
+        },
+        {
+          "ar": "التِّجارَةُ",
+          "fr": "le commerce",
+          "cat": "nom"
+        },
+        {
+          "ar": "كُلِّيَّةُ التِّجارَةِ",
+          "fr": "la faculte de commerce",
+          "cat": "expression"
+        },
+        {
+          "ar": "الآدابُ",
+          "fr": "les lettres",
+          "cat": "pluriel"
+        },
+        {
+          "ar": "كُلِّيَّةُ الآدابِ",
+          "fr": "la faculte des lettres",
+          "cat": "expression"
+        },
+        {
+          "ar": "العُلُومُ",
+          "fr": "les sciences",
+          "cat": "pluriel",
+          "note": "singulier : عِلْمٌ (ajoute par moi)"
+        },
+        {
+          "ar": "كُلِّيَّةُ العُلُومِ",
+          "fr": "la faculte des sciences",
+          "cat": "expression"
+        },
+        {
+          "ar": "سَنَةٌ",
+          "fr": "annee",
+          "cat": "nom"
+        },
+        {
+          "ar": "السَّنَةُ الأُولَى",
+          "fr": "la premiere annee",
+          "cat": "expression"
+        },
+        {
+          "ar": "السَّنَةُ الثّانِيَةُ",
+          "fr": "la deuxieme annee",
+          "cat": "expression"
+        },
+        {
+          "ar": "السَّنَةُ الثّالِثَةُ",
+          "fr": "la troisieme annee",
+          "cat": "expression"
+        },
+        {
+          "ar": "المُهَنْدِسُ",
+          "fr": "l'ingenieur",
+          "cat": "nom"
+        },
+        {
+          "ar": "سَلْمانُ",
+          "fr": "Salman (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "طَبْعاً",
+          "fr": "bien sur",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "أُسْتاذِي",
+          "fr": "mon professeur",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَحْسَنُ مُدَرِّسٍ",
+          "fr": "le meilleur enseignant",
+          "cat": "expression"
+        },
+        {
+          "ar": "مُدَرِّسٌ",
+          "fr": "enseignant",
+          "cat": "nom"
+        },
+        {
+          "ar": "هَؤُلاءِ",
+          "fr": "ceux-ci",
+          "cat": "demonstratif"
+        },
+        {
+          "ar": "الفِتْيَةُ",
+          "fr": "les jeunes gens",
+          "cat": "pluriel",
+          "note": "singulier : فَتًى"
+        },
+        {
+          "ar": "كَأَنَّهُمْ",
+          "fr": "comme s'ils etaient",
+          "cat": "expression"
+        },
+        {
+          "ar": "كُلُّهُمْ",
+          "fr": "eux tous",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَكْبَرُ مِنِّي",
+          "fr": "plus grand (age) que moi",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَصْغَرُ مِنِّي",
+          "fr": "plus petit (age) que moi",
+          "cat": "expression"
+        },
+        {
+          "ar": "عِيسَى",
+          "fr": "Issa (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "إِبْراهِيمُ",
+          "fr": "Ibrahim (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "إِسْحاقُ",
+          "fr": "Ishaq (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "إِسْماعِيلُ",
+          "fr": "Ismail (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "زَيْنَبُ",
+          "fr": "Zaynab (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "سَلْمَى",
+          "fr": "Salma (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "لَيْلَى",
+          "fr": "Layla (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "المَدْرَسَةُ المُتَوَسِّطَةُ",
+          "fr": "le college",
+          "cat": "expression"
+        },
+        {
+          "ar": "المَدْرَسَةُ الثّانَوِيَّةُ",
+          "fr": "le lycee",
+          "cat": "expression"
+        },
+        {
+          "ar": "مَدْرَسَةُ خالِدِ بْنِ الوَلِيدِ لِلْبَناتِ",
+          "fr": "l'ecole de filles Khalid ibn al-Walid",
+          "cat": "expression"
+        },
+        {
+          "ar": "مَكَّةُ",
+          "fr": "La Mecque",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "مَهاجِعُ الجامِعَةِ",
+          "fr": "les dortoirs de l'universite",
+          "cat": "expression"
+        },
+        {
+          "ar": "مَهاجِعُ",
+          "fr": "dortoirs",
+          "cat": "pluriel",
+          "note": "singulier : مَهْجَعٌ (ajoute par moi)"
+        },
+        {
+          "ar": "مُتَزَوِّجٌ",
+          "fr": "marie",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "لَسْتُ بِمُتَزَوِّجٍ",
+          "fr": "je ne suis pas marie",
+          "cat": "expression"
+        },
+        {
+          "ar": "عُنْوانٌ",
+          "fr": "adresse",
+          "cat": "nom"
+        },
+        {
+          "ar": "عَناوِينُ",
+          "fr": "adresses",
+          "cat": "pluriel",
+          "note": "singulier : عُنْوانٌ"
+        },
+        {
+          "ar": "بِطاقَةٌ",
+          "fr": "carte",
+          "cat": "nom"
+        },
+        {
+          "ar": "بِطاقاتٌ",
+          "fr": "cartes",
+          "cat": "pluriel",
+          "note": "singulier : بِطاقَةٌ"
+        },
+        {
+          "ar": "أَشْكُرُكَ",
+          "fr": "je te remercie",
+          "cat": "expression"
+        },
+        {
+          "ar": "شَكَرَ",
+          "fr": "il a remercie",
+          "cat": "verbe",
+          "note": "present : يَشْكُرُ"
+        },
+        {
+          "ar": "مَسْرُورٌ",
+          "fr": "content, ravi",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "لِقاءٌ",
+          "fr": "rencontre",
+          "cat": "nom",
+          "note": "imprime : بِلِقائِكَ"
+        },
+        {
+          "ar": "إِلَى اللِّقاءِ",
+          "fr": "au revoir",
+          "cat": "expression"
+        },
+        {
+          "ar": "فِي أَمانِ اللهِ",
+          "fr": "que Dieu te garde",
+          "cat": "expression"
+        },
+        {
+          "ar": "المَحَطَّةُ",
+          "fr": "l'arret, la gare",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَحَطّاتٌ",
+          "fr": "arrets",
+          "cat": "pluriel",
+          "note": "singulier : مَحَطَّةٌ"
+        },
+        {
+          "ar": "القادِمَةُ",
+          "fr": "la prochaine",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "قادِمٌ",
+          "fr": "prochain, qui vient",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "السّائِقُ",
+          "fr": "le chauffeur",
+          "cat": "nom"
+        },
+        {
+          "ar": "البابُ",
+          "fr": "la porte",
+          "cat": "nom"
+        },
+        {
+          "ar": "بابانِ",
+          "fr": "deux portes",
+          "cat": "expression"
+        },
+        {
+          "ar": "الدُّخُولُ",
+          "fr": "l'entree",
+          "cat": "nom"
+        },
+        {
+          "ar": "الخُرُوجُ",
+          "fr": "la sortie",
+          "cat": "nom"
+        },
+        {
+          "ar": "النُّزُولُ",
+          "fr": "la descente",
+          "cat": "nom"
+        },
+        {
+          "ar": "الجُلُوسُ",
+          "fr": "le fait de s'asseoir",
+          "cat": "nom"
+        },
+        {
+          "ar": "الصُّعُودُ",
+          "fr": "la montee",
+          "cat": "nom"
+        },
+        {
+          "ar": "الرُّكُوبُ",
+          "fr": "le fait de monter (sur)",
+          "cat": "nom"
+        },
+        {
+          "ar": "رُجُوعٌ",
+          "fr": "retour",
+          "cat": "nom",
+          "note": "imprime : رُجُوعِكَ, رُجُوعِهِ"
+        },
+        {
+          "ar": "دُخُولٌ",
+          "fr": "entree",
+          "cat": "nom"
+        },
+        {
+          "ar": "خُرُوجٌ",
+          "fr": "sortie",
+          "cat": "nom"
+        },
+        {
+          "ar": "الحَجُّ",
+          "fr": "le pelerinage",
+          "cat": "nom"
+        },
+        {
+          "ar": "دَقائِقُ",
+          "fr": "minutes",
+          "cat": "pluriel",
+          "note": "singulier : دَقِيقَةٌ (ajoute par moi)"
+        },
+        {
+          "ar": "مَمْنُوعٌ",
+          "fr": "interdit",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "المَرِيضُ",
+          "fr": "le malade",
+          "cat": "nom"
+        },
+        {
+          "ar": "الجَبَلُ",
+          "fr": "la montagne",
+          "cat": "nom"
+        },
+        {
+          "ar": "صَعْبٌ",
+          "fr": "difficile",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "سَهْلٌ",
+          "fr": "facile",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "الخَيْلُ",
+          "fr": "les chevaux",
+          "cat": "nom",
+          "note": "pluriel imprime a la liste : خُيُولٌ"
+        },
+        {
+          "ar": "خُيُولٌ",
+          "fr": "chevaux (pluriel de خَيْلٌ)",
+          "cat": "pluriel"
+        },
+        {
+          "ar": "أُحِبُّ",
+          "fr": "j'aime",
+          "cat": "verbe"
+        },
+        {
+          "ar": "ماتَ",
+          "fr": "il est mort",
+          "cat": "verbe",
+          "note": "present : يَمُوتُ"
+        },
+        {
+          "ar": "الدُّكّانُ",
+          "fr": "la boutique",
+          "cat": "nom"
+        },
+        {
+          "ar": "التّاجِرُ",
+          "fr": "le commercant",
+          "cat": "nom"
+        },
+        {
+          "ar": "الأَرُزُّ",
+          "fr": "le riz",
+          "cat": "nom"
+        },
+        {
+          "ar": "ثَمانِي ساعاتٍ",
+          "fr": "huit heures (duree)",
+          "cat": "expression"
+        },
+        {
+          "ar": "المِكْنَسَةُ",
+          "fr": "le balai",
+          "cat": "nom"
+        },
+        {
+          "ar": "زَمِيلَةٌ",
+          "fr": "camarade (f.)",
+          "cat": "nom"
+        },
+        {
+          "ar": "بِنْتُ عَمِّي",
+          "fr": "ma cousine (fille de mon oncle paternel)",
+          "cat": "expression"
+        },
+        {
+          "ar": "الثِّيابُ",
+          "fr": "les vetements",
+          "cat": "pluriel",
+          "note": "singulier : ثَوْبٌ"
+        },
+        {
+          "ar": "ثَوْبٌ",
+          "fr": "vetement",
+          "cat": "nom"
+        },
+        {
+          "ar": "التُّفّاحُ",
+          "fr": "les pommes",
+          "cat": "nom"
+        },
+        {
+          "ar": "النِّساءُ",
+          "fr": "les femmes",
+          "cat": "pluriel"
+        },
+        {
+          "ar": "حافِلَةُ المَدْرَسَةِ",
+          "fr": "le bus scolaire",
+          "cat": "expression"
+        },
+        {
+          "ar": "الغُرْفَةُ",
+          "fr": "la chambre",
+          "cat": "nom"
+        },
+        {
+          "ar": "الأَذانُ",
+          "fr": "l'appel a la priere",
+          "cat": "nom"
+        },
+        {
+          "ar": "الرُّكّابُ",
+          "fr": "les passagers",
+          "cat": "pluriel",
+          "note": "singulier : راكِبٌ"
+        },
+        {
+          "ar": "دُرُوسٌ",
+          "fr": "lecons",
+          "cat": "pluriel",
+          "note": "singulier : دَرْسٌ"
+        },
+        {
+          "ar": "الدَّفْتَرُ",
+          "fr": "le cahier",
+          "cat": "nom"
+        },
+        {
+          "ar": "سُورَةُ النَّبَأِ",
+          "fr": "sourate an-Naba",
+          "cat": "nom propre",
+          "note": "nom de sourate uniquement"
+        },
+        {
+          "ar": "غَداً",
+          "fr": "demain",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "إِنْ شاءَ اللهُ",
+          "fr": "si Dieu le veut",
+          "cat": "expression"
+        },
+        {
+          "ar": "أُسْبُوعٌ",
+          "fr": "semaine",
+          "cat": "nom",
+          "note": "imprime : بَعْدَ أُسْبُوعٍ"
+        },
+        {
+          "ar": "المَساءُ",
+          "fr": "le soir",
+          "cat": "nom"
+        },
+        {
+          "ar": "هذا المَساءَ",
+          "fr": "ce soir",
+          "cat": "expression"
+        },
+        {
+          "ar": "المَكْتَبَةُ",
+          "fr": "la bibliotheque",
+          "cat": "nom"
+        },
+        {
+          "ar": "بَغْدادُ",
+          "fr": "Bagdad",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "الحَلّاقُ",
+          "fr": "le coiffeur",
+          "cat": "nom"
+        },
+        {
+          "ar": "حَلّاقُونَ",
+          "fr": "coiffeurs",
+          "cat": "pluriel",
+          "note": "singulier : حَلّاقٌ"
+        },
+        {
+          "ar": "الرِّسالَةُ",
+          "fr": "la lettre",
+          "cat": "nom"
+        },
+        {
+          "ar": "رَسائِلُ",
+          "fr": "lettres",
+          "cat": "pluriel",
+          "note": "singulier : رِسالَةٌ"
+        },
+        {
+          "ar": "يُونُسُ",
+          "fr": "Younes (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "وَلَدٌ",
+          "fr": "garcon, enfant",
+          "cat": "nom",
+          "note": "imprime en appel : يا وَلَدُ"
+        },
+        {
+          "ar": "السَّيّارَةُ",
+          "fr": "la voiture",
+          "cat": "nom"
+        },
+        {
+          "ar": "ياسِرٌ",
+          "fr": "Yasir (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "ذاكَ",
+          "fr": "celui-la",
+          "cat": "demonstratif"
+        },
+        {
+          "ar": "أَمامَ",
+          "fr": "devant",
+          "cat": "preposition"
+        },
+        {
+          "ar": "مَكْتَبُ البَرِيدِ",
+          "fr": "le bureau de poste",
+          "cat": "expression"
+        },
+        {
+          "ar": "البَرِيدُ",
+          "fr": "la poste",
+          "cat": "nom"
+        },
+        {
+          "ar": "المُسْتَشْفَى",
+          "fr": "l'hopital",
+          "cat": "nom"
+        },
+        {
+          "ar": "المُسْتَوْصَفُ",
+          "fr": "le dispensaire",
+          "cat": "nom"
+        },
+        {
+          "ar": "الصَّيْدَلِيَّةُ",
+          "fr": "la pharmacie",
+          "cat": "nom"
+        },
+        {
+          "ar": "الإِنْكِلِيزِيَّةُ",
+          "fr": "l'anglais (langue)",
+          "cat": "nom"
+        },
+        {
+          "ar": "الفَرَنْسِيَّةُ",
+          "fr": "le francais (langue)",
+          "cat": "nom"
+        },
+        {
+          "ar": "جَيِّداً",
+          "fr": "bien",
+          "cat": "adverbe"
+        },
+        {
+          "ar": "نَسِيَ",
+          "fr": "il a oublie",
+          "cat": "verbe",
+          "note": "imprime a la liste : نَسِيتُ (1re personne)"
+        },
+        {
+          "ar": "سَنَواتٌ",
+          "fr": "annees",
+          "cat": "pluriel",
+          "note": "singulier : سَنَةٌ"
+        },
+        {
+          "ar": "بِكَمْ",
+          "fr": "a combien ? (prix)",
+          "cat": "interrogatif"
+        },
+        {
+          "ar": "رِيالٌ",
+          "fr": "riyal",
+          "cat": "nom"
+        },
+        {
+          "ar": "رِيالاتٌ",
+          "fr": "riyals",
+          "cat": "pluriel",
+          "note": "singulier : رِيالٌ"
+        },
+        {
+          "ar": "عَشَرَةٌ",
+          "fr": "dix",
+          "cat": "nombre"
+        },
+        {
+          "ar": "ثَلاثَةٌ",
+          "fr": "trois",
+          "cat": "nombre"
+        },
+        {
+          "ar": "أَرْبَعَةٌ",
+          "fr": "quatre",
+          "cat": "nombre"
+        },
+        {
+          "ar": "ثَلاثٌ",
+          "fr": "trois (f.)",
+          "cat": "nombre"
+        },
+        {
+          "ar": "المَجَلَّةُ",
+          "fr": "la revue",
+          "cat": "nom"
+        },
+        {
+          "ar": "صَدِيقٌ",
+          "fr": "ami",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَصْدِقاءُ",
+          "fr": "amis",
+          "cat": "pluriel",
+          "note": "singulier : صَدِيقٌ (ajoute par moi)"
+        },
+        {
+          "ar": "قَرِيبٌ",
+          "fr": "proche, parent",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَقْرِباءُ",
+          "fr": "parents, proches",
+          "cat": "pluriel",
+          "note": "singulier : قَرِيبٌ"
+        },
+        {
+          "ar": "أَحَدٌ",
+          "fr": "un (de), quelqu'un",
+          "cat": "nom",
+          "note": "imprime : أَحَدُ إِخْوَتِي"
+        },
+        {
+          "ar": "دَرَسَ",
+          "fr": "il a etudie",
+          "cat": "verbe",
+          "note": "present : يَدْرُسُ"
+        },
+        {
+          "ar": "سَكَنَ",
+          "fr": "il a habite",
+          "cat": "verbe",
+          "note": "present : يَسْكُنُ"
+        },
+        {
+          "ar": "نَزَلَ",
+          "fr": "il est descendu",
+          "cat": "verbe",
+          "note": "present : يَنْزِلُ"
+        },
+        {
+          "ar": "بَحَثَ",
+          "fr": "il a cherche",
+          "cat": "verbe",
+          "note": "present : يَبْحَثُ"
+        },
+        {
+          "ar": "صَعِدَ",
+          "fr": "il est monte",
+          "cat": "verbe",
+          "note": "present : يَصْعَدُ"
+        },
+        {
+          "ar": "عَرَفَ",
+          "fr": "il a su, il a connu",
+          "cat": "verbe",
+          "note": "present : يَعْرِفُ"
+        },
+        {
+          "ar": "جَلَسَ",
+          "fr": "il s'est assis",
+          "cat": "verbe"
+        },
+        {
+          "ar": "رَكِبَ",
+          "fr": "il est monte (dans un vehicule)",
+          "cat": "verbe"
+        },
+        {
+          "ar": "سَجَدَ",
+          "fr": "il s'est prosterne",
+          "cat": "verbe"
+        },
+        {
+          "ar": "رَكَعَ",
+          "fr": "il s'est incline (dans la priere)",
+          "cat": "verbe"
+        },
+        {
+          "ar": "خَيْلٌ",
+          "fr": "chevaux (collectif)",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَمّا",
+          "fr": "quant a (annonce un contraste)",
+          "cat": "particule"
+        },
+        {
+          "ar": "فـ",
+          "fr": "particule de reponse apres أَمّا",
+          "cat": "particule",
+          "note": "imprime : فَأَسْكُنُ, فَهُوَ, فَهِيَ"
+        },
+        {
+          "ar": "سَـ",
+          "fr": "marque du futur (devant le present)",
+          "cat": "particule"
+        },
+        {
+          "ar": "لا",
+          "fr": "ne ... pas (negation du present)",
+          "cat": "particule"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre a 9 questions sur le dialogue (pdf p. 76)",
+          "items": 9
+        },
+        {
+          "n": 2,
+          "type": "corriger 4 phrases fausses sur le dialogue (pdf p. 76)",
+          "items": 4
+        },
+        {
+          "n": 3,
+          "type": "repondre a 5 questions personnelles hors lecon : ou tu etudies, ou tu habites, connais-tu le francais, quelle radio tu ecoutes, connais-tu la maison du professeur (pdf p. 77)",
+          "items": 5
+        },
+        {
+          "n": 4,
+          "type": "observer un paragraphe avec يدرس / يدرسون / يدرسن / تدرس puis conjuguer le present de ذهب pour 6 sujets (pdf p. 77)",
+          "items": 6
+        },
+        {
+          "n": 5,
+          "type": "completer 12 phrases avec un verbe au present adapte (pdf pp. 77-78)",
+          "items": 12
+        },
+        {
+          "n": 6,
+          "type": "mettre le sujet de 10 phrases au pluriel (pdf pp. 78-79)",
+          "items": 10
+        },
+        {
+          "n": 7,
+          "type": "mettre le sujet de 5 phrases au feminin (pdf p. 79)",
+          "items": 5
+        },
+        {
+          "n": 8,
+          "type": "observer تذهب : أنت تذهب / هي تذهب (pdf p. 79)",
+          "items": 2
+        },
+        {
+          "n": 9,
+          "type": "mettre 10 verbes du passe au present (1 modele) (pdf pp. 79-80)",
+          "items": 10
+        },
+        {
+          "n": 10,
+          "type": "mettre 5 phrases a la forme negative (modeles ما كتب / لا يكتب) (pdf p. 80)",
+          "items": 5
+        },
+        {
+          "n": 11,
+          "type": "observer le futur en سـ (3 exemples) puis repondre a 6 questions (pdf pp. 80-81)",
+          "items": 9
+        },
+        {
+          "n": 12,
+          "type": "ecrire le nom verbal de 8 verbes (2 modeles دخل-دخول, خرج-خروج) (pdf p. 81)",
+          "items": 8
+        },
+        {
+          "n": 13,
+          "type": "lire 7 phrases et reperer les noms verbaux (pdf pp. 81-82)",
+          "items": 7
+        },
+        {
+          "n": 14,
+          "type": "observer أمّا ... فـ (3 exemples) puis repondre a 3 questions (pdf p. 82)",
+          "items": 6
+        },
+        {
+          "n": 15,
+          "type": "observer 3 exemples de 'nom indetermine + لي' = 'un de mes ...' (pdf p. 83)",
+          "items": 3
+        },
+        {
+          "n": 16,
+          "type": "liste de 21 mots nouveaux (الكلمات الجديدة) : درس (يدرس), سكن (يسكن), شكر (يشكر), نزل (ينزل), بحث (يبحث), صعد (يصعد), عرف (يعرف), مات (يموت), نسيت, قريب (ج أقرباء), عنوان (ج عناوين), بطاقة (ج بطاقات), محطة (ج محطات), ثوب (ج ثياب), رسالة (ج رسائل), حلاق (ج حلاقون), مستوصف, صيدلية, خيل (ج خيول), قادم, أرز (pdf p. 83)",
+          "items": 21
+        }
+      ],
+      "a_verifier": [
+        "VERIFIE AU ZOOM : pp. 74-83 relues a 200 dpi ; conforme aux entrees",
+        "'نَسِيتُ' est imprime a la liste de mots nouveaux (forme du passe a la 1re personne) ; releve ici comme نَسِيَ et signale",
+        "VERIFIE AU ZOOM : pdf p. 78 a 200 dpi : exercice 6 item 6 imprime « أختي تبحث عن المِكْنَسة » (kasra sous le mim)",
+        "VERIFIE AU ZOOM : pdf p. 83 a 300 dpi : imprime « أَرُزٌّ » (damma sur le ra, chadda et tanwin sur le zay) ; p. 78 « الأَرُزَّ » ; entree conforme",
+        "'مَهاجِعُ' : singulier ajoute par moi ; 'عَناوِينُ' / 'أَقْرِباءُ' / 'ثِيابٌ' / 'حَلّاقُونَ' / 'خُيُولٌ' / 'رَسائِلُ' / 'مَحَطّاتٌ' / 'بِطاقاتٌ' : pluriels imprimes dans la liste",
+        "exercice 12 : les formes du nom verbal ne sont pas imprimees, sauf les deux modeles ; les noms verbaux de l'exercice 13 donnent 6 des 8 reponses (جلوس, صعود, نزول, ركوب) ; ركوع et سجود ne sont pas imprimes",
+        "exercice 11 : les 6 reponses ne sont pas imprimees ; seul l'exemple 1 (سيرجع بعد أسبوع) est donne",
+        "exercice 6 : les 10 phrases sont lues dans l'ordre imprime (items 1-7 pdf p. 78, 8-10 pdf p. 79)",
+        "exercice 3 : 'من أي إذاعة تسمع الأخبار' lu tel quel ; non lie a la lecon",
+        "VERIFIE AU ZOOM : pp. 74-83 relues a 200 dpi : la lecon n'imprime pas جاؤوا / جاءوا ; seul « جاء » apparait (exercice 15, p. 83) ; rien a corriger"
+      ]
+    }
+  ]
+}

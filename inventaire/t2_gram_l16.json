@@ -1,0 +1,799 @@
+{
+  "_description": "Grammaire T2, lecon 16 (pdf 109-118) : le verbe أَرادَ / يُرِيدُ conjugue, les couleurs (أَفْعَلُ / فَعْلاءُ), les noms propres diptotes (عُمَرُ, زُفَرُ, هُبَلُ, زُحَلُ) et عَمْرٌو, آخَرُ / أُخْرَى, ذُو / ذا / ذِي, les trois emplois de ما (negative, interrogative, relative), ما + شَيْئاً, الـمُصْحَفُ et القُرْآنُ, غَيْرُ + adjectif. Dialogue en famille (le pere demande ce que chacun veut du marche) : texte non recopie ; seuls les mots utiles et les noms de sourates sont releves ; pas de corriges imprimes.",
+  "fiches": [
+    {
+      "id": "T2-GRAM-L16",
+      "livre": "T2 grammaire",
+      "unite": "16",
+      "titre_ar": "الدَّرْسُ السّادِسَ عَشَرَ",
+      "titre_fr": "Lecon 16 : vouloir (أراد), les couleurs, آخر / أخرى, ذو, les trois ما, غير",
+      "pages_pdf": [
+        109,
+        118
+      ],
+      "forme": "dialogue en famille (pdf pp. 109-111) + 17 exercices (pdf pp. 111-118) + liste de 13 mots nouveaux (pdf p. 118) ; la lecon 17 commence a pdf p. 119",
+      "notions": [
+        "dialogue familial : un pere va a la mosquee puis au marche et demande a chacun de ses enfants ce qu'il veut ; chacun cite un objet (stylo, cahier, bonbons, chemise, sac, regle, Coran, dictionnaire, tissu) ; il dit qu'il achetera ce que chacun veut",
+        "le verbe أَرادَ / يُرِيدُ aux personnes : أُرِيدُ, نُرِيدُ, تُرِيدُ, تُرِيدِينَ, تُرِيدُونَ, تُرِدْنَ, يُرِيدُ ; la 2e et 3e personne feminin pluriel (تُرِدْنَ, يُرِدْنَ) sont contractes avec sukun sur la 2e radicale",
+        "interrogation avec أَما + present : أَما عِنْدَكَ قَلَمٌ ؟ ; reponse affirmative بَلَى ; interrogation sur le choix : ماذا تُرِيدُ ؟ (exercice 4 : le professeur interroge chaque eleve)",
+        "exercice 3 : conjuguer يُرِيدُ avec 10 sujets (إخوان, أختي, ليلى, أنت, أنا, أخواتي, نحن, الطلاب, المدرسات, المدير)",
+        "les couleurs (الأَلْوانُ) : أَحْمَرُ -> حَمْراءُ ; أَزْرَقُ -> زَرْقاءُ ; أَسْوَدُ -> سَوْداءُ ; أَبْيَضُ -> بَيْضاءُ ; أَصْفَرُ -> صَفْراءُ ; أَخْضَرُ -> خَضْراءُ ; أَسْمَرُ -> سَمْراءُ ; masculin sur le modele أَفْعَلُ, feminin sur le modele فَعْلاءُ (sans tanwin) ; la couleur s'accorde en genre avec le nom qualifie",
+        "exercices 5 a 7 : feminin des couleurs (3 modeles), lire 10 phrases avec des couleurs, completer 9 phrases avec une couleur adaptee",
+        "noms propres sur le modele فُعَلُ : عُمَرُ, زُفَرُ, هُبَلُ, زُحَلُ : pas de tanwin ; remarque imprimee : هُبَلُ = nom d'une idole, زُحَلُ = nom d'une planete",
+        "عَمْرٌو : le و est muet (pour distinguer de عُمَرُ) ; cas : عَمْرٌو (nominatif), عَمْراً (accusatif), عَمْرٍو (genitif) ; عُمَرُ garde la damma au nominatif et la fatha aux deux autres cas, sans tanwin",
+        "آخَرُ (feminin أُخْرَى) : 'autre' : طالِبٌ آخَرُ ; رَجُلٌ آخَرُ ; سُورَةٌ أُخْرَى ; ساعَةٌ أُخْرَى ; exercice 11 : completer 10 phrases avec آخَرُ ou أُخْرَى",
+        "ذُو / ذا / ذِي + genitif : دَفْتَرٌ ذُو وَرَقٍ مُسَطَّرٍ (nominatif ذُو) ; أُرِيدُ دَفْتَراً ذا وَرَقٍ مُسَطَّرٍ (accusatif ذا) ; exercice 12 : completer 11 phrases avec ذُو ou ذا",
+        "les trois emplois de ما (exercices 13 et 14) : ما المَوْصُولَةُ (= الشَّيْءُ الَّذِي) : آكُلُ ما تَأْكُلُ ; سَأَشْتَرِي ما تُرِيدُ ; ما النّافِيَةُ : ما عِنْدِي كِتابٌ ; ما فَهِمْتُ الدَّرْسَ ; ما الاسْتِفْهامِيَّةُ : ما هذا ؟ ما اسْمُكَ ؟ ماذا تَكْتُبُ ؟",
+        "exercice 13 : 5 phrases avec ما موصولة + 3 phrases tirees du Coran (non recopiees) ; exercice 15 : ما + passe ou present + شَيْئاً : ما أُرِيدُ شَيْئاً ; ما أَكَلْتُ شَيْئاً ; ما رَأَيْتُ شَيْئاً ; ما فَهِمْتُ شَيْئاً",
+        "exercice 16 : le Coran (القُرْآنُ) est le livre d'Allah ; le Mushaf (المُصْحَفُ) est l'exemplaire materiel : عِنْدِي ثَلاثَةُ مَصاحِفَ ; وَضَعْتُ المُصْحَفَ عَلَى المَكْتَبِ ; أَقْرَأُ مِنَ المُصْحَفِ",
+        "exercice 17 : negation d'un adjectif avec غَيْرُ : هذا الوَرَقُ غَيْرُ مُسَطَّرٍ ; هذا الخَبَرُ غَيْرُ صَحِيحٍ"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "أَتُرِيدُونَ",
+          "fr": "voulez-vous ?",
+          "cat": "expression"
+        },
+        {
+          "ar": "يُرِيدُ",
+          "fr": "il veut",
+          "cat": "verbe",
+          "note": "passe : أَرادَ"
+        },
+        {
+          "ar": "أَرادَ",
+          "fr": "il a voulu",
+          "cat": "verbe"
+        },
+        {
+          "ar": "أُرِيدُ",
+          "fr": "je veux",
+          "cat": "verbe"
+        },
+        {
+          "ar": "نُرِيدُ",
+          "fr": "nous voulons",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تُرِيدُ",
+          "fr": "tu veux (m.) ; elle veut",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تُرِيدِينَ",
+          "fr": "tu veux (f.)",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تُرِيدُونَ",
+          "fr": "vous voulez (m.)",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تُرِدْنَ",
+          "fr": "vous voulez (f.)",
+          "cat": "verbe"
+        },
+        {
+          "ar": "شَيْءٌ",
+          "fr": "chose",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَشْياءُ",
+          "fr": "choses",
+          "cat": "pluriel",
+          "note": "singulier : شَيْءٌ"
+        },
+        {
+          "ar": "أَشْياءُ كَثِيرَةٌ",
+          "fr": "beaucoup de choses",
+          "cat": "expression"
+        },
+        {
+          "ar": "قَلَمٌ",
+          "fr": "stylo",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَزْرَقُ",
+          "fr": "bleu (m.)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "زَرْقاءُ",
+          "fr": "bleue (f.)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "أَحْمَرُ",
+          "fr": "rouge (m.)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "حَمْراءُ",
+          "fr": "rouge (f.)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "أَسْوَدُ",
+          "fr": "noir (m.)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "سَوْداءُ",
+          "fr": "noire (f.)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "أَبْيَضُ",
+          "fr": "blanc (m.)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "بَيْضاءُ",
+          "fr": "blanche (f.)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "أَصْفَرُ",
+          "fr": "jaune (m.)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "صَفْراءُ",
+          "fr": "jaune (f.)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "أَخْضَرُ",
+          "fr": "vert (m.)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "خَضْراءُ",
+          "fr": "verte (f.)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "أَسْمَرُ",
+          "fr": "brun, basane (m.)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "سَمْراءُ",
+          "fr": "brune, basanee (f.)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "الأَلْوانُ",
+          "fr": "les couleurs",
+          "cat": "pluriel",
+          "note": "singulier : لَوْنٌ"
+        },
+        {
+          "ar": "لَوْنٌ",
+          "fr": "couleur",
+          "cat": "nom"
+        },
+        {
+          "ar": "مُلَوَّنٌ",
+          "fr": "colore",
+          "cat": "adjectif",
+          "note": "imprime au feminin pluriel : صُوَرٌ مُلَوَّنَةٌ"
+        },
+        {
+          "ar": "عُمَرُ",
+          "fr": "Omar (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "عَمْرٌو",
+          "fr": "Amr (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "زُفَرُ",
+          "fr": "Zufar (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "هُبَلُ",
+          "fr": "Hubal (nom d'une idole)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "زُحَلُ",
+          "fr": "Saturne (nom d'une planete)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "صَنَمٌ",
+          "fr": "idole",
+          "cat": "nom"
+        },
+        {
+          "ar": "كَوْكَبٌ",
+          "fr": "planete, astre",
+          "cat": "nom"
+        },
+        {
+          "ar": "خالِدٌ",
+          "fr": "Khalid (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "حامِدٌ",
+          "fr": "Hamid (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "عَلِيٌّ",
+          "fr": "Ali (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "هِشامٌ",
+          "fr": "Hicham (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "الحُسَيْنُ",
+          "fr": "al-Husayn (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "حَفْصَةُ",
+          "fr": "Hafsa (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "سُعادُ",
+          "fr": "Souad (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "لَيْلَى",
+          "fr": "Layla (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "سَلْمَى",
+          "fr": "Salma (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "عائِشَةُ",
+          "fr": "Aicha (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "بِلالٌ",
+          "fr": "Bilal (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "خَدِيجَةُ",
+          "fr": "Khadija (prenom)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "دَفْتَرٌ",
+          "fr": "cahier",
+          "cat": "nom"
+        },
+        {
+          "ar": "الأُسْبُوعُ الماضِي",
+          "fr": "la semaine derniere",
+          "cat": "expression"
+        },
+        {
+          "ar": "وَرَقٌ",
+          "fr": "papier, feuilles",
+          "cat": "nom",
+          "note": "imprime : وَرَقُهُ"
+        },
+        {
+          "ar": "وَرَقَةٌ",
+          "fr": "feuille",
+          "cat": "nom"
+        },
+        {
+          "ar": "مُسَطَّرٌ",
+          "fr": "ligne, regle (papier)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "غَيْرُ مُسَطَّرٍ",
+          "fr": "non ligne",
+          "cat": "expression"
+        },
+        {
+          "ar": "الحَمّامُ",
+          "fr": "la salle de bains",
+          "cat": "nom"
+        },
+        {
+          "ar": "حَلْوَى",
+          "fr": "bonbons, sucreries",
+          "cat": "nom",
+          "note": "imprime : حَلْوَى (ج حَلاوَى)"
+        },
+        {
+          "ar": "حَلاوَى",
+          "fr": "sucreries (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : حَلْوَى"
+        },
+        {
+          "ar": "مِلَفٌّ",
+          "fr": "chemise, dossier",
+          "cat": "nom",
+          "note": "imprime : مِلَفًّا (p. 110), مِلَفٌّ (p. 113)"
+        },
+        {
+          "ar": "آخَرُ",
+          "fr": "autre (m.)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "أُخْرَى",
+          "fr": "autre (f.)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "حَقِيبَةٌ",
+          "fr": "sac, cartable",
+          "cat": "nom"
+        },
+        {
+          "ar": "مِسْطَرَةٌ",
+          "fr": "regle (instrument)",
+          "cat": "nom",
+          "note": "imprime : المِسْطَرَةِ"
+        },
+        {
+          "ar": "مُصْحَفٌ",
+          "fr": "exemplaire du Coran",
+          "cat": "nom"
+        },
+        {
+          "ar": "مَصاحِفُ",
+          "fr": "exemplaires du Coran",
+          "cat": "pluriel",
+          "note": "singulier : مُصْحَفٌ"
+        },
+        {
+          "ar": "حَرْفٌ",
+          "fr": "lettre, caractere",
+          "cat": "nom"
+        },
+        {
+          "ar": "مُصْحَفٌ ذُو حَرْفٍ كَبِيرٍ",
+          "fr": "un Coran en gros caracteres",
+          "cat": "expression"
+        },
+        {
+          "ar": "مُعْجَمٌ",
+          "fr": "dictionnaire",
+          "cat": "nom"
+        },
+        {
+          "ar": "إِنْكِلِيزِيٌّ",
+          "fr": "anglais (adj.)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "فَرَنْسِيٌّ",
+          "fr": "francais (adj.)",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "قُماشٌ",
+          "fr": "tissu",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَقْمِشَةٌ",
+          "fr": "tissus",
+          "cat": "pluriel",
+          "note": "singulier : قُماشٌ"
+        },
+        {
+          "ar": "نَمُوذَجٌ",
+          "fr": "modele, echantillon",
+          "cat": "nom"
+        },
+        {
+          "ar": "نَماذِجُ",
+          "fr": "modeles",
+          "cat": "pluriel",
+          "note": "singulier : نَمُوذَجٌ"
+        },
+        {
+          "ar": "ثَلاثَةُ أَمْتارٍ",
+          "fr": "trois metres",
+          "cat": "expression"
+        },
+        {
+          "ar": "سَأَشْتَرِي",
+          "fr": "j'acheterai",
+          "cat": "verbe"
+        },
+        {
+          "ar": "اِشْتَرَى",
+          "fr": "il a achete",
+          "cat": "verbe",
+          "note": "present : يَشْتَرِي"
+        },
+        {
+          "ar": "غابَ",
+          "fr": "il a ete absent",
+          "cat": "verbe",
+          "note": "present : يَغِيبُ"
+        },
+        {
+          "ar": "اِسْأَلِيها",
+          "fr": "demande-lui (f.)",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَأَسْأَلُها",
+          "fr": "est-ce que je lui demande ?",
+          "cat": "expression"
+        },
+        {
+          "ar": "ما أَدْرِي",
+          "fr": "je ne sais pas",
+          "cat": "expression"
+        },
+        {
+          "ar": "المَطْبَخُ",
+          "fr": "la cuisine",
+          "cat": "nom"
+        },
+        {
+          "ar": "الطَّباشِيرُ",
+          "fr": "la craie",
+          "cat": "nom"
+        },
+        {
+          "ar": "المُدَرِّساتُ",
+          "fr": "les enseignantes",
+          "cat": "pluriel",
+          "note": "singulier : مُدَرِّسَةٌ"
+        },
+        {
+          "ar": "قائِمَةُ أَسْماءِ الطُّلّابِ",
+          "fr": "la liste des noms des etudiants",
+          "cat": "expression"
+        },
+        {
+          "ar": "شَعْرٌ",
+          "fr": "cheveux, poil",
+          "cat": "nom",
+          "note": "imprime : شَعْرُ رَأْسِي"
+        },
+        {
+          "ar": "لِحْيَةٌ",
+          "fr": "barbe",
+          "cat": "nom"
+        },
+        {
+          "ar": "مِنْدِيلٌ",
+          "fr": "mouchoir",
+          "cat": "nom"
+        },
+        {
+          "ar": "قَمِيصٌ",
+          "fr": "chemise",
+          "cat": "nom"
+        },
+        {
+          "ar": "شَجَرَةٌ",
+          "fr": "arbre",
+          "cat": "nom"
+        },
+        {
+          "ar": "رَجُلٌ",
+          "fr": "homme",
+          "cat": "nom"
+        },
+        {
+          "ar": "امْرَأَةٌ",
+          "fr": "femme",
+          "cat": "nom"
+        },
+        {
+          "ar": "زَوْجَةٌ",
+          "fr": "epouse",
+          "cat": "nom",
+          "note": "imprime : زَوْجَتُهُ"
+        },
+        {
+          "ar": "بَقَرَةٌ",
+          "fr": "vache",
+          "cat": "nom"
+        },
+        {
+          "ar": "زَهْرَةٌ",
+          "fr": "fleur",
+          "cat": "nom",
+          "note": "imprime : هذِهِ الزَّهْرَةَ الحَمْراءَ"
+        },
+        {
+          "ar": "غِلافٌ",
+          "fr": "couverture, enveloppe",
+          "cat": "nom"
+        },
+        {
+          "ar": "النَّظّارَةُ",
+          "fr": "les lunettes",
+          "cat": "nom"
+        },
+        {
+          "ar": "الشَّعْرُ الطَّوِيلُ",
+          "fr": "les cheveux longs",
+          "cat": "expression"
+        },
+        {
+          "ar": "النَّوافِذُ الضَّيِّقَةُ",
+          "fr": "les fenetres etroites",
+          "cat": "expression"
+        },
+        {
+          "ar": "ضَيِّقٌ",
+          "fr": "etroit",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "صُورَةٌ",
+          "fr": "image, photo",
+          "cat": "nom"
+        },
+        {
+          "ar": "صُوَرٌ",
+          "fr": "images, photos",
+          "cat": "pluriel",
+          "note": "singulier : صُورَةٌ"
+        },
+        {
+          "ar": "مَنارَةٌ",
+          "fr": "minaret",
+          "cat": "nom"
+        },
+        {
+          "ar": "قَرْيَةٌ",
+          "fr": "village",
+          "cat": "nom",
+          "note": "imprime : قَرْيَتِنا"
+        },
+        {
+          "ar": "مَسْجِدٌ",
+          "fr": "mosquee",
+          "cat": "nom"
+        },
+        {
+          "ar": "ذُو",
+          "fr": "possesseur de (nominatif)",
+          "cat": "particule"
+        },
+        {
+          "ar": "ذا",
+          "fr": "possesseur de (accusatif)",
+          "cat": "particule"
+        },
+        {
+          "ar": "ذِي",
+          "fr": "possesseur de (genitif)",
+          "cat": "particule"
+        },
+        {
+          "ar": "أُولئِكَ",
+          "fr": "ceux-la",
+          "cat": "demonstratif"
+        },
+        {
+          "ar": "اللُّغَةُ التُّرْكِيَّةُ",
+          "fr": "la langue turque",
+          "cat": "expression"
+        },
+        {
+          "ar": "إِذاعَةُ لَنْدَنَ",
+          "fr": "la radio de Londres",
+          "cat": "expression"
+        },
+        {
+          "ar": "الخَبَرُ",
+          "fr": "la nouvelle",
+          "cat": "nom"
+        },
+        {
+          "ar": "صَحِيحٌ",
+          "fr": "juste, correct",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "غَيْرُ صَحِيحٍ",
+          "fr": "incorrect",
+          "cat": "expression"
+        },
+        {
+          "ar": "ما النّافِيَةُ",
+          "fr": "le ma de negation",
+          "cat": "expression"
+        },
+        {
+          "ar": "ما الاسْتِفْهامِيَّةُ",
+          "fr": "le ma interrogatif",
+          "cat": "expression"
+        },
+        {
+          "ar": "ما المَوْصُولَةُ",
+          "fr": "le ma relatif",
+          "cat": "expression"
+        },
+        {
+          "ar": "ما سَمِعْتُ اليَوْمَ",
+          "fr": "ce que j'ai entendu aujourd'hui",
+          "cat": "expression"
+        },
+        {
+          "ar": "سُورَةُ الرَّحْمنِ",
+          "fr": "sourate ar-Rahman",
+          "cat": "nom propre",
+          "note": "nom de sourate uniquement"
+        },
+        {
+          "ar": "سُورَةُ الصَّفِّ",
+          "fr": "sourate as-Saff",
+          "cat": "nom propre",
+          "note": "nom de sourate uniquement ; verset non recopie"
+        },
+        {
+          "ar": "سُورَةُ الكافِرُونَ",
+          "fr": "sourate al-Kafirun",
+          "cat": "nom propre",
+          "note": "nom de sourate uniquement ; verset non recopie"
+        },
+        {
+          "ar": "سُورَةُ آلِ عِمْرانَ",
+          "fr": "sourate Al Imran",
+          "cat": "nom propre",
+          "note": "nom de sourate uniquement ; verset non recopie"
+        },
+        {
+          "ar": "صَفٌّ",
+          "fr": "rang, classe",
+          "cat": "nom"
+        },
+        {
+          "ar": "صُفُوفٌ",
+          "fr": "rangs, classes",
+          "cat": "pluriel",
+          "note": "singulier : صَفٌّ"
+        },
+        {
+          "ar": "وَضَعَ",
+          "fr": "il a pose",
+          "cat": "verbe",
+          "note": "imprime : وَضَعْتُ المُصْحَفَ"
+        },
+        {
+          "ar": "كِتابُ اللهِ",
+          "fr": "le livre de Dieu",
+          "cat": "expression"
+        },
+        {
+          "ar": "أَقْرَأُ مِنَ المُصْحَفِ",
+          "fr": "je lis dans le Mushaf",
+          "cat": "expression"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "repondre a 5 questions sur le dialogue (pdf p. 111)",
+          "items": 5
+        },
+        {
+          "n": 2,
+          "type": "corriger 4 phrases fausses sur le dialogue (pdf p. 111)",
+          "items": 4
+        },
+        {
+          "n": 3,
+          "type": "conjuguer يريد avec 10 sujets (pdf pp. 111-112)",
+          "items": 10
+        },
+        {
+          "n": 4,
+          "type": "interroger chaque eleve en deux etapes (reponse guidee puis reponse libre) : ماذا تريد ؟ ماذا يريد زميلك ؟ (pdf p. 112)",
+          "items": 2
+        },
+        {
+          "n": 5,
+          "type": "feminin des couleurs : 3 modeles + 3 phrases a completer (pdf pp. 112-113)",
+          "items": 6
+        },
+        {
+          "n": 6,
+          "type": "lire 10 phrases contenant des noms de couleurs (pdf p. 113)",
+          "items": 10
+        },
+        {
+          "n": 7,
+          "type": "completer 9 phrases avec une couleur adaptee (pdf pp. 113-114)",
+          "items": 9
+        },
+        {
+          "n": 8,
+          "type": "observer des noms propres diptotes : خالد, حامد, علي, هشام, عمر, زفر, هبل, زحل (pdf p. 114)",
+          "items": 8
+        },
+        {
+          "n": 9,
+          "type": "observer les 3 cas de عمرو (nominatif, accusatif, genitif) dans (أ) 4 phrases, (ب) 3 phrases, (ج) 3 phrases (pdf pp. 114-115)",
+          "items": 10
+        },
+        {
+          "n": 10,
+          "type": "lire 5 phrases avec آخر et 5 phrases avec أخرى (pdf p. 115)",
+          "items": 10
+        },
+        {
+          "n": 11,
+          "type": "completer 10 phrases avec آخر ou أخرى (pdf p. 116)",
+          "items": 10
+        },
+        {
+          "n": 12,
+          "type": "observer ذو / ذا (4 modeles) puis completer 11 phrases (pdf pp. 116-117)",
+          "items": 15
+        },
+        {
+          "n": 13,
+          "type": "observer ما الموصولة : 5 phrases + 3 phrases coraniques (pdf p. 117)",
+          "items": 8
+        },
+        {
+          "n": 14,
+          "type": "observer les trois emplois de ما : نافية, استفهامية, موصولة (pdf pp. 117-118)",
+          "items": 3
+        },
+        {
+          "n": 15,
+          "type": "observer ما + passe + شيئاً sur 4 phrases (pdf p. 118)",
+          "items": 4
+        },
+        {
+          "n": 16,
+          "type": "observer l'emploi de القرآن et المصحف (pdf p. 118)",
+          "items": 2
+        },
+        {
+          "n": 17,
+          "type": "observer غير + adjectif sur 2 phrases (pdf p. 118)",
+          "items": 2
+        },
+        {
+          "n": 18,
+          "type": "liste de 13 mots nouveaux (الكلمات الجديدة) : مصحف (ج مصاحف), حلوى (ج حلاوى), صف (ج صفوف), قماش (ج أقمشة), نموذج (ج نماذج), صورة (ج صور), آخر (المؤنث أخرى), أسمر (المؤنث سمراء), ضيق, شيء (ج أشياء), مسطر, غاب (يغيب), اشترى (يشتري) (pdf p. 118)",
+          "items": 13
+        }
+      ],
+      "a_verifier": [
+        "VERIFIE AU ZOOM : pp. 110 et 113-115 relues a 200 dpi ; seule correction : مِلَفٌّ",
+        "exercice 7 : les 9 phrases sont lues dans l'ordre pdf p. 113 (1-3) et pdf p. 114 (4-9) ; les couleurs attendues ne sont pas imprimees",
+        "exercice 12 : les items 1-5 sont sur pdf p. 116 et 6-11 sur pdf p. 117 ; les formes attendues (ذو / ذا) dependent de la phrase",
+        "VERIFIE AU ZOOM : pdf p. 110 a 200 dpi : imprime « مِلَفًّا » (kasra) dans le dialogue, et p. 113 « مِلَفٌّ أصفرُ » ; entree corrigee en مِلَفٌّ",
+        "'نَمُوذَجٌ' : imprime avec les pluriels 'نَماذِجُ' dans la liste",
+        "VERIFIE AU ZOOM : pdf pp. 114-115 a 200 dpi : عَمْرٌو / عَمْرًا / عَمْرٍو (waw muet) face a عُمَرُ / عُمَرَ / عُمَرَ (diptote) ; conforme",
+        "'هُبَلُ' et 'زُحَلُ' : le sens (idole, planete) est imprime dans l'exercice 8 ; le dialogue ne les contient pas",
+        "'ما أَدْرِي' (dialogue) et 'ما أَدْرِي' (exercice 14) : meme expression, releve une seule fois",
+        "fin de la lecon 16 confirmee : la liste de 13 mots nouveaux est en bas de pdf p. 118 et la lecon 17 s'ouvre a pdf p. 119"
+      ]
+    }
+  ]
+}

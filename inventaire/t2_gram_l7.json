@@ -1,0 +1,669 @@
+{
+ "_description": "Grammaire T2, lecon 7 (pdf 46-54) : le passe aux 2e et 1re personnes du pluriel (ـتُمْ, ـتُنَّ, ـنا), le pronom complement apres ـتُمْ (ضربتموه), كان + nom + attribut, liaison de la voyelle finale devant ال, ذو / ذات avec l'article, fractions. Dialogue pere-enfants. Regles deduites des exercices ; textes non recopies ; pas de corriges imprimes.",
+ "fiches": [
+  {
+   "id": "T2-GRAM-L7",
+   "livre": "T2 grammaire",
+   "unite": "7",
+   "titre_ar": "الدَّرْسُ السّابِعُ",
+   "titre_fr": "Lecon 7 : passe a la 2e/1re personne du pluriel, كان, ذو avec l'article, fractions",
+   "pages_pdf": [
+    46,
+    54
+   ],
+   "forme": "dialogue entre le pere, les fils puis les filles (sport, bibliotheque, radio, visite a la directrice, balai) + 12 exercices + liste de 23 mots nouveaux (pdf p. 54) ; la lecon 8 commence a pdf p. 55",
+   "notions": [
+    "passe a la 1re personne du pluriel : ذَهَبْنا, لَعِبْنا, قَرَأْنا, سَمِعْناها, جَلَسْنا, خَرَجْنا, مَشَيْنا, وَجَدْناها ; suffixe ـنا pour hommes et femmes",
+    "passe a la 2e personne du pluriel : masculin ـتُمْ (ذَهَبْتُمْ), feminin ـتُنَّ (ذَهَبْتُنَّ) ; exercices : mettre au feminin (أَشَرِبْتُمْ -> أَشَرِبْتُنَّ), choisir la bonne forme parmi deux (exercice 5, 6 items : قرأتم / قرأتن ; رجعتم / رجعتن ; غسلتم / غسلتن ; سمعتم / سمعتن ; دخلتم / دخلتن ; فتحتم / فتحتن)",
+    "question de choix avec objet avance : أَكُرَةَ القَدَمِ لَعِبْتُمْ أَمْ كُرَةَ السَّلَّةِ ؟ ; modele d'exercice 10 : أَمُحَمَّداً رَأَيْتَ أَمْ حامِداً ؟",
+    "كانَ + sujet (nominatif) + attribut + complement de temps avec قَبْلَ : كانَ المُدَرِّسُ فِي الفَصْلِ قَبْلَ خَمْسِ دَقائِقَ ; كانَتْ أُمِّي فِي المَطْبَخِ قَبْلَ قَلِيلٍ (exercice 6 : 5 phrases)",
+    "ثلاثة a dix + nom pluriel au genitif : قَبْلَ ثَلاثَةِ أَيّامٍ, قَبْلَ أَرْبَعَةِ أَيّامٍ ; fraction + nom : ثُلُثُ ساعَةٍ, نِصْفُ ساعَةٍ",
+    "pronom complement apres ـتُمْ : ضَرَبْتُمْ + هُ = ضَرَبْتُمُوهُ (ajout de la longue ـوا devant le complement masculin ou feminin pluriel) ; comparer ضَرَبْتَ + هُ = ضَرَبْتَهُ ; ضَرَبَتْ + هُ = ضَرَبَتْهُ ; ضَرَبْتُ + هُ = ضَرَبْتُهُ ; exercices 8 : 4 questions avec pronom complement (أرأيتموه ؟ أقتلتموها ؟ أفهمتموه ؟ أرأيتموهم ؟) + 6 additions (رأيتم+هم, فهمتم+ها, غسلت+هُ, وجدتُ+هُ, قتلتم+ها, سمعتم+هُ)",
+    "regle de liaison devant ال : une voyelle finale sukun + ال -> on ajoute une voyelle de liaison : ـمْ + ال = ـمُ ال (أَقَرَأْتُمُ القُرْآنَ), ـتْ + ال = ـتِ ال (خَرَجَتِ البِنْتُ), مَنْ + ال = مَنِ ال (مَنِ الوَلَدُ ؟) ; 13 phrases a lire avec les voyelles de liaison (exercice 7)",
+    "ذُو / ذاتُ avec l'article : le possesseur est defini quand le nom qui precede est defini : عِنْدِي كِتابٌ ذُو غِلافٍ أَحْمَرَ -> أَيْنَ الكِتابُ ذُو الغِلافِ الأَحْمَرِ ؟ ; la meme regle pour ذاتُ : المَجَلَّةُ ذاتُ الغِلافِ الأَصْفَرِ ; exercice 9 : 12 phrases ou ajouter ال la ou c'est necessaire",
+    "fractions de 1/2 a 1/10 : نِصْفٌ, ثُلُثٌ, رُبْعٌ, خُمْسٌ, سُدْسٌ, سُبْعٌ, ثُمْنٌ, تُسْعٌ, عُشْرٌ (exercice 11)",
+    "ordre des mots dans le questionnaire : أَيَّ إِذاعَةٍ, مِنْ أَيِّ بابٍ : أَيّ + nom indefini au genitif (selon la preposition) ; اسم موصول مَنِ الَّذِي أَخَذَ ... ؟",
+    "particule أَنَّ apres سَمِعْتُ : سَمِعْتُ أَنَّ بِلالاً مَرِيضٌ وَأَنَّهُ فِي المُسْتَشْفَى (lecon 3 : sœur de إنَّ)",
+    "formules : شَفاهُ اللهُ (qu'Allah le guérisse), آمِينَ, أَبْشِرْ (rejouis-toi), نَحْنُ عِطاشٌ"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "الأَبُ",
+     "fr": "le pere",
+     "cat": "nom"
+    },
+    {
+     "ar": "الأَبْناءُ",
+     "fr": "les fils, les enfants",
+     "cat": "pluriel",
+     "note": "singulier : ابْنٌ"
+    },
+    {
+     "ar": "البَناتُ",
+     "fr": "les filles",
+     "cat": "pluriel",
+     "note": "singulier : بِنْتٌ"
+    },
+    {
+     "ar": "مَرْوانُ",
+     "fr": "Marwan (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "يُوسُفُ",
+     "fr": "Yusuf (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "سُعادُ",
+     "fr": "Souad (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "بِلالٌ",
+     "fr": "Bilal (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أَيْنَ ذَهَبْتُمْ",
+     "fr": "ou etes-vous alles ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "المَلْعَبُ",
+     "fr": "le terrain",
+     "cat": "nom"
+    },
+    {
+     "ar": "كُرَةُ القَدَمِ",
+     "fr": "le football",
+     "cat": "expression"
+    },
+    {
+     "ar": "كُرَةُ السَّلَّةِ",
+     "fr": "le basket-ball",
+     "cat": "expression"
+    },
+    {
+     "ar": "الأُسْبُوعُ الماضِي",
+     "fr": "la semaine derniere",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَسْبُوعٌ",
+     "fr": "semaine",
+     "cat": "nom"
+    },
+    {
+     "ar": "الصُّحُفُ",
+     "fr": "les journaux",
+     "cat": "pluriel",
+     "note": "singulier : صَحِيفَةٌ"
+    },
+    {
+     "ar": "الأَخْبارُ",
+     "fr": "les nouvelles, les informations",
+     "cat": "pluriel",
+     "note": "singulier : خَبَرٌ"
+    },
+    {
+     "ar": "إِذاعَةٌ",
+     "fr": "radio, emission",
+     "cat": "nom"
+    },
+    {
+     "ar": "إِذاعاتٌ",
+     "fr": "radios (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : إِذاعَةٌ"
+    },
+    {
+     "ar": "إِذاعَةُ لَنْدَنَ",
+     "fr": "radio de Londres",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "لَنْدَنُ",
+     "fr": "Londres",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "القاهِرَةُ",
+     "fr": "Le Caire",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الرِّياضُ",
+     "fr": "Riyad",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "المُسْتَشْفَى",
+     "fr": "l'hopital",
+     "cat": "nom"
+    },
+    {
+     "ar": "شَفاهُ اللهُ",
+     "fr": "qu'Allah le guérisse",
+     "cat": "expression"
+    },
+    {
+     "ar": "آمِينَ",
+     "fr": "amen",
+     "cat": "particule"
+    },
+    {
+     "ar": "دَخَلَ",
+     "fr": "il est entre",
+     "cat": "verbe"
+    },
+    {
+     "ar": "قَبْلَ ثَلاثَةِ أَيّامٍ",
+     "fr": "il y a trois jours",
+     "cat": "expression"
+    },
+    {
+     "ar": "غِلافٌ",
+     "fr": "couverture",
+     "cat": "nom",
+     "note": "imprime : ذُو الغِلافِ الأَحْمَرِ ; غِلافُهُ"
+    },
+    {
+     "ar": "أَحْمَرُ",
+     "fr": "rouge",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "أَصْفَرُ",
+     "fr": "jaune",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "غُرْفَتِي",
+     "fr": "ma chambre",
+     "cat": "expression"
+    },
+    {
+     "ar": "الكِتابُ ذُو الغِلافِ الأَحْمَرِ",
+     "fr": "le livre a la couverture rouge",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَخَذْتُهُ",
+     "fr": "je l'ai pris",
+     "cat": "verbe"
+    },
+    {
+     "ar": "البارِحَةَ",
+     "fr": "hier soir",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "نِصْفٌ",
+     "fr": "moitie ; moitie, demi",
+     "cat": "nom",
+     "note": "imprime : نِصْفَهُ"
+    },
+    {
+     "ar": "المَجَلَّةُ",
+     "fr": "la revue",
+     "cat": "nom"
+    },
+    {
+     "ar": "تَحْتَ",
+     "fr": "sous",
+     "cat": "preposition"
+    },
+    {
+     "ar": "عِنْدِي",
+     "fr": "chez moi, j'ai",
+     "cat": "preposition"
+    },
+    {
+     "ar": "يَرِنُّ الجَرَسُ",
+     "fr": "la sonnette retentit",
+     "cat": "expression"
+    },
+    {
+     "ar": "الجَرَسُ",
+     "fr": "la sonnette",
+     "cat": "nom"
+    },
+    {
+     "ar": "فَيَقُومُ",
+     "fr": "et il se leve",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَفْتَحُ",
+     "fr": "il ouvre",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَدْخُلُ",
+     "fr": "elle entre",
+     "cat": "verbe"
+    },
+    {
+     "ar": "ذَهَبْنَ",
+     "fr": "elles sont allees",
+     "cat": "verbe"
+    },
+    {
+     "ar": "زِيارَةٌ",
+     "fr": "visite",
+     "cat": "nom",
+     "note": "imprime : لِزِيارَةِ المُدِيرَةِ"
+    },
+    {
+     "ar": "المُدِيرَةُ",
+     "fr": "la directrice",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَشَيْنَ",
+     "fr": "elles ont marche",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مَشَى",
+     "fr": "il a marche",
+     "cat": "verbe"
+    },
+    {
+     "ar": "بِالسَّيّارَةِ",
+     "fr": "en voiture",
+     "cat": "expression"
+    },
+    {
+     "ar": "بَيْنَ المَسْجِدِ وَالمَدْرَسَةِ",
+     "fr": "entre la mosquee et l'ecole",
+     "cat": "expression"
+    },
+    {
+     "ar": "ثُلُثُ ساعَةٍ",
+     "fr": "vingt minutes (un tiers d'heure)",
+     "cat": "expression"
+    },
+    {
+     "ar": "بَحَثَ عَنْ",
+     "fr": "il a cherche",
+     "cat": "verbe"
+    },
+    {
+     "ar": "وَجَدَ",
+     "fr": "il a trouve",
+     "cat": "verbe"
+    },
+    {
+     "ar": "وَضَعَ",
+     "fr": "il a pose",
+     "cat": "verbe"
+    },
+    {
+     "ar": "السُّلَّمُ",
+     "fr": "l'escalier, l'echelle",
+     "cat": "nom"
+    },
+    {
+     "ar": "الثَّلّاجَةُ",
+     "fr": "le refrigerateur",
+     "cat": "nom"
+    },
+    {
+     "ar": "ماءٌ بارِدٌ",
+     "fr": "de l'eau froide",
+     "cat": "expression"
+    },
+    {
+     "ar": "عِطاشٌ",
+     "fr": "assoiffes",
+     "cat": "pluriel"
+    },
+    {
+     "ar": "أَبْشِرْ",
+     "fr": "rejouis-toi (sois tranquille)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "عَصِيرُ بُرْتُقالٍ",
+     "fr": "jus d'orange",
+     "cat": "expression"
+    },
+    {
+     "ar": "الوَزِيرُ",
+     "fr": "le ministre",
+     "cat": "nom"
+    },
+    {
+     "ar": "الأَطِبّاءُ",
+     "fr": "les medecins",
+     "cat": "pluriel",
+     "note": "singulier : طَبِيبٌ"
+    },
+    {
+     "ar": "المَطْبَخُ",
+     "fr": "la cuisine",
+     "cat": "nom"
+    },
+    {
+     "ar": "دَقائِقُ",
+     "fr": "minutes",
+     "cat": "pluriel",
+     "note": "singulier : دَقِيقَةٌ"
+    },
+    {
+     "ar": "قَلِيلٌ",
+     "fr": "peu",
+     "cat": "adjectif",
+     "note": "imprime : قَبْلَ قَلِيلٍ"
+    },
+    {
+     "ar": "مِكْنَسَةٌ",
+     "fr": "balai",
+     "cat": "nom",
+     "note": "imprime : المِكْنَسَةَ (p. 48)"
+    },
+    {
+     "ar": "مَكانِسُ",
+     "fr": "balais (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : مِكْنَسَةٌ"
+    },
+    {
+     "ar": "سُلَّمٌ",
+     "fr": "escalier, echelle",
+     "cat": "nom"
+    },
+    {
+     "ar": "سَلالِمُ",
+     "fr": "escaliers (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : سُلَّمٌ"
+    },
+    {
+     "ar": "مَنارَةٌ",
+     "fr": "minaret",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَنائِرُ",
+     "fr": "minarets (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : مَنارَةٌ"
+    },
+    {
+     "ar": "نَظّارَةٌ",
+     "fr": "lunettes",
+     "cat": "nom"
+    },
+    {
+     "ar": "نَظّاراتٌ",
+     "fr": "lunettes (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : نَظّارَةٌ"
+    },
+    {
+     "ar": "عَجَلَةٌ",
+     "fr": "roue",
+     "cat": "nom"
+    },
+    {
+     "ar": "عَجَلٌ",
+     "fr": "roues (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : عَجَلَةٌ"
+    },
+    {
+     "ar": "لِحْيَةٌ",
+     "fr": "barbe",
+     "cat": "nom"
+    },
+    {
+     "ar": "لِحىً",
+     "fr": "barbes (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : لِحْيَةٌ"
+    },
+    {
+     "ar": "صُورَةٌ",
+     "fr": "image, photo",
+     "cat": "nom"
+    },
+    {
+     "ar": "صُوَرٌ",
+     "fr": "images (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : صُورَةٌ"
+    },
+    {
+     "ar": "عالٍ",
+     "fr": "haut, eleve",
+     "cat": "adjectif",
+     "note": "feminin : عالِيَةٌ"
+    },
+    {
+     "ar": "صابُونٌ",
+     "fr": "savon",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُلَوَّنٌ",
+     "fr": "colore",
+     "cat": "adjectif",
+     "note": "imprime : مُلَوَّنَةٌ"
+    },
+    {
+     "ar": "عَصِيرٌ",
+     "fr": "jus",
+     "cat": "nom"
+    },
+    {
+     "ar": "بُرْتُقالٌ",
+     "fr": "orange",
+     "cat": "nom"
+    },
+    {
+     "ar": "صَباحٌ",
+     "fr": "matin",
+     "cat": "nom",
+     "note": "imprime : هذا الصَّباحَ"
+    },
+    {
+     "ar": "ثُلُثٌ",
+     "fr": "un tiers",
+     "cat": "nom"
+    },
+    {
+     "ar": "رُبْعٌ",
+     "fr": "un quart",
+     "cat": "nom"
+    },
+    {
+     "ar": "خُمْسٌ",
+     "fr": "un cinquieme",
+     "cat": "nom"
+    },
+    {
+     "ar": "سُدْسٌ",
+     "fr": "un sixieme",
+     "cat": "nom"
+    },
+    {
+     "ar": "سُبْعٌ",
+     "fr": "un septieme",
+     "cat": "nom"
+    },
+    {
+     "ar": "ثُمْنٌ",
+     "fr": "un huitieme",
+     "cat": "nom"
+    },
+    {
+     "ar": "تُسْعٌ",
+     "fr": "un neuvieme",
+     "cat": "nom"
+    },
+    {
+     "ar": "عُشْرٌ",
+     "fr": "un dixieme",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَنْ",
+     "fr": "qui",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "الذِي",
+     "fr": "celui qui",
+     "cat": "pronom"
+    },
+    {
+     "ar": "أَخَذَ",
+     "fr": "il a pris",
+     "cat": "verbe"
+    },
+    {
+     "ar": "بَحَثْتُ عَنْها",
+     "fr": "je l'ai cherchee",
+     "cat": "expression"
+    },
+    {
+     "ar": "الوَزِيرُ فِي لَنْدَنَ",
+     "fr": "le ministre est a Londres",
+     "cat": "expression"
+    },
+    {
+     "ar": "مُفْتاحٌ",
+     "fr": "cle",
+     "cat": "nom",
+     "note": "imprime : مِفْتاحُ البَيْتِ ; مِفْتاحُ السَّيّارَةِ"
+    },
+    {
+     "ar": "كِتابُ السِّيرَةِ",
+     "fr": "le livre de la biographie du Prophete",
+     "cat": "expression"
+    },
+    {
+     "ar": "عَبّاسٌ",
+     "fr": "Abbas (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "مَحْمُودٌ",
+     "fr": "Mahmoud (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "كَتَبَ",
+     "fr": "il a ecrit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "ثِيابٌ",
+     "fr": "vetements",
+     "cat": "pluriel",
+     "note": "imprime : ثِيابٍ نَظِيفَةٍ"
+    },
+    {
+     "ar": "شابٌّ",
+     "fr": "jeune homme",
+     "cat": "nom"
+    },
+    {
+     "ar": "دَرّاجَةٌ",
+     "fr": "bicyclette",
+     "cat": "nom",
+     "note": "imprime : الدَّرّاجَةُ"
+    },
+    {
+     "ar": "شَعْرٌ",
+     "fr": "cheveux",
+     "cat": "nom",
+     "note": "imprime : شَعْرٍ طَوِيلٍ"
+    },
+    {
+     "ar": "مُؤَذِّنٌ",
+     "fr": "muezzin",
+     "cat": "nom"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "repondre a 9 questions sur le dialogue (pdf p. 48)",
+     "items": 9
+    },
+    {
+     "n": 2,
+     "type": "cocher les phrases justes et marquer les fausses : 6 phrases (pdf pp. 48-49)",
+     "items": 6
+    },
+    {
+     "n": 3,
+     "type": "repondre a 4 questions personnelles (retour de la classe, apres le cours, radio ecoutee, sport) (pdf p. 49)",
+     "items": 4
+    },
+    {
+     "n": 4,
+     "type": "mettre le sujet au feminin dans 6 phrases, modele : أشربتم القهوة يا إخوان ؟ -> أشربتن القهوة يا أخوات ؟ (pdf p. 49)",
+     "items": 6
+    },
+    {
+     "n": 5,
+     "type": "choisir entre deux formes du verbe (masculin ou feminin pluriel) et completer 6 phrases (pdf p. 50)",
+     "items": 6
+    },
+    {
+     "n": 6,
+     "type": "lire 3 exemples puis introduire كان devant 5 phrases avec le complement de temps entre parentheses (pdf p. 50)",
+     "items": 8
+    },
+    {
+     "n": 7,
+     "type": "lire les voyelles de liaison devant ال : 5 exemples puis 13 phrases (ـتُمُ ال, خرجتِ ال, مَنِ ال) (pdf p. 51)",
+     "items": 18
+    },
+    {
+     "n": 8,
+     "type": "observer l'addition du pronom complement aux verbes (4 formes) puis lire 4 phrases et 6 combinaisons (pdf pp. 51-52)",
+     "items": 14
+    },
+    {
+     "n": 9,
+     "type": "ajouter ال aux mots soulignes si necessaire (2 exemples puis 12 phrases avec ذو / ذات) (pdf pp. 52-53)",
+     "items": 14
+    },
+    {
+     "n": 10,
+     "type": "former des phrases sur le modele de 3 exemples avec choix entre deux complements ; 5 items (pdf p. 53)",
+     "items": 8
+    },
+    {
+     "n": 11,
+     "type": "apprendre 9 fractions : نصف, ثلث, ربع, خمس, سدس, سبع, ثمن, تسع, عشر (pdf p. 54)",
+     "items": 9
+    },
+    {
+     "n": 12,
+     "type": "former une phrase avec les mots donnes : دخل, بحث عن, الأسبوع الماضي, البارحة, زيارة, ذو, نصف (pdf p. 54)",
+     "items": 7
+    },
+    {
+     "n": 13,
+     "type": "liste de 23 mots nouveaux (الكلمات الجديدة) avec pluriels : مكنسة (ج مكانس), سلم (ج سلالم), منارة (ج منائر), نظارة (ج نظارات), عجلة (ج عجل), لحية (ج لحى), صورة (ج صور), إذاعة (ج إذاعات), عال (مؤنث عالية), صابون, البارحة, ملون, عصير, برتقال, صباح, كرة القدم, كرة السلة, نصف, أخذ, مشى, وضع, بحث عن, وجد (pdf p. 54)",
+     "items": 23
+    }
+   ],
+   "a_verifier": [
+    "VERIFIE AU ZOOM : dialogue relu a 200 dpi (pp. 46-48) : voyelles partielles dans le livre ; aucune entree a corriger hormis 'الكَنَسَةُ' (retiree)",
+    "exercice 7 : les 13 items sont lus dans l'ordre imprime ; la numerotation des items (10) 'مَنْ هذا الرجل ؟' et (11) 'مَنِ الفتى ؟' est inversee a l'impression",
+    "VERIFIE AU ZOOM : pdf pp. 52-53 a 200 dpi : 12 phrases dans cet ordre ; item 11 imprime « ذاتُ عَجَلٍ ثلاثٍ »",
+    "exercice 10 : 5 items et 3 exemples ; les reponses sont en pointilles",
+    "VERIFIE AU ZOOM : pdf p. 48 a 200 dpi : imprime « أرأيتنّ المِكْنَسَةَ يا بنات؟ » ; la forme 'الكَنَسَةُ' n'existe pas dans le livre : entree retiree",
+    "la 'fraction' 'ثُلُثُ ساعَةٍ' est imprimee 'ثلث' dans le dialogue et 'ثُلُثٌ' dans l'exercice 11"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1966 @@
+{
+ "_description": "Fiqh T2 (الفقه للمستوى الثاني), pdf 1-15 : couverture, avant-propos, puis les lecons 1 a 5 : description des ablutions (1), du tayammum (2), du grand lavage apres impurete majeure (3), les cinq prieres obligatoires (4), description de la priere (5). Chaque lecon : texte descriptif en phrases courtes (une etape par ligne) suivi d'exercices (A : questions de comprehension ; B : exercices de langue : passe des verbes, pluriels, duel, nom d'unite). Les formules d'invocation et de priere imprimees (invocation d'ouverture, glorifications, formule du tachahhoud, formule de salut sur le Prophete, salam) ne sont pas recopiees : seule leur existence et leur place sont notees. Les textes du livre sont resumes en francais, jamais recopies. Aucun corrige n'est imprime. Pages lues a 100 dpi sans zoom ; les voyelles imprimees sont reprises ; la plupart des textes d'exercices sont imprimes sans voyelles : voyelles ajoutees par moi et signalees.",
+ "fiches": [
+  {
+   "id": "T2-FIQH-INTRO",
+   "livre": "T2 fiqh",
+   "unite": "0",
+   "titre_ar": "الفِقْهُ لِغَيْرِ النّاطِقِينَ بِاللُّغَةِ العَرَبِيَّةِ — المُقَدِّمَةُ",
+   "titre_fr": "Le fiqh pour non-arabophones, niveau 2 : couverture et avant-propos",
+   "pages_pdf": [
+    1,
+    3
+   ],
+   "forme": "page de titre (titre du livre, institut, niveau, nom du preparateur) puis avant-propos en prose avec une liste numerotee de sept etapes pedagogiques pour l'enseignant, et une courte formule finale",
+   "notions": [
+    "page de titre : « le fiqh pour les non-arabophones », curriculum de l'institut d'enseignement de la langue arabe de l'Universite islamique de Medine, niveau 2, prepare par Abou Souleyman Mohammed Abdelazim ibn Bakr al-Amriki",
+    "avant-propos : ce manuel de fiqh est destine aux etudiants du niveau 2 ; il decrit quelques actes d'adoration de facon simple et accessible",
+    "objectifs : l'etudiant apprend la description de ces actes d'adoration et quelques-uns de leurs statuts, ainsi que des aspects de la langue arabe a travers cette description, et surtout les mots specifiques a ces actes ; l'enseignant doit donner une attention egale au cote legal et au cote linguistique",
+    "sept etapes pour l'enseignant : 1) expliquer le sujet sans regarder le livre ; 2) lire le sujet dans le livre et expliquer les structures et le vocabulaire ; 3) faire lire le sujet par les etudiants ; 4) faire decrire par les etudiants l'acte d'adoration de la lecon ; 5) poser des questions pour verifier la comprehension ; 6) faire adresser des questions aux camarades ; 7) faire resoudre les exercices dans les cahiers hors de la classe",
+    "l'avant-propos s'ouvre sur une formule de louange et de benediction et se ferme sur une demande a Dieu que ce manuel profite aux fils des musulmans (formules non recopiees)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "الفِقْهُ",
+     "fr": "le fiqh (droit musulman)",
+     "cat": "nom"
+    },
+    {
+     "ar": "غَيْرُ النّاطِقِينَ بِاللُّغَةِ العَرَبِيَّةِ",
+     "fr": "les non-arabophones",
+     "cat": "expression",
+     "note": "imprime : لِغَيْرِ النّاطِقِينَ بِاللُّغَةِ العَرَبِيَّةِ"
+    },
+    {
+     "ar": "مَناهِجُ",
+     "fr": "programmes, curriculums",
+     "cat": "pluriel",
+     "note": "singulier : مِنْهَجٌ ; imprime : مَناهِجُ"
+    },
+    {
+     "ar": "مَعْهَدٌ",
+     "fr": "institut",
+     "cat": "nom"
+    },
+    {
+     "ar": "تَعْلِيمٌ",
+     "fr": "enseignement",
+     "cat": "nom"
+    },
+    {
+     "ar": "الجامِعَةُ الإِسْلامِيَّةُ",
+     "fr": "l'Universite islamique",
+     "cat": "expression"
+    },
+    {
+     "ar": "المَدِينَةُ المُنَوَّرَةُ",
+     "fr": "Medine l'illuminee",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "المُسْتَوَى الثّانِي",
+     "fr": "le niveau deux",
+     "cat": "expression"
+    },
+    {
+     "ar": "إِعْدادٌ",
+     "fr": "preparation, elaboration",
+     "cat": "nom"
+    },
+    {
+     "ar": "الأَمْرِيكِيُّ",
+     "fr": "l'Americain (nisba du preparateur)",
+     "cat": "nom propre",
+     "note": "imprime « الأمريكي » (couverture, p. 1) ; voyelles de moi"
+    },
+    {
+     "ar": "المُقَدِّمَةُ",
+     "fr": "l'avant-propos",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَقَرَّرٌ",
+     "fr": "programme, manuel au programme",
+     "cat": "nom"
+    },
+    {
+     "ar": "طَلَبَةٌ",
+     "fr": "etudiants",
+     "cat": "pluriel",
+     "note": "singulier : طالِبٌ"
+    },
+    {
+     "ar": "وَصْفٌ",
+     "fr": "description",
+     "cat": "nom"
+    },
+    {
+     "ar": "عِباداتٌ",
+     "fr": "actes d'adoration",
+     "cat": "pluriel",
+     "note": "singulier : عِبادَةٌ"
+    },
+    {
+     "ar": "سَهْلٌ",
+     "fr": "facile",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "مُيَسَّرٌ",
+     "fr": "rendu accessible",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "أَهْدافٌ",
+     "fr": "objectifs",
+     "cat": "pluriel",
+     "note": "singulier : هَدَفٌ"
+    },
+    {
+     "ar": "تَدْرِيسٌ",
+     "fr": "enseignement (action d'enseigner)",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَحْكامٌ",
+     "fr": "statuts, regles",
+     "cat": "pluriel",
+     "note": "singulier : حُكْمٌ"
+    },
+    {
+     "ar": "جَوانِبُ",
+     "fr": "aspects, cotes",
+     "cat": "pluriel",
+     "note": "singulier : جانِبٌ"
+    },
+    {
+     "ar": "مُفْرَداتٌ",
+     "fr": "vocabulaire, mots isoles",
+     "cat": "pluriel"
+    },
+    {
+     "ar": "خاصٌّ",
+     "fr": "specifique, propre a",
+     "cat": "adjectif",
+     "note": "imprime : الخاصَّةُ"
+    },
+    {
+     "ar": "المُدَرِّسُ",
+     "fr": "l'enseignant",
+     "cat": "nom"
+    },
+    {
+     "ar": "الشَّرْعِيُّ",
+     "fr": "legal, relatif a la loi religieuse",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "اللُّغَوِيُّ",
+     "fr": "linguistique",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "اِهْتِمامٌ",
+     "fr": "attention, interet",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُناسِبٌ",
+     "fr": "convenable, adequat",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "خُطُواتٌ",
+     "fr": "etapes, pas",
+     "cat": "pluriel",
+     "note": "singulier : خُطْوَةٌ"
+    },
+    {
+     "ar": "التّالِيَةُ",
+     "fr": "suivantes",
+     "cat": "adjectif",
+     "note": "imprime : الخُطُواتِ التّالِيَةَ"
+    },
+    {
+     "ar": "يَتْبَعُ",
+     "fr": "il suit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَشْرَحُ",
+     "fr": "il explique",
+     "cat": "verbe"
+    },
+    {
+     "ar": "المَوْضُوعُ",
+     "fr": "le sujet, le theme",
+     "cat": "nom"
+    },
+    {
+     "ar": "النَّظَرُ فِي الكِتابِ",
+     "fr": "le fait de regarder dans le livre",
+     "cat": "expression",
+     "note": "imprime : بِدُونِ النَّظَرِ فِي الكِتابِ"
+    },
+    {
+     "ar": "التَّراكِيبُ",
+     "fr": "les structures, les tournures",
+     "cat": "pluriel",
+     "note": "singulier : تَرْكِيبٌ"
+    },
+    {
+     "ar": "يَقْرَأُ",
+     "fr": "il lit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَصِفُ",
+     "fr": "il decrit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الوارِدَةُ",
+     "fr": "figurant (dans)",
+     "cat": "adjectif",
+     "note": "imprime : الوارِدَةُ فِي الدَّرْسِ"
+    },
+    {
+     "ar": "الدَّرْسُ",
+     "fr": "la lecon",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَسْأَلُ",
+     "fr": "il pose une question",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَسْئِلَةٌ",
+     "fr": "questions",
+     "cat": "pluriel",
+     "note": "singulier : سُؤالٌ"
+    },
+    {
+     "ar": "لِلتَّأَكُّدِ مِنْ",
+     "fr": "pour s'assurer de",
+     "cat": "expression"
+    },
+    {
+     "ar": "فَهْمٌ",
+     "fr": "comprehension",
+     "cat": "nom"
+    },
+    {
+     "ar": "يُوَجِّهُ",
+     "fr": "il adresse, il dirige",
+     "cat": "verbe"
+    },
+    {
+     "ar": "زُمَلاءُ",
+     "fr": "camarades",
+     "cat": "pluriel",
+     "note": "singulier : زَمِيلٌ"
+    },
+    {
+     "ar": "يَحُلُّ",
+     "fr": "il resout",
+     "cat": "verbe"
+    },
+    {
+     "ar": "التَّمارِينُ",
+     "fr": "les exercices",
+     "cat": "pluriel",
+     "note": "singulier : تَمْرِينٌ"
+    },
+    {
+     "ar": "دَفاتِرُ",
+     "fr": "cahiers",
+     "cat": "pluriel",
+     "note": "singulier : دَفْتَرٌ"
+    },
+    {
+     "ar": "خارِجَ الفَصْلِ",
+     "fr": "hors de la classe",
+     "cat": "expression"
+    },
+    {
+     "ar": "الفَصْلُ",
+     "fr": "la classe",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَنْفَعُ",
+     "fr": "il est utile a",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَبْناءُ المُسْلِمِينَ",
+     "fr": "les fils des musulmans",
+     "cat": "expression"
+    },
+    {
+     "ar": "سَمِيعٌ",
+     "fr": "qui entend tout",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "مُجِيبٌ",
+     "fr": "qui exauce",
+     "cat": "adjectif"
+    }
+   ],
+   "exercices": [],
+   "a_verifier": [
+    "NOTE (texte non repris ; voyelles de moi) : avant-propos lu a 100 dpi sans zoom ; texte non recopie ; seul le titre 'المُقَدِّمَةُ' est voyelle, tout le reste est imprime sans voyelles : voyelles ajoutees par moi",
+    "VERIFIE AU ZOOM : pdf p. 1 a 200 dpi : couverture « إعداد : أبو سليمان محمد عبد العظيم بن بيكر الأمريكي » (transcription : Abou Soulayman Mouhammad 'Abd al-'Azim ibn Bikr (ou Baykar) al-Amriki ; « بيكر » non voyelle)",
+    "pdf p. 3 : la septieme etape et la formule finale sont sur la page suivante ; verifie"
+   ]
+  },
+  {
+   "id": "T2-FIQH-L1",
+   "livre": "T2 fiqh",
+   "unite": "1",
+   "titre_ar": "(١) صِفَةُ الوُضُوءِ",
+   "titre_fr": "Lecon 1 : description des ablutions (wudu)",
+   "pages_pdf": [
+    4,
+    6
+   ],
+   "forme": "neuf etapes numerotees (un verbe au present par ligne) puis « exercices » : A (6 questions de comprehension) et B (4 exercices de langue)",
+   "notions": [
+    "etapes des ablutions : 1) le musulman prepare de l'eau purificatrice ; 2) il a l'intention de faire les ablutions ; 3) il dit la formule d'ouverture au nom de Dieu ; 4) il lave ses deux paumes trois fois ; 5) il se rince la bouche et aspire de l'eau par le nez, trois fois ; 6) il lave son visage trois fois et passe de l'eau dans la barbe ; 7) il lave ses mains jusqu'aux coudes, trois fois ; 8) il essuie sa tete avec les deux oreilles, une seule fois ; 9) il lave ses pieds jusqu'aux chevilles, trois fois, et passe de l'eau entre les orteils",
+    "grammaire : verbes au present (forme VI تَمَضْمَضَ, forme X اِسْتَنْشَقَ, forme II خَلَّلَ, forme IV أَحْضَرَ), duel (يَدَيْهِ, رِجْلَيْهِ, كَفَّيْهِ, المِرْفَقَيْنِ, الأُذُنَيْنِ, الكَعْبَيْنِ) et nom d'unite (مَرَّةً واحِدَةً)",
+    "exercice A : 1) ecrire la description des ablutions ; 2) quels organes lave la personne en ablutions, et combien de fois ; 3) ne lave-t-il pas ses mains ? ; 4) ne lave-t-il pas ses pieds ? ; 5) quel organe essuie-t-il, et combien de fois ; 6) completer un texte lacunaire par des mots convenables (il lave ses mains jusqu'a ..., et il lave ... jusqu'aux chevilles, et il essuie ... avec ...)",
+    "exercice B : 1) modele غَسَلَ حامِدٌ رِجْلَهُ → غَسَلَ حامِدٌ رِجْلَيْهِ : mettre au duel (رَفَعَ بِلالٌ يَدَهُ, باعَ عَبّاسٌ بَيْتَهُ, غَسَلَ مُحَمَّدٌ ثَوْبَهُ) ; 2) modele خَرَجَ الطُّلّابُ مِنَ الفَصْلِ → مِنَ الفَصْلَيْنِ : mettre au duel (صَلَّيْتُ فِي المَسْجِدِ, كَتَبَ الطّالِبُ فِي الدَّفْتَرِ, اِشْتَرَيْتُ هَذا القَلَمَ بِرِيالٍ) ; 3) donner le passe de يَنْوِي, يَغْسِلُ, يَمْسَحُ, يَتَمَضْمَضُ, يَسْتَنْشِقُ, يُخَلِّلُ, يُحْضِرُ, يَقُولُ ; 4) donner le pluriel de كَفّ, وَجْه, مِرْفَق, رِجْل, أُذُن, إِصْبَع, لِحْيَة, كَعْب, ماء"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "صِفَةٌ",
+     "fr": "description, maniere (de faire)",
+     "cat": "nom",
+     "note": "imprime : صِفَةُ الوُضُوءِ"
+    },
+    {
+     "ar": "الوُضُوءُ",
+     "fr": "les ablutions",
+     "cat": "nom"
+    },
+    {
+     "ar": "يُحْضِرُ",
+     "fr": "il apporte, il prepare",
+     "cat": "verbe",
+     "note": "forme IV ; passe : أَحْضَرَ"
+    },
+    {
+     "ar": "المُسْلِمُ",
+     "fr": "le musulman",
+     "cat": "nom"
+    },
+    {
+     "ar": "الماءُ",
+     "fr": "l'eau",
+     "cat": "nom"
+    },
+    {
+     "ar": "الطَّهُورُ",
+     "fr": "purificateur",
+     "cat": "adjectif",
+     "note": "se dit de l'eau"
+    },
+    {
+     "ar": "يَنْوِي",
+     "fr": "il a l'intention, il forme l'intention",
+     "cat": "verbe",
+     "note": "passe : نَوَى"
+    },
+    {
+     "ar": "يَقُولُ",
+     "fr": "il dit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "بِسْمِ اللهِ",
+     "fr": "au nom de Dieu",
+     "cat": "expression"
+    },
+    {
+     "ar": "يَغْسِلُ",
+     "fr": "il lave",
+     "cat": "verbe",
+     "note": "passe : غَسَلَ"
+    },
+    {
+     "ar": "كَفٌّ",
+     "fr": "paume, main",
+     "cat": "nom",
+     "note": "imprime au duel : كَفَّيْهِ"
+    },
+    {
+     "ar": "ثَلاثاً",
+     "fr": "trois fois",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "يَتَمَضْمَضُ",
+     "fr": "il se rince la bouche",
+     "cat": "verbe",
+     "note": "forme VI ; passe : تَمَضْمَضَ"
+    },
+    {
+     "ar": "يَسْتَنْشِقُ",
+     "fr": "il aspire de l'eau par le nez",
+     "cat": "verbe",
+     "note": "forme X ; passe : اِسْتَنْشَقَ"
+    },
+    {
+     "ar": "وَجْهٌ",
+     "fr": "visage",
+     "cat": "nom",
+     "note": "imprime : وَجْهَهُ"
+    },
+    {
+     "ar": "يُخَلِّلُ",
+     "fr": "il passe de l'eau entre (barbe, orteils)",
+     "cat": "verbe",
+     "note": "forme II ; passe : خَلَّلَ"
+    },
+    {
+     "ar": "لِحْيَةٌ",
+     "fr": "barbe",
+     "cat": "nom",
+     "note": "imprime : لِحْيَتَهُ"
+    },
+    {
+     "ar": "يَدٌ",
+     "fr": "main",
+     "cat": "nom",
+     "note": "imprime au duel : يَدَيْهِ"
+    },
+    {
+     "ar": "مِرْفَقٌ",
+     "fr": "coude",
+     "cat": "nom",
+     "note": "imprime au duel : المِرْفَقَيْنِ"
+    },
+    {
+     "ar": "يَمْسَحُ",
+     "fr": "il essuie, il passe la main mouillee sur",
+     "cat": "verbe",
+     "note": "passe : مَسَحَ"
+    },
+    {
+     "ar": "رَأْسٌ",
+     "fr": "tete",
+     "cat": "nom",
+     "note": "imprime : رَأْسَهُ"
+    },
+    {
+     "ar": "أُذُنٌ",
+     "fr": "oreille",
+     "cat": "nom",
+     "note": "imprime au duel : الأُذُنَيْنِ"
+    },
+    {
+     "ar": "مَرَّةً واحِدَةً",
+     "fr": "une seule fois",
+     "cat": "expression"
+    },
+    {
+     "ar": "رِجْلٌ",
+     "fr": "pied, jambe",
+     "cat": "nom",
+     "note": "imprime au duel : رِجْلَيْهِ"
+    },
+    {
+     "ar": "كَعْبٌ",
+     "fr": "cheville",
+     "cat": "nom",
+     "note": "imprime au duel : الكَعْبَيْنِ"
+    },
+    {
+     "ar": "إِصْبَعٌ",
+     "fr": "doigt, orteil",
+     "cat": "nom",
+     "note": "imprime au pluriel : أَصابِعَهُ"
+    },
+    {
+     "ar": "إِلَى",
+     "fr": "jusqu'a",
+     "cat": "preposition"
+    },
+    {
+     "ar": "مَعَ",
+     "fr": "avec",
+     "cat": "preposition"
+    },
+    {
+     "ar": "اُكْتُبْ",
+     "fr": "ecris",
+     "cat": "consigne"
+    },
+    {
+     "ar": "الأَعْضاءُ",
+     "fr": "les organes, les membres",
+     "cat": "pluriel",
+     "note": "singulier : عُضْوٌ"
+    },
+    {
+     "ar": "المُتَوَضِّئُ",
+     "fr": "celui qui fait ses ablutions",
+     "cat": "nom"
+    },
+    {
+     "ar": "كَمْ مَرَّةً",
+     "fr": "combien de fois",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "أَلَمْ",
+     "fr": "ne ... pas ? (interrogation negative)",
+     "cat": "particule",
+     "note": "imprime : أَلَمْ يَغْسِلْ يَدَيْهِ"
+    },
+    {
+     "ar": "ما",
+     "fr": "quel, quoi",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "الَّذِي",
+     "fr": "celui qui, que",
+     "cat": "pronom"
+    },
+    {
+     "ar": "ضَعْ",
+     "fr": "mets",
+     "cat": "consigne",
+     "note": "imprime : ضَعْ فِي كُلِّ فَراغٍ كَلِمَةً مُناسِبَةً"
+    },
+    {
+     "ar": "فَراغٌ",
+     "fr": "blanc, espace vide",
+     "cat": "nom"
+    },
+    {
+     "ar": "كَلِمَةٌ",
+     "fr": "mot",
+     "cat": "nom"
+    },
+    {
+     "ar": "كُلٌّ",
+     "fr": "chaque, tout",
+     "cat": "nom"
+    },
+    {
+     "ar": "اِقْرَأِ المِثالَ",
+     "fr": "lis l'exemple",
+     "cat": "consigne"
+    },
+    {
+     "ar": "المِثالُ",
+     "fr": "l'exemple",
+     "cat": "nom"
+    },
+    {
+     "ar": "ثُمَّ",
+     "fr": "puis",
+     "cat": "conjonction"
+    },
+    {
+     "ar": "أَكْمِلْ",
+     "fr": "complete",
+     "cat": "consigne"
+    },
+    {
+     "ar": "النّاقِصُ",
+     "fr": "ce qui manque",
+     "cat": "nom"
+    },
+    {
+     "ar": "عَلَى غِرارِهِ",
+     "fr": "sur son modele",
+     "cat": "expression"
+    },
+    {
+     "ar": "هاتِ",
+     "fr": "donne, fournis",
+     "cat": "consigne"
+    },
+    {
+     "ar": "ماضِي",
+     "fr": "le passe de",
+     "cat": "nom",
+     "note": "imprime : هاتِ ماضِيَ الأَفْعالِ الآتِيَةِ"
+    },
+    {
+     "ar": "الأَفْعالُ الآتِيَةُ",
+     "fr": "les verbes suivants",
+     "cat": "expression"
+    },
+    {
+     "ar": "جَمْعُ الأَسْماءِ الآتِيَةِ",
+     "fr": "le pluriel des noms suivants",
+     "cat": "expression"
+    },
+    {
+     "ar": "رَفَعَ",
+     "fr": "il a leve",
+     "cat": "verbe"
+    },
+    {
+     "ar": "بِلالٌ",
+     "fr": "Bilal (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "باعَ",
+     "fr": "il a vendu",
+     "cat": "verbe",
+     "note": "present : يَبِيعُ"
+    },
+    {
+     "ar": "عَبّاسٌ",
+     "fr": "Abbas (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "بَيْتٌ",
+     "fr": "maison",
+     "cat": "nom"
+    },
+    {
+     "ar": "حامِدٌ",
+     "fr": "Hamid (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "ثَوْبٌ",
+     "fr": "vetement, habit",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُحَمَّدٌ",
+     "fr": "Mohammed (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الطُّلّابُ",
+     "fr": "les etudiants",
+     "cat": "pluriel",
+     "note": "singulier : طالِبٌ"
+    },
+    {
+     "ar": "خَرَجَ",
+     "fr": "il est sorti",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الفَصْلُ",
+     "fr": "la classe",
+     "cat": "nom",
+     "note": "imprime au duel : الفَصْلَيْنِ"
+    },
+    {
+     "ar": "صَلَّيْتُ",
+     "fr": "j'ai prie",
+     "cat": "verbe"
+    },
+    {
+     "ar": "المَسْجِدُ",
+     "fr": "la mosquee",
+     "cat": "nom"
+    },
+    {
+     "ar": "كَتَبَ",
+     "fr": "il a ecrit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الدَّفْتَرُ",
+     "fr": "le cahier",
+     "cat": "nom"
+    },
+    {
+     "ar": "اِشْتَرَيْتُ",
+     "fr": "j'ai achete",
+     "cat": "verbe"
+    },
+    {
+     "ar": "القَلَمُ",
+     "fr": "le stylo",
+     "cat": "nom"
+    },
+    {
+     "ar": "رِيالٌ",
+     "fr": "riyal (monnaie)",
+     "cat": "nom"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "A : ecrire la description des ablutions (pdf p. 4)",
+     "items": 1
+    },
+    {
+     "n": 2,
+     "type": "A : quels organes, combien de fois (pdf p. 4)",
+     "items": 1
+    },
+    {
+     "n": 3,
+     "type": "A : ne lave-t-il pas ses mains ? / ses pieds ? (pdf p. 5)",
+     "items": 2
+    },
+    {
+     "n": 4,
+     "type": "A : quel organe essuie-t-il, combien de fois (pdf p. 5)",
+     "items": 1
+    },
+    {
+     "n": 5,
+     "type": "A : completer un texte lacunaire (pdf p. 5)",
+     "items": 1
+    },
+    {
+     "n": 6,
+     "type": "B : mettre au duel sur le modele (3 phrases) (pdf p. 5)",
+     "items": 3
+    },
+    {
+     "n": 7,
+     "type": "B : mettre au duel sur le modele, avec preposition (3 phrases) (pdf p. 6)",
+     "items": 3
+    },
+    {
+     "n": 8,
+     "type": "B : donner le passe de 8 verbes (pdf p. 6)",
+     "items": 8
+    },
+    {
+     "n": 9,
+     "type": "B : donner le pluriel de 9 noms (pdf p. 6)",
+     "items": 9
+    }
+   ],
+   "a_verifier": [
+    "voyelles : les etapes 1 a 9 sont imprimees voyellees ; consignes et exercices non voyelles (voyelles ajoutees par moi)",
+    "VERIFIE AU ZOOM : pdf p. 5 a 200 dpi : modele « غسل حامد رجلَه / غسل حامد رجليه » puis (أ) رفع بلال يدَه، (ب) باع عباس بيتَه، (ج) غسل محمد ثوبَه ; conforme",
+    "VERIFIE AU ZOOM : pdf pp. 5-6 a 200 dpi : (ب) (1) duel de رجل etc., (2) duel de الفصل etc., (3) passe de 8 verbes (ينوي ... يقول), (4) pluriel de 9 noms (كف ... ماء) ; conforme",
+    "pluriels demandes (كَفّ, وَجْه, مِرْفَق, رِجْل, أُذُن, إِصْبَع, لِحْيَة, كَعْب, ماء) : non imprimes ; aucun corrige dans le livre ; reponses a fournir par moi dans l'app, a marquer 'ajoute par moi'"
+   ]
+  },
+  {
+   "id": "T2-FIQH-L2",
+   "livre": "T2 fiqh",
+   "unite": "2",
+   "titre_ar": "(٢) صِفَةُ التَّيَمُّمِ",
+   "titre_fr": "Lecon 2 : description du tayammum (ablution seche)",
+   "pages_pdf": [
+    7,
+    8
+   ],
+   "forme": "quatre etapes numerotees suivies d'une phrase sur les cas ou l'on fait le tayammum, puis « exercices » : A (4 questions) et B (2 exercices de langue)",
+   "notions": [
+    "etapes du tayammum : 1) il a l'intention de faire le tayammum ; 2) il prononce le nom de Dieu (explique par un synonyme : il dit « au nom de Dieu ») ; 3) il frappe de ses deux paumes la terre pure, une seule frappe ; 4) il en essuie son visage et ses deux paumes jusqu'aux deux poignets",
+    "regle : le musulman fait le tayammum en cas d'absence d'eau ou d'impossibilite de s'en servir a cause d'une maladie ou d'une crainte",
+    "exercice A : 1) ecrire la description du tayammum ; 2) combien de frappes sur la terre pure ; 3) quels organes essuie-t-il ; 4) quand le musulman fait-il le tayammum",
+    "exercice B : 1) quel est le sens de يُسَمِّي et son passe ; 2) modele يَضْرِبُ التُّرابَ الطّاهِرَ بِكَفَّيْهِ ضَرْبَةً واحِدَةً (nom d'unite, souligne dans le modele : بِكَفَّيْهِ ضَرْبَةً واحِدَةً) : completer quatre phrases lacunaires (j'ai oublie et j'ai fait la prosternation ... ; j'ai regarde vers lui ... ; j'ai pousse la porte ... ; j'ai lave le vetement ...) par le nom d'unite correspondant (hypothese de ma part : ces phrases attendent سَجْدَةً واحِدَةً, نَظْرَةً, دَفْعَةً, غَسْلَةً)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "التَّيَمُّمُ",
+     "fr": "le tayammum (ablution seche avec de la terre)",
+     "cat": "nom"
+    },
+    {
+     "ar": "يُسَمِّي",
+     "fr": "il prononce le nom (de Dieu), il dit « au nom de Dieu »",
+     "cat": "verbe",
+     "note": "forme II ; passe : سَمَّى"
+    },
+    {
+     "ar": "أَيْ",
+     "fr": "c'est-a-dire",
+     "cat": "particule"
+    },
+    {
+     "ar": "يَضْرِبُ",
+     "fr": "il frappe",
+     "cat": "verbe",
+     "note": "passe : ضَرَبَ"
+    },
+    {
+     "ar": "التُّرابُ",
+     "fr": "la terre, la poussiere",
+     "cat": "nom"
+    },
+    {
+     "ar": "الطّاهِرُ",
+     "fr": "pur",
+     "cat": "adjectif",
+     "note": "imprime : الطّاهِرَ"
+    },
+    {
+     "ar": "ضَرْبَةٌ",
+     "fr": "une frappe",
+     "cat": "nom",
+     "note": "nom d'unite ; imprime : ضَرْبَةً واحِدَةً"
+    },
+    {
+     "ar": "رُسْغٌ",
+     "fr": "poignet",
+     "cat": "nom",
+     "note": "imprime au duel : الرُّسْغَيْنِ"
+    },
+    {
+     "ar": "يَتَيَمَّمُ",
+     "fr": "il fait le tayammum",
+     "cat": "verbe",
+     "note": "forme V ; passe : تَيَمَّمَ"
+    },
+    {
+     "ar": "عَدَمٌ",
+     "fr": "absence",
+     "cat": "nom"
+    },
+    {
+     "ar": "وُجُودٌ",
+     "fr": "presence, existence",
+     "cat": "nom",
+     "note": "imprime : عَدَمِ وُجُودِ الماءِ"
+    },
+    {
+     "ar": "تَعَذُّرٌ",
+     "fr": "impossibilite",
+     "cat": "nom"
+    },
+    {
+     "ar": "اِسْتِعْمالٌ",
+     "fr": "usage, emploi",
+     "cat": "nom",
+     "note": "imprime : تَعَذُّرِ اسْتِعْمالِهِ"
+    },
+    {
+     "ar": "أَوْ",
+     "fr": "ou",
+     "cat": "conjonction"
+    },
+    {
+     "ar": "مَرَضٌ",
+     "fr": "maladie",
+     "cat": "nom"
+    },
+    {
+     "ar": "خَوْفٌ",
+     "fr": "crainte",
+     "cat": "nom"
+    },
+    {
+     "ar": "عِنْدَ",
+     "fr": "lorsque, chez, au moment de",
+     "cat": "preposition"
+    },
+    {
+     "ar": "المُتَيَمِّمُ",
+     "fr": "celui qui fait le tayammum",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَتَى",
+     "fr": "quand",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "كَمْ",
+     "fr": "combien",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "مَعْنَى",
+     "fr": "sens",
+     "cat": "nom"
+    },
+    {
+     "ar": "نَسِيتُ",
+     "fr": "j'ai oublie",
+     "cat": "verbe"
+    },
+    {
+     "ar": "سَجَدْتُ",
+     "fr": "je me suis prosterne",
+     "cat": "verbe"
+    },
+    {
+     "ar": "نَظَرْتُ",
+     "fr": "j'ai regarde",
+     "cat": "verbe"
+    },
+    {
+     "ar": "دَفَعْتُ",
+     "fr": "j'ai pousse",
+     "cat": "verbe"
+    },
+    {
+     "ar": "البابُ",
+     "fr": "la porte",
+     "cat": "nom"
+    },
+    {
+     "ar": "غَسَلْتُ",
+     "fr": "j'ai lave",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الثَّوْبُ",
+     "fr": "le vetement",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَمْسَحُ",
+     "fr": "il essuie",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الأَعْضاءُ",
+     "fr": "les organes",
+     "cat": "pluriel"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "A : ecrire la description du tayammum (pdf p. 7)",
+     "items": 1
+    },
+    {
+     "n": 2,
+     "type": "A : combien de frappes (pdf p. 7)",
+     "items": 1
+    },
+    {
+     "n": 3,
+     "type": "A : quels organes essuie-t-il (pdf p. 7)",
+     "items": 1
+    },
+    {
+     "n": 4,
+     "type": "A : quand fait-il le tayammum (pdf p. 7)",
+     "items": 1
+    },
+    {
+     "n": 5,
+     "type": "B : sens et passe de يُسَمِّي (pdf p. 8)",
+     "items": 1
+    },
+    {
+     "n": 6,
+     "type": "B : completer 4 phrases sur le modele (nom d'unite) (pdf p. 8)",
+     "items": 4
+    }
+   ],
+   "a_verifier": [
+    "l'entree 'صِفِ' n'est pas dans cette lecon : a supprimer au nettoyage",
+    "VERIFIE AU ZOOM : pdf p. 8 a 200 dpi : modele « يضرب التراب الطاهر بكفيه ضَرْبةً واحدةً » (ضربة soulignee : nom d'unite / مفعول مطلق) puis (أ) نسيتُ، وسجدتُ ... (ب) نظرتُ إليه ... (ج) دفعتُ الباب ... (د) غسلتُ الثوب ... ; lecture confirmee",
+    "voyelles : les quatre etapes et la phrase de regle sont imprimees voyellees ; consignes et exercices non voyelles (voyelles ajoutees par moi)"
+   ]
+  },
+  {
+   "id": "T2-FIQH-L3",
+   "livre": "T2 fiqh",
+   "unite": "3",
+   "titre_ar": "(٣) صِفَةُ الغُسْلِ مِنَ الجَنابَةِ",
+   "titre_fr": "Lecon 3 : description du grand lavage apres l'impurete majeure",
+   "pages_pdf": [
+    8,
+    10
+   ],
+   "forme": "une definition (impurete majeure) puis neuf etapes en phrases courtes, puis « exercices » : A (5 questions) et B (2 exercices de langue)",
+   "notions": [
+    "definition (mot souligne dans le texte) : l'impurete majeure est l'etat d'impurete la plus grave, qui est l'ecoulement du liquide seminal avec desir chez l'homme ou la femme, par rapport sexuel ou semblable",
+    "etapes du grand lavage : il a l'intention de faire le lavage de l'impurete majeure ; il prononce le nom de Dieu ; il lave ses deux paumes trois fois ; il verse l'eau de la main droite sur la gauche et lave son sexe ; il fait les ablutions comme pour la priere ; il repand l'eau sur tout son corps ; il verse l'eau sur sa tete trois fois ; il lave ses pieds a un autre endroit en cas de besoin, par exemple si le sol est boueux ; il commence par le cote droit : ce verbe est explique dans le texte (il commence a laver le cote droit de son corps, puis le gauche)",
+    "exercice A : 1) ecrire la description du grand lavage ; 2) quel organe lave-t-il au debut ; 3) avec quelle main verse-t-il l'eau et avec quelle main lave-t-il son sexe ; 4) combien de fois verse-t-il l'eau sur sa tete ; 5) ou lave-t-il ses pieds",
+    "exercice B : 1) donner le passe de يَصُبُّ, يَحْثِي, يُفِيضُ, يَتَوَضَّأُ ; 2) donner le pluriel de فَرْج, قَدَم, بَدَن"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "الغُسْلُ",
+     "fr": "le grand lavage",
+     "cat": "nom"
+    },
+    {
+     "ar": "الجَنابَةُ",
+     "fr": "l'impurete majeure",
+     "cat": "nom"
+    },
+    {
+     "ar": "الحَدَثُ",
+     "fr": "l'impurete rituelle",
+     "cat": "nom"
+    },
+    {
+     "ar": "الأَكْبَرُ",
+     "fr": "le plus grand, majeur",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "نُزُولٌ",
+     "fr": "descente, ecoulement",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَنِيُّ",
+     "fr": "le liquide seminal",
+     "cat": "nom"
+    },
+    {
+     "ar": "شَهْوَةٌ",
+     "fr": "desir",
+     "cat": "nom"
+    },
+    {
+     "ar": "الذَّكَرُ",
+     "fr": "le male",
+     "cat": "nom"
+    },
+    {
+     "ar": "الأُنْثَى",
+     "fr": "la femelle, la femme",
+     "cat": "nom"
+    },
+    {
+     "ar": "جِماعٌ",
+     "fr": "rapport sexuel",
+     "cat": "nom"
+    },
+    {
+     "ar": "نَحْوٌ",
+     "fr": "semblable, genre de",
+     "cat": "nom",
+     "note": "imprime : نَحْوِهِ"
+    },
+    {
+     "ar": "يَصُبُّ",
+     "fr": "il verse",
+     "cat": "verbe",
+     "note": "passe : صَبَّ"
+    },
+    {
+     "ar": "يَمِينٌ",
+     "fr": "droite, main droite",
+     "cat": "nom",
+     "note": "imprime : بِيَمِينِهِ"
+    },
+    {
+     "ar": "شِمالٌ",
+     "fr": "gauche, main gauche",
+     "cat": "nom",
+     "note": "imprime : شِمالِهِ"
+    },
+    {
+     "ar": "فَرْجٌ",
+     "fr": "sexe, parties intimes",
+     "cat": "nom",
+     "note": "imprime : فَرْجَهُ"
+    },
+    {
+     "ar": "يَتَوَضَّأُ",
+     "fr": "il fait ses ablutions",
+     "cat": "verbe",
+     "note": "forme V ; passe : تَوَضَّأَ"
+    },
+    {
+     "ar": "كَما",
+     "fr": "comme",
+     "cat": "particule"
+    },
+    {
+     "ar": "لِلصَّلاةِ",
+     "fr": "pour la priere",
+     "cat": "expression"
+    },
+    {
+     "ar": "يُفِيضُ",
+     "fr": "il repand, il fait couler",
+     "cat": "verbe",
+     "note": "forme IV ; passe : أَفاضَ"
+    },
+    {
+     "ar": "بَدَنٌ",
+     "fr": "corps",
+     "cat": "nom",
+     "note": "imprime : بَدَنِهِ"
+    },
+    {
+     "ar": "يَحْثِي",
+     "fr": "il verse (de l'eau a poignees)",
+     "cat": "verbe",
+     "note": "passe : حَثا ; imprime : يَحْثِي الماءَ عَلَى رَأْسِهِ ثَلاثاً"
+    },
+    {
+     "ar": "قَدَمٌ",
+     "fr": "pied",
+     "cat": "nom",
+     "note": "imprime au duel : قَدَمَيْهِ"
+    },
+    {
+     "ar": "مَكانٌ",
+     "fr": "endroit",
+     "cat": "nom"
+    },
+    {
+     "ar": "آخَرُ",
+     "fr": "autre",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "الحاجَةُ",
+     "fr": "le besoin",
+     "cat": "nom"
+    },
+    {
+     "ar": "لَوْ",
+     "fr": "si (irreel)",
+     "cat": "particule"
+    },
+    {
+     "ar": "الأَرْضُ",
+     "fr": "la terre, le sol",
+     "cat": "nom"
+    },
+    {
+     "ar": "طِينٌ",
+     "fr": "boue",
+     "cat": "nom",
+     "note": "imprime : طِيناً"
+    },
+    {
+     "ar": "يَتَيامَنُ",
+     "fr": "il commence par la droite",
+     "cat": "verbe",
+     "note": "forme VI ; passe : تَيامَنَ"
+    },
+    {
+     "ar": "يَبْدَأُ",
+     "fr": "il commence",
+     "cat": "verbe"
+    },
+    {
+     "ar": "غَسْلٌ",
+     "fr": "lavage",
+     "cat": "nom",
+     "note": "imprime : بِغَسْلِ"
+    },
+    {
+     "ar": "الجانِبُ الأَيْمَنُ",
+     "fr": "le cote droit",
+     "cat": "expression"
+    },
+    {
+     "ar": "جَسَدٌ",
+     "fr": "corps",
+     "cat": "nom",
+     "note": "imprime : جَسَدِهِ"
+    },
+    {
+     "ar": "الأَيْسَرُ",
+     "fr": "le gauche",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "المُغْتَسِلُ",
+     "fr": "celui qui fait le grand lavage",
+     "cat": "nom"
+    },
+    {
+     "ar": "عُضْوٌ",
+     "fr": "organe, membre",
+     "cat": "nom",
+     "note": "imprime : أَيُّ عُضْوٍ"
+    },
+    {
+     "ar": "بِدايَةٌ",
+     "fr": "debut",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَيٌّ",
+     "fr": "quel, lequel",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "أَيْنَ",
+     "fr": "ou",
+     "cat": "interrogatif"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "A : ecrire la description du grand lavage (pdf p. 9)",
+     "items": 1
+    },
+    {
+     "n": 2,
+     "type": "A : quel organe lave-t-il au debut (pdf p. 9)",
+     "items": 1
+    },
+    {
+     "n": 3,
+     "type": "A : avec quelle main verse-t-il, avec quelle main lave-t-il (pdf p. 9)",
+     "items": 1
+    },
+    {
+     "n": 4,
+     "type": "A : combien de fois sur la tete (pdf p. 9)",
+     "items": 1
+    },
+    {
+     "n": 5,
+     "type": "A : ou lave-t-il ses pieds (pdf p. 10)",
+     "items": 1
+    },
+    {
+     "n": 6,
+     "type": "B : passe de 4 verbes (pdf p. 10)",
+     "items": 4
+    },
+    {
+     "n": 7,
+     "type": "B : pluriel de 3 noms (pdf p. 10)",
+     "items": 3
+    }
+   ],
+   "a_verifier": [
+    "la definition de الجَنابَة (pdf p. 8) contient des termes sensibles ; je la rapporte seulement sous forme de notion, sans la recopier",
+    "VERIFIE AU ZOOM : pdf p. 9 a 200 dpi : imprime « يَغْسِلُ قَدَمَيْهِ في مَكانٍ آخَرَ عند الحاجة كما لو كانت الأرضُ طيناً » ; lecture confirmee",
+    "pluriels demandes (فَرْج, قَدَم, بَدَن) : non imprimes ; aucun corrige dans le livre ; reponses a fournir par moi dans l'app"
+   ]
+  },
+  {
+   "id": "T2-FIQH-L4",
+   "livre": "T2 fiqh",
+   "unite": "4",
+   "titre_ar": "(٤) الصَّلَواتُ المَكْتُوبَةُ",
+   "titre_fr": "Lecon 4 : les prieres obligatoires",
+   "pages_pdf": [
+    10,
+    12
+   ],
+   "forme": "une phrase d'introduction (soulignee) puis les cinq prieres, chacune avec nombre de rak'a et horaire (debut et fin), puis « exercices » : A (5 questions) et B (3 exercices de langue)",
+   "notions": [
+    "les prieres obligatoires sont au nombre de cinq",
+    "fajr : deux rak'a ; son heure va de l'apparition de la seconde aube jusqu'au lever du soleil",
+    "dhouhr : quatre rak'a ; son heure va du declin du soleil jusqu'a ce que l'ombre de chaque chose soit egale a elle-meme",
+    "'asr : quatre rak'a ; son heure va de l'instant ou l'ombre de chaque chose devient egale a elle-meme jusqu'au coucher du soleil",
+    "maghrib : trois rak'a ; son heure va du coucher du soleil jusqu'a la disparition du crepuscule rouge",
+    "'icha : quatre rak'a ; son heure va de la disparition du crepuscule rouge jusqu'a la moitie de la nuit",
+    "exercice A : 1) citer les cinq prieres et le nombre de rak'a de chacune ; 2) combien de rak'a pour maghrib ; 3) pour fajr ; 4) citer l'heure de chacune ; 5) completer (a) l'heure de fajr, de l'apparition de l'aube a ... ; (b) l'heure de maghrib, du coucher du ... a ... du crepuscule rouge ; (c) l'heure de 'icha de ... du crepuscule rouge a ... ; (d) la priere de dhouhr, la priere de ..., et la priere ..., chacune de quatre rak'a",
+    "exercice B : 1) donner le pluriel de صَلاة, رَكْعَة, وَقْت, ظِلّ ; 2) modele رَكْعَة. رَكْعَتان. ثَلاثُ رَكَعات. أَرْبَعُ رَكَعات : continuer avec صَفْحَة, ضَرْبَة, مَرَّة (singulier, duel, pluriel de 3 a 10) et voyeller ; 3) completer les mots الشَّفَـ... الصَّيْرُو... المَغِـ...ب"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "الصَّلَواتُ المَكْتُوبَةُ",
+     "fr": "les prieres obligatoires",
+     "cat": "expression",
+     "note": "singulier : صَلاةٌ مَكْتُوبَةٌ"
+    },
+    {
+     "ar": "صَلاةٌ",
+     "fr": "priere",
+     "cat": "nom"
+    },
+    {
+     "ar": "خَمْسٌ",
+     "fr": "cinq (f.)",
+     "cat": "nombre"
+    },
+    {
+     "ar": "الفَجْرُ",
+     "fr": "l'aube ; priere de l'aube",
+     "cat": "nom",
+     "note": "imprime : صَلاةُ الفَجْرِ"
+    },
+    {
+     "ar": "رَكْعَةٌ",
+     "fr": "unite de priere (rak'a)",
+     "cat": "nom",
+     "note": "imprime au duel : رَكْعَتانِ"
+    },
+    {
+     "ar": "وَقْتٌ",
+     "fr": "heure, temps",
+     "cat": "nom",
+     "note": "imprime : وَقْتُها"
+    },
+    {
+     "ar": "طُلُوعٌ",
+     "fr": "lever, apparition",
+     "cat": "nom"
+    },
+    {
+     "ar": "الثّانِي",
+     "fr": "le deuxieme",
+     "cat": "ordinal",
+     "note": "imprime : الفَجْرِ الثّانِي"
+    },
+    {
+     "ar": "الشَّمْسُ",
+     "fr": "le soleil",
+     "cat": "nom"
+    },
+    {
+     "ar": "الظُّهْرُ",
+     "fr": "midi ; priere de midi",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَرْبَعٌ",
+     "fr": "quatre (f.)",
+     "cat": "nombre",
+     "note": "imprime : أَرْبَعُ رَكَعاتٍ"
+    },
+    {
+     "ar": "رَكَعاتٌ",
+     "fr": "rak'a (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : رَكْعَةٌ"
+    },
+    {
+     "ar": "زَوالٌ",
+     "fr": "declin (du soleil)",
+     "cat": "nom",
+     "note": "imprime : زَوالِ الشَّمْسِ"
+    },
+    {
+     "ar": "ظِلٌّ",
+     "fr": "ombre",
+     "cat": "nom"
+    },
+    {
+     "ar": "شَيْءٌ",
+     "fr": "chose",
+     "cat": "nom"
+    },
+    {
+     "ar": "مِثْلٌ",
+     "fr": "pareil, egal",
+     "cat": "nom",
+     "note": "imprime : مِثْلَهُ"
+    },
+    {
+     "ar": "العَصْرُ",
+     "fr": "l'apres-midi ; priere de l'apres-midi",
+     "cat": "nom"
+    },
+    {
+     "ar": "صَيْرُورَةٌ",
+     "fr": "le fait de devenir",
+     "cat": "nom",
+     "note": "imprime : صَيْرُورَةِ ظِلِّ كُلِّ شَيْءٍ مِثْلَهُ"
+    },
+    {
+     "ar": "غُرُوبٌ",
+     "fr": "coucher (du soleil)",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَغْرِبُ",
+     "fr": "le coucher ; priere du coucher",
+     "cat": "nom"
+    },
+    {
+     "ar": "ثَلاثٌ",
+     "fr": "trois (f.)",
+     "cat": "nombre"
+    },
+    {
+     "ar": "مَغِيبٌ",
+     "fr": "disparition",
+     "cat": "nom"
+    },
+    {
+     "ar": "الشَّفَقُ",
+     "fr": "le crepuscule",
+     "cat": "nom",
+     "note": "imprime : الشَّفَقَ"
+    },
+    {
+     "ar": "الأَحْمَرُ",
+     "fr": "rouge",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "العِشاءُ",
+     "fr": "le soir ; priere du soir",
+     "cat": "nom"
+    },
+    {
+     "ar": "نِصْفٌ",
+     "fr": "moitie",
+     "cat": "nom"
+    },
+    {
+     "ar": "اللَّيْلُ",
+     "fr": "la nuit",
+     "cat": "nom"
+    },
+    {
+     "ar": "اُذْكُرْ",
+     "fr": "cite",
+     "cat": "consigne"
+    },
+    {
+     "ar": "عَدَدٌ",
+     "fr": "nombre",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَكْمِلِ النّاقِصَ",
+     "fr": "complete ce qui manque",
+     "cat": "consigne"
+    },
+    {
+     "ar": "فِيما يَأْتِي",
+     "fr": "dans ce qui suit",
+     "cat": "expression"
+    },
+    {
+     "ar": "اِضْبِطِ الكَلِماتِ بِالشَّكْلِ",
+     "fr": "mets les voyelles aux mots",
+     "cat": "consigne",
+     "note": "imprime : وَاضْبِطِ الكَلِماتِ بِالشَّكْلِ"
+    },
+    {
+     "ar": "الشَّكْلُ",
+     "fr": "le voyellement",
+     "cat": "nom"
+    },
+    {
+     "ar": "صَفْحَةٌ",
+     "fr": "page",
+     "cat": "nom"
+    },
+    {
+     "ar": "ضَرْبَةٌ",
+     "fr": "coup",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَرَّةٌ",
+     "fr": "fois",
+     "cat": "nom"
+    },
+    {
+     "ar": "كُلُّ واحِدَةٍ مِنْها",
+     "fr": "chacune d'elles",
+     "cat": "expression"
+    },
+    {
+     "ar": "الكَلِماتُ الآتِيَةُ",
+     "fr": "les mots suivants",
+     "cat": "expression"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "A : citer les cinq prieres et leurs rak'a (pdf p. 11)",
+     "items": 1
+    },
+    {
+     "n": 2,
+     "type": "A : rak'a de maghrib ; de fajr (pdf p. 11)",
+     "items": 2
+    },
+    {
+     "n": 3,
+     "type": "A : citer l'heure de chaque priere (pdf p. 11)",
+     "items": 1
+    },
+    {
+     "n": 4,
+     "type": "A : completer 4 phrases sur les heures (pdf pp. 11-12)",
+     "items": 4
+    },
+    {
+     "n": 5,
+     "type": "B : pluriel de 4 noms (pdf p. 12)",
+     "items": 4
+    },
+    {
+     "n": 6,
+     "type": "B : completer la serie de nombres (3 noms) et voyeller (pdf p. 12)",
+     "items": 3
+    },
+    {
+     "n": 7,
+     "type": "B : completer 3 mots (pdf p. 12)",
+     "items": 3
+    }
+   ],
+   "a_verifier": [
+    "VERIFIE AU ZOOM : pdf pp. 10-11 a 200 dpi : imprime « ووقتها من صَيْرُورةِ ظِلِّ كُلِّ شيءٍ مِثْلَهُ ... إلى غروب الشمس » (asr), maghrib « إلى مَغِيب الشَّفَق الأحمر », isha « من مغيب الشفق الأحمر إلى نصف الليل » ; conforme",
+    "VERIFIE AU ZOOM : pdf p. 12 a 200 dpi : (د) « صلاة الظهر، وصلاة ...، وصلاة ... كل واحدة منها أربع ركعات » ; conforme",
+    "exercice B2 : la serie imprimee est رَكْعَة. رَكْعَتانِ. ثَلاثُ رَكَعاتٍ. أَرْبَعُ رَكَعاتٍ ; les lignes à completer sont صَفْحَة, ضَرْبَة, مَرَّة ; reponses a fournir par moi",
+    "VERIFIE AU ZOOM : pdf p. 12 a 200 dpi : « الشَّفَـ... الصيرو... المَغِـ...ب » : le 3e mot a une kasra sous le ghayn : c'est المَغِيب (et non المغرب) ; reconstruction de moi : الشَّفَق، الصَّيْرُورَة، المَغِيب",
+    "'الثّانِي' note cat 'ordinal' ; ici le mot qualifie 'الفَجْرِ' (l'aube seconde)"
+   ]
+  },
+  {
+   "id": "T2-FIQH-L5",
+   "livre": "T2 fiqh",
+   "unite": "5",
+   "titre_ar": "(٥) صِفَةُ الصَّلاةِ",
+   "titre_fr": "Lecon 5 : description de la priere (rak'a par rak'a)",
+   "pages_pdf": [
+    13,
+    16
+   ],
+   "forme": "une longue liste d'etapes (un verbe au present par ligne) avec, en gras, les formules prononcees a chaque position ; puis un deuxieme rak'a decrit en prose ; puis les cas de la priere a plus de deux rak'a ; puis deux blocs de formules (tachahhoud, salut sur le Prophete) ; puis « exercices » : A (10 questions) et B (2 exercices de langue)",
+   "notions": [
+    "ordre de la premiere rak'a : intention ; face a la qibla ; se tenir debout ; lever les mains a hauteur des epaules ou des lobes des oreilles et dire le takbir ; poser la main droite sur la gauche sur la poitrine ; reciter une invocation d'ouverture (une formule imprimee, non recopiee) ; reciter la sourate al-Fatiha et une autre sourate ou ce qui est facile ; takbir, lever les mains, s'incliner (ruku') et dire trois fois une glorification ; se redresser en levant les mains et dire la formule de redressement ; takbir et se prosterner, dire trois fois une glorification ; takbir et s'asseoir (« Seigneur, pardonne-moi ») ; takbir et se prosterner de nouveau avec trois glorifications ; takbir et se lever pour la deuxieme rak'a",
+    "deuxieme rak'a : on la prie comme la premiere ; apres la deuxieme prosternation, on s'assied pour le tachahhoud ; apres cela, on prononce le salam a droite puis a gauche (formule imprimee, non recopiee)",
+    "dans la priere a deux rak'a : c'est ce qui precede ; dans les autres, on se leve apres le tachahhoud pour parfaire la priere, on prie comme dans les deux premieres rak'a, puis on s'assied pour le dernier tachahhoud ; apres sa lecture, on prie sur le Prophete, on cherche refuge aupres de Dieu contre le chatiment de l'enfer, le chatiment de la tombe, l'epreuve de la vie et de la mort et l'epreuve de l'Antechrist, puis on fait une invocation libre, puis on salue a droite et a gauche",
+    "pdf p. 14 : deux rubriques, « formule du tachahhoud » et « formule de la priere sur le Prophete » : leur texte est imprime en entier ; il n'est pas recopie ici",
+    "exercice A : 1) decrire la premiere rak'a ; 2) le fidele ne leve-t-il pas ses mains au takbir ; 3) ou met-il ses mains debout ; 4) que dit-il dans le ruku' ; 5) en se redressant du ruku' ; 6) dans les prosternations ; 7) entre les deux prosternations ; 8) en s'asseyant pour le tachahhoud ; 9) combien de salam a la fin ; 10) ecrire une invocation d'ouverture",
+    "exercice B : 2) donner le passe de يَرْفَعُ, يَقُومُ, يُكَبِّرُ, يَرْكَعُ, يَسْجُدُ, يُسَلِّمُ, يَضَعُ ; 2 bis) donner le pluriel de دُعاء, سُورَة, مَنْكِب"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "الصَّلاةُ",
+     "fr": "la priere",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَسْتَقْبِلُ",
+     "fr": "il se tourne vers",
+     "cat": "verbe",
+     "note": "forme X ; passe : اِسْتَقْبَلَ"
+    },
+    {
+     "ar": "القِبْلَةُ",
+     "fr": "la qibla (direction de la priere)",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَسْتَوِي",
+     "fr": "il se tient droit",
+     "cat": "verbe",
+     "note": "forme VIII/X ; imprime : يَسْتَوِي قائِماً"
+    },
+    {
+     "ar": "قائِمٌ",
+     "fr": "debout",
+     "cat": "adjectif",
+     "note": "imprime : قائِماً"
+    },
+    {
+     "ar": "يَرْفَعُ",
+     "fr": "il leve",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَدانِ",
+     "fr": "deux mains",
+     "cat": "nom",
+     "note": "imprime : يَدَيْهِ"
+    },
+    {
+     "ar": "حَذْوَ",
+     "fr": "a la hauteur de",
+     "cat": "preposition",
+     "note": "imprime : حَذْوَ مَنْكِبَيْهِ"
+    },
+    {
+     "ar": "مَنْكِبٌ",
+     "fr": "epaule",
+     "cat": "nom",
+     "note": "imprime au duel : مَنْكِبَيْهِ"
+    },
+    {
+     "ar": "فُرُوعٌ",
+     "fr": "bas, extremites",
+     "cat": "pluriel",
+     "note": "singulier : فَرْعٌ ; imprime : فُرُوعِ أُذُنَيْهِ"
+    },
+    {
+     "ar": "يُكَبِّرُ",
+     "fr": "il dit « Dieu est le plus grand » (takbir)",
+     "cat": "verbe",
+     "note": "forme II ; passe : كَبَّرَ"
+    },
+    {
+     "ar": "يَضَعُ",
+     "fr": "il pose",
+     "cat": "verbe"
+    },
+    {
+     "ar": "اليُمْنَى",
+     "fr": "la droite (f.)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "اليُسْرَى",
+     "fr": "la gauche (f.)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "الصَّدْرُ",
+     "fr": "la poitrine",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَقْرَأُ",
+     "fr": "il recite",
+     "cat": "verbe"
+    },
+    {
+     "ar": "دُعاءُ الاسْتِفْتاحِ",
+     "fr": "l'invocation d'ouverture",
+     "cat": "expression"
+    },
+    {
+     "ar": "دُعاءٌ",
+     "fr": "invocation",
+     "cat": "nom"
+    },
+    {
+     "ar": "مِثْلُ",
+     "fr": "comme, par exemple",
+     "cat": "nom",
+     "note": "imprime : مِثْلَ أَنْ يَقُولَ"
+    },
+    {
+     "ar": "الفاتِحَةُ",
+     "fr": "la Fatiha (premiere sourate)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "سُورَةٌ",
+     "fr": "sourate",
+     "cat": "nom"
+    },
+    {
+     "ar": "أُخْرَى",
+     "fr": "autre (f.)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "تَيَسَّرَ",
+     "fr": "il a ete facile",
+     "cat": "verbe",
+     "note": "imprime : ما تَيَسَّرَ مِنْها"
+    },
+    {
+     "ar": "يَرْكَعُ",
+     "fr": "il s'incline (ruku')",
+     "cat": "verbe",
+     "note": "passe : رَكَعَ"
+    },
+    {
+     "ar": "يَسْجُدُ",
+     "fr": "il se prosterne",
+     "cat": "verbe",
+     "note": "passe : سَجَدَ"
+    },
+    {
+     "ar": "يَقُومُ",
+     "fr": "il se tient debout, il se leve",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَجْلِسُ",
+     "fr": "il s'assied",
+     "cat": "verbe",
+     "note": "passe : جَلَسَ"
+    },
+    {
+     "ar": "ثانِيَةً",
+     "fr": "une deuxieme fois",
+     "cat": "adverbe",
+     "note": "imprime : يَسْجُدُ ثانِيَةً"
+    },
+    {
+     "ar": "الرَّكْعَةُ الثّانِيَةُ",
+     "fr": "la deuxieme rak'a",
+     "cat": "expression"
+    },
+    {
+     "ar": "الرَّكْعَةُ الأُولَى",
+     "fr": "la premiere rak'a",
+     "cat": "expression",
+     "note": "imprime : كَما صَلَّى الأُولَى"
+    },
+    {
+     "ar": "السَّجْدَةُ الثّانِيَةُ",
+     "fr": "la deuxieme prosternation",
+     "cat": "expression"
+    },
+    {
+     "ar": "لِلتَّشَهُّدِ",
+     "fr": "pour le tachahhoud",
+     "cat": "expression"
+    },
+    {
+     "ar": "التَّشَهُّدُ",
+     "fr": "le tachahhoud (profession de foi dans la priere)",
+     "cat": "nom"
+    },
+    {
+     "ar": "يُسَلِّمُ",
+     "fr": "il fait le salam (salut final)",
+     "cat": "verbe",
+     "note": "forme II ; passe : سَلَّمَ"
+    },
+    {
+     "ar": "عَنْ يَمِينِهِ",
+     "fr": "a sa droite",
+     "cat": "expression"
+    },
+    {
+     "ar": "عَنْ يَسارِهِ",
+     "fr": "a sa gauche",
+     "cat": "expression"
+    },
+    {
+     "ar": "الثُّنائِيَّةُ",
+     "fr": "a deux rak'a",
+     "cat": "adjectif",
+     "note": "imprime : الصَّلاةِ الثُّنائِيَّةِ"
+    },
+    {
+     "ar": "غَيْرٌ",
+     "fr": "autre que",
+     "cat": "nom",
+     "note": "imprime : فِي غَيْرِها"
+    },
+    {
+     "ar": "يُتِمُّ",
+     "fr": "il parfait, il acheve",
+     "cat": "verbe",
+     "note": "forme IV ; passe : أَتَمَّ ; imprime : لِيُتِمَّ الصَّلاةَ"
+    },
+    {
+     "ar": "الأُولَيانِ",
+     "fr": "les deux premieres (m. duel)",
+     "cat": "adjectif",
+     "note": "imprime : الأُولَيَيْنِ"
+    },
+    {
+     "ar": "الأَخِيرُ",
+     "fr": "le dernier",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "نِهايَةٌ",
+     "fr": "fin",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَتَعَوَّذُ",
+     "fr": "il cherche refuge",
+     "cat": "verbe",
+     "note": "forme V"
+    },
+    {
+     "ar": "عَذابٌ",
+     "fr": "chatiment",
+     "cat": "nom"
+    },
+    {
+     "ar": "جَهَنَّمُ",
+     "fr": "la geenne, l'enfer",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "القَبْرُ",
+     "fr": "la tombe",
+     "cat": "nom"
+    },
+    {
+     "ar": "فِتْنَةٌ",
+     "fr": "epreuve, tentation",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَحْيَا",
+     "fr": "la vie",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَماتُ",
+     "fr": "la mort",
+     "cat": "nom"
+    },
+    {
+     "ar": "المَسِيحُ الدَّجّالُ",
+     "fr": "l'Antechrist (faux messie)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "يَدْعُو",
+     "fr": "il invoque",
+     "cat": "verbe"
+    },
+    {
+     "ar": "ما شاءَ",
+     "fr": "ce qu'il veut",
+     "cat": "expression"
+    },
+    {
+     "ar": "صِيغَةٌ",
+     "fr": "formule",
+     "cat": "nom"
+    },
+    {
+     "ar": "صِيغَةُ التَّشَهُّدِ",
+     "fr": "la formule du tachahhoud",
+     "cat": "expression"
+    },
+    {
+     "ar": "صِيغَةُ الصَّلاةِ عَلَى النَّبِيِّ",
+     "fr": "la formule de priere sur le Prophete",
+     "cat": "expression"
+    },
+    {
+     "ar": "الصَّلاةُ عَلَى النَّبِيِّ",
+     "fr": "la priere sur le Prophete",
+     "cat": "expression"
+    },
+    {
+     "ar": "المُصَلِّي",
+     "fr": "le fidele qui prie",
+     "cat": "nom"
+    },
+    {
+     "ar": "التَّكْبِيرُ",
+     "fr": "le takbir",
+     "cat": "nom",
+     "note": "imprime : عِنْدَ التَّكْبِيرِ"
+    },
+    {
+     "ar": "الرُّكُوعُ",
+     "fr": "l'inclinaison (ruku')",
+     "cat": "nom"
+    },
+    {
+     "ar": "السُّجُودُ",
+     "fr": "la prosternation",
+     "cat": "nom"
+    },
+    {
+     "ar": "السَّجْدَتانِ",
+     "fr": "les deux prosternations",
+     "cat": "nom",
+     "note": "imprime : السَّجْدَتَيْنِ"
+    },
+    {
+     "ar": "تَسْلِيمَةٌ",
+     "fr": "un salam",
+     "cat": "nom"
+    },
+    {
+     "ar": "نِهايَةُ الصَّلاةِ",
+     "fr": "la fin de la priere",
+     "cat": "expression"
+    },
+    {
+     "ar": "ماذا",
+     "fr": "que, quoi",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "صُفَّ",
+     "fr": "decris",
+     "cat": "consigne"
+    },
+    {
+     "ar": "أَدْعِيَةٌ",
+     "fr": "invocations",
+     "cat": "pluriel",
+     "note": "singulier : دُعاءٌ"
+    },
+    {
+     "ar": "أَدْعِيَةُ الاسْتِفْتاحِ",
+     "fr": "les invocations d'ouverture",
+     "cat": "expression"
+    },
+    {
+     "ar": "الصَّلاةُ الثُّنائِيَّةُ",
+     "fr": "la priere a deux rak'a",
+     "cat": "expression"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "A : decrire la premiere rak'a (pdf p. 15)",
+     "items": 1
+    },
+    {
+     "n": 2,
+     "type": "A : ne leve-t-il pas ses mains au takbir (pdf p. 15)",
+     "items": 1
+    },
+    {
+     "n": 3,
+     "type": "A : ou met-il ses mains debout (pdf p. 15)",
+     "items": 1
+    },
+    {
+     "n": 4,
+     "type": "A : que dit-il dans le ruku' (pdf p. 15)",
+     "items": 1
+    },
+    {
+     "n": 5,
+     "type": "A : en se redressant du ruku' (pdf p. 15)",
+     "items": 1
+    },
+    {
+     "n": 6,
+     "type": "A : dans les prosternations (pdf p. 15)",
+     "items": 1
+    },
+    {
+     "n": 7,
+     "type": "A : entre les deux prosternations (pdf p. 15)",
+     "items": 1
+    },
+    {
+     "n": 8,
+     "type": "A : en s'asseyant pour le tachahhoud (pdf p. 15)",
+     "items": 1
+    },
+    {
+     "n": 9,
+     "type": "A : combien de salam a la fin (pdf p. 15)",
+     "items": 1
+    },
+    {
+     "n": 10,
+     "type": "A : ecrire une invocation d'ouverture (pdf p. 15)",
+     "items": 1
+    },
+    {
+     "n": 11,
+     "type": "B : donner le passe de 7 verbes (pdf p. 15)",
+     "items": 7
+    },
+    {
+     "n": 12,
+     "type": "B : donner le pluriel de 3 noms (pdf p. 16)",
+     "items": 3
+    }
+   ],
+   "a_verifier": [
+    "pdf pp. 13-14 : toutes les formules en gras (invocation d'ouverture, glorifications, formule de redressement, 'Seigneur, pardonne-moi', salam, tachahhoud, salut sur le Prophete) sont des textes de culte : non recopiees",
+    "VERIFIE AU ZOOM : pdf p. 14 a 200 dpi : la rubrique « صيغة التشهد » est suivie de « صيغة الصلاة على النبي » (formule non recopiee) ; aucune repetition ni mention de 'ماضي' sur cette page",
+    "pdf p. 15, exercice B : le premier exercice est imprime '(٢)' alors que le (١) manque ; numerotation fautive du livre ; verifie",
+    "VERIFIE AU ZOOM : pdf p. 14 a 200 dpi : imprime « ومن فتنة المحيا والممات » (sans voyelles) : orthographe usuelle ; voyelles de moi",
+    "pluriels demandes (دُعاء, سُورَة, مَنْكِب) : non imprimes ; reponses a fournir par moi dans l'app"
+   ]
+  }
+ ]
+}

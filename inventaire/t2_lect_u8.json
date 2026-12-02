@@ -1,0 +1,1241 @@
+{
+ "_description": "Lecture T2, unite 8 (pdf 77-90), derniere unite du livre : excursion a Badr (dialogue), la grande bataille de Badr (texte), exercices ecrits ; le livre se termine p. 90 par la formule de fin. Textes non recopies ; mots releves a titre de vocabulaire. Pas de corriges imprimes ; les formes ajoutees (singuliers, formes sans article) sont marquees 'ajoute par moi'.",
+ "fiches": [
+  {
+   "id": "T2-LECT-U8-L1",
+   "livre": "T2 lecture",
+   "unite": "8.1",
+   "titre_ar": "رِحْلَةٌ إِلَى وادِي بَدْرٍ",
+   "titre_fr": "Une excursion a la vallee de Badr",
+   "pages_pdf": [
+    77,
+    81
+   ],
+   "forme": "dialogue entre un professeur et trois eleves (Khalid, Salih, Umar) arrives a Badr : distance depuis Medine, premiere bataille entre musulmans et mecreants, premiere victoire + 4 exercices ; la lecon commence en milieu de pdf p. 77 apres le titre 'الوحدة الثامنة' et finit en haut de pdf p. 81",
+   "notions": [
+    "appel de l'auditoire avec يا + nom au pluriel + suffixe : يا أَبْنائِي",
+    "question sur la distance : كَمِ المَسافَةُ بَيْنَ المَدِينَةِ المُنَوَّرَةِ وَبَدْرٍ ؟ ; reponse : المَسافَةُ + nombre + كِيلُومِتْر",
+    "nombre compose avec ordre unites, dizaines, centaines reliees par وَ : (3 + 50 + 100) ; chiffre imprime a confirmer",
+    "question fermee de lieu avec أَ : أَهُنا كانَتِ المَعْرَكَةُ ؟ ; reponse نَعَمْ, هُنا كانَتْ ...",
+    "كانَ / كانَتْ + هُنا + sujet : accord du verbe avec le genre du sujet (النَّصْرُ -> كانَ ; المَعْرَكَةُ -> كانَتْ)",
+    "إِنَّ + nom a l'accusatif : إِنَّ مَعْرَكَةَ بَدْرٍ مَعْرَكَةٌ عَظِيمَةٌ ; modele de transformation : مَعْرَكَةُ بَدْرٍ عَظِيمَةٌ -> إِنَّ مَعْرَكَةَ بَدْرٍ عَظِيمَةٌ (le premier terme passe a l'accusatif, l'attribut reste au nominatif)",
+    "exclamation avec ما أَفْعَلَ : ما أَعْظَمَها مِنْ مَعْرَكَةٍ ! (deja vue : ما أَجْمَلَ en 7.1)",
+    "question de distance avec كَمِ + المَسافَةُ + بَيْنَ A وَ B (5 couples de lieux a apparier)",
+    "exercice d'expansion par ajouts successifs : un eleve complete la phrase qu'il entend avec le mot suivant (كانَ هُنا النَّصْرُ الأَوَّلُ لِلْمُسْلِمِينَ عَلَى الكُفّارِ) ; roles م et ط"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "رِحْلَةٌ",
+     "fr": "excursion, voyage",
+     "cat": "nom"
+    },
+    {
+     "ar": "وادٍ",
+     "fr": "vallee",
+     "cat": "nom",
+     "note": "nom defectif ; forme avec article : الوادِي ; imprime : وادِي بَدْرٍ"
+    },
+    {
+     "ar": "بَدْرٌ",
+     "fr": "Badr (lieu)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الحِوارُ",
+     "fr": "le dialogue",
+     "cat": "nom"
+    },
+    {
+     "ar": "المُدَرِّسُ",
+     "fr": "le professeur",
+     "cat": "nom"
+    },
+    {
+     "ar": "خالِدٌ",
+     "fr": "Khalid (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "صالِحٌ",
+     "fr": "Salih (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "عُمَرُ",
+     "fr": "Umar (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "أَبْناءٌ",
+     "fr": "fils, enfants (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : ابْنٌ ; imprime : أَبْنائِي"
+    },
+    {
+     "ar": "نَحْنُ",
+     "fr": "nous",
+     "cat": "pronom"
+    },
+    {
+     "ar": "الآنَ",
+     "fr": "maintenant",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "كَمْ",
+     "fr": "combien",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "المَسافَةُ",
+     "fr": "la distance",
+     "cat": "nom"
+    },
+    {
+     "ar": "بَيْنَ",
+     "fr": "entre",
+     "cat": "preposition"
+    },
+    {
+     "ar": "المَدِينَةُ المُنَوَّرَةُ",
+     "fr": "Medine la lumineuse",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "ثَلاثَةٌ وَخَمْسُونَ وَمِائَةٌ",
+     "fr": "cent cinquante-trois",
+     "cat": "nombre",
+     "note": "forme de la reponse du professeur ; lecture du nombre et voyelles de moi"
+    },
+    {
+     "ar": "كِيلُومِتْرٌ",
+     "fr": "kilometre",
+     "cat": "nom"
+    },
+    {
+     "ar": "هُنا",
+     "fr": "ici",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "مَعْرَكَةٌ",
+     "fr": "bataille",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَوَّلُ",
+     "fr": "premier",
+     "cat": "ordinal",
+     "note": "imprime : أَوَّلُ مَعْرَكَةٍ ; أَوَّلُ نَصْرٍ"
+    },
+    {
+     "ar": "الكُفّارُ",
+     "fr": "les mecreants",
+     "cat": "pluriel",
+     "note": "singulier : كافِرٌ"
+    },
+    {
+     "ar": "المُسْلِمُونَ",
+     "fr": "les musulmans",
+     "cat": "pluriel",
+     "note": "singulier : مُسْلِمٌ"
+    },
+    {
+     "ar": "نَصْرٌ",
+     "fr": "victoire",
+     "cat": "nom"
+    },
+    {
+     "ar": "عَظِيمٌ",
+     "fr": "grand, immense",
+     "cat": "adjectif",
+     "note": "imprime : عَظِيمَةٌ"
+    },
+    {
+     "ar": "حَقّاً",
+     "fr": "vraiment",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "ما أَعْظَمَها",
+     "fr": "qu'elle est grande !",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَيْنَ",
+     "fr": "ou",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "الطُّلّابُ",
+     "fr": "les etudiants",
+     "cat": "pluriel",
+     "note": "singulier : طالِبٌ"
+    },
+    {
+     "ar": "اسْمُ",
+     "fr": "nom de",
+     "cat": "nom",
+     "note": "imprime : ما اسْمُ أَوَّلِ مَعْرَكَةٍ"
+    },
+    {
+     "ar": "نَصَرَ",
+     "fr": "il a donne la victoire",
+     "cat": "verbe",
+     "note": "imprime : نَصَرَ اللهُ فِيها المُسْلِمِينَ"
+    },
+    {
+     "ar": "مَسْجِدٌ",
+     "fr": "mosquee",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَهْجَعٌ",
+     "fr": "dortoir",
+     "cat": "nom",
+     "note": "imprime : المَهْجَعِ"
+    },
+    {
+     "ar": "مَكْتَبَةٌ",
+     "fr": "bibliotheque",
+     "cat": "nom"
+    },
+    {
+     "ar": "فَصْلٌ",
+     "fr": "classe",
+     "cat": "nom"
+    },
+    {
+     "ar": "جامِعَةٌ",
+     "fr": "universite",
+     "cat": "nom"
+    },
+    {
+     "ar": "سُوقٌ",
+     "fr": "marche",
+     "cat": "nom"
+    },
+    {
+     "ar": "بَيْتٌ",
+     "fr": "maison",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَكَّةُ المُكَرَّمَةُ",
+     "fr": "La Mecque la noble",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الرِّياضُ",
+     "fr": "Riyad",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "جُدَّةُ",
+     "fr": "Djeddah",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "بَيْتُ المُدَرِّسِ",
+     "fr": "la maison du professeur",
+     "cat": "expression"
+    },
+    {
+     "ar": "مِسْطَرَةُ صالِحٍ",
+     "fr": "la regle de Salih",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَكْتَبُ البَرِيدِ",
+     "fr": "le bureau de poste",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَكْتَبَةُ الجامِعَةِ",
+     "fr": "la bibliotheque de l'universite",
+     "cat": "expression"
+    },
+    {
+     "ar": "سَيّارَةُ عَلِيٍّ",
+     "fr": "la voiture d'Ali",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَرِيضٌ",
+     "fr": "malade",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "قَدِيمٌ",
+     "fr": "ancien",
+     "cat": "adjectif",
+     "note": "imprime : قَدِيمَةٌ"
+    },
+    {
+     "ar": "بَعِيدٌ",
+     "fr": "loin",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "قَرِيبٌ",
+     "fr": "proche",
+     "cat": "adjectif",
+     "note": "imprime : قَرِيبَةٌ"
+    },
+    {
+     "ar": "واسِعٌ",
+     "fr": "spacieux",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "النَّصْرُ",
+     "fr": "la victoire",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُباراةٌ",
+     "fr": "match, rencontre sportive",
+     "cat": "nom",
+     "note": "imprime : المُباراةُ"
+    },
+    {
+     "ar": "فَرِيقٌ",
+     "fr": "equipe",
+     "cat": "nom",
+     "note": "imprime : فَرِيقِنا وَفَرِيقِ الجامِعَةِ"
+    },
+    {
+     "ar": "ط / م",
+     "fr": "etudiant / professeur (marques de repliques)",
+     "cat": "consigne",
+     "note": "abreviations ; interpretation de moi"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "repondre en phrase complete a 3 questions sur le dialogue (pdf pp. 77-78)",
+     "items": 3
+    },
+    {
+     "n": 2,
+     "type": "former des questions avec كَمِ المَسافَةُ بَيْنَ ... وَ ... ؟ a partir de 5 couples de lieux (modele : المدينة المنورة + وادي بدر ; exemple suivant : البيت + الجامعة) (pdf p. 78)",
+     "items": 5
+    },
+    {
+     "n": 3,
+     "type": "introduire إنَّ devant 10 phrases (modele : معركة بدر عظيمة) : بيت المدرس كبير ; ساعة محمد جديدة ; مسطرة صالح جميلة ; مكتب البريد بعيد ; مكتبة الجامعة كبيرة ; سيارة علي قديمة ; المسافة قريبة ; الفصل واسع ; الجامعة عظيمة ; الطالب مريض (pdf pp. 79-80)",
+     "items": 10
+    },
+    {
+     "n": 4,
+     "type": "jeu de roles م / ط : ajouter a chaque fois le mot entendu a la phrase (2 chaines de 4 et 3 ajouts : كان هنا + النصر + الأول + للمسلمين + على الكفار ; كانت هنا + المعركة + الأولى + بين المسلمين + والكفار ; كانت هنا + المباراة + الأولى + بين فريقنا وفريق الجامعة) (pdf pp. 80-81)",
+     "items": 2
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : dialogue lu a 100 dpi sans zoom ; le chiffre de la distance (153) et la forme exacte des voyelles du nombre sont a confirmer",
+    "exercice 2 : le couple (البيت + الجامعة) sert d'exemple ; les 5 couples a traiter sont (المسجد + المهجع), (المكتبة + الفصل), (الجامعة + السوق), (مكة المكرمة + المدينة المنورة), (الرياض + جدة) ; les lignes de reponse sont des pointilles",
+    "exercice 4 : le sens exact de م et ط n'est pas explicite ; la deuxieme chaine s'arrete a pdf p. 81",
+    "'وادٍ' : le tanwin kasra du nom defectif n'est pas imprime sur toutes les occurrences"
+   ]
+  },
+  {
+   "id": "T2-LECT-U8-L2",
+   "livre": "T2 lecture",
+   "unite": "8.2",
+   "titre_ar": "غَزْوَةُ بَدْرٍ الكُبْرَى",
+   "titre_fr": "La grande bataille de Badr",
+   "pages_pdf": [
+    81,
+    84
+   ],
+   "forme": "recit court (une quinzaine de lignes) : la caravane de Quraysh, la sortie des mecreants, le choc des deux armees a Badr, la victoire des croyants malgre leur petit nombre + 7 exercices ; le titre est en bas de pdf p. 81, le texte en haut de pdf p. 82",
+   "notions": [
+    "recit au passe : les musulmans de Medine apprennent le retour d'une caravane de Quraysh venant de Syrie ; le Prophete leur ordonne de l'intercepter pour reprendre une partie de ce qui leur avait ete pris a La Mecque",
+    "le chef de la caravane l'apprend, change de route et la caravane est sauvee ; Quraysh l'apprend et sort de La Mecque en hate pour combattre les musulmans",
+    "date de la rencontre : le dix-septieme jour du mois de Ramadan de la deuxieme annee de l'hegire ; les deux armees se rencontrent dans la vallee de Badr ; victoire des croyants malgre leur petit nombre ; Allah envoie les anges combattre avec eux",
+    "عَلِمَ + أَنَّ + nom accusatif + attribut nominatif : عَلِمَ المُسْلِمُونَ أَنَّ القافِلَةَ راجِعَةٌ (exercice 3, 6 phrases)",
+    "أَمَرَ + بِأَنْ + present subjonctif : أَمَرَهُمْ بِأَنْ يَتَعَرَّضُوا لَها",
+    "لَعَلَّ + present : l'espoir (لَعَلَّهُمْ يَسْتَعِيدُونَ)",
+    "لَمّا + passe : lorsque (وَلَمّا سَمِعَ قائِدُ القافِلَةِ بِذلِكَ ...)",
+    "hal (حال) au pluriel : خَرَجُوا مُسْرِعِينَ ; transformation du singulier au pluriel : خَرَجَ الكافِرُ مُسْرِعاً -> خَرَجَ الكافِرُونَ مُسْرِعِينَ (exercice 4)",
+    "ordinal dans une date : اليَوْمُ السّابِعَ عَشَرَ ; السَّنَةُ الثّانِيَةُ",
+    "duel au nominatif : الجَيْشانِ",
+    "noms defectifs (اسم منقوص) : la finale ـي disparait avec tanwin (وادٍ, قاضٍ, راعٍ) et revient avec l'article (الوادِي, القاضِي, الرّاعِي) ; exercices 5 a 7 (completer, retirer l'article, ajouter l'article)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "غَزْوَةٌ",
+     "fr": "expedition militaire",
+     "cat": "nom"
+    },
+    {
+     "ar": "الكُبْرَى",
+     "fr": "la grande",
+     "cat": "adjectif",
+     "note": "feminin de الأَكْبَرُ"
+    },
+    {
+     "ar": "عَلِمَ",
+     "fr": "il a appris, il a su",
+     "cat": "verbe"
+    },
+    {
+     "ar": "قافِلَةٌ",
+     "fr": "caravane",
+     "cat": "nom"
+    },
+    {
+     "ar": "راجِعٌ",
+     "fr": "qui revient",
+     "cat": "adjectif",
+     "note": "imprime : راجِعَةٌ"
+    },
+    {
+     "ar": "الشّامُ",
+     "fr": "la Syrie (le Levant)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "قُرَيْشٌ",
+     "fr": "Quraysh (la tribu)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "الرَّسُولُ",
+     "fr": "le Messager",
+     "cat": "nom"
+    },
+    {
+     "ar": "صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+     "fr": "que la paix et les benedictions d'Allah soient sur lui",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَمَرَ",
+     "fr": "il a ordonne",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَتَعَرَّضُ",
+     "fr": "il intercepte, il s'expose a",
+     "cat": "verbe",
+     "note": "imprime : يَتَعَرَّضُوا لَها"
+    },
+    {
+     "ar": "لَعَلَّ",
+     "fr": "peut-etre que",
+     "cat": "particule"
+    },
+    {
+     "ar": "يَسْتَعِيدُ",
+     "fr": "il reprend, il recupere",
+     "cat": "verbe",
+     "note": "imprime : يَسْتَعِيدُونَ"
+    },
+    {
+     "ar": "بَعْضٌ",
+     "fr": "une partie, certains",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَخَذَ",
+     "fr": "il a pris",
+     "cat": "verbe",
+     "note": "imprime : أَخَذَهُ"
+    },
+    {
+     "ar": "مَكَّةُ",
+     "fr": "La Mecque",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "لَمّا",
+     "fr": "lorsque",
+     "cat": "conjonction"
+    },
+    {
+     "ar": "سَمِعَ",
+     "fr": "il a entendu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "قائِدٌ",
+     "fr": "chef, dirigeant",
+     "cat": "nom"
+    },
+    {
+     "ar": "سارَ",
+     "fr": "il a marche, il a pris (une route)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "طَرِيقٌ",
+     "fr": "route, chemin",
+     "cat": "nom"
+    },
+    {
+     "ar": "آخَرُ",
+     "fr": "autre",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "نَجا",
+     "fr": "il a ete sauve, il s'est echappe",
+     "cat": "verbe",
+     "note": "imprime : نَجَتْ"
+    },
+    {
+     "ar": "الخَبَرُ",
+     "fr": "la nouvelle",
+     "cat": "nom"
+    },
+    {
+     "ar": "خَرَجَ",
+     "fr": "il est sorti",
+     "cat": "verbe",
+     "note": "imprime : خَرَجُوا"
+    },
+    {
+     "ar": "مُسْرِعٌ",
+     "fr": "qui se hate",
+     "cat": "adjectif",
+     "note": "imprime : مُسْرِعِينَ"
+    },
+    {
+     "ar": "قِتالٌ",
+     "fr": "combat",
+     "cat": "nom"
+    },
+    {
+     "ar": "اليَوْمُ السّابِعَ عَشَرَ",
+     "fr": "le dix-septieme jour",
+     "cat": "expression"
+    },
+    {
+     "ar": "شَهْرٌ",
+     "fr": "mois",
+     "cat": "nom"
+    },
+    {
+     "ar": "رَمَضانُ",
+     "fr": "Ramadan",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "السَّنَةُ الثّانِيَةُ",
+     "fr": "la deuxieme annee",
+     "cat": "expression"
+    },
+    {
+     "ar": "الهِجْرَةُ",
+     "fr": "l'hegire",
+     "cat": "nom"
+    },
+    {
+     "ar": "الْتَقَى",
+     "fr": "ils se sont rencontres",
+     "cat": "verbe",
+     "note": "imprime : الْتَقَى الجَيْشانِ"
+    },
+    {
+     "ar": "جَيْشٌ",
+     "fr": "armee",
+     "cat": "nom",
+     "note": "duel imprime : الجَيْشانِ"
+    },
+    {
+     "ar": "نَصَرَ",
+     "fr": "il a aide, il a donne la victoire",
+     "cat": "verbe"
+    },
+    {
+     "ar": "عِبادٌ",
+     "fr": "serviteurs",
+     "cat": "pluriel",
+     "note": "singulier : عَبْدٌ ; imprime : عِبادَهُ"
+    },
+    {
+     "ar": "المُؤْمِنُونَ",
+     "fr": "les croyants",
+     "cat": "pluriel",
+     "note": "singulier : مُؤْمِنٌ"
+    },
+    {
+     "ar": "نَصْراً عَظِيماً",
+     "fr": "une grande victoire",
+     "cat": "expression"
+    },
+    {
+     "ar": "قِلَّةٌ",
+     "fr": "petit nombre",
+     "cat": "nom"
+    },
+    {
+     "ar": "عَدَدٌ",
+     "fr": "nombre",
+     "cat": "nom",
+     "note": "imprime : عَدَدِهِمْ"
+    },
+    {
+     "ar": "أَرْسَلَ",
+     "fr": "il a envoye",
+     "cat": "verbe"
+    },
+    {
+     "ar": "المَلائِكَةُ",
+     "fr": "les anges",
+     "cat": "pluriel",
+     "note": "singulier : مَلَكٌ"
+    },
+    {
+     "ar": "تُقاتِلُ",
+     "fr": "ils combattent",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مَعَهُمْ",
+     "fr": "avec eux",
+     "cat": "expression"
+    },
+    {
+     "ar": "قافِلَةُ قُرَيْشٍ",
+     "fr": "la caravane de Quraysh",
+     "cat": "expression"
+    },
+    {
+     "ar": "غَزْوَةُ بَدْرٍ الكُبْرَى",
+     "fr": "la grande bataille de Badr",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "انْتَصَرَ",
+     "fr": "il a vaincu",
+     "cat": "verbe",
+     "note": "imprime : انْتَصَرَ فِي تِلْكَ المَعْرَكَةِ"
+    },
+    {
+     "ar": "عَدَدُ المُسْلِمِينَ",
+     "fr": "le nombre des musulmans",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَكْثَرُ",
+     "fr": "plus nombreux, plus",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "الامْتِحانُ",
+     "fr": "l'examen",
+     "cat": "nom"
+    },
+    {
+     "ar": "الطّائِرَةُ",
+     "fr": "l'avion",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُتَأَخِّرَةٌ",
+     "fr": "en retard (f.)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "المُسافِرُ",
+     "fr": "le voyageur",
+     "cat": "nom"
+    },
+    {
+     "ar": "هِشامٌ",
+     "fr": "Hicham (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "غائِبٌ",
+     "fr": "absent",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "المُدِيرُ",
+     "fr": "le directeur",
+     "cat": "nom"
+    },
+    {
+     "ar": "حامِدٌ",
+     "fr": "Hamid (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "نائِمٌ",
+     "fr": "endormi",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "جاءَ",
+     "fr": "il est venu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "فَرِحٌ",
+     "fr": "joyeux",
+     "cat": "adjectif",
+     "note": "imprime : فَرِحاً"
+    },
+    {
+     "ar": "المُوَظَّفُ",
+     "fr": "l'employe, le fonctionnaire",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُبَكِّرٌ",
+     "fr": "de bonne heure",
+     "cat": "adjectif",
+     "note": "imprime : مُبَكِّراً"
+    },
+    {
+     "ar": "رَجَعَ",
+     "fr": "il est revenu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مَسْرُورٌ",
+     "fr": "content",
+     "cat": "adjectif",
+     "note": "imprime : مَسْرُوراً"
+    },
+    {
+     "ar": "المُهَنْدِسُ",
+     "fr": "l'ingenieur",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُتَأَخِّرٌ",
+     "fr": "en retard (m.)",
+     "cat": "adjectif",
+     "note": "imprime : مُتَأَخِّراً"
+    },
+    {
+     "ar": "القاضِي",
+     "fr": "le juge",
+     "cat": "nom",
+     "note": "forme indefinie : قاضٍ (ajoute par moi)"
+    },
+    {
+     "ar": "أَبِي",
+     "fr": "mon pere",
+     "cat": "nom"
+    },
+    {
+     "ar": "الرّاعِي",
+     "fr": "le berger",
+     "cat": "nom",
+     "note": "forme indefinie : راعٍ"
+    },
+    {
+     "ar": "غَنَمٌ",
+     "fr": "moutons, petit betail",
+     "cat": "nom",
+     "note": "imprime : غَنَمَ"
+    },
+    {
+     "ar": "الدّاعِي",
+     "fr": "le predicateur",
+     "cat": "nom",
+     "note": "forme sans article : داعٍ (ajoute par moi)"
+    },
+    {
+     "ar": "النّادِي",
+     "fr": "le club",
+     "cat": "nom",
+     "note": "forme sans article : نادٍ (ajoute par moi)"
+    },
+    {
+     "ar": "المُحامِي",
+     "fr": "l'avocat",
+     "cat": "nom",
+     "note": "forme sans article : مُحامٍ (ajoute par moi)"
+    },
+    {
+     "ar": "الثّانِي",
+     "fr": "le deuxieme",
+     "cat": "ordinal",
+     "note": "forme sans article : ثانٍ (ajoute par moi)"
+    },
+    {
+     "ar": "خالٍ",
+     "fr": "vide, vacant",
+     "cat": "adjectif",
+     "note": "imprime « خالٍ » (p. 84, exercice 7) ; sens et forme avec article (الخالِي) de moi"
+    },
+    {
+     "ar": "ساقٍ",
+     "fr": "echanson, qui abreuve",
+     "cat": "nom",
+     "note": "forme avec article : السّاقِي (ajoute par moi)"
+    },
+    {
+     "ar": "جانٍ",
+     "fr": "coupable, delinquant",
+     "cat": "nom",
+     "note": "forme avec article : الجانِي (ajoute par moi)"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "dire 'صحيح' ou 'خطأ' pour 5 phrases sur le texte (pdf p. 82)",
+     "items": 5
+    },
+    {
+     "n": 2,
+     "type": "repondre en phrase complete a 4 questions sur le texte (pdf pp. 82-83)",
+     "items": 4
+    },
+    {
+     "n": 3,
+     "type": "introduire (أنَّ) selon le modele (القافلة راجعة -> علم المسلمون أنّ القافلة راجعة) ; 6 phrases (pdf p. 83)",
+     "items": 6
+    },
+    {
+     "n": 4,
+     "type": "transformer au pluriel selon le modele (خرج الكافر مسرعا -> خرج الكافرون مسرعين) ; 4 phrases (pdf pp. 83-84)",
+     "items": 4
+    },
+    {
+     "n": 5,
+     "type": "observer le nom defectif (وادٍ, وادي العقيق, الوادي) puis completer 2 petits textes (أ : قاضي ; ب : راعي) (pdf p. 84)",
+     "items": 2
+    },
+    {
+     "n": 6,
+     "type": "retirer l'article de 5 mots : الداعي, النادي, المحامي, القاضي, الثاني (pdf p. 84)",
+     "items": 5
+    },
+    {
+     "n": 7,
+     "type": "ajouter l'article a 4 mots : خالٍ, ساقٍ, جانٍ, وادٍ (pdf p. 84)",
+     "items": 4
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : texte lu a 100 dpi sans zoom ; le recit n'est pas recopie",
+    "exercice 1 : phrase 4 'كانت غزوة بدر الكبرى في السنة الأولى للهجرة' et phrase 5 sur le nombre ; reponses non imprimees",
+    "VERIFIE AU ZOOM : pdf p. 84 a 200 dpi : (أ) « هذه سيّارةُ القاضي. أبي ..... مَنْ ..... مكةَ؟ » ; (ب) « هو راعٍ. أين الـ..... ؟ هو ..... غَنَمَ » ; formes attendues (قاضٍ / قاضي ; الراعي / راعي) : corrige de moi",
+    "exercices 6 et 7 : les formes reponse sont ajoutees par moi (corrige non imprime) ; 'خالٍ' peut aussi etre lu 'خالٌ' (oncle maternel) selon la voyelle imprimee"
+   ]
+  },
+  {
+   "id": "T2-LECT-U8-L3",
+   "livre": "T2 lecture",
+   "unite": "8.3",
+   "titre_ar": "التَّدْرِيباتُ الكِتابِيَّةُ",
+   "titre_fr": "Exercices ecrits (unite 8)",
+   "pages_pdf": [
+    85,
+    90
+   ],
+   "forme": "7 exercices ecrits : completer avec une liste de 6 mots, ordonner des mots (5 lignes), repondre avec لِـ + nom verbal (5 items), ordonner 6 phrases du recit de Badr, interroger son voisin (4 questions), completer un dialogue (5 repliques), former des phrases avec 10 paires de mots ; le livre se termine en haut de pdf p. 90 par la formule de fin 'تم الكتاب بحمد الله'",
+   "notions": [
+    "completer avec un mot de la liste : اسْتَعادَ, المَسافَةُ, أَمَرَنِي, انْتَصَرَ, نَجا, نَصْرٌ (6 phrases)",
+    "ordonner des mots pour former une phrase utile (5 lignes)",
+    "reponse avec لِـ + nom verbal pour exprimer le but : خَرَجَ الكُفّارُ لِقِتالِ المُسْلِمِينَ (5 questions en لماذا)",
+    "ordonner les 6 phrases du recit de la bataille de Badr (puis les recopier dans l'ordre)",
+    "interroger son voisin : sentiment, pharmacie, priere a la mosquee du Prophete, reservation du voyage",
+    "completer un dialogue : un interlocuteur parle des deux livres lus, de leur prix et de leur achat a la bibliotheque, l'autre repond ; formule de cloture عَفْواً مَعَ السَّلامَةِ",
+    "former des phrases avec des mots donnes (10 items) : sport et sante, mosquee du Prophete, fraternisation, message enregistre, la plus grande universite, etudiants de toutes regions, malgre le petit nombre, seringues et comprimes, meriter la satisfaction, zero et glace"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "اسْتَعادَ",
+     "fr": "il a repris, il a recupere",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَمَرَنِي",
+     "fr": "il m'a ordonne",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الحادِثُ",
+     "fr": "l'accident",
+     "cat": "nom"
+    },
+    {
+     "ar": "كِيلُومِتْرٌ وَاحِدٌ",
+     "fr": "un kilometre",
+     "cat": "expression"
+    },
+    {
+     "ar": "كِتابَةٌ",
+     "fr": "ecriture, ce qui est ecrit",
+     "cat": "nom",
+     "note": "imprime : كِتابَتَهُ"
+    },
+    {
+     "ar": "اللَّذانِ",
+     "fr": "lesquels (duel masculin)",
+     "cat": "pronom"
+    },
+    {
+     "ar": "كِتابٌ",
+     "fr": "livre",
+     "cat": "nom"
+    },
+    {
+     "ar": "كِتابَانِ",
+     "fr": "deux livres",
+     "cat": "nom",
+     "note": "duel ; singulier : كِتابٌ"
+    },
+    {
+     "ar": "كِتابُ النَّحْوِ",
+     "fr": "le livre de grammaire",
+     "cat": "expression"
+    },
+    {
+     "ar": "كِتابُ الحَدِيثِ",
+     "fr": "le livre de hadith",
+     "cat": "expression"
+    },
+    {
+     "ar": "مُمْتازٌ",
+     "fr": "excellent",
+     "cat": "adjectif",
+     "note": "duel imprime : مُمْتازانِ"
+    },
+    {
+     "ar": "اشْتَرَيْتُهُما",
+     "fr": "je les ai achetes (les deux)",
+     "cat": "verbe",
+     "note": "forme imprimee : اشْتَرَيْتُها"
+    },
+    {
+     "ar": "ثَمَنٌ",
+     "fr": "prix",
+     "cat": "nom",
+     "note": "imprime : ثَمَنُها"
+    },
+    {
+     "ar": "خَمْسُونَ",
+     "fr": "cinquante",
+     "cat": "nombre"
+    },
+    {
+     "ar": "رِيالٌ",
+     "fr": "riyal",
+     "cat": "nom",
+     "note": "imprime : ريالاً"
+    },
+    {
+     "ar": "عَفْواً",
+     "fr": "de rien, je vous en prie",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَعَ السَّلامَةِ",
+     "fr": "au revoir",
+     "cat": "expression"
+    },
+    {
+     "ar": "الرَّجُلانِ",
+     "fr": "les deux hommes",
+     "cat": "nom",
+     "note": "duel ; singulier : رَجُلٌ"
+    },
+    {
+     "ar": "أَفْضَلُ",
+     "fr": "le meilleur",
+     "cat": "adjectif",
+     "note": "imprime : أَفْضَلُها"
+    },
+    {
+     "ar": "مِنْ فُصُولِهِمْ",
+     "fr": "de leurs classes",
+     "cat": "expression"
+    },
+    {
+     "ar": "الصَّلاةُ",
+     "fr": "la priere",
+     "cat": "nom"
+    },
+    {
+     "ar": "لِحُضُورِ",
+     "fr": "pour assister a",
+     "cat": "expression"
+    },
+    {
+     "ar": "مُبَكِّرُونَ",
+     "fr": "de bonne heure (pluriel)",
+     "cat": "adjectif",
+     "note": "imprime : مُبَكِّرِينَ"
+    },
+    {
+     "ar": "المُدَرِّسُونَ",
+     "fr": "les professeurs",
+     "cat": "pluriel",
+     "note": "singulier : مُدَرِّسٌ"
+    },
+    {
+     "ar": "سافَرَ",
+     "fr": "il a voyage",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مَكَّةُ المُكَرَّمَةُ",
+     "fr": "La Mecque la noble",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "قَلَمٌ",
+     "fr": "stylo",
+     "cat": "nom",
+     "note": "imprime : قَلَمَهُ"
+    },
+    {
+     "ar": "أَحْضَرَ",
+     "fr": "il a apporte",
+     "cat": "verbe"
+    },
+    {
+     "ar": "صَحِيفَةٌ",
+     "fr": "journal",
+     "cat": "nom"
+    },
+    {
+     "ar": "قِراءَةُ الصَّحِيفَةِ",
+     "fr": "la lecture du journal",
+     "cat": "expression"
+    },
+    {
+     "ar": "كِتابَةُ الدَّرْسِ",
+     "fr": "l'ecriture de la lecon",
+     "cat": "expression"
+    },
+    {
+     "ar": "قَمِيصٌ",
+     "fr": "chemise",
+     "cat": "nom"
+    },
+    {
+     "ar": "شِراءُ القَمِيصِ",
+     "fr": "l'achat de la chemise",
+     "cat": "expression"
+    },
+    {
+     "ar": "هاشِمٌ",
+     "fr": "Hachim (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "صابُونٌ",
+     "fr": "savon",
+     "cat": "nom",
+     "note": "imprime : الصّابُونَ"
+    },
+    {
+     "ar": "غَسْلُ المَلابِسِ",
+     "fr": "le lavage des vetements",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَطْعَمٌ",
+     "fr": "restaurant",
+     "cat": "nom"
+    },
+    {
+     "ar": "تَناوُلُ الفُطُورِ",
+     "fr": "la prise du petit-dejeuner",
+     "cat": "expression"
+    },
+    {
+     "ar": "الْتَقَى",
+     "fr": "il a rencontre, ils se sont rencontres",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الجَيْشانِ",
+     "fr": "les deux armees",
+     "cat": "nom",
+     "note": "duel ; singulier : جَيْشٌ"
+    },
+    {
+     "ar": "اعْتِراضٌ",
+     "fr": "interception",
+     "cat": "nom",
+     "note": "imprime : اعْتِراضَ القافِلَةِ"
+    },
+    {
+     "ar": "رُجُوعٌ",
+     "fr": "retour",
+     "cat": "nom",
+     "note": "imprime : بِرُجُوعِ القافِلَةِ"
+    },
+    {
+     "ar": "يَشْعُرُ",
+     "fr": "il ressent",
+     "cat": "verbe",
+     "note": "imprime : بِمَ يَشْعُرُ"
+    },
+    {
+     "ar": "بِمَ",
+     "fr": "de quoi, avec quoi",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "صَيْدَلِيَّةٌ",
+     "fr": "pharmacie",
+     "cat": "nom",
+     "note": "imprime : الصَّيْدَلِيَّةِ"
+    },
+    {
+     "ar": "المَسْجِدُ النَّبَوِيُّ",
+     "fr": "la mosquee du Prophete",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "صَلَّى",
+     "fr": "il a prie",
+     "cat": "verbe"
+    },
+    {
+     "ar": "حَجَزَ",
+     "fr": "il a reserve",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الرِّياضَةُ",
+     "fr": "le sport",
+     "cat": "nom"
+    },
+    {
+     "ar": "الصِّحَّةُ",
+     "fr": "la sante",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَلْفٌ",
+     "fr": "mille",
+     "cat": "nombre"
+    },
+    {
+     "ar": "آخَى",
+     "fr": "il a fraternise (il a lie une fraternite)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "النَّبِيُّ",
+     "fr": "le Prophete",
+     "cat": "nom"
+    },
+    {
+     "ar": "رِسالَةٌ",
+     "fr": "message, lettre",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُسَجَّلَةٌ",
+     "fr": "enregistree",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "أَعْظَمُ",
+     "fr": "le plus grand",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "أَنْحاءٌ",
+     "fr": "regions, coins",
+     "cat": "pluriel",
+     "note": "singulier : نَحْوٌ (ajoute par moi)"
+    },
+    {
+     "ar": "رَغْمَ",
+     "fr": "malgre",
+     "cat": "preposition"
+    },
+    {
+     "ar": "حُقَنٌ",
+     "fr": "injections",
+     "cat": "pluriel",
+     "note": "singulier : حُقْنَةٌ (ajoute par moi) ; imprime : حُقَناً"
+    },
+    {
+     "ar": "أَقْراصٌ",
+     "fr": "comprimes",
+     "cat": "pluriel",
+     "note": "singulier : قُرْصٌ (ajoute par moi) ; imprime : أَقْراصاً"
+    },
+    {
+     "ar": "اسْتَحَقَّ",
+     "fr": "il a merite",
+     "cat": "verbe"
+    },
+    {
+     "ar": "رِضاً",
+     "fr": "satisfaction, agrement",
+     "cat": "nom",
+     "note": "imprime : رِضا"
+    },
+    {
+     "ar": "الصِّفْرُ",
+     "fr": "zero",
+     "cat": "nom"
+    },
+    {
+     "ar": "ثَلْجٌ",
+     "fr": "glace, neige",
+     "cat": "nom"
+    },
+    {
+     "ar": "تَمَّ الكِتابُ بِحَمْدِ اللهِ",
+     "fr": "le livre s'acheve, louange a Allah",
+     "cat": "expression"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "completer 6 phrases avec un mot de la liste (pdf p. 85)",
+     "items": 6
+    },
+    {
+     "n": 2,
+     "type": "ordonner les mots de 5 lignes pour former une phrase utile (pdf pp. 85-86)",
+     "items": 5
+    },
+    {
+     "n": 3,
+     "type": "repondre aux questions avec لِـ + nom verbal selon le modele ; 5 questions (pdf pp. 86-87)",
+     "items": 5
+    },
+    {
+     "n": 4,
+     "type": "ordonner 6 phrases du recit de Badr puis les recopier dans l'ordre (pdf pp. 87-88)",
+     "items": 6
+    },
+    {
+     "n": 5,
+     "type": "interroger son voisin (4 questions) (pdf p. 88)",
+     "items": 4
+    },
+    {
+     "n": 6,
+     "type": "completer un dialogue de 5 repliques imprimees entrecoupees de lignes a remplir (pdf pp. 88-89)",
+     "items": 5
+    },
+    {
+     "n": 7,
+     "type": "former une phrase avec chaque paire de mots (10 items) (pdf pp. 89-90)",
+     "items": 10
+    }
+   ],
+   "a_verifier": [
+    "exercice 1 : colonne de mots a gauche ; l'appariement n'est pas imprime (a determiner par le sens, non fait ici)",
+    "exercice 3 : une ligne de reponse supplementaire numerotee 6 est imprimee en haut de pdf p. 88 sans question",
+    "VERIFIE AU ZOOM : pdf p. 88 a 200 dpi : imprime « اشْتَرَيْتُهُما مِنَ المَكْتَبَةِ » et « ثَمَنُهُما خَمْسُون ريالا » (suffixe duel -هُما) ; conforme a l'entree",
+    "exercice 7 : item 8 'حُقَناً / أَقْراصاً' imprime avec tanwin fatha ; item 3 'آخى / النبي صلى الله عليه وسلم' ; plusieurs mots sans voyelles",
+    "formule de fin lue en haut de pdf p. 90 ; le reste de la page est vide"
+   ]
+  }
+ ]
+}

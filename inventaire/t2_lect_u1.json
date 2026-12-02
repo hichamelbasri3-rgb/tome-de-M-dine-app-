@@ -1,0 +1,797 @@
+{
+ "_description": "Lecture T2 : preface (pdf 1-7) et unite 1 (pdf 8-16). Chaque unite du livre = lecon 1 (dialogue + exercices), lecon 2 (texte de lecture lie au theme + exercices), lecon 3 (exercices ecrits, parfois suivis d'une note de grammaire). Textes non recopies ; mots releves avec voyelles imprimees. Les corriges ne sont pas imprimes : les singuliers/pluriels demandes dans les exercices sont ajoutes par moi (marques).",
+ "fiches": [
+  {
+   "id": "T2-LECT-INTRO",
+   "livre": "T2 lecture",
+   "unite": "0",
+   "titre_ar": "تَقْدِيمٌ",
+   "titre_fr": "Presentation du livre de lecture (niveau 2)",
+   "pages_pdf": [
+    1,
+    7
+   ],
+   "forme": "page de titre puis presentation de l'auteur (6 pages) : role de la lecture, objectifs, principes du livre, 8 types d'exercices, etapes a suivre par l'enseignant ; aucun vocabulaire, aucun exercice",
+   "notions": [
+    "la lecture relie la langue parlee aux symboles ecrits ; trois elements : le sens mental, le mot qui le porte, les signes ecrits ; la competence de lecture consiste a les relier vite",
+    "la lecture est la troisieme competence apres l'ecoute et la parole dans la methode orale-auditive",
+    "objectifs : bonne prononciation, decoupage du discours selon le sens (liaison, pauses, debut et fin de paragraphe), fluidite, autonomie, comprehension exacte ; gain linguistique (mots et structures nouveaux) ; point de depart pour la comprehension orale, l'expression, la dictee et l'application de la grammaire",
+    "comprehension visee : informations et culture, usage pratique (lettres, annonces, listes de prix, consignes), plaisir (histoires, plaisanteries, poesie), esprit critique",
+    "principes du livre : systeme de mini-unites (lecon 1 = dialogue puis exercices ; lecon 2 = texte lie au dialogue puis exercices) ; accent sur la lecture et la comprehension ; peu de grammaire explicite ; le dialogue sert de preparation au texte (phrases interrogatives, exclamatives, negatives, invocations) ; sujets varies (culture, education, religion, societe, courts recits) ; textes coraniques ; progression graduelle",
+    "huit types d'exercices : vrai ou faux ; questions de comprehension ; exercices de vocabulaire (singulier/pluriel, synonymes, contraires) ; remplir avec un mot adapte (mots donnes) ; substitution simple ; ordonner des mots en phrases ; employer des mots dans des phrases utiles ; lire des phrases et les repeter",
+    "etapes pour le dialogue : lecture modele par l'enseignant, repetition, explication du sens, livres fermes et questions de comprehension, lecture individuelle, lecture collective, jeu de role, exercices oraux, quelques exercices ecrits",
+    "etapes pour le texte : ecoute livres fermes, repetition, ecoute et comprehension par petites unites (explication des mots nouveaux), exercices oraux puis ecrits, relecture collective et individuelle"
+   ],
+   "vocabulaire": [],
+   "exercices": [],
+   "a_verifier": [
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : pages 2-7 lues a 100 dpi ; texte non recopie, seulement les idees"
+   ]
+  },
+  {
+   "id": "T2-LECT-U1-L1",
+   "livre": "T2 lecture",
+   "unite": "1.1",
+   "titre_ar": "الهِجْرَةُ",
+   "titre_fr": "L'hegire",
+   "pages_pdf": [
+    8,
+    10
+   ],
+   "forme": "dialogue entre l'eleve Khalid et le professeur (pourquoi le Prophete a emigre vers Medine, ce qu'il y a fait d'abord) + 4 exercices ; 3 pages",
+   "notions": [
+    "dialogue didactique : salutation complete, question avec لِماذا et ماذا, remerciement et reponse (شُكْراً جَزِيلاً / عَفْواً وَبارَكَ اللهُ فِيكَ)",
+    "formule respectueuse apres le nom du Prophete et apres 'Allah' (sans recopier)",
+    "subordonnee de temps avec عِنْدَما + passe : عِنْدَما اشْتَدَّ العَذابُ ...",
+    "passif du passe : سُمُّوا (ils ont ete appeles)",
+    "adverbe d'ordre : أَوَّلاً (en premier lieu)",
+    "paire pour la fraternite : آخَى بَيْنَ ... وَ ... (instituer la fraternite entre deux groupes)",
+    "pluriel masculin sain nominatif : المُهاجِرُونَ ; pluriels brises : أَصْحابٌ, كُفّارٌ, أَنْصارٌ",
+    "prepositions a placer dans des phrases : مِنْ, إِلَى, بِـ, عَلَى, لِـ",
+    "types d'exercices : repondre en phrase complete, ecrire la question correspondant a une phrase, donner le singulier d'un pluriel, completer par la preposition qui convient"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "هِجْرَةٌ",
+     "fr": "emigration, hegire",
+     "cat": "nom"
+    },
+    {
+     "ar": "حِوارٌ",
+     "fr": "dialogue",
+     "cat": "nom"
+    },
+    {
+     "ar": "خالِدٌ",
+     "fr": "Khalid (prenom)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "مُدَرِّسٌ",
+     "fr": "enseignant",
+     "cat": "nom"
+    },
+    {
+     "ar": "أُسْتاذٌ",
+     "fr": "professeur, maitre",
+     "cat": "nom"
+    },
+    {
+     "ar": "لِماذا",
+     "fr": "pourquoi ?",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "هاجَرَ",
+     "fr": "il a emigre",
+     "cat": "verbe"
+    },
+    {
+     "ar": "النَّبِيُّ",
+     "fr": "le Prophete",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَصْحابٌ",
+     "fr": "compagnons, amis",
+     "cat": "pluriel",
+     "note": "singulier : صاحِبٌ ; dans أَصْحابُهُ : ses compagnons"
+    },
+    {
+     "ar": "مَكَّةُ المُكَرَّمَةُ",
+     "fr": "La Mecque la venerable",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "المَدِينَةُ المُنَوَّرَةُ",
+     "fr": "Medine l'illuminee",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "عِنْدَما",
+     "fr": "lorsque",
+     "cat": "conjonction"
+    },
+    {
+     "ar": "اشْتَدَّ",
+     "fr": "il s'est intensifie, il est devenu severe",
+     "cat": "verbe"
+    },
+    {
+     "ar": "عَذابٌ",
+     "fr": "supplice, tourment",
+     "cat": "nom"
+    },
+    {
+     "ar": "كُفّارٌ",
+     "fr": "mecreants (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : كافِرٌ (ajoute par moi) ; imprime : الكُفّارِ"
+    },
+    {
+     "ar": "أَمَرَ",
+     "fr": "il a ordonne",
+     "cat": "verbe"
+    },
+    {
+     "ar": "سُبْحانَهُ",
+     "fr": "gloire a Lui",
+     "cat": "expression"
+    },
+    {
+     "ar": "ماذا",
+     "fr": "que ? quoi ?",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "فَعَلَ",
+     "fr": "il a fait",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَوَّلاً",
+     "fr": "d'abord, en premier lieu",
+     "cat": "adverbe"
+    },
+    {
+     "ar": "بَنَى",
+     "fr": "il a construit",
+     "cat": "verbe"
+    },
+    {
+     "ar": "مَسْجِدٌ",
+     "fr": "mosquee",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَسْجِدُ قُباءَ",
+     "fr": "la mosquee de Quba",
+     "cat": "nom propre",
+     "note": "imprime : مَسْجِدَ قُباءَ (p. 8)"
+    },
+    {
+     "ar": "المَسْجِدُ النَّبَوِيُّ الشَّرِيفُ",
+     "fr": "la noble mosquee du Prophete",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "آخَى",
+     "fr": "il a lie de fraternite",
+     "cat": "verbe"
+    },
+    {
+     "ar": "بَيْنَ",
+     "fr": "entre",
+     "cat": "preposition"
+    },
+    {
+     "ar": "المُهاجِرُونَ",
+     "fr": "les emigres",
+     "cat": "pluriel",
+     "note": "singulier : مُهاجِرٌ"
+    },
+    {
+     "ar": "الأَنْصارُ",
+     "fr": "les Ansar (habitants de Medine qui ont soutenu)",
+     "cat": "pluriel",
+     "note": "singulier non imprime ; ناصِرٌ ajoute par moi"
+    },
+    {
+     "ar": "جاءُوا",
+     "fr": "ils sont venus",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَهْلٌ",
+     "fr": "gens, habitants, famille",
+     "cat": "nom"
+    },
+    {
+     "ar": "سُمُّوا",
+     "fr": "ils ont ete appeles",
+     "cat": "verbe"
+    },
+    {
+     "ar": "بِذلِكَ",
+     "fr": "pour cela, ainsi",
+     "cat": "expression"
+    },
+    {
+     "ar": "لِأَنَّهُمْ",
+     "fr": "parce qu'ils",
+     "cat": "expression"
+    },
+    {
+     "ar": "نَصَرُوا",
+     "fr": "ils ont soutenu, ils ont aide",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَصْبَحَ",
+     "fr": "il est devenu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "لِكُلِّ",
+     "fr": "pour chaque",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَخٌ",
+     "fr": "frere",
+     "cat": "nom"
+    },
+    {
+     "ar": "شُكْراً جَزِيلاً",
+     "fr": "merci beaucoup",
+     "cat": "expression"
+    },
+    {
+     "ar": "عَفْواً",
+     "fr": "je vous en prie",
+     "cat": "expression"
+    },
+    {
+     "ar": "بارَكَ اللهُ فِيكَ",
+     "fr": "qu'Allah te benisse",
+     "cat": "expression"
+    },
+    {
+     "ar": "يا أُسْتاذُ",
+     "fr": "o professeur !",
+     "cat": "expression"
+    },
+    {
+     "ar": "مَنْ",
+     "fr": "qui ?",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "مُفْرَدٌ",
+     "fr": "singulier",
+     "cat": "nom"
+    },
+    {
+     "ar": "جَمْعٌ",
+     "fr": "pluriel",
+     "cat": "nom"
+    },
+    {
+     "ar": "حَرْفُ جَرٍّ",
+     "fr": "preposition",
+     "cat": "nom"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "repondre en phrase complete a 4 questions sur le dialogue (pdf p. 9)",
+     "items": 4
+    },
+    {
+     "n": 2,
+     "type": "ecrire la question correspondant a chacune de 4 phrases (pdf p. 9)",
+     "items": 4
+    },
+    {
+     "n": 3,
+     "type": "donner le singulier de 4 pluriels : المهاجرون, الأنصار, أصحاب, الكفار (pdf p. 10)",
+     "items": 4
+    },
+    {
+     "n": 4,
+     "type": "completer chaque vide par la preposition qui convient parmi مِنْ, إِلَى, بِـ, عَلَى, لِـ (pdf p. 10)",
+     "items": 3
+    }
+   ],
+   "a_verifier": [
+    "VERIFIE AU ZOOM : pdf p. 8 a 200 dpi : imprime « عِنْدَما اشْتَدَّ » et « ثُمَّ آخَى بَيْنَ المُهاجِرِينَ » ; conformes",
+    "VERIFIE AU ZOOM : pdf p. 8 a 200 dpi : imprime « بَنَى مَسْجِدَ قُباءَ » (sans tanwin) ; entree corrigee en مَسْجِدُ قُباءَ",
+    "'سُمُّوا' : forme imprimee 'سُمُّوا' (ils ont ete appeles)"
+   ]
+  },
+  {
+   "id": "T2-LECT-U1-L2",
+   "livre": "T2 lecture",
+   "unite": "1.2",
+   "titre_ar": "المَسْجِدُ النَّبَوِيُّ الشَّرِيفُ",
+   "titre_fr": "La noble mosquee du Prophete",
+   "pages_pdf": [
+    11,
+    13
+   ],
+   "forme": "texte de lecture (5 paragraphes courts) sur la construction, la taille d'origine et le merite de la mosquee de Medine, avec deux citations de la tradition prophetique ; + 4 exercices ; 3 pages",
+   "notions": [
+    "adverbe de temps مُنْذُ + nom : depuis ; مُنْذُ الأَيّامِ الأُولَى لِدُخُولِهِ",
+    "كانَ + nom nominatif + etat accusatif : كانَ المَسْجِدُ صَغِيراً وَبَسِيطاً ; expression fixe فِي عَهْدِ الرَّسُولِ",
+    "achat d'un terrain avec le prix : اشْتَرَى الأَرْضَ بِعَشَرَةِ دَنانِيرَ (nombre 3-10 : cardinal feminin devant un pluriel brise au genitif)",
+    "verbes du present, 3e personne du pluriel masculin (forme en ـُونَ) : يَجْتَمِعُونَ, يَسْتَمِعُونَ, يَتَحَدَّثُونَ, يَحْضُرُونَ",
+    "passif du present : تُشَدُّ إِلَيْهِ الرِّحالُ (on se met en route vers lui)",
+    "expression d'exception avec لا ... إِلّا لِـ : texte de la tradition sur les trois mosquees (mots releves seulement)",
+    "texte de la tradition sur la priere (mille prieres) et sur 'la roseraie du paradis' : mots releves seulement",
+    "types d'exercices : vrai ou faux, repondre en phrase complete, donner le pluriel, former 4 phrases a partir d'un tableau de mots (chaque mot employe une fois)"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "مُنْذُ",
+     "fr": "depuis",
+     "cat": "preposition"
+    },
+    {
+     "ar": "الأَيّامُ الأُولَى",
+     "fr": "les premiers jours",
+     "cat": "expression"
+    },
+    {
+     "ar": "دُخُولٌ",
+     "fr": "entree",
+     "cat": "nom",
+     "note": "imprime : لِدُخُولِهِ"
+    },
+    {
+     "ar": "عَهْدٌ",
+     "fr": "epoque, temps",
+     "cat": "nom"
+    },
+    {
+     "ar": "فِي عَهْدِ الرَّسُولِ",
+     "fr": "a l'epoque du Messager",
+     "cat": "expression"
+    },
+    {
+     "ar": "صَغِيرٌ",
+     "fr": "petit",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "بَسِيطٌ",
+     "fr": "simple, modeste",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "بِناءٌ",
+     "fr": "construction",
+     "cat": "nom",
+     "note": "imprime : بِنائِهِ"
+    },
+    {
+     "ar": "اشْتَرَى",
+     "fr": "il a achete",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أَرْضٌ",
+     "fr": "terre, terrain",
+     "cat": "nom"
+    },
+    {
+     "ar": "دِينارٌ",
+     "fr": "dinar",
+     "cat": "nom"
+    },
+    {
+     "ar": "دَنانِيرُ",
+     "fr": "dinars (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : دِينارٌ ; imprime : دَنانِيرَ"
+    },
+    {
+     "ar": "يَجْتَمِعُونَ",
+     "fr": "ils se reunissent",
+     "cat": "verbe"
+    },
+    {
+     "ar": "يَسْتَمِعُونَ",
+     "fr": "ils ecoutent",
+     "cat": "verbe"
+    },
+    {
+     "ar": "نَزَلَ",
+     "fr": "il est descendu (a ete revele)",
+     "cat": "verbe"
+    },
+    {
+     "ar": "القُرْآنُ الكَرِيمُ",
+     "fr": "le noble Coran",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "يَتَلاقَوْنَ",
+     "fr": "ils se rencontrent",
+     "cat": "verbe",
+     "note": "imprime « وَيَتَلاقَوْنَ فِيهِ » (verifie au zoom)"
+    },
+    {
+     "ar": "يَتَحَدَّثُونَ",
+     "fr": "ils parlent, ils s'entretiennent",
+     "cat": "verbe"
+    },
+    {
+     "ar": "أُمُورٌ",
+     "fr": "affaires, questions (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : أَمْرٌ"
+    },
+    {
+     "ar": "دِينٌ",
+     "fr": "religion",
+     "cat": "nom"
+    },
+    {
+     "ar": "دُنْيا",
+     "fr": "vie ici-bas, monde",
+     "cat": "nom"
+    },
+    {
+     "ar": "يَحْضُرُونَ",
+     "fr": "ils assistent",
+     "cat": "verbe"
+    },
+    {
+     "ar": "حَلْقَةٌ",
+     "fr": "cercle (d'etude)",
+     "cat": "nom"
+    },
+    {
+     "ar": "حَلَقاتٌ",
+     "fr": "cercles (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : حَلْقَةٌ"
+    },
+    {
+     "ar": "العِلْمُ",
+     "fr": "la science, le savoir",
+     "cat": "nom"
+    },
+    {
+     "ar": "فَضْلٌ",
+     "fr": "merite, excellence",
+     "cat": "nom"
+    },
+    {
+     "ar": "عَظِيمٌ",
+     "fr": "grand, magnifique",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "المَساجِدُ الثَّلاثَةُ",
+     "fr": "les trois mosquees",
+     "cat": "expression"
+    },
+    {
+     "ar": "تُشَدُّ إِلَيْهِ الرِّحالُ",
+     "fr": "on s'y rend en voyage (les selles se preparent)",
+     "cat": "expression"
+    },
+    {
+     "ar": "رَحْلٌ",
+     "fr": "selle, bagage de voyage",
+     "cat": "nom"
+    },
+    {
+     "ar": "رِحالٌ",
+     "fr": "selles, bagages (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : رَحْلٌ"
+    },
+    {
+     "ar": "المَسْجِدُ الحَرامُ",
+     "fr": "la Mosquee sacree (La Mecque)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "المَسْجِدُ الأَقْصَى",
+     "fr": "la mosquee al-Aqsa",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "صَلاةٌ",
+     "fr": "priere",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَلْفٌ",
+     "fr": "mille",
+     "cat": "nombre"
+    },
+    {
+     "ar": "خَيْرٌ",
+     "fr": "meilleur, bien",
+     "cat": "nom"
+    },
+    {
+     "ar": "سِواهُ",
+     "fr": "autre que lui",
+     "cat": "expression",
+     "note": "texte de la tradition ; mot releve seulement"
+    },
+    {
+     "ar": "مِنْبَرٌ",
+     "fr": "chaire (minbar)",
+     "cat": "nom"
+    },
+    {
+     "ar": "رَوْضَةٌ",
+     "fr": "jardin, roseraie",
+     "cat": "nom"
+    },
+    {
+     "ar": "رِياضٌ",
+     "fr": "jardins (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : رَوْضَةٌ"
+    },
+    {
+     "ar": "الجَنَّةُ",
+     "fr": "le paradis",
+     "cat": "nom"
+    },
+    {
+     "ar": "بَيْتٌ",
+     "fr": "maison",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَكانٌ",
+     "fr": "lieu",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَتَى",
+     "fr": "quand ?",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "كَيْفَ",
+     "fr": "comment ?",
+     "cat": "interrogatif"
+    },
+    {
+     "ar": "ما فَضْلُ",
+     "fr": "quel est le merite de ... ?",
+     "cat": "expression"
+    },
+    {
+     "ar": "الرَّوْضَةُ الشَّرِيفَةُ",
+     "fr": "la noble roseraie (espace de la mosquee)",
+     "cat": "nom propre"
+    },
+    {
+     "ar": "بِمِائَةِ أَلْفِ صَلاةٍ",
+     "fr": "pour cent mille prieres",
+     "cat": "expression",
+     "note": "forme imprimee : بِمِائَةِ أَلْفِ صَلاةٍ"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "dire 'صحيح' ou 'خطأ' pour 5 phrases sur le texte (pdf p. 12)",
+     "items": 5
+    },
+    {
+     "n": 2,
+     "type": "repondre en phrase complete a 4 questions sur le texte (pdf p. 12)",
+     "items": 4
+    },
+    {
+     "n": 3,
+     "type": "donner le pluriel de 5 singuliers : دينار, حلقة, رحل, روضة, أمر (pdf p. 13)",
+     "items": 5
+    },
+    {
+     "n": 4,
+     "type": "former 4 phrases a partir d'un tableau de 4 colonnes x 4 lignes en employant chaque mot une fois (pdf p. 13)",
+     "items": 4
+    }
+   ],
+   "a_verifier": [
+    "VERIFIE AU ZOOM : pdf p. 8 (texte du L2, haut de la seconde page rendue) a 200 dpi : imprime « وَيَتَلاقَوْنَ فِيهِ » ; lecture confirmee",
+    "VERIFIE AU ZOOM : pdf p. 12 a 200 dpi : exercice 1 (4) imprime « بِمِائَةِ أَلْفِ صَلاةٍ » (avec alif) ; entree corrigee",
+    "deux citations de la tradition ne sont pas recopiees ; seuls quelques mots sont releves"
+   ]
+  },
+  {
+   "id": "T2-LECT-U1-L3",
+   "livre": "T2 lecture",
+   "unite": "1.3",
+   "titre_ar": "التَّدْرِيباتُ الكِتابِيَّةُ",
+   "titre_fr": "Exercices ecrits (unite 1) et note sur les nombres 24 a 26",
+   "pages_pdf": [
+    14,
+    16
+   ],
+   "forme": "4 exercices ecrits reprenant le vocabulaire de l'unite + une courte rubrique de grammaire 'العَدَدُ' (nombres 24, 25, 26 avec هؤلاء, masculin et feminin) ; la rubrique et la fin de la lecon sont en haut de pdf p. 16, l'unite 2 commence en bas de cette meme page",
+   "notions": [
+    "completer avec un mot choisi dans une liste donnee (6 items)",
+    "ordonner des mots pour former une phrase utile (4 items)",
+    "construire des phrases avec trois mots donnes (5 items)",
+    "former des questions avec les mots interrogatifs لِماذا, ما, ماذا, مَنْ, كَيْفَ (5 items, la phrase de reponse est donnee dans l'exercice)",
+    "nombres composes 24-26 : هؤلاءِ أَرْبَعَةٌ وَعِشْرُونَ طالِباً (masculin) / هؤلاءِ أَرْبَعٌ وَعِشْرُونَ طالِبَةً (feminin) ; de meme 25 (خَمْسَةٌ / خَمْسٌ) et 26 (سِتَّةٌ / سِتٌّ) ; le nom compte est au singulier accusatif apres la dizaine"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "هَؤُلاءِ",
+     "fr": "ceux-ci, ces (pluriel)",
+     "cat": "demonstratif"
+    },
+    {
+     "ar": "أَرْبَعَةٌ وَعِشْرُونَ",
+     "fr": "vingt-quatre (masculin)",
+     "cat": "nombre"
+    },
+    {
+     "ar": "أَرْبَعٌ وَعِشْرُونَ",
+     "fr": "vingt-quatre (feminin)",
+     "cat": "nombre"
+    },
+    {
+     "ar": "خَمْسَةٌ وَعِشْرُونَ",
+     "fr": "vingt-cinq (masculin)",
+     "cat": "nombre"
+    },
+    {
+     "ar": "خَمْسٌ وَعِشْرُونَ",
+     "fr": "vingt-cinq (feminin)",
+     "cat": "nombre"
+    },
+    {
+     "ar": "سِتَّةٌ وَعِشْرُونَ",
+     "fr": "vingt-six (masculin)",
+     "cat": "nombre"
+    },
+    {
+     "ar": "سِتٌّ وَعِشْرُونَ",
+     "fr": "vingt-six (feminin)",
+     "cat": "nombre"
+    },
+    {
+     "ar": "طالِبٌ",
+     "fr": "etudiant",
+     "cat": "nom",
+     "note": "imprime : طالِباً"
+    },
+    {
+     "ar": "طالِبَةٌ",
+     "fr": "etudiante",
+     "cat": "nom",
+     "note": "imprime : طالِبَةً"
+    },
+    {
+     "ar": "الشَّرِيفُ",
+     "fr": "le noble (masculin)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "الشَّرِيفَةُ",
+     "fr": "la noble (feminin)",
+     "cat": "adjectif"
+    },
+    {
+     "ar": "يَسْتَمِعُونَ",
+     "fr": "ils ecoutent",
+     "cat": "verbe"
+    },
+    {
+     "ar": "حَلَقاتٌ",
+     "fr": "cercles (pluriel)",
+     "cat": "pluriel",
+     "note": "singulier : حَلْقَةٌ"
+    },
+    {
+     "ar": "نَصَرُوا",
+     "fr": "ils ont soutenu",
+     "cat": "verbe"
+    },
+    {
+     "ar": "المَرَضُ",
+     "fr": "la maladie",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَخَذْناهُ",
+     "fr": "nous l'avons emmene",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الطَّبِيبُ",
+     "fr": "le medecin",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَحْضُرُ",
+     "fr": "j'assiste",
+     "cat": "verbe"
+    },
+    {
+     "ar": "خُطْبَةٌ",
+     "fr": "sermon",
+     "cat": "nom",
+     "note": "imprime : خُطْبَةِ"
+    },
+    {
+     "ar": "الإِمامُ",
+     "fr": "l'imam",
+     "cat": "nom"
+    },
+    {
+     "ar": "الحَقِيبَةُ",
+     "fr": "le sac",
+     "cat": "nom"
+    },
+    {
+     "ar": "فَتَحْتُ",
+     "fr": "j'ai ouvert",
+     "cat": "verbe"
+    },
+    {
+     "ar": "تَحَدَّثَ",
+     "fr": "il a parle",
+     "cat": "verbe"
+    },
+    {
+     "ar": "الرَّجُلانِ",
+     "fr": "les deux hommes",
+     "cat": "nom"
+    },
+    {
+     "ar": "الشُّعْبَةُ",
+     "fr": "la section",
+     "cat": "nom"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "completer 6 phrases avec le mot approprie pris dans la liste : الشَّرِيف, اشْتَدَّ, يَسْتَمِعُونَ, حَلَقاتِ, نَصَرُوا, الشَّرِيفَة (pdf p. 14)",
+     "items": 6
+    },
+    {
+     "n": 2,
+     "type": "ordonner les mots de chaque ligne pour obtenir une phrase utile (pdf pp. 14-15)",
+     "items": 4
+    },
+    {
+     "n": 3,
+     "type": "construire une phrase avec les trois mots de chaque ligne (هاجر/مكة المكرمة/المدينة المنورة ; آخى/المهاجرين/الأنصار ; منذ/بنى/دخول ; تشدّ/الرحال/مساجد ; كان/المسجد/عهد) (pdf p. 15)",
+     "items": 5
+    },
+    {
+     "n": 4,
+     "type": "former une question avec chaque mot interrogatif : لماذا, ما, ماذا, مَن, كَيْفَ (pdf p. 15)",
+     "items": 5
+    },
+    {
+     "n": 5,
+     "type": "note de grammaire 'العدد' : 6 phrases modeles sur les nombres 24-26 (pas d'exercice a faire) (pdf p. 16)",
+     "items": 6
+    }
+   ],
+   "a_verifier": [
+    "la rubrique 'العَدَدُ' (pdf p. 16) est une note de grammaire ; je la compte comme bloc 5 pour ne rien oublier",
+    "exercice 1 : le premier item et sa reponse sont lisibles ; les mots de la liste sont imprimes dans une colonne a gauche",
+    "mots de la rubrique imprimes sans voyelles completes : طَوابِع non concerne ici ; 'هؤلاء' imprime sans hamza voyellee"
+   ]
+  }
+ ]
+}

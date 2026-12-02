@@ -1,0 +1,1101 @@
+{
+  "_description": "Livre « lecture » du Tome 3, pdf 21-28 : lecon 3 « le Paradis et les delices de ses habitants » (texte en prose non voyelle pdf 21-22 haut, glossaire en tableau de 29 entrees pdf 22-24, onze exercices pdf 24-28). Le texte est une description du Paradis fondee sur des textes religieux (hadiths et versets) : il n'est pas recopie ; la citation coranique (caracteres ornementaux, reference de sourate imprimee) n'est pas recopiee ; seul le contenu est resume en francais, de maniere neutre, comme contenu du livre. Les definitions arabes du glossaire ne sont pas recopiees. Les corriges ne sont pas imprimes ; toute reponse attendue ajoutee par moi est marquee. Voyelles : le texte est non voyelle, le glossaire et les exercices comportent des voyelles ; voyelles imprimees reprises, voyelles non imprimees ajoutees par moi.",
+  "fiches": [
+    {
+      "id": "T3-LECT-L3",
+      "livre": "T3 lecture",
+      "unite": "3",
+      "titre_ar": "الجَنَّةُ وَنَعِيمُ أَهْلِها",
+      "titre_fr": "Lecon 3 : le Paradis et les delices de ses habitants",
+      "pages_pdf": [
+        21,
+        28
+      ],
+      "forme": "texte descriptif en prose non voyelle (environ huit paragraphes) ; une citation coranique en caracteres ornementaux avec reference (non recopiee) ; un renvoi de note de bas de page (asterisque) apres une mesure de temps ; glossaire de 29 entrees ; onze exercices (vrai/faux, questions, appariement de deux listes, derivation a partir d'une racine, singulier/pluriel avec changement, singulier de 6 pluriels, pluriels de schema « fu'l », « fa'a'il », « af'ila », lam « muzahlaqa », emploi de « min »)",
+      "notions": [
+        "resume du texte : le Paradis est presente comme une demeure destinee a ceux qui ont obei a Dieu, avec des bienfaits que nul oeil n'a vus ni oreille entendus (une citation coranique non recopiee, reference de sourate As-Sajda 17) ; sa construction est decrite : briques d'or et d'argent, mortier de musc tres parfume, gravier de perles et de rubis, terre de safran ; il comporte un arbre a l'ombre duquel un cavalier marche cent ans sans la franchir ; il y a cent degres separes l'un de l'autre autant que le ciel de la terre, le plus haut etant le Firdaws d'ou jaillissent les fleuves du Paradis : fleuves d'eau non croupie, de lait au gout inalterable, de vin delicieux pour ceux qui boivent, de miel purifie",
+        "resume du texte (suite) : les habitants ont l'aspect de la pleine lune ; leur nourriture est constituee de fruits de leur choix et de viande d'oiseau selon leur envie ; leur boisson est un vin melange de camphre et de gingembre ; ils ne crachent pas, ne se mouchent pas, n'ont besoin ni d'aller a la selle ni d'uriner : leur besoin est un renvoi et une transpiration au parfum de musc ; leurs recipients sont d'or et d'argent, leurs habits de soie, leurs bijoux des bracelets d'or et de perles, leurs lits garnis de brocart ; chacun a deux epouses parmi les houris, dont la moelle des jambes se voit a travers la chair tant leur beaute est grande ; si l'une d'elles se montrait, elle eclairerait la terre, remplirait l'espace de parfum et effacerait la lumiere du soleil ; la place d'un fouet au Paradis vaut mieux que le monde d'ici-bas et ce qu'il contient",
+        "resume du texte (fin) : la meilleure des delices est l'agrement que Dieu accorde aux habitants ; la plus haute joie est la visite du Tout-Puissant, le Digne de louange, le jour de l'augmentation ; le comble du bonheur est la vue du Visage genereux de Dieu ; quand les gens du Paradis l'obtiennent, ils en oublient les autres delices ; c'est le but sur lequel les rivaux se disputent et pour lequel les gens doivent agir",
+        "structure observee : « ja'alaha Allahu mustaqarran li-man ata'ahu » (verbe a deux complements : « il l'a faite sejour pour celui qui lui a obei ») ; « ma la 'aynun ra'at wa la udhunun sami'at » (relative negative avec « la » ; sujet postpose) ; « banauha labinatun min dhahabin wa labinatun min fiddatin » (phrase nominale avec « min » de precision de matiere)",
+        "structure observee : « kullu imri'in minhum zawjatani min al-huri al-'ayn » (« kull » + nom + duel) ; « law ittala'at ihdahunna li-ada'at ad-dunya » (condition irreelle avec « law » + passe + reponse avec « la- ») ; « wa li-mithliha fa-l-ya'mal al-'amilun » (« li- » de l'ordre a la 3e personne apres « fa- » ; voir exercice 18 de la lecon 2)",
+        "structure observee : adjectif de couleur et de defaut au feminin de schema « fa'la' » (« hawra' », « 'ayna' ») dont le pluriel est « fu'l » (« hur », « 'in ») ; masdar et participes : « ma'khudh min » pour designer la matiere ; « min » de cause et « min » de precision de genre (exercice 11)",
+        "morphologie : l'exercice 4 demande de deriver six mots a partir de la racine « j-n-n » : « al-jinn » (opposes aux hommes), « majnun » (participe passif : qui a perdu la raison), « janna al-layl » (la nuit l'a couvert de son obscurite), « mijann » (nom d'instrument : bouclier), « janan » (le coeur), « janin » (schema « fa'il » : l'enfant dans le ventre de sa mere) ; mots proposes par l'imprime sous forme d'indices, reponses non imprimees, a fournir par moi",
+        "morphologie : pluriels brises du schema « fu'l » (« hur », « 'in »), « fa'a'il » (« bata'in » : exercice 8), « af'ila » (« albisa » : exercice 9)",
+        "grammaire : la « lam » prefixee au khabar apres « inna » est nommee « lam muzahlaqa » (« lam » glissee) ; elle s'ajoute au nom indetermine qui suit un attribut avance et donne de l'insistance (exercice 10 ; modele : « inna fika la-khaslatan hamidah »)",
+        "grammaire : exercice 11 : « min » dans « min al-husn » exprime la cause (a cause de la beaute, et non a cause d'un mal ou d'une maladie) ; « min » dans « min dhahab » precise le genre, c'est-a-dire la matiere de la brique ; l'exercice 11 ne contient que ces deux notes, sans consigne a executer dans cette edition (voir a_verifier)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "الجَنَّةُ",
+          "fr": "le Paradis",
+          "cat": "nom"
+        },
+        {
+          "ar": "نَعِيمٌ",
+          "fr": "delices, bonheur",
+          "cat": "nom",
+          "note": "imprime : ونعيم أهلها ; pluriel exercice 5 : النَّعِيمُ"
+        },
+        {
+          "ar": "مُسْتَقَرٌّ",
+          "fr": "sejour definitif",
+          "cat": "nom",
+          "note": "imprime : مستقرّاً"
+        },
+        {
+          "ar": "أَطاعَ",
+          "fr": "il a obei",
+          "cat": "verbe"
+        },
+        {
+          "ar": "أَعَدَّ",
+          "fr": "il a prepare",
+          "cat": "verbe"
+        },
+        {
+          "ar": "عَيْنٌ",
+          "fr": "oeil",
+          "cat": "nom"
+        },
+        {
+          "ar": "أُذُنٌ",
+          "fr": "oreille",
+          "cat": "nom"
+        },
+        {
+          "ar": "خَطَرَ عَلَى قَلْبِهِ",
+          "fr": "il lui est venu a l'esprit",
+          "cat": "expression",
+          "note": "imprime avec voyelles : خَطَر على قلبه يخطِر خَطْراً وخُطوراً : وقع فيه"
+        },
+        {
+          "ar": "خَطْرٌ",
+          "fr": "le fait de venir a l'esprit",
+          "cat": "nom",
+          "note": "imprime avec voyelles : خَطْراً"
+        },
+        {
+          "ar": "خُطُورٌ",
+          "fr": "le fait de venir a l'esprit",
+          "cat": "nom",
+          "note": "imprime avec voyelles : خُطوراً"
+        },
+        {
+          "ar": "بَشَرٌ",
+          "fr": "etre humain",
+          "cat": "nom"
+        },
+        {
+          "ar": "قَرَّتْ عَيْنُهُ",
+          "fr": "son oeil s'est rejoui",
+          "cat": "expression",
+          "note": "imprime avec voyelles : قَرَّت عينُه تقِرُّ قَرّاً : سُرَّ ورَضِي"
+        },
+        {
+          "ar": "قَرِيرُ العَيْنِ",
+          "fr": "heureux, comble",
+          "cat": "expression",
+          "note": "imprime avec voyelles : قَرِير العينِ"
+        },
+        {
+          "ar": "جَزاءٌ",
+          "fr": "retribution",
+          "cat": "nom",
+          "note": "mot isole d'une citation coranique ; imprime : جزاءً"
+        },
+        {
+          "ar": "بِناؤُها",
+          "fr": "sa construction",
+          "cat": "expression"
+        },
+        {
+          "ar": "لَبِنَةٌ",
+          "fr": "brique crue",
+          "cat": "nom",
+          "note": "imprime avec voyelles : اللَّبِنَة ; ce qui est fait de boue et sert a batir sans etre cuit"
+        },
+        {
+          "ar": "لَبِنٌ",
+          "fr": "briques",
+          "cat": "pluriel",
+          "note": "singulier : لَبِنَةٌ ; imprime avec voyelles : لَبِنٌ"
+        },
+        {
+          "ar": "لَبِناتٌ",
+          "fr": "briques",
+          "cat": "pluriel",
+          "note": "singulier : لَبِنَةٌ ; imprime avec voyelles : ولَبِناتٌ"
+        },
+        {
+          "ar": "ذَهَبٌ",
+          "fr": "or",
+          "cat": "nom"
+        },
+        {
+          "ar": "فِضَّةٌ",
+          "fr": "argent (metal)",
+          "cat": "nom"
+        },
+        {
+          "ar": "مِلاطٌ",
+          "fr": "mortier",
+          "cat": "nom",
+          "note": "imprime avec voyelles : المِلاط ; sens : boue placee entre chaque deux briques"
+        },
+        {
+          "ar": "مِسْكٌ",
+          "fr": "musc",
+          "cat": "nom",
+          "note": "imprime avec voyelles : المِسْك ; sorte de parfum, le meilleur selon les Arabes"
+        },
+        {
+          "ar": "ذَفِرَ",
+          "fr": "son odeur est devenue forte",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : ذَفِر الشيءُ ; odeur bonne ou mauvaise"
+        },
+        {
+          "ar": "أَذْفَرُ",
+          "fr": "a l'odeur forte (masculin)",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : أَذْفَرُ"
+        },
+        {
+          "ar": "ذَفْراءُ",
+          "fr": "a l'odeur forte (feminin)",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : ذَفْراءُ"
+        },
+        {
+          "ar": "ذُفْرٌ",
+          "fr": "a l'odeur forte (pluriel)",
+          "cat": "pluriel",
+          "note": "imprime avec voyelles : ذُفْرٌ"
+        },
+        {
+          "ar": "حَصْباءُ",
+          "fr": "gravier, petits cailloux",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الحَصْباء ; sens : petites pierres"
+        },
+        {
+          "ar": "لُؤْلُؤٌ",
+          "fr": "perle",
+          "cat": "nom",
+          "note": "imprime avec voyelles : اللؤلُؤ ; la perle se forme dans les coquilles"
+        },
+        {
+          "ar": "لآلِئُ",
+          "fr": "perles",
+          "cat": "pluriel",
+          "note": "singulier : لُؤْلُؤَةٌ ; imprime avec voyelles : لآلِئُ"
+        },
+        {
+          "ar": "ياقُوتٌ",
+          "fr": "rubis, saphir",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الياقُوت ; pierre precieuse dure, d'ordinaire rouge, a reflets"
+        },
+        {
+          "ar": "يَواقِيتُ",
+          "fr": "rubis, pierres precieuses",
+          "cat": "pluriel",
+          "note": "singulier : ياقُوتٌ ; imprime avec voyelles : يَواقِيتُ"
+        },
+        {
+          "ar": "تُرْبَةٌ",
+          "fr": "terre, sol",
+          "cat": "nom",
+          "note": "imprime : وتربتها الزعفران"
+        },
+        {
+          "ar": "زَعْفَرانٌ",
+          "fr": "safran",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الزَّعْفَران ; plante servant a teindre et a parfumer"
+        },
+        {
+          "ar": "شَجَرَةٌ",
+          "fr": "arbre",
+          "cat": "nom"
+        },
+        {
+          "ar": "الرّاكِبُ",
+          "fr": "le cavalier",
+          "cat": "nom",
+          "note": "imprime : يسير الراكب في ظلها"
+        },
+        {
+          "ar": "ظِلٌّ",
+          "fr": "ombre",
+          "cat": "nom"
+        },
+        {
+          "ar": "عامٌ",
+          "fr": "annee",
+          "cat": "nom",
+          "note": "imprime : مئة عام"
+        },
+        {
+          "ar": "دَرَجَةٌ",
+          "fr": "degre, niveau",
+          "cat": "nom",
+          "note": "imprime : مائة درجة ; pluriel : دَرَجاتٌ"
+        },
+        {
+          "ar": "الفِرْدَوْسُ",
+          "fr": "le Firdaws (le plus haut niveau du Paradis)",
+          "cat": "nom propre"
+        },
+        {
+          "ar": "تَفَجَّرَ",
+          "fr": "il a jailli",
+          "cat": "verbe",
+          "note": "imprime : ومنه تفجّر أنهار الجنة"
+        },
+        {
+          "ar": "نَهْرٌ",
+          "fr": "fleuve",
+          "cat": "nom",
+          "note": "pluriel : أَنْهارٌ"
+        },
+        {
+          "ar": "ماءٌ",
+          "fr": "eau",
+          "cat": "nom"
+        },
+        {
+          "ar": "آسِنٌ",
+          "fr": "croupi, qui a change",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : آسِنٌ ; sens : devenu imbuvable"
+        },
+        {
+          "ar": "أَسِنَ الماءُ",
+          "fr": "l'eau a croupi",
+          "cat": "expression",
+          "note": "imprime avec voyelles : أَسِن الماءُ يأسُن أُسوناً : تَغَيَّر فلا يُشْرَب"
+        },
+        {
+          "ar": "أُسُونٌ",
+          "fr": "le fait de croupir",
+          "cat": "nom",
+          "note": "imprime avec voyelles : أُسوناً"
+        },
+        {
+          "ar": "لَبَنٌ",
+          "fr": "lait",
+          "cat": "nom",
+          "note": "imprime : من لبن"
+        },
+        {
+          "ar": "تَغَيَّرَ",
+          "fr": "il a change",
+          "cat": "verbe",
+          "note": "imprime : لم يتغيّر طعمه"
+        },
+        {
+          "ar": "طَعْمٌ",
+          "fr": "gout",
+          "cat": "nom"
+        },
+        {
+          "ar": "خَمْرٌ",
+          "fr": "vin",
+          "cat": "nom"
+        },
+        {
+          "ar": "لَذَّةٌ",
+          "fr": "plaisir, delice",
+          "cat": "nom",
+          "note": "imprime : لذّة للشاربين"
+        },
+        {
+          "ar": "عَسَلٌ",
+          "fr": "miel",
+          "cat": "nom"
+        },
+        {
+          "ar": "مُصَفًّى",
+          "fr": "purifie",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : مُصَفًّى"
+        },
+        {
+          "ar": "صَفَّى",
+          "fr": "il a purifie",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : صَفَّى الشيءَ ; sens : le debarrasser de ce qui le melange"
+        },
+        {
+          "ar": "صُورَةُ القَمَرِ",
+          "fr": "l'aspect de la lune",
+          "cat": "expression"
+        },
+        {
+          "ar": "بَدْرٌ",
+          "fr": "pleine lune",
+          "cat": "nom",
+          "note": "imprime avec voyelles : البَدْر ; sens : la lune dans sa nuit complete ; ليلة البدر : la quatorzieme nuit"
+        },
+        {
+          "ar": "فاكِهَةٌ",
+          "fr": "fruit",
+          "cat": "nom"
+        },
+        {
+          "ar": "تَخَيَّرَ",
+          "fr": "il a choisi",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : تَخَيَّر الشيءَ ; sens : le prendre et le selectionner"
+        },
+        {
+          "ar": "لَحْمُ طَيْرٍ",
+          "fr": "viande d'oiseau",
+          "cat": "expression"
+        },
+        {
+          "ar": "يَشْتَهِي",
+          "fr": "il desire (nourriture)",
+          "cat": "verbe",
+          "note": "imprime : مما يشتهون"
+        },
+        {
+          "ar": "شَرابٌ",
+          "fr": "boisson",
+          "cat": "nom",
+          "note": "imprime : وشرابهم"
+        },
+        {
+          "ar": "مَمْزُوجٌ",
+          "fr": "melange",
+          "cat": "adjectif",
+          "note": "imprime avec voyelles : مَمْزُوجٌ"
+        },
+        {
+          "ar": "مَزَجَ",
+          "fr": "il a melange",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : مَزَج الشرابَ يمزُج مَزْجاً ; sens : il l'a mele a autre chose"
+        },
+        {
+          "ar": "مَزْجٌ",
+          "fr": "melange",
+          "cat": "nom",
+          "note": "imprime avec voyelles : مَزْجاً"
+        },
+        {
+          "ar": "كافُورٌ",
+          "fr": "camphre",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الكافُور ; nom d'une source au Paradis et d'une plante au parfum frais et froid"
+        },
+        {
+          "ar": "زَنْجَبِيلٌ",
+          "fr": "gingembre",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الزَّنْجَبِيل ; nom d'une source au Paradis et d'une plante piquante au parfum agreable"
+        },
+        {
+          "ar": "يَبْصُقُ",
+          "fr": "il crache",
+          "cat": "verbe",
+          "note": "imprime : لا يبصقون"
+        },
+        {
+          "ar": "اِمْتَخَطَ",
+          "fr": "il s'est mouche",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : امْتَخَط ; sens : il a fait sortir ce qui est dans son nez"
+        },
+        {
+          "ar": "تَغَوَّطَ",
+          "fr": "il est alle a la selle",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : تَغَوَّط ; sens : il a fait ses besoins"
+        },
+        {
+          "ar": "يَبُولُ",
+          "fr": "il urine",
+          "cat": "verbe",
+          "note": "imprime : ولا يبولون"
+        },
+        {
+          "ar": "حاجَةٌ",
+          "fr": "besoin",
+          "cat": "nom",
+          "note": "imprime : وحاجة أحدهم"
+        },
+        {
+          "ar": "جُشاءٌ",
+          "fr": "renvoi, rot",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الجُشاء ; sens : le son qui sort de la bouche quand l'estomac est plein"
+        },
+        {
+          "ar": "رَشَحَ",
+          "fr": "il a transpire",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : رَشَح الجسد يرشَح رَشْحاً : عَرِق"
+        },
+        {
+          "ar": "رَشْحٌ",
+          "fr": "transpiration",
+          "cat": "nom",
+          "note": "imprime avec voyelles : رَشْحاً ; imprime : ورشح كرشح المسك"
+        },
+        {
+          "ar": "آنِيَةٌ",
+          "fr": "recipient, vaisselle",
+          "cat": "nom",
+          "note": "imprime : آنيتهم الذهب والفضة"
+        },
+        {
+          "ar": "صَفاءُ القَوارِيرِ",
+          "fr": "la transparence du verre",
+          "cat": "expression",
+          "note": "imprime avec voyelles : صَفاءُ القَوارِيرِ ; sens : limpidite du verre"
+        },
+        {
+          "ar": "قَوارِيرُ",
+          "fr": "verres, flacons de verre",
+          "cat": "pluriel",
+          "note": "singulier : قارُورَةٌ ; modele de l'exercice 6"
+        },
+        {
+          "ar": "لِباسٌ",
+          "fr": "vetement",
+          "cat": "nom",
+          "note": "imprime : ولباسهم الحرير"
+        },
+        {
+          "ar": "أَلْبِسَةٌ",
+          "fr": "vetements",
+          "cat": "pluriel",
+          "note": "singulier : لِباسٌ ; modele de pluriel « af'ila » de l'exercice 9"
+        },
+        {
+          "ar": "حَرِيرٌ",
+          "fr": "soie",
+          "cat": "nom"
+        },
+        {
+          "ar": "حُلِيٌّ",
+          "fr": "bijoux",
+          "cat": "pluriel",
+          "note": "singulier : حَلْيٌ ; imprime avec voyelles : حُلِيٌّ (exercice 6)"
+        },
+        {
+          "ar": "أَساوِرُ",
+          "fr": "bracelets",
+          "cat": "pluriel",
+          "note": "singulier : إِسْوارٌ ou سِوارٌ ; imprime avec voyelles : أَساوِرُ (exercice 6)"
+        },
+        {
+          "ar": "فُرُشٌ",
+          "fr": "lits, tapis, matelas",
+          "cat": "pluriel",
+          "note": "singulier : فِراشٌ ; imprime avec voyelles : فُرُشٌ (exercice 6)"
+        },
+        {
+          "ar": "فِراشٌ",
+          "fr": "matelas, couche",
+          "cat": "nom",
+          "note": "imprime : وفرشهم"
+        },
+        {
+          "ar": "بِطانَةٌ",
+          "fr": "doublure",
+          "cat": "nom",
+          "note": "imprime avec voyelles : بِطانَة الفِراش ; sens : la partie qui touche le sol ; pluriel de l'exercice 8 : بَطائِنُ"
+        },
+        {
+          "ar": "إِسْتَبْرَقٌ",
+          "fr": "brocart",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الإِسْتَبْرَق ; sens : soie epaisse"
+        },
+        {
+          "ar": "اِمْرُؤٌ",
+          "fr": "un homme, quelqu'un",
+          "cat": "nom",
+          "note": "imprime : ولكلّ امرئ منهم"
+        },
+        {
+          "ar": "زَوْجَةٌ",
+          "fr": "epouse",
+          "cat": "nom",
+          "note": "imprime : زوجتان (duel)"
+        },
+        {
+          "ar": "الحُورُ العِينُ",
+          "fr": "les houris (femmes du Paradis aux grands yeux)",
+          "cat": "expression",
+          "note": "imprime : من الحور العين ; pluriels de حَوْراءُ et عَيْناءُ de l'exercice 7"
+        },
+        {
+          "ar": "مُخٌّ",
+          "fr": "moelle",
+          "cat": "nom",
+          "note": "imprime avec voyelles : المُخّ ; sens : la graisse qui est dans l'os"
+        },
+        {
+          "ar": "مِخاخٌ",
+          "fr": "moelles",
+          "cat": "pluriel",
+          "note": "singulier : مُخٌّ ; imprime avec voyelles : مِخاخٌ"
+        },
+        {
+          "ar": "ساقٌ",
+          "fr": "jambe",
+          "cat": "nom",
+          "note": "pluriel : سُوقٌ ; imprime avec voyelles : سُوقٌ (exercice 6)"
+        },
+        {
+          "ar": "اِطَّلَعَ إِلَى",
+          "fr": "il s'est montre d'en haut et a regarde",
+          "cat": "expression",
+          "note": "imprime avec voyelles : اطَّلَع إلى الشيء (وعليه) ; sens : paraitre de haut et regarder"
+        },
+        {
+          "ar": "أَضاءَتْ",
+          "fr": "elle a eclaire",
+          "cat": "verbe",
+          "note": "imprime : لأضاءت الدنيا"
+        },
+        {
+          "ar": "مَلَأَتْ",
+          "fr": "elle a rempli",
+          "cat": "verbe",
+          "note": "imprime : ولملأت"
+        },
+        {
+          "ar": "رِيحٌ",
+          "fr": "parfum, odeur",
+          "cat": "nom",
+          "note": "imprime : ريحاً"
+        },
+        {
+          "ar": "طَمَسَ",
+          "fr": "il a efface, il a voile",
+          "cat": "verbe",
+          "note": "imprime avec voyelles : طَمَسَت نورَ الشمس تطمِس طَمْساً : حَجَبَت ضوءَها"
+        },
+        {
+          "ar": "طَمْسٌ",
+          "fr": "le fait d'effacer",
+          "cat": "nom",
+          "note": "imprime avec voyelles : طَمْساً"
+        },
+        {
+          "ar": "نُورُ الشَّمْسِ",
+          "fr": "la lumiere du soleil",
+          "cat": "expression"
+        },
+        {
+          "ar": "مَوْضِعُ سَوْطٍ",
+          "fr": "la place d'un fouet",
+          "cat": "expression",
+          "note": "imprime : وموضع سوط في الجنة"
+        },
+        {
+          "ar": "سَوْطٌ",
+          "fr": "fouet",
+          "cat": "nom",
+          "note": "imprime avec voyelles : السَّوْط ; sens : ce avec quoi on frappe, fait de cuir"
+        },
+        {
+          "ar": "أَسْواطٌ",
+          "fr": "fouets",
+          "cat": "pluriel",
+          "note": "singulier : سَوْطٌ ; imprime avec voyelles : أَسْواطٌ"
+        },
+        {
+          "ar": "سِياطٌ",
+          "fr": "fouets",
+          "cat": "pluriel",
+          "note": "singulier : سَوْطٌ ; imprime avec voyelles : وسِياطٌ"
+        },
+        {
+          "ar": "رِضْوانٌ",
+          "fr": "agrement (de Dieu)",
+          "cat": "nom",
+          "note": "imprime avec voyelles : رِضْوانه"
+        },
+        {
+          "ar": "أَحَلَّ عَلَيْهِمْ",
+          "fr": "il a fait descendre sur eux",
+          "cat": "expression",
+          "note": "imprime avec voyelles : أَحَلّ اللهُ عليهم من رِضْوانه : أنزله بهم"
+        },
+        {
+          "ar": "المَزِيدُ",
+          "fr": "l'augmentation (le jour de l'augmentation)",
+          "cat": "nom",
+          "note": "imprime : يوم المزيد"
+        },
+        {
+          "ar": "زِيارَةٌ",
+          "fr": "visite",
+          "cat": "nom"
+        },
+        {
+          "ar": "العَزِيزُ",
+          "fr": "le Tout-Puissant",
+          "cat": "nom propre",
+          "note": "nom divin ; imprime : العزيز الحميد"
+        },
+        {
+          "ar": "الحَمِيدُ",
+          "fr": "le Digne de louange",
+          "cat": "nom propre",
+          "note": "nom divin"
+        },
+        {
+          "ar": "غايَةُ النَّعِيمِ",
+          "fr": "le comble du bonheur",
+          "cat": "expression"
+        },
+        {
+          "ar": "رُؤْيَةٌ",
+          "fr": "le fait de voir, la vue",
+          "cat": "nom",
+          "note": "imprime : رؤية وجه الله الكريم"
+        },
+        {
+          "ar": "وَجْهٌ",
+          "fr": "visage",
+          "cat": "nom"
+        },
+        {
+          "ar": "كَرِيمٌ",
+          "fr": "genereux, noble",
+          "cat": "adjectif"
+        },
+        {
+          "ar": "نالَ",
+          "fr": "il a obtenu",
+          "cat": "verbe",
+          "note": "imprime : إذا نالها أهل الجنة"
+        },
+        {
+          "ar": "نَسِيَ",
+          "fr": "il a oublie",
+          "cat": "verbe",
+          "note": "imprime : نسوا ما هم فيه من النعيم"
+        },
+        {
+          "ar": "تَنافَسَ",
+          "fr": "ils ont rivalise",
+          "cat": "verbe",
+          "note": "imprime : يتنافس فيها المتنافسون"
+        },
+        {
+          "ar": "مُتَنافِسٌ",
+          "fr": "rival, concurrent",
+          "cat": "nom",
+          "note": "imprime : المتنافسون"
+        },
+        {
+          "ar": "لِمِثْلِها",
+          "fr": "pour une telle chose",
+          "cat": "expression",
+          "note": "imprime : ولمثلها فليعمل العاملون ; « li- » + « fa-l-ya'mal » : ordre de la 3e personne"
+        },
+        {
+          "ar": "جِنٌّ",
+          "fr": "djinns",
+          "cat": "pluriel",
+          "note": "exercice 4 : mot derive de la racine ج ن ن ; reponse attendue de moi"
+        },
+        {
+          "ar": "مَجْنُونٌ",
+          "fr": "fou, qui a perdu la raison",
+          "cat": "adjectif",
+          "note": "exercice 4 : participe passif de جَنَّ ; indice imprime : « ذاهب العقل » ; reponse attendue de moi"
+        },
+        {
+          "ar": "جَنَّ",
+          "fr": "il a couvert (de son obscurite)",
+          "cat": "verbe",
+          "note": "exercice 4 : jānna 'alayhi al-layl ; indice imprime : « أظلم عليه وستره بسواده » ; reponse attendue de moi"
+        },
+        {
+          "ar": "مِجَنٌّ",
+          "fr": "bouclier",
+          "cat": "nom",
+          "note": "exercice 4 : nom d'instrument ; indice imprime : « التُّرْس » ; reponse attendue de moi"
+        },
+        {
+          "ar": "جَنانٌ",
+          "fr": "coeur",
+          "cat": "nom",
+          "note": "exercice 4 : indice imprime : « القلب » ; reponse attendue de moi"
+        },
+        {
+          "ar": "جَنِينٌ",
+          "fr": "foetus",
+          "cat": "nom",
+          "note": "exercice 4 : schema « fa'il » ; indice imprime : « الولد ما دام في الرَّحِم » ; reponse attendue de moi"
+        },
+        {
+          "ar": "رَحِمٌ",
+          "fr": "matrice",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الرَّحِم"
+        },
+        {
+          "ar": "زَكاةُ الفِطْرِ",
+          "fr": "l'aumone de la fin du jeune",
+          "cat": "expression",
+          "note": "imprime : تسنّ زكاة الفطر عن ..."
+        },
+        {
+          "ar": "حَوْراءُ",
+          "fr": "femme aux yeux au blanc tres net",
+          "cat": "nom",
+          "note": "imprime avec voyelles : حَوْراءُ ; pluriel : حُورٌ ; exercice 7"
+        },
+        {
+          "ar": "حُورٌ",
+          "fr": "houris",
+          "cat": "pluriel",
+          "note": "singulier : حَوْراءُ ; schema « fu'l » ; imprime avec voyelles : حُور"
+        },
+        {
+          "ar": "عَيْناءُ",
+          "fr": "femme aux grands yeux",
+          "cat": "nom",
+          "note": "imprime avec voyelles : عَيْناءُ ; pluriel : عِينٌ ; exercice 7"
+        },
+        {
+          "ar": "عِينٌ",
+          "fr": "femmes aux grands yeux",
+          "cat": "pluriel",
+          "note": "singulier : عَيْناءُ ; schema « fi'l » ; imprime avec voyelles : عِين"
+        },
+        {
+          "ar": "عَوْراءُ",
+          "fr": "borgne (feminin)",
+          "cat": "adjectif",
+          "note": "exercice 7 ; imprime : عوراء (التي ذهبت إحدى عينيها) ; pluriel attendu : عُورٌ (reponse de moi)"
+        },
+        {
+          "ar": "بَيْضاءُ",
+          "fr": "blanche",
+          "cat": "adjectif",
+          "note": "exercice 7 ; pluriel attendu : بِيضٌ (reponse de moi)"
+        },
+        {
+          "ar": "عَنْقاءُ",
+          "fr": "au long cou (feminin)",
+          "cat": "adjectif",
+          "note": "exercice 7 ; imprime : عنقاء (طويل العنق) ; pluriel attendu : عُنْقٌ (reponse de moi)"
+        },
+        {
+          "ar": "هَيْماءُ",
+          "fr": "chamelle atteinte d'une maladie de la soif",
+          "cat": "nom",
+          "note": "exercice 7 ; imprime : هيماء (الناقة يصيبها داء فلا تُروى من الماء) ; pluriel attendu : هِيمٌ (reponse de moi) ; graphie imprimee : هيهاء (probablement coquille)"
+        },
+        {
+          "ar": "زَرْقاءُ",
+          "fr": "bleue (feminin)",
+          "cat": "adjectif",
+          "note": "exercice 7 ; pluriel attendu : زُرْقٌ (reponse de moi)"
+        },
+        {
+          "ar": "رِسالَةٌ",
+          "fr": "lettre, message",
+          "cat": "nom",
+          "note": "exercice 8 ; pluriel : رَسائِلُ (reponse de moi)"
+        },
+        {
+          "ar": "سَحابَةٌ",
+          "fr": "nuage",
+          "cat": "nom",
+          "note": "exercice 8 ; pluriel : سَحائِبُ (reponse de moi)"
+        },
+        {
+          "ar": "عَجُوزٌ",
+          "fr": "vieille femme",
+          "cat": "nom",
+          "note": "exercice 8 ; pluriel : عَجائِزُ (reponse de moi)"
+        },
+        {
+          "ar": "صَحِيفَةٌ",
+          "fr": "feuille, journal",
+          "cat": "nom",
+          "note": "exercice 8 ; pluriel : صَحائِفُ (reponse de moi)"
+        },
+        {
+          "ar": "حَمامَةٌ",
+          "fr": "pigeon, colombe",
+          "cat": "nom",
+          "note": "exercice 8 ; pluriel : حَمائِمُ (reponse de moi)"
+        },
+        {
+          "ar": "ذَبِيحَةٌ",
+          "fr": "bete egorgee",
+          "cat": "nom",
+          "note": "exercice 8 ; pluriel : ذَبائِحُ (reponse de moi)"
+        },
+        {
+          "ar": "مَنارَةٌ",
+          "fr": "minaret, phare",
+          "cat": "nom",
+          "note": "exercice 8 ; pluriel : مَنائِرُ (reponse de moi)"
+        },
+        {
+          "ar": "مَعِيشَةٌ",
+          "fr": "moyen de vivre",
+          "cat": "nom",
+          "note": "exercice 8 ; pluriel : مَعايِشُ (reponse de moi)"
+        },
+        {
+          "ar": "لَطِيفَةٌ",
+          "fr": "bonne trouvaille, subtilite",
+          "cat": "nom",
+          "note": "exercice 8 ; pluriel : لَطائِفُ (reponse de moi)"
+        },
+        {
+          "ar": "غِطاءٌ",
+          "fr": "couvercle, couverture",
+          "cat": "nom",
+          "note": "exercice 9 ; pluriel : أَغْطِيَةٌ (reponse de moi)"
+        },
+        {
+          "ar": "طَعامٌ",
+          "fr": "nourriture",
+          "cat": "nom",
+          "note": "exercice 9 ; pluriel : أَطْعِمَةٌ (reponse de moi)"
+        },
+        {
+          "ar": "عَمُودٌ",
+          "fr": "colonne",
+          "cat": "nom",
+          "note": "exercice 9 ; pluriel : أَعْمِدَةٌ (reponse de moi) ; autre pluriel d'usage : عُمُدٌ"
+        },
+        {
+          "ar": "غِذاءٌ",
+          "fr": "aliment",
+          "cat": "nom",
+          "note": "exercice 9 ; pluriel : أَغْذِيَةٌ (reponse de moi)"
+        },
+        {
+          "ar": "إِناءٌ",
+          "fr": "recipient",
+          "cat": "nom",
+          "note": "exercice 9 ; pluriel : أَوانٍ ou آنِيَةٌ (reponse de moi) ; ce schema « af'ila » n'est pas regulier pour ce mot"
+        },
+        {
+          "ar": "بِناءٌ",
+          "fr": "construction",
+          "cat": "nom",
+          "note": "exercice 9 ; pluriel : أَبْنِيَةٌ (reponse de moi)"
+        },
+        {
+          "ar": "الشَّجَرَةُ",
+          "fr": "l'arbre",
+          "cat": "nom",
+          "note": "exercice 10 : « lam muzahlaqa »"
+        },
+        {
+          "ar": "اللّامُ المُزَحْلَقَةُ",
+          "fr": "la « lam » glissee (lam d'insistance apres inna)",
+          "cat": "expression",
+          "note": "imprime avec voyelles : المُزَحْلَقَة"
+        },
+        {
+          "ar": "المُؤَخَّرُ",
+          "fr": "le terme place en dernier",
+          "cat": "nom",
+          "note": "imprime : اسم إنّ المؤخّر ; terme de grammaire"
+        },
+        {
+          "ar": "التَّوْكِيدُ",
+          "fr": "l'insistance, l'emphase",
+          "cat": "nom",
+          "note": "imprime : وتفيد التوكيد"
+        },
+        {
+          "ar": "خَصْلَةٌ",
+          "fr": "qualite, trait de caractere",
+          "cat": "nom",
+          "note": "imprime : إنّ فيك لخصلةً حميدة"
+        },
+        {
+          "ar": "حَمِيدٌ",
+          "fr": "louable",
+          "cat": "adjectif",
+          "note": "imprime : حميدة"
+        },
+        {
+          "ar": "الحُسْنُ",
+          "fr": "la beaute",
+          "cat": "nom",
+          "note": "imprime avec voyelles : الحُسْنِ"
+        },
+        {
+          "ar": "لِلتَّعْلِيلِ",
+          "fr": "pour la cause",
+          "cat": "expression",
+          "note": "imprime : « من » هنا للتعليل"
+        },
+        {
+          "ar": "لِبَيانِ الجِنْسِ",
+          "fr": "pour preciser le genre",
+          "cat": "expression",
+          "note": "imprime : لبيان الجنس"
+        },
+        {
+          "ar": "مادَّةُ اللَّبِنَةِ",
+          "fr": "la matiere de la brique",
+          "cat": "expression",
+          "note": "imprime : مادّة اللبنة"
+        },
+        {
+          "ar": "سُوءٌ",
+          "fr": "mal, mauvais etat",
+          "cat": "nom",
+          "note": "imprime : بسبب سوء أو مرض"
+        },
+        {
+          "ar": "مَرَضٌ",
+          "fr": "maladie",
+          "cat": "nom"
+        },
+        {
+          "ar": "اِشْتَقَّ",
+          "fr": "derive",
+          "cat": "consigne",
+          "note": "imprime : اشتق من مادة (ج ن ن) الصيغة المناسبة"
+        },
+        {
+          "ar": "مادَّةٌ",
+          "fr": "racine, matiere",
+          "cat": "nom"
+        },
+        {
+          "ar": "مُسْتَرْشِداً بِها",
+          "fr": "en te guidant sur",
+          "cat": "expression",
+          "note": "imprime : مسترشداً بها بين القوسين"
+        },
+        {
+          "ar": "اِكْتُبْ",
+          "fr": "ecris",
+          "cat": "consigne",
+          "note": "imprime : اكتب عبارات القائمة (ب) أمام ما يناسبها"
+        },
+        {
+          "ar": "القائِمَةُ",
+          "fr": "la liste",
+          "cat": "nom",
+          "note": "imprime : القائمة (أ), (ب)"
+        },
+        {
+          "ar": "حَوِّلْ",
+          "fr": "transforme",
+          "cat": "consigne",
+          "note": "imprime : حوّل ما تحته خط في الجملة الأولى إلى المفرد"
+        },
+        {
+          "ar": "غَيِّرْ",
+          "fr": "change",
+          "cat": "consigne",
+          "note": "imprime : وغيّر ما يجب تغييره"
+        },
+        {
+          "ar": "هاتِ مُفْرَدَ",
+          "fr": "donne le singulier de",
+          "cat": "consigne",
+          "note": "imprime : هات مفرد الكلمات الآتية"
+        },
+        {
+          "ar": "اِجْمَعْ",
+          "fr": "mets au pluriel",
+          "cat": "consigne",
+          "note": "imprime : اجمع الكلمات الآتية هذا الجمع"
+        },
+        {
+          "ar": "اُضْبُطْهُ بِالشَّكْلِ",
+          "fr": "vocalise-le completement",
+          "cat": "consigne",
+          "note": "imprime : واضبطه بالشكل ضبطاً كاملاً"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "vrai/faux (6 phrases) sur le contenu du texte (pdf p. 24)",
+          "items": 6
+        },
+        {
+          "n": 2,
+          "type": "repondre par des phrases completes a 5 questions de comprehension (pdf p. 25)",
+          "items": 5
+        },
+        {
+          "n": 3,
+          "type": "apparier 7 elements de la liste (أ) avec 7 elements de la liste (ب) (pdf p. 25)",
+          "items": 7
+        },
+        {
+          "n": 4,
+          "type": "deriver, de la racine ج-ن-ن, la forme voulue pour completer 6 phrases a l'aide d'indices entre parentheses (pdf p. 26)",
+          "items": 6
+        },
+        {
+          "n": 5,
+          "type": "transformer 2 phrases : passer d'un pluriel au singulier et inversement pour les mots soulignes, en changeant ce qui doit l'etre (pdf p. 26)",
+          "items": 2
+        },
+        {
+          "n": 6,
+          "type": "donner le singulier de 6 pluriels (pdf p. 27)",
+          "items": 6
+        },
+        {
+          "n": 7,
+          "type": "pluriel de schema « فُعْل » (modele : حَوْراء -> حُور ; عَيْناء -> عِين) pour 5 mots, avec vocalisation complete (pdf p. 27)",
+          "items": 5
+        },
+        {
+          "n": 8,
+          "type": "pluriel de schema « فَعائِل » (modele : بِطانَة -> بَطائِن) pour 9 mots (pdf p. 27-28)",
+          "items": 9
+        },
+        {
+          "n": 9,
+          "type": "pluriel de schema « أَفْعِلَة » (modele : لِباس -> أَلْبِسَة) pour 6 mots (pdf p. 28)",
+          "items": 6
+        },
+        {
+          "n": 10,
+          "type": "« lam muzahlaqa » : observer le modele « إن في الجنة لشجرة » puis composer 3 phrases (pdf p. 28)",
+          "items": 3
+        },
+        {
+          "n": 11,
+          "type": "note sur « من » (cause et precision de genre), avec un exemple de chacun ; aucune consigne a executer (pdf p. 28)",
+          "items": 0
+        }
+      ],
+      "a_verifier": [
+        "pdf p. 21 : la citation coranique en caracteres ornementaux (avec sa reference de sourate) n'est pas recopiee",
+        "pdf p. 21-22 : un renvoi de note de bas de page (asterisque souligne) suit 'مئة عام' ; le texte de la note n'est pas visible sur les pages lues ; a rechercher",
+        "pdf p. 22 : la lecon decrit des realites religieuses (Paradis) a partir de textes de la tradition ; resume sans commentaire ; aucun texte recopie",
+        "pdf p. 24 : le glossaire est coupe en trois pages (pdf p. 22 : 8 entrees ; pdf p. 23 : 15 ; pdf p. 24 : 6) ; 29 entrees au total, dont 'ذَفِر' avec trois formes (ذَفِر, أَذْفَر, ذَفْراء) et un pluriel (ذُفْر)",
+        "pdf p. 24 : exercice 1 : les 6 phrases ne sont pas recopiees ; reponses non imprimees",
+        "pdf p. 25 : exercice 3 : les deux listes ne sont pas recopiees ; l'appariement attendu est evident par le contenu ; reponse de moi, non imprimee",
+        "NOTE (reponses de moi ; seront marquees comme telles) : pdf p. 26 : exercice 4 : chaque phrase fournit un indice entre parentheses ; mes reponses (جِنّ, مَجْنُون, جَنَّ, مِجَنّ, جَنان, جَنِين) correspondent aux indices lus ; non imprimees ; a confirmer",
+        "VERIFIE AU ZOOM : pdf p. 27 a 200 dpi : imprime « هيماء (الناقة يصيبها داء فلا تُروى من الماء) » : pas de ha en trop ; هَيْماءُ confirme (voyelles de moi)",
+        "VERIFIE AU ZOOM : pdf pp. 27-28 a 200 dpi : 10 mots (أ-ي) : رسالة، سحابة، عجوز، صحيفة، حمامة، ذبيحة، منارة، معيشة، لطيفة (etiquettes أ ب ج د هـ و ز ح ي ; le ط est saute dans la numerotation) ; modele بِطانَة → بَطائِن",
+        "VERIFIE AU ZOOM : pdf p. 28 a 200 dpi : exercice 11 = explication de « مِنْ » causale (« من الحُسْن ») puis « مِنْ » de precision de genre (« لبنة من ذهب ») ; pas de consigne d'execution imprimee sur la page : exercice d'observation",
+        "pdf p. 28 : la lecon 3 se termine avec l'exercice 11 sur pdf p. 28 ; la lecon 4 commence au haut de pdf p. 29",
+        "texte non voyelle ; voyelles ajoutees par moi pour les mots non imprimes avec voyelles ; formes de pluriel et reponses d'exercices sont mes reponses attendues (non imprimees)"
+      ]
+    }
+  ]
+}

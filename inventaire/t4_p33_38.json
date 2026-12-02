@@ -1,0 +1,586 @@
+{
+  "_description": "Tome 4, pdf 33-38 : lecon 6. Numeros pdf. Dialogue resume ; versets et hadiths non recopies ; seuls les mots sont releves.",
+  "fiches": [
+    {
+      "id": "T4-L6",
+      "livre": "T4",
+      "unite": "6",
+      "titre_ar": "الدَّرْسُ السّادِسُ",
+      "titre_fr": "Lecon 6 : une proposition ; la forme ifta'ala ; idha de surprise ; zanna",
+      "pages_pdf": [
+        33,
+        38
+      ],
+      "forme": "dialogue de classe (pdf 33) ; exercices et regles (pdf 34-38)",
+      "notions": [
+        "resume : Hamid propose de passer de la classe devenue tres encombree a la grande classe vide du deuxieme etage ; le professeur trouve l'idee juste et en parlera au directeur ; Mustafa recite Al-Hujurat 12 ; l'examen approche (« nous le croyions loin, et le voila proche ») ; les cours finissent vers le milieu du mois ; des examinateurs exterieurs participeront a l'examen oral ; celui qui s'est inscrit deux mois avant l'examen a le droit de s'y presenter ; Hamid doit s'absenter pour aller a Djeddah ; avec la permission du directeur, le professeur lui demande d'acheter deux exemplaires du « Lisan al-'Arab » dans une librairie au carrefour du quartier des librairies",
+        "la forme « افْتَعَلَ » (hamza avant la premiere radicale et ta apres elle) : inaccompli « يفتعل », imperatif « افتعل », nom d'agent « مفتعل », nom d'action « افتعال » (اتقاء, a l'origine اتقاي)",
+        "assimilations : si la premiere radicale est د ، ذ ، ز, le ta devient د (زحم → ازدحم) ; si elle est ص ، ض ، ط ، ظ, le ta devient ط (صبر → اصطبر) ; si elle est و, le waw devient ت (وقى → اتّقى) ; « اتّخذ » vient de « أخذ » (a l'origine « ائتخذ », le hamza assimile au ta)",
+        "sens de « افتعل » : notamment l'effet subi (رفعت الصوت فارتفع) ; « أ + افتعل = أفتعل » (le hamza de liaison tombe)",
+        "« إذا » de surprise (« إذا الفجائية ») : exprime un evenement inattendu ; elle entre sur la phrase nominale, permet de commencer par un indefini et ne vient jamais en tete de phrase",
+        "« ظنّ » regit deux complements qui sont a l'origine sujet et predicat ; avec « أنّ » ou « أنْ », le nom d'action interprete remplace les deux complements",
+        "« دخلته » sans « في » si l'on entre dans un lieu ; « دخلت فيه » s'il ne s'agit pas d'un lieu (l'islam, l'examen)",
+        "formes intensives du nom d'agent (« صيغ المبالغة ») : فعّال (توّاب : qui accueille souvent le repentir), فعيل (رحيم), فعول (غفور), فَعِل (حذر), مِفْعال (معطاء)"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "اقْتِراحٌ",
+          "fr": "proposition",
+          "cat": "nom",
+          "note": "imprime : إن لدي اقتراحا"
+        },
+        {
+          "ar": "التَّعْمِيمُ",
+          "fr": "la circulaire",
+          "cat": "nom",
+          "note": "imprime : حتى أطلع على هذا التعميم"
+        },
+        {
+          "ar": "مُكْتَظٌّ",
+          "fr": "bonde, encombre",
+          "cat": "adjectif",
+          "note": "imprime : أصبح مكتظا جدا"
+        },
+        {
+          "ar": "انْتَقَلَ",
+          "fr": "il a demenage, s'est deplace",
+          "cat": "verbe",
+          "note": "imprime : أن ننتقل إلى الفصل الواسع"
+        },
+        {
+          "ar": "واسِعٌ",
+          "fr": "vaste",
+          "cat": "adjectif",
+          "note": "imprime"
+        },
+        {
+          "ar": "الطّابِقُ",
+          "fr": "l'etage",
+          "cat": "nom",
+          "note": "imprime : في الطابق الثاني"
+        },
+        {
+          "ar": "خالٍ",
+          "fr": "vide",
+          "cat": "adjectif",
+          "note": "imprime : فإنه خال الآن"
+        },
+        {
+          "ar": "رَأْيٌ سَدِيدٌ",
+          "fr": "un avis juste",
+          "cat": "expression",
+          "note": "imprime"
+        },
+        {
+          "ar": "اجْتَنَبَ",
+          "fr": "il a evite",
+          "cat": "verbe",
+          "note": "exercice 12 ; verset cite (non recopie)"
+        },
+        {
+          "ar": "اغْتابَ",
+          "fr": "il a medit (de quelqu'un en son absence)",
+          "cat": "verbe",
+          "note": "exercice 12 ; verset cite"
+        },
+        {
+          "ar": "الغِيبَةُ",
+          "fr": "la medisance",
+          "cat": "nom",
+          "note": "question 3 : بماذا شبه الله تعالى الغيبة ؟"
+        },
+        {
+          "ar": "تَوّابٌ",
+          "fr": "qui accueille souvent le repentir",
+          "cat": "adjectif",
+          "note": "imprime : أي الذي يتوب على عباده كثيرا ، وهو على وزن فعال"
+        },
+        {
+          "ar": "اكْتَفَى بِ",
+          "fr": "il s'est contente de",
+          "cat": "verbe",
+          "note": "imprime : نكتفي بهذا الدرس"
+        },
+        {
+          "ar": "اقْتَرَبَ",
+          "fr": "il s'est approche",
+          "cat": "verbe",
+          "note": "imprime : فقد اقترب الامتحان"
+        },
+        {
+          "ar": "إِذا الفُجائِيَّةُ",
+          "fr": "le « idha » de surprise",
+          "cat": "expression",
+          "note": "imprime : فإذا هو قريب"
+        },
+        {
+          "ar": "انْتَهَى",
+          "fr": "il s'est termine",
+          "cat": "verbe",
+          "note": "imprime : متى تنتهي الدراسة ؟"
+        },
+        {
+          "ar": "مُمْتَحِنٌ",
+          "fr": "examinateur",
+          "cat": "nom",
+          "note": "imprime : ممتحنون من خارج المعهد"
+        },
+        {
+          "ar": "اشْتَرَكَ",
+          "fr": "il a participe",
+          "cat": "verbe",
+          "note": "imprime : سيشترك في الاختبار الشفوي"
+        },
+        {
+          "ar": "شَفَوِيٌّ",
+          "fr": "oral",
+          "cat": "adjectif",
+          "note": "imprime : الاختبار الشفوي"
+        },
+        {
+          "ar": "حَقٌّ لِ",
+          "fr": "il revient de droit a",
+          "cat": "expression",
+          "note": "imprime : أيحق لي أن أدخل في الامتحان ؟"
+        },
+        {
+          "ar": "الْتَحَقَ بِ",
+          "fr": "il a rejoint, s'est inscrit",
+          "cat": "verbe",
+          "note": "imprime : فقد التحقت متأخرا"
+        },
+        {
+          "ar": "جُدَّةُ",
+          "fr": "Djeddah",
+          "cat": "nom propre",
+          "note": "imprime : فإني مسافر إلى جدة"
+        },
+        {
+          "ar": "السَّماحُ",
+          "fr": "la permission ; l'indulgence",
+          "cat": "nom",
+          "note": "imprime : فأرجو السماح"
+        },
+        {
+          "ar": "أَلابُدَّ مِنْ",
+          "fr": "est-il indispensable de",
+          "cat": "expression",
+          "note": "imprime : ألابد من هذا السفر ؟"
+        },
+        {
+          "ar": "مُضْطَرٌّ إِلَى",
+          "fr": "oblige de",
+          "cat": "expression",
+          "note": "imprime : والله إني لمضطر إلى ذلك"
+        },
+        {
+          "ar": "لا بَأْسَ",
+          "fr": "pas de probleme",
+          "cat": "expression",
+          "note": "imprime : لا بأس بعد إذن المدير"
+        },
+        {
+          "ar": "إِذْنٌ",
+          "fr": "permission",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "مَرَّ بِ",
+          "fr": "il est passe par",
+          "cat": "verbe",
+          "note": "imprime : وإذا مررت بمكتبة"
+        },
+        {
+          "ar": "نُسْخَةٌ",
+          "fr": "exemplaire",
+          "cat": "nom",
+          "note": "imprime : نسختين"
+        },
+        {
+          "ar": "لِسانُ العَرَبِ",
+          "fr": "« Lisan al-'Arab » (dictionnaire)",
+          "cat": "nom propre",
+          "note": "imprime"
+        },
+        {
+          "ar": "مُفْتَرَقُ الطُّرُقِ",
+          "fr": "le carrefour",
+          "cat": "expression",
+          "note": "imprime : على مفترق الطرق"
+        },
+        {
+          "ar": "حَيٌّ",
+          "fr": "quartier",
+          "cat": "nom",
+          "note": "imprime : في حي المكتبات"
+        },
+        {
+          "ar": "ارْتَفَعَ",
+          "fr": "il s'est eleve",
+          "cat": "verbe",
+          "note": "imprime : رفعت الصوت فارتفع"
+        },
+        {
+          "ar": "اشْتَرَى",
+          "fr": "il a achete",
+          "cat": "verbe",
+          "note": "imprime : فاشتر لي نسختين"
+        },
+        {
+          "ar": "امْتَحَنَ",
+          "fr": "il a examine",
+          "cat": "verbe",
+          "note": "exercice 3"
+        },
+        {
+          "ar": "اجْتَمَعَ",
+          "fr": "il s'est reuni",
+          "cat": "verbe",
+          "note": "exercice 3"
+        },
+        {
+          "ar": "اتَّقَى",
+          "fr": "il a craint (Dieu), s'est premuni",
+          "cat": "verbe",
+          "note": "exercice 3 : masdar اتقاء (a l'origine اتقاي) ; de وقى"
+        },
+        {
+          "ar": "اخْتارَ",
+          "fr": "il a choisi",
+          "cat": "verbe",
+          "note": "exercice 3 : nom d'agent مختار ; masdar اختيار"
+        },
+        {
+          "ar": "ازْدَحَمَ",
+          "fr": "il y a eu foule",
+          "cat": "verbe",
+          "note": "imprime : زحم ، ازدحم"
+        },
+        {
+          "ar": "اصْطَبَرَ",
+          "fr": "il a patiente",
+          "cat": "verbe",
+          "note": "imprime : صبر ، اصطبر"
+        },
+        {
+          "ar": "اتَّصَلَ بِ",
+          "fr": "il a contacte",
+          "cat": "verbe",
+          "note": "imprime : اتصلت بأبي هاتفيا"
+        },
+        {
+          "ar": "هاتِفِيّاً",
+          "fr": "par telephone",
+          "cat": "adverbe",
+          "note": "imprime"
+        },
+        {
+          "ar": "مَوْعِدٌ",
+          "fr": "date, rendez-vous",
+          "cat": "nom",
+          "note": "imprime : بموعد سفري"
+        },
+        {
+          "ar": "انْتَشَرَ",
+          "fr": "il s'est repandu",
+          "cat": "verbe",
+          "note": "exercice 7"
+        },
+        {
+          "ar": "انْتَصَرَ",
+          "fr": "il a vaincu",
+          "cat": "verbe",
+          "note": "exercice 7"
+        },
+        {
+          "ar": "مَلَأَ",
+          "fr": "il a rempli",
+          "cat": "verbe",
+          "note": "exercice 8"
+        },
+        {
+          "ar": "امْتَلَأَ",
+          "fr": "il s'est rempli",
+          "cat": "verbe",
+          "note": "verset cite (non recopie)"
+        },
+        {
+          "ar": "اسْتَمَعَ إِلَى",
+          "fr": "il a ecoute",
+          "cat": "verbe",
+          "note": "imprime : أستمع إلى تلاوة القرآن من الإذاعة"
+        },
+        {
+          "ar": "الإِذاعَةُ",
+          "fr": "la radio",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "المُذِيعُ",
+          "fr": "le presentateur",
+          "cat": "nom",
+          "note": "imprime : يقول المذيع"
+        },
+        {
+          "ar": "المُسْتَمِعُونَ",
+          "fr": "les auditeurs",
+          "cat": "pluriel",
+          "note": "imprime : أيها المستمعون الكرام"
+        },
+        {
+          "ar": "نَشْرَةُ الأَخْبارِ",
+          "fr": "le bulletin d'informations",
+          "cat": "expression",
+          "note": "imprime : إليكم نشرة الأخبار"
+        },
+        {
+          "ar": "المُلْتَزَمُ",
+          "fr": "le multazam (partie de la Ka'ba)",
+          "cat": "nom",
+          "note": "imprime : دعوت الله في الملتزم يوم اعتمرت"
+        },
+        {
+          "ar": "اعْتَمَرَ",
+          "fr": "il a fait la 'umra",
+          "cat": "verbe",
+          "note": "imprime"
+        },
+        {
+          "ar": "ابْتَسَمَ",
+          "fr": "il a souri",
+          "cat": "verbe",
+          "note": "imprime : ابتسم. لا تكن عابسا"
+        },
+        {
+          "ar": "عابِسٌ",
+          "fr": "renfrogne",
+          "cat": "adjectif",
+          "note": "imprime"
+        },
+        {
+          "ar": "اتَّجَهَ",
+          "fr": "il s'est tourne vers",
+          "cat": "verbe",
+          "note": "imprime : يتجه المسلمون في صلواتهم إلى الكعبة"
+        },
+        {
+          "ar": "المُشَرَّفَةُ",
+          "fr": "l'honoree (epithete de la Ka'ba)",
+          "cat": "adjectif",
+          "note": "imprime : الكعبة المشرفة"
+        },
+        {
+          "ar": "ادَّعَى",
+          "fr": "il a pretendu",
+          "cat": "verbe",
+          "note": "hadith cite (non recopie)"
+        },
+        {
+          "ar": "اتَّخَذَ",
+          "fr": "il a pris (pour)",
+          "cat": "verbe",
+          "note": "imprime : اتخذ (افتعل) من أخذ ; أصله ائتخذ"
+        },
+        {
+          "ar": "خَلِيلٌ",
+          "fr": "ami intime",
+          "cat": "nom",
+          "note": "exercice 11 (pluriel a donner)"
+        },
+        {
+          "ar": "سَبِيلٌ",
+          "fr": "chemin, voie",
+          "cat": "nom",
+          "note": "exercice 11"
+        },
+        {
+          "ar": "ثُعْبانٌ",
+          "fr": "serpent",
+          "cat": "nom",
+          "note": "exercice 11 ; exemple coranique"
+        },
+        {
+          "ar": "عَضَّ",
+          "fr": "il a mordu",
+          "cat": "verbe",
+          "note": "exercice 12"
+        },
+        {
+          "ar": "اصْطَفَى",
+          "fr": "il a elu, choisi",
+          "cat": "verbe",
+          "note": "exemple coranique (non recopie)"
+        },
+        {
+          "ar": "مُتَوَقَّعٌ",
+          "fr": "attendu, prevu",
+          "cat": "adjectif",
+          "note": "imprime : وتفيد وقوع أمر غير متوقع"
+        },
+        {
+          "ar": "حَيَّةٌ",
+          "fr": "serpent",
+          "cat": "nom",
+          "note": "imprime : فإذا حية على السرير"
+        },
+        {
+          "ar": "السَّرِيرُ",
+          "fr": "le lit",
+          "cat": "nom",
+          "note": "imprime"
+        },
+        {
+          "ar": "ظَنَّ",
+          "fr": "il a pense, suppose",
+          "cat": "verbe",
+          "note": "imprime : تنصب (ظن) مفعولين أصلهما مبتدأ وخبر"
+        },
+        {
+          "ar": "راسِبٌ",
+          "fr": "qui a echoue (a l'examen)",
+          "cat": "adjectif",
+          "note": "exercice 10 : هم راسبون"
+        },
+        {
+          "ar": "رَسَبَ",
+          "fr": "il a echoue",
+          "cat": "verbe",
+          "note": "imprime : ما ظننت أن يرسب أحمد"
+        },
+        {
+          "ar": "المَصْدَرِيَّةُ",
+          "fr": "(particule) qui forme un nom d'action",
+          "cat": "adjectif",
+          "note": "imprime : (أنّ) و(أن) المصدريتين"
+        },
+        {
+          "ar": "سَدَّ مَسَدَّ",
+          "fr": "il a tenu lieu de",
+          "cat": "expression",
+          "note": "imprime : ويسد مسد المفعولين"
+        },
+        {
+          "ar": "فاقِرَةٌ",
+          "fr": "calamite",
+          "cat": "nom",
+          "note": "exemple coranique (non recopie)"
+        },
+        {
+          "ar": "أَفْواجٌ",
+          "fr": "groupes, foules",
+          "cat": "pluriel",
+          "note": "exemple coranique (non recopie) ; singulier : فَوْجٌ"
+        },
+        {
+          "ar": "صِيَغُ المُبالَغَةِ",
+          "fr": "les formes intensives",
+          "cat": "expression",
+          "note": "imprime : وهو من صيغ مبالغة اسم الفاعل"
+        },
+        {
+          "ar": "غَفُورٌ",
+          "fr": "qui pardonne beaucoup",
+          "cat": "adjectif",
+          "note": "imprime : فعول ، نحو : غفور"
+        },
+        {
+          "ar": "حَذِرٌ",
+          "fr": "tres prudent",
+          "cat": "adjectif",
+          "note": "imprime : فعل ، نحو : حذر"
+        },
+        {
+          "ar": "مِعْطاءٌ",
+          "fr": "tres genereux",
+          "cat": "adjectif",
+          "note": "imprime : مفعال ، نحو : معطاء"
+        },
+        {
+          "ar": "عَبَسَ",
+          "fr": "il s'est renfrogne",
+          "cat": "verbe",
+          "note": "exercice 13"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "questions sur le texte (pdf p. 34)",
+          "items": 3
+        },
+        {
+          "n": 2,
+          "type": "relever les verbes de forme افتعل dans la lecon (pdf p. 34)",
+          "items": 1
+        },
+        {
+          "n": 3,
+          "type": "inaccompli, imperatif, nom d'agent et nom d'action de 5 verbes (pdf p. 34)",
+          "items": 5
+        },
+        {
+          "n": 4,
+          "type": "passer a افتعل des verbes a premiere radicale د ذ ز (pdf p. 34)",
+          "items": 3
+        },
+        {
+          "n": 5,
+          "type": "passer a افتعل des verbes a premiere radicale ص ض ط ظ (pdf p. 34-35)",
+          "items": 4
+        },
+        {
+          "n": 6,
+          "type": "passer a افتعل des verbes a waw initial (pdf p. 35)",
+          "items": 3
+        },
+        {
+          "n": 7,
+          "type": "donner l'origine et la forme de 5 verbes (pdf p. 35)",
+          "items": 5
+        },
+        {
+          "n": 8,
+          "type": "completer avec l'effet subi : « رفعت الصوت فارتفع » (pdf p. 35)",
+          "items": 2
+        },
+        {
+          "n": 9,
+          "type": "identifier accompli, inaccompli, imperatif et derives de forme افتعل dans 11 exemples (pdf p. 35-36)",
+          "items": 11
+        },
+        {
+          "n": 10,
+          "type": "introduire « ظن » dans 10 phrases (pdf p. 36-37)",
+          "items": 10
+        },
+        {
+          "n": 11,
+          "type": "introduire « أنّ » puis « ظن » dans les phrases de l'exercice precedent (pdf p. 37)",
+          "items": 10
+        },
+        {
+          "n": 12,
+          "type": "pluriel de 3 noms (pdf p. 37)",
+          "items": 3
+        },
+        {
+          "n": 13,
+          "type": "inaccompli de 3 verbes (pdf p. 37)",
+          "items": 3
+        },
+        {
+          "n": 14,
+          "type": "former des noms intensifs : فعّال (6 verbes), فعيل (4 verbes), فعول (5 verbes) (pdf p. 37-38)",
+          "items": 15
+        }
+      ],
+      "a_verifier": [
+        "versets et hadith cites (Al-Hujurat 12, Qaf 30, Ta-Ha 132, At-Talaq 2-3, Al-Furqan 27-28, As-Saffat 153, Al-A'raf 107-108, Al-Kahf 36 et 35, Fussilat 22, Al-Qiyama 25, An-Nasr 2, Al-Fajr 29-30 ; hadith de Muslim) non recopies",
+        "VERIFIE AU ZOOM : pdf p. 33 a 200 dpi : le locuteur imprime est « وليـم » (William) : prenom confirme ; non releve comme mot",
+        "exercice 4 : les reponses (forme افتعل de زان ، ذكر ، دعا) ne sont pas imprimees : a generer par la regle dans l'application, pas de mot ajoute ici"
+      ]
+    }
+  ]
+}

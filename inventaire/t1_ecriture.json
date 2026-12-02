@@ -1,0 +1,994 @@
+{
+  "_description": "Inventaire du livre d'ecriture du tome 1 (63 pages PDF). Notes de travail internes. Les listes de mots d'entrainement (sans sens donne dans le livre) ne sont pas recopiees : seuls leurs comptes approximatifs et leur structure sont releves. Les mots a sens sont releves avec nos propres traductions.",
+  "precision_comptes": "approximatif (signe ~) pour les listes de mots d'entrainement et de discrimination",
+  "fiches": [
+    {
+      "id": "T1-ECR-L1",
+      "livre": "T1 ecriture",
+      "unite": "-",
+      "titre_ar": "تدريبات ما قبل الكتابة",
+      "titre_fr": "Exercices preparatoires a l'ecriture",
+      "pages_pdf": [
+        5,
+        7
+      ],
+      "forme": "copie de traits et de formes guidee par des fleches (de droite a gauche)",
+      "notions": [
+        "sens de l'ecriture : de droite a gauche",
+        "gestes de base : traits horizontaux, courbes, crochets",
+        "formes de depart de ~12 lettres (ا ل ك ف ق و م ن ط ص س د ه) suivies de leur trace par fleche"
+      ],
+      "vocabulaire": [],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "copier des formes de base de droite a gauche, 3 puis 5 fois par ligne (~8 formes)",
+          "items": 8
+        },
+        {
+          "n": 2,
+          "type": "ecrire les formes de lettres en suivant le sens de la fleche (~12 lettres)",
+          "items": 12
+        }
+      ],
+      "a_verifier": [
+        "nombre exact de formes dans les exercices 1 et 2 (comptes ~)"
+      ]
+    },
+    {
+      "id": "T1-ECR-L2",
+      "livre": "T1 ecriture",
+      "unite": "-",
+      "titre_ar": "حروف المد",
+      "titre_fr": "Les lettres de prolongation (voyelles longues)",
+      "pages_pdf": [
+        8,
+        10
+      ],
+      "forme": "lecture de syllabes et mots + 1 exercice",
+      "notions": [
+        "voyelle longue a (ا) apres د ذ ر ز ب ت ج س ش ن م ف",
+        "voyelle longue ou (و)",
+        "voyelle longue i (ي)",
+        "lecture de syllabes puis de mots courts sans voyelles breves"
+      ],
+      "vocabulaire": [],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "lire syllabes et mots avec ا (~24 elements)",
+          "items": 24
+        },
+        {
+          "n": 2,
+          "type": "lire syllabes et mots avec و (~18 elements) puis ي (~18 elements)",
+          "items": 36
+        },
+        {
+          "n": 3,
+          "type": "lire puis ecrire la lettre manquante (9 mots a trous)",
+          "items": 9
+        }
+      ],
+      "a_verifier": []
+    },
+    {
+      "id": "T1-ECR-L3",
+      "livre": "T1 ecriture",
+      "unite": "-",
+      "titre_ar": "ب ت ث",
+      "titre_fr": "Les lettres ba, ta, tha ; voyelles breves et soukoun ; chiffres 1 a 6",
+      "pages_pdf": [
+        11,
+        18
+      ],
+      "forme": "ecouter-repeter-ecrire + 2 exercices + discriminations + chiffres",
+      "notions": [
+        "formes des trois lettres en position initiale, mediane, finale, isolee",
+        "ecouter, repeter, ecrire des mots contenant chaque lettre (~12 mots par lettre)",
+        "les trois voyelles breves (fatha, damma, kasra) et le soukoun avec ces lettres",
+        "distinguer voyelles longues et breves (~18 paires)",
+        "chiffres arabes 1 a 6 et leur nom ecrit",
+        "relier des lettres pour former des mots"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "وَاحِدٌ",
+          "fr": "un",
+          "cat": "nombre",
+          "note": "chiffre ١"
+        },
+        {
+          "ar": "اثْنانِ",
+          "fr": "deux",
+          "cat": "nombre",
+          "note": "chiffre ٢"
+        },
+        {
+          "ar": "ثَلاثَةٌ",
+          "fr": "trois",
+          "cat": "nombre",
+          "note": "chiffre ٣"
+        },
+        {
+          "ar": "أَرْبَعَةٌ",
+          "fr": "quatre",
+          "cat": "nombre",
+          "note": "chiffre ٤"
+        },
+        {
+          "ar": "خَمْسَةٌ",
+          "fr": "cinq",
+          "cat": "nombre",
+          "note": "chiffre ٥"
+        },
+        {
+          "ar": "سِتَّةٌ",
+          "fr": "six",
+          "cat": "nombre",
+          "note": "chiffre ٦"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "ecrire la lettre manquante dans des mots (~12 mots)",
+          "items": 12
+        },
+        {
+          "n": 2,
+          "type": "ecouter, repeter, ecrire (~16 mots avec les trois lettres)",
+          "items": 16
+        },
+        {
+          "n": 3,
+          "type": "ecrire la lettre manquante, 2e serie (~8 mots)",
+          "items": 8
+        },
+        {
+          "n": 4,
+          "type": "souligner d'un trait les mots avec ب et de deux traits ceux avec ت (~12 mots)",
+          "items": 12
+        },
+        {
+          "n": 5,
+          "type": "lire et ecrire les nombres de 1 a 6",
+          "items": 6
+        },
+        {
+          "n": 6,
+          "type": "discriminer voyelles longues et breves (~18 paires)",
+          "items": 18
+        },
+        {
+          "n": 7,
+          "type": "relier des lettres pour former des mots (~8 mots)",
+          "items": 8
+        }
+      ],
+      "a_verifier": [
+        "decoupage exact des exercices numerotes sur les pages 13 a 17"
+      ]
+    },
+    {
+      "id": "T1-ECR-L4",
+      "livre": "T1 ecriture",
+      "unite": "-",
+      "titre_ar": "ج ح خ",
+      "titre_fr": "Les lettres jim, ha, kha ; le tanwin",
+      "pages_pdf": [
+        18,
+        23
+      ],
+      "forme": "ecouter-repeter-ecrire + 3 exercices + discrimination + tanwin",
+      "notions": [
+        "formes des trois lettres selon leur position",
+        "ecouter, repeter, ecrire (~28 mots)",
+        "discrimination ج / ح / خ avec voyelles breves et longues (~24 paires)",
+        "le tanwin : trois formes (ٌ ٍ ً) ecoutees puis ecrites (~18 mots)",
+        "comparer un meme mot aux trois cas (~9 triplets)",
+        "mettre un groupe de mots au tanwin damma, un autre au fatha, un autre au kasra"
+      ],
+      "vocabulaire": [],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "lire puis ecrire la lettre manquante, y compris prenoms et expressions (~12 items)",
+          "items": 12
+        },
+        {
+          "n": 2,
+          "type": "marquer (صح) le mot qui contient la lettre indiquee (~11 items)",
+          "items": 11
+        },
+        {
+          "n": 3,
+          "type": "relier des lettres pour former des mots (5 mots)",
+          "items": 5
+        },
+        {
+          "n": 4,
+          "type": "mettre un groupe de mots au tanwin (a : damma ; b : fatha ; c : kasra) (~12 mots)",
+          "items": 12
+        }
+      ],
+      "a_verifier": [
+        "chevauchement entre drill 3 et le debut de la section tanwin"
+      ]
+    },
+    {
+      "id": "T1-ECR-L5",
+      "livre": "T1 ecriture",
+      "unite": "-",
+      "titre_ar": "د ذ",
+      "titre_fr": "Les lettres dal et dhal ; la chadda",
+      "pages_pdf": [
+        24,
+        27
+      ],
+      "forme": "ecouter-repeter-ecrire + 2 exercices + chadda",
+      "notions": [
+        "formes de د et ذ (lettres qui ne se lient pas a gauche)",
+        "ecouter, repeter, ecrire (~36 mots)",
+        "la chadda (gemination) sur fatha, damma, kasra",
+        "comparer mots avec et sans chadda (~9 paires)",
+        "ecouter, repeter, ecrire des mots a chadda (~35 mots)"
+      ],
+      "vocabulaire": [],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "relier des lettres pour former des mots (8 mots)",
+          "items": 8
+        },
+        {
+          "n": 2,
+          "type": "lire et ecrire de courtes phrases (~10)",
+          "items": 10
+        }
+      ],
+      "a_verifier": []
+    },
+    {
+      "id": "T1-ECR-L6",
+      "livre": "T1 ecriture",
+      "unite": "-",
+      "titre_ar": "ر ز",
+      "titre_fr": "Les lettres ra et zay",
+      "pages_pdf": [
+        28,
+        30
+      ],
+      "forme": "ecouter-repeter-ecrire + 2 exercices + discriminations",
+      "notions": [
+        "formes de ر et ز",
+        "ecouter, repeter, ecrire (~35 mots)",
+        "discrimination ز / ذ (~10 paires)",
+        "discrimination ز / ج (~10 paires)",
+        "consigne de dictee (املاء) : l'enseignant dicte des mots du cours"
+      ],
+      "vocabulaire": [],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "souligner d'un trait les mots avec ذ et de deux traits ceux avec ز (~12 mots)",
+          "items": 12
+        },
+        {
+          "n": 2,
+          "type": "relier des lettres pour former des mots (8 mots)",
+          "items": 8
+        }
+      ],
+      "a_verifier": []
+    },
+    {
+      "id": "T1-ECR-L7",
+      "livre": "T1 ecriture",
+      "unite": "-",
+      "titre_ar": "س ش",
+      "titre_fr": "Les lettres sin et chin ; chiffres 5 a 10",
+      "pages_pdf": [
+        31,
+        33
+      ],
+      "forme": "ecouter-repeter-ecrire + 3 exercices + discrimination + chiffres + dictee",
+      "notions": [
+        "formes de س et ش",
+        "ecouter, repeter, ecrire (~24 mots)",
+        "discrimination س / ث (~12 paires)",
+        "chiffres 5 a 10 : lecture et ecriture",
+        "dictee de mots du cours"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "سَبْعَةٌ",
+          "fr": "sept",
+          "cat": "nombre",
+          "note": "chiffre 7"
+        },
+        {
+          "ar": "ثَمانِيَةٌ",
+          "fr": "huit",
+          "cat": "nombre",
+          "note": "chiffre 8"
+        },
+        {
+          "ar": "تِسْعَةٌ",
+          "fr": "neuf",
+          "cat": "nombre",
+          "note": "chiffre 9"
+        },
+        {
+          "ar": "عَشَرَةٌ",
+          "fr": "dix",
+          "cat": "nombre",
+          "note": "chiffre 10"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "souligner d'un trait les mots avec س et de deux traits ceux avec ث (~8 mots)",
+          "items": 8
+        },
+        {
+          "n": 2,
+          "type": "relier des lettres pour former des mots (6 mots)",
+          "items": 6
+        },
+        {
+          "n": 3,
+          "type": "lire et ecrire les nombres de 5 a 10",
+          "items": 6
+        },
+        {
+          "n": 4,
+          "type": "dictee (املاء) de mots du cours",
+          "items": 0
+        }
+      ],
+      "a_verifier": [
+        "les nombres 5 et 6 sont revus ici apres la lecon 3"
+      ]
+    },
+    {
+      "id": "T1-ECR-L8",
+      "livre": "T1 ecriture",
+      "unite": "-",
+      "titre_ar": "ص ض",
+      "titre_fr": "Les lettres sad et dad",
+      "pages_pdf": [
+        34,
+        37
+      ],
+      "forme": "ecouter-repeter-ecrire + 2 exercices + discriminations + dictee",
+      "notions": [
+        "formes de ص et ض",
+        "ecouter, repeter, ecrire (~24 mots)",
+        "discrimination س / ص (~14 paires)",
+        "discrimination ض / د (~14 paires)",
+        "lecture et ecriture de 4 phrases courtes (lieu, famille, priere, jeune)",
+        "dictee"
+      ],
+      "vocabulaire": [],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "lire et ecrire 4 phrases courtes",
+          "items": 4
+        },
+        {
+          "n": 2,
+          "type": "relier des lettres pour former des mots (10 mots)",
+          "items": 10
+        },
+        {
+          "n": 3,
+          "type": "dictee (املاء)",
+          "items": 0
+        }
+      ],
+      "a_verifier": []
+    },
+    {
+      "id": "T1-ECR-L9",
+      "livre": "T1 ecriture",
+      "unite": "-",
+      "titre_ar": "ط ظ",
+      "titre_fr": "Les lettres ta emphatique et dha",
+      "pages_pdf": [
+        38,
+        40
+      ],
+      "forme": "ecouter-repeter-ecrire + 3 exercices + discriminations",
+      "notions": [
+        "formes de ط et ظ",
+        "ecouter, repeter, ecrire (~24 mots)",
+        "discrimination ت / ط (~9 paires)",
+        "discrimination ز / ظ (~6 paires)",
+        "discrimination ض / ظ (~6 paires)"
+      ],
+      "vocabulaire": [],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "remettre des lettres en ordre pour former un mot deja vu (6 mots)",
+          "items": 6
+        },
+        {
+          "n": 2,
+          "type": "lire et ecrire 4 phrases",
+          "items": 4
+        },
+        {
+          "n": 3,
+          "type": "completer 4 phrases avec le mot qui convient",
+          "items": 4
+        }
+      ],
+      "a_verifier": [
+        "les discriminations ز/ظ (p. 39) et ض/ظ (p. 41) sont separees par les exercices"
+      ]
+    },
+    {
+      "id": "T1-ECR-L10",
+      "livre": "T1 ecriture",
+      "unite": "-",
+      "titre_ar": "ع غ",
+      "titre_fr": "Les lettres ayn et ghayn",
+      "pages_pdf": [
+        41,
+        44
+      ],
+      "forme": "ecouter-repeter-ecrire + 3 exercices + discrimination + dictee",
+      "notions": [
+        "formes de ع et غ",
+        "ecouter, repeter, ecrire (~24 mots)",
+        "discrimination خ / غ (~15 paires)",
+        "lire et ecrire expressions et phrases (~10)",
+        "dictee"
+      ],
+      "vocabulaire": [],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "former des mots commencant par ع ou غ a partir de lettres (4 mots)",
+          "items": 4
+        },
+        {
+          "n": 2,
+          "type": "classer des mots : ceux avec ع sur une ligne, ceux avec غ sur l'autre (~15 mots)",
+          "items": 15
+        },
+        {
+          "n": 3,
+          "type": "lire et ecrire des expressions et des phrases (~10)",
+          "items": 10
+        },
+        {
+          "n": 4,
+          "type": "dictee (املاء)",
+          "items": 0
+        }
+      ],
+      "a_verifier": []
+    },
+    {
+      "id": "T1-ECR-L11",
+      "livre": "T1 ecriture",
+      "unite": "-",
+      "titre_ar": "ف ق",
+      "titre_fr": "Les lettres fa et qaf ; l'article defini",
+      "pages_pdf": [
+        44,
+        47
+      ],
+      "forme": "ecouter-repeter-ecrire + 4 exercices (numerotes 1, 3, 4, 5) + article ال + dictee",
+      "notions": [
+        "formes de ف et ق",
+        "ecouter, repeter, ecrire (~24 mots)",
+        "l'article defini ال ajoute a un nom, avec changement de la voyelle finale",
+        "ajouter ال a des noms et le retirer d'autres noms",
+        "lire un court recit : se lever avant l'aube, ablutions, priere a la mosquee, lecture du Coran",
+        "repondre a 4 questions sur ce recit",
+        "dictee"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "الفَجْرُ",
+          "fr": "l'aube",
+          "cat": "nom"
+        },
+        {
+          "ar": "القَمَرُ",
+          "fr": "la lune",
+          "cat": "nom"
+        },
+        {
+          "ar": "القِتالُ",
+          "fr": "le combat",
+          "cat": "nom"
+        },
+        {
+          "ar": "الفَقِيرُ",
+          "fr": "le pauvre",
+          "cat": "nom"
+        },
+        {
+          "ar": "القُفْلُ",
+          "fr": "la serrure, le cadenas",
+          "cat": "nom"
+        },
+        {
+          "ar": "الفَضْلُ",
+          "fr": "la faveur, le merite",
+          "cat": "nom"
+        },
+        {
+          "ar": "الطَّالِبُ",
+          "fr": "l'etudiant",
+          "cat": "nom"
+        },
+        {
+          "ar": "المُراقِبُ",
+          "fr": "le surveillant",
+          "cat": "nom"
+        },
+        {
+          "ar": "التِّلْمِيذُ",
+          "fr": "l'eleve",
+          "cat": "nom",
+          "note": "reapparait en L12 comme exemple de lam solaire"
+        },
+        {
+          "ar": "السَّيَّارَةُ",
+          "fr": "la voiture",
+          "cat": "nom"
+        },
+        {
+          "ar": "الحَقِيبَةُ",
+          "fr": "le cartable",
+          "cat": "nom"
+        },
+        {
+          "ar": "الطِّفْلُ",
+          "fr": "l'enfant",
+          "cat": "nom"
+        },
+        {
+          "ar": "أَفَقْتُ",
+          "fr": "je me suis reveille",
+          "cat": "verbe"
+        },
+        {
+          "ar": "تَوَضَّأْتُ",
+          "fr": "j'ai fait mes ablutions",
+          "cat": "verbe"
+        },
+        {
+          "ar": "أَيْقَظْتُ",
+          "fr": "j'ai reveille",
+          "cat": "verbe"
+        },
+        {
+          "ar": "رِفاقِي",
+          "fr": "mes compagnons",
+          "cat": "nom"
+        },
+        {
+          "ar": "الصَّفُّ الأَوَّلُ",
+          "fr": "la premiere rangee (de priere)",
+          "cat": "expression"
+        },
+        {
+          "ar": "شُرُوقُ الشَّمْسِ",
+          "fr": "le lever du soleil",
+          "cat": "expression"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "ajouter ال a des noms et changer leur voyelle finale (~8 mots)",
+          "items": 8
+        },
+        {
+          "n": 3,
+          "type": "retirer ال de noms et changer leur voyelle finale (~4 mots)",
+          "items": 4
+        },
+        {
+          "n": 4,
+          "type": "lire et ecrire un court recit",
+          "items": 1
+        },
+        {
+          "n": 5,
+          "type": "repondre a des questions sur le recit",
+          "items": 4
+        },
+        {
+          "n": 6,
+          "type": "dictee (املاء)",
+          "items": 0
+        }
+      ],
+      "a_verifier": [
+        "NOTE (numerotation reprise telle qu'imprimee dans le PDF ; l'application renumerote) : la numerotation des exercices saute le numero 2 dans le livre (1, 3, 4, 5) : a confirmer sur le livre papier"
+      ]
+    },
+    {
+      "id": "T1-ECR-L12",
+      "livre": "T1 ecriture",
+      "unite": "-",
+      "titre_ar": "ك ل",
+      "titre_fr": "Les lettres kaf et lam ; lam lunaire et lam solaire",
+      "pages_pdf": [
+        48,
+        51
+      ],
+      "forme": "ecouter-repeter-ecrire + 3 exercices + discrimination + lam lunaire / solaire",
+      "notions": [
+        "formes de ك et ل",
+        "ecouter, repeter, ecrire (~28 mots)",
+        "discrimination ك / ق (~9 paires)",
+        "lam lunaire : lettres lunaires, le lam de ال se prononce",
+        "lam solaire : lettres solaires, le lam de ال s'assimile",
+        "classer des mots selon qu'ils prennent le lam lunaire ou solaire"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "الأَخُ",
+          "fr": "le frere",
+          "cat": "nom",
+          "note": "lunaire"
+        },
+        {
+          "ar": "البَلَدُ",
+          "fr": "le pays",
+          "cat": "nom",
+          "note": "lunaire"
+        },
+        {
+          "ar": "الجَمَلُ",
+          "fr": "le chameau",
+          "cat": "nom",
+          "note": "lunaire"
+        },
+        {
+          "ar": "الحِصانُ",
+          "fr": "le cheval",
+          "cat": "nom",
+          "note": "lunaire"
+        },
+        {
+          "ar": "الخُبْزُ",
+          "fr": "le pain",
+          "cat": "nom",
+          "note": "lunaire"
+        },
+        {
+          "ar": "العِلْمُ",
+          "fr": "la science",
+          "cat": "nom",
+          "note": "lunaire"
+        },
+        {
+          "ar": "الغَزالُ",
+          "fr": "la gazelle",
+          "cat": "nom",
+          "note": "lunaire"
+        },
+        {
+          "ar": "الفَلّاحُ",
+          "fr": "l'agriculteur",
+          "cat": "nom",
+          "note": "imprime sans voyelles : voyelles de moi"
+        },
+        {
+          "ar": "الكِتابُ",
+          "fr": "le livre",
+          "cat": "nom",
+          "note": "lunaire"
+        },
+        {
+          "ar": "المُسْلِمُ",
+          "fr": "le musulman",
+          "cat": "nom",
+          "note": "lunaire"
+        },
+        {
+          "ar": "الهِلالُ",
+          "fr": "le croissant de lune",
+          "cat": "nom",
+          "note": "lunaire"
+        },
+        {
+          "ar": "الوَعْدُ",
+          "fr": "la promesse",
+          "cat": "nom",
+          "note": "lunaire"
+        },
+        {
+          "ar": "اليَمَنُ",
+          "fr": "le Yemen",
+          "cat": "nom propre",
+          "note": "lunaire"
+        },
+        {
+          "ar": "الثَّمَرُ",
+          "fr": "le fruit",
+          "cat": "nom",
+          "note": "solaire"
+        },
+        {
+          "ar": "الدَّرْسُ",
+          "fr": "la lecon",
+          "cat": "nom",
+          "note": "solaire"
+        },
+        {
+          "ar": "الذُّرَةُ",
+          "fr": "le mais",
+          "cat": "nom",
+          "note": "solaire"
+        },
+        {
+          "ar": "الرَّبِيعُ",
+          "fr": "le printemps",
+          "cat": "nom",
+          "note": "solaire"
+        },
+        {
+          "ar": "الزَّهْرُ",
+          "fr": "la fleur",
+          "cat": "nom",
+          "note": "solaire"
+        },
+        {
+          "ar": "الشَّفَةُ",
+          "fr": "la levre",
+          "cat": "nom",
+          "note": "imprime « الشَّفة » : fatha du fa et voyelle finale de moi"
+        },
+        {
+          "ar": "الشَّمْسُ",
+          "fr": "le soleil",
+          "cat": "nom",
+          "note": "solaire"
+        },
+        {
+          "ar": "الصَّلاةُ",
+          "fr": "la priere",
+          "cat": "nom",
+          "note": "solaire"
+        },
+        {
+          "ar": "الضَّمِيرُ",
+          "fr": "la conscience, le pronom",
+          "cat": "nom",
+          "note": "solaire"
+        },
+        {
+          "ar": "الطَّبِيبُ",
+          "fr": "le medecin",
+          "cat": "nom",
+          "note": "solaire"
+        },
+        {
+          "ar": "الظُّهْرُ",
+          "fr": "midi, la priere de midi",
+          "cat": "nom",
+          "note": "solaire"
+        },
+        {
+          "ar": "اللَّبَنُ",
+          "fr": "le lait",
+          "cat": "nom",
+          "note": "solaire"
+        },
+        {
+          "ar": "النَّوْمُ",
+          "fr": "le sommeil",
+          "cat": "nom",
+          "note": "solaire"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "remettre des lettres en ordre pour former des mots (6 mots)",
+          "items": 6
+        },
+        {
+          "n": 2,
+          "type": "lire et ecrire 3 phrases",
+          "items": 3
+        },
+        {
+          "n": 3,
+          "type": "distinguer le lam solaire du lam lunaire dans une liste (~17 mots)",
+          "items": 17
+        },
+        {
+          "n": 4,
+          "type": "dictee (املاء)",
+          "items": 0
+        }
+      ],
+      "a_verifier": [
+        "VERIFIE AU ZOOM : pdf pp. 50-51 a 200 dpi : liste lunaire (13 mots) et solaire (14 mots) relues ; « الفلاح » est imprime sans voyelles et « الشَّفة » sans voyelle sur le fa et le ta : ces voyelles sont de moi ; القَمَر et التِّلْمِيذ figurent deja a la lecon 11 du meme fichier"
+      ]
+    },
+    {
+      "id": "T1-ECR-L13",
+      "livre": "T1 ecriture",
+      "unite": "-",
+      "titre_ar": "م ن",
+      "titre_fr": "Les lettres mim et noun ; alif prolonge et alif bref",
+      "pages_pdf": [
+        52,
+        54
+      ],
+      "forme": "ecouter-repeter-ecrire + 2 exercices + alif mamdouda / maqsoura",
+      "notions": [
+        "formes de م et ن",
+        "ecouter, repeter, ecrire (~24 mots)",
+        "completer des phrases avec un mot contenant م ou ن",
+        "lire et ecrire la sourate al-Fatiha",
+        "alif mamdouda (ا) et alif maqsoura (ى) : 8 paires a comparer",
+        "dictee de 9 lignes"
+      ],
+      "vocabulaire": [],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "completer 6 phrases avec un mot contenant م ou ن",
+          "items": 6
+        },
+        {
+          "n": 2,
+          "type": "lire et ecrire la sourate al-Fatiha (7 versets)",
+          "items": 7
+        },
+        {
+          "n": 3,
+          "type": "dictee (املاء) de 8 lignes",
+          "items": 8
+        }
+      ],
+      "a_verifier": [
+        "VERIFIE AU ZOOM : pdf p. 54 a 200 dpi : 8 paires lues en entier : سَنا / هُدَى ; دَنا / رَمَى ; لَوْلا / عَلَى ; دُنْيا / أُخْرَى ; إِلّا / إِلَى ; عَصا / مُوسَى ; إِسبانيا / بُخارَى ; اِسْتَعْلَى / اِسْتَحْيا ; dictee de 9 lignes (أ a ط)"
+      ]
+    },
+    {
+      "id": "T1-ECR-L14",
+      "livre": "T1 ecriture",
+      "unite": "-",
+      "titre_ar": "هـ",
+      "titre_fr": "La lettre ha ; hamza de coupure et hamza de liaison",
+      "pages_pdf": [
+        55,
+        57
+      ],
+      "forme": "ecouter-repeter-ecrire + 1 exercice + discriminations + hamza",
+      "notions": [
+        "formes de ه",
+        "ecouter, repeter, ecrire (~12 mots)",
+        "discrimination ه / ح (~11 paires)",
+        "hamza de coupure : ecouter, repeter, ecrire (~24 mots)",
+        "hamza de liaison : memes exercices (~9 mots)",
+        "discrimination hamza de coupure / ع (~12 paires)",
+        "souligner les mots a hamza de coupure d'un trait et ceux a hamza de liaison de deux traits (10 mots)",
+        "lire et ecrire 3 phrases dont un verset (68:4)"
+      ],
+      "vocabulaire": [],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "souligner les mots a hamza de coupure / de liaison (10 mots)",
+          "items": 10
+        },
+        {
+          "n": 2,
+          "type": "lire et ecrire 3 phrases",
+          "items": 3
+        }
+      ],
+      "a_verifier": []
+    },
+    {
+      "id": "T1-ECR-L15",
+      "livre": "T1 ecriture",
+      "unite": "-",
+      "titre_ar": "و",
+      "titre_fr": "La lettre waw ; ta ouverte et ta marbouta",
+      "pages_pdf": [
+        58,
+        60
+      ],
+      "forme": "ecouter-repeter-ecrire + 2 exercices + discriminations + dictee",
+      "notions": [
+        "formes de و",
+        "ecouter, repeter, ecrire (~12 mots)",
+        "discrimination ه / ة (marbouta) (~9 paires)",
+        "discrimination ت ouverte / ة marbouta (~6 paires)",
+        "discrimination de formes verbales en fin de mot (~8 paires)",
+        "dictee"
+      ],
+      "vocabulaire": [],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "remettre des lettres en ordre pour former des mots (5 mots)",
+          "items": 5
+        },
+        {
+          "n": 2,
+          "type": "lire et ecrire 2 phrases",
+          "items": 2
+        },
+        {
+          "n": 3,
+          "type": "dictee (املاء)",
+          "items": 0
+        }
+      ],
+      "a_verifier": []
+    },
+    {
+      "id": "T1-ECR-L16",
+      "livre": "T1 ecriture",
+      "unite": "-",
+      "titre_ar": "ي",
+      "titre_fr": "La lettre ya",
+      "pages_pdf": [
+        61,
+        63
+      ],
+      "forme": "ecouter-repeter-ecrire + 3 exercices + discrimination + dictee finale",
+      "notions": [
+        "formes de ي et ى",
+        "ecouter, repeter, ecrire (~12 mots)",
+        "placer des mots contenant ي dans des phrases a trous",
+        "lire et ecrire 2 phrases courtes et un verset (2:255, ayat al-kursi)",
+        "discrimination de formes avec ي (~12 paires)",
+        "dictee finale"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "عاصِمَةُ المَمْلَكَةِ",
+          "fr": "capitale du royaume",
+          "cat": "expression",
+          "note": "debut d'une phrase a trous (p. 62), mots attendus non imprimes"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "completer des phrases avec des mots contenant ي (4 phrases)",
+          "items": 4
+        },
+        {
+          "n": 2,
+          "type": "lire et ecrire 2 phrases et un verset",
+          "items": 3
+        },
+        {
+          "n": 3,
+          "type": "discrimination de formes avec ي (~12 paires)",
+          "items": 12
+        },
+        {
+          "n": 4,
+          "type": "dictee finale (املاء)",
+          "items": 0
+        }
+      ],
+      "a_verifier": [
+        "p. 62 : la phrase a trous 'capitale du royaume ... saoudien ...' a deux lacunes ; les mots attendus ne sont pas imprimes, a ne pas deviner"
+      ]
+    }
+  ]
+}

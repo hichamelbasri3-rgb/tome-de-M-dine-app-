@@ -1,0 +1,10 @@
+Sauvegarde complete - Tomes de Medine (2 decembre 2026)
+
+inventaire/ : une fiche JSON par lecon (172 fichiers, 359 fiches), toutes validees
+              + banque_tout.json (11 568 mots voyelles uniques) et banque_tout_a_revoir.json
+scripts/    : check_fiches.py (controle d'une fiche), build_bank.py (banque), pairs.py et zoom.py (rendu des pages)
+work/       : petits outils de travail (resolve.py, note.py, known.py...) et listes de verification
+
+Conventions : « VERIFIE AU ZOOM » = point controle sur la page a 200-300 dpi ;
+« NOTE » = constat sans action ; « de moi » = voyelle, sens ou reponse non imprimes dans le livre.
+Aucun texte du Coran, hadith, du'a ou poesie n'est recopie.

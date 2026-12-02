@@ -1,0 +1,381 @@
+{
+  "_description": "Livre « hadith » du Tome 3, pdf 29-36 : hadiths 12 a 14. Numero imprime = numero pdf. Texte des hadiths non recopie : compagnon, reference et sens ; vocabulaire des tableaux releve avec sens reformule.",
+  "fiches": [
+    {
+      "id": "T3-HADITH-12",
+      "livre": "T3 hadith",
+      "unite": "12",
+      "titre_ar": "الحَدِيثُ الثّانِي عَشَرَ : فِي أَعْضاءِ السُّجُودِ",
+      "titre_fr": "Hadith 12 : les membres de la prosternation",
+      "pages_pdf": [
+        29,
+        30
+      ],
+      "forme": "hadith encadre et sens des mots (pdf 29) ; remarque de grammaire, statut, 5 questions (pdf 30)",
+      "notions": [
+        "hadith d'Ibn 'Abbas (متفق عليه) : ordre de se prosterner sur sept os : le front (en montrant le nez), les mains, les genoux et les bouts des pieds",
+        "grammaire : le pluriel de petit nombre (« جمع القلة ») designe de trois a dix ; quatre schemes : « أفعُل » (أشهر), « أفعال » (أسياف), « أفعِلة » (أرغفة), « فِعْلة » (فتية) ; le pluriel de grand nombre (« جمع الكثرة ») : ex. « عظام »",
+        "statut : la prosternation sur sept os est obligatoire : le front avec le nez, les paumes, les genoux, les bouts des pieds"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "العَظْمُ",
+          "fr": "l'os",
+          "cat": "nom",
+          "note": "tableau : ج أعظم (جمع القلة) وعظام (جمع الكثرة)"
+        },
+        {
+          "ar": "عِظامٌ",
+          "fr": "os (grand nombre)",
+          "cat": "pluriel",
+          "note": "tableau"
+        },
+        {
+          "ar": "جِباهٌ",
+          "fr": "fronts",
+          "cat": "pluriel",
+          "note": "singulier : جَبْهَةٌ ; tableau"
+        },
+        {
+          "ar": "كُفُوفٌ",
+          "fr": "paumes",
+          "cat": "pluriel",
+          "note": "singulier : كَفٌّ ; tableau : والجمع كفوف وأكفّ"
+        },
+        {
+          "ar": "أَكُفٌّ",
+          "fr": "paumes",
+          "cat": "pluriel",
+          "note": "tableau"
+        },
+        {
+          "ar": "أُنُوفٌ",
+          "fr": "nez (pluriel)",
+          "cat": "pluriel",
+          "note": "singulier : أَنْفٌ ; tableau"
+        },
+        {
+          "ar": "رُكَبٌ",
+          "fr": "genoux",
+          "cat": "pluriel",
+          "note": "singulier : رُكْبَةٌ ; tableau"
+        },
+        {
+          "ar": "طَرَفٌ",
+          "fr": "extremite",
+          "cat": "nom",
+          "note": "tableau : منتهاه ، ج أطراف"
+        },
+        {
+          "ar": "أَشارَ إِلَى",
+          "fr": "il a montre du doigt",
+          "cat": "verbe",
+          "note": "tableau : المضارع يشير ؛ الأمر : أشر ؛ المصدر : إشارة"
+        },
+        {
+          "ar": "إِشارَةٌ",
+          "fr": "geste, indication",
+          "cat": "nom",
+          "note": "tableau"
+        },
+        {
+          "ar": "جَمْعُ القِلَّةِ",
+          "fr": "le pluriel de petit nombre",
+          "cat": "expression",
+          "note": "imprime : جمع القلة مدلوله من ثلاثة إلى عشرة"
+        },
+        {
+          "ar": "جَمْعُ الكَثْرَةِ",
+          "fr": "le pluriel de grand nombre",
+          "cat": "expression",
+          "note": "tableau"
+        },
+        {
+          "ar": "مَدْلُولٌ",
+          "fr": "ce qui est designe, signification",
+          "cat": "nom",
+          "note": "imprime : مدلوله"
+        },
+        {
+          "ar": "أَشْهُرٌ",
+          "fr": "mois (petit nombre)",
+          "cat": "pluriel",
+          "note": "exemple du scheme « أفعُل »"
+        },
+        {
+          "ar": "أَسْيافٌ",
+          "fr": "epees (petit nombre)",
+          "cat": "pluriel",
+          "note": "exemple du scheme « أفعال »"
+        },
+        {
+          "ar": "أَرْغِفَةٌ",
+          "fr": "galettes de pain (petit nombre)",
+          "cat": "pluriel",
+          "note": "singulier : رَغِيفٌ ; exemple du scheme « أفعِلة »"
+        },
+        {
+          "ar": "فِتْيَةٌ",
+          "fr": "jeunes gens (petit nombre)",
+          "cat": "pluriel",
+          "note": "singulier : فَتًى ; exemple du scheme « فِعْلة »"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "5 questions : les sept os, sens de « اليدان », pluriel de 5 noms, inaccompli/imperatif/nom d'action de 3 verbes, schemes du pluriel de petit nombre (pdf p. 30)",
+          "items": 5
+        }
+      ],
+      "a_verifier": []
+    },
+    {
+      "id": "T3-HADITH-13",
+      "livre": "T3 hadith",
+      "unite": "13",
+      "titre_ar": "الحَدِيثُ الثّالِثَ عَشَرَ : فِي فَضْلِ صَلاةِ الجَماعَةِ",
+      "titre_fr": "Hadith 13 : le merite de la priere en groupe",
+      "pages_pdf": [
+        31,
+        32
+      ],
+      "forme": "hadith encadre, sens des mots, remarques de grammaire (pdf 31-32) ; sens, statuts, questions (pdf 32-33)",
+      "notions": [
+        "hadith d''Abd Allah ibn 'Umar (متفق عليه) : la priere en groupe est superieure de vingt-sept degres a celle de la personne seule",
+        "grammaire : (1) « أفضل » est un nom de preference (« اسم تفضيل ») au scheme « أفعل » ; dans la construction « أفعل من », il reste au masculin singulier quel que soit le sujet (exemples de l'auteur) ; (2) « درجة » est le specificatif du nombre (« تمييز العدد »), a l'accusatif apres les nombres composes (11-19) et les dizaines (exemples de l'auteur)",
+        "statuts : la priere en groupe a plus de recompense que celle de la personne seule ; encouragement a la priere en groupe ; la priere de la personne seule est valide et non nulle"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "صَلاةُ الجَماعَةِ",
+          "fr": "la priere en groupe",
+          "cat": "expression",
+          "note": "imprime : في فضل صلاة الجماعة"
+        },
+        {
+          "ar": "الفَذُّ",
+          "fr": "celui qui prie seul",
+          "cat": "nom",
+          "note": "tableau : المنفرد الذي يصلي وحده"
+        },
+        {
+          "ar": "اسْمُ التَّفْضِيلِ",
+          "fr": "le nom de preference (comparatif)",
+          "cat": "expression",
+          "note": "imprime : هذا اسم تفضيل"
+        },
+        {
+          "ar": "أَطْوَلُ",
+          "fr": "plus grand (de taille)",
+          "cat": "adjectif",
+          "note": "exemple imprime"
+        },
+        {
+          "ar": "أَكْبَرُ",
+          "fr": "plus grand, plus age",
+          "cat": "adjectif",
+          "note": "exemple imprime"
+        },
+        {
+          "ar": "أَصْغَرُ",
+          "fr": "plus petit, plus jeune",
+          "cat": "adjectif",
+          "note": "exemple imprime"
+        },
+        {
+          "ar": "سِنّاً",
+          "fr": "en age",
+          "cat": "adverbe",
+          "note": "exemple imprime : أكبر من أختي سنا"
+        },
+        {
+          "ar": "أَصْبَرُ",
+          "fr": "plus patient",
+          "cat": "adjectif",
+          "note": "exemple imprime"
+        },
+        {
+          "ar": "تَمْيِيزُ العَدَدِ",
+          "fr": "le specificatif du nombre",
+          "cat": "expression",
+          "note": "imprime : هذه الكلمة تمييز العدد"
+        },
+        {
+          "ar": "العَدَدُ المُرَكَّبُ",
+          "fr": "le nombre compose (11-19)",
+          "cat": "expression",
+          "note": "imprime : بعد العدد المركب"
+        },
+        {
+          "ar": "العُقُودُ",
+          "fr": "les dizaines (20, 30...)",
+          "cat": "pluriel",
+          "note": "imprime : والعقود"
+        },
+        {
+          "ar": "كَوْكَبٌ",
+          "fr": "astre, planete",
+          "cat": "nom",
+          "note": "exemple imprime : أحد عشر كوكبا"
+        },
+        {
+          "ar": "صَفْحَةٌ",
+          "fr": "page",
+          "cat": "nom",
+          "note": "exemple imprime : سبع عشرة صفحة"
+        },
+        {
+          "ar": "الحَثُّ عَلَى",
+          "fr": "l'encouragement a",
+          "cat": "expression",
+          "note": "imprime : الحث على صلاة الجماعة"
+        },
+        {
+          "ar": "بُطْلانٌ",
+          "fr": "nullite",
+          "cat": "nom",
+          "note": "imprime : وعدم بطلانها"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "3 questions : citer un hadith, nombre de degres, completer le hadith (pdf p. 32)",
+          "items": 3
+        }
+      ],
+      "a_verifier": []
+    },
+    {
+      "id": "T3-HADITH-14",
+      "livre": "T3 hadith",
+      "unite": "14",
+      "titre_ar": "الحَدِيثُ الرّابِعَ عَشَرَ : فِي فَضْلِ الصَّفِّ الأَوَّلِ",
+      "titre_fr": "Hadith 14 : le merite du premier rang",
+      "pages_pdf": [
+        33,
+        36
+      ],
+      "forme": "hadith encadre et sens des mots (pdf 33-34) ; remarques de grammaire sur « لو » (pdf 34) ; sens et statuts (pdf 35) ; 4 questions (pdf 35-36)",
+      "notions": [
+        "hadith d'Abu Hurayra (متفق عليه) : si les gens savaient ce que valent l'appel et le premier rang, ils tireraient au sort pour les obtenir ; s'ils savaient ce que vaut le fait de venir tot, ils s'y precipiteraient ; s'ils savaient ce que valent les prieres de 'icha et de l'aube, ils y viendraient meme a quatre pattes",
+        "grammaire : « لو » (particule d'impossibilite par impossibilite ; conditionnalite, passe, impossibilite de la reponse) ; normalement suivie de l'accompli ; si l'inaccompli suit, il est interprete au passe ; reponse affirmative avec « ل », negative sans « ل » (l'inverse est permis et rare) ; « ولو » au sens de « meme si » (exemples de l'auteur)",
+        "sens : si chacun connaissait le merite de l'appel, il voudrait etre muezzin et il faudrait tirer au sort ; de meme pour le premier rang, qui ne peut contenir tout le monde ; s'ils connaissaient le merite de venir tot, ils se presseraient ; et pour 'icha et l'aube, ils viendraient meme malades, a quatre pattes",
+        "statuts : merite de l'appel, du premier rang, de venir tot, des prieres de 'icha et de l'aube ; encouragement a faire l'appel, prier au premier rang, venir tot et prier a la mosquee"
+      ],
+      "vocabulaire": [
+        {
+          "ar": "الصَّفُّ",
+          "fr": "le rang",
+          "cat": "nom",
+          "note": "imprime : في فضل الصف الأول"
+        },
+        {
+          "ar": "النِّداءُ",
+          "fr": "l'appel a la priere",
+          "cat": "nom",
+          "note": "tableau : الأذان"
+        },
+        {
+          "ar": "اسْتَهَمَ",
+          "fr": "il a tire au sort",
+          "cat": "verbe",
+          "note": "tableau : اقترعوا عليه (والاقتراع : الاختيار بالقرعة)"
+        },
+        {
+          "ar": "اقْتَرَعَ",
+          "fr": "il a tire au sort",
+          "cat": "verbe",
+          "note": "tableau ; nom d'action : اقْتِراعٌ"
+        },
+        {
+          "ar": "القُرْعَةُ",
+          "fr": "le tirage au sort",
+          "cat": "nom",
+          "note": "tableau : الاختيار بالقرعة"
+        },
+        {
+          "ar": "اسْتَبَقَ",
+          "fr": "il a rivalise de vitesse",
+          "cat": "verbe",
+          "note": "tableau : سابق بعضهم بعضا"
+        },
+        {
+          "ar": "سابَقَ",
+          "fr": "il a fait la course avec",
+          "cat": "verbe",
+          "note": "tableau"
+        },
+        {
+          "ar": "التَّهْجِيرُ",
+          "fr": "le fait de venir tot (a la priere)",
+          "cat": "nom",
+          "note": "tableau : التبكير إلى الصلاة"
+        },
+        {
+          "ar": "التَّبْكِيرُ",
+          "fr": "le fait de venir tot",
+          "cat": "nom",
+          "note": "tableau"
+        },
+        {
+          "ar": "العَتَمَةُ",
+          "fr": "la priere de 'icha",
+          "cat": "nom",
+          "note": "tableau : العشاء"
+        },
+        {
+          "ar": "الحَبْوُ",
+          "fr": "le fait de marcher a quatre pattes",
+          "cat": "nom",
+          "note": "tableau : المشي على اليدين والركبتين ، مصدر حبا يحبو"
+        },
+        {
+          "ar": "حَبا",
+          "fr": "il a marche a quatre pattes",
+          "cat": "verbe",
+          "note": "tableau : حبا يحبو"
+        },
+        {
+          "ar": "حَرْفُ امْتِناعٍ لِامْتِناعٍ",
+          "fr": "particule d'impossibilite par impossibilite",
+          "cat": "expression",
+          "note": "imprime : لو حرف امتناع لامتناع"
+        },
+        {
+          "ar": "أُوِّلَ",
+          "fr": "il a ete interprete",
+          "cat": "verbe",
+          "note": "passif ; imprime : أوّل بالماضي"
+        },
+        {
+          "ar": "اضْطُرَّ",
+          "fr": "il a ete contraint",
+          "cat": "verbe",
+          "note": "passif ; imprime : واضطر الناس حينئذ"
+        },
+        {
+          "ar": "وَسِعَ",
+          "fr": "il a contenu (de la place pour)",
+          "cat": "verbe",
+          "note": "imprime : لا يسع الناس جميعا"
+        },
+        {
+          "ar": "التَّأْذِينُ",
+          "fr": "le fait d'appeler a la priere",
+          "cat": "nom",
+          "note": "imprime : الحث على التأذين"
+        }
+      ],
+      "exercices": [
+        {
+          "n": 1,
+          "type": "4 questions : expliquer 3 passages, citer un hadith sur ces merites, sens de 4 mots, employer « لو », « ولو » et « استهم » dans une phrase (pdf p. 35-36)",
+          "items": 4
+        }
+      ],
+      "a_verifier": []
+    }
+  ]
+}

@@ -1,0 +1,623 @@
+{
+ "_description": "Expression T2, unite 10 (pdf 56-62), derniere unite du livre : « le zoo » (حديقة الحيوانات). Meme structure : questions-reponses, appariement, formulation de questions a partir de reponses, mises en situation, phrases a completer, redaction de deux phrases par sujet, composition finale, puis liste de mots (animaux, termes du zoo). Le livre s'arrete a pdf p. 62 (page de fin presque vide). Aucun corrige n'est imprime. Pages lues a 100 dpi sans zoom ; voyelles non imprimees ajoutees par moi ; textes non recopies.",
+ "fiches": [
+  {
+   "id": "T2-EXPR-U10",
+   "livre": "T2 expression",
+   "unite": "10",
+   "titre_ar": "حَدِيقَةُ الحَيَواناتِ",
+   "titre_fr": "Unite 10 : le zoo",
+   "pages_pdf": [
+    56,
+    62
+   ],
+   "forme": "8 exercices (pdf pp. 56-60) puis liste de mots (pdf pp. 60-61) ; pdf p. 62 ne contient que l'en-tete et le numero de page (fin du livre)",
+   "notions": [
+    "type de tache : decrire une visite au zoo : animaux vus, gardiens et soigneurs, cages, clotures, sentiments, comportement envers les animaux ; composition finale : « tu as visite le zoo avec un ami et vous avez passe un moment agreable ; parle puis ecris un texte sur cette visite en t'aidant des questions precedentes »",
+    "exercice 1 : repondre en phrases completes a 3 questions : as-tu visite un zoo, quand et ou ? y a-t-il un zoo dans ta ville ? pourquoi les gens vont-ils au zoo ?",
+    "exercice 2 : apparier 5 phrases du groupe (a) avec 5 complements : je suis alle au zoo / des animaux varies et des oiseaux chanteurs ; au zoo / pour profiter de la vue de ce qu'il contient ; beaucoup de gens entrent dans le zoo / et j'y ai vu des animaux de toutes sortes ; on apporte les animaux du zoo / de pays lointains a des prix eleves ; des hommes entraines gardent le zoo / ils donnent aux animaux nourriture et eau ; appariement non imprime",
+    "exercice 3 : poser une question pour chacune de 5 reponses : le lion et le tigre m'ont plu ; je suis alle au zoo pendant les vacances de la semaine derniere ; des hommes entraines gardent le zoo ; l'elephant est le plus grand animal du zoo ; le paon est le plus bel oiseau que j'y ai vu",
+    "exercice 4 : mises en situation : que fais-tu si tu vois un lion sortir de sa cage dans un zoo ? si tu vois un singe affame alors que tu as des fruits ? si un gardien t'accompagne pendant ta visite ?",
+    "exercice 5 : completer 4 phrases : Rachid est alle au zoo et a vu ... ; un lion est sorti de sa cage et s'est enfui ... ; je visite le zoo quand ... ; le chameau est un animal ...",
+    "exercice 6 : ecrire deux phrases sur chacun de 4 sujets : le plus gros animal du zoo ; un oiseau qui parle ; les animaux aquatiques ; le plus grand oiseau du zoo",
+    "exercice 7 : repondre a 8 questions : quand es-tu alle au zoo et qui etait avec toi ? combien de temps y es-tu reste et qu'as-tu fait ? quels animaux et oiseaux as-tu vus et lequel t'a plu ? qui donne la nourriture aux animaux ? pourquoi le zoo est-il entoure de fils barbeles et de grands arbres ? que ressentais-tu en rentrant ? comment faut-il traiter les animaux ? cite un hadith qui incite a la douceur envers l'animal (texte non recopie)",
+    "exercice 8 : composition guidee sur la visite d'un zoo avec un ami",
+    "liste de mots : noms : الحَيَوانُ (ج حَيَواناتٌ), المُدَرِّبُ (ج مُدَرِّبُونَ), الثَّمَنُ (ج أَثْمانٌ), المَنْظَرُ (ج مَناظِرُ), القَفَصُ (ج أَقْفاصٌ), السِّلْكُ (ج أَسْلاكٌ) ; groupes : حَيَواناتٌ مُخْتَلِفَةٌ, عُطْلَةُ الأُسْبُوعِ, أَسْلاكٌ شائِكَةٌ, حَيَوانٌ أَلِيفٌ, حَيَوانٌ مُفْتَرِسٌ, بَهِيمَةُ الأَنْعامِ (الغَنَمُ, البَقَرُ, الإِبِلُ) ; verbes : حَرَسَ / يَحْرُسُ, صَحِبَ / يَصْحَبُ, اِسْتَمَعَ / يَسْتَمِعُ",
+    "mots d'aide : animaux : الفَهْدُ (ج فُهُودٌ), القِرْدُ (ج قِرَدَةٌ, قُرُودٌ), الأَسَدُ (ج أُسُودٌ), اللَّبُؤَةُ (ج لَبُؤاتٌ), الشِّبْلُ (ج أَشْبالٌ), الثَّعْلَبُ (ج ثَعالِبُ), الغابَةُ (ج غاباتٌ), الثُّعْبانُ (ج ثَعابِينُ), السَّمَكُ (ج أَسْماكٌ), النَّعامَةُ (ج نَعامٌ, نَعائِمُ), البَبَّغاءُ (ج بَبْغاواتٌ), الغَزالُ (ج غِزْلانٌ) ; verbe : جَوَّلَ / يُجَوِّلُ تَجْوالاً ; : نابُ الفِيلِ وَخُرْطُومُهُ"
+   ],
+   "vocabulaire": [
+    {
+     "ar": "حَدِيقَةُ الحَيَواناتِ",
+     "fr": "le zoo",
+     "cat": "expression"
+    },
+    {
+     "ar": "الحَيَوانُ",
+     "fr": "l'animal",
+     "cat": "nom"
+    },
+    {
+     "ar": "حَيَواناتٌ",
+     "fr": "animaux",
+     "cat": "pluriel",
+     "note": "singulier : حَيَوانٌ"
+    },
+    {
+     "ar": "المُدَرِّبُ",
+     "fr": "le dresseur, l'entraineur",
+     "cat": "nom"
+    },
+    {
+     "ar": "مُدَرِّبُونَ",
+     "fr": "dresseurs, entraineurs",
+     "cat": "pluriel",
+     "note": "singulier : مُدَرِّبٌ ; imprime : رِجالٌ مُدَرَّبُونَ (hommes entraines)"
+    },
+    {
+     "ar": "عُطْلَةُ الأُسْبُوعِ",
+     "fr": "le week-end, les vacances de la semaine",
+     "cat": "expression"
+    },
+    {
+     "ar": "الثَّمَنُ",
+     "fr": "le prix",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَثْمانٌ",
+     "fr": "prix",
+     "cat": "pluriel",
+     "note": "singulier : ثَمَنٌ"
+    },
+    {
+     "ar": "أَسْلاكٌ شائِكَةٌ",
+     "fr": "des fils barbeles",
+     "cat": "expression"
+    },
+    {
+     "ar": "المَنْظَرُ",
+     "fr": "le spectacle, la vue",
+     "cat": "nom"
+    },
+    {
+     "ar": "مَناظِرُ",
+     "fr": "vues, paysages",
+     "cat": "pluriel",
+     "note": "singulier : مَنْظَرٌ"
+    },
+    {
+     "ar": "حَيَوانٌ أَلِيفٌ",
+     "fr": "animal domestique",
+     "cat": "expression"
+    },
+    {
+     "ar": "حَيَوانٌ مُفْتَرِسٌ",
+     "fr": "animal feroce, predateur",
+     "cat": "expression"
+    },
+    {
+     "ar": "القَفَصُ",
+     "fr": "la cage",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَقْفاصٌ",
+     "fr": "cages",
+     "cat": "pluriel",
+     "note": "singulier : قَفَصٌ"
+    },
+    {
+     "ar": "بَهِيمَةُ الأَنْعامِ",
+     "fr": "le betail (moutons, bovins, camelides)",
+     "cat": "expression",
+     "note": "terme de la liste ; gloss de mon cru ; le livre cite entre parentheses الغنم – البقر – الإبل"
+    },
+    {
+     "ar": "الغَنَمُ",
+     "fr": "les moutons, le petit betail",
+     "cat": "nom"
+    },
+    {
+     "ar": "البَقَرُ",
+     "fr": "les bovins",
+     "cat": "nom"
+    },
+    {
+     "ar": "الإِبِلُ",
+     "fr": "les chameaux",
+     "cat": "nom"
+    },
+    {
+     "ar": "السِّلْكُ",
+     "fr": "le fil (metallique)",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَسْلاكٌ",
+     "fr": "fils",
+     "cat": "pluriel",
+     "note": "singulier : سِلْكٌ"
+    },
+    {
+     "ar": "حَرَسَ",
+     "fr": "il a garde",
+     "cat": "verbe",
+     "note": "present : يَحْرُسُ ; imprime : يَحْرُسُ الحَدِيقَةَ رِجالٌ"
+    },
+    {
+     "ar": "حِراسَةٌ",
+     "fr": "garde, surveillance",
+     "cat": "nom",
+     "note": "imprime : بِحِراسَةِ الحَدِيقَةِ"
+    },
+    {
+     "ar": "حارِسٌ",
+     "fr": "gardien",
+     "cat": "nom",
+     "note": "imprime au pluriel : حُرّاسِ الحَدِيقَةِ"
+    },
+    {
+     "ar": "حُرّاسٌ",
+     "fr": "gardiens",
+     "cat": "pluriel",
+     "note": "singulier : حارِسٌ"
+    },
+    {
+     "ar": "صَحِبَ",
+     "fr": "il a accompagne",
+     "cat": "verbe",
+     "note": "present : يَصْحَبُ ; imprime : صَحِبَكَ"
+    },
+    {
+     "ar": "اِسْتَمْتَعَ بِ",
+     "fr": "il a profite de, il s'est amuse de",
+     "cat": "verbe",
+     "note": "present : يَسْتَمْتِعُ ; imprime : لِيَسْتَمْتِعُوا بِرُؤْيَةِ"
+    },
+    {
+     "ar": "اِسْتَمَعَ",
+     "fr": "il a ecoute",
+     "cat": "verbe",
+     "note": "present : يَسْتَمِعُ"
+    },
+    {
+     "ar": "رُؤْيَةٌ",
+     "fr": "vue, le fait de voir",
+     "cat": "nom"
+    },
+    {
+     "ar": "شاهَدَ",
+     "fr": "il a vu, il a observe",
+     "cat": "verbe",
+     "note": "present : يُشاهِدُ ; imprime : شاهَدْتَ ; شاهَدَ"
+    },
+    {
+     "ar": "مُتَنَوِّعٌ",
+     "fr": "varie, diversifie",
+     "cat": "adjectif",
+     "note": "imprime : حَيَواناتٍ مُتَنَوِّعَةً"
+    },
+    {
+     "ar": "مُخْتَلِفٌ",
+     "fr": "different, divers",
+     "cat": "adjectif",
+     "note": "imprime : حَيَواناتٌ مُخْتَلِفَةٌ"
+    },
+    {
+     "ar": "طَيْرٌ",
+     "fr": "oiseau",
+     "cat": "nom",
+     "note": "imprime au pluriel : طُيُورٌ"
+    },
+    {
+     "ar": "طُيُورٌ",
+     "fr": "oiseaux",
+     "cat": "pluriel",
+     "note": "singulier : طَيْرٌ ; imprime : طُيُورٌ مُغَرِّدَةٌ"
+    },
+    {
+     "ar": "طائِرٌ",
+     "fr": "oiseau",
+     "cat": "nom",
+     "note": "imprime : أَجْمَلُ طائِرٍ ; أَكْبَرُ طائِرٍ"
+    },
+    {
+     "ar": "مُغَرِّدٌ",
+     "fr": "qui gazouille, chanteur",
+     "cat": "adjectif",
+     "note": "imprime : طُيُورٌ مُغَرِّدَةٌ"
+    },
+    {
+     "ar": "أَتَى",
+     "fr": "il a apporte, il est venu",
+     "cat": "verbe",
+     "note": "passif imprime : يُؤْتَى بِحَيَوانات الحَدِيقَةِ"
+    },
+    {
+     "ar": "بَعِيدٌ",
+     "fr": "lointain",
+     "cat": "adjectif",
+     "note": "imprime : مِنْ بِلادٍ بَعِيدَةٍ"
+    },
+    {
+     "ar": "غالٍ",
+     "fr": "cher",
+     "cat": "adjectif",
+     "note": "imprime : بِأَثْمانٍ غالِيَةٍ"
+    },
+    {
+     "ar": "قَدَّمَ",
+     "fr": "il a offert, il a donne",
+     "cat": "verbe",
+     "note": "present : يُقَدِّمُ ; imprime : يُقَدِّمُونَ لِلْحَيَوانات الغِذاءَ وَالماءَ"
+    },
+    {
+     "ar": "الغِذاءُ",
+     "fr": "la nourriture",
+     "cat": "nom"
+    },
+    {
+     "ar": "الماءُ",
+     "fr": "l'eau",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَعْجَبَ",
+     "fr": "il a plu a, il a emerveille",
+     "cat": "verbe",
+     "note": "present : يُعْجِبُ ; imprime : أَعْجَبَنِي مَنْظَرُ الأَسَدِ"
+    },
+    {
+     "ar": "فِيلٌ",
+     "fr": "elephant",
+     "cat": "nom",
+     "note": "imprime : الفِيلُ"
+    },
+    {
+     "ar": "الطّاوُوسُ",
+     "fr": "le paon",
+     "cat": "nom"
+    },
+    {
+     "ar": "النَّمِرُ",
+     "fr": "le tigre ; la panthere",
+     "cat": "nom",
+     "note": "imprime : الأَسَدِ وَالنَّمِرِ"
+    },
+    {
+     "ar": "الجَمَلُ",
+     "fr": "le chameau",
+     "cat": "nom",
+     "note": "imprime : الجَمَلُ مِنَ الحَيَواناتِ"
+    },
+    {
+     "ar": "قِرْدٌ",
+     "fr": "singe",
+     "cat": "nom",
+     "note": "imprime : قِرْداً جائِعاً ; pluriels imprimes : قِرَدَةٌ, قُرُودٌ"
+    },
+    {
+     "ar": "فاكِهَةٌ",
+     "fr": "fruit",
+     "cat": "nom",
+     "note": "imprime au pluriel : فَواكِهُ"
+    },
+    {
+     "ar": "فَواكِهُ",
+     "fr": "fruits",
+     "cat": "pluriel",
+     "note": "singulier : فاكِهَةٌ"
+    },
+    {
+     "ar": "هَرَبَ",
+     "fr": "il s'est enfui",
+     "cat": "verbe",
+     "note": "present : يَهْرُبُ ; imprime : فَهَرَبَ"
+    },
+    {
+     "ar": "خَرَجَ",
+     "fr": "il est sorti",
+     "cat": "verbe",
+     "note": "present : يَخْرُجُ"
+    },
+    {
+     "ar": "ضَخْمٌ",
+     "fr": "enorme",
+     "cat": "adjectif",
+     "note": "imprime : أَضْخَمُ حَيَوانٍ (comparatif)"
+    },
+    {
+     "ar": "أَضْخَمُ",
+     "fr": "le plus gros",
+     "cat": "adjectif",
+     "note": "comparatif de ضَخْمٌ"
+    },
+    {
+     "ar": "يَتَكَلَّمُ",
+     "fr": "il parle",
+     "cat": "verbe",
+     "note": "imprime : طائِرٌ يَتَكَلَّمُ ; verbe : تَكَلَّمَ"
+    },
+    {
+     "ar": "الحَيَواناتُ المائِيَّةُ",
+     "fr": "les animaux aquatiques",
+     "cat": "expression"
+    },
+    {
+     "ar": "عادَ",
+     "fr": "il est revenu",
+     "cat": "verbe",
+     "note": "present : يَعُودُ ; imprime : عَوْدَتِكَ مِنَ الحَدِيقَةِ ; عَوْدَةٌ"
+    },
+    {
+     "ar": "الأَشْجارُ العالِيَةُ",
+     "fr": "les grands arbres",
+     "cat": "expression"
+    },
+    {
+     "ar": "أَحاطَ بِ",
+     "fr": "il a entoure",
+     "cat": "verbe",
+     "note": "present : يُحِيطُ ; imprime au passif : تُحاطُ الحَدِيقَةُ"
+    },
+    {
+     "ar": "شُعُورٌ",
+     "fr": "sentiment",
+     "cat": "nom"
+    },
+    {
+     "ar": "عامَلَ",
+     "fr": "il a traite",
+     "cat": "verbe",
+     "note": "present : يُعامِلُ ; imprime au passif : تُعامَلُ الحَيَواناتُ"
+    },
+    {
+     "ar": "الرِّفْقُ",
+     "fr": "la douceur, la bonte (envers qqn)",
+     "cat": "nom",
+     "note": "imprime : الرِّفْقِ بِالحَيَوانِ"
+    },
+    {
+     "ar": "حَضَّ عَلَى",
+     "fr": "il a incite a",
+     "cat": "verbe",
+     "note": "present : يَحُضُّ ; imprime : يَحُضُّ عَلَى الرِّفْقِ بِالحَيَوانِ"
+    },
+    {
+     "ar": "زِيارَةٌ مُمْتِعَةٌ",
+     "fr": "une visite agreable",
+     "cat": "expression"
+    },
+    {
+     "ar": "قَضَى وَقْتاً سَعِيداً",
+     "fr": "il a passe un moment heureux",
+     "cat": "expression",
+     "note": "imprime : وَقَضَيْتُما وَقْتاً سَعِيداً"
+    },
+    {
+     "ar": "فَهْدٌ",
+     "fr": "guepard, panthere",
+     "cat": "nom"
+    },
+    {
+     "ar": "فُهُودٌ",
+     "fr": "guepards",
+     "cat": "pluriel",
+     "note": "singulier : فَهْدٌ"
+    },
+    {
+     "ar": "قِرَدَةٌ",
+     "fr": "singes",
+     "cat": "pluriel",
+     "note": "singulier : قِرْدٌ"
+    },
+    {
+     "ar": "قُرُودٌ",
+     "fr": "singes",
+     "cat": "pluriel",
+     "note": "singulier : قِرْدٌ"
+    },
+    {
+     "ar": "أَسَدٌ",
+     "fr": "lion",
+     "cat": "nom"
+    },
+    {
+     "ar": "أُسُودٌ",
+     "fr": "lions",
+     "cat": "pluriel",
+     "note": "singulier : أَسَدٌ"
+    },
+    {
+     "ar": "لَبُؤَةٌ",
+     "fr": "lionne",
+     "cat": "nom"
+    },
+    {
+     "ar": "لَبُؤاتٌ",
+     "fr": "lionnes",
+     "cat": "pluriel",
+     "note": "singulier : لَبُؤَةٌ"
+    },
+    {
+     "ar": "شِبْلٌ",
+     "fr": "lionceau",
+     "cat": "nom"
+    },
+    {
+     "ar": "أَشْبالٌ",
+     "fr": "lionceaux",
+     "cat": "pluriel",
+     "note": "singulier : شِبْلٌ"
+    },
+    {
+     "ar": "ثَعْلَبٌ",
+     "fr": "renard",
+     "cat": "nom"
+    },
+    {
+     "ar": "ثَعالِبُ",
+     "fr": "renards",
+     "cat": "pluriel",
+     "note": "singulier : ثَعْلَبٌ"
+    },
+    {
+     "ar": "غابَةٌ",
+     "fr": "foret",
+     "cat": "nom"
+    },
+    {
+     "ar": "غاباتٌ",
+     "fr": "forets",
+     "cat": "pluriel",
+     "note": "singulier : غابَةٌ"
+    },
+    {
+     "ar": "ثُعْبانٌ",
+     "fr": "serpent",
+     "cat": "nom"
+    },
+    {
+     "ar": "ثَعابِينُ",
+     "fr": "serpents",
+     "cat": "pluriel",
+     "note": "singulier : ثُعْبانٌ"
+    },
+    {
+     "ar": "سَمَكٌ",
+     "fr": "poisson",
+     "cat": "nom",
+     "note": "collectif"
+    },
+    {
+     "ar": "أَسْماكٌ",
+     "fr": "poissons (especes)",
+     "cat": "pluriel",
+     "note": "singulier : سَمَكَةٌ"
+    },
+    {
+     "ar": "نَعامَةٌ",
+     "fr": "autruche",
+     "cat": "nom"
+    },
+    {
+     "ar": "نَعامٌ",
+     "fr": "autruches",
+     "cat": "pluriel",
+     "note": "singulier : نَعامَةٌ"
+    },
+    {
+     "ar": "نَعائِمُ",
+     "fr": "autruches",
+     "cat": "pluriel",
+     "note": "singulier : نَعامَةٌ"
+    },
+    {
+     "ar": "بَبْغاءُ",
+     "fr": "perroquet",
+     "cat": "nom",
+     "note": "imprime : البَبْغاءُ, البَبَّغاءُ"
+    },
+    {
+     "ar": "بَبْغاواتٌ",
+     "fr": "perroquets",
+     "cat": "pluriel",
+     "note": "singulier : بَبْغاءُ"
+    },
+    {
+     "ar": "غَزالٌ",
+     "fr": "gazelle",
+     "cat": "nom"
+    },
+    {
+     "ar": "غِزْلانٌ",
+     "fr": "gazelles",
+     "cat": "pluriel",
+     "note": "singulier : غَزالٌ"
+    },
+    {
+     "ar": "جَوَّلَ",
+     "fr": "il a fait faire le tour, il a promene",
+     "cat": "verbe",
+     "note": "present : يُجَوِّلُ ; nom d'action : تَجْوالٌ ; imprime : يُجَوِّلُ تَجْوالاً"
+    },
+    {
+     "ar": "تَجْوالٌ",
+     "fr": "promenade, tour",
+     "cat": "nom",
+     "note": "imprime : فِي تَجْوالِكَ فِيها"
+    },
+    {
+     "ar": "نابُ الفِيلِ",
+     "fr": "la defense de l'elephant",
+     "cat": "expression"
+    },
+    {
+     "ar": "خُرْطُومٌ",
+     "fr": "trompe",
+     "cat": "nom",
+     "note": "imprime : خُرْطُومُهُ"
+    }
+   ],
+   "exercices": [
+    {
+     "n": 1,
+     "type": "repondre en phrases completes a 3 questions (pdf p. 56)",
+     "items": 3
+    },
+    {
+     "n": 2,
+     "type": "apparier 5 phrases a 5 complements puis recopier (pdf p. 57)",
+     "items": 5
+    },
+    {
+     "n": 3,
+     "type": "poser une question pour chacune des 5 reponses donnees (pdf pp. 57-58)",
+     "items": 5
+    },
+    {
+     "n": 4,
+     "type": "mises en situation : 3 cas (lion sorti de sa cage, singe affame, gardien accompagnateur) (pdf p. 58)",
+     "items": 3
+    },
+    {
+     "n": 5,
+     "type": "completer 4 phrases (pdf pp. 58-59)",
+     "items": 4
+    },
+    {
+     "n": 6,
+     "type": "ecrire deux phrases sur chacun de 4 sujets (pdf p. 59)",
+     "items": 4
+    },
+    {
+     "n": 7,
+     "type": "repondre a 8 questions (pdf pp. 59-60)",
+     "items": 8
+    },
+    {
+     "n": 8,
+     "type": "composition sur la visite d'un zoo avec un ami (pdf p. 60)",
+     "items": 1
+    },
+    {
+     "n": 9,
+     "type": "liste de mots : 6 noms (avec pluriel), expressions, 3 verbes ; mots d'aide : 12 animaux avec pluriel (pdf pp. 60-61)",
+     "items": 35
+    }
+   ],
+   "a_verifier": [
+    "NOTE (lecture generale a 100 dpi ; texte non repris mot a mot ; les points precis ont ete verifies a part) : unite lue a 100 dpi sans zoom ; texte non recopie ; hadith non recopie ; voyelles non imprimees ajoutees par moi",
+    "VERIFIE AU ZOOM : pdf p. 57 a 200 dpi : deux colonnes de 5 (أ-هـ) a relier ; l'appariement n'est pas imprime (corrige a etablir, de moi)",
+    "VERIFIE AU ZOOM : pdf pp. 57 et 60 a 200 dpi : la liste imprime « المُدَرِّبُ ج مدربون » (dresseur) et l'exercice « رجالٌ مدرَّبون » (hommes entraines) : les deux mots existent ; entrees conformes",
+    "'النَّمِرُ' : sens 'tigre' ou 'panthere' : le livre associe 'الأسد والنمر' ; sens de mon cru",
+    "'الفَهْدُ' : sens 'guepard' ou 'panthere' de mon cru",
+    "'قِرْدٌ' deux fois dans cette fiche (exercice 4 et liste d'animaux) : doublon a fusionner",
+    "'شُعُورٌ', 'عادَ', 'خَرَجَ', 'قَدَّمَ', 'حَضَّ' : mots deja releves dans d'autres unites ; doublons a fusionner",
+    "'بَهِيمَةُ الأَنْعامِ' : l'expression est un terme du Coran ; ici seul le terme de la liste du livre est releve, sans citation",
+    "VERIFIE AU ZOOM : pdf p. 61 a 200 dpi : imprime « النَّعامَة ج نَعامٌ ، نَعائِمُ » ; conforme",
+    "fin du livre : pdf p. 62 contient seulement l'en-tete et le numero de page ; le livre compte donc 62 pages, comme annonce"
+   ]
+  }
+ ]
+}
