@@ -56,7 +56,7 @@
 - `inventaire/banque_tout.json` :
   - 11 568 mots voyellés uniques (T1 1 990 · T2 5 242 · T3 3 446 · T4 890) ;
   - pour chaque mot : les fiches où il apparaît, les tomes, la fiche de première apparition.
-- `inventaire/banque_tout_a_revoir.json` : 690 groupes « même mot, voyelles différentes » et 212 cas « catégories différentes ». À trier avant la construction.
+- `inventaire/banque_tout_a_revoir.json` : 690 groupes « même mot, voyelles différentes » et 212 cas « catégories différentes ». On les trie leçon par leçon, au fur et à mesure de la construction : décisions dans `inventaire/banque_tout_a_revoir_tri.json` (variante → `forme_retenue`, ou mots distincts). Le contrôle refuse un mot de séance écrit autrement que la forme retenue.
 - Manque connu : la « seconde partie » du tawhid T3, annoncée dans le livre, est absente des archives.
 - Trois références de versets imprimées paraissent douteuses : الإسراء ١١ (fiqh T3 p. 43), الأنعام ١٤٤ (p. 58), البقرة ٢٦٨ (p. 33). Les contrôler sur un mushaf avant tout usage.
 
@@ -87,12 +87,13 @@
 - `app/` : l'application web installable (PWA), sans outil de construction : `index.html`, `style.css`, `app.js` (écrans), `logic.js` (calculs : cartes, calendrier, série, translittération), `sw.js` (hors ligne), `manifest.webmanifest`, icônes.
 - `app/content/fr/seances/<id>.json` : une séance = un fichier (contenu **original**). Les numéros `n` suivent `docs/programme_54_semaines.md` (B-001 = séance 16, première de la semaine 4).
 - Après tout ajout ou modification de séance : `python3 -I scripts/build_contenu.py` (contrôle + génère `index.json` et `mots.json`). Résultat attendu : `problemes: aucun`. Puis changer `VERSION` dans `app/sw.js`.
-- Tests : `node --test app/logic.test.mjs` ; essai complet dans un navigateur : `(cd app && python3 -m http.server 8765)` puis `node tests/e2e.js`.
-- Séances construites : B-001 et B-002 (grammaire T1 leçon 1, « Ceci »). En attente de l'essai par l'utilisateur.
+- Tests : `node --test app/logic.test.mjs` ; essai complet dans un navigateur : `(cd app && python3 -m http.server 8765)` puis `node tests/e2e.js` (joue toutes les séances de `index.json`, une par « jour »).
+- Séances construites (semaine 4 complète) : B-001, B-002 (grammaire L1 « Ceci »), B-003 (grammaire L2 « Cela »), B-004 (lecture T1 U1 L1-L2), B-005 (expression 1). En attente de l'essai par l'utilisateur.
+- Un exercice peut porter un `indice` (ex. « là-bas »), affiché sous l'image. `fiche` peut être une liste.
 - Règles : seules les révisions de cartes font monter un mot ; une erreur d'exercice le renvoie en boîte 1. Mots « essentiels » (mis en cartes) = vus dans au moins 2 leçons de langue, ou mots grammaticaux.
 
 ## Prochaine étape suggérée
 1. ~~Faire trancher les décisions ouvertes~~ (fait).
-2. Trier `banque_tout_a_revoir.json`.
+2. Trier `banque_tout_a_revoir.json` (en cours, leçon par leçon).
 3. Concevoir le format du contenu de l'application (leçons, exercices, corrigés, cartes), généré à partir des fiches, avec du texte original.
 4. Construire l'unité pilote (fait : B-001, B-002), la faire valider par l'utilisateur, puis étendre.

@@ -144,6 +144,7 @@ function retour(juste, corrige, fini) {
 function enonce(item) {
   return h('div', { class: 'centre' },
     item.img ? h('div', { class: 'img', 'aria-hidden': 'true' }, item.img) : null,
+    item.indice ? h('div', { class: 'doux petit' }, item.indice) : null,
     item.ar ? h('div', {}, ar(item.ar, 'grand'), item.forme === 'completer' ? null : boutonSon(item.ar)) : null,
     item.ar && R().translit && item.forme !== 'completer' ? h('div', { class: 'translit' }, L.translitterer(item.ar)) : null);
 }

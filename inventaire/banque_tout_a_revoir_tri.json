@@ -1,0 +1,159 @@
+{
+ "_description": "Tri de inventaire/banque_tout_a_revoir.json, fait au fil de la construction. 'variante' : même mot, une seule forme retenue pour l'application (forme_retenue, harakat complets) ; 'distincts' : mots différents, rien à corriger. Les 'categories_differentes' des leçons triées sont conservées telles quelles (la catégorie dépend du contexte).",
+ "lecons_triees": [
+  "T1-GRAM-L1",
+  "T1-GRAM-L2",
+  "T1-LECT-U1-L1",
+  "T1-LECT-U1-L2",
+  "T1-EXPR-L1"
+ ],
+ "decisions": [
+  {
+   "squelette": "اسيا",
+   "decision": "variante",
+   "forme_retenue": "آسِيَا",
+   "note": "آسِيا (2 leçons) retenu ; آسْيا imprimé en T1-EXPR-L1"
+  },
+  {
+   "squelette": "المانيا",
+   "decision": "variante",
+   "forme_retenue": "أَلْمَانْيَا",
+   "note": "أَلْمانْيا (2 leçons, vérifié au zoom) retenu ; أَلْمانِيا en T1-GRAM-L8"
+  },
+  {
+   "squelette": "باريس",
+   "decision": "variante",
+   "forme_retenue": "بَارِيسُ",
+   "note": "بارِيسُ (4 leçons) retenu ; باريسُ = kasra non imprimée"
+  },
+  {
+   "squelette": "طوكيو",
+   "decision": "variante",
+   "forme_retenue": "طُوكْيُو",
+   "note": "1 leçon chacune ; طُوكْيُو retenu (prononciation courante)"
+  },
+  {
+   "squelette": "حال",
+   "decision": "variante",
+   "forme_retenue": "حَالٌ",
+   "note": "حالُ = même mot en annexion"
+  },
+  {
+   "squelette": "الحمد لله",
+   "decision": "variante",
+   "forme_retenue": "الْحَمْدُ لِلَّهِ",
+   "note": "variantes d'écriture du même mot"
+  },
+  {
+   "squelette": "اسم",
+   "decision": "variante",
+   "forme_retenue": "اسْمٌ",
+   "note": "اِسْمٌ et اسْمُ = même mot (voyelle d'appui, annexion)"
+  },
+  {
+   "squelette": "هذا",
+   "decision": "variante",
+   "forme_retenue": "هَٰذَا",
+   "note": "même mot ; voyelles complètes avec alif suscrit"
+  },
+  {
+   "squelette": "باب",
+   "decision": "variante",
+   "forme_retenue": "بَابٌ",
+   "note": "même mot"
+  },
+  {
+   "squelette": "مفتاح",
+   "decision": "variante",
+   "forme_retenue": "مِفْتَاحٌ",
+   "note": "مِفْتاحٌ (5 leçons) retenu ; مُفْتاحٌ en T2-GRAM-L7 : probable erreur de lecture ou d'impression, à vérifier sur la page"
+  },
+  {
+   "squelette": "امام",
+   "decision": "variante",
+   "forme_retenue": "إِمَامٌ",
+   "note": "إِمامُ = même mot en annexion ; أَمامَ (devant) est un autre mot"
+  },
+  {
+   "squelette": "السنغال",
+   "decision": "variante",
+   "forme_retenue": "السِّنِغَالُ",
+   "note": "1 leçon chacune ; السِّنِغَالُ retenu (forme usuelle)"
+  },
+  {
+   "squelette": "جمل",
+   "decision": "distincts",
+   "note": "جَمَلٌ chameau / جُمَلٌ phrases"
+  },
+  {
+   "squelette": "نعم",
+   "decision": "distincts",
+   "note": "نَعَمْ oui / نِعَمٌ bienfaits"
+  },
+  {
+   "squelette": "سهل",
+   "decision": "distincts",
+   "note": "adjectif / impératif"
+  },
+  {
+   "squelette": "تسكن",
+   "decision": "distincts",
+   "note": "tu habites / elle prend le soukoun"
+  },
+  {
+   "squelette": "درست",
+   "decision": "distincts",
+   "note": "j'ai étudié / tu as étudié"
+  },
+  {
+   "squelette": "اسلمت",
+   "decision": "distincts",
+   "note": "je / tu"
+  },
+  {
+   "squelette": "انت",
+   "decision": "distincts",
+   "note": "masculin / féminin"
+  },
+  {
+   "squelette": "من",
+   "decision": "distincts",
+   "note": "مِنْ de / مَنْ qui"
+  },
+  {
+   "squelette": "رجل",
+   "decision": "distincts",
+   "note": "homme / pied / il a peigné"
+  },
+  {
+   "squelette": "سكر",
+   "decision": "distincts",
+   "note": "sucre / ivresse / il s'est enivré"
+  },
+  {
+   "squelette": "لبن",
+   "decision": "distincts",
+   "note": "lait / briques"
+  },
+  {
+   "squelette": "قط",
+   "decision": "distincts",
+   "note": "chat / jamais"
+  },
+  {
+   "squelette": "ولد",
+   "decision": "distincts",
+   "note": "garçon / il est né / il a enfanté"
+  },
+  {
+   "squelette": "مدرسة",
+   "decision": "distincts",
+   "note": "école / enseignante"
+  },
+  {
+   "squelette": "اي",
+   "decision": "distincts",
+   "note": "أَيُّ quel / أَيْ c'est-à-dire (أَيّ, أَيٌّ = même mot que أَيُّ)"
+  }
+ ]
+}

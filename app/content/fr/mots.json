@@ -226,6 +226,354 @@
    "img": "🐓",
    "essentiel": true,
    "seance": "B-002"
+  },
+  {
+   "ar": "ذَٰلِكَ",
+   "fr": "cela, ce… là-bas (éloigné)",
+   "cat": "demonstratif",
+   "de_moi": "voyelles",
+   "essentiel": true,
+   "seance": "B-003"
+  },
+  {
+   "ar": "إِمَامٌ",
+   "fr": "un imam",
+   "cat": "nom",
+   "essentiel": true,
+   "seance": "B-003"
+  },
+  {
+   "ar": "حَجَرٌ",
+   "fr": "une pierre",
+   "cat": "nom",
+   "img": "🪨",
+   "essentiel": true,
+   "seance": "B-003"
+  },
+  {
+   "ar": "سُكَّرٌ",
+   "fr": "du sucre",
+   "cat": "nom",
+   "essentiel": true,
+   "seance": "B-003"
+  },
+  {
+   "ar": "لَبَنٌ",
+   "fr": "du lait",
+   "cat": "nom",
+   "img": "🥛",
+   "essentiel": true,
+   "seance": "B-003"
+  },
+  {
+   "ar": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+   "fr": "que la paix soit sur vous, ainsi que la miséricorde d'Allah et Ses bénédictions (salutation)",
+   "cat": "expression",
+   "essentiel": true,
+   "seance": "B-004"
+  },
+  {
+   "ar": "وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+   "fr": "et sur vous la paix, la miséricorde d'Allah et Ses bénédictions (réponse)",
+   "cat": "expression",
+   "essentiel": true,
+   "seance": "B-004"
+  },
+  {
+   "ar": "أَنَا",
+   "fr": "je, moi",
+   "cat": "pronom",
+   "essentiel": true,
+   "seance": "B-004"
+  },
+  {
+   "ar": "أَنْتَ",
+   "fr": "tu, toi (masculin)",
+   "cat": "pronom",
+   "essentiel": true,
+   "seance": "B-004"
+  },
+  {
+   "ar": "هُوَ",
+   "fr": "il, lui",
+   "cat": "pronom",
+   "essentiel": true,
+   "seance": "B-004"
+  },
+  {
+   "ar": "مِنْ",
+   "fr": "de (origine)",
+   "cat": "particule",
+   "essentiel": true,
+   "seance": "B-004"
+  },
+  {
+   "ar": "أَيْنَ",
+   "fr": "où ?",
+   "cat": "particule",
+   "essentiel": true,
+   "seance": "B-004"
+  },
+  {
+   "ar": "مِنْ أَيْنَ",
+   "fr": "d'où ?",
+   "cat": "expression",
+   "essentiel": true,
+   "seance": "B-004"
+  },
+  {
+   "ar": "اسْمٌ",
+   "fr": "un nom",
+   "cat": "nom",
+   "essentiel": true,
+   "seance": "B-004"
+  },
+  {
+   "ar": "مَرْحَبًا بِكَ",
+   "fr": "bienvenue à toi",
+   "cat": "expression",
+   "essentiel": false,
+   "seance": "B-004"
+  },
+  {
+   "ar": "طَالِبٌ جَدِيدٌ",
+   "fr": "un nouvel étudiant",
+   "cat": "expression",
+   "essentiel": true,
+   "seance": "B-004"
+  },
+  {
+   "ar": "الْجَامِعَةُ الْإِسْلَامِيَّةُ",
+   "fr": "l'Université islamique",
+   "cat": "nom",
+   "essentiel": true,
+   "seance": "B-004"
+  },
+  {
+   "ar": "كُلِّيَّةٌ",
+   "fr": "une faculté",
+   "cat": "nom",
+   "essentiel": true,
+   "seance": "B-004"
+  },
+  {
+   "ar": "يَدْرُسُ",
+   "fr": "il étudie",
+   "cat": "verbe",
+   "essentiel": true,
+   "seance": "B-004"
+  },
+  {
+   "ar": "طُلَّابٌ",
+   "fr": "des étudiants",
+   "cat": "nom",
+   "essentiel": true,
+   "seance": "B-004"
+  },
+  {
+   "ar": "بِلَادٌ",
+   "fr": "des pays",
+   "cat": "nom",
+   "essentiel": true,
+   "seance": "B-004"
+  },
+  {
+   "ar": "مُخْتَلِفَةٌ",
+   "fr": "différents, variés",
+   "cat": "adjectif",
+   "essentiel": true,
+   "seance": "B-004"
+  },
+  {
+   "ar": "الْمَدِينَةُ الْمُنَوَّرَةُ",
+   "fr": "Médine (la Ville illuminée)",
+   "cat": "nom propre",
+   "essentiel": true,
+   "seance": "B-004"
+  },
+  {
+   "ar": "فَرَنْسَا",
+   "fr": "la France",
+   "cat": "nom propre",
+   "img": "🇫🇷",
+   "essentiel": true,
+   "seance": "B-004"
+  },
+  {
+   "ar": "الْهِنْدُ",
+   "fr": "l'Inde",
+   "cat": "nom propre",
+   "img": "🇮🇳",
+   "essentiel": true,
+   "seance": "B-004"
+  },
+  {
+   "ar": "الصِّينُ",
+   "fr": "la Chine",
+   "cat": "nom propre",
+   "img": "🇨🇳",
+   "essentiel": true,
+   "seance": "B-004"
+  },
+  {
+   "ar": "تُرْكِيَا",
+   "fr": "la Turquie",
+   "cat": "nom propre",
+   "img": "🇹🇷",
+   "essentiel": true,
+   "seance": "B-004"
+  },
+  {
+   "ar": "الْيَابَانُ",
+   "fr": "le Japon",
+   "cat": "nom propre",
+   "img": "🇯🇵",
+   "essentiel": true,
+   "seance": "B-004"
+  },
+  {
+   "ar": "كَيْفَ حَالُكَ؟",
+   "fr": "comment vas-tu ?",
+   "cat": "expression",
+   "essentiel": false,
+   "seance": "B-005"
+  },
+  {
+   "ar": "بِخَيْرٍ",
+   "fr": "bien, en bonne santé",
+   "cat": "expression",
+   "essentiel": true,
+   "seance": "B-005"
+  },
+  {
+   "ar": "الْحَمْدُ لِلَّهِ",
+   "fr": "louange à Allah",
+   "cat": "expression",
+   "essentiel": true,
+   "seance": "B-005"
+  },
+  {
+   "ar": "يَا أَخِي",
+   "fr": "mon frère (pour interpeller)",
+   "cat": "expression",
+   "essentiel": true,
+   "seance": "B-005"
+  },
+  {
+   "ar": "إِلَى اللِّقَاءِ",
+   "fr": "au revoir",
+   "cat": "expression",
+   "essentiel": true,
+   "seance": "B-005"
+  },
+  {
+   "ar": "مَدِينَةٌ",
+   "fr": "une ville",
+   "cat": "nom",
+   "essentiel": true,
+   "seance": "B-005"
+  },
+  {
+   "ar": "عَاصِمَةٌ",
+   "fr": "une capitale",
+   "cat": "nom",
+   "essentiel": true,
+   "seance": "B-005"
+  },
+  {
+   "ar": "بَلَدٌ",
+   "fr": "un pays",
+   "cat": "nom",
+   "essentiel": true,
+   "seance": "B-005"
+  },
+  {
+   "ar": "فِي",
+   "fr": "dans, en",
+   "cat": "preposition",
+   "essentiel": true,
+   "seance": "B-005"
+  },
+  {
+   "ar": "فَرَنْسِيٌّ",
+   "fr": "français",
+   "cat": "adjectif",
+   "img": "🇫🇷",
+   "essentiel": true,
+   "seance": "B-005"
+  },
+  {
+   "ar": "هِنْدِيٌّ",
+   "fr": "indien",
+   "cat": "adjectif",
+   "img": "🇮🇳",
+   "essentiel": true,
+   "seance": "B-005"
+  },
+  {
+   "ar": "سُعُودِيٌّ",
+   "fr": "saoudien",
+   "cat": "adjectif",
+   "img": "🇸🇦",
+   "essentiel": true,
+   "seance": "B-005"
+  },
+  {
+   "ar": "أَمْرِيكِيٌّ",
+   "fr": "américain",
+   "cat": "adjectif",
+   "img": "🇺🇸",
+   "essentiel": true,
+   "seance": "B-005"
+  },
+  {
+   "ar": "بَارِيسُ",
+   "fr": "Paris",
+   "cat": "nom propre",
+   "essentiel": true,
+   "seance": "B-005"
+  },
+  {
+   "ar": "لَنْدَنُ",
+   "fr": "Londres",
+   "cat": "nom propre",
+   "essentiel": true,
+   "seance": "B-005"
+  },
+  {
+   "ar": "طُوكْيُو",
+   "fr": "Tokyo",
+   "cat": "nom propre",
+   "essentiel": false,
+   "seance": "B-005"
+  },
+  {
+   "ar": "أَنْقَرَةُ",
+   "fr": "Ankara",
+   "cat": "nom propre",
+   "essentiel": false,
+   "seance": "B-005"
+  },
+  {
+   "ar": "دَلْهِي",
+   "fr": "Delhi",
+   "cat": "nom propre",
+   "essentiel": false,
+   "seance": "B-005"
+  },
+  {
+   "ar": "أُورُبَّا",
+   "fr": "l'Europe",
+   "cat": "nom propre",
+   "essentiel": true,
+   "seance": "B-005"
+  },
+  {
+   "ar": "آسِيَا",
+   "fr": "l'Asie",
+   "cat": "nom propre",
+   "essentiel": false,
+   "seance": "B-005"
   }
  ]
 }

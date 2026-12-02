@@ -48,7 +48,9 @@ def connu(token, connus):
     s = squelette(token)
     if s in connus or s in PARTICULES:
         return True
-    return len(s) > 1 and s[0] in "وأف" and connu(s[1:], connus)
+    if len(s) > 1 and s[0] in "وأف" and connu(s[1:], connus):
+        return True
+    return len(s) > 3 and s.startswith("ال") and s[2:] in connus  # article devant un mot connu
 
 
 def lettres_sans_haraka(token):
@@ -71,6 +73,11 @@ def lettres_sans_haraka(token):
             continue
         manque.append(l)
     return manque
+
+
+def cle_tri(mot):
+    """Clé de la liste à revoir : sans voyelles, alif sans hamza."""
+    return squelette(mot).translate(str.maketrans("أإآ", "ااا"))
 
 
 def tokens_arabes(texte):
@@ -122,6 +129,8 @@ def main():
         for forme in [e["ar"]] + e.get("variantes", []):
             for morceau in forme.split(" / "):
                 connus.add(squelette(morceau.strip()))
+                # les mots d'une expression imprimée (ex. la salutation complète) sont aussi des mots du relevé
+                connus.update(squelette(t.strip(PONCT)) for t in morceau.split() if LETTRE.search(t))
         lecons_langue[e["ar"]] = len([l for l in e["lecons"] if not any(k in l for k in ISLAM)])
     fiches = {}
     for f in glob.glob(os.path.join(INV, "*.json")):
@@ -129,6 +138,8 @@ def main():
             for x in json.load(open(f, encoding="utf-8"))["fiches"]:
                 fiches[x["id"]] = x
 
+    tri = json.load(open(os.path.join(INV, "banque_tout_a_revoir_tri.json"), encoding="utf-8"))["decisions"]
+    retenues = {cle_tri(d["squelette"]): d["forme_retenue"] for d in tri if d["decision"] == "variante"}
     problemes, seances, mots = [], [], {}
     for chemin in sorted(glob.glob(os.path.join(CONTENU, "seances", "*.json"))):
         s = json.load(open(chemin, encoding="utf-8"))
@@ -139,11 +150,11 @@ def main():
             continue
         if s["type"] not in TYPES or s["module"] not in MODULES:
             problemes.append("%s : type ou module inconnu" % sid)
-        fiche = fiches.get(s["fiche"])
-        if not fiche:
-            problemes.append("%s : fiche %s introuvable" % (sid, s["fiche"]))
+        ids = s["fiche"] if isinstance(s["fiche"], list) else [s["fiche"]]  # une séance peut couvrir plusieurs fiches
+        if any(i not in fiches for i in ids):
+            problemes.append("%s : fiche introuvable parmi %s" % (sid, ids))
             continue
-        vocab = {v["ar"]: v for v in fiche["vocabulaire"]}
+        vocab = {v["ar"]: v for i in ids for v in fiches[i]["vocabulaire"]}
         for m in s["mots"]:
             source = vocab.get(m.get("releve", m["ar"]))
             if not source:
@@ -151,6 +162,8 @@ def main():
                 continue
             if "releve" in m and squelette(m["ar"]) not in [squelette(p.strip()) for p in m["releve"].split(" / ")]:
                 problemes.append("%s : %s ne correspond pas au relevé %s" % (sid, m["ar"], m["releve"]))
+            if retenues.get(cle_tri(m["ar"]), m["ar"]) != m["ar"]:
+                problemes.append("%s : %s doit s'écrire %s (inventaire/banque_tout_a_revoir_tri.json)" % (sid, m["ar"], retenues[cle_tri(m["ar"])]))
             cat = m.get("cat", source["cat"])
             essentiel = lecons_langue.get(source["ar"], 0) >= 2 or cat in CAT_GRAMMATICALES
             if m["ar"] not in mots:
@@ -198,7 +211,8 @@ def ecrire(nom, donnees):
 
 
 # Auto-contrôle rapide des règles de reconnaissance des mots
-assert squelette("هَٰذَا") == "هذا"
+assert squelette("هَٰذَا") == "هذا" and cle_tri("آسْيَا") == "اسيا" and cle_tri("إِمَامٌ") == "امام"
+assert connu("الْكِتَابُ", {"كتاب"}) and connu("وَالْكِتَابُ", {"كتاب"}) and not connu("الْ", {"كتاب"})
 assert connu("أَهَٰذَا", {"هذا"}) and connu("وَهَٰذَا", {"هذا"}) and not connu("كَلْبٌ", {"هذا"})
 assert lettres_sans_haraka("بابٌ") == ["ب"] and lettres_sans_haraka("بَابٌ") == []
 assert lettres_sans_haraka("هَٰذَا") == [] and lettres_sans_haraka("سَرِيرٌ") == [] and lettres_sans_haraka("مُدَرِّسٌ") == []

@@ -1,4 +1,4 @@
-// Test de bout en bout : fait les séances B-001 et B-002 dans un vrai navigateur.
+// Test de bout en bout : fait toutes les séances de index.json dans un vrai navigateur.
 // Lancer : (cd app && python3 -m http.server 8765) puis node tests/e2e.js
 const { chromium } = require('playwright');
 const fs = require('fs');
@@ -6,20 +6,22 @@ const SH = process.env.CAPTURES ? process.env.CAPTURES + '/' : require('os').tmp
 const URL = process.env.URL || 'http://localhost:8765/';
 const seance = (id) => JSON.parse(fs.readFileSync(require('path').join(__dirname, '..', 'app', 'content') + `/fr/seances/${id}.json`, 'utf8'));
 const erreurs = [];
+const exact = (t) => new RegExp('^' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '$'); // texte exact du bouton
+const index = JSON.parse(fs.readFileSync(require('path').join(__dirname, '..', 'app', 'content', 'fr', 'index.json'), 'utf8'));
 async function repondre(p, item, forme, juste = true) {
   const t = await p.locator('main').innerText(); if (/\bnull\b|undefined|NaN/.test(t)) throw new Error('texte parasite : ' + t.slice(0, 200));
   if (['qcm', 'completer', 'ecoute'].includes(forme)) {
     const bonne = item.choix[item.rep], mauvaise = item.choix.find((c, i) => i !== item.rep);
-    await p.locator('.choix button', { hasText: juste ? bonne : mauvaise }).filter({ hasText: new RegExp('^' + (juste ? bonne : mauvaise).replace(/[.?()]/g, '\\$&') + '$') }).first().click();
+    await p.locator('.choix button').filter({ hasText: exact(juste ? bonne : mauvaise) }).first().click();
   } else if (forme === 'vf') {
     await p.getByRole('button', { name: (item.rep === juste) ? 'Vrai' : 'Faux', exact: true }).click();
   } else if (forme === 'relier') {
     for (const [a, b] of item.paires) {
-      await p.locator('.colonnes button', { hasText: a }).first().click();
-      await p.locator('.colonnes button').filter({ hasText: new RegExp('^' + b.replace(/[()]/g, '\\$&') + '$') }).first().click();
+      await p.locator('.colonnes button').filter({ hasText: exact(a) }).first().click();
+      await p.locator('.colonnes button').filter({ hasText: exact(b) }).first().click();
     }
   } else if (forme === 'ordre') {
-    for (const m of item.mots) await p.locator('.tuiles button:not([disabled])').filter({ hasText: new RegExp('^' + m.replace(/[?.]/g, '\\$&') + '$') }).first().click();
+    for (const m of item.mots) await p.locator('.tuiles button:not([disabled])').filter({ hasText: exact(m) }).first().click();
     await p.getByRole('button', { name: 'Vérifier' }).click();
   } else if (forme === 'libre') {
     await p.locator('textarea').fill(item.modele);
@@ -68,17 +70,15 @@ async function faireSeance(p, id, fauteQuiz = -1) {
   const police = await p.evaluate(() => [...document.fonts].filter((f) => f.family.includes('Noto Naskh Arabic')).map((f) => f.status));
   console.log('police Noto Naskh Arabic :', police);
   if (!police.includes('loaded')) throw new Error('police arabe non chargée');
-  const bilan1 = await faireSeance(p, 'B-001');
-  console.log('--- bilan B-001\n' + bilan1);
-  let st = await p.evaluate(() => JSON.parse(localStorage.getItem('mam_v1')));
-  console.log('cartes', Object.keys(st.cartes).length, 'attente', st.enAttente.length, 'seances', JSON.stringify(st.seances));
-  // le lendemain : les cartes sont dues → révision au début de la séance 2, avec une faute au quiz
-  await p.evaluate(() => { const s = JSON.parse(localStorage.getItem('mam_v1')); for (const c of Object.values(s.cartes)) c.due = '2000-01-01'; s.introduits = {}; localStorage.setItem('mam_v1', JSON.stringify(s)); });
-  await p.reload();
-  const bilan2 = await faireSeance(p, 'B-002', 2);
-  console.log('--- bilan B-002\n' + bilan2);
-  st = await p.evaluate(() => JSON.parse(localStorage.getItem('mam_v1')));
-  console.log('cartes', Object.keys(st.cartes).length, 'boites', JSON.stringify(Object.values(st.cartes).map((c) => c.box)), 'attente', st.enAttente.length, 'erreurs', JSON.stringify(st.erreurs));
+  for (const [k, se] of index.seances.entries()) {
+    if (k > 0) { // « le lendemain » : toutes les cartes deviennent dues
+      await p.evaluate(() => { const s = JSON.parse(localStorage.getItem('mam_v1')); for (const c of Object.values(s.cartes)) c.due = '2000-01-01'; s.introduits = {}; localStorage.setItem('mam_v1', JSON.stringify(s)); });
+      await p.reload();
+    }
+    const bilan = await faireSeance(p, se.id, k > 0 ? 2 : -1);
+    const st = await p.evaluate(() => JSON.parse(localStorage.getItem('mam_v1')));
+    console.log(`${se.id} (${se.type}) : ${(bilan.match(/\d+ %/) || ['?'])[0]} | cartes ${Object.keys(st.cartes).length} | en attente ${st.enAttente.length} | erreurs ${Object.keys(st.erreurs || {}).length}`);
+  }
   for (const page of ['', 'cartes', 'lexique', 'progres', 'reglages', 'credits']) {
     await p.goto(URL + '#/' + page); await p.waitForTimeout(150);
     await p.screenshot({ path: SH + 'page-' + (page || 'accueil2') + '.png', fullPage: true });
