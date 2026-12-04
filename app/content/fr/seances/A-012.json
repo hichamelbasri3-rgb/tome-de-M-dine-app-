@@ -1,0 +1,86 @@
+{
+  "id": "A-012",
+  "n": 12,
+  "module": "A",
+  "semaine": 3,
+  "type": "ecriture",
+  "fiche": "T1-ECR-L12",
+  "partie": "1/1",
+  "titre_ar": "ك ل",
+  "titre_fr": "Les lettres kāf et lām ; lettres lunaires et solaires",
+  "mots": [
+    {"ar": "ك", "cat": "lettre", "fr": "kāf : le son k ordinaire"},
+    {"ar": "ل", "cat": "lettre", "fr": "lām : le son l"}
+  ],
+  "contenu": [
+    {"t": "texte", "fr": "Deux grandes lettres montantes. ل ressemble à un crochet ; ك porte un petit trait à l'intérieur."},
+    {"t": "formes", "nom": "kāf", "fr": "k ordinaire, comme en français ; plus en avant que ق", "formes": ["ك", "كـ", "ـكـ", "ـك"]},
+    {"t": "formes", "nom": "lām", "fr": "son l", "formes": ["ل", "لـ", "ـلـ", "ـل"]},
+    {"t": "exemple", "ar": "كِتَابٌ", "fr": "« un livre » (ك au début).", "img": "📖"},
+    {"t": "exemple", "ar": "سَمَكٌ", "fr": "« du poisson » (ك à la fin).", "img": "🐟"},
+    {"t": "exemple", "ar": "لَبَنٌ", "fr": "« du lait » (ل au début).", "img": "🥛"},
+    {"t": "exemple", "ar": "كَلْبٌ", "fr": "« un chien » (ك puis ل).", "img": "🐕"},
+    {"t": "texte", "fr": "Quand ل est suivi de ا, les deux s'écrivent en une seule forme : لَا (« non »)."},
+    {"t": "titre", "fr": "Lettres lunaires et lettres solaires"},
+    {"t": "texte", "fr": "Devant 14 lettres, dites « lunaires », le lām de l'article se prononce : il porte un soukoun. Ce sont : ء ب ج ح خ ع غ ف ق ك م ه و ي."},
+    {"t": "exemple", "ar": "الْقَمَرُ، الْكِتَابُ، الْجَمَلُ", "fr": "« la lune, le livre, le chameau » : le lām se prononce."},
+    {"t": "texte", "fr": "Devant les 14 autres, dites « solaires », le lām s'efface : on ne le prononce pas, et la lettre suivante est doublée (chadda). Ce sont : ت ث د ذ ر ز س ش ص ض ط ظ ل ن."},
+    {"t": "exemple", "ar": "الشَّمْسُ، الدَّرْسُ، النَّوْمُ", "fr": "« le soleil, la leçon, le sommeil » : le lām est muet, la lettre suivante est doublée."},
+    {"t": "texte", "fr": "Astuce : s'il y a une chadda juste après l'article, la lettre est solaire et le lām est muet."}
+  ],
+  "exercices": [
+    {
+      "forme": "vf",
+      "consigne": "Le lām de l'article se prononce-t-il ?",
+      "items": [
+        {"ar": "الْكِتَابُ", "rep": true, "corrige": "Oui : ك est lunaire, al-kitābu.", "mot": "ك"},
+        {"ar": "الشَّمْسُ", "rep": false, "corrige": "Non : ش est solaire, ash-shamsu."},
+        {"ar": "الدَّرْسُ", "rep": false, "corrige": "Non : د est solaire, ad-darsu.", "mot": "د"},
+        {"ar": "الْجَمَلُ", "rep": true, "corrige": "Oui : ج est lunaire, al-jamalu.", "mot": "ج"},
+        {"ar": "النَّوْمُ", "rep": false, "corrige": "Non : ن est solaire, an-nawmu."}
+      ]
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Choisissez la bonne réponse.",
+      "items": [
+        {"consigne": "Laquelle est une lettre solaire ?", "choix": ["ش", "ق", "ب"], "rep": 0, "corrige": "ش est solaire ; ق et ب sont lunaires."},
+        {"consigne": "Laquelle est une lettre lunaire ?", "choix": ["ك", "س", "ر"], "rep": 0, "corrige": "ك est lunaire.", "mot": "ك"},
+        {"consigne": "Comment se lit الشَّمْسُ ?", "choix": ["ash-shamsu", "al-shamsu"], "rep": 0, "corrige": "Lettre solaire : le lām s'efface, ash-shamsu."},
+        {"consigne": "Quelle est la forme de lām au début d'un mot ?", "choix": ["لـ", "ـل", "ـلـ"], "rep": 0, "corrige": "Au début : لـ.", "mot": "ل"}
+      ]
+    },
+    {
+      "forme": "ecoute",
+      "consigne": "Écoutez le mot : ك ou ق ?",
+      "items": [
+        {"audio": "كِتَابٌ", "choix": ["ك", "ق"], "rep": 0, "corrige": "كِتَابٌ : k ordinaire.", "mot": "ك"},
+        {"audio": "قَلَمٌ", "choix": ["ق", "ك"], "rep": 0, "corrige": "قَلَمٌ : q profond.", "mot": "ق"}
+      ]
+    },
+    {
+      "forme": "ordre",
+      "consigne": "Touchez les lettres dans l'ordre pour écrire le mot.",
+      "items": [
+        {"mots": ["ك", "ل", "ب"], "fr": "kalbun : un chien", "corrige": "كَلْبٌ"},
+        {"mots": ["ل", "ب", "ن"], "fr": "labanun : du lait", "corrige": "لَبَنٌ"}
+      ]
+    },
+    {
+      "forme": "libre",
+      "consigne": "Dictée : écoutez le mot et écrivez-le.",
+      "items": [
+        {"audio": "الشَّمْسُ", "fr": "indice : le soleil (lettre solaire)", "modele": "الشَّمْسُ"},
+        {"audio": "الْكِتَابُ", "fr": "indice : le livre (lettre lunaire)", "modele": "الْكِتَابُ"}
+      ]
+    }
+  ],
+  "quiz": [
+    {"forme": "qcm", "consigne": "Quelle lettre est un k ordinaire ?", "choix": ["ك", "ق"], "rep": 0, "corrige": "ك (kāf).", "mot": "ك"},
+    {"forme": "vf", "consigne": "Le lām de l'article se prononce-t-il ?", "ar": "الْقَمَرُ", "rep": true, "corrige": "Oui : ق est lunaire, al-qamaru.", "mot": "ق"},
+    {"forme": "vf", "consigne": "Le lām de l'article se prononce-t-il ?", "ar": "الشَّمْسُ", "rep": false, "corrige": "Non : ش est solaire."},
+    {"forme": "qcm", "consigne": "Comment se lit الدَّرْسُ ?", "choix": ["ad-darsu", "al-darsu"], "rep": 0, "corrige": "د est solaire : ad-darsu."},
+    {"forme": "qcm", "consigne": "Que signale une chadda juste après l'article ?", "choix": ["une lettre solaire (lām muet)", "une lettre lunaire (lām prononcé)"], "rep": 0, "corrige": "Chadda après l'article = lettre solaire."},
+    {"forme": "qcm", "consigne": "Que veut dire كَلْبٌ ?", "choix": ["un chien", "un livre", "du lait"], "rep": 0, "corrige": "كَلْبٌ = un chien."}
+  ]
+}

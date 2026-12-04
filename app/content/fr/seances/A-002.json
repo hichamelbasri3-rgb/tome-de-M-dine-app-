@@ -1,0 +1,85 @@
+{
+  "id": "A-002",
+  "n": 2,
+  "module": "A",
+  "semaine": 1,
+  "type": "ecriture",
+  "fiche": "T1-ECR-L2",
+  "partie": "1/1",
+  "titre_ar": "ا و ي",
+  "titre_fr": "Les voyelles brèves et les voyelles longues",
+  "mots": [
+    {"ar": "ا", "cat": "lettre", "fr": "alif : allonge le son a → ā"},
+    {"ar": "و", "cat": "lettre", "fr": "wāw : allonge le son u → ū (se lit aussi w)"},
+    {"ar": "ي", "cat": "lettre", "fr": "yā' : allonge le son i → ī (se lit aussi y)"}
+  ],
+  "contenu": [
+    {"t": "texte", "fr": "L'arabe n'a que trois voyelles : a, u (prononcé « ou ») et i. Chacune existe en version brève et en version longue."},
+    {"t": "titre", "fr": "Les trois voyelles brèves"},
+    {"t": "texte", "fr": "Elles s'écrivent avec un petit signe. La fatha ( ـَ ) est un trait au-dessus de la lettre : son a. La damma ( ـُ ) est un petit wāw au-dessus : son u. La kasra ( ـِ ) est un trait au-dessous : son i."},
+    {"t": "exemple", "ar": "بَ بُ بِ", "fr": "ba · bu · bi (avec la lettre bā', que vous étudierez en détail à la séance suivante)"},
+    {"t": "titre", "fr": "Les trois voyelles longues"},
+    {"t": "texte", "fr": "Pour allonger une voyelle, on ajoute une lettre de prolongation : ا après la fatha (ā), و après la damma (ū), ي après la kasra (ī). On tient alors le son deux fois plus longtemps."},
+    {"t": "formes", "nom": "alif", "fr": "ā long ; ne s'attache jamais à la lettre suivante", "formes": ["ا", "ا", "ـا", "ـا"]},
+    {"t": "formes", "nom": "wāw", "fr": "ū long ; ne s'attache jamais à la lettre suivante", "formes": ["و", "و", "ـو", "ـو"]},
+    {"t": "formes", "nom": "yā'", "fr": "ī long ; deux points dessous", "formes": ["ي", "يـ", "ـيـ", "ـي"]},
+    {"t": "exemple", "ar": "بَا بُو بِي", "fr": "bā · bū · bī : comparez avec ba · bu · bi."},
+    {"t": "titre", "fr": "Dans de vrais mots"},
+    {"t": "exemple", "ar": "بَابٌ", "fr": "« une porte » (ā long).", "img": "🚪"},
+    {"t": "exemple", "ar": "سُوقٌ", "fr": "« un marché » (ū long).", "img": "🛒"},
+    {"t": "exemple", "ar": "تِينٌ", "fr": "« des figues » (ī long)."},
+    {"t": "texte", "fr": "Astuce : quand vous lisez, regardez toujours si la voyelle est suivie de ا, و ou ي. Si oui, allongez le son."}
+  ],
+  "exercices": [
+    {
+      "forme": "relier",
+      "consigne": "Reliez chaque syllabe à sa prononciation.",
+      "items": [
+        {"paires": [["بَ", "ba"], ["بُ", "bu"], ["بِ", "bi"], ["بَا", "bā"], ["بُو", "bū"], ["بِي", "bī"]], "corrige": "Signe seul = voyelle brève ; signe + ا / و / ي = voyelle longue."}
+      ]
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Choisissez la syllabe qui correspond.",
+      "items": [
+        {"consigne": "Quelle syllabe se lit « bū » (u long) ?", "choix": ["بُو", "بُ", "بِي"], "rep": 0, "corrige": "Damma + و = ū : بُو.", "mot": "و"},
+        {"consigne": "Quelle syllabe se lit « bi » (i bref) ?", "choix": ["بِ", "بِي", "بَ"], "rep": 0, "corrige": "La kasra seule, sous la lettre : بِ.", "mot": "ي"},
+        {"consigne": "Quelle syllabe se lit « bā » (a long) ?", "choix": ["بَا", "بَ", "بُو"], "rep": 0, "corrige": "Fatha + ا = ā : بَا.", "mot": "ا"},
+        {"consigne": "Quel signe donne le son u ?", "choix": ["la damma (petit wāw au-dessus)", "la fatha (trait au-dessus)", "la kasra (trait au-dessous)"], "rep": 0, "corrige": "La damma ( ـُ ) : son u."}
+      ]
+    },
+    {
+      "forme": "ecoute",
+      "consigne": "Écoutez, puis choisissez ce que vous avez entendu.",
+      "items": [
+        {"audio": "بَا", "choix": ["بَا", "بُو", "بِي"], "rep": 0, "corrige": "بَا = bā.", "mot": "ا"},
+        {"audio": "بِي", "choix": ["بِي", "بَا", "بُو"], "rep": 0, "corrige": "بِي = bī.", "mot": "ي"},
+        {"audio": "سُوقٌ", "choix": ["سُوقٌ", "بَابٌ", "تِينٌ"], "rep": 0, "corrige": "سُوقٌ = sūqun, « un marché ».", "mot": "و"}
+      ]
+    },
+    {
+      "forme": "vf",
+      "consigne": "Ce mot contient-il la voyelle longue indiquée ?",
+      "items": [
+        {"ar": "سُوقٌ", "indice": "voyelle longue ū ?", "rep": true, "corrige": "Oui : سُو = sū.", "mot": "و"},
+        {"ar": "بَابٌ", "indice": "voyelle longue ī ?", "rep": false, "corrige": "Non : بَا = bā, c'est un ā long.", "mot": "ا"},
+        {"ar": "تِينٌ", "indice": "voyelle longue ī ?", "rep": true, "corrige": "Oui : تِي = tī.", "mot": "ي"}
+      ]
+    },
+    {
+      "forme": "libre",
+      "consigne": "Exercice sur papier.",
+      "items": [
+        {"fr": "Écrivez, de droite à gauche : ba, bā, bu, bū, bi, bī.", "modele": "بَ بَا بُ بُو بِ بِي"}
+      ]
+    }
+  ],
+  "quiz": [
+    {"forme": "qcm", "consigne": "Quelle lettre allonge le son a ?", "choix": ["ا", "و", "ي"], "rep": 0, "corrige": "ا (alif) : ā.", "mot": "ا"},
+    {"forme": "qcm", "consigne": "Quelle lettre allonge le son i ?", "choix": ["ي", "ا", "و"], "rep": 0, "corrige": "ي (yā') : ī.", "mot": "ي"},
+    {"forme": "qcm", "consigne": "Quelle lettre allonge le son u ?", "choix": ["و", "ي", "ا"], "rep": 0, "corrige": "و (wāw) : ū.", "mot": "و"},
+    {"forme": "qcm", "consigne": "Comment se lit بُ ?", "choix": ["bu", "bū", "ba"], "rep": 0, "corrige": "Damma seule : u bref."},
+    {"forme": "qcm", "consigne": "Comment se lit بِي ?", "choix": ["bī", "bi", "bā"], "rep": 0, "corrige": "Kasra + ي : ī long.", "mot": "ي"},
+    {"forme": "vf", "consigne": "Ce mot contient-il un ā long ?", "ar": "بَابٌ", "rep": true, "corrige": "Oui : بَابٌ = bābun.", "mot": "ا"}
+  ]
+}

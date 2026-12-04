@@ -1,6 +1,293 @@
 {
  "mots": [
   {
+   "ar": "ا",
+   "fr": "alif : allonge le son a → ā",
+   "cat": "lettre",
+   "essentiel": true,
+   "seance": "A-002"
+  },
+  {
+   "ar": "و",
+   "fr": "wāw : allonge le son u → ū (se lit aussi w)",
+   "cat": "lettre",
+   "essentiel": true,
+   "seance": "A-002"
+  },
+  {
+   "ar": "ي",
+   "fr": "yā' : allonge le son i → ī (se lit aussi y)",
+   "cat": "lettre",
+   "essentiel": true,
+   "seance": "A-002"
+  },
+  {
+   "ar": "ب",
+   "fr": "bā' : le son b (un point dessous)",
+   "cat": "lettre",
+   "essentiel": true,
+   "seance": "A-003"
+  },
+  {
+   "ar": "ت",
+   "fr": "tā' : le son t (deux points dessus)",
+   "cat": "lettre",
+   "essentiel": true,
+   "seance": "A-003"
+  },
+  {
+   "ar": "ث",
+   "fr": "thā' : le son th de l'anglais « think » (trois points dessus)",
+   "cat": "lettre",
+   "essentiel": true,
+   "seance": "A-003"
+  },
+  {
+   "ar": "وَاحِدٌ",
+   "fr": "un (١)",
+   "cat": "nombre",
+   "essentiel": true,
+   "seance": "A-003"
+  },
+  {
+   "ar": "اثْنَانِ",
+   "fr": "deux (٢)",
+   "cat": "nombre",
+   "essentiel": true,
+   "seance": "A-003"
+  },
+  {
+   "ar": "ثَلَاثَةٌ",
+   "fr": "trois (٣)",
+   "cat": "nombre",
+   "essentiel": true,
+   "seance": "A-003"
+  },
+  {
+   "ar": "أَرْبَعَةٌ",
+   "fr": "quatre (٤)",
+   "cat": "nombre",
+   "essentiel": true,
+   "seance": "A-003"
+  },
+  {
+   "ar": "خَمْسَةٌ",
+   "fr": "cinq (٥)",
+   "cat": "nombre",
+   "essentiel": true,
+   "seance": "A-003"
+  },
+  {
+   "ar": "سِتَّةٌ",
+   "fr": "six (٦)",
+   "cat": "nombre",
+   "essentiel": true,
+   "seance": "A-003"
+  },
+  {
+   "ar": "ج",
+   "fr": "jīm : le son dj de « djinn » (un point dessous)",
+   "cat": "lettre",
+   "essentiel": true,
+   "seance": "A-004"
+  },
+  {
+   "ar": "ح",
+   "fr": "ḥā' : un h soufflé du fond de la gorge, comme pour embuer une vitre (pas de point)",
+   "cat": "lettre",
+   "essentiel": true,
+   "seance": "A-004"
+  },
+  {
+   "ar": "خ",
+   "fr": "khā' : un r raclé, comme la jota espagnole (un point dessus)",
+   "cat": "lettre",
+   "essentiel": true,
+   "seance": "A-004"
+  },
+  {
+   "ar": "د",
+   "fr": "dāl : le son d (ne s'attache pas à la suivante)",
+   "cat": "lettre",
+   "essentiel": true,
+   "seance": "A-005"
+  },
+  {
+   "ar": "ذ",
+   "fr": "dhāl : le th de l'anglais « this » (un point dessus)",
+   "cat": "lettre",
+   "essentiel": true,
+   "seance": "A-005"
+  },
+  {
+   "ar": "ر",
+   "fr": "rā' : un r roulé du bout de la langue (ne s'attache pas à la suivante)",
+   "cat": "lettre",
+   "essentiel": true,
+   "seance": "A-006"
+  },
+  {
+   "ar": "ز",
+   "fr": "zāy : le son z (un point dessus)",
+   "cat": "lettre",
+   "essentiel": true,
+   "seance": "A-006"
+  },
+  {
+   "ar": "س",
+   "fr": "sīn : le son s",
+   "cat": "lettre",
+   "essentiel": true,
+   "seance": "A-007"
+  },
+  {
+   "ar": "ش",
+   "fr": "shīn : le son ch de « chat » (trois points dessus)",
+   "cat": "lettre",
+   "essentiel": true,
+   "seance": "A-007"
+  },
+  {
+   "ar": "سَبْعَةٌ",
+   "fr": "sept (٧)",
+   "cat": "nombre",
+   "essentiel": true,
+   "seance": "A-007"
+  },
+  {
+   "ar": "ثَمَانِيَةٌ",
+   "fr": "huit (٨)",
+   "cat": "nombre",
+   "essentiel": true,
+   "seance": "A-007"
+  },
+  {
+   "ar": "تِسْعَةٌ",
+   "fr": "neuf (٩)",
+   "cat": "nombre",
+   "essentiel": true,
+   "seance": "A-007"
+  },
+  {
+   "ar": "عَشَرَةٌ",
+   "fr": "dix (١٠)",
+   "cat": "nombre",
+   "essentiel": true,
+   "seance": "A-007"
+  },
+  {
+   "ar": "ص",
+   "fr": "ṣād : un s « épais », langue basse, son plein (pas de point)",
+   "cat": "lettre",
+   "essentiel": true,
+   "seance": "A-008"
+  },
+  {
+   "ar": "ض",
+   "fr": "ḍād : un d « épais » (un point dessus)",
+   "cat": "lettre",
+   "essentiel": true,
+   "seance": "A-008"
+  },
+  {
+   "ar": "ط",
+   "fr": "ṭā' : un t « épais », langue contre le palais (pas de point)",
+   "cat": "lettre",
+   "essentiel": true,
+   "seance": "A-009"
+  },
+  {
+   "ar": "ظ",
+   "fr": "ẓā' : un dh « épais », langue entre les dents (un point dessus)",
+   "cat": "lettre",
+   "essentiel": true,
+   "seance": "A-009"
+  },
+  {
+   "ar": "ع",
+   "fr": "ʿayn : son du fond de la gorge, gorge serrée (pas de point)",
+   "cat": "lettre",
+   "essentiel": true,
+   "seance": "A-010"
+  },
+  {
+   "ar": "غ",
+   "fr": "ghayn : un r grasseyé, comme le r parisien (un point dessus)",
+   "cat": "lettre",
+   "essentiel": true,
+   "seance": "A-010"
+  },
+  {
+   "ar": "ف",
+   "fr": "fā' : le son f (un point dessus)",
+   "cat": "lettre",
+   "essentiel": true,
+   "seance": "A-011"
+  },
+  {
+   "ar": "ق",
+   "fr": "qāf : un k prononcé tout au fond de la gorge (deux points dessus)",
+   "cat": "lettre",
+   "essentiel": true,
+   "seance": "A-011"
+  },
+  {
+   "ar": "ك",
+   "fr": "kāf : le son k ordinaire",
+   "cat": "lettre",
+   "essentiel": true,
+   "seance": "A-012"
+  },
+  {
+   "ar": "ل",
+   "fr": "lām : le son l",
+   "cat": "lettre",
+   "essentiel": true,
+   "seance": "A-012"
+  },
+  {
+   "ar": "م",
+   "fr": "mīm : le son m",
+   "cat": "lettre",
+   "essentiel": true,
+   "seance": "A-013"
+  },
+  {
+   "ar": "ن",
+   "fr": "nūn : le son n (un point dessus)",
+   "cat": "lettre",
+   "essentiel": true,
+   "seance": "A-013"
+  },
+  {
+   "ar": "ى",
+   "fr": "alif maqṣūra : un ā en fin de mot, écrit comme un yā' sans points",
+   "cat": "lettre",
+   "essentiel": true,
+   "seance": "A-013"
+  },
+  {
+   "ar": "ه",
+   "fr": "hā' : un h léger et expiré, comme en anglais « house »",
+   "cat": "lettre",
+   "essentiel": true,
+   "seance": "A-014"
+  },
+  {
+   "ar": "ء",
+   "fr": "hamza : un petit coup de glotte, comme l'arrêt dans « oh ! oh ! »",
+   "cat": "lettre",
+   "essentiel": true,
+   "seance": "A-014"
+  },
+  {
+   "ar": "ة",
+   "fr": "tā' marbūṭa : fin de mot, souvent féminine ; se lit t (h à la pause)",
+   "cat": "lettre",
+   "essentiel": true,
+   "seance": "A-015"
+  },
+  {
    "ar": "هَٰذَا",
    "fr": "ceci, ce (proche)",
    "cat": "demonstratif",

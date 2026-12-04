@@ -1,0 +1,88 @@
+{
+  "id": "A-014",
+  "n": 14,
+  "module": "A",
+  "semaine": 3,
+  "type": "ecriture",
+  "fiche": "T1-ECR-L14",
+  "partie": "1/1",
+  "titre_ar": "ه ء",
+  "titre_fr": "La lettre hā' ; la hamza",
+  "mots": [
+    {"ar": "ه", "cat": "lettre", "fr": "hā' : un h léger et expiré, comme en anglais « house »"},
+    {"ar": "ء", "cat": "lettre", "fr": "hamza : un petit coup de glotte, comme l'arrêt dans « oh ! oh ! »"}
+  ],
+  "contenu": [
+    {"t": "texte", "fr": "ه change beaucoup de forme selon sa place. Ne la confondez pas avec ح : ه est un souffle léger, ح un souffle forcé du fond de la gorge."},
+    {"t": "formes", "nom": "hā'", "fr": "h expiré, léger", "formes": ["ه", "هـ", "ـهـ", "ـه"]},
+    {"t": "exemple", "ar": "هُوَ", "fr": "« il, lui » (ه au début)."},
+    {"t": "exemple", "ar": "قَهْوَةٌ", "fr": "« du café » (ه au milieu).", "img": "☕"},
+    {"t": "exemple", "ar": "وَجْهٌ", "fr": "« un visage » (ه à la fin)."},
+    {"t": "titre", "fr": "La hamza ( ء )"},
+    {"t": "texte", "fr": "La hamza est une vraie consonne : un léger arrêt de la voix. Elle s'écrit seule ( ء ) ou posée sur un support : sur un alif ( أ, إ ), sur un wāw ( ؤ ) ou sur un yā' sans points ( ئ )."},
+    {"t": "exemple", "ar": "أَخٌ", "fr": "« un frère » : hamza sur l'alif, avec fatha."},
+    {"t": "exemple", "ar": "إِمَامٌ", "fr": "« un imam » : hamza sous l'alif, avec kasra."},
+    {"t": "exemple", "ar": "مُؤَذِّنٌ", "fr": "« un muezzin » : hamza sur le wāw."},
+    {"t": "exemple", "ar": "طَائِرَةٌ", "fr": "« un avion » : hamza sur le yā' sans points.", "img": "✈️"},
+    {"t": "exemple", "ar": "مَاءٌ", "fr": "« de l'eau » : hamza seule, à la fin.", "img": "💧"},
+    {"t": "titre", "fr": "Hamza de coupure et hamza de liaison"},
+    {"t": "texte", "fr": "La hamza de coupure ( أ / إ ) se prononce toujours. La hamza de liaison est un alif sans hamza au début de quelques mots ( اسْمٌ, ابْنٌ ) et de l'article الْ : on ne la prononce qu'en début de phrase. Au milieu d'une phrase, la voix passe par-dessus."},
+    {"t": "exemple", "ar": "اسْمٌ", "fr": "« un nom » : ismun en début de phrase."},
+    {"t": "exemple", "ar": "ابْنٌ", "fr": "« un fils » : ibnun en début de phrase."}
+  ],
+  "exercices": [
+    {
+      "forme": "ecoute",
+      "consigne": "Écoutez le mot : quelle lettre entendez-vous ?",
+      "items": [
+        {"audio": "هُوَ", "choix": ["ه", "ح"], "rep": 0, "corrige": "هُوَ : h léger.", "mot": "ه"},
+        {"audio": "حَالٌ", "choix": ["ح", "ه"], "rep": 0, "corrige": "حَالٌ : h forcé, du fond de la gorge.", "mot": "ح"},
+        {"audio": "عَلِيٌّ", "choix": ["ع", "ء"], "rep": 0, "corrige": "عَلِيٌّ commence par ع (gorge serrée).", "mot": "ع"},
+        {"audio": "أَخٌ", "choix": ["ء", "ع"], "rep": 0, "corrige": "أَخٌ commence par une hamza (simple coup de glotte).", "mot": "ء"}
+      ]
+    },
+    {
+      "forme": "vf",
+      "consigne": "Le mot commence-t-il par une hamza de coupure ( أ ou إ ) ?",
+      "items": [
+        {"ar": "أَخٌ", "rep": true, "corrige": "Oui : أ, toujours prononcée.", "mot": "ء"},
+        {"ar": "اسْمٌ", "rep": false, "corrige": "Non : alif de liaison, sans hamza.", "mot": "ء"},
+        {"ar": "إِمَامٌ", "rep": true, "corrige": "Oui : إ, hamza sous l'alif.", "mot": "ء"},
+        {"ar": "ابْنٌ", "rep": false, "corrige": "Non : alif de liaison.", "mot": "ء"}
+      ]
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Choisissez la bonne réponse.",
+      "items": [
+        {"consigne": "Quelle est la forme de hā' à la fin d'un mot ?", "choix": ["ـه", "هـ", "ـهـ"], "rep": 0, "corrige": "À la fin : ـه.", "mot": "ه"},
+        {"consigne": "Sur quoi est posée la hamza dans مُؤَذِّنٌ ?", "choix": ["sur un wāw", "sur un alif", "sur un yā'"], "rep": 0, "corrige": "ؤ : hamza sur un wāw.", "mot": "ء"},
+        {"consigne": "La hamza de liaison se prononce…", "choix": ["seulement en début de phrase", "toujours", "jamais"], "rep": 0, "corrige": "En début de phrase seulement ; ailleurs, la voix passe par-dessus."}
+      ]
+    },
+    {
+      "forme": "ordre",
+      "consigne": "Touchez les lettres dans l'ordre pour écrire le mot.",
+      "items": [
+        {"mots": ["ش", "ه", "ر"], "fr": "shahrun : un mois", "corrige": "شَهْرٌ"},
+        {"mots": ["و", "ج", "ه"], "fr": "wajhun : un visage", "corrige": "وَجْهٌ"}
+      ]
+    },
+    {
+      "forme": "libre",
+      "consigne": "Dictée : écoutez le mot et écrivez-le.",
+      "items": [
+        {"audio": "قَهْوَةٌ", "fr": "indice : du café", "modele": "قَهْوَةٌ"},
+        {"audio": "أُخْتٌ", "fr": "indice : une sœur (hamza sur l'alif)", "modele": "أُخْتٌ"}
+      ]
+    }
+  ],
+  "quiz": [
+    {"forme": "qcm", "consigne": "Quelle lettre est un h léger ?", "choix": ["ه", "ح", "خ"], "rep": 0, "corrige": "ه (hā').", "mot": "ه"},
+    {"forme": "ecoute", "consigne": "Écoutez : ه ou ح ?", "audio": "هُوَ", "choix": ["ه", "ح"], "rep": 0, "corrige": "هُوَ : ه.", "mot": "ه"},
+    {"forme": "qcm", "consigne": "Comment s'appelle le signe ء ?", "choix": ["la hamza", "la chadda", "le soukoun"], "rep": 0, "corrige": "La hamza : un coup de glotte.", "mot": "ء"},
+    {"forme": "vf", "consigne": "Le mot commence-t-il par une hamza de coupure ?", "ar": "إِمَامٌ", "rep": true, "corrige": "Oui : إ.", "mot": "ء"},
+    {"forme": "qcm", "consigne": "Que veut dire مَاءٌ ?", "choix": ["de l'eau", "un visage", "du café"], "rep": 0, "corrige": "مَاءٌ = de l'eau."},
+    {"forme": "qcm", "consigne": "Que veut dire قَهْوَةٌ ?", "choix": ["du café", "du thé", "du lait"], "rep": 0, "corrige": "قَهْوَةٌ = du café."}
+  ]
+}

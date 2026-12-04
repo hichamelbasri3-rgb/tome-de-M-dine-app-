@@ -88,8 +88,16 @@
 - `app/content/fr/seances/<id>.json` : une séance = un fichier (contenu **original**). Les numéros `n` suivent `docs/programme_54_semaines.md` (B-001 = séance 16, première de la semaine 4).
 - Après tout ajout ou modification de séance : `python3 -I scripts/build_contenu.py` (contrôle + génère `index.json` et `mots.json`). Résultat attendu : `problemes: aucun`. Puis changer `VERSION` dans `app/sw.js`.
 - Tests : `node --test app/logic.test.mjs` ; essai complet dans un navigateur : `(cd app && python3 -m http.server 8765)` puis `node tests/e2e.js` (joue toutes les séances de `index.json`, une par « jour »).
-- Séances construites (semaine 4 complète) : B-001, B-002 (grammaire L1 « Ceci »), B-003 (grammaire L2 « Cela »), B-004 (lecture T1 U1 L1-L2), B-005 (expression 1). En attente de l'essai par l'utilisateur.
-- Un exercice peut porter un `indice` (ex. « là-bas »), affiché sous l'image. `fiche` peut être une liste.
+- Séances construites (semaines 1 à 4, 20 séances) : en attente de l'essai par l'utilisateur.
+  - Module A (alphabet) : A-001 à A-014 = leçons d'écriture T1 L1 à L14 ; A-015 = L15-16 (و ي, ة) + bilan de l'alphabet (le module compte 15 places).
+  - B-001, B-002 (grammaire L1 « Ceci »), B-003 (grammaire L2 « Cela »), B-004 (lecture T1 U1 L1-L2), B-005 (expression 1).
+- Formats utiles :
+  - un exercice peut porter un `indice` (affiché sous l'image) et sa propre `consigne` (remplace celle du groupe) ;
+  - `fiche` peut être une liste ;
+  - exercice `libre` avec `audio` = dictée (bouton « Écouter ») ;
+  - bloc de contenu `formes` : `{"t": "formes", "nom", "fr", "formes": [seule, début, milieu, fin]}` ;
+  - séances d'écriture seulement : carte de lettre `{"ar": "ب", "cat": "lettre", "fr": ...}` ; lettres seules et syllabes de 2 lettres admises hors relevé.
+- L'application ne reproduit pas le Coran : pour la Fātiḥa (écriture L13), elle renvoie au mushaf de l'utilisateur.
 - Règles : seules les révisions de cartes font monter un mot ; une erreur d'exercice le renvoie en boîte 1. Mots « essentiels » (mis en cartes) = vus dans au moins 2 leçons de langue, ou mots grammaticaux.
 
 ## Prochaine étape suggérée

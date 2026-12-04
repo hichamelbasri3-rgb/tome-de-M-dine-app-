@@ -1,0 +1,81 @@
+{
+  "id": "A-006",
+  "n": 6,
+  "module": "A",
+  "semaine": 2,
+  "type": "ecriture",
+  "fiche": "T1-ECR-L6",
+  "partie": "1/1",
+  "titre_ar": "ر ز",
+  "titre_fr": "Les lettres rā' et zāy",
+  "mots": [
+    {"ar": "ر", "cat": "lettre", "fr": "rā' : un r roulé du bout de la langue (ne s'attache pas à la suivante)"},
+    {"ar": "ز", "cat": "lettre", "fr": "zāy : le son z (un point dessus)"}
+  ],
+  "contenu": [
+    {"t": "texte", "fr": "Deux petites lettres en forme de virgule, qui descendent sous la ligne. Elles ne s'attachent jamais à la lettre suivante."},
+    {"t": "formes", "nom": "rā'", "fr": "r roulé, comme en espagnol ou en italien ; pas de point", "formes": ["ر", "ر", "ـر", "ـر"]},
+    {"t": "formes", "nom": "zāy", "fr": "son z de « zéro » ; un point dessus", "formes": ["ز", "ز", "ـز", "ـز"]},
+    {"t": "exemple", "ar": "رَجُلٌ", "fr": "« un homme » (ر au début).", "img": "👨"},
+    {"t": "exemple", "ar": "سَرِيرٌ", "fr": "« un lit » (ر deux fois).", "img": "🛏️"},
+    {"t": "exemple", "ar": "كُرْسِيٌّ", "fr": "« une chaise » (ر au milieu).", "img": "🪑"},
+    {"t": "exemple", "ar": "زَهْرَةٌ", "fr": "« une fleur » (ز au début).", "img": "🌸"},
+    {"t": "exemple", "ar": "مَنْزِلٌ", "fr": "« une maison, une demeure » (ز au milieu).", "img": "🏡"},
+    {"t": "titre", "fr": "Ne pas confondre"},
+    {"t": "texte", "fr": "ز (z) et ذ (th de « this ») ont tous deux un point dessus, mais ذ fait un angle et se dit la langue entre les dents. ز (z) et ج (dj) ne se confondent pas à l'oreille : écoutez bien."},
+    {"t": "exemple", "ar": "زَمِيلٌ — تِلْمِيذٌ", "fr": "« un camarade » (z) — « un élève » (dh)."}
+  ],
+  "exercices": [
+    {
+      "forme": "ecoute",
+      "consigne": "Écoutez le mot : quelle lettre entendez-vous ?",
+      "items": [
+        {"audio": "زَمِيلٌ", "choix": ["ز", "ذ", "ج"], "rep": 0, "corrige": "زَمِيلٌ : zamīlun.", "mot": "ز"},
+        {"audio": "تِلْمِيذٌ", "choix": ["ذ", "ز", "ج"], "rep": 0, "corrige": "تِلْمِيذٌ : tilmīdhun, avec ذ.", "mot": "ذ"},
+        {"audio": "رَجُلٌ", "choix": ["ج", "ز", "ذ"], "rep": 0, "corrige": "رَجُلٌ : rajulun, avec ج.", "mot": "ج"}
+      ]
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Choisissez la bonne réponse.",
+      "items": [
+        {"consigne": "Quelle lettre se lit « z » ?", "choix": ["ز", "ر", "ذ"], "rep": 0, "corrige": "ز (zāy).", "mot": "ز"},
+        {"consigne": "Quelle lettre n'a pas de point ?", "choix": ["ر", "ز", "ذ"], "rep": 0, "corrige": "ر (rā').", "mot": "ر"},
+        {"consigne": "Par quelle lettre commence ce mot ?", "ar": "زَهْرَةٌ", "choix": ["ز", "ر", "ذ"], "rep": 0, "corrige": "زَهْرَةٌ commence par ز.", "mot": "ز"}
+      ]
+    },
+    {
+      "forme": "vf",
+      "consigne": "Le mot contient-il la lettre indiquée ?",
+      "items": [
+        {"ar": "خُبْزٌ", "indice": "lettre ز ?", "rep": true, "corrige": "Oui : ز à la fin.", "mot": "ز"},
+        {"ar": "هَٰذَا", "indice": "lettre ز ?", "rep": false, "corrige": "Non : هَٰذَا s'écrit avec ذ.", "mot": "ذ"},
+        {"ar": "كُرْسِيٌّ", "indice": "lettre ر ?", "rep": true, "corrige": "Oui : ر au milieu.", "mot": "ر"}
+      ]
+    },
+    {
+      "forme": "ordre",
+      "consigne": "Touchez les lettres dans l'ordre pour écrire le mot.",
+      "items": [
+        {"mots": ["ر", "ج", "ل"], "fr": "rajulun : un homme", "corrige": "رَجُلٌ"},
+        {"mots": ["م", "ن", "ز", "ل"], "fr": "manzilun : une demeure", "corrige": "مَنْزِلٌ"}
+      ]
+    },
+    {
+      "forme": "libre",
+      "consigne": "Dictée : écoutez le mot et écrivez-le.",
+      "items": [
+        {"audio": "سَرِيرٌ", "fr": "indice : un lit", "modele": "سَرِيرٌ"},
+        {"audio": "خُبْزٌ", "fr": "indice : du pain", "modele": "خُبْزٌ"}
+      ]
+    }
+  ],
+  "quiz": [
+    {"forme": "qcm", "consigne": "Quelle lettre a un point dessus ?", "choix": ["ز", "ر"], "rep": 0, "corrige": "ز (zāy).", "mot": "ز"},
+    {"forme": "ecoute", "consigne": "Écoutez : quelle lettre ?", "audio": "زَمِيلٌ", "choix": ["ز", "ذ"], "rep": 0, "corrige": "zamīlun : ز.", "mot": "ز"},
+    {"forme": "qcm", "consigne": "La lettre ر s'attache-t-elle à la suivante ?", "choix": ["non", "oui"], "rep": 0, "corrige": "Non : ا د ذ ر ز و ne s'attachent jamais à la suivante.", "mot": "ر"},
+    {"forme": "vf", "consigne": "Le mot contient-il la lettre ر ?", "ar": "سَرِيرٌ", "rep": true, "corrige": "Oui, deux fois.", "mot": "ر"},
+    {"forme": "qcm", "consigne": "Que veut dire رَجُلٌ ?", "choix": ["un homme", "un pied", "un garçon"], "rep": 0, "corrige": "رَجُلٌ = un homme."},
+    {"forme": "qcm", "consigne": "Comment se prononce ر ?", "choix": ["r roulé du bout de la langue", "r raclé de la gorge", "l"], "rep": 0, "corrige": "Un r roulé ; le r raclé, c'est غ ou خ.", "mot": "ر"}
+  ]
+}

@@ -96,7 +96,7 @@ function translitMot(mot) {
     }
     if (ch === 'ا' || ch === 'ى' || ch === 'آ') {
       if (ch === 'آ') { s.push({ c: 'ʾ' }, { v: 'ā' }); return; }
-      if (i === 0) return; // alif initial muet (la voyelle suit)
+      if (i === 0) { if (chars[2] === 'ْ') s.push({ v: 'i' }); return; } // alif initial : muet, ou « i » devant une consonne sans voyelle (ithnāni, ismun)
       const d = dernier();
       if (d?.v === 'an') return; // alif du tanwin -an
       if (d?.v === 'a') d.v = 'ā'; else s.push({ v: 'ā' });
@@ -114,7 +114,9 @@ function translitMot(mot) {
 }
 export function translitterer(texte) {
   return texte.split(/\s+/).filter(Boolean).map((m) => {
-    // shortcut: pas d'assimilation des lettres solaires (ash-shams), à ajouter avec la leçon 3 (article)
+    // Lettre solaire (chadda juste après l'article) : le lām s'assimile, ash-shamsu
+    const solaire = /^ال([\u0621-\u064A])([\u064B-\u0650]?)\u0651/.exec(m);
+    if (solaire) return 'a' + translitMot(solaire[1]) + '-' + translitMot(solaire[1] + solaire[2] + m.slice(solaire[0].length));
     if (m.startsWith('ال') && m.length > 2) return 'al-' + translitMot(m.slice(2));
     return translitMot(m);
   }).join(' ').replace(/ ([?,.!])/g, '$1');

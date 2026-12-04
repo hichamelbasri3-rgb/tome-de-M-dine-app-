@@ -5,7 +5,23 @@
   "T1-GRAM-L2",
   "T1-LECT-U1-L1",
   "T1-LECT-U1-L2",
-  "T1-EXPR-L1"
+  "T1-EXPR-L1",
+  "T1-ECR-L1",
+  "T1-ECR-L2",
+  "T1-ECR-L3",
+  "T1-ECR-L4",
+  "T1-ECR-L5",
+  "T1-ECR-L6",
+  "T1-ECR-L7",
+  "T1-ECR-L8",
+  "T1-ECR-L9",
+  "T1-ECR-L10",
+  "T1-ECR-L11",
+  "T1-ECR-L12",
+  "T1-ECR-L13",
+  "T1-ECR-L14",
+  "T1-ECR-L15",
+  "T1-ECR-L16"
  ],
  "decisions": [
   {
@@ -154,6 +170,36 @@
    "squelette": "اي",
    "decision": "distincts",
    "note": "أَيُّ quel / أَيْ c'est-à-dire (أَيّ, أَيٌّ = même mot que أَيُّ)"
+  },
+  {
+   "squelette": "اثنان",
+   "decision": "variante",
+   "forme_retenue": "اثْنَانِ",
+   "note": "T1-ECR-L3 imprime اثْنانِ (fatha devant l'alif ajoutée) ; اِثْنانِ (T2) marque en plus la kasra de l'alif de liaison, prononcée en début de phrase seulement."
+  },
+  {
+   "squelette": "ستة",
+   "decision": "variante",
+   "forme_retenue": "سِتَّةٌ",
+   "note": "ستَّةٌ (T2-GRAM-L2) : kasra du sin absente à l'impression."
+  },
+  {
+   "squelette": "القمر",
+   "decision": "variante",
+   "forme_retenue": "الْقَمَرُ",
+   "note": "Même mot ; on écrit le soukoun du lam lunaire."
+  },
+  {
+   "squelette": "العلم",
+   "decision": "distincts",
+   "forme_retenue": "",
+   "note": "العِلْمُ « la science » ≠ العَلَمُ « le nom propre » (T3)."
+  },
+  {
+   "squelette": "الفلاح",
+   "decision": "distincts",
+   "forme_retenue": "",
+   "note": "الفَلّاحُ « l'agriculteur » ≠ الفَلاحُ « le succès »."
   }
  ]
 }

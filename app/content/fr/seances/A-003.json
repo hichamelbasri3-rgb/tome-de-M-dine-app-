@@ -1,0 +1,99 @@
+{
+  "id": "A-003",
+  "n": 3,
+  "module": "A",
+  "semaine": 1,
+  "type": "ecriture",
+  "fiche": "T1-ECR-L3",
+  "partie": "1/1",
+  "titre_ar": "ب ت ث",
+  "titre_fr": "Les lettres bā', tā', thā' ; le soukoun ; les nombres de 1 à 6",
+  "mots": [
+    {"ar": "ب", "cat": "lettre", "fr": "bā' : le son b (un point dessous)"},
+    {"ar": "ت", "cat": "lettre", "fr": "tā' : le son t (deux points dessus)"},
+    {"ar": "ث", "cat": "lettre", "fr": "thā' : le son th de l'anglais « think » (trois points dessus)"},
+    {"ar": "وَاحِدٌ", "fr": "un (١)"},
+    {"ar": "اثْنَانِ", "releve": "اثْنانِ", "fr": "deux (٢)"},
+    {"ar": "ثَلَاثَةٌ", "releve": "ثَلاثَةٌ", "fr": "trois (٣)"},
+    {"ar": "أَرْبَعَةٌ", "fr": "quatre (٤)"},
+    {"ar": "خَمْسَةٌ", "fr": "cinq (٥)"},
+    {"ar": "سِتَّةٌ", "fr": "six (٦)"}
+  ],
+  "contenu": [
+    {"t": "texte", "fr": "Trois lettres partagent le même corps, une petite barque. Seuls les points les distinguent : regardez-les toujours."},
+    {"t": "formes", "nom": "bā'", "fr": "son b ; un point dessous", "formes": ["ب", "بـ", "ـبـ", "ـب"]},
+    {"t": "formes", "nom": "tā'", "fr": "son t ; deux points dessus", "formes": ["ت", "تـ", "ـتـ", "ـت"]},
+    {"t": "formes", "nom": "thā'", "fr": "son th de l'anglais « think », langue entre les dents ; trois points dessus", "formes": ["ث", "ثـ", "ـثـ", "ـث"]},
+    {"t": "exemple", "ar": "بَيْتٌ", "fr": "« une maison » (ب au début, ت à la fin).", "img": "🏠"},
+    {"t": "exemple", "ar": "كِتَابٌ", "fr": "« un livre » (ت au milieu, ب à la fin).", "img": "📖"},
+    {"t": "exemple", "ar": "ثَوْبٌ", "fr": "« un vêtement, une robe » (ث au début)."},
+    {"t": "titre", "fr": "Le soukoun : pas de voyelle"},
+    {"t": "texte", "fr": "Le soukoun ( ـْ ) est un petit rond au-dessus de la lettre. Il indique qu'elle se prononce sans voyelle, collée à la syllabe d'avant."},
+    {"t": "exemple", "ar": "بَيْتٌ", "fr": "Le ي porte un soukoun, on dit « bay », pas « baya »."},
+    {"t": "exemple", "ar": "مَكْتَبٌ", "fr": "« un bureau » ; le ك porte un soukoun."},
+    {"t": "titre", "fr": "Les nombres de 1 à 6"},
+    {"t": "texte", "fr": "Les chiffres utilisés au Moyen-Orient s'écrivent ١ ٢ ٣ ٤ ٥ ٦. Écoutez et répétez chaque nom de nombre."},
+    {"t": "exemple", "ar": "وَاحِدٌ، اثْنَانِ، ثَلَاثَةٌ", "fr": "un (١), deux (٢), trois (٣)"},
+    {"t": "exemple", "ar": "أَرْبَعَةٌ، خَمْسَةٌ، سِتَّةٌ", "fr": "quatre (٤), cinq (٥), six (٦)"}
+  ],
+  "exercices": [
+    {
+      "forme": "qcm",
+      "consigne": "Choisissez la bonne lettre.",
+      "items": [
+        {"consigne": "Quelle lettre a trois points ?", "choix": ["ث", "ت", "ب"], "rep": 0, "corrige": "ث (thā') : trois points dessus.", "mot": "ث"},
+        {"consigne": "Quelle lettre se lit « b » ?", "choix": ["ب", "ت", "ث"], "rep": 0, "corrige": "ب (bā') : un point dessous.", "mot": "ب"},
+        {"consigne": "Quelle lettre se lit « t » ?", "choix": ["ت", "ث", "ب"], "rep": 0, "corrige": "ت (tā') : deux points dessus.", "mot": "ت"},
+        {"consigne": "Quelle est la première lettre de ce mot ?", "ar": "ثَوْبٌ", "choix": ["ث", "ت", "ب"], "rep": 0, "corrige": "ثَوْبٌ commence par ث (th).", "mot": "ث"}
+      ]
+    },
+    {
+      "forme": "vf",
+      "consigne": "Le mot contient-il la lettre indiquée ?",
+      "items": [
+        {"ar": "كِتَابٌ", "indice": "lettre ت ?", "rep": true, "corrige": "Oui : ت est au milieu de كِتَابٌ.", "mot": "ت"},
+        {"ar": "بَابٌ", "indice": "lettre ث ?", "rep": false, "corrige": "Non : بَابٌ contient deux fois ب.", "mot": "ب"},
+        {"ar": "بَيْتٌ", "indice": "lettre ب ?", "rep": true, "corrige": "Oui : ب au début.", "mot": "ب"}
+      ]
+    },
+    {
+      "forme": "ordre",
+      "consigne": "Touchez les lettres dans l'ordre pour écrire le mot.",
+      "items": [
+        {"mots": ["ب", "ي", "ت"], "fr": "baytun : une maison", "corrige": "بَيْتٌ"},
+        {"mots": ["ث", "و", "ب"], "fr": "thawbun : un vêtement", "corrige": "ثَوْبٌ"}
+      ]
+    },
+    {
+      "forme": "relier",
+      "consigne": "Reliez chaque nombre à son chiffre.",
+      "items": [
+        {"paires": [["وَاحِدٌ", "1"], ["اثْنَانِ", "2"], ["ثَلَاثَةٌ", "3"], ["أَرْبَعَةٌ", "4"], ["خَمْسَةٌ", "5"], ["سِتَّةٌ", "6"]], "corrige": "وَاحِدٌ 1 · اثْنَانِ 2 · ثَلَاثَةٌ 3 · أَرْبَعَةٌ 4 · خَمْسَةٌ 5 · سِتَّةٌ 6."}
+      ]
+    },
+    {
+      "forme": "ecoute",
+      "consigne": "Écoutez le nombre, puis choisissez le chiffre.",
+      "items": [
+        {"audio": "ثَلَاثَةٌ", "choix": ["3", "6", "1"], "rep": 0, "corrige": "ثَلَاثَةٌ = 3.", "mot": "ثَلَاثَةٌ"},
+        {"audio": "سِتَّةٌ", "choix": ["6", "2", "4"], "rep": 0, "corrige": "سِتَّةٌ = 6.", "mot": "سِتَّةٌ"}
+      ]
+    },
+    {
+      "forme": "libre",
+      "consigne": "Dictée : écoutez le mot et écrivez-le (sur papier ou à l'écran).",
+      "items": [
+        {"audio": "بَيْتٌ", "fr": "indice : une maison", "modele": "بَيْتٌ"},
+        {"audio": "كِتَابٌ", "fr": "indice : un livre", "modele": "كِتَابٌ"}
+      ]
+    }
+  ],
+  "quiz": [
+    {"forme": "qcm", "consigne": "Quelle lettre a deux points dessus ?", "choix": ["ت", "ث", "ب"], "rep": 0, "corrige": "ت : deux points dessus.", "mot": "ت"},
+    {"forme": "qcm", "consigne": "Quelle lettre se lit comme le « th » de « think » ?", "choix": ["ث", "ت", "ب"], "rep": 0, "corrige": "ث (thā').", "mot": "ث"},
+    {"forme": "qcm", "consigne": "Que signifie le petit rond ( ـْ ) sur une lettre ?", "choix": ["pas de voyelle", "voyelle a", "voyelle longue"], "rep": 0, "corrige": "C'est le soukoun : la lettre n'a pas de voyelle."},
+    {"forme": "qcm", "consigne": "Comment dit-on « quatre » ?", "choix": ["أَرْبَعَةٌ", "خَمْسَةٌ", "ثَلَاثَةٌ"], "rep": 0, "corrige": "أَرْبَعَةٌ = quatre.", "mot": "أَرْبَعَةٌ"},
+    {"forme": "qcm", "consigne": "Que veut dire اثْنَانِ ?", "choix": ["deux", "six", "un"], "rep": 0, "corrige": "اثْنَانِ = deux.", "mot": "اثْنَانِ"},
+    {"forme": "vf", "consigne": "Ce mot finit-il par la lettre ب ?", "ar": "كِتَابٌ", "rep": true, "corrige": "Oui : كِتَابٌ finit par ب.", "mot": "ب"}
+  ]
+}

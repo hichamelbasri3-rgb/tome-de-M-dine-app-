@@ -1,0 +1,101 @@
+{
+  "id": "A-015",
+  "n": 15,
+  "module": "A",
+  "semaine": 3,
+  "type": "ecriture",
+  "fiche": ["T1-ECR-L15", "T1-ECR-L16"],
+  "partie": "1/1",
+  "titre_ar": "و ي ة",
+  "titre_fr": "wāw et yā' consonnes ; le tā' marbūṭa ; bilan de l'alphabet",
+  "mots": [
+    {"ar": "ة", "cat": "lettre", "fr": "tā' marbūṭa : fin de mot, souvent féminine ; se lit t (h à la pause)"}
+  ],
+  "contenu": [
+    {"t": "texte", "fr": "Vous connaissez و et ي comme voyelles longues (ū, ī). Avec une voyelle ou un soukoun sur elles, ce sont des consonnes : w et y."},
+    {"t": "exemple", "ar": "وَلَدٌ", "fr": "« un garçon » : و consonne, w.", "img": "👦"},
+    {"t": "exemple", "ar": "يَدٌ", "fr": "« une main » : ي consonne, y.", "img": "✋"},
+    {"t": "texte", "fr": "Après une fatha, و ou ي avec soukoun forment une diphtongue : aw, ay."},
+    {"t": "exemple", "ar": "يَوْمٌ", "fr": "« un jour » : diphtongue aw."},
+    {"t": "exemple", "ar": "بَيْتٌ", "fr": "« une maison » : diphtongue ay.", "img": "🏠"},
+    {"t": "titre", "fr": "Le tā' marbūṭa ( ة )"},
+    {"t": "texte", "fr": "Le tā' marbūṭa (« t noué ») ressemble à un hā' final surmonté de deux points. Il termine surtout des noms féminins. Il se lit t, sauf à la pause, où l'on entend un léger h."},
+    {"t": "exemple", "ar": "شَجَرَةٌ", "fr": "« un arbre » : ة à la fin.", "img": "🌳"},
+    {"t": "exemple", "ar": "وَجْهٌ — سَاعَةٌ", "fr": "ه sans points (« un visage ») — ة avec deux points (« une montre »)."},
+    {"t": "exemple", "ar": "بِنْتٌ — مَدِينَةٌ", "fr": "ت ouvert (« une fille ») — ة noué (« une ville »)."},
+    {"t": "titre", "fr": "Bilan : l'alphabet complet"},
+    {"t": "texte", "fr": "Voici les 28 lettres dans l'ordre. Écoutez-les et lisez-les à voix haute, de droite à gauche."},
+    {"t": "exemple", "ar": "ا ب ت ث ج ح خ", "fr": "alif, bā', tā', thā', jīm, ḥā', khā'"},
+    {"t": "exemple", "ar": "د ذ ر ز س ش ص", "fr": "dāl, dhāl, rā', zāy, sīn, shīn, ṣād"},
+    {"t": "exemple", "ar": "ض ط ظ ع غ ف ق", "fr": "ḍād, ṭā', ẓā', ʿayn, ghayn, fā', qāf"},
+    {"t": "exemple", "ar": "ك ل م ن ه و ي", "fr": "kāf, lām, mīm, nūn, hā', wāw, yā'"},
+    {"t": "texte", "fr": "Bravo : vous savez maintenant lire tout l'alphabet. La semaine prochaine commence le Tome 1 : « Ceci » ( هَٰذَا )."}
+  ],
+  "exercices": [
+    {
+      "forme": "vf",
+      "consigne": "Le mot finit-il par un tā' marbūṭa ( ة ) ?",
+      "items": [
+        {"ar": "شَجَرَةٌ", "rep": true, "corrige": "Oui : ة, deux points sur un hā' final.", "mot": "ة"},
+        {"ar": "وَجْهٌ", "rep": false, "corrige": "Non : ه, sans points.", "mot": "ه"},
+        {"ar": "بِنْتٌ", "rep": false, "corrige": "Non : ت ouvert.", "mot": "ت"}
+      ]
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Choisissez la bonne réponse.",
+      "items": [
+        {"consigne": "Comment se lit يَوْمٌ ?", "choix": ["yawmun", "yūmun", "yamun"], "rep": 0, "corrige": "Fatha + و avec soukoun = aw : yawmun.", "mot": "و"},
+        {"consigne": "Laquelle de ces lettres ne s'attache pas à la suivante ?", "choix": ["و", "ي", "ن"], "rep": 0, "corrige": "و : ا د ذ ر ز و ne s'attachent jamais à la suivante.", "mot": "و"},
+        {"consigne": "Laquelle de ces lettres est emphatique ?", "choix": ["ط", "ت", "ث"], "rep": 0, "corrige": "ط : t épais.", "mot": "ط"}
+      ]
+    },
+    {
+      "forme": "relier",
+      "consigne": "Bilan : reliez chaque lettre à son son.",
+      "items": [
+        {"paires": [["ث", "th de « think »"], ["ذ", "th de « this »"], ["خ", "jota espagnole"], ["غ", "r parisien"], ["ح", "h soufflé, gorge"], ["ع", "gorge serrée"]], "corrige": "ث think · ذ this · خ jota · غ r parisien · ح h de gorge · ع ʿayn."},
+        {"paires": [["ص", "s épais"], ["ض", "d épais"], ["ط", "t épais"], ["ظ", "dh épais"], ["ق", "k profond"], ["ه", "h léger"]], "corrige": "ص ṣ · ض ḍ · ط ṭ · ظ ẓ · ق q · ه h."}
+      ]
+    },
+    {
+      "forme": "ecoute",
+      "consigne": "Bilan : écoutez le mot, puis choisissez la lettre entendue.",
+      "items": [
+        {"audio": "طَبِيبٌ", "choix": ["ط", "ت"], "rep": 0, "corrige": "طَبِيبٌ : ط.", "mot": "ط"},
+        {"audio": "غُرْفَةٌ", "choix": ["غ", "خ"], "rep": 0, "corrige": "غُرْفَةٌ : غ.", "mot": "غ"},
+        {"audio": "حَقِيبَةٌ", "choix": ["ح", "ه", "خ"], "rep": 0, "corrige": "حَقِيبَةٌ : ح.", "mot": "ح"},
+        {"audio": "صَدِيقٌ", "choix": ["ص", "س"], "rep": 0, "corrige": "صَدِيقٌ : ص.", "mot": "ص"}
+      ]
+    },
+    {
+      "forme": "ordre",
+      "consigne": "Touchez les lettres dans l'ordre pour écrire le mot.",
+      "items": [
+        {"mots": ["ي", "و", "م"], "fr": "yawmun : un jour", "corrige": "يَوْمٌ"},
+        {"mots": ["ش", "ج", "ر", "ة"], "fr": "shajaratun : un arbre", "corrige": "شَجَرَةٌ"}
+      ]
+    },
+    {
+      "forme": "libre",
+      "consigne": "Dictée : écoutez le mot et écrivez-le.",
+      "items": [
+        {"audio": "مَدِينَةٌ", "fr": "indice : une ville (tā' marbūṭa)", "modele": "مَدِينَةٌ"},
+        {"audio": "يَوْمٌ", "fr": "indice : un jour", "modele": "يَوْمٌ"},
+        {"audio": "طَائِرَةٌ", "fr": "indice : un avion", "modele": "طَائِرَةٌ"}
+      ]
+    }
+  ],
+  "quiz": [
+    {"forme": "qcm", "consigne": "Quelle lettre a la forme d'une barque avec trois points dessus ?", "choix": ["ث", "ش", "ت"], "rep": 0, "corrige": "ث (thā') : barque à trois points ; ش a trois dents.", "mot": "ث"},
+    {"forme": "qcm", "consigne": "Quelle lettre se lit « dj » ?", "choix": ["ج", "خ", "ح"], "rep": 0, "corrige": "ج (jīm).", "mot": "ج"},
+    {"forme": "qcm", "consigne": "Quelle lettre est un d épais ?", "choix": ["ض", "د", "ذ"], "rep": 0, "corrige": "ض (ḍād).", "mot": "ض"},
+    {"forme": "qcm", "consigne": "Quelle lettre est un k profond ?", "choix": ["ق", "ك"], "rep": 0, "corrige": "ق (qāf).", "mot": "ق"},
+    {"forme": "ecoute", "consigne": "Écoutez : ع ou ء ?", "audio": "عَيْنٌ", "choix": ["ع", "ء"], "rep": 0, "corrige": "عَيْنٌ : ع.", "mot": "ع"},
+    {"forme": "vf", "consigne": "Le mot finit-il par un tā' marbūṭa ?", "ar": "سَاعَةٌ", "rep": true, "corrige": "Oui : ة.", "mot": "ة"},
+    {"forme": "vf", "consigne": "Le lām de l'article se prononce-t-il ?", "ar": "الشَّمْسُ", "rep": false, "corrige": "Non : ش est solaire.", "mot": "ش"},
+    {"forme": "qcm", "consigne": "Que fait la chadda ?", "choix": ["elle double la consonne", "elle supprime la voyelle"], "rep": 0, "corrige": "Elle double la consonne."},
+    {"forme": "qcm", "consigne": "Comment se lit le tanwine ـٌ ?", "choix": ["un", "an", "in"], "rep": 0, "corrige": "ـٌ = un."},
+    {"forme": "qcm", "consigne": "Quelle lettre allonge le son u ?", "choix": ["و", "ي", "ا"], "rep": 0, "corrige": "و : ū.", "mot": "و"}
+  ]
+}

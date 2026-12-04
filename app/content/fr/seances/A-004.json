@@ -1,0 +1,94 @@
+{
+  "id": "A-004",
+  "n": 4,
+  "module": "A",
+  "semaine": 1,
+  "type": "ecriture",
+  "fiche": "T1-ECR-L4",
+  "partie": "1/1",
+  "titre_ar": "ج ح خ",
+  "titre_fr": "Les lettres jīm, ḥā', khā' ; le tanwine",
+  "mots": [
+    {"ar": "ج", "cat": "lettre", "fr": "jīm : le son dj de « djinn » (un point dessous)"},
+    {"ar": "ح", "cat": "lettre", "fr": "ḥā' : un h soufflé du fond de la gorge, comme pour embuer une vitre (pas de point)"},
+    {"ar": "خ", "cat": "lettre", "fr": "khā' : un r raclé, comme la jota espagnole (un point dessus)"}
+  ],
+  "contenu": [
+    {"t": "texte", "fr": "Encore trois lettres au même corps, une sorte de crochet ouvert vers la gauche. Le point fait la différence : dessous, rien, dessus."},
+    {"t": "formes", "nom": "jīm", "fr": "son dj ; un point dessous", "formes": ["ج", "جـ", "ـجـ", "ـج"]},
+    {"t": "formes", "nom": "ḥā'", "fr": "h soufflé, gorge ouverte, sans raclement ; pas de point", "formes": ["ح", "حـ", "ـحـ", "ـح"]},
+    {"t": "formes", "nom": "khā'", "fr": "r raclé au fond de la bouche ; un point dessus", "formes": ["خ", "خـ", "ـخـ", "ـخ"]},
+    {"t": "exemple", "ar": "جَمَلٌ", "fr": "« un chameau » (ج au début).", "img": "🐪"},
+    {"t": "exemple", "ar": "مَسْجِدٌ", "fr": "« une mosquée » (ج au milieu).", "img": "🕌"},
+    {"t": "exemple", "ar": "مِفْتَاحٌ", "fr": "« une clé » (ح à la fin).", "img": "🔑"},
+    {"t": "exemple", "ar": "خُبْزٌ", "fr": "« du pain » (خ au début).", "img": "🍞"},
+    {"t": "titre", "fr": "Le tanwine : la voyelle doublée"},
+    {"t": "texte", "fr": "À la fin d'un nom, la voyelle est souvent écrite deux fois : ـٌ (un), ـٍ (in), ـً (an). On ajoute alors un son n. Ce tanwine marque en général un nom indéterminé : « un », « une »."},
+    {"t": "exemple", "ar": "حَقِيبَةٌ", "fr": "ـٌ : on lit « un » à la fin : « un sac »."},
+    {"t": "exemple", "ar": "بِخَيْرٍ", "fr": "ـٍ : on lit « in » à la fin : « bien, en bonne santé »."},
+    {"t": "exemple", "ar": "شُكْرًا", "fr": "ـً : on lit « an » à la fin : « merci ». Ce tanwine s'écrit en général avec un alif, qui ne se prononce pas."}
+  ],
+  "exercices": [
+    {
+      "forme": "qcm",
+      "consigne": "Choisissez la bonne lettre.",
+      "items": [
+        {"consigne": "Quelle lettre a un point dessous ?", "choix": ["ج", "ح", "خ"], "rep": 0, "corrige": "ج (jīm).", "mot": "ج"},
+        {"consigne": "Quelle lettre n'a pas de point ?", "choix": ["ح", "خ", "ج"], "rep": 0, "corrige": "ح (ḥā').", "mot": "ح"},
+        {"consigne": "Quelle lettre se lit comme la jota espagnole ?", "choix": ["خ", "ح", "ج"], "rep": 0, "corrige": "خ (khā') : un point dessus.", "mot": "خ"},
+        {"consigne": "Par quelle lettre commence ce mot ?", "ar": "جَمَلٌ", "choix": ["ج", "خ", "ح"], "rep": 0, "corrige": "جَمَلٌ commence par ج.", "mot": "ج"}
+      ]
+    },
+    {
+      "forme": "ecoute",
+      "consigne": "Écoutez, puis choisissez le mot entendu.",
+      "items": [
+        {"audio": "خَالٌ", "choix": ["خَالٌ", "حَالٌ"], "rep": 0, "corrige": "خَالٌ (khālun) = un oncle maternel ; حَالٌ (ḥālun) = un état.", "mot": "خ"},
+        {"audio": "حَالٌ", "choix": ["حَالٌ", "خَالٌ"], "rep": 0, "corrige": "حَالٌ : h soufflé, sans raclement.", "mot": "ح"},
+        {"audio": "مِفْتَاحٌ", "choix": ["مِفْتَاحٌ", "مَسْجِدٌ", "خُبْزٌ"], "rep": 0, "corrige": "مِفْتَاحٌ = une clé.", "mot": "ح"}
+      ]
+    },
+    {
+      "forme": "vf",
+      "consigne": "Le mot contient-il la lettre indiquée ?",
+      "items": [
+        {"ar": "مِفْتَاحٌ", "indice": "lettre ح ?", "rep": true, "corrige": "Oui : ح à la fin.", "mot": "ح"},
+        {"ar": "خُبْزٌ", "indice": "lettre ج ?", "rep": false, "corrige": "Non : خُبْزٌ commence par خ (point dessus).", "mot": "خ"},
+        {"ar": "مَسْجِدٌ", "indice": "lettre ج ?", "rep": true, "corrige": "Oui : ج au milieu.", "mot": "ج"}
+      ]
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Le tanwine.",
+      "items": [
+        {"consigne": "Comment se lit la fin de حَقِيبَةٌ ?", "choix": ["-un", "-u", "-an"], "rep": 0, "corrige": "ـٌ = un : ḥaqībatun."},
+        {"consigne": "Comment se lit la fin de بِخَيْرٍ ?", "choix": ["-in", "-i", "-un"], "rep": 0, "corrige": "ـٍ = in : bikhayrin."},
+        {"consigne": "Dans شُكْرًا, l'alif final…", "choix": ["ne se prononce pas", "se prononce ā"], "rep": 0, "corrige": "L'alif accompagne le tanwine ـً sans être prononcé : shukran."}
+      ]
+    },
+    {
+      "forme": "ordre",
+      "consigne": "Touchez les lettres dans l'ordre pour écrire le mot.",
+      "items": [
+        {"mots": ["ج", "م", "ل"], "fr": "jamalun : un chameau", "corrige": "جَمَلٌ"},
+        {"mots": ["خ", "ب", "ز"], "fr": "khubzun : du pain", "corrige": "خُبْزٌ"}
+      ]
+    },
+    {
+      "forme": "libre",
+      "consigne": "Dictée : écoutez le mot et écrivez-le.",
+      "items": [
+        {"audio": "مَسْجِدٌ", "fr": "indice : une mosquée", "modele": "مَسْجِدٌ"},
+        {"audio": "خُبْزٌ", "fr": "indice : du pain", "modele": "خُبْزٌ"}
+      ]
+    }
+  ],
+  "quiz": [
+    {"forme": "qcm", "consigne": "Quelle lettre a un point dessus ?", "choix": ["خ", "ج", "ح"], "rep": 0, "corrige": "خ (khā').", "mot": "خ"},
+    {"forme": "qcm", "consigne": "Quelle lettre se lit « dj » ?", "choix": ["ج", "ح", "خ"], "rep": 0, "corrige": "ج (jīm).", "mot": "ج"},
+    {"forme": "ecoute", "consigne": "Écoutez, puis choisissez.", "audio": "خَالٌ", "choix": ["خَالٌ", "حَالٌ"], "rep": 0, "corrige": "خَالٌ : r raclé, donc خ.", "mot": "خ"},
+    {"forme": "vf", "consigne": "Le mot contient-il la lettre ح ?", "ar": "مِفْتَاحٌ", "rep": true, "corrige": "Oui, à la fin.", "mot": "ح"},
+    {"forme": "qcm", "consigne": "Le signe ـٍ se lit…", "choix": ["in", "un", "an"], "rep": 0, "corrige": "Deux kasras : in."},
+    {"forme": "qcm", "consigne": "Le tanwine marque en général…", "choix": ["un nom indéterminé (« un », « une »)", "un verbe au passé", "un pluriel"], "rep": 0, "corrige": "Il correspond souvent à « un » / « une »."}
+  ]
+}

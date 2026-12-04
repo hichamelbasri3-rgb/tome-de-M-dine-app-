@@ -1,0 +1,79 @@
+{
+  "id": "A-008",
+  "n": 8,
+  "module": "A",
+  "semaine": 2,
+  "type": "ecriture",
+  "fiche": "T1-ECR-L8",
+  "partie": "1/1",
+  "titre_ar": "ص ض",
+  "titre_fr": "Les lettres ṣād et ḍād",
+  "mots": [
+    {"ar": "ص", "cat": "lettre", "fr": "ṣād : un s « épais », langue basse, son plein (pas de point)"},
+    {"ar": "ض", "cat": "lettre", "fr": "ḍād : un d « épais » (un point dessus)"}
+  ],
+  "contenu": [
+    {"t": "texte", "fr": "Voici les premières lettres « emphatiques » : on les prononce la langue abaissée et reculée, la bouche un peu arrondie. Le son devient plus grave, plus plein. Les voyelles qui les entourent s'assombrissent aussi."},
+    {"t": "formes", "nom": "ṣād", "fr": "s emphatique ; une boucle puis une petite dent ; pas de point", "formes": ["ص", "صـ", "ـصـ", "ـص"]},
+    {"t": "formes", "nom": "ḍād", "fr": "d emphatique ; même corps, un point dessus", "formes": ["ض", "ضـ", "ـضـ", "ـض"]},
+    {"t": "exemple", "ar": "صَدِيقٌ", "fr": "« un ami » (ص au début)."},
+    {"t": "exemple", "ar": "قَمِيصٌ", "fr": "« une chemise » (ص à la fin).", "img": "👕"},
+    {"t": "exemple", "ar": "مَرِيضٌ", "fr": "« malade » (ض à la fin).", "img": "🤒"},
+    {"t": "exemple", "ar": "بَيْضَةٌ", "fr": "« un œuf » (ض au milieu).", "img": "🥚"},
+    {"t": "titre", "fr": "Ne pas confondre"},
+    {"t": "texte", "fr": "س / ص : un s léger contre un s épais. د / ض : un d léger contre un d épais. Ces paires changent le sens des mots."},
+    {"t": "exemple", "ar": "الْفَصْلُ — الْفَضْلُ", "fr": "« la classe » — « le mérite »."}
+  ],
+  "exercices": [
+    {
+      "forme": "ecoute",
+      "consigne": "Écoutez le mot : quelle lettre entendez-vous ?",
+      "items": [
+        {"audio": "صَدِيقٌ", "choix": ["ص", "س"], "rep": 0, "corrige": "صَدِيقٌ : ṣ épais.", "mot": "ص"},
+        {"audio": "سُوقٌ", "choix": ["س", "ص"], "rep": 0, "corrige": "سُوقٌ : s léger.", "mot": "س"},
+        {"audio": "مَرِيضٌ", "choix": ["ض", "د"], "rep": 0, "corrige": "مَرِيضٌ : ḍ épais.", "mot": "ض"},
+        {"audio": "وَلَدٌ", "choix": ["د", "ض"], "rep": 0, "corrige": "وَلَدٌ : d léger.", "mot": "د"}
+      ]
+    },
+    {
+      "forme": "ecoute",
+      "consigne": "Écoutez, puis choisissez le mot entendu.",
+      "items": [
+        {"audio": "الْفَصْلُ", "choix": ["الْفَصْلُ", "الْفَضْلُ"], "rep": 0, "corrige": "الْفَصْلُ = la classe (ص).", "mot": "ص"}
+      ]
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Choisissez la bonne réponse.",
+      "items": [
+        {"consigne": "Quelle lettre a un point dessus ?", "choix": ["ض", "ص"], "rep": 0, "corrige": "ض (ḍād).", "mot": "ض"},
+        {"consigne": "Par quelle lettre finit ce mot ?", "ar": "قَمِيصٌ", "choix": ["ص", "ض", "س"], "rep": 0, "corrige": "قَمِيصٌ finit par ص.", "mot": "ص"},
+        {"consigne": "Comment prononce-t-on une lettre emphatique ?", "choix": ["langue abaissée, son plein et grave", "du bout des lèvres", "en sifflant"], "rep": 0, "corrige": "Langue abaissée et reculée : le son est plus plein."}
+      ]
+    },
+    {
+      "forme": "ordre",
+      "consigne": "Touchez les lettres dans l'ordre pour écrire le mot.",
+      "items": [
+        {"mots": ["ص", "د", "ي", "ق"], "fr": "ṣadīqun : un ami", "corrige": "صَدِيقٌ"},
+        {"mots": ["م", "ر", "ي", "ض"], "fr": "marīḍun : malade", "corrige": "مَرِيضٌ"}
+      ]
+    },
+    {
+      "forme": "libre",
+      "consigne": "Dictée : écoutez le mot et écrivez-le.",
+      "items": [
+        {"audio": "بَيْضَةٌ", "fr": "indice : un œuf", "modele": "بَيْضَةٌ"},
+        {"audio": "قَمِيصٌ", "fr": "indice : une chemise", "modele": "قَمِيصٌ"}
+      ]
+    }
+  ],
+  "quiz": [
+    {"forme": "qcm", "consigne": "Quelle lettre est un s épais ?", "choix": ["ص", "س", "ض"], "rep": 0, "corrige": "ص (ṣād).", "mot": "ص"},
+    {"forme": "qcm", "consigne": "Quelle lettre est un d épais ?", "choix": ["ض", "د", "ذ"], "rep": 0, "corrige": "ض (ḍād).", "mot": "ض"},
+    {"forme": "ecoute", "consigne": "Écoutez : ص ou س ?", "audio": "صَدِيقٌ", "choix": ["ص", "س"], "rep": 0, "corrige": "صَدِيقٌ : ص.", "mot": "ص"},
+    {"forme": "vf", "consigne": "Le mot contient-il la lettre ض ?", "ar": "بَيْضَةٌ", "rep": true, "corrige": "Oui, au milieu.", "mot": "ض"},
+    {"forme": "qcm", "consigne": "Que veut dire مَرِيضٌ ?", "choix": ["malade", "un ami", "une chemise"], "rep": 0, "corrige": "مَرِيضٌ = malade."},
+    {"forme": "qcm", "consigne": "Que veut dire الْفَصْلُ ?", "choix": ["la classe", "le mérite"], "rep": 0, "corrige": "الْفَصْلُ (ص) = la classe ; الْفَضْلُ (ض) = le mérite.", "mot": "ص"}
+  ]
+}

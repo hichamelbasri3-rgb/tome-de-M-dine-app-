@@ -68,7 +68,7 @@ function marqueDeMoi(m) {
 }
 function blocMot(m, extra = null) {
   const arabe = h('div', {}, ar(m.ar, 'grand'), marqueDeMoi(m));
-  const tr = R().translit ? h('div', { class: 'translit' }, L.translitterer(m.ar)) : null;
+  const tr = R().translit && m.cat !== 'lettre' ? h('div', { class: 'translit' }, L.translitterer(m.ar)) : null;
   const fr = h('div', { class: 'fr' }, m.fr);
   const textes = h('div', { class: 'pile' }, ...(R().arabeDabord ? [arabe, tr, fr] : [fr, arabe, tr]));
   return h('div', { class: `mot ${m.img ? '' : 'sans-image'}` },
@@ -81,6 +81,13 @@ function blocPhrase(texteAr, texteFr, img) {
   const f = h('div', { class: 'fr doux' }, texteFr);
   return h('div', { class: 'bloc' }, img ? h('div', { class: 'img', 'aria-hidden': 'true' }, img) : null,
     ...(R().arabeDabord ? [a, tr, f] : [f, a, tr]));
+}
+
+const POSITIONS = ['seule', 'au début', 'au milieu', 'à la fin'];
+function blocFormes(b) {
+  return h('div', { class: 'bloc' },
+    h('div', { class: 'ligne' }, ar(b.formes[0], 'grand'), boutonSon(b.formes[0]), h('div', { style: 'flex:1;min-width:0' }, h('strong', {}, b.nom), h('div', { class: 'doux petit' }, b.fr))),
+    h('div', { class: 'formes', dir: 'rtl' }, b.formes.map((f, i) => h('div', {}, ar(f), h('div', { class: 'doux petit', dir: 'ltr' }, POSITIONS[i])))));
 }
 
 // ---------- Cartes ----------
@@ -113,7 +120,8 @@ function revision(liste, fin) {
     afficher(
       h('p', { class: 'doux centre' }, `Carte ${i} sur ${file.length}`),
       h('div', { class: 'bloc carte-revision' }, m.img ? h('div', { class: 'img' }, m.img) : null, question,
-        h('p', { class: 'doux petit' }, sens === 'ar-fr' ? 'Que veut dire ce mot ?' : 'Comment dit-on cela en arabe ?')),
+        h('p', { class: 'doux petit' }, m.cat === 'lettre' ? (sens === 'ar-fr' ? 'Quelle est cette lettre ? Quel son fait-elle ?' : 'Quelle lettre fait ce son ?')
+          : sens === 'ar-fr' ? 'Que veut dire ce mot ?' : 'Comment dit-on cela en arabe ?')),
       zone);
     function montrer() {
       zone.replaceWith(
@@ -144,7 +152,7 @@ function retour(juste, corrige, fini) {
 function enonce(item) {
   return h('div', { class: 'centre' },
     item.img ? h('div', { class: 'img', 'aria-hidden': 'true' }, item.img) : null,
-    item.indice ? h('div', { class: 'doux petit' }, item.indice) : null,
+    item.indice ? h('div', { class: 'doux petit' }, ...mixte(item.indice)) : null,
     item.ar ? h('div', {}, ar(item.ar, 'grand'), item.forme === 'completer' ? null : boutonSon(item.ar)) : null,
     item.ar && R().translit && item.forme !== 'completer' ? h('div', { class: 'translit' }, L.translitterer(item.ar)) : null);
 }
@@ -221,9 +229,10 @@ function exOrdre(item, fini, zone) {
 }
 function exLibre(item, fini, zone) {
   const voir = h('button', { class: 'principal large', onclick: montrer }, 'Voir le corrigé');
-  zone.append(h('p', { class: 'fr' }, `« ${item.fr} »`),
+  zone.append(...[h('p', { class: 'fr' }, `« ${item.fr} »`),
+    item.audio && voixArabe ? h('div', { class: 'centre' }, h('button', { class: 'principal', onclick: () => parler(item.audio) }, '🔊 Écouter')) : null,
     h('label', { for: 'libre' }, 'Votre réponse (facultatif : vous pouvez écrire sur papier)'),
-    h('textarea', { id: 'libre', rows: 2, lang: 'ar', dir: 'rtl' }), h('div', { class: 'actions' }, voir));
+    h('textarea', { id: 'libre', rows: 2, lang: 'ar', dir: 'rtl' }), h('div', { class: 'actions' }, voir)].filter(Boolean));
   function montrer() {
     voir.remove();
     zone.append(h('div', { class: 'bloc accent' }, h('div', { class: 'doux petit' }, 'Corrigé modèle'), ar(item.modele, 'grand'), ' ', boutonSon(item.modele),
@@ -269,9 +278,10 @@ async function lancerSeance(id) {
   };
   const etape2 = () => {
     const blocs = s.contenu.map((b) => b.t === 'titre' ? h('h2', {}, ...mixte(b.fr))
-      : b.t === 'exemple' ? blocPhrase(b.ar, b.fr, b.img) : h('p', {}, ...mixte(b.fr)));
+      : b.t === 'exemple' ? blocPhrase(b.ar, b.fr, b.img) : b.t === 'formes' ? blocFormes(b) : h('p', {}, ...mixte(b.fr)));
     afficher(...barreEtapes(1), h('h1', {}, ar(s.titre_ar), h('br'), s.titre_fr),
-      h('h2', {}, 'Les mots nouveaux'), h('div', { class: 'bloc' }, s.mots.map((m) => blocMot(mots.get(m.ar) || m))),
+      s.mots.length ? h('h2', {}, s.type === 'ecriture' ? 'Les lettres et les mots nouveaux' : 'Les mots nouveaux') : null,
+      s.mots.length ? h('div', { class: 'bloc' }, s.mots.map((m) => blocMot(mots.get(m.ar) || m))) : null,
       h('h2', {}, 'La leçon'), ...blocs,
       h('div', { class: 'actions' }, h('button', { class: 'principal', onclick: etape3 }, 'Passer aux exercices')));
   };

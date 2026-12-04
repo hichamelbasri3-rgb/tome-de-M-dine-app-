@@ -8,7 +8,9 @@ Contrôles :
 - chaque mot arabe écrit dans la séance (exemples, exercices, corrigés) est un mot du relevé
   (comparaison sans voyelles, préfixes وَ / أَ / فَ admis) : on n'invente aucun mot ;
 - chaque lettre arabe porte son signe (harakat complets), sauf les lettres de prolongation ;
-- chaque exercice a la forme attendue (7 formes) et une bonne réponse valide.
+- chaque exercice a la forme attendue (7 formes) et une bonne réponse valide ;
+- séances d'écriture (module A) : une carte peut être une lettre (cat « lettre ») ; lettres seules et syllabes
+  d'au plus 2 lettres y sont admises sans être des mots du relevé (une lettre seule peut rester sans voyelle).
 Le contrôle ne peut pas vérifier qu'aucune phrase n'est recopiée d'un livre : cela reste une relecture humaine.
 """
 import glob
@@ -33,6 +35,8 @@ FORMES = {
     "qcm": ("choix", "rep"), "completer": ("ar", "choix", "rep"), "vf": ("ar", "rep"),
     "ecoute": ("audio", "choix", "rep"), "relier": ("paires",), "ordre": ("mots", "fr"), "libre": ("fr", "modele"),
 }
+ALPHABET = set("ابتثجحخدذرزسشصضطظعغفقكلمنهويءىة")
+BLOCS = ("texte", "titre", "exemple", "formes")
 TYPES = ("ecriture", "grammaire", "lecture", "expression", "revision")
 # Totaux du programme « langue seule » (docs/programme_54_semaines.md)
 TOTAL = 270
@@ -155,7 +159,14 @@ def main():
             problemes.append("%s : fiche introuvable parmi %s" % (sid, ids))
             continue
         vocab = {v["ar"]: v for i in ids for v in fiches[i]["vocabulaire"]}
+        ecriture = s["type"] == "ecriture"
         for m in s["mots"]:
+            if m.get("cat") == "lettre":  # carte de lettre : séance d'écriture seulement, une lettre de l'alphabet
+                if not ecriture or m["ar"] not in ALPHABET:
+                    problemes.append("%s : carte de lettre invalide : %s" % (sid, m["ar"]))
+                elif m["ar"] not in mots:
+                    mots[m["ar"]] = {"ar": m["ar"], "fr": m["fr"], "cat": "lettre", "essentiel": True, "seance": sid}
+                continue
             source = vocab.get(m.get("releve", m["ar"]))
             if not source:
                 problemes.append("%s : mot %s absent de la fiche %s" % (sid, m["ar"], s["fiche"]))
@@ -171,6 +182,9 @@ def main():
                     "ar": m["ar"], "fr": m.get("fr", source["fr"]), "cat": cat, "img": m.get("img"),
                     "de_moi": m.get("de_moi"), "essentiel": essentiel, "seance": sid,
                 }.items() if v is not None}
+        for b in s["contenu"]:
+            if b.get("t") not in BLOCS or (b["t"] == "formes" and len(b.get("formes", [])) != 4):
+                problemes.append("%s : bloc de contenu invalide (%s)" % (sid, b.get("t")))
         for e in s["exercices"]:
             if e.get("forme") not in FORMES or not e.get("consigne") or not e.get("items"):
                 problemes.append("%s : exercice invalide (%s)" % (sid, e.get("forme")))
@@ -184,9 +198,10 @@ def main():
                 controler_item(q, q["forme"], "%s quiz n°%d" % (sid, i + 1), problemes)
         for texte in chaines({k: s[k] for k in ("titre_ar", "mots", "contenu", "exercices", "quiz")}):
             for t in tokens_arabes(texte):
-                if not connu(t, connus):
+                lettres = len(squelette(t))
+                if not connu(t, connus) and not (ecriture and lettres <= 2):
                     problemes.append("%s : mot inconnu du relevé : %s" % (sid, t))
-                if lettres_sans_haraka(t):
+                if lettres_sans_haraka(t) and not (ecriture and lettres == 1):
                     problemes.append("%s : harakat incomplets dans %s (lettres : %s)" % (sid, t, " ".join(lettres_sans_haraka(t))))
         seances.append({k: s[k] for k in ("id", "n", "module", "semaine", "type", "titre_fr", "titre_ar")})
 

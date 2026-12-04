@@ -17,6 +17,141 @@
  },
  "seances": [
   {
+   "id": "A-001",
+   "n": 1,
+   "module": "A",
+   "semaine": 1,
+   "type": "ecriture",
+   "titre_fr": "Avant d'écrire : le sens et les formes des lettres",
+   "titre_ar": "الْحُرُوفُ"
+  },
+  {
+   "id": "A-002",
+   "n": 2,
+   "module": "A",
+   "semaine": 1,
+   "type": "ecriture",
+   "titre_fr": "Les voyelles brèves et les voyelles longues",
+   "titre_ar": "ا و ي"
+  },
+  {
+   "id": "A-003",
+   "n": 3,
+   "module": "A",
+   "semaine": 1,
+   "type": "ecriture",
+   "titre_fr": "Les lettres bā', tā', thā' ; le soukoun ; les nombres de 1 à 6",
+   "titre_ar": "ب ت ث"
+  },
+  {
+   "id": "A-004",
+   "n": 4,
+   "module": "A",
+   "semaine": 1,
+   "type": "ecriture",
+   "titre_fr": "Les lettres jīm, ḥā', khā' ; le tanwine",
+   "titre_ar": "ج ح خ"
+  },
+  {
+   "id": "A-005",
+   "n": 5,
+   "module": "A",
+   "semaine": 1,
+   "type": "ecriture",
+   "titre_fr": "Les lettres dāl et dhāl ; la chadda",
+   "titre_ar": "د ذ"
+  },
+  {
+   "id": "A-006",
+   "n": 6,
+   "module": "A",
+   "semaine": 2,
+   "type": "ecriture",
+   "titre_fr": "Les lettres rā' et zāy",
+   "titre_ar": "ر ز"
+  },
+  {
+   "id": "A-007",
+   "n": 7,
+   "module": "A",
+   "semaine": 2,
+   "type": "ecriture",
+   "titre_fr": "Les lettres sīn et shīn ; les nombres de 7 à 10",
+   "titre_ar": "س ش"
+  },
+  {
+   "id": "A-008",
+   "n": 8,
+   "module": "A",
+   "semaine": 2,
+   "type": "ecriture",
+   "titre_fr": "Les lettres ṣād et ḍād",
+   "titre_ar": "ص ض"
+  },
+  {
+   "id": "A-009",
+   "n": 9,
+   "module": "A",
+   "semaine": 2,
+   "type": "ecriture",
+   "titre_fr": "Les lettres ṭā' et ẓā'",
+   "titre_ar": "ط ظ"
+  },
+  {
+   "id": "A-010",
+   "n": 10,
+   "module": "A",
+   "semaine": 2,
+   "type": "ecriture",
+   "titre_fr": "Les lettres ʿayn et ghayn",
+   "titre_ar": "ع غ"
+  },
+  {
+   "id": "A-011",
+   "n": 11,
+   "module": "A",
+   "semaine": 3,
+   "type": "ecriture",
+   "titre_fr": "Les lettres fā' et qāf ; l'article « le, la »",
+   "titre_ar": "ف ق"
+  },
+  {
+   "id": "A-012",
+   "n": 12,
+   "module": "A",
+   "semaine": 3,
+   "type": "ecriture",
+   "titre_fr": "Les lettres kāf et lām ; lettres lunaires et solaires",
+   "titre_ar": "ك ل"
+  },
+  {
+   "id": "A-013",
+   "n": 13,
+   "module": "A",
+   "semaine": 3,
+   "type": "ecriture",
+   "titre_fr": "Les lettres mīm et nūn ; l'alif final ا ou ى",
+   "titre_ar": "م ن"
+  },
+  {
+   "id": "A-014",
+   "n": 14,
+   "module": "A",
+   "semaine": 3,
+   "type": "ecriture",
+   "titre_fr": "La lettre hā' ; la hamza",
+   "titre_ar": "ه ء"
+  },
+  {
+   "id": "A-015",
+   "n": 15,
+   "module": "A",
+   "semaine": 3,
+   "type": "ecriture",
+   "titre_fr": "wāw et yā' consonnes ; le tā' marbūṭa ; bilan de l'alphabet",
+   "titre_ar": "و ي ة"
+  },
+  {
    "id": "B-001",
    "n": 16,
    "module": "B",
