@@ -84,7 +84,7 @@
 - Lancer Python avec `-I`. Pour modifier un JSON contenant de l'arabe, passer par un petit script Python plutôt que par une édition texte.
 
 ## Application (pilote construit le 2 décembre 2026)
-- `app/` : l'application web installable (PWA), sans outil de construction : `index.html`, `style.css`, `app.js` (écrans), `logic.js` (calculs : cartes, calendrier, série, translittération), `sw.js` (hors ligne), `manifest.webmanifest`, icônes.
+- `app/` : l'application web installable (PWA), sans outil de construction : `index.html`, `style.css`, `app.js` (écrans), `chateaux.js` (dessins des châteaux), `logic.js` (calculs : cartes, calendrier, série, translittération), `sw.js` (hors ligne), `manifest.webmanifest`, icônes.
 - `app/content/fr/seances/<id>.json` : une séance = un fichier (contenu **original**). Les numéros `n` suivent `docs/programme_54_semaines.md` (B-001 = séance 16, première de la semaine 4).
 - Après tout ajout ou modification de séance : `python3 -I scripts/build_contenu.py` (contrôle + génère `index.json` et `mots.json`). Résultat attendu : `problemes: aucun`. Puis changer `VERSION` dans `app/sw.js`.
 - Tests : `node --test app/logic.test.mjs` ; essai complet dans un navigateur : `(cd app && python3 -m http.server 8765)` puis `node tests/e2e.js` (joue toutes les séances de `index.json`, une par « jour »).
@@ -98,6 +98,14 @@
   - bloc de contenu `formes` : `{"t": "formes", "nom", "fr", "formes": [seule, début, milieu, fin]}` ;
   - séances d'écriture seulement : carte de lettre `{"ar": "ب", "cat": "lettre", "fr": ...}` ; lettres seules et syllabes de 2 lettres admises hors relevé.
 - L'application ne reproduit pas le Coran : pour la Fātiḥa (écriture L13), elle renvoie au mushaf de l'utilisateur.
+- Design (4 décembre 2026, demandé par l'utilisateur d'après des captures d'une autre appli, sans en reprendre nom ni images) :
+  - style jaune et noir, cartes blanches arrondies, boutons « pilules » ; lecture et expression en vert (bulles de dialogue) ;
+  - grammaire = « fiche de cours » : papier ligné, encre bleu marine, titres à empattements, marge rouge, encadrés « À retenir » ;
+  - pendant une séance : barre de progression, ✕ pour quitter, « Étape n sur 5 ».
+- Profil : au premier lancement, présentation puis création du profil (pseudo 2 à 20 caractères, rythme, date de départ). Profil gardé sur l'appareil (`etat.profil`), sans mot de passe ni serveur ; pseudo modifiable dans Réglages.
+- Cinq châteaux, un par niveau (`app/chateaux.js`, dessins SVG originaux) : A sable (lettres), B bois (bases, Tome 1), C pierre (Tome 2), D or (Tome 3), E lumière (Tome 4). Les révisions R comptent pour le château où elles tombent. Le fond de l'appli et la couleur des étapes du chemin suivent le château en cours.
+- Accueil : frise des 5 châteaux, carte « Reprendre », puis un chemin d'étapes par château et par semaine (une séance s'ouvre quand la précédente est faite).
+- Cartes : « À réviser aujourd'hui » + mots par séance ; « Entraînement » (séance faite) = révision libre qui ne change pas le calendrier des cartes.
 - Règles : seules les révisions de cartes font monter un mot ; une erreur d'exercice le renvoie en boîte 1. Mots « essentiels » (mis en cartes) = vus dans au moins 2 leçons de langue, ou mots grammaticaux.
 
 ## Prochaine étape suggérée

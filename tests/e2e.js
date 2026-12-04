@@ -64,7 +64,16 @@ async function faireSeance(p, id, fauteQuiz = -1) {
   const p = await b.newPage({ viewport: { width: 390, height: 844 } });
   p.on('console', (m) => { if (m.type() === 'error') erreurs.push(m.text()); });
   p.on('pageerror', (e) => erreurs.push(String(e)));
-  await p.goto(URL); await p.getByText('Commencer la séance').waitFor();
+  // premier lancement : présentation, puis profil (un pseudo vide est refusé)
+  await p.goto(URL); await p.getByRole('button', { name: 'Créer mon profil' }).waitFor();
+  await p.screenshot({ path: SH + 'bienvenue.png' });
+  await p.getByRole('button', { name: 'Créer mon profil' }).click();
+  await p.screenshot({ path: SH + 'profil.png' });
+  await p.getByRole('button', { name: "C'est parti →" }).click();
+  if (!(await p.locator('.erreur-champ').innerText()).includes('pseudo')) throw new Error('pseudo vide accepté');
+  await p.fill('#pseudo', '  Testeur  '); await p.getByRole('button', { name: "C'est parti →" }).click();
+  await p.getByText('Commencer la séance').waitFor();
+  if (!(await p.locator('h1').innerText()).includes('Bonjour, Testeur')) throw new Error('pseudo absent de l’accueil');
   await p.screenshot({ path: SH + 'accueil.png', fullPage: true });
   await p.evaluate(() => document.fonts.ready);
   const police = await p.evaluate(() => [...document.fonts].filter((f) => f.family.includes('Noto Naskh Arabic')).map((f) => f.status));

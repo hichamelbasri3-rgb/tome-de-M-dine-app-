@@ -1,4 +1,5 @@
 import * as L from './logic.js';
+import { CHATEAUX, svgChateau } from './chateaux.js';
 
 const CLE = 'mam_v1';
 const DEFAUTS = {
@@ -10,7 +11,7 @@ const vue = document.getElementById('vue');
 
 // ---------- Données enregistrées sur l'appareil ----------
 function etatVide() {
-  return { version: 1, reglages: { ...DEFAUTS }, seances: {}, cartes: {}, enAttente: [], introduits: {}, jours: [], erreurs: {}, dernierExport: null };
+  return { version: 1, profil: null, reglages: { ...DEFAUTS }, seances: {}, cartes: {}, enAttente: [], introduits: {}, jours: [], erreurs: {}, dernierExport: null };
 }
 function charger() {
   try {
@@ -60,7 +61,14 @@ function parler(texte) {
   u.voice = voixArabe; u.lang = voixArabe.lang; u.rate = 0.8;
   speechSynthesis.speak(u);
 }
-const boutonSon = (texte) => h('button', { class: 'son', type: 'button', 'aria-label': 'Écouter', title: 'Écouter', onclick: () => parler(texte) }, '🔊');
+const boutonSon = (texte, rond = false) => h('button', { class: rond ? 'son rond' : 'son', type: 'button', 'aria-label': 'Écouter', title: 'Écouter', onclick: () => parler(texte) }, '🔊');
+function svg(d, classe = 'icone') { // petite icône dessinée (trait)
+  const e = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  e.setAttribute('viewBox', '0 0 24 24'); e.setAttribute('class', classe); e.setAttribute('aria-hidden', 'true');
+  const p = document.createElementNS('http://www.w3.org/2000/svg', 'path'); p.setAttribute('d', d); e.append(p);
+  return e;
+}
+const CADENAS = 'M7 11V8a5 5 0 0 1 10 0v3M6 11h12v9H6z';
 
 // ---------- Affichage d'un mot (ordre arabe / traduction selon le réglage) ----------
 function marqueDeMoi(m) {
@@ -75,11 +83,23 @@ function blocMot(m, extra = null) {
     m.img ? h('div', { class: 'img', 'aria-hidden': 'true' }, m.img) : null, textes,
     h('div', { class: 'ligne' }, boutonSon(m.ar), extra));
 }
-function blocPhrase(texteAr, texteFr, img) {
-  const a = h('div', {}, ar(texteAr), ' ', boutonSon(texteAr));
+// Grande carte d'un mot (séance, révision) : image, arabe, translittération, sens, bouton son
+function carteMot(m) {
+  const arabe = h('div', {}, ar(m.ar, 'grand'), marqueDeMoi(m));
+  const tr = R().translit && m.cat !== 'lettre' ? h('div', { class: 'translit' }, L.translitterer(m.ar)) : null;
+  const fr = h('div', { class: 'fr' }, m.fr);
+  return h('div', { class: `carte-mot ${m.cat === 'lettre' ? 'lettre' : ''}` },
+    m.img ? h('div', { class: 'vignette', 'aria-hidden': 'true' }, m.img) : null,
+    ...(R().arabeDabord ? [arabe, tr, fr] : [fr, arabe, tr]), boutonSon(m.ar, true));
+}
+// Phrase d'exemple ; dans un dialogue (« Khalid : … »), bulle avec le nom de la personne
+function blocPhrase(texteAr, texteFr, img, locuteur = null, cote = '') {
+  const a = h('div', { class: 'phrase-ar' }, ar(texteAr), ' ', boutonSon(texteAr));
   const tr = R().translit ? h('div', { class: 'translit' }, L.translitterer(texteAr)) : null;
   const f = h('div', { class: 'fr doux' }, texteFr);
-  return h('div', { class: 'bloc' }, img ? h('div', { class: 'img', 'aria-hidden': 'true' }, img) : null,
+  return h('div', { class: `bloc exemple ${locuteur ? 'bulle ' + cote : ''}` },
+    locuteur ? h('div', { class: 'locuteur' }, locuteur) : null,
+    img ? h('div', { class: 'img', 'aria-hidden': 'true' }, img) : null,
     ...(R().arabeDabord ? [a, tr, f] : [f, a, tr]));
 }
 
@@ -108,30 +128,31 @@ function introduireNouveaux() {
   return n;
 }
 // Révision : une carte ratée revient une fois en fin de liste.
-function revision(liste, fin) {
+// libre = entraînement sur les mots d'une séance : ne change pas le calendrier des cartes.
+function revision(liste, fin, { libre = false, entete = (i, n) => barreHaut(i / n, `${i} / ${n}`) } = {}) {
   const file = [...liste], deuxieme = new Set();
   let i = 0;
   const suivante = () => {
     if (i >= file.length) return fin();
     const motAr = file[i++], m = mots.get(motAr) || { ar: motAr, fr: '' };
     const sens = L.sensCarte(etat.cartes[motAr] || { box: 1 });
-    const question = sens === 'ar-fr' ? h('div', {}, ar(m.ar, 'grand'), ' ', boutonSon(m.ar)) : h('div', { class: 'fr', style: 'font-size:1.4rem' }, m.fr);
-    const zone = h('div', { class: 'actions' }, h('button', { class: 'principal', onclick: montrer }, 'Voir la réponse'));
+    const question = sens === 'ar-fr' ? h('div', {}, h('div', {}, ar(m.ar, 'geant')), boutonSon(m.ar, true)) : h('div', { class: 'fr question-fr' }, m.fr);
+    const zone = h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: montrer }, 'Voir la réponse'));
     afficher(
-      h('p', { class: 'doux centre' }, `Carte ${i} sur ${file.length}`),
-      h('div', { class: 'bloc carte-revision' }, m.img ? h('div', { class: 'img' }, m.img) : null, question,
+      entete(i - 1, file.length),
+      h('div', { class: 'carte-revision' }, m.img ? h('div', { class: 'vignette' }, m.img) : null, question,
         h('p', { class: 'doux petit' }, m.cat === 'lettre' ? (sens === 'ar-fr' ? 'Quelle est cette lettre ? Quel son fait-elle ?' : 'Quelle lettre fait ce son ?')
           : sens === 'ar-fr' ? 'Que veut dire ce mot ?' : 'Comment dit-on cela en arabe ?')),
       zone);
     function montrer() {
       zone.replaceWith(
-        blocMot(m),
+        carteMot(m),
         h('div', { class: 'actions' },
           h('button', { onclick: () => noter(false) }, 'À revoir'),
           h('button', { class: 'principal', onclick: () => noter(true) }, 'Je savais')));
     }
     function noter(juste) {
-      if (!deuxieme.has(motAr)) noterCarte(motAr, juste);
+      if (!deuxieme.has(motAr) && !libre) noterCarte(motAr, juste);
       if (!juste && !deuxieme.has(motAr)) { deuxieme.add(motAr); file.push(motAr); }
       sauver(); suivante();
     }
@@ -251,7 +272,7 @@ function suiteItems(items, entete, fin) {
     if (i >= items.length) return fin(resultats);
     const item = items[i];
     const zone = h('div', {});
-    afficher(entete(i, items.length), h('h2', {}, ...mixte(item.consigne)), enonce(item), zone);
+    afficher(entete(i, items.length), h('h2', { class: 'consigne' }, ...mixte(item.consigne)), enonce(item), zone);
     RENDUS[item.forme](item, (juste) => {
       resultats.push({ juste, mot: item.mot });
       // Seules les révisions de cartes font monter un mot ; une erreur d'exercice le renvoie en boîte 1.
@@ -264,35 +285,58 @@ function suiteItems(items, entete, fin) {
 
 // ---------- Séance : cartes → contenu du jour → exercices → mini-quiz → bilan ----------
 const ETAPES = ['Cartes', 'Contenu du jour', 'Exercices', 'Mini-quiz', 'Bilan'];
-function barreEtapes(n, sousTitre) {
-  return [h('div', { class: 'etapes', 'aria-hidden': 'true' }, ETAPES.map((_, k) => h('span', { class: k <= n ? 'fait' : '' }))),
-    h('p', { class: 'doux petit' }, `Étape ${n + 1} sur 5 : ${ETAPES[n]}${sousTitre ? ' · ' + sousTitre : ''}`)];
+function barreHaut(frac, compteur) {
+  const pct = Math.round(100 * Math.min(1, Math.max(0, frac)));
+  return h('div', { class: 'haut' },
+    h('a', { class: 'fermer', href: '#/', 'aria-label': 'Quitter', onclick: (e) => {
+      if (location.hash.startsWith('#/seance') && !confirm('Quitter la séance ? Votre avancée dans cette séance ne sera pas gardée.')) e.preventDefault();
+    } }, '✕'),
+    h('div', { class: 'progression', role: 'progressbar', 'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-valuenow': pct }, h('span', { style: `width:${pct}%` })),
+    compteur ? h('span', { class: 'compteur' }, compteur) : null);
+}
+// part : avancée (0 à 1) à l'intérieur de l'étape n
+function barreEtapes(n, sousTitre, part = 0) {
+  return h('div', {}, barreHaut((n + part) / ETAPES.length, sousTitre),
+    h('p', { class: 'etape' }, `Étape ${n + 1} sur 5 · ${ETAPES[n]}`));
 }
 async function lancerSeance(id) {
   const s = await (await fetch(`content/fr/seances/${id}.json`)).json();
   const dues = L.cartesDues(etat.cartes, L.aujourdhui(), R().revisionsMax);
   const etape1 = () => {
     if (!dues.length) return etape2();
-    afficher(...barreEtapes(0), h('h1', {}, 'Révision des cartes'), h('p', {}, `${dues.length} carte${dues.length > 1 ? 's' : ''} à revoir aujourd'hui.`),
-      h('div', { class: 'actions' }, h('button', { class: 'principal', onclick: () => revision(dues, etape2) }, 'Commencer')));
+    afficher(barreEtapes(0), h('h1', {}, 'Révision des cartes'), h('p', {}, `${dues.length} carte${dues.length > 1 ? 's' : ''} à revoir aujourd'hui.`),
+      h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => revision(dues, etape2, { entete: (i, n) => barreEtapes(0, `${i + 1} / ${n}`, i / n) }) }, 'Commencer')));
   };
   const etape2 = () => {
-    const blocs = s.contenu.map((b) => b.t === 'titre' ? h('h2', {}, ...mixte(b.fr))
-      : b.t === 'exemple' ? blocPhrase(b.ar, b.fr, b.img) : b.t === 'formes' ? blocFormes(b) : h('p', {}, ...mixte(b.fr)));
-    afficher(...barreEtapes(1), h('h1', {}, ar(s.titre_ar), h('br'), s.titre_fr),
+    let premier = null, aRetenir = false; // premier locuteur d'un dialogue ; encadré après « En résumé » / « À retenir »
+    const blocs = s.contenu.map((b) => {
+      if (b.t === 'titre') { aRetenir = /^(En résumé|À retenir)/.test(b.fr); return h('h2', { class: aRetenir ? 'titre-retenir' : '' }, ...mixte(b.fr)); }
+      if (b.t === 'formes') return blocFormes(b);
+      if (b.t === 'exemple') {
+        const d = /^([A-ZÀ-Ý][\p{L}'-]+) : (.+)$/u.exec(b.fr);
+        if (!d) return blocPhrase(b.ar, b.fr, b.img);
+        premier ??= d[1];
+        return blocPhrase(b.ar, d[2], b.img, d[1], d[1] === premier ? 'gauche' : 'droite');
+      }
+      return h('p', { class: aRetenir ? 'encadre' : '' }, ...mixte(b.fr));
+    });
+    afficher(barreEtapes(1),
+      h('div', { class: 'titre-seance' }, h('div', { class: 'surtitre' }, `${NOMS_TYPES[s.type]} · séance ${s.n}`),
+        h('h1', {}, ar(s.titre_ar, 'titre-ar'), h('br'), s.titre_fr)),
       s.mots.length ? h('h2', {}, s.type === 'ecriture' ? 'Les lettres et les mots nouveaux' : 'Les mots nouveaux') : null,
-      s.mots.length ? h('div', { class: 'bloc' }, s.mots.map((m) => blocMot(mots.get(m.ar) || m))) : null,
-      h('h2', {}, 'La leçon'), ...blocs,
-      h('div', { class: 'actions' }, h('button', { class: 'principal', onclick: etape3 }, 'Passer aux exercices')));
+      s.mots.length ? h('div', { class: 'grille-mots' }, s.mots.map((m) => carteMot(mots.get(m.ar) || m))) : null,
+      h('div', { class: 'lecon' }, h('h2', {}, 'La leçon'), ...blocs),
+      h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: etape3 }, 'Passer aux exercices')));
   };
   const etape3 = () => {
     const items = s.exercices.flatMap((e) => e.items.map((it) => ({ forme: e.forme, consigne: e.consigne, ...it })));
-    suiteItems(items, (i, n) => h('div', {}, ...barreEtapes(2, `${i + 1} / ${n}`)), () => {
-      afficher(...barreEtapes(2), h('h1', {}, 'Exercices terminés'), h('p', {}, 'Place au mini-quiz : il compte pour valider la séance (80 % de bonnes réponses).'),
-        h('div', { class: 'actions' }, h('button', { class: 'principal', onclick: etape4 }, 'Commencer le quiz')));
+    suiteItems(items, (i, n) => barreEtapes(2, `${i + 1} / ${n}`, i / n), () => {
+      afficher(barreEtapes(3), h('div', { class: 'carte-pause' }, h('div', { class: 'pause-icone', 'aria-hidden': 'true' }, '✓'),
+        h('h1', {}, 'Exercices terminés'), h('p', {}, 'Place au mini-quiz : il compte pour valider la séance (80 % de bonnes réponses).')),
+        h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: etape4 }, 'Commencer le quiz')));
     });
   };
-  const etape4 = () => suiteItems(s.quiz, (i, n) => h('div', {}, ...barreEtapes(3, `${i + 1} / ${n}`)), etape5);
+  const etape4 = () => suiteItems(s.quiz, (i, n) => barreEtapes(3, `${i + 1} / ${n}`, i / n), etape5);
   const etape5 = (res) => {
     const date = L.aujourdhui();
     const { pct, valide } = L.score(res.filter((r) => r.juste).length, res.length);
@@ -305,53 +349,156 @@ async function lancerSeance(id) {
     }
     const nouveaux = introduireNouveaux();
     sauver();
-    afficher(...barreEtapes(4), h('h1', {}, 'Bilan de la séance'),
-      h('div', { class: `bloc ${valide ? 'accent' : ''} centre` }, h('strong', { style: 'font-size:2rem' }, `${pct} %`),
-        h('p', {}, valide ? 'Séance validée.' : 'Séance terminée. Les points ratés reviendront dans vos révisions ; vous pourrez la refaire plus tard.')),
+    afficher(barreEtapes(4, null, 1), h('h1', { class: 'centre' }, 'Bilan de la séance'),
+      h('div', { class: 'centre' }, h('div', { class: `score ${valide ? 'valide' : ''}`, style: `--pct:${pct}` }, h('strong', {}, `${pct} %`))),
+      h('p', { class: 'centre' }, valide ? 'Séance validée.' : 'Séance terminée. Les points ratés reviendront dans vos révisions ; vous pourrez la refaire plus tard.'),
       h('p', {}, nouveaux ? `${nouveaux} nouvelle${nouveaux > 1 ? 's' : ''} carte${nouveaux > 1 ? 's' : ''} ajoutée${nouveaux > 1 ? 's' : ''} à vos révisions (première révision demain).` : 'Aucune nouvelle carte aujourd\'hui (plafond du jour atteint).'),
       etat.enAttente.length ? h('p', { class: 'doux petit' }, `${etat.enAttente.length} mot${etat.enAttente.length > 1 ? 's' : ''} en attente : ils entreront dans les cartes lors des prochaines séances.`) : null,
-      h('div', { class: 'actions' }, h('a', { class: 'bouton principal', href: '#/' }, "Retour à l'accueil")));
+      h('div', { class: 'actions' }, h('a', { class: 'bouton principal large', href: '#/' }, "Retour à l'accueil")));
   };
+  document.body.dataset.theme = s.type; // grammaire : style « fiche de cours » ; lecture et expression : vert
   etape1();
 }
 
 // ---------- Écrans ----------
 const fmtDate = (d) => new Date(d + 'T12:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
 
+const pastille = (texte, titre) => h('span', { class: 'pastille', title: titre }, texte);
+// Château (niveau) d'une séance : les révisions (R) appartiennent au château où elles tombent.
+function royaume(s) {
+  if (s.module !== 'R') return s.module;
+  const avant = index.seances.slice(0, index.seances.indexOf(s)).reverse().find((x) => x.module !== 'R');
+  return avant ? avant.module : 'A';
+}
+function chateau(module, classe = '') {
+  const d = h('div', { class: `chateau ${classe}` });
+  d.innerHTML = svgChateau(module); // dessin fixe, sans donnée de l'utilisateur
+  return d;
+}
+const chateauActuel = () => { const s = index.seances.find((x) => !etat.seances[x.id]) || index.seances.at(-1); return royaume(s); };
 function ecranAccueil() {
   const prochaine = index.seances.find((s) => !etat.seances[s.id]);
   const dues = L.cartesDues(etat.cartes, L.aujourdhui(), 9999).length;
   const nbFaites = Object.keys(etat.seances).length;
   const fin = L.dateFin(index.total - nbFaites, R().minParJour, R().joursParSemaine, L.aujourdhui() > R().depart ? L.aujourdhui() : R().depart);
   const rappel = nbFaites && (!etat.dernierExport || L.ecartJours(etat.dernierExport, L.aujourdhui()) >= 7);
+  const serie = L.serie(etat.jours, L.aujourdhui(), R().joursParSemaine);
+  const actuel = chateauActuel();
+  const faitesPar = {};
+  for (const s of index.seances) if (etat.seances[s.id]) faitesPar[royaume(s)] = (faitesPar[royaume(s)] || 0) + 1;
+  // séances regroupées par château, puis par semaine
+  const parChateau = new Map();
+  for (const s of index.seances) {
+    const sem = (parChateau.get(royaume(s)) || parChateau.set(royaume(s), new Map()).get(royaume(s)));
+    sem.set(s.semaine, [...(sem.get(s.semaine) || []), s]);
+  }
+  const ordre = Object.keys(CHATEAUX);
+  const etatDe = (m) => (m === actuel ? 'en-cours' : ordre.indexOf(m) < ordre.indexOf(actuel) ? 'bati' : 'verrouille');
+  const total = (m) => index.modules[m] || 0;
+  // Parcours : une séance s'ouvre quand la précédente est faite ; les séances faites restent ouvertes.
+  const noeud = (s, k) => {
+    const fait = !!etat.seances[s.id], courant = s === prochaine;
+    const titre = `Séance ${s.n} · ${NOMS_TYPES[s.type]} · ${s.titre_fr}${fait ? ' (faite)' : courant ? ' (à faire maintenant)' : ' (verrouillée)'}`;
+    const rond = fait || courant
+      ? h('a', { class: `rond ${fait ? 'fait' : 'courant'} type-${s.type}`, href: `#/seance/${s.id}`, 'aria-label': titre }, fait ? '✓' : '▶')
+      : h('span', { class: `rond verrou type-${s.type}`, role: 'img', 'aria-label': titre }, svg(CADENAS));
+    return h('li', { class: `noeud pos-${k % 4}` }, rond,
+      h('div', { class: 'legende' }, ar(s.titre_ar, 'petit'), h('div', { class: 'petit doux' }, NOMS_TYPES[s.type])));
+  };
+  const entete = (m) => h('div', { class: `royaume-entete ${etatDe(m)}` }, chateau(m, etatDe(m)),
+    h('div', { class: 'royaume-texte' },
+      h('div', { class: 'surtitre' }, `Niveau ${ordre.indexOf(m) + 1} · ${etatDe(m) === 'bati' ? 'bâti ✓' : etatDe(m) === 'en-cours' ? 'en construction' : 'verrouillé'}`),
+      h('h2', {}, CHATEAUX[m].nom), h('div', { class: 'petit' }, CHATEAUX[m].sous),
+      barre(faitesPar[m] || 0, total(m)), h('div', { class: 'petit doux' }, `${faitesPar[m] || 0} / ${total(m)} séances`)));
   afficher(
     rappel ? h('div', { class: 'bandeau' }, 'Pensez à sauvegarder votre progression (Réglages → Exporter). ', h('a', { href: '#/reglages' }, 'Y aller')) : null,
-    h('h1', {}, 'Bonjour'),
+    h('div', { class: 'salut' }, h('h1', {}, `Bonjour, ${etat.profil.pseudo}`),
+      h('div', { class: 'pastilles' }, pastille(`🗓 ${serie} j`, "jours d'étude d'affilée"), h('a', { href: '#/cartes', class: 'pastille sombre', title: 'cartes à revoir' }, `🃏 ${dues}`))),
+    h('ol', { class: 'royaumes', 'aria-label': 'Les cinq châteaux du parcours' }, ordre.map((m) =>
+      h('li', { class: etatDe(m), title: CHATEAUX[m].nom }, chateau(m), h('span', {}, CHATEAUX[m].nom.replace('Château ', ''))))),
     prochaine
-      ? h('div', { class: 'bloc accent' }, h('div', { class: 'doux petit' }, `Prochaine séance · n° ${prochaine.n} sur ${index.total} · ${prochaine.type}`),
-        h('h2', { style: 'margin-top:.3rem' }, ar(prochaine.titre_ar), h('br'), prochaine.titre_fr),
-        h('a', { class: 'bouton principal large centre', href: `#/seance/${prochaine.id}` }, 'Commencer la séance'))
-      : h('div', { class: 'bloc' }, h('p', {}, 'Vous avez terminé toutes les séances disponibles pour le moment. Les suivantes arrivent bientôt.'),
-        h('p', {}, 'En attendant, révisez vos cartes ou refaites une séance depuis la page Progrès.')),
+      ? h('div', { class: 'reprendre' }, h('div', { class: 'surtitre' }, nbFaites ? 'Reprendre là où vous en êtes' : 'Votre première séance'),
+        h('h2', {}, prochaine.titre_fr), h('div', { class: 'petit' }, ar(prochaine.titre_ar, 'petit'), ` · ${NOMS_TYPES[prochaine.type]} · séance ${prochaine.n} sur ${index.total}`),
+        h('a', { class: 'bouton noir', href: `#/seance/${prochaine.id}` }, 'Commencer la séance →'))
+      : h('div', { class: 'reprendre' }, h('h2', {}, 'Bravo, tout est fait !'), h('p', {}, 'Les séances suivantes arrivent bientôt. En attendant, révisez vos cartes.')),
+    ...ordre.map((m) => h('section', { class: `royaume r-${CHATEAUX[m].cle}` }, entete(m),
+      parChateau.has(m)
+        ? [...parChateau.get(m)].map(([sem, liste]) => h('div', { class: 'unite' },
+          h('div', { class: 'entete-unite' }, h('div', { class: 'surtitre' }, `Semaine ${sem}`), h('h3', {}, NOMS_MODULES[liste[0].module]),
+            h('span', { class: 'pastille' }, `${liste.filter((x) => etat.seances[x.id]).length} / ${liste.length}`)),
+          h('ol', { class: 'chemin' }, liste.map(noeud))))
+        : null)),
     h('div', { class: 'chiffres' },
-      h('div', { class: 'chiffre' }, h('strong', {}, String(dues)), 'cartes à revoir'),
-      h('div', { class: 'chiffre' }, h('strong', {}, String(L.serie(etat.jours, L.aujourdhui(), R().joursParSemaine))), "jours d'étude d'affilée"),
       h('div', { class: 'chiffre' }, h('strong', {}, `${nbFaites} / ${index.total}`), 'séances faites'),
-      h('div', { class: 'chiffre' }, h('strong', { style: 'font-size:1.1rem' }, fmtDate(fin)), 'fin prévue')),
-    dues ? h('div', { class: 'actions' }, h('a', { class: 'bouton', href: '#/cartes' }, 'Réviser mes cartes maintenant')) : null);
+      h('div', { class: 'chiffre' }, h('strong', { style: 'font-size:1.1rem' }, fmtDate(fin)), 'fin prévue')));
+}
+
+// Premier lancement : présentation, puis création du profil (gardé sur l'appareil uniquement).
+function ecranBienvenue(etape = 1) {
+  const fichier = h('input', { type: 'file', accept: 'application/json,.json', style: 'display:none', onchange: importer });
+  if (etape === 1) return afficher(h('div', { class: 'bienvenue' },
+    h('div', { class: 'royaumes grand' }, Object.keys(CHATEAUX).map((m) => chateau(m))),
+    h('h1', {}, 'Mon arabe de Médine'),
+    h('p', {}, "Des premières lettres jusqu'au Tome 4 : cinq châteaux à bâtir, une séance de 30 minutes après l'autre."),
+    h('ol', { class: 'etapes-chateaux' }, Object.values(CHATEAUX).map((c) => h('li', {}, h('strong', {}, c.nom), ` · ${c.sous}`))),
+    h('button', { class: 'principal large', onclick: () => ecranBienvenue(2) }, 'Créer mon profil'),
+    h('button', { class: 'large lien', onclick: () => fichier.click() }, "J'ai déjà une sauvegarde"), fichier));
+  const erreur = h('p', { class: 'erreur-champ', role: 'alert' });
+  const pseudo = h('input', { id: 'pseudo', type: 'text', maxlength: 20, autocomplete: 'nickname', placeholder: 'ex. : Yasmine, Abou Bakr…', value: etat.profil?.pseudo || '' });
+  const select = (id, options, val) => h('select', { id }, options.map(([v, t]) => h('option', { value: v, selected: val === v }, t)));
+  const minutes = select('minParJour', [[15, '15 min'], [30, '30 min'], [45, '45 min'], [60, '60 min']], R().minParJour);
+  const jours = select('joursParSemaine', [1, 2, 3, 4, 5, 6, 7].map((n) => [n, `${n} jour${n > 1 ? 's' : ''}`]), R().joursParSemaine);
+  const depart = h('input', { type: 'date', id: 'depart', value: R().depart });
+  const valider = (ev) => {
+    ev.preventDefault();
+    const p = pseudo.value.trim().replace(/\s+/g, ' ');
+    if (p.length < 2) { erreur.textContent = 'Choisissez un pseudo de 2 à 20 caractères.'; pseudo.focus(); return; }
+    etat.profil = { pseudo: p, cree: L.aujourdhui() };
+    Object.assign(etat.reglages, { minParJour: Number(minutes.value), joursParSemaine: Number(jours.value), depart: depart.value || L.aujourdhui() });
+    sauver(); location.hash = '#/'; router();
+  };
+  afficher(h('form', { class: 'bienvenue', onsubmit: valider },
+    chateau('A', 'seul'),
+    h('h1', {}, 'Votre profil'),
+    h('label', { for: 'pseudo' }, 'Votre pseudo'), pseudo, erreur,
+    h('div', { class: 'groupe' },
+      h('div', { class: 'reglage' }, h('label', { for: 'minParJour' }, 'Minutes par jour'), minutes),
+      h('div', { class: 'reglage' }, h('label', { for: 'joursParSemaine' }, 'Jours par semaine'), jours),
+      h('div', { class: 'reglage' }, h('label', { for: 'depart' }, 'Date de départ'), depart)),
+    h('p', { class: 'doux petit' }, "Votre profil et votre progression restent sur cet appareil : pas de mot de passe, rien n'est envoyé sur internet. Tout se modifie ensuite dans les Réglages."),
+    h('button', { class: 'principal large', type: 'submit' }, "C'est parti →"),
+    h('button', { class: 'large lien', type: 'button', onclick: () => ecranBienvenue(1) }, '← Retour')));
+  pseudo.focus();
 }
 
 function ecranCartes() {
   const dues = L.cartesDues(etat.cartes, L.aujourdhui(), R().revisionsMax);
-  if (!dues.length) {
-    const total = Object.keys(etat.cartes).length;
-    return afficher(h('h1', {}, 'Cartes'), h('p', {}, total ? "Aucune carte à revoir aujourd'hui. Revenez demain !" : 'Vos premières cartes apparaîtront après votre première séance.'));
-  }
-  afficher(h('h1', {}, 'Cartes'), h('p', {}, `${dues.length} carte${dues.length > 1 ? 's' : ''} à revoir.`),
-    h('div', { class: 'actions' }, h('button', { class: 'principal', onclick: () => revision(dues, () => {
-      if (!etat.jours.includes(L.aujourdhui())) { etat.jours.push(L.aujourdhui()); sauver(); }
-      afficher(h('h1', {}, 'Révision terminée'), h('p', {}, 'Bravo. Les cartes reviendront au bon moment.'), h('a', { class: 'bouton principal', href: '#/' }, "Retour à l'accueil"));
-    }) }, 'Commencer')));
+  const parSeance = new Map();
+  for (const m of mots.values()) parSeance.set(m.seance, [...(parSeance.get(m.seance) || []), m.ar]);
+  const finRevision = () => {
+    if (!etat.jours.includes(L.aujourdhui())) { etat.jours.push(L.aujourdhui()); sauver(); }
+    afficher(h('div', { class: 'carte-pause' }, h('div', { class: 'pause-icone', 'aria-hidden': 'true' }, '✓'), h('h1', {}, 'Révision terminée'), h('p', {}, 'Bravo. Les cartes reviendront au bon moment.')),
+      h('div', { class: 'actions' }, h('a', { class: 'bouton principal large', href: '#/cartes' }, 'Retour aux cartes')));
+  };
+  const finEntrainement = () => afficher(h('div', { class: 'carte-pause' }, h('div', { class: 'pause-icone', 'aria-hidden': 'true' }, '✓'),
+    h('h1', {}, 'Entraînement terminé'), h('p', {}, "L'entraînement libre ne change pas le calendrier de vos cartes.")),
+  h('div', { class: 'actions' }, h('a', { class: 'bouton principal large', href: '#/cartes' }, 'Retour aux cartes')));
+  const total = Object.keys(etat.cartes).length;
+  const seances = index.seances.filter((s) => parSeance.get(s.id)?.length);
+  afficher(h('div', { class: 'surtitre' }, 'Répétition espacée'), h('h1', {}, 'Cartes'),
+    h('div', { class: 'reprendre' }, h('div', { class: 'surtitre' }, "À réviser aujourd'hui"),
+      h('h2', {}, dues.length ? `${dues.length} carte${dues.length > 1 ? 's' : ''}` : 'Rien pour aujourd’hui'),
+      h('p', { class: 'petit' }, dues.length ? 'Les mots reviennent juste avant que vous ne les oubliiez.' : total ? 'Revenez demain !' : 'Vos premières cartes apparaîtront après votre première séance.'),
+      dues.length ? h('button', { class: 'bouton noir', onclick: () => revision(dues, finRevision) }, 'Commencer →') : null),
+    h('div', { class: 'rubrique' }, h('span', {}, 'Mots par séance'), h('span', {}, String(seances.length))),
+    ...seances.map((s) => {
+      const liste = parSeance.get(s.id), fait = !!etat.seances[s.id];
+      return h('div', { class: 'chapitre' },
+        h('div', { class: 'ligne' }, h('div', { class: `medaille type-${s.type}`, 'aria-hidden': 'true' }, ar(s.titre_ar, 'petit')),
+          h('div', { style: 'flex:1;min-width:0' }, h('strong', {}, s.titre_fr), h('div', { class: 'petit doux' }, `${liste.length} mot${liste.length > 1 ? 's' : ''} · ${fait ? 'séance faite' : 'pas encore commencée'}`))),
+        h('div', { class: 'actions' }, h('a', { class: 'bouton noir', href: `#/seance/${s.id}` }, fait ? '▶ Refaire la séance' : '▶ Ouvrir la séance'),
+          fait ? h('button', { class: 'bouton jaune', onclick: () => revision(melanger(liste), finEntrainement, { libre: true }) }, '🃏 Entraînement') : null));
+    }));
 }
 
 function etatMot(a) {
@@ -390,7 +537,8 @@ function ecranProgres() {
   const acquis = cartes.filter((c) => c.box >= L.ACQUIS).length;
   const faibles = Object.entries(etat.erreurs).sort((a, b) => b[1] - a[1]).slice(0, 8);
   afficher(h('h1', {}, 'Progrès'),
-    h('h2', {}, 'Par tome'), ...Object.entries(index.modules).map(([m, t]) => h('div', { class: 'pile', style: 'margin:.6rem 0' }, h('div', { class: 'ligne petit' }, NOMS_MODULES[m], h('span', { class: 'doux' }, `${parModule[m] || 0} / ${t}`)), barre(parModule[m] || 0, t))),
+    h('h2', {}, 'Par château'), ...Object.entries(index.modules).map(([m, t]) => h('div', { class: 'ligne-chateau' }, CHATEAUX[m] ? chateau(m, 'mini') : h('div', { class: 'chateau mini revisions', 'aria-hidden': 'true' }, '↻'),
+      h('div', { class: 'pile', style: 'flex:1;min-width:0' }, h('div', { class: 'ligne petit' }, CHATEAUX[m] ? `${CHATEAUX[m].nom} · ${CHATEAUX[m].sous}` : NOMS_MODULES[m], h('span', { class: 'doux' }, `${parModule[m] || 0} / ${t}`)), barre(parModule[m] || 0, t)))),
     h('h2', {}, 'Par type de cours'), ...Object.entries(index.totaux_types).map(([k, t]) => h('div', { class: 'pile', style: 'margin:.6rem 0' }, h('div', { class: 'ligne petit' }, NOMS_TYPES[k], h('span', { class: 'doux' }, `${parType[k] || 0} / ${t}`)), barre(parType[k] || 0, t))),
     h('h2', {}, 'Mots'),
     h('div', { class: 'chiffres' },
@@ -419,6 +567,9 @@ function ecranReglages() {
       options.map(([v, t]) => h('option', { value: v, selected: R()[cle] === v }, t))));
   const fichier = h('input', { type: 'file', accept: 'application/json,.json', style: 'display:none', onchange: importer });
   afficher(h('h1', {}, 'Réglages'),
+    h('h2', {}, 'Profil'),
+    h('div', { class: 'reglage' }, h('label', { for: 'pseudo' }, 'Pseudo'),
+      h('input', { id: 'pseudo', type: 'text', maxlength: 20, value: etat.profil.pseudo, onchange: (e) => { const p = e.target.value.trim().replace(/\s+/g, ' '); if (p.length >= 2) { etat.profil.pseudo = p; sauver(); } else e.target.value = etat.profil.pseudo; } })),
     h('h2', {}, 'Affichage'),
     caseACocher('translit', 'Afficher la translittération'),
     h('div', { class: 'reglage' }, h('label', { for: 'ordre' }, 'Afficher en premier'),
@@ -456,12 +607,12 @@ async function importer(ev) {
     if (d.version !== 1 || typeof d.cartes !== 'object' || typeof d.seances !== 'object') throw new Error('format');
     if (!confirm('Remplacer la progression actuelle par celle du fichier ?')) return;
     etat = { ...etatVide(), ...d, reglages: { ...DEFAUTS, ...d.reglages } };
-    sauver(); alert('Progression importée.'); location.hash = '#/';
+    sauver(); alert('Progression importée.'); location.hash = '#/'; router();
   } catch { alert("Ce fichier n'est pas une sauvegarde de « Mon arabe de Médine »."); }
 }
 function reinitialiser() {
   if (!confirm('Effacer toute votre progression sur cet appareil ? Cette action est définitive (sauf si vous avez exporté une sauvegarde).')) return;
-  etat = etatVide(); sauver(); location.hash = '#/';
+  etat = etatVide(); sauver(); location.hash = '#/'; router();
 }
 
 function ecranCredits() {
@@ -485,6 +636,10 @@ function ecranCredits() {
 function router() {
   const [, page, param] = location.hash.split('/');
   document.querySelectorAll('.menu a').forEach((a) => { if (a.dataset.route === (page || '')) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  document.body.classList.toggle('en-seance', page === 'seance' || !etat.profil);
+  if (page !== 'seance') delete document.body.dataset.theme;
+  document.body.dataset.chateau = CHATEAUX[chateauActuel()].cle;
+  if (!etat.profil) return ecranBienvenue();
   if (page === 'seance' && index.seances.some((s) => s.id === param)) return lancerSeance(param);
   ({ cartes: ecranCartes, lexique: ecranLexique, progres: ecranProgres, reglages: ecranReglages, credits: ecranCredits }[page] || ecranAccueil)();
 }
