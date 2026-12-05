@@ -38,7 +38,7 @@ FORMES = {
     "ecoute": ("audio", "choix", "rep"), "relier": ("paires",), "ordre": ("mots", "fr"), "libre": ("fr", "modele"),
 }
 ALPHABET = set("ابتثجحخدذرزسشصضطظعغفقكلمنهويءىة")
-BLOCS = ("texte", "titre", "exemple", "formes", "verif")  # verif : question de vérification dans la leçon
+BLOCS = ("texte", "titre", "exemple", "formes", "verif", "decomposition", "carte")  # verif : vérification ; carte : carte mentale
 TYPES = ("ecriture", "grammaire", "lecture", "expression", "revision")
 # Totaux du programme « langue seule » (docs/programme_54_semaines.md)
 TOTAL = 270
@@ -187,6 +187,11 @@ def main():
         for i, b in enumerate(s["contenu"]):
             if b.get("t") not in BLOCS or (b["t"] == "formes" and len(b.get("formes", [])) != 4):
                 problemes.append("%s : bloc de contenu invalide (%s)" % (sid, b.get("t")))
+            elif b["t"] == "decomposition" and not (b.get("parties") and all(p.get("ar") and p.get("fr") for p in b["parties"])):
+                problemes.append("%s : décomposition n°%d invalide (parties ar / fr)" % (sid, i + 1))
+            elif b["t"] == "carte" and not (b.get("fr") and 2 <= len(b.get("branches", [])) <= 10
+                                            and all(br.get("titre") and 1 <= len(br.get("items", [])) <= 5 for br in b["branches"])):
+                problemes.append("%s : carte mentale n°%d invalide (fr, 2 à 10 branches de 1 à 5 points)" % (sid, i + 1))
             elif b["t"] == "verif":
                 if b.get("forme") not in FORMES or not b.get("consigne"):
                     problemes.append("%s : vérification n°%d invalide" % (sid, i + 1))
@@ -231,6 +236,20 @@ def main():
                     problemes.append("%s : harakat incomplets dans %s (lettres : %s)" % (sid, t, " ".join(lettres_sans_haraka(t))))
         seances.append({k: s[k] for k in ("id", "n", "module", "semaine", "type", "titre_fr", "titre_ar")})
 
+    # Fiches des lettres : les 29 lettres, textes complets, mot d'exemple pris dans le relevé
+    alpha = json.load(open(os.path.join(CONTENU, "alphabet.json"), encoding="utf-8"))
+    lettres = [x["lettre"] for x in alpha["lettres"]]
+    if sorted(lettres) != sorted(ALPHABET - {"ى", "ة"}):
+        problemes.append("alphabet.json : il faut les 29 lettres, une fois chacune")
+    for x in alpha["lettres"]:
+        if any(not x.get(k) for k in ("nom", "son", "point", "trace")) or not x.get("exemple", {}).get("ar"):
+            problemes.append("alphabet.json : fiche incomplète pour %s" % x["lettre"])
+    for texte in chaines(alpha):
+        for t in tokens_arabes(texte):
+            if len(squelette(t)) > 1 and not connu(t, connus):
+                problemes.append("alphabet.json : mot inconnu du relevé : %s" % t)
+            if lettres_sans_haraka(t) and len(squelette(t)) > 1 and t not in ("لا",):
+                problemes.append("alphabet.json : harakat incomplets dans %s" % t)
     if not seances:
         problemes.append("aucune séance trouvée dans %s" % CONTENU)
     if len({x["n"] for x in seances}) != len(seances):

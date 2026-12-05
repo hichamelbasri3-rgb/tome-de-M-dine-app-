@@ -162,6 +162,22 @@
       "fr": "Il n'y a pas de verbe « être » dans cette phrase : mot à mot, on dit « ceci mosquée ». Le sens « c'est une mosquée » vient de l'ordre des mots."
     },
     {
+      "t": "decomposition",
+      "titre": "Mot à mot",
+      "parties": [
+        {
+          "ar": "هَٰذَا",
+          "fr": "ceci"
+        },
+        {
+          "ar": "مَسْجِدٌ",
+          "fr": "une mosquée"
+        }
+      ],
+      "sens": "C'est une mosquée.",
+      "note": "Aucun mot pour « est » : l'arabe pose simplement les deux mots côte à côte."
+    },
+    {
       "t": "verif",
       "forme": "qcm",
       "consigne": "Vérifiez : dans هَٰذَا مَسْجِدٌ., où est le verbe « être » ?",
@@ -182,6 +198,26 @@
       "fr": "Le petit signe doublé à la fin du nom (ـٌ) se lit « -un ». On l'appelle le tanwin. Ici, il indique que le nom est indéfini : مَسْجِدٌ (masjidun) = « une mosquée », « un » lieu de prière quelconque."
     },
     {
+      "t": "decomposition",
+      "titre": "Lire la fin du mot",
+      "parties": [
+        {
+          "ar": "قَ",
+          "fr": "qa"
+        },
+        {
+          "ar": "لَ",
+          "fr": "la"
+        },
+        {
+          "ar": "مٌ",
+          "fr": "mun"
+        }
+      ],
+      "sens": "qalamun : « un stylo »",
+      "note": "Le signe doublé ـٌ = le son u + un n final."
+    },
+    {
       "t": "verif",
       "forme": "qcm",
       "consigne": "Vérifiez : comment se lit بَيْتٌ ?",
@@ -200,6 +236,21 @@
     {
       "t": "texte",
       "fr": "Pour demander ce qu'est une chose, on place مَا (mā) devant هَٰذَا. On répond en reprenant هَٰذَا, suivi du nom. Le point d'interrogation arabe est tourné dans l'autre sens : ؟"
+    },
+    {
+      "t": "decomposition",
+      "titre": "Mot à mot",
+      "parties": [
+        {
+          "ar": "مَا",
+          "fr": "quoi ?"
+        },
+        {
+          "ar": "هَٰذَا",
+          "fr": "ceci"
+        }
+      ],
+      "sens": "Qu'est-ce que c'est ?"
     },
     {
       "t": "exemple",
@@ -224,6 +275,43 @@
       ],
       "rep": 0,
       "corrige": "مَا se place devant هَٰذَا : مَا هَٰذَا؟"
+    },
+    {
+      "t": "carte",
+      "centre": "هَٰذَا",
+      "fr": "« ceci » : montrer une chose proche",
+      "branches": [
+        {
+          "titre": "Affirmer",
+          "items": [
+            "هَٰذَا + nom",
+            "هَٰذَا بَيْتٌ. = C'est une maison.",
+            "pas de verbe « être »"
+          ]
+        },
+        {
+          "titre": "Demander",
+          "items": [
+            "مَا هَٰذَا؟ = Qu'est-ce que c'est ?",
+            "مَا se place en tête"
+          ]
+        },
+        {
+          "titre": "Répondre",
+          "items": [
+            "on reprend هَٰذَا + nom",
+            "مَا هَٰذَا؟ — هَٰذَا قَلَمٌ."
+          ]
+        },
+        {
+          "titre": "La fin « -un » ( ـٌ )",
+          "items": [
+            "se lit « -un »",
+            "nom indéfini : « un, une »",
+            "كِتَابٌ = kitābun"
+          ]
+        }
+      ]
     }
   ],
   "exercices": [

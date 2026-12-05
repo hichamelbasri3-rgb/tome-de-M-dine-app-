@@ -1,0 +1,432 @@
+{
+ "_description": "Fiches des lettres (texte original). Contrôlé par scripts/build_contenu.py.",
+ "lettres": [
+  {
+   "lettre": "ا",
+   "nom": "alif",
+   "son": "Allonge le son a (ā). Au début d'un mot, il sert de support à la hamza.",
+   "point": "Aucun point précis : le son sort librement de la bouche ouverte.",
+   "trace": "Un seul trait vertical, de haut en bas.",
+   "attention": "Ne s'attache jamais à la lettre suivante.",
+   "exemple": {
+    "ar": "بَابٌ",
+    "fr": "une porte (ā long)",
+    "img": "🚪"
+   }
+  },
+  {
+   "lettre": "ب",
+   "nom": "bā'",
+   "son": "b, comme en français.",
+   "point": "Les deux lèvres se ferment puis s'ouvrent.",
+   "trace": "Commencez à droite par une petite pointe, tracez un fond plat vers la gauche et remontez un peu. Point sous le milieu.",
+   "attention": "",
+   "exemple": {
+    "ar": "بَيْتٌ",
+    "fr": "une maison",
+    "img": "🏠"
+   }
+  },
+  {
+   "lettre": "ت",
+   "nom": "tā'",
+   "son": "t léger, comme en français.",
+   "point": "La pointe de la langue touche l'arrière des dents du haut.",
+   "trace": "Même barque que ب, puis deux points au-dessus.",
+   "attention": "Ne pas confondre avec ط, le t épais.",
+   "exemple": {
+    "ar": "تِينٌ",
+    "fr": "des figues"
+   }
+  },
+  {
+   "lettre": "ث",
+   "nom": "thā'",
+   "son": "th de l'anglais « think ».",
+   "point": "La pointe de la langue entre les dents, l'air passe dessus.",
+   "trace": "Même barque que ب, puis trois points au-dessus, en triangle.",
+   "attention": "Ne pas confondre avec س (s) ni ت (t).",
+   "exemple": {
+    "ar": "ثَوْبٌ",
+    "fr": "un vêtement",
+    "img": "👕"
+   }
+  },
+  {
+   "lettre": "ج",
+   "nom": "jīm",
+   "son": "dj, comme dans « Djibouti ».",
+   "point": "Le milieu de la langue contre le palais.",
+   "trace": "Petit trait en haut, descente en biais, puis une grande courbe sous la ligne, ouverte vers la droite. Point dans la courbe.",
+   "attention": "",
+   "exemple": {
+    "ar": "جَمَلٌ",
+    "fr": "un chameau",
+    "img": "🐪"
+   }
+  },
+  {
+   "lettre": "ح",
+   "nom": "ḥā'",
+   "son": "h fort et soufflé, sans raclement.",
+   "point": "Le milieu de la gorge se serre ; on souffle comme pour embuer une vitre.",
+   "trace": "Même forme que ج, sans point.",
+   "attention": "Ne pas confondre avec ه (h léger) ni خ (raclé).",
+   "exemple": {
+    "ar": "حَقِيبَةٌ",
+    "fr": "un sac",
+    "img": "👜"
+   }
+  },
+  {
+   "lettre": "خ",
+   "nom": "khā'",
+   "son": "r raclé, comme la jota espagnole ou le « ch » allemand de « Bach ».",
+   "point": "Le haut de la gorge, près du voile du palais ; l'air frotte.",
+   "trace": "Même forme que ج, avec un point au-dessus.",
+   "attention": "Ne pas confondre avec غ, qui vibre (r parisien).",
+   "exemple": {
+    "ar": "خُبْزٌ",
+    "fr": "du pain",
+    "img": "🍞"
+   }
+  },
+  {
+   "lettre": "د",
+   "nom": "dāl",
+   "son": "d, comme en français.",
+   "point": "La pointe de la langue touche l'arrière des dents du haut.",
+   "trace": "Un petit trait qui descend en biais vers la droite, puis un trait à plat vers la gauche, posé sur la ligne.",
+   "attention": "Ne s'attache jamais à la lettre suivante. Ne pas confondre avec ض, le d épais.",
+   "exemple": {
+    "ar": "دَفْتَرٌ",
+    "fr": "un cahier",
+    "img": "📒"
+   }
+  },
+  {
+   "lettre": "ذ",
+   "nom": "dhāl",
+   "son": "th de l'anglais « this ».",
+   "point": "La pointe de la langue entre les dents, la voix vibre.",
+   "trace": "Même forme que د, avec un point au-dessus.",
+   "attention": "Ne s'attache jamais à la lettre suivante. Ne pas confondre avec ز (z) ni ظ (dh épais).",
+   "exemple": {
+    "ar": "أُذُنٌ",
+    "fr": "une oreille",
+    "img": "👂"
+   }
+  },
+  {
+   "lettre": "ر",
+   "nom": "rā'",
+   "son": "r roulé, du bout de la langue (comme en espagnol).",
+   "point": "La pointe de la langue frappe une ou deux fois derrière les dents du haut.",
+   "trace": "Un petit trait courbe qui descend sous la ligne en allant vers la gauche, comme une virgule.",
+   "attention": "Ne s'attache jamais à la lettre suivante.",
+   "exemple": {
+    "ar": "رَجُلٌ",
+    "fr": "un homme",
+    "img": "👨"
+   }
+  },
+  {
+   "lettre": "ز",
+   "nom": "zāy",
+   "son": "z, comme en français.",
+   "point": "La pointe de la langue près des dents, l'air siffle, la voix vibre.",
+   "trace": "Même forme que ر, avec un point au-dessus.",
+   "attention": "Ne s'attache jamais à la lettre suivante.",
+   "exemple": {
+    "ar": "زَهْرَةٌ",
+    "fr": "une fleur",
+    "img": "🌸"
+   }
+  },
+  {
+   "lettre": "س",
+   "nom": "sīn",
+   "son": "s, toujours sifflé (jamais « z »).",
+   "point": "La pointe de la langue près des dents, l'air siffle.",
+   "trace": "Trois petites dents de droite à gauche, puis une barque sous la ligne (ou un trait plat si la lettre est attachée).",
+   "attention": "Ne pas confondre avec ص, le s épais.",
+   "exemple": {
+    "ar": "سَمَكٌ",
+    "fr": "du poisson",
+    "img": "🐟"
+   }
+  },
+  {
+   "lettre": "ش",
+   "nom": "shīn",
+   "son": "ch, comme dans « chat ».",
+   "point": "Le milieu de la langue vers le palais, l'air chuinte.",
+   "trace": "Même forme que س, avec trois points au-dessus.",
+   "attention": "",
+   "exemple": {
+    "ar": "شَجَرَةٌ",
+    "fr": "un arbre",
+    "img": "🌳"
+   }
+  },
+  {
+   "lettre": "ص",
+   "nom": "ṣād",
+   "son": "s épais : un s prononcé avec la langue creusée, le son devient grave.",
+   "point": "Comme س, mais l'arrière de la langue se relève vers le palais.",
+   "trace": "Une boucle allongée, comme un œil couché, avec une petite dent à gauche, puis la barque.",
+   "attention": "Ne pas confondre avec س, le s ordinaire.",
+   "exemple": {
+    "ar": "صَدِيقٌ",
+    "fr": "un ami"
+   }
+  },
+  {
+   "lettre": "ض",
+   "nom": "ḍād",
+   "son": "d épais, grave et plein.",
+   "point": "Les bords de la langue s'appuient contre les dents du fond, en haut.",
+   "trace": "Même forme que ص, avec un point au-dessus.",
+   "attention": "Ne pas confondre avec د, le d ordinaire.",
+   "exemple": {
+    "ar": "بَيْضَةٌ",
+    "fr": "un œuf",
+    "img": "🥚"
+   }
+  },
+  {
+   "lettre": "ط",
+   "nom": "ṭā'",
+   "son": "t épais, grave.",
+   "point": "Comme ت, mais la langue se creuse et l'arrière se relève.",
+   "trace": "Une boucle allongée posée sur la ligne, puis un grand trait vertical, tracé de haut en bas à la fin.",
+   "attention": "Ne pas confondre avec ت, le t ordinaire.",
+   "exemple": {
+    "ar": "طَبِيبٌ",
+    "fr": "un médecin",
+    "img": "🩺"
+   }
+  },
+  {
+   "lettre": "ظ",
+   "nom": "ẓā'",
+   "son": "dh épais : le th de « this », prononcé grave.",
+   "point": "La pointe de la langue entre les dents, la langue creusée.",
+   "trace": "Même forme que ط, avec un point au-dessus de la boucle, à côté du trait.",
+   "attention": "Ne pas confondre avec ذ (dh ordinaire) ni ز (z).",
+   "exemple": {
+    "ar": "ظَرْفٌ",
+    "fr": "une enveloppe",
+    "img": "✉️"
+   }
+  },
+  {
+   "lettre": "ع",
+   "nom": "ʿayn",
+   "son": "Un son de gorge serrée, sans équivalent en français : la voix passe par une gorge comprimée.",
+   "point": "Le milieu de la gorge se serre, la voix vibre.",
+   "trace": "Une petite tête en forme de « c », puis une grande courbe sous la ligne, comme ج.",
+   "attention": "Ne pas confondre avec ء (simple arrêt de la voix).",
+   "exemple": {
+    "ar": "عَيْنٌ",
+    "fr": "un œil",
+    "img": "👁️"
+   }
+  },
+  {
+   "lettre": "غ",
+   "nom": "ghayn",
+   "son": "r grasseyé, comme le r parisien de « Paris ».",
+   "point": "Le haut de la gorge, près du voile du palais ; la voix vibre.",
+   "trace": "Même forme que ع, avec un point au-dessus.",
+   "attention": "Ne pas confondre avec خ, qui ne vibre pas.",
+   "exemple": {
+    "ar": "غُرْفَةٌ",
+    "fr": "une chambre",
+    "img": "🛏️"
+   }
+  },
+  {
+   "lettre": "ف",
+   "nom": "fā'",
+   "son": "f, comme en français.",
+   "point": "La lèvre du bas touche les dents du haut.",
+   "trace": "Une petite boucle ronde, puis un trait plat vers la gauche qui remonte un peu au bout. Un point au-dessus de la boucle.",
+   "attention": "Ne pas confondre avec ق (deux points, queue plus creuse).",
+   "exemple": {
+    "ar": "فِيلٌ",
+    "fr": "un éléphant",
+    "img": "🐘"
+   }
+  },
+  {
+   "lettre": "ق",
+   "nom": "qāf",
+   "son": "k profond, prononcé au fond de la bouche.",
+   "point": "L'arrière de la langue contre le fond du palais, près de la luette.",
+   "trace": "Une boucle ronde, puis une barque profonde et arrondie sous la ligne. Deux points au-dessus.",
+   "attention": "Ne pas confondre avec ك, le k ordinaire.",
+   "exemple": {
+    "ar": "قَلَمٌ",
+    "fr": "un stylo",
+    "img": "🖊️"
+   }
+  },
+  {
+   "lettre": "ك",
+   "nom": "kāf",
+   "son": "k ordinaire, comme en français.",
+   "point": "L'arrière de la langue contre le palais, un peu plus en avant que ق.",
+   "trace": "Un grand trait vertical posé sur une base plate dont le bout se relève. Un petit signe à l'intérieur.",
+   "attention": "",
+   "exemple": {
+    "ar": "كِتَابٌ",
+    "fr": "un livre",
+    "img": "📖"
+   }
+  },
+  {
+   "lettre": "ل",
+   "nom": "lām",
+   "son": "l, comme en français.",
+   "point": "L'avant de la langue contre l'arrière des dents du haut.",
+   "trace": "Un grand trait vertical, puis une courbe qui descend sous la ligne et remonte à gauche, comme un crochet.",
+   "attention": "Suivi d'un alif, il s'écrit لا.",
+   "exemple": {
+    "ar": "لَبَنٌ",
+    "fr": "du lait",
+    "img": "🥛"
+   }
+  },
+  {
+   "lettre": "م",
+   "nom": "mīm",
+   "son": "m, comme en français.",
+   "point": "Les deux lèvres fermées, le son passe par le nez.",
+   "trace": "Une petite boucle ronde, puis une queue qui descend tout droit sous la ligne.",
+   "attention": "",
+   "exemple": {
+    "ar": "مَدِينَةٌ",
+    "fr": "une ville",
+    "img": "🏙️"
+   }
+  },
+  {
+   "lettre": "ن",
+   "nom": "nūn",
+   "son": "n, comme en français.",
+   "point": "La pointe de la langue contre l'arrière des dents du haut, le son passe par le nez.",
+   "trace": "Une barque plus ronde et plus profonde que ب, qui descend sous la ligne. Un point au-dessus.",
+   "attention": "Au début et au milieu du mot, il ressemble à ب ت ث : seul le point les distingue.",
+   "exemple": {
+    "ar": "نَجْمٌ",
+    "fr": "une étoile",
+    "img": "⭐"
+   }
+  },
+  {
+   "lettre": "ه",
+   "nom": "hā'",
+   "son": "h léger et expiré, comme dans l'anglais « house ».",
+   "point": "Le fond de la gorge ; on expire doucement.",
+   "trace": "Seule : une boucle ronde fermée. Au début du mot : deux petites boucles côte à côte.",
+   "attention": "Ne pas confondre avec ح (h fort) ni avec ة (deux points dessus).",
+   "exemple": {
+    "ar": "قَهْوَةٌ",
+    "fr": "du café",
+    "img": "☕"
+   }
+  },
+  {
+   "lettre": "و",
+   "nom": "wāw",
+   "son": "w (comme dans « oui »), ou ū long.",
+   "point": "Les lèvres s'arrondissent et s'avancent.",
+   "trace": "Une petite boucle ronde posée sur la ligne, puis une queue qui descend sous la ligne vers la gauche.",
+   "attention": "Ne s'attache jamais à la lettre suivante.",
+   "exemple": {
+    "ar": "وَلَدٌ",
+    "fr": "un garçon",
+    "img": "👦"
+   }
+  },
+  {
+   "lettre": "ي",
+   "nom": "yā'",
+   "son": "y (comme dans « yoga »), ou ī long.",
+   "point": "Le milieu de la langue se lève vers le palais.",
+   "trace": "Seule ou à la fin : une courbe en forme de « s » couché qui descend sous la ligne et revient vers la droite. Deux points dessous.",
+   "attention": "Au début et au milieu, elle ressemble à ب ت ث ن : seuls ses deux points dessous la distinguent.",
+   "exemple": {
+    "ar": "يَدٌ",
+    "fr": "une main",
+    "img": "✋"
+   }
+  },
+  {
+   "lettre": "ء",
+   "nom": "hamza",
+   "son": "Un petit arrêt de la voix, comme entre les deux « oh » de « oh ! oh ! ».",
+   "point": "Au fond de la gorge, la glotte se ferme puis s'ouvre.",
+   "trace": "Une petite forme comme un « c » posé sur un trait. Elle s'écrit seule ou sur un support : أ إ ؤ ئ.",
+   "attention": "Ne pas confondre avec ع, plus profond et serré.",
+   "exemple": {
+    "ar": "مَاءٌ",
+    "fr": "de l'eau",
+    "img": "💧"
+   }
+  }
+ ],
+ "familles": [
+  {
+   "nom": "La barque",
+   "lettres": "ب ت ث",
+   "note": "ن et ي ont la même forme au début et au milieu"
+  },
+  {
+   "nom": "La coupe",
+   "lettres": "ج ح خ",
+   "note": "point dedans, aucun, point dessus"
+  },
+  {
+   "nom": "L'angle",
+   "lettres": "د ذ",
+   "note": "ne s'attachent pas à la suivante"
+  },
+  {
+   "nom": "La virgule",
+   "lettres": "ر ز",
+   "note": "ne s'attachent pas à la suivante"
+  },
+  {
+   "nom": "Les dents",
+   "lettres": "س ش",
+   "note": "trois dents ; trois points pour ش"
+  },
+  {
+   "nom": "L'œil couché",
+   "lettres": "ص ض",
+   "note": "les « épaisses » en s et en d"
+  },
+  {
+   "nom": "La boucle et le mât",
+   "lettres": "ط ظ",
+   "note": "les « épaisses » en t et en dh"
+  },
+  {
+   "nom": "La tête en « c »",
+   "lettres": "ع غ",
+   "note": "deux sons de gorge"
+  },
+  {
+   "nom": "La boucle ronde",
+   "lettres": "ف ق",
+   "note": "un point (f) ou deux (q)"
+  },
+  {
+   "nom": "Formes uniques",
+   "lettres": "ا ك ل م ن ه و ي",
+   "note": "à reconnaître une par une"
+  }
+ ]
+}

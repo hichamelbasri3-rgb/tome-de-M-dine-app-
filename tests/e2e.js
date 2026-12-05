@@ -89,6 +89,7 @@ async function faireSeance(p, id, fauteQuiz = -1) {
   await p.fill('#pseudo', '  Testeur  '); await p.getByRole('button', { name: "C'est parti →" }).click();
   await p.getByText('Commencer la séance').waitFor();
   if (!(await p.locator('h1').innerText()).includes('Bonjour, Testeur')) throw new Error('pseudo absent de l’accueil');
+  if (!(await p.locator('a[href="#/seance/B-005"]').count())) throw new Error('les séances ne sont pas toutes ouvertes');
   await p.screenshot({ path: SH + 'accueil.png', fullPage: true });
   await p.evaluate(() => document.fonts.ready);
   const police = await p.evaluate(() => [...document.fonts].filter((f) => f.family.includes('Noto Naskh Arabic')).map((f) => f.status));
@@ -112,6 +113,16 @@ async function faireSeance(p, id, fauteQuiz = -1) {
     await p.screenshot({ path: SH + 'page-' + (page || 'accueil2') + '.png', fullPage: true });
     const t = await p.locator('main').innerText(); if (/\bnull\b|undefined|NaN/.test(t)) throw new Error('texte parasite sur ' + page);
   }
+  // alphabet : liste, fiche d'une lettre, tracé au doigt
+  await p.goto(URL + '#/alphabet'); await p.waitForTimeout(300);
+  await p.screenshot({ path: SH + 'alphabet.png', fullPage: true });
+  if ((await p.locator('.tuile-lettre').count()) !== 29) throw new Error('il faut 29 lettres');
+  await p.locator('.tuile-lettre').nth(4).click(); await p.getByText('Où se prononce-t-elle ?').waitFor();
+  await p.getByRole('button', { name: '✍️ M’exercer à la tracer' }).click();
+  const box = await p.locator('canvas.trace').boundingBox();
+  await p.mouse.move(box.x + 250, box.y + 120); await p.mouse.down(); await p.mouse.move(box.x + 120, box.y + 200, { steps: 8 }); await p.mouse.up();
+  await p.screenshot({ path: SH + 'lettre.png', fullPage: true });
+  const t = await p.locator('main').innerText(); if (/\bnull\b|undefined|NaN/.test(t)) throw new Error('texte parasite sur la fiche de lettre');
   await p.goto(URL + '#/lexique'); await p.fill('input[type=search]', 'chat'); await p.waitForTimeout(100);
   console.log('lexique "chat":', (await p.locator('main .bloc').innerText()).replace(/\n/g, ' | '));
   await p.locator('main .bloc button', { hasText: '+ carte' }).first().click();

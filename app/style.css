@@ -145,9 +145,11 @@ body.sans-voix .son { display: none; }
   background: radial-gradient(circle at 35% 30%, var(--r1, #ffe48a), var(--r2, var(--jaune)) 60%, var(--r3, #e9b21d)); box-shadow: 0 6px 0 var(--r4, #d7a516), 0 10px 18px rgba(120, 90, 20, .22);
 }
 .rond.courant { animation: lueur 2.2s ease-in-out infinite; }
-.rond.verrou { background: radial-gradient(circle at 35% 30%, #f7ead0, var(--beige)); box-shadow: 0 6px 0 #d8c39b; color: #b49a6c; }
+.rond.libre { font-size: 22px; }
+.rond.fait { background: radial-gradient(circle at 35% 30%, #7fdca6, var(--juste) 62%, #1c6b3d); box-shadow: 0 6px 0 #165a32, 0 10px 18px rgba(20, 90, 50, .22); color: #fff; }
+.noeud:has(.rond.fait) .legende .ar { color: var(--juste); }
 .rond .icone { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
-.rond.type-grammaire:not(.verrou) { box-shadow: 0 6px 0 var(--r4, #d7a516), 0 0 0 4px #fff, 0 0 0 6px #23395b; }
+.rond.type-grammaire:not(.fait) { box-shadow: 0 6px 0 var(--r4, #d7a516), 0 0 0 4px #fff, 0 0 0 6px #23395b; }
 .legende { min-width: 0; }
 .legende .ar { color: var(--texte); }
 @keyframes lueur { 0%, 100% { box-shadow: 0 6px 0 var(--r4, #d7a516), 0 0 0 0 rgba(247, 204, 71, .6); } 50% { box-shadow: 0 6px 0 var(--r4, #d7a516), 0 0 0 14px rgba(247, 204, 71, 0); } }
@@ -310,7 +312,7 @@ body[data-theme="grammaire"] .son.rond { background: #eef2f8; box-shadow: inset 
 .r-pierre { --r1: #eef0f4; --r2: #c3c7cf; --r3: #a2a7b1; --r4: #7d828c; }
 .r-or { --r1: #fff0a6; --r2: #f7cc47; --r3: #e3aa16; --r4: #b98710; }
 .r-lumiere { --r1: #ffffff; --r2: #fff6d6; --r3: #f3dc95; --r4: #e3c464; }
-.r-lumiere .rond:not(.verrou) { outline: 2px solid #f3dc95; }
+.r-lumiere .rond:not(.fait) { outline: 2px solid #f3dc95; }
 .ligne-chateau { display: flex; gap: 12px; align-items: center; margin: 10px 0; }
 .chateau.mini { flex: 0 0 64px; border-radius: 12px; }
 .chateau.revisions { height: 50px; display: grid; place-items: center; background: var(--carte); border: 1px solid var(--bord); font-size: 26px; color: var(--second); }
@@ -347,3 +349,53 @@ button.lien { background: none; box-shadow: none; color: var(--second); font-wei
 .carte-revision .surtitre { margin-bottom: 8px; }
 body[data-theme="grammaire"] .verif { background: #fff; border-color: var(--encre); border-radius: 10px; }
 body[data-theme="grammaire"] .encadre-retenir { border: 1.5px solid var(--encre); border-radius: 10px; background: #eef2f8; }
+
+/* Séances faites : en vert partout */
+.chapitre.fait .medaille { background: var(--juste-doux); box-shadow: inset 0 0 0 2px var(--juste); }
+.chapitre.fait .petit.doux { color: var(--juste); font-weight: 650; }
+span.fait, span.fait .ar { color: var(--juste); font-weight: 700; }
+
+/* ---------- Fiches de lettres et tracé ---------- */
+.details-lettre { margin-top: 12px; display: grid; gap: 10px; }
+.detail { display: flex; gap: 10px; align-items: flex-start; font-size: 15px; }
+.detail strong { display: block; font-size: 13px; color: var(--second); }
+.detail-icone { flex: none; width: 32px; height: 32px; border-radius: 10px; background: var(--jaune-doux); display: grid; place-items: center; font-size: 17px; }
+.fiche-lettre > button.large { margin-top: 14px; }
+.zone-trace { margin-top: 12px; }
+canvas.trace { display: block; width: 100%; max-width: 360px; aspect-ratio: 1; margin: 8px auto; background: #fff; border-radius: 18px; box-shadow: inset 0 0 0 1.5px var(--bord); touch-action: none; cursor: crosshair; }
+.choix-forme { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; }
+.choix-forme button { min-height: 44px; padding: 4px 12px; }
+.choix-forme button.choisi { background: var(--noir); color: #fff; }
+.choix-forme button.choisi .ar { color: #fff; }
+.grille-lettres { display: grid; grid-template-columns: repeat(auto-fill, minmax(72px, 1fr)); gap: 8px; margin: 14px 0 8px; }
+.tuile-lettre { display: flex; flex-direction: column; align-items: center; padding: 6px 4px 8px; background: var(--carte); border-radius: 16px; border: 1.5px solid var(--bord); text-decoration: none; box-shadow: var(--ombre); }
+.tuile-lettre .ar.grand { font-size: 34px; line-height: 1.5; color: var(--vert); }
+.tuile-lettre.non-liee { border: 1.5px dashed #c9a560; }
+.lien-retour { display: inline-block; margin: 4px 0 8px; font-weight: 650; text-decoration: none; color: var(--second); }
+.grille-mots.un { grid-template-columns: minmax(0, 260px); justify-content: center; }
+
+/* ---------- Schéma mot à mot ---------- */
+.dec-parties { display: flex; flex-wrap: wrap; align-items: stretch; justify-content: center; gap: 6px; margin: 10px 0; }
+.dec-partie { background: var(--jaune-doux); border-radius: 14px; padding: 4px 14px 10px; text-align: center; min-width: 76px; }
+.dec-partie .ar.grand { color: var(--couleur-ar); }
+.dec-fr { font-size: 14px; font-weight: 650; }
+.dec-plus { align-self: center; font-weight: 800; color: var(--second); }
+.dec-sens { text-align: center; font-weight: 700; display: flex; align-items: center; justify-content: center; gap: 4px; flex-wrap: wrap; }
+body[data-theme="grammaire"] .dec-partie { background: #eef2f8; box-shadow: inset 0 0 0 1px rgba(35, 57, 91, .2); }
+
+/* ---------- Carte mentale ---------- */
+.carte-mentale { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 12px; padding: 4px 0; }
+.cm-traits { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
+.cm-traits path { fill: none; stroke-width: 2.5; stroke-linecap: round; }
+.cm-centre { grid-column: 1 / -1; justify-self: center; position: relative; z-index: 1; text-align: center; background: var(--noir); color: #fff; border-radius: 22px; padding: 6px 20px 12px; max-width: 90%; font-weight: 700; }
+.cm-centre .ar.grand { color: var(--jaune); }
+.cm-branche { position: relative; z-index: 1; background: var(--carte); border-radius: 16px; padding: 10px 12px; border: 2px solid; font-size: 14.5px; }
+.cm-branche.large { grid-column: 1 / -1; justify-self: center; width: min(100%, 320px); }
+.cm-branche ul { margin: 4px 0 0; padding-inline-start: 16px; }
+.cm-branche li { margin: 3px 0; }
+.cm-branche .ar.petit { font-size: 19px; }
+.c0 { border-color: #e0a420; stroke: #e0a420; } .c1 { border-color: #2e6e5c; stroke: #2e6e5c; } .c2 { border-color: #c9473f; stroke: #c9473f; }
+.c3 { border-color: #3f6fb5; stroke: #3f6fb5; } .c4 { border-color: #8a5bb0; stroke: #8a5bb0; } .c5 { border-color: #b07a45; stroke: #b07a45; }
+.cm-branche.c0 strong { color: #a87400; } .cm-branche.c1 strong { color: #2e6e5c; } .cm-branche.c2 strong { color: #c9473f; }
+.cm-branche.c3 strong { color: #3f6fb5; } .cm-branche.c4 strong { color: #8a5bb0; } .cm-branche.c5 strong { color: #8a5a2e; }
+.formes.trois { grid-template-columns: repeat(3, minmax(0, 1fr)); }

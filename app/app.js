@@ -6,7 +6,7 @@ const DEFAUTS = {
   translit: true, arabeDabord: true, minParJour: 30, joursParSemaine: 5,
   depart: L.aujourdhui(), nouveauxMax: 10, revisionsMax: 60,
 };
-let etat, index, mots, regles, voixArabe = null;
+let etat, index, mots, regles, alphabet, familles, voixArabe = null;
 const vue = document.getElementById('vue');
 
 // ---------- Données enregistrées sur l'appareil ----------
@@ -68,7 +68,6 @@ function svg(d, classe = 'icone') { // petite icône dessinée (trait)
   const p = document.createElementNS('http://www.w3.org/2000/svg', 'path'); p.setAttribute('d', d); e.append(p);
   return e;
 }
-const CADENAS = 'M7 11V8a5 5 0 0 1 10 0v3M6 11h12v9H6z';
 
 // ---------- Affichage d'un mot (ordre arabe / traduction selon le réglage) ----------
 function marqueDeMoi(m) {
@@ -104,10 +103,95 @@ function blocPhrase(texteAr, texteFr, img, locuteur = null, cote = '') {
 }
 
 const POSITIONS = ['seule', 'au début', 'au milieu', 'à la fin'];
+const NON_LIEES = 'اأإآدذرزوؤء'; // lettres qui ne s'attachent jamais à la suivante
+const formesDe = (l) => (NON_LIEES.includes(l) ? [l, l, `ـ${l}`, `ـ${l}`] : [l, `${l}ـ`, `ـ${l}ـ`, `ـ${l}`]);
+// Tableau des 4 formes ; si la lettre a sa fiche (alphabet.json), on ajoute prononciation, tracé, pièges et l'exercice de tracé.
 function blocFormes(b) {
-  return h('div', { class: 'bloc' },
+  const f = alphabet.get(b.formes[0]);
+  const trace = h('div', { hidden: true });
+  return h('div', { class: 'bloc fiche-lettre' },
     h('div', { class: 'ligne' }, ar(b.formes[0], 'grand'), boutonSon(b.formes[0]), h('div', { style: 'flex:1;min-width:0' }, h('strong', {}, b.nom), h('div', { class: 'doux petit' }, b.fr))),
-    h('div', { class: 'formes', dir: 'rtl' }, b.formes.map((f, i) => h('div', {}, ar(f), h('div', { class: 'doux petit', dir: 'ltr' }, POSITIONS[i])))));
+    h('div', { class: 'formes', dir: 'rtl' }, b.formes.map((x, i) => h('div', {}, ar(x), h('div', { class: 'doux petit', dir: 'ltr' }, POSITIONS[i])))),
+    f ? detailsLettre(f) : null,
+    f && f.lettre !== 'ء' ? h('button', { class: 'large', onclick: (e) => { trace.hidden = !trace.hidden; if (!trace.firstChild) trace.append(zoneTrace(b.formes)); e.currentTarget.textContent = trace.hidden ? '✍️ M’exercer à la tracer' : 'Fermer le tracé'; } }, '✍️ M’exercer à la tracer') : null,
+    trace);
+}
+function detailsLettre(f) {
+  const ligne = (icone, titre, texte) => texte ? h('div', { class: 'detail' }, h('span', { class: 'detail-icone', 'aria-hidden': 'true' }, icone), h('div', {}, h('strong', {}, titre), h('div', {}, ...mixte(texte)))) : null;
+  return h('div', { class: 'details-lettre' },
+    ligne('👄', 'Où se prononce-t-elle ?', f.point),
+    ligne('✍️', 'Comment la tracer', f.trace),
+    ligne('🔗', 'Attache', NON_LIEES.includes(f.lettre) ? "Ne s'attache jamais à la lettre suivante (à sa gauche)." : "S'attache des deux côtés."),
+    ligne('⚠️', 'Attention', f.attention));
+}
+// Tracé au doigt sur la lettre en filigrane (aucune correction automatique : on compare à l'œil).
+function zoneTrace(formes) {
+  const T = 600, c = h('canvas', { class: 'trace', width: T, height: T, 'aria-label': 'Zone de tracé : repassez sur la lettre avec le doigt' });
+  const ctx = c.getContext('2d');
+  let forme = formes[0], dernier = null;
+  const guide = () => {
+    ctx.clearRect(0, 0, T, T);
+    ctx.strokeStyle = 'rgba(0, 0, 0, .15)'; ctx.lineWidth = 3; ctx.setLineDash([14, 12]);
+    ctx.beginPath(); ctx.moveTo(30, 380); ctx.lineTo(T - 30, 380); ctx.stroke(); ctx.setLineDash([]);
+    ctx.fillStyle = 'rgba(46, 110, 92, .2)'; ctx.font = '300px "Noto Naskh Arabic", serif'; ctx.textAlign = 'center'; ctx.direction = 'rtl';
+    ctx.fillText(forme, T / 2, 380);
+  };
+  document.fonts?.load('300px "Noto Naskh Arabic"').then(guide).catch(() => {});
+  guide();
+  const pos = (e) => { const r = c.getBoundingClientRect(); return [((e.clientX - r.left) * T) / r.width, ((e.clientY - r.top) * T) / r.height]; };
+  c.addEventListener('pointerdown', (e) => { c.setPointerCapture(e.pointerId); dernier = pos(e); });
+  c.addEventListener('pointermove', (e) => {
+    if (!dernier) return;
+    const p = pos(e);
+    ctx.strokeStyle = '#17171a'; ctx.lineWidth = 16; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+    ctx.beginPath(); ctx.moveTo(...dernier); ctx.lineTo(...p); ctx.stroke(); dernier = p;
+  });
+  for (const t of ['pointerup', 'pointercancel', 'pointerleave']) c.addEventListener(t, () => { dernier = null; });
+  const choix = formes.map((x, i) => h('button', { class: i ? '' : 'choisi', onclick: (e) => { forme = x; choix.forEach((b) => b.classList.remove('choisi')); e.currentTarget.classList.add('choisi'); guide(); } },
+    ar(x, 'petit'), h('span', { class: 'petit' }, ` ${POSITIONS[i]}`)));
+  return h('div', { class: 'zone-trace' },
+    h('p', { class: 'petit doux' }, "Repassez sur la lettre avec le doigt (ou la souris), en suivant le tracé décrit, de droite à gauche. Recommencez jusqu'à ce que le geste devienne naturel. Écrivez-la aussi sur papier."),
+    h('div', { class: 'choix-forme' }, choix), c,
+    h('div', { class: 'actions' }, h('button', { onclick: guide }, 'Effacer')));
+}
+// Schéma « mot à mot » : chaque morceau arabe avec son sens dessous, puis le sens de l'ensemble.
+function blocDecomposition(b) {
+  return h('div', { class: 'bloc decomposition' },
+    h('div', { class: 'surtitre' }, ...mixte(b.titre || 'Mot à mot')),
+    h('div', { class: 'dec-parties', dir: 'rtl' }, b.parties.flatMap((p, i) => [i ? h('span', { class: 'dec-plus', 'aria-hidden': 'true' }, '+') : null,
+      h('div', { class: 'dec-partie' }, ar(p.ar, 'grand'), h('div', { class: 'dec-fr', dir: 'ltr' }, ...mixte(p.fr)))])),
+    b.sens ? h('div', { class: 'dec-sens' }, h('span', { 'aria-hidden': 'true' }, '= '), ...mixte(b.sens), ' ', boutonSon(b.parties.map((p) => p.ar).join(''))) : null,
+    b.note ? h('p', { class: 'doux petit' }, ...mixte(b.note)) : null);
+}
+// Carte mentale : une idée au centre, des branches autour, reliées par des traits dessinés après la mise en page.
+function blocCarte(b) {
+  const centre = h('div', { class: 'cm-centre' }, b.centre ? ar(b.centre, 'grand') : null, h('div', {}, ...mixte(b.fr)));
+  const branches = b.branches.map((br, i) => h('div', { class: `cm-branche c${i % 6}` }, h('strong', {}, ...mixte(br.titre)),
+    h('ul', {}, br.items.map((x) => h('li', {}, ...mixte(x))))));
+  const moitie = Math.ceil(branches.length / 2);
+  if (moitie % 2) branches[moitie - 1].classList.add('large');
+  if ((branches.length - moitie) % 2) branches.at(-1).classList.add('large');
+  const traits = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  traits.setAttribute('class', 'cm-traits'); traits.setAttribute('aria-hidden', 'true');
+  const carte = h('div', { class: 'carte-mentale', role: 'group', 'aria-label': 'Carte mentale' }, traits, ...branches.slice(0, moitie), centre, ...branches.slice(moitie));
+  const dessiner = () => {
+    const o = carte.getBoundingClientRect(), c = centre.getBoundingClientRect();
+    if (!o.width) return;
+        traits.setAttribute('viewBox', `0 0 ${o.width} ${o.height}`);
+    // Chaque branche est reliée à la case voisine en direction du centre (ou au centre) : les traits ne traversent aucune case.
+    const boites = [centre, ...branches].map((e) => e.getBoundingClientRect());
+    const n = (v) => v.toFixed(1);
+    traits.innerHTML = branches.map((br, i) => { // nombres seulement : aucun texte inséré
+      const r = boites[i + 1], haut = i < moitie, x = r.left + r.width / 2;
+      const proches = boites.filter((q) => q !== r && q.left < x && q.right > x && (haut ? q.top >= r.bottom - 1 && q.top <= c.top : q.bottom <= r.top + 1 && q.bottom >= c.bottom));
+      const cible = proches.sort((a, b) => (haut ? a.top - b.top : b.bottom - a.bottom))[0] || c;
+      const x2 = Math.min(Math.max(x, cible.left + 18), cible.right - 18);
+      const y1 = (haut ? r.bottom : r.top) - o.top, y2 = (haut ? cible.top : cible.bottom) - o.top, my = (y1 + y2) / 2;
+      return `<path class="c${i % 6}" d="M${n(x - o.left)} ${n(y1)}C${n(x - o.left)} ${n(my)} ${n(x2 - o.left)} ${n(my)} ${n(x2 - o.left)} ${n(y2)}"/>`;
+    }).join('');
+  };
+  new ResizeObserver(dessiner).observe(carte);
+  return h('div', { class: 'bloc bloc-carte' }, h('div', { class: 'surtitre' }, '🧠 Carte mentale'), carte);
 }
 
 // ---------- Cartes ----------
@@ -339,6 +423,8 @@ async function lancerSeance(id) {
     const rendre = (b) => {
       if (b.t === 'titre') { aRetenir = /^(En résumé|À retenir)/.test(b.fr); return h('h2', { class: aRetenir ? 'titre-retenir' : '' }, ...mixte(b.fr)); }
       if (b.t === 'formes') return blocFormes(b);
+      if (b.t === 'decomposition') return blocDecomposition(b);
+      if (b.t === 'carte') return blocCarte(b);
       if (b.t === 'exemple') {
         const d = /^([A-ZÀ-Ý][\p{L}'-]+) : (.+)$/u.exec(b.fr);
         if (!d) return blocPhrase(b.ar, b.fr, b.img);
@@ -457,19 +543,17 @@ function ecranAccueil() {
   const ordre = Object.keys(CHATEAUX);
   const etatDe = (m) => (m === actuel ? 'en-cours' : ordre.indexOf(m) < ordre.indexOf(actuel) ? 'bati' : 'verrouille');
   const total = (m) => index.modules[m] || 0;
-  // Parcours : une séance s'ouvre quand la précédente est faite ; les séances faites restent ouvertes.
+  // Parcours : toutes les séances sont ouvertes ; faites = vert ✓, conseillée = ▶ (la première pas encore faite).
   const noeud = (s, k) => {
     const fait = !!etat.seances[s.id], courant = s === prochaine;
-    const titre = `Séance ${s.n} · ${NOMS_TYPES[s.type]} · ${s.titre_fr}${fait ? ' (faite)' : courant ? ' (à faire maintenant)' : ' (verrouillée)'}`;
-    const rond = fait || courant
-      ? h('a', { class: `rond ${fait ? 'fait' : 'courant'} type-${s.type}`, href: `#/seance/${s.id}`, 'aria-label': titre }, fait ? '✓' : '▶')
-      : h('span', { class: `rond verrou type-${s.type}`, role: 'img', 'aria-label': titre }, svg(CADENAS));
+    const titre = `Séance ${s.n} · ${NOMS_TYPES[s.type]} · ${s.titre_fr}${fait ? ' (faite)' : courant ? ' (conseillée maintenant)' : ''}`;
+    const rond = h('a', { class: `rond ${fait ? 'fait' : courant ? 'courant' : 'libre'} type-${s.type}`, href: `#/seance/${s.id}`, 'aria-label': titre }, fait ? '✓' : courant ? '▶' : String(s.n));
     return h('li', { class: `noeud pos-${k % 4}` }, rond,
       h('div', { class: 'legende' }, ar(s.titre_ar, 'petit'), h('div', { class: 'petit doux' }, NOMS_TYPES[s.type])));
   };
   const entete = (m) => h('div', { class: `royaume-entete ${etatDe(m)}` }, chateau(m, etatDe(m)),
     h('div', { class: 'royaume-texte' },
-      h('div', { class: 'surtitre' }, `Niveau ${ordre.indexOf(m) + 1} · ${etatDe(m) === 'bati' ? 'bâti ✓' : etatDe(m) === 'en-cours' ? 'en construction' : 'verrouillé'}`),
+      h('div', { class: 'surtitre' }, `Niveau ${ordre.indexOf(m) + 1} · ${etatDe(m) === 'bati' ? 'bâti ✓' : etatDe(m) === 'en-cours' ? 'en construction' : 'pas encore commencé'}`),
       h('h2', {}, CHATEAUX[m].nom), h('div', { class: 'petit' }, CHATEAUX[m].sous),
       barre(faitesPar[m] || 0, total(m)), h('div', { class: 'petit doux' }, `${faitesPar[m] || 0} / ${total(m)} séances`)));
   afficher(
@@ -555,9 +639,9 @@ function ecranCartes() {
     h('div', { class: 'rubrique' }, h('span', {}, 'Mots par séance'), h('span', {}, String(seances.length))),
     ...seances.map((s) => {
       const liste = parSeance.get(s.id), fait = !!etat.seances[s.id];
-      return h('div', { class: 'chapitre' },
+      return h('div', { class: `chapitre ${fait ? 'fait' : ''}` },
         h('div', { class: 'ligne' }, h('div', { class: `medaille type-${s.type}`, 'aria-hidden': 'true' }, ar(s.titre_ar, 'petit')),
-          h('div', { style: 'flex:1;min-width:0' }, h('strong', {}, s.titre_fr), h('div', { class: 'petit doux' }, `${[pluriel(liste.filter((k) => !regles.has(k)).length, 'mot'), liste.some((k) => regles.has(k)) ? pluriel(liste.filter((k) => regles.has(k)).length, 'règle') : null].filter(Boolean).join(' + ')} · ${fait ? 'séance faite' : 'pas encore commencée'}`))),
+          h('div', { style: 'flex:1;min-width:0' }, h('strong', {}, s.titre_fr), h('div', { class: 'petit doux' }, `${[pluriel(liste.filter((k) => !regles.has(k)).length, 'mot'), liste.some((k) => regles.has(k)) ? pluriel(liste.filter((k) => regles.has(k)).length, 'règle') : null].filter(Boolean).join(' + ')} · ${fait ? '✓ séance faite' : 'pas encore commencée'}`))),
         h('div', { class: 'actions' }, h('a', { class: 'bouton noir', href: `#/seance/${s.id}` }, fait ? '▶ Refaire la séance' : '▶ Ouvrir la séance'),
           fait ? h('button', { class: 'bouton jaune', onclick: () => revision(melanger(liste), finEntrainement, { libre: true }) }, '🃏 Entraînement') : null));
     }));
@@ -583,8 +667,42 @@ function ecranLexique() {
     }) : [h('p', { class: 'doux' }, 'Aucun mot trouvé.')]));
   };
   champ.addEventListener('input', remplir);
-  afficher(h('h1', {}, 'Lexique'), h('p', { class: 'doux petit' }, `${mots.size} mots des séances disponibles. « + carte » ajoute un mot à vos révisions.`), champ, liste);
+  afficher(h('h1', {}, 'Lexique'), h('a', { class: 'bouton noir large', href: '#/alphabet' }, '🔤 L’alphabet : les fiches des 29 lettres'),
+    h('p', { class: 'doux petit' }, `${mots.size} mots des séances disponibles. « + carte » ajoute un mot à vos révisions.`), champ, liste);
   remplir();
+}
+
+// ---------- Alphabet : les 29 fiches de lettres ----------
+function ecranAlphabet(param) {
+  const lettres = [...alphabet.values()];
+  if (lettres[param]) return ecranLettre(lettres, Number(param));
+  afficher(h('div', { class: 'surtitre' }, 'Les lettres'), h('h1', {}, "L'alphabet"),
+    h('p', { class: 'doux' }, "Les 28 lettres et la hamza. Touchez une lettre pour ouvrir sa fiche : prononciation, tracé, pièges, et un espace pour vous exercer à l'écrire."),
+    h('div', { class: 'grille-lettres', dir: 'rtl' }, lettres.map((x, k) => h('a', { href: `#/alphabet/${k}`, class: `tuile-lettre ${NON_LIEES.includes(x.lettre) ? 'non-liee' : ''}`, 'aria-label': x.nom },
+      ar(x.lettre, 'grand'), h('span', { class: 'petit', dir: 'ltr' }, x.nom)))),
+    h('p', { class: 'petit doux' }, "Bord en pointillés : les 6 lettres qui ne s'attachent jamais à la suivante (", ar('ا د ذ ر ز و', 'petit'), ')'),
+    h('h2', {}, 'Les familles de formes'),
+    h('p', { class: 'doux petit' }, 'Beaucoup de lettres ont la même forme : seuls les points les distinguent. Apprenez-les par famille.'),
+    blocCarte({ centre: 'الْحُرُوفُ', fr: 'Les lettres, par familles de formes', branches: familles.map((f) => ({ titre: f.nom, items: [f.lettres, f.note] })) }));
+}
+function ecranLettre(lettres, k) {
+  const f = lettres[k], l = f.lettre;
+  const syllabes = 'اء'.includes(l) ? [] : ['َ', 'ُ', 'ِ'].map((v) => l + v);
+  const fam = familles.find((x) => x.lettres.split(' ').includes(l));
+  const lien = (j, texte) => (lettres[j] ? h('a', { class: 'bouton', href: `#/alphabet/${j}` }, texte) : h('span', {}));
+  afficher(
+    h('a', { href: '#/alphabet', class: 'lien-retour' }, '← Toutes les lettres'),
+    h('div', { class: 'surtitre' }, `Lettre ${k + 1} sur ${lettres.length}`),
+    l === 'ء'
+      ? h('div', { class: 'bloc fiche-lettre' }, h('div', { class: 'ligne' }, ar(l, 'grand'), h('div', {}, h('strong', {}, f.nom), h('div', { class: 'doux petit' }, ...mixte(f.son)))),
+        h('div', { class: 'formes', dir: 'rtl' }, [['ء', 'seule'], ['أ', 'sur alif'], ['إ', 'sous alif'], ['ؤ', 'sur wāw'], ['ئ', 'sur yā’']].map(([x, t]) => h('div', {}, ar(x), h('div', { class: 'doux petit', dir: 'ltr' }, t)))),
+        detailsLettre(f))
+      : blocFormes({ nom: f.nom, fr: f.son, formes: formesDe(l) }),
+    syllabes.length ? h('div', { class: 'bloc' }, h('strong', {}, 'Avec les trois voyelles brèves'),
+      h('div', { class: 'formes trois', dir: 'rtl' }, syllabes.map((x) => h('div', {}, ar(x), boutonSon(x), h('div', { class: 'translit', dir: 'ltr' }, L.translitterer(x)))))) : null,
+    h('h2', {}, 'Dans un mot'), h('div', { class: 'grille-mots un' }, carteMot(f.exemple)),
+    fam && fam.lettres.includes(' ') ? h('p', {}, h('strong', {}, `Famille « ${fam.nom} » : `), ar(fam.lettres, 'petit'), ` (${fam.note})`) : null,
+    h('div', { class: 'actions' }, lien(k - 1, '← Précédente'), lien(k + 1, 'Suivante →')));
 }
 
 function barre(fait, total) {
@@ -617,7 +735,7 @@ function ecranProgres() {
     h('div', { class: 'bloc' }, index.seances.map((s) => {
       const r = etat.seances[s.id];
       return h('div', { class: 'ligne', style: 'justify-content:space-between;padding:.4rem 0' },
-        h('span', {}, `n° ${s.n} · `, ar(s.titre_ar, 'petit')),
+        h('span', { class: r ? 'fait' : '' }, r ? '✓ ' : '', `n° ${s.n} · `, ar(s.titre_ar, 'petit')),
         h('span', { class: 'ligne' }, r ? h('span', { class: 'doux petit' }, `${r.pct} %`) : null, h('a', { href: `#/seance/${s.id}` }, r ? 'Refaire' : 'Faire')));
     })));
 }
@@ -699,20 +817,23 @@ function ecranCredits() {
 // ---------- Navigation ----------
 function router() {
   const [, page, param] = location.hash.split('/');
-  document.querySelectorAll('.menu a').forEach((a) => { if (a.dataset.route === (page || '')) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  const onglet = page === 'alphabet' ? 'lexique' : page || '';
+  document.querySelectorAll('.menu a').forEach((a) => { if (a.dataset.route === onglet) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   document.body.classList.toggle('en-seance', page === 'seance' || !etat.profil);
   if (page !== 'seance') delete document.body.dataset.theme;
   document.body.dataset.chateau = CHATEAUX[chateauActuel()].cle;
   if (!etat.profil) return ecranBienvenue();
   if (page === 'seance' && index.seances.some((s) => s.id === param)) return lancerSeance(param);
-  ({ cartes: ecranCartes, lexique: ecranLexique, progres: ecranProgres, reglages: ecranReglages, credits: ecranCredits }[page] || ecranAccueil)();
+  ({ cartes: ecranCartes, lexique: ecranLexique, alphabet: ecranAlphabet, progres: ecranProgres, reglages: ecranReglages, credits: ecranCredits }[page] || ecranAccueil)(param);
 }
 
 async function demarrer() {
   etat = charger();
   try {
-    let d;
-    [index, d] = await Promise.all([fetch('content/fr/index.json').then((r) => r.json()), fetch('content/fr/mots.json').then((r) => r.json())]);
+    let d, a;
+    [index, d, a] = await Promise.all(['index', 'mots', 'alphabet'].map((n) => fetch(`content/fr/${n}.json`).then((r) => r.json())));
+    alphabet = new Map(a.lettres.map((x) => [x.lettre, x]));
+    familles = a.familles;
     mots = new Map(d.mots.map((m) => [m.ar, m]));
     regles = new Map((d.regles || []).map((rg) => [rg.id, rg]));
   } catch {
