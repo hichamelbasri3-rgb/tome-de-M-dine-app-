@@ -8,6 +8,58 @@
   "partie": "1/2",
   "titre_ar": "هَٰذَا",
   "titre_fr": "Ceci : « c'est un… » et « qu'est-ce que c'est ? »",
+  "rappel": [
+    {
+      "forme": "vf",
+      "consigne": "Rappel de la séance d'avant : le mot finit-il par un tā' marbūṭa ( ة ) ?",
+      "ar": "سَاعَةٌ",
+      "rep": true,
+      "corrige": "Oui : ة, un hā' final avec deux points.",
+      "mot": "ة"
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Rappel : comment se lit يَوْمٌ ?",
+      "choix": [
+        "yawmun",
+        "yūmun",
+        "yamun"
+      ],
+      "rep": 0,
+      "corrige": "Fatha + و avec soukoun = aw : yawmun, « un jour ».",
+      "mot": "و"
+    },
+    {
+      "forme": "ecoute",
+      "consigne": "Rappel : écoutez le mot. ط ou ت ?",
+      "audio": "طَبِيبٌ",
+      "choix": [
+        "ط",
+        "ت"
+      ],
+      "rep": 0,
+      "corrige": "طَبِيبٌ commence par ط, le t épais.",
+      "mot": "ط"
+    }
+  ],
+  "objectif": [
+    "montrer une chose proche avec هَٰذَا : « c'est un… »",
+    "demander « qu'est-ce que c'est ? » : مَا هَٰذَا؟",
+    "lire la terminaison « -un » à la fin des noms"
+  ],
+  "devinette": {
+    "forme": "qcm",
+    "consigne": "À votre avis, que veut dire cette phrase ? Vous n'avez pas encore vu la leçon : devinez avec l'image !",
+    "img": "🔑",
+    "ar": "هَٰذَا مِفْتَاحٌ.",
+    "choix": [
+      "C'est une clé.",
+      "Où est la clé ?",
+      "La clé est petite."
+    ],
+    "rep": 0,
+    "corrige": "هَٰذَا = « ceci » et مِفْتَاحٌ = « une clé » : « C'est une clé. » La leçon va vous montrer pourquoi."
+  },
   "mots": [
     {
       "ar": "هَٰذَا",
@@ -86,10 +138,6 @@
   ],
   "contenu": [
     {
-      "t": "texte",
-      "fr": "Dans cette séance, vous apprenez à dire « c'est un… » et à demander « qu'est-ce que c'est ? »."
-    },
-    {
       "t": "titre",
       "fr": "هَٰذَا : montrer une chose proche"
     },
@@ -114,12 +162,36 @@
       "fr": "Il n'y a pas de verbe « être » dans cette phrase : mot à mot, on dit « ceci mosquée ». Le sens « c'est une mosquée » vient de l'ordre des mots."
     },
     {
+      "t": "verif",
+      "forme": "qcm",
+      "consigne": "Vérifiez : dans هَٰذَا مَسْجِدٌ., où est le verbe « être » ?",
+      "choix": [
+        "Il n'y en a pas : l'ordre des mots suffit.",
+        "C'est هَٰذَا.",
+        "C'est مَسْجِدٌ."
+      ],
+      "rep": 0,
+      "corrige": "Pas de verbe « être » : هَٰذَا + nom forme à lui seul la phrase « c'est une mosquée »."
+    },
+    {
       "t": "titre",
       "fr": "La terminaison -un"
     },
     {
       "t": "texte",
       "fr": "Le petit signe doublé à la fin du nom (ـٌ) se lit « -un ». On l'appelle le tanwin. Ici, il indique que le nom est indéfini : مَسْجِدٌ (masjidun) = « une mosquée », « un » lieu de prière quelconque."
+    },
+    {
+      "t": "verif",
+      "forme": "qcm",
+      "consigne": "Vérifiez : comment se lit بَيْتٌ ?",
+      "choix": [
+        "baytun",
+        "bayta",
+        "bayt"
+      ],
+      "rep": 0,
+      "corrige": "Le signe doublé ـٌ se lit « -un » : baytun, « une maison »."
     },
     {
       "t": "titre",
@@ -140,6 +212,18 @@
       "ar": "مَا هَٰذَا؟ — هَٰذَا قَمِيصٌ.",
       "fr": "Qu'est-ce que c'est ? — C'est une chemise.",
       "img": "👕"
+    },
+    {
+      "t": "verif",
+      "forme": "completer",
+      "consigne": "Vérifiez : complétez la question « Qu'est-ce que c'est ? ».",
+      "ar": "___ هَٰذَا؟",
+      "choix": [
+        "مَا",
+        "بَيْتٌ"
+      ],
+      "rep": 0,
+      "corrige": "مَا se place devant هَٰذَا : مَا هَٰذَا؟"
     }
   ],
   "exercices": [
@@ -172,6 +256,18 @@
           "mot": "سَرِيرٌ"
         },
         {
+          "consigne": "La chadda : comment se lit كُرْسِيٌّ ?",
+          "choix": [
+            "kursiyyun",
+            "kursiyun",
+            "karsiyun"
+          ],
+          "rep": 0,
+          "corrige": "La chadda double la lettre : kursiyyun, « une chaise ».",
+          "mot": "كُرْسِيٌّ",
+          "ancien": true
+        },
+        {
           "img": "🏠",
           "ar": "مَا هَٰذَا؟",
           "choix": [
@@ -196,28 +292,67 @@
           "mot": "كِتَابٌ"
         },
         {
-          "img": "⭐",
-          "ar": "مَا هَٰذَا؟",
+          "consigne": "Le soukoun : dans مَسْجِدٌ, quelle lettre porte le soukoun ( ـْ ) ?",
           "choix": [
-            "هَٰذَا نَجْمٌ.",
-            "هَٰذَا قَمِيصٌ.",
-            "هَٰذَا بَيْتٌ."
+            "س",
+            "م",
+            "ج"
           ],
           "rep": 0,
-          "corrige": "C'est une étoile : نَجْمٌ.",
-          "mot": "نَجْمٌ"
+          "corrige": "Le س n'a pas de voyelle : il porte le soukoun. On lit mas-jidun.",
+          "mot": "مَسْجِدٌ",
+          "ancien": true
+        }
+      ]
+    },
+    {
+      "forme": "ecoute",
+      "consigne": "Écoutez la phrase, puis choisissez l'image qui correspond.",
+      "items": [
+        {
+          "audio": "هَٰذَا سَرِيرٌ.",
+          "choix": [
+            "🛏️",
+            "🪑",
+            "🚪"
+          ],
+          "rep": 0,
+          "corrige": "هَٰذَا سَرِيرٌ. = C'est un lit.",
+          "mot": "سَرِيرٌ"
         },
         {
-          "img": "👕",
-          "ar": "مَا هَٰذَا؟",
+          "audio": "هَٰذَا قَلَمٌ.",
           "choix": [
-            "هَٰذَا قَمِيصٌ.",
-            "هَٰذَا مِنْدِيلٌ.",
-            "هَٰذَا سَرِيرٌ."
+            "🖊️",
+            "📖",
+            "🔑"
           ],
           "rep": 0,
-          "corrige": "C'est une chemise : قَمِيصٌ.",
-          "mot": "قَمِيصٌ"
+          "corrige": "هَٰذَا قَلَمٌ. = C'est un stylo.",
+          "mot": "قَلَمٌ"
+        },
+        {
+          "audio": "هَٰذَا مَسْجِدٌ.",
+          "choix": [
+            "🕌",
+            "🏠",
+            "⭐"
+          ],
+          "rep": 0,
+          "corrige": "هَٰذَا مَسْجِدٌ. = C'est une mosquée.",
+          "mot": "مَسْجِدٌ"
+        }
+      ]
+    },
+    {
+      "forme": "vf",
+      "consigne": "Lettres solaires : le lām de l'article se prononce-t-il ?",
+      "items": [
+        {
+          "ar": "الشَّمْسُ",
+          "rep": false,
+          "corrige": "Non : ش est solaire, on lit ash-shamsu.",
+          "ancien": true
         }
       ]
     },
@@ -280,45 +415,6 @@
       ]
     },
     {
-      "forme": "ecoute",
-      "consigne": "Écoutez la phrase, puis choisissez l'image qui correspond.",
-      "items": [
-        {
-          "audio": "هَٰذَا سَرِيرٌ.",
-          "choix": [
-            "🛏️",
-            "🪑",
-            "🚪"
-          ],
-          "rep": 0,
-          "corrige": "هَٰذَا سَرِيرٌ. = C'est un lit.",
-          "mot": "سَرِيرٌ"
-        },
-        {
-          "audio": "هَٰذَا قَلَمٌ.",
-          "choix": [
-            "🖊️",
-            "📖",
-            "🔑"
-          ],
-          "rep": 0,
-          "corrige": "هَٰذَا قَلَمٌ. = C'est un stylo.",
-          "mot": "قَلَمٌ"
-        },
-        {
-          "audio": "هَٰذَا مَسْجِدٌ.",
-          "choix": [
-            "🕌",
-            "🏠",
-            "⭐"
-          ],
-          "rep": 0,
-          "corrige": "هَٰذَا مَسْجِدٌ. = C'est une mosquée.",
-          "mot": "مَسْجِدٌ"
-        }
-      ]
-    },
-    {
       "forme": "libre",
       "consigne": "Écrivez la phrase en arabe (sur papier ou à l'écran), puis comparez avec le corrigé.",
       "items": [
@@ -331,6 +427,25 @@
           "modele": "مَا هَٰذَا؟ — هَٰذَا نَجْمٌ."
         }
       ]
+    }
+  ],
+  "retenir": [
+    "هَٰذَا + nom = une phrase complète, sans verbe « être » : هَٰذَا بَابٌ. « C'est une porte. »",
+    "Pour demander : مَا هَٰذَا؟ « Qu'est-ce que c'est ? ». On répond avec هَٰذَا + nom.",
+    "La fin ـٌ se lit « -un » et marque un nom indéfini : قَلَمٌ = qalamun, « un stylo »."
+  ],
+  "regles": [
+    {
+      "q": "Comment dit-on « C'est un livre. » ?",
+      "r": "هَٰذَا كِتَابٌ. — هَٰذَا + nom, sans verbe « être »."
+    },
+    {
+      "q": "Comment demande-t-on « Qu'est-ce que c'est ? » ?",
+      "r": "مَا هَٰذَا؟ — مَا se place devant هَٰذَا."
+    },
+    {
+      "q": "Que signale la fin ـٌ (-un) sur un nom ?",
+      "r": "Un nom indéfini : مَسْجِدٌ = « une mosquée » (masjidun)."
     }
   ],
   "quiz": [

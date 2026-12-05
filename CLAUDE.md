@@ -91,6 +91,17 @@
 - Séances construites (semaines 1 à 4, 20 séances) : en attente de l'essai par l'utilisateur.
   - Module A (alphabet) : A-001 à A-014 = leçons d'écriture T1 L1 à L14 ; A-015 = L15-16 (و ي, ة) + bilan de l'alphabet (le module compte 15 places).
   - B-001, B-002 (grammaire L1 « Ceci »), B-003 (grammaire L2 « Cela »), B-004 (lecture T1 U1 L1-L2), B-005 (expression 1).
+- **Structure d'une séance (validée par l'utilisateur le 5 décembre 2026)**, 6 étapes, 30 min :
+  1. Rappel (5 min) : cartes du jour, puis `rappel` = 2-3 questions sur la séance d'avant (de mémoire) ;
+  2. Objectif (1 min) : `objectif` = 1 à 4 « vous saurez… », puis `devinette` = une question avant la leçon (l'erreur ne compte pas) ;
+  3. Comprendre (8 min) : leçon en petits morceaux ; un bloc `{"t": "verif", "forme", "consigne", ...}` arrête la lecture jusqu'à la réponse (une vérification après chaque partie) ;
+  4. S'entraîner (10 min) : exercices du plus facile au plus difficile (reconnaître → construire → produire seul) ; environ 1 item sur 5 reprend une notion ancienne, marqué `"ancien": true` (badge « Notion déjà vue ») ;
+  5. Retenir (2 min) : redire de mémoire à voix haute, puis `retenir` = 1 à 3 points « L'essentiel » ;
+  6. Vérifier (4 min) : mini-quiz (80 %) puis bilan (« Vous savez maintenant », cartes ajoutées).
+  - `regles` = cartes de règles `{"q", "r"}` (1 à 3), ajoutées aux cartes au bilan sans plafond (clé `<séance>#<n>`, liste dans `mots.json` → `regles`).
+  - Les erreurs renvoient le mot en boîte 1 : il revient en priorité dans le Rappel suivant (carnet d'erreurs = « Points faibles » dans Progrès).
+  - Séance pilote de cette structure : B-001 (en attente de l'essai par l'utilisateur). Les autres séances restent en 4 étapes (Rappel, Comprendre, S'entraîner, Vérifier) jusqu'à leur mise à niveau.
+  - Une lettre seule est admise dans toutes les séances (hors relevé, sans voyelle).
 - Formats utiles :
   - un exercice peut porter un `indice` (affiché sous l'image) et sa propre `consigne` (remplace celle du groupe) ;
   - `fiche` peut être une liste ;

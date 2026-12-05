@@ -331,3 +331,19 @@ button.lien { background: none; box-shadow: none; color: var(--second); font-wei
 .groupe .reglage:first-child { border-radius: 18px 18px 0 0; }
 .groupe .reglage:last-child { border-radius: 0 0 18px 18px; border-bottom: none; }
 .reglage input[type="text"] { width: auto; max-width: 55%; text-align: end; background: none; box-shadow: none; padding: 6px 0; color: var(--second); }
+
+/* ---------- Séance en 6 étapes ---------- */
+[hidden] { display: none !important; }
+.objectif ul { margin: 8px 0 0; padding-inline-start: 22px; }
+.objectif li { margin: 4px 0; }
+.coches { list-style: none; padding-inline-start: 0 !important; }
+.coches li::before { content: "✓ "; color: var(--juste); font-weight: 800; }
+.verif { background: var(--jaune-doux); border-radius: 18px; padding: 14px 16px; margin: 18px 0; border: 1.5px dashed #e3b52c; }
+.verif .consigne { font-size: 17px; margin: 6px 0 10px; }
+.badge-ancien { display: table; margin: 4px auto 0; background: var(--vert-doux); color: var(--vert); font-size: 13px; font-weight: 750; border-radius: 999px; padding: 3px 12px; }
+.encadre-retenir ol { margin: 8px 0 0; padding-inline-start: 22px; }
+.encadre-retenir li { margin: 8px 0; }
+.carte-mot.regle { text-align: start; align-items: stretch; }
+.carte-revision .surtitre { margin-bottom: 8px; }
+body[data-theme="grammaire"] .verif { background: #fff; border-color: var(--encre); border-radius: 10px; }
+body[data-theme="grammaire"] .encadre-retenir { border: 1.5px solid var(--encre); border-radius: 10px; background: #eef2f8; }

@@ -862,5 +862,25 @@
    "essentiel": false,
    "seance": "B-005"
   }
+ ],
+ "regles": [
+  {
+   "id": "B-001#1",
+   "q": "Comment dit-on « C'est un livre. » ?",
+   "r": "هَٰذَا كِتَابٌ. — هَٰذَا + nom, sans verbe « être ».",
+   "seance": "B-001"
+  },
+  {
+   "id": "B-001#2",
+   "q": "Comment demande-t-on « Qu'est-ce que c'est ? » ?",
+   "r": "مَا هَٰذَا؟ — مَا se place devant هَٰذَا.",
+   "seance": "B-001"
+  },
+  {
+   "id": "B-001#3",
+   "q": "Que signale la fin ـٌ (-un) sur un nom ?",
+   "r": "Un nom indéfini : مَسْجِدٌ = « une mosquée » (masjidun).",
+   "seance": "B-001"
+  }
  ]
 }

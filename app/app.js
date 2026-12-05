@@ -6,7 +6,7 @@ const DEFAUTS = {
   translit: true, arabeDabord: true, minParJour: 30, joursParSemaine: 5,
   depart: L.aujourdhui(), nouveauxMax: 10, revisionsMax: 60,
 };
-let etat, index, mots, voixArabe = null;
+let etat, index, mots, regles, voixArabe = null;
 const vue = document.getElementById('vue');
 
 // ---------- Données enregistrées sur l'appareil ----------
@@ -134,19 +134,20 @@ function revision(liste, fin, { libre = false, entete = (i, n) => barreHaut(i / 
   let i = 0;
   const suivante = () => {
     if (i >= file.length) return fin();
-    const motAr = file[i++], m = mots.get(motAr) || { ar: motAr, fr: '' };
+    const motAr = file[i++], m = mots.get(motAr) || { ar: motAr, fr: '' }, rg = regles.get(motAr);
     const sens = L.sensCarte(etat.cartes[motAr] || { box: 1 });
-    const question = sens === 'ar-fr' ? h('div', {}, h('div', {}, ar(m.ar, 'geant')), boutonSon(m.ar, true)) : h('div', { class: 'fr question-fr' }, m.fr);
+    const question = rg ? h('div', { class: 'fr question-fr' }, ...mixte(rg.q))
+      : sens === 'ar-fr' ? h('div', {}, h('div', {}, ar(m.ar, 'geant')), boutonSon(m.ar, true)) : h('div', { class: 'fr question-fr' }, m.fr);
     const zone = h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: montrer }, 'Voir la réponse'));
     afficher(
       entete(i - 1, file.length),
-      h('div', { class: 'carte-revision' }, m.img ? h('div', { class: 'vignette' }, m.img) : null, question,
-        h('p', { class: 'doux petit' }, m.cat === 'lettre' ? (sens === 'ar-fr' ? 'Quelle est cette lettre ? Quel son fait-elle ?' : 'Quelle lettre fait ce son ?')
+      h('div', { class: 'carte-revision' }, rg ? h('div', { class: 'surtitre' }, '📏 Carte de règle') : null, m.img && !rg ? h('div', { class: 'vignette' }, m.img) : null, question,
+        h('p', { class: 'doux petit' }, rg ? 'Répondez de mémoire, puis vérifiez.' : m.cat === 'lettre' ? (sens === 'ar-fr' ? 'Quelle est cette lettre ? Quel son fait-elle ?' : 'Quelle lettre fait ce son ?')
           : sens === 'ar-fr' ? 'Que veut dire ce mot ?' : 'Comment dit-on cela en arabe ?')),
       zone);
     function montrer() {
       zone.replaceWith(
-        carteMot(m),
+        rg ? h('div', { class: 'carte-mot regle' }, h('div', { class: 'surtitre' }, 'Réponse'), h('p', {}, ...mixte(rg.r))) : carteMot(m),
         h('div', { class: 'actions' },
           h('button', { onclick: () => noter(false) }, 'À revoir'),
           h('button', { class: 'principal', onclick: () => noter(true) }, 'Je savais')));
@@ -181,8 +182,8 @@ function exChoix(item, fini, zone) {
   const images = item.forme === 'ecoute';
   const ordre = melanger(item.choix.map((c, i) => i));
   const boutons = ordre.map((i) => {
-    const c = item.choix[i], estAr = /[ء-ي]/.test(c);
-    return h('button', { class: estAr ? 'ar' : '', lang: estAr ? 'ar' : null, onclick: () => choisir(i) }, c);
+    const c = item.choix[i], estAr = /[ء-ي]/.test(c) && !/[A-Za-zÀ-ÿ]/.test(c); // texte mêlé (« C'est هَٰذَا. ») : arabe isolé
+    return h('button', { class: estAr ? 'ar' : '', lang: estAr ? 'ar' : null, onclick: () => choisir(i) }, ...(estAr ? [c] : mixte(c)));
   });
   const ecoute = images ? h('div', { class: 'centre' },
     voixArabe ? h('button', { class: 'principal', onclick: () => parler(item.audio) }, '🔊 Écouter')
@@ -272,7 +273,8 @@ function suiteItems(items, entete, fin) {
     if (i >= items.length) return fin(resultats);
     const item = items[i];
     const zone = h('div', {});
-    afficher(entete(i, items.length), h('h2', { class: 'consigne' }, ...mixte(item.consigne)), enonce(item), zone);
+    afficher(entete(i, items.length), item.ancien ? h('div', { class: 'badge-ancien' }, '↺ Notion déjà vue') : null,
+      h('h2', { class: 'consigne' }, ...mixte(item.consigne)), enonce(item), zone);
     RENDUS[item.forme](item, (juste) => {
       resultats.push({ juste, mot: item.mot });
       // Seules les révisions de cartes font monter un mot ; une erreur d'exercice le renvoie en boîte 1.
@@ -283,8 +285,8 @@ function suiteItems(items, entete, fin) {
   suivant();
 }
 
-// ---------- Séance : cartes → contenu du jour → exercices → mini-quiz → bilan ----------
-const ETAPES = ['Cartes', 'Contenu du jour', 'Exercices', 'Mini-quiz', 'Bilan'];
+// ---------- Séance en 6 étapes : Rappel → Objectif → Comprendre → S'entraîner → Retenir → Vérifier (+ bilan) ----------
+// Objectif et Retenir n'apparaissent que si la séance les prévoit (anciennes séances : 4 étapes).
 function barreHaut(frac, compteur) {
   const pct = Math.round(100 * Math.min(1, Math.max(0, frac)));
   return h('div', { class: 'haut' },
@@ -294,22 +296,45 @@ function barreHaut(frac, compteur) {
     h('div', { class: 'progression', role: 'progressbar', 'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-valuenow': pct }, h('span', { style: `width:${pct}%` })),
     compteur ? h('span', { class: 'compteur' }, compteur) : null);
 }
-// part : avancée (0 à 1) à l'intérieur de l'étape n
-function barreEtapes(n, sousTitre, part = 0) {
-  return h('div', {}, barreHaut((n + part) / ETAPES.length, sousTitre),
-    h('p', { class: 'etape' }, `Étape ${n + 1} sur 5 · ${ETAPES[n]}`));
-}
+const pluriel = (n, mot) => `${n} ${mot}${n > 1 ? 's' : ''}`;
 async function lancerSeance(id) {
   const s = await (await fetch(`content/fr/seances/${id}.json`)).json();
   const dues = L.cartesDues(etat.cartes, L.aujourdhui(), R().revisionsMax);
-  const etape1 = () => {
-    if (!dues.length) return etape2();
-    afficher(barreEtapes(0), h('h1', {}, 'Révision des cartes'), h('p', {}, `${dues.length} carte${dues.length > 1 ? 's' : ''} à revoir aujourd'hui.`),
-      h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => revision(dues, etape2, { entete: (i, n) => barreEtapes(0, `${i + 1} / ${n}`, i / n) }) }, 'Commencer')));
+  const ETAPES = ['Rappel', s.objectif && 'Objectif', 'Comprendre', "S'entraîner", s.retenir && 'Retenir', 'Vérifier'].filter(Boolean);
+  // part : avancée (0 à 1) à l'intérieur de l'étape
+  const etapeHaut = (nom, sousTitre = null, part = 0) => {
+    const n = ETAPES.indexOf(nom);
+    return h('div', {}, barreHaut((n + part) / ETAPES.length, sousTitre), h('p', { class: 'etape' }, `Étape ${n + 1} sur ${ETAPES.length} · ${nom}`));
   };
-  const etape2 = () => {
+  const compteur = (nom) => (i, n) => etapeHaut(nom, `${i + 1} / ${n}`, i / n);
+  const titreSeance = () => h('div', { class: 'titre-seance' }, h('div', { class: 'surtitre' }, `${NOMS_TYPES[s.type]} · séance ${s.n}`),
+    h('h1', {}, ar(s.titre_ar, 'titre-ar'), h('br'), s.titre_fr));
+
+  // 1. Rappel : cartes du jour, puis questions sur la séance d'avant (de mémoire)
+  const rappel = () => {
+    const nq = s.rappel?.length || 0;
+    const questions = () => (nq ? suiteItems(s.rappel, compteur('Rappel'), objectif) : objectif());
+    if (!dues.length && !nq) return objectif();
+    afficher(etapeHaut('Rappel'), h('h1', {}, 'Rappel'), h('p', {}, 'Avant la nouveauté, on se rappelle, de mémoire :'),
+      h('ul', {}, dues.length ? h('li', {}, `${pluriel(dues.length, 'carte')} à revoir aujourd'hui`) : null,
+        nq ? h('li', {}, `${pluriel(nq, 'question')} sur la séance d'avant`) : null),
+      h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => (dues.length ? revision(dues, questions, { entete: compteur('Rappel') }) : questions()) }, 'Commencer')));
+  };
+  // 2. Objectif : ce que l'on saura faire, puis une devinette avant la leçon (une erreur ici ne compte pas)
+  const objectif = () => {
+    if (!s.objectif) return comprendre();
+    const zone = h('div', {});
+    afficher(etapeHaut('Objectif'), titreSeance(),
+      h('div', { class: 'bloc objectif' }, h('div', { class: 'surtitre' }, '🎯 À la fin de cette séance, vous saurez'),
+        h('ul', {}, s.objectif.map((o) => h('li', {}, ...mixte(o))))),
+      ...(s.devinette ? [h('h2', { class: 'consigne' }, ...mixte(s.devinette.consigne)), enonce(s.devinette), zone]
+        : [h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: comprendre }, 'Commencer la leçon'))]));
+    if (s.devinette) RENDUS[s.devinette.forme](s.devinette, comprendre, zone);
+  };
+  // 3. Comprendre : la leçon par petits morceaux ; chaque « verif » arrête la lecture jusqu'à la réponse
+  const comprendre = () => {
     let premier = null, aRetenir = false; // premier locuteur d'un dialogue ; encadré après « En résumé » / « À retenir »
-    const blocs = s.contenu.map((b) => {
+    const rendre = (b) => {
       if (b.t === 'titre') { aRetenir = /^(En résumé|À retenir)/.test(b.fr); return h('h2', { class: aRetenir ? 'titre-retenir' : '' }, ...mixte(b.fr)); }
       if (b.t === 'formes') return blocFormes(b);
       if (b.t === 'exemple') {
@@ -319,25 +344,53 @@ async function lancerSeance(id) {
         return blocPhrase(b.ar, d[2], b.img, d[1], d[1] === premier ? 'gauche' : 'droite');
       }
       return h('p', { class: aRetenir ? 'encadre' : '' }, ...mixte(b.fr));
-    });
-    afficher(barreEtapes(1),
-      h('div', { class: 'titre-seance' }, h('div', { class: 'surtitre' }, `${NOMS_TYPES[s.type]} · séance ${s.n}`),
-        h('h1', {}, ar(s.titre_ar, 'titre-ar'), h('br'), s.titre_fr)),
+    };
+    const lecon = h('div', { class: 'lecon' }, h('h2', {}, 'La leçon'));
+    const suite = h('div', { class: 'actions', hidden: true }, h('button', { class: 'principal large', onclick: entrainer }, 'Passer aux exercices'));
+    afficher(etapeHaut('Comprendre'), s.objectif ? null : titreSeance(),
       s.mots.length ? h('h2', {}, s.type === 'ecriture' ? 'Les lettres et les mots nouveaux' : 'Les mots nouveaux') : null,
       s.mots.length ? h('div', { class: 'grille-mots' }, s.mots.map((m) => carteMot(mots.get(m.ar) || m))) : null,
-      h('div', { class: 'lecon' }, h('h2', {}, 'La leçon'), ...blocs),
-      h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: etape3 }, 'Passer aux exercices')));
+      lecon, suite);
+    let i = 0;
+    const avancer = (defiler) => {
+      const debut = lecon.children.length;
+      while (i < s.contenu.length && s.contenu[i].t !== 'verif') lecon.append(rendre(s.contenu[i++]));
+      if (i < s.contenu.length) {
+        const b = s.contenu[i++], zone = h('div', {});
+        lecon.append(h('div', { class: 'verif' }, h('div', { class: 'surtitre' }, '✋ Petite vérification'),
+          h('h3', { class: 'consigne' }, ...mixte(b.consigne)), enonce(b), zone));
+        RENDUS[b.forme](b, () => { zone.lastChild.remove(); avancer(true); }, zone);
+      } else suite.hidden = false;
+      if (defiler) lecon.children[debut]?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+    avancer(false);
   };
-  const etape3 = () => {
+  // 4. S'entraîner : du plus facile (reconnaître) au plus difficile (produire), avec des notions anciennes mêlées
+  const entrainer = () => {
     const items = s.exercices.flatMap((e) => e.items.map((it) => ({ forme: e.forme, consigne: e.consigne, ...it })));
-    suiteItems(items, (i, n) => barreEtapes(2, `${i + 1} / ${n}`, i / n), () => {
-      afficher(barreEtapes(3), h('div', { class: 'carte-pause' }, h('div', { class: 'pause-icone', 'aria-hidden': 'true' }, '✓'),
-        h('h1', {}, 'Exercices terminés'), h('p', {}, 'Place au mini-quiz : il compte pour valider la séance (80 % de bonnes réponses).')),
-        h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: etape4 }, 'Commencer le quiz')));
-    });
+    suiteItems(items, compteur("S'entraîner"), retenir);
   };
-  const etape4 = () => suiteItems(s.quiz, (i, n) => barreEtapes(3, `${i + 1} / ${n}`, i / n), etape5);
-  const etape5 = (res) => {
+  // 5. Retenir : redire de mémoire, puis comparer avec l'essentiel
+  const retenir = () => {
+    if (!s.retenir) {
+      return afficher(etapeHaut('Vérifier'), h('div', { class: 'carte-pause' }, h('div', { class: 'pause-icone', 'aria-hidden': 'true' }, '✓'),
+        h('h1', {}, 'Exercices terminés'), h('p', {}, 'Place au mini-quiz : il compte pour valider la séance (80 % de bonnes réponses).')),
+      h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: verifier }, 'Commencer le quiz')));
+    }
+    const essentiel = h('div', { hidden: true },
+      h('div', { class: 'bloc encadre-retenir' }, h('div', { class: 'surtitre' }, "L'essentiel"), h('ol', {}, s.retenir.map((x) => h('li', {}, ...mixte(x))))),
+      s.regles?.length ? h('p', { class: 'doux petit' }, `À la fin de la séance, ${s.regles.length > 1 ? `ces règles deviendront ${s.regles.length} cartes` : 'cette règle deviendra une carte'} de révision.`) : null,
+      h('p', { class: 'centre' }, 'Avez-vous tout dit ? Place au quiz : il compte pour valider la séance (80 %).'),
+      h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: verifier }, 'Commencer le quiz')));
+    const voir = h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => { voir.remove(); essentiel.hidden = false; } }, "Voir l'essentiel"));
+    afficher(etapeHaut('Retenir'), h('div', { class: 'carte-pause' }, h('div', { class: 'pause-icone', 'aria-hidden': 'true' }, '💬'),
+      h('h1', {}, 'À vous de redire'),
+      h('p', {}, "Sans regarder, redites à voix haute ce que vous avez appris aujourd'hui, avec vos propres mots. Puis comparez avec l'essentiel.")),
+    voir, essentiel);
+  };
+  // 6. Vérifier : mini-quiz sans aide, puis bilan
+  const verifier = () => suiteItems(s.quiz, compteur('Vérifier'), bilan);
+  const bilan = (res) => {
     const date = L.aujourdhui();
     const { pct, valide } = L.score(res.filter((r) => r.juste).length, res.length);
     const ancienne = etat.seances[s.id];
@@ -348,16 +401,23 @@ async function lancerSeance(id) {
       if (w?.essentiel && !etat.cartes[m.ar] && !etat.enAttente.includes(m.ar)) etat.enAttente.push(m.ar);
     }
     const nouveaux = introduireNouveaux();
+    // Les cartes de règles entrent tout de suite (peu nombreuses), sans plafond.
+    let nbRegles = 0;
+    for (const rg of regles.values()) if (rg.seance === s.id && !etat.cartes[rg.id]) { etat.cartes[rg.id] = L.nouvelleCarte(date); nbRegles++; }
     sauver();
-    afficher(barreEtapes(4, null, 1), h('h1', { class: 'centre' }, 'Bilan de la séance'),
+    afficher(etapeHaut('Vérifier', null, 1), h('h1', { class: 'centre' }, 'Bilan de la séance'),
       h('div', { class: 'centre' }, h('div', { class: `score ${valide ? 'valide' : ''}`, style: `--pct:${pct}` }, h('strong', {}, `${pct} %`))),
       h('p', { class: 'centre' }, valide ? 'Séance validée.' : 'Séance terminée. Les points ratés reviendront dans vos révisions ; vous pourrez la refaire plus tard.'),
-      h('p', {}, nouveaux ? `${nouveaux} nouvelle${nouveaux > 1 ? 's' : ''} carte${nouveaux > 1 ? 's' : ''} ajoutée${nouveaux > 1 ? 's' : ''} à vos révisions (première révision demain).` : 'Aucune nouvelle carte aujourd\'hui (plafond du jour atteint).'),
-      etat.enAttente.length ? h('p', { class: 'doux petit' }, `${etat.enAttente.length} mot${etat.enAttente.length > 1 ? 's' : ''} en attente : ils entreront dans les cartes lors des prochaines séances.`) : null,
+      s.objectif && valide ? h('div', { class: 'bloc objectif' }, h('div', { class: 'surtitre' }, 'Vous savez maintenant'),
+        h('ul', { class: 'coches' }, s.objectif.map((o) => h('li', {}, ...mixte(o))))) : null,
+      h('p', {}, nouveaux ? `${nouveaux} nouvelle${nouveaux > 1 ? 's' : ''} carte${nouveaux > 1 ? 's' : ''} de mots ajoutée${nouveaux > 1 ? 's' : ''} à vos révisions.` : 'Aucune nouvelle carte de mot aujourd\'hui (plafond du jour atteint).'),
+      nbRegles ? h('p', {}, `${pluriel(nbRegles, 'carte')} de règle${nbRegles > 1 ? 's' : ''} ajoutée${nbRegles > 1 ? 's' : ''}.`) : null,
+      nouveaux || nbRegles ? h('p', { class: 'doux petit' }, 'Première révision : demain, dans l’étape « Rappel » de votre prochaine séance ou dans l’onglet Cartes.') : null,
+      etat.enAttente.length ? h('p', { class: 'doux petit' }, `${pluriel(etat.enAttente.length, 'mot')} en attente : ils entreront dans les cartes lors des prochaines séances.`) : null,
       h('div', { class: 'actions' }, h('a', { class: 'bouton principal large', href: '#/' }, "Retour à l'accueil")));
   };
   document.body.dataset.theme = s.type; // grammaire : style « fiche de cours » ; lecture et expression : vert
-  etape1();
+  rappel();
 }
 
 // ---------- Écrans ----------
@@ -474,7 +534,7 @@ function ecranBienvenue(etape = 1) {
 function ecranCartes() {
   const dues = L.cartesDues(etat.cartes, L.aujourdhui(), R().revisionsMax);
   const parSeance = new Map();
-  for (const m of mots.values()) parSeance.set(m.seance, [...(parSeance.get(m.seance) || []), m.ar]);
+  for (const m of [...mots.values(), ...[...regles.values()].map((rg) => ({ seance: rg.seance, ar: rg.id }))]) parSeance.set(m.seance, [...(parSeance.get(m.seance) || []), m.ar]);
   const finRevision = () => {
     if (!etat.jours.includes(L.aujourdhui())) { etat.jours.push(L.aujourdhui()); sauver(); }
     afficher(h('div', { class: 'carte-pause' }, h('div', { class: 'pause-icone', 'aria-hidden': 'true' }, '✓'), h('h1', {}, 'Révision terminée'), h('p', {}, 'Bravo. Les cartes reviendront au bon moment.')),
@@ -495,7 +555,7 @@ function ecranCartes() {
       const liste = parSeance.get(s.id), fait = !!etat.seances[s.id];
       return h('div', { class: 'chapitre' },
         h('div', { class: 'ligne' }, h('div', { class: `medaille type-${s.type}`, 'aria-hidden': 'true' }, ar(s.titre_ar, 'petit')),
-          h('div', { style: 'flex:1;min-width:0' }, h('strong', {}, s.titre_fr), h('div', { class: 'petit doux' }, `${liste.length} mot${liste.length > 1 ? 's' : ''} · ${fait ? 'séance faite' : 'pas encore commencée'}`))),
+          h('div', { style: 'flex:1;min-width:0' }, h('strong', {}, s.titre_fr), h('div', { class: 'petit doux' }, `${[pluriel(liste.filter((k) => !regles.has(k)).length, 'mot'), liste.some((k) => regles.has(k)) ? pluriel(liste.filter((k) => regles.has(k)).length, 'règle') : null].filter(Boolean).join(' + ')} · ${fait ? 'séance faite' : 'pas encore commencée'}`))),
         h('div', { class: 'actions' }, h('a', { class: 'bouton noir', href: `#/seance/${s.id}` }, fait ? '▶ Refaire la séance' : '▶ Ouvrir la séance'),
           fait ? h('button', { class: 'bouton jaune', onclick: () => revision(melanger(liste), finEntrainement, { libre: true }) }, '🃏 Entraînement') : null));
     }));
@@ -547,7 +607,9 @@ function ecranProgres() {
       h('div', { class: 'chiffre' }, h('strong', {}, String(acquis)), 'acquis'),
       h('div', { class: 'chiffre' }, h('strong', {}, String(etat.jours.length)), "jours d'étude")),
     h('h2', {}, 'Points faibles'),
-    faibles.length ? h('div', { class: 'bloc' }, faibles.map(([a, n]) => blocMot(mots.get(a) || { ar: a, fr: '' }, h('span', { class: 'doux petit' }, `${n} erreur${n > 1 ? 's' : ''}`))))
+    faibles.length ? h('div', { class: 'bloc' }, faibles.map(([a, n]) => regles.has(a)
+      ? h('div', { class: 'mot sans-image' }, h('div', {}, '📏 ', ...mixte(regles.get(a).q)), h('span', { class: 'doux petit' }, pluriel(n, 'erreur')))
+      : blocMot(mots.get(a) || { ar: a, fr: '' }, h('span', { class: 'doux petit' }, pluriel(n, 'erreur')))))
       : h('p', { class: 'doux' }, 'Rien à signaler pour le moment.'),
     h('h2', {}, 'Séances'),
     h('div', { class: 'bloc' }, index.seances.map((s) => {
@@ -647,10 +709,10 @@ function router() {
 async function demarrer() {
   etat = charger();
   try {
-    [index, mots] = await Promise.all([
-      fetch('content/fr/index.json').then((r) => r.json()),
-      fetch('content/fr/mots.json').then((r) => r.json()).then((d) => new Map(d.mots.map((m) => [m.ar, m]))),
-    ]);
+    let d;
+    [index, d] = await Promise.all([fetch('content/fr/index.json').then((r) => r.json()), fetch('content/fr/mots.json').then((r) => r.json())]);
+    mots = new Map(d.mots.map((m) => [m.ar, m]));
+    regles = new Map((d.regles || []).map((rg) => [rg.id, rg]));
   } catch {
     afficher(h('p', {}, 'Le contenu ne peut pas être chargé. Vérifiez votre connexion pour la toute première ouverture.'));
     return;

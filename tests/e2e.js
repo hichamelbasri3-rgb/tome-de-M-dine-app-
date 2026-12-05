@@ -12,9 +12,9 @@ async function repondre(p, item, forme, juste = true) {
   const t = await p.locator('main').innerText(); if (/\bnull\b|undefined|NaN/.test(t)) throw new Error('texte parasite : ' + t.slice(0, 200));
   if (['qcm', 'completer', 'ecoute'].includes(forme)) {
     const bonne = item.choix[item.rep], mauvaise = item.choix.find((c, i) => i !== item.rep);
-    await p.locator('.choix button').filter({ hasText: exact(juste ? bonne : mauvaise) }).first().click();
+    await p.locator('.choix button:not([disabled])').filter({ hasText: exact(juste ? bonne : mauvaise) }).first().click();
   } else if (forme === 'vf') {
-    await p.getByRole('button', { name: (item.rep === juste) ? 'Vrai' : 'Faux', exact: true }).click();
+    await p.locator('button:not([disabled])').filter({ hasText: exact((item.rep === juste) ? 'Vrai' : 'Faux') }).first().click();
   } else if (forme === 'relier') {
     for (const [a, b] of item.paires) {
       await p.locator('.colonnes button').filter({ hasText: exact(a) }).first().click();
@@ -29,7 +29,7 @@ async function repondre(p, item, forme, juste = true) {
     await p.getByRole('button', { name: 'Juste', exact: true }).click();
     return;
   }
-  const txt = await p.locator('.retour strong').innerText();
+  const txt = await p.locator('.retour strong').last().innerText();
   if ((txt === 'Juste ✓') !== juste) throw new Error(`réponse attendue ${juste} mais affichée « ${txt} » pour ${JSON.stringify(item).slice(0, 120)}`);
   await p.getByRole('button', { name: 'Continuer' }).click();
 }
@@ -42,6 +42,16 @@ async function faireSeance(p, id, fauteQuiz = -1) {
       await p.getByRole('button', { name: 'Voir la réponse' }).click();
       await p.getByRole('button', { name: 'Je savais' }).click();
     }
+    for (const q of s.rappel || []) await repondre(p, q, q.forme);
+  }
+  if (s.objectif) {
+    await p.screenshot({ path: SH + id + '-objectif.png', fullPage: true });
+    if (s.devinette) await repondre(p, s.devinette, s.devinette.forme, false); // une erreur à la devinette ne compte pas
+    else await p.getByRole('button', { name: 'Commencer la leçon' }).click();
+  }
+  for (const b of s.contenu.filter((x) => x.t === 'verif')) {
+    if (b === s.contenu.find((x) => x.t === 'verif')) await p.screenshot({ path: SH + id + '-verif.png', fullPage: true });
+    await repondre(p, b, b.forme);
   }
   await p.getByRole('button', { name: 'Passer aux exercices' }).waitFor();
   await p.screenshot({ path: SH + id + '-contenu.png', fullPage: true });
@@ -49,9 +59,14 @@ async function faireSeance(p, id, fauteQuiz = -1) {
   let k = 0;
   for (const e of s.exercices) for (const it of e.items) {
     if (k++ === 0) await p.screenshot({ path: SH + id + '-ex1.png' });
+    if (it.ancien) await p.screenshot({ path: SH + id + '-ancien.png' });
     if (e.forme === 'relier') await p.screenshot({ path: SH + id + '-relier.png' });
     if (e.forme === 'ordre' && it === e.items[0]) await p.screenshot({ path: SH + id + '-ordre.png' });
     await repondre(p, it, e.forme);
+  }
+  if (s.retenir) {
+    await p.getByRole('button', { name: "Voir l'essentiel" }).click();
+    await p.screenshot({ path: SH + id + '-retenir.png', fullPage: true });
   }
   await p.getByRole('button', { name: 'Commencer le quiz' }).click();
   for (const [i, q] of s.quiz.entries()) await repondre(p, q, q.forme, i !== fauteQuiz);
@@ -88,6 +103,10 @@ async function faireSeance(p, id, fauteQuiz = -1) {
     const st = await p.evaluate(() => JSON.parse(localStorage.getItem('mam_v1')));
     console.log(`${se.id} (${se.type}) : ${(bilan.match(/\d+ %/) || ['?'])[0]} | cartes ${Object.keys(st.cartes).length} | en attente ${st.enAttente.length} | erreurs ${Object.keys(st.erreurs || {}).length}`);
   }
+  const st = await p.evaluate(() => JSON.parse(localStorage.getItem('mam_v1')));
+  const nbRegles = Object.keys(st.cartes).filter((k) => k.includes('#')).length;
+  console.log('cartes de règles :', nbRegles);
+  if (!nbRegles) throw new Error('aucune carte de règle créée');
   for (const page of ['', 'cartes', 'lexique', 'progres', 'reglages', 'credits']) {
     await p.goto(URL + '#/' + page); await p.waitForTimeout(150);
     await p.screenshot({ path: SH + 'page-' + (page || 'accueil2') + '.png', fullPage: true });

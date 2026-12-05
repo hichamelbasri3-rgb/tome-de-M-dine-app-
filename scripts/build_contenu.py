@@ -9,8 +9,10 @@ Contrôles :
   (comparaison sans voyelles, préfixes وَ / أَ / فَ admis) : on n'invente aucun mot ;
 - chaque lettre arabe porte son signe (harakat complets), sauf les lettres de prolongation ;
 - chaque exercice a la forme attendue (7 formes) et une bonne réponse valide ;
-- séances d'écriture (module A) : une carte peut être une lettre (cat « lettre ») ; lettres seules et syllabes
-  d'au plus 2 lettres y sont admises sans être des mots du relevé (une lettre seule peut rester sans voyelle).
+- séances d'écriture (module A) : une carte peut être une lettre (cat « lettre ») ; syllabes d'au plus 2 lettres
+  y sont admises sans être des mots du relevé ; partout, une lettre seule est admise (et peut rester sans voyelle) ;
+- parties facultatives de la séance en 6 étapes : rappel (questions sur la séance d'avant), objectif (1 à 4 phrases),
+  devinette (une question avant la leçon), retenir (1 à 3 points), regles (cartes de règles {q, r}).
 Le contrôle ne peut pas vérifier qu'aucune phrase n'est recopiée d'un livre : cela reste une relecture humaine.
 """
 import glob
@@ -36,7 +38,7 @@ FORMES = {
     "ecoute": ("audio", "choix", "rep"), "relier": ("paires",), "ordre": ("mots", "fr"), "libre": ("fr", "modele"),
 }
 ALPHABET = set("ابتثجحخدذرزسشصضطظعغفقكلمنهويءىة")
-BLOCS = ("texte", "titre", "exemple", "formes")
+BLOCS = ("texte", "titre", "exemple", "formes", "verif")  # verif : question de vérification dans la leçon
 TYPES = ("ecriture", "grammaire", "lecture", "expression", "revision")
 # Totaux du programme « langue seule » (docs/programme_54_semaines.md)
 TOTAL = 270
@@ -144,7 +146,7 @@ def main():
 
     tri = json.load(open(os.path.join(INV, "banque_tout_a_revoir_tri.json"), encoding="utf-8"))["decisions"]
     retenues = {cle_tri(d["squelette"]): d["forme_retenue"] for d in tri if d["decision"] == "variante"}
-    problemes, seances, mots = [], [], {}
+    problemes, seances, mots, regles = [], [], {}, []
     for chemin in sorted(glob.glob(os.path.join(CONTENU, "seances", "*.json"))):
         s = json.load(open(chemin, encoding="utf-8"))
         sid = s.get("id", os.path.basename(chemin))
@@ -182,9 +184,33 @@ def main():
                     "ar": m["ar"], "fr": m.get("fr", source["fr"]), "cat": cat, "img": m.get("img"),
                     "de_moi": m.get("de_moi"), "essentiel": essentiel, "seance": sid,
                 }.items() if v is not None}
-        for b in s["contenu"]:
+        for i, b in enumerate(s["contenu"]):
             if b.get("t") not in BLOCS or (b["t"] == "formes" and len(b.get("formes", [])) != 4):
                 problemes.append("%s : bloc de contenu invalide (%s)" % (sid, b.get("t")))
+            elif b["t"] == "verif":
+                if b.get("forme") not in FORMES or not b.get("consigne"):
+                    problemes.append("%s : vérification n°%d invalide" % (sid, i + 1))
+                else:
+                    controler_item(b, b["forme"], "%s vérification (bloc %d)" % (sid, i + 1), problemes)
+        for i, q in enumerate(s.get("rappel", [])):
+            if q.get("forme") not in FORMES or not q.get("consigne"):
+                problemes.append("%s : question de rappel n°%d invalide" % (sid, i + 1))
+            else:
+                controler_item(q, q["forme"], "%s rappel n°%d" % (sid, i + 1), problemes)
+        if "devinette" in s:
+            d = s["devinette"]
+            if d.get("forme") not in FORMES or not d.get("consigne"):
+                problemes.append("%s : devinette invalide" % sid)
+            else:
+                controler_item(d, d["forme"], "%s devinette" % sid, problemes)
+        for cle, maxi in (("objectif", 4), ("retenir", 3)):
+            if cle in s and not (1 <= len(s[cle]) <= maxi and all(isinstance(x, str) and x for x in s[cle])):
+                problemes.append("%s : « %s » doit compter 1 à %d phrases" % (sid, cle, maxi))
+        for i, rg in enumerate(s.get("regles", [])):
+            if not (rg.get("q") and rg.get("r")) or set(rg) - {"q", "r"}:
+                problemes.append("%s : carte de règle n°%d invalide (q et r)" % (sid, i + 1))
+            else:
+                regles.append({"id": "%s#%d" % (sid, i + 1), "q": rg["q"], "r": rg["r"], "seance": sid})
         for e in s["exercices"]:
             if e.get("forme") not in FORMES or not e.get("consigne") or not e.get("items"):
                 problemes.append("%s : exercice invalide (%s)" % (sid, e.get("forme")))
@@ -196,12 +222,12 @@ def main():
                 problemes.append("%s : question de quiz n°%d invalide" % (sid, i + 1))
             else:
                 controler_item(q, q["forme"], "%s quiz n°%d" % (sid, i + 1), problemes)
-        for texte in chaines({k: s[k] for k in ("titre_ar", "mots", "contenu", "exercices", "quiz")}):
+        for texte in chaines({k: s[k] for k in ("titre_ar", "mots", "contenu", "exercices", "quiz", "rappel", "objectif", "devinette", "retenir", "regles") if k in s}):
             for t in tokens_arabes(texte):
                 lettres = len(squelette(t))
-                if not connu(t, connus) and not (ecriture and lettres <= 2):
+                if not connu(t, connus) and not (ecriture and lettres <= 2) and not (lettres == 1 and squelette(t) in ALPHABET):
                     problemes.append("%s : mot inconnu du relevé : %s" % (sid, t))
-                if lettres_sans_haraka(t) and not (ecriture and lettres == 1):
+                if lettres_sans_haraka(t) and lettres != 1:
                     problemes.append("%s : harakat incomplets dans %s (lettres : %s)" % (sid, t, " ".join(lettres_sans_haraka(t))))
         seances.append({k: s[k] for k in ("id", "n", "module", "semaine", "type", "titre_fr", "titre_ar")})
 
@@ -216,7 +242,7 @@ def main():
         sys.exit(1)
     seances.sort(key=lambda x: x["n"])
     ecrire("index.json", {"total": TOTAL, "modules": MODULES, "totaux_types": TOTAUX_TYPES, "seances": seances})
-    ecrire("mots.json", {"mots": list(mots.values())})
+    ecrire("mots.json", {"mots": list(mots.values()), "regles": regles})
 
 
 def ecrire(nom, donnees):
