@@ -14,7 +14,7 @@ test('translittération des mots de la leçon pilote', () => {
   for (const [ar, attendu] of Object.entries(cas)) assert.equal(L.translitterer(ar), attendu, ar);
 });
 
-test('cartes : monter, retomber, devenir acquis', () => {
+test('cartes : monter, retomber, rester en rappel tous les 90 jours', () => {
   let c = L.nouvelleCarte('2026-12-07');
   assert.deepEqual(c, { box: 1, due: '2026-12-08', ok: 0, ko: 0 });
   c = L.reviser(c, true, '2026-12-08');
@@ -24,7 +24,7 @@ test('cartes : monter, retomber, devenir acquis', () => {
   for (let i = 0; i < 5; i++) c = L.reviser(c, true, '2027-01-01');
   assert.equal(c.box, 6); assert.equal(c.due, '2027-04-01');
   c = L.reviser(c, true, '2027-04-01');
-  assert.equal(c.box, L.ACQUIS); assert.equal(c.due, null);
+  assert.equal(c.box, 6); assert.equal(c.box, L.ACQUIS); assert.equal(c.due, '2027-06-30'); // revient encore, 90 jours plus tard
 });
 
 test('quatre notes : À revoir, Difficile, Bien, Facile', () => {
@@ -38,14 +38,14 @@ test('quatre notes : À revoir, Difficile, Bien, Facile', () => {
   const c5 = { box: 5, due: '2026-12-07', ok: 4, ko: 0 };
   assert.equal(L.reviser(c5, 3, '2026-12-07').box, 6); assert.equal(L.reviser(c5, 3, '2026-12-07').due, '2027-03-07'); // pas de saut de la boîte 6
   const c6 = { box: 6, due: '2026-12-07', ok: 5, ko: 0 };
-  assert.equal(L.reviser(c6, 2, '2026-12-07').box, L.ACQUIS); assert.equal(L.reviser(c6, 0, '2026-12-07').box, 1);
+  assert.equal(L.reviser(c6, 3, '2026-12-07').box, 6); assert.equal(L.reviser(c6, 3, '2026-12-07').due, '2027-03-07'); assert.equal(L.reviser(c6, 0, '2026-12-07').box, 1);
   assert.deepEqual([0, 1, 2, 3].map((n) => L.delaiApres(c3, n)), [1, 7, 14, 30]);
   assert.equal(L.reviser(c3, true, '2026-12-07').box, 4); // ancien appel : true = Bien
 });
 
-test('cartes dues : boîte la plus basse d’abord, plafond, acquis exclus', () => {
-  const cartes = { a: { box: 2, due: '2026-12-05' }, b: { box: 1, due: '2026-12-01' }, c: { box: 1, due: '2026-12-09' }, d: { box: 7, due: null } };
-  assert.deepEqual(L.cartesDues(cartes, '2026-12-07', 10), ['b', 'a']);
+test('cartes dues : boîte la plus basse d’abord, plafond', () => {
+  const cartes = { a: { box: 2, due: '2026-12-05' }, b: { box: 1, due: '2026-12-01' }, c: { box: 1, due: '2026-12-09' }, d: { box: 6, due: '2026-12-06' } };
+  assert.deepEqual(L.cartesDues(cartes, '2026-12-07', 10), ['b', 'a', 'd']);
   assert.deepEqual(L.cartesDues(cartes, '2026-12-07', 1), ['b']);
   const c2 = { vieux: { box: 3, due: '2026-11-01' }, rate: { box: 1, due: '2026-12-07' } };
   assert.deepEqual(L.cartesDues(c2, '2026-12-07', 1), ['rate']); // un mot raté passe avant un mot en retard
@@ -62,6 +62,8 @@ test('sens des cartes et plafond de mots nouveaux', () => {
   assert.equal(L.plafondNouveaux(10, 30), 10);
   assert.equal(L.plafondNouveaux(10, 60), 20);
   assert.equal(L.plafondNouveaux(10, 15), 5);
+  // frein : retard au-delà du Rappel (20 cartes à 30 min) → moitié ; au-delà du double → aucun
+  assert.equal(L.plafondNouveaux(10, 30, 20), 10); assert.equal(L.plafondNouveaux(10, 30, 21), 5); assert.equal(L.plafondNouveaux(10, 30, 41), 0);
 });
 
 test('score et validation à 80 %', () => {

@@ -1,7 +1,8 @@
 // Fonctions pures (sans affichage) : testées par logic.test.mjs.
 
 export const INTERVALLES = [1, 3, 7, 14, 30, 90]; // jours d'attente selon la boîte 1 à 6
-export const ACQUIS = 7; // boîte « acquis » : plus de révision programmée
+// Boîte 6 = mot « acquis » : il revient quand même tous les 90 jours (rappel progressif, comme Anki ; aucun mot ne sort des révisions).
+export const ACQUIS = 6;
 export const SEUIL_VALIDATION = 80;
 
 // ---- Dates au format AAAA-MM-JJ (heure locale) ----
@@ -29,19 +30,17 @@ export function boiteApres(carte, note) {
   if (note === true) note = 2;
   if (!note) return 1;
   const pas = note === 1 ? 0 : note === 3 && carte.box > 1 ? 2 : 1;
-  // Paramètres validés : on n'est « acquis » qu'après la boîte 6 (Facile ne fait pas sauter la révision à 90 jours).
-  return Math.min(carte.box < 6 ? 6 : ACQUIS, carte.box + pas);
+  return Math.min(6, carte.box + pas);
 }
-// Délai en jours avant la prochaine révision (null = acquis, plus de révision).
+// Délai en jours avant la prochaine révision (boîte 6 : 90 jours, à chaque fois).
 export function delaiApres(carte, note) {
-  const box = boiteApres(carte, note);
-  return box >= ACQUIS ? null : INTERVALLES[box - 1];
+  return INTERVALLES[boiteApres(carte, note) - 1];
 }
 export function reviser(carte, note, date) {
   if (note === true) note = 2;
   const box = boiteApres(carte, note), d = delaiApres(carte, note);
   const juste = !!note;
-  return { ...carte, box, due: d === null ? null : ajouterJours(date, d), ok: carte.ok + (juste ? 1 : 0), ko: carte.ko + (juste ? 0 : 1), diff: note === 1 || undefined };
+  return { ...carte, box, due: ajouterJours(date, d), ok: carte.ok + (juste ? 1 : 0), ko: carte.ko + (juste ? 0 : 1), diff: note === 1 || undefined };
 }
 // cartes : objet { motArabe: carte } ; renvoie les mots dus : boîte la plus basse d'abord (les erreurs récentes), puis les plus en retard.
 export function cartesDues(cartes, date, max) {
@@ -62,8 +61,11 @@ export function sensCarte(carte, hasard = Math.random, { voix = false, phrase = 
 }
 // Comparaison d'une réponse écrite : seules les lettres comptent (voyelles, chadda, tatweel et ponctuation ignorées).
 export const squelette = (t) => t.replace(/[\u064B-\u065F\u0670\u0640؟،.!?\s]/g, '').replace(/[أإآ]/g, 'ا');
-export function plafondNouveaux(nouveauxMax, minParJour) {
-  return Math.max(1, Math.round((nouveauxMax * minParJour) / 30));
+// Mots nouveaux du jour. Frein en cas de retard : plus de cartes dues que le Rappel n'en absorbe → moitié ;
+// plus du double → aucun (les mots attendent, rien n'est perdu).
+export function plafondNouveaux(nouveauxMax, minParJour, retard = 0) {
+  const base = Math.max(1, Math.round((nouveauxMax * minParJour) / 30)), rappel = plafondRappel(minParJour);
+  return retard > 2 * rappel ? 0 : retard > rappel ? Math.ceil(base / 2) : base;
 }
 
 // ---- Suivi ----

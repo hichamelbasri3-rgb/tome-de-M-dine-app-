@@ -12,7 +12,8 @@ async function repondre(p, item, forme, juste = true) {
   const t = await p.locator('main').innerText(); if (/\bnull\b|undefined|NaN/.test(t)) throw new Error('texte parasite : ' + t.slice(0, 200));
   if (['qcm', 'completer', 'ecoute'].includes(forme)) {
     const bonne = item.choix[item.rep], mauvaise = item.choix.find((c, i) => i !== item.rep);
-    await p.locator('.choix button:not([disabled])').filter({ hasText: exact(juste ? bonne : mauvaise) }).first().click();
+    const cible = juste ? bonne : mauvaise, nom = imageDe?.(cible)?.[1]; // un émoji s'affiche en dessin nommé (aria-label)
+    await p.locator('.choix button:not([disabled])').filter(nom ? { has: p.locator(`svg[aria-label="${nom}"]`) } : { hasText: exact(cible) }).first().click();
   } else if (forme === 'vf') {
     await p.locator('button:not([disabled])').filter({ hasText: exact((item.rep === juste) ? 'Vrai' : 'Faux') }).first().click();
   } else if (forme === 'relier') {
@@ -30,7 +31,7 @@ async function repondre(p, item, forme, juste = true) {
     return;
   }
   const txt = await p.locator('.retour strong').last().innerText();
-  if ((txt === 'Juste ✓') !== juste) throw new Error(`réponse attendue ${juste} mais affichée « ${txt} » pour ${JSON.stringify(item).slice(0, 120)}`);
+  if ((txt === 'Juste') !== juste) throw new Error(`réponse attendue ${juste} mais affichée « ${txt} » pour ${JSON.stringify(item).slice(0, 120)}`);
   await p.getByRole('button', { name: 'Continuer' }).click();
 }
 // Cartes (sens tiré au hasard) : arabe → français, français → arabe écrit, phrase à trou ; note « Bien » si possible.
@@ -130,7 +131,9 @@ async function faireSeance(p, id, fauteQuiz = -1) {
   await p.screenshot({ path: SH + id + '-bilan.png', fullPage: true });
   return await p.locator('main').innerText();
 }
+let imageDe = null;
 (async () => {
+  ({ imageDe } = await import(require('path').join(__dirname, '..', 'app', 'icones.js')));
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 390, height: 844 } });
   p.on('console', (m) => { if (m.type() === 'error') erreurs.push(m.text()); });
@@ -140,9 +143,9 @@ async function faireSeance(p, id, fauteQuiz = -1) {
   await p.screenshot({ path: SH + 'bienvenue.png' });
   await p.getByRole('button', { name: 'Créer mon profil' }).click();
   await p.screenshot({ path: SH + 'profil.png' });
-  await p.getByRole('button', { name: "C'est parti →" }).click();
+  await p.getByRole('button', { name: "C'est parti" }).click();
   if (!(await p.locator('.erreur-champ').innerText()).includes('pseudo')) throw new Error('pseudo vide accepté');
-  await p.fill('#pseudo', '  Testeur  '); await p.getByRole('button', { name: "C'est parti →" }).click();
+  await p.fill('#pseudo', '  Testeur  '); await p.getByRole('button', { name: "C'est parti" }).click();
   await p.getByText('Commencer la séance').waitFor();
   if (!(await p.locator('h1').innerText()).includes('Bonjour, Testeur')) throw new Error('pseudo absent de l’accueil');
   if (!(await p.locator('a[href="#/seance/B-005"]').count())) throw new Error('les séances ne sont pas toutes ouvertes');
@@ -191,12 +194,13 @@ async function faireSeance(p, id, fauteQuiz = -1) {
   await p.locator('.fermer').click(); await p.getByRole('button', { name: 'Quitter', exact: true }).click(); await p.waitForTimeout(200);
   if (p.url().includes('#/seance')) throw new Error('✕ puis Quitter : la séance reste ouverte');
   // réglages : mode sombre et taille de l'arabe, jours d'étude
-  await p.goto(URL + '#/reglages'); await p.selectOption('#mode', 'sombre'); await p.selectOption('#tailleAr', '1.3');
+  await p.goto(URL + '#/reglages'); await p.getByRole('group', { name: 'Thème' }).getByRole('button', { name: 'Sombre', exact: true }).click(); await p.getByRole('group', { name: "Taille de l'arabe" }).getByRole('button', { name: 'Très grande', exact: true }).click();
   if ((await p.evaluate(() => document.documentElement.dataset.mode)) !== 'sombre') throw new Error('mode sombre non appliqué');
+  if ((await p.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue('--ar').trim())) !== '1.3') throw new Error('taille de l’arabe non appliquée');
   await p.getByRole('button', { name: 'samedi' }).click();
   await p.goto(URL + '#/semaine'); await p.waitForTimeout(200);
   await p.screenshot({ path: SH + 'semaine-sombre.png', fullPage: true });
-  await p.goto(URL + '#/reglages'); await p.selectOption('#mode', 'clair'); await p.selectOption('#tailleAr', '1');
+  await p.goto(URL + '#/reglages'); await p.getByRole('group', { name: 'Thème' }).getByRole('button', { name: 'Clair', exact: true }).click(); await p.getByRole('group', { name: "Taille de l'arabe" }).getByRole('button', { name: 'Normale', exact: true }).click();
   for (const page of ['', 'semaine', 'cartes', 'lexique', 'progres', 'reglages', 'credits']) {
     await p.goto(URL + '#/' + page); await p.waitForTimeout(150);
     await p.screenshot({ path: SH + 'page-' + (page || 'accueil2') + '.png', fullPage: true });
@@ -207,7 +211,7 @@ async function faireSeance(p, id, fauteQuiz = -1) {
   await p.screenshot({ path: SH + 'alphabet.png', fullPage: true });
   if ((await p.locator('.tuile-lettre').count()) !== 29) throw new Error('il faut 29 lettres');
   await p.locator('.tuile-lettre').nth(4).click(); await p.getByText('Où se prononce-t-elle ?').waitFor();
-  await p.getByRole('button', { name: '✍️ M’exercer à la tracer' }).click();
+  await p.getByRole('button', { name: 'M’exercer à la tracer' }).click();
   const box = await p.locator('canvas.trace').boundingBox();
   await p.mouse.move(box.x + 250, box.y + 120); await p.mouse.down(); await p.mouse.move(box.x + 120, box.y + 200, { steps: 8 }); await p.mouse.up();
   await p.screenshot({ path: SH + 'lettre.png', fullPage: true });

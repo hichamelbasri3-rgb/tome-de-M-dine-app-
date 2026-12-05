@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Mon arabe de Médine</title>
   <meta name="description" content="Apprendre l'arabe pas à pas, d'après le programme des Tomes de Médine.">
-  <meta name="theme-color" content="#fff6d9">
+  <meta name="theme-color" content="#f4f1ea">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="Mon arabe">
@@ -16,15 +16,16 @@
 </head>
 <body>
   <header class="entete">
-    <a href="#/" class="marque">Mon arabe de Médine</a>
+    <a href="#/" class="marque"><span class="marque-ar" lang="ar" aria-hidden="true">ع</span><span>Mon arabe <em>de Médine</em></span></a>
   </header>
   <main id="vue" tabindex="-1"><p class="centre">Chargement…</p></main>
   <nav class="menu" aria-label="Menu principal">
-    <a href="#/" data-route=""><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Accueil</a>
-    <a href="#/cartes" data-route="cartes"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="14" height="13" rx="2"/><path d="M7 4h12a2 2 0 0 1 2 2v11"/></svg>Cartes</a>
-    <a href="#/lexique" data-route="lexique"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M8 7h7"/></svg>Lexique</a>
-    <a href="#/progres" data-route="progres"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V13M12 20V5M19 20v-9"/></svg>Progrès</a>
-    <a href="#/reglages" data-route="reglages"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>Réglages</a>
+    <span class="curseur" aria-hidden="true"></span>
+    <a href="#/" data-route="" data-icone="accueil">Accueil</a>
+    <a href="#/cartes" data-route="cartes" data-icone="cartes">Cartes</a>
+    <a href="#/lexique" data-route="lexique" data-icone="lexique">Lexique</a>
+    <a href="#/progres" data-route="progres" data-icone="progres">Progrès</a>
+    <a href="#/reglages" data-route="reglages" data-icone="reglages">Réglages</a>
   </nav>
   <script type="module" src="app.js"></script>
 </body>

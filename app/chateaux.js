@@ -1,61 +1,83 @@
 // Les cinq châteaux du parcours : un par niveau, de plus en plus précieux.
-// Dessins originaux, faits de formes simples (aucune image extérieure).
+// Dessins originaux façon affiche : une forteresse à arcs outrepassés (sable, bois, pierre, or, lumière),
+// faite de formes simples (aucune image extérieure). teinte = couleur du niveau dans l'interface.
 export const CHATEAUX = {
-  A: { cle: 'sable', nom: 'Château de sable', sous: 'Les lettres : lire et écrire',
-    ciel: ['#fff4d2', '#fde3a7'], sol: '#f0d595', mur: '#efd49a', ombre: '#d8b46a', toit: null, porte: '#9b7440', drapeau: '#e0533d', motif: 'grains' },
-  B: { cle: 'bois', nom: 'Château en bois', sous: 'Les bases (Tome 1)',
-    ciel: ['#eef7e6', '#d4ebc9'], sol: '#97c278', mur: '#c98f55', ombre: '#9d6838', toit: '#6e3a20', porte: '#4a2814', drapeau: '#2e6e5c', motif: 'planches' },
-  C: { cle: 'pierre', nom: 'Château en pierre', sous: 'Tome 2',
-    ciel: ['#eef3f9', '#d3dfee'], sol: '#93bb78', mur: '#bfc3cb', ombre: '#8f949e', toit: '#41557a', porte: '#3a3f4a', drapeau: '#c9473f', motif: 'briques' },
-  D: { cle: 'or', nom: 'Château en or', sous: 'Tome 3',
-    ciel: ['#fff6da', '#ffe08f'], sol: '#a7c97e', mur: '#f5c842', ombre: '#c8961a', toit: '#a8322f', porte: '#7a4a08', drapeau: '#1f4f8f', motif: 'reflets' },
-  E: { cle: 'lumiere', nom: 'Château de lumière', sous: 'Tome 4 : la fin du parcours',
-    ciel: ['#fffdf3', '#fbe7ad'], sol: '#fff1c4', mur: '#fffdf7', ombre: '#efdfb4', toit: '#f3cf63', porte: '#e2bd59', drapeau: '#f7cc47', motif: 'rayons' },
-};
-
-const MOTIFS = {
-  grains: (c) => `<pattern id="§m" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="${c.ombre}"/><circle cx="5.5" cy="5" r=".7" fill="${c.ombre}"/></pattern>`,
-  planches: (c) => `<pattern id="§m" width="7" height="12" patternUnits="userSpaceOnUse"><path d="M6.5 0v12M0 6h2" stroke="${c.ombre}" stroke-width="1.1"/></pattern>`,
-  briques: (c) => `<pattern id="§m" width="16" height="9" patternUnits="userSpaceOnUse"><path d="M0 .5h16M0 5h16M8 .5v4.5M0 5v4M16 5v4" stroke="${c.ombre}" stroke-width=".9" fill="none"/></pattern>`,
-  reflets: () => `<pattern id="§m" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="3" height="14" fill="#fff" opacity=".45"/></pattern>`,
-  rayons: () => '',
+  A: { cle: 'sable', nom: 'Château de sable', sous: 'Les lettres : lire et écrire', teinte: '#a8721f',
+    ciel: ['#fbeed6', '#f2cf95'], astre: '#fff7e6', sol: ['#e8c07f', '#d9a95e'], mur: '#e5b86f', ombre: '#c99550', detail: '#94621f', haut: 'pointes', matiere: 'grains' },
+  B: { cle: 'bois', nom: 'Château en bois', sous: 'Les bases (Tome 1)', teinte: '#8a4f28',
+    ciel: ['#eef1e6', '#d2dfc2'], astre: '#fbfaf2', sol: ['#9fb381', '#7e9862'], mur: '#b07745', ombre: '#87552e', detail: '#55321a', haut: 'pieux', matiere: 'planches' },
+  C: { cle: 'pierre', nom: 'Château en pierre', sous: 'Tome 2', teinte: '#46596c',
+    ciel: ['#e8eef5', '#c5d2e2'], astre: '#f8fafd', sol: ['#9cad9c', '#7f937f'], mur: '#b4bdc7', ombre: '#8893a1', detail: '#47525f', haut: 'creneaux', matiere: 'blocs' },
+  D: { cle: 'or', nom: 'Château en or', sous: 'Tome 3', teinte: '#9a6d00',
+    ciel: ['#18245e', '#3a3b8c'], astre: '#f5e6ae', sol: ['#2a2d68', '#1d2052'], mur: '#e7b941', ombre: '#b98a1f', detail: '#6e4c05', haut: 'pointes', matiere: 'frise', dome: true, etoiles: true },
+  E: { cle: 'lumiere', nom: 'Château de lumière', sous: 'Tome 4 : la fin du parcours', teinte: '#97781f',
+    ciel: ['#fffaf0', '#f6dc9c'], astre: '#ffffff', sol: ['#f7eacb', '#eed7a0'], mur: '#fffdf8', ombre: '#ecdfbd', detail: '#c8a24a', haut: 'pointes', matiere: 'frise', dome: true, rayons: true, trait: true },
 };
 
 let compteur = 0;
-const rect = (x, y, l, ht) => `M${x} ${y}h${l}v${ht}h${-l}z`;
-const creneaux = (x, l, y, n) => { // n merlons répartis sur la largeur
-  const m = l / (2 * n - 1); let d = '';
-  for (let i = 0; i < n; i++) d += rect(+(x + i * 2 * m).toFixed(1), y - 7, +m.toFixed(1), 8);
+const f = (n) => +n.toFixed(1);
+const poly = (...pts) => `M${pts.map(([x, y]) => `${f(x)} ${f(y)}`).join('L')}z`;
+// Couronnement : n éléments répartis sur [x, x + l], posés sur la ligne y.
+function couronne(type, x, l, y, n) {
+  const w = l / n; let d = '';
+  for (let i = 0; i < n; i++) {
+    const a = x + i * w;
+    if (type === 'creneaux') d += i % 2 ? '' : poly([a, y], [a, y - 10], [a + w * 1.6, y - 10], [a + w * 1.6, y]);
+    else if (type === 'pieux') d += poly([a + 1, y], [a + 1, y - 9], [a + w / 2, y - 17], [a + w - 1, y - 9], [a + w - 1, y]);
+    else d += poly([a + 1, y], [a + 1, y - 5], [a + w / 2, y - 12], [a + w - 1, y - 5], [a + w - 1, y]);
+  }
   return d;
+}
+// Arc outrepassé (« en fer à cheval ») : largeur l, pieds en y, rayon un peu plus grand que la demi-largeur.
+const arc = (cx, y, l, ht) => `M${f(cx - l / 2)} ${y}V${f(y - ht)}A${f(l * 0.56)} ${f(l * 0.56)} 0 1 1 ${f(cx + l / 2)} ${f(y - ht)}V${y}z`;
+// Étoile à huit branches (carré + carré tourné), motif de la frise
+const etoile = (cx, cy, r) => {
+  const c = (k) => [cx + r * Math.cos(k), cy + r * Math.sin(k)];
+  return poly(c(0), c(Math.PI / 2), c(Math.PI), c(1.5 * Math.PI)) + poly(c(Math.PI / 4), c(0.75 * Math.PI), c(1.25 * Math.PI), c(1.75 * Math.PI));
 };
-const toit = (x, l, y, ht) => `M${x - 4} ${y}L${x + l / 2} ${y - ht}L${x + l + 4} ${y}z`;
-const fenetre = (x, y) => `M${x} ${y + 9}v-5a3 3 0 0 1 6 0v5z`;
 
-// Renvoie le code SVG d'un château (chaînes fixes uniquement : aucune donnée de l'utilisateur).
+const MATIERES = {
+  grains: (c) => `<pattern id="§m" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="${c.detail}" opacity=".35"/><circle cx="6.5" cy="6" r=".7" fill="${c.detail}" opacity=".3"/></pattern>`,
+  planches: (c) => `<pattern id="§m" width="9" height="40" patternUnits="userSpaceOnUse"><path d="M8.5 0v40M0 22h3" stroke="${c.detail}" stroke-width="1.1" opacity=".35"/></pattern>`,
+  blocs: (c) => `<pattern id="§m" width="22" height="12" patternUnits="userSpaceOnUse"><path d="M0 .5h22M0 6.5h22M11 .5v6M0 6.5v6M22 6.5v6" stroke="${c.detail}" stroke-width=".9" fill="none" opacity=".35"/></pattern>`,
+  frise: () => '',
+};
+
+// Code SVG d'un château (chaînes fixes uniquement : aucune donnée de l'utilisateur).
 export function svgChateau(module) {
-  const c = CHATEAUX[module];
-  const id = `ch${++compteur}`;
-  const corps = rect(28, 60, 34, 78) + rect(138, 60, 34, 78) + rect(58, 92, 84, 46) + rect(80, 40, 40, 98);
-  const ombres = rect(52, 60, 10, 78) + rect(162, 60, 10, 78) + rect(110, 40, 10, 98);
-  const haut = c.toit
-    ? `<path d="${toit(28, 34, 60, 30) + toit(138, 34, 60, 30) + toit(80, 40, 40, 34)}" fill="${c.toit}"/>`
-    : `<path d="${creneaux(28, 34, 60, 3) + creneaux(138, 34, 60, 3) + creneaux(80, 40, 40, 3)}" fill="${c.mur}"/>`;
-  const mat = c.toit ? 6 : 40;
-  const rayons = c.motif === 'rayons'
-    ? `<g stroke="#f7d774" stroke-width="5" opacity=".5" stroke-linecap="round">${Array.from({ length: 12 }, (_, i) => {
-      const a = (i / 12) * Math.PI * 2; return `<path d="M${100 + Math.cos(a) * 52} ${78 + Math.sin(a) * 52}L${100 + Math.cos(a) * 88} ${78 + Math.sin(a) * 88}"/>`;
-    }).join('')}</g><g fill="#f3c94a">${[[30, 26], [170, 30], [16, 80], [184, 86]].map(([x, y]) => `<path d="M${x} ${y - 6}l1.6 4.4 4.4 1.6-4.4 1.6-1.6 4.4-1.6-4.4-4.4-1.6 4.4-1.6z"/>`).join('')}</g>`
-    : '';
-  const motif = MOTIFS[c.motif](c).replaceAll('§', id);
-  return `<svg viewBox="0 -16 200 166" class="dessin" aria-hidden="true" focusable="false">
-<defs><linearGradient id="${id}c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c.ciel[0]}"/><stop offset="1" stop-color="${c.ciel[1]}"/></linearGradient>${motif}</defs>
-<rect y="-16" width="200" height="166" fill="url(#${id}c)"/>${rayons}
-<path d="M0 150V136Q100 116 200 136V150z" fill="${c.sol}"/>
-<path d="M100 ${mat}v-20" stroke="${c.porte}" stroke-width="2"/><path d="M101 ${mat - 20}h18l-5 5 5 5h-18z" fill="${c.drapeau}"/>
-<path d="${corps}" fill="${c.mur}"${c.motif === 'rayons' ? ` stroke="${c.ombre}" stroke-width="1.5"` : ''}/>${motif ? `<path d="${corps}" fill="url(#${id}m)" opacity=".8"/>` : ''}
-<path d="${ombres}" fill="${c.ombre}" opacity=".45"/>${haut}
-<path d="${creneaux(58, 22, 92, 2) + creneaux(120, 22, 92, 2)}" fill="${c.mur}"/>
-<path d="M90 138v-18a10 10 0 0 1 20 0v18z" fill="${c.porte}"/>
-<path d="${fenetre(42, 80) + fenetre(152, 80) + fenetre(97, 62)}" fill="${c.porte}" opacity=".85"/>
+  const c = CHATEAUX[module], id = `ch${++compteur}`, sol = 252;
+  // Volumes : deux tours légèrement effilées, la courtine, le donjon central
+  const tourG = poly([64, sol], [136, sol], [130, 104], [70, 104]), tourD = poly([264, sol], [336, sol], [330, 104], [270, 104]);
+  const mur = poly([134, sol], [266, sol], [266, 170], [134, 170]), donjon = poly([156, sol], [244, sol], [238, 80], [162, 80]);
+  const ombres = poly([100, sol], [136, sol], [130, 104], [100, 104]) + poly([300, sol], [336, sol], [330, 104], [300, 104]) + poly([200, sol], [244, sol], [238, 80], [200, 80]);
+  const corps = tourG + tourD + mur + donjon;
+  const haut = couronne(c.haut, 70, 60, 104, 4) + couronne(c.haut, 270, 60, 104, 4) + couronne(c.haut, 136, 20, 170, 2) + couronne(c.haut, 244, 20, 170, 2) + (c.dome ? '' : couronne(c.haut, 162, 76, 80, 5));
+  const corniches = poly([67, 104], [133, 104], [133, 110], [67, 110]) + poly([267, 104], [333, 104], [333, 110], [267, 110]) + poly([159, 80], [241, 80], [241, 86], [159, 86]);
+  const fenetres = arc(100, 150, 12, 8) + arc(300, 150, 12, 8) + arc(100, 200, 12, 8) + arc(300, 200, 12, 8) + arc(200, 142, 14, 9);
+  const frise = c.matiere === 'frise' ? Array.from({ length: 5 }, (_, k) => etoile(172 + k * 14, 104, 5)).join('') : '';
+  const trait = c.trait ? ` stroke="${c.detail}" stroke-width="1.4" stroke-linejoin="round"` : '';
+  const motif = MATIERES[c.matiere](c).replaceAll('§', id);
+  const etoiles = c.etoiles ? `<g fill="#fff">${[[34, 34, 1.3], [78, 62, 0.9], [120, 22, 1.1], [300, 30, 1.2], [352, 66, 0.9], [372, 20, 1.4], [250, 14, 0.8], [20, 96, 0.8], [388, 112, 1]].map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" opacity=".85"/>`).join('')}</g>` : '';
+  const rayons = c.rayons ? `<g stroke="${c.detail}" stroke-width="1.2" opacity=".35">${Array.from({ length: 24 }, (_, i) => {
+    const a = (i / 24) * Math.PI * 2; return `<path d="M${f(200 + Math.cos(a) * 104)} ${f(124 + Math.sin(a) * 104)}L${f(200 + Math.cos(a) * 190)} ${f(124 + Math.sin(a) * 190)}"/>`;
+  }).join('')}</g>` : '';
+  const dunes = c.cle === 'sable' ? `<path d="M30 272q40-8 80 0M220 280q50-9 100 0M140 292q30-6 60 0" stroke="${c.detail}" stroke-width="1.4" fill="none" opacity=".35" stroke-linecap="round"/>` : '';
+  return `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" class="dessin" aria-hidden="true" focusable="false">
+<defs><linearGradient id="${id}c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c.ciel[0]}"/><stop offset="1" stop-color="${c.ciel[1]}"/></linearGradient>
+<linearGradient id="${id}s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c.sol[0]}"/><stop offset="1" stop-color="${c.sol[1]}"/></linearGradient>${motif}</defs>
+<rect width="400" height="300" fill="url(#${id}c)"/>${etoiles}${rayons}
+<circle cx="200" cy="124" r="96" fill="${c.astre}" opacity="${c.cle === 'or' ? 0.95 : 0.8}"/>
+<path d="M0 238Q100 214 200 232T400 228V300H0z" fill="${c.sol[1]}" opacity=".55"/>
+<path d="M0 ${sol}H400V300H0z" fill="url(#${id}s)"/>${dunes}
+<path d="${corps}" fill="${c.mur}"${trait}/>${motif ? `<path d="${corps}" fill="url(#${id}m)"/>` : ''}
+<path d="${ombres}" fill="${c.ombre}" opacity=".55"/>
+${c.dome ? `<path d="M168 80A32 32 0 0 1 232 80z" fill="${c.mur}"${trait}/><path d="M200 48A32 32 0 0 1 232 80H200z" fill="${c.ombre}" opacity=".55"/><path d="M200 48V36" stroke="${c.detail}" stroke-width="2"/><circle cx="200" cy="33" r="3.2" fill="${c.detail}"/>` : ''}
+<path d="${haut}" fill="${c.mur}"${trait}/>
+<path d="${corniches}" fill="${c.detail}" opacity=".45"/>
+${frise ? `<path d="${frise}" fill="${c.detail}" opacity=".75"/>` : ''}
+<path d="${fenetres}" fill="${c.detail}" opacity=".85"/>
+<path d="M172 ${sol}V188H228V${sol}" fill="none" stroke="${c.detail}" stroke-width="2.4" opacity=".7"/>
+<path d="${arc(200, sol, 38, 30)}" fill="${c.detail}"/>
+<path d="M0 ${sol}H400" stroke="${c.detail}" stroke-width="1" opacity=".25"/>
 </svg>`;
 }
