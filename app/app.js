@@ -291,7 +291,9 @@ function barreHaut(frac, compteur) {
   const pct = Math.round(100 * Math.min(1, Math.max(0, frac)));
   return h('div', { class: 'haut' },
     h('a', { class: 'fermer', href: '#/', 'aria-label': 'Quitter', onclick: (e) => {
-      if (location.hash.startsWith('#/seance') && !confirm('Quitter la séance ? Votre avancée dans cette séance ne sera pas gardée.')) e.preventDefault();
+      // Là où confirm() est bloqué (page d'essai dans Claude), il répond « non » aussitôt : on laisse alors quitter.
+      const t = Date.now();
+      if (location.hash.startsWith('#/seance') && !confirm('Quitter la séance ? Votre avancée dans cette séance ne sera pas gardée.') && Date.now() - t > 50) e.preventDefault();
     } }, '✕'),
     h('div', { class: 'progression', role: 'progressbar', 'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-valuenow': pct }, h('span', { style: `width:${pct}%` })),
     compteur ? h('span', { class: 'compteur' }, compteur) : null);
