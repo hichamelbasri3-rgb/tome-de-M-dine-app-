@@ -178,8 +178,15 @@ function translitMot(mot) {
   if (s[0]?.c === 'ʾ') s.shift(); // hamza initiale : non notée, comme d'usage
   return s.map((x) => x.c ?? x.v).join('');
 }
+// Nom de Dieu : écrit sans alif suscrit, il se lit avec un ā long (allāhi, lillāhi, wallāhu, billāhi).
+const ALLAH = /^(?:([\u0648\u0641\u0628\u0643])([\u064E\u0650]))?\u0627\u0644\u0644[\u0651\u064E\u0670]*\u0647([\u064B-\u0652\u0645؟،.!]*)$/;
+const LILLAH = /^\u0644\u0650\u0644[\u0651\u064E\u0670]*\u0647([\u064B-\u0652\u0645؟،.!]*)$/;
+const finDe = (reste) => translitMot('\u0647' + reste).slice(1); // voyelle finale, « -umma », ponctuation
 export function translitterer(texte) {
   return texte.split(/\s+/).filter(Boolean).map((m) => {
+    const nom = ALLAH.exec(m), li = LILLAH.exec(m);
+    if (nom) return (nom[1] ? CONSONNES[nom[1]] + VOYELLES[nom[2]] + 'llāh' : 'allāh') + finDe(nom[3]);
+    if (li) return 'lillāh' + finDe(li[1]);
     // Lettre solaire (chadda juste après l'article) : le lām s'assimile, ash-shamsu
     const solaire = /^ال([\u0621-\u064A])([\u064B-\u0650]?)\u0651/.exec(m);
     if (solaire) return 'a' + translitMot(solaire[1]) + '-' + translitMot(solaire[1] + solaire[2] + m.slice(solaire[0].length));

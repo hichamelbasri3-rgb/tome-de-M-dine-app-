@@ -72,7 +72,7 @@
 
 /* ---------- Base ---------- */
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
-html { -webkit-text-size-adjust: 100%; background: var(--fond); }
+html { -webkit-text-size-adjust: 100%; background: var(--fond); touch-action: manipulation; } /* pas de zoom par double-tap quand on touche vite deux boutons */
 body {
   margin: 0; min-height: 100vh; min-height: 100dvh; color: var(--encre); background: var(--fond);
   font: 17px/1.55 var(--sans); font-stretch: 100%; letter-spacing: -.005em;
@@ -410,21 +410,22 @@ textarea { width: 100%; font-size: calc(24px * var(--ar)); padding: 12px 14px; b
 /* ---------- Formulaires et réglages ---------- */
 input, select { font: inherit; color: var(--encre); }
 input[type="search"], input[type="text"] { width: 100%; padding: 14px 18px; border-radius: 999px; border: none; background: var(--surface); box-shadow: inset 0 0 0 1px var(--trait-fort); }
-input[type="date"], select { border: none; background: none; color: var(--encre-2); text-align: end; padding: 6px 0; min-height: 44px; }
+input[type="date"], select { border: none; background: none; color: var(--encre-2); text-align: end; padding: 6px 0; min-height: 44px; min-width: 44px; }
 label { display: block; margin: 12px 0 6px; color: var(--encre-2); font-size: 14px; }
 .reglage { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 12px 2px; min-height: 56px; border-bottom: 1px solid var(--trait); }
 h2 + .reglage, h2 + .bloc + .reglage { border-top: 1px solid var(--trait); }
 .reglage label { margin: 0; color: var(--encre); font-size: 16.5px; }
 .reglage label small { display: block; color: var(--encre-3); font-size: 13.5px; margin-top: 2px; }
 .reglage button { min-height: 44px; padding: 8px 16px; }
-.reglage input[type="text"] { width: auto; max-width: 55%; text-align: end; background: none; box-shadow: none; padding: 6px 0; color: var(--encre-2); }
+.reglage input[type="text"] { min-height: 44px; width: auto; max-width: 55%; text-align: end; background: none; box-shadow: none; padding: 6px 0; color: var(--encre-2); }
 .reglage.colonne { flex-direction: column; align-items: stretch; gap: 10px; }
 input[type="checkbox"] { appearance: none; -webkit-appearance: none; width: 52px; height: 32px; border-radius: 16px; background: var(--creux); box-shadow: inset 0 0 0 1px var(--trait-fort); position: relative; cursor: pointer; flex: none; transition: background-color .3s var(--doux-ease); }
 input[type="checkbox"]::after { content: ""; position: absolute; top: 3px; left: 3px; width: 26px; height: 26px; border-radius: 50%; background: #fff; box-shadow: 0 1px 4px rgba(0, 0, 0, .25); transition: transform .35s var(--rebond); }
 input[type="checkbox"]:checked { background: var(--lapis); box-shadow: none; }
 input[type="checkbox"]:checked::after { transform: translateX(20px); }
-.segments { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; padding: 4px; border-radius: 999px; background: var(--creux); }
-.segments button { min-height: 44px; padding: 6px 8px; font-size: 14.5px; box-shadow: none; }
+.segments { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 4px; padding: 4px; border-radius: 999px; background: var(--creux); }
+.segments button { min-height: 44px; padding: 6px 8px; font-size: 14.5px; box-shadow: none; min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 360px) { .segments button { padding: 6px 3px; font-size: 13px; } }
 .segments button[aria-pressed="true"] { background: var(--encre); color: var(--sur-encre); }
 .apercu-ar .ar { transition: font-size .3s var(--doux-ease); }
 .aide-voix ul { margin: 6px 0; }

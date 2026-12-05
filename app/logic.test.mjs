@@ -4,6 +4,7 @@ import * as L from './logic.js';
 
 test('translittération des mots de la leçon pilote', () => {
   const cas = {
+    'اللَّهِ': 'allāhi', 'لِلَّهِ.': 'lillāhi.', 'وَاللَّهُ': 'wallāhu', 'بِاللَّهِ': 'billāhi', 'وَرَحْمَةُ اللَّهِ': 'waraḥmatu allāhi', 'اللَّهُمَّ': 'allāhumma',
     'كِتابٌ': 'kitābun', 'قَلَمٌ': 'qalamun', 'بَيْتٌ': 'baytun', 'كُرْسِيٌّ': 'kursiyyun',
     'مُدَرِّسٌ': 'mudarrisun', 'هَٰذَا': 'hādhā', 'مَنْ': 'man', 'نَعَمْ': 'naʿam', 'لَا': 'lā',
     'أَهَٰذَا': 'ahādhā', 'وَهَٰذَا': 'wahādhā', 'قِطٌّ': 'qiṭṭun', 'طالِبٌ': 'ṭālibun',

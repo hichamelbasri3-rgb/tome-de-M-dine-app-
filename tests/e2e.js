@@ -131,11 +131,12 @@ async function faireSeance(p, id, fauteQuiz = -1) {
   await p.screenshot({ path: SH + id + '-bilan.png', fullPage: true });
   return await p.locator('main').innerText();
 }
-let imageDe = null;
+let imageDe = null, page = null;
 (async () => {
   ({ imageDe } = await import(require('path').join(__dirname, '..', 'app', 'icones.js')));
   const b = await chromium.launch();
-  const p = await b.newPage({ viewport: { width: 390, height: 844 } });
+  // TELEPHONE="iPhone SE" (ou un autre nom de playwright.devices) : même essai avec écran, doigt et navigateur de téléphone
+  const p = page = await b.newPage(process.env.TELEPHONE ? require('playwright').devices[process.env.TELEPHONE] : { viewport: { width: 390, height: 844 } });
   p.on('console', (m) => { if (m.type() === 'error') erreurs.push(m.text()); });
   p.on('pageerror', (e) => erreurs.push(String(e)));
   // premier lancement : présentation, puis profil (un pseudo vide est refusé)
@@ -234,4 +235,4 @@ let imageDe = null;
   console.log('SW actif:', sw, '| hors ligne, titre:', await p.locator('main h1').first().innerText());
   console.log('ERREURS CONSOLE:', erreurs.length ? erreurs : 'aucune');
   await b.close();
-})().catch((e) => { console.error('ECHEC', e); console.log('ERREURS CONSOLE:', erreurs); process.exit(1); });
+})().catch(async (e) => { console.error('ECHEC', e); await page?.screenshot({ path: SH + 'ECHEC.png', fullPage: true }).catch(() => {}); console.log('ERREURS CONSOLE:', erreurs); process.exit(1); });
