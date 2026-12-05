@@ -36,7 +36,7 @@ test('quatre notes : À revoir, Difficile, Bien, Facile', () => {
   const c1 = { box: 1, due: '2026-12-07', ok: 0, ko: 0 };
   assert.equal(L.reviser(c1, 3, '2026-12-07').box, 2); // Facile depuis la boîte 1 : +1 seulement
   const c5 = { box: 5, due: '2026-12-07', ok: 4, ko: 0 };
-  assert.equal(L.reviser(c5, 3, '2026-12-07').box, L.ACQUIS); assert.equal(L.reviser(c5, 3, '2026-12-07').due, null);
+  assert.equal(L.reviser(c5, 3, '2026-12-07').box, 6); assert.equal(L.reviser(c5, 3, '2026-12-07').due, '2027-03-07'); // pas de saut de la boîte 6
   const c6 = { box: 6, due: '2026-12-07', ok: 5, ko: 0 };
   assert.equal(L.reviser(c6, 2, '2026-12-07').box, L.ACQUIS); assert.equal(L.reviser(c6, 0, '2026-12-07').box, 1);
   assert.deepEqual([0, 1, 2, 3].map((n) => L.delaiApres(c3, n)), [1, 7, 14, 30]);
@@ -87,7 +87,8 @@ test('série de jours : jours choisis, repos neutres, rattrapage dans la semaine
   const sem = ['2026-12-07', '2026-12-08', '2026-12-09', '2026-12-10', '2026-12-11', '2026-12-14'];
   assert.equal(L.serie(sem, '2026-12-14', LV), 6); // le week-end (repos) ne casse rien
   assert.equal(L.serie(sem, '2026-12-15', LV), 6); // aujourd'hui pas encore étudié : rien de cassé
-  assert.equal(L.serie(sem, '2026-12-16', LV), 0); // mardi 15 manqué
+  assert.equal(L.serie(sem, '2026-12-16', LV), 6); // mardi 15 manqué, mais le week-end peut encore le rattraper
+  assert.equal(L.serie(sem, '2026-12-21', LV), 0); // semaine finie sans rattrapage : la série repart
   // mercredi 9 manqué, rattrapé le samedi 12 : la série tient
   assert.equal(L.serie(['2026-12-07', '2026-12-08', '2026-12-10', '2026-12-11', '2026-12-12', '2026-12-14'], '2026-12-14', LV), 6);
   assert.equal(L.serie(['2026-12-01', '2026-12-07'], '2026-12-07', [0, 1, 2, 3, 4, 5, 6]), 1); // 7 j/sem : un trou casse

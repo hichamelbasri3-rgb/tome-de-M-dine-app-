@@ -12,7 +12,7 @@
     {
       "ar": "ج",
       "cat": "lettre",
-      "fr": "jīm : le son dj de « djinn » (un point dessous)"
+      "fr": "jīm : le son dj de « djinn » (un point à l'intérieur)"
     },
     {
       "ar": "ح",
@@ -33,7 +33,7 @@
     {
       "t": "formes",
       "nom": "jīm",
-      "fr": "son dj ; un point dessous",
+      "fr": "son dj ; un point à l'intérieur",
       "formes": [
         "ج",
         "جـ",
@@ -117,7 +117,7 @@
       "consigne": "Choisissez la bonne lettre.",
       "items": [
         {
-          "consigne": "Quelle lettre a un point dessous ?",
+          "consigne": "Quelle lettre a un point à l'intérieur de sa courbe ?",
           "choix": [
             "ج",
             "ح",
@@ -374,7 +374,7 @@
   "questions": [
     {
       "q": "Comment distinguer ج ح خ ?",
-      "r": "Même corps, points différents : un point dessous pour ج, aucun point pour ح, un point dessus pour خ."
+      "r": "Même corps, points différents : un point à l'intérieur pour ج, aucun point pour ح, un point dessus pour خ."
     },
     {
       "q": "Quelle différence entre ح et un h français ?",

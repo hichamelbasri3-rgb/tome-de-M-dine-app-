@@ -11,7 +11,8 @@ const NOMS_JOURS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi
 // Complète un état chargé ou importé (anciennes sauvegardes : ajoute les jours d'étude, sans rien perdre).
 function completer(e) {
   const r = { ...DEFAUTS, ...e.reglages };
-  if (!Array.isArray(r.jours) || !r.jours.length) r.jours = L.joursParDefaut(r.joursParSemaine);
+  if (Array.isArray(r.jours)) r.jours = [...new Set(r.jours.filter((j) => Number.isInteger(j) && j >= 0 && j <= 6))];
+  if (!Array.isArray(r.jours) || !r.jours.length) r.jours = L.joursParDefaut(Number(r.joursParSemaine) || 5);
   r.joursParSemaine = r.jours.length;
   return { ...etatVide(), ...e, reglages: r };
 }
@@ -217,7 +218,8 @@ function blocCarte(b) {
 // fait baisser le compteur d'erreurs : à 0, le mot sort des points faibles.
 function noterCarte(motAr, note) {
   const c = etat.cartes[motAr];
-  if (c) etat.cartes[motAr] = L.reviser(c, note, L.aujourdhui());
+  // Carte pas encore due (révision R, Mes erreurs) : une réponse juste ne la fait pas monter ; une erreur compte.
+  if (c && (!note || !c.due || c.due <= L.aujourdhui())) etat.cartes[motAr] = L.reviser(c, note, L.aujourdhui());
   if (!note) etat.erreurs[motAr] = (etat.erreurs[motAr] || 0) + 1;
   else if (etat.erreurs[motAr] && --etat.erreurs[motAr] <= 0) delete etat.erreurs[motAr];
 }
@@ -253,7 +255,7 @@ function revision(liste, fin, { libre = false, entete = (i, n) => barreHaut(i / 
       'ar-fr': m.cat === 'lettre' ? 'Quelle est cette lettre ? Quel son fait-elle ?' : 'Que veut dire ce mot ?',
       'fr-ar': m.cat === 'lettre' ? 'Écrivez la lettre qui fait ce son.' : 'Écrivez-le en arabe : touchez les lettres dans l’ordre.',
       'fr-ar-oral': 'Dites-le en arabe, à voix haute, puis vérifiez.',
-      ecoute: 'Écoutez : que veut dire ce mot ?',
+      ecoute: m.cat === 'lettre' ? 'Écoutez : quelle est cette lettre ?' : 'Écoutez : que veut dire ce mot ?',
       phrase: 'Quel mot manque dans la phrase ?',
     };
     const p = sens === 'phrase' ? melanger(phrasesDe(motAr))[0] : null;
@@ -452,15 +454,23 @@ function dialogue(texte, oui, non = 'Annuler') {
 }
 const QUITTER = 'Quitter la séance ? Votre avancée dans cette séance ne sera pas gardée.';
 // Geste « retour » du téléphone pendant une séance : une entrée d'historique en plus le retient et demande confirmation.
-let gardeSeance = false;
+let gardeSeance = false, seanceFinie = false, adresseGarde = ''; // seanceFinie : bilan affiché, tout est déjà enregistré
 function protegerSeance() {
-  if (!gardeSeance) { history.pushState({ garde: true }, '', location.href); gardeSeance = true; }
+  if (!gardeSeance) { history.pushState({ garde: true }, '', location.href); gardeSeance = true; adresseGarde = location.href; }
+}
+// Quitter ou Terminer : on retire la garde puis on remplace la séance par l'Accueil (le retour ne la relance pas).
+function sortirDeSeance() {
+  if (!gardeSeance) return location.replace('#/');
+  gardeSeance = false;
+  window.addEventListener('popstate', () => location.replace('#/'), { once: true });
+  history.back();
 }
 window.addEventListener('popstate', async () => {
   if (!gardeSeance) return;
   gardeSeance = false;
-  if (!location.hash.startsWith('#/seance')) return;
-  if (await dialogue(QUITTER, 'Quitter')) location.hash = '#/';
+  // Un lien vers une autre page (ex. « Continuer quand même ») déclenche aussi popstate : l'adresse change alors.
+  if (location.href !== adresseGarde || !location.hash.startsWith('#/seance')) return;
+  if (seanceFinie || await dialogue(QUITTER, 'Quitter')) location.replace('#/');
   else protegerSeance();
 });
 function barreHaut(frac, compteur) {
@@ -469,7 +479,7 @@ function barreHaut(frac, compteur) {
     h('a', { class: 'fermer', href: '#/', 'aria-label': 'Quitter', onclick: async (e) => {
       if (!location.hash.startsWith('#/seance')) return;
       e.preventDefault();
-      if (await dialogue(QUITTER, 'Quitter')) location.hash = '#/';
+      if (await dialogue(QUITTER, 'Quitter')) sortirDeSeance();
     } }, '✕'),
     h('div', { class: 'progression', role: 'progressbar', 'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-valuenow': pct }, h('span', { style: `width:${pct}%` })),
     compteur ? h('span', { class: 'compteur' }, compteur) : null);
@@ -508,6 +518,7 @@ async function composerRevision(s) {
 async function lancerSeance(id) {
   let s = await (await fetch(`content/fr/seances/${id}.json`)).json();
   if (s.type === 'revision') s = await composerRevision(s);
+  if (location.hash !== `#/seance/${id}`) return; // on a changé de page pendant le chargement
   protegerSeance();
   // Rappel : 20 cartes par tranche de 30 min (au moins 10) ; le reste se fait dans l'onglet Cartes.
   // Séance de révision : les cartes faibles (boîtes 1-2, erreurs) des séances révisées, 20 au plus.
@@ -598,7 +609,7 @@ async function lancerSeance(id) {
       ...s.sources.map((x) => h('div', { class: 'bloc' }, h('div', { class: 'surtitre' }, `Séance ${x.n} · ${NOMS_TYPES[x.type]}`), h('strong', {}, x.titre_fr),
         x.retenir ? h('ul', {}, x.retenir.map((r) => h('li', {}, ...mixte(r)))) : null,
         h('p', { class: 'petit' }, h('a', { href: `#/seance/${x.id}` }, 'Refaire cette séance')))),
-      h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: s.exercices.length ? entrainer : retenir }, s.exercices.length ? 'Passer aux exercices' : 'Commencer le test')));
+      h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: s.exercices.length ? entrainer : verifier }, s.exercices.length ? 'Passer aux exercices' : 'Commencer le test')));
   };
   // 4. S'entraîner : du plus facile (reconnaître) au plus difficile (produire), avec des notions anciennes mêlées
   const entrainer = () => {
@@ -641,6 +652,7 @@ async function lancerSeance(id) {
       if (w?.essentiel && !etat.cartes[m.ar] && !etat.enAttente.includes(m.ar)) etat.enAttente.push(m.ar);
     }
     const nouveaux = introduireNouveaux();
+    seanceFinie = true;
     // Les cartes de règles entrent tout de suite (peu nombreuses), sans plafond.
     let nbRegles = 0;
     for (const rg of regles.values()) if (rg.seance === s.id && !etat.cartes[rg.id]) { etat.cartes[rg.id] = L.nouvelleCarte(date); nbRegles++; }
@@ -654,7 +666,7 @@ async function lancerSeance(id) {
         etat.tests[s.id].aRefaire.length ? h('p', { class: 'petit' }, 'À revoir : ', ...etat.tests[s.id].aRefaire.flatMap((k, i) => {
           const x = index.seances.find((y) => y.id === k); return [i ? ', ' : '', h('a', { href: `#/seance/${k}` }, `séance ${x?.n ?? k}`)];
         })) : h('p', { class: 'petit' }, 'Aucune erreur : bravo.'),
-        valide ? h('p', {}, '🏰 Test réussi : votre château est bâti.') : null) : null,
+        h('p', {}, valide ? 'Test réussi.' : 'Les séances ci-dessus sont à revoir ; le test peut se refaire quand vous voulez.')) : null,
       s.objectif && valide ? h('div', { class: 'bloc objectif' }, h('div', { class: 'surtitre' }, 'Vous savez maintenant'),
         h('ul', { class: 'coches' }, s.objectif.map((o) => h('li', {}, ...mixte(o))))) : null,
       s.type === 'revision' && !nouveaux ? null : h('p', {}, nouveaux ? `${nouveaux} nouvelle${nouveaux > 1 ? 's' : ''} carte${nouveaux > 1 ? 's' : ''} de mots ajoutée${nouveaux > 1 ? 's' : ''} à vos révisions.` : 'Aucune nouvelle carte de mot aujourd\'hui (plafond du jour atteint).'),
@@ -669,7 +681,7 @@ async function lancerSeance(id) {
     const date = L.planifier(1, R().jours, L.ajouterJours(L.aujourdhui(), 1), 30)[0]?.date;
     return [h('div', { class: 'bloc fin-du-jour centre' }, h('strong', {}, "C'est tout pour aujourd'hui."),
       suivante && date ? h('p', {}, `Prochaine séance conseillée : ${fmtJour(date)}, selon votre rythme.`) : null),
-    h('div', { class: 'actions' }, h('a', { class: 'bouton principal large', href: '#/' }, 'Terminer')),
+    h('div', { class: 'actions' }, h('a', { class: 'bouton principal large', href: '#/', onclick: (e) => { e.preventDefault(); sortirDeSeance(); } }, 'Terminer')),
     suivante ? h('p', { class: 'centre' }, h('a', { class: 'doux petit', href: `#/seance/${suivante.id}` }, 'Continuer quand même avec la séance suivante')) : null];
   };
   document.body.dataset.theme = s.type; // grammaire : style « fiche de cours » ; lecture et expression : vert
@@ -701,9 +713,13 @@ function choixJours(valeur, changer) {
   });
   return h('div', { class: 'jours', role: 'group', 'aria-label': "Jours d'étude" }, boutons);
 }
-const depuisAujourdhui = () => (L.aujourdhui() > R().depart ? L.aujourdhui() : R().depart);
+// Une séance déjà faite aujourd'hui : la suite du calendrier commence demain.
+function depuisAujourdhui() {
+  const auj = L.aujourdhui(), debut = Object.values(etat.seances).some((x) => x.date === auj) ? L.ajouterJours(auj, 1) : auj;
+  return debut > R().depart ? debut : R().depart;
+}
 // Séances pas encore faites, dans l'ordre du programme, réparties sur les jours d'étude choisis.
-// Les numéros du programme (1 à 270) servent de repère : une séance pas encore construite est « à venir ».
+// Les numéros du programme (1 à index.total) servent de repère : une séance pas encore construite est « à venir ».
 function calendrier() {
   const parN = new Map(index.seances.map((x) => [x.n, x]));
   const restantes = [];
@@ -883,11 +899,12 @@ function ecranSemaine(param) {
   const faitesLe = new Map();
   for (const x of index.seances) { const d = etat.seances[x.id]?.date; if (d) faitesLe.set(d, [...(faitesLe.get(d) || []), x]); }
   const etude = new Set(etat.jours);
-  const statut = (d) => (etude.has(d) ? 'fait' : !R().jours.includes(L.jourSemaine(d)) ? 'repos' : d < auj ? 'manque' : 'prevu');
+  const debut = [R().depart, etat.profil.cree].filter(Boolean).sort().at(-1); // avant le départ : rien n'est « manqué »
+  const statut = (d) => (etude.has(d) ? 'fait' : !R().jours.includes(L.jourSemaine(d)) || d < debut ? 'repos' : d < auj ? 'manque' : 'prevu');
   const LIB = { fait: 'étudié ✓', repos: 'repos', manque: 'pas étudié (décalé)', prevu: 'prévu' };
   const detail = h('div', { class: 'detail-jour', 'aria-live': 'polite' });
   const montrer = (d) => {
-    const faites = faitesLe.get(d) || [], prevues = d >= auj ? prevuLe.get(d) || [] : [];
+    const faites = d <= auj ? faitesLe.get(d) || [] : [], prevues = d >= auj ? prevuLe.get(d) || [] : [];
     const ligne = (x, fait) => h('li', {}, x.id ? h('a', { href: `#/seance/${x.id}` }, `${fait ? '✓ ' : ''}Séance ${x.n} · ${x.titre_fr}`) : `Séance ${x.n} · ${x.titre_fr}`,
       x.id ? h('span', { class: 'petit doux' }, ` · ${NOMS_TYPES[x.type]}`) : null);
     detail.replaceChildren(h('h3', {}, fmtJour(d)), h('p', { class: 'petit doux' }, LIB[statut(d)] + (etude.has(d) && !faites.length ? ' (cartes)' : '')),
@@ -896,7 +913,7 @@ function ecranSemaine(param) {
   };
   const l = L.lundi(auj);
   const semaine = h('ol', { class: 'semaine' }, [0, 1, 2, 3, 4, 5, 6].map((k) => {
-    const d = L.ajouterJours(l, k), st = statut(d), seances = d >= auj ? prevuLe.get(d) || [] : faitesLe.get(d) || [];
+    const d = L.ajouterJours(l, k), st = statut(d), seances = [...(d <= auj ? faitesLe.get(d) || [] : []), ...(d >= auj ? prevuLe.get(d) || [] : [])];
     return h('li', {}, h('button', { type: 'button', class: `jour-semaine ${st} ${d === auj ? 'aujourdhui' : ''}`, 'aria-label': `${fmtJour(d)} : ${LIB[st]}`, onclick: () => montrer(d) },
       h('span', { class: 'jour-nom' }, NOMS_JOURS[L.jourSemaine(d)].slice(0, 3)), h('span', { class: 'jour-rond' }, st === 'fait' ? '✓' : String(Number(d.slice(8)))),
       h('span', { class: 'jour-seance' }, seances.length ? seances.map((x) => x.n).join(', ') : '')));
@@ -920,7 +937,7 @@ function ecranSemaine(param) {
       h('div', { class: 'chiffre' }, h('strong', {}, `${js.faits} / ${js.prevus}`), "jours d'étude cette semaine"),
       h('div', { class: 'chiffre' }, h('strong', {}, pluriel(serie, 'jour')), `de suite · meilleure série : ${pluriel(Math.max(serie, etat.meilleureSerie || 0), 'jour')}`)),
     prochaine ? h('div', { class: 'actions' }, aujourdhuiPrevu || etude.has(auj)
-      ? h('a', { class: 'bouton principal large', href: `#/seance/${prochaine.id}` }, `Séance du jour : n° ${prochaine.n} →`)
+      ? h('a', { class: 'bouton principal large', href: `#/seance/${prochaine.id}` }, `${(faitesLe.get(auj) || []).length ? 'Séance suivante' : 'Séance du jour'} : n° ${prochaine.n} →`)
       : h('a', { class: 'bouton large', href: '#/cartes' }, 'Jour de repos : quelques cartes ?')) : null,
     detail,
     h('h2', {}, 'Calendrier'),
@@ -1045,7 +1062,7 @@ function ecranErreurs() {
 function statistiques(cartes) {
   const auj = L.aujourdhui(), etude = new Set(etat.jours);
   const debut = L.ajouterJours(L.lundi(auj), -77); // 12 semaines, du lundi
-  const grille = h('div', { class: 'grille-jours', 'aria-label': `${etat.jours.filter((d) => d >= debut).length} jours d'étude sur les 12 dernières semaines` },
+  const grille = h('div', { class: 'grille-jours', role: 'img', 'aria-label': `${etat.jours.filter((d) => d >= debut).length} jours d'étude sur les 12 dernières semaines` },
     // 12 colonnes (semaines) × 7 lignes (lundi → dimanche)
     Array.from({ length: 84 }, (_, k) => { const d = L.ajouterJours(debut, (k % 12) * 7 + Math.floor(k / 12)); return h('span', { class: `case-jour ${etude.has(d) ? 'oui' : ''} ${d > auj ? 'futur' : ''}`, title: fmtDate(d) }); }));
   const boites = [1, 2, 3, 4, 5, 6, L.ACQUIS].map((b) => cartes.filter((c) => c.box === b).length);
@@ -1189,7 +1206,7 @@ function router() {
   const onglet = page === 'alphabet' ? 'lexique' : page === 'semaine' ? '' : page === 'erreurs' ? 'progres' : page || '';
   document.querySelectorAll('.menu a').forEach((a) => { if (a.dataset.route === onglet) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   document.body.classList.toggle('en-seance', page === 'seance' || !etat.profil);
-  gardeSeance = false; // la séance qui s'ouvre posera sa propre garde
+  gardeSeance = false; seanceFinie = false; // la séance qui s'ouvre posera sa propre garde
   if (page !== 'seance') delete document.body.dataset.theme;
   document.body.dataset.chateau = CHATEAUX[chateauActuel()].cle;
   if (!etat.profil) return ecranBienvenue();

@@ -29,7 +29,8 @@ export function boiteApres(carte, note) {
   if (note === true) note = 2;
   if (!note) return 1;
   const pas = note === 1 ? 0 : note === 3 && carte.box > 1 ? 2 : 1;
-  return Math.min(ACQUIS, carte.box + pas);
+  // Paramètres validés : on n'est « acquis » qu'après la boîte 6 (Facile ne fait pas sauter la révision à 90 jours).
+  return Math.min(carte.box < 6 ? 6 : ACQUIS, carte.box + pas);
 }
 // Délai en jours avant la prochaine révision (null = acquis, plus de révision).
 export function delaiApres(carte, note) {
@@ -101,7 +102,8 @@ export function dateFin(restantes, minParJour, jours, depuis) {
 }
 // Série : nombre de jours d'étude d'affilée, en comptant seulement les jours choisis.
 // Les jours de repos ne la cassent pas. Un jour choisi manqué est pardonné si l'on a étudié
-// un jour de repos de la même semaine (rattrapage). Aujourd'hui, pas encore étudié, ne la casse pas.
+// un jour de repos de la même semaine (rattrapage) ; dans la semaine en cours, les jours de repos
+// encore à venir (aujourd'hui compris) comptent comme rattrapages possibles. Aujourd'hui ne la casse pas.
 export function serie(etudies, date, jours) {
   const fait = new Set(etudies);
   if (!fait.size || !jours.length) return 0;
@@ -113,9 +115,9 @@ export function serie(etudies, date, jours) {
       let r = 0;
       for (let k = 0; k < 7; k++) {
         const x = ajouterJours(l, k);
-        if (x > date) break;
+        if (x > date) { if (!jours.includes(jourSemaine(x))) r++; continue; } // semaine en cours : repos à venir
         const prevu = jours.includes(jourSemaine(x));
-        if (!prevu && fait.has(x)) r++;
+        if (!prevu && (fait.has(x) || (x === date && l === lundi(date)))) r++;
         if (prevu && !fait.has(x) && x < date) r--;
       }
       bilanSemaine.set(l, r);

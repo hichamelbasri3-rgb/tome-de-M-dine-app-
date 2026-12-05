@@ -75,9 +75,13 @@ async function faireRevision(p, id) {
   if (vide) return 'vide';
   await p.screenshot({ path: SH + id + '-synthese.png', fullPage: true });
   const ex = p.getByRole('button', { name: 'Passer aux exercices' });
-  if (await ex.count()) { await ex.click(); while (!(await p.getByRole('button', { name: 'Commencer le quiz' }).count())) await repondreAuHasard(p); }
-  else await p.getByRole('button', { name: 'Commencer le test' }).click();
-  await p.getByRole('button', { name: 'Commencer le quiz' }).click();
+  if (await ex.count()) {
+    await ex.click(); while (!(await p.getByRole('button', { name: 'Commencer le quiz' }).count())) await repondreAuHasard(p);
+    await p.getByRole('button', { name: 'Commencer le quiz' }).click();
+  } else {
+    await p.getByRole('button', { name: 'Commencer le test' }).click(); await p.waitForTimeout(150);
+    if (await p.getByRole('button', { name: 'Commencer le quiz' }).count()) throw new Error('écran de pause inutile avant le test');
+  }
   while (!(await p.getByText('Bilan de la séance').count())) await repondreAuHasard(p);
   await p.screenshot({ path: SH + id + '-bilan.png', fullPage: true });
   return await p.locator('main').innerText();
@@ -153,6 +157,16 @@ async function faireSeance(p, id, fauteQuiz = -1) {
       await p.reload();
     }
     const bilan = await faireSeance(p, se.id, k > 0 ? 2 : -1);
+    if (k === 0) { // historique : « Continuer quand même » ouvre la suivante ; retour = fenêtre ; Quitter puis retour ne relance pas la séance
+      await p.getByText('Continuer quand même').click(); await p.waitForTimeout(400);
+      if (!p.url().endsWith('#/seance/' + index.seances[1].id) || await p.locator('dialog[open]').count()) throw new Error('« Continuer quand même » n’ouvre pas la séance suivante : ' + p.url());
+      await p.goBack(); await p.locator('dialog[open]').waitFor();
+      await p.getByRole('button', { name: 'Quitter', exact: true }).click(); await p.waitForTimeout(400);
+      if (!p.url().endsWith('#/')) throw new Error('Quitter ne ramène pas à l’accueil : ' + p.url());
+      await p.goBack(); await p.waitForTimeout(400);
+      if (await p.locator('dialog[open]').count()) throw new Error('retour depuis l’accueil : fenêtre « Quitter » inattendue');
+      console.log('historique : retour depuis l’accueil →', p.url().split('#')[1] || '/');
+    }
     const st = await p.evaluate(() => JSON.parse(localStorage.getItem('mam_v1')));
     console.log(`${se.id} (${se.type}) : ${(bilan.match(/\d+ %/) || ['?'])[0]} | cartes ${Object.keys(st.cartes).length} | en attente ${st.enAttente.length} | erreurs ${Object.keys(st.erreurs || {}).length}`);
   }
