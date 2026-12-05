@@ -302,7 +302,7 @@ function revision(liste, fin, { libre = false, entete = (i, n) => barreHaut(i / 
     if (sens === 'fr-ar') {
       const lettres = [...L.squelette(m.ar)];
       const pieges = melanger([...LETTRES_PIEGES].filter((x) => !lettres.includes(x))).slice(0, 3);
-      const reponse = h('div', { class: 'reponse', 'aria-label': 'Votre réponse' });
+      const reponse = h('div', { class: 'reponse', role: 'group', 'aria-label': 'Votre réponse' });
       const tuiles = h('div', { class: 'tuiles' }, melanger([...lettres, ...pieges]).map((x) => {
         const t = h('button', { type: 'button', class: 'ar', lang: 'ar', onclick: () => { t.disabled = true; reponse.append(h('button', { type: 'button', class: 'ar', lang: 'ar', onclick: (e) => { e.target.remove(); t.disabled = false; } }, x)); } }, x);
         return t;
@@ -405,7 +405,7 @@ function exRelier(item, fini, zone) {
 }
 function exOrdre(item, fini, zone) {
   const choisis = [];
-  const reponse = h('div', { class: 'reponse', 'aria-label': 'Votre phrase' });
+  const reponse = h('div', { class: 'reponse', role: 'group', 'aria-label': 'Votre phrase' });
   const tuiles = melanger(item.mots.map((m, i) => ({ m, i }))).map((x) =>
     h('button', { class: 'ar', lang: 'ar', onclick: (ev) => prendre(x, ev.currentTarget) }, x.m));
   const verifier = h('button', { class: 'principal large', disabled: true, onclick: valider }, 'Vérifier');
@@ -501,7 +501,7 @@ function barreHaut(frac, compteur) {
       e.preventDefault();
       if (await dialogue(QUITTER, 'Quitter')) sortirDeSeance();
     } }, icone('fermer')),
-    h('div', { class: 'progression', role: 'progressbar', 'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-valuenow': pct }, h('span', { style: `width:${pct}%` })),
+    h('div', { class: 'progression', role: 'progressbar', 'aria-label': 'Avancée de la séance', 'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-valuenow': pct }, h('span', { style: `width:${pct}%` })),
     compteur ? h('span', { class: 'compteur' }, compteur) : null);
 }
 const pluriel = (n, mot) => `${n} ${mot}${n > 1 ? 's' : ''}`;
@@ -556,7 +556,7 @@ async function lancerSeance(id) {
     const n = ETAPES.indexOf(nom);
     const deux = (x) => String(x).padStart(2, '0');
     return h('div', { class: 'tete-etape' }, barreHaut((n + part) / ETAPES.length, sousTitre),
-      h('p', { class: 'etape', 'aria-label': `Étape ${n + 1} sur ${ETAPES.length} : ${nom}` }, h('span', { class: 'etape-n' }, `${deux(n + 1)} / ${deux(ETAPES.length)}`), h('span', {}, nom)));
+      h('p', { class: 'etape' }, h('span', { class: 'sr-only' }, `Étape ${n + 1} sur ${ETAPES.length} : ${nom}`), h('span', { class: 'etape-n', 'aria-hidden': 'true' }, `${deux(n + 1)} / ${deux(ETAPES.length)}`), h('span', { 'aria-hidden': 'true' }, nom)));
   };
   const compteur = (nom) => (i, n) => etapeHaut(nom, `${i + 1} / ${n}`, i / n);
   const titreSeance = () => h('div', { class: 'titre-seance' }, h('div', { class: 'surtitre' }, `${NOMS_TYPES[s.type]} · séance ${s.n}`),
@@ -767,7 +767,6 @@ function joursSemaine() {
 const fmtDate = (d) => new Date(d + 'T12:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
 const fmtJour = (d) => new Date(d + 'T12:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
 
-const pastille = (texte, titre) => h('span', { class: 'pastille', title: titre }, texte);
 // Château (niveau) d'une séance : les révisions (R) appartiennent au château où elles tombent.
 function royaume(s) {
   if (s.module !== 'R') return s.module;
@@ -824,7 +823,7 @@ function ecranAccueil() {
     h('div', { class: 'indicateurs' },
       h('a', { href: '#/semaine', class: 'indicateur', title: "jours d'étude d'affilée (jours choisis)" }, h('strong', {}, String(serie)), h('span', {}, serie > 1 ? 'jours de suite' : 'jour de suite')),
       h('a', { href: '#/cartes', class: 'indicateur', title: 'cartes à revoir aujourd’hui' }, h('strong', {}, String(dues)), h('span', {}, dues > 1 ? 'cartes à revoir' : 'carte à revoir')),
-      h('a', { href: '#/semaine', class: 'indicateur' }, h('strong', {}, `${js.faits}/${js.prevus}`), h('span', {}, 'jours cette semaine'))),
+      h('a', { href: '#/semaine', class: 'indicateur' }, h('strong', {}, `${Math.min(js.faits, js.prevus)}/${js.prevus}`), h('span', {}, 'jours cette semaine'))),
     h('a', { class: 'lien-ligne', href: '#/semaine' }, icone('calendrier'), h('span', {}, h('strong', {}, 'Ma semaine et mon calendrier'), h('span', { class: 'petit doux' }, `Fin prévue du parcours : ${fmtDate(finPrevue())}`)), icone('droite')),
     aideIPhone(),
     rappel ? h('div', { class: 'bandeau neutre' }, 'Pensez à sauvegarder votre progression (Réglages, puis Exporter). ', h('a', { href: '#/reglages' }, 'Y aller')) : null,
@@ -1042,7 +1041,7 @@ function ecranLettre(lettres, k) {
 }
 
 function barre(fait, total) {
-  return h('div', { class: 'barre', role: 'progressbar', 'aria-valuemin': 0, 'aria-valuemax': total, 'aria-valuenow': fait }, h('span', { style: `width:${total ? (100 * fait) / total : 0}%` }));
+  return h('div', { class: 'barre', role: 'progressbar', 'aria-label': `${fait} sur ${total}`, 'aria-valuemin': 0, 'aria-valuemax': total, 'aria-valuenow': fait }, h('span', { style: `width:${total ? (100 * fait) / total : 0}%` }));
 }
 const NOMS_MODULES = { A: 'A · Alphabet et écriture', B: 'B · Tome 1', C: 'C · Tome 2', D: 'D · Tome 3', E: 'E · Tome 4', R: 'R · Révisions et tests' };
 const NOMS_TYPES = { ecriture: 'Écriture et orthographe', grammaire: 'Grammaire', lecture: 'Lecture', expression: 'Expression', revision: 'Révisions et tests' };
@@ -1147,7 +1146,7 @@ function ecranProgres() {
       return h('div', { class: 'ligne', style: 'justify-content:space-between;padding:.4rem 0' },
         h('span', { class: r ? 'fait' : '' }, r ? icone('coche') : null, `n° ${s.n} · `, ar(s.titre_ar, 'petit')),
         h('span', { class: 'ligne' }, r ? h('span', { class: 'doux petit' }, `${r.pct} %`) : null, r && r.pct < L.SEUIL_VALIDATION ? h('span', { class: 'mention' }, 'à consolider') : null,
-          h('a', { href: `#/seance/${s.id}` }, r ? 'Refaire' : 'Faire')));
+          h('a', { href: `#/seance/${s.id}`, class: 'lien-faire' }, r ? 'Refaire' : 'Faire')));
     })));
 }
 
@@ -1263,9 +1262,8 @@ function router() {
   liens.forEach((a) => { if (a.dataset.route === onglet) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   document.querySelector('.menu')?.style.setProperty('--i', Math.max(0, liens.findIndex((a) => a.dataset.route === onglet)));
   document.body.classList.toggle('en-seance', page === 'seance' || !etat.profil);
-  gardeSeance = false; seanceFinie = false; // la séance qui s'ouvre posera sa propre garde
+  gardeSeance = false; seanceFinie = false; enQuiz = false; // la séance qui s'ouvre posera sa propre garde ; un quiz quitté ne masque plus la translittération ailleurs
   if (page !== 'seance') delete document.body.dataset.theme;
-  document.body.dataset.chateau = CHATEAUX[chateauActuel()].cle;
   if (!etat.profil) return ecranBienvenue();
   if (page === 'seance' && index.seances.some((s) => s.id === param)) return lancerSeance(param);
   ({ erreurs: ecranErreurs, semaine: ecranSemaine, cartes: ecranCartes, lexique: ecranLexique, alphabet: ecranAlphabet, progres: ecranProgres, reglages: ecranReglages, credits: ecranCredits }[page] || ecranAccueil)(param);
@@ -1292,7 +1290,7 @@ async function demarrer() {
     return;
   }
   guetterVoix();
-  if ('speechSynthesis' in window) speechSynthesis.addEventListener?.('voiceschanged', chercherVoix);
+  if ('speechSynthesis' in window) speechSynthesis.addEventListener?.('voiceschanged', () => { chercherVoix(); if (location.hash === '#/reglages') router(); }); // voix arrivées en retard (iPhone) : l'écran Voix se met à jour
   window.addEventListener('hashchange', router);
   router();
   if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
