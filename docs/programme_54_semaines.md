@@ -3,6 +3,8 @@
 Recopie fidèle du document Claude « Programme annuel d'arabe — 54 semaines » (PDF de 12 pages, fourni le 2 décembre 2026, non versionné).
 Elle sert de référence pour ordonner les séances de l'application.
 
+> **5 décembre 2026 :** l'application n'enseigne que l'arabe. Les séances de fiqh, hadith, prophètes et tawhid ci-dessous ne sont pas construites (270 séances de langue, voir CLAUDE.md).
+
 ## Version 2 : plan modulaire (c'est elle qui fait foi)
 
 - Le programme est une **suite ordonnée d'environ 395 séances de 30 min**, rangées en modules.

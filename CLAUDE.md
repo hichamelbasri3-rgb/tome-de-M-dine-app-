@@ -17,7 +17,8 @@
 - Ne jamais recopier les textes suivants :
   - Coran, hadith, du'a, poésie ;
   - phrases d'exemple ou textes de lecture des livres.
-- Pour les versets, on ne garde que les références imprimées.
+- Pour les versets, on ne garde que les références imprimées, et seulement dans le relevé (`inventaire/`).
+- **Aucune référence de verset dans l'application** (décision du 5 décembre 2026) : ni sourate ni numéro dans les séances. `scripts/build_contenu.py` refuse les mots « verset », « sourate », آية et سورة (séances et `alphabet.json`). A-013 garde son renvoi au mushaf pour la Fātiḥa, sans texte ni numéro.
 - Les PDF sources ne vont jamais dans un dépôt public.
 
 ## Décisions déjà prises
@@ -33,18 +34,19 @@
 - Ordre d'affichage : arabe d'abord par défaut (puis translittération, puis traduction), inversable dans les réglages.
 - Langues : français seul pour l'interface et les traductions (d'autres langues possibles plus tard, sans tout refaire).
 - Rythme choisi par l'utilisateur ; l'application calcule le calendrier. Un jour manqué décale la suite, rien n'est perdu.
-- Plan modulaire en 395 séances de 30 min :
+- **Décision du 5 décembre 2026 : l'application n'enseigne que l'arabe** (grammaire, vocabulaire, lecture, expression, écriture, écoute). Les cours de religion (fiqh, hadith, prophètes, tawhid) n'y entrent pas, même en option. Si un cours de langue touche à la religion, on n'en garde que l'aspect linguistique (mots, tournures, règles).
+- Plan modulaire, **langue seule : 270 séances de 30 min** (le programme d'origine en comptait 395 avec les cours de religion, retirés) :
 
   | Module | Séances |
   |---|---|
   | A | 15 |
   | B | 55 |
-  | C | 135 |
-  | D | 130 |
+  | C | 80 |
+  | D | 60 |
   | E | 40 |
   | R | 20 |
 
-  Le détail, semaine par semaine, est recopié dans `docs/programme_54_semaines.md` (source : document Claude « Programme annuel d'arabe — 54 semaines »).
+  Le détail, semaine par semaine, est recopié dans `docs/programme_54_semaines.md` (source : document Claude « Programme annuel d'arabe — 54 semaines ») ; ses séances de fiqh, hadith, prophètes et tawhid sont hors de l'application. Les fiches de ces cours restent dans `inventaire/` comme relevé, sans usage dans l'appli. La piste facultative « Écoute » (audio du Tome 2, 10 séances) reste possible.
 - Paramètres de l'application : `docs/proposition_parametres.md`, **validés par l'utilisateur le 2 décembre 2026**. Ils font foi.
 
 ## Décisions encore ouvertes
@@ -58,7 +60,7 @@
   - pour chaque mot : les fiches où il apparaît, les tomes, la fiche de première apparition.
 - `inventaire/banque_tout_a_revoir.json` : 690 groupes « même mot, voyelles différentes » et 212 cas « catégories différentes ». On les trie leçon par leçon, au fur et à mesure de la construction : décisions dans `inventaire/banque_tout_a_revoir_tri.json` (variante → `forme_retenue`, ou mots distincts). Le contrôle refuse un mot de séance écrit autrement que la forme retenue.
 - Manque connu : la « seconde partie » du tawhid T3, annoncée dans le livre, est absente des archives.
-- Trois références de versets imprimées paraissent douteuses : الإسراء ١١ (fiqh T3 p. 43), الأنعام ١٤٤ (p. 58), البقرة ٢٦٨ (p. 33). Les contrôler sur un mushaf avant tout usage.
+- Trois références de versets imprimées paraissent douteuses : الإسراء ١١ (fiqh T3 p. 43), الأنعام ١٤٤ (p. 58), البقرة ٢٦٨ (p. 33). Sans objet depuis le 5 décembre 2026 : aucune référence de verset n'entre dans l'application ; elles restent telles qu'imprimées dans le relevé.
 
 ## Format d'une fiche (JSON)
 ```

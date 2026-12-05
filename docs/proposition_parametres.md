@@ -19,7 +19,7 @@ Il y a **4 types de cours de langue**. Les deux premières lignes du tableau ci-
 **Le vocabulaire ne fait pas un cours à part : il traverse tout.** Chaque leçon commence par ses mots nouveaux, puis ces mots entrent dans les cartes de révision.
 
 En plus, il y a **deux pistes facultatives**, à activer ou non dans les réglages (le programme les prévoit) :
-- **Études islamiques** : fiqh, hadith, prophètes, tawhid, du Tome 2 et du Tome 3 (95 séances).
+- ~~**Études islamiques** : fiqh, hadith, prophètes, tawhid, du Tome 2 et du Tome 3 (95 séances).~~ Retirée le 5 décembre 2026 : l'application n'enseigne que l'arabe (voir CLAUDE.md).
 - **Écoute** : exercices audio du Tome 2 (10 séances).
 
 ## 2. Une séance de 30 minutes (reprise du programme)

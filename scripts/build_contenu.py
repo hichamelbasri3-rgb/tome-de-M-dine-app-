@@ -14,6 +14,7 @@ Contrôles :
 - parties facultatives de la séance en 6 étapes : rappel (questions sur la séance d'avant), objectif (1 à 4 phrases),
   devinette (une question avant la leçon), retenir (1 à 3 points), regles (cartes de règles {q, r}),
   questions (5 questions fréquentes {q, r}, réponse dépliable en fin de leçon).
+- aucune référence de verset (mots « verset », « sourate », آية, سورة) dans une séance ni dans alphabet.json (décision du 5 décembre 2026).
 Le contrôle ne peut pas vérifier qu'aucune phrase n'est recopiée d'un livre : cela reste une relecture humaine.
 """
 import glob
@@ -94,6 +95,10 @@ def tokens_arabes(texte):
             yield t
 
 
+def verset(texte):
+    return re.search(r"verset|sourate", texte, re.I) or re.search("آية|سورة", squelette(texte))
+
+
 def chaines(obj):
     if isinstance(obj, str):
         yield obj
@@ -162,6 +167,8 @@ def main():
             src = s["source"]
             if s["module"] != "R" or not src.get("modules") or set(src) - {"modules", "types", "lecons", "test"} or any(s[k] for k in ("mots", "contenu", "exercices", "quiz")):
                 problemes.append("%s : séance de révision invalide (module R, source {modules, types?, lecons?, test?}, sans contenu propre)" % sid)
+            if verset(s["titre_fr"]):
+                problemes.append("%s : référence de verset interdite : %s" % (sid, s["titre_fr"]))
             for t in tokens_arabes(s["titre_ar"]):
                 if not connu(t, connus) or lettres_sans_haraka(t):
                     problemes.append("%s : titre arabe inconnu ou incomplet : %s" % (sid, t))
@@ -245,7 +252,10 @@ def main():
                 problemes.append("%s : question de quiz n°%d invalide" % (sid, i + 1))
             else:
                 controler_item(q, q["forme"], "%s quiz n°%d" % (sid, i + 1), problemes)
-        for texte in chaines({k: s[k] for k in ("titre_ar", "mots", "contenu", "exercices", "quiz", "rappel", "objectif", "devinette", "retenir", "regles", "questions") if k in s}):
+        for texte in chaines({k: s[k] for k in ("titre_ar", "titre_fr", "mots", "contenu", "exercices", "quiz", "rappel", "objectif", "devinette", "retenir", "regles", "questions") if k in s}):
+            # Décision du 5 décembre 2026 : aucune référence de verset dans les séances.
+            if verset(texte):
+                problemes.append("%s : référence de verset interdite : %s" % (sid, texte[:60]))
             for t in tokens_arabes(texte):
                 lettres = len(squelette(t))
                 if not connu(t, connus) and not (ecriture and lettres <= 2) and not (lettres == 1 and squelette(t) in ALPHABET):
@@ -263,6 +273,8 @@ def main():
         if any(not x.get(k) for k in ("nom", "son", "point", "trace")) or not x.get("exemple", {}).get("ar"):
             problemes.append("alphabet.json : fiche incomplète pour %s" % x["lettre"])
     for texte in chaines(alpha):
+        if verset(texte):
+            problemes.append("alphabet.json : référence de verset interdite : %s" % texte[:60])
         for t in tokens_arabes(texte):
             if len(squelette(t)) > 1 and not connu(t, connus):
                 problemes.append("alphabet.json : mot inconnu du relevé : %s" % t)
