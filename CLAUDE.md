@@ -91,6 +91,7 @@
 - Séances construites (semaines 1 à 4, 20 séances) : en attente de l'essai par l'utilisateur.
   - Module A (alphabet) : A-001 à A-014 = leçons d'écriture T1 L1 à L14 ; A-015 = L15-16 (و ي, ة) + bilan de l'alphabet (le module compte 15 places).
   - B-001, B-002 (grammaire L1 « Ceci »), B-003 (grammaire L2 « Cela »), B-004 (lecture T1 U1 L1-L2), B-005 (expression 1).
+  - R-001 à R-005 (semaine 15, séances 71-75) : révisions du tome 1 et test de fin de château (voir plus bas).
 - **Structure d'une séance (validée par l'utilisateur le 5 décembre 2026)**, 6 étapes, 30 min :
   1. Rappel (5 min) : cartes du jour, puis `rappel` = 2-3 questions sur la séance d'avant (de mémoire) ;
   2. Objectif (1 min) : `objectif` = 1 à 4 « vous saurez… », puis `devinette` = une question avant la leçon (l'erreur ne compte pas) ;
@@ -99,9 +100,12 @@
   5. Retenir (2 min) : redire de mémoire à voix haute, puis `retenir` = 1 à 3 points « L'essentiel » ;
   6. Vérifier (4 min) : mini-quiz (80 %) puis bilan (« Vous savez maintenant », cartes ajoutées).
   - `regles` = cartes de règles `{"q", "r"}` (1 à 3), ajoutées aux cartes au bilan sans plafond (clé `<séance>#<n>`, liste dans `mots.json` → `regles`).
-  - Les erreurs renvoient le mot en boîte 1 : il revient en priorité dans le Rappel suivant (carnet d'erreurs = « Points faibles » dans Progrès).
+  - Les erreurs renvoient le mot en boîte 1 : il revient en priorité dans le Rappel suivant (tri des cartes dues : boîte la plus basse, puis la plus en retard). Une révision juste fait baisser le compteur d'erreurs ; à 0, le point sort de la liste.
   - Séance pilote de cette structure : B-001 (en attente de l'essai par l'utilisateur). Les autres séances restent en 4 étapes (Rappel, Comprendre, S'entraîner, Vérifier) jusqu'à leur mise à niveau.
   - Une lettre seule est admise dans toutes les séances (hors relevé, sans voyelle).
+  - `questions` = **5 questions fréquentes** `{"q", "r"}` par séance (demande du 5 décembre 2026), affichées en fin d'étape Comprendre ; la réponse se déplie sous la question (flèche). Les 20 séances les ont ; toute nouvelle séance doit les avoir.
+- **Rédaction : explications classiques** (demande du 5 décembre 2026) : pas d'images ni de métaphores (« barque », « angle », « coupe »…). Décrire les lettres par leur corps, leurs points, leur place sur la ligne ; familles de lettres nommées « Corps de ب » etc.
+- Séances de révision (module R, `"type": "revision"`) : pas de fiche ni de texte propre ; `"source": {"modules", "types"?, "lecons"?: [de, à], "test"?: true}`. À l'ouverture, l'appli compose la séance à partir des séances déjà construites : Rappel = cartes faibles de ces séances (20 au plus), Comprendre = « L'essentiel » de chaque séance + lien « Refaire », S'entraîner = 12 exercices (ceux des mots ratés d'abord), Vérifier = 10 questions de quiz. Test (`test: true`) = 30 questions réparties par type de cours, sans exercice libre ; score par type gardé dans `etat.tests` ; 80 % = « château bâti », rien n'est bloqué.
 - Illustrations (blocs de contenu) :
   - `{"t": "decomposition", "titre"?, "parties": [{"ar", "fr"}], "sens"?, "note"?}` = schéma mot à mot (ou syllabe par syllabe) ;
   - `{"t": "carte", "centre"?, "fr", "branches": [{"titre", "items": [1 à 5]}]}` = carte mentale (2 à 10 branches), en fin de leçon pour la synthèse.
@@ -118,11 +122,25 @@
 - Design (4 décembre 2026, demandé par l'utilisateur d'après des captures d'une autre appli, sans en reprendre nom ni images) :
   - style jaune et noir, cartes blanches arrondies, boutons « pilules » ; lecture et expression en vert (bulles de dialogue) ;
   - grammaire = « fiche de cours » : papier ligné, encre bleu marine, titres à empattements, marge rouge, encadrés « À retenir » ;
-  - pendant une séance : barre de progression, ✕ pour quitter, « Étape n sur 6 » (4 pour les séances pas encore mises à niveau).
+  - pendant une séance : barre de progression, ✕ pour quitter, « Étape n sur 6 » (4 pour les séances pas encore mises à niveau, 3 pour le test).
 - Profil : au premier lancement, présentation puis création du profil (pseudo 2 à 20 caractères, rythme, date de départ). Profil gardé sur l'appareil (`etat.profil`), sans mot de passe ni serveur ; pseudo modifiable dans Réglages.
 - Cinq châteaux, un par niveau (`app/chateaux.js`, dessins SVG originaux) : A sable (lettres), B bois (bases, Tome 1), C pierre (Tome 2), D or (Tome 3), E lumière (Tome 4). Les révisions R comptent pour le château où elles tombent. Le fond de l'appli et la couleur des étapes du chemin suivent le château en cours.
 - Accueil : frise des 5 châteaux, carte « Reprendre », puis un chemin d'étapes par château et par semaine. **Toutes les séances sont libres d'accès** (demande du 5 décembre 2026) ; séance faite = rond **vert** ✓ (aussi en vert dans Cartes et Progrès) ; la première non faite = ▶ conseillée.
 - Cartes : « À réviser aujourd'hui » + mots par séance ; « Entraînement » (séance faite) = révision libre qui ne change pas le calendrier des cartes.
+- Plan commun des 5 experts (5 décembre 2026 : apprentissage, design, comportement visuel, habitudes, critique interne), lot 1 construit :
+  - Révision à **4 notes** (`logic.js` → `reviser(carte, note)`) : À revoir = boîte 1 ; Difficile = même boîte (délai de cette boîte, carte marquée `diff`) ; Bien = +1 ; Facile = +2 (+1 depuis la boîte 1). Le délai s'affiche sous chaque bouton. Boîtes et délais validés inchangés (1, 3, 7, 14, 30, 90 j).
+  - **Sortes de cartes** : boîtes 1-2 arabe → français ; dès la boîte 3, tirage entre arabe → français, français → arabe écrit (lettres à toucher, comparées sans voyelles ; expression de plus de 12 lettres = à dire à voix haute) et écoute → sens (si voix arabe) ; dès la boîte 4, phrase à trou (nos phrases d'exemple : `mots.json` → `phrases`, extraites par `build_contenu.py`).
+  - Rappel d'une séance : au plus 20 cartes par tranche de 30 min (au moins 10) ; le reste se fait dans l'onglet Cartes. Plafond du jour (60) et mots nouveaux (10) inchangés.
+  - **Jours d'étude** choisis (réglage `jours`, L M M J V S D, aussi à la création du profil avec la date de fin en direct) ; anciennes sauvegardes complétées par `completer()`. `planifier()` répartit les séances (15 min = une séance sur 2 jours ; 60 min = 2 par jour) d'après les numéros du programme (séance non construite = « à venir »).
+  - **Série** = jours d'étude d'affilée ; les jours de repos ne la cassent pas ; un jour choisi manqué est pardonné par une étude un jour de repos de la même semaine ; meilleure série gardée (`etat.meilleureSerie`).
+  - Page **Ma semaine** (`#/semaine`, lien depuis l'Accueil) : 7 jours (fait vert, prévu contour, repos gris, manqué en pointillés, jamais de rouge), détail du jour, calendrier du mois (point par type de cours), fin prévue.
+  - Fin de séance nette : « C'est tout pour aujourd'hui », prochaine séance conseillée, bouton « Terminer », lien discret « Continuer quand même ».
+  - Écran **Mes erreurs** (`#/erreurs`, depuis Cartes et Progrès) : « À consolider » (erreurs) et « Mots difficiles » (notés Difficile ou oubliés 2 fois), filtres Lettres / Mots / Règles, cases à cocher (5 cochées d'avance), « Réviser la sélection » = révision normale.
+  - **Statistiques** dans Progrès : jours d'étude sur 12 semaines, cartes par boîte, réussite des révisions, cartes prévues sur 7 jours. Sans score.
+  - **Apparence** (Réglages) : thème Automatique / Clair / Sombre (grammaire façon ardoise), taille de l'arabe (Normale, Grande 115 %, Très grande 130 %, Maximale 150 % : variable CSS `--ar`).
+  - **Téléphone (Android et iPhone)** : geste retour pendant une séance retenu par une fenêtre propre à l'appli (`dialogue()`, aussi pour ✕) ; `navigator.storage.persist()` ; icône iPhone 180 px ; barre du bas cachée quand le clavier est ouvert ; zones à toucher ≥ 44 px ; conseil « Sur l'écran d'accueil » sur iPhone (fermable).
+  - Lot 2 (ensuite) : reprendre une séance commencée ; semaines finies repliées à l'Accueil ; message de retour après absence ; item raté repris en fin d'étape ; jour qui change à 3 h ; quiz de 8 questions dont 2 de production pour les nouvelles séances ; police WOFF2 réduite.
+  - Lot 3 (à faire valider par l'utilisateur) : frein des mots nouveaux si retard ; revoir les mots « acquis » tous les 6 mois ; translittération masquée au quiz dès le Tome 1 ; mention « à consolider » sous 80 % ; agenda `.ics` ; icônes dessinées à la place des émojis.
 - Règles : seules les révisions de cartes font monter un mot ; une erreur d'exercice le renvoie en boîte 1. Mots « essentiels » (mis en cartes) = vus dans au moins 2 leçons de langue, ou mots grammaticaux.
 
 ## Prochaine étape suggérée

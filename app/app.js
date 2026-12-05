@@ -657,7 +657,7 @@ async function lancerSeance(id) {
         valide ? h('p', {}, '🏰 Test réussi : votre château est bâti.') : null) : null,
       s.objectif && valide ? h('div', { class: 'bloc objectif' }, h('div', { class: 'surtitre' }, 'Vous savez maintenant'),
         h('ul', { class: 'coches' }, s.objectif.map((o) => h('li', {}, ...mixte(o))))) : null,
-      h('p', {}, nouveaux ? `${nouveaux} nouvelle${nouveaux > 1 ? 's' : ''} carte${nouveaux > 1 ? 's' : ''} de mots ajoutée${nouveaux > 1 ? 's' : ''} à vos révisions.` : 'Aucune nouvelle carte de mot aujourd\'hui (plafond du jour atteint).'),
+      s.type === 'revision' && !nouveaux ? null : h('p', {}, nouveaux ? `${nouveaux} nouvelle${nouveaux > 1 ? 's' : ''} carte${nouveaux > 1 ? 's' : ''} de mots ajoutée${nouveaux > 1 ? 's' : ''} à vos révisions.` : 'Aucune nouvelle carte de mot aujourd\'hui (plafond du jour atteint).'),
       nbRegles ? h('p', {}, `${pluriel(nbRegles, 'carte')} de règle${nbRegles > 1 ? 's' : ''} ajoutée${nbRegles > 1 ? 's' : ''}.`) : null,
       nouveaux || nbRegles ? h('p', { class: 'doux petit' }, 'Première révision : demain, dans l’étape « Rappel » de votre prochaine séance ou dans l’onglet Cartes.') : null,
       etat.enAttente.length ? h('p', { class: 'doux petit' }, `${pluriel(etat.enAttente.length, 'mot')} en attente : ils entreront dans les cartes lors des prochaines séances.`) : null,
