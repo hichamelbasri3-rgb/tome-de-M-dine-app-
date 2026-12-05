@@ -195,6 +195,100 @@
    "type": "expression",
    "titre_fr": "Expression : faire connaissance",
    "titre_ar": "التَّعَارُفُ"
+  },
+  {
+   "id": "R-001",
+   "n": 71,
+   "module": "R",
+   "semaine": 15,
+   "type": "revision",
+   "titre_fr": "Révision : grammaire du tome 1 (leçons 1 à 12)",
+   "titre_ar": "مُرَاجَعَةٌ",
+   "source": {
+    "modules": [
+     "B"
+    ],
+    "types": [
+     "grammaire"
+    ],
+    "lecons": [
+     1,
+     12
+    ]
+   }
+  },
+  {
+   "id": "R-002",
+   "n": 72,
+   "module": "R",
+   "semaine": 15,
+   "type": "revision",
+   "titre_fr": "Révision : grammaire du tome 1 (leçons 13 à 23)",
+   "titre_ar": "مُرَاجَعَةٌ",
+   "source": {
+    "modules": [
+     "B"
+    ],
+    "types": [
+     "grammaire"
+    ],
+    "lecons": [
+     13,
+     23
+    ]
+   }
+  },
+  {
+   "id": "R-003",
+   "n": 73,
+   "module": "R",
+   "semaine": 15,
+   "type": "revision",
+   "titre_fr": "Révision : lecture et écriture du tome 1",
+   "titre_ar": "مُرَاجَعَةٌ",
+   "source": {
+    "modules": [
+     "A",
+     "B"
+    ],
+    "types": [
+     "lecture",
+     "ecriture"
+    ]
+   }
+  },
+  {
+   "id": "R-004",
+   "n": 74,
+   "module": "R",
+   "semaine": 15,
+   "type": "revision",
+   "titre_fr": "Révision : expression du tome 1",
+   "titre_ar": "مُرَاجَعَةٌ",
+   "source": {
+    "modules": [
+     "B"
+    ],
+    "types": [
+     "expression"
+    ]
+   }
+  },
+  {
+   "id": "R-005",
+   "n": 75,
+   "module": "R",
+   "semaine": 15,
+   "type": "revision",
+   "titre_fr": "Test de fin de château : le tome 1",
+   "titre_ar": "اخْتِبَارٌ",
+   "source": {
+    "modules": [
+     "A",
+     "B"
+    ],
+    "test": true
+   }
   }
  ]
 }

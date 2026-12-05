@@ -33,15 +33,62 @@ async function repondre(p, item, forme, juste = true) {
   if ((txt === 'Juste ✓') !== juste) throw new Error(`réponse attendue ${juste} mais affichée « ${txt} » pour ${JSON.stringify(item).slice(0, 120)}`);
   await p.getByRole('button', { name: 'Continuer' }).click();
 }
+// Cartes (sens tiré au hasard) : arabe → français, français → arabe écrit, phrase à trou ; note « Bien » si possible.
+const sorte = { 'ar-fr': 0, 'fr-ar': 0, phrase: 0 };
+async function reviserCartes(p) {
+  for (;;) {
+    if (!(await p.locator('.carte-revision').count())) return;
+    if (await p.getByRole('button', { name: 'Voir la réponse' }).count()) { sorte['ar-fr']++; await p.getByRole('button', { name: 'Voir la réponse' }).click(); }
+    else if (await p.getByRole('button', { name: 'Je ne sais pas' }).count()) { sorte['fr-ar']++; await p.getByRole('button', { name: 'Je ne sais pas' }).click(); }
+    else if (await p.locator('.choix button').count()) { sorte.phrase++; await p.locator('.choix button').first().click(); }
+    else throw new Error('carte de révision inconnue : ' + (await p.locator('main').innerText()).slice(0, 150));
+    const notes = p.locator('.notes .note');
+    if ((await notes.count()) === 4 && (await notes.allInnerTexts()).some((t) => /\bNaN|undefined/.test(t))) throw new Error('délai mal affiché');
+    const bien = notes.filter({ hasText: 'Bien' });
+    await ((await bien.count()) ? bien.first() : notes.first()).click();
+  }
+}
+// Séance de révision : contenu tiré au hasard ; on répond sans connaître la question (les erreurs sont permises).
+async function repondreAuHasard(p) {
+  if (await p.locator('.colonnes').count()) {
+    const g = p.locator('.colonnes .pile').nth(0).locator('button'), d = p.locator('.colonnes .pile').nth(1).locator('button');
+    for (let i = 0; i < await g.count(); i++) {
+      for (let j = 0; j < await d.count(); j++) {
+        if (await g.nth(i).isDisabled()) break;
+        await g.nth(i).click(); if (!(await d.nth(j).isDisabled())) await d.nth(j).click();
+      }
+    }
+  } else if (await p.locator('.tuiles').count()) {
+    while (await p.locator('.tuiles button:not([disabled])').count()) await p.locator('.tuiles button:not([disabled])').first().click();
+    await p.getByRole('button', { name: 'Vérifier' }).click();
+  } else if (await p.locator('textarea').count()) {
+    await p.getByRole('button', { name: 'Voir le corrigé' }).click(); await p.getByRole('button', { name: 'Juste', exact: true }).click(); return;
+  } else if (await p.locator('.choix button:not([disabled])').count()) await p.locator('.choix button:not([disabled])').first().click();
+  else await p.getByRole('button', { name: 'Vrai', exact: true }).click();
+  await p.getByRole('button', { name: 'Continuer' }).click();
+}
+async function faireRevision(p, id) {
+  await p.goto(URL + '#/seance/' + id);
+  await p.waitForTimeout(400);
+  if (await p.getByRole('button', { name: 'Commencer', exact: true }).count()) { await p.getByRole('button', { name: 'Commencer', exact: true }).click(); await reviserCartes(p); }
+  const vide = await p.getByText('pas encore construites').count();
+  if (vide) return 'vide';
+  await p.screenshot({ path: SH + id + '-synthese.png', fullPage: true });
+  const ex = p.getByRole('button', { name: 'Passer aux exercices' });
+  if (await ex.count()) { await ex.click(); while (!(await p.getByRole('button', { name: 'Commencer le quiz' }).count())) await repondreAuHasard(p); }
+  else await p.getByRole('button', { name: 'Commencer le test' }).click();
+  await p.getByRole('button', { name: 'Commencer le quiz' }).click();
+  while (!(await p.getByText('Bilan de la séance').count())) await repondreAuHasard(p);
+  await p.screenshot({ path: SH + id + '-bilan.png', fullPage: true });
+  return await p.locator('main').innerText();
+}
 async function faireSeance(p, id, fauteQuiz = -1) {
   const s = seance(id);
+  if (s.type === 'revision') return faireRevision(p, id);
   await p.goto(URL + '#/seance/' + id);
-  if (await p.getByRole('button', { name: 'Commencer' }).count()) {
-    await p.getByRole('button', { name: 'Commencer' }).click();
-    while (await p.getByRole('button', { name: 'Voir la réponse' }).count()) {
-      await p.getByRole('button', { name: 'Voir la réponse' }).click();
-      await p.getByRole('button', { name: 'Je savais' }).click();
-    }
+  if (await p.getByRole('button', { name: 'Commencer', exact: true }).count()) {
+    await p.getByRole('button', { name: 'Commencer', exact: true }).click();
+    await reviserCartes(p);
     for (const q of s.rappel || []) await repondre(p, q, q.forme);
   }
   if (s.objectif) {
@@ -54,6 +101,11 @@ async function faireSeance(p, id, fauteQuiz = -1) {
     await repondre(p, b, b.forme);
   }
   await p.getByRole('button', { name: 'Passer aux exercices' }).waitFor();
+  if (s.questions) { // questions fréquentes : la réponse se déplie sous la question
+    if ((await p.locator('.faq details').count()) !== 5) throw new Error('il faut 5 questions');
+    await p.locator('.faq summary').first().click();
+    if (!(await p.locator('.faq details').first().evaluate((d) => d.open))) throw new Error('la réponse ne se déplie pas');
+  }
   await p.screenshot({ path: SH + id + '-contenu.png', fullPage: true });
   await p.getByRole('button', { name: 'Passer aux exercices' }).click();
   let k = 0;
@@ -108,7 +160,30 @@ async function faireSeance(p, id, fauteQuiz = -1) {
   const nbRegles = Object.keys(st.cartes).filter((k) => k.includes('#')).length;
   console.log('cartes de règles :', nbRegles);
   if (!nbRegles) throw new Error('aucune carte de règle créée');
-  for (const page of ['', 'cartes', 'lexique', 'progres', 'reglages', 'credits']) {
+  console.log('sortes de cartes vues :', sorte);
+  const tests = st.tests || {};
+  console.log('test de fin de château :', JSON.stringify(tests));
+  // Mes erreurs : sélection puis révision
+  await p.goto(URL + '#/erreurs'); await p.waitForTimeout(200);
+  await p.screenshot({ path: SH + 'erreurs.png', fullPage: true });
+  const nbCoches = await p.locator('.liste-erreurs input:checked').count();
+  console.log('Mes erreurs : lignes', await p.locator('.ligne-erreur').count(), '| cochées', nbCoches);
+  if (nbCoches) { await p.getByRole('button', { name: /Réviser la sélection/ }).click(); await reviserCartes(p); await p.getByText('Révision terminée').waitFor(); }
+  // retour du téléphone pendant une séance : fenêtre de confirmation, la séance reste ouverte si l'on annule
+  await p.goto(URL + '#/seance/B-001'); await p.getByRole('button', { name: 'Commencer', exact: true }).or(p.getByText('La leçon')).first().waitFor();
+  await p.goBack(); await p.locator('dialog.dialogue').waitFor();
+  await p.getByRole('button', { name: 'Annuler' }).click(); await p.waitForTimeout(150);
+  if (!p.url().includes('#/seance/B-001')) throw new Error('le geste retour a quitté la séance sans confirmation');
+  await p.locator('.fermer').click(); await p.getByRole('button', { name: 'Quitter', exact: true }).click(); await p.waitForTimeout(200);
+  if (p.url().includes('#/seance')) throw new Error('✕ puis Quitter : la séance reste ouverte');
+  // réglages : mode sombre et taille de l'arabe, jours d'étude
+  await p.goto(URL + '#/reglages'); await p.selectOption('#mode', 'sombre'); await p.selectOption('#tailleAr', '1.3');
+  if ((await p.evaluate(() => document.documentElement.dataset.mode)) !== 'sombre') throw new Error('mode sombre non appliqué');
+  await p.getByRole('button', { name: 'samedi' }).click();
+  await p.goto(URL + '#/semaine'); await p.waitForTimeout(200);
+  await p.screenshot({ path: SH + 'semaine-sombre.png', fullPage: true });
+  await p.goto(URL + '#/reglages'); await p.selectOption('#mode', 'clair'); await p.selectOption('#tailleAr', '1');
+  for (const page of ['', 'semaine', 'cartes', 'lexique', 'progres', 'reglages', 'credits']) {
     await p.goto(URL + '#/' + page); await p.waitForTimeout(150);
     await p.screenshot({ path: SH + 'page-' + (page || 'accueil2') + '.png', fullPage: true });
     const t = await p.locator('main').innerText(); if (/\bnull\b|undefined|NaN/.test(t)) throw new Error('texte parasite sur ' + page);

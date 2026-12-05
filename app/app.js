@@ -427,7 +427,7 @@ function suiteItems(items, entete, fin) {
     afficher(entete(i, items.length), item.ancien ? h('div', { class: 'badge-ancien' }, '↺ Notion déjà vue') : null,
       h('h2', { class: 'consigne' }, ...mixte(item.consigne)), enonce(item), zone);
     RENDUS[item.forme](item, (juste) => {
-      resultats.push({ juste, mot: item.mot });
+      resultats.push({ juste, mot: item.mot, type: item._type, seance: item._seance });
       // Seules les révisions de cartes font monter un mot ; une erreur d'exercice le renvoie en boîte 1.
       if (item.mot && !juste) noterCarte(item.mot, false);
       sauver(); i++; suivant();
@@ -438,23 +438,88 @@ function suiteItems(items, entete, fin) {
 
 // ---------- Séance en 6 étapes : Rappel → Objectif → Comprendre → S'entraîner → Retenir → Vérifier (+ bilan) ----------
 // Objectif et Retenir n'apparaissent que si la séance les prévoit (anciennes séances : 4 étapes).
+// Fenêtre de confirmation propre à l'application (même aspect sur Android et iPhone).
+function dialogue(texte, oui, non = 'Annuler') {
+  return new Promise((fin) => {
+    const d = h('dialog', { class: 'dialogue', 'aria-label': texte },
+      h('p', {}, texte),
+      h('div', { class: 'actions' }, h('button', { type: 'button', onclick: () => { d.close(); fin(false); } }, non),
+        h('button', { type: 'button', class: 'principal', onclick: () => { d.close(); fin(true); } }, oui)));
+    d.addEventListener('close', () => { d.remove(); fin(false); });
+    document.body.append(d);
+    if (d.showModal) d.showModal(); else { d.remove(); fin(true); }
+  });
+}
+const QUITTER = 'Quitter la séance ? Votre avancée dans cette séance ne sera pas gardée.';
+// Geste « retour » du téléphone pendant une séance : une entrée d'historique en plus le retient et demande confirmation.
+let gardeSeance = false;
+function protegerSeance() {
+  if (!gardeSeance) { history.pushState({ garde: true }, '', location.href); gardeSeance = true; }
+}
+window.addEventListener('popstate', async () => {
+  if (!gardeSeance) return;
+  gardeSeance = false;
+  if (!location.hash.startsWith('#/seance')) return;
+  if (await dialogue(QUITTER, 'Quitter')) location.hash = '#/';
+  else protegerSeance();
+});
 function barreHaut(frac, compteur) {
   const pct = Math.round(100 * Math.min(1, Math.max(0, frac)));
   return h('div', { class: 'haut' },
-    h('a', { class: 'fermer', href: '#/', 'aria-label': 'Quitter', onclick: (e) => {
-      // Là où confirm() est bloqué (page d'essai dans Claude), il répond « non » aussitôt : on laisse alors quitter.
-      const t = Date.now();
-      if (location.hash.startsWith('#/seance') && !confirm('Quitter la séance ? Votre avancée dans cette séance ne sera pas gardée.') && Date.now() - t > 50) e.preventDefault();
+    h('a', { class: 'fermer', href: '#/', 'aria-label': 'Quitter', onclick: async (e) => {
+      if (!location.hash.startsWith('#/seance')) return;
+      e.preventDefault();
+      if (await dialogue(QUITTER, 'Quitter')) location.hash = '#/';
     } }, '✕'),
     h('div', { class: 'progression', role: 'progressbar', 'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-valuenow': pct }, h('span', { style: `width:${pct}%` })),
     compteur ? h('span', { class: 'compteur' }, compteur) : null);
 }
 const pluriel = (n, mot) => `${n} ${mot}${n > 1 ? 's' : ''}`;
+// Séance de révision (module R) : composée à l'ouverture à partir des séances déjà construites qu'indique « source »,
+// sans texte nouveau. Exercices des mots ratés d'abord ; test = 30 questions mêlées, score par type de cours.
+// Test : les questions sont prises tour à tour dans chaque type de cours (écriture, grammaire, lecture…), dans l'ordre donné.
+function equilibrer(items, n) {
+  const pile = new Map();
+  for (const it of items) pile.set(it._type, [...(pile.get(it._type) || []), it]);
+  const out = [];
+  while (out.length < n && [...pile.values()].some((l) => l.length)) for (const l of pile.values()) if (l.length && out.length < n) out.push(l.shift());
+  return melanger(out);
+}
+async function composerRevision(s) {
+  const src = s.source;
+  const lecon = (x) => Number(/-L(\d+)/.exec(x.fiche || '')?.[1] || 0);
+  const choisies = index.seances.filter((x) => x.type !== 'revision' && src.modules.includes(x.module) && (!src.types || src.types.includes(x.type)));
+  const sources = (await Promise.all(choisies.map((x) => fetch(`content/fr/seances/${x.id}.json`).then((r) => r.json()))))
+    .filter((x) => !src.lecons || (lecon(x) >= src.lecons[0] && lecon(x) <= src.lecons[1]));
+  const marque = (x, it, forme, consigne) => ({ forme, consigne, ...it, _type: x.type, _seance: x.id, ancien: undefined });
+  const exos = sources.flatMap((x) => x.exercices.flatMap((e) => e.items.map((it) => marque(x, it, e.forme, e.consigne))));
+  const quiz = sources.flatMap((x) => x.quiz.map((q) => marque(x, q, q.forme, q.consigne)));
+  const rate = (it) => (it.mot && etat.erreurs[it.mot] ? 0 : 1);
+  const tri = (l) => melanger(l).sort((a, b) => rate(a) - rate(b));
+  const cles = sources.flatMap((x) => [...x.mots.map((m) => m.ar), ...[...regles.values()].filter((rg) => rg.seance === x.id).map((rg) => rg.id)]);
+  const quizSans = (l) => l.filter((it) => it.forme !== 'libre'); // le test ne garde que des réponses vérifiables
+  return {
+    ...s, sources, cles,
+    exercices: src.test ? [] : tri(exos.filter((it) => it.forme !== 'libre')).slice(0, 12).map((it) => ({ forme: it.forme, consigne: it.consigne, items: [it] })),
+    quiz: src.test ? equilibrer([...tri(quizSans(quiz)), ...tri(quizSans(exos))], 30) : tri(quiz).slice(0, 10),
+    retenir: null,
+  };
+}
 async function lancerSeance(id) {
-  const s = await (await fetch(`content/fr/seances/${id}.json`)).json();
+  let s = await (await fetch(`content/fr/seances/${id}.json`)).json();
+  if (s.type === 'revision') s = await composerRevision(s);
+  protegerSeance();
   // Rappel : 20 cartes par tranche de 30 min (au moins 10) ; le reste se fait dans l'onglet Cartes.
-  const dues = L.cartesDues(etat.cartes, L.aujourdhui(), Math.min(R().revisionsMax, L.plafondRappel(R().minParJour)));
-  const ETAPES = ['Rappel', s.objectif && 'Objectif', 'Comprendre', "S'entraîner", s.retenir && 'Retenir', 'Vérifier'].filter(Boolean);
+  // Séance de révision : les cartes faibles (boîtes 1-2, erreurs) des séances révisées, 20 au plus.
+  const dues = s.type === 'revision'
+    ? s.cles.filter((k) => etat.cartes[k] && (etat.cartes[k].box <= 2 || etat.erreurs[k])).sort((a, b) => (etat.erreurs[b] || 0) - (etat.erreurs[a] || 0)).slice(0, 20)
+    : L.cartesDues(etat.cartes, L.aujourdhui(), Math.min(R().revisionsMax, L.plafondRappel(R().minParJour)));
+  if (s.type === 'revision' && !s.quiz.length) {
+    document.body.dataset.theme = s.type;
+    return afficher(barreHaut(0), h('h1', {}, s.titre_fr), h('p', {}, 'Les séances que cette révision reprend ne sont pas encore construites. Elle se remplira au fur et à mesure.'),
+      h('div', { class: 'actions' }, h('a', { class: 'bouton principal large', href: '#/' }, "Retour à l'accueil")));
+  }
+  const ETAPES = ['Rappel', s.objectif && 'Objectif', 'Comprendre', s.exercices.length && "S'entraîner", s.retenir && 'Retenir', 'Vérifier'].filter(Boolean);
   // part : avancée (0 à 1) à l'intérieur de l'étape
   const etapeHaut = (nom, sousTitre = null, part = 0) => {
     const n = ETAPES.indexOf(nom);
@@ -487,6 +552,7 @@ async function lancerSeance(id) {
   };
   // 3. Comprendre : la leçon par petits morceaux ; chaque « verif » arrête la lecture jusqu'à la réponse
   const comprendre = () => {
+    if (s.type === 'revision') return syntheseRevision();
     let premier = null, aRetenir = false; // premier locuteur d'un dialogue ; encadré après « En résumé » / « À retenir »
     const rendre = (b) => {
       if (b.t === 'titre') { aRetenir = /^(En résumé|À retenir)/.test(b.fr); return h('h2', { class: aRetenir ? 'titre-retenir' : '' }, ...mixte(b.fr)); }
@@ -525,6 +591,15 @@ async function lancerSeance(id) {
     };
     avancer(false);
   };
+  const syntheseRevision = () => {
+    afficher(etapeHaut('Comprendre'), titreSeance(),
+      h('p', {}, s.source.test ? `Ce test reprend ${pluriel(s.sources.length, 'séance')} : ${s.quiz.length} questions, sans aide. Le résultat est donné par type de cours ; rien n'est bloqué.`
+        : `Cette révision reprend ${pluriel(s.sources.length, 'séance')}. Relisez l'essentiel, puis entraînez-vous : les exercices de vos erreurs passent en premier.`),
+      ...s.sources.map((x) => h('div', { class: 'bloc' }, h('div', { class: 'surtitre' }, `Séance ${x.n} · ${NOMS_TYPES[x.type]}`), h('strong', {}, x.titre_fr),
+        x.retenir ? h('ul', {}, x.retenir.map((r) => h('li', {}, ...mixte(r)))) : null,
+        h('p', { class: 'petit' }, h('a', { href: `#/seance/${x.id}` }, 'Refaire cette séance')))),
+      h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: s.exercices.length ? entrainer : retenir }, s.exercices.length ? 'Passer aux exercices' : 'Commencer le test')));
+  };
   // 4. S'entraîner : du plus facile (reconnaître) au plus difficile (produire), avec des notions anciennes mêlées
   const entrainer = () => {
     const items = s.exercices.flatMap((e) => e.items.map((it) => ({ forme: e.forme, consigne: e.consigne, ...it })));
@@ -553,6 +628,11 @@ async function lancerSeance(id) {
   const bilan = (res) => {
     const date = L.aujourdhui();
     const { pct, valide } = L.score(res.filter((r) => r.juste).length, res.length);
+    if (s.source?.test) {
+      const parType = {};
+      for (const r of res) { const t = (parType[r.type] ||= { justes: 0, total: 0 }); t.total++; if (r.juste) t.justes++; }
+      etat.tests = { ...etat.tests, [s.id]: { date, pct, parType, aRefaire: [...new Set(res.filter((r) => !r.juste).map((r) => r.seance))] } };
+    }
     const ancienne = etat.seances[s.id];
     etat.seances[s.id] = { date, pct: Math.max(pct, ancienne?.pct ?? 0), fois: (ancienne?.fois ?? 0) + 1 };
     if (!etat.jours.includes(date)) etat.jours.push(date);
@@ -568,6 +648,13 @@ async function lancerSeance(id) {
     afficher(etapeHaut('Vérifier', null, 1), h('h1', { class: 'centre' }, 'Bilan de la séance'),
       h('div', { class: 'centre' }, h('div', { class: `score ${valide ? 'valide' : ''}`, style: `--pct:${pct}` }, h('strong', {}, `${pct} %`))),
       h('p', { class: 'centre' }, valide ? 'Séance validée.' : 'Séance terminée. Les points ratés reviendront dans vos révisions ; vous pourrez la refaire plus tard.'),
+      s.source?.test ? h('div', { class: 'bloc' }, h('div', { class: 'surtitre' }, 'Par type de cours'),
+        Object.entries(etat.tests[s.id].parType).map(([t, v]) => h('div', { class: 'pile', style: 'margin:.5rem 0' },
+          h('div', { class: 'ligne petit' }, NOMS_TYPES[t], h('span', { class: 'doux' }, `${v.justes} / ${v.total}`)), barre(v.justes, v.total))),
+        etat.tests[s.id].aRefaire.length ? h('p', { class: 'petit' }, 'À revoir : ', ...etat.tests[s.id].aRefaire.flatMap((k, i) => {
+          const x = index.seances.find((y) => y.id === k); return [i ? ', ' : '', h('a', { href: `#/seance/${k}` }, `séance ${x?.n ?? k}`)];
+        })) : h('p', { class: 'petit' }, 'Aucune erreur : bravo.'),
+        valide ? h('p', {}, '🏰 Test réussi : votre château est bâti.') : null) : null,
       s.objectif && valide ? h('div', { class: 'bloc objectif' }, h('div', { class: 'surtitre' }, 'Vous savez maintenant'),
         h('ul', { class: 'coches' }, s.objectif.map((o) => h('li', {}, ...mixte(o))))) : null,
       h('p', {}, nouveaux ? `${nouveaux} nouvelle${nouveaux > 1 ? 's' : ''} carte${nouveaux > 1 ? 's' : ''} de mots ajoutée${nouveaux > 1 ? 's' : ''} à vos révisions.` : 'Aucune nouvelle carte de mot aujourd\'hui (plafond du jour atteint).'),
@@ -589,6 +676,16 @@ async function lancerSeance(id) {
   rappel();
 }
 
+// iPhone, dans Safari (pas encore sur l'écran d'accueil) : conseil discret, que l'on peut fermer.
+function aideIPhone() {
+  const iphone = /iPhone|iPad|iPod/.test(navigator.userAgent) && !navigator.standalone;
+  if (!iphone || etat.aideIPhone) return null;
+  const b = h('div', { class: 'bandeau neutre' }, h('strong', {}, 'Sur iPhone : '),
+    "ajoutez l'application à l'écran d'accueil (bouton Partager, puis « Sur l'écran d'accueil »). Elle s'ouvrira en plein écran, et Safari gardera mieux votre progression. ",
+    h('button', { class: 'lien petit', onclick: () => { etat.aideIPhone = true; sauver(); b.remove(); } }, 'Compris'));
+  return b;
+}
+
 // ---------- Calendrier, série ----------
 // Choix des jours d'étude : 7 boutons à bascule, du lundi au dimanche (au moins un jour).
 function choixJours(valeur, changer) {
@@ -606,9 +703,15 @@ function choixJours(valeur, changer) {
 }
 const depuisAujourdhui = () => (L.aujourdhui() > R().depart ? L.aujourdhui() : R().depart);
 // Séances pas encore faites, dans l'ordre du programme, réparties sur les jours d'étude choisis.
+// Les numéros du programme (1 à 270) servent de repère : une séance pas encore construite est « à venir ».
 function calendrier() {
-  const restantes = index.seances.filter((x) => !etat.seances[x.id]);
-  return { restantes, plan: L.planifier(index.total - Object.keys(etat.seances).length, R().jours, depuisAujourdhui(), R().minParJour) };
+  const parN = new Map(index.seances.map((x) => [x.n, x]));
+  const restantes = [];
+  for (let n = 1; n <= index.total; n++) {
+    const x = parN.get(n);
+    if (!x || !etat.seances[x.id]) restantes.push(x || { n, id: null, titre_fr: 'séance à venir (pas encore construite)', type: 'avenir' });
+  }
+  return { restantes, plan: L.planifier(restantes.length, R().jours, depuisAujourdhui(), R().minParJour) };
 }
 const finPrevue = () => L.dateFin(index.total - Object.keys(etat.seances).length, R().minParJour, R().jours, depuisAujourdhui());
 function serieDuJour() {
@@ -683,6 +786,7 @@ function ecranAccueil() {
       : h('div', { class: 'reprendre' }, h('h2', {}, 'Bravo, tout est fait !'), h('p', {}, 'Les séances suivantes arrivent bientôt. En attendant, révisez vos cartes.')),
     h('a', { class: 'lien-semaine', href: '#/semaine' }, h('span', {}, h('strong', {}, 'Ma semaine et mon calendrier'),
       h('span', { class: 'petit doux' }, ` · cette semaine : ${joursSemaine().faits} jour${joursSemaine().faits > 1 ? 's' : ''} d'étude sur ${joursSemaine().prevus} prévus`)), h('span', { 'aria-hidden': 'true' }, '›')),
+    aideIPhone(),
     rappel ? h('div', { class: 'bandeau neutre' }, 'Pensez à sauvegarder votre progression (Réglages → Exporter). ', h('a', { href: '#/reglages' }, 'Y aller')) : null,
     ...ordre.map((m) => h('section', { class: `royaume r-${CHATEAUX[m].cle}` }, entete(m),
       parChateau.has(m)
@@ -759,6 +863,7 @@ function ecranCartes() {
       h('h2', {}, dues.length ? `${dues.length} carte${dues.length > 1 ? 's' : ''}` : 'Rien pour aujourd’hui'),
       h('p', { class: 'petit' }, dues.length ? 'Les mots reviennent juste avant que vous ne les oubliiez.' : total ? 'Revenez demain !' : 'Vos premières cartes apparaîtront après votre première séance.'),
       dues.length ? h('button', { class: 'bouton noir', onclick: () => revision(dues, finRevision) }, 'Commencer →') : null),
+    h('a', { class: 'lien-semaine', href: '#/erreurs' }, h('span', {}, h('strong', {}, 'Mes erreurs'), h('span', { class: 'petit doux' }, ' · réviser ce que vous choisissez')), h('span', { 'aria-hidden': 'true' }, '›')),
     h('div', { class: 'rubrique' }, h('span', {}, 'Mots par séance'), h('span', {}, String(seances.length))),
     ...seances.map((s) => {
       const liste = parSeance.get(s.id), fait = !!etat.seances[s.id];
@@ -783,7 +888,8 @@ function ecranSemaine(param) {
   const detail = h('div', { class: 'detail-jour', 'aria-live': 'polite' });
   const montrer = (d) => {
     const faites = faitesLe.get(d) || [], prevues = d >= auj ? prevuLe.get(d) || [] : [];
-    const ligne = (x, fait) => h('li', {}, h('a', { href: `#/seance/${x.id}` }, `${fait ? '✓ ' : ''}Séance ${x.n} · ${x.titre_fr}`), h('span', { class: 'petit doux' }, ` · ${NOMS_TYPES[x.type]}`));
+    const ligne = (x, fait) => h('li', {}, x.id ? h('a', { href: `#/seance/${x.id}` }, `${fait ? '✓ ' : ''}Séance ${x.n} · ${x.titre_fr}`) : `Séance ${x.n} · ${x.titre_fr}`,
+      x.id ? h('span', { class: 'petit doux' }, ` · ${NOMS_TYPES[x.type]}`) : null);
     detail.replaceChildren(h('h3', {}, fmtJour(d)), h('p', { class: 'petit doux' }, LIB[statut(d)] + (etude.has(d) && !faites.length ? ' (cartes)' : '')),
       faites.length || prevues.length ? h('ul', { class: 'liste-jour' }, faites.map((x) => ligne(x, true)), prevues.map((x) => ligne(x, false)))
         : h('p', { class: 'petit' }, statut(d) === 'repos' ? 'Jour de repos. Quelques cartes restent possibles si vous le souhaitez.' : 'Rien de prévu ce jour-là.'));
@@ -806,7 +912,7 @@ function ecranSemaine(param) {
       String(Number(d.slice(8))), h('span', { class: 'points' }, types.map((t) => h('i', { class: `point type-${t}` })))));
   }
   const nomMois = new Date(premier + 'T12:00').toLocaleDateString('fr-FR', { month: 'long', year: 'numeric' });
-  const prochaine = restantes[0], aujourdhuiPrevu = R().jours.includes(L.jourSemaine(auj));
+  const prochaine = restantes.find((x) => x.id), aujourdhuiPrevu = R().jours.includes(L.jourSemaine(auj));
   const js = joursSemaine(), serie = serieDuJour();
   afficher(h('div', { class: 'surtitre' }, 'Organisation'), h('h1', {}, 'Ma semaine'),
     semaine,
@@ -891,6 +997,78 @@ function barre(fait, total) {
 }
 const NOMS_MODULES = { A: 'A · Alphabet et écriture', B: 'B · Tome 1', C: 'C · Tome 2', D: 'D · Tome 3', E: 'E · Tome 4', R: 'R · Révisions et tests' };
 const NOMS_TYPES = { ecriture: 'Écriture et orthographe', grammaire: 'Grammaire', lecture: 'Lecture', expression: 'Expression', revision: 'Révisions et tests' };
+// ---------- Mes erreurs : choisir ses points faibles et ses mots difficiles, puis les réviser ----------
+function ecranErreurs() {
+  const genre = (k) => (regles.has(k) ? 'regle' : mots.get(k)?.cat === 'lettre' ? 'lettre' : 'mot');
+  const aConsolider = Object.entries(etat.erreurs).sort((a, b) => b[1] - a[1]).map(([k, n]) => ({ k, info: pluriel(n, 'erreur') }));
+  const difficiles = Object.entries(etat.cartes).filter(([k, c]) => !etat.erreurs[k] && c.box < L.ACQUIS && (c.diff || c.ko >= 2))
+    .map(([k, c]) => ({ k, info: c.diff ? 'noté « Difficile »' : `${pluriel(c.ko, 'oubli')}` }));
+  let filtre = 'tous';
+  const coches = new Set([...aConsolider, ...difficiles].slice(0, 5).map((x) => x.k));
+  const bouton = h('button', { class: 'principal large', onclick: lancer });
+  const majBouton = () => { bouton.textContent = `Réviser la sélection (${coches.size})`; bouton.disabled = !coches.size; };
+  const ligne = ({ k, info }) => {
+    const id = `e-${[...k].map((c) => c.charCodeAt(0).toString(16)).join('')}`;
+    const libelle = regles.has(k) ? h('span', {}, '📏 ', ...mixte(regles.get(k).q)) : h('span', {}, ar(k, 'petit'), ' ', h('span', { class: 'doux' }, mots.get(k)?.fr || ''));
+    return h('div', { class: `ligne-erreur g-${genre(k)}` }, h('input', { type: 'checkbox', id, checked: coches.has(k), onchange: (e) => { if (e.target.checked) coches.add(k); else coches.delete(k); majBouton(); } }),
+      h('label', { for: id }, libelle), h('span', { class: 'petit doux' }, info));
+  };
+  const listes = h('div', {});
+  const remplir = () => {
+    const garde = (x) => filtre === 'tous' || genre(x.k) === filtre;
+    const a = aConsolider.filter(garde), d = difficiles.filter(garde);
+    listes.replaceChildren(
+      h('h2', {}, 'À consolider'), a.length ? h('div', { class: 'bloc liste-erreurs' }, a.map(ligne)) : h('p', { class: 'doux' }, 'Aucune erreur à reprendre ici.'),
+      h('h2', {}, 'Mots difficiles'), d.length ? h('div', { class: 'bloc liste-erreurs' }, d.map(ligne)) : h('p', { class: 'doux' }, 'Aucun pour le moment : les cartes notées « Difficile » ou oubliées plusieurs fois apparaîtront ici.'));
+  };
+  const filtres = h('div', { class: 'filtres', role: 'group', 'aria-label': 'Filtrer' }, [['tous', 'Tout'], ['lettre', 'Lettres'], ['mot', 'Mots'], ['regle', 'Règles']].map(([v, t]) =>
+    h('button', { type: 'button', 'aria-pressed': String(v === filtre), onclick: (e) => { filtre = v; filtres.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b === e.currentTarget))); remplir(); } }, t)));
+  function lancer() {
+    const liste = [...coches];
+    for (const k of liste) if (!etat.cartes[k]) etat.cartes[k] = L.nouvelleCarte(L.aujourdhui()); // choisi par l'utilisateur : devient une carte
+    sauver();
+    revision(liste, () => {
+      if (!etat.jours.includes(L.aujourdhui())) etat.jours.push(L.aujourdhui());
+      sauver();
+      afficher(h('div', { class: 'carte-pause' }, h('div', { class: 'pause-icone', 'aria-hidden': 'true' }, '✓'), h('h1', {}, 'Révision terminée'),
+        h('p', {}, 'Chaque réponse juste fait baisser le compteur d’erreurs ; à zéro, le point sort de la liste.')),
+      h('div', { class: 'actions' }, h('a', { class: 'bouton principal large', href: '#/erreurs' }, 'Retour à Mes erreurs')));
+    });
+  }
+  remplir(); majBouton();
+  afficher(h('div', { class: 'surtitre' }, 'Révision ciblée'), h('h1', {}, 'Mes erreurs'),
+    h('p', { class: 'doux' }, 'Cochez ce que vous voulez revoir, puis lancez la révision. Elle compte comme une révision normale.'),
+    filtres, listes, h('div', { class: 'barre-action' }, bouton));
+}
+
+// Statistiques sobres, sans score : régularité, cartes par boîte, réussite des révisions, charge à venir.
+function statistiques(cartes) {
+  const auj = L.aujourdhui(), etude = new Set(etat.jours);
+  const debut = L.ajouterJours(L.lundi(auj), -77); // 12 semaines, du lundi
+  const grille = h('div', { class: 'grille-jours', 'aria-label': `${etat.jours.filter((d) => d >= debut).length} jours d'étude sur les 12 dernières semaines` },
+    // 12 colonnes (semaines) × 7 lignes (lundi → dimanche)
+    Array.from({ length: 84 }, (_, k) => { const d = L.ajouterJours(debut, (k % 12) * 7 + Math.floor(k / 12)); return h('span', { class: `case-jour ${etude.has(d) ? 'oui' : ''} ${d > auj ? 'futur' : ''}`, title: fmtDate(d) }); }));
+  const boites = [1, 2, 3, 4, 5, 6, L.ACQUIS].map((b) => cartes.filter((c) => c.box === b).length);
+  const totalCartes = cartes.length || 1;
+  const ok = cartes.reduce((t, c) => t + (c.ok || 0), 0), ko = cartes.reduce((t, c) => t + (c.ko || 0), 0);
+  const prevues = Array.from({ length: 7 }, (_, k) => { const d = L.ajouterJours(auj, k); return { d, n: cartes.filter((c) => c.due && (k === 0 ? c.due <= d : c.due === d)).length }; });
+  const max = Math.max(1, ...prevues.map((x) => x.n));
+  return [
+    h('h2', {}, 'Statistiques'),
+    h('div', { class: 'bloc' }, h('div', { class: 'surtitre' }, "Jours d'étude · 12 dernières semaines"), grille,
+      h('p', { class: 'petit doux' }, `${pluriel(etat.jours.filter((d) => d >= debut).length, 'jour')} d'étude sur cette période.`)),
+    h('div', { class: 'bloc' }, h('div', { class: 'surtitre' }, 'Vos cartes, boîte par boîte'),
+      h('div', { class: 'boites' }, boites.map((n, k) => (n ? h('span', { class: `boite b${k + 1}`, style: `flex:${n}`, title: `${k < 6 ? `Boîte ${k + 1}` : 'Acquis'} : ${n}` }) : null))),
+      h('div', { class: 'legende-boites petit' }, boites.map((n, k) => h('span', {}, h('i', { class: `boite b${k + 1}` }), `${k < 6 ? `boîte ${k + 1}` : 'acquis'} : ${n}`))),
+      h('p', { class: 'petit doux' }, cartes.length ? `${Math.round((100 * boites[6]) / totalCartes)} % de vos cartes sont acquises.` : 'Vos cartes apparaîtront après votre première séance.')),
+    h('div', { class: 'bloc' }, h('div', { class: 'surtitre' }, 'Réussite des révisions'),
+      h('p', {}, ok + ko ? `${Math.round((100 * ok) / (ok + ko))} % de réponses justes (${ok} sur ${ok + ko}).` : 'Pas encore de révision.')),
+    h('div', { class: 'bloc' }, h('div', { class: 'surtitre' }, 'Cartes prévues · 7 prochains jours'),
+      h('div', { class: 'charge' }, prevues.map(({ d, n }) => h('div', { class: 'charge-jour' }, h('span', { class: 'petit' }, String(n)),
+        h('span', { class: 'charge-barre', style: `height:${Math.round((60 * n) / max)}px` }), h('span', { class: 'petit doux' }, NOMS_JOURS[L.jourSemaine(d)].slice(0, 3)))))),
+  ];
+}
+
 function ecranProgres() {
   const parModule = {}, parType = {};
   for (const s of index.seances) if (etat.seances[s.id]) { parModule[s.module] = (parModule[s.module] || 0) + 1; parType[s.type] = (parType[s.type] || 0) + 1; }
@@ -907,7 +1085,9 @@ function ecranProgres() {
       h('div', { class: 'chiffre' }, h('strong', {}, String(cartes.length - acquis)), 'en cours'),
       h('div', { class: 'chiffre' }, h('strong', {}, String(acquis)), 'acquis'),
       h('div', { class: 'chiffre' }, h('strong', {}, String(etat.jours.length)), "jours d'étude")),
-    h('h2', {}, 'Points faibles'),
+    ...statistiques(cartes),
+    h('h2', {}, 'À consolider'),
+    h('a', { class: 'lien-semaine', href: '#/erreurs' }, h('span', {}, h('strong', {}, 'Mes erreurs'), h('span', { class: 'petit doux' }, ' · choisir les points faibles et les mots difficiles à réviser')), h('span', { 'aria-hidden': 'true' }, '›')),
     faibles.length ? h('div', { class: 'bloc' }, faibles.map(([a, n]) => regles.has(a)
       ? h('div', { class: 'mot sans-image' }, h('div', {}, '📏 ', ...mixte(regles.get(a).q)), h('span', { class: 'doux petit' }, pluriel(n, 'erreur')))
       : blocMot(mots.get(a) || { ar: a, fr: '' }, h('span', { class: 'doux petit' }, pluriel(n, 'erreur')))))
@@ -1009,11 +1189,12 @@ function router() {
   const onglet = page === 'alphabet' ? 'lexique' : page === 'semaine' ? '' : page === 'erreurs' ? 'progres' : page || '';
   document.querySelectorAll('.menu a').forEach((a) => { if (a.dataset.route === onglet) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   document.body.classList.toggle('en-seance', page === 'seance' || !etat.profil);
+  gardeSeance = false; // la séance qui s'ouvre posera sa propre garde
   if (page !== 'seance') delete document.body.dataset.theme;
   document.body.dataset.chateau = CHATEAUX[chateauActuel()].cle;
   if (!etat.profil) return ecranBienvenue();
   if (page === 'seance' && index.seances.some((s) => s.id === param)) return lancerSeance(param);
-  ({ semaine: ecranSemaine, cartes: ecranCartes, lexique: ecranLexique, alphabet: ecranAlphabet, progres: ecranProgres, reglages: ecranReglages, credits: ecranCredits }[page] || ecranAccueil)(param);
+  ({ erreurs: ecranErreurs, semaine: ecranSemaine, cartes: ecranCartes, lexique: ecranLexique, alphabet: ecranAlphabet, progres: ecranProgres, reglages: ecranReglages, credits: ecranCredits }[page] || ecranAccueil)(param);
 }
 
 async function demarrer() {
@@ -1021,6 +1202,8 @@ async function demarrer() {
   appliquerApparence();
   sombreSysteme?.addEventListener?.('change', appliquerApparence);
   navigator.storage?.persist?.(); // demande au navigateur de ne pas effacer la progression (utile sur iPhone)
+  // Clavier ouvert (la zone visible rétrécit) : on cache la barre du bas, qui sinon remonte au-dessus du clavier sur Android.
+  window.visualViewport?.addEventListener('resize', () => document.body.classList.toggle('clavier', visualViewport.height < window.innerHeight * 0.75));
   try {
     let d, a;
     [index, d, a] = await Promise.all(['index', 'mots', 'alphabet'].map((n) => fetch(`content/fr/${n}.json`).then((r) => r.json())));

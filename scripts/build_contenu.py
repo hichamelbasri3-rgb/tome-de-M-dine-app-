@@ -151,9 +151,21 @@ def main():
     for chemin in sorted(glob.glob(os.path.join(CONTENU, "seances", "*.json"))):
         s = json.load(open(chemin, encoding="utf-8"))
         sid = s.get("id", os.path.basename(chemin))
-        manquantes = [k for k in ("id", "n", "module", "semaine", "type", "fiche", "titre_fr", "titre_ar", "mots", "contenu", "exercices", "quiz") if k not in s]
+        # Séance de révision (module R) : pas de fiche ni de texte propre ; son contenu est tiré à l'ouverture
+        # des séances déjà construites qu'indique « source » (modules, types, leçons, test).
+        revision = s.get("type") == "revision"
+        manquantes = [k for k in ("id", "n", "module", "semaine", "type", "titre_fr", "titre_ar", "mots", "contenu", "exercices", "quiz") + (("source",) if revision else ("fiche",)) if k not in s]
         if manquantes:
             problemes.append("%s : clé(s) manquante(s) : %s" % (sid, ", ".join(manquantes)))
+            continue
+        if revision:
+            src = s["source"]
+            if s["module"] != "R" or not src.get("modules") or set(src) - {"modules", "types", "lecons", "test"} or any(s[k] for k in ("mots", "contenu", "exercices", "quiz")):
+                problemes.append("%s : séance de révision invalide (module R, source {modules, types?, lecons?, test?}, sans contenu propre)" % sid)
+            for t in tokens_arabes(s["titre_ar"]):
+                if not connu(t, connus) or lettres_sans_haraka(t):
+                    problemes.append("%s : titre arabe inconnu ou incomplet : %s" % (sid, t))
+            seances.append({k: s[k] for k in ("id", "n", "module", "semaine", "type", "titre_fr", "titre_ar", "source")})
             continue
         if s["type"] not in TYPES or s["module"] not in MODULES:
             problemes.append("%s : type ou module inconnu" % sid)

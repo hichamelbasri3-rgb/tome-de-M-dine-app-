@@ -1,0 +1,20 @@
+{
+  "id": "R-005",
+  "n": 75,
+  "module": "R",
+  "semaine": 15,
+  "type": "revision",
+  "titre_fr": "Test de fin de château : le tome 1",
+  "titre_ar": "اخْتِبَارٌ",
+  "source": {
+    "modules": [
+      "A",
+      "B"
+    ],
+    "test": true
+  },
+  "mots": [],
+  "contenu": [],
+  "exercices": [],
+  "quiz": []
+}
