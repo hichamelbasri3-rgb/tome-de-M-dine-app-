@@ -5,8 +5,17 @@ const CLE = 'mam_v1';
 const DEFAUTS = {
   translit: true, arabeDabord: true, minParJour: 30, joursParSemaine: 5,
   depart: L.aujourdhui(), nouveauxMax: 10, revisionsMax: 60, mode: 'auto', tailleAr: 1,
+  jours: null, // jours d'étude choisis (0 dimanche … 6 samedi) ; complété à partir de joursParSemaine
 };
-let etat, index, mots, regles, alphabet, familles, voixArabe = null;
+const NOMS_JOURS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
+// Complète un état chargé ou importé (anciennes sauvegardes : ajoute les jours d'étude, sans rien perdre).
+function completer(e) {
+  const r = { ...DEFAUTS, ...e.reglages };
+  if (!Array.isArray(r.jours) || !r.jours.length) r.jours = L.joursParDefaut(r.joursParSemaine);
+  r.joursParSemaine = r.jours.length;
+  return { ...etatVide(), ...e, reglages: r };
+}
+let etat, index, mots, regles, phrases, alphabet, familles, voixArabe = null;
 const vue = document.getElementById('vue');
 
 // ---------- Données enregistrées sur l'appareil ----------
@@ -16,9 +25,9 @@ function etatVide() {
 function charger() {
   try {
     const brut = JSON.parse(localStorage.getItem(CLE));
-    if (brut && brut.version === 1) return { ...etatVide(), ...brut, reglages: { ...DEFAUTS, ...brut.reglages } };
+    if (brut && brut.version === 1) return completer(brut);
   } catch { /* données illisibles : on repart à neuf, sans écraser tant qu'on n'a rien enregistré */ }
-  return etatVide();
+  return completer(etatVide());
 }
 function sauver() {
   try { localStorage.setItem(CLE, JSON.stringify(etat)); }
@@ -204,11 +213,15 @@ function blocCarte(b) {
 }
 
 // ---------- Cartes ----------
-function noterCarte(motAr, juste) {
+// note : 0 À revoir, 1 Difficile, 2 Bien, 3 Facile (false = erreur d'exercice). Une réponse juste en révision
+// fait baisser le compteur d'erreurs : à 0, le mot sort des points faibles.
+function noterCarte(motAr, note) {
   const c = etat.cartes[motAr];
-  if (c) etat.cartes[motAr] = L.reviser(c, juste, L.aujourdhui());
-  if (!juste) etat.erreurs[motAr] = (etat.erreurs[motAr] || 0) + 1;
+  if (c) etat.cartes[motAr] = L.reviser(c, note, L.aujourdhui());
+  if (!note) etat.erreurs[motAr] = (etat.erreurs[motAr] || 0) + 1;
+  else if (etat.erreurs[motAr] && --etat.erreurs[motAr] <= 0) delete etat.erreurs[motAr];
 }
+const delaiTexte = (d) => (d === null ? 'acquis' : d === 1 ? 'demain' : `${d} jours`);
 function introduireNouveaux() {
   const date = L.aujourdhui();
   const plafond = L.plafondNouveaux(R().nouveauxMax, R().minParJour);
@@ -221,33 +234,78 @@ function introduireNouveaux() {
   return n;
 }
 // Révision : une carte ratée revient une fois en fin de liste.
-// libre = entraînement sur les mots d'une séance : ne change pas le calendrier des cartes.
+// libre = entraînement : ne change pas le calendrier des cartes.
+// Sens de la carte (selon sa boîte) : arabe → français, français → arabe écrit, écoute → sens, phrase à trou.
+const phrasesDe = (motAr) => phrases.filter((p) => p.mots.includes(motAr));
+const LETTRES_PIEGES = 'ابتثجحخدذرزسشصضطظعغفقكلمنهوي';
 function revision(liste, fin, { libre = false, entete = (i, n) => barreHaut(i / n, `${i} / ${n}`) } = {}) {
   const file = [...liste], deuxieme = new Set();
   let i = 0;
   const suivante = () => {
     if (i >= file.length) return fin();
     const motAr = file[i++], m = mots.get(motAr) || { ar: motAr, fr: '' }, rg = regles.get(motAr);
-    const sens = L.sensCarte(etat.cartes[motAr] || { box: 1 });
-    const question = rg ? h('div', { class: 'fr question-fr' }, ...mixte(rg.q))
-      : sens === 'ar-fr' ? h('div', {}, h('div', {}, ar(m.ar, 'geant')), boutonSon(m.ar, true)) : h('div', { class: 'fr question-fr' }, m.fr);
-    const zone = h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: montrer }, 'Voir la réponse'));
+    const carte = etat.cartes[motAr] || { box: 1 };
+    let sens = rg ? 'regle' : L.sensCarte(carte, Math.random, { voix: !!voixArabe, phrase: phrasesDe(motAr).length > 0 });
+    if (sens === 'fr-ar' && L.squelette(m.ar).length > 12) sens = 'fr-ar-oral'; // expression longue : on la dit au lieu de l'écrire
+    const zone = h('div', {});
+    const consignes = {
+      regle: 'Répondez de mémoire, puis vérifiez.',
+      'ar-fr': m.cat === 'lettre' ? 'Quelle est cette lettre ? Quel son fait-elle ?' : 'Que veut dire ce mot ?',
+      'fr-ar': m.cat === 'lettre' ? 'Écrivez la lettre qui fait ce son.' : 'Écrivez-le en arabe : touchez les lettres dans l’ordre.',
+      'fr-ar-oral': 'Dites-le en arabe, à voix haute, puis vérifiez.',
+      ecoute: 'Écoutez : que veut dire ce mot ?',
+      phrase: 'Quel mot manque dans la phrase ?',
+    };
+    const p = sens === 'phrase' ? melanger(phrasesDe(motAr))[0] : null;
+    const question = {
+      regle: () => h('div', { class: 'fr question-fr' }, ...mixte(rg.q)),
+      'ar-fr': () => h('div', {}, h('div', {}, ar(m.ar, 'geant')), boutonSon(m.ar, true)),
+      'fr-ar': () => h('div', { class: 'fr question-fr' }, m.fr),
+      'fr-ar-oral': () => h('div', { class: 'fr question-fr' }, m.fr),
+      ecoute: () => h('div', { class: 'centre' }, h('button', { class: 'son rond grand-son', type: 'button', 'aria-label': 'Écouter', onclick: () => parler(m.ar) }, '🔊')),
+      phrase: () => h('div', {}, h('div', {}, ar(p.ar.split(/\s+/).map((t) => (t.replace(/[؟،.!]/g, '') === motAr ? t.replace(motAr, '……') : t)).join(' '), 'grand')),
+        h('p', { class: 'doux' }, `« ${p.fr} »`)),
+    }[sens]();
     afficher(
       entete(i - 1, file.length),
-      h('div', { class: 'carte-revision' }, rg ? h('div', { class: 'surtitre' }, '📏 Carte de règle') : null, m.img && !rg ? h('div', { class: 'vignette' }, m.img) : null, question,
-        h('p', { class: 'doux petit' }, rg ? 'Répondez de mémoire, puis vérifiez.' : m.cat === 'lettre' ? (sens === 'ar-fr' ? 'Quelle est cette lettre ? Quel son fait-elle ?' : 'Quelle lettre fait ce son ?')
-          : sens === 'ar-fr' ? 'Que veut dire ce mot ?' : 'Comment dit-on cela en arabe ?')),
+      h('div', { class: 'carte-revision' }, rg ? h('div', { class: 'surtitre' }, '📏 Carte de règle') : null,
+        m.img && !rg && sens !== 'ecoute' ? h('div', { class: 'vignette' }, m.img) : null, question,
+        h('p', { class: 'doux petit' }, consignes[sens])),
       zone);
-    function montrer() {
-      zone.replaceWith(
-        rg ? h('div', { class: 'carte-mot regle' }, h('div', { class: 'surtitre' }, 'Réponse'), h('p', {}, ...mixte(rg.r))) : carteMot(m),
-        h('div', { class: 'actions' },
-          h('button', { onclick: () => noter(false) }, 'À revoir'),
-          h('button', { class: 'principal', onclick: () => noter(true) }, 'Je savais')));
+    if (sens === 'ecoute') setTimeout(() => parler(m.ar), 300);
+    // Réponse à construire (écrit, phrase) : juste → Difficile / Bien / Facile ; faux → la carte repart en boîte 1.
+    const verdict = (juste) => {
+      zone.replaceChildren(h('div', { class: `retour ${juste ? 'juste' : 'faux'}`, role: 'status' }, h('strong', {}, juste ? 'Juste ✓' : 'Pas tout à fait')),
+        carteMot(m), notes(juste ? [1, 2, 3] : [0]));
+    };
+    if (sens === 'fr-ar') {
+      const lettres = [...L.squelette(m.ar)];
+      const pieges = melanger([...LETTRES_PIEGES].filter((x) => !lettres.includes(x))).slice(0, 3);
+      const reponse = h('div', { class: 'reponse', 'aria-label': 'Votre réponse' });
+      const tuiles = h('div', { class: 'tuiles' }, melanger([...lettres, ...pieges]).map((x) => {
+        const t = h('button', { type: 'button', class: 'ar', lang: 'ar', onclick: () => { t.disabled = true; reponse.append(h('button', { type: 'button', class: 'ar', lang: 'ar', onclick: (e) => { e.target.remove(); t.disabled = false; } }, x)); } }, x);
+        return t;
+      }));
+      zone.append(reponse, tuiles, h('div', { class: 'actions' },
+        h('button', { onclick: () => verdict(false) }, 'Je ne sais pas'),
+        h('button', { class: 'principal', onclick: () => verdict([...reponse.children].map((b) => b.textContent).join('') === L.squelette(m.ar)) }, 'Vérifier')));
+    } else if (sens === 'phrase') {
+      const autres = melanger([...new Set(phrases.flatMap((x) => x.mots))].filter((x) => x !== motAr && mots.get(x)?.cat === m.cat)).slice(0, 2);
+      const pris = autres.length < 2 ? melanger([...new Set(phrases.flatMap((x) => x.mots))].filter((x) => x !== motAr)).slice(0, 2) : autres;
+      zone.append(h('div', { class: 'choix' }, melanger([motAr, ...pris]).map((x) => h('button', { class: 'ar', lang: 'ar', onclick: () => verdict(x === motAr) }, x))));
+    } else {
+      zone.append(h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => zone.replaceChildren(
+        rg ? h('div', { class: 'carte-mot regle' }, h('div', { class: 'surtitre' }, 'Réponse'), h('p', {}, ...mixte(rg.r))) : carteMot(m), notes([0, 1, 2, 3])) }, 'Voir la réponse')));
     }
-    function noter(juste) {
-      if (!deuxieme.has(motAr) && !libre) noterCarte(motAr, juste);
-      if (!juste && !deuxieme.has(motAr)) { deuxieme.add(motAr); file.push(motAr); }
+    // Boutons de note, de même poids ; sous chacun, le délai avant la prochaine révision.
+    function notes(choix) {
+      return h('div', { class: `notes n${choix.length}` }, choix.map((n) => h('button', { type: 'button', class: 'note', onclick: () => noter(n) },
+        h('span', {}, choix.length === 1 ? 'Continuer' : L.NOTES[n]),
+        !libre && choix.length > 1 ? h('small', {}, delaiTexte(L.delaiApres(carte, n))) : null)));
+    }
+    function noter(n) {
+      if (!deuxieme.has(motAr) && !libre) noterCarte(motAr, n);
+      if (!n && !deuxieme.has(motAr)) { deuxieme.add(motAr); file.push(motAr); }
       sauver(); suivante();
     }
   };
@@ -394,7 +452,8 @@ function barreHaut(frac, compteur) {
 const pluriel = (n, mot) => `${n} ${mot}${n > 1 ? 's' : ''}`;
 async function lancerSeance(id) {
   const s = await (await fetch(`content/fr/seances/${id}.json`)).json();
-  const dues = L.cartesDues(etat.cartes, L.aujourdhui(), R().revisionsMax);
+  // Rappel : 20 cartes par tranche de 30 min (au moins 10) ; le reste se fait dans l'onglet Cartes.
+  const dues = L.cartesDues(etat.cartes, L.aujourdhui(), Math.min(R().revisionsMax, L.plafondRappel(R().minParJour)));
   const ETAPES = ['Rappel', s.objectif && 'Objectif', 'Comprendre', "S'entraîner", s.retenir && 'Retenir', 'Vérifier'].filter(Boolean);
   // part : avancée (0 à 1) à l'intérieur de l'étape
   const etapeHaut = (nom, sousTitre = null, part = 0) => {
@@ -515,14 +574,56 @@ async function lancerSeance(id) {
       nbRegles ? h('p', {}, `${pluriel(nbRegles, 'carte')} de règle${nbRegles > 1 ? 's' : ''} ajoutée${nbRegles > 1 ? 's' : ''}.`) : null,
       nouveaux || nbRegles ? h('p', { class: 'doux petit' }, 'Première révision : demain, dans l’étape « Rappel » de votre prochaine séance ou dans l’onglet Cartes.') : null,
       etat.enAttente.length ? h('p', { class: 'doux petit' }, `${pluriel(etat.enAttente.length, 'mot')} en attente : ils entreront dans les cartes lors des prochaines séances.`) : null,
-      h('div', { class: 'actions' }, h('a', { class: 'bouton principal large', href: '#/' }, "Retour à l'accueil")));
+      ...finDeSeance());
+  };
+  // Fin nette : c'est tout pour aujourd'hui ; la prochaine séance est annoncée selon le rythme choisi (rien n'est bloqué).
+  const finDeSeance = () => {
+    const suivante = index.seances.find((x) => !etat.seances[x.id]);
+    const date = L.planifier(1, R().jours, L.ajouterJours(L.aujourdhui(), 1), 30)[0]?.date;
+    return [h('div', { class: 'bloc fin-du-jour centre' }, h('strong', {}, "C'est tout pour aujourd'hui."),
+      suivante && date ? h('p', {}, `Prochaine séance conseillée : ${fmtJour(date)}, selon votre rythme.`) : null),
+    h('div', { class: 'actions' }, h('a', { class: 'bouton principal large', href: '#/' }, 'Terminer')),
+    suivante ? h('p', { class: 'centre' }, h('a', { class: 'doux petit', href: `#/seance/${suivante.id}` }, 'Continuer quand même avec la séance suivante')) : null];
   };
   document.body.dataset.theme = s.type; // grammaire : style « fiche de cours » ; lecture et expression : vert
   rappel();
 }
 
+// ---------- Calendrier, série ----------
+// Choix des jours d'étude : 7 boutons à bascule, du lundi au dimanche (au moins un jour).
+function choixJours(valeur, changer) {
+  let choisis = [...valeur];
+  const boutons = [1, 2, 3, 4, 5, 6, 0].map((j) => {
+    const b = h('button', { type: 'button', class: 'jour', 'aria-pressed': String(choisis.includes(j)), 'aria-label': NOMS_JOURS[j], title: NOMS_JOURS[j],
+      onclick: () => {
+        const nv = choisis.includes(j) ? choisis.filter((x) => x !== j) : [...choisis, j];
+        if (!nv.length) return;
+        choisis = nv; b.setAttribute('aria-pressed', String(choisis.includes(j))); changer(choisis);
+      } }, NOMS_JOURS[j][0].toUpperCase());
+    return b;
+  });
+  return h('div', { class: 'jours', role: 'group', 'aria-label': "Jours d'étude" }, boutons);
+}
+const depuisAujourdhui = () => (L.aujourdhui() > R().depart ? L.aujourdhui() : R().depart);
+// Séances pas encore faites, dans l'ordre du programme, réparties sur les jours d'étude choisis.
+function calendrier() {
+  const restantes = index.seances.filter((x) => !etat.seances[x.id]);
+  return { restantes, plan: L.planifier(index.total - Object.keys(etat.seances).length, R().jours, depuisAujourdhui(), R().minParJour) };
+}
+const finPrevue = () => L.dateFin(index.total - Object.keys(etat.seances).length, R().minParJour, R().jours, depuisAujourdhui());
+function serieDuJour() {
+  const n = L.serie(etat.jours, L.aujourdhui(), R().jours);
+  if (n > (etat.meilleureSerie || 0)) { etat.meilleureSerie = n; sauver(); }
+  return n;
+}
+function joursSemaine() {
+  const l = L.lundi(L.aujourdhui());
+  return { faits: etat.jours.filter((d) => d >= l && d <= L.ajouterJours(l, 6)).length, prevus: R().jours.length };
+}
+
 // ---------- Écrans ----------
 const fmtDate = (d) => new Date(d + 'T12:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+const fmtJour = (d) => new Date(d + 'T12:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
 
 const pastille = (texte, titre) => h('span', { class: 'pastille', title: titre }, texte);
 // Château (niveau) d'une séance : les révisions (R) appartiennent au château où elles tombent.
@@ -539,11 +640,11 @@ function chateau(module, classe = '') {
 const chateauActuel = () => { const s = index.seances.find((x) => !etat.seances[x.id]) || index.seances.at(-1); return royaume(s); };
 function ecranAccueil() {
   const prochaine = index.seances.find((s) => !etat.seances[s.id]);
-  const dues = L.cartesDues(etat.cartes, L.aujourdhui(), 9999).length;
+  const dues = L.cartesDues(etat.cartes, L.aujourdhui(), R().revisionsMax).length;
   const nbFaites = Object.keys(etat.seances).length;
-  const fin = L.dateFin(index.total - nbFaites, R().minParJour, R().joursParSemaine, L.aujourdhui() > R().depart ? L.aujourdhui() : R().depart);
+  const fin = finPrevue();
   const rappel = nbFaites && (!etat.dernierExport || L.ecartJours(etat.dernierExport, L.aujourdhui()) >= 7);
-  const serie = L.serie(etat.jours, L.aujourdhui(), R().joursParSemaine);
+  const serie = serieDuJour();
   const actuel = chateauActuel();
   const faitesPar = {};
   for (const s of index.seances) if (etat.seances[s.id]) faitesPar[royaume(s)] = (faitesPar[royaume(s)] || 0) + 1;
@@ -570,9 +671,9 @@ function ecranAccueil() {
       h('h2', {}, CHATEAUX[m].nom), h('div', { class: 'petit' }, CHATEAUX[m].sous),
       barre(faitesPar[m] || 0, total(m)), h('div', { class: 'petit doux' }, `${faitesPar[m] || 0} / ${total(m)} séances`)));
   afficher(
-    rappel ? h('div', { class: 'bandeau' }, 'Pensez à sauvegarder votre progression (Réglages → Exporter). ', h('a', { href: '#/reglages' }, 'Y aller')) : null,
     h('div', { class: 'salut' }, h('h1', {}, `Bonjour, ${etat.profil.pseudo}`),
-      h('div', { class: 'pastilles' }, pastille(`🗓 ${serie} j`, "jours d'étude d'affilée"), h('a', { href: '#/cartes', class: 'pastille sombre', title: 'cartes à revoir' }, `🃏 ${dues}`))),
+      h('div', { class: 'pastilles' }, h('a', { href: '#/semaine', class: 'pastille', title: "jours d'étude d'affilée (jours choisis)" }, `${pluriel(serie, 'jour')} de suite`),
+        h('a', { href: '#/cartes', class: 'pastille sombre', title: 'cartes à revoir aujourd’hui' }, `${pluriel(dues, 'carte')}`))),
     h('ol', { class: 'royaumes', 'aria-label': 'Les cinq châteaux du parcours' }, ordre.map((m) =>
       h('li', { class: etatDe(m), title: CHATEAUX[m].nom }, chateau(m), h('span', {}, CHATEAUX[m].nom.replace('Château ', ''))))),
     prochaine
@@ -580,6 +681,9 @@ function ecranAccueil() {
         h('h2', {}, prochaine.titre_fr), h('div', { class: 'petit' }, ar(prochaine.titre_ar, 'petit'), ` · ${NOMS_TYPES[prochaine.type]} · séance ${prochaine.n} sur ${index.total}`),
         h('a', { class: 'bouton noir', href: `#/seance/${prochaine.id}` }, 'Commencer la séance →'))
       : h('div', { class: 'reprendre' }, h('h2', {}, 'Bravo, tout est fait !'), h('p', {}, 'Les séances suivantes arrivent bientôt. En attendant, révisez vos cartes.')),
+    h('a', { class: 'lien-semaine', href: '#/semaine' }, h('span', {}, h('strong', {}, 'Ma semaine et mon calendrier'),
+      h('span', { class: 'petit doux' }, ` · cette semaine : ${joursSemaine().faits} jour${joursSemaine().faits > 1 ? 's' : ''} d'étude sur ${joursSemaine().prevus} prévus`)), h('span', { 'aria-hidden': 'true' }, '›')),
+    rappel ? h('div', { class: 'bandeau neutre' }, 'Pensez à sauvegarder votre progression (Réglages → Exporter). ', h('a', { href: '#/reglages' }, 'Y aller')) : null,
     ...ordre.map((m) => h('section', { class: `royaume r-${CHATEAUX[m].cle}` }, entete(m),
       parChateau.has(m)
         ? [...parChateau.get(m)].map(([sem, liste]) => h('div', { class: 'unite' },
@@ -588,7 +692,7 @@ function ecranAccueil() {
           h('ol', { class: 'chemin' }, liste.map(noeud))))
         : null)),
     h('div', { class: 'chiffres' },
-      h('div', { class: 'chiffre' }, h('strong', {}, `${nbFaites} / ${index.total}`), 'séances faites'),
+      h('div', { class: 'chiffre' }, h('strong', {}, `${nbFaites} / ${index.total}`), 'séances faites (parcours langue)'),
       h('div', { class: 'chiffre' }, h('strong', { style: 'font-size:1.1rem' }, fmtDate(fin)), 'fin prévue')));
 }
 
@@ -606,14 +710,19 @@ function ecranBienvenue(etape = 1) {
   const pseudo = h('input', { id: 'pseudo', type: 'text', maxlength: 20, autocomplete: 'nickname', placeholder: 'ex. : Yasmine, Abou Bakr…', value: etat.profil?.pseudo || '' });
   const select = (id, options, val) => h('select', { id }, options.map(([v, t]) => h('option', { value: v, selected: val === v }, t)));
   const minutes = select('minParJour', [[15, '15 min'], [30, '30 min'], [45, '45 min'], [60, '60 min']], R().minParJour);
-  const jours = select('joursParSemaine', [1, 2, 3, 4, 5, 6, 7].map((n) => [n, `${n} jour${n > 1 ? 's' : ''}`]), R().joursParSemaine);
-  const depart = h('input', { type: 'date', id: 'depart', value: R().depart });
+  let joursChoisis = R().jours;
+  const apercu = h('p', { class: 'doux petit', 'aria-live': 'polite' });
+  const majApercu = () => { apercu.textContent = `À ce rythme, fin prévue du parcours : ${fmtDate(L.dateFin(index.total, Number(minutes.value), joursChoisis, depart.value || L.aujourdhui()))}.`; };
+  const jours = choixJours(joursChoisis, (j) => { joursChoisis = j; majApercu(); });
+  const depart = h('input', { type: 'date', id: 'depart', value: R().depart, onchange: () => majApercu() });
+  minutes.addEventListener('change', majApercu);
+  majApercu();
   const valider = (ev) => {
     ev.preventDefault();
     const p = pseudo.value.trim().replace(/\s+/g, ' ');
     if (p.length < 2) { erreur.textContent = 'Choisissez un pseudo de 2 à 20 caractères.'; pseudo.focus(); return; }
     etat.profil = { pseudo: p, cree: L.aujourdhui() };
-    Object.assign(etat.reglages, { minParJour: Number(minutes.value), joursParSemaine: Number(jours.value), depart: depart.value || L.aujourdhui() });
+    Object.assign(etat.reglages, { minParJour: Number(minutes.value), jours: joursChoisis, joursParSemaine: joursChoisis.length, depart: depart.value || L.aujourdhui() });
     sauver(); location.hash = '#/'; router();
   };
   afficher(h('form', { class: 'bienvenue', onsubmit: valider },
@@ -622,8 +731,9 @@ function ecranBienvenue(etape = 1) {
     h('label', { for: 'pseudo' }, 'Votre pseudo'), pseudo, erreur,
     h('div', { class: 'groupe' },
       h('div', { class: 'reglage' }, h('label', { for: 'minParJour' }, 'Minutes par jour'), minutes),
-      h('div', { class: 'reglage' }, h('label', { for: 'joursParSemaine' }, 'Jours par semaine'), jours),
+      h('div', { class: 'reglage colonne' }, h('span', {}, "Jours d'étude"), jours),
       h('div', { class: 'reglage' }, h('label', { for: 'depart' }, 'Date de départ'), depart)),
+    apercu,
     h('p', { class: 'doux petit' }, "Votre profil et votre progression restent sur cet appareil : pas de mot de passe, rien n'est envoyé sur internet. Tout se modifie ensuite dans les Réglages."),
     h('button', { class: 'principal large', type: 'submit' }, "C'est parti →"),
     h('button', { class: 'large lien', type: 'button', onclick: () => ecranBienvenue(1) }, '← Retour')));
@@ -658,6 +768,64 @@ function ecranCartes() {
         h('div', { class: 'actions' }, h('a', { class: 'bouton noir', href: `#/seance/${s.id}` }, fait ? '▶ Refaire la séance' : '▶ Ouvrir la séance'),
           fait ? h('button', { class: 'bouton jaune', onclick: () => revision(melanger(liste), finEntrainement, { libre: true }) }, '🃏 Entraînement') : null));
     }));
+}
+
+// ---------- Ma semaine et calendrier ----------
+// Fait = vert ✓ ; prévu = contour ; repos = gris ; jour prévu passé sans étude = pointillés (jamais en rouge).
+function ecranSemaine(param) {
+  const auj = L.aujourdhui(), { restantes, plan } = calendrier();
+  const prevuLe = new Map(plan.map((j) => [j.date, j.seances.map((k) => restantes[k]).filter(Boolean)]));
+  const faitesLe = new Map();
+  for (const x of index.seances) { const d = etat.seances[x.id]?.date; if (d) faitesLe.set(d, [...(faitesLe.get(d) || []), x]); }
+  const etude = new Set(etat.jours);
+  const statut = (d) => (etude.has(d) ? 'fait' : !R().jours.includes(L.jourSemaine(d)) ? 'repos' : d < auj ? 'manque' : 'prevu');
+  const LIB = { fait: 'étudié ✓', repos: 'repos', manque: 'pas étudié (décalé)', prevu: 'prévu' };
+  const detail = h('div', { class: 'detail-jour', 'aria-live': 'polite' });
+  const montrer = (d) => {
+    const faites = faitesLe.get(d) || [], prevues = d >= auj ? prevuLe.get(d) || [] : [];
+    const ligne = (x, fait) => h('li', {}, h('a', { href: `#/seance/${x.id}` }, `${fait ? '✓ ' : ''}Séance ${x.n} · ${x.titre_fr}`), h('span', { class: 'petit doux' }, ` · ${NOMS_TYPES[x.type]}`));
+    detail.replaceChildren(h('h3', {}, fmtJour(d)), h('p', { class: 'petit doux' }, LIB[statut(d)] + (etude.has(d) && !faites.length ? ' (cartes)' : '')),
+      faites.length || prevues.length ? h('ul', { class: 'liste-jour' }, faites.map((x) => ligne(x, true)), prevues.map((x) => ligne(x, false)))
+        : h('p', { class: 'petit' }, statut(d) === 'repos' ? 'Jour de repos. Quelques cartes restent possibles si vous le souhaitez.' : 'Rien de prévu ce jour-là.'));
+  };
+  const l = L.lundi(auj);
+  const semaine = h('ol', { class: 'semaine' }, [0, 1, 2, 3, 4, 5, 6].map((k) => {
+    const d = L.ajouterJours(l, k), st = statut(d), seances = d >= auj ? prevuLe.get(d) || [] : faitesLe.get(d) || [];
+    return h('li', {}, h('button', { type: 'button', class: `jour-semaine ${st} ${d === auj ? 'aujourdhui' : ''}`, 'aria-label': `${fmtJour(d)} : ${LIB[st]}`, onclick: () => montrer(d) },
+      h('span', { class: 'jour-nom' }, NOMS_JOURS[L.jourSemaine(d)].slice(0, 3)), h('span', { class: 'jour-rond' }, st === 'fait' ? '✓' : String(Number(d.slice(8)))),
+      h('span', { class: 'jour-seance' }, seances.length ? seances.map((x) => x.n).join(', ') : '')));
+  }));
+  // Mois affiché : #/semaine/AAAA-MM (par défaut, le mois en cours)
+  const mois = /^\d{4}-\d{2}$/.test(param || '') ? param : auj.slice(0, 7);
+  const premier = `${mois}-01`, decale = (n) => { const [a, m] = mois.split('-').map(Number); const x = new Date(a, m - 1 + n, 1); return `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, '0')}`; };
+  const cases = [];
+  for (let k = 0; k < (L.jourSemaine(premier) + 6) % 7; k++) cases.push(h('span', { 'aria-hidden': 'true' }));
+  for (let d = premier; d.startsWith(mois); d = L.ajouterJours(d, 1)) {
+    const st = statut(d), types = [...new Set((d >= auj ? prevuLe.get(d) || [] : faitesLe.get(d) || []).map((x) => x.type))];
+    cases.push(h('button', { type: 'button', class: `case-mois ${st} ${d === auj ? 'aujourdhui' : ''}`, 'aria-label': `${fmtJour(d)} : ${LIB[st]}`, onclick: () => montrer(d) },
+      String(Number(d.slice(8))), h('span', { class: 'points' }, types.map((t) => h('i', { class: `point type-${t}` })))));
+  }
+  const nomMois = new Date(premier + 'T12:00').toLocaleDateString('fr-FR', { month: 'long', year: 'numeric' });
+  const prochaine = restantes[0], aujourdhuiPrevu = R().jours.includes(L.jourSemaine(auj));
+  const js = joursSemaine(), serie = serieDuJour();
+  afficher(h('div', { class: 'surtitre' }, 'Organisation'), h('h1', {}, 'Ma semaine'),
+    semaine,
+    h('div', { class: 'chiffres' },
+      h('div', { class: 'chiffre' }, h('strong', {}, `${js.faits} / ${js.prevus}`), "jours d'étude cette semaine"),
+      h('div', { class: 'chiffre' }, h('strong', {}, pluriel(serie, 'jour')), `de suite · meilleure série : ${pluriel(Math.max(serie, etat.meilleureSerie || 0), 'jour')}`)),
+    prochaine ? h('div', { class: 'actions' }, aujourdhuiPrevu || etude.has(auj)
+      ? h('a', { class: 'bouton principal large', href: `#/seance/${prochaine.id}` }, `Séance du jour : n° ${prochaine.n} →`)
+      : h('a', { class: 'bouton large', href: '#/cartes' }, 'Jour de repos : quelques cartes ?')) : null,
+    detail,
+    h('h2', {}, 'Calendrier'),
+    h('div', { class: 'mois-entete' }, h('a', { class: 'bouton', href: `#/semaine/${decale(-1)}`, 'aria-label': 'Mois précédent' }, '‹'), h('strong', {}, nomMois),
+      h('a', { class: 'bouton', href: `#/semaine/${decale(1)}`, 'aria-label': 'Mois suivant' }, '›')),
+    h('div', { class: 'mois' }, ['L', 'M', 'M', 'J', 'V', 'S', 'D'].map((x) => h('span', { class: 'mois-jour' }, x)), cases),
+    h('p', { class: 'legende-mois petit doux' }, h('i', { class: 'point type-ecriture' }), ' écriture ', h('i', { class: 'point type-grammaire' }), ' grammaire ',
+      h('i', { class: 'point type-lecture' }), ' lecture ', h('i', { class: 'point type-expression' }), ' expression ', h('i', { class: 'point type-revision' }), ' révision'),
+    h('div', { class: 'bloc' }, h('div', { class: 'surtitre' }, 'Fin prévue du parcours (langue)'), h('h2', { style: 'margin:6px 0' }, fmtDate(finPrevue())),
+      h('p', { class: 'petit doux' }, `Calculée sur vos ${pluriel(R().jours.length, 'jour')} d'étude (${R().jours.slice().sort((a, b) => ((a + 6) % 7) - ((b + 6) % 7)).map((j) => NOMS_JOURS[j]).join(', ')}) à ${R().minParJour} min. Un jour manqué décale simplement la suite : rien n'est perdu. Jours et durée se changent dans les Réglages.`)));
+  montrer(auj);
 }
 
 function etatMot(a) {
@@ -782,7 +950,7 @@ function ecranReglages() {
       voixArabe ? h('button', { onclick: () => parler('هَٰذَا كِتابٌ.') }, '🔊 Tester') : h('span', { class: 'doux petit' }, 'non disponible')),
     h('h2', {}, 'Rythme'),
     liste('minParJour', 'Minutes par jour', [[15, '15 min'], [30, '30 min'], [45, '45 min'], [60, '60 min']]),
-    liste('joursParSemaine', 'Jours par semaine', [1, 2, 3, 4, 5, 6, 7].map((n) => [n, `${n} jour${n > 1 ? 's' : ''}`])),
+    h('div', { class: 'reglage colonne' }, h('span', {}, "Jours d'étude"), choixJours(R().jours, (j) => { etat.reglages.jours = j; etat.reglages.joursParSemaine = j.length; sauver(); })),
     h('div', { class: 'reglage' }, h('label', { for: 'depart' }, 'Date de départ'),
       h('input', { type: 'date', id: 'depart', value: R().depart, onchange: (e) => e.target.value && changer('depart', e.target.value) })),
     h('h2', {}, 'Cartes'),
@@ -809,13 +977,13 @@ async function importer(ev) {
     const d = JSON.parse(await f.text());
     if (d.version !== 1 || typeof d.cartes !== 'object' || typeof d.seances !== 'object') throw new Error('format');
     if (!confirm('Remplacer la progression actuelle par celle du fichier ?')) return;
-    etat = { ...etatVide(), ...d, reglages: { ...DEFAUTS, ...d.reglages } };
+    etat = completer(d);
     sauver(); appliquerApparence(); alert('Progression importée.'); location.hash = '#/'; router();
   } catch { alert("Ce fichier n'est pas une sauvegarde de « Mon arabe de Médine »."); }
 }
 function reinitialiser() {
   if (!confirm('Effacer toute votre progression sur cet appareil ? Cette action est définitive (sauf si vous avez exporté une sauvegarde).')) return;
-  etat = etatVide(); sauver(); appliquerApparence(); location.hash = '#/'; router();
+  etat = completer(etatVide()); sauver(); appliquerApparence(); location.hash = '#/'; router();
 }
 
 function ecranCredits() {
@@ -838,14 +1006,14 @@ function ecranCredits() {
 // ---------- Navigation ----------
 function router() {
   const [, page, param] = location.hash.split('/');
-  const onglet = page === 'alphabet' ? 'lexique' : page || '';
+  const onglet = page === 'alphabet' ? 'lexique' : page === 'semaine' ? '' : page === 'erreurs' ? 'progres' : page || '';
   document.querySelectorAll('.menu a').forEach((a) => { if (a.dataset.route === onglet) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   document.body.classList.toggle('en-seance', page === 'seance' || !etat.profil);
   if (page !== 'seance') delete document.body.dataset.theme;
   document.body.dataset.chateau = CHATEAUX[chateauActuel()].cle;
   if (!etat.profil) return ecranBienvenue();
   if (page === 'seance' && index.seances.some((s) => s.id === param)) return lancerSeance(param);
-  ({ cartes: ecranCartes, lexique: ecranLexique, alphabet: ecranAlphabet, progres: ecranProgres, reglages: ecranReglages, credits: ecranCredits }[page] || ecranAccueil)(param);
+  ({ semaine: ecranSemaine, cartes: ecranCartes, lexique: ecranLexique, alphabet: ecranAlphabet, progres: ecranProgres, reglages: ecranReglages, credits: ecranCredits }[page] || ecranAccueil)(param);
 }
 
 async function demarrer() {
@@ -860,6 +1028,7 @@ async function demarrer() {
     familles = a.familles;
     mots = new Map(d.mots.map((m) => [m.ar, m]));
     regles = new Map((d.regles || []).map((rg) => [rg.id, rg]));
+    phrases = d.phrases || [];
   } catch {
     afficher(h('p', {}, 'Le contenu ne peut pas être chargé. Vérifiez votre connexion pour la toute première ouverture.'));
     return;

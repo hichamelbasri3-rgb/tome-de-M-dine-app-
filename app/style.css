@@ -452,3 +452,56 @@ p .ar.petit, li .ar.petit, summary .ar.petit, h2 .ar.petit, h3 .ar.petit, .consi
 :root[data-mode="sombre"] body[data-theme="grammaire"] .son.rond, :root[data-mode="sombre"] .medaille.type-grammaire { background: #22304d; }
 :root[data-mode="sombre"] .medaille.type-grammaire .ar.petit { color: #a9c3ec; }
 :root[data-mode="sombre"] .medaille.type-grammaire { box-shadow: inset 0 0 0 2px #a9c3ec; }
+
+/* Révision : quatre boutons de note de même poids, délai en dessous */
+.notes { display: grid; gap: 8px; margin: 16px 0; grid-template-columns: repeat(4, 1fr); }
+.notes.n3 { grid-template-columns: repeat(3, 1fr); }
+.notes.n1 { grid-template-columns: 1fr; }
+.notes .note { flex-direction: column; gap: 0; padding: 8px 4px; min-height: 60px; border-radius: 16px; font-size: 15px; }
+.notes .note small { font-weight: 500; font-size: 12px; color: var(--second); }
+.carte-revision .grand-son { width: 96px; height: 96px; font-size: 40px; }
+
+/* Jours d'étude (L M M J V S D) */
+.reglage.colonne { flex-direction: column; align-items: stretch; gap: 10px; }
+.jours { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
+.jours .jour { min-height: 44px; padding: 0; border-radius: 12px; font-size: 15px; }
+.jours .jour[aria-pressed="true"] { background: var(--vert); color: #fff; box-shadow: none; }
+:root[data-mode="sombre"] .jours .jour[aria-pressed="true"] { color: #17171a; }
+/* Accueil : lien vers Ma semaine ; bandeau neutre */
+.lien-semaine { display: flex; justify-content: space-between; align-items: center; gap: 10px; background: var(--carte); border: 1px solid var(--bord); border-radius: 18px; padding: 14px 16px; margin: 10px 0; text-decoration: none; box-shadow: var(--ombre); }
+.lien-semaine > span:last-child { font-size: 26px; color: var(--second); }
+.bandeau.neutre { background: rgba(0, 0, 0, .05); color: var(--second); }
+:root[data-mode="sombre"] .bandeau.neutre { background: rgba(255, 255, 255, .06); }
+.fin-du-jour strong { font-size: 18px; }
+
+/* Ma semaine : 7 jours ; fait = vert, prévu = contour, repos = gris, manqué = pointillés (jamais en rouge) */
+.semaine { list-style: none; padding: 0; margin: 8px 0 14px; display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+.jour-semaine { flex-direction: column; gap: 4px; padding: 6px 0; min-height: 92px; width: 100%; border-radius: 16px; background: none; box-shadow: none; font-weight: 600; }
+.jour-nom { font-size: 12px; color: var(--second); text-transform: capitalize; }
+.jour-rond { width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; font-size: 15px; font-weight: 800; }
+.jour-seance { font-size: 11px; color: var(--second); min-height: 14px; }
+.fait .jour-rond { background: var(--juste); color: #fff; }
+.prevu .jour-rond { box-shadow: inset 0 0 0 2.5px var(--vert); color: var(--vert); }
+.repos .jour-rond { background: rgba(0, 0, 0, .06); color: var(--second); }
+.manque .jour-rond { outline: 2px dashed var(--second); outline-offset: -2px; color: var(--second); }
+.aujourdhui { background: var(--jaune-doux); }
+.detail-jour { background: var(--carte); border-radius: 18px; padding: 4px 16px 12px; border: 1px solid var(--bord); margin: 12px 0; }
+.detail-jour h3 { margin: 12px 0 0; }
+.detail-jour h3::first-letter, .mois-entete strong::first-letter { text-transform: uppercase; }
+.liste-jour { padding-left: 18px; margin: 6px 0; } .liste-jour li { margin: 6px 0; }
+/* Calendrier du mois */
+.mois-entete { display: flex; justify-content: space-between; align-items: center; }
+.mois-entete .bouton { min-height: 44px; width: 44px; padding: 0; font-size: 22px; }
+.mois { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; margin: 10px 0; }
+.mois-jour { text-align: center; font-size: 12px; font-weight: 700; color: var(--second); }
+.case-mois { flex-direction: column; gap: 2px; min-height: 48px; padding: 4px 0; border-radius: 12px; font-size: 14px; background: var(--carte); box-shadow: none; }
+.case-mois.fait { background: var(--juste-doux); color: var(--juste); }
+.case-mois.repos { background: transparent; color: var(--second); }
+.case-mois.manque { background: transparent; outline: 1.5px dashed var(--second); outline-offset: -3px; color: var(--second); }
+.case-mois.aujourdhui { box-shadow: inset 0 0 0 2px var(--texte); }
+.points { display: flex; gap: 2px; min-height: 6px; }
+.point { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #e0a420; }
+.point.type-grammaire { background: #3f6fb5; } .point.type-lecture { background: #2e9e6e; } .point.type-expression { background: #8a5bb0; } .point.type-revision { background: #c9473f; }
+.legende-mois .point { margin-left: 6px; }
+:root[data-mode="sombre"] .repos .jour-rond { background: rgba(255, 255, 255, .08); }
+:root[data-mode="sombre"] .fait .jour-rond { color: #17171a; }

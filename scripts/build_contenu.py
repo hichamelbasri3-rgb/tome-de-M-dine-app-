@@ -147,7 +147,7 @@ def main():
 
     tri = json.load(open(os.path.join(INV, "banque_tout_a_revoir_tri.json"), encoding="utf-8"))["decisions"]
     retenues = {cle_tri(d["squelette"]): d["forme_retenue"] for d in tri if d["decision"] == "variante"}
-    problemes, seances, mots, regles = [], [], {}, []
+    problemes, seances, mots, regles, exemples = [], [], {}, [], []
     for chemin in sorted(glob.glob(os.path.join(CONTENU, "seances", "*.json"))):
         s = json.load(open(chemin, encoding="utf-8"))
         sid = s.get("id", os.path.basename(chemin))
@@ -186,6 +186,8 @@ def main():
                     "de_moi": m.get("de_moi"), "essentiel": essentiel, "seance": sid,
                 }.items() if v is not None}
         for i, b in enumerate(s["contenu"]):
+            if b.get("t") == "exemple" and b.get("ar") and b.get("fr"):
+                exemples.append({"ar": b["ar"], "fr": re.sub(r"^[A-ZÀ-Ý][\w'-]+ : ", "", b["fr"]), "seance": sid})
             if b.get("t") not in BLOCS or (b["t"] == "formes" and len(b.get("formes", [])) != 4):
                 problemes.append("%s : bloc de contenu invalide (%s)" % (sid, b.get("t")))
             elif b["t"] == "decomposition" and not (b.get("parties") and all(p.get("ar") and p.get("fr") for p in b["parties"])):
@@ -265,7 +267,14 @@ def main():
         sys.exit(1)
     seances.sort(key=lambda x: x["n"])
     ecrire("index.json", {"total": TOTAL, "modules": MODULES, "totaux_types": TOTAUX_TYPES, "seances": seances})
-    ecrire("mots.json", {"mots": list(mots.values()), "regles": regles})
+    # Phrases à trou (cartes, dès la boîte 4) : nos phrases d'exemple qui contiennent un mot essentiel d'un seul tenant
+    simples = {m["ar"] for m in mots.values() if m["essentiel"] and m["cat"] != "lettre" and " " not in m["ar"]}
+    phrases = []
+    for e in exemples:
+        trouves = [t for t in dict.fromkeys(re.sub(r"[؟،.!]", "", x) for x in e["ar"].split()) if t in simples]
+        if trouves and len(e["ar"].split()) >= 2:
+            phrases.append({**e, "mots": trouves})
+    ecrire("mots.json", {"mots": list(mots.values()), "regles": regles, "phrases": phrases})
 
 
 def ecrire(nom, donnees):

@@ -27,15 +27,38 @@ test('cartes : monter, retomber, devenir acquis', () => {
   assert.equal(c.box, L.ACQUIS); assert.equal(c.due, null);
 });
 
-test('cartes dues : en retard d’abord, plafond, acquis exclus', () => {
+test('quatre notes : À revoir, Difficile, Bien, Facile', () => {
+  const c3 = { box: 3, due: '2026-12-07', ok: 2, ko: 0 };
+  assert.deepEqual([0, 1, 2, 3].map((n) => L.reviser(c3, n, '2026-12-07').box), [1, 3, 4, 5]);
+  assert.equal(L.reviser(c3, 1, '2026-12-07').due, '2026-12-14'); // Difficile : même boîte, délai de la boîte 3
+  assert.equal(L.reviser(c3, 1, '2026-12-07').diff, true);
+  assert.equal(L.reviser(c3, 0, '2026-12-07').ko, 1);
+  const c1 = { box: 1, due: '2026-12-07', ok: 0, ko: 0 };
+  assert.equal(L.reviser(c1, 3, '2026-12-07').box, 2); // Facile depuis la boîte 1 : +1 seulement
+  const c5 = { box: 5, due: '2026-12-07', ok: 4, ko: 0 };
+  assert.equal(L.reviser(c5, 3, '2026-12-07').box, L.ACQUIS); assert.equal(L.reviser(c5, 3, '2026-12-07').due, null);
+  const c6 = { box: 6, due: '2026-12-07', ok: 5, ko: 0 };
+  assert.equal(L.reviser(c6, 2, '2026-12-07').box, L.ACQUIS); assert.equal(L.reviser(c6, 0, '2026-12-07').box, 1);
+  assert.deepEqual([0, 1, 2, 3].map((n) => L.delaiApres(c3, n)), [1, 7, 14, 30]);
+  assert.equal(L.reviser(c3, true, '2026-12-07').box, 4); // ancien appel : true = Bien
+});
+
+test('cartes dues : boîte la plus basse d’abord, plafond, acquis exclus', () => {
   const cartes = { a: { box: 2, due: '2026-12-05' }, b: { box: 1, due: '2026-12-01' }, c: { box: 1, due: '2026-12-09' }, d: { box: 7, due: null } };
   assert.deepEqual(L.cartesDues(cartes, '2026-12-07', 10), ['b', 'a']);
   assert.deepEqual(L.cartesDues(cartes, '2026-12-07', 1), ['b']);
+  const c2 = { vieux: { box: 3, due: '2026-11-01' }, rate: { box: 1, due: '2026-12-07' } };
+  assert.deepEqual(L.cartesDues(c2, '2026-12-07', 1), ['rate']); // un mot raté passe avant un mot en retard
+  assert.equal(L.plafondRappel(30), 20); assert.equal(L.plafondRappel(15), 10); assert.equal(L.plafondRappel(60), 40);
 });
 
 test('sens des cartes et plafond de mots nouveaux', () => {
   assert.equal(L.sensCarte({ box: 2 }, () => 0), 'ar-fr');
   assert.equal(L.sensCarte({ box: 3 }, () => 0), 'fr-ar');
+  assert.equal(L.sensCarte({ box: 3 }, () => 0.99), 'ar-fr');
+  assert.equal(L.sensCarte({ box: 3 }, () => 0.99, { voix: true, phrase: true }), 'ecoute'); // phrase : boîte 4 seulement
+  assert.equal(L.sensCarte({ box: 4 }, () => 0.99, { voix: true, phrase: true }), 'phrase');
+  assert.equal(L.squelette('هَٰذَا كِتَابٌ؟'), L.squelette('هذا كتاب'));
   assert.equal(L.plafondNouveaux(10, 30), 10);
   assert.equal(L.plafondNouveaux(10, 60), 20);
   assert.equal(L.plafondNouveaux(10, 15), 5);
@@ -47,18 +70,28 @@ test('score et validation à 80 %', () => {
   assert.deepEqual(L.score(0, 0), { pct: 0, valide: false });
 });
 
-test('date de fin : 270 séances à 5 j × 30 min = 54 semaines', () => {
-  assert.equal(L.dateFin(270, 30, 5, '2026-12-07'), L.ajouterJours('2026-12-07', 378));
-  assert.equal(L.dateFin(0, 30, 5, '2026-12-07'), '2026-12-07');
+const LV = [1, 2, 3, 4, 5]; // lundi à vendredi
+test('calendrier : jours choisis, 15 ou 60 min par jour', () => {
+  // 270 séances, lundi-vendredi, 30 min : 54 semaines, dernière séance un vendredi (lundi 7 déc. 2026 + 53 sem. + 4 j)
+  assert.equal(L.dateFin(270, 30, LV, '2026-12-07'), L.ajouterJours('2026-12-07', 53 * 7 + 4));
+  assert.equal(L.dateFin(0, 30, LV, '2026-12-07'), '2026-12-07');
+  assert.deepEqual(L.planifier(2, LV, '2026-12-11', 15).map((j) => [j.date, j.seances]),
+    [['2026-12-11', [0]], ['2026-12-14', [0]], ['2026-12-15', [1]], ['2026-12-16', [1]]]); // vendredi → lundi, séance sur 2 jours
+  assert.deepEqual(L.planifier(3, [6], '2026-12-07', 60).map((j) => [j.date, j.seances]),
+    [['2026-12-12', [0, 1]], ['2026-12-19', [2]]]); // samedi seulement, 2 séances par jour
+  assert.deepEqual(L.joursParDefaut(3), [1, 2, 3]);
+  assert.equal(L.lundi('2026-12-13'), '2026-12-07');
 });
 
-test('série de jours : le repos prévu ne la casse pas', () => {
-  // 5 j/sem : lundi-vendredi puis lundi → la série continue
-  const jours = ['2026-12-07', '2026-12-08', '2026-12-09', '2026-12-10', '2026-12-11', '2026-12-14'];
-  assert.equal(L.serie(jours, '2026-12-14', 5), 6);
-  assert.equal(L.serie(jours, '2026-12-20', 5), 0); // 6 jours sans étude
-  assert.equal(L.serie(['2026-12-01', '2026-12-07'], '2026-12-07', 7), 1); // 7 j/sem : un trou casse
-  assert.equal(L.serie([], '2026-12-07', 5), 0);
+test('série de jours : jours choisis, repos neutres, rattrapage dans la semaine', () => {
+  const sem = ['2026-12-07', '2026-12-08', '2026-12-09', '2026-12-10', '2026-12-11', '2026-12-14'];
+  assert.equal(L.serie(sem, '2026-12-14', LV), 6); // le week-end (repos) ne casse rien
+  assert.equal(L.serie(sem, '2026-12-15', LV), 6); // aujourd'hui pas encore étudié : rien de cassé
+  assert.equal(L.serie(sem, '2026-12-16', LV), 0); // mardi 15 manqué
+  // mercredi 9 manqué, rattrapé le samedi 12 : la série tient
+  assert.equal(L.serie(['2026-12-07', '2026-12-08', '2026-12-10', '2026-12-11', '2026-12-12', '2026-12-14'], '2026-12-14', LV), 6);
+  assert.equal(L.serie(['2026-12-01', '2026-12-07'], '2026-12-07', [0, 1, 2, 3, 4, 5, 6]), 1); // 7 j/sem : un trou casse
+  assert.equal(L.serie([], '2026-12-07', LV), 0);
 });
 
 test('dates : passage de mois et d’année', () => {

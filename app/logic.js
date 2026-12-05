@@ -22,24 +22,45 @@ export function ecartJours(de, a) {
 export function nouvelleCarte(date) {
   return { box: 1, due: ajouterJours(date, 1), ok: 0, ko: 0 };
 }
-export function reviser(carte, juste, date) {
-  if (!juste) return { ...carte, box: 1, due: ajouterJours(date, 1), ko: carte.ko + 1 };
-  const box = carte.box + 1;
-  if (box >= ACQUIS) return { ...carte, box: ACQUIS, due: null, ok: carte.ok + 1 };
-  return { ...carte, box, due: ajouterJours(date, INTERVALLES[box - 1]), ok: carte.ok + 1 };
+// Notes de révision : 0 À revoir (boîte 1), 1 Difficile (même boîte), 2 Bien (+1), 3 Facile (+2, mais +1 depuis la boîte 1).
+// Pour les anciens appels : true = Bien, false = À revoir.
+export const NOTES = ['À revoir', 'Difficile', 'Bien', 'Facile'];
+export function boiteApres(carte, note) {
+  if (note === true) note = 2;
+  if (!note) return 1;
+  const pas = note === 1 ? 0 : note === 3 && carte.box > 1 ? 2 : 1;
+  return Math.min(ACQUIS, carte.box + pas);
 }
-// cartes : objet { motArabe: carte } ; renvoie les mots dus, les plus en retard d'abord.
+// Délai en jours avant la prochaine révision (null = acquis, plus de révision).
+export function delaiApres(carte, note) {
+  const box = boiteApres(carte, note);
+  return box >= ACQUIS ? null : INTERVALLES[box - 1];
+}
+export function reviser(carte, note, date) {
+  if (note === true) note = 2;
+  const box = boiteApres(carte, note), d = delaiApres(carte, note);
+  const juste = !!note;
+  return { ...carte, box, due: d === null ? null : ajouterJours(date, d), ok: carte.ok + (juste ? 1 : 0), ko: carte.ko + (juste ? 0 : 1), diff: note === 1 || undefined };
+}
+// cartes : objet { motArabe: carte } ; renvoie les mots dus : boîte la plus basse d'abord (les erreurs récentes), puis les plus en retard.
 export function cartesDues(cartes, date, max) {
   return Object.entries(cartes)
     .filter(([, c]) => c.due && c.due <= date)
-    .sort((a, b) => (a[1].due < b[1].due ? -1 : a[1].due > b[1].due ? 1 : 0))
+    .sort((a, b) => a[1].box - b[1].box || (a[1].due < b[1].due ? -1 : a[1].due > b[1].due ? 1 : 0))
     .slice(0, max)
     .map(([ar]) => ar);
 }
-// À partir de la boîte 3, la carte peut aussi se présenter dans le sens français → arabe.
-export function sensCarte(carte, hasard = Math.random) {
-  return carte.box >= 3 && hasard() < 0.5 ? 'fr-ar' : 'ar-fr';
+// Cartes montrées dans l'étape Rappel : 20 par tranche de 30 min, au moins 10 (le reste se fait dans l'onglet Cartes).
+export const plafondRappel = (minParJour) => Math.max(10, Math.round((20 * minParJour) / 30));
+// Sens de la carte. Boîtes 1-2 : arabe → français. Dès la boîte 3 : aussi français → arabe écrit, et écoute → sens
+// (si l'appareil a une voix arabe). Dès la boîte 4 : aussi phrase à trou (si une phrase existe pour ce mot).
+export function sensCarte(carte, hasard = Math.random, { voix = false, phrase = false } = {}) {
+  if (carte.box < 3) return 'ar-fr';
+  const sens = ['fr-ar', 'ar-fr', voix && 'ecoute', carte.box >= 4 && phrase && 'phrase'].filter(Boolean);
+  return sens[Math.min(sens.length - 1, Math.floor(hasard() * sens.length))];
 }
+// Comparaison d'une réponse écrite : seules les lettres comptent (voyelles, chadda, tatweel et ponctuation ignorées).
+export const squelette = (t) => t.replace(/[\u064B-\u065F\u0670\u0640؟،.!?\s]/g, '').replace(/[أإآ]/g, 'ا');
 export function plafondNouveaux(nouveauxMax, minParJour) {
   return Math.max(1, Math.round((nouveauxMax * minParJour) / 30));
 }
@@ -49,21 +70,62 @@ export function score(justes, total) {
   const pct = total ? Math.round((100 * justes) / total) : 0;
   return { pct, valide: pct >= SEUIL_VALIDATION };
 }
-// Date de fin prévue : séances restantes × 30 min ÷ (minutes par jour × jours par semaine).
-export function dateFin(restantes, minParJour, joursParSemaine, depuis) {
-  if (restantes <= 0) return depuis;
-  const semaines = (restantes * 30) / (minParJour * joursParSemaine);
-  return ajouterJours(depuis, Math.ceil(semaines * 7));
+// ---- Calendrier ----
+// Jour de la semaine d'une date AAAA-MM-JJ : 0 dimanche, 1 lundi … 6 samedi (comme Date.getDay).
+export const jourSemaine = (date) => { const [a, m, j] = date.split('-').map(Number); return new Date(a, m - 1, j).getDay(); };
+// Lundi de la semaine d'une date.
+export const lundi = (date) => ajouterJours(date, -((jourSemaine(date) + 6) % 7));
+// Jours d'étude par défaut pour un nombre de jours par semaine : à partir du lundi.
+export const joursParDefaut = (n) => [1, 2, 3, 4, 5, 6, 0].slice(0, Math.max(1, Math.min(7, n)));
+// Répartit n séances (indices 0 à n-1) sur les jours d'étude choisis, à partir de « depuis ».
+// Une séance dure 30 min : à 15 min par jour, elle s'étale sur deux jours ; à 60 min, deux séances par jour.
+// Renvoie [{ date, seances: [indices] }], un élément par jour d'étude.
+export function planifier(n, jours, depuis, minParJour) {
+  const plan = [], cap = minParJour / 30;
+  if (n <= 0 || !jours.length || cap <= 0) return plan;
+  let pos = 0, date = depuis;
+  while (pos < n - 1e-9) {
+    if (jours.includes(jourSemaine(date))) {
+      const fin = Math.min(n, pos + cap), seances = [];
+      for (let i = Math.floor(pos + 1e-9); i < fin - 1e-9; i++) seances.push(i);
+      plan.push({ date, seances });
+      pos = fin;
+    }
+    date = ajouterJours(date, 1);
+  }
+  return plan;
 }
-// Série : jours d'étude qui se suivent. Les jours de repos prévus par le rythme ne la cassent pas.
-export function serie(jours, date, joursParSemaine) {
-  const ecartPermis = 8 - joursParSemaine; // 5 j/sem → jusqu'à 3 jours entre deux séances
-  const tries = [...new Set(jours)].sort();
-  if (!tries.length || ecartJours(tries[tries.length - 1], date) > ecartPermis) return 0;
-  let n = 1;
-  for (let i = tries.length - 1; i > 0; i--) {
-    if (ecartJours(tries[i - 1], tries[i]) > ecartPermis) break;
-    n++;
+// Date de fin prévue : dernier jour du calendrier.
+export function dateFin(restantes, minParJour, jours, depuis) {
+  return restantes > 0 ? planifier(restantes, jours, depuis, minParJour).at(-1).date : depuis;
+}
+// Série : nombre de jours d'étude d'affilée, en comptant seulement les jours choisis.
+// Les jours de repos ne la cassent pas. Un jour choisi manqué est pardonné si l'on a étudié
+// un jour de repos de la même semaine (rattrapage). Aujourd'hui, pas encore étudié, ne la casse pas.
+export function serie(etudies, date, jours) {
+  const fait = new Set(etudies);
+  if (!fait.size || !jours.length) return 0;
+  const premier = [...fait].sort()[0];
+  const bilanSemaine = new Map(); // lundi → rattrapages encore disponibles
+  const rattrapages = (d) => {
+    const l = lundi(d);
+    if (!bilanSemaine.has(l)) {
+      let r = 0;
+      for (let k = 0; k < 7; k++) {
+        const x = ajouterJours(l, k);
+        if (x > date) break;
+        const prevu = jours.includes(jourSemaine(x));
+        if (!prevu && fait.has(x)) r++;
+        if (prevu && !fait.has(x) && x < date) r--;
+      }
+      bilanSemaine.set(l, r);
+    }
+    return bilanSemaine.get(l);
+  };
+  let n = 0;
+  for (let d = date; d >= premier; d = ajouterJours(d, -1)) {
+    if (fait.has(d)) n++;
+    else if (jours.includes(jourSemaine(d)) && d < date && rattrapages(d) < 0) break;
   }
   return n;
 }
