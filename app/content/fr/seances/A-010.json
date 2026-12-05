@@ -9,78 +9,326 @@
   "titre_ar": "ع غ",
   "titre_fr": "Les lettres ʿayn et ghayn",
   "mots": [
-    {"ar": "ع", "cat": "lettre", "fr": "ʿayn : son du fond de la gorge, gorge serrée (pas de point)"},
-    {"ar": "غ", "cat": "lettre", "fr": "ghayn : un r grasseyé, comme le r parisien (un point dessus)"}
+    {
+      "ar": "ع",
+      "cat": "lettre",
+      "fr": "ʿayn : son du fond de la gorge, gorge serrée (pas de point)"
+    },
+    {
+      "ar": "غ",
+      "cat": "lettre",
+      "fr": "ghayn : un r grasseyé, comme le r parisien (un point dessus)"
+    }
   ],
   "contenu": [
-    {"t": "texte", "fr": "Deux lettres qui changent beaucoup de forme selon leur place : ouvertes au début, fermées en boucle au milieu."},
-    {"t": "formes", "nom": "ʿayn", "fr": "son guttural sans équivalent en français : serrez le fond de la gorge en disant « a » ; pas de point", "formes": ["ع", "عـ", "ـعـ", "ـع"]},
-    {"t": "formes", "nom": "ghayn", "fr": "r grasseyé, comme dans « Paris » prononcé à la française ; un point dessus", "formes": ["غ", "غـ", "ـغـ", "ـغ"]},
-    {"t": "exemple", "ar": "عَيْنٌ", "fr": "« un œil » (ع au début).", "img": "👁️"},
-    {"t": "exemple", "ar": "سَاعَةٌ", "fr": "« une montre, une heure » (ع au milieu).", "img": "⌚"},
-    {"t": "exemple", "ar": "غُرْفَةٌ", "fr": "« une chambre » (غ au début).", "img": "🛏️"},
-    {"t": "exemple", "ar": "صَغِيرٌ", "fr": "« petit » (غ au milieu)."},
-    {"t": "titre", "fr": "Ne pas confondre خ et غ"},
-    {"t": "texte", "fr": "خ (kh) est un raclement sourd, soufflé. غ (gh) est le même geste avec la voix : c'est notre r parisien."},
-    {"t": "exemple", "ar": "خَالٌ — غَالٍ", "fr": "« un oncle maternel » — « cher »."}
+    {
+      "t": "texte",
+      "fr": "Deux lettres qui changent beaucoup de forme selon leur place : ouvertes au début, fermées en boucle au milieu."
+    },
+    {
+      "t": "formes",
+      "nom": "ʿayn",
+      "fr": "son guttural sans équivalent en français : serrez le fond de la gorge en disant « a » ; pas de point",
+      "formes": [
+        "ع",
+        "عـ",
+        "ـعـ",
+        "ـع"
+      ]
+    },
+    {
+      "t": "formes",
+      "nom": "ghayn",
+      "fr": "r grasseyé, comme dans « Paris » prononcé à la française ; un point dessus",
+      "formes": [
+        "غ",
+        "غـ",
+        "ـغـ",
+        "ـغ"
+      ]
+    },
+    {
+      "t": "exemple",
+      "ar": "عَيْنٌ",
+      "fr": "« un œil » (ع au début).",
+      "img": "👁️"
+    },
+    {
+      "t": "exemple",
+      "ar": "سَاعَةٌ",
+      "fr": "« une montre, une heure » (ع au milieu).",
+      "img": "⌚"
+    },
+    {
+      "t": "exemple",
+      "ar": "غُرْفَةٌ",
+      "fr": "« une chambre » (غ au début).",
+      "img": "🛏️"
+    },
+    {
+      "t": "exemple",
+      "ar": "صَغِيرٌ",
+      "fr": "« petit » (غ au milieu)."
+    },
+    {
+      "t": "titre",
+      "fr": "Ne pas confondre خ et غ"
+    },
+    {
+      "t": "texte",
+      "fr": "خ (kh) est un raclement sourd, soufflé. غ (gh) est le même geste avec la voix : c'est notre r parisien."
+    },
+    {
+      "t": "exemple",
+      "ar": "خَالٌ — غَالٍ",
+      "fr": "« un oncle maternel » — « cher »."
+    }
   ],
   "exercices": [
     {
       "forme": "ecoute",
       "consigne": "Écoutez le mot : quelle lettre entendez-vous ?",
       "items": [
-        {"audio": "غُرْفَةٌ", "choix": ["غ", "خ", "ع"], "rep": 0, "corrige": "غُرْفَةٌ : gh, r grasseyé.", "mot": "غ"},
-        {"audio": "سَاعَةٌ", "choix": ["ع", "غ", "خ"], "rep": 0, "corrige": "سَاعَةٌ : ʿayn au milieu.", "mot": "ع"},
-        {"audio": "خُبْزٌ", "choix": ["خ", "غ", "ع"], "rep": 0, "corrige": "خُبْزٌ : kh, raclement soufflé.", "mot": "خ"}
+        {
+          "audio": "غُرْفَةٌ",
+          "choix": [
+            "غ",
+            "خ",
+            "ع"
+          ],
+          "rep": 0,
+          "corrige": "غُرْفَةٌ : gh, r grasseyé.",
+          "mot": "غ"
+        },
+        {
+          "audio": "سَاعَةٌ",
+          "choix": [
+            "ع",
+            "غ",
+            "خ"
+          ],
+          "rep": 0,
+          "corrige": "سَاعَةٌ : ʿayn au milieu.",
+          "mot": "ع"
+        },
+        {
+          "audio": "خُبْزٌ",
+          "choix": [
+            "خ",
+            "غ",
+            "ع"
+          ],
+          "rep": 0,
+          "corrige": "خُبْزٌ : kh, raclement soufflé.",
+          "mot": "خ"
+        }
       ]
     },
     {
       "forme": "ecoute",
       "consigne": "Écoutez, puis choisissez le mot entendu.",
       "items": [
-        {"audio": "غَالٍ", "choix": ["غَالٍ", "خَالٌ"], "rep": 0, "corrige": "غَالٍ = cher ; خَالٌ = un oncle maternel.", "mot": "غ"}
+        {
+          "audio": "غَالٍ",
+          "choix": [
+            "غَالٍ",
+            "خَالٌ"
+          ],
+          "rep": 0,
+          "corrige": "غَالٍ = cher ; خَالٌ = un oncle maternel.",
+          "mot": "غ"
+        }
       ]
     },
     {
       "forme": "qcm",
       "consigne": "Choisissez la bonne réponse.",
       "items": [
-        {"consigne": "Quelle lettre a un point dessus ?", "choix": ["غ", "ع"], "rep": 0, "corrige": "غ (ghayn).", "mot": "غ"},
-        {"consigne": "Quelle est la forme de ʿayn au milieu d'un mot ?", "choix": ["ـعـ", "عـ", "ع"], "rep": 0, "corrige": "Au milieu, ʿayn se referme en petite boucle : ـعـ.", "mot": "ع"},
-        {"consigne": "Par quelle lettre commence ce mot ?", "ar": "عَيْنٌ", "choix": ["ع", "غ", "ء"], "rep": 0, "corrige": "عَيْنٌ commence par ع.", "mot": "ع"}
+        {
+          "consigne": "Quelle lettre a un point dessus ?",
+          "choix": [
+            "غ",
+            "ع"
+          ],
+          "rep": 0,
+          "corrige": "غ (ghayn).",
+          "mot": "غ"
+        },
+        {
+          "consigne": "Quelle est la forme de ʿayn au milieu d'un mot ?",
+          "choix": [
+            "ـعـ",
+            "عـ",
+            "ع"
+          ],
+          "rep": 0,
+          "corrige": "Au milieu, ʿayn se referme en petite boucle : ـعـ.",
+          "mot": "ع"
+        },
+        {
+          "consigne": "Par quelle lettre commence ce mot ?",
+          "ar": "عَيْنٌ",
+          "choix": [
+            "ع",
+            "غ",
+            "ء"
+          ],
+          "rep": 0,
+          "corrige": "عَيْنٌ commence par ع.",
+          "mot": "ع"
+        }
       ]
     },
     {
       "forme": "vf",
       "consigne": "Le mot contient-il la lettre indiquée ?",
       "items": [
-        {"ar": "صَغِيرٌ", "indice": "lettre غ ?", "rep": true, "corrige": "Oui, au milieu.", "mot": "غ"},
-        {"ar": "مَطْعَمٌ", "indice": "lettre غ ?", "rep": false, "corrige": "Non : مَطْعَمٌ contient ع (pas de point).", "mot": "ع"}
+        {
+          "ar": "صَغِيرٌ",
+          "indice": "lettre غ ?",
+          "rep": true,
+          "corrige": "Oui, au milieu.",
+          "mot": "غ"
+        },
+        {
+          "ar": "مَطْعَمٌ",
+          "indice": "lettre غ ?",
+          "rep": false,
+          "corrige": "Non : مَطْعَمٌ contient ع (pas de point).",
+          "mot": "ع"
+        }
       ]
     },
     {
       "forme": "ordre",
       "consigne": "Touchez les lettres dans l'ordre pour écrire le mot.",
       "items": [
-        {"mots": ["س", "ا", "ع", "ة"], "fr": "sāʿatun : une montre", "corrige": "سَاعَةٌ"},
-        {"mots": ["ع", "ي", "ن"], "fr": "ʿaynun : un œil", "corrige": "عَيْنٌ"}
+        {
+          "mots": [
+            "س",
+            "ا",
+            "ع",
+            "ة"
+          ],
+          "fr": "sāʿatun : une montre",
+          "corrige": "سَاعَةٌ"
+        },
+        {
+          "mots": [
+            "ع",
+            "ي",
+            "ن"
+          ],
+          "fr": "ʿaynun : un œil",
+          "corrige": "عَيْنٌ"
+        }
       ]
     },
     {
       "forme": "libre",
       "consigne": "Dictée : écoutez le mot et écrivez-le.",
       "items": [
-        {"audio": "غُرْفَةٌ", "fr": "indice : une chambre", "modele": "غُرْفَةٌ"},
-        {"audio": "صَغِيرٌ", "fr": "indice : petit", "modele": "صَغِيرٌ"}
+        {
+          "audio": "غُرْفَةٌ",
+          "fr": "indice : une chambre",
+          "modele": "غُرْفَةٌ"
+        },
+        {
+          "audio": "صَغِيرٌ",
+          "fr": "indice : petit",
+          "modele": "صَغِيرٌ"
+        }
       ]
     }
   ],
   "quiz": [
-    {"forme": "qcm", "consigne": "Quelle lettre se lit comme un r parisien ?", "choix": ["غ", "ر", "خ"], "rep": 0, "corrige": "غ (ghayn).", "mot": "غ"},
-    {"forme": "ecoute", "consigne": "Écoutez : خ ou غ ?", "audio": "غَالٍ", "choix": ["غ", "خ"], "rep": 0, "corrige": "غَالٍ : غ.", "mot": "غ"},
-    {"forme": "qcm", "consigne": "Quelle lettre n'a pas de point ?", "choix": ["ع", "غ", "خ"], "rep": 0, "corrige": "ع (ʿayn).", "mot": "ع"},
-    {"forme": "qcm", "consigne": "Que veut dire عَيْنٌ ?", "choix": ["un œil", "une heure", "une chambre"], "rep": 0, "corrige": "عَيْنٌ = un œil."},
-    {"forme": "vf", "consigne": "Le mot contient-il la lettre ع ?", "ar": "سَاعَةٌ", "rep": true, "corrige": "Oui, au milieu.", "mot": "ع"},
-    {"forme": "qcm", "consigne": "Que veut dire صَغِيرٌ ?", "choix": ["petit", "grand", "propre"], "rep": 0, "corrige": "صَغِيرٌ = petit."}
+    {
+      "forme": "qcm",
+      "consigne": "Quelle lettre se lit comme un r parisien ?",
+      "choix": [
+        "غ",
+        "ر",
+        "خ"
+      ],
+      "rep": 0,
+      "corrige": "غ (ghayn).",
+      "mot": "غ"
+    },
+    {
+      "forme": "ecoute",
+      "consigne": "Écoutez : خ ou غ ?",
+      "audio": "غَالٍ",
+      "choix": [
+        "غ",
+        "خ"
+      ],
+      "rep": 0,
+      "corrige": "غَالٍ : غ.",
+      "mot": "غ"
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Quelle lettre n'a pas de point ?",
+      "choix": [
+        "ع",
+        "غ",
+        "خ"
+      ],
+      "rep": 0,
+      "corrige": "ع (ʿayn).",
+      "mot": "ع"
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Que veut dire عَيْنٌ ?",
+      "choix": [
+        "un œil",
+        "une heure",
+        "une chambre"
+      ],
+      "rep": 0,
+      "corrige": "عَيْنٌ = un œil."
+    },
+    {
+      "forme": "vf",
+      "consigne": "Le mot contient-il la lettre ع ?",
+      "ar": "سَاعَةٌ",
+      "rep": true,
+      "corrige": "Oui, au milieu.",
+      "mot": "ع"
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Que veut dire صَغِيرٌ ?",
+      "choix": [
+        "petit",
+        "grand",
+        "propre"
+      ],
+      "rep": 0,
+      "corrige": "صَغِيرٌ = petit."
+    }
+  ],
+  "questions": [
+    {
+      "q": "Comment distinguer ع et غ ?",
+      "r": "Même forme ; غ porte un point dessus."
+    },
+    {
+      "q": "Comment se prononce ع ?",
+      "r": "C'est un son du fond de la gorge, gorge serrée. Il n'existe pas en français : écoutez-le souvent et imitez-le."
+    },
+    {
+      "q": "Comment se prononce غ ?",
+      "r": "Comme un r grasseyé, proche du r parisien."
+    },
+    {
+      "q": "Pourquoi la forme de ع change-t-elle autant ?",
+      "r": "Seule ou à la fin, elle descend sous la ligne ; au début et au milieu, il ne reste que sa partie haute, fermée au milieu du mot."
+    },
+    {
+      "q": "Le ʿayn se transcrit-il par une lettre latine ?",
+      "r": "Non. En translittération, on le note par un petit signe ( ʿ ), comme dans ʿayn."
+    }
   ]
 }

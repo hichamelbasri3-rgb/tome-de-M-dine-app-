@@ -4,7 +4,7 @@ import { CHATEAUX, svgChateau } from './chateaux.js';
 const CLE = 'mam_v1';
 const DEFAUTS = {
   translit: true, arabeDabord: true, minParJour: 30, joursParSemaine: 5,
-  depart: L.aujourdhui(), nouveauxMax: 10, revisionsMax: 60,
+  depart: L.aujourdhui(), nouveauxMax: 10, revisionsMax: 60, mode: 'auto', tailleAr: 1,
 };
 let etat, index, mots, regles, alphabet, familles, voixArabe = null;
 const vue = document.getElementById('vue');
@@ -23,6 +23,15 @@ function charger() {
 function sauver() {
   try { localStorage.setItem(CLE, JSON.stringify(etat)); }
   catch { alert("Impossible d'enregistrer la progression sur cet appareil (mémoire pleine ou navigation privée). Pensez à exporter votre sauvegarde."); }
+}
+
+// Apparence : mode clair / sombre (« auto » suit le téléphone) et taille de l'arabe
+const sombreSysteme = window.matchMedia?.('(prefers-color-scheme: dark)');
+function appliquerApparence() {
+  const sombre = R().mode === 'sombre' || (R().mode === 'auto' && sombreSysteme?.matches);
+  document.documentElement.dataset.mode = sombre ? 'sombre' : 'clair';
+  document.documentElement.style.setProperty('--ar', R().tailleAr);
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', sombre ? '#121214' : '#fff6d9');
 }
 
 // ---------- Petit constructeur d'éléments (texte toujours inséré sans interprétation HTML) ----------
@@ -435,10 +444,14 @@ async function lancerSeance(id) {
     };
     const lecon = h('div', { class: 'lecon' }, h('h2', {}, 'La leçon'));
     const suite = h('div', { class: 'actions', hidden: true }, h('button', { class: 'principal large', onclick: entrainer }, 'Passer aux exercices'));
+    // Questions fréquentes : la réponse se déplie sous la question (flèche ⌄)
+    const faq = s.questions ? h('section', { class: 'faq', hidden: true }, h('h2', {}, 'Questions fréquentes'),
+      h('p', { class: 'doux petit' }, 'Touchez une question pour déplier la réponse.'),
+      s.questions.map((x) => h('details', { class: 'question' }, h('summary', {}, h('span', {}, ...mixte(x.q))), h('p', {}, ...mixte(x.r))))) : null;
     afficher(etapeHaut('Comprendre'), s.objectif ? null : titreSeance(),
       s.mots.length ? h('h2', {}, s.type === 'ecriture' ? 'Les lettres et les mots nouveaux' : 'Les mots nouveaux') : null,
       s.mots.length ? h('div', { class: 'grille-mots' }, s.mots.map((m) => carteMot(mots.get(m.ar) || m))) : null,
-      lecon, suite);
+      lecon, faq, suite);
     let i = 0;
     const avancer = (defiler) => {
       const debut = lecon.children.length;
@@ -448,7 +461,7 @@ async function lancerSeance(id) {
         lecon.append(h('div', { class: 'verif' }, h('div', { class: 'surtitre' }, '✋ Petite vérification'),
           h('h3', { class: 'consigne' }, ...mixte(b.consigne)), enonce(b), zone));
         RENDUS[b.forme](b, () => { zone.lastChild.remove(); avancer(true); }, zone);
-      } else suite.hidden = false;
+      } else { suite.hidden = false; if (faq) faq.hidden = false; }
       if (defiler) lecon.children[debut]?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     };
     avancer(false);
@@ -752,6 +765,14 @@ function ecranReglages() {
     h('h2', {}, 'Profil'),
     h('div', { class: 'reglage' }, h('label', { for: 'pseudo' }, 'Pseudo'),
       h('input', { id: 'pseudo', type: 'text', maxlength: 20, value: etat.profil.pseudo, onchange: (e) => { const p = e.target.value.trim().replace(/\s+/g, ' '); if (p.length >= 2) { etat.profil.pseudo = p; sauver(); } else e.target.value = etat.profil.pseudo; } })),
+    h('h2', {}, 'Apparence'),
+    h('div', { class: 'reglage' }, h('label', { for: 'mode' }, 'Thème'),
+      h('select', { id: 'mode', onchange: (e) => { changer('mode', e.target.value); appliquerApparence(); } },
+        [['auto', 'Automatique (comme le téléphone)'], ['clair', 'Clair'], ['sombre', 'Sombre']].map(([v, t]) => h('option', { value: v, selected: R().mode === v }, t)))),
+    h('div', { class: 'reglage' }, h('label', { for: 'tailleAr' }, "Taille de l'arabe"),
+      h('select', { id: 'tailleAr', onchange: (e) => { changer('tailleAr', Number(e.target.value)); appliquerApparence(); } },
+        [[1, 'Normale'], [1.15, 'Grande'], [1.3, 'Très grande'], [1.5, 'Maximale']].map(([v, t]) => h('option', { value: v, selected: R().tailleAr === v }, t)))),
+    h('div', { class: 'bloc centre apercu-ar' }, h('div', { class: 'doux petit' }, 'Aperçu'), ar('هَٰذَا كِتَابٌ', 'grand')),
     h('h2', {}, 'Affichage'),
     caseACocher('translit', 'Afficher la translittération'),
     h('div', { class: 'reglage' }, h('label', { for: 'ordre' }, 'Afficher en premier'),
@@ -789,12 +810,12 @@ async function importer(ev) {
     if (d.version !== 1 || typeof d.cartes !== 'object' || typeof d.seances !== 'object') throw new Error('format');
     if (!confirm('Remplacer la progression actuelle par celle du fichier ?')) return;
     etat = { ...etatVide(), ...d, reglages: { ...DEFAUTS, ...d.reglages } };
-    sauver(); alert('Progression importée.'); location.hash = '#/'; router();
+    sauver(); appliquerApparence(); alert('Progression importée.'); location.hash = '#/'; router();
   } catch { alert("Ce fichier n'est pas une sauvegarde de « Mon arabe de Médine »."); }
 }
 function reinitialiser() {
   if (!confirm('Effacer toute votre progression sur cet appareil ? Cette action est définitive (sauf si vous avez exporté une sauvegarde).')) return;
-  etat = etatVide(); sauver(); location.hash = '#/'; router();
+  etat = etatVide(); sauver(); appliquerApparence(); location.hash = '#/'; router();
 }
 
 function ecranCredits() {
@@ -829,6 +850,9 @@ function router() {
 
 async function demarrer() {
   etat = charger();
+  appliquerApparence();
+  sombreSysteme?.addEventListener?.('change', appliquerApparence);
+  navigator.storage?.persist?.(); // demande au navigateur de ne pas effacer la progression (utile sur iPhone)
   try {
     let d, a;
     [index, d, a] = await Promise.all(['index', 'mots', 'alphabet'].map((n) => fetch(`content/fr/${n}.json`).then((r) => r.json())));

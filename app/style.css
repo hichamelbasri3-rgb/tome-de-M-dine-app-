@@ -30,12 +30,13 @@
   --barre: #f2bf25;
   --couleur-ar: var(--vert);
   --rayon: 22px;
+  --ar: 1; /* taille de l'arabe, réglable */
   --systeme: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 html { -webkit-text-size-adjust: 100%; }
 body {
-  margin: 0; color: var(--texte); min-height: 100vh;
+  margin: 0; color: var(--texte); min-height: 100vh; min-height: 100dvh;
   background: linear-gradient(170deg, #fff6d9 0%, #fbf6ea 38%, #eef4ef 100%) fixed;
   font: 17px/1.5 var(--systeme); letter-spacing: -.01em;
   -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
@@ -68,17 +69,17 @@ main { max-width: 640px; margin: 0 auto; padding: 8px 18px 28px; outline: none; 
   background: rgba(255, 255, 255, .92); backdrop-filter: saturate(180%) blur(18px); -webkit-backdrop-filter: saturate(180%) blur(18px);
   border-top: 1px solid var(--bord); padding: 8px 4px calc(8px + env(safe-area-inset-bottom));
 }
-.menu a { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px; color: #8d8a84; font-size: 11px; font-weight: 650; text-decoration: none; }
+.menu a { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px; color: #5f5c57; font-size: 12px; font-weight: 650; text-decoration: none; }
 .menu svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; padding: 2px 10px; box-sizing: content-box; border-radius: 12px; }
 .menu a[aria-current="page"] { color: var(--noir); }
 .menu a[aria-current="page"] svg { background: var(--jaune); }
 
 /* Arabe */
-.ar { font-family: "Noto Naskh Arabic", serif; font-size: 26px; line-height: 2; direction: rtl; unicode-bidi: isolate; letter-spacing: 0; }
-.ar.grand { font-size: 38px; line-height: 1.8; }
-.ar.geant { font-size: 56px; line-height: 1.7; color: var(--couleur-ar); }
-.ar.petit { font-size: 20px; line-height: 1.6; }
-.ar.titre-ar { font-size: 34px; line-height: 1.6; color: var(--couleur-ar); }
+.ar { font-family: "Noto Naskh Arabic", serif; font-size: calc(26px * var(--ar)); line-height: 2; direction: rtl; unicode-bidi: isolate; letter-spacing: 0; }
+.ar.grand { font-size: calc(38px * var(--ar)); line-height: 1.8; }
+.ar.geant { font-size: calc(56px * var(--ar)); line-height: 1.7; color: var(--couleur-ar); }
+.ar.petit { font-size: calc(20px * var(--ar)); line-height: 1.6; }
+.ar.titre-ar { font-size: calc(34px * var(--ar)); line-height: 1.6; color: var(--couleur-ar); }
 [lang="ar"], textarea { font-family: "Noto Naskh Arabic", serif; letter-spacing: 0; }
 .translit { color: var(--second); font-size: 15px; font-style: italic; }
 .fr { color: var(--texte); }
@@ -163,7 +164,7 @@ body.sans-voix .son { display: none; }
 .chapitre .actions { margin-top: 14px; }
 .chapitre .bouton { min-height: 46px; padding: 10px 14px; font-size: 15px; }
 .medaille { flex: none; width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; background: var(--jaune-doux); box-shadow: inset 0 0 0 2px var(--jaune); overflow: hidden; }
-.medaille .ar.petit { font-size: 15px; color: #8a6a10; }
+.medaille .ar.petit { font-size: calc(18px * var(--ar)); color: #8a6a10; }
 .medaille.type-grammaire { background: #e8edf5; box-shadow: inset 0 0 0 2px #23395b; }
 .medaille.type-grammaire .ar.petit { color: #23395b; }
 .medaille.type-lecture, .medaille.type-expression { background: var(--vert-doux); box-shadow: inset 0 0 0 2px var(--vert); }
@@ -183,7 +184,7 @@ body.sans-voix .son { display: none; }
 .carte-mot .ar.grand { color: var(--couleur-ar); }
 .carte-mot .fr { font-size: 15px; font-weight: 600; }
 .carte-mot .son.rond { width: 48px; height: 48px; font-size: 20px; }
-.carte-mot.lettre .ar.grand { font-size: 54px; }
+.carte-mot.lettre .ar.grand { font-size: calc(54px * var(--ar)); }
 .vignette { width: 100%; aspect-ratio: 4 / 3; max-height: 160px; border-radius: 16px; display: grid; place-items: center; font-size: 56px; background: linear-gradient(160deg, #dfeaf7, #c9dcf0); margin-bottom: 6px; }
 .lecon > h2:first-child { margin-top: 30px; }
 .exemple .phrase-ar { display: flex; align-items: center; justify-content: flex-end; gap: 6px; flex-wrap: wrap; }
@@ -207,7 +208,7 @@ body.sans-voix .son { display: none; }
 .consigne { text-align: center; color: var(--vert); font-size: 21px; }
 .choix { display: grid; gap: 12px; margin-top: 18px; }
 .choix button { background: var(--carte); color: var(--texte); font-weight: 600; min-height: 60px; border-radius: 18px; box-shadow: inset 0 0 0 2px #ece6d8, 0 3px 0 #ece6d8; }
-.choix button.ar { font-size: 26px; line-height: 1.5; }
+.choix button.ar { font-size: calc(26px * var(--ar)); line-height: 1.5; }
 .choix.images { grid-template-columns: repeat(3, 1fr); }
 .choix.images button { font-size: 40px; min-height: 92px; }
 button.juste, button.juste:disabled { background: var(--juste-doux); color: var(--juste); box-shadow: inset 0 0 0 2.5px #3fb36b; opacity: 1; }
@@ -220,12 +221,12 @@ button.faux, button.faux:disabled { background: var(--faux-doux); color: var(--f
 .colonnes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 18px; }
 .colonnes .pile > * + * { margin-top: 10px; }
 .colonnes button { width: 100%; border-radius: 16px; font-weight: 600; box-shadow: inset 0 0 0 2px #ece6d8; }
-.colonnes button.ar { font-size: 22px; }
+.colonnes button.ar { font-size: calc(22px * var(--ar)); }
 button.choisi { box-shadow: inset 0 0 0 2.5px var(--noir); background: var(--jaune-doux); }
 button.relie, button.relie:disabled { background: var(--juste-doux); color: var(--juste); opacity: 1; box-shadow: none; }
 .reponse { min-height: 70px; background: var(--carte); border-radius: 18px; padding: 10px; display: flex; flex-wrap: wrap; gap: 8px; direction: rtl; box-shadow: inset 0 0 0 2px #ece6d8; }
 .tuiles { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; direction: rtl; }
-.tuiles button, .reponse button { font-size: 22px; font-weight: 400; padding: 6px 16px; border-radius: 14px; background: var(--carte); box-shadow: inset 0 0 0 2px #ece6d8, 0 3px 0 #ece6d8; }
+.tuiles button, .reponse button { font-size: calc(22px * var(--ar)); font-weight: 400; padding: 6px 16px; border-radius: 14px; background: var(--carte); box-shadow: inset 0 0 0 2px #ece6d8, 0 3px 0 #ece6d8; }
 .reponse button { background: var(--jaune-doux); box-shadow: none; }
 
 /* Révision des cartes */
@@ -235,7 +236,7 @@ button.relie, button.relie:disabled { background: var(--juste-doux); color: var(
 .carte-revision + .carte-mot { margin-top: 14px; }
 
 /* Formulaires et réglages */
-textarea { width: 100%; font-size: 24px; padding: 12px; border-radius: 16px; border: none; background: var(--carte); direction: rtl; box-shadow: inset 0 0 0 2px #ece6d8; }
+textarea { width: 100%; font-size: calc(24px * var(--ar)); padding: 12px; border-radius: 16px; border: none; background: var(--carte); direction: rtl; box-shadow: inset 0 0 0 2px #ece6d8; }
 input, select { font: inherit; color: var(--texte); }
 input[type="search"], input[type="text"] { width: 100%; padding: 12px 16px; border-radius: 999px; border: none; background: var(--carte); box-shadow: inset 0 0 0 1.5px var(--bord); }
 input[type="date"], select { border: none; background: none; color: var(--second); text-align: end; padding: 6px 0; }
@@ -258,7 +259,7 @@ input[type="checkbox"]:checked::after { transform: translateX(20px); }
 .mot:last-child { border-bottom: none; }
 .mot .img { font-size: 36px; }
 .mot.sans-image { grid-template-columns: 1fr auto; }
-.mot .ar.grand { font-size: 32px; color: var(--couleur-ar); }
+.mot .ar.grand { font-size: calc(32px * var(--ar)); color: var(--couleur-ar); }
 .mot button.petit { min-height: 38px; padding: 6px 14px; background: var(--jaune); box-shadow: none; }
 
 /* ---------- Thème lecture et expression : vert ---------- */
@@ -369,7 +370,7 @@ canvas.trace { display: block; width: 100%; max-width: 360px; aspect-ratio: 1; m
 .choix-forme button.choisi .ar { color: #fff; }
 .grille-lettres { display: grid; grid-template-columns: repeat(auto-fill, minmax(72px, 1fr)); gap: 8px; margin: 14px 0 8px; }
 .tuile-lettre { display: flex; flex-direction: column; align-items: center; padding: 6px 4px 8px; background: var(--carte); border-radius: 16px; border: 1.5px solid var(--bord); text-decoration: none; box-shadow: var(--ombre); }
-.tuile-lettre .ar.grand { font-size: 34px; line-height: 1.5; color: var(--vert); }
+.tuile-lettre .ar.grand { font-size: calc(34px * var(--ar)); line-height: 1.5; color: var(--vert); }
 .tuile-lettre.non-liee { border: 1.5px dashed #c9a560; }
 .lien-retour { display: inline-block; margin: 4px 0 8px; font-weight: 650; text-decoration: none; color: var(--second); }
 .grille-mots.un { grid-template-columns: minmax(0, 260px); justify-content: center; }
@@ -393,9 +394,61 @@ body[data-theme="grammaire"] .dec-partie { background: #eef2f8; box-shadow: inse
 .cm-branche.large { grid-column: 1 / -1; justify-self: center; width: min(100%, 320px); }
 .cm-branche ul { margin: 4px 0 0; padding-inline-start: 16px; }
 .cm-branche li { margin: 3px 0; }
-.cm-branche .ar.petit { font-size: 19px; }
+.cm-branche .ar.petit { font-size: calc(19px * var(--ar)); }
 .c0 { border-color: #e0a420; stroke: #e0a420; } .c1 { border-color: #2e6e5c; stroke: #2e6e5c; } .c2 { border-color: #c9473f; stroke: #c9473f; }
 .c3 { border-color: #3f6fb5; stroke: #3f6fb5; } .c4 { border-color: #8a5bb0; stroke: #8a5bb0; } .c5 { border-color: #b07a45; stroke: #b07a45; }
 .cm-branche.c0 strong { color: #a87400; } .cm-branche.c1 strong { color: #2e6e5c; } .cm-branche.c2 strong { color: #c9473f; }
 .cm-branche.c3 strong { color: #3f6fb5; } .cm-branche.c4 strong { color: #8a5bb0; } .cm-branche.c5 strong { color: #8a5a2e; }
 .formes.trois { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+/* Questions fréquentes : réponse dépliable sous la question */
+.faq { margin: 1.5rem 0; }
+.faq details { background: #fff; border-radius: 14px; margin: .5rem 0; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.faq summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: .75rem; padding: .85rem 1rem; min-height: 48px; font-weight: 600; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary span { flex: 1; }
+.faq summary::after { content: ''; flex: none; width: 9px; height: 9px; margin: 0 4px 4px; border: solid currentColor; border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); transition: transform .2s; opacity: .6; }
+.faq details[open] summary::after { transform: rotate(-135deg); margin-bottom: -4px; }
+.faq details p { margin: 0; padding: 0 1rem 1rem; border-top: 1px solid #eee; padding-top: .75rem; }
+/* Arabe dans une phrase française : ne pas écarter les lignes */
+p .ar.petit, li .ar.petit, summary .ar.petit, h2 .ar.petit, h3 .ar.petit, .consigne .ar.petit { line-height: 1.25; }
+
+/* ---------- Mode sombre (Réglages → Apparence ; « Auto » suit le téléphone) ---------- */
+:root[data-mode="sombre"] {
+  color-scheme: dark;
+  --texte: #ecebe8; --second: #a9a7a2; --carte: #1f1f24; --bord: rgba(255, 255, 255, .09);
+  --ombre: 0 6px 22px rgba(0, 0, 0, .35);
+  --jaune-doux: #3a3220; --vert: #8fd3b5; --vert-doux: #1d2f29; --clair: #f2f1ee;
+  --juste: #6fd49a; --juste-doux: #183225; --faux: #ff8a8a; --faux-doux: #3a1d1d;
+  --couleur-ar: #8fd3b5;
+}
+:root[data-mode="sombre"] body, :root[data-mode="sombre"] body[data-chateau] { background: #121214; }
+:root[data-mode="sombre"] .menu { background: rgba(24, 24, 28, .94); }
+:root[data-mode="sombre"] .menu a { color: #a9a7a2; }
+:root[data-mode="sombre"] .bouton.noir, :root[data-mode="sombre"] button.noir, :root[data-mode="sombre"] .cm-centre,
+:root[data-mode="sombre"] .choix-forme button.choisi, :root[data-mode="sombre"] .pastille.sombre,
+:root[data-mode="sombre"] .entete-unite .pastille { background: var(--clair); color: #17171a; }
+:root[data-mode="sombre"] .choix-forme button.choisi .ar, :root[data-mode="sombre"] .cm-centre .ar { color: #17171a; }
+:root[data-mode="sombre"] .menu a[aria-current="page"] { color: var(--clair); }
+:root[data-mode="sombre"] button.choisi { box-shadow: inset 0 0 0 2.5px var(--clair); }
+:root[data-mode="sombre"] .royaumes li.en-cours .chateau { box-shadow: 0 0 0 3px var(--clair); }
+:root[data-mode="sombre"] .reprendre { color: #17171a; }
+:root[data-mode="sombre"] .reprendre .ar { color: #17171a; }
+:root[data-mode="sombre"] .choix button, :root[data-mode="sombre"] .tuiles button, :root[data-mode="sombre"] .reponse button,
+:root[data-mode="sombre"] .colonnes button, :root[data-mode="sombre"] .reponse, :root[data-mode="sombre"] textarea { box-shadow: inset 0 0 0 2px #34343b; }
+:root[data-mode="sombre"] .formes > div, :root[data-mode="sombre"] .faq details, :root[data-mode="sombre"] canvas.trace { background: #1f1f24; }
+:root[data-mode="sombre"] .faq details p { border-color: #34343b; }
+:root[data-mode="sombre"] .medaille .ar.petit { color: #d9c88f; }
+:root[data-mode="sombre"] .progression, :root[data-mode="sombre"] .barre { background: rgba(255, 255, 255, .1); }
+:root[data-mode="sombre"] input[type="checkbox"] { background: #3a3a40; }
+:root[data-mode="sombre"] .vignette { background: linear-gradient(160deg, #23303f, #1b2633); }
+/* grammaire façon « ardoise » */
+:root[data-mode="sombre"] body[data-theme="grammaire"] { --encre: #a9c3ec; --accent-texte: #121a28; --couleur-ar: #a9c3ec;
+  background: #141b2b repeating-linear-gradient(transparent 0 31px, rgba(169, 195, 236, .07) 31px 32px); }
+:root[data-mode="sombre"] body[data-theme="grammaire"] .lecon, :root[data-mode="sombre"] body[data-theme="grammaire"] .exemple,
+:root[data-mode="sombre"] body[data-theme="grammaire"] .verif { background: #1a2338; }
+:root[data-mode="sombre"] body[data-theme="grammaire"] .encadre, :root[data-mode="sombre"] body[data-theme="grammaire"] .encadre-retenir,
+:root[data-mode="sombre"] body[data-theme="grammaire"] .dec-partie, :root[data-mode="sombre"] body[data-theme="grammaire"] .vignette,
+:root[data-mode="sombre"] body[data-theme="grammaire"] .son.rond, :root[data-mode="sombre"] .medaille.type-grammaire { background: #22304d; }
+:root[data-mode="sombre"] .medaille.type-grammaire .ar.petit { color: #a9c3ec; }
+:root[data-mode="sombre"] .medaille.type-grammaire { box-shadow: inset 0 0 0 2px #a9c3ec; }

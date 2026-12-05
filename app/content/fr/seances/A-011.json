@@ -9,75 +9,319 @@
   "titre_ar": "ف ق",
   "titre_fr": "Les lettres fā' et qāf ; l'article « le, la »",
   "mots": [
-    {"ar": "ف", "cat": "lettre", "fr": "fā' : le son f (un point dessus)"},
-    {"ar": "ق", "cat": "lettre", "fr": "qāf : un k prononcé tout au fond de la gorge (deux points dessus)"}
+    {
+      "ar": "ف",
+      "cat": "lettre",
+      "fr": "fā' : le son f (un point dessus)"
+    },
+    {
+      "ar": "ق",
+      "cat": "lettre",
+      "fr": "qāf : un k prononcé tout au fond de la gorge (deux points dessus)"
+    }
   ],
   "contenu": [
-    {"t": "texte", "fr": "Deux lettres à boucle. Attention aux fins de mot : ف garde une queue plate, ق plonge sous la ligne comme une coupe."},
-    {"t": "formes", "nom": "fā'", "fr": "son f ; un point dessus", "formes": ["ف", "فـ", "ـفـ", "ـف"]},
-    {"t": "formes", "nom": "qāf", "fr": "k profond, de la luette ; deux points dessus", "formes": ["ق", "قـ", "ـقـ", "ـق"]},
-    {"t": "exemple", "ar": "قَلَمٌ", "fr": "« un stylo » (ق au début).", "img": "🖊️"},
-    {"t": "exemple", "ar": "سُوقٌ", "fr": "« un marché » (ق à la fin).", "img": "🛒"},
-    {"t": "exemple", "ar": "فِيلٌ", "fr": "« un éléphant » (ف au début).", "img": "🐘"},
-    {"t": "exemple", "ar": "فَقِيرٌ", "fr": "« pauvre » (ف puis ق)."},
-    {"t": "titre", "fr": "L'article : « le, la, les »"},
-    {"t": "texte", "fr": "Pour dire « le » ou « la », on colle الْ devant le nom. Le nom perd alors son tanwine : il ne garde qu'une seule voyelle finale."},
-    {"t": "exemple", "ar": "قَلَمٌ ← الْقَلَمُ", "fr": "« un stylo » → « le stylo » : -un devient -u."},
-    {"t": "exemple", "ar": "فَقِيرٌ ← الْفَقِيرُ", "fr": "« un pauvre » → « le pauvre »."},
-    {"t": "exemple", "ar": "الْقَمَرُ", "fr": "« la lune ».", "img": "🌙"},
-    {"t": "exemple", "ar": "الْفَجْرُ", "fr": "« l'aube »."},
-    {"t": "texte", "fr": "L'article n'est jamais suivi du tanwine : on écrit الْقَلَمُ, jamais الْقَلَمٌ."}
+    {
+      "t": "texte",
+      "fr": "Deux lettres à boucle. Attention aux fins de mot : ف garde une queue plate, ق descend sous la ligne en une courbe profonde."
+    },
+    {
+      "t": "formes",
+      "nom": "fā'",
+      "fr": "son f ; un point dessus",
+      "formes": [
+        "ف",
+        "فـ",
+        "ـفـ",
+        "ـف"
+      ]
+    },
+    {
+      "t": "formes",
+      "nom": "qāf",
+      "fr": "k profond, de la luette ; deux points dessus",
+      "formes": [
+        "ق",
+        "قـ",
+        "ـقـ",
+        "ـق"
+      ]
+    },
+    {
+      "t": "exemple",
+      "ar": "قَلَمٌ",
+      "fr": "« un stylo » (ق au début).",
+      "img": "🖊️"
+    },
+    {
+      "t": "exemple",
+      "ar": "سُوقٌ",
+      "fr": "« un marché » (ق à la fin).",
+      "img": "🛒"
+    },
+    {
+      "t": "exemple",
+      "ar": "فِيلٌ",
+      "fr": "« un éléphant » (ف au début).",
+      "img": "🐘"
+    },
+    {
+      "t": "exemple",
+      "ar": "فَقِيرٌ",
+      "fr": "« pauvre » (ف puis ق)."
+    },
+    {
+      "t": "titre",
+      "fr": "L'article : « le, la, les »"
+    },
+    {
+      "t": "texte",
+      "fr": "Pour dire « le » ou « la », on colle الْ devant le nom. Le nom perd alors son tanwine : il ne garde qu'une seule voyelle finale."
+    },
+    {
+      "t": "exemple",
+      "ar": "قَلَمٌ ← الْقَلَمُ",
+      "fr": "« un stylo » → « le stylo » : -un devient -u."
+    },
+    {
+      "t": "exemple",
+      "ar": "فَقِيرٌ ← الْفَقِيرُ",
+      "fr": "« un pauvre » → « le pauvre »."
+    },
+    {
+      "t": "exemple",
+      "ar": "الْقَمَرُ",
+      "fr": "« la lune ».",
+      "img": "🌙"
+    },
+    {
+      "t": "exemple",
+      "ar": "الْفَجْرُ",
+      "fr": "« l'aube »."
+    },
+    {
+      "t": "texte",
+      "fr": "L'article n'est jamais suivi du tanwine : on écrit الْقَلَمُ, jamais الْقَلَمٌ."
+    }
   ],
   "exercices": [
     {
       "forme": "ecoute",
       "consigne": "Écoutez le mot : quelle lettre entendez-vous ?",
       "items": [
-        {"audio": "قَلَمٌ", "choix": ["ق", "ف", "ك"], "rep": 0, "corrige": "قَلَمٌ : q profond.", "mot": "ق"},
-        {"audio": "غُرْفَةٌ", "choix": ["ف", "ق"], "rep": 0, "corrige": "غُرْفَةٌ : f.", "mot": "ف"}
+        {
+          "audio": "قَلَمٌ",
+          "choix": [
+            "ق",
+            "ف",
+            "ك"
+          ],
+          "rep": 0,
+          "corrige": "قَلَمٌ : q profond.",
+          "mot": "ق"
+        },
+        {
+          "audio": "غُرْفَةٌ",
+          "choix": [
+            "ف",
+            "ق"
+          ],
+          "rep": 0,
+          "corrige": "غُرْفَةٌ : f.",
+          "mot": "ف"
+        }
       ]
     },
     {
       "forme": "qcm",
       "consigne": "Choisissez la bonne réponse.",
       "items": [
-        {"consigne": "Quelle lettre a deux points dessus ?", "choix": ["ق", "ف"], "rep": 0, "corrige": "ق (qāf).", "mot": "ق"},
-        {"consigne": "Comment dit-on « le stylo » ?", "choix": ["الْقَلَمُ", "قَلَمٌ", "الْقَلَمٌ"], "rep": 0, "corrige": "Article الْ + une seule voyelle : الْقَلَمُ.", "mot": "ق"},
-        {"consigne": "Que devient فَقِيرٌ avec l'article ?", "choix": ["الْفَقِيرُ", "الْفَقِيرٌ", "فَقِيرُ"], "rep": 0, "corrige": "الْفَقِيرُ : l'article remplace le tanwine.", "mot": "ف"},
-        {"consigne": "Que veut dire الْقَمَرُ ?", "choix": ["la lune", "le stylo", "l'aube"], "rep": 0, "corrige": "الْقَمَرُ = la lune."}
+        {
+          "consigne": "Quelle lettre a deux points dessus ?",
+          "choix": [
+            "ق",
+            "ف"
+          ],
+          "rep": 0,
+          "corrige": "ق (qāf).",
+          "mot": "ق"
+        },
+        {
+          "consigne": "Comment dit-on « le stylo » ?",
+          "choix": [
+            "الْقَلَمُ",
+            "قَلَمٌ",
+            "الْقَلَمٌ"
+          ],
+          "rep": 0,
+          "corrige": "Article الْ + une seule voyelle : الْقَلَمُ.",
+          "mot": "ق"
+        },
+        {
+          "consigne": "Que devient فَقِيرٌ avec l'article ?",
+          "choix": [
+            "الْفَقِيرُ",
+            "الْفَقِيرٌ",
+            "فَقِيرُ"
+          ],
+          "rep": 0,
+          "corrige": "الْفَقِيرُ : l'article remplace le tanwine.",
+          "mot": "ف"
+        },
+        {
+          "consigne": "Que veut dire الْقَمَرُ ?",
+          "choix": [
+            "la lune",
+            "le stylo",
+            "l'aube"
+          ],
+          "rep": 0,
+          "corrige": "الْقَمَرُ = la lune."
+        }
       ]
     },
     {
       "forme": "vf",
       "consigne": "Le mot est-il bien écrit ?",
       "items": [
-        {"ar": "الْقَلَمُ", "rep": true, "corrige": "Oui : article + une seule voyelle."},
-        {"ar": "الْقَلَمٌ", "rep": false, "corrige": "Non : jamais de tanwine après l'article. On écrit الْقَلَمُ."}
+        {
+          "ar": "الْقَلَمُ",
+          "rep": true,
+          "corrige": "Oui : article + une seule voyelle."
+        },
+        {
+          "ar": "الْقَلَمٌ",
+          "rep": false,
+          "corrige": "Non : jamais de tanwine après l'article. On écrit الْقَلَمُ."
+        }
       ]
     },
     {
       "forme": "ordre",
       "consigne": "Touchez les lettres dans l'ordre pour écrire le mot.",
       "items": [
-        {"mots": ["ق", "ل", "م"], "fr": "qalamun : un stylo", "corrige": "قَلَمٌ"},
-        {"mots": ["ف", "ي", "ل"], "fr": "fīlun : un éléphant", "corrige": "فِيلٌ"}
+        {
+          "mots": [
+            "ق",
+            "ل",
+            "م"
+          ],
+          "fr": "qalamun : un stylo",
+          "corrige": "قَلَمٌ"
+        },
+        {
+          "mots": [
+            "ف",
+            "ي",
+            "ل"
+          ],
+          "fr": "fīlun : un éléphant",
+          "corrige": "فِيلٌ"
+        }
       ]
     },
     {
       "forme": "libre",
       "consigne": "Dictée : écoutez le mot et écrivez-le.",
       "items": [
-        {"audio": "الْقَمَرُ", "fr": "indice : la lune", "modele": "الْقَمَرُ"},
-        {"audio": "فَقِيرٌ", "fr": "indice : pauvre", "modele": "فَقِيرٌ"}
+        {
+          "audio": "الْقَمَرُ",
+          "fr": "indice : la lune",
+          "modele": "الْقَمَرُ"
+        },
+        {
+          "audio": "فَقِيرٌ",
+          "fr": "indice : pauvre",
+          "modele": "فَقِيرٌ"
+        }
       ]
     }
   ],
   "quiz": [
-    {"forme": "qcm", "consigne": "Quelle lettre est un k profond ?", "choix": ["ق", "ك", "ف"], "rep": 0, "corrige": "ق (qāf).", "mot": "ق"},
-    {"forme": "qcm", "consigne": "Quelle lettre a un seul point dessus ?", "choix": ["ف", "ق"], "rep": 0, "corrige": "ف (fā').", "mot": "ف"},
-    {"forme": "ecoute", "consigne": "Écoutez : ق ou ف ?", "audio": "قَلَمٌ", "choix": ["ق", "ف"], "rep": 0, "corrige": "قَلَمٌ : ق.", "mot": "ق"},
-    {"forme": "qcm", "consigne": "Comment dit-on « le pauvre » ?", "choix": ["الْفَقِيرُ", "فَقِيرٌ"], "rep": 0, "corrige": "Avec l'article : الْفَقِيرُ."},
-    {"forme": "vf", "consigne": "Le mot est-il bien écrit ?", "ar": "الْقَمَرُ", "rep": true, "corrige": "Oui : article + une seule voyelle."},
-    {"forme": "qcm", "consigne": "Après l'article الْ, le nom…", "choix": ["perd son tanwine", "garde son tanwine", "perd toutes ses voyelles"], "rep": 0, "corrige": "Il perd le tanwine et garde une seule voyelle finale."}
+    {
+      "forme": "qcm",
+      "consigne": "Quelle lettre est un k profond ?",
+      "choix": [
+        "ق",
+        "ك",
+        "ف"
+      ],
+      "rep": 0,
+      "corrige": "ق (qāf).",
+      "mot": "ق"
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Quelle lettre a un seul point dessus ?",
+      "choix": [
+        "ف",
+        "ق"
+      ],
+      "rep": 0,
+      "corrige": "ف (fā').",
+      "mot": "ف"
+    },
+    {
+      "forme": "ecoute",
+      "consigne": "Écoutez : ق ou ف ?",
+      "audio": "قَلَمٌ",
+      "choix": [
+        "ق",
+        "ف"
+      ],
+      "rep": 0,
+      "corrige": "قَلَمٌ : ق.",
+      "mot": "ق"
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Comment dit-on « le pauvre » ?",
+      "choix": [
+        "الْفَقِيرُ",
+        "فَقِيرٌ"
+      ],
+      "rep": 0,
+      "corrige": "Avec l'article : الْفَقِيرُ."
+    },
+    {
+      "forme": "vf",
+      "consigne": "Le mot est-il bien écrit ?",
+      "ar": "الْقَمَرُ",
+      "rep": true,
+      "corrige": "Oui : article + une seule voyelle."
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Après l'article الْ, le nom…",
+      "choix": [
+        "perd son tanwine",
+        "garde son tanwine",
+        "perd toutes ses voyelles"
+      ],
+      "rep": 0,
+      "corrige": "Il perd le tanwine et garde une seule voyelle finale."
+    }
+  ],
+  "questions": [
+    {
+      "q": "Comment distinguer ف et ق ?",
+      "r": "ف a un point dessus et une fin plate ; ق a deux points dessus et descend sous la ligne en une courbe profonde."
+    },
+    {
+      "q": "Comment se prononce ق ?",
+      "r": "Comme un k prononcé tout au fond de la gorge."
+    },
+    {
+      "q": "Comment dit-on « le, la, les » en arabe ?",
+      "r": "On colle l'article الْ devant le nom. Il est le même pour le masculin, le féminin et le pluriel."
+    },
+    {
+      "q": "Que devient le tanwine après l'article ?",
+      "r": "Il disparaît : le nom ne garde qu'une voyelle finale. On écrit الْقَلَمُ, jamais الْقَلَمٌ."
+    },
+    {
+      "q": "L'article s'écrit-il séparé du nom ?",
+      "r": "Non : il est toujours attaché au nom, dans le même mot."
+    }
   ]
 }

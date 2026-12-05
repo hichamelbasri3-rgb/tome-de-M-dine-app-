@@ -9,85 +9,382 @@
   "titre_ar": "س ش",
   "titre_fr": "Les lettres sīn et shīn ; les nombres de 7 à 10",
   "mots": [
-    {"ar": "س", "cat": "lettre", "fr": "sīn : le son s"},
-    {"ar": "ش", "cat": "lettre", "fr": "shīn : le son ch de « chat » (trois points dessus)"},
-    {"ar": "سَبْعَةٌ", "fr": "sept (٧)"},
-    {"ar": "ثَمَانِيَةٌ", "releve": "ثَمانِيَةٌ", "fr": "huit (٨)"},
-    {"ar": "تِسْعَةٌ", "fr": "neuf (٩)"},
-    {"ar": "عَشَرَةٌ", "fr": "dix (١٠)"}
+    {
+      "ar": "س",
+      "cat": "lettre",
+      "fr": "sīn : le son s"
+    },
+    {
+      "ar": "ش",
+      "cat": "lettre",
+      "fr": "shīn : le son ch de « chat » (trois points dessus)"
+    },
+    {
+      "ar": "سَبْعَةٌ",
+      "fr": "sept (٧)"
+    },
+    {
+      "ar": "ثَمَانِيَةٌ",
+      "releve": "ثَمانِيَةٌ",
+      "fr": "huit (٨)"
+    },
+    {
+      "ar": "تِسْعَةٌ",
+      "fr": "neuf (٩)"
+    },
+    {
+      "ar": "عَشَرَةٌ",
+      "fr": "dix (١٠)"
+    }
   ],
   "contenu": [
-    {"t": "texte", "fr": "Deux lettres à trois petites dents. Elles ont le même corps : les trois points de ش font la différence."},
-    {"t": "formes", "nom": "sīn", "fr": "son s de « sel » ; pas de point", "formes": ["س", "سـ", "ـسـ", "ـس"]},
-    {"t": "formes", "nom": "shīn", "fr": "son ch de « chat » ; trois points dessus", "formes": ["ش", "شـ", "ـشـ", "ـش"]},
-    {"t": "exemple", "ar": "سَمَكٌ", "fr": "« du poisson » (س au début).", "img": "🐟"},
-    {"t": "exemple", "ar": "دَرْسٌ", "fr": "« une leçon » (س à la fin)."},
-    {"t": "exemple", "ar": "شَجَرَةٌ", "fr": "« un arbre » (ش au début).", "img": "🌳"},
-    {"t": "exemple", "ar": "الشَّمْسُ", "fr": "« le soleil » (ش au début, س à la fin).", "img": "☀️"},
-    {"t": "titre", "fr": "Ne pas confondre س et ث"},
-    {"t": "texte", "fr": "س est un s ordinaire. ث se dit la langue entre les dents (« think »). Les deux n'ont pas du tout la même forme : trois dents pour س, une barque à trois points pour ث."},
-    {"t": "titre", "fr": "Les nombres de 7 à 10"},
-    {"t": "exemple", "ar": "سَبْعَةٌ، ثَمَانِيَةٌ", "fr": "sept (٧), huit (٨)"},
-    {"t": "exemple", "ar": "تِسْعَةٌ، عَشَرَةٌ", "fr": "neuf (٩), dix (١٠)"},
-    {"t": "texte", "fr": "Révisez aussi : خَمْسَةٌ (٥) et سِتَّةٌ (٦), vus à la séance 3."}
+    {
+      "t": "texte",
+      "fr": "Deux lettres à trois petites dents. Elles ont le même corps : les trois points de ش font la différence."
+    },
+    {
+      "t": "formes",
+      "nom": "sīn",
+      "fr": "son s de « sel » ; pas de point",
+      "formes": [
+        "س",
+        "سـ",
+        "ـسـ",
+        "ـس"
+      ]
+    },
+    {
+      "t": "formes",
+      "nom": "shīn",
+      "fr": "son ch de « chat » ; trois points dessus",
+      "formes": [
+        "ش",
+        "شـ",
+        "ـشـ",
+        "ـش"
+      ]
+    },
+    {
+      "t": "exemple",
+      "ar": "سَمَكٌ",
+      "fr": "« du poisson » (س au début).",
+      "img": "🐟"
+    },
+    {
+      "t": "exemple",
+      "ar": "دَرْسٌ",
+      "fr": "« une leçon » (س à la fin)."
+    },
+    {
+      "t": "exemple",
+      "ar": "شَجَرَةٌ",
+      "fr": "« un arbre » (ش au début).",
+      "img": "🌳"
+    },
+    {
+      "t": "exemple",
+      "ar": "الشَّمْسُ",
+      "fr": "« le soleil » (ش au début, س à la fin).",
+      "img": "☀️"
+    },
+    {
+      "t": "titre",
+      "fr": "Ne pas confondre س et ث"
+    },
+    {
+      "t": "texte",
+      "fr": "س est un s ordinaire. ث se dit la langue entre les dents (« think »). Les deux n'ont pas du tout la même forme : trois dents pour س, un corps horizontal et trois points pour ث."
+    },
+    {
+      "t": "titre",
+      "fr": "Les nombres de 7 à 10"
+    },
+    {
+      "t": "exemple",
+      "ar": "سَبْعَةٌ، ثَمَانِيَةٌ",
+      "fr": "sept (٧), huit (٨)"
+    },
+    {
+      "t": "exemple",
+      "ar": "تِسْعَةٌ، عَشَرَةٌ",
+      "fr": "neuf (٩), dix (١٠)"
+    },
+    {
+      "t": "texte",
+      "fr": "Révisez aussi : خَمْسَةٌ (٥) et سِتَّةٌ (٦), vus à la séance 3."
+    }
   ],
   "exercices": [
     {
       "forme": "ecoute",
       "consigne": "Écoutez le mot : entendez-vous س ou ث ?",
       "items": [
-        {"audio": "سَمَكٌ", "choix": ["س", "ث"], "rep": 0, "corrige": "سَمَكٌ : s ordinaire.", "mot": "س"},
-        {"audio": "ثَوْبٌ", "choix": ["ث", "س"], "rep": 0, "corrige": "ثَوْبٌ : th de « think ».", "mot": "ث"},
-        {"audio": "دَرْسٌ", "choix": ["س", "ث"], "rep": 0, "corrige": "دَرْسٌ finit par س.", "mot": "س"}
+        {
+          "audio": "سَمَكٌ",
+          "choix": [
+            "س",
+            "ث"
+          ],
+          "rep": 0,
+          "corrige": "سَمَكٌ : s ordinaire.",
+          "mot": "س"
+        },
+        {
+          "audio": "ثَوْبٌ",
+          "choix": [
+            "ث",
+            "س"
+          ],
+          "rep": 0,
+          "corrige": "ثَوْبٌ : th de « think ».",
+          "mot": "ث"
+        },
+        {
+          "audio": "دَرْسٌ",
+          "choix": [
+            "س",
+            "ث"
+          ],
+          "rep": 0,
+          "corrige": "دَرْسٌ finit par س.",
+          "mot": "س"
+        }
       ]
     },
     {
       "forme": "qcm",
       "consigne": "Choisissez la bonne réponse.",
       "items": [
-        {"consigne": "Quelle lettre se lit « ch » ?", "choix": ["ش", "س", "ث"], "rep": 0, "corrige": "ش (shīn) : trois points dessus.", "mot": "ش"},
-        {"consigne": "Par quelle lettre commence ce mot ?", "ar": "شَجَرَةٌ", "choix": ["ش", "س", "ث"], "rep": 0, "corrige": "شَجَرَةٌ commence par ش.", "mot": "ش"},
-        {"consigne": "Comment dit-on « neuf » ?", "choix": ["تِسْعَةٌ", "سَبْعَةٌ", "سِتَّةٌ"], "rep": 0, "corrige": "تِسْعَةٌ = neuf ; سَبْعَةٌ = sept ; سِتَّةٌ = six.", "mot": "تِسْعَةٌ"}
+        {
+          "consigne": "Quelle lettre se lit « ch » ?",
+          "choix": [
+            "ش",
+            "س",
+            "ث"
+          ],
+          "rep": 0,
+          "corrige": "ش (shīn) : trois points dessus.",
+          "mot": "ش"
+        },
+        {
+          "consigne": "Par quelle lettre commence ce mot ?",
+          "ar": "شَجَرَةٌ",
+          "choix": [
+            "ش",
+            "س",
+            "ث"
+          ],
+          "rep": 0,
+          "corrige": "شَجَرَةٌ commence par ش.",
+          "mot": "ش"
+        },
+        {
+          "consigne": "Comment dit-on « neuf » ?",
+          "choix": [
+            "تِسْعَةٌ",
+            "سَبْعَةٌ",
+            "سِتَّةٌ"
+          ],
+          "rep": 0,
+          "corrige": "تِسْعَةٌ = neuf ; سَبْعَةٌ = sept ; سِتَّةٌ = six.",
+          "mot": "تِسْعَةٌ"
+        }
       ]
     },
     {
       "forme": "relier",
       "consigne": "Reliez chaque nombre à son chiffre.",
       "items": [
-        {"paires": [["خَمْسَةٌ", "5"], ["سِتَّةٌ", "6"], ["سَبْعَةٌ", "7"], ["ثَمَانِيَةٌ", "8"], ["تِسْعَةٌ", "9"], ["عَشَرَةٌ", "10"]], "corrige": "خَمْسَةٌ 5 · سِتَّةٌ 6 · سَبْعَةٌ 7 · ثَمَانِيَةٌ 8 · تِسْعَةٌ 9 · عَشَرَةٌ 10."}
+        {
+          "paires": [
+            [
+              "خَمْسَةٌ",
+              "5"
+            ],
+            [
+              "سِتَّةٌ",
+              "6"
+            ],
+            [
+              "سَبْعَةٌ",
+              "7"
+            ],
+            [
+              "ثَمَانِيَةٌ",
+              "8"
+            ],
+            [
+              "تِسْعَةٌ",
+              "9"
+            ],
+            [
+              "عَشَرَةٌ",
+              "10"
+            ]
+          ],
+          "corrige": "خَمْسَةٌ 5 · سِتَّةٌ 6 · سَبْعَةٌ 7 · ثَمَانِيَةٌ 8 · تِسْعَةٌ 9 · عَشَرَةٌ 10."
+        }
       ]
     },
     {
       "forme": "ecoute",
       "consigne": "Écoutez le nombre, puis choisissez le chiffre.",
       "items": [
-        {"audio": "عَشَرَةٌ", "choix": ["10", "7", "3"], "rep": 0, "corrige": "عَشَرَةٌ = 10.", "mot": "عَشَرَةٌ"},
-        {"audio": "ثَمَانِيَةٌ", "choix": ["8", "3", "9"], "rep": 0, "corrige": "ثَمَانِيَةٌ = 8 (attention : ثَلَاثَةٌ = 3).", "mot": "ثَمَانِيَةٌ"}
+        {
+          "audio": "عَشَرَةٌ",
+          "choix": [
+            "10",
+            "7",
+            "3"
+          ],
+          "rep": 0,
+          "corrige": "عَشَرَةٌ = 10.",
+          "mot": "عَشَرَةٌ"
+        },
+        {
+          "audio": "ثَمَانِيَةٌ",
+          "choix": [
+            "8",
+            "3",
+            "9"
+          ],
+          "rep": 0,
+          "corrige": "ثَمَانِيَةٌ = 8 (attention : ثَلَاثَةٌ = 3).",
+          "mot": "ثَمَانِيَةٌ"
+        }
       ]
     },
     {
       "forme": "ordre",
       "consigne": "Touchez les lettres dans l'ordre pour écrire le mot.",
       "items": [
-        {"mots": ["ش", "ا", "ي"], "fr": "shāyun : du thé", "corrige": "شَايٌ"},
-        {"mots": ["س", "م", "ك"], "fr": "samakun : du poisson", "corrige": "سَمَكٌ"}
+        {
+          "mots": [
+            "ش",
+            "ا",
+            "ي"
+          ],
+          "fr": "shāyun : du thé",
+          "corrige": "شَايٌ"
+        },
+        {
+          "mots": [
+            "س",
+            "م",
+            "ك"
+          ],
+          "fr": "samakun : du poisson",
+          "corrige": "سَمَكٌ"
+        }
       ]
     },
     {
       "forme": "libre",
       "consigne": "Dictée : écoutez le mot et écrivez-le.",
       "items": [
-        {"audio": "دَرْسٌ", "fr": "indice : une leçon", "modele": "دَرْسٌ"},
-        {"audio": "شَجَرَةٌ", "fr": "indice : un arbre", "modele": "شَجَرَةٌ"}
+        {
+          "audio": "دَرْسٌ",
+          "fr": "indice : une leçon",
+          "modele": "دَرْسٌ"
+        },
+        {
+          "audio": "شَجَرَةٌ",
+          "fr": "indice : un arbre",
+          "modele": "شَجَرَةٌ"
+        }
       ]
     }
   ],
   "quiz": [
-    {"forme": "qcm", "consigne": "Quelle lettre a trois points dessus et trois dents ?", "choix": ["ش", "ث", "س"], "rep": 0, "corrige": "ش (shīn).", "mot": "ش"},
-    {"forme": "ecoute", "consigne": "Écoutez : س ou ث ?", "audio": "سَمَكٌ", "choix": ["س", "ث"], "rep": 0, "corrige": "سَمَكٌ : س.", "mot": "س"},
-    {"forme": "qcm", "consigne": "Que veut dire سَبْعَةٌ ?", "choix": ["sept", "six", "neuf"], "rep": 0, "corrige": "سَبْعَةٌ = sept.", "mot": "سَبْعَةٌ"},
-    {"forme": "qcm", "consigne": "Comment dit-on « dix » ?", "choix": ["عَشَرَةٌ", "تِسْعَةٌ", "ثَمَانِيَةٌ"], "rep": 0, "corrige": "عَشَرَةٌ = dix.", "mot": "عَشَرَةٌ"},
-    {"forme": "qcm", "consigne": "Que veut dire ثَمَانِيَةٌ ?", "choix": ["huit", "trois", "deux"], "rep": 0, "corrige": "ثَمَانِيَةٌ = huit.", "mot": "ثَمَانِيَةٌ"},
-    {"forme": "vf", "consigne": "Le mot contient-il la lettre ش ?", "ar": "الشَّمْسُ", "rep": true, "corrige": "Oui : ash-shamsu, « le soleil ».", "mot": "ش"}
+    {
+      "forme": "qcm",
+      "consigne": "Quelle lettre a trois points dessus et trois dents ?",
+      "choix": [
+        "ش",
+        "ث",
+        "س"
+      ],
+      "rep": 0,
+      "corrige": "ش (shīn).",
+      "mot": "ش"
+    },
+    {
+      "forme": "ecoute",
+      "consigne": "Écoutez : س ou ث ?",
+      "audio": "سَمَكٌ",
+      "choix": [
+        "س",
+        "ث"
+      ],
+      "rep": 0,
+      "corrige": "سَمَكٌ : س.",
+      "mot": "س"
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Que veut dire سَبْعَةٌ ?",
+      "choix": [
+        "sept",
+        "six",
+        "neuf"
+      ],
+      "rep": 0,
+      "corrige": "سَبْعَةٌ = sept.",
+      "mot": "سَبْعَةٌ"
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Comment dit-on « dix » ?",
+      "choix": [
+        "عَشَرَةٌ",
+        "تِسْعَةٌ",
+        "ثَمَانِيَةٌ"
+      ],
+      "rep": 0,
+      "corrige": "عَشَرَةٌ = dix.",
+      "mot": "عَشَرَةٌ"
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Que veut dire ثَمَانِيَةٌ ?",
+      "choix": [
+        "huit",
+        "trois",
+        "deux"
+      ],
+      "rep": 0,
+      "corrige": "ثَمَانِيَةٌ = huit.",
+      "mot": "ثَمَانِيَةٌ"
+    },
+    {
+      "forme": "vf",
+      "consigne": "Le mot contient-il la lettre ش ?",
+      "ar": "الشَّمْسُ",
+      "rep": true,
+      "corrige": "Oui : ash-shamsu, « le soleil ».",
+      "mot": "ش"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Comment distinguer س et ش ?",
+      "r": "Même forme à trois dents ; ش porte trois points dessus."
+    },
+    {
+      "q": "Comment se prononce ش ?",
+      "r": "Comme ch dans « chat »."
+    },
+    {
+      "q": "Comment ne pas confondre ش et ث ?",
+      "r": "Les deux ont trois points dessus. ش a trois dents ; ث a le corps de ب, sans dents."
+    },
+    {
+      "q": "Quels sont les nombres de 7 à 10 ?",
+      "r": "سَبْعَةٌ (7), ثَمَانِيَةٌ (8), تِسْعَةٌ (9), عَشَرَةٌ (10)."
+    },
+    {
+      "q": "Les dents de س s'écrivent-elles toujours ?",
+      "r": "Oui, dans cette application comme dans les livres d'apprentissage. Certaines écritures soignées les remplacent parfois par un trait, mais pas ici."
+    }
   ]
 }

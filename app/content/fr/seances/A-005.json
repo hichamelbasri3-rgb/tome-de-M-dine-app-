@@ -9,76 +9,335 @@
   "titre_ar": "د ذ",
   "titre_fr": "Les lettres dāl et dhāl ; la chadda",
   "mots": [
-    {"ar": "د", "cat": "lettre", "fr": "dāl : le son d (ne s'attache pas à la suivante)"},
-    {"ar": "ذ", "cat": "lettre", "fr": "dhāl : le th de l'anglais « this » (un point dessus)"}
+    {
+      "ar": "د",
+      "cat": "lettre",
+      "fr": "dāl : le son d (ne s'attache pas à la suivante)"
+    },
+    {
+      "ar": "ذ",
+      "cat": "lettre",
+      "fr": "dhāl : le th de l'anglais « this » (un point dessus)"
+    }
   ],
   "contenu": [
-    {"t": "texte", "fr": "Deux lettres en forme d'angle. Comme ا, elles ne s'attachent jamais à la lettre qui suit."},
-    {"t": "formes", "nom": "dāl", "fr": "son d ; pas de point", "formes": ["د", "د", "ـد", "ـد"]},
-    {"t": "formes", "nom": "dhāl", "fr": "son th de l'anglais « this », langue entre les dents ; un point dessus", "formes": ["ذ", "ذ", "ـذ", "ـذ"]},
-    {"t": "exemple", "ar": "وَلَدٌ", "fr": "« un garçon » (د à la fin).", "img": "👦"},
-    {"t": "exemple", "ar": "دَفْتَرٌ", "fr": "« un cahier » (د au début).", "img": "📒"},
-    {"t": "exemple", "ar": "هَٰذَا", "fr": "« ceci » (ذ au milieu)."},
-    {"t": "exemple", "ar": "أُذُنٌ", "fr": "« une oreille ».", "img": "👂"},
-    {"t": "texte", "fr": "Attention : ذ (dhāl, « this ») et ث (thā', « think ») se prononcent tous deux la langue entre les dents. ذ est sonore, ث est soufflé."},
-    {"t": "titre", "fr": "La chadda : une consonne doublée"},
-    {"t": "texte", "fr": "La chadda ( ـّ ) ressemble à un petit w posé sur la lettre. Elle indique que la consonne est doublée : on la prononce deux fois, en appuyant. La voyelle s'écrit en plus, avec elle."},
-    {"t": "exemple", "ar": "مُدَرِّسٌ", "fr": "« un enseignant » : mu-dar-ri-sun, le ر est doublé."},
-    {"t": "exemple", "ar": "سُكَّرٌ", "fr": "« du sucre » : suk-ka-run, le ك est doublé."},
-    {"t": "exemple", "ar": "مَدْرَسَةٌ", "fr": "« une école » : pas de chadda ici. Comparez avec مُدَرِّسٌ."}
+    {
+      "t": "texte",
+      "fr": "Deux petites lettres faites de deux traits qui se rejoignent, posées sur la ligne. Comme ا, elles ne s'attachent jamais à la lettre qui suit."
+    },
+    {
+      "t": "formes",
+      "nom": "dāl",
+      "fr": "son d ; pas de point",
+      "formes": [
+        "د",
+        "د",
+        "ـد",
+        "ـد"
+      ]
+    },
+    {
+      "t": "formes",
+      "nom": "dhāl",
+      "fr": "son th de l'anglais « this », langue entre les dents ; un point dessus",
+      "formes": [
+        "ذ",
+        "ذ",
+        "ـذ",
+        "ـذ"
+      ]
+    },
+    {
+      "t": "exemple",
+      "ar": "وَلَدٌ",
+      "fr": "« un garçon » (د à la fin).",
+      "img": "👦"
+    },
+    {
+      "t": "exemple",
+      "ar": "دَفْتَرٌ",
+      "fr": "« un cahier » (د au début).",
+      "img": "📒"
+    },
+    {
+      "t": "exemple",
+      "ar": "هَٰذَا",
+      "fr": "« ceci » (ذ au milieu)."
+    },
+    {
+      "t": "exemple",
+      "ar": "أُذُنٌ",
+      "fr": "« une oreille ».",
+      "img": "👂"
+    },
+    {
+      "t": "texte",
+      "fr": "Attention : ذ (dhāl, « this ») et ث (thā', « think ») se prononcent tous deux la langue entre les dents. ذ est sonore, ث est soufflé."
+    },
+    {
+      "t": "titre",
+      "fr": "La chadda : une consonne doublée"
+    },
+    {
+      "t": "texte",
+      "fr": "La chadda ( ـّ ) ressemble à un petit w posé sur la lettre. Elle indique que la consonne est doublée : on la prononce deux fois, en appuyant. La voyelle s'écrit en plus, avec elle."
+    },
+    {
+      "t": "exemple",
+      "ar": "مُدَرِّسٌ",
+      "fr": "« un enseignant » : mu-dar-ri-sun, le ر est doublé."
+    },
+    {
+      "t": "exemple",
+      "ar": "سُكَّرٌ",
+      "fr": "« du sucre » : suk-ka-run, le ك est doublé."
+    },
+    {
+      "t": "exemple",
+      "ar": "مَدْرَسَةٌ",
+      "fr": "« une école » : pas de chadda ici. Comparez avec مُدَرِّسٌ."
+    }
   ],
   "exercices": [
     {
       "forme": "ecoute",
       "consigne": "Écoutez le mot : entendez-vous د (d) ou ذ (th de « this ») ?",
       "items": [
-        {"audio": "هَٰذَا", "choix": ["ذ", "د"], "rep": 0, "corrige": "هَٰذَا : hādhā, avec ذ.", "mot": "ذ"},
-        {"audio": "وَلَدٌ", "choix": ["د", "ذ"], "rep": 0, "corrige": "وَلَدٌ : waladun, avec د.", "mot": "د"},
-        {"audio": "أُذُنٌ", "choix": ["ذ", "د"], "rep": 0, "corrige": "أُذُنٌ : udhunun, avec ذ.", "mot": "ذ"},
-        {"audio": "دَفْتَرٌ", "choix": ["د", "ذ"], "rep": 0, "corrige": "دَفْتَرٌ : daftarun, avec د.", "mot": "د"}
+        {
+          "audio": "هَٰذَا",
+          "choix": [
+            "ذ",
+            "د"
+          ],
+          "rep": 0,
+          "corrige": "هَٰذَا : hādhā, avec ذ.",
+          "mot": "ذ"
+        },
+        {
+          "audio": "وَلَدٌ",
+          "choix": [
+            "د",
+            "ذ"
+          ],
+          "rep": 0,
+          "corrige": "وَلَدٌ : waladun, avec د.",
+          "mot": "د"
+        },
+        {
+          "audio": "أُذُنٌ",
+          "choix": [
+            "ذ",
+            "د"
+          ],
+          "rep": 0,
+          "corrige": "أُذُنٌ : udhunun, avec ذ.",
+          "mot": "ذ"
+        },
+        {
+          "audio": "دَفْتَرٌ",
+          "choix": [
+            "د",
+            "ذ"
+          ],
+          "rep": 0,
+          "corrige": "دَفْتَرٌ : daftarun, avec د.",
+          "mot": "د"
+        }
       ]
     },
     {
       "forme": "qcm",
       "consigne": "Choisissez la bonne réponse.",
       "items": [
-        {"consigne": "Quelle lettre a un point dessus ?", "choix": ["ذ", "د"], "rep": 0, "corrige": "ذ (dhāl).", "mot": "ذ"},
-        {"consigne": "Que fait la chadda ( ـّ ) ?", "choix": ["elle double la consonne", "elle allonge la voyelle", "elle supprime la voyelle"], "rep": 0, "corrige": "La chadda double la consonne : on appuie dessus."},
-        {"consigne": "Quelle lettre est doublée dans ce mot ?", "ar": "مُدَرِّسٌ", "choix": ["ر", "د", "س"], "rep": 0, "corrige": "La chadda est sur le ر : mudarrisun."},
-        {"consigne": "Quelle lettre est doublée dans ce mot ?", "ar": "سُكَّرٌ", "choix": ["ك", "س", "ر"], "rep": 0, "corrige": "La chadda est sur le ك : sukkarun."}
+        {
+          "consigne": "Quelle lettre a un point dessus ?",
+          "choix": [
+            "ذ",
+            "د"
+          ],
+          "rep": 0,
+          "corrige": "ذ (dhāl).",
+          "mot": "ذ"
+        },
+        {
+          "consigne": "Que fait la chadda ( ـّ ) ?",
+          "choix": [
+            "elle double la consonne",
+            "elle allonge la voyelle",
+            "elle supprime la voyelle"
+          ],
+          "rep": 0,
+          "corrige": "La chadda double la consonne : on appuie dessus."
+        },
+        {
+          "consigne": "Quelle lettre est doublée dans ce mot ?",
+          "ar": "مُدَرِّسٌ",
+          "choix": [
+            "ر",
+            "د",
+            "س"
+          ],
+          "rep": 0,
+          "corrige": "La chadda est sur le ر : mudarrisun."
+        },
+        {
+          "consigne": "Quelle lettre est doublée dans ce mot ?",
+          "ar": "سُكَّرٌ",
+          "choix": [
+            "ك",
+            "س",
+            "ر"
+          ],
+          "rep": 0,
+          "corrige": "La chadda est sur le ك : sukkarun."
+        }
       ]
     },
     {
       "forme": "vf",
       "consigne": "Le mot porte-t-il une chadda ?",
       "items": [
-        {"ar": "مُدَرِّسٌ", "rep": true, "corrige": "Oui, sur le ر."},
-        {"ar": "مَدْرَسَةٌ", "rep": false, "corrige": "Non : le د porte un soukoun, pas de chadda."}
+        {
+          "ar": "مُدَرِّسٌ",
+          "rep": true,
+          "corrige": "Oui, sur le ر."
+        },
+        {
+          "ar": "مَدْرَسَةٌ",
+          "rep": false,
+          "corrige": "Non : le د porte un soukoun, pas de chadda."
+        }
       ]
     },
     {
       "forme": "ordre",
       "consigne": "Touchez les lettres dans l'ordre pour écrire le mot.",
       "items": [
-        {"mots": ["و", "ل", "د"], "fr": "waladun : un garçon", "corrige": "وَلَدٌ"},
-        {"mots": ["د", "ف", "ت", "ر"], "fr": "daftarun : un cahier", "corrige": "دَفْتَرٌ"}
+        {
+          "mots": [
+            "و",
+            "ل",
+            "د"
+          ],
+          "fr": "waladun : un garçon",
+          "corrige": "وَلَدٌ"
+        },
+        {
+          "mots": [
+            "د",
+            "ف",
+            "ت",
+            "ر"
+          ],
+          "fr": "daftarun : un cahier",
+          "corrige": "دَفْتَرٌ"
+        }
       ]
     },
     {
       "forme": "libre",
       "consigne": "Dictée : écoutez le mot et écrivez-le.",
       "items": [
-        {"audio": "دَفْتَرٌ", "fr": "indice : un cahier", "modele": "دَفْتَرٌ"},
-        {"audio": "سُكَّرٌ", "fr": "indice : du sucre (n'oubliez pas la chadda)", "modele": "سُكَّرٌ"}
+        {
+          "audio": "دَفْتَرٌ",
+          "fr": "indice : un cahier",
+          "modele": "دَفْتَرٌ"
+        },
+        {
+          "audio": "سُكَّرٌ",
+          "fr": "indice : du sucre (n'oubliez pas la chadda)",
+          "modele": "سُكَّرٌ"
+        }
       ]
     }
   ],
   "quiz": [
-    {"forme": "qcm", "consigne": "Quelle lettre se lit comme le « th » de « this » ?", "choix": ["ذ", "د", "ث"], "rep": 0, "corrige": "ذ (dhāl) ; ث est le « th » de « think ».", "mot": "ذ"},
-    {"forme": "ecoute", "consigne": "Écoutez : د ou ذ ?", "audio": "هَٰذَا", "choix": ["ذ", "د"], "rep": 0, "corrige": "هَٰذَا s'écrit avec ذ.", "mot": "ذ"},
-    {"forme": "qcm", "consigne": "La lettre د s'attache-t-elle à la lettre suivante ?", "choix": ["non, jamais", "oui, toujours"], "rep": 0, "corrige": "Non : د fait partie de ا د ذ ر ز و.", "mot": "د"},
-    {"forme": "qcm", "consigne": "Comment se lit سُكَّرٌ ?", "choix": ["sukkarun", "sukarun", "sūkarun"], "rep": 0, "corrige": "La chadda double le k : sukkarun."},
-    {"forme": "vf", "consigne": "Le mot porte-t-il une chadda ?", "ar": "مُدَرِّسٌ", "rep": true, "corrige": "Oui, sur le ر."},
-    {"forme": "qcm", "consigne": "Par quelle lettre finit وَلَدٌ ?", "choix": ["د", "ذ", "ل"], "rep": 0, "corrige": "Par د (dāl).", "mot": "د"}
+    {
+      "forme": "qcm",
+      "consigne": "Quelle lettre se lit comme le « th » de « this » ?",
+      "choix": [
+        "ذ",
+        "د",
+        "ث"
+      ],
+      "rep": 0,
+      "corrige": "ذ (dhāl) ; ث est le « th » de « think ».",
+      "mot": "ذ"
+    },
+    {
+      "forme": "ecoute",
+      "consigne": "Écoutez : د ou ذ ?",
+      "audio": "هَٰذَا",
+      "choix": [
+        "ذ",
+        "د"
+      ],
+      "rep": 0,
+      "corrige": "هَٰذَا s'écrit avec ذ.",
+      "mot": "ذ"
+    },
+    {
+      "forme": "qcm",
+      "consigne": "La lettre د s'attache-t-elle à la lettre suivante ?",
+      "choix": [
+        "non, jamais",
+        "oui, toujours"
+      ],
+      "rep": 0,
+      "corrige": "Non : د fait partie de ا د ذ ر ز و.",
+      "mot": "د"
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Comment se lit سُكَّرٌ ?",
+      "choix": [
+        "sukkarun",
+        "sukarun",
+        "sūkarun"
+      ],
+      "rep": 0,
+      "corrige": "La chadda double le k : sukkarun."
+    },
+    {
+      "forme": "vf",
+      "consigne": "Le mot porte-t-il une chadda ?",
+      "ar": "مُدَرِّسٌ",
+      "rep": true,
+      "corrige": "Oui, sur le ر."
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Par quelle lettre finit وَلَدٌ ?",
+      "choix": [
+        "د",
+        "ذ",
+        "ل"
+      ],
+      "rep": 0,
+      "corrige": "Par د (dāl).",
+      "mot": "د"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Comment distinguer د et ذ ?",
+      "r": "Même forme ; ذ porte un point dessus."
+    },
+    {
+      "q": "Comment se prononce ذ ?",
+      "r": "Comme le th de l'anglais « this » : la langue entre les dents, avec la voix."
+    },
+    {
+      "q": "د et ذ s'attachent-elles à la lettre suivante ?",
+      "r": "Non : comme ا, elles ne s'attachent jamais à la lettre qui suit."
+    },
+    {
+      "q": "Qu'est-ce que la chadda ?",
+      "r": "Un petit signe ( ـّ ) qui double la consonne : on la prononce deux fois, en appuyant."
+    },
+    {
+      "q": "La chadda remplace-t-elle la voyelle ?",
+      "r": "Non : la voyelle s'écrit en plus de la chadda, au-dessus pour la fatha et la damma, au-dessous pour la kasra."
+    }
   ]
 }

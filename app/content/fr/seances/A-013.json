@@ -9,74 +9,317 @@
   "titre_ar": "م ن",
   "titre_fr": "Les lettres mīm et nūn ; l'alif final ا ou ى",
   "mots": [
-    {"ar": "م", "cat": "lettre", "fr": "mīm : le son m"},
-    {"ar": "ن", "cat": "lettre", "fr": "nūn : le son n (un point dessus)"},
-    {"ar": "ى", "cat": "lettre", "fr": "alif maqṣūra : un ā en fin de mot, écrit comme un yā' sans points"}
+    {
+      "ar": "م",
+      "cat": "lettre",
+      "fr": "mīm : le son m"
+    },
+    {
+      "ar": "ن",
+      "cat": "lettre",
+      "fr": "nūn : le son n (un point dessus)"
+    },
+    {
+      "ar": "ى",
+      "cat": "lettre",
+      "fr": "alif maqṣūra : un ā en fin de mot, écrit comme un yā' sans points"
+    }
   ],
   "contenu": [
-    {"t": "texte", "fr": "م est une petite boucle avec une queue qui descend ; ن est une coupe avec un point, comme ب mais plus profonde à la fin du mot."},
-    {"t": "formes", "nom": "mīm", "fr": "son m", "formes": ["م", "مـ", "ـمـ", "ـم"]},
-    {"t": "formes", "nom": "nūn", "fr": "son n ; un point dessus", "formes": ["ن", "نـ", "ـنـ", "ـن"]},
-    {"t": "exemple", "ar": "نَجْمٌ", "fr": "« une étoile » (ن au début, م à la fin).", "img": "⭐"},
-    {"t": "exemple", "ar": "مَدِينَةٌ", "fr": "« une ville » (م au début, ن au milieu).", "img": "🏙️"},
-    {"t": "exemple", "ar": "قَلَمٌ", "fr": "« un stylo » (م à la fin).", "img": "🖊️"},
-    {"t": "exemple", "ar": "نَعَمْ", "fr": "« oui » (ن au début, م à la fin)."},
-    {"t": "titre", "fr": "Le son ā en fin de mot : ا ou ى"},
-    {"t": "texte", "fr": "En fin de mot, le son ā s'écrit tantôt avec ا (alif ordinaire), tantôt avec ى : c'est l'« alif maqṣūra », qui a la forme d'un yā' sans ses deux points. Les deux se prononcent ā."},
-    {"t": "exemple", "ar": "أَنَا، مَا، لَا", "fr": "« moi, quoi, non » : ā écrit avec ا."},
-    {"t": "exemple", "ar": "عَلَى، مَتَى، إِلَى", "fr": "« sur, quand, vers » : ā écrit avec ى."},
-    {"t": "texte", "fr": "Le livre fait aussi lire et recopier la sourate al-Fātiḥa (sourate 1). Faites-le avec votre propre mushaf : l'application ne reproduit pas le texte du Coran."}
+    {
+      "t": "texte",
+      "fr": "م est une petite boucle avec une queue qui descend ; ن a un corps arrondi avec un point dessus : comme ب au début du mot, plus profond à la fin."
+    },
+    {
+      "t": "formes",
+      "nom": "mīm",
+      "fr": "son m",
+      "formes": [
+        "م",
+        "مـ",
+        "ـمـ",
+        "ـم"
+      ]
+    },
+    {
+      "t": "formes",
+      "nom": "nūn",
+      "fr": "son n ; un point dessus",
+      "formes": [
+        "ن",
+        "نـ",
+        "ـنـ",
+        "ـن"
+      ]
+    },
+    {
+      "t": "exemple",
+      "ar": "نَجْمٌ",
+      "fr": "« une étoile » (ن au début, م à la fin).",
+      "img": "⭐"
+    },
+    {
+      "t": "exemple",
+      "ar": "مَدِينَةٌ",
+      "fr": "« une ville » (م au début, ن au milieu).",
+      "img": "🏙️"
+    },
+    {
+      "t": "exemple",
+      "ar": "قَلَمٌ",
+      "fr": "« un stylo » (م à la fin).",
+      "img": "🖊️"
+    },
+    {
+      "t": "exemple",
+      "ar": "نَعَمْ",
+      "fr": "« oui » (ن au début, م à la fin)."
+    },
+    {
+      "t": "titre",
+      "fr": "Le son ā en fin de mot : ا ou ى"
+    },
+    {
+      "t": "texte",
+      "fr": "En fin de mot, le son ā s'écrit tantôt avec ا (alif ordinaire), tantôt avec ى : c'est l'« alif maqṣūra », qui a la forme d'un yā' sans ses deux points. Les deux se prononcent ā."
+    },
+    {
+      "t": "exemple",
+      "ar": "أَنَا، مَا، لَا",
+      "fr": "« moi, quoi, non » : ā écrit avec ا."
+    },
+    {
+      "t": "exemple",
+      "ar": "عَلَى، مَتَى، إِلَى",
+      "fr": "« sur, quand, vers » : ā écrit avec ى."
+    },
+    {
+      "t": "texte",
+      "fr": "Le livre fait aussi lire et recopier la sourate al-Fātiḥa (sourate 1). Faites-le avec votre propre mushaf : l'application ne reproduit pas le texte du Coran."
+    }
   ],
   "exercices": [
     {
       "forme": "qcm",
       "consigne": "Choisissez la bonne réponse.",
       "items": [
-        {"consigne": "Quelle lettre a un point dessus ?", "choix": ["ن", "م"], "rep": 0, "corrige": "ن (nūn).", "mot": "ن"},
-        {"consigne": "Par quelle lettre finit ce mot ?", "ar": "قَلَمٌ", "choix": ["م", "ن", "ل"], "rep": 0, "corrige": "قَلَمٌ finit par م.", "mot": "م"},
-        {"consigne": "Comment se prononce le ى final de عَلَى ?", "choix": ["ā", "ī", "y"], "rep": 0, "corrige": "L'alif maqṣūra se lit ā : ʿalā.", "mot": "ى"}
+        {
+          "consigne": "Quelle lettre a un point dessus ?",
+          "choix": [
+            "ن",
+            "م"
+          ],
+          "rep": 0,
+          "corrige": "ن (nūn).",
+          "mot": "ن"
+        },
+        {
+          "consigne": "Par quelle lettre finit ce mot ?",
+          "ar": "قَلَمٌ",
+          "choix": [
+            "م",
+            "ن",
+            "ل"
+          ],
+          "rep": 0,
+          "corrige": "قَلَمٌ finit par م.",
+          "mot": "م"
+        },
+        {
+          "consigne": "Comment se prononce le ى final de عَلَى ?",
+          "choix": [
+            "ā",
+            "ī",
+            "y"
+          ],
+          "rep": 0,
+          "corrige": "L'alif maqṣūra se lit ā : ʿalā.",
+          "mot": "ى"
+        }
       ]
     },
     {
       "forme": "ecoute",
       "consigne": "Écoutez, puis choisissez le mot entendu.",
       "items": [
-        {"audio": "نَعَمْ", "choix": ["نَعَمْ", "مِنْ", "أَنَا"], "rep": 0, "corrige": "نَعَمْ = oui.", "mot": "ن"},
-        {"audio": "مَتَى", "choix": ["مَتَى", "مَا", "مِنْ"], "rep": 0, "corrige": "مَتَى = quand ?", "mot": "ى"}
+        {
+          "audio": "نَعَمْ",
+          "choix": [
+            "نَعَمْ",
+            "مِنْ",
+            "أَنَا"
+          ],
+          "rep": 0,
+          "corrige": "نَعَمْ = oui.",
+          "mot": "ن"
+        },
+        {
+          "audio": "مَتَى",
+          "choix": [
+            "مَتَى",
+            "مَا",
+            "مِنْ"
+          ],
+          "rep": 0,
+          "corrige": "مَتَى = quand ?",
+          "mot": "ى"
+        }
       ]
     },
     {
       "forme": "vf",
       "consigne": "Le mot finit-il par un alif maqṣūra ( ى ) ?",
       "items": [
-        {"ar": "عَلَى", "rep": true, "corrige": "Oui : ʿalā, avec ى.", "mot": "ى"},
-        {"ar": "أَنَا", "rep": false, "corrige": "Non : أَنَا finit par un alif ordinaire ا.", "mot": "ا"},
-        {"ar": "إِلَى", "rep": true, "corrige": "Oui : ilā, avec ى.", "mot": "ى"}
+        {
+          "ar": "عَلَى",
+          "rep": true,
+          "corrige": "Oui : ʿalā, avec ى.",
+          "mot": "ى"
+        },
+        {
+          "ar": "أَنَا",
+          "rep": false,
+          "corrige": "Non : أَنَا finit par un alif ordinaire ا.",
+          "mot": "ا"
+        },
+        {
+          "ar": "إِلَى",
+          "rep": true,
+          "corrige": "Oui : ilā, avec ى.",
+          "mot": "ى"
+        }
       ]
     },
     {
       "forme": "ordre",
       "consigne": "Touchez les lettres dans l'ordre pour écrire le mot.",
       "items": [
-        {"mots": ["ن", "ج", "م"], "fr": "najmun : une étoile", "corrige": "نَجْمٌ"},
-        {"mots": ["ن", "ع", "م"], "fr": "naʿam : oui", "corrige": "نَعَمْ"}
+        {
+          "mots": [
+            "ن",
+            "ج",
+            "م"
+          ],
+          "fr": "najmun : une étoile",
+          "corrige": "نَجْمٌ"
+        },
+        {
+          "mots": [
+            "ن",
+            "ع",
+            "م"
+          ],
+          "fr": "naʿam : oui",
+          "corrige": "نَعَمْ"
+        }
       ]
     },
     {
       "forme": "libre",
       "consigne": "Dictée : écoutez le mot et écrivez-le.",
       "items": [
-        {"audio": "مَدِينَةٌ", "fr": "indice : une ville", "modele": "مَدِينَةٌ"},
-        {"audio": "عَلَى", "fr": "indice : sur (finit par un alif maqṣūra)", "modele": "عَلَى"}
+        {
+          "audio": "مَدِينَةٌ",
+          "fr": "indice : une ville",
+          "modele": "مَدِينَةٌ"
+        },
+        {
+          "audio": "عَلَى",
+          "fr": "indice : sur (finit par un alif maqṣūra)",
+          "modele": "عَلَى"
+        }
       ]
     }
   ],
   "quiz": [
-    {"forme": "qcm", "consigne": "Quelle lettre se lit « m » ?", "choix": ["م", "ن", "ق"], "rep": 0, "corrige": "م (mīm).", "mot": "م"},
-    {"forme": "qcm", "consigne": "Quelle lettre se lit « n » ?", "choix": ["ن", "ب", "ت"], "rep": 0, "corrige": "ن (nūn) : un point dessus, une coupe profonde.", "mot": "ن"},
-    {"forme": "qcm", "consigne": "Que veut dire نَجْمٌ ?", "choix": ["une étoile", "une ville", "oui"], "rep": 0, "corrige": "نَجْمٌ = une étoile."},
-    {"forme": "vf", "consigne": "Le mot finit-il par un alif maqṣūra ?", "ar": "مَتَى", "rep": true, "corrige": "Oui : matā.", "mot": "ى"},
-    {"forme": "qcm", "consigne": "L'alif maqṣūra ى ressemble à…", "choix": ["un yā' sans points", "un nūn", "un wāw"], "rep": 0, "corrige": "Un yā' sans ses deux points.", "mot": "ى"},
-    {"forme": "ecoute", "consigne": "Écoutez, puis choisissez.", "audio": "نَعَمْ", "choix": ["نَعَمْ", "مِنْ"], "rep": 0, "corrige": "نَعَمْ = oui.", "mot": "ن"}
+    {
+      "forme": "qcm",
+      "consigne": "Quelle lettre se lit « m » ?",
+      "choix": [
+        "م",
+        "ن",
+        "ق"
+      ],
+      "rep": 0,
+      "corrige": "م (mīm).",
+      "mot": "م"
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Quelle lettre se lit « n » ?",
+      "choix": [
+        "ن",
+        "ب",
+        "ت"
+      ],
+      "rep": 0,
+      "corrige": "ن (nūn) : un point dessus, un corps arrondi et profond.",
+      "mot": "ن"
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Que veut dire نَجْمٌ ?",
+      "choix": [
+        "une étoile",
+        "une ville",
+        "oui"
+      ],
+      "rep": 0,
+      "corrige": "نَجْمٌ = une étoile."
+    },
+    {
+      "forme": "vf",
+      "consigne": "Le mot finit-il par un alif maqṣūra ?",
+      "ar": "مَتَى",
+      "rep": true,
+      "corrige": "Oui : matā.",
+      "mot": "ى"
+    },
+    {
+      "forme": "qcm",
+      "consigne": "L'alif maqṣūra ى ressemble à…",
+      "choix": [
+        "un yā' sans points",
+        "un nūn",
+        "un wāw"
+      ],
+      "rep": 0,
+      "corrige": "Un yā' sans ses deux points.",
+      "mot": "ى"
+    },
+    {
+      "forme": "ecoute",
+      "consigne": "Écoutez, puis choisissez.",
+      "audio": "نَعَمْ",
+      "choix": [
+        "نَعَمْ",
+        "مِنْ"
+      ],
+      "rep": 0,
+      "corrige": "نَعَمْ = oui.",
+      "mot": "ن"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Comment distinguer م et ن ?",
+      "r": "م est une petite boucle dont le trait descend sous la ligne ; ن a un corps arrondi avec un point dessus."
+    },
+    {
+      "q": "ن ressemble-t-elle à ب ?",
+      "r": "Oui, au début et au milieu du mot : seul le point (dessus pour ن, dessous pour ب) les distingue. À la fin, ن est plus profonde."
+    },
+    {
+      "q": "Qu'est-ce que l'alif maqṣūra ( ى ) ?",
+      "r": "Une façon d'écrire le son ā en fin de mot : elle a la forme d'un yā' sans ses deux points."
+    },
+    {
+      "q": "ى et ي se prononcent-ils pareil ?",
+      "r": "Non : ى se lit ā ; ي se lit ī ou y et porte deux points dessous."
+    },
+    {
+      "q": "Pourquoi l'application ne montre-t-elle pas la Fātiḥa ?",
+      "r": "Par respect pour le texte du Coran, l'application ne le reproduit pas. Lisez et recopiez la sourate dans votre propre mushaf."
+    }
   ]
 }

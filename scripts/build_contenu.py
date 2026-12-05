@@ -12,7 +12,8 @@ Contrôles :
 - séances d'écriture (module A) : une carte peut être une lettre (cat « lettre ») ; syllabes d'au plus 2 lettres
   y sont admises sans être des mots du relevé ; partout, une lettre seule est admise (et peut rester sans voyelle) ;
 - parties facultatives de la séance en 6 étapes : rappel (questions sur la séance d'avant), objectif (1 à 4 phrases),
-  devinette (une question avant la leçon), retenir (1 à 3 points), regles (cartes de règles {q, r}).
+  devinette (une question avant la leçon), retenir (1 à 3 points), regles (cartes de règles {q, r}),
+  questions (5 questions fréquentes {q, r}, réponse dépliable en fin de leçon).
 Le contrôle ne peut pas vérifier qu'aucune phrase n'est recopiée d'un livre : cela reste une relecture humaine.
 """
 import glob
@@ -216,6 +217,9 @@ def main():
                 problemes.append("%s : carte de règle n°%d invalide (q et r)" % (sid, i + 1))
             else:
                 regles.append({"id": "%s#%d" % (sid, i + 1), "q": rg["q"], "r": rg["r"], "seance": sid})
+        if "questions" in s and not (len(s["questions"]) == 5 and all(
+                isinstance(x, dict) and x.get("q") and x.get("r") and not set(x) - {"q", "r"} for x in s["questions"])):
+            problemes.append("%s : « questions » doit compter 5 paires {q, r}" % sid)
         for e in s["exercices"]:
             if e.get("forme") not in FORMES or not e.get("consigne") or not e.get("items"):
                 problemes.append("%s : exercice invalide (%s)" % (sid, e.get("forme")))
@@ -227,7 +231,7 @@ def main():
                 problemes.append("%s : question de quiz n°%d invalide" % (sid, i + 1))
             else:
                 controler_item(q, q["forme"], "%s quiz n°%d" % (sid, i + 1), problemes)
-        for texte in chaines({k: s[k] for k in ("titre_ar", "mots", "contenu", "exercices", "quiz", "rappel", "objectif", "devinette", "retenir", "regles") if k in s}):
+        for texte in chaines({k: s[k] for k in ("titre_ar", "mots", "contenu", "exercices", "quiz", "rappel", "objectif", "devinette", "retenir", "regles", "questions") if k in s}):
             for t in tokens_arabes(texte):
                 lettres = len(squelette(t))
                 if not connu(t, connus) and not (ecriture and lettres <= 2) and not (lettres == 1 and squelette(t) in ALPHABET):

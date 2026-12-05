@@ -9,102 +9,441 @@
   "titre_ar": "التَّعَارُفُ",
   "titre_fr": "Expression : faire connaissance",
   "mots": [
-    {"ar": "كَيْفَ حَالُكَ؟", "releve": "كَيْفَ حالُكَ؟", "fr": "comment vas-tu ?"},
-    {"ar": "بِخَيْرٍ", "fr": "bien, en bonne santé"},
-    {"ar": "الْحَمْدُ لِلَّهِ", "releve": "الحَمْدُ لِلَّهِ", "fr": "louange à Allah"},
-    {"ar": "يَا أَخِي", "releve": "يا أَخِي", "fr": "mon frère (pour interpeller)"},
-    {"ar": "إِلَى اللِّقَاءِ", "releve": "إِلى اللِّقاءِ", "fr": "au revoir"},
-    {"ar": "مَدِينَةٌ", "fr": "une ville"},
-    {"ar": "عَاصِمَةٌ", "releve": "عاصِمَةٌ", "fr": "une capitale"},
-    {"ar": "بَلَدٌ", "fr": "un pays"},
-    {"ar": "فِي", "fr": "dans, en"},
-    {"ar": "فَرَنْسِيٌّ", "img": "🇫🇷", "fr": "français"},
-    {"ar": "هِنْدِيٌّ", "img": "🇮🇳", "fr": "indien"},
-    {"ar": "سُعُودِيٌّ", "img": "🇸🇦", "fr": "saoudien"},
-    {"ar": "أَمْرِيكِيٌّ", "img": "🇺🇸", "fr": "américain"},
-    {"ar": "بَارِيسُ", "releve": "باريسُ", "fr": "Paris"},
-    {"ar": "لَنْدَنُ", "fr": "Londres"},
-    {"ar": "طُوكْيُو", "fr": "Tokyo"},
-    {"ar": "أَنْقَرَةُ", "fr": "Ankara"},
-    {"ar": "دَلْهِي", "fr": "Delhi"},
-    {"ar": "أُورُبَّا", "fr": "l'Europe"},
-    {"ar": "آسِيَا", "releve": "آسْيا", "fr": "l'Asie"}
+    {
+      "ar": "كَيْفَ حَالُكَ؟",
+      "releve": "كَيْفَ حالُكَ؟",
+      "fr": "comment vas-tu ?"
+    },
+    {
+      "ar": "بِخَيْرٍ",
+      "fr": "bien, en bonne santé"
+    },
+    {
+      "ar": "الْحَمْدُ لِلَّهِ",
+      "releve": "الحَمْدُ لِلَّهِ",
+      "fr": "louange à Allah"
+    },
+    {
+      "ar": "يَا أَخِي",
+      "releve": "يا أَخِي",
+      "fr": "mon frère (pour interpeller)"
+    },
+    {
+      "ar": "إِلَى اللِّقَاءِ",
+      "releve": "إِلى اللِّقاءِ",
+      "fr": "au revoir"
+    },
+    {
+      "ar": "مَدِينَةٌ",
+      "fr": "une ville"
+    },
+    {
+      "ar": "عَاصِمَةٌ",
+      "releve": "عاصِمَةٌ",
+      "fr": "une capitale"
+    },
+    {
+      "ar": "بَلَدٌ",
+      "fr": "un pays"
+    },
+    {
+      "ar": "فِي",
+      "fr": "dans, en"
+    },
+    {
+      "ar": "فَرَنْسِيٌّ",
+      "img": "🇫🇷",
+      "fr": "français"
+    },
+    {
+      "ar": "هِنْدِيٌّ",
+      "img": "🇮🇳",
+      "fr": "indien"
+    },
+    {
+      "ar": "سُعُودِيٌّ",
+      "img": "🇸🇦",
+      "fr": "saoudien"
+    },
+    {
+      "ar": "أَمْرِيكِيٌّ",
+      "img": "🇺🇸",
+      "fr": "américain"
+    },
+    {
+      "ar": "بَارِيسُ",
+      "releve": "باريسُ",
+      "fr": "Paris"
+    },
+    {
+      "ar": "لَنْدَنُ",
+      "fr": "Londres"
+    },
+    {
+      "ar": "طُوكْيُو",
+      "fr": "Tokyo"
+    },
+    {
+      "ar": "أَنْقَرَةُ",
+      "fr": "Ankara"
+    },
+    {
+      "ar": "دَلْهِي",
+      "fr": "Delhi"
+    },
+    {
+      "ar": "أُورُبَّا",
+      "fr": "l'Europe"
+    },
+    {
+      "ar": "آسِيَا",
+      "releve": "آسْيا",
+      "fr": "l'Asie"
+    }
   ],
   "contenu": [
-    {"t": "texte", "fr": "Séance d'expression : on apprend des phrases toutes faites pour parler avec quelqu'un. Lisez le dialogue à voix haute, en jouant les deux rôles."},
-    {"t": "titre", "fr": "Dialogue : une rencontre"},
-    {"t": "exemple", "ar": "السَّلَامُ عَلَيْكُمْ يَا أَخِي. كَيْفَ حَالُكَ؟", "fr": "Rachid : Que la paix soit sur toi, mon frère. Comment vas-tu ?"},
-    {"t": "exemple", "ar": "وَعَلَيْكُمُ السَّلَامُ. بِخَيْرٍ، الْحَمْدُ لِلَّهِ.", "fr": "Anas : Et sur toi la paix. Bien, louange à Allah."},
-    {"t": "exemple", "ar": "مِنْ أَيْنَ أَنْتَ؟", "fr": "Rachid : D'où es-tu ?"},
-    {"t": "exemple", "ar": "أَنَا مِنْ فَرَنْسَا. أَنَا فَرَنْسِيٌّ.", "fr": "Anas : Je suis de France. Je suis français."},
-    {"t": "exemple", "ar": "بَارِيسُ عَاصِمَةُ فَرَنْسَا.", "fr": "Rachid : Paris est la capitale de la France."},
-    {"t": "exemple", "ar": "نَعَمْ. إِلَى اللِّقَاءِ يَا أَخِي.", "fr": "Anas : Oui. Au revoir, mon frère."},
-    {"t": "titre", "fr": "Dire où se trouve une ville"},
-    {"t": "texte", "fr": "Pour situer une ville, on dit : ville + مَدِينَةٌ فِي + pays. Pour la capitale : ville + عَاصِمَةُ + pays. Comme avec هَٰذَا, il n'y a pas de verbe « être »."},
-    {"t": "exemple", "ar": "دَلْهِي مَدِينَةٌ فِي الْهِنْدِ.", "fr": "Delhi est une ville en Inde."},
-    {"t": "exemple", "ar": "طُوكْيُو عَاصِمَةُ الْيَابَانِ.", "fr": "Tokyo est la capitale du Japon."},
-    {"t": "exemple", "ar": "الصِّينُ فِي آسِيَا.", "fr": "La Chine est en Asie."},
-    {"t": "titre", "fr": "Dire sa nationalité"},
-    {"t": "texte", "fr": "On forme la nationalité en ajoutant ـِيٌّ (-iyyun) au nom du pays : فَرَنْسَا → فَرَنْسِيٌّ (français), الْهِنْدُ → هِنْدِيٌّ (indien). L'article الْـ du pays disparaît."},
-    {"t": "exemple", "ar": "أَنَا مِنَ الْهِنْدِ. أَنَا هِنْدِيٌّ.", "fr": "Je suis d'Inde. Je suis indien."}
+    {
+      "t": "texte",
+      "fr": "Séance d'expression : on apprend des phrases toutes faites pour parler avec quelqu'un. Lisez le dialogue à voix haute, en jouant les deux rôles."
+    },
+    {
+      "t": "titre",
+      "fr": "Dialogue : une rencontre"
+    },
+    {
+      "t": "exemple",
+      "ar": "السَّلَامُ عَلَيْكُمْ يَا أَخِي. كَيْفَ حَالُكَ؟",
+      "fr": "Rachid : Que la paix soit sur toi, mon frère. Comment vas-tu ?"
+    },
+    {
+      "t": "exemple",
+      "ar": "وَعَلَيْكُمُ السَّلَامُ. بِخَيْرٍ، الْحَمْدُ لِلَّهِ.",
+      "fr": "Anas : Et sur toi la paix. Bien, louange à Allah."
+    },
+    {
+      "t": "exemple",
+      "ar": "مِنْ أَيْنَ أَنْتَ؟",
+      "fr": "Rachid : D'où es-tu ?"
+    },
+    {
+      "t": "exemple",
+      "ar": "أَنَا مِنْ فَرَنْسَا. أَنَا فَرَنْسِيٌّ.",
+      "fr": "Anas : Je suis de France. Je suis français."
+    },
+    {
+      "t": "exemple",
+      "ar": "بَارِيسُ عَاصِمَةُ فَرَنْسَا.",
+      "fr": "Rachid : Paris est la capitale de la France."
+    },
+    {
+      "t": "exemple",
+      "ar": "نَعَمْ. إِلَى اللِّقَاءِ يَا أَخِي.",
+      "fr": "Anas : Oui. Au revoir, mon frère."
+    },
+    {
+      "t": "titre",
+      "fr": "Dire où se trouve une ville"
+    },
+    {
+      "t": "texte",
+      "fr": "Pour situer une ville, on dit : ville + مَدِينَةٌ فِي + pays. Pour la capitale : ville + عَاصِمَةُ + pays. Comme avec هَٰذَا, il n'y a pas de verbe « être »."
+    },
+    {
+      "t": "exemple",
+      "ar": "دَلْهِي مَدِينَةٌ فِي الْهِنْدِ.",
+      "fr": "Delhi est une ville en Inde."
+    },
+    {
+      "t": "exemple",
+      "ar": "طُوكْيُو عَاصِمَةُ الْيَابَانِ.",
+      "fr": "Tokyo est la capitale du Japon."
+    },
+    {
+      "t": "exemple",
+      "ar": "الصِّينُ فِي آسِيَا.",
+      "fr": "La Chine est en Asie."
+    },
+    {
+      "t": "titre",
+      "fr": "Dire sa nationalité"
+    },
+    {
+      "t": "texte",
+      "fr": "On forme la nationalité en ajoutant ـِيٌّ (-iyyun) au nom du pays : فَرَنْسَا → فَرَنْسِيٌّ (français), الْهِنْدُ → هِنْدِيٌّ (indien). L'article الْـ du pays disparaît."
+    },
+    {
+      "t": "exemple",
+      "ar": "أَنَا مِنَ الْهِنْدِ. أَنَا هِنْدِيٌّ.",
+      "fr": "Je suis d'Inde. Je suis indien."
+    }
   ],
   "exercices": [
     {
       "forme": "completer",
       "consigne": "Complétez la phrase.",
       "items": [
-        {"ar": "بَارِيسُ ___ فَرَنْسَا.", "indice": "« Paris est la capitale de la France. »", "choix": ["عَاصِمَةُ", "مَدِينَةٌ", "بَلَدٌ"], "rep": 0, "corrige": "بَارِيسُ عَاصِمَةُ فَرَنْسَا.", "mot": "عَاصِمَةٌ"},
-        {"ar": "أَنَا مِنَ الْهِنْدِ. أَنَا ___.", "choix": ["هِنْدِيٌّ", "فَرَنْسِيٌّ", "سُعُودِيٌّ"], "rep": 0, "corrige": "Pays الْهِنْدُ → nationalité هِنْدِيٌّ.", "mot": "هِنْدِيٌّ"},
-        {"ar": "كَيْفَ حَالُكَ؟ — ___، الْحَمْدُ لِلَّهِ.", "choix": ["بِخَيْرٍ", "نَعَمْ", "إِلَى اللِّقَاءِ"], "rep": 0, "corrige": "On répond بِخَيْرٍ، الْحَمْدُ لِلَّهِ : « bien, louange à Allah ».", "mot": "بِخَيْرٍ"},
-        {"ar": "دَلْهِي ___ فِي الْهِنْدِ.", "indice": "« Delhi est une ville en Inde. »", "choix": ["مَدِينَةٌ", "عَاصِمَةُ", "أَنَا"], "rep": 0, "corrige": "دَلْهِي مَدِينَةٌ فِي الْهِنْدِ.", "mot": "مَدِينَةٌ"}
+        {
+          "ar": "بَارِيسُ ___ فَرَنْسَا.",
+          "indice": "« Paris est la capitale de la France. »",
+          "choix": [
+            "عَاصِمَةُ",
+            "مَدِينَةٌ",
+            "بَلَدٌ"
+          ],
+          "rep": 0,
+          "corrige": "بَارِيسُ عَاصِمَةُ فَرَنْسَا.",
+          "mot": "عَاصِمَةٌ"
+        },
+        {
+          "ar": "أَنَا مِنَ الْهِنْدِ. أَنَا ___.",
+          "choix": [
+            "هِنْدِيٌّ",
+            "فَرَنْسِيٌّ",
+            "سُعُودِيٌّ"
+          ],
+          "rep": 0,
+          "corrige": "Pays الْهِنْدُ → nationalité هِنْدِيٌّ.",
+          "mot": "هِنْدِيٌّ"
+        },
+        {
+          "ar": "كَيْفَ حَالُكَ؟ — ___، الْحَمْدُ لِلَّهِ.",
+          "choix": [
+            "بِخَيْرٍ",
+            "نَعَمْ",
+            "إِلَى اللِّقَاءِ"
+          ],
+          "rep": 0,
+          "corrige": "On répond بِخَيْرٍ، الْحَمْدُ لِلَّهِ : « bien, louange à Allah ».",
+          "mot": "بِخَيْرٍ"
+        },
+        {
+          "ar": "دَلْهِي ___ فِي الْهِنْدِ.",
+          "indice": "« Delhi est une ville en Inde. »",
+          "choix": [
+            "مَدِينَةٌ",
+            "عَاصِمَةُ",
+            "أَنَا"
+          ],
+          "rep": 0,
+          "corrige": "دَلْهِي مَدِينَةٌ فِي الْهِنْدِ.",
+          "mot": "مَدِينَةٌ"
+        }
       ]
     },
     {
       "forme": "qcm",
       "consigne": "Choisissez la bonne réponse.",
       "items": [
-        {"ar": "مَا عَاصِمَةُ الْيَابَانِ؟", "choix": ["طُوكْيُو", "دَلْهِي", "أَنْقَرَةُ"], "rep": 0, "corrige": "طُوكْيُو عَاصِمَةُ الْيَابَانِ.", "mot": "طُوكْيُو"},
-        {"ar": "مَا عَاصِمَةُ تُرْكِيَا؟", "choix": ["أَنْقَرَةُ", "بَارِيسُ", "لَنْدَنُ"], "rep": 0, "corrige": "أَنْقَرَةُ عَاصِمَةُ تُرْكِيَا.", "mot": "أَنْقَرَةُ"}
+        {
+          "ar": "مَا عَاصِمَةُ الْيَابَانِ؟",
+          "choix": [
+            "طُوكْيُو",
+            "دَلْهِي",
+            "أَنْقَرَةُ"
+          ],
+          "rep": 0,
+          "corrige": "طُوكْيُو عَاصِمَةُ الْيَابَانِ.",
+          "mot": "طُوكْيُو"
+        },
+        {
+          "ar": "مَا عَاصِمَةُ تُرْكِيَا؟",
+          "choix": [
+            "أَنْقَرَةُ",
+            "بَارِيسُ",
+            "لَنْدَنُ"
+          ],
+          "rep": 0,
+          "corrige": "أَنْقَرَةُ عَاصِمَةُ تُرْكِيَا.",
+          "mot": "أَنْقَرَةُ"
+        }
       ]
     },
     {
       "forme": "relier",
       "consigne": "Reliez chaque formule à son sens.",
       "items": [
-        {"paires": [["كَيْفَ حَالُكَ؟", "Comment vas-tu ?"], ["بِخَيْرٍ", "Bien"], ["الْحَمْدُ لِلَّهِ", "Louange à Allah"], ["إِلَى اللِّقَاءِ", "Au revoir"], ["يَا أَخِي", "Mon frère"]], "corrige": "كَيْفَ حَالُكَ؟ Comment vas-tu ? · بِخَيْرٍ Bien · الْحَمْدُ لِلَّهِ Louange à Allah · إِلَى اللِّقَاءِ Au revoir · يَا أَخِي Mon frère."}
+        {
+          "paires": [
+            [
+              "كَيْفَ حَالُكَ؟",
+              "Comment vas-tu ?"
+            ],
+            [
+              "بِخَيْرٍ",
+              "Bien"
+            ],
+            [
+              "الْحَمْدُ لِلَّهِ",
+              "Louange à Allah"
+            ],
+            [
+              "إِلَى اللِّقَاءِ",
+              "Au revoir"
+            ],
+            [
+              "يَا أَخِي",
+              "Mon frère"
+            ]
+          ],
+          "corrige": "كَيْفَ حَالُكَ؟ Comment vas-tu ? · بِخَيْرٍ Bien · الْحَمْدُ لِلَّهِ Louange à Allah · إِلَى اللِّقَاءِ Au revoir · يَا أَخِي Mon frère."
+        }
       ]
     },
     {
       "forme": "ordre",
       "consigne": "Touchez les mots dans le bon ordre pour former la phrase.",
       "items": [
-        {"mots": ["لَنْدَنُ", "عَاصِمَةُ", "إِنْجِلْتِرَا"], "fr": "Londres est la capitale de l'Angleterre.", "corrige": "لَنْدَنُ عَاصِمَةُ إِنْجِلْتِرَا."},
-        {"mots": ["إِلَى", "اللِّقَاءِ", "يَا", "أَخِي"], "fr": "Au revoir, mon frère.", "corrige": "إِلَى اللِّقَاءِ يَا أَخِي."}
+        {
+          "mots": [
+            "لَنْدَنُ",
+            "عَاصِمَةُ",
+            "إِنْجِلْتِرَا"
+          ],
+          "fr": "Londres est la capitale de l'Angleterre.",
+          "corrige": "لَنْدَنُ عَاصِمَةُ إِنْجِلْتِرَا."
+        },
+        {
+          "mots": [
+            "إِلَى",
+            "اللِّقَاءِ",
+            "يَا",
+            "أَخِي"
+          ],
+          "fr": "Au revoir, mon frère.",
+          "corrige": "إِلَى اللِّقَاءِ يَا أَخِي."
+        }
       ]
     },
     {
       "forme": "ecoute",
       "consigne": "Écoutez, puis choisissez le drapeau qui correspond.",
       "items": [
-        {"audio": "أَنَا سُعُودِيٌّ.", "choix": ["🇸🇦", "🇫🇷", "🇮🇳"], "rep": 0, "corrige": "أَنَا سُعُودِيٌّ. = Je suis saoudien.", "mot": "سُعُودِيٌّ"},
-        {"audio": "أَنَا أَمْرِيكِيٌّ.", "choix": ["🇺🇸", "🇸🇦", "🇫🇷"], "rep": 0, "corrige": "أَنَا أَمْرِيكِيٌّ. = Je suis américain.", "mot": "أَمْرِيكِيٌّ"}
+        {
+          "audio": "أَنَا سُعُودِيٌّ.",
+          "choix": [
+            "🇸🇦",
+            "🇫🇷",
+            "🇮🇳"
+          ],
+          "rep": 0,
+          "corrige": "أَنَا سُعُودِيٌّ. = Je suis saoudien.",
+          "mot": "سُعُودِيٌّ"
+        },
+        {
+          "audio": "أَنَا أَمْرِيكِيٌّ.",
+          "choix": [
+            "🇺🇸",
+            "🇸🇦",
+            "🇫🇷"
+          ],
+          "rep": 0,
+          "corrige": "أَنَا أَمْرِيكِيٌّ. = Je suis américain.",
+          "mot": "أَمْرِيكِيٌّ"
+        }
       ]
     },
     {
       "forme": "libre",
       "consigne": "À vous : écrivez (ou dites à voix haute), puis comparez avec le corrigé modèle.",
       "items": [
-        {"fr": "Saluez votre voisin et demandez-lui comment il va.", "modele": "السَّلَامُ عَلَيْكُمْ يَا أَخِي. كَيْفَ حَالُكَ؟"},
-        {"fr": "« Je suis de France. Je suis français. Paris est la capitale de la France. »", "modele": "أَنَا مِنْ فَرَنْسَا. أَنَا فَرَنْسِيٌّ. بَارِيسُ عَاصِمَةُ فَرَنْسَا."}
+        {
+          "fr": "Saluez votre voisin et demandez-lui comment il va.",
+          "modele": "السَّلَامُ عَلَيْكُمْ يَا أَخِي. كَيْفَ حَالُكَ؟"
+        },
+        {
+          "fr": "« Je suis de France. Je suis français. Paris est la capitale de la France. »",
+          "modele": "أَنَا مِنْ فَرَنْسَا. أَنَا فَرَنْسِيٌّ. بَارِيسُ عَاصِمَةُ فَرَنْسَا."
+        }
       ]
     }
   ],
   "quiz": [
-    {"forme": "qcm", "consigne": "Comment dit-on « au revoir » ?", "choix": ["إِلَى اللِّقَاءِ", "مَرْحَبًا بِكَ", "كَيْفَ حَالُكَ؟"], "rep": 0, "corrige": "إِلَى اللِّقَاءِ = au revoir (mot à mot « jusqu'à la rencontre »).", "mot": "إِلَى اللِّقَاءِ"},
-    {"forme": "completer", "consigne": "Complétez.", "ar": "أَنَا مِنْ فَرَنْسَا. أَنَا ___.", "choix": ["فَرَنْسِيٌّ", "هِنْدِيٌّ", "أَمْرِيكِيٌّ"], "rep": 0, "corrige": "فَرَنْسَا → فَرَنْسِيٌّ.", "mot": "فَرَنْسِيٌّ"},
-    {"forme": "vf", "consigne": "Vrai ou faux ?", "ar": "طُوكْيُو عَاصِمَةُ الْهِنْدِ.", "rep": false, "corrige": "Faux : طُوكْيُو est la capitale du Japon ; دَلْهِي est en Inde.", "mot": "طُوكْيُو"},
-    {"forme": "vf", "consigne": "Vrai ou faux ?", "ar": "أَنْقَرَةُ عَاصِمَةُ تُرْكِيَا.", "rep": true, "corrige": "Vrai.", "mot": "عَاصِمَةٌ"},
-    {"forme": "qcm", "consigne": "Que répond-on à كَيْفَ حَالُكَ؟ ?", "choix": ["بِخَيْرٍ، الْحَمْدُ لِلَّهِ.", "أَنَا مِنْ فَرَنْسَا.", "إِلَى اللِّقَاءِ."], "rep": 0, "corrige": "On donne de ses nouvelles : بِخَيْرٍ، الْحَمْدُ لِلَّهِ.", "mot": "كَيْفَ حَالُكَ؟"},
-    {"forme": "qcm", "consigne": "Que veut dire مَدِينَةٌ ?", "choix": ["une ville", "un pays", "une capitale"], "rep": 0, "corrige": "مَدِينَةٌ = une ville ; بَلَدٌ = un pays ; عَاصِمَةٌ = une capitale.", "mot": "مَدِينَةٌ"}
+    {
+      "forme": "qcm",
+      "consigne": "Comment dit-on « au revoir » ?",
+      "choix": [
+        "إِلَى اللِّقَاءِ",
+        "مَرْحَبًا بِكَ",
+        "كَيْفَ حَالُكَ؟"
+      ],
+      "rep": 0,
+      "corrige": "إِلَى اللِّقَاءِ = au revoir (mot à mot « jusqu'à la rencontre »).",
+      "mot": "إِلَى اللِّقَاءِ"
+    },
+    {
+      "forme": "completer",
+      "consigne": "Complétez.",
+      "ar": "أَنَا مِنْ فَرَنْسَا. أَنَا ___.",
+      "choix": [
+        "فَرَنْسِيٌّ",
+        "هِنْدِيٌّ",
+        "أَمْرِيكِيٌّ"
+      ],
+      "rep": 0,
+      "corrige": "فَرَنْسَا → فَرَنْسِيٌّ.",
+      "mot": "فَرَنْسِيٌّ"
+    },
+    {
+      "forme": "vf",
+      "consigne": "Vrai ou faux ?",
+      "ar": "طُوكْيُو عَاصِمَةُ الْهِنْدِ.",
+      "rep": false,
+      "corrige": "Faux : طُوكْيُو est la capitale du Japon ; دَلْهِي est en Inde.",
+      "mot": "طُوكْيُو"
+    },
+    {
+      "forme": "vf",
+      "consigne": "Vrai ou faux ?",
+      "ar": "أَنْقَرَةُ عَاصِمَةُ تُرْكِيَا.",
+      "rep": true,
+      "corrige": "Vrai.",
+      "mot": "عَاصِمَةٌ"
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Que répond-on à كَيْفَ حَالُكَ؟ ?",
+      "choix": [
+        "بِخَيْرٍ، الْحَمْدُ لِلَّهِ.",
+        "أَنَا مِنْ فَرَنْسَا.",
+        "إِلَى اللِّقَاءِ."
+      ],
+      "rep": 0,
+      "corrige": "On donne de ses nouvelles : بِخَيْرٍ، الْحَمْدُ لِلَّهِ.",
+      "mot": "كَيْفَ حَالُكَ؟"
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Que veut dire مَدِينَةٌ ?",
+      "choix": [
+        "une ville",
+        "un pays",
+        "une capitale"
+      ],
+      "rep": 0,
+      "corrige": "مَدِينَةٌ = une ville ; بَلَدٌ = un pays ; عَاصِمَةٌ = une capitale.",
+      "mot": "مَدِينَةٌ"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Comment demande-t-on « comment vas-tu ? » ?",
+      "r": "كَيْفَ حَالُكَ؟ On répond par exemple : بِخَيْرٍ، الْحَمْدُ لِلَّهِ."
+    },
+    {
+      "q": "Comment prend-on congé ?",
+      "r": "On dit إِلَى اللِّقَاءِ « au revoir »."
+    },
+    {
+      "q": "Comment dit-on sa nationalité ?",
+      "r": "On ajoute ـِيٌّ au nom du pays : فَرَنْسِيٌّ (français), سُعُودِيٌّ (saoudien), هِنْدِيٌّ (indien)."
+    },
+    {
+      "q": "Que veut dire فِي ?",
+      "r": "« Dans, en » : il indique le lieu où l'on est."
+    },
+    {
+      "q": "Comment interpeller quelqu'un poliment ?",
+      "r": "Avec يَا devant le nom ou le titre : يَا أَخِي « mon frère »."
+    }
   ]
 }

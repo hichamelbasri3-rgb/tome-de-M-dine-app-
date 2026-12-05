@@ -9,84 +9,386 @@
   "titre_ar": "ذَٰلِكَ",
   "titre_fr": "Cela : montrer une chose éloignée",
   "mots": [
-    {"ar": "ذَٰلِكَ", "releve": "ذلِكَ", "fr": "cela, ce… là-bas (éloigné)", "de_moi": "voyelles"},
-    {"ar": "إِمَامٌ", "releve": "إِمامٌ", "fr": "un imam"},
-    {"ar": "حَجَرٌ", "img": "🪨", "fr": "une pierre"},
-    {"ar": "سُكَّرٌ", "fr": "du sucre"},
-    {"ar": "لَبَنٌ", "img": "🥛", "fr": "du lait"}
+    {
+      "ar": "ذَٰلِكَ",
+      "releve": "ذلِكَ",
+      "fr": "cela, ce… là-bas (éloigné)",
+      "de_moi": "voyelles"
+    },
+    {
+      "ar": "إِمَامٌ",
+      "releve": "إِمامٌ",
+      "fr": "un imam"
+    },
+    {
+      "ar": "حَجَرٌ",
+      "img": "🪨",
+      "fr": "une pierre"
+    },
+    {
+      "ar": "سُكَّرٌ",
+      "fr": "du sucre"
+    },
+    {
+      "ar": "لَبَنٌ",
+      "img": "🥛",
+      "fr": "du lait"
+    }
   ],
   "contenu": [
-    {"t": "texte", "fr": "Vous savez déjà montrer une chose proche avec هَٰذَا. Dans cette séance, vous apprenez à montrer une chose éloignée."},
-    {"t": "titre", "fr": "ذَٰلِكَ : « cela, là-bas »"},
-    {"t": "texte", "fr": "ذَٰلِكَ (dhālika) s'emploie exactement comme هَٰذَا, mais pour ce qui est loin de soi. Il se place devant le nom, sans verbe « être »."},
-    {"t": "exemple", "ar": "ذَٰلِكَ حَجَرٌ.", "fr": "Ça, là-bas, c'est une pierre.", "img": "🪨"},
-    {"t": "exemple", "ar": "هَٰذَا لَبَنٌ وَذَٰلِكَ سُكَّرٌ.", "fr": "Ceci (tout près) est du lait, et cela (là-bas) du sucre.", "img": "🥛"},
-    {"t": "titre", "fr": "Les mêmes questions qu'avec هَٰذَا"},
-    {"t": "texte", "fr": "On garde les questions déjà vues : مَا pour une chose ou un animal, مَنْ pour une personne, et أَ collé devant pour une question fermée."},
-    {"t": "exemple", "ar": "مَا ذَٰلِكَ؟ — ذَٰلِكَ نَجْمٌ.", "fr": "Qu'est-ce que c'est, là-bas ? — C'est une étoile.", "img": "⭐"},
-    {"t": "exemple", "ar": "مَنْ ذَٰلِكَ؟ — ذَٰلِكَ إِمَامٌ.", "fr": "Qui est-ce, là-bas ? — C'est un imam."},
-    {"t": "exemple", "ar": "أَذَٰلِكَ بَيْتٌ؟ — لَا، ذَٰلِكَ مَسْجِدٌ.", "fr": "Est-ce une maison, là-bas ? — Non, c'est une mosquée.", "img": "🕌"},
-    {"t": "titre", "fr": "En résumé"},
-    {"t": "texte", "fr": "Près de moi : هَٰذَا. Loin de moi : ذَٰلِكَ. Le reste de la phrase ne change pas."}
+    {
+      "t": "texte",
+      "fr": "Vous savez déjà montrer une chose proche avec هَٰذَا. Dans cette séance, vous apprenez à montrer une chose éloignée."
+    },
+    {
+      "t": "titre",
+      "fr": "ذَٰلِكَ : « cela, là-bas »"
+    },
+    {
+      "t": "texte",
+      "fr": "ذَٰلِكَ (dhālika) s'emploie exactement comme هَٰذَا, mais pour ce qui est loin de soi. Il se place devant le nom, sans verbe « être »."
+    },
+    {
+      "t": "exemple",
+      "ar": "ذَٰلِكَ حَجَرٌ.",
+      "fr": "Ça, là-bas, c'est une pierre.",
+      "img": "🪨"
+    },
+    {
+      "t": "exemple",
+      "ar": "هَٰذَا لَبَنٌ وَذَٰلِكَ سُكَّرٌ.",
+      "fr": "Ceci (tout près) est du lait, et cela (là-bas) du sucre.",
+      "img": "🥛"
+    },
+    {
+      "t": "titre",
+      "fr": "Les mêmes questions qu'avec هَٰذَا"
+    },
+    {
+      "t": "texte",
+      "fr": "On garde les questions déjà vues : مَا pour une chose ou un animal, مَنْ pour une personne, et أَ collé devant pour une question fermée."
+    },
+    {
+      "t": "exemple",
+      "ar": "مَا ذَٰلِكَ؟ — ذَٰلِكَ نَجْمٌ.",
+      "fr": "Qu'est-ce que c'est, là-bas ? — C'est une étoile.",
+      "img": "⭐"
+    },
+    {
+      "t": "exemple",
+      "ar": "مَنْ ذَٰلِكَ؟ — ذَٰلِكَ إِمَامٌ.",
+      "fr": "Qui est-ce, là-bas ? — C'est un imam."
+    },
+    {
+      "t": "exemple",
+      "ar": "أَذَٰلِكَ بَيْتٌ؟ — لَا، ذَٰلِكَ مَسْجِدٌ.",
+      "fr": "Est-ce une maison, là-bas ? — Non, c'est une mosquée.",
+      "img": "🕌"
+    },
+    {
+      "t": "titre",
+      "fr": "En résumé"
+    },
+    {
+      "t": "texte",
+      "fr": "Près de moi : هَٰذَا. Loin de moi : ذَٰلِكَ. Le reste de la phrase ne change pas."
+    }
   ],
   "exercices": [
     {
       "forme": "completer",
       "consigne": "Complétez avec هَٰذَا (proche) ou ذَٰلِكَ (éloigné).",
       "items": [
-        {"img": "🥛", "indice": "tout près de moi", "ar": "___ لَبَنٌ.", "choix": ["هَٰذَا", "ذَٰلِكَ"], "rep": 0, "corrige": "Le lait est proche : هَٰذَا لَبَنٌ.", "mot": "هَٰذَا"},
-        {"img": "⭐", "indice": "très loin, dans le ciel", "ar": "___ نَجْمٌ.", "choix": ["هَٰذَا", "ذَٰلِكَ"], "rep": 1, "corrige": "L'étoile est loin : ذَٰلِكَ نَجْمٌ.", "mot": "ذَٰلِكَ"},
-        {"img": "🪨", "indice": "là-bas, au bout du chemin", "ar": "___ حَجَرٌ.", "choix": ["هَٰذَا", "ذَٰلِكَ"], "rep": 1, "corrige": "La pierre est loin : ذَٰلِكَ حَجَرٌ.", "mot": "ذَٰلِكَ"},
-        {"img": "🖊️", "indice": "dans ma main", "ar": "___ قَلَمٌ.", "choix": ["هَٰذَا", "ذَٰلِكَ"], "rep": 0, "corrige": "Le stylo est dans ma main : هَٰذَا قَلَمٌ.", "mot": "هَٰذَا"}
+        {
+          "img": "🥛",
+          "indice": "tout près de moi",
+          "ar": "___ لَبَنٌ.",
+          "choix": [
+            "هَٰذَا",
+            "ذَٰلِكَ"
+          ],
+          "rep": 0,
+          "corrige": "Le lait est proche : هَٰذَا لَبَنٌ.",
+          "mot": "هَٰذَا"
+        },
+        {
+          "img": "⭐",
+          "indice": "très loin, dans le ciel",
+          "ar": "___ نَجْمٌ.",
+          "choix": [
+            "هَٰذَا",
+            "ذَٰلِكَ"
+          ],
+          "rep": 1,
+          "corrige": "L'étoile est loin : ذَٰلِكَ نَجْمٌ.",
+          "mot": "ذَٰلِكَ"
+        },
+        {
+          "img": "🪨",
+          "indice": "là-bas, au bout du chemin",
+          "ar": "___ حَجَرٌ.",
+          "choix": [
+            "هَٰذَا",
+            "ذَٰلِكَ"
+          ],
+          "rep": 1,
+          "corrige": "La pierre est loin : ذَٰلِكَ حَجَرٌ.",
+          "mot": "ذَٰلِكَ"
+        },
+        {
+          "img": "🖊️",
+          "indice": "dans ma main",
+          "ar": "___ قَلَمٌ.",
+          "choix": [
+            "هَٰذَا",
+            "ذَٰلِكَ"
+          ],
+          "rep": 0,
+          "corrige": "Le stylo est dans ma main : هَٰذَا قَلَمٌ.",
+          "mot": "هَٰذَا"
+        }
       ]
     },
     {
       "forme": "qcm",
       "consigne": "Choisissez la bonne réponse à la question.",
       "items": [
-        {"img": "🕌", "indice": "là-bas", "ar": "مَا ذَٰلِكَ؟", "choix": ["ذَٰلِكَ مَسْجِدٌ.", "هَٰذَا مَسْجِدٌ.", "ذَٰلِكَ إِمَامٌ."], "rep": 0, "corrige": "On répond avec le même démonstratif que la question : ذَٰلِكَ مَسْجِدٌ.", "mot": "ذَٰلِكَ"},
-        {"img": "👨", "indice": "là-bas", "ar": "مَنْ ذَٰلِكَ؟", "choix": ["ذَٰلِكَ رَجُلٌ.", "ذَٰلِكَ حَجَرٌ.", "مَا ذَٰلِكَ؟"], "rep": 0, "corrige": "C'est une personne : ذَٰلِكَ رَجُلٌ.", "mot": "رَجُلٌ"},
-        {"img": "🥛", "indice": "là-bas", "ar": "أَذَٰلِكَ سُكَّرٌ؟", "choix": ["لَا، ذَٰلِكَ لَبَنٌ.", "نَعَمْ، ذَٰلِكَ سُكَّرٌ.", "لَا، ذَٰلِكَ حَجَرٌ."], "rep": 0, "corrige": "L'image montre du lait : لَا، ذَٰلِكَ لَبَنٌ.", "mot": "لَبَنٌ"}
+        {
+          "img": "🕌",
+          "indice": "là-bas",
+          "ar": "مَا ذَٰلِكَ؟",
+          "choix": [
+            "ذَٰلِكَ مَسْجِدٌ.",
+            "هَٰذَا مَسْجِدٌ.",
+            "ذَٰلِكَ إِمَامٌ."
+          ],
+          "rep": 0,
+          "corrige": "On répond avec le même démonstratif que la question : ذَٰلِكَ مَسْجِدٌ.",
+          "mot": "ذَٰلِكَ"
+        },
+        {
+          "img": "👨",
+          "indice": "là-bas",
+          "ar": "مَنْ ذَٰلِكَ؟",
+          "choix": [
+            "ذَٰلِكَ رَجُلٌ.",
+            "ذَٰلِكَ حَجَرٌ.",
+            "مَا ذَٰلِكَ؟"
+          ],
+          "rep": 0,
+          "corrige": "C'est une personne : ذَٰلِكَ رَجُلٌ.",
+          "mot": "رَجُلٌ"
+        },
+        {
+          "img": "🥛",
+          "indice": "là-bas",
+          "ar": "أَذَٰلِكَ سُكَّرٌ؟",
+          "choix": [
+            "لَا، ذَٰلِكَ لَبَنٌ.",
+            "نَعَمْ، ذَٰلِكَ سُكَّرٌ.",
+            "لَا، ذَٰلِكَ حَجَرٌ."
+          ],
+          "rep": 0,
+          "corrige": "L'image montre du lait : لَا، ذَٰلِكَ لَبَنٌ.",
+          "mot": "لَبَنٌ"
+        }
       ]
     },
     {
       "forme": "ecoute",
       "consigne": "Écoutez, puis choisissez l'image qui correspond.",
       "items": [
-        {"audio": "ذَٰلِكَ حَجَرٌ.", "choix": ["🪨", "🥛", "⭐"], "rep": 0, "corrige": "ذَٰلِكَ حَجَرٌ. = Ça, là-bas, c'est une pierre.", "mot": "حَجَرٌ"},
-        {"audio": "هَٰذَا لَبَنٌ.", "choix": ["🥛", "🪨", "🕌"], "rep": 0, "corrige": "هَٰذَا لَبَنٌ. = Ceci est du lait.", "mot": "لَبَنٌ"}
+        {
+          "audio": "ذَٰلِكَ حَجَرٌ.",
+          "choix": [
+            "🪨",
+            "🥛",
+            "⭐"
+          ],
+          "rep": 0,
+          "corrige": "ذَٰلِكَ حَجَرٌ. = Ça, là-bas, c'est une pierre.",
+          "mot": "حَجَرٌ"
+        },
+        {
+          "audio": "هَٰذَا لَبَنٌ.",
+          "choix": [
+            "🥛",
+            "🪨",
+            "🕌"
+          ],
+          "rep": 0,
+          "corrige": "هَٰذَا لَبَنٌ. = Ceci est du lait.",
+          "mot": "لَبَنٌ"
+        }
       ]
     },
     {
       "forme": "ordre",
       "consigne": "Touchez les mots dans le bon ordre pour former la phrase.",
       "items": [
-        {"mots": ["مَنْ", "ذَٰلِكَ", "؟"], "fr": "Qui est-ce, là-bas ?", "corrige": "مَنْ ذَٰلِكَ؟"},
-        {"mots": ["هَٰذَا", "سُكَّرٌ", "وَذَٰلِكَ", "لَبَنٌ"], "fr": "Ceci est du sucre, et cela du lait.", "corrige": "هَٰذَا سُكَّرٌ وَذَٰلِكَ لَبَنٌ."}
+        {
+          "mots": [
+            "مَنْ",
+            "ذَٰلِكَ",
+            "؟"
+          ],
+          "fr": "Qui est-ce, là-bas ?",
+          "corrige": "مَنْ ذَٰلِكَ؟"
+        },
+        {
+          "mots": [
+            "هَٰذَا",
+            "سُكَّرٌ",
+            "وَذَٰلِكَ",
+            "لَبَنٌ"
+          ],
+          "fr": "Ceci est du sucre, et cela du lait.",
+          "corrige": "هَٰذَا سُكَّرٌ وَذَٰلِكَ لَبَنٌ."
+        }
       ]
     },
     {
       "forme": "relier",
       "consigne": "Reliez chaque mot arabe à son sens : touchez un mot, puis sa traduction.",
       "items": [
-        {"paires": [["هَٰذَا", "ceci (proche)"], ["ذَٰلِكَ", "cela (éloigné)"], ["إِمَامٌ", "un imam"], ["حَجَرٌ", "une pierre"], ["سُكَّرٌ", "du sucre"], ["لَبَنٌ", "du lait"]], "corrige": "هَٰذَا ceci · ذَٰلِكَ cela · إِمَامٌ imam · حَجَرٌ pierre · سُكَّرٌ sucre · لَبَنٌ lait."}
+        {
+          "paires": [
+            [
+              "هَٰذَا",
+              "ceci (proche)"
+            ],
+            [
+              "ذَٰلِكَ",
+              "cela (éloigné)"
+            ],
+            [
+              "إِمَامٌ",
+              "un imam"
+            ],
+            [
+              "حَجَرٌ",
+              "une pierre"
+            ],
+            [
+              "سُكَّرٌ",
+              "du sucre"
+            ],
+            [
+              "لَبَنٌ",
+              "du lait"
+            ]
+          ],
+          "corrige": "هَٰذَا ceci · ذَٰلِكَ cela · إِمَامٌ imam · حَجَرٌ pierre · سُكَّرٌ sucre · لَبَنٌ lait."
+        }
       ]
     },
     {
       "forme": "libre",
       "consigne": "Écrivez la phrase en arabe (sur papier ou à l'écran), puis comparez avec le corrigé.",
       "items": [
-        {"fr": "Qu'est-ce que c'est, là-bas ? — C'est une pierre.", "modele": "مَا ذَٰلِكَ؟ — ذَٰلِكَ حَجَرٌ."},
-        {"fr": "Ceci est un livre, et cela un stylo.", "modele": "هَٰذَا كِتَابٌ وَذَٰلِكَ قَلَمٌ."}
+        {
+          "fr": "Qu'est-ce que c'est, là-bas ? — C'est une pierre.",
+          "modele": "مَا ذَٰلِكَ؟ — ذَٰلِكَ حَجَرٌ."
+        },
+        {
+          "fr": "Ceci est un livre, et cela un stylo.",
+          "modele": "هَٰذَا كِتَابٌ وَذَٰلِكَ قَلَمٌ."
+        }
       ]
     }
   ],
   "quiz": [
-    {"forme": "completer", "consigne": "Complétez avec هَٰذَا ou ذَٰلِكَ.", "img": "⭐", "indice": "loin, dans le ciel", "ar": "___ نَجْمٌ.", "choix": ["ذَٰلِكَ", "هَٰذَا"], "rep": 0, "corrige": "L'étoile est loin : ذَٰلِكَ.", "mot": "ذَٰلِكَ"},
-    {"forme": "completer", "consigne": "Complétez avec هَٰذَا ou ذَٰلِكَ.", "img": "🔑", "indice": "dans ma main", "ar": "___ مِفْتَاحٌ.", "choix": ["هَٰذَا", "ذَٰلِكَ"], "rep": 0, "corrige": "La clé est proche : هَٰذَا.", "mot": "هَٰذَا"},
-    {"forme": "vf", "consigne": "La phrase correspond-elle à l'image ?", "img": "🥛", "ar": "ذَٰلِكَ لَبَنٌ.", "rep": true, "corrige": "Oui : لَبَنٌ est du lait.", "mot": "لَبَنٌ"},
-    {"forme": "vf", "consigne": "La phrase correspond-elle à l'image ?", "img": "🪨", "ar": "ذَٰلِكَ سُكَّرٌ.", "rep": false, "corrige": "Non : c'est une pierre, حَجَرٌ.", "mot": "حَجَرٌ"},
-    {"forme": "qcm", "consigne": "Comment demande-t-on « qui est-ce, là-bas ? »", "choix": ["مَنْ ذَٰلِكَ؟", "مَا ذَٰلِكَ؟", "مَنْ هَٰذَا؟"], "rep": 0, "corrige": "Personne → مَنْ ; éloigné → ذَٰلِكَ.", "mot": "ذَٰلِكَ"},
-    {"forme": "qcm", "consigne": "Que veut dire إِمَامٌ ?", "choix": ["un imam", "une mosquée", "un enseignant"], "rep": 0, "corrige": "إِمَامٌ = un imam ; مَسْجِدٌ = une mosquée.", "mot": "إِمَامٌ"}
+    {
+      "forme": "completer",
+      "consigne": "Complétez avec هَٰذَا ou ذَٰلِكَ.",
+      "img": "⭐",
+      "indice": "loin, dans le ciel",
+      "ar": "___ نَجْمٌ.",
+      "choix": [
+        "ذَٰلِكَ",
+        "هَٰذَا"
+      ],
+      "rep": 0,
+      "corrige": "L'étoile est loin : ذَٰلِكَ.",
+      "mot": "ذَٰلِكَ"
+    },
+    {
+      "forme": "completer",
+      "consigne": "Complétez avec هَٰذَا ou ذَٰلِكَ.",
+      "img": "🔑",
+      "indice": "dans ma main",
+      "ar": "___ مِفْتَاحٌ.",
+      "choix": [
+        "هَٰذَا",
+        "ذَٰلِكَ"
+      ],
+      "rep": 0,
+      "corrige": "La clé est proche : هَٰذَا.",
+      "mot": "هَٰذَا"
+    },
+    {
+      "forme": "vf",
+      "consigne": "La phrase correspond-elle à l'image ?",
+      "img": "🥛",
+      "ar": "ذَٰلِكَ لَبَنٌ.",
+      "rep": true,
+      "corrige": "Oui : لَبَنٌ est du lait.",
+      "mot": "لَبَنٌ"
+    },
+    {
+      "forme": "vf",
+      "consigne": "La phrase correspond-elle à l'image ?",
+      "img": "🪨",
+      "ar": "ذَٰلِكَ سُكَّرٌ.",
+      "rep": false,
+      "corrige": "Non : c'est une pierre, حَجَرٌ.",
+      "mot": "حَجَرٌ"
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Comment demande-t-on « qui est-ce, là-bas ? »",
+      "choix": [
+        "مَنْ ذَٰلِكَ؟",
+        "مَا ذَٰلِكَ؟",
+        "مَنْ هَٰذَا؟"
+      ],
+      "rep": 0,
+      "corrige": "Personne → مَنْ ; éloigné → ذَٰلِكَ.",
+      "mot": "ذَٰلِكَ"
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Que veut dire إِمَامٌ ?",
+      "choix": [
+        "un imam",
+        "une mosquée",
+        "un enseignant"
+      ],
+      "rep": 0,
+      "corrige": "إِمَامٌ = un imam ; مَسْجِدٌ = une mosquée.",
+      "mot": "إِمَامٌ"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Quelle différence entre هَٰذَا et ذَٰلِكَ ?",
+      "r": "هَٰذَا montre ce qui est proche (ceci) ; ذَٰلِكَ montre ce qui est éloigné (cela)."
+    },
+    {
+      "q": "Comment dit-on « cela est une pierre » ?",
+      "r": "ذَٰلِكَ حَجَرٌ."
+    },
+    {
+      "q": "Pose-t-on les questions de la même façon avec ذَٰلِكَ ?",
+      "r": "Oui : مَا ذَٰلِكَ؟ pour une chose, مَنْ ذَٰلِكَ؟ pour une personne."
+    },
+    {
+      "q": "Pourquoi ذَٰلِكَ porte-t-il une petite barre verticale ?",
+      "r": "Ce petit alif au-dessus du ذ se prononce ā : on lit dhālika. C'est une ancienne graphie conservée, comme dans هَٰذَا (hādhā)."
+    },
+    {
+      "q": "Peut-on employer ذَٰلِكَ pour une personne ?",
+      "r": "Oui : ذَٰلِكَ إِمَامٌ « celui-là est un imam »."
+    }
   ]
 }

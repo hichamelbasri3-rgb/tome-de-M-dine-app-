@@ -9,79 +9,329 @@
   "titre_ar": "ط ظ",
   "titre_fr": "Les lettres ṭā' et ẓā'",
   "mots": [
-    {"ar": "ط", "cat": "lettre", "fr": "ṭā' : un t « épais », langue contre le palais (pas de point)"},
-    {"ar": "ظ", "cat": "lettre", "fr": "ẓā' : un dh « épais », langue entre les dents (un point dessus)"}
+    {
+      "ar": "ط",
+      "cat": "lettre",
+      "fr": "ṭā' : un t « épais », langue contre le palais (pas de point)"
+    },
+    {
+      "ar": "ظ",
+      "cat": "lettre",
+      "fr": "ẓā' : un dh « épais », langue entre les dents (un point dessus)"
+    }
   ],
   "contenu": [
-    {"t": "texte", "fr": "Deux autres lettres emphatiques, avec une haute barre droite. Comme ص et ض, elles donnent un son plein et grave."},
-    {"t": "formes", "nom": "ṭā'", "fr": "t emphatique ; pas de point", "formes": ["ط", "طـ", "ـطـ", "ـط"]},
-    {"t": "formes", "nom": "ẓā'", "fr": "dh emphatique (le ذ prononcé « épais ») ; un point dessus", "formes": ["ظ", "ظـ", "ـظـ", "ـظ"]},
-    {"t": "exemple", "ar": "طَبِيبٌ", "fr": "« un médecin » (ط au début).", "img": "🩺"},
-    {"t": "exemple", "ar": "طَائِرَةٌ", "fr": "« un avion » (ط au début).", "img": "✈️"},
-    {"t": "exemple", "ar": "مَطْعَمٌ", "fr": "« un restaurant » (ط au milieu).", "img": "🍽️"},
-    {"t": "exemple", "ar": "ظَرْفٌ", "fr": "« une enveloppe » (ظ au début).", "img": "✉️"},
-    {"t": "exemple", "ar": "نَظِيفٌ", "fr": "« propre » (ظ au milieu)."},
-    {"t": "titre", "fr": "Ne pas confondre"},
-    {"t": "texte", "fr": "ت / ط : un t léger contre un t épais. ز / ظ et ض / ظ : écoutez bien le son plein de ظ, la langue entre les dents."},
-    {"t": "exemple", "ar": "الظُّهْرُ — الزَّهْرُ", "fr": "« midi » — « la fleur »."}
+    {
+      "t": "texte",
+      "fr": "Deux autres lettres emphatiques, avec une haute barre droite. Comme ص et ض, elles donnent un son plein et grave."
+    },
+    {
+      "t": "formes",
+      "nom": "ṭā'",
+      "fr": "t emphatique ; pas de point",
+      "formes": [
+        "ط",
+        "طـ",
+        "ـطـ",
+        "ـط"
+      ]
+    },
+    {
+      "t": "formes",
+      "nom": "ẓā'",
+      "fr": "dh emphatique (le ذ prononcé « épais ») ; un point dessus",
+      "formes": [
+        "ظ",
+        "ظـ",
+        "ـظـ",
+        "ـظ"
+      ]
+    },
+    {
+      "t": "exemple",
+      "ar": "طَبِيبٌ",
+      "fr": "« un médecin » (ط au début).",
+      "img": "🩺"
+    },
+    {
+      "t": "exemple",
+      "ar": "طَائِرَةٌ",
+      "fr": "« un avion » (ط au début).",
+      "img": "✈️"
+    },
+    {
+      "t": "exemple",
+      "ar": "مَطْعَمٌ",
+      "fr": "« un restaurant » (ط au milieu).",
+      "img": "🍽️"
+    },
+    {
+      "t": "exemple",
+      "ar": "ظَرْفٌ",
+      "fr": "« une enveloppe » (ظ au début).",
+      "img": "✉️"
+    },
+    {
+      "t": "exemple",
+      "ar": "نَظِيفٌ",
+      "fr": "« propre » (ظ au milieu)."
+    },
+    {
+      "t": "titre",
+      "fr": "Ne pas confondre"
+    },
+    {
+      "t": "texte",
+      "fr": "ت / ط : un t léger contre un t épais. ز / ظ et ض / ظ : écoutez bien le son plein de ظ, la langue entre les dents."
+    },
+    {
+      "t": "exemple",
+      "ar": "الظُّهْرُ — الزَّهْرُ",
+      "fr": "« midi » — « la fleur »."
+    }
   ],
   "exercices": [
     {
       "forme": "ecoute",
       "consigne": "Écoutez le mot : quelle lettre entendez-vous ?",
       "items": [
-        {"audio": "طَالِبٌ", "choix": ["ط", "ت"], "rep": 0, "corrige": "طَالِبٌ : t épais.", "mot": "ط"},
-        {"audio": "بَيْتٌ", "choix": ["ت", "ط"], "rep": 0, "corrige": "بَيْتٌ : t léger.", "mot": "ت"},
-        {"audio": "نَظِيفٌ", "choix": ["ظ", "ز", "ض"], "rep": 0, "corrige": "نَظِيفٌ : ẓ, la langue entre les dents.", "mot": "ظ"}
+        {
+          "audio": "طَالِبٌ",
+          "choix": [
+            "ط",
+            "ت"
+          ],
+          "rep": 0,
+          "corrige": "طَالِبٌ : t épais.",
+          "mot": "ط"
+        },
+        {
+          "audio": "بَيْتٌ",
+          "choix": [
+            "ت",
+            "ط"
+          ],
+          "rep": 0,
+          "corrige": "بَيْتٌ : t léger.",
+          "mot": "ت"
+        },
+        {
+          "audio": "نَظِيفٌ",
+          "choix": [
+            "ظ",
+            "ز",
+            "ض"
+          ],
+          "rep": 0,
+          "corrige": "نَظِيفٌ : ẓ, la langue entre les dents.",
+          "mot": "ظ"
+        }
       ]
     },
     {
       "forme": "ecoute",
       "consigne": "Écoutez, puis choisissez le mot entendu.",
       "items": [
-        {"audio": "الظُّهْرُ", "choix": ["الظُّهْرُ", "الزَّهْرُ"], "rep": 0, "corrige": "الظُّهْرُ = midi ; الزَّهْرُ = la fleur.", "mot": "ظ"}
+        {
+          "audio": "الظُّهْرُ",
+          "choix": [
+            "الظُّهْرُ",
+            "الزَّهْرُ"
+          ],
+          "rep": 0,
+          "corrige": "الظُّهْرُ = midi ; الزَّهْرُ = la fleur.",
+          "mot": "ظ"
+        }
       ]
     },
     {
       "forme": "qcm",
       "consigne": "Choisissez la bonne réponse.",
       "items": [
-        {"consigne": "Quelle lettre a un point dessus ?", "choix": ["ظ", "ط"], "rep": 0, "corrige": "ظ (ẓā').", "mot": "ظ"},
-        {"consigne": "Par quelle lettre commence ce mot ?", "ar": "طَبِيبٌ", "choix": ["ط", "ت", "ظ"], "rep": 0, "corrige": "طَبِيبٌ commence par ط.", "mot": "ط"},
-        {"consigne": "Quelles lettres sont emphatiques ?", "choix": ["ص ض ط ظ", "س د ت ذ", "ب ت ث"], "rep": 0, "corrige": "ص ض ط ظ : les quatre lettres « épaisses »."}
+        {
+          "consigne": "Quelle lettre a un point dessus ?",
+          "choix": [
+            "ظ",
+            "ط"
+          ],
+          "rep": 0,
+          "corrige": "ظ (ẓā').",
+          "mot": "ظ"
+        },
+        {
+          "consigne": "Par quelle lettre commence ce mot ?",
+          "ar": "طَبِيبٌ",
+          "choix": [
+            "ط",
+            "ت",
+            "ظ"
+          ],
+          "rep": 0,
+          "corrige": "طَبِيبٌ commence par ط.",
+          "mot": "ط"
+        },
+        {
+          "consigne": "Quelles lettres sont emphatiques ?",
+          "choix": [
+            "ص ض ط ظ",
+            "س د ت ذ",
+            "ب ت ث"
+          ],
+          "rep": 0,
+          "corrige": "ص ض ط ظ : les quatre lettres « épaisses »."
+        }
       ]
     },
     {
       "forme": "vf",
       "consigne": "Le mot contient-il la lettre indiquée ?",
       "items": [
-        {"ar": "مَطْعَمٌ", "indice": "lettre ط ?", "rep": true, "corrige": "Oui, au milieu.", "mot": "ط"},
-        {"ar": "ظَرْفٌ", "indice": "lettre ط ?", "rep": false, "corrige": "Non : ظَرْفٌ commence par ظ (un point dessus).", "mot": "ظ"}
+        {
+          "ar": "مَطْعَمٌ",
+          "indice": "lettre ط ?",
+          "rep": true,
+          "corrige": "Oui, au milieu.",
+          "mot": "ط"
+        },
+        {
+          "ar": "ظَرْفٌ",
+          "indice": "lettre ط ?",
+          "rep": false,
+          "corrige": "Non : ظَرْفٌ commence par ظ (un point dessus).",
+          "mot": "ظ"
+        }
       ]
     },
     {
       "forme": "ordre",
       "consigne": "Touchez les lettres dans l'ordre pour écrire le mot.",
       "items": [
-        {"mots": ["ط", "ب", "ي", "ب"], "fr": "ṭabībun : un médecin", "corrige": "طَبِيبٌ"},
-        {"mots": ["ظ", "ر", "ف"], "fr": "ẓarfun : une enveloppe", "corrige": "ظَرْفٌ"}
+        {
+          "mots": [
+            "ط",
+            "ب",
+            "ي",
+            "ب"
+          ],
+          "fr": "ṭabībun : un médecin",
+          "corrige": "طَبِيبٌ"
+        },
+        {
+          "mots": [
+            "ظ",
+            "ر",
+            "ف"
+          ],
+          "fr": "ẓarfun : une enveloppe",
+          "corrige": "ظَرْفٌ"
+        }
       ]
     },
     {
       "forme": "libre",
       "consigne": "Dictée : écoutez le mot et écrivez-le.",
       "items": [
-        {"audio": "نَظِيفٌ", "fr": "indice : propre", "modele": "نَظِيفٌ"},
-        {"audio": "مَطْعَمٌ", "fr": "indice : un restaurant", "modele": "مَطْعَمٌ"}
+        {
+          "audio": "نَظِيفٌ",
+          "fr": "indice : propre",
+          "modele": "نَظِيفٌ"
+        },
+        {
+          "audio": "مَطْعَمٌ",
+          "fr": "indice : un restaurant",
+          "modele": "مَطْعَمٌ"
+        }
       ]
     }
   ],
   "quiz": [
-    {"forme": "qcm", "consigne": "Quelle lettre est un t épais ?", "choix": ["ط", "ت", "ث"], "rep": 0, "corrige": "ط (ṭā').", "mot": "ط"},
-    {"forme": "ecoute", "consigne": "Écoutez : ط ou ت ?", "audio": "طَالِبٌ", "choix": ["ط", "ت"], "rep": 0, "corrige": "طَالِبٌ : ط.", "mot": "ط"},
-    {"forme": "qcm", "consigne": "Quelle lettre a une haute barre et un point ?", "choix": ["ظ", "ط", "ض"], "rep": 0, "corrige": "ظ (ẓā').", "mot": "ظ"},
-    {"forme": "qcm", "consigne": "Que veut dire طَائِرَةٌ ?", "choix": ["un avion", "un médecin", "un restaurant"], "rep": 0, "corrige": "طَائِرَةٌ = un avion."},
-    {"forme": "vf", "consigne": "Le mot contient-il la lettre ظ ?", "ar": "نَظِيفٌ", "rep": true, "corrige": "Oui, au milieu.", "mot": "ظ"},
-    {"forme": "qcm", "consigne": "Que veut dire الظُّهْرُ ?", "choix": ["midi", "la fleur"], "rep": 0, "corrige": "الظُّهْرُ (ظ) = midi ; الزَّهْرُ (ز) = la fleur.", "mot": "ظ"}
+    {
+      "forme": "qcm",
+      "consigne": "Quelle lettre est un t épais ?",
+      "choix": [
+        "ط",
+        "ت",
+        "ث"
+      ],
+      "rep": 0,
+      "corrige": "ط (ṭā').",
+      "mot": "ط"
+    },
+    {
+      "forme": "ecoute",
+      "consigne": "Écoutez : ط ou ت ?",
+      "audio": "طَالِبٌ",
+      "choix": [
+        "ط",
+        "ت"
+      ],
+      "rep": 0,
+      "corrige": "طَالِبٌ : ط.",
+      "mot": "ط"
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Quelle lettre a une haute barre et un point ?",
+      "choix": [
+        "ظ",
+        "ط",
+        "ض"
+      ],
+      "rep": 0,
+      "corrige": "ظ (ẓā').",
+      "mot": "ظ"
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Que veut dire طَائِرَةٌ ?",
+      "choix": [
+        "un avion",
+        "un médecin",
+        "un restaurant"
+      ],
+      "rep": 0,
+      "corrige": "طَائِرَةٌ = un avion."
+    },
+    {
+      "forme": "vf",
+      "consigne": "Le mot contient-il la lettre ظ ?",
+      "ar": "نَظِيفٌ",
+      "rep": true,
+      "corrige": "Oui, au milieu.",
+      "mot": "ظ"
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Que veut dire الظُّهْرُ ?",
+      "choix": [
+        "midi",
+        "la fleur"
+      ],
+      "rep": 0,
+      "corrige": "الظُّهْرُ (ظ) = midi ; الزَّهْرُ (ز) = la fleur.",
+      "mot": "ظ"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Comment distinguer ط et ظ ?",
+      "r": "Même forme ; ظ porte un point dessus."
+    },
+    {
+      "q": "Comment se prononce ط ?",
+      "r": "Comme un t épais : langue contre le palais, son plein."
+    },
+    {
+      "q": "Comment se prononce ظ ?",
+      "r": "Comme un dh épais : la langue entre les dents, le son plein."
+    },
+    {
+      "q": "Dans quel ordre trace-t-on ط ?",
+      "r": "D'abord la boucle posée sur la ligne, puis le trait vertical, de haut en bas, en dernier."
+    },
+    {
+      "q": "ط et ظ s'attachent-elles à la lettre suivante ?",
+      "r": "Oui, elles s'attachent des deux côtés."
+    }
   ]
 }

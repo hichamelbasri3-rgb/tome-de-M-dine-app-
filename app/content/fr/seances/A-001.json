@@ -10,62 +10,278 @@
   "titre_fr": "Avant d'écrire : le sens et les formes des lettres",
   "mots": [],
   "contenu": [
-    {"t": "texte", "fr": "L'arabe s'écrit et se lit de droite à gauche. Un livre arabe s'ouvre donc par ce qui serait, pour un livre français, la dernière page."},
-    {"t": "texte", "fr": "L'alphabet compte 28 lettres, presque toutes des consonnes. Les voyelles brèves sont de petits signes posés au-dessus ou au-dessous des lettres. Dans cette application, elles sont toujours écrites."},
-    {"t": "titre", "fr": "Des lettres qui s'attachent"},
-    {"t": "texte", "fr": "Dans un mot, les lettres se lient entre elles, comme dans notre écriture cursive. Une même lettre change donc un peu de forme selon sa place : seule, au début, au milieu ou à la fin du mot."},
-    {"t": "formes", "nom": "Exemple : la lettre bā'", "fr": "La même lettre sous ses quatre formes. Le point sous la lettre ne change jamais.", "formes": ["ب", "بـ", "ـبـ", "ـب"]},
-    {"t": "exemple", "ar": "بَابٌ", "fr": "« une porte » : ب au début, puis ا, puis ب à la fin.", "img": "🚪"},
-    {"t": "titre", "fr": "Six lettres qui ne s'attachent pas à la suivante"},
-    {"t": "texte", "fr": "Six lettres ne se lient jamais à la lettre qui les suit : ا د ذ ر ز و. Après elles, la lettre suivante reprend sa forme de début, comme si un nouveau mot commençait."},
-    {"t": "exemple", "ar": "دَرْسٌ", "fr": "« une leçon » : د et ر ne touchent pas la lettre qui les suit."},
-    {"t": "titre", "fr": "Les gestes de base"},
-    {"t": "texte", "fr": "Le livre d'écriture commence par des tracés à recopier : traits horizontaux, courbes et crochets, toujours de droite à gauche. Prenez une feuille et un crayon : quelques lignes par jour suffisent."},
-    {"t": "texte", "fr": "Quatre formes reviennent sans cesse : la barre droite de ا, la coupe de ن, la boucle de و et l'angle de د."},
-    {"t": "exemple", "ar": "ا ن و د", "fr": "alif, nūn, wāw, dāl : quatre formes de base à tracer de droite à gauche."}
+    {
+      "t": "texte",
+      "fr": "L'arabe s'écrit et se lit de droite à gauche. Un livre arabe s'ouvre donc par ce qui serait, pour un livre français, la dernière page."
+    },
+    {
+      "t": "texte",
+      "fr": "L'alphabet compte 28 lettres, presque toutes des consonnes. Les voyelles brèves sont de petits signes posés au-dessus ou au-dessous des lettres. Dans cette application, elles sont toujours écrites."
+    },
+    {
+      "t": "titre",
+      "fr": "Des lettres qui s'attachent"
+    },
+    {
+      "t": "texte",
+      "fr": "Dans un mot, les lettres se lient entre elles, comme dans notre écriture cursive. Une même lettre change donc un peu de forme selon sa place : seule, au début, au milieu ou à la fin du mot."
+    },
+    {
+      "t": "formes",
+      "nom": "Exemple : la lettre bā'",
+      "fr": "La même lettre sous ses quatre formes. Le point sous la lettre ne change jamais.",
+      "formes": [
+        "ب",
+        "بـ",
+        "ـبـ",
+        "ـب"
+      ]
+    },
+    {
+      "t": "exemple",
+      "ar": "بَابٌ",
+      "fr": "« une porte » : ب au début, puis ا, puis ب à la fin.",
+      "img": "🚪"
+    },
+    {
+      "t": "titre",
+      "fr": "Six lettres qui ne s'attachent pas à la suivante"
+    },
+    {
+      "t": "texte",
+      "fr": "Six lettres ne se lient jamais à la lettre qui les suit : ا د ذ ر ز و. Après elles, la lettre suivante reprend sa forme de début, comme si un nouveau mot commençait."
+    },
+    {
+      "t": "exemple",
+      "ar": "دَرْسٌ",
+      "fr": "« une leçon » : د et ر ne touchent pas la lettre qui les suit."
+    },
+    {
+      "t": "titre",
+      "fr": "Les gestes de base"
+    },
+    {
+      "t": "texte",
+      "fr": "Le livre d'écriture commence par des tracés à recopier : traits horizontaux, traits verticaux et courbes, toujours de droite à gauche. Prenez une feuille et un crayon : quelques lignes par jour suffisent."
+    },
+    {
+      "t": "texte",
+      "fr": "Quatre tracés de base reviennent sans cesse : le trait vertical de ا, le corps arrondi de ن, la boucle de و et le tracé brisé de د."
+    },
+    {
+      "t": "exemple",
+      "ar": "ا ن و د",
+      "fr": "alif, nūn, wāw, dāl : quatre formes de base à tracer de droite à gauche."
+    }
   ],
   "exercices": [
     {
       "forme": "qcm",
       "consigne": "Choisissez la bonne réponse.",
       "items": [
-        {"consigne": "Dans quel sens s'écrit l'arabe ?", "choix": ["de droite à gauche", "de gauche à droite", "de haut en bas"], "rep": 0, "corrige": "L'arabe s'écrit et se lit de droite à gauche."},
-        {"consigne": "Combien de lettres compte l'alphabet arabe ?", "choix": ["28", "26", "32"], "rep": 0, "corrige": "28 lettres, presque toutes des consonnes."},
-        {"consigne": "Selon sa place dans le mot, une lettre peut prendre…", "choix": ["quatre formes", "une seule forme", "deux formes"], "rep": 0, "corrige": "Seule, au début, au milieu, à la fin : quatre formes."},
-        {"consigne": "Où s'écrivent les voyelles brèves ?", "choix": ["en petits signes, au-dessus ou au-dessous des lettres", "en lettres, comme en français", "nulle part"], "rep": 0, "corrige": "Ce sont de petits signes posés sur ou sous la lettre."}
+        {
+          "consigne": "Dans quel sens s'écrit l'arabe ?",
+          "choix": [
+            "de droite à gauche",
+            "de gauche à droite",
+            "de haut en bas"
+          ],
+          "rep": 0,
+          "corrige": "L'arabe s'écrit et se lit de droite à gauche."
+        },
+        {
+          "consigne": "Combien de lettres compte l'alphabet arabe ?",
+          "choix": [
+            "28",
+            "26",
+            "32"
+          ],
+          "rep": 0,
+          "corrige": "28 lettres, presque toutes des consonnes."
+        },
+        {
+          "consigne": "Selon sa place dans le mot, une lettre peut prendre…",
+          "choix": [
+            "quatre formes",
+            "une seule forme",
+            "deux formes"
+          ],
+          "rep": 0,
+          "corrige": "Seule, au début, au milieu, à la fin : quatre formes."
+        },
+        {
+          "consigne": "Où s'écrivent les voyelles brèves ?",
+          "choix": [
+            "en petits signes, au-dessus ou au-dessous des lettres",
+            "en lettres, comme en français",
+            "nulle part"
+          ],
+          "rep": 0,
+          "corrige": "Ce sont de petits signes posés sur ou sous la lettre."
+        }
       ]
     },
     {
       "forme": "qcm",
       "consigne": "Laquelle de ces lettres ne s'attache jamais à la lettre suivante ?",
       "items": [
-        {"choix": ["د", "ب", "ن"], "rep": 0, "corrige": "د fait partie des six lettres qui ne s'attachent pas : ا د ذ ر ز و."},
-        {"choix": ["و", "ب", "ن"], "rep": 0, "corrige": "و ne s'attache pas à la suivante."},
-        {"choix": ["ا", "ن", "ب"], "rep": 0, "corrige": "ا (alif) ne s'attache jamais à la lettre qui suit."}
+        {
+          "choix": [
+            "د",
+            "ب",
+            "ن"
+          ],
+          "rep": 0,
+          "corrige": "د fait partie des six lettres qui ne s'attachent pas : ا د ذ ر ز و."
+        },
+        {
+          "choix": [
+            "و",
+            "ب",
+            "ن"
+          ],
+          "rep": 0,
+          "corrige": "و ne s'attache pas à la suivante."
+        },
+        {
+          "choix": [
+            "ا",
+            "ن",
+            "ب"
+          ],
+          "rep": 0,
+          "corrige": "ا (alif) ne s'attache jamais à la lettre qui suit."
+        }
       ]
     },
     {
       "forme": "relier",
       "consigne": "Reliez chaque forme de bā' à sa place dans le mot.",
       "items": [
-        {"paires": [["ب", "seule"], ["بـ", "au début"], ["ـبـ", "au milieu"], ["ـب", "à la fin"]], "corrige": "ب seule · بـ au début · ـبـ au milieu · ـب à la fin."}
+        {
+          "paires": [
+            [
+              "ب",
+              "seule"
+            ],
+            [
+              "بـ",
+              "au début"
+            ],
+            [
+              "ـبـ",
+              "au milieu"
+            ],
+            [
+              "ـب",
+              "à la fin"
+            ]
+          ],
+          "corrige": "ب seule · بـ au début · ـبـ au milieu · ـب à la fin."
+        }
       ]
     },
     {
       "forme": "libre",
       "consigne": "Exercice sur papier.",
       "items": [
-        {"fr": "Tracez cinq traits horizontaux de droite à gauche, puis recopiez trois fois chacune de ces formes : ا ن و د", "modele": "ا ن و د"},
-        {"fr": "Recopiez la lettre bā' sous ses quatre formes : seule, au début, au milieu, à la fin.", "modele": "ب بـ ـبـ ـب"}
+        {
+          "fr": "Tracez cinq traits horizontaux de droite à gauche, puis recopiez trois fois chacune de ces formes : ا ن و د",
+          "modele": "ا ن و د"
+        },
+        {
+          "fr": "Recopiez la lettre bā' sous ses quatre formes : seule, au début, au milieu, à la fin.",
+          "modele": "ب بـ ـبـ ـب"
+        }
       ]
     }
   ],
   "quiz": [
-    {"forme": "qcm", "consigne": "L'arabe s'écrit…", "choix": ["de droite à gauche", "de gauche à droite"], "rep": 0, "corrige": "De droite à gauche."},
-    {"forme": "qcm", "consigne": "Quelle est la forme de bā' au milieu d'un mot ?", "choix": ["ـبـ", "بـ", "ـب"], "rep": 0, "corrige": "Au milieu, la lettre est liée des deux côtés : ـبـ."},
-    {"forme": "qcm", "consigne": "Quelle est la forme de bā' à la fin d'un mot ?", "choix": ["ـب", "بـ", "ـبـ"], "rep": 0, "corrige": "À la fin, la lettre est liée seulement à droite : ـب."},
-    {"forme": "qcm", "consigne": "Laquelle de ces lettres ne s'attache pas à la suivante ?", "choix": ["ر", "ب", "ن"], "rep": 0, "corrige": "ر fait partie de ا د ذ ر ز و."},
-    {"forme": "qcm", "consigne": "Combien de lettres ne s'attachent jamais à la suivante ?", "choix": ["six", "deux", "aucune"], "rep": 0, "corrige": "Six : ا د ذ ر ز و."},
-    {"forme": "qcm", "consigne": "Dans cette application, les voyelles brèves sont…", "choix": ["toujours écrites", "jamais écrites"], "rep": 0, "corrige": "Toujours écrites, pour apprendre la bonne prononciation."}
+    {
+      "forme": "qcm",
+      "consigne": "L'arabe s'écrit…",
+      "choix": [
+        "de droite à gauche",
+        "de gauche à droite"
+      ],
+      "rep": 0,
+      "corrige": "De droite à gauche."
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Quelle est la forme de bā' au milieu d'un mot ?",
+      "choix": [
+        "ـبـ",
+        "بـ",
+        "ـب"
+      ],
+      "rep": 0,
+      "corrige": "Au milieu, la lettre est liée des deux côtés : ـبـ."
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Quelle est la forme de bā' à la fin d'un mot ?",
+      "choix": [
+        "ـب",
+        "بـ",
+        "ـبـ"
+      ],
+      "rep": 0,
+      "corrige": "À la fin, la lettre est liée seulement à droite : ـب."
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Laquelle de ces lettres ne s'attache pas à la suivante ?",
+      "choix": [
+        "ر",
+        "ب",
+        "ن"
+      ],
+      "rep": 0,
+      "corrige": "ر fait partie de ا د ذ ر ز و."
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Combien de lettres ne s'attachent jamais à la suivante ?",
+      "choix": [
+        "six",
+        "deux",
+        "aucune"
+      ],
+      "rep": 0,
+      "corrige": "Six : ا د ذ ر ز و."
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Dans cette application, les voyelles brèves sont…",
+      "choix": [
+        "toujours écrites",
+        "jamais écrites"
+      ],
+      "rep": 0,
+      "corrige": "Toujours écrites, pour apprendre la bonne prononciation."
+    }
+  ],
+  "questions": [
+    {
+      "q": "Dans quel sens lit-on et écrit-on l'arabe ?",
+      "r": "De droite à gauche. Un livre arabe s'ouvre donc par ce qui serait, pour un livre français, la dernière page."
+    },
+    {
+      "q": "Combien l'alphabet compte-t-il de lettres ?",
+      "r": "28 lettres, presque toutes des consonnes. Les voyelles brèves s'écrivent avec de petits signes au-dessus ou au-dessous des lettres."
+    },
+    {
+      "q": "Pourquoi une même lettre change-t-elle de forme ?",
+      "r": "Parce que les lettres d'un mot se lient entre elles. Une lettre a donc jusqu'à quatre formes : seule, au début, au milieu et à la fin du mot."
+    },
+    {
+      "q": "Quelles lettres ne s'attachent jamais à la suivante ?",
+      "r": "Six lettres : ا د ذ ر ز و. Après elles, la lettre suivante reprend sa forme de début."
+    },
+    {
+      "q": "Faut-il écrire à la main pour apprendre ?",
+      "r": "Oui, c'est fortement conseillé. Recopier les tracés sur papier, de droite à gauche, fixe la forme des lettres bien mieux que la simple lecture."
+    }
   ]
 }

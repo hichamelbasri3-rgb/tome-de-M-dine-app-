@@ -80,7 +80,7 @@
     },
     {
       "t": "texte",
-      "fr": "Pour retenir l'alphabet, regroupez les lettres par familles : même forme, points différents. Toutes les fiches des lettres sont dans Lexique → L'alphabet."
+      "fr": "Pour retenir l'alphabet, regroupez les lettres qui ont le même corps : seuls les points les distinguent. Toutes les fiches des lettres sont dans Lexique → L'alphabet."
     },
     {
       "t": "carte",
@@ -88,73 +88,73 @@
       "fr": "Les lettres, par familles de formes",
       "branches": [
         {
-          "titre": "La barque",
+          "titre": "Corps de ب",
           "items": [
             "ب ت ث",
-            "ن et ي ont la même forme au début et au milieu"
+            "ن et ي ont aussi ce corps au début et au milieu du mot"
           ]
         },
         {
-          "titre": "La coupe",
+          "titre": "Corps de ج",
           "items": [
             "ج ح خ",
-            "point dedans, aucun, point dessus"
+            "point dedans, aucun point, point dessus"
           ]
         },
         {
-          "titre": "L'angle",
+          "titre": "Corps de د",
           "items": [
             "د ذ",
-            "ne s'attachent pas à la suivante"
+            "ne s'attachent pas à la lettre suivante"
           ]
         },
         {
-          "titre": "La virgule",
+          "titre": "Corps de ر",
           "items": [
             "ر ز",
-            "ne s'attachent pas à la suivante"
+            "ne s'attachent pas à la lettre suivante"
           ]
         },
         {
-          "titre": "Les dents",
+          "titre": "Corps de س",
           "items": [
             "س ش",
             "trois dents ; trois points pour ش"
           ]
         },
         {
-          "titre": "L'œil couché",
+          "titre": "Corps de ص",
           "items": [
             "ص ض",
-            "les « épaisses » en s et en d"
+            "lettres emphatiques : s et d épais"
           ]
         },
         {
-          "titre": "La boucle et le mât",
+          "titre": "Corps de ط",
           "items": [
             "ط ظ",
-            "les « épaisses » en t et en dh"
+            "lettres emphatiques : t et dh épais"
           ]
         },
         {
-          "titre": "La tête en « c »",
+          "titre": "Corps de ع",
           "items": [
             "ع غ",
             "deux sons de gorge"
           ]
         },
         {
-          "titre": "La boucle ronde",
+          "titre": "Corps de ف",
           "items": [
             "ف ق",
             "un point (f) ou deux (q)"
           ]
         },
         {
-          "titre": "Formes uniques",
+          "titre": "Formes propres",
           "items": [
             "ا ك ل م ن ه و ي",
-            "à reconnaître une par une"
+            "chacune a sa forme"
           ]
         }
       ]
@@ -413,14 +413,14 @@
   "quiz": [
     {
       "forme": "qcm",
-      "consigne": "Quelle lettre a la forme d'une barque avec trois points dessus ?",
+      "consigne": "Quelle lettre a un corps horizontal avec trois points dessus ?",
       "choix": [
         "ث",
         "ش",
         "ت"
       ],
       "rep": 0,
-      "corrige": "ث (thā') : barque à trois points ; ش a trois dents.",
+      "corrige": "ث (thā') : corps horizontal et trois points ; ش a trois dents.",
       "mot": "ث"
     },
     {
@@ -518,6 +518,28 @@
       "rep": 0,
       "corrige": "و : ū.",
       "mot": "و"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Quand و et ي sont-elles des consonnes ?",
+      "r": "Quand elles portent une voyelle ou un soukoun : elles se lisent alors w et y."
+    },
+    {
+      "q": "Qu'est-ce qu'une diphtongue ?",
+      "r": "Une fatha suivie de و ou de ي avec soukoun : on prononce aw ou ay."
+    },
+    {
+      "q": "Qu'est-ce que le tā' marbūṭa ( ة ) ?",
+      "r": "Un hā' final surmonté de deux points. Il termine surtout des noms féminins."
+    },
+    {
+      "q": "Comment se lit ة ?",
+      "r": "Comme un t quand on continue de lire ; comme un h léger à la pause, en fin de phrase."
+    },
+    {
+      "q": "Comment réviser tout l'alphabet ?",
+      "r": "Regroupez les lettres qui ont le même corps : seuls les points les distinguent. Les fiches des 29 lettres sont dans Lexique → L'alphabet."
     }
   ]
 }
