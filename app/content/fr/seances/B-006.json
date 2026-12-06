@@ -151,11 +151,7 @@
     },
     {
       "t": "texte",
-      "fr": "Pour dire « le » ou « la », l'arabe attache الْـ (al-) au début du nom. C'est le même article pour tous les noms, et il s'écrit toujours collé au nom."
-    },
-    {
-      "t": "texte",
-      "fr": "Quand on ajoute الْـ, le tanwine (-un) disparaît : il ne reste qu'une voyelle simple à la fin. Un nom ne porte jamais l'article et le tanwine en même temps."
+      "fr": "الْـ (al-) veut dire « le » ou « la ». Il se colle au nom, et le nom perd son tanwine : -un devient -u."
     },
     {
       "t": "decomposition",
@@ -181,19 +177,13 @@
     },
     {
       "t": "exemple",
-      "ar": "مِفْتَاحٌ — الْمِفْتَاحُ",
-      "fr": "une clé — la clé",
-      "img": "🔑"
-    },
-    {
-      "t": "exemple",
       "ar": "كُرْسِيٌّ — الْكُرْسِيُّ",
       "fr": "une chaise — la chaise",
       "img": "🪑"
     },
     {
       "t": "texte",
-      "fr": "Devant les 14 lettres dites lunaires, on prononce le l de l'article : al-masjidu. Devant les 14 autres, le l ne se prononce pas et la lettre suivante est doublée : السَّرِيرُ (as-sarīru, « le lit »). Ce sont les lettres solaires, vues à la séance 12 ; la prochaine séance y revient en détail."
+      "fr": "À l'oral, le l de l'article s'entend devant certaines lettres (الْمَسْجِدُ : al-masjidu) et pas devant d'autres (السَّرِيرُ : as-sarīru). La séance suivante l'explique."
     },
     {
       "t": "verif",
@@ -213,39 +203,29 @@
     },
     {
       "t": "texte",
-      "fr": "Pour dire comment est une chose, on place d'abord le nom défini (avec الْـ), puis l'adjectif indéfini (avec -un). Comme avec هَٰذَا, il n'y a pas de verbe « être »."
+      "fr": "Pour dire comment est une chose : le nom défini d'abord, puis l'adjectif indéfini. Comme avec هَٰذَا, pas de verbe « être »."
     },
     {
       "t": "decomposition",
       "titre": "Mot à mot",
       "parties": [
         {
-          "ar": "الْبَيْتُ",
-          "fr": "la maison"
+          "ar": "الْمَكْتَبُ",
+          "fr": "le bureau : الْمُبْتَدَأُ"
         },
         {
           "ar": "كَبِيرٌ",
-          "fr": "grand"
+          "fr": "grand : الْخَبَرُ"
         }
       ],
       "sens": "الْمَكْتَبُ كَبِيرٌ. : « Le bureau est grand. »",
-      "note": "Premier mot défini, second mot indéfini : la phrase est complète, sans « est »."
-    },
-    {
-      "t": "texte",
-      "fr": "Les grammairiens arabes donnent un nom à chaque partie. Le premier mot s'appelle الْمُبْتَدَأُ (al-mubtadaʾ, « ce par quoi on commence ») : c'est le sujet. Le second s'appelle الْخَبَرُ (al-khabar, « l'information ») : c'est ce que l'on dit du sujet. Dans ces phrases, le sujet est défini et l'information indéfinie."
+      "note": "الْمُبْتَدَأُ (« ce par quoi on commence ») est le sujet, défini. الْخَبَرُ (« l'information ») est ce qu'on dit du sujet, indéfini."
     },
     {
       "t": "exemple",
       "ar": "الْمَسْجِدُ كَبِيرٌ.",
       "fr": "La mosquée est grande.",
       "img": "🕌"
-    },
-    {
-      "t": "exemple",
-      "ar": "الْقَمِيصُ نَظِيفٌ.",
-      "fr": "La chemise est propre.",
-      "img": "👕"
     },
     {
       "t": "exemple",
@@ -267,26 +247,17 @@
     },
     {
       "t": "titre",
-      "fr": "Des adjectifs par paires, reliés par وَ"
+      "fr": "Relier deux phrases avec وَ"
     },
     {
       "t": "texte",
-      "fr": "Les adjectifs s'apprennent mieux avec leur contraire. Pour relier deux phrases, on emploie وَ (wa, « et »), toujours collé au mot qui le suit."
-    },
-    {
-      "t": "texte",
-      "fr": "Après وَ, le a de الْـ ne se prononce pas : وَالْمَسْجِدُ se lit wa-l-masjidu. On écrit quand même l'alif. Ce a ne s'entend qu'en début de phrase."
+      "fr": "وَ (wa, « et ») se colle au mot suivant. Devant l'article, le a de الْـ ne se prononce pas : وَالْمَسْجِدُ se lit wa-l-masjidu."
     },
     {
       "t": "exemple",
       "ar": "الْبَيْتُ قَدِيمٌ وَالْمَسْجِدُ جَدِيدٌ.",
       "fr": "La maison est ancienne et la mosquée est neuve.",
       "img": "🏠 🕌"
-    },
-    {
-      "t": "exemple",
-      "ar": "الْقَمِيصُ نَظِيفٌ وَالْمِنْدِيلُ وَسِخٌ.",
-      "fr": "La chemise est propre et le mouchoir est sale."
     },
     {
       "t": "exemple",
@@ -298,23 +269,6 @@
       "t": "exemple",
       "ar": "الْإِمَامُ وَاقِفٌ وَالطَّالِبُ جَالِسٌ.",
       "fr": "L'imam est debout et l'étudiant est assis."
-    },
-    {
-      "t": "exemple",
-      "ar": "الْمَكْتَبُ مَفْتُوحٌ وَالْمُدَرِّسُ جَالِسٌ.",
-      "fr": "Le bureau est ouvert et le professeur est assis."
-    },
-    {
-      "t": "verif",
-      "forme": "qcm",
-      "consigne": "Vérifiez : quel est le contraire de نَظِيفٌ (propre) ?",
-      "choix": [
-        "وَسِخٌ",
-        "جَدِيدٌ",
-        "بَارِدٌ"
-      ],
-      "rep": 0,
-      "corrige": "نَظِيفٌ (propre) ≠ وَسِخٌ (sale)."
     },
     {
       "t": "verif",
@@ -363,7 +317,7 @@
           "titre": "Relier",
           "items": [
             "وَ = et, collé au mot suivant",
-            "وَالْكِتَابُ = wa-l-kitābu"
+            "وَالْمَسْجِدُ = wa-l-masjidu"
           ]
         }
       ]
@@ -822,10 +776,6 @@
     {
       "ar": "خُبْزٌ",
       "fr": "du pain"
-    },
-    {
-      "ar": "مِنْدِيلٌ",
-      "fr": "un mouchoir"
     }
   ]
 }

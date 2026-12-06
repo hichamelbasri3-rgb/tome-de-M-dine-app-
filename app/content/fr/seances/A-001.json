@@ -12,11 +12,11 @@
   "contenu": [
     {
       "t": "texte",
-      "fr": "L'arabe s'écrit et se lit de droite à gauche. Un livre arabe s'ouvre donc par ce qui serait, pour un livre français, la dernière page."
+      "fr": "L'arabe s'écrit et se lit de droite à gauche."
     },
     {
       "t": "texte",
-      "fr": "L'alphabet compte 28 lettres, plus la hamza (ء), presque toutes des consonnes. Les voyelles brèves sont de petits signes posés au-dessus ou au-dessous des lettres. Dans cette application, elles sont écrites en entier jusqu'à la fin du Tome 1, puis retirées peu à peu ; toucher un mot les fait toujours réapparaître."
+      "fr": "L'alphabet compte 28 lettres, plus la hamza (ء). Ce sont presque toutes des consonnes. Les voyelles brèves sont de petits signes au-dessus ou au-dessous des lettres. Ils sont écrits partout dans le Tome 1, puis retirés peu à peu : toucher un mot les fait réapparaître."
     },
     {
       "t": "titre",
@@ -24,7 +24,7 @@
     },
     {
       "t": "texte",
-      "fr": "Dans un mot, les lettres se lient entre elles, comme dans notre écriture cursive. Une même lettre change donc un peu de forme selon sa place : seule, au début, au milieu ou à la fin du mot."
+      "fr": "Dans un mot, les lettres se lient entre elles. Une lettre change donc de forme selon sa place : seule, au début, au milieu ou à la fin."
     },
     {
       "t": "formes",
@@ -45,7 +45,7 @@
     },
     {
       "t": "texte",
-      "fr": "Le petit signe doublé sur la dernière lettre de بَابٌ (« -un ») s'appelle le tanwine : il est expliqué à la séance 4."
+      "fr": "Le signe doublé sur la dernière lettre de بَابٌ (« -un ») est le tanwine : voir la séance 4."
     },
     {
       "t": "titre",
@@ -53,7 +53,7 @@
     },
     {
       "t": "texte",
-      "fr": "Six lettres ne se lient jamais à la lettre qui les suit : ا د ذ ر ز و. Après elles, la lettre suivante reprend sa forme de début, comme si un nouveau mot commençait."
+      "fr": "Six lettres ne se lient jamais à la lettre suivante : ا د ذ ر ز و. Après elles, la lettre suivante prend sa forme de début."
     },
     {
       "t": "exemple",
@@ -66,11 +66,11 @@
     },
     {
       "t": "texte",
-      "fr": "Le livre d'écriture commence par des tracés à recopier : traits horizontaux, traits verticaux et courbes, toujours de droite à gauche. Prenez une feuille et un crayon : quelques lignes par jour suffisent."
+      "fr": "Le livre d'écriture commence par des tracés à recopier, toujours de droite à gauche. Quelques lignes par jour, sur papier, suffisent."
     },
     {
       "t": "texte",
-      "fr": "Quatre tracés de base reviennent sans cesse : le trait vertical de ا, le corps arrondi de ن, la boucle de و et le tracé brisé de د."
+      "fr": "Quatre tracés reviennent sans cesse : le trait vertical de ا, le corps arrondi de ن, la boucle de و et le tracé brisé de د."
     },
     {
       "t": "exemple",

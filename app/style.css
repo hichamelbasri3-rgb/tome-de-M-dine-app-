@@ -148,6 +148,7 @@ main.entree > * { animation: monter .55s var(--doux-ease) both; animation-delay:
 .ar.titre-ar { font-size: calc(36px * var(--ar)); line-height: 1.6; color: var(--lapis); }
 [lang="ar"], textarea { font-family: "Noto Naskh Arabic", serif; letter-spacing: 0; }
 .translit { color: var(--encre-3); font: italic 400 15px/1.4 var(--sans); }
+.translit-grand { font-size: 26px; color: var(--encre); margin: 8px 0 16px; }
 .fr { color: var(--encre); }
 p .ar.petit, li .ar.petit, summary .ar.petit, h2 .ar.petit, h3 .ar.petit, .consigne .ar.petit { line-height: 1.25; }
 .de-moi { color: var(--encre-3); font-size: 13px; cursor: help; margin-inline-start: 4px; }

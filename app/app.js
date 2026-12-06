@@ -515,7 +515,7 @@ function exChoix(item, fini, zone) {
   });
   const ecoute = images ? h('div', { class: 'centre' },
     voixArabe ? h('button', { class: 'principal son-grand', onclick: (e) => parler(item.audio, e.currentTarget) }, icone('son'), 'Écouter')
-      : h('div', {}, h('p', { class: 'doux petit' }, "Pas de voix arabe sur cet appareil : lisez la phrase."), ar(item.audio, 'grand'))) : null;
+      : sansVoix(item.audio, 'Choisissez ce qui se prononce ainsi.')) : null;
   if (ecoute) zone.append(ecoute);
   zone.append(h('div', { class: `choix ${images ? 'images' : ''}` }, boutons));
   if (images && voixArabe) setTimeout(() => parler(item.audio), 300);
@@ -579,6 +579,8 @@ function exOrdre(item, fini, zone) {
 }
 const modeleBloc = (t, titre = 'Corrigé modèle', contenu = null) => h('div', { class: 'bloc accent' }, h('div', { class: 'doux petit' }, titre),
   contenu || ar(t, 'grand'), ' ', boutonSon(t), R().translit ? h('div', { class: 'translit' }, L.translitterer(t)) : null);
+// Sans voix arabe, on ne montre pas le mot arabe (ce serait la réponse) : on donne son son en lettres latines.
+const sansVoix = (texte, quoi) => h('div', { class: 'centre' }, h('p', { class: 'doux petit' }, `Pas de voix arabe sur cet appareil : voici le son en lettres latines. ${quoi}`), h('p', { class: 'translit translit-grand' }, L.translitterer(texte)));
 const boutonEcouter = (texte) => (voixArabe ? h('div', { class: 'centre' }, h('button', { class: 'principal son-grand', onclick: (e) => parler(texte, e.currentTarget) }, icone('son'), 'Écouter')) : null);
 // Réponse libre (traduction, dictée) : écrite au clavier arabe, elle est comparée lettre par lettre au modèle (sans les voyelles) ;
 // les lettres manquantes ou fausses sont soulignées. Écrite sur papier (champ vide) : on compare soi-même.
@@ -586,7 +588,7 @@ function exLibre(item, fini, zone) {
   const voir = h('button', { class: 'principal large', onclick: montrer }, 'Voir le corrigé');
   const champ = h('textarea', { id: 'libre', rows: 2, lang: 'ar', dir: 'rtl' });
   zone.append(...[h('p', { class: 'fr' }, `« ${item.fr} »`),
-    item.audio ? (boutonEcouter(item.audio) || h('div', { class: 'centre' }, h('p', { class: 'doux petit' }, 'Pas de voix arabe sur cet appareil : recopiez la phrase.'), ar(item.audio, 'grand'))) : null,
+    item.audio ? (boutonEcouter(item.audio) || sansVoix(item.audio, 'Écrivez-le en arabe.')) : null,
     h('label', { for: 'libre' }, 'Votre réponse au clavier arabe (ou sur papier)'), champ, h('div', { class: 'actions' }, voir)].filter(Boolean));
   if (item.audio && voixArabe) setTimeout(() => parler(item.audio), 300);
   function montrer() {
@@ -607,7 +609,7 @@ function exLibre(item, fini, zone) {
 // Écrire un mot avec les lettres à toucher : dictée de mot (audio), nationalité, conjugaison, transformation.
 function exEcrire(item, fini, zone) {
   const c = clavierLettres(item.rep);
-  zone.append(...[item.audio ? (boutonEcouter(item.audio) || h('div', { class: 'centre' }, h('p', { class: 'doux petit' }, 'Pas de voix arabe sur cet appareil : recopiez le mot.'), ar(item.audio, 'grand'))) : null,
+  zone.append(...[item.audio ? (boutonEcouter(item.audio) || sansVoix(item.audio, 'Écrivez-le en arabe.')) : null,
     item.fr ? h('p', { class: 'fr' }, ...mixte(item.fr)) : null, c.reponse, c.tuiles,
     h('div', { class: 'actions' }, h('button', { onclick: () => fin(false) }, 'Je ne sais pas'), h('button', { class: 'principal', onclick: () => fin(c.juste()) }, 'Vérifier'))].filter(Boolean));
   if (item.audio && voixArabe) setTimeout(() => parler(item.audio), 300);

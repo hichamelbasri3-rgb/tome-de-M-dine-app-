@@ -205,6 +205,8 @@ Guide pour construire les séances suivantes (B-006 et après) :
 - en expression : `oral` en jeu de rôle et `redaction` ;
 - au quiz, au moins 2 questions de production (`ecrire`, `ordre`) ;
 - les voyelles s'écrivent toujours en entier dans les fichiers : l'appli les retire selon le palier.
+- **leçon concise et structurée** (demande du 6 décembre 2026) : 3 parties au plus ; chacune = une règle en 1 ou 2 phrases courtes, 2 ou 3 exemples, une vérification ; environ 600 signes de texte pour toute la leçon ; pas de digression (ce qui sera vu plus tard est seulement annoncé) ;
+- **questions pertinentes** (demande du 6 décembre 2026) : la réponse ne doit jamais se lire dans l'énoncé, la consigne ou l'indice ; distracteurs plausibles, de même forme que la réponse ; chaque question vérifie l'objectif de la séance. Sans voix arabe, les exercices d'écoute et les dictées montrent le son en lettres latines, jamais le mot arabe.
 
 ## Prochaine étape suggérée
 1. ~~Faire trancher les décisions ouvertes~~ (fait).
