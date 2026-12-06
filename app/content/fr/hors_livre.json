@@ -20,12 +20,6 @@
    "theme": "liens"
   },
   {
-   "ar": "مَعَ أَنَّ",
-   "fr": "bien que",
-   "cat": "expression",
-   "theme": "liens"
-  },
-  {
    "ar": "عَلَى الرَّغْمِ مِنْ",
    "fr": "malgré",
    "cat": "expression",
@@ -176,12 +170,6 @@
    "theme": "opinion"
   },
   {
-   "ar": "مُجْتَمَعٌ",
-   "fr": "une société (ensemble des gens)",
-   "cat": "nom",
-   "theme": "société"
-  },
-  {
    "ar": "انْتِخَابَاتٌ",
    "fr": "des élections",
    "cat": "nom",
@@ -218,12 +206,6 @@
    "theme": "société"
   },
   {
-   "ar": "صَحَافَةٌ",
-   "fr": "la presse",
-   "cat": "nom",
-   "theme": "médias"
-  },
-  {
    "ar": "تَقْرِيرٌ",
    "fr": "un rapport, un reportage",
    "cat": "nom",
@@ -242,12 +224,6 @@
    "theme": "société"
   },
   {
-   "ar": "حَرْبٌ",
-   "fr": "une guerre",
-   "cat": "nom",
-   "theme": "société"
-  },
-  {
    "ar": "اتِّفَاقِيَّةٌ",
    "fr": "un accord, une convention",
    "cat": "nom",
@@ -257,12 +233,6 @@
    "ar": "مُنَظَّمَةٌ",
    "fr": "une organisation",
    "cat": "nom",
-   "theme": "société"
-  },
-  {
-   "ar": "دَوْلِيٌّ",
-   "fr": "international",
-   "cat": "adjectif",
    "theme": "société"
   },
   {
@@ -308,12 +278,6 @@
    "theme": "environnement"
   },
   {
-   "ar": "اقْتِصَادٌ",
-   "fr": "l'économie",
-   "cat": "nom",
-   "theme": "travail"
-  },
-  {
    "ar": "مَشْرُوعٌ",
    "fr": "un projet",
    "cat": "nom",
@@ -334,12 +298,6 @@
   {
    "ar": "اسْتِثْمَارٌ",
    "fr": "un investissement",
-   "cat": "nom",
-   "theme": "travail"
-  },
-  {
-   "ar": "إِنْتَاجٌ",
-   "fr": "la production",
    "cat": "nom",
    "theme": "travail"
   },
@@ -366,12 +324,6 @@
    "fr": "un CV",
    "cat": "expression",
    "theme": "travail"
-  },
-  {
-   "ar": "حَاسُوبٌ",
-   "fr": "un ordinateur",
-   "cat": "nom",
-   "theme": "technologie"
   },
   {
    "ar": "هَاتِفٌ مَحْمُولٌ",
@@ -554,12 +506,6 @@
    "theme": "société"
   },
   {
-   "ar": "مُسَاوَاةٌ",
-   "fr": "l'égalité",
-   "cat": "nom",
-   "theme": "société"
-  },
-  {
    "ar": "عَدَالَةٌ",
    "fr": "la justice",
    "cat": "nom",
@@ -608,12 +554,6 @@
    "theme": "santé"
   },
   {
-   "ar": "تَأْمِينٌ",
-   "fr": "une assurance",
-   "cat": "nom",
-   "theme": "vie quotidienne"
-  },
-  {
    "ar": "الطَّوَارِئُ",
    "fr": "les urgences",
    "cat": "nom",
@@ -641,12 +581,6 @@
    "ar": "بِطَاقَةٌ بَنْكِيَّةٌ",
    "fr": "une carte bancaire",
    "cat": "expression",
-   "theme": "vie quotidienne"
-  },
-  {
-   "ar": "مُحَادَثَةٌ",
-   "fr": "une conversation",
-   "cat": "nom",
    "theme": "vie quotidienne"
   }
  ]

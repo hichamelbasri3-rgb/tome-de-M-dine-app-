@@ -145,6 +145,11 @@ def controler_item(item, forme, ou, problemes):
         problemes.append("%s : il faut le mot à écrire (rep) et un sens (fr) ou un son (audio)" % ou)
     if forme == "erreur" and not (isinstance(item["faux"], int) and 0 <= item["faux"] < len(item["mots"])):
         problemes.append("%s : « faux » doit désigner un des mots" % ou)
+    elif forme == "erreur":
+        if not squelette(item["mots"][item["faux"]]).strip(PONCT):
+            problemes.append("%s : « faux » désigne une ponctuation" % ou)
+        if not (isinstance(item["rep"], int) and 0 <= item["rep"] < len(item["choix"])) or item["choix"][item["rep"]].strip(PONCT + " ") == item["mots"][item["faux"]].strip(PONCT + " "):
+            problemes.append("%s : la correction doit être un des choix et différer du mot faux" % ou)
     if forme == "tri" and not (2 <= len(item["colonnes"]) <= 4 and len(item["elements"]) >= 3
                                and all(len(e) == 2 and isinstance(e[1], int) and 0 <= e[1] < len(item["colonnes"]) for e in item["elements"])):
         problemes.append("%s : tri invalide (2 à 4 colonnes, au moins 3 éléments [texte, colonne])" % ou)
@@ -356,9 +361,16 @@ def main():
         else:
             mots[sg]["pluriel"] = pl
     # Mots courants hors livres (module F) : vérifiés ici, affichés à part dans le Lexique
+    # un mot « hors livre » ne doit pas être dans les tomes (comparaison sans voyelles, ni article, ni hamza)
+    cle_hl = lambda t: re.sub("^ال", "", re.sub("[أإآ]", "ا", squelette(t).replace(" ", "")))
+    dans_livres = {cle_hl(f) for e in banque for f in [e["ar"]] + e.get("variantes", [])}
     for m in hors:
         if set(m) - {"ar", "fr", "cat", "theme"} or not (m.get("ar") and m.get("fr") and m.get("cat") and m.get("theme")):
             problemes.append("hors_livre.json : entrée invalide %s" % m.get("ar"))
+        elif cle_hl(m["ar"]) in dans_livres:
+            problemes.append("hors_livre.json : %s est déjà dans les tomes (le prendre du relevé)" % m["ar"])
+        if verset(m.get("fr", "")) or verset(m.get("ar", "")):
+            problemes.append("hors_livre.json : référence de verset interdite : %s" % m.get("ar"))
         for t in tokens_arabes(m["ar"]):
             if lettres_sans_haraka(t):
                 problemes.append("hors_livre.json : harakat incomplets dans %s" % t)
@@ -368,6 +380,8 @@ def main():
         if not (tb.get("id") and tb.get("titre") and tb.get("colonnes") and tb.get("lignes")) or any(len(l) != len(tb["colonnes"]) for l in tb["lignes"]):
             problemes.append("grammaire.json : tableau invalide %s" % tb.get("id"))
     for texte in chaines(gram):
+        if verset(texte):
+            problemes.append("grammaire.json : référence de verset interdite : %s" % texte[:60])
         for t in tokens_arabes(texte):
             # terminaison seule (« ـكُمَا ») ou forme régulière ajoutée par nous et marquée ✎ : pas cherchée dans le relevé
             if len(squelette(t)) > 1 and not connu(t, connus) and not t.startswith("ـ") and "✎" not in texte:

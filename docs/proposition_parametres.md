@@ -51,7 +51,7 @@ Une séance n'est pas toujours une leçon entière. Par exemple, 2 leçons de gr
   - F : vers le B2 (30 séances, mots courants hors livres marqués) ;
   - R : révisions et tests.
 - **Vous réglez** les minutes par jour, les jours par semaine, la date de départ et les jours d'étude. L'application calcule le calendrier, et un jour manqué décale la suite.
-- **Réglage de départ : 5 jours × 30 min**, soit 54 semaines (autres rythmes : `docs/programme_54_semaines.md`).
+- **Réglage de départ : 5 jours × 30 min**, soit 60 semaines, ou 54 sans le module F (autres rythmes : `docs/programme_54_semaines.md`).
 - À la fin de chaque tome, il y a une semaine de révision et un **test** (score et points faibles).
 - L'ordre exact, semaine par semaine, est celui du programme. La leçon pilote, « Ceci », est la première séance de la semaine 4 (module B).
 
@@ -137,7 +137,7 @@ Points relevés dans le relevé lui-même :
 
 ## 10. Décisions déjà prises (rappel)
 
-- Voyelles brèves toujours affichées.
+- Voyelles brèves écrites en entier jusqu'à la fin du Tome 1, puis retirées peu à peu à l'affichage (décision du 6 décembre 2026) ; toucher un mot les fait réapparaître.
 - Translittération réglable.
 - Arabe affiché en premier, ordre inversable.
 - Interface en français.

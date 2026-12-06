@@ -683,3 +683,4 @@ details.traduction > summary, details.glossaire > summary { cursor: pointer; col
 .ar-cell .ar { font-size: calc(22px * var(--ar)); line-height: 1.7; }
 .entete-ligne { font-weight: 600; color: var(--encre-2); }
 @media (prefers-reduced-motion: reduce) { .son-grand.enregistre { animation: none; } }
+.images { display: inline-flex; gap: 4px; align-items: center; }

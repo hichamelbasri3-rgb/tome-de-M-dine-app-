@@ -10,7 +10,7 @@ export const CHATEAUX = {
     ciel: ['#e8eef5', '#c5d2e2'], astre: '#f8fafd', sol: ['#9cad9c', '#7f937f'], mur: '#b4bdc7', ombre: '#8893a1', detail: '#47525f', haut: 'creneaux', matiere: 'blocs' },
   D: { cle: 'or', nom: 'Château en or', sous: 'Tome 3', teinte: '#9a6d00',
     ciel: ['#18245e', '#3a3b8c'], astre: '#f5e6ae', sol: ['#2a2d68', '#1d2052'], mur: '#e7b941', ombre: '#b98a1f', detail: '#6e4c05', haut: 'pointes', matiere: 'frise', dome: true, etoiles: true },
-  E: { cle: 'lumiere', nom: 'Château de lumière', sous: 'Tome 4 : la fin du parcours', teinte: '#97781f',
+  E: { cle: 'lumiere', nom: 'Château de lumière', sous: 'Tome 4, puis vers le B2', teinte: '#97781f',
     ciel: ['#fffaf0', '#f6dc9c'], astre: '#ffffff', sol: ['#f7eacb', '#eed7a0'], mur: '#fffdf8', ombre: '#ecdfbd', detail: '#c8a24a', haut: 'pointes', matiere: 'frise', dome: true, rayons: true, trait: true },
 };
 

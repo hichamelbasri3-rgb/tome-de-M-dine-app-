@@ -145,6 +145,11 @@ test('voyelles par paliers', () => {
   assert.equal(L.devocaliser(t, 3), 'البيت كبير ونظيف.');
   assert.equal(L.devocaliser('هَٰذَا كِتَابًا', 2), 'هذا كتابًا'); // tanwin avant l'alif final gardé
   assert.equal(L.devocaliser('مَدْرَسَةٌ', 1), 'مَدرَسَةٌ');
+  // و et ي consonnes (avec leur propre voyelle) : la voyelle d'avant reste
+  assert.equal(L.devocaliser('مُوَاطِنٌ', 1), 'مُواطِنٌ'); // la damma reste ; la fatha devant l'alif long part
+  assert.equal(L.devocaliser('قُوَّةٌ', 1), 'قُوَّةٌ');
+  assert.equal(L.devocaliser('بِيَدِهِ', 1), 'بِيَدِهِ');
+  assert.equal(L.devocaliser('مُوسَى', 1), 'موسى'); // voyelles devant و et ى de prolongation retirées
 });
 test('correction lettre par lettre', () => {
   assert.equal(L.comparerLettres('أَنَا طَالِبٌ.', 'انا طالب').juste, true);
@@ -153,6 +158,10 @@ test('correction lettre par lettre', () => {
   assert.deepEqual(r.morceaux.filter((m) => !m.ok).map((m) => m.t), ['ا']);
   assert.equal(L.comparerLettres('بَابٌ', 'بابب').enTrop, 1);
   assert.equal(L.comparerLettres('بَابٌ', '').manquantes, 3);
+  assert.equal(L.comparerLettres('عَلَى', 'علي').juste, true); // ى et ي : pareil
+  const tm = L.comparerLettres('مَدْرَسَةٌ', 'مدرسه');
+  assert.equal(tm.juste, true); assert.equal(tm.taMarbuta, true); // ة écrite ه : presque juste
+  assert.equal(L.comparerLettres('مَدْرَسَةٌ', 'مدرسة').taMarbuta, false);
 });
 test('cartes dérivées : pluriel et masdar dès la boîte 3', () => {
   assert.equal(L.sensCarte({ box: 2 }, () => 0.99, { pluriel: true }), 'ar-fr');

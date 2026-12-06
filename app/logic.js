@@ -295,7 +295,8 @@ function devocMot(mot, palier) {
     if (palier === 2) return x.l + (i >= fin ? x.s : '');
     const suivante = g[i + 1]?.l;
     const long = { 'َ': 'اى', 'ُ': 'و', 'ِ': 'ي' };
-    return x.l + [...x.s].filter((c) => c !== 'ْ' && !(long[c] && suivante && long[c].includes(suivante))).join('');
+    // voyelle retirée devant une lettre de prolongation seulement (sans signe) : pas devant و ou ي consonnes (مُوَاطِنٌ، بِيَدِهِ)
+    return x.l + [...x.s].filter((c) => c !== 'ْ' && !(long[c] && suivante && long[c].includes(suivante) && !g[i + 1].s)).join('');
   }).join('');
 }
 export function devocaliser(texte, palier) {
@@ -307,18 +308,21 @@ export const PALIERS = { A: 0, B: 0, C: 1, D: 2, E: 3, F: 3 };
 // ---- Correction d'une réponse écrite (dictée, traduction) : lettre par lettre, sans tenir compte des voyelles ----
 // Rend le modèle découpé en morceaux ; ok = false pour chaque lettre attendue absente de la réponse
 // (plus longue sous-suite commune). juste = mêmes lettres, dans le même ordre.
-const normal = (c) => ({ 'أ': 'ا', 'إ': 'ا', 'آ': 'ا' }[c] || c);
+// ى/ي comptent pareil ; ة/ه aussi, mais la réponse est alors « presque juste » (orthographe à revoir)
+const normal = (c) => ({ 'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ى': 'ي', 'ة': 'ه' }[c] || c);
 export function comparerLettres(attendu, saisi) {
   const g = groupes(attendu).map((x) => ({ t: x.l + x.s, lettre: LETTRE_AR.test(x.l), ok: true }));
   const idx = g.map((x, i) => (x.lettre ? i : -1)).filter((i) => i >= 0);
-  const a = idx.map((i) => normal(g[i].t[0])), b = [...squelette(saisi)].filter((c) => LETTRE_AR.test(c));
+  const brutA = idx.map((i) => g[i].t[0]), brutB = [...saisi.replace(/[\u064B-\u065F\u0670\u0640]/g, '')].filter((c) => LETTRE_AR.test(c));
+  const a = brutA.map(normal), b = brutB.map(normal);
   const T = Array.from({ length: a.length + 1 }, () => new Array(b.length + 1).fill(0));
   for (let i = a.length - 1; i >= 0; i--) for (let j = b.length - 1; j >= 0; j--) T[i][j] = a[i] === b[j] ? 1 + T[i + 1][j + 1] : Math.max(T[i + 1][j], T[i][j + 1]);
   let i = 0, j = 0;
   const vus = new Set();
+  let taMarbuta = false;
   while (i < a.length && j < b.length) {
-    if (a[i] === b[j]) { vus.add(i); i++; j++; } else if (T[i + 1][j] >= T[i][j + 1]) i++; else j++;
+    if (a[i] === b[j]) { vus.add(i); if ((brutA[i] === 'ة') !== (brutB[j] === 'ة') && 'ةه'.includes(brutA[i])) taMarbuta = true; i++; j++; } else if (T[i + 1][j] >= T[i][j + 1]) i++; else j++;
   }
   idx.forEach((k, n) => { g[k].ok = vus.has(n); });
-  return { juste: vus.size === a.length && b.length === a.length, morceaux: g, manquantes: a.length - vus.size, enTrop: b.length - vus.size };
+  return { juste: vus.size === a.length && b.length === a.length, taMarbuta, morceaux: g, manquantes: a.length - vus.size, enTrop: b.length - vus.size };
 }

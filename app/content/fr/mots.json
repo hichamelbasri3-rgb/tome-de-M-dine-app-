@@ -1399,13 +1399,6 @@
    "hors_livre": true
   },
   {
-   "ar": "مَعَ أَنَّ",
-   "fr": "bien que",
-   "cat": "expression",
-   "theme": "liens",
-   "hors_livre": true
-  },
-  {
    "ar": "عَلَى الرَّغْمِ مِنْ",
    "fr": "malgré",
    "cat": "expression",
@@ -1581,13 +1574,6 @@
    "hors_livre": true
   },
   {
-   "ar": "مُجْتَمَعٌ",
-   "fr": "une société (ensemble des gens)",
-   "cat": "nom",
-   "theme": "société",
-   "hors_livre": true
-  },
-  {
    "ar": "انْتِخَابَاتٌ",
    "fr": "des élections",
    "cat": "nom",
@@ -1630,13 +1616,6 @@
    "hors_livre": true
   },
   {
-   "ar": "صَحَافَةٌ",
-   "fr": "la presse",
-   "cat": "nom",
-   "theme": "médias",
-   "hors_livre": true
-  },
-  {
    "ar": "تَقْرِيرٌ",
    "fr": "un rapport, un reportage",
    "cat": "nom",
@@ -1658,13 +1637,6 @@
    "hors_livre": true
   },
   {
-   "ar": "حَرْبٌ",
-   "fr": "une guerre",
-   "cat": "nom",
-   "theme": "société",
-   "hors_livre": true
-  },
-  {
    "ar": "اتِّفَاقِيَّةٌ",
    "fr": "un accord, une convention",
    "cat": "nom",
@@ -1675,13 +1647,6 @@
    "ar": "مُنَظَّمَةٌ",
    "fr": "une organisation",
    "cat": "nom",
-   "theme": "société",
-   "hors_livre": true
-  },
-  {
-   "ar": "دَوْلِيٌّ",
-   "fr": "international",
-   "cat": "adjectif",
    "theme": "société",
    "hors_livre": true
   },
@@ -1735,13 +1700,6 @@
    "hors_livre": true
   },
   {
-   "ar": "اقْتِصَادٌ",
-   "fr": "l'économie",
-   "cat": "nom",
-   "theme": "travail",
-   "hors_livre": true
-  },
-  {
    "ar": "مَشْرُوعٌ",
    "fr": "un projet",
    "cat": "nom",
@@ -1765,13 +1723,6 @@
   {
    "ar": "اسْتِثْمَارٌ",
    "fr": "un investissement",
-   "cat": "nom",
-   "theme": "travail",
-   "hors_livre": true
-  },
-  {
-   "ar": "إِنْتَاجٌ",
-   "fr": "la production",
    "cat": "nom",
    "theme": "travail",
    "hors_livre": true
@@ -1802,13 +1753,6 @@
    "fr": "un CV",
    "cat": "expression",
    "theme": "travail",
-   "hors_livre": true
-  },
-  {
-   "ar": "حَاسُوبٌ",
-   "fr": "un ordinateur",
-   "cat": "nom",
-   "theme": "technologie",
    "hors_livre": true
   },
   {
@@ -2022,13 +1966,6 @@
    "hors_livre": true
   },
   {
-   "ar": "مُسَاوَاةٌ",
-   "fr": "l'égalité",
-   "cat": "nom",
-   "theme": "société",
-   "hors_livre": true
-  },
-  {
    "ar": "عَدَالَةٌ",
    "fr": "la justice",
    "cat": "nom",
@@ -2085,13 +2022,6 @@
    "hors_livre": true
   },
   {
-   "ar": "تَأْمِينٌ",
-   "fr": "une assurance",
-   "cat": "nom",
-   "theme": "vie quotidienne",
-   "hors_livre": true
-  },
-  {
    "ar": "الطَّوَارِئُ",
    "fr": "les urgences",
    "cat": "nom",
@@ -2123,13 +2053,6 @@
    "ar": "بِطَاقَةٌ بَنْكِيَّةٌ",
    "fr": "une carte bancaire",
    "cat": "expression",
-   "theme": "vie quotidienne",
-   "hors_livre": true
-  },
-  {
-   "ar": "مُحَادَثَةٌ",
-   "fr": "une conversation",
-   "cat": "nom",
    "theme": "vie quotidienne",
    "hors_livre": true
   }

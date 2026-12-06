@@ -95,9 +95,10 @@ export function icone(nom, classe = 'icone', titre = null) {{
   e.innerHTML = TRACES[nom] || '';
   return e;
 }}
-// Image d'un mot : icône dessinée ; émoji inconnu : rendu tel quel (texte).
+// Image d'un mot : icône dessinée ; plusieurs émojis séparés par une espace : côte à côte ; émoji inconnu : rendu tel quel (texte).
 export function image(e, classe = 'icone image') {{
   const x = imageDe(e);
+  if (!x && /\\s/.test(e.trim())) {{ const s = document.createElement('span'); s.className = 'images'; s.append(...e.trim().split(/\\s+/).map((p) => image(p, classe))); return s; }}
   if (!x) {{ const s = document.createElement('span'); s.textContent = e; return s; }}
   return icone(x[0], classe + (x[0].length === 2 ? ' drapeau' : ''), x[1]);
 }}

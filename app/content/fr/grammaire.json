@@ -4,7 +4,7 @@
   {
    "id": "pronoms",
    "titre": "Les pronoms",
-   "note": "Le pronom isolé est sujet (أَنَا طَالِبٌ) ; le pronom suffixe se colle à un nom (« mon », « ton »…), à un verbe (complément) ou à une préposition.",
+   "note": "Le pronom isolé est sujet (أَنَا طَالِبٌ) ; le pronom suffixe se colle à un nom (« mon », « ton »…), à un verbe (complément) ou à une préposition. Après un verbe, « me » se dit ـنِي (avec un ن) : عَلَّمَنِي.",
    "colonnes": [
     "Personne",
     "Pronom isolé",
@@ -14,7 +14,7 @@
     [
      "je",
      "أَنَا",
-     "ـِي"
+     "ـِي (après un nom) · ـنِي (après un verbe)"
     ],
     [
      "nous",
@@ -100,12 +100,12 @@
     ],
     [
      "masculin duel",
-     "هَٰذَانِ",
+     "هَٰذَانِ (sujet) · هَٰذَيْنِ ✎ (autres cas)",
      "—"
     ],
     [
      "féminin duel",
-     "هَاتَانِ",
+     "هَاتَانِ (sujet) · هَاتَيْنِ ✎ (autres cas)",
      "—"
     ],
     [
@@ -218,7 +218,7 @@
   },
   {
    "id": "modes",
-   "titre": "Les trois modes du présent",
+   "titre": "Les modes du présent, et l'impératif",
    "note": "La fin du verbe change selon le mot qui le précède.",
    "colonnes": [
     "Mode",
@@ -364,12 +364,12 @@
     ],
     [
      "VI",
-     "تَنَاوَلَ",
-     "يَتَنَاوَلُ",
-     "تَنَاوُلٌ",
-     "مُتَنَاوِلٌ",
-     "مُتَنَاوَلٌ",
-     "prendre (un repas)"
+     "تَعَاوَنَ",
+     "يَتَعَاوَنُ ✎",
+     "تَعَاوُنٌ",
+     "مُتَعَاوِنٌ ✎",
+     "—",
+     "s'entraider (l'un l'autre)"
     ],
     [
      "VII",
@@ -412,7 +412,7 @@
   {
    "id": "nombres",
    "titre": "Les nombres de 1 à 10",
-   "note": "De 3 à 10, le nombre prend le genre inverse du nom compté : ثَلَاثَةُ كُتُبٍ (trois livres), ثَلَاثُ سَاعَاتٍ (trois montres).",
+   "note": "De 3 à 10, le nombre prend le genre inverse du nom compté : ثَلَاثَةُ كُتُبٍ (trois livres), ثَلَاثُ سَاعَاتٍ (trois heures).",
    "colonnes": [
     "",
     "Avec un nom masculin",

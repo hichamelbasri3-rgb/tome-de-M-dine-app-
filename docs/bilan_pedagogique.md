@@ -221,7 +221,7 @@ Tout ce qui suit est fait :
   - Les familles de mots par racine et les feuilles d'écriture en PDF sont en place.
 - **Plus tard, fait dès maintenant** :
   - la lecture chronométrée (`rapide`) ;
-  - le module F « Vers le B2 », prévu dans `docs/programme_54_semaines.md` avec 108 mots courants hors livres (`app/content/fr/hors_livre.json`) ;
+  - le module F « Vers le B2 », prévu dans `docs/programme_54_semaines.md` avec 97 mots courants hors livres (`app/content/fr/hors_livre.json`) ;
   - la liste de lectures pour le C1 (`docs/lectures_conseillees.md`).
 - **Reste à faire** :
   - construire les 30 séances du module F, une fois les Tomes 1 à 4 construits ;

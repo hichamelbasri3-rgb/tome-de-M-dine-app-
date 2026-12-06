@@ -22,7 +22,7 @@
 - Les PDF sources ne vont jamais dans un dépôt public.
 
 ## Décisions déjà prises
-- Voyelles brèves toujours affichées : **harakat complets sur chaque lettre** (fatha devant l'alif de prolongation comprise ; seules les lettres de prolongation et le lam solaire de l'article en sont dispensés). Le contrôle `scripts/build_contenu.py` refuse tout mot incomplet. La forme imprimée du relevé est gardée dans le champ `releve` ; une fatha ajoutée devant un alif ne reçoit pas la marque ✎.
+- Voyelles brèves toujours **écrites dans les fichiers**, avec **harakat complets sur chaque lettre** (à l'affichage, elles sont retirées peu à peu à partir du Tome 2 : voir « Décisions du 6 décembre 2026 ») (fatha devant l'alif de prolongation comprise ; seules les lettres de prolongation et le lam solaire de l'article en sont dispensés). Le contrôle `scripts/build_contenu.py` refuse tout mot incomplet. La forme imprimée du relevé est gardée dans le champ `releve` ; une fatha ajoutée devant un alif ne reçoit pas la marque ✎.
 - Police arabe : **Noto Naskh Arabic**, intégrée à l'application (`app/fonts/`, licence SIL OFL), pour tout texte arabe.
 - Translittération réglable.
 - Voix de synthèse (celle de l'appareil).
@@ -158,7 +158,7 @@
 
 ## Décisions du 6 décembre 2026 (bilan des trois professeurs, `docs/bilan_pedagogique.md`)
 L'utilisateur a approuvé toutes les suggestions et demandé la correction des erreurs. Trois décisions :
-1. **Viser le B2.** Ajout du module F « Vers le B2 » : 30 séances (12 de grammaire, 10 de lecture, 8 d'expression), décrit dans `docs/programme_54_semaines.md`. Il s'appuie sur `app/content/fr/hors_livre.json` (108 mots courants absents des quatre tomes, champs `ar`, `fr`, `cat`, `theme`, voyelles complètes). Pour aller au C1 : `docs/lectures_conseillees.md`, à lire hors de l'appli.
+1. **Viser le B2.** Ajout du module F « Vers le B2 » : 30 séances (12 de grammaire, 10 de lecture, 8 d'expression), en prolongement après l'examen final du Tome 4 (le certificat du château E reste celui des quatre tomes ; F finit par un bilan), décrit dans `docs/programme_54_semaines.md`. Il s'appuie sur `app/content/fr/hors_livre.json` (97 mots courants absents des quatre tomes, vérifié par le contrôle, champs `ar`, `fr`, `cat`, `theme`, voyelles complètes). Pour aller au C1 : `docs/lectures_conseillees.md`, à lire hors de l'appli.
 2. **Voyelles retirées peu à peu, à l'affichage seulement.** Les fichiers restent entièrement voyellés. `L.PALIERS` = A 0, B 0, C 1, D 2, E 3, F 3 :
    - palier 1 : sans soukoun, et sans la voyelle placée devant une lettre de prolongation ;
    - palier 2 : seules les marques de la dernière lettre ;

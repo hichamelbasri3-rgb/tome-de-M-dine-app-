@@ -152,10 +152,16 @@ function parler(texte, bouton = null) {
 // Écouter partout : tout texte arabe affiché se lit en le touchant (sauf dans les boutons, les champs
 // et les réponses à trouver, et sauf une phrase à trou). Marqué à chaque changement de l'écran.
 function rendreEcoutable() {
+  // mot à toucher (sens) ou sans voyelles (les faire revenir) : utilisable au clavier, avec ou sans voix arabe
+  for (const el of vue.querySelectorAll('.mot-lu:not([tabindex]), .sans-voyelles:not([tabindex])')) {
+    if (el.closest('button, a, label, select, .reponse, .tuiles')) continue;
+    el.tabIndex = 0; el.setAttribute('role', 'button');
+  }
   if (!voixArabe) return;
   for (const el of vue.querySelectorAll('.ar:not(.ecoutable)')) {
     if (el.closest('button, a, label, select, .reponse, .tuiles') || /[_…]/.test(el.textContent)) continue;
-    el.classList.add('ecoutable'); el.tabIndex = 0; el.setAttribute('role', 'button'); el.title = 'Toucher pour écouter';
+    el.classList.add('ecoutable'); el.tabIndex = 0; el.setAttribute('role', 'button');
+    el.title = el.classList.contains('sans-voyelles') ? 'Toucher pour voir les voyelles et écouter' : 'Toucher pour écouter';
   }
 }
 new MutationObserver(rendreEcoutable).observe(vue, { childList: true, subtree: true });
@@ -166,7 +172,8 @@ vue.addEventListener('click', (e) => {
   const el = e.target.closest?.('.ecoutable'); if (el) parler((el.dataset.complet || el.textContent).trim(), el);
 });
 vue.addEventListener('keydown', (e) => {
-  if ((e.key === 'Enter' || e.key === ' ') && e.target.classList?.contains('ecoutable')) { e.preventDefault(); if (e.target.classList.contains('mot-lu')) montrerSens(e.target); parler((e.target.dataset.complet || e.target.textContent).trim(), e.target); }
+  // Entrée ou Espace = toucher (sens, voyelles, voix : même chemin que le doigt)
+  if ((e.key === 'Enter' || e.key === ' ') && e.target.matches?.('.ecoutable, .mot-lu, .sans-voyelles')) { e.preventDefault(); e.target.click(); }
 });
 const lireAuto = (texte) => { if (R().lectureAuto) setTimeout(() => parler(texte), 250); };
 const boutonSon = (texte, rond = false) => h('button', { class: rond ? 'son rond' : 'son', type: 'button', 'aria-label': 'Écouter', title: 'Écouter', onclick: (e) => parler(texte, e.currentTarget) }, icone('son'));
@@ -273,7 +280,7 @@ async function feuilleEcriture(formes, nom) {
   ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, W, H);
   ctx.fillStyle = '#102d32'; ctx.font = '700 44px Manrope, sans-serif'; ctx.textAlign = 'left'; ctx.fillText(`Écrire la lettre ${nom}`, 90, 120);
   ctx.font = '400 26px Inter, sans-serif'; ctx.fillStyle = '#555';
-  ctx.fillText('Repassez sur les lettres en pointillés, de droite à gauche, puis écrivez-les seul sur la dernière ligne.', 90, 170);
+  ctx.fillText('Repassez sur les lettres en pointillés, de droite à gauche, puis écrivez-les seul sur la ligne vide en dessous.', 90, 170);
   const ligneH = 370;
   formes.forEach((f, i) => {
     const y = 330 + i * ligneH;
@@ -391,15 +398,17 @@ function introduireNouveaux() {
 const phrasesDe = (motAr) => phrases.filter((p) => p.mots.includes(motAr));
 const LETTRES_PIEGES = 'ابتثجحخدذرزسشصضطظعغفقكلمنهوي';
 // Lettres à toucher (cartes « français → arabe », exercice « écrire ») : lettres du mot mêlées à 3 lettres pièges.
+// Lettres du mot sans voyelles, hamza gardée (أَيْنَ → أ ي ن) : on apprend la bonne orthographe.
+const lettresDe = (t) => [...t.replace(/[\u064B-\u065F\u0670\u0640؟،.!?\s]/g, '')];
 function clavierLettres(motAr) {
-  const lettres = [...L.squelette(motAr)];
+  const lettres = lettresDe(motAr);
   const pieges = melanger([...LETTRES_PIEGES].filter((x) => !lettres.includes(x))).slice(0, 3);
   const reponse = h('div', { class: 'reponse', role: 'group', 'aria-label': 'Votre réponse' });
   const tuiles = h('div', { class: 'tuiles' }, melanger([...lettres, ...pieges]).map((x) => {
     const t = h('button', { type: 'button', class: 'ar', lang: 'ar', onclick: () => { t.disabled = true; reponse.append(h('button', { type: 'button', class: 'ar', lang: 'ar', onclick: (e) => { e.target.remove(); t.disabled = false; } }, x)); } }, x);
     return t;
   }));
-  return { reponse, tuiles, juste: () => [...reponse.children].map((b) => b.textContent).join('') === L.squelette(motAr),
+  return { reponse, tuiles, juste: () => [...reponse.children].map((b) => b.textContent).join('') === lettres.join(''),
     bloquer: () => [...tuiles.children, ...reponse.children].forEach((b) => { b.disabled = true; }) };
 }
 // Mots de sens proche (« enseignant » / « professeur ») : la carte français → arabe donne la première lettre.
@@ -429,7 +438,7 @@ function revision(liste, fin, { libre = false, entete = (i, n) => barreHaut(i / 
     const question = {
       regle: () => h('div', { class: 'fr question-fr' }, ...mixte(rg.q)),
       'ar-fr': () => h('div', {}, h('div', {}, ar(m.ar, 'geant')), boutonSon(m.ar, true)),
-      'fr-ar': () => h('div', {}, h('div', { class: 'fr question-fr' }, m.fr), ambigu(m) ? h('p', { class: 'doux petit' }, 'Indice : le mot commence par ', ar(L.squelette(m.ar)[0], 'petit')) : null),
+      'fr-ar': () => h('div', {}, h('div', { class: 'fr question-fr' }, m.fr), ambigu(m) ? h('p', { class: 'doux petit' }, 'Indice : le mot commence par ', ar(lettresDe(m.ar)[0], 'petit')) : null),
       pluriel: () => h('div', {}, h('div', {}, ar(m.ar, 'geant')), h('p', { class: 'doux' }, m.fr)),
       masdar: () => h('div', {}, h('div', {}, ar(m.ar, 'geant')), h('p', { class: 'doux' }, m.fr)),
       'fr-ar-oral': () => h('div', { class: 'fr question-fr' }, m.fr),
@@ -534,7 +543,7 @@ function exRelier(item, fini, zone) {
   zone.append(h('div', { class: 'colonnes' }, h('div', { class: 'pile' }, gauche), h('div', { class: 'pile' }, droite)));
   function clicG(i) {
     choisiG = i;
-    gauche.forEach((b) => b.classList.toggle('choisi', b.idx === i));
+    gauche.forEach((b) => { b.classList.toggle('choisi', b.idx === i); b.setAttribute('aria-pressed', b.idx === i); });
   }
   function clicD(i, bouton) {
     if (choisiG === null) return;
@@ -588,8 +597,8 @@ function exLibre(item, fini, zone) {
     }
     const r = L.comparerLettres(item.modele, champ.value);
     const souligne = h('span', { class: 'ar grand', lang: 'ar', dir: 'rtl' }, r.morceaux.map((x) => (x.ok ? x.t : h('span', { class: 'lettre-fausse' }, x.t))));
-    const detail = r.juste ? 'Toutes les lettres y sont.' : [r.manquantes && `${pluriel(r.manquantes, 'lettre')} manquante${r.manquantes > 1 ? 's' : ''} ou fausse${r.manquantes > 1 ? 's' : ''} (soulignée${r.manquantes > 1 ? 's' : ''})`, r.enTrop && `${pluriel(r.enTrop, 'lettre')} en trop`].filter(Boolean).join(' ; ') + '.';
-    zone.append(h('div', { class: `retour ${r.juste ? 'juste' : 'faux'}`, role: 'status' }, icone(r.juste ? 'coche' : 'refaire', 'icone marque-retour'), h('strong', {}, r.juste ? 'Juste' : 'Pas tout à fait'), h('div', { class: 'corrige' }, detail)),
+    const detail = r.juste ? (r.taMarbuta ? 'Toutes les lettres y sont, mais attention : ة (tā’ marbūṭa) et ه ne s’écrivent pas pareil.' : 'Toutes les lettres y sont.') : [r.manquantes && `${pluriel(r.manquantes, 'lettre')} manquante${r.manquantes > 1 ? 's' : ''} ou fausse${r.manquantes > 1 ? 's' : ''} (soulignée${r.manquantes > 1 ? 's' : ''})`, r.enTrop && `${pluriel(r.enTrop, 'lettre')} en trop`].filter(Boolean).join(' ; ') + '.';
+    zone.append(h('div', { class: `retour ${r.juste ? 'juste' : 'faux'}`, role: 'status' }, icone(r.juste ? 'coche' : 'refaire', 'icone marque-retour'), h('strong', {}, r.juste ? (r.taMarbuta ? 'Presque juste' : 'Juste') : 'Pas tout à fait'), h('div', { class: 'corrige' }, detail)),
       modeleBloc(item.modele, 'Corrigé modèle', souligne),
       r.juste ? h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => fini(true) }, 'Continuer'))
         : h('div', { class: 'actions' }, h('button', { onclick: () => fini(true) }, 'Ma réponse est juste aussi'), h('button', { class: 'principal', onclick: () => fini(false) }, 'Continuer')));
@@ -626,7 +635,7 @@ const estArabe = (c) => /[ء-ي]/.test(c) && !/[A-Za-zÀ-ÿ]/.test(c);
 function exTri(item, fini, zone) {
   let choisi = null, erreurs = 0, restant = item.elements.length;
   const els = melanger(item.elements.map(([t, c]) => ({ t, c }))).map((x) => {
-    const b = h('button', { type: 'button', class: estArabe(x.t) ? 'ar' : '', lang: estArabe(x.t) ? 'ar' : null, onclick: () => { choisi = x; els.forEach((y) => y.classList.toggle('choisi', y === b)); } }, x.t);
+    const b = h('button', { type: 'button', class: estArabe(x.t) ? 'ar' : '', lang: estArabe(x.t) ? 'ar' : null, 'aria-pressed': 'false', onclick: () => { choisi = x; els.forEach((y) => { y.classList.toggle('choisi', y === b); y.setAttribute('aria-pressed', y === b); }); } }, x.t);
     b.x = x; return b;
   });
   const cols = item.colonnes.map((t, k) => {
@@ -646,21 +655,29 @@ function exTri(item, fini, zone) {
 function enregistreur() {
   if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) return h('p', { class: 'aide' }, 'Cet appareil ne permet pas de s’enregistrer ici : dites-le à voix haute, puis écoutez le modèle.');
   const audio = h('audio', { controls: true, hidden: true }), msg = h('p', { class: 'aide', role: 'status' });
-  let rec = null;
+  let rec = null, attente = false;
   const bouton = h('button', { type: 'button', class: 'son-grand', onclick: async () => {
     if (rec) return rec.stop();
+    if (attente) return; // demande d'autorisation en cours : un seul micro
+    attente = true;
     let flux;
-    try { flux = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch { msg.textContent = 'Micro refusé : autorisez-le pour cette application dans les réglages du téléphone, ou dites-le simplement à voix haute.'; return; }
+    try { flux = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch { msg.textContent = 'Micro refusé : autorisez-le pour cette application dans les réglages du téléphone, ou dites-le simplement à voix haute.'; return; } finally { attente = false; }
+    if (!bouton.isConnected) return flux.getTracks().forEach((t) => t.stop()); // écran quitté pendant la demande
     const morceaux = [];
     rec = new MediaRecorder(flux);
     rec.ondataavailable = (e) => morceaux.push(e.data);
     rec.onstop = () => {
       flux.getTracks().forEach((t) => t.stop());
+      const type = rec.mimeType || 'audio/mp4';
+      rec = null; arreterMicro = null;
+      if (!bouton.isConnected) return;
       if (audio.src) URL.revokeObjectURL(audio.src);
-      audio.src = URL.createObjectURL(new Blob(morceaux, { type: rec.mimeType || 'audio/mp4' })); audio.hidden = false;
-      rec = null; arreterMicro = null; bouton.classList.remove('enregistre'); bouton.replaceChildren(icone('micro'), 'Recommencer');
+      audio.src = URL.createObjectURL(new Blob(morceaux, { type })); audio.hidden = false;
+      arreterMicro = () => URL.revokeObjectURL(audio.src); // libéré en quittant l'écran
+      bouton.classList.remove('enregistre'); bouton.replaceChildren(icone('micro'), 'Recommencer');
       msg.textContent = 'Réécoutez-vous, puis comparez avec la voix du téléphone.';
     };
+    if (audio.src) URL.revokeObjectURL(audio.src);
     rec.start(); arreterMicro = () => rec?.state === 'recording' && rec.stop();
     bouton.classList.add('enregistre'); bouton.replaceChildren(icone('stop'), 'Arrêter'); msg.textContent = 'Enregistrement en cours…';
   } }, icone('micro'), 'M’enregistrer');
@@ -1309,7 +1326,7 @@ function ecranLexique() {
 }
 // Famille de mots : les mots des séances qui partagent une racine
 function ecranFamille(param) {
-  const racine = decodeURIComponent(param || '');
+  let racine = ''; try { racine = decodeURIComponent(param || ''); } catch { /* adresse mal formée : famille vide */ }
   const liste = [...mots.values()].filter((m) => m.racine === racine);
   afficher(h('a', { href: '#/lexique', class: 'lien-retour' }, icone('retour'), 'Lexique'), h('div', { class: 'surtitre' }, 'Famille de mots'),
     h('h1', {}, 'Racine ', ar(racine, 'titre-ar')),

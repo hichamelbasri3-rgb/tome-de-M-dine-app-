@@ -3,7 +3,7 @@
 D'après le document Claude « Programme annuel d'arabe — 54 semaines » (PDF de 12 pages, fourni le 2 décembre 2026, non versionné).
 Elle sert de référence pour ordonner les séances de l'application.
 
-> **Réorganisé le 6 décembre 2026.** L'application n'enseigne que l'arabe (décision du 5 décembre 2026). Les cours de religion du document d'origine (fiqh, hadith, prophètes, tawhid : 115 séances) sont retirés. Le programme compte **270 séances de 30 min**, toutes de langue. Il remplace l'ancien plan de 395 séances.
+> **Réorganisé le 6 décembre 2026.** L'application n'enseigne que l'arabe (décision du 5 décembre 2026). Les cours de religion du document d'origine (fiqh, hadith, prophètes, tawhid : 115 séances) sont retirés. Le programme comptait alors **270 séances de 30 min**, toutes de langue ; il remplaçait l'ancien plan de 395 séances.
 >
 > **Ajout du 6 décembre 2026 (bilan des professeurs, décision 1 : viser le B2).** Un module F « Vers le B2 » de 30 séances suit le Tome 4 : le parcours compte désormais **300 séances**. Voir la section « Phase F » plus bas.
 
@@ -183,12 +183,12 @@ Le tome 4 compte 17 leçons, 2 annexes et des exercices généraux. Cette répar
 
 ### Phase F : vers le B2 (semaines 55 à 60, séances 271 à 300)
 
-Ajoutée le 6 décembre 2026 (bilan des trois professeurs). Les quatre tomes mènent à un bon B1. Pour viser le B2, le module F ajoute trois choses :
+Ajoutée le 6 décembre 2026 (bilan des trois professeurs). C'est un **prolongement** : il vient après l'examen final du Tome 4 (semaine 54), et le certificat du château E reste celui des quatre tomes. La dernière séance d'expression sert de bilan du module. Les quatre tomes mènent à un bon B1. Pour viser le B2, le module F ajoute trois choses :
 - les points de grammaire que les tomes laissent de côté ;
 - des textes longs, **sans voyelles** (palier 3) ;
 - l'expression argumentée.
 
-Les textes sont originaux. Ils emploient, en plus des mots des livres, les **mots courants hors livres** de `app/content/fr/hors_livre.json` (108 mots : société, médias, travail, technologie, santé, environnement, mots de liaison, opinion). Chacun est marqué « hors livre » dans l'application. Aucun cours de religion.
+Les textes sont originaux. Ils emploient, en plus des mots des livres, les **mots courants hors livres** de `app/content/fr/hors_livre.json` (97 mots : société, médias, travail, technologie, santé, environnement, vie quotidienne, idées, mots de liaison, opinion ; le contrôle refuse un mot déjà présent dans les tomes). Chacun est marqué « hors livre » dans l'application. Aucun cours de religion.
 
 **Grammaire complémentaire (12 séances)**
 1. Le verbe hamzé (أَخَذَ، سَأَلَ، قَرَأَ) : conjugaison et écriture de la hamza.

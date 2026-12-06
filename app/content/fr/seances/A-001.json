@@ -16,7 +16,7 @@
     },
     {
       "t": "texte",
-      "fr": "L'alphabet compte 28 lettres, plus la hamza (ء), presque toutes des consonnes. Les voyelles brèves sont de petits signes posés au-dessus ou au-dessous des lettres. Dans cette application, elles sont toujours écrites."
+      "fr": "L'alphabet compte 28 lettres, plus la hamza (ء), presque toutes des consonnes. Les voyelles brèves sont de petits signes posés au-dessus ou au-dessous des lettres. Dans cette application, elles sont écrites en entier jusqu'à la fin du Tome 1, puis retirées peu à peu ; toucher un mot les fait toujours réapparaître."
     },
     {
       "t": "titre",
@@ -259,11 +259,12 @@
       "forme": "qcm",
       "consigne": "Dans cette application, les voyelles brèves sont…",
       "choix": [
-        "toujours écrites",
-        "jamais écrites"
+        "écrites en entier au début, puis retirées peu à peu",
+        "jamais écrites",
+        "écrites seulement sur les mots difficiles"
       ],
       "rep": 0,
-      "corrige": "Toujours écrites, pour apprendre la bonne prononciation."
+      "corrige": "Écrites en entier jusqu'à la fin du Tome 1, pour apprendre la bonne prononciation, puis retirées peu à peu. Toucher un mot les fait réapparaître."
     },
     {
       "forme": "ecrire",
