@@ -1003,7 +1003,7 @@ async function lancerSeance(id) {
   };
   // 5. Retenir : redire de mémoire, puis comparer avec l'essentiel
   const retenir = () => {
-    noter('retenir');
+    noter(s.retenir ? 'retenir' : 'verifier'); // sans « Retenir », cet écran est le seuil du quiz
     if (!s.retenir) {
       return afficher(etapeHaut('Vérifier'), h('div', { class: 'carte-pause' }, h('div', { class: 'pause-icone' }, icone('coche')),
         h('h1', {}, 'Exercices terminés'), h('p', {}, 'Reste le quiz. Il valide la séance à partir de 80 % de bonnes réponses.')),
@@ -1079,12 +1079,13 @@ async function lancerSeance(id) {
   };
   document.body.dataset.theme = s.type; // grammaire : style « fiche de cours » ; lecture et expression : vert
   const REPRISE = { objectif: ['Objectif', objectif], comprendre: ['Comprendre', comprendre], entrainer: ["S'entraîner", entrainer], retenir: ['Retenir', retenir], verifier: ['Vérifier (le quiz)', verifier] };
-  const reprise = etat.enCours?.id === s.id ? REPRISE[etat.enCours.etape] : null;
+  const ec = etat.enCours; // vérifié : une sauvegarde importée peut être abîmée
+  const reprise = ec?.id === s.id && Object.hasOwn(REPRISE, ec.etape) && /^\d{4}-\d\d-\d\d$/.test(ec.date) ? REPRISE[ec.etape] : null;
   if (!reprise) return rappel();
   afficher(barreHaut(0), titreSeance(),
     h('div', { class: 'bloc' }, h('p', {}, `Vous avez commencé cette séance ${etat.enCours.date === L.aujourdhui() ? "aujourd'hui" : `le ${fmtJour(etat.enCours.date)}`}, et vous en étiez à l'étape « ${reprise[0]} ».`)),
     h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: reprise[1] }, ...avecIcone(`Reprendre à l'étape « ${reprise[0]} »`, 'fleche')),
-      h('button', { class: 'large', onclick: rappel }, 'Recommencer depuis le début')));
+      h('button', { class: 'large', onclick: () => { delete etat.enCours; sauver(); rappel(); } }, 'Recommencer depuis le début')));
 }
 
 // iPhone, dans Safari (pas encore sur l'écran d'accueil) : conseil discret, que l'on peut fermer.
@@ -1202,9 +1203,9 @@ function ecranAccueil() {
         h('a', { class: 'bouton principal large', href: '#/cartes' }, ...avecIcone('Réviser mes cartes', 'fleche'))));
   afficher(
     h('div', { class: 'salut' }, h('div', { class: 'surtitre' }, fmtJour(L.aujourdhui())), h('h1', {}, 'Bonjour, ', h('em', {}, etat.profil.pseudo), '.')),
+    hero, // d'abord la séance à faire ; le message de retour vient dessous
     absence >= R().absenceJours ? h('div', { class: 'bandeau retour-absence', role: 'status' }, h('strong', {}, 'Bon retour. '),
       `Votre dernière séance remonte à ${absence} jours. Rien n’est perdu : commencez par vos cartes, puis reprenez le parcours là où il vous attend.`) : null,
-    hero,
     h('div', { class: 'indicateurs' },
       h('a', { href: '#/semaine', class: 'indicateur', title: "jours d'étude d'affilée (jours choisis)" }, h('strong', {}, String(serie)), h('span', {}, serie > 1 ? 'jours de suite' : 'jour de suite')),
       h('a', { href: '#/cartes', class: 'indicateur', title: 'cartes à revoir aujourd’hui' }, h('strong', {}, String(dues)), h('span', {}, dues > 1 ? 'cartes à revoir' : 'carte à revoir')),

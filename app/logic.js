@@ -193,7 +193,8 @@ function article(m) {
 export function translitterer(texte) {
   // Après un mot prononcé sans pause, le a de l'article tombe (liaison) : hali d-darsu, mina l-hindi, raḥmatu llāhi.
   return texte.split(/\s+/).filter(Boolean).map((m, i, mots) => {
-    const lie = i > 0 && !/[؟،.!:?,]$/.test(mots[i - 1]);
+    const lie = i > 0 && /[\u0621-\u0652\u0670]$/.test(mots[i - 1]); // mot arabe juste avant (pas une ponctuation ni une flèche)
+    if (!/[\u0621-\u064A]/.test(m)) return m.replace(/؟/g, '?').replace(/،/g, ','); // flèche, tiret, ponctuation seule : gardés
     const nom = ALLAH.exec(m), li = LILLAH.exec(m);
     if (nom) return (nom[1] ? CONSONNES[nom[1]] + VOYELLES[nom[2]] + 'llāh' : lie ? 'llāh' : 'allāh') + finDe(nom[3]);
     if (li) return 'lillāh' + finDe(li[1]);

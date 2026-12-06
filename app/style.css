@@ -712,13 +712,11 @@ details.traduction > summary, details.glossaire > summary { cursor: pointer; col
 .album-regle { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; }
 .album-regle li { padding-left: 14px; position: relative; }
 .album-regle li::before { content: ''; position: absolute; left: 0; top: .65em; width: 6px; height: 6px; border-radius: 50%; background: var(--or, #c5a36a); }
-/* Écrans peu hauts (iPhone SE, iPhone 15 avec la barre de Safari) : le bouton « Commencer la séance » reste visible au premier écran. */
-@media (max-height: 700px) {
+/* Écrans peu hauts (téléphones avec la barre du navigateur, ordinateurs portables) : le château suit la hauteur de l'écran,
+   pour que « Commencer la séance » reste visible au premier écran, au-dessus de la barre du bas. */
+.hero .chateau { max-height: 34vh; max-height: 34svh; }
+@media (max-height: 800px) {
   .salut h1 { font-size: 34px; margin-bottom: 12px; }
-  .hero .chateau { aspect-ratio: 16 / 10; }
   .hero-carte h2 { font-size: 24px; }
 }
-@media (max-height: 600px) {
-  .hero .chateau { aspect-ratio: 2 / 1; }
-  .hero-carte h2 { font-size: 21px; }
-}
+@media (max-height: 600px) { .hero .chateau { max-height: 22vh; max-height: 22svh; } .hero-carte h2 { font-size: 21px; } }

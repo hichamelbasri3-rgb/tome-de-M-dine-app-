@@ -212,7 +212,7 @@ def main():
             continue
         if revision:
             src = s["source"]
-            if s["module"] != "R" or not src.get("modules") or set(src) - {"modules", "types", "lecons", "test"} or any(s[k] for k in ("mots", "contenu", "exercices", "quiz")):
+            if s["module"] != "R" or not src.get("modules") or set(src) - {"modules", "types", "lecons", "test"} or any(k in src and not src[k] for k in ("types", "lecons")) or any(s[k] for k in ("mots", "contenu", "exercices", "quiz")):
                 problemes.append("%s : séance de révision invalide (module R, source {modules, types?, lecons?, test?}, sans contenu propre)" % sid)
             if verset(s["titre_fr"]):
                 problemes.append("%s : référence de verset interdite : %s" % (sid, s["titre_fr"]))

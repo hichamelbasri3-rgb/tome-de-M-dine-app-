@@ -11,7 +11,7 @@ test('translittération des mots de la leçon pilote', () => {
     'سَرِيرٌ': 'sarīrun', 'مِنْدِيلٌ': 'mindīlun', 'دِيكٌ': 'dīkun', 'مَا هَٰذَا؟': 'mā hādhā?',
     'لَا، هَٰذَا جَمَلٌ.': 'lā, hādhā jamalun.', 'مَدِينَةٌ': 'madīnatun', 'كِتابًا': 'kitāban',
     'كِتَابٌ': 'kitābun', 'بَابٌ': 'bābun', 'اثْنَانِ': 'ithnāni', 'الشَّمْسُ': 'ash-shamsu', 'الدَّرْسُ': 'ad-darsu', 'الْقَمَرُ': 'al-qamaru', 'السَّلَامُ': 'as-salāmu', 'اسْمٌ': 'ismun', 'أَنَا': 'anā', 'مِفْتَاحٌ': 'miftāḥun', 'حِصَانٌ': 'ḥiṣānun',
-    'وَالْكُرْسِيُّ': 'wa-l-kursiyyu', 'وَاللَّبَنُ': 'wa-l-labanu', 'وَالشَّمْسُ': 'wa-sh-shamsu', 'بِالْقَلَمِ': 'bi-l-qalami', 'هَلِ الدَّرْسُ': 'hali d-darsu', 'مِنَ الْهِنْدِ': 'mina l-hindi', 'وَرَحْمَةُ اللَّهِ': 'waraḥmatu llāhi', 'نَعَمْ، الْبَيْتُ': 'naʿam, al-baytu',
+    'وَالْكُرْسِيُّ': 'wa-l-kursiyyu', 'وَاللَّبَنُ': 'wa-l-labanu', 'وَالشَّمْسُ': 'wa-sh-shamsu', 'بِالْقَلَمِ': 'bi-l-qalami', 'هَلِ الدَّرْسُ': 'hali d-darsu', 'مِنَ الْهِنْدِ': 'mina l-hindi', 'وَرَحْمَةُ اللَّهِ': 'waraḥmatu llāhi', 'نَعَمْ، الْبَيْتُ': 'naʿam, al-baytu', 'قَلَمٌ ← الْقَلَمُ': 'qalamun ← al-qalamu',
   };
   for (const [ar, attendu] of Object.entries(cas)) assert.equal(L.translitterer(ar), attendu, ar);
 });
