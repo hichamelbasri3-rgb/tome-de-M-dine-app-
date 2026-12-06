@@ -1,6 +1,6 @@
 # active-memory handoff: MADINA — Mon arabe de Médine
 
-**Handoff #1** · 2026-12-06 · Lineage: #1 (2026-12-06): relevé des 4 Tomes de Médine terminé, application web MADINA construite (séances A-001 à B-006, R-001 à R-005), Album illustré (3 fiches d'essai), test de 100 débutants simulés en cours.
+**Handoff #1** · 2026-12-06 · Lineage: #1 (2026-12-06): relevé des 4 Tomes de Médine terminé, application web MADINA construite (séances A-001 à B-006, R-001 à R-005), Album illustré (3 fiches d'essai), essai par 100 débutants simulés (compte rendu), corrections 1 à 4 du compte rendu et du contrôle, publiées (commit `fe4308e`).
 
 ## 0. Instructions for Claude (read first)
 
@@ -72,6 +72,7 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 | 6 | Translittération fausse de وَ devant l'article (« wālkursiyyu ») | « wa-l-kursiyyu », « wa-l-labanu », « wa-sh-shamsu » (corrigé) |
 | 7 | Cours de religion prévus dans le programme | Retirés : langue seule (5 décembre 2026) |
 | 8 | Références de versets prévues dans l'appli | Aucune référence de verset dans l'application |
+| 9 | Passage de relais livré seulement comme fichier dans le dossier | « Envoie-moi le handoff en document téléchargeable » : l'envoyer comme pièce jointe téléchargeable |
 
 ## 6. Decisions
 | Decision | Why |
@@ -90,6 +91,9 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 | Rappels par l'agenda du téléphone (.ics ou Google Agenda) | un iPhone n'envoie pas de notification à heure fixe sans serveur |
 | Certificat par château (A à E), PDF A4, mention « sans valeur de diplôme » | lot 1 |
 | Ordre d'affichage : arabe, puis translittération, puis traduction (inversable) | paramètres validés le 2 décembre 2026 |
+| Corrections 1 à 4 du compte rendu des 100 débutants : révision vide sautée, 8 erreurs de contenu et translittération, affichage, reprise d'une séance commencée | « Oui fais les corrections » (6 décembre 2026) |
+| Une séance quittée se reprend au début de l'étape atteinte (`etat.enCours`) ; « Reprendre à l'étape … » ou « Recommencer depuis le début » | correction n° 4 approuvée |
+| Rappel de sauvegarde au plus un jour par semaine (`etat.rappelExport`) | correction n° 3 approuvée |
 
 ## 7. Changed / rejected
 - Programme de 395 séances avec religion → 270 (langue seule) → 300 (avec le module F, 6 décembre 2026).
@@ -97,6 +101,9 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 - Nom « Mon arabe de Médine » seul → « MADINA » + sous-titre.
 - Fiche d'Album en bloc → ligne par ligne, groupes séparés.
 - Translittération toujours visible dans les séances d'écriture → cachée avant la réponse.
+- Séance quittée = tout perdu → reprise au début de l'étape atteinte.
+- Accueil qui propose toujours la première séance non faite → saute les révisions « vides » (sources pas encore construites).
+- Translittération « hali ad-darsu » → « hali d-darsu » (le a de l'article tombe après un mot).
 - ❌ Points, classements (choix : motivation sobre).
 - ❌ Cours de religion, même en option.
 - ❌ Références de versets dans l'application.
@@ -131,10 +138,16 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 - **Cartes** : plafond de 60 par jour, 10 mots nouveaux par jour, Rappel de 20 cartes au plus par tranche de 30 min.
 - **Rythme** : 60 semaines à 5 jours × 30 min (54 semaines sans le module F).
 - **Dernier état publié** :
-  - commit `ee5af44` (« Album : fiches ligne par ligne… »), sur les branches `ccr-0441fc62-gwkyx3` et `main` ;
-  - version du service worker `mam-2026-12-06-11` ;
-  - tests unitaires : 14/14 ;
-  - essais complets réussis sur ordinateur, iPhone SE et Pixel 7 (imités dans Chromium).
+  - commit `fe4308e` (« Corrections du contrôle : translittération… »), sur les branches `ccr-0441fc62-gwkyx3` et `main` ;
+  - version du service worker `mam-2026-12-06-13` ;
+  - tests unitaires : 14/14 ; contrôle `build_contenu.py` : « problemes: aucun » ;
+  - essais complets des 26 séances réussis sur ordinateur, iPhone SE et Pixel 7 (imités dans Chromium), reprise de séance comprise ;
+  - page d'essai : version `1796578906-b5b0`.
+- **Essai par 100 débutants simulés** (`docs/test_100_debutants.md`) :
+  - 100 personnes inventées, 21 appareils, du 7 décembre 2026 au 4 janvier 2027 (dates imitées) ;
+  - 763 séances ouvertes, 737 finies ;
+  - durées estimées : grammaire 33 min, lecture B-004 41 min, expression B-005 50 min, écriture 18 min (prévu : 30 min) ;
+  - 51 personnes sans voix arabe sur l'appareil : première plainte (avis simulé).
 - **Page d'essai** (artefact privé Claude « Mon arabe de Médine (essai) ») : https://claude.ai/artifact/Nq4RkwGKUMgqK3HTuJiuiQ
 
 ## 9. People, terms & names
@@ -170,14 +183,16 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 | Séances A-001 à B-006, R-001 à R-005 | construites, en attente de l'essai par l'utilisateur | `app/content/fr/seances/` | B-006 : comparer ses phrases courtes aux pages 11-17 du PDF |
 | Album (3 fiches d'essai) | en attente de l'avis de l'utilisateur sur la mise en page ligne par ligne | `app/dessins.js`, champ `album` | si validé : 18 autres fiches (A-001 à B-005, hors R et hors les 3 faites) |
 | B-007 | pas commencée | — | T1 L3, 2e partie : lettres solaires et lunaires, adjectifs ثَقِيلٌ, خَفِيفٌ, جَمِيلٌ, طَوِيلٌ, قَصِيرٌ, قَرِيبٌ, بَعِيدٌ |
-| Test de 100 grands débutants simulés | en cours (interrompu par une limite d'utilisation, repris) | rapport prévu : `docs/test_100_debutants.md` | panel de 100 profils prêt ; compte rendu : critiques, avantages, inconvénients, erreurs, remarques, demandes, difficultés ; constats mesurés et avis simulés séparés |
-| Lot 2 | à faire | — | reprendre une séance commencée ; semaines finies repliées ; item raté repris en fin d'étape ; jour qui change à 3 h ; quiz de 8 questions dont 2 de production ; police WOFF2 réduite |
+| Essai par 100 grands débutants simulés | fait | `docs/test_100_debutants.md` | corrections 1 à 4 faites et publiées ; restent : séances du module B trop longues (choix de l'utilisateur), alléger A-001 et A-003, petit alif de هَٰذَا dès B-001, taille du français réglable |
+| Reprise d'une séance commencée | fait | `app/app.js` (`etat.enCours`) | — |
+| Lot 2 | à faire | — | semaines finies repliées ; item raté repris en fin d'étape ; jour qui change à 3 h ; quiz de 8 questions dont 2 de production ; police WOFF2 réduite |
 | Logo | à venir | — | dessin d'attente : arc or et ع ivoire sur fond pétrole |
 
 ## 11. Next steps
-1. **Next action:** terminer le test des 100 débutants simulés et remettre le compte rendu `docs/test_100_debutants.md` à l'utilisateur, avec les corrections proposées (aucune correction sans son accord).
-2. Recueillir l'avis de l'utilisateur sur la mise en page ligne par ligne des fiches d'Album ; si elle convient, faire les 18 autres fiches sur ce modèle.
-3. Construire B-007 en suivant le guide :
+1. **Next action:** demander à l'utilisateur s'il faut **raccourcir** les séances trop longues du module B (B-001, B-004, B-005, B-006 ; recommandé, le programme garde 300 séances) ou les **couper en deux**, puis le faire.
+2. Lui demander s'il veut aussi alléger A-001 et A-003 (signes pas encore vus) et expliquer le petit alif de هَٰذَا dès B-001.
+3. Recueillir l'avis de l'utilisateur sur la mise en page ligne par ligne des fiches d'Album ; si elle convient, faire les 18 autres fiches sur ce modèle.
+4. Construire B-007 en suivant le guide :
    - leçon concise ;
    - questions pertinentes ;
    - au moins un `tri`, un `erreur` et un `ecrire` ;
@@ -185,14 +200,16 @@ You are continuing work from a previous chat. That chat is gone; this file is th
    - une fiche d'album.
 
 ## 12. Open questions ⚠️
+- Séances du module B trop longues (33 à 50 min estimées) : les raccourcir (recommandé) ou les couper en deux ?
+- Alléger A-001 et A-003, et expliquer le petit alif de هَٰذَا dès B-001 : oui ou non ?
 - La mise en page ligne par ligne des fiches d'Album convient-elle ? (oui → 18 fiches à faire / non → quoi changer)
 - Les phrases courtes de B-006 ressemblent-elles trop à celles du livre (pages 11-17 du PDF) ? Seul l'utilisateur peut comparer avec son PDF.
 
 ## 13. Re-attach checklist
 - [ ] `CLAUDE.md` du dépôt : toutes les règles détaillées du projet (formats de séance, contrôle, charte).
-- [ ] `docs/test_100_debutants.md`, une fois écrit : le compte rendu du test.
+- [ ] `docs/test_100_debutants.md` : le compte rendu de l'essai par 100 débutants (constats, bugs, recommandations).
 - [ ] Captures d'écran récentes du téléphone, s'il y a un point à corriger.
 - Note : ChatGPT n'a pas accès au dépôt ni aux outils de test ; les fichiers de séance (`app/content/fr/seances/*.json`) sont à joindre si on lui demande d'en écrire ou d'en corriger.
 
 ---
-<sub>Audit: 13/13 sections · 15 rules · 8 corrections · 30 data points · secrets removed: none found · generated by active-memory</sub>
+<sub>Audit: 13/13 sections · 15 rules · 9 corrections · 38 data points · secrets removed: none found · generated by active-memory</sub>
