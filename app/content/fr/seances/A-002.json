@@ -435,7 +435,42 @@
     "dessin": "marche",
     "ar": "بَابٌ\nسُوقٌ\nتِينٌ",
     "fr": "une porte\nun marché\ndes figues",
-    "regle": "ا après la fatha allonge le a : بَا = bā\nو après la damma allonge le u : بُو = bū\nي après la kasra allonge le i : بِي = bī"
+    "regle": "ا après la fatha allonge le a : بَا = bā\nو après la damma allonge le u : بُو = bū\nي après la kasra allonge le i : بِي = bī",
+    "questions": [
+      {
+        "forme": "qcm",
+        "consigne": "Question globale : quel point commun ont ces trois mots ?",
+        "choix": [
+          "un son long",
+          "un soukoun",
+          "aucune voyelle"
+        ],
+        "rep": 0,
+        "corrige": "Chacun a un son long : بَا dans بَابٌ, سُو dans سُوقٌ, تِي dans تِينٌ."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Détail : dans سُوقٌ, quelle lettre allonge le son u ?",
+        "choix": [
+          "و",
+          "ق",
+          "س"
+        ],
+        "rep": 0,
+        "corrige": "و après la damma allonge le u : سُو = sū."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Réutilisation : quel son long entend-on dans تِينٌ ?",
+        "choix": [
+          "ī",
+          "ā",
+          "ū"
+        ],
+        "rep": 0,
+        "corrige": "ي après la kasra allonge le i : تِي = tī."
+      }
+    ]
   },
   "glossaire": [
     {

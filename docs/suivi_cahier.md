@@ -136,7 +136,32 @@ Limites du lot 3 :
 - les textes ajoutés (objectifs, devinettes, règles) n'emploient que des mots déjà dans la séance ; le dessin d'album n'est pas concerné ;
 - dates simulées : l'horloge de la page est avancée ; le passage de minuit réel n'a pas été essayé.
 
+## Lot 4 · Interface, audio, accessibilité, hors ligne
+
+| Exigence | État | Fichiers | Preuve |
+|---|---|---|---|
+| T16 : sans voix arabe, micro refusé | **défaut trouvé et corrigé** | `app.js` (`window.speechSynthesis` au lieu de `'speechSynthesis' in window`) | Sans voix de synthèse, l'application restait sur « Chargement… » (erreur `getVoices`). Corrigé ; T16 réussi : « Écoute à vérifier », écoute hors score, micro refusé expliqué, la séance continue. |
+| T19 : hors ligne, caches, mise à jour interrompue | corrigé | `app.js` (pas de rechargement à la première installation), `sw.js` | Réussi : cache d'une autre application gardé, ouverture hors ligne, mise à jour avec un fichier manquant refusée. |
+| T20 : 320 à 768 px, clair et sombre, texte à 200 % | vérifié | — | Réussi : aucun débordement, aucun bouton sans nom, aucune zone de moins de 44 px. Lecteur d'écran : **non essayé**. |
+| Arrêt possible après Comprendre (rythme de 15 minutes) | fait | `app.js` → `comprendre` | Cas L4 réussi : « M’arrêter ici pour aujourd’hui », jour d'étude compté, reprise à « S’entraîner ». |
+| Anciennes adresses | vérifié | — | Cas L4routes : 16 adresses ouvrent leur écran, aucune erreur de page. |
+| Voix coupée en changeant d'écran | fait | `app.js` → `router` | — (pas de voix dans le navigateur d'essai : non vérifiable ici). |
+| Navigation en 5 onglets, premier lancement « essayer avant le profil », durées des étapes | **à arbitrer** | — | Non appliqués : contraires à des décisions validées (voir lot 0). |
+
+## Lot 5 · Extension aux séances existantes (sans nouvelle séance)
+
+| Exigence | État | Fichiers | Preuve |
+|---|---|---|---|
+| Bilan par séance | fait | `scripts/bilan_seances.py` → `docs/bilan_seances.md` | 26 séances : étapes, questions vérifiables, productions, écoutes, identifiants, compétences, questions fréquentes, Album. |
+| Toute question évaluée a un identifiant stable et une compétence | fait | `lot2_ids.py`, `build_contenu.py` | 100 % des questions évaluées (bilan par séance) ; contrôle bloquant. |
+| R-001 : séances disponibles, « consolidation » | fait | `app.js` → `syntheseRevision` | Texte vu dans le navigateur. |
+| R-003 : lecture et écriture à parts égales | fait | `app.js` → `composerRevision` (`equilibrer`) | Essai complet. |
+| R-004 : prise de parole guidée et écrit, annoncés hors score | fait | `app.js` → `composerRevision` ; `tests/e2e.js` | Essai complet. |
+| R-005 : diagnostic partiel | fait (lot 1) | — | T14. Banque indépendante pour la validation finale : à faire avec le reste du tome 1. |
+| 3 fiches d'Album : question globale, détail, réutilisation ; écoute complète puis par phrase ; traductions repliées | fait | `work/cahier/lot5_album.py`, `app.js` → `blocAlbum`, `build_contenu.py` | Cas L5album réussi (9 questions) ; le contrôle refuse une fiche sans ses 3 questions et un arabe incomplet (vérifié). |
+| A-003 à A-015, B-001 à B-004 : demandes de contenu du cahier | **à faire** | — | Réécriture pédagogique de 17 séances (contrastes de lettres, prononciation à relire par un arabophone). Non faite dans cette mission : elle relève d'une validation des pilotes par l'utilisateur. Détail dans `docs/bilan_seances.md`. |
+
 ## Note de reprise (en cas d'interruption)
-- Dernière étape réussie : lot 3 (pilotes, démonstration `node tests/recette.js L3`).
-- Reste : lot 4 (interface : T16, T19, T20), lot 5 (bilan par séance), lot 6 (recette complète, captures « après », rapport).
+- Dernière étape réussie : lot 5.
+- Reste : lot 6 (recette complète, captures « après », rapport).
 - Reprendre : `(cd app && python3 -m http.server 8765) &` puis `node --test app/*.test.mjs && python3 -I scripts/build_contenu.py && node tests/recette.js`.

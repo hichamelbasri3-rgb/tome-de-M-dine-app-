@@ -909,7 +909,42 @@
     "dessin": "piece",
     "ar": "السَّرِيرُ جَدِيدٌ\nوَالْكُرْسِيُّ صَغِيرٌ.\n\nالْمَكْتَبُ كَبِيرٌ.",
     "fr": "Le lit est neuf,\net la chaise est petite.\n\nLe bureau est grand.",
-    "regle": "الْمُبْتَدَأُ : ce dont on parle, défini (avec الْـ)\nالْخَبَرُ : ce qu'on en dit (ici un adjectif indéfini)\nPas de verbe « être »\nوَ (« et ») relie deux phrases"
+    "regle": "الْمُبْتَدَأُ : ce dont on parle, défini (avec الْـ)\nالْخَبَرُ : ce qu'on en dit (ici un adjectif indéfini)\nPas de verbe « être »\nوَ (« et ») relie deux phrases",
+    "questions": [
+      {
+        "forme": "qcm",
+        "consigne": "Question globale : combien d’objets le texte décrit-il ?",
+        "choix": [
+          "trois",
+          "deux",
+          "quatre"
+        ],
+        "rep": 0,
+        "corrige": "Trois : le lit, la chaise et le bureau."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Détail : que dit le texte de la chaise ?",
+        "choix": [
+          "elle est petite",
+          "elle est grande",
+          "elle est neuve"
+        ],
+        "rep": 0,
+        "corrige": "وَالْكُرْسِيُّ صَغِيرٌ. « et la chaise est petite »."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Réutilisation : comment dire « Le lit est grand. » ?",
+        "choix": [
+          "السَّرِيرُ كَبِيرٌ.",
+          "السَّرِيرُ الْكَبِيرُ",
+          "سَرِيرٌ كَبِيرٌ"
+        ],
+        "rep": 0,
+        "corrige": "Ce dont on parle, défini, puis l’information, indéfinie : السَّرِيرُ كَبِيرٌ. (السَّرِيرُ الْكَبِيرُ = « le grand lit », un groupe de mots.)"
+      }
+    ]
   },
   "competence": "B006.phrase.nominale",
   "competences": {

@@ -107,6 +107,11 @@ async function repondreAuHasard(p) {
   } else if (await p.locator('.tuiles').count()) {
     while (await p.locator('.tuiles button:not([disabled])').count()) await p.locator('.tuiles button:not([disabled])').first().click();
     await p.getByRole('button', { name: 'Vérifier' }).click();
+  } else if (await p.getByRole('button', { name: /J’ai fini|Voir la réponse modèle/ }).count()) { // prise de parole (révision R)
+    await p.getByRole('button', { name: /J’ai fini|Voir la réponse modèle/ }).first().click(); await p.getByRole('button', { name: 'Réussi' }).click(); return;
+  } else if (await p.getByRole('button', { name: 'Vérifier mon texte' }).count()) { // écrit guidé (révision R)
+    await p.locator('textarea').fill('أَنَا'); await p.getByRole('button', { name: 'Vérifier mon texte' }).click();
+    await p.getByRole('button', { name: 'À reprendre' }).click(); return;
   } else if (await p.locator('textarea').count()) {
     await p.getByRole('button', { name: 'Voir le corrigé' }).click(); await p.getByRole('button', { name: 'Juste', exact: true }).click(); return;
   } else if (await p.locator('.choix button:not([disabled])').count()) await p.locator('.choix button:not([disabled])').first().click();

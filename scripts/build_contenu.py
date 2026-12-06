@@ -353,8 +353,13 @@ def main():
                 controler_item(q, q["forme"], "%s quiz n°%d" % (sid, i + 1), problemes)
         if "album" in s:
             a = s["album"]
-            if set(a) != {"titre", "dessin", "ar", "fr", "regle"} or not all(isinstance(v, str) and v for v in a.values()):
-                problemes.append("%s : fiche d'album invalide (titre, dessin, ar, fr, regle)" % sid)
+            cles_album = {"titre", "dessin", "ar", "fr", "regle"}
+            if not cles_album <= set(a) <= cles_album | {"questions"} or not all(isinstance(a[k], str) and a[k] for k in cles_album):
+                problemes.append("%s : fiche d'album invalide (titre, dessin, ar, fr, regle, questions?)" % sid)
+            elif "questions" in a and (not isinstance(a["questions"], list) or len(a["questions"]) != 3 or any(q.get("forme") not in ("qcm", "vf") for q in a["questions"])):
+                problemes.append("%s : fiche d'album : 3 questions attendues (globale, détail, réutilisation), en qcm ou vf" % sid)
+            elif any(controler_item(q, q["forme"], "%s album question %d" % (sid, k), problemes) for k, q in enumerate(a.get("questions", []), 1)):
+                pass
             elif a["dessin"] not in DESSINS:
                 problemes.append("%s : dessin d'album inconnu (app/dessins.js) : %s" % (sid, a["dessin"]))
             elif len(a["ar"].split()) > 30:

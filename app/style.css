@@ -723,3 +723,7 @@ details.traduction > summary, details.glossaire > summary { cursor: pointer; col
   .hero-carte h2 { font-size: 24px; }
 }
 @media (max-height: 600px) { .hero .chateau { max-height: 22vh; max-height: 22svh; } .hero-carte h2 { font-size: 21px; } }
+
+/* Album : les trois questions sont un entraînement libre, sans bouton « Continuer » */
+.question-album .actions { display: none; }
+.question-album { margin-top: 1rem; }

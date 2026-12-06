@@ -1,6 +1,6 @@
 // Fonctionnement hors ligne : tout est mis en cache à l'installation, puis servi depuis le cache.
 // Changer VERSION à chaque mise à jour du code ou du contenu pour que l'appareil la récupère.
-const VERSION = 'mam-2026-12-06-16';
+const VERSION = 'mam-2026-12-06-20';
 const FICHIERS = [
   './', 'index.html', 'style.css', 'app.js', 'logic.js', 'chateaux.js', 'dessins.js', 'manifest.webmanifest', 'icon.svg', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'fonts/NotoNaskhArabic.ttf', 'icones.js',
   'fonts/inter-latin-wght-normal.woff2', 'fonts/inter-latin-ext-wght-normal.woff2', 'fonts/manrope-latin-wght-normal.woff2', 'fonts/manrope-latin-ext-wght-normal.woff2',

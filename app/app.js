@@ -147,14 +147,14 @@ function mixte(texte) {
 // ---------- Voix de l'appareil ----------
 // C'est le téléphone qui prononce (synthèse vocale du système, hors ligne si la voix arabe est installée).
 // Voix choisie dans les Réglages ; sinon l'arabe standard (ar-SA) d'abord, puis une voix installée sur l'appareil.
-const voixArabes = () => ('speechSynthesis' in window ? speechSynthesis.getVoices().filter((v) => /^ar\b|^ar[-_]/i.test(v.lang || '')) : []);
+const voixArabes = () => (window.speechSynthesis ? speechSynthesis.getVoices().filter((v) => /^ar\b|^ar[-_]/i.test(v.lang || '')) : []);
 function chercherVoix() {
   const toutes = voixArabes(), rang = (v) => (/^ar[-_]SA/i.test(v.lang) ? 0 : 2) + (v.localService ? 0 : 1);
   voixArabe = toutes.find((v) => v.name === R().voix) || toutes.sort((x, y) => rang(x) - rang(y))[0] || null;
   document.body.classList.toggle('sans-voix', !voixArabe);
 }
 // Les voix arrivent parfois en retard (iPhone, certains Android) : on redemande quelques fois.
-function guetterVoix(n = 0) { chercherVoix(); if (!voixArabe && n < 8 && 'speechSynthesis' in window) setTimeout(() => guetterVoix(n + 1), 400 * (n + 1)); }
+function guetterVoix(n = 0) { chercherVoix(); if (!voixArabe && n < 8 && window.speechSynthesis) setTimeout(() => guetterVoix(n + 1), 400 * (n + 1)); }
 let boutonParlant = null;
 function parler(texte, bouton = null) {
   if (!voixArabe) return;
@@ -293,14 +293,18 @@ function blocAlbum(a) {
   return h('div', { class: 'bloc fiche-album' }, dessinAlbum(a.dessin),
     h('div', { class: 'surtitre' }, 'Fiche de l’album'), h('h3', {}, a.titre),
     h('div', { class: 'album-texte', lang: 'ar', dir: 'rtl' }, groupes(a.ar).map((g) => h('div', { class: 'album-groupe' },
-      g.map((l) => h('div', { class: `album-ligne ar${/؟$/.test(l) ? ' question' : ''}` }, motsTouchables(l)))))),
-    h('div', { class: 'album-outils' }, boutonSon(a.ar.replace(/\n+/g, ' ')), h('span', { class: 'doux petit' }, 'Touchez un mot pour voir son sens.')),
+      g.map((l) => h('div', { class: `album-ligne ar${/؟$/.test(l) ? ' question' : ''}` }, motsTouchables(l), voixArabe ? boutonSon(l) : null))))),
+    h('div', { class: 'album-outils' }, boutonSon(a.ar.replace(/\n+/g, ' ')), h('span', { class: 'doux petit' }, voixArabe ? 'Écoutez tout le texte, puis phrase par phrase. Touchez un mot pour voir son sens.' : 'Touchez un mot pour voir son sens (pas de voix arabe sur cet appareil).')),
     h('p', { class: 'sens-mot petit', hidden: true, role: 'status' }),
     h('details', { class: 'traduction' }, h('summary', {}, 'Traduction'),
       h('div', { class: 'album-trad' }, groupes(a.ar).map((g, i) => h('div', { class: 'album-groupe' }, g.map((l, k) => h('div', {},
         R().translit ? h('div', { class: 'translit' }, L.translitterer(l)) : null, h('div', { class: 'fr' }, fr[i]?.[k] ?? ''))))))),
     h('details', { class: 'traduction regle-album' }, h('summary', {}, 'La règle'),
-      h('ul', { class: 'album-regle' }, a.regle.split('\n').map((l) => h('li', {}, ...mixte(l))))));
+      h('ul', { class: 'album-regle' }, a.regle.split('\n').map((l) => h('li', {}, ...mixte(l))))),
+    // Trois questions (globale, détail, réutilisation) : entraînement libre, rien n'est noté.
+    a.questions ? h('details', { class: 'traduction questions-album' }, h('summary', {}, 'Trois questions sur la fiche'),
+      ...a.questions.map((q) => { const z = h('div', { class: 'question-album' }, h('p', {}, h('strong', {}, ...mixte(q.consigne))));
+        RENDUS[q.forme](q, () => {}, z); return z; })) : null);
 }
 function ecranAlbum(id) {
   const avec = index.seances.filter((s) => s.album);
@@ -960,8 +964,13 @@ async function composerRevision(s) {
   const quizSans = (l) => l.filter((it) => !AUTO_EVALUES.includes(it.forme)); // le test ne garde que des réponses vérifiables
   return {
     ...s, sources, cles,
-    exercices: src.test ? [] : tri(exos.filter((it) => !AUTO_EVALUES.includes(it.forme))).slice(0, 12).map((it) => ({ forme: it.forme, consigne: it.consigne, items: [it] })),
-    quiz: src.test ? equilibrer([...tri(quizSans(quiz)), ...tri(quizSans(exos))], 30) : tri(quiz).slice(0, 10),
+    // Hors test : types de cours à parts égales (une seule séance de lecture n'est pas noyée sous l'écriture), puis une prise
+    // de parole guidée et un écrit jugés par l'élève, présentés comme tels et hors score.
+    exercices: src.test ? [] : [...equilibrer(tri(exos.filter((it) => !AUTO_EVALUES.includes(it.forme))), 12),
+      ...['oral', 'redaction'].map((f) => melanger(exos.filter((it) => it.forme === f))[0]).filter(Boolean)]
+      .map((it) => (AUTO_EVALUES.includes(it.forme) ? { ...it, consigne: `${it.consigne} (Vous jugez vous-même : hors score.)` } : it))
+      .map((it) => ({ forme: it.forme, consigne: it.consigne, items: [it] })),
+    quiz: src.test ? equilibrer([...tri(quizSans(quiz)), ...tri(quizSans(exos))], 30) : equilibrer(tri(quiz), 10),
     retenir: null,
   };
 }
@@ -1048,7 +1057,12 @@ async function lancerSeance(id) {
       return h('p', { class: aRetenir ? 'encadre' : '' }, ...mixte(b.fr));
     };
     const lecon = h('div', { class: 'lecon' }, h('h2', {}, 'La leçon'));
-    const suite = h('div', { class: 'actions', hidden: true }, h('button', { class: 'principal large', onclick: entrainer }, 'Passer aux exercices'));
+    // Point d'arrêt (rythme de 15 minutes) : la séance reprendra aux exercices ; la journée compte comme jour d'étude.
+    const arret = () => { noter('entrainer'); if (!etat.jours.includes(L.aujourdhui())) etat.jours.push(L.aujourdhui()); sauver(); sortirDeSeance(); };
+    const suite = h('div', { hidden: true },
+      R().minParJour <= 15 ? h('p', { class: 'doux petit centre' }, 'Rythme de 15 minutes : vous pouvez vous arrêter ici. La prochaine fois, la séance reprendra aux exercices.') : null,
+      h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: entrainer }, 'Passer aux exercices'),
+        h('button', { type: 'button', class: 'large', onclick: arret }, 'M’arrêter ici pour aujourd’hui')));
     // Questions fréquentes : la réponse se déplie sous la question (flèche ⌄)
     const faq = s.questions ? h('section', { class: 'faq', hidden: true }, h('h2', {}, 'Questions fréquentes'),
       h('p', { class: 'doux petit' }, 'Touchez une question pour déplier la réponse.'),
@@ -1076,7 +1090,7 @@ async function lancerSeance(id) {
   const syntheseRevision = () => {
     afficher(etapeHaut('Comprendre'), titreSeance(),
       h('p', {}, s.source.test ? `Ce test reprend ${pluriel(s.sources.length, 'séance')} : ${s.quiz.length} questions, sans aide. Le résultat est donné par type de cours ; rien n'est bloqué.`
-        : `Cette révision reprend ${pluriel(s.sources.length, 'séance')}. Relisez l'essentiel, puis entraînez-vous : les exercices de vos erreurs passent en premier.`),
+        : `Cette révision reprend ${pluriel(s.sources.length, 'séance')} déjà ${s.sources.length > 1 ? 'construites' : 'construite'}${s.source.lecons ? ` dans les leçons ${s.source.lecons[0]} à ${s.source.lecons[1]}` : ''}. C'est une consolidation de ce qui existe, pas une couverture complète du programme. Relisez l'essentiel, puis entraînez-vous : les exercices de vos erreurs passent en premier.`),
       ...s.sources.map((x) => h('div', { class: 'bloc' }, h('div', { class: 'surtitre' }, `Séance ${x.n} · ${NOMS_TYPES[x.type]}`), h('strong', {}, x.titre_fr),
         x.retenir ? h('ul', {}, x.retenir.map((r) => h('li', {}, ...mixte(r)))) : null,
         h('p', { class: 'petit' }, h('a', { href: `#/seance/${x.id}` }, 'Refaire cette séance')))),
@@ -2024,6 +2038,7 @@ function ecranCredits() {
 // ---------- Navigation ----------
 function router() {
   const [, page, param] = location.hash.split('/');
+  window.speechSynthesis?.cancel(); // changer d'écran coupe la lecture en cours
   const onglet = ['alphabet', 'grammaire', 'famille'].includes(page) ? 'lexique' : page === 'semaine' ? '' : page === 'erreurs' || page === 'certificat' ? 'progres' : page || '';
   const liens = [...document.querySelectorAll('.menu a')];
   liens.forEach((a) => { if (a.dataset.route === onglet) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
@@ -2060,13 +2075,14 @@ async function demarrer() {
     return;
   }
   guetterVoix();
-  if ('speechSynthesis' in window) speechSynthesis.addEventListener?.('voiceschanged', () => { chercherVoix(); if (location.hash === '#/reglages') router(); }); // voix arrivées en retard (iPhone) : l'écran Voix se met à jour
+  if (window.speechSynthesis) speechSynthesis.addEventListener?.('voiceschanged', () => { chercherVoix(); if (location.hash === '#/reglages') router(); }); // voix arrivées en retard (iPhone) : l'écran Voix se met à jour
   window.addEventListener('hashchange', router);
   router();
   if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
     navigator.serviceWorker.register('sw.js').then((reg) => { inscription = reg; reg.addEventListener('updatefound', () => reg.installing?.addEventListener('statechange', appliquerMiseAJour)); appliquerMiseAJour(); }).catch(() => {});
     // La nouvelle version a pris la main : on recharge, hors séance seulement (appliquerMiseAJour ne l'a demandée qu'à ce moment-là).
-    let recharge = false;
+    // Première installation (aucune version en service avant) : rien à recharger, la page est déjà la bonne.
+    let recharge = !navigator.serviceWorker.controller;
     navigator.serviceWorker.addEventListener('controllerchange', () => { if (!recharge && navigator.serviceWorker.controller && !location.hash.startsWith('#/seance')) { recharge = true; location.reload(); } });
   }
 }

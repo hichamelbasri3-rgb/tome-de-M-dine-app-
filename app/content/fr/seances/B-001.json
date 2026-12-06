@@ -808,6 +808,41 @@
     "dessin": "maison",
     "ar": "مَا هَٰذَا؟\nهَٰذَا مِفْتَاحٌ.\n\nمَا هَٰذَا؟\nهَٰذَا كُرْسِيٌّ.\n\nمَا هَٰذَا؟\nهَٰذَا سَرِيرٌ.",
     "fr": "Qu'est-ce que c'est ?\nC'est une clé.\n\nQu'est-ce que c'est ?\nC'est une chaise.\n\nQu'est-ce que c'est ?\nC'est un lit.",
-    "regle": "Pour demander : مَا هَٰذَا؟\nPour répondre : هَٰذَا + un nom indéfini (-un)\nهَٰذَا مِفْتَاحٌ. = « C'est une clé. »"
+    "regle": "Pour demander : مَا هَٰذَا؟\nPour répondre : هَٰذَا + un nom indéfini (-un)\nهَٰذَا مِفْتَاحٌ. = « C'est une clé. »",
+    "questions": [
+      {
+        "forme": "qcm",
+        "consigne": "Question globale : que fait la personne qui parle ?",
+        "choix": [
+          "elle demande ce que sont des objets",
+          "elle compte des objets",
+          "elle salue quelqu’un"
+        ],
+        "rep": 0,
+        "corrige": "Elle demande مَا هَٰذَا؟ « Qu’est-ce que c’est ? », puis elle répond."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Détail : comment le texte dit-il « C’est une clé » ?",
+        "choix": [
+          "هَٰذَا مِفْتَاحٌ.",
+          "هَٰذَا كُرْسِيٌّ.",
+          "هَٰذَا سَرِيرٌ."
+        ],
+        "rep": 0,
+        "corrige": "مِفْتَاحٌ = une clé."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Réutilisation, avec un autre objet : on vous montre une porte et l’on vous demande مَا هَٰذَا؟. Que répondez-vous ?",
+        "choix": [
+          "هَٰذَا بَابٌ.",
+          "بَابٌ هَٰذَا.",
+          "مَا هَٰذَا بَابٌ؟"
+        ],
+        "rep": 0,
+        "corrige": "هَٰذَا + le nom : هَٰذَا بَابٌ. « C’est une porte. »"
+      }
+    ]
   }
 }

@@ -191,10 +191,19 @@ const CAS = {
     await p.evaluate(() => { try { delete window.speechSynthesis; } catch { /* */ } });
     await p.reload(); await p.waitForTimeout(500);
     await p.getByRole('button', { name: /Reprendre/ }).click();
-    await jouerQuiz(p, s.quiz, () => true, async (i) => { if (i === q) { const t = await texte(p); verifier(/Écoute à vérifier/.test(t), 'écoute sans voix non signalée'); await capture(p, 'T16'); } });
+    await jouerQuiz(p, s.quiz, () => true, async (i) => { if (i === q) { const t = await texte(p); verifier(/Écoute à vérifier/i.test(t), 'écoute sans voix non signalée'); await capture(p, 'T16'); } });
     const t = await texte(p);
-    verifier(/écoute à vérifier/.test(t) && /Bilan de la séance/.test(t), 'bilan sans mention de l’écoute non jugée : ' + t.slice(0, 300));
-    return 'sans voix arabe : « Écoute à vérifier », séance finie, écoute hors score au bilan ; micro : non demandé par le quiz';
+    verifier(/écoute à vérifier/i.test(t) && /Bilan de la séance/i.test(t), 'bilan sans mention de l’écoute non jugée : ' + t.slice(0, 300));
+    // Micro refusé à l'étape Retenir : message clair, la séance continue.
+    const m = await ouvrir(neuf({ enCours: { id: 'B-006', etape: 'retenir', date: auj } }), '#/seance/B-006', { permissions: [] });
+    await m.getByRole('button', { name: /Reprendre/ }).click();
+    await m.getByRole('button', { name: /M’enregistrer/ }).click(); await m.waitForTimeout(800);
+    const tm = await texte(m);
+    verifier(/Micro refusé|ne permet pas de s’enregistrer/.test(tm), 'refus du micro non expliqué : ' + tm.slice(0, 300));
+    await m.getByRole('button', { name: "Voir l'essentiel" }).click();
+    verifier(await m.getByRole('button', { name: 'Commencer le quiz' }).count(), 'séance bloquée après le refus du micro');
+    await capture(m, 'T16-micro');
+    return 'sans voix arabe : « Écoute à vérifier », séance finie, écoute hors score au bilan ; micro refusé : « ' + (tm.match(/Micro refusé[^.]*\./) || ['message'])[0] + ' », la séance continue';
   },
   async T17() {
     const p = await ouvrir(neuf({ seances: { 'A-001': { date: auj, pct: 100 } } }), '#/reglages');
@@ -331,6 +340,62 @@ CAS.L3 = async () => {
   return `jour 1 (${J1}) : 7/8, validée, « ${s.competences[central]} » à revoir ; même jour : pas « maîtrisée » ; jour 2 (${J2}) : reprise sur ${poses.join(', ')} (pas ${s.quiz[iq].id}), réussie → compétence sortie de la liste, séance « maîtrisée »`;
 };
 
+// Lot 4 · point d'arrêt après Comprendre (rythme de 15 minutes) : « node tests/recette.js L4 ».
+CAS.L4 = async () => {
+  const s = seance('A-001');
+  const p = await ouvrir(neuf({ reglages: { jours: [1, 2, 3, 4, 5], minParJour: 15 }, enCours: { id: 'A-001', etape: 'comprendre', date: auj } }), '#/seance/A-001');
+  await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
+  for (const v of s.contenu.filter((b) => b.t === 'verif')) {
+    await repondre(p, v, true);
+    const cont = p.getByRole('button', { name: 'Continuer' }); if (await cont.count()) await cont.last().click();
+    await p.waitForTimeout(200);
+  }
+  await p.getByRole('button', { name: 'M’arrêter ici pour aujourd’hui' }).click(); await p.waitForTimeout(500);
+  const e = await lireEtat(p);
+  verifier(e.enCours?.etape === 'entrainer' && e.jours.includes(auj), 'état après l’arrêt : ' + JSON.stringify(e.enCours));
+  await p.goto(URL + '#/seance/A-001'); await p.waitForTimeout(500);
+  verifier(/Reprendre à l'étape « S'entraîner »/.test(await texte(p)), 'la reprise ne propose pas les exercices');
+  await capture(p, 'L4-arret');
+  return 'rythme 15 min : « M’arrêter ici pour aujourd’hui » après Comprendre → jour d’étude compté, reprise proposée à « S’entraîner »';
+};
+
+// Lot 4 · anciennes adresses : chacune ouvre encore son écran, sans erreur (« node tests/recette.js L4routes »).
+CAS.L4routes = async () => {
+  const routes = [['#/', /Bonjour/], ['#/semaine', /semaine/i], ['#/cartes', /réviser|cartes/i], ['#/lexique', /Lexique/i], ['#/album', /Album/i],
+    ['#/album/B-006', /chambre/i], ['#/alphabet', /alphabet/i], ['#/alphabet/2', /Toutes les lettres/], ['#/grammaire', /grammaire/i], ['#/progres', /Progrès/i],
+    ['#/erreurs', /erreurs/i], ['#/certificat/A', /certificat|attestation/i], ['#/reglages', /Réglages/i], ['#/credits', /Crédits|Université/i],
+    ['#/seance/B-006', /phrase nominale|Commencer/i], ['#/adresse-inconnue', /Bonjour/]];
+  const p = await ouvrir(neuf()); const fautes = [];
+  p.on('pageerror', (e) => fautes.push(e.message));
+  for (const [r, attendu] of routes) {
+    await p.goto(URL + r); await p.waitForTimeout(350);
+    const t = await texte(p);
+    if (!attendu.test(t)) fautes.push(`${r} : ${t.slice(0, 80)}`);
+    if (r.startsWith('#/seance')) { await p.goto(URL + '#/'); await p.waitForTimeout(200); }
+  }
+  verifier(!fautes.length, fautes.join(' | '));
+  return `${routes.length} adresses ouvertes, chacune sur son écran, aucune erreur de page`;
+};
+
+// Lot 5 · les trois fiches d'Album : texte, traduction repliée, trois questions (« node tests/recette.js L5album »).
+CAS.L5album = async () => {
+  const notes = [];
+  for (const id of ['A-002', 'B-001', 'B-006']) {
+    const a = seance(id).album;
+    const p = await ouvrir(neuf(), '#/album/' + id); await p.waitForTimeout(400);
+    verifier(!(await p.locator('details.traduction').first().evaluate((d) => d.open)), `${id} : traduction dépliée d’office`);
+    await p.getByText('Trois questions sur la fiche').click();
+    for (const [k, q] of a.questions.entries()) {
+      const z = p.locator('.question-album').nth(k);
+      await z.locator('.choix button').filter({ hasText: new RegExp('^' + q.choix[q.rep].replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '$') }).first().click();
+      verifier(/Juste/i.test(await z.innerText()), `${id} question ${k + 1} : réponse juste refusée`);
+    }
+    await capture(p, 'L5-album-' + id);
+    notes.push(`${id} « ${a.titre} » : 3 questions justes`);
+  }
+  return notes.join(' ; ') + ' ; traductions repliées';
+};
+
 // Joue une suite de questions déjà affichée (étape Vérifier) : juste(item, i) dit s'il faut répondre juste.
 async function jouerQuiz(p, items, juste, avant = null) {
   for (let i = 0; i < items.length; i++) {
@@ -395,7 +460,7 @@ async function expression(complete) {
   const res = [];
   for (const [nom, f] of Object.entries(CAS)) {
     if (voulus.length ? !voulus.includes(nom) : !/^T/.test(nom)) continue;
-    try { res.push([nom, 'réussi', await f()]); } catch (e) { res.push([nom, 'ÉCHEC', e.message.split('\n')[0]]); }
+    try { res.push([nom, 'réussi', await f()]); } catch (e) { if (process.env.DETAIL) console.log(e.stack); res.push([nom, 'ÉCHEC', e.message.split('\n')[0]]); }
     console.log(res.at(-1).join(' | '));
   }
   await nav.close();
