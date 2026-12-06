@@ -194,3 +194,79 @@ export function translitterer(texte) {
     return translitMot(m);
   }).join(' ').replace(/ ([?,.!])/g, '$1');
 }
+
+// ---- Agenda : fichier .ics pour l'agenda du téléphone ----
+// Un rendez-vous répété chaque semaine sur les jours d'étude, à l'heure choisie, avec une alarme :
+// c'est l'agenda du téléphone (iPhone ou Android) qui sonne, sans serveur. Heure « flottante » (sans fuseau) :
+// l'agenda la lit à l'heure locale, même après un changement d'heure.
+const JOURS_ICS = ['SU', 'MO', 'TU', 'WE', 'TH', 'FR', 'SA'];
+const echapperIcs = (t) => t.replace(/[\;,]/g, (c) => '\\' + c).replace(/\r?\n/g, '\\n');
+// Lignes de plus de 75 octets : repliées (norme iCalendar), sans couper un caractère.
+function replier(ligne) {
+  const enc = new TextEncoder(), morceaux = [];
+  let cur = '', taille = 0;
+  for (const ch of ligne) {
+    const n = enc.encode(ch).length;
+    if (taille + n > (morceaux.length ? 74 : 75)) { morceaux.push(cur); cur = ''; taille = 0; }
+    cur += ch; taille += n;
+  }
+  morceaux.push(cur);
+  return morceaux.join('\r\n ');
+}
+export function premierJourEtude(jours, debut) {
+  let d = debut;
+  for (let i = 0; i < 7 && !jours.includes(jourSemaine(d)); i++) d = ajouterJours(d, 1);
+  return d;
+}
+export function agendaIcs({ jours, heure, duree, avance, titre, debut, maintenant = new Date() }) {
+  const [hh, mm] = heure.split(':');
+  const date = premierJourEtude(jours, debut).replaceAll('-', '');
+  const stamp = maintenant.toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
+  const byday = [...jours].sort().map((j) => JOURS_ICS[j]).join(',');
+  return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//MADINA//Mon arabe de Medine//FR', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+    'BEGIN:VEVENT', 'UID:seance-arabe@madina.app', `DTSTAMP:${stamp}`, `DTSTART:${date}T${hh}${mm}00`, `DURATION:PT${duree}M`,
+    `RRULE:FREQ=WEEKLY;BYDAY=${byday}`, `SUMMARY:${echapperIcs(titre)}`,
+    `DESCRIPTION:${echapperIcs(`Séance d'arabe de ${duree} minutes. Ouvrez MADINA.`)}`,
+    'BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${echapperIcs(titre)}`, `TRIGGER:-PT${avance}M`, 'END:VALARM',
+    'END:VEVENT', 'END:VCALENDAR'].map(replier).join('\r\n') + '\r\n';
+}
+// Même rendez-vous, à ouvrir dans Google Agenda (lien de création ; l'utilisateur l'enregistre lui-même).
+export function lienGoogleAgenda({ jours, heure, duree, titre, debut }) {
+  const [hh, mm] = heure.split(':').map(Number);
+  const d = premierJourEtude(jours, debut).replaceAll('-', '');
+  const p = (n) => String(n).padStart(2, '0'), finMin = hh * 60 + mm + duree;
+  const fin = finMin < 1440 ? `${d}T${p(Math.floor(finMin / 60))}${p(finMin % 60)}00` : `${d}T235900`;
+  const q = new URLSearchParams({ action: 'TEMPLATE', text: titre, dates: `${d}T${p(hh)}${p(mm)}00/${fin}`,
+    recur: `RRULE:FREQ=WEEKLY;BYDAY=${[...jours].sort().map((j) => JOURS_ICS[j]).join(',')}`,
+    details: `Séance d'arabe de ${duree} minutes. Ouvrez MADINA.` });
+  return `https://calendar.google.com/calendar/render?${q}`;
+}
+
+// ---- Certificat : un fichier PDF d'une page, fait d'une image JPEG (A4 paysage) ----
+// PDF écrit à la main (aucune bibliothèque) : catalogue, page, image, dessin de l'image sur toute la page.
+export function pdfDepuisJpeg(jpeg, largeurPx, hauteurPx, largeurPt = 842, hauteurPt = 595) {
+  const enc = new TextEncoder(), parts = [], decalages = [];
+  let taille = 0;
+  const ajouter = (x) => { const b = typeof x === 'string' ? enc.encode(x) : x; parts.push(b); taille += b.length; };
+  const objet = (n, corps) => { decalages[n] = taille; ajouter(`${n} 0 obj\n`); for (const c of [].concat(corps)) ajouter(c); ajouter('\nendobj\n'); };
+  const dessin = `q ${largeurPt} 0 0 ${hauteurPt} 0 0 cm /Im0 Do Q`;
+  ajouter('%PDF-1.4\n%\xE2\xE3\xCF\xD3\n');
+  objet(1, '<< /Type /Catalog /Pages 2 0 R >>');
+  objet(2, '<< /Type /Pages /Kids [3 0 R] /Count 1 >>');
+  objet(3, `<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${largeurPt} ${hauteurPt}] /Resources << /XObject << /Im0 4 0 R >> >> /Contents 5 0 R >>`);
+  objet(4, [`<< /Type /XObject /Subtype /Image /Width ${largeurPx} /Height ${hauteurPx} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${jpeg.length} >>\nstream\n`, jpeg, '\nendstream']);
+  objet(5, `<< /Length ${dessin.length} >>\nstream\n${dessin}\nendstream`);
+  const xref = taille;
+  ajouter(`xref\n0 6\n0000000000 65535 f \n${decalages.slice(1).map((d) => `${String(d).padStart(10, '0')} 00000 n \n`).join('')}`);
+  ajouter(`trailer\n<< /Size 6 /Root 1 0 R >>\nstartxref\n${xref}\n%%EOF\n`);
+  const out = new Uint8Array(taille);
+  let k = 0;
+  for (const b of parts) { out.set(b, k); k += b.length; }
+  return out;
+}
+// Numéro d'un certificat : stable pour un même nom, château et jour (contrôle simple, pas une signature).
+export function numeroCertificat(nom, module, date) {
+  let h = 2166136261;
+  for (const ch of `${nom}|${module}|${date}`) h = Math.imul(h ^ ch.codePointAt(0), 16777619) >>> 0;
+  return `MAD-${module}-${date.slice(0, 4)}-${h.toString(36).toUpperCase().padStart(7, '0').slice(-7)}`;
+}

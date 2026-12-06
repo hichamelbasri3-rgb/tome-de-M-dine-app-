@@ -7,7 +7,10 @@ const DEFAUTS = {
   translit: true, arabeDabord: true, minParJour: 30, joursParSemaine: 5,
   depart: L.aujourdhui(), nouveauxMax: 10, revisionsMax: 60, mode: 'auto', tailleAr: 1,
   translitQuiz: true, voix: '', vitesseVoix: 0.8, // translittération pendant le quiz ; voix arabe choisie (nom) et vitesse
+  lectureAuto: true, // comme Anki : le téléphone lit l'arabe d'une carte dès qu'elle apparaît, puis à la réponse
   jours: null, // jours d'étude choisis (0 dimanche … 6 samedi) ; complété à partir de joursParSemaine
+  rappelHeure: '18:00', rappelAvance: 10, rappelTitre: 'Séance d’arabe · MADINA', // rappel posé dans l'agenda du téléphone
+  absenceNotif: false, absenceJours: 3, // notification après une absence (Android, application installée) ; message de retour à l'ouverture
 };
 const NOMS_JOURS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
 // Complète un état chargé ou importé (anciennes sauvegardes : ajoute les jours d'étude, sans rien perdre).
@@ -37,9 +40,49 @@ function charger() {
   return completer(etatVide());
 }
 function sauver() {
+  majRappelAbsence();
   try { localStorage.setItem(CLE, JSON.stringify(etat)); }
   catch { alert("Impossible d'enregistrer la progression sur cet appareil (mémoire pleine ou navigation privée). Pensez à exporter votre sauvegarde."); }
 }
+
+// Rappel d'absence : le service worker (sw.js) ne lit pas la sauvegarde ; on lui laisse le dernier jour d'étude
+// et le réglage dans un petit cache, qu'il consulte quand le téléphone le réveille (Android, application installée).
+let rappelMemo = '';
+function majRappelAbsence() {
+  if (!('caches' in window) || !etat) return;
+  const d = JSON.stringify({ actif: !!R().absenceNotif, seuil: R().absenceJours, dernier: [...etat.jours].sort().at(-1) || null });
+  if (d === rappelMemo) return;
+  rappelMemo = d;
+  caches.open('madina-rappel').then((c) => c.put('etat-rappel', new Response(d))).catch(() => {});
+}
+const absenceNotifPossible = () => 'serviceWorker' in navigator && !!navigator.serviceWorker.controller
+  && 'periodicSync' in (window.ServiceWorkerRegistration?.prototype || {}) && 'Notification' in window;
+async function activerAbsence(oui, caseEl, msg) {
+  const reg = await navigator.serviceWorker.ready;
+  if (!oui) {
+    etat.reglages.absenceNotif = false; sauver();
+    await reg.periodicSync.unregister('madina-absence').catch(() => {});
+    msg.textContent = 'Désactivé.';
+    return;
+  }
+  try {
+    if (await Notification.requestPermission() !== 'granted') throw new Error('refus');
+    await reg.periodicSync.register('madina-absence', { minInterval: 12 * 3600 * 1000 });
+    etat.reglages.absenceNotif = true; sauver();
+    msg.textContent = 'Activé. Le téléphone vérifie environ deux fois par jour, au moment qu’il choisit.';
+  } catch (err) {
+    caseEl.checked = false; etat.reglages.absenceNotif = false; sauver();
+    msg.textContent = err.message === 'refus'
+      ? 'Les notifications sont refusées pour cette application : autorisez-les dans les réglages du téléphone, puis réessayez.'
+      : 'Impossible pour le moment : installez d’abord l’application sur l’écran d’accueil (menu de Chrome, « Installer l’application »).';
+  }
+}
+function telecharger(blob, nom) {
+  const lien = h('a', { href: URL.createObjectURL(blob), download: nom });
+  document.body.append(lien); lien.click(); lien.remove();
+  setTimeout(() => URL.revokeObjectURL(lien.href), 60000);
+}
+const parametresAgenda = () => ({ jours: R().jours, heure: R().rappelHeure, duree: R().minParJour, avance: R().rappelAvance, titre: R().rappelTitre, debut: depuisAujourdhui() });
 
 // Apparence : mode clair / sombre (« auto » suit le téléphone) et taille de l'arabe
 const sombreSysteme = window.matchMedia?.('(prefers-color-scheme: dark)');
@@ -47,7 +90,7 @@ function appliquerApparence() {
   const sombre = R().mode === 'sombre' || (R().mode === 'auto' && sombreSysteme?.matches);
   document.documentElement.dataset.mode = sombre ? 'sombre' : 'clair';
   document.documentElement.style.setProperty('--ar', R().tailleAr);
-  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', sombre ? '#0e0d11' : '#f4f1ea');
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', sombre ? '#0b1f23' : '#f8f7f2');
 }
 
 // ---------- Petit constructeur d'éléments (texte toujours inséré sans interprétation HTML) ----------
@@ -66,7 +109,7 @@ const ar = (texte, classe = '') => h('span', { class: `ar ${classe}`, lang: 'ar'
 const melanger = (t) => t.map((x) => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
 // Nouvel écran : les blocs apparaissent en cascade (animation CSS « entree », coupée si l'appareil demande moins d'animations).
 function afficher(...enfants) {
-  vue.replaceChildren(...enfants.filter((e) => e != null && e !== false));
+  vue.replaceChildren(...enfants.flat(2).filter((e) => e != null && e !== false));
   [...vue.children].forEach((e, i) => e.style.setProperty('--i', Math.min(i, 8)));
   vue.classList.remove('entree'); void vue.offsetWidth; vue.classList.add('entree');
   vue.focus({ preventScroll: true }); window.scrollTo(0, 0);
@@ -100,6 +143,21 @@ function parler(texte, bouton = null) {
   if (bouton) { boutonParlant = bouton; u.onstart = () => bouton.classList.add('parle'); u.onend = u.onerror = () => bouton.classList.remove('parle'); }
   speechSynthesis.speak(u);
 }
+// Écouter partout : tout texte arabe affiché se lit en le touchant (sauf dans les boutons, les champs
+// et les réponses à trouver, et sauf une phrase à trou). Marqué à chaque changement de l'écran.
+function rendreEcoutable() {
+  if (!voixArabe) return;
+  for (const el of vue.querySelectorAll('.ar:not(.ecoutable)')) {
+    if (el.closest('button, a, label, select, .reponse, .tuiles') || /[_…]/.test(el.textContent)) continue;
+    el.classList.add('ecoutable'); el.tabIndex = 0; el.setAttribute('role', 'button'); el.title = 'Toucher pour écouter';
+  }
+}
+new MutationObserver(rendreEcoutable).observe(vue, { childList: true, subtree: true });
+vue.addEventListener('click', (e) => { const el = e.target.closest?.('.ecoutable'); if (el) parler(el.textContent.trim(), el); });
+vue.addEventListener('keydown', (e) => {
+  if ((e.key === 'Enter' || e.key === ' ') && e.target.classList?.contains('ecoutable')) { e.preventDefault(); parler(e.target.textContent.trim(), e.target); }
+});
+const lireAuto = (texte) => { if (R().lectureAuto) setTimeout(() => parler(texte), 250); };
 const boutonSon = (texte, rond = false) => h('button', { class: rond ? 'son rond' : 'son', type: 'button', 'aria-label': 'Écouter', title: 'Écouter', onclick: (e) => parler(texte, e.currentTarget) }, icone('son'));
 // Bouton ou lien avec une icône (flèche, etc.) après le texte
 const avecIcone = (texte, nom) => [h('span', {}, texte), icone(nom)];
@@ -294,8 +352,10 @@ function revision(liste, fin, { libre = false, entete = (i, n) => barreHaut(i / 
         h('p', { class: 'doux petit' }, consignes[sens])),
       zone);
     if (sens === 'ecoute') setTimeout(() => parler(m.ar, document.querySelector('.grand-son')), 300);
+    else if (sens === 'ar-fr') lireAuto(m.ar);
     // Réponse à construire (écrit, phrase) : juste → Difficile / Bien / Facile ; faux → la carte repart en boîte 1.
     const verdict = (juste) => {
+      lireAuto(m.ar);
       zone.replaceChildren(h('div', { class: `retour ${juste ? 'juste' : 'faux'}`, role: 'status' }, icone(juste ? 'coche' : 'refaire', 'icone marque-retour'), h('strong', {}, juste ? 'Juste' : 'Pas tout à fait')),
         carteMot(m), notes(juste ? [1, 2, 3] : [0]));
     };
@@ -315,8 +375,8 @@ function revision(liste, fin, { libre = false, entete = (i, n) => barreHaut(i / 
       const pris = autres.length < 2 ? melanger([...new Set(phrases.flatMap((x) => x.mots))].filter((x) => x !== motAr)).slice(0, 2) : autres;
       zone.append(h('div', { class: 'choix' }, melanger([motAr, ...pris]).map((x) => h('button', { class: 'ar', lang: 'ar', onclick: () => verdict(x === motAr) }, x))));
     } else {
-      zone.append(h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => zone.replaceChildren(
-        rg ? h('div', { class: 'carte-mot regle' }, h('div', { class: 'surtitre' }, 'Réponse'), h('p', {}, ...mixte(rg.r))) : carteMot(m), notes([0, 1, 2, 3])) }, 'Voir la réponse')));
+      zone.append(h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => (rg || lireAuto(m.ar), zone.replaceChildren(
+        rg ? h('div', { class: 'carte-mot regle' }, h('div', { class: 'surtitre' }, 'Réponse'), h('p', {}, ...mixte(rg.r))) : carteMot(m), notes([0, 1, 2, 3]))) }, 'Voir la réponse')));
     }
     // Boutons de note, de même poids ; sous chacun, le délai avant la prochaine révision.
     function notes(choix) {
@@ -664,7 +724,9 @@ async function lancerSeance(id) {
     if (s.source?.test) {
       const parType = {};
       for (const r of res) { const t = (parType[r.type] ||= { justes: 0, total: 0 }); t.total++; if (r.juste) t.justes++; }
-      etat.tests = { ...etat.tests, [s.id]: { date, pct, parType, aRefaire: [...new Set(res.filter((r) => !r.juste).map((r) => r.seance))] } };
+      const avant = etat.tests?.[s.id]; // la réussite reste acquise même si un nouvel essai est moins bon
+      etat.tests = { ...etat.tests, [s.id]: { date, pct, parType, aRefaire: [...new Set(res.filter((r) => !r.juste).map((r) => r.seance))],
+        meilleur: Math.max(pct, avant?.meilleur ?? avant?.pct ?? 0), reussiLe: avant?.reussiLe || (pct >= L.SEUIL_VALIDATION ? date : (avant?.pct >= L.SEUIL_VALIDATION ? avant.date : null)) } };
     }
     const ancienne = etat.seances[s.id];
     etat.seances[s.id] = { date, pct: Math.max(pct, ancienne?.pct ?? 0), fois: (ancienne?.fois ?? 0) + 1 };
@@ -693,6 +755,9 @@ async function lancerSeance(id) {
         h('ul', { class: 'coches' }, s.objectif.map((o) => h('li', {}, ...mixte(o))))) : null,
       s.type === 'revision' && !nouveaux ? null : h('p', {}, nouveaux ? `${nouveaux} nouvelle${nouveaux > 1 ? 's' : ''} carte${nouveaux > 1 ? 's' : ''} de mots ajoutée${nouveaux > 1 ? 's' : ''} à vos révisions.` : freinRetard ? 'Aucune nouvelle carte de mot aujourd\'hui.' : 'Aucune nouvelle carte de mot aujourd\'hui (plafond du jour atteint).'),
       freinRetard ? h('p', { class: 'doux petit' }, `${freinRetard} cartes attendent une révision : les mots nouveaux arrivent moins vite le temps de les rattraper. Rien n'est perdu.`) : null,
+      (s.source?.test || s.module === 'A') && certificat(royaume(s)).etat === 'obtenu' ? h('div', { class: 'bloc certificat-annonce' }, h('div', { class: 'surtitre' }, 'Certificat'),
+        h('p', {}, `Le ${CHATEAUX[royaume(s)].nom.toLocaleLowerCase('fr-FR')} est bâti : votre certificat est prêt.`),
+        h('a', { class: 'bouton principal large', href: `#/certificat/${royaume(s)}` }, ...avecIcone('Obtenir mon certificat', 'fleche'))) : null,
       nbRegles ? h('p', {}, `${pluriel(nbRegles, 'carte')} de règle${nbRegles > 1 ? 's' : ''} ajoutée${nbRegles > 1 ? 's' : ''}.`) : null,
       nouveaux || nbRegles ? h('p', { class: 'doux petit' }, 'Première révision : demain, dans l’étape « Rappel » de votre prochaine séance ou dans l’onglet Cartes.') : null,
       etat.enAttente.length ? h('p', { class: 'doux petit' }, `${pluriel(etat.enAttente.length, 'mot')} en attente : ils entreront dans les cartes lors des prochaines séances.`) : null,
@@ -785,6 +850,7 @@ function ecranAccueil() {
   const nbFaites = Object.keys(etat.seances).length;
   const rappel = nbFaites && (!etat.dernierExport || L.ecartJours(etat.dernierExport, L.aujourdhui()) >= 7);
   const serie = serieDuJour(), js = joursSemaine();
+  const dernierJour = [...etat.jours].sort().at(-1), absence = dernierJour ? L.ecartJours(dernierJour, L.aujourdhui()) : 0;
   const actuel = chateauActuel(), c = CHATEAUX[actuel];
   const faitesPar = {};
   for (const s of index.seances) if (etat.seances[s.id]) faitesPar[royaume(s)] = (faitesPar[royaume(s)] || 0) + 1;
@@ -819,6 +885,8 @@ function ecranAccueil() {
         h('a', { class: 'bouton principal large', href: '#/cartes' }, ...avecIcone('Réviser mes cartes', 'fleche'))));
   afficher(
     h('div', { class: 'salut' }, h('div', { class: 'surtitre' }, fmtJour(L.aujourdhui())), h('h1', {}, 'Bonjour, ', h('em', {}, etat.profil.pseudo), '.')),
+    absence >= R().absenceJours ? h('div', { class: 'bandeau retour-absence', role: 'status' }, h('strong', {}, 'Bon retour. '),
+      `Votre dernière séance remonte à ${absence} jours. Rien n’est perdu : commencez par vos cartes, puis reprenez le parcours là où il vous attend.`) : null,
     hero,
     h('div', { class: 'indicateurs' },
       h('a', { href: '#/semaine', class: 'indicateur', title: "jours d'étude d'affilée (jours choisis)" }, h('strong', {}, String(serie)), h('span', {}, serie > 1 ? 'jours de suite' : 'jour de suite')),
@@ -848,8 +916,8 @@ function ecranBienvenue(etape = 1) {
   const fichier = h('input', { type: 'file', accept: 'application/json,.json', style: 'display:none', onchange: importer });
   if (etape === 1) return afficher(h('div', { class: 'bienvenue' },
     h('div', { class: 'affiche' }, chateau('A', 'hero-dessin'), h('div', { class: 'affiche-ar', lang: 'ar', dir: 'rtl' }, 'الْعَرَبِيَّةُ')),
-    h('div', { class: 'surtitre' }, 'Les Tomes de Médine, pas à pas'),
-    h('h1', { class: 'titre-affiche' }, 'Mon arabe ', h('em', {}, 'de Médine')),
+    h('div', { class: 'surtitre' }, 'L’arabe classique, pas à pas, avec les Tomes de Médine'),
+    h('h1', { class: 'titre-affiche' }, 'MADINA', h('span', { class: 'titre-affiche-ar', lang: 'ar', dir: 'rtl' }, 'مَدِينَة'), h('em', {}, 'Mon arabe de Médine')),
     h('p', { class: 'chapeau' }, 'De la première lettre au quatrième tome. Cinq niveaux, des séances de trente minutes, à votre rythme.'),
     h('ol', { class: 'etapes-chateaux' }, Object.values(CHATEAUX).map((c, k) => h('li', {}, h('span', { class: 'etape-n' }, String(k + 1).padStart(2, '0')),
       h('span', {}, h('strong', {}, c.nom), h('span', { class: 'doux' }, ` · ${c.sous}`))))),
@@ -1117,6 +1185,148 @@ function statistiques(cartes) {
   ];
 }
 
+// ---------- Certificats : un par château ----------
+// Alphabet (A) : ses séances toutes faites. Tomes (B à E) : test de fin de château réussi (80 % au moins).
+function certificat(m) {
+  if (m === 'A') {
+    const liste = index.seances.filter((s) => s.module === 'A'), faites = liste.filter((s) => etat.seances[s.id]);
+    if (liste.length < (index.modules.A || 0)) return { etat: 'a-venir', condition: 'Les séances de ce château arrivent.' };
+    if (faites.length < liste.length) return { etat: 'en-cours', condition: `Faites les ${liste.length} séances de l’alphabet (${faites.length} / ${liste.length}).` };
+    return { etat: 'obtenu', date: faites.map((s) => etat.seances[s.id].date).sort().at(-1), detail: `Les ${liste.length} séances de l’alphabet et de l’écriture sont faites.` };
+  }
+  const test = index.seances.find((s) => s.source?.test && royaume(s) === m);
+  if (!test) return { etat: 'a-venir', condition: 'Le test de fin de château arrive avec ses séances.' };
+  const t = etat.tests?.[test.id];
+  const reussiLe = t?.reussiLe || (t?.pct >= L.SEUIL_VALIDATION ? t.date : null); // anciennes sauvegardes : sans reussiLe
+  if (!reussiLe) return { etat: 'en-cours', test, condition: `Réussissez le test de fin de château (séance ${test.n}) à ${L.SEUIL_VALIDATION} % au moins${t ? ` ; dernier essai : ${t.pct} %` : ''}.` };
+  return { etat: 'obtenu', date: reussiLe, detail: `Test de fin de château réussi à ${t.meilleur ?? t.pct} %.` };
+}
+// Tampon de l'application. shortcut: dessin d'attente (arc et ع) ; à remplacer par le logo quand il sera fait.
+function dessinerTampon(ctx, x, y, r) {
+  ctx.save();
+  ctx.translate(x, y); ctx.rotate(-0.14);
+  ctx.globalAlpha = 0.88;
+  ctx.strokeStyle = ctx.fillStyle = '#1d5c53';
+  ctx.lineWidth = r * 0.035; ctx.beginPath(); ctx.arc(0, 0, r, 0, Math.PI * 2); ctx.stroke();
+  ctx.lineWidth = r * 0.015; ctx.beginPath(); ctx.arc(0, 0, r * 0.9, 0, Math.PI * 2); ctx.stroke();
+  ctx.beginPath(); ctx.arc(0, 0, r * 0.62, 0, Math.PI * 2); ctx.stroke();
+  // texte autour du cercle
+  const texte = 'MADINA · MON ARABE DE MÉDINE · CERTIFIÉ · ';
+  ctx.font = `700 ${r * 0.13}px Manrope, sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  const pas = (Math.PI * 2) / texte.length;
+  [...texte].forEach((ch, i) => { ctx.save(); ctx.rotate(i * pas); ctx.fillText(ch, 0, -r * 0.76); ctx.restore(); });
+  // centre : arc en fer à cheval et ع (comme l'icône)
+  ctx.lineWidth = r * 0.03; ctx.lineCap = 'round';
+  ctx.beginPath(); ctx.moveTo(-r * 0.3, r * 0.4); ctx.lineTo(-r * 0.3, -r * 0.05); ctx.arc(0, -r * 0.05, r * 0.3, Math.PI, 0); ctx.lineTo(r * 0.3, r * 0.4); ctx.stroke();
+  ctx.font = `400 ${r * 0.46}px "Noto Naskh Arabic", serif`; ctx.direction = 'rtl'; ctx.fillText('ع', 0, r * 0.1);
+  ctx.restore();
+}
+// Étoile à huit branches (deux carrés croisés), ornement des coins
+function etoile(ctx, x, y, r) {
+  ctx.save(); ctx.translate(x, y);
+  for (const a of [0, Math.PI / 4]) { ctx.save(); ctx.rotate(a); ctx.strokeRect(-r / Math.SQRT2, -r / Math.SQRT2, r * Math.SQRT2, r * Math.SQRT2); ctx.restore(); }
+  ctx.beginPath(); ctx.arc(0, 0, r * 0.28, 0, Math.PI * 2); ctx.fill();
+  ctx.restore();
+}
+// Certificat A4 paysage, dessiné sur une toile de W pixels de large (aperçu petit, fichier en 300 ppp).
+function dessinerCertificat(W, { prenom, nom, m, info }) {
+  const H = Math.round(W * 210 / 297), u = W / 297; // u = 1 mm
+  const toile = h('canvas', { width: W, height: H }), ctx = toile.getContext('2d');
+  const P = '#102d32', E = '#246b61', O = '#b08d4f', OC = '#c5a36a', GRIS = '#5a6b6e';
+  ctx.fillStyle = '#f8f7f2'; ctx.fillRect(0, 0, W, H);
+  // cadre : filet pétrole, filet or, ornements aux coins
+  ctx.strokeStyle = P; ctx.lineWidth = 1.6 * u; ctx.strokeRect(9 * u, 9 * u, W - 18 * u, H - 18 * u);
+  ctx.strokeStyle = OC; ctx.lineWidth = 0.35 * u; ctx.strokeRect(12.5 * u, 12.5 * u, W - 25 * u, H - 25 * u);
+  ctx.strokeStyle = O; ctx.fillStyle = O; ctx.lineWidth = 0.35 * u;
+  for (const [x, y] of [[12.5, 12.5], [284.5, 12.5], [12.5, 197.5], [284.5, 197.5]]) etoile(ctx, x * u, y * u, 4.2 * u);
+  const ligne = (texte, y, police, couleur, espacement = 0) => {
+    ctx.font = police; ctx.fillStyle = couleur; ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic'; ctx.direction = 'ltr';
+    if ('letterSpacing' in ctx) ctx.letterSpacing = `${espacement * u}px`;
+    ctx.fillText(texte, W / 2, y * u);
+    if ('letterSpacing' in ctx) ctx.letterSpacing = '0px';
+  };
+  const c = CHATEAUX[m], niveau = Object.keys(CHATEAUX).indexOf(m) + 1;
+  ligne('MADINA', 34, `800 ${10 * u}px Manrope, sans-serif`, P, 3.2);
+  ctx.direction = 'rtl'; ctx.font = `400 ${7.5 * u}px "Noto Naskh Arabic", serif`; ctx.fillStyle = O; ctx.fillText('مَدِينَة', W / 2, 45 * u);
+  ligne('MON ARABE DE MÉDINE', 52, `600 ${2.9 * u}px Inter, sans-serif`, GRIS, 1.1);
+  ctx.strokeStyle = OC; ctx.lineWidth = 0.3 * u; ctx.beginPath(); ctx.moveTo(W / 2 - 22 * u, 58 * u); ctx.lineTo(W / 2 + 22 * u, 58 * u); ctx.stroke();
+  ligne('Certificat de réussite', 75, `700 ${12.5 * u}px Manrope, sans-serif`, P, -0.2);
+  ctx.direction = 'rtl'; ctx.font = `400 ${6 * u}px "Noto Naskh Arabic", serif`; ctx.fillStyle = E; ctx.fillText('شَهَادَةُ النَّجَاحِ', W / 2, 86 * u);
+  ligne('DÉCERNÉ À', 100, `600 ${3 * u}px Inter, sans-serif`, GRIS, 1.4);
+  const plein = `${prenom} ${nom.toLocaleUpperCase('fr-FR')}`.trim();
+  let taille = 13;
+  ctx.font = `600 ${taille * u}px Manrope, sans-serif`;
+  while (ctx.measureText(plein).width > 220 * u && taille > 7) ctx.font = `600 ${(taille -= 0.5) * u}px Manrope, sans-serif`;
+  ligne(plein, 116, ctx.font, P);
+  ctx.strokeStyle = OC; ctx.lineWidth = 0.4 * u; ctx.beginPath(); ctx.moveTo(W / 2 - 80 * u, 121 * u); ctx.lineTo(W / 2 + 80 * u, 121 * u); ctx.stroke();
+  ligne(`pour avoir mené à bien le niveau ${String(niveau).padStart(2, '0')} du parcours d’arabe classique MADINA :`, 132, `400 ${4 * u}px Inter, sans-serif`, '#3d5357');
+  ligne(`${c.nom} · ${c.sous}`, 143, `700 ${5.6 * u}px Manrope, sans-serif`, E);
+  ligne(info.detail, 152, `400 ${3.7 * u}px Inter, sans-serif`, '#3d5357');
+  // bas de page : date et numéro à gauche, tampon à droite
+  const date = new Date(info.date + 'T12:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+  ctx.textAlign = 'left'; ctx.direction = 'ltr'; ctx.fillStyle = P;
+  ctx.font = `600 ${3.4 * u}px Inter, sans-serif`; ctx.fillText(`Délivré le ${date}`, 30 * u, 172 * u);
+  ctx.font = `400 ${2.8 * u}px Inter, sans-serif`; ctx.fillStyle = GRIS; ctx.fillText(`N° ${L.numeroCertificat(plein, m, info.date)}`, 30 * u, 178 * u);
+  ctx.strokeStyle = P; ctx.lineWidth = 0.25 * u; ctx.beginPath(); ctx.moveTo(30 * u, 165 * u); ctx.lineTo(95 * u, 165 * u); ctx.stroke();
+  dessinerTampon(ctx, 247 * u, 164 * u, 19 * u);
+  ligne("Certificat personnel délivré par l'application MADINA, sans valeur de diplôme. Application indépendante, non affiliée à l'Université islamique de Médine.",
+    193, `400 ${2.3 * u}px Inter, sans-serif`, GRIS);
+  return toile;
+}
+async function policesCertificat() {
+  await Promise.all(['800 40px Manrope', '600 40px Manrope', '400 20px Inter', '600 20px Inter', '400 40px "Noto Naskh Arabic"'].map((f) => document.fonts.load(f, 'Aé مَدِينَة')));
+}
+function ecranCertificat(m) {
+  if (!CHATEAUX[m]) return ecranProgres();
+  const c = CHATEAUX[m], info = certificat(m), p = etat.profil;
+  const retour = h('a', { class: 'lien-retour', href: '#/progres' }, icone('gauche'), 'Progrès');
+  if (info.etat !== 'obtenu') {
+    return afficher(retour, h('div', { class: 'surtitre' }, 'Certificat'), h('h1', {}, c.nom),
+      h('div', { class: 'bloc' }, h('p', {}, info.condition),
+        info.test ? h('div', { class: 'actions' }, h('a', { class: 'bouton principal large', href: `#/seance/${info.test.id}` }, ...avecIcone('Passer le test', 'fleche'))) : null));
+  }
+  const apercu = h('img', { class: 'certificat-apercu', alt: `Aperçu du certificat : ${c.nom}` });
+  const champ = (cle, texte) => h('div', { class: 'reglage colonne' }, h('label', { for: cle }, texte),
+    h('input', { type: 'text', id: cle, maxlength: 40, autocomplete: cle === 'prenom' ? 'given-name' : 'family-name', value: p[cle] || '', oninput: (e) => { p[cle] = e.target.value.replace(/\s+/g, ' ').trimStart(); sauver(); redessiner(); } }));
+  const pret = () => (p.prenom || '').trim().length >= 1 && (p.nom || '').trim().length >= 1;
+  const msg = h('p', { class: 'aide', role: 'status' });
+  const boutons = [h('button', { class: 'principal', onclick: () => fichier('pdf') }, icone('telecharger'), 'Télécharger (PDF)'),
+    h('button', { onclick: () => fichier('png') }, 'Image')];
+  let minuterie = 0;
+  async function redessiner() {
+    boutons.forEach((b) => { b.disabled = !pret(); });
+    msg.textContent = pret() ? '' : 'Indiquez votre prénom et votre nom.';
+    clearTimeout(minuterie);
+    minuterie = setTimeout(async () => {
+      await policesCertificat();
+      apercu.src = dessinerCertificat(1188, { prenom: (p.prenom || 'Prénom').trim(), nom: (p.nom || 'Nom').trim(), m, info }).toDataURL('image/png');
+    }, 150);
+  }
+  async function fichier(type) {
+    await policesCertificat();
+    const toile = dessinerCertificat(3508, { prenom: p.prenom.trim(), nom: p.nom.trim(), m, info });
+    const nomFichier = `madina-certificat-niveau-${Object.keys(CHATEAUX).indexOf(m) + 1}`;
+    if (type === 'png') return toile.toBlob((b) => telecharger(b, `${nomFichier}.png`), 'image/png');
+    toile.toBlob(async (b) => telecharger(new Blob([L.pdfDepuisJpeg(new Uint8Array(await b.arrayBuffer()), toile.width, toile.height)], { type: 'application/pdf' }), `${nomFichier}.pdf`), 'image/jpeg', 0.93);
+  }
+  afficher(retour, h('div', { class: 'surtitre' }, 'Certificat obtenu'), h('h1', {}, c.nom),
+    h('p', { class: 'chapeau' }, info.detail),
+    h('div', { class: 'certificat-cadre' }, apercu),
+    h('h2', {}, 'À votre nom'),
+    champ('prenom', 'Prénom'), champ('nom', 'Nom'),
+    h('p', { class: 'aide' }, 'Le nom est écrit tel que vous le saisissez, et reste sur cet appareil.'),
+    h('div', { class: 'actions colonne' }, ...boutons), msg);
+  redessiner();
+}
+// Liste des certificats (Progrès) : un par château
+function listeCertificats() {
+  return Object.keys(CHATEAUX).map((m) => {
+    const info = certificat(m);
+    return h('a', { class: `lien-ligne certificat-${info.etat}`, href: `#/certificat/${m}` }, chateau(m, 'mini'),
+      h('span', {}, h('strong', {}, CHATEAUX[m].nom), h('span', { class: 'petit doux' }, info.etat === 'obtenu' ? `Obtenu le ${fmtDate(info.date)} : à télécharger` : info.condition)),
+      info.etat === 'obtenu' ? h('span', { class: 'mention mention-or' }, 'Obtenu') : null, icone('droite'));
+  });
+}
 function ecranProgres() {
   const parModule = {}, parType = {};
   for (const s of index.seances) if (etat.seances[s.id]) { parModule[s.module] = (parModule[s.module] || 0) + 1; parType[s.type] = (parType[s.type] || 0) + 1; }
@@ -1126,6 +1336,7 @@ function ecranProgres() {
   afficher(h('div', { class: 'surtitre' }, 'Sans score ni classement'), h('h1', {}, 'Progrès'),
     h('h2', {}, 'Par château'), ...Object.entries(index.modules).map(([m, t]) => h('div', { class: 'ligne-chateau' }, CHATEAUX[m] ? chateau(m, 'mini') : h('div', { class: 'chateau mini revisions', 'aria-hidden': 'true' }, icone('refaire')),
       h('div', { class: 'pile', style: 'flex:1;min-width:0' }, h('div', { class: 'ligne petit' }, CHATEAUX[m] ? `${CHATEAUX[m].nom} · ${CHATEAUX[m].sous}` : NOMS_MODULES[m], h('span', { class: 'doux' }, `${parModule[m] || 0} / ${t}`)), barre(parModule[m] || 0, t)))),
+    h('h2', {}, 'Certificats'), ...listeCertificats(),
     h('h2', {}, 'Par type de cours'), ...Object.entries(index.totaux_types).map(([k, t]) => h('div', { class: 'pile', style: 'margin:.6rem 0' }, h('div', { class: 'ligne petit' }, NOMS_TYPES[k], h('span', { class: 'doux' }, `${parType[k] || 0} / ${t}`)), barre(parType[k] || 0, t))),
     h('h2', {}, 'Mots'),
     h('div', { class: 'chiffres' },
@@ -1196,12 +1407,35 @@ function ecranReglages() {
           voix.map((v) => h('option', { value: v.name, selected: voixArabe?.name === v.name }, `${v.name} (${v.lang})`)))),
       liste('vitesseVoix', 'Vitesse', [[0.6, 'Lente'], [0.8, 'Posée'], [1, 'Normale']]),
       h('div', { class: 'reglage' }, h('span', {}, 'Essayer la voix'), h('button', { type: 'button', class: 'son-grand', onclick: essai }, icone('son'), 'Écouter')),
+      caseACocher('lectureAuto', 'Lecture automatique des cartes', 'Comme Anki : le mot est lu dès qu’il apparaît sur une carte, puis quand la réponse s’affiche.'),
+      h('p', { class: 'aide' }, 'Partout dans l’application, touchez un mot ou une phrase en arabe pour l’entendre.'),
     ] : aideVoix,
     h('h2', {}, 'Rythme'),
     liste('minParJour', 'Minutes par jour', [[15, '15 min'], [30, '30 min'], [45, '45 min'], [60, '60 min']]),
     h('div', { class: 'reglage colonne' }, h('span', {}, "Jours d'étude"), choixJours(R().jours, (j) => { etat.reglages.jours = j; etat.reglages.joursParSemaine = j.length; sauver(); })),
     h('div', { class: 'reglage' }, h('label', { for: 'depart' }, 'Date de départ'),
       h('input', { type: 'date', id: 'depart', value: R().depart, onchange: (e) => e.target.value && changer('depart', e.target.value) })),
+    h('h2', {}, 'Rappels'),
+    h('div', { class: 'reglage' }, h('label', { for: 'rappelHeure' }, 'Heure du rappel'),
+      h('input', { type: 'time', id: 'rappelHeure', value: R().rappelHeure, onchange: (e) => e.target.value && changer('rappelHeure', e.target.value) })),
+    liste('rappelAvance', 'Alarme', [[0, 'À l’heure'], [10, '10 min avant'], [30, '30 min avant']]),
+    h('div', { class: 'reglage colonne' }, h('label', { for: 'rappelTitre' }, 'Texte du rappel'),
+      h('input', { type: 'text', id: 'rappelTitre', maxlength: 40, value: R().rappelTitre, onchange: (e) => { const t = e.target.value.trim().replace(/\s+/g, ' '); if (t) changer('rappelTitre', t); else e.target.value = R().rappelTitre; } })),
+    h('p', { class: 'aide' }, 'Le rappel est posé dans l’agenda de votre téléphone, vos jours d’étude, à l’heure choisie, avec une alarme. C’est l’agenda qui vous prévient, même application fermée.'),
+    h('div', { class: 'actions colonne' },
+      h('button', { class: 'principal', onclick: () => telecharger(new Blob([L.agendaIcs(parametresAgenda())], { type: 'text/calendar' }), 'madina-rappel.ics') }, icone('calendrier'), 'Ajouter à mon agenda'),
+      h('button', { onclick: () => window.open(L.lienGoogleAgenda(parametresAgenda()), '_blank', 'noopener') }, 'Google Agenda')),
+    h('ul', { class: 'aide' },
+      h('li', {}, h('strong', {}, 'iPhone : '), '« Ajouter à mon agenda » ouvre le rappel dans Calendrier ; touchez « Tout ajouter ».'),
+      h('li', {}, h('strong', {}, 'Android : '), 'ouvrez le fichier téléchargé avec votre agenda, ou touchez « Google Agenda » puis « Enregistrer ».'),
+      h('li', {}, 'Après un changement d’heure ou de jours, ajoutez le nouveau rappel et supprimez l’ancien dans l’agenda.')),
+    h('h3', { class: 'sous-titre-reglage' }, 'Après une absence'),
+    liste('absenceJours', 'Au bout de', [[2, '2 jours'], [3, '3 jours'], [5, '5 jours'], [7, '7 jours']]),
+    absenceNotifPossible() ? (() => {
+      const msg = h('p', { class: 'aide', role: 'status' });
+      const c = h('input', { type: 'checkbox', id: 'absenceNotif', checked: R().absenceNotif, onchange: (e) => activerAbsence(e.target.checked, e.target, msg) });
+      return [h('div', { class: 'reglage' }, h('label', { for: 'absenceNotif' }, 'Me prévenir par une notification', h('small', {}, 'Le téléphone choisit le moment exact de la vérification.')), c), msg];
+    })() : h('p', { class: 'aide' }, 'Sur ce téléphone, l’application ne peut pas envoyer de notification seule (c’est le cas de l’iPhone, et d’une application non installée) : un message vous accueillera à votre retour, et le rappel de l’agenda continue de sonner.'),
     h('h2', {}, 'Cartes'),
     liste('nouveauxMax', 'Mots nouveaux par tranche de 30 min', [[5, '5'], [10, '10'], [15, '15'], [20, '20']]),
     liste('revisionsMax', 'Révisions au maximum par jour', [[30, '30'], [60, '60'], [100, '100'], [200, '200']]),
@@ -1216,8 +1450,7 @@ function ecranReglages() {
 }
 function exporter() {
   etat.dernierExport = L.aujourdhui(); sauver();
-  const lien = h('a', { href: URL.createObjectURL(new Blob([JSON.stringify(etat, null, 1)], { type: 'application/json' })), download: `mon-arabe-de-medine-${L.aujourdhui()}.json` });
-  document.body.append(lien); lien.click(); lien.remove();
+  telecharger(new Blob([JSON.stringify(etat, null, 1)], { type: 'application/json' }), `madina-sauvegarde-${L.aujourdhui()}.json`);
   ecranReglages();
 }
 async function importer(ev) {
@@ -1229,7 +1462,7 @@ async function importer(ev) {
     if (!confirm('Remplacer la progression actuelle par celle du fichier ?')) return;
     etat = completer(d);
     sauver(); appliquerApparence(); alert('Progression importée.'); location.hash = '#/'; router();
-  } catch { alert("Ce fichier n'est pas une sauvegarde de « Mon arabe de Médine »."); }
+  } catch { alert("Ce fichier n'est pas une sauvegarde de MADINA (Mon arabe de Médine)."); }
 }
 function reinitialiser() {
   if (!confirm('Effacer toute votre progression sur cet appareil ? Cette action est définitive (sauf si vous avez exporté une sauvegarde).')) return;
@@ -1251,13 +1484,13 @@ function ecranCredits() {
     h('h2', {}, 'Signes utilisés'),
     h('p', {}, h('span', { class: 'de-moi' }, '✎'), " signale des voyelles, un sens ou une réponse qui ne sont pas imprimés dans le livre et ont été ajoutés par nous."),
     h('h2', {}, 'Polices, icônes, voix'),
-    h('p', { class: 'doux petit' }, 'Polices : Noto Naskh Arabic, Instrument Serif et Instrument Sans (licence SIL OFL 1.1). Icônes : Tabler Icons (licence MIT) ; animaux, pierre, chaise, drapeaux et châteaux : dessins originaux. Voix : synthèse vocale de votre appareil.'));
+    h('p', { class: 'doux petit' }, 'Polices : Noto Naskh Arabic, Manrope et Inter (licence SIL OFL 1.1). Icônes : Tabler Icons (licence MIT) ; animaux, pierre, chaise, drapeaux et châteaux : dessins originaux. Voix : synthèse vocale de votre appareil.'));
 }
 
 // ---------- Navigation ----------
 function router() {
   const [, page, param] = location.hash.split('/');
-  const onglet = page === 'alphabet' ? 'lexique' : page === 'semaine' ? '' : page === 'erreurs' ? 'progres' : page || '';
+  const onglet = page === 'alphabet' ? 'lexique' : page === 'semaine' ? '' : page === 'erreurs' || page === 'certificat' ? 'progres' : page || '';
   const liens = [...document.querySelectorAll('.menu a')];
   liens.forEach((a) => { if (a.dataset.route === onglet) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   document.querySelector('.menu')?.style.setProperty('--i', Math.max(0, liens.findIndex((a) => a.dataset.route === onglet)));
@@ -1266,7 +1499,7 @@ function router() {
   if (page !== 'seance') delete document.body.dataset.theme;
   if (!etat.profil) return ecranBienvenue();
   if (page === 'seance' && index.seances.some((s) => s.id === param)) return lancerSeance(param);
-  ({ erreurs: ecranErreurs, semaine: ecranSemaine, cartes: ecranCartes, lexique: ecranLexique, alphabet: ecranAlphabet, progres: ecranProgres, reglages: ecranReglages, credits: ecranCredits }[page] || ecranAccueil)(param);
+  ({ erreurs: ecranErreurs, semaine: ecranSemaine, cartes: ecranCartes, lexique: ecranLexique, alphabet: ecranAlphabet, progres: ecranProgres, certificat: ecranCertificat, reglages: ecranReglages, credits: ecranCredits }[page] || ecranAccueil)(param);
 }
 
 async function demarrer() {

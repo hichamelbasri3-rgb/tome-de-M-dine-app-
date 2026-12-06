@@ -102,3 +102,36 @@ test('dates : passage de mois et d’année', () => {
   assert.equal(L.ajouterJours('2026-12-31', 1), '2027-01-01');
   assert.equal(L.ecartJours('2026-12-30', '2027-01-02'), 3);
 });
+
+test('agenda : rendez-vous répété aux jours d\'étude, avec alarme', () => {
+  const ics = L.agendaIcs({ jours: [5, 1, 3], heure: '18:30', duree: 30, avance: 10, titre: 'Séance d\'arabe, MADINA', debut: '2026-12-06', maintenant: new Date(Date.UTC(2026, 11, 6, 8, 0, 0)) });
+  const lignes = ics.split('\r\n');
+  assert.ok(ics.endsWith('\r\n'));
+  assert.ok(lignes.includes('DTSTART:20261207T183000')); // 6 décembre = dimanche : premier jour d'étude le lundi 7
+  assert.ok(lignes.includes('RRULE:FREQ=WEEKLY;BYDAY=MO,WE,FR'));
+  assert.ok(lignes.includes('TRIGGER:-PT10M'));
+  assert.ok(lignes.includes('DTSTAMP:20261206T080000Z'));
+  assert.ok(lignes.includes('SUMMARY:Séance d\'arabe\\, MADINA'));
+  for (const l of lignes) assert.ok(new TextEncoder().encode(l).length <= 75, l);
+  const long = L.agendaIcs({ jours: [1], heure: '07:05', duree: 45, avance: 0, titre: 'é'.repeat(60), debut: '2026-12-07' });
+  assert.ok(long.split('\r\n').every((l) => new TextEncoder().encode(l).length <= 75));
+  assert.ok(long.includes('\r\n é'));
+  const url = new URL(L.lienGoogleAgenda({ jours: [2], heure: '23:45', duree: 30, titre: 'MADINA', debut: '2026-12-06' }));
+  assert.equal(url.searchParams.get('dates'), '20261208T234500/20261208T235900');
+  assert.equal(url.searchParams.get('recur'), 'RRULE:FREQ=WEEKLY;BYDAY=TU');
+});
+
+test('certificat : PDF valide autour d\'une image, numéro stable', () => {
+  const jpeg = new Uint8Array([0xff, 0xd8, 1, 2, 3, 0xff, 0xd9]);
+  const pdf = L.pdfDepuisJpeg(jpeg, 10, 7);
+  const texte = new TextDecoder('latin1').decode(pdf);
+  assert.ok(texte.startsWith('%PDF-1.4'));
+  assert.ok(texte.trimEnd().endsWith('%%EOF'));
+  const startxref = Number(/startxref\n(\d+)/.exec(texte)[1]);
+  assert.equal(texte.slice(startxref, startxref + 4), 'xref');
+  const offsets = [...texte.matchAll(/(\d{10}) 00000 n /g)].map((m) => Number(m[1]));
+  offsets.forEach((o, i) => assert.equal(texte.slice(o, o + 7), `${i + 1} 0 obj`));
+  assert.equal(L.numeroCertificat('Yasmine B', 'B', '2026-12-06'), L.numeroCertificat('Yasmine B', 'B', '2026-12-06'));
+  assert.notEqual(L.numeroCertificat('Yasmine B', 'B', '2026-12-06'), L.numeroCertificat('Yasmine C', 'B', '2026-12-06'));
+  assert.match(L.numeroCertificat('A', 'C', '2027-01-02'), /^MAD-C-2027-[0-9A-Z]{7}$/);
+});

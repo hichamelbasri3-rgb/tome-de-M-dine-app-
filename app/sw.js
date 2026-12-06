@@ -1,10 +1,9 @@
 // Fonctionnement hors ligne : tout est mis en cache à l'installation, puis servi depuis le cache.
 // Changer VERSION à chaque mise à jour du code ou du contenu pour que l'appareil la récupère.
-const VERSION = 'mam-2026-12-05-15';
+const VERSION = 'mam-2026-12-06-1';
 const FICHIERS = [
   './', 'index.html', 'style.css', 'app.js', 'logic.js', 'chateaux.js', 'manifest.webmanifest', 'icon.svg', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'fonts/NotoNaskhArabic.ttf', 'icones.js',
-  'fonts/instrument-serif-latin-400-normal.woff2', 'fonts/instrument-serif-latin-ext-400-normal.woff2', 'fonts/instrument-serif-latin-400-italic.woff2', 'fonts/instrument-serif-latin-ext-400-italic.woff2',
-  'fonts/instrument-sans-latin-standard-normal.woff2', 'fonts/instrument-sans-latin-ext-standard-normal.woff2', 'fonts/instrument-sans-latin-standard-italic.woff2', 'fonts/instrument-sans-latin-ext-standard-italic.woff2',
+  'fonts/inter-latin-wght-normal.woff2', 'fonts/inter-latin-ext-wght-normal.woff2', 'fonts/manrope-latin-wght-normal.woff2', 'fonts/manrope-latin-ext-wght-normal.woff2',
   'content/fr/index.json', 'content/fr/mots.json', 'content/fr/alphabet.json',
 ];
 async function installer() {
@@ -15,8 +14,33 @@ async function installer() {
 }
 self.addEventListener('install', (e) => e.waitUntil(installer().then(() => self.skipWaiting())));
 self.addEventListener('activate', (e) => e.waitUntil(
-  caches.keys().then((cles) => Promise.all(cles.filter((k) => k !== VERSION).map((k) => caches.delete(k)))).then(() => self.clients.claim())));
+  caches.keys().then((cles) => Promise.all(cles.filter((k) => k !== VERSION && k !== 'madina-rappel').map((k) => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET') return;
   e.respondWith(caches.match(e.request, { ignoreSearch: true }).then((r) => r || fetch(e.request)));
+});
+
+// Rappel après une absence (Android, application installée) : le téléphone réveille ce fichier de temps en temps
+// (synchronisation périodique, au moment qu'il choisit) ; s'il y a assez de jours sans étude, une notification part.
+// Une seule notification par absence et par seuil de jours. Rien n'est envoyé à un serveur.
+const jourLocal = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+const ecart = (a, b) => Math.round((Date.parse(b + 'T12:00:00Z') - Date.parse(a + 'T12:00:00Z')) / 86400000);
+async function verifierAbsence() {
+  const cache = await caches.open('madina-rappel');
+  const r = await cache.match('etat-rappel');
+  if (!r) return;
+  const e = await r.json(), auj = jourLocal();
+  if (!e.actif || !e.dernier) return;
+  const n = ecart(e.dernier, auj);
+  if (n < e.seuil || (e.prevenu && ecart(e.prevenu, auj) < e.seuil)) return;
+  await self.registration.showNotification('MADINA', {
+    body: `Cela fait ${n} jours sans arabe. Une séance suffit pour reprendre : vos cartes vous attendent.`,
+    icon: 'icon-192.png', tag: 'madina-absence', lang: 'fr',
+  });
+  await cache.put('etat-rappel', new Response(JSON.stringify({ ...e, prevenu: auj })));
+}
+self.addEventListener('periodicsync', (e) => { if (e.tag === 'madina-absence') e.waitUntil(verifierAbsence()); });
+self.addEventListener('notificationclick', (e) => {
+  e.notification.close();
+  e.waitUntil(self.clients.matchAll({ type: 'window' }).then((l) => (l[0] ? l[0].focus() : self.clients.openWindow('./'))));
 });
