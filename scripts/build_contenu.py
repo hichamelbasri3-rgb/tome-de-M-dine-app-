@@ -140,6 +140,30 @@ def base(mot):
     return s[2:] if s.startswith("ال") and len(s) > 3 else s
 
 
+PREMIERE_NOUVELLE = 22  # séances construites après B-006 (n = 21) : règles du cahier du 6 décembre 2026 obligatoires
+PRODUCTION = {"ecrire", "ordre"}
+EXIGES = {"grammaire": {"tri", "erreur", "ecrire"}, "lecture": {"rapide", "libre", "oral"}, "expression": {"oral", "redaction"}}
+
+
+def regles_nouvelle_seance(s, sid, problemes):
+    """Structure exigée de toute nouvelle séance : 6 étapes, vérifications, compétences, quiz de 8 dont 2 productions."""
+    def p(msg): problemes.append("%s (nouvelle séance) : %s" % (sid, msg))
+    for cle in ("objectif", "devinette", "retenir"):
+        if not s.get(cle): p("« %s » manquant (séance en 6 étapes)" % cle)
+    if len(s.get("questions", [])) != 5: p("5 questions fréquentes attendues")
+    nv = sum(b.get("t") == "verif" for b in s.get("contenu", []))
+    if not 1 <= nv <= 3: p("%d vérification(s) dans la leçon : une par partie, 3 parties au plus" % nv)
+    comps = s.get("competences", {})
+    if not s.get("competence") or not 1 <= len(comps) <= 3: p("une compétence centrale et au plus deux secondaires")
+    quiz = s.get("quiz", [])
+    if len(quiz) != 8: p("quiz de %d questions, 8 attendues" % len(quiz))
+    if sum(q.get("forme") in PRODUCTION for q in quiz) < 2: p("au moins 2 questions de production au quiz (écrire, remettre en ordre)")
+    if s.get("competence") and not any(q.get("comp") == s["competence"] for q in quiz): p("la compétence centrale doit être mesurée au quiz")
+    formes = {e.get("forme") for e in s.get("exercices", [])} | {i.get("forme") for e in s.get("exercices", []) for i in e.get("items", [])}
+    manque = EXIGES.get(s["type"], set()) - formes
+    if manque: p("exercices attendus pour une séance de %s : %s" % (s["type"], ", ".join(sorted(manque))))
+
+
 def controler_item(item, forme, ou, problemes):
     for k in FORMES[forme]:
         if k not in item:
@@ -251,6 +275,8 @@ def main():
                 problemes.append("%s : critères invalides ({contient: [...], ok, manque})" % sid)
         if s.get("competence") and s["competence"] not in s.get("competences", {}):
             problemes.append("%s : compétence centrale non déclarée : %s" % (sid, s["competence"]))
+        if s.get("n", 0) >= PREMIERE_NOUVELLE and s["type"] != "revision":
+            regles_nouvelle_seance(s, sid, problemes)
         a_apprendre = [m for m in s["mots"] if m.get("cat") != "lettre" and "singulier" not in m]
         if not ecriture and len(a_apprendre) > MAX_MOTS:
             problemes.append("%s : %d mots à apprendre, %d au plus (le reste va dans « glossaire »)" % (sid, len(a_apprendre), MAX_MOTS))
