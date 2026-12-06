@@ -161,7 +161,20 @@ Limites du lot 3 :
 | 3 fiches d'Album : question globale, détail, réutilisation ; écoute complète puis par phrase ; traductions repliées | fait | `work/cahier/lot5_album.py`, `app.js` → `blocAlbum`, `build_contenu.py` | Cas L5album réussi (9 questions) ; le contrôle refuse une fiche sans ses 3 questions et un arabe incomplet (vérifié). |
 | A-003 à A-015, B-001 à B-004 : demandes de contenu du cahier | **à faire** | — | Réécriture pédagogique de 17 séances (contrastes de lettres, prononciation à relire par un arabophone). Non faite dans cette mission : elle relève d'une validation des pilotes par l'utilisateur. Détail dans `docs/bilan_seances.md`. |
 
+## Lot 6 · Vérification finale
+
+| Contrôle | Résultat |
+|---|---|
+| Contrôle du contenu | aucun problème |
+| Tests unitaires | 25 sur 25 |
+| Recette (T01 à T20) | 20 sur 20 |
+| Démonstrations (L3, L4, L4routes, L5album) | 4 sur 4 |
+| Essai complet (26 séances) | réussi, aucune erreur dans la console |
+| Captures « après » | `docs/captures/apres/` |
+
+Rapport final, limites et retour en arrière : `docs/rapport_cahier.md`. Protocole de l'essai réel : `docs/protocole_essai_10.md` (aucun résultat).
+
 ## Note de reprise (en cas d'interruption)
-- Dernière étape réussie : lot 5.
-- Reste : lot 6 (recette complète, captures « après », rapport).
+- Dernière étape réussie : lot 6 (mission terminée).
+- Reste : les points « à arbitrer » et « à faire » du rapport final, après votre essai.
 - Reprendre : `(cd app && python3 -m http.server 8765) &` puis `node --test app/*.test.mjs && python3 -I scripts/build_contenu.py && node tests/recette.js`.
