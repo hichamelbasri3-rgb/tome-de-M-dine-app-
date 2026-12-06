@@ -118,7 +118,7 @@
           "choix": [
             "en petits signes, au-dessus ou au-dessous des lettres",
             "en lettres, comme en français",
-            "nulle part"
+            "à la fin du mot seulement"
           ],
           "rep": 0,
           "corrige": "Ce sont de petits signes posés sur ou sous la lettre."
@@ -132,8 +132,8 @@
         {
           "choix": [
             "د",
-            "ب",
-            "ن"
+            "ت",
+            "م"
           ],
           "rep": 0,
           "corrige": "د fait partie des six lettres qui ne s'attachent pas : ا د ذ ر ز و."
@@ -141,8 +141,8 @@
         {
           "choix": [
             "و",
-            "ب",
-            "ن"
+            "ج",
+            "ل"
           ],
           "rep": 0,
           "corrige": "و ne s'attache pas à la suivante."
@@ -150,8 +150,8 @@
         {
           "choix": [
             "ا",
-            "ن",
-            "ب"
+            "س",
+            "ه"
           ],
           "rep": 0,
           "corrige": "ا (alif) ne s'attache jamais à la lettre qui suit."
@@ -203,13 +203,15 @@
   "quiz": [
     {
       "forme": "qcm",
-      "consigne": "L'arabe s'écrit…",
+      "consigne": "Quelle est la forme de ب au début d'un mot ?",
       "choix": [
-        "de droite à gauche",
-        "de gauche à droite"
+        "بـ",
+        "ـبـ",
+        "ـب"
       ],
       "rep": 0,
-      "corrige": "De droite à gauche."
+      "corrige": "Au début, ب est liée seulement à la lettre suivante (à gauche) : بـ.",
+      "mot": "ب"
     },
     {
       "forme": "qcm",
@@ -238,8 +240,8 @@
       "consigne": "Laquelle de ces lettres ne s'attache pas à la suivante ?",
       "choix": [
         "ر",
-        "ب",
-        "ن"
+        "ي",
+        "ك"
       ],
       "rep": 0,
       "corrige": "ر fait partie de ا د ذ ر ز و."
@@ -249,22 +251,23 @@
       "consigne": "Combien de lettres ne s'attachent jamais à la suivante ?",
       "choix": [
         "six",
-        "deux",
-        "aucune"
+        "quatre",
+        "huit"
       ],
       "rep": 0,
       "corrige": "Six : ا د ذ ر ز و."
     },
     {
       "forme": "qcm",
-      "consigne": "Dans cette application, les voyelles brèves sont…",
+      "consigne": "Pourquoi د n'a-t-elle jamais de forme liée des deux côtés ?",
       "choix": [
-        "écrites en entier au début, puis retirées peu à peu",
-        "jamais écrites",
-        "écrites seulement sur les mots difficiles"
+        "elle ne s'attache pas à la lettre suivante",
+        "elle ne s'écrit qu'en fin de mot",
+        "elle n'a pas de point"
       ],
       "rep": 0,
-      "corrige": "Écrites en entier jusqu'à la fin du Tome 1, pour apprendre la bonne prononciation, puis retirées peu à peu. Toucher un mot les fait réapparaître."
+      "corrige": "د fait partie des six lettres qui ne s'attachent pas à la lettre suivante : ا د ذ ر ز و.",
+      "mot": "د"
     },
     {
       "forme": "ecrire",

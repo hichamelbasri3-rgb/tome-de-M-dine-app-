@@ -256,14 +256,14 @@
     },
     {
       "forme": "ecoute",
-      "consigne": "Écoutez : خ ou غ ?",
-      "audio": "غَالٍ",
+      "consigne": "Écoutez : غ ou خ ?",
+      "audio": "صَغِيرٌ",
       "choix": [
         "غ",
         "خ"
       ],
       "rep": 0,
-      "corrige": "غَالٍ : غ.",
+      "corrige": "صَغِيرٌ (ṣaghīrun) : son raclé et sonore, donc غ.",
       "mot": "غ"
     },
     {

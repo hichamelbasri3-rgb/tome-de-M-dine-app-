@@ -28,6 +28,7 @@ function completer(e) {
 let etat, index, mots, regles, phrases, alphabet, familles, grammaire, horsLivre, horsLivreMots = new Map(), voixArabe = null;
 const motDe = (k) => mots.get(k) || horsLivreMots.get(k);
 let freinRetard = 0, enQuiz = false; // cartes en retard qui ont freiné les mots nouveaux ; étape « Vérifier » en cours
+let ecriture = false; // séance d'écriture : on y apprend à lire les sons, la translittération ne s'affiche pas avant la réponse
 let palier = 0, dicoSeance = new Map(), arreterMicro = null; // palier de voyelles de la séance ouverte ; sens des mots du texte ; enregistrement en cours
 const vue = document.getElementById('vue');
 
@@ -503,21 +504,22 @@ function enonce(item) {
     item.img ? vignette(item.img) : null,
     item.indice ? h('div', { class: 'doux petit' }, ...mixte(item.indice)) : null,
     item.ar && item.forme !== 'rapide' ? h('div', {}, arP(item.ar, 'grand'), item.forme === 'completer' ? null : boutonSon(item.ar)) : null,
-    item.ar && R().translit && !(enQuiz && !R().translitQuiz) && !['completer', 'rapide'].includes(item.forme) ? h('div', { class: 'translit' }, L.translitterer(item.ar)) : null);
+    item.ar && R().translit && !ecriture && item._type !== 'ecriture' && !(enQuiz && !R().translitQuiz) && !['completer', 'rapide'].includes(item.forme) ? h('div', { class: 'translit' }, L.translitterer(item.ar)) : null);
 }
 function exChoix(item, fini, zone) {
   const images = item.forme === 'ecoute';
+  const vignettes = images && !item.choix.some((c) => /[ء-ي]/.test(c)); // écoute avec des images ; des mots arabes gardent des boutons normaux
   const ordre = melanger(item.choix.map((c, i) => i));
   const boutons = ordre.map((i) => {
     const c = item.choix[i], estAr = /[ء-ي]/.test(c) && !/[A-Za-zÀ-ÿ]/.test(c); // texte mêlé (« C'est هَٰذَا. ») : arabe isolé
-    if (images) return h('button', { onclick: () => choisir(i) }, image(c));
+    if (vignettes) return h('button', { onclick: () => choisir(i) }, image(c));
     return h('button', { class: estAr ? 'ar' : '', lang: estAr ? 'ar' : null, onclick: () => choisir(i) }, ...(estAr ? [c] : mixte(c)));
   });
   const ecoute = images ? h('div', { class: 'centre' },
     voixArabe ? h('button', { class: 'principal son-grand', onclick: (e) => parler(item.audio, e.currentTarget) }, icone('son'), 'Écouter')
       : sansVoix(item.audio, 'Choisissez ce qui se prononce ainsi.')) : null;
   if (ecoute) zone.append(ecoute);
-  zone.append(h('div', { class: `choix ${images ? 'images' : ''}` }, boutons));
+  zone.append(h('div', { class: `choix ${vignettes ? 'images' : ''}` }, boutons));
   if (images && voixArabe) setTimeout(() => parler(item.audio), 300);
   function choisir(i) {
     const juste = i === item.rep;
@@ -840,6 +842,7 @@ async function lancerSeance(id) {
   if (location.hash !== `#/seance/${id}`) return; // on a changé de page pendant le chargement
   protegerSeance();
   palier = R().voyelles === 'toujours' ? 0 : L.PALIERS[royaume(s)] ?? 0;
+  ecriture = s.type === 'ecriture';
   dicoSeance = new Map();
   for (const m of [...mots.values(), ...(s.mots || []), ...(s.glossaire || [])]) for (const k of [cleSens(m.ar), cleSens(m.ar).replace(/^ال/, '')]) dicoSeance.set(k, m);
   // mot d'une expression (« السَّلَامُ » de « السَّلَامُ عَلَيْكُمْ ») : le sens de l'expression entière, si le mot seul n'en a pas
@@ -1772,7 +1775,7 @@ function router() {
   liens.forEach((a) => { if (a.dataset.route === onglet) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   document.querySelector('.menu')?.style.setProperty('--i', Math.max(0, liens.findIndex((a) => a.dataset.route === onglet)));
   document.body.classList.toggle('en-seance', page === 'seance' || !etat.profil);
-  gardeSeance = false; seanceFinie = false; enQuiz = false; palier = 0; // la séance qui s'ouvre posera sa propre garde ; un quiz quitté ne masque plus la translittération ailleurs
+  gardeSeance = false; seanceFinie = false; enQuiz = false; palier = 0; ecriture = false; // la séance qui s'ouvre posera sa propre garde ; un quiz quitté ne masque plus la translittération ailleurs
   if (page !== 'seance') delete document.body.dataset.theme;
   if (!etat.profil) return ecranBienvenue();
   if (page === 'seance' && index.seances.some((s) => s.id === param)) return lancerSeance(param);

@@ -193,7 +193,7 @@
       "forme": "qcm",
       "consigne": "Vérifiez : dans هَٰذَا مَسْجِدٌ., où est le verbe « être » ?",
       "choix": [
-        "Il n'y en a pas : هَٰذَا suivi d'un nom indéfini suffit.",
+        "Nulle part : il ne s'écrit pas.",
         "C'est هَٰذَا.",
         "C'est مَسْجِدٌ."
       ],
@@ -282,7 +282,8 @@
       "ar": "___ هَٰذَا؟",
       "choix": [
         "مَا",
-        "بَيْتٌ"
+        "مَتَى",
+        "نَعَمْ"
       ],
       "rep": 0,
       "corrige": "مَا se place devant هَٰذَا : مَا هَٰذَا؟"
@@ -331,16 +332,16 @@
       "consigne": "Regardez l'image et choisissez la bonne réponse à la question.",
       "items": [
         {
-          "img": "🔑",
+          "img": "👕",
           "ar": "مَا هَٰذَا؟",
           "choix": [
+            "هَٰذَا قَمِيصٌ.",
             "هَٰذَا مِفْتَاحٌ.",
-            "هَٰذَا بَابٌ.",
-            "هَٰذَا قَلَمٌ."
+            "هَٰذَا كِتَابٌ."
           ],
           "rep": 0,
-          "corrige": "L'image montre une clé : مِفْتَاحٌ.",
-          "mot": "مِفْتَاحٌ"
+          "corrige": "L'image montre une chemise : قَمِيصٌ.",
+          "mot": "قَمِيصٌ"
         },
         {
           "img": "🛏️",
@@ -513,13 +514,18 @@
       ]
     },
     {
-      "forme": "vf",
-      "consigne": "Lettres solaires : le lām de l'article se prononce-t-il ?",
+      "forme": "qcm",
+      "consigne": "Notion déjà vue : comment se lit السَّرِيرُ ?",
       "items": [
         {
-          "ar": "الشَّمْسُ",
-          "rep": false,
-          "corrige": "Non : ش est solaire, on lit ash-shamsu.",
+          "forme": "qcm",
+          "choix": [
+            "as-sarīru",
+            "al-sarīru",
+            "as-sarīrun"
+          ],
+          "rep": 0,
+          "corrige": "س est solaire : le l ne se prononce pas et س est doublée. L'article enlève le tanwine : as-sarīru.",
           "ancien": true
         }
       ]
@@ -537,7 +543,7 @@
           "faux": 1,
           "choix": [
             "قَلَمٌ",
-            "قَلَمْ",
+            "قَلَمُ",
             "قَلَمِ"
           ],
           "rep": 0,
@@ -691,7 +697,7 @@
       "choix": [
         "مَا هَٰذَا؟",
         "هَٰذَا مَا؟",
-        "هَٰذَا كِتَابٌ."
+        "مَتَى هَٰذَا؟"
       ],
       "rep": 0,
       "corrige": "مَا se place en tête : مَا هَٰذَا؟",
@@ -722,10 +728,13 @@
       "mots": [
         "مَا",
         "هَٰذَا",
-        "؟"
+        "؟",
+        "هَٰذَا",
+        "كُرْسِيٌّ",
+        "."
       ],
-      "fr": "Qu'est-ce que c'est ?",
-      "corrige": "مَا هَٰذَا؟"
+      "fr": "Qu'est-ce que c'est ? C'est une chaise.",
+      "corrige": "مَا هَٰذَا؟ هَٰذَا كُرْسِيٌّ."
     }
   ],
   "questions": [

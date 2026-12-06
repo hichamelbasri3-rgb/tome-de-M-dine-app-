@@ -35,11 +35,15 @@
       "mot": "صَعْبٌ"
     },
     {
-      "forme": "vf",
-      "consigne": "Rappel : cette phrase est-elle juste ?",
-      "ar": "بَارِيسُ عَاصِمَةُ فَرَنْسَا.",
-      "rep": true,
-      "corrige": "Oui : Paris est la capitale de la France.",
+      "forme": "qcm",
+      "consigne": "Rappel : comment dit-on « une capitale » ?",
+      "choix": [
+        "عَاصِمَةٌ",
+        "مَدِينَةٌ",
+        "بَلَدٌ"
+      ],
+      "rep": 0,
+      "corrige": "عَاصِمَةٌ = une capitale ; مَدِينَةٌ = une ville ; بَلَدٌ = un pays.",
       "mot": "عَاصِمَةٌ"
     }
   ],
@@ -52,7 +56,6 @@
   "devinette": {
     "forme": "qcm",
     "consigne": "À votre avis, que veut dire cette phrase ? Vous n'avez pas encore vu la leçon : devinez !",
-    "img": "🏠",
     "ar": "الْمَكْتَبُ كَبِيرٌ.",
     "choix": [
       "Le bureau est grand.",
@@ -60,7 +63,7 @@
       "Où est le bureau ?"
     ],
     "rep": 0,
-    "corrige": "الْبَيْتُ = « la maison » et كَبِيرٌ = « grand » : « Le bureau est grand. » La leçon va vous montrer comment se forme cette phrase."
+    "corrige": "الْمَكْتَبُ = « le bureau » et كَبِيرٌ = « grand » : « Le bureau est grand. » La leçon va vous montrer comment se forme cette phrase."
   },
   "mots": [
     {
@@ -479,14 +482,20 @@
       ]
     },
     {
-      "forme": "vf",
-      "consigne": "Notion déjà vue : هَٰذَا est-il suivi ici d'un nom indéfini ?",
+      "forme": "qcm",
+      "consigne": "Notion déjà vue : quelle phrase répond à la question ?",
       "items": [
         {
-          "ar": "هَٰذَا بَيْتٌ.",
-          "rep": true,
-          "corrige": "Oui : بَيْتٌ porte le tanwine (-un). هَٰذَا بَيْتٌ. = « C'est une maison. »",
-          "mot": "بَيْتٌ",
+          "img": "🔑",
+          "ar": "مَا هَٰذَا؟",
+          "choix": [
+            "هَٰذَا مِفْتَاحٌ.",
+            "الْمِفْتَاحُ جَدِيدٌ.",
+            "هَٰذَا قَلَمٌ."
+          ],
+          "rep": 0,
+          "corrige": "On demande ce qu'est la chose : هَٰذَا مِفْتَاحٌ. (« C'est une clé. »). الْمِفْتَاحُ جَدِيدٌ. dit comment elle est.",
+          "mot": "مِفْتَاحٌ",
           "ancien": true
         }
       ]
@@ -547,7 +556,6 @@
           "faux": 1,
           "choix": [
             "نَظِيفٌ",
-            "نَظِيفُ",
             "نَظِيفِ"
           ],
           "rep": 0,

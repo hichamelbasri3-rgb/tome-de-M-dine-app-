@@ -358,8 +358,8 @@
           "faux": 0,
           "choix": [
             "مَنْ",
-            "مَا",
-            "أَ"
+            "أَ",
+            "لَا"
           ],
           "rep": 0,
           "corrige": "Un médecin est une personne : on demande مَنْ هَٰذَا؟",
@@ -539,10 +539,13 @@
       "mots": [
         "مَنْ",
         "هَٰذَا",
-        "؟"
+        "؟",
+        "هَٰذَا",
+        "طَالِبٌ",
+        "."
       ],
-      "fr": "Qui est-ce ?",
-      "corrige": "مَنْ هَٰذَا؟"
+      "fr": "Qui est-ce ? C'est un étudiant.",
+      "corrige": "مَنْ هَٰذَا؟ هَٰذَا طَالِبٌ."
     }
   ],
   "questions": [

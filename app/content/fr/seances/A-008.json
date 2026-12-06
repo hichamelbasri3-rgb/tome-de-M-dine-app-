@@ -177,8 +177,8 @@
           "consigne": "Comment prononce-t-on une lettre emphatique ?",
           "choix": [
             "arrière de la langue relevé et reculé, son plein et grave",
-            "du bout des lèvres",
-            "en sifflant"
+            "langue en avant contre les dents, son aigu et léger",
+            "souffle du fond de la gorge, sans la langue"
           ],
           "rep": 0,
           "corrige": "Arrière de la langue relevé et reculé : le son est plus plein."
@@ -256,13 +256,13 @@
     {
       "forme": "ecoute",
       "consigne": "Écoutez : ص ou س ?",
-      "audio": "صَدِيقٌ",
+      "audio": "قَمِيصٌ",
       "choix": [
         "ص",
         "س"
       ],
       "rep": 0,
-      "corrige": "صَدِيقٌ : ص.",
+      "corrige": "قَمِيصٌ (qamīṣun) : s épais à la fin, donc ص.",
       "mot": "ص"
     },
     {

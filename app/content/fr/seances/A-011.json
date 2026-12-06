@@ -263,25 +263,26 @@
     },
     {
       "forme": "ecoute",
-      "consigne": "Écoutez : ق ou ف ?",
-      "audio": "قَلَمٌ",
+      "consigne": "Écoutez la deuxième lettre : ق ou ك ?",
+      "audio": "فَقِيرٌ",
       "choix": [
         "ق",
-        "ف"
+        "ك"
       ],
       "rep": 0,
-      "corrige": "قَلَمٌ : ق.",
+      "corrige": "فَقِيرٌ (faqīrun) : q profond, donc ق.",
       "mot": "ق"
     },
     {
       "forme": "qcm",
-      "consigne": "Comment dit-on « le pauvre » ?",
+      "consigne": "Comment dit-on « la chambre » ?",
       "choix": [
-        "الْفَقِيرُ",
-        "فَقِيرٌ"
+        "الْغُرْفَةُ",
+        "الْغُرْفَةٌ",
+        "غُرْفَةٌ"
       ],
       "rep": 0,
-      "corrige": "Avec l'article : الْفَقِيرُ."
+      "corrige": "Avec l'article, plus de tanwine : الْغُرْفَةُ. غُرْفَةٌ = « une chambre »."
     },
     {
       "forme": "vf",

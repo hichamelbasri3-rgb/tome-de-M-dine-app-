@@ -254,14 +254,14 @@
     },
     {
       "forme": "ecoute",
-      "consigne": "Écoutez : quelle lettre ?",
-      "audio": "زَمِيلٌ",
+      "consigne": "Écoutez : ز ou ذ ?",
+      "audio": "خُبْزٌ",
       "choix": [
         "ز",
         "ذ"
       ],
       "rep": 0,
-      "corrige": "zamīlun : ز.",
+      "corrige": "خُبْزٌ (khubzun) : z, donc ز.",
       "mot": "ز"
     },
     {
@@ -299,8 +299,8 @@
       "consigne": "Comment se prononce ر ?",
       "choix": [
         "r roulé du bout de la langue",
-        "r raclé de la gorge",
-        "l"
+        "r raclé de la gorge, comme en français",
+        "r à l'anglaise, sans toucher le palais"
       ],
       "rep": 0,
       "corrige": "Un r roulé ; le r raclé, c'est غ ou خ.",

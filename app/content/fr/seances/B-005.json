@@ -207,11 +207,11 @@
           "ar": "أَنَا مِنَ الْهِنْدِ. أَنَا ___.",
           "choix": [
             "هِنْدِيٌّ",
-            "فَرَنْسِيٌّ",
-            "سُعُودِيٌّ"
+            "الْهِنْدُ",
+            "فَرَنْسِيٌّ"
           ],
           "rep": 0,
-          "corrige": "Pays الْهِنْدُ → nationalité هِنْدِيٌّ."
+          "corrige": "Pays الْهِنْدُ → nationalité هِنْدِيٌّ (on ajoute ـِيٌّ)."
         },
         {
           "ar": "كَيْفَ حَالُكَ؟ — ___، الْحَمْدُ لِلَّهِ.",
@@ -230,7 +230,7 @@
           "choix": [
             "مَدِينَةٌ",
             "عَاصِمَةُ",
-            "أَنَا"
+            "بَلَدٌ"
           ],
           "rep": 0,
           "corrige": "دَلْهِي مَدِينَةٌ فِي الْهِنْدِ.",
@@ -244,9 +244,8 @@
       "items": [
         {
           "colonnes": [
-            "un pays",
-            "une ville",
-            "un continent"
+            "بَلَدٌ",
+            "مَدِينَةٌ"
           ],
           "elements": [
             [
@@ -255,6 +254,14 @@
             ],
             [
               "الْهِنْدُ",
+              0
+            ],
+            [
+              "الْيَابَانُ",
+              0
+            ],
+            [
+              "تُرْكِيَا",
               0
             ],
             [
@@ -270,15 +277,12 @@
               1
             ],
             [
-              "أُورُبَّا",
-              2
-            ],
-            [
-              "آسْيَا",
-              2
+              "أَنْقَرَةُ",
+              1
             ]
           ],
-          "corrige": "Pays : فَرَنْسَا, الْهِنْدُ. Villes : بَارِيسُ, دَلْهِي, طُوكْيُو. Continents : أُورُبَّا, آسْيَا."
+          "corrige": "بَلَدٌ (pays) : فَرَنْسَا, الْهِنْدُ, الْيَابَانُ, تُرْكِيَا. مَدِينَةٌ (ville) : بَارِيسُ, دَلْهِي, طُوكْيُو, أَنْقَرَةُ.",
+          "consigne": "Rangez chaque nom : بَلَدٌ (un pays) ou مَدِينَةٌ (une ville) ?"
         }
       ]
     },
@@ -287,24 +291,26 @@
       "consigne": "Choisissez la bonne réponse.",
       "items": [
         {
-          "ar": "مَا عَاصِمَةُ الْيَابَانِ؟",
           "choix": [
-            "طُوكْيُو",
-            "دَلْهِي",
-            "أَنْقَرَةُ"
+            "طُوكْيُو عَاصِمَةُ الْيَابَانِ.",
+            "الْيَابَانُ عَاصِمَةُ طُوكْيُو.",
+            "طُوكْيُو عَاصِمَةٌ الْيَابَانِ."
           ],
           "rep": 0,
-          "corrige": "طُوكْيُو عَاصِمَةُ الْيَابَانِ."
+          "corrige": "La ville d'abord, puis عَاصِمَةُ sans tanwine, puis le pays : طُوكْيُو عَاصِمَةُ الْيَابَانِ.",
+          "consigne": "Quelle phrase veut dire « Tokyo est la capitale du Japon » ?",
+          "mot": "عَاصِمَةٌ"
         },
         {
-          "ar": "مَا عَاصِمَةُ تُرْكِيَا؟",
           "choix": [
-            "أَنْقَرَةُ",
-            "بَارِيسُ",
-            "لَنْدَنُ"
+            "أَنْقَرَةُ عَاصِمَةُ تُرْكِيَا.",
+            "أَنْقَرَةُ عَاصِمَةٌ تُرْكِيَا.",
+            "أَنْقَرَةُ تُرْكِيَا عَاصِمَةُ."
           ],
           "rep": 0,
-          "corrige": "أَنْقَرَةُ عَاصِمَةُ تُرْكِيَا."
+          "corrige": "عَاصِمَةُ, suivi du pays, ne prend pas de tanwine : أَنْقَرَةُ عَاصِمَةُ تُرْكِيَا.",
+          "consigne": "Quelle phrase veut dire « Ankara est la capitale de la Turquie » ?",
+          "mot": "عَاصِمَةٌ"
         }
       ]
     },
@@ -500,30 +506,32 @@
     {
       "forme": "completer",
       "consigne": "Complétez.",
-      "ar": "أَنَا مِنْ فَرَنْسَا. أَنَا ___.",
+      "ar": "أَنَا مِنَ الصِّينِ. أَنَا ___.",
       "choix": [
-        "فَرَنْسِيٌّ",
-        "هِنْدِيٌّ",
-        "أَمْرِيكِيٌّ"
+        "صِينِيٌّ",
+        "الصِّينُ",
+        "هِنْدِيٌّ"
       ],
       "rep": 0,
-      "corrige": "فَرَنْسَا → فَرَنْسِيٌّ.",
-      "mot": "فَرَنْسِيٌّ"
+      "corrige": "Pays الصِّينُ → nationalité صِينِيٌّ : on enlève l'article et on ajoute ـِيٌّ."
     },
     {
       "forme": "vf",
-      "consigne": "Vrai ou faux ?",
-      "ar": "طُوكْيُو عَاصِمَةُ الْهِنْدِ.",
+      "consigne": "Cette phrase veut-elle dire « Tokyo est la capitale du Japon » ?",
+      "ar": "الْيَابَانُ عَاصِمَةُ طُوكْيُو.",
       "rep": false,
-      "corrige": "Faux : طُوكْيُو est la capitale du Japon ; دَلْهِي est en Inde."
+      "corrige": "Non : elle dit « le Japon est la capitale de Tokyo ». La ville vient d'abord : طُوكْيُو عَاصِمَةُ الْيَابَانِ."
     },
     {
-      "forme": "vf",
-      "consigne": "Vrai ou faux ?",
-      "ar": "أَنْقَرَةُ عَاصِمَةُ تُرْكِيَا.",
-      "rep": true,
-      "corrige": "Vrai.",
-      "mot": "عَاصِمَةٌ"
+      "forme": "qcm",
+      "consigne": "Que veut dire بِلَادٌ ?",
+      "choix": [
+        "des pays",
+        "un pays",
+        "des villes"
+      ],
+      "rep": 0,
+      "corrige": "بِلَادٌ est le pluriel de بَلَدٌ (un pays)."
     },
     {
       "forme": "qcm",
@@ -561,13 +569,13 @@
       "forme": "ordre",
       "consigne": "Touchez les mots dans le bon ordre.",
       "mots": [
-        "بَارِيسُ",
+        "طُوكْيُو",
         "عَاصِمَةُ",
-        "فَرَنْسَا",
+        "الْيَابَانِ",
         "."
       ],
-      "fr": "Paris est la capitale de la France.",
-      "corrige": "بَارِيسُ عَاصِمَةُ فَرَنْسَا."
+      "fr": "Tokyo est la capitale du Japon.",
+      "corrige": "طُوكْيُو عَاصِمَةُ الْيَابَانِ."
     }
   ],
   "questions": [

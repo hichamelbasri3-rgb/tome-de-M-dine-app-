@@ -267,14 +267,14 @@
     {
       "forme": "ecoute",
       "consigne": "Écoutez : د ou ذ ?",
-      "audio": "هَٰذَا",
+      "audio": "دَرْسٌ",
       "choix": [
         "ذ",
         "د"
       ],
-      "rep": 0,
-      "corrige": "هَٰذَا s'écrit avec ذ.",
-      "mot": "ذ"
+      "rep": 1,
+      "corrige": "دَرْسٌ (darsun) : d ordinaire, donc د.",
+      "mot": "د"
     },
     {
       "forme": "qcm",
@@ -301,9 +301,9 @@
     {
       "forme": "vf",
       "consigne": "Le mot porte-t-il une chadda ?",
-      "ar": "مُدَرِّسٌ",
+      "ar": "سِتَّةٌ",
       "rep": true,
-      "corrige": "Oui, sur le ر."
+      "corrige": "Oui, sur le ت : sittatun, le t est doublé."
     },
     {
       "forme": "qcm",

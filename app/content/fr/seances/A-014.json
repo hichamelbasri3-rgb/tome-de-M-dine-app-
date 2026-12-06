@@ -277,14 +277,14 @@
     },
     {
       "forme": "ecoute",
-      "consigne": "Écoutez : ه ou ح ?",
-      "audio": "هُوَ",
+      "consigne": "Écoutez la dernière lettre : ه ou ح ?",
+      "audio": "وَجْهٌ",
       "choix": [
         "ه",
         "ح"
       ],
       "rep": 0,
-      "corrige": "هُوَ : ه.",
+      "corrige": "وَجْهٌ (wajhun) : h léger à la fin, donc ه.",
       "mot": "ه"
     },
     {
@@ -301,10 +301,10 @@
     },
     {
       "forme": "vf",
-      "consigne": "Le mot commence-t-il par une hamza de coupure ?",
-      "ar": "إِمَامٌ",
+      "consigne": "Le mot commence-t-il par une hamza de coupure ( أ ou إ ) ?",
+      "ar": "أُخْتٌ",
       "rep": true,
-      "corrige": "Oui : إ.",
+      "corrige": "Oui : أ, hamza sur l'alif.",
       "mot": "ء"
     },
     {

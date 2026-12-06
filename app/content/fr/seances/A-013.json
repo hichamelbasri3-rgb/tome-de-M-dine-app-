@@ -289,15 +289,16 @@
     },
     {
       "forme": "ecoute",
-      "consigne": "Écoutez, puis choisissez.",
-      "audio": "نَعَمْ",
+      "consigne": "Écoutez, puis choisissez le mot entendu.",
+      "audio": "عَلَى",
       "choix": [
-        "نَعَمْ",
-        "مِنْ"
+        "عَلَى",
+        "إِلَى",
+        "أَنَا"
       ],
       "rep": 0,
-      "corrige": "نَعَمْ = oui.",
-      "mot": "ن"
+      "corrige": "عَلَى (ʿalā) = sur.",
+      "mot": "ع"
     },
     {
       "forme": "ecrire",

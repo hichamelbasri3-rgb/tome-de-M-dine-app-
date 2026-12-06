@@ -274,19 +274,22 @@
     {
       "forme": "vf",
       "consigne": "Le lām de l'article se prononce-t-il ?",
-      "ar": "الشَّمْسُ",
+      "ar": "السَّمَكُ",
       "rep": false,
-      "corrige": "Non : ش est solaire."
+      "corrige": "Non : س est solaire, as-samaku.",
+      "mot": "س"
     },
     {
       "forme": "qcm",
-      "consigne": "Comment se lit الدَّرْسُ ?",
+      "consigne": "Comment se lit الزَّهْرَةُ ?",
       "choix": [
-        "ad-darsu",
-        "al-darsu"
+        "az-zahratu",
+        "al-zahratu",
+        "az-zahratun"
       ],
       "rep": 0,
-      "corrige": "د est solaire : ad-darsu."
+      "corrige": "ز est solaire, et l'article enlève le tanwine : az-zahratu.",
+      "mot": "ز"
     },
     {
       "forme": "qcm",

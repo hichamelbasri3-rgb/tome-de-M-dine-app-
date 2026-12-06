@@ -178,8 +178,8 @@
         {
           "choix": [
             "Un nouvel étudiant à Médine",
-            "Un voyage en Chine",
-            "Une maison à Paris"
+            "Le voyage de Muhammad en Inde",
+            "Une leçon d'arabe en France"
           ],
           "rep": 0,
           "corrige": "Le texte présente Muhammad, nouvel étudiant à l'Université islamique de Médine."
@@ -203,7 +203,7 @@
         {
           "ar": "مُحَمَّدٌ مِنَ الْهِنْدِ.",
           "rep": false,
-          "corrige": "Faux : c'est Hasan qui est d'Inde."
+          "corrige": "Faux : مُحَمَّدٌ مِنْ فَرَنْسَا."
         },
         {
           "ar": "مُحَمَّدٌ يَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ.",
@@ -238,11 +238,11 @@
           "ar": "مَا اسْمُكَ؟",
           "choix": [
             "اسْمِي خَالِدٌ.",
-            "أَنَا مِنْ تُرْكِيَا.",
-            "مَرْحَبًا بِكَ."
+            "اسْمُكَ خَالِدٌ.",
+            "هُوَ خَالِدٌ."
           ],
           "rep": 0,
-          "corrige": "On demande le nom : on répond par اسْمِي…",
+          "corrige": "On demande votre nom : on répond par اسْمِي (« mon nom »), pas اسْمُكَ (« ton nom »).",
           "mot": "اسْمٌ"
         },
         {
@@ -277,7 +277,7 @@
           "ar": "___ أَنْتَ؟ — أَنَا مِنْ فَرَنْسَا.",
           "choix": [
             "مِنْ أَيْنَ",
-            "مَا",
+            "أَيْنَ",
             "مَنْ"
           ],
           "rep": 0,
@@ -386,15 +386,15 @@
   "quiz": [
     {
       "forme": "qcm",
-      "consigne": "Quelle est la réponse à « السَّلَامُ عَلَيْكُمْ » ?",
+      "consigne": "Vous entrez dans la classe : que dites-vous en premier ?",
       "choix": [
+        "السَّلَامُ عَلَيْكُمْ",
         "وَعَلَيْكُمُ السَّلَامُ",
-        "مَرْحَبًا بِكَ",
-        "اسْمِي حَسَنٌ"
+        "مَرْحَبًا بِكَ"
       ],
       "rep": 0,
-      "corrige": "On répond وَعَلَيْكُمُ السَّلَامُ.",
-      "mot": "وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ"
+      "corrige": "On salue par السَّلَامُ عَلَيْكُمْ ; وَعَلَيْكُمُ السَّلَامُ est la réponse.",
+      "mot": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ"
     },
     {
       "forme": "qcm",
@@ -411,9 +411,9 @@
     {
       "forme": "vf",
       "consigne": "D'après le texte, est-ce vrai ?",
-      "ar": "مُحَمَّدٌ طَالِبٌ جَدِيدٌ.",
-      "rep": true,
-      "corrige": "Vrai : مُحَمَّدٌ طَالِبٌ جَدِيدٌ مِنْ فَرَنْسَا."
+      "ar": "عَلِيٌّ مِنَ الْهِنْدِ.",
+      "rep": false,
+      "corrige": "Faux : عَلِيٌّ مِنَ الصِّينِ. C'est حَسَنٌ qui est de l'Inde."
     },
     {
       "forme": "completer",

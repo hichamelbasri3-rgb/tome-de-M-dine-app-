@@ -330,23 +330,23 @@
     },
     {
       "forme": "ecoute",
-      "consigne": "Écoutez, puis choisissez.",
-      "audio": "خَالٌ",
+      "consigne": "Écoutez : quelle lettre entendez-vous ?",
+      "audio": "بِخَيْرٍ",
       "choix": [
-        "خَالٌ",
-        "حَالٌ"
+        "خ",
+        "ح"
       ],
       "rep": 0,
-      "corrige": "خَالٌ : son rauque et soufflé (la jota espagnole), donc خ.",
+      "corrige": "بِخَيْرٍ (bikhayrin) : son rauque et soufflé, donc خ.",
       "mot": "خ"
     },
     {
       "forme": "vf",
-      "consigne": "Le mot contient-il la lettre ح ?",
-      "ar": "مِفْتَاحٌ",
-      "rep": true,
-      "corrige": "Oui, à la fin.",
-      "mot": "ح"
+      "consigne": "Le mot contient-il la lettre ج ?",
+      "ar": "حَقِيبَةٌ",
+      "rep": false,
+      "corrige": "Non : حَقِيبَةٌ commence par ح, sans point. ج a un point dessous.",
+      "mot": "ج"
     },
     {
       "forme": "qcm",

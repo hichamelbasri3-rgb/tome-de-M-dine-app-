@@ -311,14 +311,14 @@
     {
       "forme": "ecoute",
       "consigne": "Écoutez : س ou ث ?",
-      "audio": "سَمَكٌ",
+      "audio": "ثَلَاثَةٌ",
       "choix": [
-        "س",
-        "ث"
+        "ث",
+        "س"
       ],
       "rep": 0,
-      "corrige": "سَمَكٌ : س.",
-      "mot": "س"
+      "corrige": "ثَلَاثَةٌ (thalāthatun) : th de l'anglais « think », donc ث.",
+      "mot": "ث"
     },
     {
       "forme": "qcm",
