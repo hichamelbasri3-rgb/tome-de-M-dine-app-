@@ -12,7 +12,8 @@
     {
       "ar": "كَيْفَ حَالُكَ؟",
       "releve": "كَيْفَ حالُكَ؟",
-      "fr": "comment vas-tu ?"
+      "fr": "comment vas-tu ?",
+      "carte": true
     },
     {
       "ar": "بِخَيْرٍ",
@@ -21,84 +22,64 @@
     {
       "ar": "الْحَمْدُ لِلَّهِ",
       "releve": "الحَمْدُ لِلَّهِ",
-      "fr": "louange à Allah"
-    },
-    {
-      "ar": "يَا أَخِي",
-      "releve": "يا أَخِي",
-      "fr": "mon frère (pour interpeller)"
+      "fr": "louange à Allah ; s'emploie aussi comme « Dieu merci » (بِخَيْرٍ، الْحَمْدُ لِلَّهِ : bien, Dieu merci)",
+      "carte": true
     },
     {
       "ar": "إِلَى اللِّقَاءِ",
       "releve": "إِلى اللِّقاءِ",
-      "fr": "au revoir"
+      "fr": "au revoir",
+      "carte": true
     },
     {
       "ar": "مَدِينَةٌ",
-      "fr": "une ville"
+      "fr": "une ville",
+      "pluriel": "مُدُنٌ",
+      "racine": "م د ن"
     },
     {
       "ar": "عَاصِمَةٌ",
       "releve": "عاصِمَةٌ",
-      "fr": "une capitale"
+      "fr": "une capitale",
+      "racine": "ع ص م"
     },
     {
       "ar": "بَلَدٌ",
-      "fr": "un pays"
+      "fr": "un pays",
+      "racine": "ب ل د"
+    },
+    {
+      "ar": "بِلَادٌ",
+      "releve": "بِلادٌ",
+      "fr": "des pays",
+      "singulier": "بَلَدٌ"
     },
     {
       "ar": "فِي",
-      "fr": "dans, en"
+      "fr": "dans, à, en",
+      "cat": "preposition"
     },
     {
       "ar": "فَرَنْسِيٌّ",
-      "img": "🇫🇷",
-      "fr": "français"
+      "fr": "français (nationalité)"
     },
     {
-      "ar": "هِنْدِيٌّ",
-      "img": "🇮🇳",
-      "fr": "indien"
+      "ar": "لُغَةٌ",
+      "fr": "une langue",
+      "pluriel": "لُغَاتٌ",
+      "racine": "ل غ و"
     },
     {
-      "ar": "سُعُودِيٌّ",
-      "img": "🇸🇦",
-      "fr": "saoudien"
+      "ar": "صَعْبٌ",
+      "fr": "difficile",
+      "racine": "ص ع ب",
+      "carte": true
     },
     {
-      "ar": "أَمْرِيكِيٌّ",
-      "img": "🇺🇸",
-      "fr": "américain"
-    },
-    {
-      "ar": "بَارِيسُ",
-      "releve": "باريسُ",
-      "fr": "Paris"
-    },
-    {
-      "ar": "لَنْدَنُ",
-      "fr": "Londres"
-    },
-    {
-      "ar": "طُوكْيُو",
-      "fr": "Tokyo"
-    },
-    {
-      "ar": "أَنْقَرَةُ",
-      "fr": "Ankara"
-    },
-    {
-      "ar": "دَلْهِي",
-      "fr": "Delhi"
-    },
-    {
-      "ar": "أُورُبَّا",
-      "fr": "l'Europe"
-    },
-    {
-      "ar": "آسِيَا",
-      "releve": "آسْيا",
-      "fr": "l'Asie"
+      "ar": "سَهْلٌ",
+      "fr": "facile",
+      "racine": "س ه ل",
+      "carte": true
     }
   ],
   "contenu": [
@@ -142,6 +123,30 @@
     },
     {
       "t": "titre",
+      "fr": "Dialogue : la langue"
+    },
+    {
+      "t": "exemple",
+      "ar": "مَا لُغَتُكَ؟",
+      "fr": "Rachid : Quelle est ta langue ?"
+    },
+    {
+      "t": "exemple",
+      "ar": "الْفَرَنْسِيَّةُ. وَأَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ.",
+      "fr": "Anas : Le français. Et j'étudie la langue arabe."
+    },
+    {
+      "t": "exemple",
+      "ar": "هَلِ الدَّرْسُ صَعْبٌ؟",
+      "fr": "Rachid : Est-ce que la leçon est difficile ?"
+    },
+    {
+      "t": "exemple",
+      "ar": "لَا، الدَّرْسُ سَهْلٌ.",
+      "fr": "Anas : Non, la leçon est facile."
+    },
+    {
+      "t": "titre",
       "fr": "Dire où se trouve une ville"
     },
     {
@@ -160,7 +165,7 @@
     },
     {
       "t": "exemple",
-      "ar": "الصِّينُ فِي آسِيَا.",
+      "ar": "الصِّينُ فِي آسْيَا.",
       "fr": "La Chine est en Asie."
     },
     {
@@ -202,8 +207,7 @@
             "سُعُودِيٌّ"
           ],
           "rep": 0,
-          "corrige": "Pays الْهِنْدُ → nationalité هِنْدِيٌّ.",
-          "mot": "هِنْدِيٌّ"
+          "corrige": "Pays الْهِنْدُ → nationalité هِنْدِيٌّ."
         },
         {
           "ar": "كَيْفَ حَالُكَ؟ — ___، الْحَمْدُ لِلَّهِ.",
@@ -231,6 +235,50 @@
       ]
     },
     {
+      "forme": "tri",
+      "consigne": "Rangez chaque nom dans sa colonne.",
+      "items": [
+        {
+          "colonnes": [
+            "un pays",
+            "une ville",
+            "un continent"
+          ],
+          "elements": [
+            [
+              "فَرَنْسَا",
+              0
+            ],
+            [
+              "الْهِنْدُ",
+              0
+            ],
+            [
+              "بَارِيسُ",
+              1
+            ],
+            [
+              "دَلْهِي",
+              1
+            ],
+            [
+              "طُوكْيُو",
+              1
+            ],
+            [
+              "أُورُبَّا",
+              2
+            ],
+            [
+              "آسْيَا",
+              2
+            ]
+          ],
+          "corrige": "Pays : فَرَنْسَا, الْهِنْدُ. Villes : بَارِيسُ, دَلْهِي, طُوكْيُو. Continents : أُورُبَّا, آسْيَا."
+        }
+      ]
+    },
+    {
       "forme": "qcm",
       "consigne": "Choisissez la bonne réponse.",
       "items": [
@@ -242,8 +290,7 @@
             "أَنْقَرَةُ"
           ],
           "rep": 0,
-          "corrige": "طُوكْيُو عَاصِمَةُ الْيَابَانِ.",
-          "mot": "طُوكْيُو"
+          "corrige": "طُوكْيُو عَاصِمَةُ الْيَابَانِ."
         },
         {
           "ar": "مَا عَاصِمَةُ تُرْكِيَا؟",
@@ -253,8 +300,41 @@
             "لَنْدَنُ"
           ],
           "rep": 0,
-          "corrige": "أَنْقَرَةُ عَاصِمَةُ تُرْكِيَا.",
-          "mot": "أَنْقَرَةُ"
+          "corrige": "أَنْقَرَةُ عَاصِمَةُ تُرْكِيَا."
+        }
+      ]
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Quel est le contraire ?",
+      "items": [
+        {
+          "ar": "صَعْبٌ",
+          "choix": [
+            "سَهْلٌ",
+            "جَدِيدٌ",
+            "بِخَيْرٍ"
+          ],
+          "rep": 0,
+          "corrige": "صَعْبٌ (difficile) ≠ سَهْلٌ (facile).",
+          "mot": "سَهْلٌ"
+        }
+      ]
+    },
+    {
+      "forme": "ecrire",
+      "consigne": "Formez la nationalité : touchez les lettres dans l'ordre.",
+      "items": [
+        {
+          "fr": "الْهِنْدُ (l'Inde) → indien",
+          "rep": "هِنْدِيٌّ",
+          "corrige": "هِنْدِيٌّ (hindiyyun) : l'article tombe et on ajoute ـِيٌّ."
+        },
+        {
+          "fr": "فَرَنْسَا (la France) → français",
+          "rep": "فَرَنْسِيٌّ",
+          "corrige": "فَرَنْسِيٌّ (faransiyyun) : le ا final tombe et on ajoute ـِيٌّ.",
+          "mot": "فَرَنْسِيٌّ"
         }
       ]
     },
@@ -326,8 +406,7 @@
             "🇮🇳"
           ],
           "rep": 0,
-          "corrige": "أَنَا سُعُودِيٌّ. = Je suis saoudien.",
-          "mot": "سُعُودِيٌّ"
+          "corrige": "أَنَا سُعُودِيٌّ. = Je suis saoudien."
         },
         {
           "audio": "أَنَا أَمْرِيكِيٌّ.",
@@ -337,8 +416,7 @@
             "🇫🇷"
           ],
           "rep": 0,
-          "corrige": "أَنَا أَمْرِيكِيٌّ. = Je suis américain.",
-          "mot": "أَمْرِيكِيٌّ"
+          "corrige": "أَنَا أَمْرِيكِيٌّ. = Je suis américain."
         }
       ]
     },
@@ -353,6 +431,51 @@
         {
           "fr": "« Je suis de France. Je suis français. Paris est la capitale de la France. »",
           "modele": "أَنَا مِنْ فَرَنْسَا. أَنَا فَرَنْسِيٌّ. بَارِيسُ عَاصِمَةُ فَرَنْسَا."
+        }
+      ]
+    },
+    {
+      "forme": "oral",
+      "consigne": "Jeu de rôle : écoutez la question, répondez à voix haute en vous enregistrant, puis comparez.",
+      "items": [
+        {
+          "question": "كَيْفَ حَالُكَ؟",
+          "fr": "Répondez : bien, Dieu merci.",
+          "modele": "بِخَيْرٍ، الْحَمْدُ لِلَّهِ."
+        },
+        {
+          "question": "مِنْ أَيْنَ أَنْتَ؟",
+          "fr": "Répondez : vous êtes de France, vous êtes français.",
+          "modele": "أَنَا مِنْ فَرَنْسَا. أَنَا فَرَنْسِيٌّ."
+        }
+      ]
+    },
+    {
+      "forme": "redaction",
+      "consigne": "Rédaction guidée : présentez-vous.",
+      "items": [
+        {
+          "fr": "Présentez-vous en 4 phrases : votre nom, votre pays, votre nationalité, ce que vous étudiez.",
+          "debuts": [
+            "اسْمِي …",
+            "أَنَا مِنْ …",
+            "أَنَا …ـِيٌّ",
+            "أَدْرُسُ …"
+          ],
+          "attendus": [
+            "اسْمِي",
+            "أَنَا",
+            "مِنْ",
+            "أَدْرُسُ"
+          ],
+          "phrases": 4,
+          "grille": [
+            "J'ai écrit 4 phrases.",
+            "Chaque phrase commence comme le modèle (اسْمِي, أَنَا مِنْ…).",
+            "J'ai mis l'article الْـ devant اللُّغَةَ الْعَرَبِيَّةَ.",
+            "J'ai relu à voix haute."
+          ],
+          "modele": "اسْمِي مُحَمَّدٌ. أَنَا مِنْ فَرَنْسَا. أَنَا فَرَنْسِيٌّ. أَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ."
         }
       ]
     }
@@ -388,8 +511,7 @@
       "consigne": "Vrai ou faux ?",
       "ar": "طُوكْيُو عَاصِمَةُ الْهِنْدِ.",
       "rep": false,
-      "corrige": "Faux : طُوكْيُو est la capitale du Japon ; دَلْهِي est en Inde.",
-      "mot": "طُوكْيُو"
+      "corrige": "Faux : طُوكْيُو est la capitale du Japon ; دَلْهِي est en Inde."
     },
     {
       "forme": "vf",
@@ -422,6 +544,26 @@
       "rep": 0,
       "corrige": "مَدِينَةٌ = une ville ; بَلَدٌ = un pays ; عَاصِمَةٌ = une capitale.",
       "mot": "مَدِينَةٌ"
+    },
+    {
+      "forme": "ecrire",
+      "consigne": "Écrivez le mot en arabe : touchez les lettres dans l'ordre.",
+      "fr": "une ville",
+      "rep": "مَدِينَةٌ",
+      "corrige": "مَدِينَةٌ (madīnatun).",
+      "mot": "مَدِينَةٌ"
+    },
+    {
+      "forme": "ordre",
+      "consigne": "Touchez les mots dans le bon ordre.",
+      "mots": [
+        "بَارِيسُ",
+        "عَاصِمَةُ",
+        "فَرَنْسَا",
+        "."
+      ],
+      "fr": "Paris est la capitale de la France.",
+      "corrige": "بَارِيسُ عَاصِمَةُ فَرَنْسَا."
     }
   ],
   "questions": [
@@ -444,6 +586,76 @@
     {
       "q": "Comment interpeller quelqu'un poliment ?",
       "r": "Avec يَا devant le nom ou le titre : يَا أَخِي « mon frère »."
+    }
+  ],
+  "glossaire": [
+    {
+      "ar": "يَا أَخِي",
+      "fr": "mon frère (pour interpeller)"
+    },
+    {
+      "ar": "هِنْدِيٌّ",
+      "fr": "indien"
+    },
+    {
+      "ar": "سُعُودِيٌّ",
+      "fr": "saoudien"
+    },
+    {
+      "ar": "أَمْرِيكِيٌّ",
+      "fr": "américain"
+    },
+    {
+      "ar": "بَارِيسُ",
+      "fr": "Paris"
+    },
+    {
+      "ar": "لَنْدَنُ",
+      "fr": "Londres"
+    },
+    {
+      "ar": "طُوكْيُو",
+      "fr": "Tokyo"
+    },
+    {
+      "ar": "أَنْقَرَةُ",
+      "fr": "Ankara"
+    },
+    {
+      "ar": "دَلْهِي",
+      "fr": "Delhi"
+    },
+    {
+      "ar": "أُورُبَّا",
+      "fr": "l'Europe"
+    },
+    {
+      "ar": "آسْيَا",
+      "fr": "l'Asie"
+    },
+    {
+      "ar": "إِنْجِلْتِرَا",
+      "fr": "l'Angleterre"
+    },
+    {
+      "ar": "لُغَتُكَ",
+      "fr": "ta langue"
+    },
+    {
+      "ar": "الْفَرَنْسِيَّةُ",
+      "fr": "le français (la langue)"
+    },
+    {
+      "ar": "أَدْرُسُ",
+      "fr": "j'étudie"
+    },
+    {
+      "ar": "هَلْ",
+      "fr": "est-ce que… ? (question)"
+    },
+    {
+      "ar": "الدَّرْسُ",
+      "fr": "la leçon"
     }
   ]
 }

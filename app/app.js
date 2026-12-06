@@ -11,6 +11,7 @@ const DEFAUTS = {
   jours: null, // jours d'étude choisis (0 dimanche … 6 samedi) ; complété à partir de joursParSemaine
   rappelHeure: '18:00', rappelAvance: 10, rappelTitre: 'Séance d’arabe · MADINA', // rappel posé dans l'agenda du téléphone
   absenceNotif: false, absenceJours: 3, // notification après une absence (Android, application installée) ; message de retour à l'ouverture
+  voyelles: 'paliers', // 'paliers' : voyelles retirées peu à peu à partir du Tome 2 (toucher un mot les fait réapparaître) ; 'toujours'
 };
 const NOMS_JOURS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
 // Complète un état chargé ou importé (anciennes sauvegardes : ajoute les jours d'étude, sans rien perdre).
@@ -24,8 +25,9 @@ function completer(e) {
   for (const [k, c] of Object.entries(cartes)) if (c && (c.box > 6 || !c.due)) cartes[k] = { ...c, box: Math.min(6, c.box), due: L.aujourdhui() };
   return { ...etatVide(), ...e, cartes, reglages: r };
 }
-let etat, index, mots, regles, phrases, alphabet, familles, voixArabe = null;
+let etat, index, mots, regles, phrases, alphabet, familles, grammaire, horsLivre, voixArabe = null;
 let freinRetard = 0, enQuiz = false; // cartes en retard qui ont freiné les mots nouveaux ; étape « Vérifier » en cours
+let palier = 0, dicoSeance = new Map(), arreterMicro = null; // palier de voyelles de la séance ouverte ; sens des mots du texte ; enregistrement en cours
 const vue = document.getElementById('vue');
 
 // ---------- Données enregistrées sur l'appareil ----------
@@ -111,6 +113,7 @@ const ar = (texte, classe = '') => h('span', { class: `ar ${classe}`, lang: 'ar'
 const melanger = (t) => t.map((x) => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
 // Nouvel écran : les blocs apparaissent en cascade (animation CSS « entree », coupée si l'appareil demande moins d'animations).
 function afficher(...enfants) {
+  if (arreterMicro) { arreterMicro(); arreterMicro = null; } // un enregistrement en cours s'arrête en quittant l'écran
   vue.replaceChildren(...enfants.flat(2).filter((e) => e != null && e !== false));
   [...vue.children].forEach((e, i) => e.style.setProperty('--i', Math.min(i, 8)));
   vue.classList.remove('entree'); void vue.offsetWidth; vue.classList.add('entree');
@@ -155,9 +158,14 @@ function rendreEcoutable() {
   }
 }
 new MutationObserver(rendreEcoutable).observe(vue, { childList: true, subtree: true });
-vue.addEventListener('click', (e) => { const el = e.target.closest?.('.ecoutable'); if (el) parler(el.textContent.trim(), el); });
+vue.addEventListener('click', (e) => {
+  const mot = e.target.closest?.('.mot-lu'), sv = e.target.closest?.('.sans-voyelles');
+  if (mot) montrerSens(mot);
+  else if (sv) sv.textContent = sv.textContent === sv.dataset.complet ? sv.dataset.sans : sv.dataset.complet;
+  const el = e.target.closest?.('.ecoutable'); if (el) parler((el.dataset.complet || el.textContent).trim(), el);
+});
 vue.addEventListener('keydown', (e) => {
-  if ((e.key === 'Enter' || e.key === ' ') && e.target.classList?.contains('ecoutable')) { e.preventDefault(); parler(e.target.textContent.trim(), e.target); }
+  if ((e.key === 'Enter' || e.key === ' ') && e.target.classList?.contains('ecoutable')) { e.preventDefault(); if (e.target.classList.contains('mot-lu')) montrerSens(e.target); parler((e.target.dataset.complet || e.target.textContent).trim(), e.target); }
 });
 const lireAuto = (texte) => { if (R().lectureAuto) setTimeout(() => parler(texte), 250); };
 const boutonSon = (texte, rond = false) => h('button', { class: rond ? 'son rond' : 'son', type: 'button', 'aria-label': 'Écouter', title: 'Écouter', onclick: (e) => parler(texte, e.currentTarget) }, icone('son'));
@@ -169,11 +177,19 @@ const vignette = (emoji, classe = 'vignette') => h('div', { class: classe }, ima
 function marqueDeMoi(m) {
   return m.de_moi ? h('span', { class: 'de-moi', title: 'Voyelles ajoutées par nous : non imprimées dans le livre' }, '✎') : null;
 }
+// Dos de la carte : pluriel, formes du verbe, nom d'action (masdar), racine (lien vers la famille de mots dans le Lexique)
+function formesMot(m, lien = false) {
+  const l = [['pluriel', m.pluriel], ['passé', m.passe], ['présent', m.present], ['nom d’action', m.masdar]].filter((x) => x[1]);
+  if (!l.length && !m.racine) return null;
+  return h('div', { class: 'formes-mot' }, l.map(([k, v]) => h('span', {}, h('small', {}, k), ' ', ar(v, 'petit'))),
+    m.racine ? h('span', {}, h('small', {}, 'racine'), ' ', lien ? h('a', { href: `#/famille/${encodeURIComponent(m.racine)}` }, ar(m.racine, 'petit')) : ar(m.racine, 'petit')) : null);
+}
+const marqueHorsLivre = (m) => (m.hors_livre ? h('span', { class: 'hors-livre', title: 'Mot courant absent des quatre tomes (module « Vers le B2 »)' }, 'hors livre') : null);
 function blocMot(m, extra = null) {
-  const arabe = h('div', {}, ar(m.ar, 'grand'), marqueDeMoi(m));
+  const arabe = h('div', {}, ar(m.ar, 'grand'), marqueDeMoi(m), marqueHorsLivre(m));
   const tr = R().translit && m.cat !== 'lettre' ? h('div', { class: 'translit' }, L.translitterer(m.ar)) : null;
   const fr = h('div', { class: 'fr' }, m.fr);
-  const textes = h('div', { class: 'pile' }, ...(R().arabeDabord ? [arabe, tr, fr] : [fr, arabe, tr]));
+  const textes = h('div', { class: 'pile' }, ...(R().arabeDabord ? [arabe, tr, fr] : [fr, arabe, tr]), formesMot(m, true));
   return h('div', { class: `mot ${m.img ? '' : 'sans-image'}` },
     m.img ? vignette(m.img, 'img') : null, textes,
     h('div', { class: 'ligne' }, boutonSon(m.ar), extra));
@@ -185,17 +201,45 @@ function carteMot(m) {
   const fr = h('div', { class: 'fr' }, m.fr);
   return h('div', { class: `carte-mot ${m.cat === 'lettre' ? 'lettre' : ''}` },
     m.img ? vignette(m.img) : null,
-    ...(R().arabeDabord ? [arabe, tr, fr] : [fr, arabe, tr]), boutonSon(m.ar, true));
+    ...(R().arabeDabord ? [arabe, tr, fr] : [fr, arabe, tr]), formesMot(m), boutonSon(m.ar, true));
 }
-// Phrase d'exemple ; dans un dialogue (« Khalid : … »), bulle avec le nom de la personne
-function blocPhrase(texteAr, texteFr, img, locuteur = null, cote = '') {
-  const a = h('div', { class: 'phrase-ar' }, ar(texteAr), ' ', boutonSon(texteAr));
+// Arabe d'un texte de séance : voyelles retirées selon le palier (Tome 2 et après, décision du 6 décembre 2026) ;
+// les fichiers restent entièrement vocalisés et toucher le passage fait réapparaître les voyelles.
+function arP(texte, classe = '') {
+  const v = L.devocaliser(texte, palier);
+  if (v === texte) return ar(texte, classe);
+  const el = ar(v, `${classe} sans-voyelles`);
+  el.dataset.complet = texte; el.dataset.sans = v; el.title = 'Toucher pour voir les voyelles';
+  return el;
+}
+// Lecture : chaque mot se touche (sens, voyelles complètes, voix) ; le sens vient des mots et du glossaire de la séance.
+const cleSens = (t) => L.squelette(t).replace(/[^\u0621-\u064A]/g, '');
+function sensDe(mot) {
+  const k = cleSens(mot);
+  const essais = [k, k.replace(/^[وف]/, ''), k.replace(/^ال/, ''), k.replace(/^[وف]ال/, ''), k.replace(/(ي|ك|ه|ها|نا)$/, ''), k.replace(/^ب/, '')];
+  for (const e of essais) { const r = dicoSeance.get(e) || dicoSeance.get(e.replace(/^ال/, '')); if (r) return r; }
+  return null;
+}
+function montrerSens(el) {
+  const zone = el.closest('.bloc')?.querySelector('.sens-mot');
+  if (!zone) return;
+  const complet = el.dataset.complet || el.textContent, sens = sensDe(complet);
+  zone.replaceChildren(ar(complet.replace(/[؟،.!:]/g, ''), 'petit'), ' : ',
+    sens ? h('span', {}, sens.fr, cleSens(sens.ar) !== cleSens(complet) ? [' (', ar(sens.ar, 'petit'), ')'] : null) : h('span', { class: 'doux' }, 'ouvrez la traduction de la phrase'));
+  zone.hidden = false;
+}
+const motsTouchables = (texte) => texte.split(/\s+/).flatMap((w, i) => [i ? ' ' : null, arP(w, 'mot-lu')]);
+// Phrase d'exemple ; dans un dialogue (« Khalid : … »), bulle avec le nom de la personne.
+// lecture = texte de lecture ou d'expression : l'arabe seul d'abord, la traduction s'ouvre à la demande.
+function blocPhrase(texteAr, texteFr, img, locuteur = null, cote = '', lecture = false) {
+  const a = h('div', { class: 'phrase-ar' }, lecture ? h('span', { class: 'ar', lang: 'ar', dir: 'rtl' }, motsTouchables(texteAr)) : arP(texteAr), ' ', boutonSon(texteAr));
   const tr = R().translit ? h('div', { class: 'translit' }, L.translitterer(texteAr)) : null;
   const f = h('div', { class: 'fr doux' }, texteFr);
   return h('div', { class: `bloc exemple ${locuteur ? 'bulle ' + cote : ''}` },
     locuteur ? h('div', { class: 'locuteur' }, locuteur) : null,
     img ? vignette(img, 'img') : null,
-    ...(R().arabeDabord ? [a, tr, f] : [f, a, tr]));
+    ...(lecture ? [a, h('p', { class: 'sens-mot petit', hidden: true, role: 'status' }), h('details', { class: 'traduction' }, h('summary', {}, 'Traduction'), tr, f)]
+      : R().arabeDabord ? [a, tr, f] : [f, a, tr]));
 }
 
 const POSITIONS = ['seule', 'au début', 'au milieu', 'à la fin'];
@@ -209,6 +253,7 @@ function blocFormes(b) {
     h('div', { class: 'ligne' }, ar(b.formes[0], 'grand'), boutonSon(b.formes[0]), h('div', { style: 'flex:1;min-width:0' }, h('strong', {}, b.nom), h('div', { class: 'doux petit' }, b.fr))),
     h('div', { class: 'formes', dir: 'rtl' }, b.formes.map((x, i) => h('div', {}, ar(x), h('div', { class: 'doux petit', dir: 'ltr' }, POSITIONS[i])))),
     f ? detailsLettre(f) : null,
+    f ? h('button', { class: 'large', onclick: () => feuilleEcriture(b.formes, f.nom) }, icone('imprimer'), 'Feuille d’écriture à imprimer (PDF)') : null,
     f && f.lettre !== 'ء' ? h('button', { class: 'large', onclick: (e) => { trace.hidden = !trace.hidden; if (!trace.firstChild) trace.append(zoneTrace(b.formes)); e.currentTarget.replaceChildren(icone('trace'), trace.hidden ? 'M’exercer à la tracer' : 'Fermer le tracé'); } }, icone('trace'), 'M’exercer à la tracer') : null,
     trace);
 }
@@ -219,6 +264,31 @@ function detailsLettre(f) {
     ligne('trace', 'Comment la tracer', f.trace),
     ligne('lien', 'Attache', NON_LIEES.includes(f.lettre) ? "Ne s'attache jamais à la lettre suivante (à sa gauche)." : "S'attache des deux côtés."),
     ligne('attention', 'Attention', f.attention));
+}
+// Feuille d'écriture A4 (portrait) : pour chaque forme, le modèle puis des lettres en pointillés à repasser, sur une ligne d'écriture.
+async function feuilleEcriture(formes, nom) {
+  const W = 1240, H = 1754, c = h('canvas', { width: W, height: H }), ctx = c.getContext('2d');
+  await document.fonts?.load('120px "Noto Naskh Arabic"', formes.join('')).catch(() => {});
+  ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, W, H);
+  ctx.fillStyle = '#102d32'; ctx.font = '700 44px Manrope, sans-serif'; ctx.textAlign = 'left'; ctx.fillText(`Écrire la lettre ${nom}`, 90, 120);
+  ctx.font = '400 26px Inter, sans-serif'; ctx.fillStyle = '#555';
+  ctx.fillText('Repassez sur les lettres en pointillés, de droite à gauche, puis écrivez-les seul sur la dernière ligne.', 90, 170);
+  const ligneH = 370;
+  formes.forEach((f, i) => {
+    const y = 330 + i * ligneH;
+    ctx.fillStyle = '#777'; ctx.font = '400 24px Inter, sans-serif'; ctx.textAlign = 'left'; ctx.fillText(POSITIONS[i], 90, y - 120);
+    ctx.strokeStyle = '#c5a36a'; ctx.lineWidth = 2; ctx.setLineDash([]);
+    for (const dy of [0, 140]) { ctx.beginPath(); ctx.moveTo(90, y + dy); ctx.lineTo(W - 90, y + dy); ctx.stroke(); }
+    ctx.font = '130px "Noto Naskh Arabic", serif'; ctx.textAlign = 'center'; ctx.direction = 'rtl';
+    for (let k = 0; k < 6; k++) {
+      const x = W - 170 - k * 180;
+      if (k === 0) { ctx.fillStyle = '#102d32'; ctx.fillText(f, x, y); }
+      else { ctx.setLineDash([6, 8]); ctx.strokeStyle = '#9aa5a7'; ctx.lineWidth = 2; ctx.strokeText(f, x, y); ctx.setLineDash([]); }
+    }
+    ctx.direction = 'ltr';
+  });
+  ctx.fillStyle = '#999'; ctx.font = '400 20px Inter, sans-serif'; ctx.textAlign = 'center'; ctx.fillText('MADINA · Mon arabe de Médine', W / 2, H - 60);
+  c.toBlob(async (b) => telecharger(new Blob([L.pdfDepuisJpeg(new Uint8Array(await b.arrayBuffer()), W, H, 595, 842)], { type: 'application/pdf' }), `madina-ecriture-${nom.replace(/[^a-zà-ÿ]/gi, '')}.pdf`), 'image/jpeg', 0.9);
 }
 // Tracé au doigt sur la lettre en filigrane (aucune correction automatique : on compare à l'œil).
 function zoneTrace(formes) {
@@ -319,6 +389,21 @@ function introduireNouveaux() {
 // Sens de la carte (selon sa boîte) : arabe → français, français → arabe écrit, écoute → sens, phrase à trou.
 const phrasesDe = (motAr) => phrases.filter((p) => p.mots.includes(motAr));
 const LETTRES_PIEGES = 'ابتثجحخدذرزسشصضطظعغفقكلمنهوي';
+// Lettres à toucher (cartes « français → arabe », exercice « écrire ») : lettres du mot mêlées à 3 lettres pièges.
+function clavierLettres(motAr) {
+  const lettres = [...L.squelette(motAr)];
+  const pieges = melanger([...LETTRES_PIEGES].filter((x) => !lettres.includes(x))).slice(0, 3);
+  const reponse = h('div', { class: 'reponse', role: 'group', 'aria-label': 'Votre réponse' });
+  const tuiles = h('div', { class: 'tuiles' }, melanger([...lettres, ...pieges]).map((x) => {
+    const t = h('button', { type: 'button', class: 'ar', lang: 'ar', onclick: () => { t.disabled = true; reponse.append(h('button', { type: 'button', class: 'ar', lang: 'ar', onclick: (e) => { e.target.remove(); t.disabled = false; } }, x)); } }, x);
+    return t;
+  }));
+  return { reponse, tuiles, juste: () => [...reponse.children].map((b) => b.textContent).join('') === L.squelette(motAr),
+    bloquer: () => [...tuiles.children, ...reponse.children].forEach((b) => { b.disabled = true; }) };
+}
+// Mots de sens proche (« enseignant » / « professeur ») : la carte français → arabe donne la première lettre.
+const motsCles = (fr) => fr.toLowerCase().split(/[^a-zà-ÿ]+/).filter((w) => w.length > 3);
+const ambigu = (m) => [...mots.values()].some((x) => x.ar !== m.ar && x.cat !== 'lettre' && etat.cartes[x.ar] && motsCles(x.fr).some((w) => motsCles(m.fr).includes(w)));
 function revision(liste, fin, { libre = false, entete = (i, n) => barreHaut(i / n, `${i} / ${n}`) } = {}) {
   const file = [...liste], deuxieme = new Set();
   let i = 0;
@@ -326,7 +411,7 @@ function revision(liste, fin, { libre = false, entete = (i, n) => barreHaut(i / 
     if (i >= file.length) return fin();
     const motAr = file[i++], m = mots.get(motAr) || { ar: motAr, fr: '' }, rg = regles.get(motAr);
     const carte = etat.cartes[motAr] || { box: 1 };
-    let sens = rg ? 'regle' : L.sensCarte(carte, Math.random, { voix: !!voixArabe, phrase: phrasesDe(motAr).length > 0 });
+    let sens = rg ? 'regle' : L.sensCarte(carte, Math.random, { voix: !!voixArabe, phrase: phrasesDe(motAr).length > 0, pluriel: !!m.pluriel, masdar: !!m.masdar });
     if (sens === 'fr-ar' && L.squelette(m.ar).length > 12) sens = 'fr-ar-oral'; // expression longue : on la dit au lieu de l'écrire
     const zone = h('div', {});
     const consignes = {
@@ -336,12 +421,16 @@ function revision(liste, fin, { libre = false, entete = (i, n) => barreHaut(i / 
       'fr-ar-oral': 'Dites-le en arabe, à voix haute, puis vérifiez.',
       ecoute: m.cat === 'lettre' ? 'Écoutez : quelle est cette lettre ?' : 'Écoutez : que veut dire ce mot ?',
       phrase: 'Quel mot manque dans la phrase ?',
+      pluriel: 'Quel est le pluriel de ce mot ? Dites-le, puis vérifiez.',
+      masdar: 'Quel est le nom d’action (masdar) de ce verbe ? Dites-le, puis vérifiez.',
     };
     const p = sens === 'phrase' ? melanger(phrasesDe(motAr))[0] : null;
     const question = {
       regle: () => h('div', { class: 'fr question-fr' }, ...mixte(rg.q)),
       'ar-fr': () => h('div', {}, h('div', {}, ar(m.ar, 'geant')), boutonSon(m.ar, true)),
-      'fr-ar': () => h('div', { class: 'fr question-fr' }, m.fr),
+      'fr-ar': () => h('div', {}, h('div', { class: 'fr question-fr' }, m.fr), ambigu(m) ? h('p', { class: 'doux petit' }, 'Indice : le mot commence par ', ar(L.squelette(m.ar)[0], 'petit')) : null),
+      pluriel: () => h('div', {}, h('div', {}, ar(m.ar, 'geant')), h('p', { class: 'doux' }, m.fr)),
+      masdar: () => h('div', {}, h('div', {}, ar(m.ar, 'geant')), h('p', { class: 'doux' }, m.fr)),
       'fr-ar-oral': () => h('div', { class: 'fr question-fr' }, m.fr),
       ecoute: () => h('div', { class: 'centre' }, h('button', { class: 'son rond grand-son', type: 'button', 'aria-label': 'Écouter', onclick: (e) => parler(m.ar, e.currentTarget) }, icone('son'))),
       phrase: () => h('div', {}, h('div', {}, ar(p.ar.split(/\s+/).map((t) => (t.replace(/[؟،.!]/g, '') === motAr ? t.replace(motAr, '……') : t)).join(' '), 'grand')),
@@ -362,16 +451,10 @@ function revision(liste, fin, { libre = false, entete = (i, n) => barreHaut(i / 
         carteMot(m), notes(juste ? [1, 2, 3] : [0]));
     };
     if (sens === 'fr-ar') {
-      const lettres = [...L.squelette(m.ar)];
-      const pieges = melanger([...LETTRES_PIEGES].filter((x) => !lettres.includes(x))).slice(0, 3);
-      const reponse = h('div', { class: 'reponse', role: 'group', 'aria-label': 'Votre réponse' });
-      const tuiles = h('div', { class: 'tuiles' }, melanger([...lettres, ...pieges]).map((x) => {
-        const t = h('button', { type: 'button', class: 'ar', lang: 'ar', onclick: () => { t.disabled = true; reponse.append(h('button', { type: 'button', class: 'ar', lang: 'ar', onclick: (e) => { e.target.remove(); t.disabled = false; } }, x)); } }, x);
-        return t;
-      }));
-      zone.append(reponse, tuiles, h('div', { class: 'actions' },
+      const c = clavierLettres(m.ar);
+      zone.append(c.reponse, c.tuiles, h('div', { class: 'actions' },
         h('button', { onclick: () => verdict(false) }, 'Je ne sais pas'),
-        h('button', { class: 'principal', onclick: () => verdict([...reponse.children].map((b) => b.textContent).join('') === L.squelette(m.ar)) }, 'Vérifier')));
+        h('button', { class: 'principal', onclick: () => verdict(c.juste()) }, 'Vérifier')));
     } else if (sens === 'phrase') {
       const autres = melanger([...new Set(phrases.flatMap((x) => x.mots))].filter((x) => x !== motAr && mots.get(x)?.cat === m.cat)).slice(0, 2);
       const pris = autres.length < 2 ? melanger([...new Set(phrases.flatMap((x) => x.mots))].filter((x) => x !== motAr)).slice(0, 2) : autres;
@@ -409,8 +492,8 @@ function enonce(item) {
   return h('div', { class: 'centre' },
     item.img ? vignette(item.img) : null,
     item.indice ? h('div', { class: 'doux petit' }, ...mixte(item.indice)) : null,
-    item.ar ? h('div', {}, ar(item.ar, 'grand'), item.forme === 'completer' ? null : boutonSon(item.ar)) : null,
-    item.ar && R().translit && !(enQuiz && !R().translitQuiz) && item.forme !== 'completer' ? h('div', { class: 'translit' }, L.translitterer(item.ar)) : null);
+    item.ar && item.forme !== 'rapide' ? h('div', {}, arP(item.ar, 'grand'), item.forme === 'completer' ? null : boutonSon(item.ar)) : null,
+    item.ar && R().translit && !(enQuiz && !R().translitQuiz) && !['completer', 'rapide'].includes(item.forme) ? h('div', { class: 'translit' }, L.translitterer(item.ar)) : null);
 }
 function exChoix(item, fini, zone) {
   const images = item.forme === 'ecoute';
@@ -484,21 +567,155 @@ function exOrdre(item, fini, zone) {
     zone.append(...retour(juste, item.corrige, fini));
   }
 }
+const modeleBloc = (t, titre = 'Corrigé modèle', contenu = null) => h('div', { class: 'bloc accent' }, h('div', { class: 'doux petit' }, titre),
+  contenu || ar(t, 'grand'), ' ', boutonSon(t), R().translit ? h('div', { class: 'translit' }, L.translitterer(t)) : null);
+const boutonEcouter = (texte) => (voixArabe ? h('div', { class: 'centre' }, h('button', { class: 'principal son-grand', onclick: (e) => parler(texte, e.currentTarget) }, icone('son'), 'Écouter')) : null);
+// Réponse libre (traduction, dictée) : écrite au clavier arabe, elle est comparée lettre par lettre au modèle (sans les voyelles) ;
+// les lettres manquantes ou fausses sont soulignées. Écrite sur papier (champ vide) : on compare soi-même.
 function exLibre(item, fini, zone) {
   const voir = h('button', { class: 'principal large', onclick: montrer }, 'Voir le corrigé');
+  const champ = h('textarea', { id: 'libre', rows: 2, lang: 'ar', dir: 'rtl' });
   zone.append(...[h('p', { class: 'fr' }, `« ${item.fr} »`),
-    item.audio && voixArabe ? h('div', { class: 'centre' }, h('button', { class: 'principal son-grand', onclick: (e) => parler(item.audio, e.currentTarget) }, icone('son'), 'Écouter')) : null,
-    h('label', { for: 'libre' }, 'Votre réponse (facultatif : vous pouvez écrire sur papier)'),
-    h('textarea', { id: 'libre', rows: 2, lang: 'ar', dir: 'rtl' }), h('div', { class: 'actions' }, voir)].filter(Boolean));
+    item.audio ? (boutonEcouter(item.audio) || h('div', { class: 'centre' }, h('p', { class: 'doux petit' }, 'Pas de voix arabe sur cet appareil : recopiez la phrase.'), ar(item.audio, 'grand'))) : null,
+    h('label', { for: 'libre' }, 'Votre réponse au clavier arabe (ou sur papier)'), champ, h('div', { class: 'actions' }, voir)].filter(Boolean));
+  if (item.audio && voixArabe) setTimeout(() => parler(item.audio), 300);
   function montrer() {
-    voir.remove();
-    zone.append(h('div', { class: 'bloc accent' }, h('div', { class: 'doux petit' }, 'Corrigé modèle'), ar(item.modele, 'grand'), ' ', boutonSon(item.modele),
-      R().translit ? h('div', { class: 'translit' }, L.translitterer(item.modele)) : null),
-    h('p', {}, 'Comparez avec votre réponse :'),
-    h('div', { class: 'actions' }, h('button', { onclick: () => fini(false) }, 'À revoir'), h('button', { class: 'principal', onclick: () => fini(true) }, 'Juste')));
+    voir.remove(); champ.readOnly = true;
+    if (!champ.value.trim()) {
+      return zone.append(modeleBloc(item.modele), h('p', {}, 'Comparez avec votre réponse :'),
+        h('div', { class: 'actions' }, h('button', { onclick: () => fini(false) }, 'À revoir'), h('button', { class: 'principal', onclick: () => fini(true) }, 'Juste')));
+    }
+    const r = L.comparerLettres(item.modele, champ.value);
+    const souligne = h('span', { class: 'ar grand', lang: 'ar', dir: 'rtl' }, r.morceaux.map((x) => (x.ok ? x.t : h('span', { class: 'lettre-fausse' }, x.t))));
+    const detail = r.juste ? 'Toutes les lettres y sont.' : [r.manquantes && `${pluriel(r.manquantes, 'lettre')} manquante${r.manquantes > 1 ? 's' : ''} ou fausse${r.manquantes > 1 ? 's' : ''} (soulignée${r.manquantes > 1 ? 's' : ''})`, r.enTrop && `${pluriel(r.enTrop, 'lettre')} en trop`].filter(Boolean).join(' ; ') + '.';
+    zone.append(h('div', { class: `retour ${r.juste ? 'juste' : 'faux'}`, role: 'status' }, icone(r.juste ? 'coche' : 'refaire', 'icone marque-retour'), h('strong', {}, r.juste ? 'Juste' : 'Pas tout à fait'), h('div', { class: 'corrige' }, detail)),
+      modeleBloc(item.modele, 'Corrigé modèle', souligne),
+      r.juste ? h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => fini(true) }, 'Continuer'))
+        : h('div', { class: 'actions' }, h('button', { onclick: () => fini(true) }, 'Ma réponse est juste aussi'), h('button', { class: 'principal', onclick: () => fini(false) }, 'Continuer')));
   }
 }
-const RENDUS = { qcm: exChoix, completer: exChoix, ecoute: exChoix, vf: exVraiFaux, relier: exRelier, ordre: exOrdre, libre: exLibre };
+// Écrire un mot avec les lettres à toucher : dictée de mot (audio), nationalité, conjugaison, transformation.
+function exEcrire(item, fini, zone) {
+  const c = clavierLettres(item.rep);
+  zone.append(...[item.audio ? (boutonEcouter(item.audio) || h('div', { class: 'centre' }, h('p', { class: 'doux petit' }, 'Pas de voix arabe sur cet appareil : recopiez le mot.'), ar(item.audio, 'grand'))) : null,
+    item.fr ? h('p', { class: 'fr' }, ...mixte(item.fr)) : null, c.reponse, c.tuiles,
+    h('div', { class: 'actions' }, h('button', { onclick: () => fin(false) }, 'Je ne sais pas'), h('button', { class: 'principal', onclick: () => fin(c.juste()) }, 'Vérifier'))].filter(Boolean));
+  if (item.audio && voixArabe) setTimeout(() => parler(item.audio), 300);
+  function fin(juste) {
+    c.bloquer(); zone.querySelectorAll('.actions button').forEach((b) => { b.disabled = true; });
+    zone.append(...retour(juste, item.corrige, fini));
+  }
+}
+// Trouver l'erreur : toucher le mot faux, puis choisir sa correction.
+const PONCTUATION = /^[؟،.!:—-]$/;
+function exErreur(item, fini, zone) {
+  const suite = h('div', {});
+  const mots = item.mots.map((m, i) => (PONCTUATION.test(m) ? h('span', { class: 'ar ponct', lang: 'ar' }, m) : h('button', { type: 'button', class: 'ar', lang: 'ar', onclick: () => toucher(i) }, m)));
+  zone.append(h('p', { class: 'doux petit' }, 'Touchez le mot faux.'), h('div', { class: 'tuiles phrase-erreur', dir: 'rtl' }, mots), suite);
+  function toucher(i) {
+    mots.forEach((b) => { b.disabled = true; });
+    mots[item.faux].classList.add(i === item.faux ? 'juste' : 'choisi');
+    if (i !== item.faux) { mots[i].classList.add('faux'); return suite.append(...retour(false, item.corrige, fini)); }
+    suite.append(h('p', { class: 'doux petit' }, 'Bien vu. Choisissez maintenant la correction :'));
+    exChoix({ ...item, forme: 'qcm' }, fini, suite);
+  }
+}
+// Ranger en colonnes : toucher un élément, puis sa colonne.
+const estArabe = (c) => /[ء-ي]/.test(c) && !/[A-Za-zÀ-ÿ]/.test(c);
+function exTri(item, fini, zone) {
+  let choisi = null, erreurs = 0, restant = item.elements.length;
+  const els = melanger(item.elements.map(([t, c]) => ({ t, c }))).map((x) => {
+    const b = h('button', { type: 'button', class: estArabe(x.t) ? 'ar' : '', lang: estArabe(x.t) ? 'ar' : null, onclick: () => { choisi = x; els.forEach((y) => y.classList.toggle('choisi', y === b)); } }, x.t);
+    b.x = x; return b;
+  });
+  const cols = item.colonnes.map((t, k) => {
+    const liste = h('div', { class: 'tri-liste' });
+    return h('div', { class: 'tri-col' }, h('button', { type: 'button', class: 'tri-titre', onclick: () => poser(k, liste) }, ...mixte(t)), liste);
+  });
+  zone.append(h('p', { class: 'doux petit' }, 'Touchez un élément, puis la colonne où il va.'), h('div', { class: 'tuiles' }, els), h('div', { class: 'tri-cols' }, cols));
+  function poser(k, liste) {
+    if (!choisi) return;
+    const b = els.find((y) => y.x === choisi);
+    if (choisi.c !== k) { erreurs++; b.classList.add('faux'); setTimeout(() => b.classList.remove('faux'), 600); return; }
+    b.remove(); liste.append(h('span', { class: estArabe(choisi.t) ? 'ar tri-pose' : 'tri-pose', lang: estArabe(choisi.t) ? 'ar' : null }, choisi.t)); choisi = null;
+    if (--restant === 0) zone.append(...retour(erreurs === 0, item.corrige + (erreurs ? ` (${erreurs} erreur${erreurs > 1 ? 's' : ''} en chemin)` : ''), fini));
+  }
+}
+// S'enregistrer et se réécouter (micro du téléphone, hors ligne) : rien n'est gardé, l'enregistrement disparaît avec l'écran.
+function enregistreur() {
+  if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) return h('p', { class: 'aide' }, 'Cet appareil ne permet pas de s’enregistrer ici : dites-le à voix haute, puis écoutez le modèle.');
+  const audio = h('audio', { controls: true, hidden: true }), msg = h('p', { class: 'aide', role: 'status' });
+  let rec = null;
+  const bouton = h('button', { type: 'button', class: 'son-grand', onclick: async () => {
+    if (rec) return rec.stop();
+    let flux;
+    try { flux = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch { msg.textContent = 'Micro refusé : autorisez-le pour cette application dans les réglages du téléphone, ou dites-le simplement à voix haute.'; return; }
+    const morceaux = [];
+    rec = new MediaRecorder(flux);
+    rec.ondataavailable = (e) => morceaux.push(e.data);
+    rec.onstop = () => {
+      flux.getTracks().forEach((t) => t.stop());
+      if (audio.src) URL.revokeObjectURL(audio.src);
+      audio.src = URL.createObjectURL(new Blob(morceaux, { type: rec.mimeType || 'audio/mp4' })); audio.hidden = false;
+      rec = null; arreterMicro = null; bouton.classList.remove('enregistre'); bouton.replaceChildren(icone('micro'), 'Recommencer');
+      msg.textContent = 'Réécoutez-vous, puis comparez avec la voix du téléphone.';
+    };
+    rec.start(); arreterMicro = () => rec?.state === 'recording' && rec.stop();
+    bouton.classList.add('enregistre'); bouton.replaceChildren(icone('stop'), 'Arrêter'); msg.textContent = 'Enregistrement en cours…';
+  } }, icone('micro'), 'M’enregistrer');
+  return h('div', { class: 'bloc enregistreur' }, h('div', { class: 'surtitre' }, 'Votre voix'), bouton, audio, msg);
+}
+// Oral : lecture à voix haute (le texte est sous les yeux) ou jeu de rôle (une question entendue, on répond).
+function exOral(item, fini, zone) {
+  const fin = h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => { fin.remove(); juger(); } }, item.question ? 'Voir la réponse modèle' : 'J’ai fini'));
+  zone.append(...[item.question ? h('div', { class: 'bloc centre' }, h('div', { class: 'surtitre' }, 'On vous demande'), arP(item.question, 'grand'), ' ', boutonSon(item.question)) : null,
+    item.fr ? h('p', { class: 'fr' }, ...mixte(item.fr)) : null, item.question ? null : modeleBloc(item.modele, 'À lire à voix haute', arP(item.modele, 'grand')),
+    enregistreur(), fin].filter(Boolean));
+  if (item.question && voixArabe) setTimeout(() => parler(item.question), 300);
+  function juger() {
+    zone.append(...[item.question ? modeleBloc(item.modele, 'Réponse modèle') : null, h('p', {}, 'Écoutez le modèle, réécoutez-vous, puis jugez :'),
+      h('div', { class: 'actions' }, h('button', { onclick: () => fini(false) }, 'À revoir'), h('button', { class: 'principal', onclick: () => fini(true) }, 'Réussi'))].filter(Boolean));
+  }
+}
+// Rédaction guidée : débuts de phrases, contrôles simples (mots attendus, nombre de phrases), grille à cocher, modèle.
+function exRedaction(item, fini, zone) {
+  const champ = h('textarea', { id: 'redaction', rows: 5, lang: 'ar', dir: 'rtl' });
+  const verifier = h('button', { class: 'principal large', onclick: () => { verifier.remove(); champ.readOnly = true; bilanTexte(); } }, 'Vérifier mon texte');
+  zone.append(...[h('p', { class: 'fr' }, ...mixte(item.fr)),
+    item.debuts ? h('div', { class: 'bloc' }, h('div', { class: 'surtitre' }, 'Pour commencer vos phrases'), h('ul', { class: 'liste-sobre debuts' }, item.debuts.map((d) => h('li', {}, ar(d))))) : null,
+    h('label', { for: 'redaction' }, 'Votre texte au clavier arabe (ou sur papier)'), champ, h('div', { class: 'actions' }, verifier)].filter(Boolean));
+  function bilanTexte() {
+    const texte = champ.value.trim(), voulu = item.phrases || 1;
+    const nb = texte ? texte.split(/[.؟!?\n]+/).filter((x) => /[\u0621-\u064A]/.test(x)).length : 0;
+    const ligne = (ok, ...t) => h('li', { class: ok ? 'ok' : 'non' }, icone(ok ? 'coche' : 'attention'), ' ', ...t);
+    zone.append(...[texte ? h('div', { class: 'bloc' }, h('div', { class: 'surtitre' }, 'Contrôles automatiques'), h('ul', { class: 'liste-sobre controles' },
+        ligne(nb >= voulu, `${pluriel(nb, 'phrase')} (${voulu} demandée${voulu > 1 ? 's' : ''})`),
+        item.attendus.map((a) => ligne(L.squelette(texte).includes(L.squelette(a)), ar(a, 'petit'), L.squelette(texte).includes(L.squelette(a)) ? ' : présent' : ' : absent'))))
+        : h('p', { class: 'doux petit' }, 'Texte écrit sur papier : comparez-le directement avec le modèle.'),
+      item.grille ? h('div', { class: 'bloc grille' }, h('div', { class: 'surtitre' }, 'Relisez-vous : cochez ce qui est fait'),
+        item.grille.map((g, i) => h('div', { class: 'reglage' }, h('label', { for: `grille${i}` }, ...mixte(g)), h('input', { type: 'checkbox', id: `grille${i}` })))) : null,
+      modeleBloc(item.modele, 'Un modèle possible'),
+      h('div', { class: 'actions' }, h('button', { onclick: () => fini(false) }, 'À reprendre'), h('button', { class: 'principal', onclick: () => fini(true) }, 'Réussi'))].filter(Boolean));
+  }
+}
+// Lecture d'une traite, chronométrée : un texte déjà lu ; le nombre de mots par minute progresse avec l'habitude.
+function exRapide(item, fini, zone) {
+  const nbMots = item.ar.split(/\s+/).filter((t) => /[\u0621-\u064A]/.test(t)).length;
+  const texte = h('div', { class: 'bloc texte-rapide', hidden: true }, arP(item.ar, 'grand'));
+  let debut = 0;
+  const fin = h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => {
+    const sec = Math.max(1, Math.round((performance.now() - debut) / 1000)), parMin = Math.round((nbMots * 60) / sec);
+    fin.remove(); texte.hidden = true;
+    zone.append(h('div', { class: 'bloc centre' }, h('strong', {}, `${sec} s`), h('p', {}, `${nbMots} mots : environ ${parMin} mots par minute.`),
+      h('p', { class: 'doux petit' }, 'Relisez ce texte un autre jour : le temps baisse avec l’habitude.')),
+    h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => fini(true) }, 'Continuer')));
+  } }, 'J’ai fini'));
+  const go = h('button', { class: 'principal large', onclick: () => { go.parentNode.remove(); texte.hidden = false; debut = performance.now(); zone.append(fin); } }, 'Commencer');
+  zone.append(h('p', { class: 'doux petit' }, `${item.fr ? item.fr + ' · ' : ''}${nbMots} mots. Lisez sans vous arrêter sur chaque mot, puis touchez « J’ai fini ».`), texte, h('div', { class: 'actions' }, go));
+}
+const RENDUS = { qcm: exChoix, completer: exChoix, ecoute: exChoix, vf: exVraiFaux, relier: exRelier, ordre: exOrdre, libre: exLibre,
+  ecrire: exEcrire, erreur: exErreur, tri: exTri, oral: exOral, redaction: exRedaction, rapide: exRapide };
+const AUTO_EVALUES = ['libre', 'oral', 'redaction', 'rapide']; // réponse jugée par l'élève : pas dans les tests ni les révisions R
 
 function suiteItems(items, entete, fin) {
   // items : [{ forme, consigne, ...item }]
@@ -589,10 +806,10 @@ async function composerRevision(s) {
   const rate = (it) => (it.mot && etat.erreurs[it.mot] ? 0 : 1);
   const tri = (l) => melanger(l).sort((a, b) => rate(a) - rate(b));
   const cles = sources.flatMap((x) => [...x.mots.map((m) => m.ar), ...[...regles.values()].filter((rg) => rg.seance === x.id).map((rg) => rg.id)]);
-  const quizSans = (l) => l.filter((it) => it.forme !== 'libre'); // le test ne garde que des réponses vérifiables
+  const quizSans = (l) => l.filter((it) => !AUTO_EVALUES.includes(it.forme)); // le test ne garde que des réponses vérifiables
   return {
     ...s, sources, cles,
-    exercices: src.test ? [] : tri(exos.filter((it) => it.forme !== 'libre')).slice(0, 12).map((it) => ({ forme: it.forme, consigne: it.consigne, items: [it] })),
+    exercices: src.test ? [] : tri(exos.filter((it) => !AUTO_EVALUES.includes(it.forme))).slice(0, 12).map((it) => ({ forme: it.forme, consigne: it.consigne, items: [it] })),
     quiz: src.test ? equilibrer([...tri(quizSans(quiz)), ...tri(quizSans(exos))], 30) : tri(quiz).slice(0, 10),
     retenir: null,
   };
@@ -602,6 +819,11 @@ async function lancerSeance(id) {
   if (s.type === 'revision') s = await composerRevision(s);
   if (location.hash !== `#/seance/${id}`) return; // on a changé de page pendant le chargement
   protegerSeance();
+  palier = R().voyelles === 'toujours' ? 0 : L.PALIERS[royaume(s)] ?? 0;
+  dicoSeance = new Map();
+  for (const m of [...mots.values(), ...(s.mots || []), ...(s.glossaire || [])]) for (const k of [cleSens(m.ar), cleSens(m.ar).replace(/^ال/, '')]) dicoSeance.set(k, m);
+  // mot d'une expression (« السَّلَامُ » de « السَّلَامُ عَلَيْكُمْ ») : le sens de l'expression entière, si le mot seul n'en a pas
+  for (const m of [...(s.mots || []), ...(s.glossaire || [])]) for (const w of m.ar.split(/\s+/).slice(m.ar.includes(' ') ? 0 : 1)) if (!dicoSeance.has(cleSens(w))) dicoSeance.set(cleSens(w), m);
   // Rappel : 20 cartes par tranche de 30 min (au moins 10) ; le reste se fait dans l'onglet Cartes.
   // Séance de révision : les cartes faibles (boîtes 1-2, erreurs) des séances révisées, 20 au plus.
   const dues = s.type === 'revision'
@@ -655,10 +877,11 @@ async function lancerSeance(id) {
       if (b.t === 'decomposition') return blocDecomposition(b);
       if (b.t === 'carte') return blocCarte(b);
       if (b.t === 'exemple') {
+        const lecture = s.type === 'lecture' || s.type === 'expression';
         const d = /^([A-ZÀ-Ý][\p{L}'-]+) : (.+)$/u.exec(b.fr);
-        if (!d) return blocPhrase(b.ar, b.fr, b.img);
+        if (!d) return blocPhrase(b.ar, b.fr, b.img, null, '', lecture);
         premier ??= d[1];
-        return blocPhrase(b.ar, d[2], b.img, d[1], d[1] === premier ? 'gauche' : 'droite');
+        return blocPhrase(b.ar, d[2], b.img, d[1], d[1] === premier ? 'gauche' : 'droite', lecture);
       }
       return h('p', { class: aRetenir ? 'encadre' : '' }, ...mixte(b.fr));
     };
@@ -670,7 +893,9 @@ async function lancerSeance(id) {
       s.questions.map((x) => h('details', { class: 'question' }, h('summary', {}, h('span', {}, ...mixte(x.q))), h('p', {}, ...mixte(x.r))))) : null;
     afficher(etapeHaut('Comprendre'), s.objectif ? null : titreSeance(),
       s.mots.length ? h('h2', {}, s.type === 'ecriture' ? 'Les lettres et les mots nouveaux' : 'Les mots nouveaux') : null,
-      s.mots.length ? h('div', { class: 'grille-mots' }, s.mots.map((m) => carteMot(mots.get(m.ar) || m))) : null,
+      s.mots.length ? h('div', { class: 'grille-mots' }, s.mots.filter((m) => !m.singulier).map((m) => carteMot(mots.get(m.ar) || m))) : null,
+      s.glossaire?.length ? h('details', { class: 'glossaire' }, h('summary', {}, `Autres mots du texte (${s.glossaire.length}) : à comprendre, pas à apprendre`),
+        h('ul', { class: 'liste-sobre' }, s.glossaire.map((g) => h('li', {}, ar(g.ar, 'petit'), ' : ', g.fr)))) : null,
       lecon, faq, suite);
     let i = 0;
     const avancer = (defiler) => {
@@ -716,7 +941,7 @@ async function lancerSeance(id) {
     afficher(etapeHaut('Retenir'), h('div', { class: 'carte-pause' }, h('div', { class: 'pause-icone' }, icone('parole')),
       h('h1', {}, 'Redire de mémoire'),
       h('p', {}, "Sans regarder, redites à voix haute ce que vous avez appris, avec vos mots. Puis comparez avec l'essentiel.")),
-    voir, essentiel);
+    enregistreur(), voir, essentiel);
   };
   // 6. Vérifier : mini-quiz sans aide, puis bilan
   const verifier = () => { enQuiz = true; suiteItems(s.quiz, compteur('Vérifier'), (res) => { enQuiz = false; bilan(res); }); };
@@ -836,6 +1061,7 @@ const fmtJour = (d) => new Date(d + 'T12:00').toLocaleDateString('fr-FR', { week
 
 // Château (niveau) d'une séance : les révisions (R) appartiennent au château où elles tombent.
 function royaume(s) {
+  if (s.module === 'F') return 'E'; // module « Vers le B2 » : il prolonge le château de lumière (Tome 4)
   if (s.module !== 'R') return s.module;
   const avant = index.seances.slice(0, index.seances.indexOf(s)).reverse().find((x) => x.module !== 'R');
   return avant ? avant.module : 'A';
@@ -865,7 +1091,7 @@ function ecranAccueil() {
   const ordre = Object.keys(CHATEAUX), deux = (x) => String(x).padStart(2, '0');
   const etatDe = (m) => (m === actuel ? 'en-cours' : ordre.indexOf(m) < ordre.indexOf(actuel) ? 'bati' : 'verrouille');
   const ETAT = { bati: 'bâti', 'en-cours': 'en construction', verrouille: 'pas encore commencé' };
-  const total = (m) => index.modules[m] || 0;
+  const total = (m) => (index.modules[m] || 0) + (m === 'E' ? index.modules.F || 0 : 0);
   // Parcours : toutes les séances sont ouvertes ; faites = vert (coche), conseillée = la première pas encore faite.
   const noeud = (s) => {
     const fait = !!etat.seances[s.id], courant = s === prochaine;
@@ -1073,8 +1299,35 @@ function ecranLexique() {
   champ.addEventListener('input', remplir);
   afficher(h('div', { class: 'surtitre' }, 'Les mots des séances'), h('h1', {}, 'Lexique'),
     h('a', { class: 'lien-ligne', href: '#/alphabet' }, icone('alphabet'), h('span', {}, h('strong', {}, 'L’alphabet'), h('span', { class: 'petit doux' }, 'Les fiches des 29 lettres')), icone('droite')),
-    h('p', { class: 'doux petit' }, `${mots.size} mots des séances disponibles. « + carte » ajoute un mot à vos révisions.`), champ, liste);
+    h('a', { class: 'lien-ligne', href: '#/grammaire' }, icone('tableau'), h('span', {}, h('strong', {}, 'Tableaux de grammaire'), h('span', { class: 'petit doux' }, 'Pronoms, conjugaison, cas, formes du verbe, nombres')), icone('droite')),
+    h('p', { class: 'doux petit' }, `${mots.size} mots des séances disponibles. « + carte » ajoute un mot à vos révisions. Touchez une racine pour voir la famille du mot.`), champ, liste,
+    horsLivre.length ? h('details', { class: 'glossaire' }, h('summary', {}, `Mots courants hors livres (${horsLivre.length}) · vers le B2`),
+      h('p', { class: 'doux petit' }, 'Mots utiles absents des quatre tomes, réunis pour le module « Vers le B2 ». Ils sont marqués « hors livre ».'),
+      horsLivre.map((m) => blocMot(m, etat.cartes[m.ar] ? h('span', { class: 'doux petit' }, etatMot(m.ar)) : h('button', { class: 'petit', onclick: (e) => { etat.cartes[m.ar] = L.nouvelleCarte(L.aujourdhui()); sauver(); e.currentTarget.replaceWith(h('span', { class: 'doux petit' }, etatMot(m.ar))); } }, '+ carte')))) : null);
   remplir();
+}
+// Famille de mots : les mots des séances qui partagent une racine
+function ecranFamille(param) {
+  const racine = decodeURIComponent(param || '');
+  const liste = [...mots.values()].filter((m) => m.racine === racine);
+  afficher(h('a', { href: '#/lexique', class: 'lien-retour' }, icone('retour'), 'Lexique'), h('div', { class: 'surtitre' }, 'Famille de mots'),
+    h('h1', {}, 'Racine ', ar(racine, 'titre-ar')),
+    h('p', { class: 'doux' }, 'En arabe, les mots d’une même famille partagent les lettres de leur racine (souvent trois). Les connaître aide à deviner un mot nouveau.'),
+    liste.length ? h('div', { class: 'bloc' }, liste.map((m) => blocMot(m))) : h('p', { class: 'doux' }, 'Aucun mot des séances pour cette racine.'));
+}
+// Tableaux de grammaire (grammaire.json) : faits pour être consultés, avec la voix sur chaque forme.
+function ecranGrammaire(param) {
+  const t = grammaire.find((x) => x.id === param);
+  if (!t) {
+    return afficher(h('a', { href: '#/lexique', class: 'lien-retour' }, icone('retour'), 'Lexique'), h('div', { class: 'surtitre' }, 'Référence'), h('h1', {}, 'Tableaux de grammaire'),
+      h('p', { class: 'doux' }, 'À consulter quand vous en avez besoin, sans les apprendre d’un coup : chaque tableau rassemble ce que les séances présentent peu à peu. ✎ marque une forme régulière que les livres n’impriment pas.'),
+      grammaire.map((x) => h('a', { class: 'lien-ligne', href: `#/grammaire/${x.id}` }, icone('tableau'), h('span', {}, h('strong', {}, ...mixte(x.titre))), icone('droite'))));
+  }
+  const cellule = (c, i) => (estArabe(c.replace('✎', '')) ? h('td', { class: 'ar-cell' }, ar(c.replace(' ✎', '')), c.includes('✎') ? h('span', { class: 'de-moi', title: 'Forme régulière non imprimée dans les livres' }, '✎') : null) : h('td', { class: i ? '' : 'entete-ligne' }, ...mixte(c)));
+  afficher(h('a', { href: '#/grammaire', class: 'lien-retour' }, icone('retour'), 'Tous les tableaux'), h('div', { class: 'surtitre' }, 'Tableau de grammaire'), h('h1', {}, ...mixte(t.titre)),
+    t.note ? h('p', {}, ...mixte(t.note)) : null,
+    h('div', { class: 'tableau-defile' }, h('table', { class: 'tableau-gram' }, h('thead', {}, h('tr', {}, t.colonnes.map((c) => h('th', {}, c)))),
+      h('tbody', {}, t.lignes.map((l) => h('tr', {}, l.map(cellule)))))));
 }
 
 // ---------- Alphabet : les 29 fiches de lettres ----------
@@ -1113,7 +1366,7 @@ function ecranLettre(lettres, k) {
 function barre(fait, total) {
   return h('div', { class: 'barre', role: 'progressbar', 'aria-label': `${fait} sur ${total}`, 'aria-valuemin': 0, 'aria-valuemax': total, 'aria-valuenow': fait }, h('span', { style: `width:${total ? (100 * fait) / total : 0}%` }));
 }
-const NOMS_MODULES = { A: 'A · Alphabet et écriture', B: 'B · Tome 1', C: 'C · Tome 2', D: 'D · Tome 3', E: 'E · Tome 4', R: 'R · Révisions et tests' };
+const NOMS_MODULES = { A: 'A · Alphabet et écriture', B: 'B · Tome 1', C: 'C · Tome 2', D: 'D · Tome 3', E: 'E · Tome 4', F: 'F · Vers le B2', R: 'R · Révisions et tests' };
 const NOMS_TYPES = { ecriture: 'Écriture et orthographe', grammaire: 'Grammaire', lecture: 'Lecture', expression: 'Expression', revision: 'Révisions et tests' };
 // ---------- Mes erreurs : choisir ses points faibles et ses mots difficiles, puis les réviser ----------
 function ecranErreurs() {
@@ -1399,6 +1652,8 @@ function ecranReglages() {
     h('h2', {}, 'Affichage'),
     caseACocher('translit', 'Afficher la translittération'),
     caseACocher('translitQuiz', 'Translittération pendant les quiz', 'La masquer oblige à lire l’arabe seul au moment de vérifier.'),
+    segments('l-voyelles', 'Voyelles des textes', [['paliers', 'Retirées peu à peu'], ['toujours', 'Toujours']], R().voyelles, (v) => changer('voyelles', v)),
+    h('p', { class: 'aide' }, 'Retirées peu à peu : toutes affichées jusqu’à la fin du Tome 1 ; au Tome 2, on retire les signes prévisibles ; au Tome 3, seules les fins de mots gardent leurs voyelles ; au Tome 4, aucune. Toucher un passage les fait réapparaître. Les mots nouveaux gardent toujours toutes leurs voyelles.'),
     h('div', { class: 'reglage' }, h('label', { for: 'ordre' }, 'Afficher en premier'),
       h('select', { id: 'ordre', onchange: (e) => changer('arabeDabord', e.target.value === 'ar') },
         h('option', { value: 'ar', selected: R().arabeDabord }, "l'arabe"), h('option', { value: 'fr', selected: !R().arabeDabord }, 'la traduction'))),
@@ -1492,16 +1747,16 @@ function ecranCredits() {
 // ---------- Navigation ----------
 function router() {
   const [, page, param] = location.hash.split('/');
-  const onglet = page === 'alphabet' ? 'lexique' : page === 'semaine' ? '' : page === 'erreurs' || page === 'certificat' ? 'progres' : page || '';
+  const onglet = ['alphabet', 'grammaire', 'famille'].includes(page) ? 'lexique' : page === 'semaine' ? '' : page === 'erreurs' || page === 'certificat' ? 'progres' : page || '';
   const liens = [...document.querySelectorAll('.menu a')];
   liens.forEach((a) => { if (a.dataset.route === onglet) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   document.querySelector('.menu')?.style.setProperty('--i', Math.max(0, liens.findIndex((a) => a.dataset.route === onglet)));
   document.body.classList.toggle('en-seance', page === 'seance' || !etat.profil);
-  gardeSeance = false; seanceFinie = false; enQuiz = false; // la séance qui s'ouvre posera sa propre garde ; un quiz quitté ne masque plus la translittération ailleurs
+  gardeSeance = false; seanceFinie = false; enQuiz = false; palier = 0; // la séance qui s'ouvre posera sa propre garde ; un quiz quitté ne masque plus la translittération ailleurs
   if (page !== 'seance') delete document.body.dataset.theme;
   if (!etat.profil) return ecranBienvenue();
   if (page === 'seance' && index.seances.some((s) => s.id === param)) return lancerSeance(param);
-  ({ erreurs: ecranErreurs, semaine: ecranSemaine, cartes: ecranCartes, lexique: ecranLexique, alphabet: ecranAlphabet, progres: ecranProgres, certificat: ecranCertificat, reglages: ecranReglages, credits: ecranCredits }[page] || ecranAccueil)(param);
+  ({ erreurs: ecranErreurs, semaine: ecranSemaine, cartes: ecranCartes, lexique: ecranLexique, alphabet: ecranAlphabet, grammaire: ecranGrammaire, famille: ecranFamille, progres: ecranProgres, certificat: ecranCertificat, reglages: ecranReglages, credits: ecranCredits }[page] || ecranAccueil)(param);
 }
 
 async function demarrer() {
@@ -1513,8 +1768,10 @@ async function demarrer() {
   // Clavier ouvert (la zone visible rétrécit) : on cache la barre du bas, qui sinon remonte au-dessus du clavier sur Android.
   window.visualViewport?.addEventListener('resize', () => document.body.classList.toggle('clavier', visualViewport.height < window.innerHeight * 0.75));
   try {
-    let d, a;
-    [index, d, a] = await Promise.all(['index', 'mots', 'alphabet'].map((n) => fetch(`content/fr/${n}.json`).then((r) => r.json())));
+    let d, a, g;
+    [index, d, a, g] = await Promise.all(['index', 'mots', 'alphabet', 'grammaire'].map((n) => fetch(`content/fr/${n}.json`).then((r) => r.json())));
+    grammaire = g.tableaux;
+    horsLivre = d.hors_livre || [];
     alphabet = new Map(a.lettres.map((x) => [x.lettre, x]));
     familles = a.familles;
     mots = new Map(d.mots.map((m) => [m.ar, m]));

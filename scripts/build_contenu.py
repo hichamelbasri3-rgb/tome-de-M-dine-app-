@@ -8,7 +8,14 @@ Contrôles :
 - chaque mot arabe écrit dans la séance (exemples, exercices, corrigés) est un mot du relevé
   (comparaison sans voyelles, préfixes وَ / أَ / فَ admis) : on n'invente aucun mot ;
 - chaque lettre arabe porte son signe (harakat complets), sauf les lettres de prolongation ;
-- chaque exercice a la forme attendue (7 formes) et une bonne réponse valide ;
+- chaque exercice a la forme attendue (13 formes) et une bonne réponse valide ;
+- mots à apprendre : 12 au plus par séance (hors lettres et pluriels rattachés), le reste du texte va dans « glossaire » ;
+  une carte par mot de base : pluriel, présent, nom d'action (masdar) et racine sont portés par la carte du mot
+  (« singulier » rattache un pluriel à son mot) ; « carte » : true / false l'emporte sur la règle automatique ;
+  noms propres jamais en cartes par défaut ; 12 cartes au plus par séance ;
+- mots « essentiels » (mis en cartes) : vus dans au moins 2 leçons de langue (forme de base : sans article ni voyelles),
+  ou mots grammaticaux ;
+- grammaire.json (tableaux de référence) et hors_livre.json (mots courants hors livres, module F seulement) ;
 - séances d'écriture (module A) : une carte peut être une lettre (cat « lettre ») ; syllabes d'au plus 2 lettres
   y sont admises sans être des mots du relevé ; partout, une lettre seule est admise (et peut rester sans voyelle) ;
 - parties facultatives de la séance en 6 étapes : rappel (questions sur la séance d'avant), objectif (1 à 4 phrases),
@@ -38,14 +45,24 @@ CAT_GRAMMATICALES = {"demonstratif", "interrogatif", "particule", "pronom", "pre
 FORMES = {
     "qcm": ("choix", "rep"), "completer": ("ar", "choix", "rep"), "vf": ("ar", "rep"),
     "ecoute": ("audio", "choix", "rep"), "relier": ("paires",), "ordre": ("mots", "fr"), "libre": ("fr", "modele"),
+    # ajoutées le 6 décembre 2026 (bilan pédagogique) :
+    "ecrire": ("rep",),  # écrire un mot avec les lettres à toucher (dictée de mot, nationalité, conjugaison…)
+    "erreur": ("mots", "faux", "choix", "rep"),  # toucher le mot faux, puis choisir la correction
+    "tri": ("colonnes", "elements"),  # ranger en colonnes (thèmes, masculin / féminin, lettres solaires…)
+    "oral": ("modele",),  # écouter, s'enregistrer, comparer (lecture à voix haute, jeu de rôle avec « question »)
+    "redaction": ("fr", "modele", "attendus"),  # rédaction guidée : débuts de phrases, contrôles simples, grille, modèle
+    "rapide": ("ar",),  # lecture chronométrée d'un texte déjà lu
 }
+SANS_CORRIGE = ("libre", "oral", "redaction", "rapide")  # réponse comparée à un modèle, ou simple mesure
 ALPHABET = set("ابتثجحخدذرزسشصضطظعغفقكلمنهويءىة")
 BLOCS = ("texte", "titre", "exemple", "formes", "verif", "decomposition", "carte")  # verif : vérification ; carte : carte mentale
 TYPES = ("ecriture", "grammaire", "lecture", "expression", "revision")
-# Totaux du programme « langue seule » (docs/programme_54_semaines.md)
-TOTAL = 270
-MODULES = {"A": 15, "B": 55, "C": 80, "D": 60, "E": 40, "R": 20}
-TOTAUX_TYPES = {"ecriture": 23, "grammaire": 157, "lecture": 39, "expression": 31, "revision": 20}
+# Totaux du programme « langue seule » (docs/programme_54_semaines.md), plus le module F « Vers le B2 » (6 décembre 2026)
+TOTAL = 300
+MODULES = {"A": 15, "B": 55, "C": 80, "D": 60, "E": 40, "F": 30, "R": 20}
+TOTAUX_TYPES = {"ecriture": 23, "grammaire": 169, "lecture": 49, "expression": 39, "revision": 20}
+MAX_MOTS = 12  # mots nouveaux à apprendre par séance (hors séances d'écriture)
+CHAMPS_MOT = {"ar", "fr", "cat", "img", "releve", "de_moi", "note", "carte", "singulier", "pluriel", "masdar", "passe", "present", "racine", "hors_livre"}
 
 
 def squelette(mot):
@@ -89,6 +106,8 @@ def cle_tri(mot):
 
 
 def tokens_arabes(texte):
+    # « الْبَيْت___ » (voyelle finale à trouver) : la dernière lettre devant le trou est admise sans voyelle
+    texte = re.sub("(?<=[\u0621-\u064A])_+", "\u064F", texte).replace("_", " ")
     for t in texte.split():
         t = t.strip(PONCT)
         if LETTRE.search(t):
@@ -111,11 +130,26 @@ def chaines(obj):
                 yield from chaines(v)
 
 
+def base(mot):
+    """Forme de base pour compter les leçons : sans voyelles, alif sans hamza, sans article."""
+    s = cle_tri(mot)
+    return s[2:] if s.startswith("ال") and len(s) > 3 else s
+
+
 def controler_item(item, forme, ou, problemes):
     for k in FORMES[forme]:
         if k not in item:
             problemes.append("%s : clé « %s » manquante" % (ou, k))
             return
+    if forme == "ecrire" and not (isinstance(item["rep"], str) and (item.get("fr") or item.get("audio"))):
+        problemes.append("%s : il faut le mot à écrire (rep) et un sens (fr) ou un son (audio)" % ou)
+    if forme == "erreur" and not (isinstance(item["faux"], int) and 0 <= item["faux"] < len(item["mots"])):
+        problemes.append("%s : « faux » doit désigner un des mots" % ou)
+    if forme == "tri" and not (2 <= len(item["colonnes"]) <= 4 and len(item["elements"]) >= 3
+                               and all(len(e) == 2 and isinstance(e[1], int) and 0 <= e[1] < len(item["colonnes"]) for e in item["elements"])):
+        problemes.append("%s : tri invalide (2 à 4 colonnes, au moins 3 éléments [texte, colonne])" % ou)
+    if forme == "redaction" and not (item["attendus"] and isinstance(item.get("phrases", 1), int)):
+        problemes.append("%s : rédaction invalide (attendus, phrases)" % ou)
     if "choix" in FORMES[forme]:
         if len(item["choix"]) < 2 or not isinstance(item["rep"], int) or not 0 <= item["rep"] < len(item["choix"]):
             problemes.append("%s : choix ou bonne réponse invalide" % ou)
@@ -129,21 +163,21 @@ def controler_item(item, forme, ou, problemes):
         problemes.append("%s : il faut au moins 2 paires" % ou)
     if forme == "ordre" and len(item["mots"]) < 2:
         problemes.append("%s : il faut au moins 2 mots" % ou)
-    if forme != "libre" and "corrige" not in item:
+    if forme not in SANS_CORRIGE and "corrige" not in item:
         problemes.append("%s : corrigé manquant" % ou)
 
 
 def main():
     banque = json.load(open(os.path.join(INV, "banque_tout.json"), encoding="utf-8"))["entrees"]
     connus = set()
-    lecons_langue = {}
+    lecons_base = {}
     for e in banque:
         for forme in [e["ar"]] + e.get("variantes", []):
             for morceau in forme.split(" / "):
                 connus.add(squelette(morceau.strip()))
                 # les mots d'une expression imprimée (ex. la salutation complète) sont aussi des mots du relevé
                 connus.update(squelette(t.strip(PONCT)) for t in morceau.split() if LETTRE.search(t))
-        lecons_langue[e["ar"]] = len([l for l in e["lecons"] if not any(k in l for k in ISLAM)])
+        lecons_base.setdefault(base(e["ar"]), set()).update(l for l in e["lecons"] if not any(k in l for k in ISLAM))
     fiches = {}
     for f in glob.glob(os.path.join(INV, "*.json")):
         if not os.path.basename(f).startswith("banque_"):
@@ -152,7 +186,10 @@ def main():
 
     tri = json.load(open(os.path.join(INV, "banque_tout_a_revoir_tri.json"), encoding="utf-8"))["decisions"]
     retenues = {cle_tri(d["squelette"]): d["forme_retenue"] for d in tri if d["decision"] == "variante"}
+    hors = json.load(open(os.path.join(CONTENU, "hors_livre.json"), encoding="utf-8"))["mots"]
+    connus_hors = {squelette(t.strip(PONCT)) for m in hors for t in m["ar"].split()}
     problemes, seances, mots, regles, exemples = [], [], {}, [], []
+    rattaches = []  # (séance, pluriel, singulier)
     for chemin in sorted(glob.glob(os.path.join(CONTENU, "seances", "*.json"))):
         s = json.load(open(chemin, encoding="utf-8"))
         sid = s.get("id", os.path.basename(chemin))
@@ -182,7 +219,20 @@ def main():
             continue
         vocab = {v["ar"]: v for i in ids for v in fiches[i]["vocabulaire"]}
         ecriture = s["type"] == "ecriture"
+        connus_s = connus | connus_hors if s["module"] == "F" else connus
+        a_apprendre = [m for m in s["mots"] if m.get("cat") != "lettre" and "singulier" not in m]
+        if not ecriture and len(a_apprendre) > MAX_MOTS:
+            problemes.append("%s : %d mots à apprendre, %d au plus (le reste va dans « glossaire »)" % (sid, len(a_apprendre), MAX_MOTS))
         for m in s["mots"]:
+            if set(m) - CHAMPS_MOT:
+                problemes.append("%s : clé inconnue dans le mot %s : %s" % (sid, m.get("ar"), ", ".join(set(m) - CHAMPS_MOT)))
+            if m.get("hors_livre"):  # mot courant hors livres (module F) : pris dans hors_livre.json, marqué dans l'appli
+                h = next((x for x in hors if x["ar"] == m["ar"]), None)
+                if s["module"] != "F" or not h:
+                    problemes.append("%s : mot hors livre invalide (module F, liste hors_livre.json) : %s" % (sid, m["ar"]))
+                elif m["ar"] not in mots:
+                    mots[m["ar"]] = {"ar": m["ar"], "fr": m.get("fr", h["fr"]), "cat": h["cat"], "hors_livre": True, "essentiel": m.get("carte", True), "seance": sid}
+                continue
             if m.get("cat") == "lettre":  # carte de lettre : séance d'écriture seulement, une lettre de l'alphabet
                 if not ecriture or m["ar"] not in ALPHABET:
                     problemes.append("%s : carte de lettre invalide : %s" % (sid, m["ar"]))
@@ -198,12 +248,30 @@ def main():
             if retenues.get(cle_tri(m["ar"]), m["ar"]) != m["ar"]:
                 problemes.append("%s : %s doit s'écrire %s (inventaire/banque_tout_a_revoir_tri.json)" % (sid, m["ar"], retenues[cle_tri(m["ar"])]))
             cat = m.get("cat", source["cat"])
-            essentiel = lecons_langue.get(source["ar"], 0) >= 2 or cat in CAT_GRAMMATICALES
+            if "singulier" in m:  # pluriel rattaché : il va au dos de la carte de son singulier, sans carte propre
+                rattaches.append((sid, m["ar"], m["singulier"]))
+                continue
+            essentiel = m["carte"] if "carte" in m else (cat != "nom propre" and (len(lecons_base.get(base(source["ar"]), ())) >= 2 or cat in CAT_GRAMMATICALES))
             if m["ar"] not in mots:
                 mots[m["ar"]] = {k: v for k, v in {
                     "ar": m["ar"], "fr": m.get("fr", source["fr"]), "cat": cat, "img": m.get("img"),
                     "de_moi": m.get("de_moi"), "essentiel": essentiel, "seance": sid,
+                    "pluriel": m.get("pluriel"), "passe": m.get("passe"), "present": m.get("present"), "masdar": m.get("masdar"), "racine": m.get("racine"),
                 }.items() if v is not None}
+            else:  # mot revu dans une séance plus loin : un sens nouveau s'ajoute à la carte (elle garde son nom)
+                w = mots[m["ar"]]
+                nu = lambda t: re.sub(r"^(un |une |le |la |l'|des )", "", t.lower()).strip()
+                if m.get("fr") and nu(m["fr"]) not in nu(w["fr"]):
+                    w["fr"] += " ; " + m["fr"]
+                for k in ("pluriel", "passe", "present", "masdar", "racine"):
+                    if m.get(k) and k not in w:
+                        w[k] = m[k]
+        cartes_s = [m for m in s["mots"] if mots.get(m["ar"], {}).get("seance") == sid and mots[m["ar"]]["essentiel"] and m.get("cat") != "lettre"]
+        if len(cartes_s) > MAX_MOTS:
+            problemes.append("%s : %d cartes de mots, %d au plus (choisir avec « carte »)" % (sid, len(cartes_s), MAX_MOTS))
+        for g in s.get("glossaire", []):
+            if not (g.get("ar") and g.get("fr")) or set(g) - {"ar", "fr"}:
+                problemes.append("%s : entrée de glossaire invalide (ar, fr)" % sid)
         for i, b in enumerate(s["contenu"]):
             if b.get("t") == "exemple" and b.get("ar") and b.get("fr"):
                 exemples.append({"ar": b["ar"], "fr": re.sub(r"^[A-ZÀ-Ý][\w'-]+ : ", "", b["fr"]), "seance": sid})
@@ -252,17 +320,60 @@ def main():
                 problemes.append("%s : question de quiz n°%d invalide" % (sid, i + 1))
             else:
                 controler_item(q, q["forme"], "%s quiz n°%d" % (sid, i + 1), problemes)
-        for texte in chaines({k: s[k] for k in ("titre_ar", "titre_fr", "mots", "contenu", "exercices", "quiz", "rappel", "objectif", "devinette", "retenir", "regles", "questions") if k in s}):
+        for texte in chaines({k: s[k] for k in ("titre_ar", "titre_fr", "mots", "glossaire", "contenu", "exercices", "quiz", "rappel", "objectif", "devinette", "retenir", "regles", "questions") if k in s}):
             # Décision du 5 décembre 2026 : aucune référence de verset dans les séances.
             if verset(texte):
                 problemes.append("%s : référence de verset interdite : %s" % (sid, texte[:60]))
             for t in tokens_arabes(texte):
                 lettres = len(squelette(t))
-                if not connu(t, connus) and not (ecriture and lettres <= 2) and not (lettres == 1 and squelette(t) in ALPHABET):
+                if not connu(t, connus_s) and not (ecriture and lettres <= 2) and not (lettres == 1 and squelette(t) in ALPHABET):
                     problemes.append("%s : mot inconnu du relevé : %s" % (sid, t))
                 if lettres_sans_haraka(t) and lettres != 1:
                     problemes.append("%s : harakat incomplets dans %s (lettres : %s)" % (sid, t, " ".join(lettres_sans_haraka(t))))
+        # phrases d'exemple pour les cartes : exemples de la leçon, phrases à remettre en ordre, modèles de réponse
+        for e in s["exercices"]:
+            for it in e["items"]:
+                fr = re.search("« (.+?) »", it.get("fr", "")) or re.match("(.+)", it.get("fr", ""))
+                if e["forme"] == "ordre":
+                    exemples.append({"ar": re.sub(r"\s+([؟،.!])", r"\1", " ".join(it["mots"])), "fr": it["fr"], "seance": sid})
+                elif e["forme"] in ("libre", "oral") and fr and it.get("fr"):
+                    exemples.append({"ar": it["modele"], "fr": fr.group(1), "seance": sid})
         seances.append({k: s[k] for k in ("id", "n", "module", "semaine", "type", "titre_fr", "titre_ar")})
+
+    # Un exercice qui note un mot (« mot ») doit viser une carte : une lettre, un mot ou une expression d'une séance
+    for chemin in sorted(glob.glob(os.path.join(CONTENU, "seances", "*.json"))):
+        s = json.load(open(chemin, encoding="utf-8"))
+        items = [it for e in s.get("exercices", []) for it in e["items"]] + s.get("quiz", []) + s.get("rappel", []) + [b for b in s.get("contenu", []) if b.get("t") == "verif"]
+        for it in items:
+            if it.get("mot") and it["mot"] not in mots:
+                problemes.append("%s : l'exercice note « %s », qui n'est le mot d'aucune séance (pas de carte)" % (s["id"], it["mot"]))
+    # Pluriels rattachés : portés par la carte du singulier (« pluriel de… ? » dès la boîte 3)
+    for sid, pl, sg in rattaches:
+        if sg not in mots:
+            problemes.append("%s : %s est rattaché à %s, qui n'est le mot d'aucune séance" % (sid, pl, sg))
+        elif mots[sg].get("pluriel", pl) != pl:
+            problemes.append("%s : %s a déjà un autre pluriel (%s)" % (sid, sg, mots[sg]["pluriel"]))
+        else:
+            mots[sg]["pluriel"] = pl
+    # Mots courants hors livres (module F) : vérifiés ici, affichés à part dans le Lexique
+    for m in hors:
+        if set(m) - {"ar", "fr", "cat", "theme"} or not (m.get("ar") and m.get("fr") and m.get("cat") and m.get("theme")):
+            problemes.append("hors_livre.json : entrée invalide %s" % m.get("ar"))
+        for t in tokens_arabes(m["ar"]):
+            if lettres_sans_haraka(t):
+                problemes.append("hors_livre.json : harakat incomplets dans %s" % t)
+    # Tableaux de grammaire : chaque mot arabe vient du relevé, voyelles complètes
+    gram = json.load(open(os.path.join(CONTENU, "grammaire.json"), encoding="utf-8"))
+    for tb in gram["tableaux"]:
+        if not (tb.get("id") and tb.get("titre") and tb.get("colonnes") and tb.get("lignes")) or any(len(l) != len(tb["colonnes"]) for l in tb["lignes"]):
+            problemes.append("grammaire.json : tableau invalide %s" % tb.get("id"))
+    for texte in chaines(gram):
+        for t in tokens_arabes(texte):
+            # terminaison seule (« ـكُمَا ») ou forme régulière ajoutée par nous et marquée ✎ : pas cherchée dans le relevé
+            if len(squelette(t)) > 1 and not connu(t, connus) and not t.startswith("ـ") and "✎" not in texte:
+                problemes.append("grammaire.json : mot inconnu du relevé : %s" % t)
+            if lettres_sans_haraka(t) and len(squelette(t)) > 1:
+                problemes.append("grammaire.json : harakat incomplets dans %s" % t)
 
     # Fiches des lettres : les 29 lettres, textes complets, mot d'exemple pris dans le relevé
     alpha = json.load(open(os.path.join(CONTENU, "alphabet.json"), encoding="utf-8"))
@@ -298,7 +409,8 @@ def main():
         trouves = [t for t in dict.fromkeys(re.sub(r"[؟،.!]", "", x) for x in e["ar"].split()) if t in simples]
         if trouves and len(e["ar"].split()) >= 2:
             phrases.append({**e, "mots": trouves})
-    ecrire("mots.json", {"mots": list(mots.values()), "regles": regles, "phrases": phrases})
+    ecrire("mots.json", {"mots": list(mots.values()), "regles": regles, "phrases": phrases,
+                         "hors_livre": [{**m, "hors_livre": True} for m in hors if m["ar"] not in mots]})
 
 
 def ecrire(nom, donnees):
@@ -314,6 +426,7 @@ assert connu("أَهَٰذَا", {"هذا"}) and connu("وَهَٰذَا", {"ه�
 assert lettres_sans_haraka("بابٌ") == ["ب"] and lettres_sans_haraka("بَابٌ") == []
 assert lettres_sans_haraka("هَٰذَا") == [] and lettres_sans_haraka("سَرِيرٌ") == [] and lettres_sans_haraka("مُدَرِّسٌ") == []
 assert list(tokens_arabes("مَا هَٰذَا؟ — (ـٌ) -un")) == ["مَا", "هَٰذَا"]
+assert list(tokens_arabes("فِي الْبَيْت___ .")) == ["فِي", "الْبَيْتُ"] and base("الْكِتَابُ") == base("كِتَابٌ") == "كتاب"
 
 if __name__ == "__main__":
     main()

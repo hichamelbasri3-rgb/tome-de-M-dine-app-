@@ -344,6 +344,22 @@
       "rep": true,
       "corrige": "Oui : بَابٌ = bābun.",
       "mot": "ا"
+    },
+    {
+      "forme": "ecrire",
+      "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
+      "audio": "بَابٌ",
+      "fr": "indice : une porte (voyelle longue)",
+      "rep": "بَابٌ",
+      "corrige": "بَابٌ"
+    },
+    {
+      "forme": "ecrire",
+      "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
+      "audio": "سُوقٌ",
+      "fr": "indice : un marché (voyelle longue)",
+      "rep": "سُوقٌ",
+      "corrige": "سُوقٌ"
     }
   ],
   "questions": [

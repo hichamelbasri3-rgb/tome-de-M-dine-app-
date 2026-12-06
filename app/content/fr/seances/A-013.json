@@ -86,7 +86,7 @@
     {
       "t": "exemple",
       "ar": "أَنَا، مَا، لَا",
-      "fr": "« moi, quoi, non » : ā écrit avec ا."
+      "fr": "« moi, quoi, non » : ā écrit avec ا. Dans une phrase, أَنَا se prononce le plus souvent avec un a bref à la fin (« ana ») ; on n'allonge qu'en fin de phrase."
     },
     {
       "t": "exemple",
@@ -298,6 +298,22 @@
       "rep": 0,
       "corrige": "نَعَمْ = oui.",
       "mot": "ن"
+    },
+    {
+      "forme": "ecrire",
+      "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
+      "audio": "نَجْمٌ",
+      "fr": "indice : une étoile",
+      "rep": "نَجْمٌ",
+      "corrige": "نَجْمٌ"
+    },
+    {
+      "forme": "ecrire",
+      "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
+      "audio": "نَعَمْ",
+      "fr": "indice : oui",
+      "rep": "نَعَمْ",
+      "corrige": "نَعَمْ"
     }
   ],
   "questions": [

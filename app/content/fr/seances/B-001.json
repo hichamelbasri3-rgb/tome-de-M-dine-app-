@@ -77,63 +77,74 @@
     {
       "ar": "بَيْتٌ",
       "img": "🏠",
-      "fr": "une maison"
+      "fr": "une maison",
+      "pluriel": "بُيُوتٌ",
+      "racine": "ب ي ت"
     },
     {
       "ar": "مَسْجِدٌ",
       "img": "🕌",
-      "fr": "une mosquée"
+      "fr": "une mosquée",
+      "pluriel": "مَسَاجِدُ",
+      "racine": "س ج د"
     },
     {
       "ar": "بَابٌ",
       "img": "🚪",
       "fr": "une porte",
-      "releve": "بابٌ"
+      "releve": "بابٌ",
+      "pluriel": "أَبْوَابٌ",
+      "racine": "ب و ب"
     },
     {
       "ar": "كِتَابٌ",
       "img": "📖",
       "fr": "un livre",
-      "releve": "كِتابٌ"
+      "releve": "كِتابٌ",
+      "pluriel": "كُتُبٌ",
+      "racine": "ك ت ب"
     },
     {
       "ar": "قَلَمٌ",
       "img": "🖊️",
-      "fr": "un stylo"
+      "fr": "un stylo, un crayon",
+      "pluriel": "أَقْلَامٌ",
+      "racine": "ق ل م"
     },
     {
       "ar": "مِفْتَاحٌ",
       "img": "🔑",
       "fr": "une clé",
-      "releve": "مِفْتاحٌ"
+      "releve": "مِفْتاحٌ",
+      "pluriel": "مَفَاتِيحُ",
+      "racine": "ف ت ح"
     },
     {
       "ar": "مَكْتَبٌ",
-      "fr": "un bureau (meuble)"
+      "fr": "un bureau (le meuble, et aussi la pièce)",
+      "pluriel": "مَكَاتِبُ",
+      "racine": "ك ت ب"
     },
     {
       "ar": "سَرِيرٌ",
       "img": "🛏️",
-      "fr": "un lit"
+      "fr": "un lit",
+      "pluriel": "أَسِرَّةٌ",
+      "racine": "س ر ر"
     },
     {
       "ar": "كُرْسِيٌّ",
       "img": "🪑",
-      "fr": "une chaise"
+      "fr": "une chaise",
+      "pluriel": "كَرَاسِيُّ",
+      "racine": "ك ر س"
     },
     {
       "ar": "قَمِيصٌ",
       "img": "👕",
-      "fr": "une chemise"
-    },
-    {
-      "ar": "نَجْمٌ",
-      "img": "⭐",
-      "fr": "une étoile"
-    },
-    {
-      "ar": "مِنْدِيلٌ",
-      "fr": "un mouchoir"
+      "fr": "une chemise",
+      "pluriel": "قُمْصَانٌ",
+      "racine": "ق م ص"
     }
   ],
   "contenu": [
@@ -159,7 +170,7 @@
     },
     {
       "t": "texte",
-      "fr": "Il n'y a pas de verbe « être » dans cette phrase : mot à mot, on dit « ceci mosquée ». Le sens « c'est une mosquée » vient de l'ordre des mots."
+      "fr": "Il n'y a pas de verbe « être » dans cette phrase : mot à mot, on dit « ceci mosquée ». La phrase se forme ainsi : un mot défini (هَٰذَا, qui désigne une chose précise) suivi d'un nom indéfini (مَسْجِدٌ). Plus tard, vous verrez que هَٰذَا suivi d'un nom avec l'article (الْمَسْجِدُ) ne forme plus une phrase mais un groupe : « cette mosquée »."
     },
     {
       "t": "decomposition",
@@ -182,7 +193,7 @@
       "forme": "qcm",
       "consigne": "Vérifiez : dans هَٰذَا مَسْجِدٌ., où est le verbe « être » ?",
       "choix": [
-        "Il n'y en a pas : l'ordre des mots suffit.",
+        "Il n'y en a pas : هَٰذَا suivi d'un nom indéfini suffit.",
         "C'est هَٰذَا.",
         "C'est مَسْجِدٌ."
       ],
@@ -195,7 +206,7 @@
     },
     {
       "t": "texte",
-      "fr": "Le petit signe doublé à la fin du nom (ـٌ) se lit « -un ». On l'appelle le tanwin. Ici, il indique que le nom est indéfini : مَسْجِدٌ (masjidun) = « une mosquée », « un » lieu de prière quelconque."
+      "fr": "Le petit signe doublé à la fin du nom (ـٌ) se lit « -un ». On l'appelle le tanwine : c'est la voyelle -u suivie d'un n. Sur un nom commun comme ici, il montre en général que le nom est indéfini : مَسْجِدٌ (masjidun) = « une mosquée », un lieu de prière quelconque. Ce n'est pas une règle absolue : un prénom comme مُحَمَّدٌ porte aussi le tanwine et désigne pourtant une personne précise ; et certains noms indéfinis s'écrivent sans tanwine (vu plus tard)."
     },
     {
       "t": "decomposition",
@@ -394,6 +405,45 @@
       ]
     },
     {
+      "forme": "tri",
+      "consigne": "Rangez chaque mot dans sa colonne.",
+      "items": [
+        {
+          "colonnes": [
+            "un meuble",
+            "un objet que l'on tient à la main"
+          ],
+          "elements": [
+            [
+              "سَرِيرٌ",
+              0
+            ],
+            [
+              "كُرْسِيٌّ",
+              0
+            ],
+            [
+              "مَكْتَبٌ",
+              0
+            ],
+            [
+              "قَلَمٌ",
+              1
+            ],
+            [
+              "مِفْتَاحٌ",
+              1
+            ],
+            [
+              "كِتَابٌ",
+              1
+            ]
+          ],
+          "corrige": "Meubles : سَرِيرٌ, كُرْسِيٌّ, مَكْتَبٌ. Objets : قَلَمٌ, مِفْتَاحٌ, كِتَابٌ."
+        }
+      ]
+    },
+    {
       "forme": "ecoute",
       "consigne": "Écoutez la phrase, puis choisissez l'image qui correspond.",
       "items": [
@@ -433,6 +483,36 @@
       ]
     },
     {
+      "forme": "completer",
+      "consigne": "Choisissez la bonne fin du nom.",
+      "items": [
+        {
+          "ar": "هَٰذَا بَيْت___.",
+          "indice": "« C'est une maison. »",
+          "choix": [
+            "ـٌ",
+            "ـَ",
+            "ـْ"
+          ],
+          "rep": 0,
+          "corrige": "Nom indéfini : بَيْتٌ (baytun), avec le tanwine -un.",
+          "mot": "بَيْتٌ"
+        },
+        {
+          "ar": "هَٰذَا قَمِيص___.",
+          "indice": "« C'est une chemise. »",
+          "choix": [
+            "ـْ",
+            "ـٌ",
+            "ـِ"
+          ],
+          "rep": 1,
+          "corrige": "Nom indéfini : قَمِيصٌ (qamīṣun).",
+          "mot": "قَمِيصٌ"
+        }
+      ]
+    },
+    {
       "forme": "vf",
       "consigne": "Lettres solaires : le lām de l'article se prononce-t-il ?",
       "items": [
@@ -441,6 +521,29 @@
           "rep": false,
           "corrige": "Non : ش est solaire, on lit ash-shamsu.",
           "ancien": true
+        }
+      ]
+    },
+    {
+      "forme": "erreur",
+      "consigne": "Une erreur s'est glissée : touchez le mot faux, puis choisissez la correction.",
+      "items": [
+        {
+          "mots": [
+            "هَٰذَا",
+            "قَلَمْ",
+            "."
+          ],
+          "faux": 1,
+          "choix": [
+            "قَلَمٌ",
+            "قَلَمْ",
+            "قَلَمِ"
+          ],
+          "rep": 0,
+          "indice": "« C'est un stylo. »",
+          "corrige": "Un nom indéfini se termine par -un : قَلَمٌ.",
+          "mot": "قَلَمٌ"
         }
       ]
     },
@@ -520,7 +623,7 @@
   "retenir": [
     "هَٰذَا + nom = une phrase complète, sans verbe « être » : هَٰذَا بَابٌ. « C'est une porte. »",
     "Pour demander : مَا هَٰذَا؟ « Qu'est-ce que c'est ? ». On répond avec هَٰذَا + nom.",
-    "La fin ـٌ se lit « -un » et marque un nom indéfini : قَلَمٌ = qalamun, « un stylo »."
+    "Sur un nom commun, la fin ـٌ (-un, le tanwine) montre en général qu'il est indéfini : قَلَمٌ = qalamun, « un stylo »."
   ],
   "regles": [
     {
@@ -532,8 +635,8 @@
       "r": "مَا هَٰذَا؟ — مَا se place devant هَٰذَا."
     },
     {
-      "q": "Que signale la fin ـٌ (-un) sur un nom ?",
-      "r": "Un nom indéfini : مَسْجِدٌ = « une mosquée » (masjidun)."
+      "q": "Que signale en général la fin ـٌ (-un) sur un nom commun ?",
+      "r": "Qu'il est indéfini : مَسْجِدٌ = « une mosquée » (masjidun). Ce n'est pas absolu : un prénom comme مُحَمَّدٌ porte aussi le tanwine."
     }
   ],
   "quiz": [
@@ -557,8 +660,7 @@
       "img": "⭐",
       "ar": "هَٰذَا نَجْمٌ.",
       "rep": true,
-      "corrige": "Oui : نَجْمٌ est une étoile.",
-      "mot": "نَجْمٌ"
+      "corrige": "Oui : نَجْمٌ est une étoile."
     },
     {
       "forme": "vf",
@@ -605,6 +707,25 @@
       ],
       "rep": 0,
       "corrige": "Le signe doublé ـٌ se lit « -un » : qalamun."
+    },
+    {
+      "forme": "ecrire",
+      "consigne": "Écrivez le mot en arabe : touchez les lettres dans l'ordre.",
+      "fr": "une porte",
+      "rep": "بَابٌ",
+      "corrige": "بَابٌ (bābun).",
+      "mot": "بَابٌ"
+    },
+    {
+      "forme": "ordre",
+      "consigne": "Touchez les mots dans le bon ordre.",
+      "mots": [
+        "مَا",
+        "هَٰذَا",
+        "؟"
+      ],
+      "fr": "Qu'est-ce que c'est ?",
+      "corrige": "مَا هَٰذَا؟"
     }
   ],
   "questions": [
@@ -626,7 +747,17 @@
     },
     {
       "q": "Quel mot traduit « un, une » ?",
-      "r": "Il n'y a pas de mot séparé : c'est le tanwine de la fin du nom ( ـٌ ) qui marque l'indéfini, comme dans كِتَابٌ « un livre »."
+      "r": "Il n'y a pas de mot séparé : sur un nom commun, c'est en général le tanwine de la fin du nom ( ـٌ ) qui marque l'indéfini, comme dans كِتَابٌ « un livre »."
+    }
+  ],
+  "glossaire": [
+    {
+      "ar": "نَجْمٌ",
+      "fr": "une étoile"
+    },
+    {
+      "ar": "مِنْدِيلٌ",
+      "fr": "un mouchoir"
     }
   ]
 }

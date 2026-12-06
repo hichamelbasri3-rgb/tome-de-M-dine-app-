@@ -54,9 +54,10 @@ export function cartesDues(cartes, date, max) {
 export const plafondRappel = (minParJour) => Math.max(10, Math.round((20 * minParJour) / 30));
 // Sens de la carte. Boîtes 1-2 : arabe → français. Dès la boîte 3 : aussi français → arabe écrit, et écoute → sens
 // (si l'appareil a une voix arabe). Dès la boîte 4 : aussi phrase à trou (si une phrase existe pour ce mot).
-export function sensCarte(carte, hasard = Math.random, { voix = false, phrase = false } = {}) {
+// Dès la boîte 3 aussi : « pluriel de… ? » et « nom d'action (masdar) de… ? » si la carte les porte.
+export function sensCarte(carte, hasard = Math.random, { voix = false, phrase = false, pluriel = false, masdar = false } = {}) {
   if (carte.box < 3) return 'ar-fr';
-  const sens = ['fr-ar', 'ar-fr', voix && 'ecoute', carte.box >= 4 && phrase && 'phrase'].filter(Boolean);
+  const sens = ['fr-ar', 'ar-fr', voix && 'ecoute', carte.box >= 4 && phrase && 'phrase', pluriel && 'pluriel', masdar && 'masdar'].filter(Boolean);
   return sens[Math.min(sens.length - 1, Math.floor(hasard() * sens.length))];
 }
 // Comparaison d'une réponse écrite : seules les lettres comptent (voyelles, chadda, tatweel et ponctuation ignorées).
@@ -269,4 +270,55 @@ export function numeroCertificat(nom, module, date) {
   let h = 2166136261;
   for (const ch of `${nom}|${module}|${date}`) h = Math.imul(h ^ ch.codePointAt(0), 16777619) >>> 0;
   return `MAD-${module}-${date.slice(0, 4)}-${h.toString(36).toUpperCase().padStart(7, '0').slice(-7)}`;
+}
+
+// ---- Voyelles par paliers (décision du 6 décembre 2026) ----
+// Les fichiers restent entièrement vocalisés ; seul l'affichage retire des signes, selon le niveau :
+// 0 (alphabet, Tome 1) : tout ; 1 (Tome 2) : sans soukoun ni voyelle devant la lettre longue qui la prolonge ;
+// 2 (Tome 3) : seulement les signes de la dernière lettre de chaque mot (cas) ; 3 (Tome 4 et après) : aucun signe.
+const SIGNES = /[ً-ْٰ]/;
+const LETTRE_AR = /[ء-ؿف-ي]/;
+function groupes(texte) { // lettre (ou autre caractère) suivie de ses signes
+  const g = [];
+  for (const c of texte) if (SIGNES.test(c) && g.length && LETTRE_AR.test(g.at(-1).l)) g.at(-1).s += c; else g.push({ l: c, s: '' });
+  return g;
+}
+function devocMot(mot, palier) {
+  const g = groupes(mot);
+  const lettres = g.map((x, i) => (LETTRE_AR.test(x.l) ? i : -1)).filter((i) => i >= 0);
+  let fin = lettres.at(-1);
+  // tanwin de l'accusatif posé avant l'alif final (كِتَابًا) : il fait partie de la fin du mot
+  if (fin !== undefined && 'اى'.includes(g[fin].l) && lettres.length > 1 && g[lettres.at(-2)].s.includes('ً')) fin = lettres.at(-2);
+  return g.map((x, i) => {
+    if (!x.s) return x.l;
+    if (palier >= 3) return x.l;
+    if (palier === 2) return x.l + (i >= fin ? x.s : '');
+    const suivante = g[i + 1]?.l;
+    const long = { 'َ': 'اى', 'ُ': 'و', 'ِ': 'ي' };
+    return x.l + [...x.s].filter((c) => c !== 'ْ' && !(long[c] && suivante && long[c].includes(suivante))).join('');
+  }).join('');
+}
+export function devocaliser(texte, palier) {
+  if (!palier) return texte;
+  return texte.split(/(\s+)/).map((m) => devocMot(m, palier)).join('');
+}
+export const PALIERS = { A: 0, B: 0, C: 1, D: 2, E: 3, F: 3 };
+
+// ---- Correction d'une réponse écrite (dictée, traduction) : lettre par lettre, sans tenir compte des voyelles ----
+// Rend le modèle découpé en morceaux ; ok = false pour chaque lettre attendue absente de la réponse
+// (plus longue sous-suite commune). juste = mêmes lettres, dans le même ordre.
+const normal = (c) => ({ 'أ': 'ا', 'إ': 'ا', 'آ': 'ا' }[c] || c);
+export function comparerLettres(attendu, saisi) {
+  const g = groupes(attendu).map((x) => ({ t: x.l + x.s, lettre: LETTRE_AR.test(x.l), ok: true }));
+  const idx = g.map((x, i) => (x.lettre ? i : -1)).filter((i) => i >= 0);
+  const a = idx.map((i) => normal(g[i].t[0])), b = [...squelette(saisi)].filter((c) => LETTRE_AR.test(c));
+  const T = Array.from({ length: a.length + 1 }, () => new Array(b.length + 1).fill(0));
+  for (let i = a.length - 1; i >= 0; i--) for (let j = b.length - 1; j >= 0; j--) T[i][j] = a[i] === b[j] ? 1 + T[i + 1][j + 1] : Math.max(T[i + 1][j], T[i][j + 1]);
+  let i = 0, j = 0;
+  const vus = new Set();
+  while (i < a.length && j < b.length) {
+    if (a[i] === b[j]) { vus.add(i); i++; j++; } else if (T[i + 1][j] >= T[i][j + 1]) i++; else j++;
+  }
+  idx.forEach((k, n) => { g[k].ok = vus.has(n); });
+  return { juste: vus.size === a.length && b.length === a.length, morceaux: g, manquantes: a.length - vus.size, enTrop: b.length - vus.size };
 }

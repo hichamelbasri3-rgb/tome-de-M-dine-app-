@@ -141,6 +141,10 @@
       "t": "exemple",
       "ar": "أَرْبَعَةٌ، خَمْسَةٌ، سِتَّةٌ",
       "fr": "quatre (٤), cinq (٥), six (٦)"
+    },
+    {
+      "t": "texte",
+      "fr": "Dans ces nombres, quelques signes viendront plus tard : le tanwine (ـٌ, « -un ») à la séance 4, la chadda de سِتَّةٌ (consonne doublée) à la séance 5, la hamza de أَرْبَعَةٌ à la séance 14, et le ة final (tā' marbūṭa) à la séance 15. Pour l'instant, écoutez-les et lisez-les."
     }
   ],
   "exercices": [
@@ -393,6 +397,22 @@
       "rep": true,
       "corrige": "Oui : كِتَابٌ finit par ب.",
       "mot": "ب"
+    },
+    {
+      "forme": "ecrire",
+      "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
+      "audio": "بَيْتٌ",
+      "fr": "indice : une maison",
+      "rep": "بَيْتٌ",
+      "corrige": "بَيْتٌ"
+    },
+    {
+      "forme": "ecrire",
+      "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
+      "audio": "ثَوْبٌ",
+      "fr": "indice : un vêtement",
+      "rep": "ثَوْبٌ",
+      "corrige": "ثَوْبٌ"
     }
   ],
   "questions": [

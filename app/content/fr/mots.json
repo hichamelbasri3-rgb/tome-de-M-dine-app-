@@ -100,7 +100,7 @@
   },
   {
    "ar": "خ",
-   "fr": "khā' : un r raclé, comme la jota espagnole (un point dessus)",
+   "fr": "khā' : son rauque et soufflé, comme la jota espagnole ; ce n'est pas un r (un point dessus)",
    "cat": "lettre",
    "essentiel": true,
    "seance": "A-004"
@@ -177,7 +177,7 @@
   },
   {
    "ar": "ص",
-   "fr": "ṣād : un s « épais », arrière de la langue relevé, son grave (pas de point)",
+   "fr": "ṣād : un s « épais », arrière de la langue relevé et reculé, son grave (pas de point)",
    "cat": "lettre",
    "essentiel": true,
    "seance": "A-008"
@@ -309,7 +309,9 @@
    "cat": "nom",
    "img": "🏠",
    "essentiel": true,
-   "seance": "B-001"
+   "seance": "B-001",
+   "pluriel": "بُيُوتٌ",
+   "racine": "ب ي ت"
   },
   {
    "ar": "مَسْجِدٌ",
@@ -317,7 +319,9 @@
    "cat": "nom",
    "img": "🕌",
    "essentiel": true,
-   "seance": "B-001"
+   "seance": "B-001",
+   "pluriel": "مَسَاجِدُ",
+   "racine": "س ج د"
   },
   {
    "ar": "بَابٌ",
@@ -325,7 +329,9 @@
    "cat": "nom",
    "img": "🚪",
    "essentiel": true,
-   "seance": "B-001"
+   "seance": "B-001",
+   "pluriel": "أَبْوَابٌ",
+   "racine": "ب و ب"
   },
   {
    "ar": "كِتَابٌ",
@@ -333,15 +339,19 @@
    "cat": "nom",
    "img": "📖",
    "essentiel": true,
-   "seance": "B-001"
+   "seance": "B-001",
+   "pluriel": "كُتُبٌ",
+   "racine": "ك ت ب"
   },
   {
    "ar": "قَلَمٌ",
-   "fr": "un stylo",
+   "fr": "un stylo, un crayon",
    "cat": "nom",
    "img": "🖊️",
    "essentiel": true,
-   "seance": "B-001"
+   "seance": "B-001",
+   "pluriel": "أَقْلَامٌ",
+   "racine": "ق ل م"
   },
   {
    "ar": "مِفْتَاحٌ",
@@ -349,14 +359,18 @@
    "cat": "nom",
    "img": "🔑",
    "essentiel": true,
-   "seance": "B-001"
+   "seance": "B-001",
+   "pluriel": "مَفَاتِيحُ",
+   "racine": "ف ت ح"
   },
   {
    "ar": "مَكْتَبٌ",
-   "fr": "un bureau (meuble)",
+   "fr": "un bureau (le meuble, et aussi la pièce)",
    "cat": "nom",
    "essentiel": true,
-   "seance": "B-001"
+   "seance": "B-001",
+   "pluriel": "مَكَاتِبُ",
+   "racine": "ك ت ب"
   },
   {
    "ar": "سَرِيرٌ",
@@ -364,7 +378,9 @@
    "cat": "nom",
    "img": "🛏️",
    "essentiel": true,
-   "seance": "B-001"
+   "seance": "B-001",
+   "pluriel": "أَسِرَّةٌ",
+   "racine": "س ر ر"
   },
   {
    "ar": "كُرْسِيٌّ",
@@ -372,7 +388,9 @@
    "cat": "nom",
    "img": "🪑",
    "essentiel": true,
-   "seance": "B-001"
+   "seance": "B-001",
+   "pluriel": "كَرَاسِيُّ",
+   "racine": "ك ر س"
   },
   {
    "ar": "قَمِيصٌ",
@@ -380,22 +398,9 @@
    "cat": "nom",
    "img": "👕",
    "essentiel": true,
-   "seance": "B-001"
-  },
-  {
-   "ar": "نَجْمٌ",
-   "fr": "une étoile",
-   "cat": "nom",
-   "img": "⭐",
-   "essentiel": true,
-   "seance": "B-001"
-  },
-  {
-   "ar": "مِنْدِيلٌ",
-   "fr": "un mouchoir",
-   "cat": "nom",
-   "essentiel": true,
-   "seance": "B-001"
+   "seance": "B-001",
+   "pluriel": "قُمْصَانٌ",
+   "racine": "ق م ص"
   },
   {
    "ar": "نَعَمْ",
@@ -425,7 +430,9 @@
    "cat": "nom",
    "img": "👨",
    "essentiel": true,
-   "seance": "B-002"
+   "seance": "B-002",
+   "pluriel": "رِجَالٌ",
+   "racine": "ر ج ل"
   },
   {
    "ar": "وَلَدٌ",
@@ -433,7 +440,9 @@
    "cat": "nom",
    "img": "👦",
    "essentiel": true,
-   "seance": "B-002"
+   "seance": "B-002",
+   "pluriel": "أَوْلَادٌ",
+   "racine": "و ل د"
   },
   {
    "ar": "طَالِبٌ",
@@ -441,7 +450,9 @@
    "cat": "nom",
    "img": "🧑‍🎓",
    "essentiel": true,
-   "seance": "B-002"
+   "seance": "B-002",
+   "racine": "ط ل ب",
+   "pluriel": "طُلَّابٌ"
   },
   {
    "ar": "مُدَرِّسٌ",
@@ -449,7 +460,9 @@
    "cat": "nom",
    "img": "🧑‍🏫",
    "essentiel": true,
-   "seance": "B-002"
+   "seance": "B-002",
+   "pluriel": "مُدَرِّسُونَ",
+   "racine": "د ر س"
   },
   {
    "ar": "طَبِيبٌ",
@@ -457,14 +470,9 @@
    "cat": "nom",
    "img": "🧑‍⚕️",
    "essentiel": true,
-   "seance": "B-002"
-  },
-  {
-   "ar": "تَاجِرٌ",
-   "fr": "un commerçant",
-   "cat": "nom",
-   "essentiel": true,
-   "seance": "B-002"
+   "seance": "B-002",
+   "pluriel": "أَطِبَّاءُ",
+   "racine": "ط ب ب"
   },
   {
    "ar": "كَلْبٌ",
@@ -472,47 +480,36 @@
    "cat": "nom",
    "img": "🐕",
    "essentiel": true,
-   "seance": "B-002"
+   "seance": "B-002",
+   "pluriel": "كِلَابٌ",
+   "racine": "ك ل ب"
   },
   {
    "ar": "قِطٌّ",
    "fr": "un chat",
    "cat": "nom",
    "img": "🐈",
-   "essentiel": false,
-   "seance": "B-002"
-  },
-  {
-   "ar": "حِمَارٌ",
-   "fr": "un âne",
-   "cat": "nom",
-   "img": "🫏",
    "essentiel": true,
-   "seance": "B-002"
+   "seance": "B-002",
+   "racine": "ق ط ط"
   },
   {
    "ar": "حِصَانٌ",
    "fr": "un cheval",
    "cat": "nom",
    "img": "🐎",
-   "essentiel": false,
-   "seance": "B-002"
+   "essentiel": true,
+   "seance": "B-002",
+   "racine": "ح ص ن"
   },
   {
    "ar": "جَمَلٌ",
    "fr": "un chameau",
    "cat": "nom",
    "img": "🐪",
-   "essentiel": false,
-   "seance": "B-002"
-  },
-  {
-   "ar": "دِيكٌ",
-   "fr": "un coq",
-   "cat": "nom",
-   "img": "🐓",
    "essentiel": true,
-   "seance": "B-002"
+   "seance": "B-002",
+   "racine": "ج م ل"
   },
   {
    "ar": "ذَٰلِكَ",
@@ -527,7 +524,8 @@
    "fr": "un imam",
    "cat": "nom",
    "essentiel": true,
-   "seance": "B-003"
+   "seance": "B-003",
+   "racine": "ء م م"
   },
   {
    "ar": "حَجَرٌ",
@@ -535,14 +533,17 @@
    "cat": "nom",
    "img": "🪨",
    "essentiel": true,
-   "seance": "B-003"
+   "seance": "B-003",
+   "pluriel": "أَحْجَارٌ",
+   "racine": "ح ج ر"
   },
   {
    "ar": "سُكَّرٌ",
    "fr": "du sucre",
    "cat": "nom",
    "essentiel": true,
-   "seance": "B-003"
+   "seance": "B-003",
+   "racine": "س ك ر"
   },
   {
    "ar": "لَبَنٌ",
@@ -550,7 +551,8 @@
    "cat": "nom",
    "img": "🥛",
    "essentiel": true,
-   "seance": "B-003"
+   "seance": "B-003",
+   "racine": "ل ب ن"
   },
   {
    "ar": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
@@ -589,22 +591,22 @@
   },
   {
    "ar": "مِنْ",
-   "fr": "de (origine)",
-   "cat": "particule",
+   "fr": "de (origine) ; aussi « depuis », « parmi »",
+   "cat": "preposition",
    "essentiel": true,
    "seance": "B-004"
   },
   {
    "ar": "أَيْنَ",
    "fr": "où ?",
-   "cat": "particule",
+   "cat": "interrogatif",
    "essentiel": true,
    "seance": "B-004"
   },
   {
    "ar": "مِنْ أَيْنَ",
    "fr": "d'où ?",
-   "cat": "expression",
+   "cat": "interrogatif",
    "essentiel": true,
    "seance": "B-004"
   },
@@ -613,26 +615,14 @@
    "fr": "un nom",
    "cat": "nom",
    "essentiel": true,
-   "seance": "B-004"
+   "seance": "B-004",
+   "pluriel": "أَسْمَاءٌ",
+   "racine": "س م و"
   },
   {
    "ar": "مَرْحَبًا بِكَ",
    "fr": "bienvenue à toi",
    "cat": "expression",
-   "essentiel": false,
-   "seance": "B-004"
-  },
-  {
-   "ar": "طَالِبٌ جَدِيدٌ",
-   "fr": "un nouvel étudiant",
-   "cat": "expression",
-   "essentiel": true,
-   "seance": "B-004"
-  },
-  {
-   "ar": "الْجَامِعَةُ الْإِسْلَامِيَّةُ",
-   "fr": "l'Université islamique",
-   "cat": "nom",
    "essentiel": true,
    "seance": "B-004"
   },
@@ -641,88 +631,24 @@
    "fr": "une faculté",
    "cat": "nom",
    "essentiel": true,
-   "seance": "B-004"
+   "seance": "B-004",
+   "pluriel": "كُلِّيَّاتٌ",
+   "racine": "ك ل ل"
   },
   {
    "ar": "يَدْرُسُ",
    "fr": "il étudie",
    "cat": "verbe",
    "essentiel": true,
-   "seance": "B-004"
-  },
-  {
-   "ar": "طُلَّابٌ",
-   "fr": "des étudiants",
-   "cat": "nom",
-   "essentiel": true,
-   "seance": "B-004"
-  },
-  {
-   "ar": "بِلَادٌ",
-   "fr": "des pays",
-   "cat": "nom",
-   "essentiel": true,
-   "seance": "B-004"
-  },
-  {
-   "ar": "مُخْتَلِفَةٌ",
-   "fr": "différents, variés",
-   "cat": "adjectif",
-   "essentiel": true,
-   "seance": "B-004"
-  },
-  {
-   "ar": "الْمَدِينَةُ الْمُنَوَّرَةُ",
-   "fr": "Médine (la Ville illuminée)",
-   "cat": "nom propre",
-   "essentiel": true,
-   "seance": "B-004"
-  },
-  {
-   "ar": "فَرَنْسَا",
-   "fr": "la France",
-   "cat": "nom propre",
-   "img": "🇫🇷",
-   "essentiel": true,
-   "seance": "B-004"
-  },
-  {
-   "ar": "الْهِنْدُ",
-   "fr": "l'Inde",
-   "cat": "nom propre",
-   "img": "🇮🇳",
-   "essentiel": true,
-   "seance": "B-004"
-  },
-  {
-   "ar": "الصِّينُ",
-   "fr": "la Chine",
-   "cat": "nom propre",
-   "img": "🇨🇳",
-   "essentiel": true,
-   "seance": "B-004"
-  },
-  {
-   "ar": "تُرْكِيَا",
-   "fr": "la Turquie",
-   "cat": "nom propre",
-   "img": "🇹🇷",
-   "essentiel": true,
-   "seance": "B-004"
-  },
-  {
-   "ar": "الْيَابَانُ",
-   "fr": "le Japon",
-   "cat": "nom propre",
-   "img": "🇯🇵",
-   "essentiel": true,
-   "seance": "B-004"
+   "seance": "B-004",
+   "masdar": "دِرَاسَةٌ",
+   "racine": "د ر س"
   },
   {
    "ar": "كَيْفَ حَالُكَ؟",
    "fr": "comment vas-tu ?",
    "cat": "expression",
-   "essentiel": false,
+   "essentiel": true,
    "seance": "B-005"
   },
   {
@@ -734,14 +660,7 @@
   },
   {
    "ar": "الْحَمْدُ لِلَّهِ",
-   "fr": "louange à Allah",
-   "cat": "expression",
-   "essentiel": true,
-   "seance": "B-005"
-  },
-  {
-   "ar": "يَا أَخِي",
-   "fr": "mon frère (pour interpeller)",
+   "fr": "louange à Allah ; s'emploie aussi comme « Dieu merci » (بِخَيْرٍ، الْحَمْدُ لِلَّهِ : bien, Dieu merci)",
    "cat": "expression",
    "essentiel": true,
    "seance": "B-005"
@@ -758,109 +677,65 @@
    "fr": "une ville",
    "cat": "nom",
    "essentiel": true,
-   "seance": "B-005"
+   "seance": "B-005",
+   "pluriel": "مُدُنٌ",
+   "racine": "م د ن"
   },
   {
    "ar": "عَاصِمَةٌ",
    "fr": "une capitale",
    "cat": "nom",
    "essentiel": true,
-   "seance": "B-005"
+   "seance": "B-005",
+   "racine": "ع ص م"
   },
   {
    "ar": "بَلَدٌ",
    "fr": "un pays",
    "cat": "nom",
    "essentiel": true,
-   "seance": "B-005"
+   "seance": "B-005",
+   "racine": "ب ل د",
+   "pluriel": "بِلَادٌ"
   },
   {
    "ar": "فِي",
-   "fr": "dans, en",
+   "fr": "dans, à, en",
    "cat": "preposition",
    "essentiel": true,
    "seance": "B-005"
   },
   {
    "ar": "فَرَنْسِيٌّ",
-   "fr": "français",
+   "fr": "français (nationalité)",
    "cat": "adjectif",
-   "img": "🇫🇷",
    "essentiel": true,
    "seance": "B-005"
   },
   {
-   "ar": "هِنْدِيٌّ",
-   "fr": "indien",
+   "ar": "لُغَةٌ",
+   "fr": "une langue",
+   "cat": "nom",
+   "essentiel": true,
+   "seance": "B-005",
+   "pluriel": "لُغَاتٌ",
+   "racine": "ل غ و"
+  },
+  {
+   "ar": "صَعْبٌ",
+   "fr": "difficile",
    "cat": "adjectif",
-   "img": "🇮🇳",
    "essentiel": true,
-   "seance": "B-005"
+   "seance": "B-005",
+   "racine": "ص ع ب"
   },
   {
-   "ar": "سُعُودِيٌّ",
-   "fr": "saoudien",
+   "ar": "سَهْلٌ",
+   "fr": "facile",
    "cat": "adjectif",
-   "img": "🇸🇦",
    "essentiel": true,
-   "seance": "B-005"
-  },
-  {
-   "ar": "أَمْرِيكِيٌّ",
-   "fr": "américain",
-   "cat": "adjectif",
-   "img": "🇺🇸",
-   "essentiel": true,
-   "seance": "B-005"
-  },
-  {
-   "ar": "بَارِيسُ",
-   "fr": "Paris",
-   "cat": "nom propre",
-   "essentiel": true,
-   "seance": "B-005"
-  },
-  {
-   "ar": "لَنْدَنُ",
-   "fr": "Londres",
-   "cat": "nom propre",
-   "essentiel": true,
-   "seance": "B-005"
-  },
-  {
-   "ar": "طُوكْيُو",
-   "fr": "Tokyo",
-   "cat": "nom propre",
-   "essentiel": false,
-   "seance": "B-005"
-  },
-  {
-   "ar": "أَنْقَرَةُ",
-   "fr": "Ankara",
-   "cat": "nom propre",
-   "essentiel": false,
-   "seance": "B-005"
-  },
-  {
-   "ar": "دَلْهِي",
-   "fr": "Delhi",
-   "cat": "nom propre",
-   "essentiel": false,
-   "seance": "B-005"
-  },
-  {
-   "ar": "أُورُبَّا",
-   "fr": "l'Europe",
-   "cat": "nom propre",
-   "essentiel": true,
-   "seance": "B-005"
-  },
-  {
-   "ar": "آسِيَا",
-   "fr": "l'Asie",
-   "cat": "nom propre",
-   "essentiel": false,
-   "seance": "B-005"
+   "seance": "B-005",
+   "racine": "س ه ل"
   }
  ],
  "regles": [
@@ -878,9 +753,33 @@
   },
   {
    "id": "B-001#3",
-   "q": "Que signale la fin ـٌ (-un) sur un nom ?",
-   "r": "Un nom indéfini : مَسْجِدٌ = « une mosquée » (masjidun).",
+   "q": "Que signale en général la fin ـٌ (-un) sur un nom commun ?",
+   "r": "Qu'il est indéfini : مَسْجِدٌ = « une mosquée » (masjidun). Ce n'est pas absolu : un prénom comme مُحَمَّدٌ porte aussi le tanwine.",
    "seance": "B-001"
+  },
+  {
+   "id": "B-002#1",
+   "q": "Comment pose-t-on une question fermée (« est-ce… ? ») ?",
+   "r": "On met أَ devant la phrase : أَهَٰذَا بَيْتٌ؟ « Est-ce une maison ? »",
+   "seance": "B-002"
+  },
+  {
+   "id": "B-002#2",
+   "q": "مَنْ ou مَا : lequel pour une personne ?",
+   "r": "مَنْ : مَنْ هَٰذَا؟ « Qui est-ce ? ». Pour un animal ou une chose : مَا.",
+   "seance": "B-002"
+  },
+  {
+   "id": "B-003#1",
+   "q": "هَٰذَا ou ذَٰلِكَ pour une chose éloignée ?",
+   "r": "ذَٰلِكَ : ذَٰلِكَ حَجَرٌ. « C'est une pierre (là-bas). »",
+   "seance": "B-003"
+  },
+  {
+   "id": "B-003#2",
+   "q": "Comment demande-t-on « Qui est-ce (là-bas) ? » ?",
+   "r": "مَنْ ذَٰلِكَ؟",
+   "seance": "B-003"
   }
  ],
  "phrases": [
@@ -932,7 +831,7 @@
   },
   {
    "ar": "أَنَا، مَا، لَا",
-   "fr": "« moi, quoi, non » : ā écrit avec ا.",
+   "fr": "« moi, quoi, non » : ā écrit avec ا. Dans une phrase, أَنَا se prononce le plus souvent avec un a bref à la fin (« ana ») ; on n'allonge qu'en fin de phrase.",
    "seance": "A-013",
    "mots": [
     "أَنَا",
@@ -987,6 +886,42 @@
    ]
   },
   {
+   "ar": "مَا هَٰذَا؟",
+   "fr": "Qu'est-ce que c'est ?",
+   "seance": "B-001",
+   "mots": [
+    "مَا",
+    "هَٰذَا"
+   ]
+  },
+  {
+   "ar": "هَٰذَا مَكْتَبٌ",
+   "fr": "C'est un bureau.",
+   "seance": "B-001",
+   "mots": [
+    "هَٰذَا",
+    "مَكْتَبٌ"
+   ]
+  },
+  {
+   "ar": "هَٰذَا بَابٌ.",
+   "fr": "C'est une porte.",
+   "seance": "B-001",
+   "mots": [
+    "هَٰذَا",
+    "بَابٌ"
+   ]
+  },
+  {
+   "ar": "مَا هَٰذَا؟ — هَٰذَا نَجْمٌ.",
+   "fr": "Qu'est-ce que c'est ? — C'est une étoile.",
+   "seance": "B-001",
+   "mots": [
+    "مَا",
+    "هَٰذَا"
+   ]
+  },
+  {
    "ar": "أَهَٰذَا كَلْبٌ؟",
    "fr": "Est-ce un chien ?",
    "seance": "B-002",
@@ -1009,9 +944,9 @@
    "fr": "Est-ce un cheval ? — Non, c'est un âne.",
    "seance": "B-002",
    "mots": [
+    "حِصَانٌ",
     "لَا",
-    "هَٰذَا",
-    "حِمَارٌ"
+    "هَٰذَا"
    ]
   },
   {
@@ -1030,7 +965,8 @@
    "seance": "B-002",
    "mots": [
     "مَا",
-    "هَٰذَا"
+    "هَٰذَا",
+    "جَمَلٌ"
    ]
   },
   {
@@ -1041,6 +977,46 @@
     "هَٰذَا",
     "رَجُلٌ",
     "وَلَدٌ"
+   ]
+  },
+  {
+   "ar": "لَا، هَٰذَا تَاجِرٌ",
+   "fr": "Non, c'est un commerçant.",
+   "seance": "B-002",
+   "mots": [
+    "لَا",
+    "هَٰذَا"
+   ]
+  },
+  {
+   "ar": "هَٰذَا رَجُلٌ وَهَٰذَا وَلَدٌ",
+   "fr": "Voici un homme, et voici un garçon.",
+   "seance": "B-002",
+   "mots": [
+    "هَٰذَا",
+    "رَجُلٌ",
+    "وَلَدٌ"
+   ]
+  },
+  {
+   "ar": "مَنْ هَٰذَا؟ — هَٰذَا مُدَرِّسٌ.",
+   "fr": "Qui est-ce ? — C'est un enseignant.",
+   "seance": "B-002",
+   "mots": [
+    "مَنْ",
+    "هَٰذَا",
+    "مُدَرِّسٌ"
+   ]
+  },
+  {
+   "ar": "أَهَٰذَا بَيْتٌ؟ — لَا، هَٰذَا مَسْجِدٌ.",
+   "fr": "Est-ce une maison ? — Non, c'est une mosquée.",
+   "seance": "B-002",
+   "mots": [
+    "بَيْتٌ",
+    "لَا",
+    "هَٰذَا",
+    "مَسْجِدٌ"
    ]
   },
   {
@@ -1068,8 +1044,7 @@
    "seance": "B-003",
    "mots": [
     "مَا",
-    "ذَٰلِكَ",
-    "نَجْمٌ"
+    "ذَٰلِكَ"
    ]
   },
   {
@@ -1094,11 +1069,132 @@
    ]
   },
   {
-   "ar": "مَا اسْمُكَ؟",
-   "fr": "Comment t'appelles-tu ?",
+   "ar": "مَنْ ذَٰلِكَ؟",
+   "fr": "Qui est-ce, là-bas ?",
+   "seance": "B-003",
+   "mots": [
+    "مَنْ",
+    "ذَٰلِكَ"
+   ]
+  },
+  {
+   "ar": "هَٰذَا سُكَّرٌ وَذَٰلِكَ لَبَنٌ",
+   "fr": "Ceci est du sucre, et cela du lait.",
+   "seance": "B-003",
+   "mots": [
+    "هَٰذَا",
+    "سُكَّرٌ",
+    "لَبَنٌ"
+   ]
+  },
+  {
+   "ar": "مَا ذَٰلِكَ؟ — ذَٰلِكَ حَجَرٌ.",
+   "fr": "Qu'est-ce que c'est, là-bas ? — C'est une pierre.",
+   "seance": "B-003",
+   "mots": [
+    "مَا",
+    "ذَٰلِكَ",
+    "حَجَرٌ"
+   ]
+  },
+  {
+   "ar": "هَٰذَا كِتَابٌ وَذَٰلِكَ قَلَمٌ.",
+   "fr": "Ceci est un livre, et cela un stylo.",
+   "seance": "B-003",
+   "mots": [
+    "هَٰذَا",
+    "كِتَابٌ",
+    "قَلَمٌ"
+   ]
+  },
+  {
+   "ar": "وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. أَأَنْتَ طَالِبٌ جَدِيدٌ؟",
+   "fr": "Et sur vous la paix, la miséricorde d'Allah et Ses bénédictions. Es-tu un nouvel étudiant ?",
    "seance": "B-004",
    "mots": [
+    "طَالِبٌ"
+   ]
+  },
+  {
+   "ar": "نَعَمْ، أَنَا طَالِبٌ جَدِيدٌ. اسْمِي مُحَمَّدٌ.",
+   "fr": "Oui, je suis un nouvel étudiant. Je m'appelle Muhammad.",
+   "seance": "B-004",
+   "mots": [
+    "نَعَمْ",
+    "أَنَا",
+    "طَالِبٌ"
+   ]
+  },
+  {
+   "ar": "مَرْحَبًا بِكَ يَا مُحَمَّدُ! مِنْ أَيْنَ أَنْتَ؟",
+   "fr": "Bienvenue à toi, Muhammad ! D'où es-tu ?",
+   "seance": "B-004",
+   "mots": [
+    "مِنْ",
+    "أَيْنَ",
+    "أَنْتَ"
+   ]
+  },
+  {
+   "ar": "أَنَا مِنْ فَرَنْسَا. وَأَنْتَ؟ مَا اسْمُكَ؟",
+   "fr": "Je suis de France. Et toi ? Comment t'appelles-tu ?",
+   "seance": "B-004",
+   "mots": [
+    "أَنَا",
+    "مِنْ",
     "مَا"
+   ]
+  },
+  {
+   "ar": "اسْمِي حَسَنٌ. أَنَا مِنَ الْهِنْدِ.",
+   "fr": "Je m'appelle Hasan. Je suis d'Inde.",
+   "seance": "B-004",
+   "mots": [
+    "أَنَا"
+   ]
+  },
+  {
+   "ar": "مُحَمَّدٌ طَالِبٌ جَدِيدٌ مِنْ فَرَنْسَا.",
+   "fr": "Muhammad est un nouvel étudiant, de France.",
+   "seance": "B-004",
+   "mots": [
+    "طَالِبٌ",
+    "مِنْ"
+   ]
+  },
+  {
+   "ar": "هُوَ فِي الْجَامِعَةِ الْإِسْلَامِيَّةِ، فِي الْمَدِينَةِ الْمُنَوَّرَةِ.",
+   "fr": "Il est à l'Université islamique, à Médine.",
+   "seance": "B-004",
+   "mots": [
+    "هُوَ",
+    "فِي"
+   ]
+  },
+  {
+   "ar": "هُوَ يَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ فِي كُلِّيَّةِ اللُّغَةِ الْعَرَبِيَّةِ.",
+   "fr": "Il étudie la langue arabe à la faculté de langue arabe.",
+   "seance": "B-004",
+   "mots": [
+    "هُوَ",
+    "يَدْرُسُ",
+    "فِي"
+   ]
+  },
+  {
+   "ar": "حَسَنٌ مِنَ الْهِنْدِ، وَخَالِدٌ مِنْ تُرْكِيَا، وَعَلِيٌّ مِنَ الصِّينِ.",
+   "fr": "Hasan est d'Inde, Khalid de Turquie et Ali de Chine.",
+   "seance": "B-004",
+   "mots": [
+    "مِنْ"
+   ]
+  },
+  {
+   "ar": "هُمْ أَيْضًا طُلَّابٌ فِي الْكُلِّيَّةِ.",
+   "fr": "Eux aussi sont étudiants à la faculté.",
+   "seance": "B-004",
+   "mots": [
+    "فِي"
    ]
   },
   {
@@ -1112,67 +1208,57 @@
    ]
   },
   {
-   "ar": "أَنَا مِنَ الْهِنْدِ. وَأَنْتَ؟",
-   "fr": "Je suis d'Inde. Et toi ?",
-   "seance": "B-004",
-   "mots": [
-    "أَنَا"
-   ]
-  },
-  {
-   "ar": "أَنَا مِنْ تُرْكِيَا. مَرْحَبًا بِكَ!",
-   "fr": "Je suis de Turquie. Bienvenue à toi !",
+   "ar": "أَنَا طَالِبٌ جَدِيدٌ",
+   "fr": "Je suis un nouvel étudiant.",
    "seance": "B-004",
    "mots": [
     "أَنَا",
-    "مِنْ",
-    "تُرْكِيَا"
+    "طَالِبٌ"
+   ]
+  },
+  {
+   "ar": "أَنَا طَالِبٌ جَدِيدٌ.",
+   "fr": "Écrivez ce que vous entendez.",
+   "seance": "B-004",
+   "mots": [
+    "أَنَا",
+    "طَالِبٌ"
    ]
   },
   {
    "ar": "اسْمِي حَسَنٌ. أَنَا مِنَ الْهِنْدِ.",
-   "fr": "Je m'appelle Hasan. Je suis d'Inde.",
+   "fr": "Lisez la réplique de Hasan.",
    "seance": "B-004",
    "mots": [
     "أَنَا"
    ]
   },
   {
-   "ar": "أَنَا طَالِبٌ جَدِيدٌ فِي الْجَامِعَةِ الْإِسْلَامِيَّةِ.",
-   "fr": "Je suis un nouvel étudiant à l'Université islamique.",
+   "ar": "أَنَا مِنْ فَرَنْسَا.",
+   "fr": "Jeu de rôle : on vous demande d'où vous êtes. Répondez : vous êtes de France.",
    "seance": "B-004",
    "mots": [
     "أَنَا",
-    "طَالِبٌ",
-    "فِي"
+    "مِنْ"
    ]
   },
   {
-   "ar": "الْجَامِعَةُ فِي الْمَدِينَةِ الْمُنَوَّرَةِ.",
-   "fr": "L'université se trouve à Médine.",
+   "ar": "اسْمِي مُحَمَّدٌ. أَنَا مِنْ فَرَنْسَا.",
+   "fr": "Je m'appelle Muhammad. Je suis de France.",
    "seance": "B-004",
    "mots": [
-    "فِي"
+    "أَنَا",
+    "مِنْ"
    ]
   },
   {
-   "ar": "فِي الْجَامِعَةِ طُلَّابٌ مِنْ بِلَادٍ مُخْتَلِفَةٍ: مِنَ الصِّينِ، وَمِنَ الْيَابَانِ، وَمِنْ فَرَنْسَا.",
-   "fr": "À l'université, il y a des étudiants de pays variés : de Chine, du Japon et de France.",
+   "ar": "مَرْحَبًا بِكَ! مِنْ أَيْنَ أَنْتَ؟",
+   "fr": "Bienvenue à toi ! D'où es-tu ?",
    "seance": "B-004",
    "mots": [
-    "فِي",
-    "طُلَّابٌ",
     "مِنْ",
-    "فَرَنْسَا"
-   ]
-  },
-  {
-   "ar": "أَنَا أَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ فِي كُلِّيَّةِ اللُّغَةِ الْعَرَبِيَّةِ.",
-   "fr": "J'étudie la langue arabe à la faculté de langue arabe.",
-   "seance": "B-004",
-   "mots": [
-    "أَنَا",
-    "فِي"
+    "أَيْنَ",
+    "أَنْتَ"
    ]
   },
   {
@@ -1200,17 +1286,7 @@
    "mots": [
     "أَنَا",
     "مِنْ",
-    "فَرَنْسَا",
     "فَرَنْسِيٌّ"
-   ]
-  },
-  {
-   "ar": "بَارِيسُ عَاصِمَةُ فَرَنْسَا.",
-   "fr": "Paris est la capitale de la France.",
-   "seance": "B-005",
-   "mots": [
-    "بَارِيسُ",
-    "فَرَنْسَا"
    ]
   },
   {
@@ -1219,6 +1295,31 @@
    "seance": "B-005",
    "mots": [
     "نَعَمْ"
+   ]
+  },
+  {
+   "ar": "مَا لُغَتُكَ؟",
+   "fr": "Quelle est ta langue ?",
+   "seance": "B-005",
+   "mots": [
+    "مَا"
+   ]
+  },
+  {
+   "ar": "هَلِ الدَّرْسُ صَعْبٌ؟",
+   "fr": "Est-ce que la leçon est difficile ?",
+   "seance": "B-005",
+   "mots": [
+    "صَعْبٌ"
+   ]
+  },
+  {
+   "ar": "لَا، الدَّرْسُ سَهْلٌ.",
+   "fr": "Non, la leçon est facile.",
+   "seance": "B-005",
+   "mots": [
+    "لَا",
+    "سَهْلٌ"
    ]
   },
   {
@@ -1231,11 +1332,10 @@
    ]
   },
   {
-   "ar": "الصِّينُ فِي آسِيَا.",
+   "ar": "الصِّينُ فِي آسْيَا.",
    "fr": "La Chine est en Asie.",
    "seance": "B-005",
    "mots": [
-    "الصِّينُ",
     "فِي"
    ]
   },
@@ -1244,9 +1344,37 @@
    "fr": "Je suis d'Inde. Je suis indien.",
    "seance": "B-005",
    "mots": [
+    "أَنَا"
+   ]
+  },
+  {
+   "ar": "أَنَا مِنْ فَرَنْسَا. أَنَا فَرَنْسِيٌّ. بَارِيسُ عَاصِمَةُ فَرَنْسَا.",
+   "fr": "Je suis de France. Je suis français. Paris est la capitale de la France.",
+   "seance": "B-005",
+   "mots": [
     "أَنَا",
-    "هِنْدِيٌّ"
+    "مِنْ",
+    "فَرَنْسِيٌّ"
+   ]
+  },
+  {
+   "ar": "بِخَيْرٍ، الْحَمْدُ لِلَّهِ.",
+   "fr": "Répondez : bien, Dieu merci.",
+   "seance": "B-005",
+   "mots": [
+    "بِخَيْرٍ"
+   ]
+  },
+  {
+   "ar": "أَنَا مِنْ فَرَنْسَا. أَنَا فَرَنْسِيٌّ.",
+   "fr": "Répondez : vous êtes de France, vous êtes français.",
+   "seance": "B-005",
+   "mots": [
+    "أَنَا",
+    "مِنْ",
+    "فَرَنْسِيٌّ"
    ]
   }
- ]
+ ],
+ "hors_livre": []
 }

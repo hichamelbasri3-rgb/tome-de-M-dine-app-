@@ -646,3 +646,40 @@ body[data-theme="lecture"] .progression > span, body[data-theme="expression"] .p
 .mention-or { background: var(--or-doux); color: var(--or-texte); }
 .certificat-annonce { border-color: var(--or); background: linear-gradient(180deg, var(--or-doux), var(--surface) 70%); }
 .lien-ligne .chateau.mini { flex: 0 0 56px; height: 42px; }
+
+/* ===== Bilan des enseignants (6 décembre 2026) : voyelles par paliers, lecture, nouveaux exercices ===== */
+.sans-voyelles { cursor: pointer; text-decoration: underline dotted var(--trait-fort); text-underline-offset: 6px; }
+.mot-lu { cursor: pointer; border-radius: 6px; transition: background-color .2s; }
+.mot-lu:hover, .mot-lu.parle { background: var(--lapis-doux); }
+.sens-mot { margin: 6px 0 0; padding: 8px 12px; border-radius: 10px; background: var(--creux); }
+details.traduction, details.glossaire { margin-top: 10px; }
+details.traduction > summary, details.glossaire > summary { cursor: pointer; color: var(--lapis); font-weight: 600; min-height: 44px; display: flex; align-items: center; }
+.formes-mot { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 6px; }
+.formes-mot small { color: var(--encre-3); font-size: 12px; }
+.hors-livre { display: inline-block; margin-inline-start: 8px; padding: 1px 8px; border-radius: 999px; font-size: 11.5px; vertical-align: middle; background: var(--or-doux); color: var(--or-texte); }
+.lettre-fausse { color: var(--brique); text-decoration: underline 2px var(--brique); text-underline-offset: 8px; }
+.phrase-erreur { align-items: center; }
+.ponct { align-self: center; padding: 0 2px; }
+.tri-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; margin-top: 16px; }
+.tri-col { border: 1px dashed var(--trait-fort); border-radius: var(--rayon); padding: 8px; min-height: 110px; display: flex; flex-direction: column; gap: 6px; }
+.tri-titre { width: 100%; min-height: 44px; }
+.tri-liste { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+.tri-pose { padding: 2px 12px; border-radius: 10px; background: var(--vert-doux); color: var(--vert); }
+.tri-pose.ar { font-size: calc(22px * var(--ar)); line-height: 1.7; }
+.enregistreur { text-align: center; }
+.enregistreur audio { width: 100%; margin-top: 12px; }
+.son-grand.enregistre { background: var(--brique-doux); color: var(--brique); box-shadow: inset 0 0 0 2px var(--brique); animation: battre 1.2s var(--doux-ease) infinite; }
+.texte-rapide .ar { line-height: 2.2; }
+.controles li { display: flex; align-items: center; gap: 8px; font-size: 15px; }
+.controles li.ok { color: var(--vert); }
+.controles li.non { color: var(--brique); }
+.debuts li { padding: 6px 2px; }
+.tableau-defile { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--surface); }
+.tableau-gram { border-collapse: collapse; width: 100%; font-size: 14px; }
+.tableau-gram th, .tableau-gram td { padding: 8px 10px; border-bottom: 1px solid var(--trait); text-align: start; vertical-align: middle; }
+.tableau-gram th { font-weight: 600; color: var(--encre-2); background: var(--creux); white-space: nowrap; }
+.tableau-gram tr:last-child td { border-bottom: 0; }
+.ar-cell { white-space: nowrap; }
+.ar-cell .ar { font-size: calc(22px * var(--ar)); line-height: 1.7; }
+.entete-ligne { font-weight: 600; color: var(--encre-2); }
+@media (prefers-reduced-motion: reduce) { .son-grand.enregistre { animation: none; } }

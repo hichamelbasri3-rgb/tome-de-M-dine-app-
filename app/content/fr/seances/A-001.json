@@ -16,7 +16,7 @@
     },
     {
       "t": "texte",
-      "fr": "L'alphabet compte 28 lettres, presque toutes des consonnes. Les voyelles brèves sont de petits signes posés au-dessus ou au-dessous des lettres. Dans cette application, elles sont toujours écrites."
+      "fr": "L'alphabet compte 28 lettres, plus la hamza (ء), presque toutes des consonnes. Les voyelles brèves sont de petits signes posés au-dessus ou au-dessous des lettres. Dans cette application, elles sont toujours écrites."
     },
     {
       "t": "titre",
@@ -42,6 +42,10 @@
       "ar": "بَابٌ",
       "fr": "« une porte » : ب au début, puis ا, puis ب à la fin.",
       "img": "🚪"
+    },
+    {
+      "t": "texte",
+      "fr": "Le petit signe doublé sur la dernière lettre de بَابٌ (« -un ») s'appelle le tanwine : il est expliqué à la séance 4."
     },
     {
       "t": "titre",
@@ -97,7 +101,7 @@
             "32"
           ],
           "rep": 0,
-          "corrige": "28 lettres, presque toutes des consonnes."
+          "corrige": "28 lettres, plus la hamza (ء), presque toutes des consonnes."
         },
         {
           "consigne": "Selon sa place dans le mot, une lettre peut prendre…",
@@ -260,6 +264,22 @@
       ],
       "rep": 0,
       "corrige": "Toujours écrites, pour apprendre la bonne prononciation."
+    },
+    {
+      "forme": "ecrire",
+      "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
+      "audio": "بَابٌ",
+      "fr": "indice : une porte",
+      "rep": "بَابٌ",
+      "corrige": "بَابٌ"
+    },
+    {
+      "forme": "ecrire",
+      "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
+      "audio": "دَرْسٌ",
+      "fr": "indice : une leçon",
+      "rep": "دَرْسٌ",
+      "corrige": "دَرْسٌ"
     }
   ],
   "questions": [
@@ -269,7 +289,7 @@
     },
     {
       "q": "Combien l'alphabet compte-t-il de lettres ?",
-      "r": "28 lettres, presque toutes des consonnes. Les voyelles brèves s'écrivent avec de petits signes au-dessus ou au-dessous des lettres."
+      "r": "28 lettres, plus la hamza (ء), presque toutes des consonnes. Les voyelles brèves s'écrivent avec de petits signes au-dessus ou au-dessous des lettres."
     },
     {
       "q": "Pourquoi une même lettre change-t-elle de forme ?",

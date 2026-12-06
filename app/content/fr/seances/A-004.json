@@ -22,7 +22,7 @@
     {
       "ar": "خ",
       "cat": "lettre",
-      "fr": "khā' : un r raclé, comme la jota espagnole (un point dessus)"
+      "fr": "khā' : son rauque et soufflé, comme la jota espagnole ; ce n'est pas un r (un point dessus)"
     }
   ],
   "contenu": [
@@ -55,7 +55,7 @@
     {
       "t": "formes",
       "nom": "khā'",
-      "fr": "r raclé au fond de la bouche ; un point dessus",
+      "fr": "son rauque et soufflé au fond de la bouche, comme la jota espagnole (ce n'est pas un r) ; un point dessus",
       "formes": [
         "خ",
         "خـ",
@@ -337,7 +337,7 @@
         "حَالٌ"
       ],
       "rep": 0,
-      "corrige": "خَالٌ : r raclé, donc خ.",
+      "corrige": "خَالٌ : son rauque et soufflé (la jota espagnole), donc خ.",
       "mot": "خ"
     },
     {
@@ -369,6 +369,22 @@
       ],
       "rep": 0,
       "corrige": "Il correspond souvent à « un » / « une »."
+    },
+    {
+      "forme": "ecrire",
+      "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
+      "audio": "جَمَلٌ",
+      "fr": "indice : un chameau",
+      "rep": "جَمَلٌ",
+      "corrige": "جَمَلٌ"
+    },
+    {
+      "forme": "ecrire",
+      "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
+      "audio": "خُبْزٌ",
+      "fr": "indice : du pain",
+      "rep": "خُبْزٌ",
+      "corrige": "خُبْزٌ"
     }
   ],
   "questions": [

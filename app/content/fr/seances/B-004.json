@@ -10,7 +10,7 @@
   ],
   "partie": "1/1",
   "titre_ar": "تَعَارُفٌ",
-  "titre_fr": "Lecture : se présenter, l'Université islamique",
+  "titre_fr": "Lecture : le premier jour d'un étudiant",
   "mots": [
     {
       "ar": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
@@ -24,146 +24,103 @@
     },
     {
       "ar": "أَنَا",
-      "fr": "je, moi"
+      "fr": "je, moi",
+      "cat": "pronom"
     },
     {
       "ar": "أَنْتَ",
-      "fr": "tu, toi (masculin)"
+      "fr": "tu, toi (masculin)",
+      "cat": "pronom"
     },
     {
       "ar": "هُوَ",
-      "fr": "il, lui"
+      "fr": "il, lui",
+      "cat": "pronom"
     },
     {
       "ar": "مِنْ",
-      "fr": "de (origine)"
+      "fr": "de (origine) ; aussi « depuis », « parmi »",
+      "cat": "preposition"
     },
     {
       "ar": "أَيْنَ",
-      "fr": "où ?"
+      "fr": "où ?",
+      "cat": "interrogatif"
     },
     {
       "ar": "مِنْ أَيْنَ",
-      "fr": "d'où ?"
+      "fr": "d'où ?",
+      "cat": "interrogatif"
     },
     {
       "ar": "اسْمٌ",
-      "fr": "un nom"
+      "fr": "un nom",
+      "pluriel": "أَسْمَاءٌ",
+      "racine": "س م و"
     },
     {
       "ar": "مَرْحَبًا بِكَ",
-      "fr": "bienvenue à toi"
-    },
-    {
-      "ar": "طَالِبٌ جَدِيدٌ",
-      "releve": "طالِبٌ جَدِيدٌ",
-      "fr": "un nouvel étudiant"
-    },
-    {
-      "ar": "الْجَامِعَةُ الْإِسْلَامِيَّةُ",
-      "releve": "الجامِعَةُ الإِسْلامِيَّةُ",
-      "fr": "l'Université islamique"
+      "fr": "bienvenue à toi",
+      "carte": true
     },
     {
       "ar": "كُلِّيَّةٌ",
-      "fr": "une faculté"
+      "fr": "une faculté",
+      "pluriel": "كُلِّيَّاتٌ",
+      "racine": "ك ل ل"
     },
     {
       "ar": "يَدْرُسُ",
-      "fr": "il étudie"
+      "fr": "il étudie",
+      "cat": "verbe",
+      "masdar": "دِرَاسَةٌ",
+      "racine": "د ر س"
     },
     {
       "ar": "طُلَّابٌ",
       "releve": "طُلّابٌ",
-      "fr": "des étudiants"
-    },
-    {
-      "ar": "بِلَادٌ",
-      "releve": "بِلادٌ",
-      "fr": "des pays"
-    },
-    {
-      "ar": "مُخْتَلِفَةٌ",
-      "fr": "différents, variés"
-    },
-    {
-      "ar": "الْمَدِينَةُ الْمُنَوَّرَةُ",
-      "releve": "المَدِينَةُ المُنَوَّرَةُ",
-      "fr": "Médine (la Ville illuminée)"
-    },
-    {
-      "ar": "فَرَنْسَا",
-      "releve": "فَرَنْسا",
-      "img": "🇫🇷",
-      "fr": "la France"
-    },
-    {
-      "ar": "الْهِنْدُ",
-      "releve": "الهِنْدُ",
-      "img": "🇮🇳",
-      "fr": "l'Inde"
-    },
-    {
-      "ar": "الصِّينُ",
-      "img": "🇨🇳",
-      "fr": "la Chine"
-    },
-    {
-      "ar": "تُرْكِيَا",
-      "releve": "تُرْكِيا",
-      "img": "🇹🇷",
-      "fr": "la Turquie"
-    },
-    {
-      "ar": "الْيَابَانُ",
-      "releve": "اليابانُ",
-      "img": "🇯🇵",
-      "fr": "le Japon"
+      "fr": "des étudiants",
+      "singulier": "طَالِبٌ"
     }
   ],
   "contenu": [
     {
       "t": "texte",
-      "fr": "Cette séance est une séance de lecture : un dialogue, puis un court texte. Lisez-les à votre rythme, écoutez-les, puis répondez aux questions. Ne cherchez pas à tout analyser : les règles viendront dans les leçons de grammaire."
+      "fr": "Cette séance est une séance de lecture : un dialogue, puis un court texte. Lisez d'abord l'arabe seul. Touchez un mot pour voir son sens ; la traduction de chaque phrase s'ouvre si vous en avez besoin. Ne cherchez pas à tout analyser : les règles viendront dans les leçons de grammaire."
     },
     {
       "t": "titre",
-      "fr": "Dialogue : deux étudiants font connaissance"
+      "fr": "Dialogue : Muhammad arrive à la faculté"
     },
     {
       "t": "exemple",
       "ar": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
-      "fr": "Khalid : Que la paix soit sur vous, ainsi que la miséricorde d'Allah et Ses bénédictions."
+      "fr": "Muhammad : Que la paix soit sur vous, ainsi que la miséricorde d'Allah et Ses bénédictions."
     },
     {
       "t": "exemple",
-      "ar": "وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
-      "fr": "Hasan : Et sur vous la paix, la miséricorde d'Allah et Ses bénédictions."
+      "ar": "وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. أَأَنْتَ طَالِبٌ جَدِيدٌ؟",
+      "fr": "Hasan : Et sur vous la paix, la miséricorde d'Allah et Ses bénédictions. Es-tu un nouvel étudiant ?"
     },
     {
       "t": "exemple",
-      "ar": "مَا اسْمُكَ؟",
-      "fr": "Khalid : Comment t'appelles-tu ?"
+      "ar": "نَعَمْ، أَنَا طَالِبٌ جَدِيدٌ. اسْمِي مُحَمَّدٌ.",
+      "fr": "Muhammad : Oui, je suis un nouvel étudiant. Je m'appelle Muhammad."
     },
     {
       "t": "exemple",
-      "ar": "اسْمِي حَسَنٌ.",
-      "fr": "Hasan : Je m'appelle Hasan."
+      "ar": "مَرْحَبًا بِكَ يَا مُحَمَّدُ! مِنْ أَيْنَ أَنْتَ؟",
+      "fr": "Hasan : Bienvenue à toi, Muhammad ! D'où es-tu ?"
     },
     {
       "t": "exemple",
-      "ar": "مِنْ أَيْنَ أَنْتَ؟",
-      "fr": "Khalid : D'où es-tu ?"
+      "ar": "أَنَا مِنْ فَرَنْسَا. وَأَنْتَ؟ مَا اسْمُكَ؟",
+      "fr": "Muhammad : Je suis de France. Et toi ? Comment t'appelles-tu ?"
     },
     {
       "t": "exemple",
-      "ar": "أَنَا مِنَ الْهِنْدِ. وَأَنْتَ؟",
-      "fr": "Hasan : Je suis d'Inde. Et toi ?"
-    },
-    {
-      "t": "exemple",
-      "ar": "أَنَا مِنْ تُرْكِيَا. مَرْحَبًا بِكَ!",
-      "fr": "Khalid : Je suis de Turquie. Bienvenue à toi !"
+      "ar": "اسْمِي حَسَنٌ. أَنَا مِنَ الْهِنْدِ.",
+      "fr": "Hasan : Je m'appelle Hasan. Je suis d'Inde."
     },
     {
       "t": "titre",
@@ -171,72 +128,94 @@
     },
     {
       "t": "texte",
-      "fr": "On salue par السَّلَامُ عَلَيْكُمْ et on répond en inversant : وَعَلَيْكُمُ السَّلَامُ. اسْمِي veut dire « mon nom (est) », اسْمُكَ « ton nom ». Devant un nom qui commence par l'article (al-), comme الْهِنْدُ, مِنْ devient مِنَ (mina) pour enchaîner les deux mots."
+      "fr": "On salue par السَّلَامُ عَلَيْكُمْ et on répond en inversant : وَعَلَيْكُمُ السَّلَامُ. اسْمِي veut dire « mon nom (est) », اسْمُكَ « ton nom ». أَ devant أَنْتَ pose la question : أَأَنْتَ…؟ « es-tu… ? ». Devant un nom qui commence par l'article (al-), comme الْهِنْدُ, مِنْ devient مِنَ (mina) pour enchaîner les deux mots."
     },
     {
       "t": "titre",
-      "fr": "Texte : Hasan se présente"
+      "fr": "Texte : Muhammad à l'université"
     },
     {
       "t": "exemple",
-      "ar": "اسْمِي حَسَنٌ. أَنَا مِنَ الْهِنْدِ.",
-      "fr": "Je m'appelle Hasan. Je suis d'Inde."
+      "ar": "مُحَمَّدٌ طَالِبٌ جَدِيدٌ مِنْ فَرَنْسَا.",
+      "fr": "Muhammad est un nouvel étudiant, de France."
     },
     {
       "t": "exemple",
-      "ar": "أَنَا طَالِبٌ جَدِيدٌ فِي الْجَامِعَةِ الْإِسْلَامِيَّةِ.",
-      "fr": "Je suis un nouvel étudiant à l'Université islamique."
+      "ar": "هُوَ فِي الْجَامِعَةِ الْإِسْلَامِيَّةِ، فِي الْمَدِينَةِ الْمُنَوَّرَةِ.",
+      "fr": "Il est à l'Université islamique, à Médine."
     },
     {
       "t": "exemple",
-      "ar": "الْجَامِعَةُ فِي الْمَدِينَةِ الْمُنَوَّرَةِ.",
-      "fr": "L'université se trouve à Médine."
+      "ar": "هُوَ يَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ فِي كُلِّيَّةِ اللُّغَةِ الْعَرَبِيَّةِ.",
+      "fr": "Il étudie la langue arabe à la faculté de langue arabe."
     },
     {
       "t": "exemple",
-      "ar": "فِي الْجَامِعَةِ طُلَّابٌ مِنْ بِلَادٍ مُخْتَلِفَةٍ: مِنَ الصِّينِ، وَمِنَ الْيَابَانِ، وَمِنْ فَرَنْسَا.",
-      "fr": "À l'université, il y a des étudiants de pays variés : de Chine, du Japon et de France."
+      "ar": "حَسَنٌ مِنَ الْهِنْدِ، وَخَالِدٌ مِنْ تُرْكِيَا، وَعَلِيٌّ مِنَ الصِّينِ.",
+      "fr": "Hasan est d'Inde, Khalid de Turquie et Ali de Chine."
     },
     {
       "t": "exemple",
-      "ar": "أَنَا أَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ فِي كُلِّيَّةِ اللُّغَةِ الْعَرَبِيَّةِ.",
-      "fr": "J'étudie la langue arabe à la faculté de langue arabe."
+      "ar": "هُمْ أَيْضًا طُلَّابٌ فِي الْكُلِّيَّةِ.",
+      "fr": "Eux aussi sont étudiants à la faculté."
     }
   ],
   "exercices": [
+    {
+      "forme": "rapide",
+      "consigne": "Lecture d'une traite : relisez le texte sans vous arrêter, puis notez votre temps.",
+      "items": [
+        {
+          "ar": "مُحَمَّدٌ طَالِبٌ جَدِيدٌ مِنْ فَرَنْسَا. هُوَ فِي الْجَامِعَةِ الْإِسْلَامِيَّةِ، فِي الْمَدِينَةِ الْمُنَوَّرَةِ. هُوَ يَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ فِي كُلِّيَّةِ اللُّغَةِ الْعَرَبِيَّةِ. حَسَنٌ مِنَ الْهِنْدِ، وَخَالِدٌ مِنْ تُرْكِيَا، وَعَلِيٌّ مِنَ الصِّينِ. هُمْ أَيْضًا طُلَّابٌ فِي الْكُلِّيَّةِ.",
+          "fr": "Muhammad à l'université"
+        }
+      ]
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Quel titre convient le mieux au texte ?",
+      "items": [
+        {
+          "choix": [
+            "Un nouvel étudiant à Médine",
+            "Un voyage en Chine",
+            "Une maison à Paris"
+          ],
+          "rep": 0,
+          "corrige": "Le texte présente Muhammad, nouvel étudiant à l'Université islamique de Médine."
+        }
+      ]
+    },
     {
       "forme": "vf",
       "consigne": "D'après le dialogue et le texte, la phrase est-elle vraie ou fausse ?",
       "items": [
         {
-          "ar": "حَسَنٌ مِنَ الْهِنْدِ.",
+          "ar": "مُحَمَّدٌ مِنْ فَرَنْسَا.",
           "rep": true,
-          "corrige": "Vrai : Hasan dit أَنَا مِنَ الْهِنْدِ.",
-          "mot": "الْهِنْدُ"
+          "corrige": "Vrai : أَنَا مِنْ فَرَنْسَا."
         },
         {
           "ar": "خَالِدٌ مِنَ الصِّينِ.",
           "rep": false,
-          "corrige": "Faux : Khalid est de Turquie, مِنْ تُرْكِيَا.",
-          "mot": "تُرْكِيَا"
+          "corrige": "Faux : Khalid est de Turquie, مِنْ تُرْكِيَا ; c'est Ali qui est de Chine."
         },
         {
-          "ar": "الْجَامِعَةُ فِي الْمَدِينَةِ الْمُنَوَّرَةِ.",
-          "rep": true,
-          "corrige": "Vrai : l'université se trouve à Médine.",
-          "mot": "الْمَدِينَةُ الْمُنَوَّرَةُ"
+          "ar": "مُحَمَّدٌ مِنَ الْهِنْدِ.",
+          "rep": false,
+          "corrige": "Faux : c'est Hasan qui est d'Inde."
         },
         {
-          "ar": "حَسَنٌ يَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ.",
+          "ar": "مُحَمَّدٌ يَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ.",
           "rep": true,
-          "corrige": "Vrai : il étudie la langue arabe.",
+          "corrige": "Vrai : هُوَ يَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ.",
           "mot": "يَدْرُسُ"
         },
         {
-          "ar": "فِي الْجَامِعَةِ طُلَّابٌ مِنْ فَرَنْسَا.",
+          "ar": "حَسَنٌ طَالِبٌ فِي الْكُلِّيَّةِ.",
           "rep": true,
-          "corrige": "Vrai : le texte cite la Chine, le Japon et la France.",
-          "mot": "طُلَّابٌ"
+          "corrige": "Vrai : هُمْ أَيْضًا طُلَّابٌ فِي الْكُلِّيَّةِ.",
+          "mot": "كُلِّيَّةٌ"
         }
       ]
     },
@@ -256,17 +235,6 @@
           "mot": "مِنْ أَيْنَ"
         },
         {
-          "ar": "أَيْنَ الْجَامِعَةُ الْإِسْلَامِيَّةُ؟",
-          "choix": [
-            "فِي الْمَدِينَةِ الْمُنَوَّرَةِ.",
-            "فِي الْهِنْدِ.",
-            "فِي فَرَنْسَا."
-          ],
-          "rep": 0,
-          "corrige": "Elle est à Médine : فِي الْمَدِينَةِ الْمُنَوَّرَةِ.",
-          "mot": "أَيْنَ"
-        },
-        {
           "ar": "مَا اسْمُكَ؟",
           "choix": [
             "اسْمِي خَالِدٌ.",
@@ -276,6 +244,17 @@
           "rep": 0,
           "corrige": "On demande le nom : on répond par اسْمِي…",
           "mot": "اسْمٌ"
+        },
+        {
+          "ar": "هُوَ يَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ.",
+          "choix": [
+            "Il étudie la langue arabe.",
+            "J'étudie la langue arabe.",
+            "Il est à l'université."
+          ],
+          "rep": 0,
+          "corrige": "هُوَ = il ; يَدْرُسُ = il étudie.",
+          "mot": "يَدْرُسُ"
         }
       ]
     },
@@ -365,7 +344,33 @@
     },
     {
       "forme": "libre",
-      "consigne": "À vous : écrivez (ou dites à voix haute), puis comparez avec le corrigé modèle.",
+      "consigne": "Dictée : écoutez, puis écrivez la phrase au clavier arabe (ou sur papier).",
+      "items": [
+        {
+          "fr": "Écrivez ce que vous entendez.",
+          "audio": "أَنَا طَالِبٌ جَدِيدٌ.",
+          "modele": "أَنَا طَالِبٌ جَدِيدٌ."
+        }
+      ]
+    },
+    {
+      "forme": "oral",
+      "consigne": "À voix haute : écoutez le modèle, enregistrez-vous, puis comparez.",
+      "items": [
+        {
+          "fr": "Lisez la réplique de Hasan.",
+          "modele": "اسْمِي حَسَنٌ. أَنَا مِنَ الْهِنْدِ."
+        },
+        {
+          "question": "مِنْ أَيْنَ أَنْتَ؟",
+          "fr": "Jeu de rôle : on vous demande d'où vous êtes. Répondez : vous êtes de France.",
+          "modele": "أَنَا مِنْ فَرَنْسَا."
+        }
+      ]
+    },
+    {
+      "forme": "libre",
+      "consigne": "À vous : écrivez (au clavier arabe ou sur papier), puis comparez avec le corrigé modèle.",
       "items": [
         {
           "fr": "Présentez-vous : « Je m'appelle Muhammad. Je suis de France. »",
@@ -406,10 +411,9 @@
     {
       "forme": "vf",
       "consigne": "D'après le texte, est-ce vrai ?",
-      "ar": "حَسَنٌ طَالِبٌ جَدِيدٌ.",
+      "ar": "مُحَمَّدٌ طَالِبٌ جَدِيدٌ.",
       "rep": true,
-      "corrige": "Vrai : أَنَا طَالِبٌ جَدِيدٌ.",
-      "mot": "طَالِبٌ جَدِيدٌ"
+      "corrige": "Vrai : مُحَمَّدٌ طَالِبٌ جَدِيدٌ مِنْ فَرَنْسَا."
     },
     {
       "forme": "completer",
@@ -447,8 +451,27 @@
         "🇮🇳"
       ],
       "rep": 0,
-      "corrige": "أَنَا مِنَ الصِّينِ. = Je suis de Chine.",
-      "mot": "الصِّينُ"
+      "corrige": "أَنَا مِنَ الصِّينِ. = Je suis de Chine."
+    },
+    {
+      "forme": "ecrire",
+      "consigne": "Écrivez le mot en arabe : touchez les lettres dans l'ordre.",
+      "fr": "où ?",
+      "rep": "أَيْنَ",
+      "corrige": "أَيْنَ (ayna).",
+      "mot": "أَيْنَ"
+    },
+    {
+      "forme": "ordre",
+      "consigne": "Touchez les mots dans le bon ordre.",
+      "mots": [
+        "أَنَا",
+        "مِنْ",
+        "فَرَنْسَا",
+        "."
+      ],
+      "fr": "Je suis de France.",
+      "corrige": "أَنَا مِنْ فَرَنْسَا."
     }
   ],
   "questions": [
@@ -471,6 +494,60 @@
     {
       "q": "أَنْتَ s'emploie-t-il pour une femme ?",
       "r": "Non : أَنْتَ (anta) s'adresse à un homme. Pour une femme, on dit anti ; vous l'apprendrez plus tard."
+    }
+  ],
+  "glossaire": [
+    {
+      "ar": "طَالِبٌ جَدِيدٌ",
+      "fr": "un nouvel étudiant"
+    },
+    {
+      "ar": "أَدْرُسُ",
+      "fr": "j'étudie"
+    },
+    {
+      "ar": "اللُّغَةُ الْعَرَبِيَّةُ",
+      "fr": "la langue arabe"
+    },
+    {
+      "ar": "فِي",
+      "fr": "dans, à, en"
+    },
+    {
+      "ar": "الْجَامِعَةُ الْإِسْلَامِيَّةُ",
+      "fr": "l'Université islamique (nom propre)"
+    },
+    {
+      "ar": "الْمَدِينَةُ الْمُنَوَّرَةُ",
+      "fr": "Médine (nom propre)"
+    },
+    {
+      "ar": "فَرَنْسَا",
+      "fr": "la France"
+    },
+    {
+      "ar": "الْهِنْدُ",
+      "fr": "l'Inde"
+    },
+    {
+      "ar": "الصِّينُ",
+      "fr": "la Chine"
+    },
+    {
+      "ar": "تُرْكِيَا",
+      "fr": "la Turquie"
+    },
+    {
+      "ar": "الْيَابَانُ",
+      "fr": "le Japon"
+    },
+    {
+      "ar": "هُمْ",
+      "fr": "ils, eux"
+    },
+    {
+      "ar": "أَيْضًا",
+      "fr": "aussi"
     }
   ]
 }

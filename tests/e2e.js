@@ -22,14 +22,49 @@ async function repondre(p, item, forme, juste = true) {
       await p.locator('.colonnes button').filter({ hasText: exact(b) }).first().click();
     }
   } else if (forme === 'ordre') {
-    for (const m of item.mots) await p.locator('.tuiles button:not([disabled])').filter({ hasText: exact(m) }).first().click();
+    const ordre = juste ? item.mots : [...item.mots].reverse();
+    for (const m of ordre) await p.locator('.tuiles button:not([disabled])').filter({ hasText: exact(m) }).first().click();
     await p.getByRole('button', { name: 'Vérifier' }).click();
-  } else if (forme === 'libre') {
+  } else if (forme === 'libre') { // écrite au clavier : comparée lettre par lettre ; vide = on juge soi-même
+    if (!juste) { await p.getByRole('button', { name: 'Voir le corrigé' }).click(); await p.getByRole('button', { name: 'À revoir' }).click(); return; }
     await p.locator('textarea').fill(item.modele);
     await p.getByRole('button', { name: 'Voir le corrigé' }).click();
-    await p.getByRole('button', { name: 'Juste', exact: true }).click();
+  } else if (forme === 'ecrire') {
+    if (juste) for (const l of L.squelette(item.rep)) await p.locator('.tuiles button:not([disabled])').filter({ hasText: exact(l) }).first().click();
+    await p.getByRole('button', { name: juste ? 'Vérifier' : 'Je ne sais pas' }).click();
+  } else if (forme === 'erreur') {
+    const autre = item.mots.findIndex((m, i) => i !== item.faux && !/^[؟،.!:—-]$/.test(m));
+    await p.locator('.phrase-erreur button').filter({ hasText: exact(item.mots[juste ? item.faux : autre]) }).first().click();
+    if (juste) await p.locator('.choix button:not([disabled])').filter({ hasText: exact(item.choix[item.rep]) }).first().click();
+  } else if (forme === 'tri') {
+    for (const [t, c] of item.elements) {
+      await p.locator('.tuiles button').filter({ hasText: exact(t) }).first().click();
+      if (!juste && t === item.elements[0][0]) await p.locator('.tri-titre').nth((c + 1) % item.colonnes.length).click();
+      await p.locator('.tri-titre').nth(c).click();
+    }
+  } else if (forme === 'oral') {
+    if (!oralEssaye && (await p.getByRole('button', { name: 'M’enregistrer' }).count())) { // micro factice : enregistrer, arrêter, réécouter
+      oralEssaye = true;
+      await p.getByRole('button', { name: 'M’enregistrer' }).click(); await p.getByRole('button', { name: 'Arrêter' }).waitFor(); await p.waitForTimeout(400);
+      await p.getByRole('button', { name: 'Arrêter' }).click(); await p.locator('.enregistreur audio:not([hidden])').waitFor();
+      console.log('enregistrement de la voix : ok');
+    }
+    await p.getByRole('button', { name: /J’ai fini|Voir la réponse modèle/ }).click();
+    await p.getByRole('button', { name: juste ? 'Réussi' : 'À revoir' }).click();
     return;
-  }
+  } else if (forme === 'redaction') {
+    await p.locator('textarea').fill(item.modele);
+    await p.getByRole('button', { name: 'Vérifier mon texte' }).click();
+    const non = await p.locator('.controles li.non').allInnerTexts();
+    if (non.length) throw new Error('rédaction : le modèle échoue aux contrôles : ' + non.join(' | '));
+    await p.getByRole('button', { name: juste ? 'Réussi' : 'À reprendre' }).click();
+    return;
+  } else if (forme === 'rapide') {
+    await p.getByRole('button', { name: 'Commencer', exact: true }).click();
+    await p.getByRole('button', { name: 'J’ai fini' }).click();
+    await p.getByRole('button', { name: 'Continuer' }).click();
+    return;
+  } else throw new Error('forme inconnue du test : ' + forme);
   const txt = await p.locator('.retour strong').last().innerText();
   if ((txt === 'Juste') !== juste) throw new Error(`réponse attendue ${juste} mais affichée « ${txt} » pour ${JSON.stringify(item).slice(0, 120)}`);
   await p.getByRole('button', { name: 'Continuer' }).click();
@@ -51,7 +86,17 @@ async function reviserCartes(p) {
 }
 // Séance de révision : contenu tiré au hasard ; on répond sans connaître la question (les erreurs sont permises).
 async function repondreAuHasard(p) {
-  if (await p.locator('.colonnes').count()) {
+  if (await p.locator('.tri-cols').count()) { // chaque élément essayé dans chaque colonne jusqu'à la bonne
+    while (await p.locator('.tuiles button').count()) {
+      const n = await p.locator('.tuiles button').count();
+      for (let k = 0; k < await p.locator('.tri-titre').count() && (await p.locator('.tuiles button').count()) === n; k++) {
+        await p.locator('.tuiles button').first().click(); await p.locator('.tri-titre').nth(k).click();
+      }
+    }
+  } else if (await p.locator('.phrase-erreur').count()) {
+    await p.locator('.phrase-erreur button').first().click();
+    if (await p.locator('.choix button:not([disabled])').count()) await p.locator('.choix button:not([disabled])').first().click();
+  } else if (await p.locator('.colonnes').count()) {
     const g = p.locator('.colonnes .pile').nth(0).locator('button'), d = p.locator('.colonnes .pile').nth(1).locator('button');
     for (let i = 0; i < await g.count(); i++) {
       for (let j = 0; j < await d.count(); j++) {
@@ -70,7 +115,7 @@ async function repondreAuHasard(p) {
 }
 async function faireRevision(p, id) {
   await p.goto(URL + '#/seance/' + id);
-  await p.waitForTimeout(400);
+  await p.locator('.fermer').waitFor(); // séance affichée (chargement asynchrone)
   if (await p.getByRole('button', { name: 'Commencer', exact: true }).count()) { await p.getByRole('button', { name: 'Commencer', exact: true }).click(); await reviserCartes(p); }
   const vide = await p.getByText('pas encore construites').count();
   if (vide) return 'vide';
@@ -91,6 +136,7 @@ async function faireSeance(p, id, fauteQuiz = -1) {
   const s = seance(id);
   if (s.type === 'revision') return faireRevision(p, id);
   await p.goto(URL + '#/seance/' + id);
+  await p.locator('.fermer').waitFor(); // séance affichée (chargement asynchrone)
   if (await p.getByRole('button', { name: 'Commencer', exact: true }).count()) {
     await p.getByRole('button', { name: 'Commencer', exact: true }).click();
     await reviserCartes(p);
@@ -111,6 +157,16 @@ async function faireSeance(p, id, fauteQuiz = -1) {
     await p.locator('.faq summary').first().click();
     if (!(await p.locator('.faq details').first().evaluate((d) => d.open))) throw new Error('la réponse ne se déplie pas');
   }
+  if (await p.locator('.mot-lu').count()) { // mode lecture : toucher un mot affiche son sens
+    await p.locator('.mot-lu').first().click();
+    const sens = await p.locator('.sens-mot:not([hidden])').first().innerText();
+    if (!sens.trim() || /undefined|null/.test(sens)) throw new Error('sens du mot touché absent : ' + sens);
+    if (!lectureVue) { lectureVue = true; console.log('mot touché en lecture :', sens.replace(/\n/g, ' ')); }
+  }
+  if (id === 'A-001') {
+    const [pdf] = await Promise.all([p.waitForEvent('download'), p.getByRole('button', { name: /Feuille d’écriture/ }).first().click()]);
+    console.log('feuille d’écriture :', pdf.suggestedFilename());
+  }
   await p.screenshot({ path: SH + id + '-contenu.png', fullPage: true });
   await p.getByRole('button', { name: 'Passer aux exercices' }).click();
   let k = 0;
@@ -119,6 +175,7 @@ async function faireSeance(p, id, fauteQuiz = -1) {
     if (it.ancien) await p.screenshot({ path: SH + id + '-ancien.png' });
     if (e.forme === 'relier') await p.screenshot({ path: SH + id + '-relier.png' });
     if (e.forme === 'ordre' && it === e.items[0]) await p.screenshot({ path: SH + id + '-ordre.png' });
+    if (['ecrire', 'erreur', 'tri', 'oral', 'redaction', 'rapide'].includes(e.forme) && it === e.items[0]) { await p.waitForTimeout(900); await p.screenshot({ path: SH + id + '-' + e.forme + '.png', fullPage: true }); }
     await repondre(p, it, e.forme);
   }
   if (s.retenir) {
@@ -131,10 +188,12 @@ async function faireSeance(p, id, fauteQuiz = -1) {
   await p.screenshot({ path: SH + id + '-bilan.png', fullPage: true });
   return await p.locator('main').innerText();
 }
-let imageDe = null, page = null;
+let imageDe = null, page = null, L = null, oralEssaye = false, lectureVue = false;
 (async () => {
   ({ imageDe } = await import(require('path').join(__dirname, '..', 'app', 'icones.js')));
-  const b = await chromium.launch();
+  L = await import(require('path').join(__dirname, '..', 'app', 'logic.js'));
+  // micro factice (accepté sans fenêtre) pour essayer l'enregistrement de la voix
+  const b = await chromium.launch({ args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream'] });
   // TELEPHONE="iPhone SE" (ou un autre nom de playwright.devices) : même essai avec écran, doigt et navigateur de téléphone
   const p = page = await b.newPage(process.env.TELEPHONE ? require('playwright').devices[process.env.TELEPHONE] : { viewport: { width: 390, height: 844 } });
   p.on('console', (m) => { if (m.type() === 'error') erreurs.push(m.text()); });
@@ -202,9 +261,12 @@ let imageDe = null, page = null;
   await p.goto(URL + '#/semaine'); await p.waitForTimeout(200);
   await p.screenshot({ path: SH + 'semaine-sombre.png', fullPage: true });
   await p.goto(URL + '#/reglages'); await p.getByRole('group', { name: 'Thème' }).getByRole('button', { name: 'Clair', exact: true }).click(); await p.getByRole('group', { name: "Taille de l'arabe" }).getByRole('button', { name: 'Normale', exact: true }).click();
-  for (const page of ['', 'semaine', 'cartes', 'lexique', 'progres', 'reglages', 'credits']) {
+  const mj = JSON.parse(fs.readFileSync(require('path').join(__dirname, '..', 'app', 'content', 'fr', 'mots.json'), 'utf8'));
+  const gram = JSON.parse(fs.readFileSync(require('path').join(__dirname, '..', 'app', 'content', 'fr', 'grammaire.json'), 'utf8'));
+  const racine = mj.mots.find((m) => m.racine).racine;
+  for (const page of ['', 'semaine', 'cartes', 'lexique', 'progres', 'reglages', 'credits', 'grammaire', ...gram.tableaux.map((x) => 'grammaire/' + x.id), 'famille/' + encodeURIComponent(racine)]) {
     await p.goto(URL + '#/' + page); await p.waitForTimeout(150);
-    await p.screenshot({ path: SH + 'page-' + (page || 'accueil2') + '.png', fullPage: true });
+    await p.screenshot({ path: SH + 'page-' + (page.replace(/[^a-z0-9]+/gi, '-') || 'accueil2') + '.png', fullPage: true });
     const t = await p.locator('main').innerText(); if (/\bnull\b|undefined|NaN/.test(t)) throw new Error('texte parasite sur ' + page);
   }
   // alphabet : liste, fiche d'une lettre, tracé au doigt
@@ -219,8 +281,8 @@ let imageDe = null, page = null;
   const t = await p.locator('main').innerText(); if (/\bnull\b|undefined|NaN/.test(t)) throw new Error('texte parasite sur la fiche de lettre');
   await p.goto(URL + '#/lexique'); await p.fill('input[type=search]', 'chat'); await p.waitForTimeout(100);
   console.log('lexique "chat":', (await p.locator('main .bloc').innerText()).replace(/\n/g, ' | '));
-  await p.locator('main .bloc button', { hasText: '+ carte' }).first().click();
-  console.log('après + carte:', (await p.locator('main .bloc').innerText()).replace(/\n/g, ' | '));
+  const plus = p.locator('main .bloc button', { hasText: '+ carte' });
+  if (await plus.count()) { await plus.first().click(); console.log('après + carte:', (await p.locator('main .bloc').innerText()).replace(/\n/g, ' | ')); }
   // réglages : translittération désactivée, traduction d'abord
   await p.goto(URL + '#/reglages'); await p.uncheck('#translit'); await p.selectOption('#ordre', 'fr');
   await p.goto(URL + '#/lexique'); await p.waitForTimeout(100);

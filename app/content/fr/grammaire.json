@@ -1,0 +1,475 @@
+{
+ "_description": "Tableaux de référence (Lexique → Grammaire). Mots pris dans le relevé, voyelles complètes ; une forme non imprimée dans les livres porte ✎ (forme régulière ajoutée par nous). Une terminaison seule commence par ـ.",
+ "tableaux": [
+  {
+   "id": "pronoms",
+   "titre": "Les pronoms",
+   "note": "Le pronom isolé est sujet (أَنَا طَالِبٌ) ; le pronom suffixe se colle à un nom (« mon », « ton »…), à un verbe (complément) ou à une préposition.",
+   "colonnes": [
+    "Personne",
+    "Pronom isolé",
+    "Pronom suffixe"
+   ],
+   "lignes": [
+    [
+     "je",
+     "أَنَا",
+     "ـِي"
+    ],
+    [
+     "nous",
+     "نَحْنُ",
+     "ـنَا"
+    ],
+    [
+     "tu (masculin)",
+     "أَنْتَ",
+     "ـكَ"
+    ],
+    [
+     "tu (féminin)",
+     "أَنْتِ",
+     "ـكِ"
+    ],
+    [
+     "vous deux",
+     "أَنْتُمَا",
+     "ـكُمَا"
+    ],
+    [
+     "vous (masculin)",
+     "أَنْتُمْ",
+     "ـكُمْ"
+    ],
+    [
+     "vous (féminin)",
+     "أَنْتُنَّ",
+     "ـكُنَّ"
+    ],
+    [
+     "il",
+     "هُوَ",
+     "ـهُ"
+    ],
+    [
+     "elle",
+     "هِيَ",
+     "ـهَا"
+    ],
+    [
+     "eux deux",
+     "هُمَا",
+     "ـهُمَا"
+    ],
+    [
+     "elles deux",
+     "هُمَا",
+     "ـهُمَا"
+    ],
+    [
+     "ils",
+     "هُمْ",
+     "ـهُمْ"
+    ],
+    [
+     "elles",
+     "هُنَّ",
+     "ـهُنَّ"
+    ]
+   ]
+  },
+  {
+   "id": "demonstratifs",
+   "titre": "Les démonstratifs",
+   "note": "هَٰذَا et ses formes pour ce qui est proche ; ذَٰلِكَ et ses formes pour ce qui est loin.",
+   "colonnes": [
+    "",
+    "Proche",
+    "Loin"
+   ],
+   "lignes": [
+    [
+     "masculin singulier",
+     "هَٰذَا",
+     "ذَٰلِكَ"
+    ],
+    [
+     "féminin singulier",
+     "هَٰذِهِ",
+     "تِلْكَ"
+    ],
+    [
+     "masculin duel",
+     "هَٰذَانِ",
+     "—"
+    ],
+    [
+     "féminin duel",
+     "هَاتَانِ",
+     "—"
+    ],
+    [
+     "pluriel (personnes)",
+     "هَٰؤُلَاءِ",
+     "أُولَٰئِكَ"
+    ]
+   ]
+  },
+  {
+   "id": "relatifs",
+   "titre": "Les pronoms relatifs (« qui », « que »)",
+   "colonnes": [
+    "",
+    "Singulier",
+    "Duel",
+    "Pluriel"
+   ],
+   "lignes": [
+    [
+     "masculin",
+     "الَّذِي",
+     "اللَّذَانِ",
+     "الَّذِينَ"
+    ],
+    [
+     "féminin",
+     "الَّتِي",
+     "اللَّتَانِ",
+     "اللَّاتِي"
+    ]
+   ]
+  },
+  {
+   "id": "passe-present",
+   "titre": "Le passé et le présent (verbe ذَهَبَ « aller »)",
+   "note": "Au passé, la personne s'ajoute à la fin du verbe ; au présent, au début (et parfois aussi à la fin).",
+   "colonnes": [
+    "Personne",
+    "Passé",
+    "Présent"
+   ],
+   "lignes": [
+    [
+     "je",
+     "ذَهَبْتُ",
+     "أَذْهَبُ"
+    ],
+    [
+     "nous",
+     "ذَهَبْنَا",
+     "نَذْهَبُ"
+    ],
+    [
+     "tu (masculin)",
+     "ذَهَبْتَ",
+     "تَذْهَبُ"
+    ],
+    [
+     "tu (féminin)",
+     "ذَهَبْتِ",
+     "تَذْهَبِينَ"
+    ],
+    [
+     "vous deux",
+     "ذَهَبْتُمَا ✎",
+     "تَذْهَبَانِ ✎"
+    ],
+    [
+     "vous (masculin)",
+     "ذَهَبْتُمْ",
+     "تَذْهَبُونَ"
+    ],
+    [
+     "vous (féminin)",
+     "ذَهَبْتُنَّ",
+     "تَذْهَبْنَ"
+    ],
+    [
+     "il",
+     "ذَهَبَ",
+     "يَذْهَبُ"
+    ],
+    [
+     "elle",
+     "ذَهَبَتْ",
+     "تَذْهَبُ"
+    ],
+    [
+     "eux deux",
+     "ذَهَبَا ✎",
+     "يَذْهَبَانِ ✎"
+    ],
+    [
+     "elles deux",
+     "ذَهَبَتَا",
+     "تَذْهَبَانِ ✎"
+    ],
+    [
+     "ils",
+     "ذَهَبُوا",
+     "يَذْهَبُونَ"
+    ],
+    [
+     "elles",
+     "ذَهَبْنَ",
+     "يَذْهَبْنَ"
+    ]
+   ]
+  },
+  {
+   "id": "modes",
+   "titre": "Les trois modes du présent",
+   "note": "La fin du verbe change selon le mot qui le précède.",
+   "colonnes": [
+    "Mode",
+    "Quand",
+    "Exemple"
+   ],
+   "lignes": [
+    [
+     "indicatif (marfūʿ) : -u",
+     "le cas ordinaire",
+     "يَذْهَبُ"
+    ],
+    [
+     "subjonctif (manṣūb) : -a",
+     "après لَنْ (« ne… pas », futur) ou أَنْ (« que »)",
+     "لَنْ يَذْهَبَ"
+    ],
+    [
+     "apocopé (majzūm) : soukoun",
+     "après لَمْ (« ne… pas », passé) ou لَا de la défense",
+     "لَمْ يَذْهَبْ"
+    ],
+    [
+     "impératif",
+     "l'ordre",
+     "اِذْهَبْ"
+    ]
+   ]
+  },
+  {
+   "id": "cas",
+   "titre": "Les cas et leurs signes",
+   "note": "Nominatif : sujet, attribut. Accusatif : complément d'objet. Génitif : après une préposition ou un nom (annexion).",
+   "colonnes": [
+    "Sorte de nom",
+    "Nominatif (marfūʿ)",
+    "Accusatif (manṣūb)",
+    "Génitif (majrūr)"
+   ],
+   "lignes": [
+    [
+     "nom défini",
+     "الْكِتَابُ",
+     "الْكِتَابَ",
+     "الْكِتَابِ"
+    ],
+    [
+     "nom indéfini",
+     "كِتَابٌ",
+     "كِتَابًا",
+     "كِتَابٍ"
+    ],
+    [
+     "duel",
+     "مُسْلِمَانِ",
+     "مُسْلِمَيْنِ",
+     "مُسْلِمَيْنِ"
+    ],
+    [
+     "pluriel masculin régulier",
+     "مُسْلِمُونَ",
+     "مُسْلِمِينَ",
+     "مُسْلِمِينَ"
+    ],
+    [
+     "pluriel féminin régulier",
+     "مُسْلِمَاتٌ",
+     "مُسْلِمَاتٍ",
+     "مُسْلِمَاتٍ"
+    ],
+    [
+     "les « cinq noms » (أَبٌ…)",
+     "أَبُوكَ",
+     "أَبَاكَ",
+     "أَبِيكَ"
+    ],
+    [
+     "nom sans tanwine (diptote)",
+     "مَسَاجِدُ",
+     "مَسَاجِدَ",
+     "مَسَاجِدَ"
+    ]
+   ]
+  },
+  {
+   "id": "formes",
+   "titre": "Les formes du verbe (I à X)",
+   "note": "Chaque forme ajoute un sens à la racine (II : faire faire ; V : se faire ; VI : l'un l'autre ; VII : être… ; X : demander, considérer…). « — » : forme peu employée pour ce verbe.",
+   "colonnes": [
+    "Forme",
+    "Passé",
+    "Présent",
+    "Nom d'action",
+    "Participe actif",
+    "Participe passif",
+    "Sens"
+   ],
+   "lignes": [
+    [
+     "I",
+     "كَتَبَ",
+     "يَكْتُبُ",
+     "كِتَابَةٌ",
+     "كَاتِبٌ",
+     "مَكْتُوبٌ",
+     "écrire"
+    ],
+    [
+     "II",
+     "دَرَّسَ",
+     "يُدَرِّسُ",
+     "تَدْرِيسٌ",
+     "مُدَرِّسٌ",
+     "مُدَرَّسٌ",
+     "enseigner"
+    ],
+    [
+     "III",
+     "سَافَرَ",
+     "يُسَافِرُ",
+     "مُسَافَرَةٌ",
+     "مُسَافِرٌ",
+     "—",
+     "voyager"
+    ],
+    [
+     "IV",
+     "أَخْرَجَ",
+     "يُخْرِجُ",
+     "إِخْرَاجٌ",
+     "مُخْرِجٌ",
+     "مُخْرَجٌ",
+     "faire sortir"
+    ],
+    [
+     "V",
+     "تَعَلَّمَ",
+     "يَتَعَلَّمُ",
+     "تَعَلُّمٌ",
+     "مُتَعَلِّمٌ",
+     "مُتَعَلَّمٌ",
+     "apprendre"
+    ],
+    [
+     "VI",
+     "تَنَاوَلَ",
+     "يَتَنَاوَلُ",
+     "تَنَاوُلٌ",
+     "مُتَنَاوِلٌ",
+     "مُتَنَاوَلٌ",
+     "prendre (un repas)"
+    ],
+    [
+     "VII",
+     "اِنْقَطَعَ",
+     "يَنْقَطِعُ",
+     "اِنْقِطَاعٌ",
+     "مُنْقَطِعٌ",
+     "—",
+     "être coupé"
+    ],
+    [
+     "VIII",
+     "اِجْتَمَعَ",
+     "يَجْتَمِعُ ✎",
+     "اِجْتِمَاعٌ",
+     "مُجْتَمِعٌ ✎",
+     "—",
+     "se réunir"
+    ],
+    [
+     "IX",
+     "اِحْمَرَّ",
+     "يَحْمَرُّ ✎",
+     "اِحْمِرَارٌ",
+     "مُحْمَرٌّ",
+     "—",
+     "rougir"
+    ],
+    [
+     "X",
+     "اِسْتَقْبَلَ",
+     "يَسْتَقْبِلُ",
+     "اِسْتِقْبَالٌ",
+     "مُسْتَقْبِلٌ",
+     "مُسْتَقْبَلٌ",
+     "accueillir"
+    ]
+   ]
+  },
+  {
+   "id": "nombres",
+   "titre": "Les nombres de 1 à 10",
+   "note": "De 3 à 10, le nombre prend le genre inverse du nom compté : ثَلَاثَةُ كُتُبٍ (trois livres), ثَلَاثُ سَاعَاتٍ (trois montres).",
+   "colonnes": [
+    "",
+    "Avec un nom masculin",
+    "Avec un nom féminin"
+   ],
+   "lignes": [
+    [
+     "1",
+     "وَاحِدٌ",
+     "وَاحِدَةٌ"
+    ],
+    [
+     "2",
+     "اثْنَانِ",
+     "اثْنَتَانِ"
+    ],
+    [
+     "3",
+     "ثَلَاثَةٌ",
+     "ثَلَاثٌ"
+    ],
+    [
+     "4",
+     "أَرْبَعَةٌ",
+     "أَرْبَعٌ"
+    ],
+    [
+     "5",
+     "خَمْسَةٌ",
+     "خَمْسٌ"
+    ],
+    [
+     "6",
+     "سِتَّةٌ",
+     "سِتٌّ"
+    ],
+    [
+     "7",
+     "سَبْعَةٌ",
+     "سَبْعٌ"
+    ],
+    [
+     "8",
+     "ثَمَانِيَةٌ",
+     "ثَمَانٍ"
+    ],
+    [
+     "9",
+     "تِسْعَةٌ",
+     "تِسْعٌ"
+    ],
+    [
+     "10",
+     "عَشَرَةٌ",
+     "عَشْرٌ"
+    ]
+   ]
+  }
+ ]
+}

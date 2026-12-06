@@ -310,6 +310,22 @@
       "rep": 0,
       "corrige": "الظُّهْرُ (ظ) = midi ; الزَّهْرُ (ز) = la fleur.",
       "mot": "ظ"
+    },
+    {
+      "forme": "ecrire",
+      "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
+      "audio": "طَبِيبٌ",
+      "fr": "indice : un médecin",
+      "rep": "طَبِيبٌ",
+      "corrige": "طَبِيبٌ"
+    },
+    {
+      "forme": "ecrire",
+      "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
+      "audio": "ظَرْفٌ",
+      "fr": "indice : une enveloppe",
+      "rep": "ظَرْفٌ",
+      "corrige": "ظَرْفٌ"
     }
   ],
   "questions": [

@@ -136,3 +136,26 @@ test('certificat : PDF valide autour d\'une image, numéro stable', () => {
   assert.notEqual(L.numeroCertificat('Yasmine B', 'B', '2026-12-06'), L.numeroCertificat('Yasmine C', 'B', '2026-12-06'));
   assert.match(L.numeroCertificat('A', 'C', '2027-01-02'), /^MAD-C-2027-[0-9A-Z]{7}$/);
 });
+
+test('voyelles par paliers', () => {
+  const t = 'الْبَيْتُ كَبِيرٌ وَنَظِيفٌ.';
+  assert.equal(L.devocaliser(t, 0), t);
+  assert.equal(L.devocaliser(t, 1), 'البَيتُ كَبيرٌ وَنَظيفٌ.');
+  assert.equal(L.devocaliser(t, 2), 'البيتُ كبيرٌ ونظيفٌ.');
+  assert.equal(L.devocaliser(t, 3), 'البيت كبير ونظيف.');
+  assert.equal(L.devocaliser('هَٰذَا كِتَابًا', 2), 'هذا كتابًا'); // tanwin avant l'alif final gardé
+  assert.equal(L.devocaliser('مَدْرَسَةٌ', 1), 'مَدرَسَةٌ');
+});
+test('correction lettre par lettre', () => {
+  assert.equal(L.comparerLettres('أَنَا طَالِبٌ.', 'انا طالب').juste, true);
+  const r = L.comparerLettres('أَنَا طَالِبٌ', 'انا طلب');
+  assert.equal(r.juste, false); assert.equal(r.manquantes, 1); assert.equal(r.enTrop, 0);
+  assert.deepEqual(r.morceaux.filter((m) => !m.ok).map((m) => m.t), ['ا']);
+  assert.equal(L.comparerLettres('بَابٌ', 'بابب').enTrop, 1);
+  assert.equal(L.comparerLettres('بَابٌ', '').manquantes, 3);
+});
+test('cartes dérivées : pluriel et masdar dès la boîte 3', () => {
+  assert.equal(L.sensCarte({ box: 2 }, () => 0.99, { pluriel: true }), 'ar-fr');
+  assert.equal(L.sensCarte({ box: 3 }, () => 0.99, { pluriel: true }), 'pluriel');
+  assert.equal(L.sensCarte({ box: 3 }, () => 0.99, { pluriel: true, masdar: true }), 'masdar');
+});

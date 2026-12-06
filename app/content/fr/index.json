@@ -1,18 +1,19 @@
 {
- "total": 270,
+ "total": 300,
  "modules": {
   "A": 15,
   "B": 55,
   "C": 80,
   "D": 60,
   "E": 40,
+  "F": 30,
   "R": 20
  },
  "totaux_types": {
   "ecriture": 23,
-  "grammaire": 157,
-  "lecture": 39,
-  "expression": 31,
+  "grammaire": 169,
+  "lecture": 49,
+  "expression": 39,
   "revision": 20
  },
  "seances": [
@@ -184,7 +185,7 @@
    "module": "B",
    "semaine": 4,
    "type": "lecture",
-   "titre_fr": "Lecture : se présenter, l'Université islamique",
+   "titre_fr": "Lecture : le premier jour d'un étudiant",
    "titre_ar": "تَعَارُفٌ"
   },
   {

@@ -18,21 +18,26 @@
     {
       "ar": "إِمَامٌ",
       "releve": "إِمامٌ",
-      "fr": "un imam"
+      "fr": "un imam",
+      "racine": "ء م م"
     },
     {
       "ar": "حَجَرٌ",
       "img": "🪨",
-      "fr": "une pierre"
+      "fr": "une pierre",
+      "pluriel": "أَحْجَارٌ",
+      "racine": "ح ج ر"
     },
     {
       "ar": "سُكَّرٌ",
-      "fr": "du sucre"
+      "fr": "du sucre",
+      "racine": "س ك ر"
     },
     {
       "ar": "لَبَنٌ",
       "img": "🥛",
-      "fr": "du lait"
+      "fr": "du lait",
+      "racine": "ل ب ن"
     }
   ],
   "contenu": [
@@ -195,6 +200,18 @@
       ]
     },
     {
+      "forme": "ecrire",
+      "consigne": "Transformez : la chose est maintenant loin. Écrivez le mot qui remplace هَٰذَا.",
+      "items": [
+        {
+          "fr": "هَٰذَا حَجَرٌ. → … حَجَرٌ. (là-bas)",
+          "rep": "ذَٰلِكَ",
+          "corrige": "ذَٰلِكَ حَجَرٌ. « C'est une pierre (là-bas). »",
+          "mot": "ذَٰلِكَ"
+        }
+      ]
+    },
+    {
       "forme": "ecoute",
       "consigne": "Écoutez, puis choisissez l'image qui correspond.",
       "items": [
@@ -219,6 +236,30 @@
           "rep": 0,
           "corrige": "هَٰذَا لَبَنٌ. = Ceci est du lait.",
           "mot": "لَبَنٌ"
+        }
+      ]
+    },
+    {
+      "forme": "erreur",
+      "consigne": "Une erreur s'est glissée : touchez le mot faux, puis choisissez la correction.",
+      "items": [
+        {
+          "img": "🪨",
+          "indice": "On montre une pierre, au loin.",
+          "mots": [
+            "مَنْ",
+            "ذَٰلِكَ",
+            "؟"
+          ],
+          "faux": 0,
+          "choix": [
+            "مَا",
+            "مَنْ",
+            "أَ"
+          ],
+          "rep": 0,
+          "corrige": "Une pierre est une chose : مَا ذَٰلِكَ؟",
+          "mot": "ذَٰلِكَ"
         }
       ]
     },
@@ -300,13 +341,14 @@
   "quiz": [
     {
       "forme": "completer",
-      "consigne": "Complétez avec هَٰذَا ou ذَٰلِكَ.",
+      "consigne": "Complétez la phrase.",
       "img": "⭐",
       "indice": "loin, dans le ciel",
       "ar": "___ نَجْمٌ.",
       "choix": [
         "ذَٰلِكَ",
-        "هَٰذَا"
+        "هَٰذَا",
+        "مَا"
       ],
       "rep": 0,
       "corrige": "L'étoile est loin : ذَٰلِكَ.",
@@ -314,13 +356,14 @@
     },
     {
       "forme": "completer",
-      "consigne": "Complétez avec هَٰذَا ou ذَٰلِكَ.",
+      "consigne": "Complétez la phrase.",
       "img": "🔑",
       "indice": "dans ma main",
       "ar": "___ مِفْتَاحٌ.",
       "choix": [
         "هَٰذَا",
-        "ذَٰلِكَ"
+        "ذَٰلِكَ",
+        "مَا"
       ],
       "rep": 0,
       "corrige": "La clé est proche : هَٰذَا.",
@@ -367,6 +410,25 @@
       "rep": 0,
       "corrige": "إِمَامٌ = un imam ; مَسْجِدٌ = une mosquée.",
       "mot": "إِمَامٌ"
+    },
+    {
+      "forme": "ecrire",
+      "consigne": "Écrivez le mot en arabe : touchez les lettres dans l'ordre.",
+      "fr": "du lait",
+      "rep": "لَبَنٌ",
+      "corrige": "لَبَنٌ (labanun).",
+      "mot": "لَبَنٌ"
+    },
+    {
+      "forme": "ordre",
+      "consigne": "Touchez les mots dans le bon ordre.",
+      "mots": [
+        "مَا",
+        "ذَٰلِكَ",
+        "؟"
+      ],
+      "fr": "Qu'est-ce que c'est (là-bas) ?",
+      "corrige": "مَا ذَٰلِكَ؟"
     }
   ],
   "questions": [
@@ -389,6 +451,21 @@
     {
       "q": "Peut-on employer ذَٰلِكَ pour une personne ?",
       "r": "Oui : ذَٰلِكَ إِمَامٌ « celui-là est un imam »."
+    }
+  ],
+  "retenir": [
+    "ذَٰلِكَ (dhālika) = « cela », pour ce qui est loin ; هَٰذَا pour ce qui est proche.",
+    "ذَٰلِكَ + nom indéfini forme une phrase : ذَٰلِكَ حَجَرٌ. « C'est une pierre (là-bas). »",
+    "Les questions ne changent pas : مَا ذَٰلِكَ؟ pour une chose, مَنْ ذَٰلِكَ؟ pour une personne."
+  ],
+  "regles": [
+    {
+      "q": "هَٰذَا ou ذَٰلِكَ pour une chose éloignée ?",
+      "r": "ذَٰلِكَ : ذَٰلِكَ حَجَرٌ. « C'est une pierre (là-bas). »"
+    },
+    {
+      "q": "Comment demande-t-on « Qui est-ce (là-bas) ? » ?",
+      "r": "مَنْ ذَٰلِكَ؟"
     }
   ]
 }

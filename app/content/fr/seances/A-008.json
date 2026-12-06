@@ -12,7 +12,7 @@
     {
       "ar": "ص",
       "cat": "lettre",
-      "fr": "ṣād : un s « épais », arrière de la langue relevé, son grave (pas de point)"
+      "fr": "ṣād : un s « épais », arrière de la langue relevé et reculé, son grave (pas de point)"
     },
     {
       "ar": "ض",
@@ -23,7 +23,7 @@
   "contenu": [
     {
       "t": "texte",
-      "fr": "Voici les premières lettres « emphatiques » : on les prononce la langue abaissée et reculée, la bouche un peu arrondie. Le son devient plus grave, plus plein. Les voyelles qui les entourent s'assombrissent aussi."
+      "fr": "Voici les premières lettres « emphatiques » : on les prononce la pointe de la langue placée comme pour س, l'arrière de la langue relevé et reculé vers le fond de la bouche. Le son devient plus grave, plus plein. Les voyelles qui les entourent s'assombrissent aussi."
     },
     {
       "t": "formes",
@@ -176,7 +176,7 @@
         {
           "consigne": "Comment prononce-t-on une lettre emphatique ?",
           "choix": [
-            "langue abaissée, son plein et grave",
+            "arrière de la langue relevé et reculé, son plein et grave",
             "du bout des lèvres",
             "en sifflant"
           ],
@@ -294,16 +294,32 @@
       "rep": 0,
       "corrige": "الْفَصْلُ (ص) = la classe ; الْفَضْلُ (ض) = le mérite.",
       "mot": "ص"
+    },
+    {
+      "forme": "ecrire",
+      "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
+      "audio": "صَدِيقٌ",
+      "fr": "indice : un ami",
+      "rep": "صَدِيقٌ",
+      "corrige": "صَدِيقٌ"
+    },
+    {
+      "forme": "ecrire",
+      "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
+      "audio": "مَرِيضٌ",
+      "fr": "indice : malade",
+      "rep": "مَرِيضٌ",
+      "corrige": "مَرِيضٌ"
     }
   ],
   "questions": [
     {
       "q": "Que veut dire une lettre « épaisse » (emphatique) ?",
-      "r": "C'est une lettre prononcée la langue creusée, son arrière relevé vers le palais : le son est plus grave et plus sombre. On les appelle aussi lettres « élevées »."
+      "r": "C'est une lettre prononcée la arrière de la langue relevé et reculé : le son est plus grave et plus sombre. On les appelle aussi lettres « élevées »."
     },
     {
       "q": "Comment se prononce ص ?",
-      "r": "Comme un s, mais épais : la langue creusée, son arrière relevé vers le palais, le son grave."
+      "r": "Comme un s, mais épais : la arrière de la langue relevé et reculé, le son grave."
     },
     {
       "q": "Comment distinguer ص et ض ?",
