@@ -60,6 +60,37 @@
       "img": "🪨"
     },
     {
+      "t": "decomposition",
+      "titre": "Le même objet, près puis loin",
+      "parties": [
+        {
+          "ar": "هَٰذَا حَجَرٌ.",
+          "fr": "la pierre est près de moi"
+        },
+        {
+          "ar": "ذَٰلِكَ حَجَرٌ.",
+          "fr": "la pierre est loin de moi"
+        }
+      ],
+      "sens": "Seul le premier mot change ; le nom reste le même.",
+      "note": "La distance se dit par le mot qui montre, pas par le nom."
+    },
+    {
+      "t": "verif",
+      "id": "B-003.v1",
+      "forme": "completer",
+      "consigne": "Vérifiez avec un autre objet : la clé est là-bas, sur la table du fond.",
+      "img": "🔑",
+      "ar": "___ مِفْتَاحٌ.",
+      "choix": [
+        "ذَٰلِكَ",
+        "هَٰذَا"
+      ],
+      "rep": 0,
+      "corrige": "Loin : ذَٰلِكَ مِفْتَاحٌ.",
+      "mot": "ذَٰلِكَ"
+    },
+    {
       "t": "exemple",
       "ar": "هَٰذَا لَبَنٌ وَذَٰلِكَ سُكَّرٌ.",
       "fr": "Ceci (tout près) est du lait, et cela (là-bas) du sucre.",
@@ -89,6 +120,20 @@
       "ar": "أَذَٰلِكَ بَيْتٌ؟ — لَا، ذَٰلِكَ مَسْجِدٌ.",
       "fr": "Est-ce une maison, là-bas ? — Non, c'est une mosquée.",
       "img": "🕌"
+    },
+    {
+      "t": "verif",
+      "id": "B-003.v2",
+      "forme": "qcm",
+      "consigne": "Vérifiez : on montre un homme, au loin. Quelle question pose-t-on ?",
+      "img": "👨",
+      "choix": [
+        "مَنْ ذَٰلِكَ؟",
+        "مَا ذَٰلِكَ؟",
+        "مَنْ هَٰذَا؟"
+      ],
+      "rep": 0,
+      "corrige": "Une personne, loin : مَنْ ذَٰلِكَ؟"
     },
     {
       "t": "titre",
@@ -494,5 +539,25 @@
       "q": "Comment demande-t-on « Qui est-ce (là-bas) ? » ?",
       "r": "مَنْ ذَٰلِكَ؟"
     }
-  ]
+  ],
+  "objectif": [
+    "montrer une chose éloignée",
+    "choisir le bon mot selon la distance",
+    "poser les questions déjà vues sur une chose éloignée"
+  ],
+  "devinette": {
+    "forme": "qcm",
+    "id": "B-003.d",
+    "img": "⭐",
+    "indice": "très loin, dans le ciel",
+    "ar": "___ نَجْمٌ.",
+    "consigne": "À votre avis, quel mot convient pour l'étoile, là-haut ? Vous n'avez pas encore vu la leçon : l'erreur ne compte pas.",
+    "choix": [
+      "ذَٰلِكَ",
+      "هَٰذَا",
+      "مَا"
+    ],
+    "rep": 0,
+    "corrige": "Pour ce qui est loin : ذَٰلِكَ نَجْمٌ. La leçon va vous le montrer."
+  }
 }

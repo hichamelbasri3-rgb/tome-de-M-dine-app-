@@ -53,10 +53,12 @@ Détail lot par lot : `docs/suivi_cahier.md`. Bilan par séance : `docs/bilan_se
 2. **Navigation en 5 onglets** : non appliquée (la charte du 6 décembre 2026 garde les onglets).
 3. **Durées des étapes** (4, 1, 7, 10, 2, 6 min) : non appliquées (structure validée le 5 décembre 2026 ; l'application n'affiche pas de minuterie).
 4. **Premier lancement « essayer avant le profil »** : non appliqué ; le cahier lui-même demande de le comparer avec de vrais débutants.
-5. **Réécriture des 17 autres séances** selon le cahier : à décider après votre essai des pilotes.
+5. **Réécriture des 17 autres séances** selon le cahier : faite à votre demande (« Ok continue »), voir `docs/suivi_cahier.md`, section « Suite ».
 
 ## À relire par un arabophone qualifié
-- les indications de prononciation de A-008 à A-014 (non modifiées) ;
+- les indications de prononciation modifiées : ر roulé (A-006), ordre et description des emphatiques (A-009), غ comparé au r grasseyé (A-010) ;
+- les autres indications de prononciation de A-008 à A-014 (non modifiées) ;
+- les nouvelles vérifications et dictées des séances A-003 à A-015 et B-001 à B-004 ;
 - شَهَادَةُ الْحُضُورِ comme titre de l'attestation de participation ;
 - les nouveaux textes arabes des pilotes (objectifs, devinettes, règles, questions d'Album) : ils n'emploient que des mots du relevé, voyellés en entier, mais n'ont pas été relus par un humain.
 
@@ -68,7 +70,7 @@ Détail lot par lot : `docs/suivi_cahier.md`. Bilan par séance : `docs/bilan_se
 - l'essai auprès de dix personnes : protocole prêt, **aucun résultat**.
 
 ## Retour en arrière
-- **Code et contenu** : la branche `main` n'a pas bougé. Pour abandonner tout le travail, il suffit de ne pas fusionner la branche. Pour n'en retirer qu'une partie : `git revert <commit>` sur la branche (un commit par groupe de lots).
+- **Code et contenu** : à votre demande, le travail est dans `main`. Pour en retirer une partie : `git revert <commit>` (un commit par groupe de lots ; la suite B-001 à B-004 et A-003 à A-015 est dans un commit à part).
 - **Progressions déjà enregistrées** : les nouveaux champs (`migreLe`, `competences`, `historique`, `valideLe`, `revuLe`, `dernier`, `fois`) s'ajoutent sans rien effacer ; une ancienne version de l'application les ignore. Une sauvegarde exportée avant la mise à jour reste importable.
 - **Import** : Réglages → « Revenir à la progression d'avant l'import ».
 - **Délais** : Réglages → Cartes → « Délais de révision » → « Validés ».

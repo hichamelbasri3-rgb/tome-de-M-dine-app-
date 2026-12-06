@@ -82,7 +82,35 @@
     },
     {
       "t": "texte",
-      "fr": "ت / ط : un t léger contre un t épais. ز / ظ et ض / ظ : écoutez bien le son plein de ظ, la langue entre les dents."
+      "fr": "D'abord ت / ط : un t léger contre un t épais. Puis ذ / ظ : un dh léger contre un dh épais, la langue entre les dents dans les deux cas. Ensuite seulement, ض / ظ : deux sons épais ; ض est un d (langue derrière les dents), ظ un dh (langue entre les dents)."
+    },
+    {
+      "t": "verif",
+      "id": "A-009.v1",
+      "comp": "A009.ecoute",
+      "forme": "ecoute",
+      "consigne": "Vérifiez à l’oreille, première paire : t léger ou t épais ?",
+      "audio": "طَبِيبٌ",
+      "choix": [
+        "ط",
+        "ت"
+      ],
+      "rep": 0,
+      "corrige": "طَبِيبٌ (ṭabībun) : un t épais, donc ط. Réécoutez seulement la paire ت / ط."
+    },
+    {
+      "t": "verif",
+      "id": "A-009.v2",
+      "comp": "A009.ecoute",
+      "forme": "ecoute",
+      "consigne": "Vérifiez à l’oreille, deuxième paire : dh léger ou dh épais ?",
+      "audio": "نَظِيفٌ",
+      "choix": [
+        "ظ",
+        "ذ"
+      ],
+      "rep": 0,
+      "corrige": "نَظِيفٌ (naẓīfun) : un dh épais, donc ظ. Réécoutez seulement la paire ذ / ظ."
     },
     {
       "t": "exemple",
@@ -104,7 +132,8 @@
           "rep": 0,
           "corrige": "طَالِبٌ : t épais.",
           "mot": "ط",
-          "id": "A-009.e0.1"
+          "id": "A-009.e0.1",
+          "comp": "A009.ecoute"
         },
         {
           "audio": "بَيْتٌ",
@@ -115,7 +144,8 @@
           "rep": 0,
           "corrige": "بَيْتٌ : t léger.",
           "mot": "ت",
-          "id": "A-009.e0.2"
+          "id": "A-009.e0.2",
+          "comp": "A009.ecoute"
         },
         {
           "audio": "نَظِيفٌ",
@@ -127,7 +157,8 @@
           "rep": 0,
           "corrige": "نَظِيفٌ : ẓ, la langue entre les dents.",
           "mot": "ظ",
-          "id": "A-009.e0.3"
+          "id": "A-009.e0.3",
+          "comp": "A009.ecoute"
         }
       ]
     },
@@ -144,7 +175,8 @@
           "rep": 0,
           "corrige": "الظُّهْرُ = midi ; الزَّهْرُ = la fleur.",
           "mot": "ظ",
-          "id": "A-009.e1.1"
+          "id": "A-009.e1.1",
+          "comp": "A009.ecoute"
         }
       ]
     },
@@ -161,7 +193,8 @@
           "rep": 0,
           "corrige": "ظ (ẓā').",
           "mot": "ظ",
-          "id": "A-009.e2.1"
+          "id": "A-009.e2.1",
+          "comp": "A009.lettres"
         },
         {
           "consigne": "Par quelle lettre commence ce mot ?",
@@ -174,7 +207,8 @@
           "rep": 0,
           "corrige": "طَبِيبٌ commence par ط.",
           "mot": "ط",
-          "id": "A-009.e2.2"
+          "id": "A-009.e2.2",
+          "comp": "A009.lettres"
         },
         {
           "consigne": "Quelles lettres sont emphatiques ?",
@@ -185,7 +219,8 @@
           ],
           "rep": 0,
           "corrige": "ص ض ط ظ : les quatre lettres « épaisses ».",
-          "id": "A-009.e2.3"
+          "id": "A-009.e2.3",
+          "comp": "A009.lettres"
         }
       ]
     },
@@ -199,7 +234,8 @@
           "rep": true,
           "corrige": "Oui, au milieu.",
           "mot": "ط",
-          "id": "A-009.e3.1"
+          "id": "A-009.e3.1",
+          "comp": "A009.lettres"
         },
         {
           "ar": "ظَرْفٌ",
@@ -207,7 +243,8 @@
           "rep": false,
           "corrige": "Non : ظَرْفٌ commence par ظ (un point dessus).",
           "mot": "ظ",
-          "id": "A-009.e3.2"
+          "id": "A-009.e3.2",
+          "comp": "A009.lettres"
         }
       ]
     },
@@ -224,7 +261,8 @@
           ],
           "fr": "ṭabībun : un médecin",
           "corrige": "طَبِيبٌ",
-          "id": "A-009.e4.1"
+          "id": "A-009.e4.1",
+          "comp": "A009.lettres"
         },
         {
           "mots": [
@@ -234,7 +272,8 @@
           ],
           "fr": "ẓarfun : une enveloppe",
           "corrige": "ظَرْفٌ",
-          "id": "A-009.e4.2"
+          "id": "A-009.e4.2",
+          "comp": "A009.lettres"
         }
       ]
     },
@@ -246,13 +285,15 @@
           "audio": "نَظِيفٌ",
           "fr": "indice : propre",
           "modele": "نَظِيفٌ",
-          "id": "A-009.e5.1"
+          "id": "A-009.e5.1",
+          "comp": "A009.ecoute"
         },
         {
           "audio": "مَطْعَمٌ",
           "fr": "indice : un restaurant",
           "modele": "مَطْعَمٌ",
-          "id": "A-009.e5.2"
+          "id": "A-009.e5.2",
+          "comp": "A009.ecoute"
         }
       ]
     }
@@ -269,7 +310,8 @@
       "rep": 0,
       "corrige": "ط (ṭā').",
       "mot": "ط",
-      "id": "A-009.q1"
+      "id": "A-009.q1",
+      "comp": "A009.lettres"
     },
     {
       "forme": "ecoute",
@@ -282,7 +324,8 @@
       "rep": 0,
       "corrige": "مَطْعَمٌ (maṭʿamun) : t épais, donc ط.",
       "mot": "ط",
-      "id": "A-009.q2"
+      "id": "A-009.q2",
+      "comp": "A009.ecoute"
     },
     {
       "forme": "qcm",
@@ -295,7 +338,8 @@
       "rep": 0,
       "corrige": "ظ (ẓā').",
       "mot": "ظ",
-      "id": "A-009.q3"
+      "id": "A-009.q3",
+      "comp": "A009.lettres"
     },
     {
       "forme": "qcm",
@@ -307,7 +351,8 @@
       ],
       "rep": 0,
       "corrige": "طَائِرَةٌ = un avion.",
-      "id": "A-009.q4"
+      "id": "A-009.q4",
+      "comp": "A009.lettres"
     },
     {
       "forme": "vf",
@@ -316,7 +361,8 @@
       "rep": true,
       "corrige": "Oui, au milieu.",
       "mot": "ظ",
-      "id": "A-009.q5"
+      "id": "A-009.q5",
+      "comp": "A009.lettres"
     },
     {
       "forme": "qcm",
@@ -328,7 +374,8 @@
       "rep": 0,
       "corrige": "الظُّهْرُ (ظ) = midi ; الزَّهْرُ (ز) = la fleur.",
       "mot": "ظ",
-      "id": "A-009.q6"
+      "id": "A-009.q6",
+      "comp": "A009.lettres"
     },
     {
       "forme": "ecrire",
@@ -337,7 +384,8 @@
       "fr": "indice : un médecin",
       "rep": "طَبِيبٌ",
       "corrige": "طَبِيبٌ",
-      "id": "A-009.q7"
+      "id": "A-009.q7",
+      "comp": "A009.ecoute"
     },
     {
       "forme": "ecrire",
@@ -346,7 +394,8 @@
       "fr": "indice : une enveloppe",
       "rep": "ظَرْفٌ",
       "corrige": "ظَرْفٌ",
-      "id": "A-009.q8"
+      "id": "A-009.q8",
+      "comp": "A009.ecoute"
     }
   ],
   "questions": [
@@ -370,5 +419,10 @@
       "q": "ط et ظ s'attachent-elles à la lettre suivante ?",
       "r": "Oui, elles s'attachent des deux côtés."
     }
-  ]
+  ],
+  "competence": "A009.lettres",
+  "competences": {
+    "A009.lettres": "Reconnaître les lettres de la séance à leur forme",
+    "A009.ecoute": "Distinguer les lettres à l’oreille"
+  }
 }

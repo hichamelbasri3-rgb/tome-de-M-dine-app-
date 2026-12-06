@@ -81,7 +81,7 @@
     },
     {
       "t": "texte",
-      "fr": "Devant 14 lettres, dites « lunaires », le lām de l'article se prononce : il porte un soukoun. Ce sont : ء ب ج ح خ ع غ ف ق ك م ه و ي."
+      "fr": "Devant certaines lettres, dites « lunaires », le lām de l’article se prononce : il porte un soukoun."
     },
     {
       "t": "exemple",
@@ -89,8 +89,23 @@
       "fr": "« la lune, le livre, le chameau » : le lām se prononce."
     },
     {
+      "t": "verif",
+      "id": "A-012.v1",
+      "comp": "A012.signe",
+      "forme": "qcm",
+      "consigne": "Vérifiez avec un mot nouveau : comment se lit الْبَابُ ?",
+      "ar": "الْبَابُ",
+      "choix": [
+        "al-bābu",
+        "ab-bābu",
+        "a-bābu"
+      ],
+      "rep": 0,
+      "corrige": "ب est lunaire : le lām se prononce, al-bābu."
+    },
+    {
       "t": "texte",
-      "fr": "Devant les 14 autres, dites « solaires », le lām s'efface : on ne le prononce pas, et la lettre suivante est doublée (chadda). Ce sont : ت ث د ذ ر ز س ش ص ض ط ظ ل ن."
+      "fr": "Devant les autres, dites « solaires », le lām s’efface : on ne le prononce pas, et la lettre suivante est doublée (chadda)."
     },
     {
       "t": "exemple",
@@ -100,6 +115,25 @@
     {
       "t": "texte",
       "fr": "Astuce : s'il y a une chadda juste après l'article, la lettre est solaire et le lām est muet."
+    },
+    {
+      "t": "verif",
+      "id": "A-012.v2",
+      "comp": "A012.signe",
+      "forme": "qcm",
+      "consigne": "Vérifiez avec un mot nouveau : comment se lit النَّجْمُ ?",
+      "ar": "النَّجْمُ",
+      "choix": [
+        "an-najmu",
+        "al-najmu",
+        "a-najmu"
+      ],
+      "rep": 0,
+      "corrige": "ن est solaire (chadda après l’article) : le lām est muet, an-najmu."
+    },
+    {
+      "t": "texte",
+      "fr": "Pour référence (inutile de l’apprendre par cœur) : lettres lunaires : ء ب ج ح خ ع غ ف ق ك م ه و ي. Lettres solaires : ت ث د ذ ر ز س ش ص ض ط ظ ل ن."
     }
   ],
   "exercices": [
@@ -112,33 +146,38 @@
           "rep": true,
           "corrige": "Oui : ك est lunaire, al-kitābu.",
           "mot": "ك",
-          "id": "A-012.e0.1"
+          "id": "A-012.e0.1",
+          "comp": "A012.signe"
         },
         {
           "ar": "الشَّمْسُ",
           "rep": false,
           "corrige": "Non : ش est solaire, ash-shamsu.",
-          "id": "A-012.e0.2"
+          "id": "A-012.e0.2",
+          "comp": "A012.signe"
         },
         {
           "ar": "الدَّرْسُ",
           "rep": false,
           "corrige": "Non : د est solaire, ad-darsu.",
           "mot": "د",
-          "id": "A-012.e0.3"
+          "id": "A-012.e0.3",
+          "comp": "A012.signe"
         },
         {
           "ar": "الْجَمَلُ",
           "rep": true,
           "corrige": "Oui : ج est lunaire, al-jamalu.",
           "mot": "ج",
-          "id": "A-012.e0.4"
+          "id": "A-012.e0.4",
+          "comp": "A012.signe"
         },
         {
           "ar": "النَّوْمُ",
           "rep": false,
           "corrige": "Non : ن est solaire, an-nawmu.",
-          "id": "A-012.e0.5"
+          "id": "A-012.e0.5",
+          "comp": "A012.signe"
         }
       ]
     },
@@ -155,7 +194,8 @@
           ],
           "rep": 0,
           "corrige": "ش est solaire ; ق et ب sont lunaires.",
-          "id": "A-012.e1.1"
+          "id": "A-012.e1.1",
+          "comp": "A012.signe"
         },
         {
           "consigne": "Laquelle est une lettre lunaire ?",
@@ -167,7 +207,8 @@
           "rep": 0,
           "corrige": "ك est lunaire.",
           "mot": "ك",
-          "id": "A-012.e1.2"
+          "id": "A-012.e1.2",
+          "comp": "A012.signe"
         },
         {
           "consigne": "Comment se lit الشَّمْسُ ?",
@@ -177,7 +218,8 @@
           ],
           "rep": 0,
           "corrige": "Lettre solaire : le lām s'efface, ash-shamsu.",
-          "id": "A-012.e1.3"
+          "id": "A-012.e1.3",
+          "comp": "A012.signe"
         },
         {
           "consigne": "Quelle est la forme de lām au début d'un mot ?",
@@ -189,7 +231,8 @@
           "rep": 0,
           "corrige": "Au début : لـ.",
           "mot": "ل",
-          "id": "A-012.e1.4"
+          "id": "A-012.e1.4",
+          "comp": "A012.signe"
         }
       ]
     },
@@ -206,7 +249,8 @@
           "rep": 0,
           "corrige": "كِتَابٌ : k ordinaire.",
           "mot": "ك",
-          "id": "A-012.e2.1"
+          "id": "A-012.e2.1",
+          "comp": "A012.ecoute"
         },
         {
           "audio": "قَلَمٌ",
@@ -217,7 +261,8 @@
           "rep": 0,
           "corrige": "قَلَمٌ : q profond.",
           "mot": "ق",
-          "id": "A-012.e2.2"
+          "id": "A-012.e2.2",
+          "comp": "A012.ecoute"
         }
       ]
     },
@@ -233,7 +278,8 @@
           ],
           "fr": "kalbun : un chien",
           "corrige": "كَلْبٌ",
-          "id": "A-012.e3.1"
+          "id": "A-012.e3.1",
+          "comp": "A012.lettres"
         },
         {
           "mots": [
@@ -243,7 +289,8 @@
           ],
           "fr": "labanun : du lait",
           "corrige": "لَبَنٌ",
-          "id": "A-012.e3.2"
+          "id": "A-012.e3.2",
+          "comp": "A012.lettres"
         }
       ]
     },
@@ -255,13 +302,15 @@
           "audio": "الشَّمْسُ",
           "fr": "indice : le soleil (lettre solaire)",
           "modele": "الشَّمْسُ",
-          "id": "A-012.e4.1"
+          "id": "A-012.e4.1",
+          "comp": "A012.ecoute"
         },
         {
           "audio": "الْكِتَابُ",
           "fr": "indice : le livre (lettre lunaire)",
           "modele": "الْكِتَابُ",
-          "id": "A-012.e4.2"
+          "id": "A-012.e4.2",
+          "comp": "A012.ecoute"
         }
       ]
     }
@@ -277,7 +326,8 @@
       "rep": 0,
       "corrige": "ك (kāf).",
       "mot": "ك",
-      "id": "A-012.q1"
+      "id": "A-012.q1",
+      "comp": "A012.lettres"
     },
     {
       "forme": "vf",
@@ -286,7 +336,8 @@
       "rep": true,
       "corrige": "Oui : ق est lunaire, al-qamaru.",
       "mot": "ق",
-      "id": "A-012.q2"
+      "id": "A-012.q2",
+      "comp": "A012.signe"
     },
     {
       "forme": "vf",
@@ -295,7 +346,8 @@
       "rep": false,
       "corrige": "Non : س est solaire, as-samaku.",
       "mot": "س",
-      "id": "A-012.q3"
+      "id": "A-012.q3",
+      "comp": "A012.signe"
     },
     {
       "forme": "qcm",
@@ -308,7 +360,8 @@
       "rep": 0,
       "corrige": "ز est solaire, et l'article enlève le tanwine : az-zahratu.",
       "mot": "ز",
-      "id": "A-012.q4"
+      "id": "A-012.q4",
+      "comp": "A012.signe"
     },
     {
       "forme": "qcm",
@@ -319,7 +372,8 @@
       ],
       "rep": 0,
       "corrige": "Chadda après l'article = lettre solaire.",
-      "id": "A-012.q5"
+      "id": "A-012.q5",
+      "comp": "A012.signe"
     },
     {
       "forme": "qcm",
@@ -331,7 +385,8 @@
       ],
       "rep": 0,
       "corrige": "كَلْبٌ = un chien.",
-      "id": "A-012.q6"
+      "id": "A-012.q6",
+      "comp": "A012.lettres"
     },
     {
       "forme": "ecrire",
@@ -340,7 +395,8 @@
       "fr": "indice : un chien",
       "rep": "كَلْبٌ",
       "corrige": "كَلْبٌ",
-      "id": "A-012.q7"
+      "id": "A-012.q7",
+      "comp": "A012.ecoute"
     },
     {
       "forme": "ecrire",
@@ -349,7 +405,8 @@
       "fr": "indice : du lait",
       "rep": "لَبَنٌ",
       "corrige": "لَبَنٌ",
-      "id": "A-012.q8"
+      "id": "A-012.q8",
+      "comp": "A012.ecoute"
     }
   ],
   "questions": [
@@ -373,5 +430,11 @@
       "q": "Comment savoir si une lettre est solaire ?",
       "r": "Les lettres solaires se prononcent avec le bout de la langue, près des dents. En cas de doute, regardez la chadda sur la première lettre du nom."
     }
-  ]
+  ],
+  "competence": "A012.lettres",
+  "competences": {
+    "A012.lettres": "Reconnaître les lettres de la séance à leur forme",
+    "A012.ecoute": "Distinguer les lettres à l’oreille",
+    "A012.signe": "Lettres lunaires et solaires"
+  }
 }

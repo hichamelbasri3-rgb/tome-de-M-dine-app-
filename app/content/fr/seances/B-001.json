@@ -234,6 +234,10 @@
       "note": "Le signe doublé ـٌ = le son u + un n final."
     },
     {
+      "t": "texte",
+      "fr": "Tous les noms de cette séance sont au masculin singulier, même quand le mot français est féminin (une clé, une chaise, une porte). Le -un se prononce quand la phrase continue ; quand on s'arrête sur le mot, on peut le taire (qalam). Dans l'application, il est toujours écrit."
+    },
+    {
       "t": "verif",
       "forme": "qcm",
       "consigne": "Vérifiez : comment se lit بَيْتٌ ?",
@@ -748,12 +752,14 @@
     },
     {
       "forme": "ecrire",
-      "consigne": "Écrivez le mot en arabe : touchez les lettres dans l'ordre.",
-      "fr": "une porte",
-      "rep": "بَابٌ",
-      "corrige": "بَابٌ (bābun).",
-      "mot": "بَابٌ",
-      "id": "B-001.q7"
+      "consigne": "Un autre objet : répondez à la question en touchant les lettres.",
+      "fr": "Répondez par une phrase complète, avec le nom de l’objet de l’image.",
+      "rep": "هَٰذَا مِفْتَاحٌ.",
+      "corrige": "هَٰذَا مِفْتَاحٌ. « C’est une clé. » : هَٰذَا + le nom, avec -un.",
+      "mot": "مِفْتَاحٌ",
+      "id": "B-001.q7",
+      "img": "🔑",
+      "ar": "مَا هَٰذَا؟"
     },
     {
       "forme": "ordre",

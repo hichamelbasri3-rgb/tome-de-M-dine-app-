@@ -110,8 +110,23 @@
       "img": "🐕"
     },
     {
+      "t": "verif",
+      "id": "B-002.v1",
+      "forme": "qcm",
+      "consigne": "Vérifiez : comment demande-t-on « Est-ce un chameau ? » ?",
+      "img": "🐪",
+      "choix": [
+        "أَهَٰذَا جَمَلٌ؟",
+        "هَٰذَا جَمَلٌ.",
+        "مَا هَٰذَا؟"
+      ],
+      "rep": 0,
+      "corrige": "أَ collé devant la phrase : أَهَٰذَا جَمَلٌ؟",
+      "mot": "جَمَلٌ"
+    },
+    {
       "t": "texte",
-      "fr": "On répond نَعَمْ (naʿam, « oui ») ou لَا (lā, « non »). Après لَا, on donne la bonne réponse."
+      "fr": "On répond نَعَمْ (naʿam, « oui ») ou لَا (lā, « non »). Si l'on vous demande seulement « oui ou non ? », ce mot suffit. Pour corriger une désignation fausse, on ajoute la bonne : لَا، هَٰذَا…"
     },
     {
       "t": "exemple",
@@ -124,6 +139,21 @@
       "ar": "أَهَٰذَا حِصَانٌ؟ — لَا، هَٰذَا حِمَارٌ.",
       "fr": "Est-ce un cheval ? — Non, c'est un âne.",
       "img": "🫏"
+    },
+    {
+      "t": "verif",
+      "id": "B-002.v2",
+      "forme": "qcm",
+      "consigne": "Vérifiez : l’image montre un coq. Corrigez la désignation.",
+      "img": "🐓",
+      "ar": "أَهَٰذَا كَلْبٌ؟",
+      "choix": [
+        "لَا، هَٰذَا دِيكٌ.",
+        "نَعَمْ، هَٰذَا كَلْبٌ.",
+        "لَا، هَٰذَا كَلْبٌ."
+      ],
+      "rep": 0,
+      "corrige": "لَا, puis la bonne désignation : لَا، هَٰذَا دِيكٌ."
     },
     {
       "t": "titre",
@@ -144,6 +174,21 @@
       "ar": "مَا هَٰذَا؟ — هَٰذَا جَمَلٌ.",
       "fr": "Qu'est-ce que c'est ? — C'est un chameau.",
       "img": "🐪"
+    },
+    {
+      "t": "verif",
+      "id": "B-002.v3",
+      "forme": "completer",
+      "consigne": "Vérifiez : on montre un étudiant. Complétez la question.",
+      "img": "🧑‍🎓",
+      "ar": "___ هَٰذَا؟",
+      "choix": [
+        "مَنْ",
+        "مَا"
+      ],
+      "rep": 0,
+      "corrige": "Une personne : مَنْ هَٰذَا؟",
+      "mot": "مَنْ"
     },
     {
       "t": "titre",
@@ -524,16 +569,18 @@
     },
     {
       "forme": "qcm",
-      "consigne": "Que veut dire لَا ?",
+      "id": "B-002.q5",
+      "consigne": "L’image montre un cheval. Corrigez la désignation.",
+      "img": "🐎",
+      "ar": "أَهَٰذَا جَمَلٌ؟",
       "choix": [
-        "non",
-        "oui",
-        "qui ?"
+        "لَا، هَٰذَا حِصَانٌ.",
+        "نَعَمْ، هَٰذَا جَمَلٌ.",
+        "لَا، هَٰذَا جَمَلٌ."
       ],
       "rep": 0,
-      "corrige": "لَا = non ; نَعَمْ = oui.",
-      "mot": "لَا",
-      "id": "B-002.q5"
+      "corrige": "Ce n’est pas un chameau : لَا، هَٰذَا حِصَانٌ.",
+      "mot": "لَا"
     },
     {
       "forme": "qcm",
@@ -625,5 +672,24 @@
       "q": "مَنْ ou مَا : lequel pour une personne ?",
       "r": "مَنْ : مَنْ هَٰذَا؟ « Qui est-ce ? ». Pour un animal ou une chose : مَا."
     }
-  ]
+  ],
+  "objectif": [
+    "poser une question fermée et y répondre par oui ou par non",
+    "corriger une désignation fausse",
+    "demander « qui est-ce ? » pour une personne"
+  ],
+  "devinette": {
+    "forme": "qcm",
+    "id": "B-002.d",
+    "img": "🐕",
+    "ar": "أَهَٰذَا كَلْبٌ؟",
+    "consigne": "À votre avis, que veut dire cette phrase ? Vous n'avez pas encore vu la leçon : l'erreur ne compte pas.",
+    "choix": [
+      "Est-ce un chien ?",
+      "C'est un chien.",
+      "Qui est-ce ?"
+    ],
+    "rep": 0,
+    "corrige": "أَ devant la phrase en fait une question : « Est-ce un chien ? ». La leçon va vous le montrer."
+  }
 }

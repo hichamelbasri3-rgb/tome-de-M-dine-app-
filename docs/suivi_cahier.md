@@ -159,7 +159,7 @@ Limites du lot 3 :
 | R-004 : prise de parole guidée et écrit, annoncés hors score | fait | `app.js` → `composerRevision` ; `tests/e2e.js` | Essai complet. |
 | R-005 : diagnostic partiel | fait (lot 1) | — | T14. Banque indépendante pour la validation finale : à faire avec le reste du tome 1. |
 | 3 fiches d'Album : question globale, détail, réutilisation ; écoute complète puis par phrase ; traductions repliées | fait | `work/cahier/lot5_album.py`, `app.js` → `blocAlbum`, `build_contenu.py` | Cas L5album réussi (9 questions) ; le contrôle refuse une fiche sans ses 3 questions et un arabe incomplet (vérifié). |
-| A-003 à A-015, B-001 à B-004 : demandes de contenu du cahier | **à faire** | — | Réécriture pédagogique de 17 séances (contrastes de lettres, prononciation à relire par un arabophone). Non faite dans cette mission : elle relève d'une validation des pilotes par l'utilisateur. Détail dans `docs/bilan_seances.md`. |
+| A-003 à A-015, B-001 à B-004 : demandes de contenu du cahier | fait (suite, voir plus bas) | `work/cahier/lot7_tome1.py`, `work/cahier/lot7_alphabet.py` | Détail dans `docs/bilan_seances.md`. |
 
 ## Lot 6 · Vérification finale
 
@@ -173,6 +173,18 @@ Limites du lot 3 :
 | Captures « après » | `docs/captures/apres/` |
 
 Rapport final, limites et retour en arrière : `docs/rapport_cahier.md`. Protocole de l'essai réel : `docs/protocole_essai_10.md` (aucun résultat).
+
+## Suite · Séances B-001 à B-004 et A-003 à A-015 (demande « Ok continue »)
+
+| Exigence | État | Fichiers | Preuve |
+|---|---|---|---|
+| B-001 à B-004 : objectifs, devinettes, vérifications après chaque partie, lecture globale (B-004), production au quiz | fait | `work/cahier/lot7_tome1.py` | Contrôle : aucun problème ; essai complet réussi. |
+| A-003 à A-015 : une difficulté par vérification (31 vérifications ajoutées), lettres vues et écoute en compétences séparées, nombres à part (A-003, A-007), signe propre à chaque séance | fait | `work/cahier/lot7_alphabet.py` (rejouable) | Bilan par séance : 100 % des questions évaluées rattachées à une compétence. |
+| Contrastes : جَ حَ خَ (A-004), ordre ت/ط, ذ/ظ, ض/ظ (A-009), listes des lettres solaires et lunaires en référence (A-012), vrai bilan en fin d'alphabet (A-015) | fait | séances concernées | Lu dans le navigateur (essai complet). |
+| Nouveaux exercices : écrire سُكَّرٌ avec ses signes (A-005), lecture enregistrée الْفَصْلُ — الْفَضْلُ (A-008), dictées de عَلَى (A-013) et أَخٌ (A-014) | fait | séances concernées | Essai complet. |
+| Prononciation : ر roulé (A-006), ordre des emphatiques (A-009), غ « r grasseyé » donné comme approximation (A-010) | fait, **à relire par un arabophone** | séances concernées | — |
+
+Vérification : contrôle du contenu aucun problème ; tests 25 sur 25 ; recette 20 sur 20 ; démonstrations 4 sur 4 ; essai complet des 26 séances réussi, aucune erreur dans la console. Version `mam-2026-12-06-21`.
 
 ## Note de reprise (en cas d'interruption)
 - Dernière étape réussie : lot 6 (mission terminée).

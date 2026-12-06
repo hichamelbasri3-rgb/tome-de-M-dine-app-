@@ -86,7 +86,7 @@
   "contenu": [
     {
       "t": "texte",
-      "fr": "Cette séance est une séance de lecture : un dialogue, puis un court texte. Lisez d'abord l'arabe seul. Touchez un mot pour voir son sens ; la traduction de chaque phrase s'ouvre si vous en avez besoin. Ne cherchez pas à tout analyser : les règles viendront dans les leçons de grammaire."
+      "fr": "Séance de lecture : un dialogue, puis un court texte. Lisez d'abord tout le dialogue une fois, en arabe seul, sans toucher les mots, puis répondez à la question de sens. Ensuite seulement, touchez un mot pour voir son sens ; la traduction reste repliée."
     },
     {
       "t": "titre",
@@ -121,6 +121,19 @@
       "t": "exemple",
       "ar": "اسْمِي حَسَنٌ. أَنَا مِنَ الْهِنْدِ.",
       "fr": "Hasan : Je m'appelle Hasan. Je suis d'Inde."
+    },
+    {
+      "t": "verif",
+      "id": "B-004.v1",
+      "forme": "qcm",
+      "consigne": "Première lecture, sans traduction : de quoi parle ce dialogue ?",
+      "choix": [
+        "deux étudiants font connaissance",
+        "un étudiant dit au revoir à ses amis",
+        "un enseignant présente sa leçon"
+      ],
+      "rep": 0,
+      "corrige": "Hasan accueille Muhammad, un nouvel étudiant ; chacun dit son nom et son pays."
     },
     {
       "t": "titre",
@@ -158,6 +171,20 @@
       "t": "exemple",
       "ar": "هُمْ أَيْضًا طُلَّابٌ فِي الْكُلِّيَّةِ.",
       "fr": "Eux aussi sont étudiants à la faculté."
+    },
+    {
+      "t": "verif",
+      "id": "B-004.v2",
+      "forme": "qcm",
+      "consigne": "Un détail, sans ouvrir la traduction : d’où vient Khalid ?",
+      "ar": "خَالِدٌ مِنْ …",
+      "choix": [
+        "de Turquie",
+        "de Chine",
+        "d’Inde"
+      ],
+      "rep": 0,
+      "corrige": "خَالِدٌ مِنْ تُرْكِيَا : Khalid est de Turquie."
     }
   ],
   "exercices": [
@@ -577,5 +604,28 @@
       "ar": "أَيْضًا",
       "fr": "aussi"
     }
+  ],
+  "objectif": [
+    "comprendre un court dialogue de présentation, d’abord sans traduction",
+    "saluer et répondre à un salut",
+    "dire son nom et d’où l’on vient"
+  ],
+  "devinette": {
+    "forme": "qcm",
+    "id": "B-004.d",
+    "ar": "مَرْحَبًا بِكَ!",
+    "consigne": "Dans un dialogue, quelqu'un dit ces mots à un nouvel arrivant. À votre avis, que fait-il ? L'erreur ne compte pas.",
+    "choix": [
+      "il lui souhaite la bienvenue",
+      "il lui dit au revoir",
+      "il lui demande son nom"
+    ],
+    "rep": 0,
+    "corrige": "مَرْحَبًا بِكَ = « bienvenue à toi »."
+  },
+  "retenir": [
+    "On salue par السَّلَامُ عَلَيْكُمْ ; on répond en inversant : وَعَلَيْكُمُ السَّلَامُ.",
+    "اسْمِي : « mon nom (est) » ; مَا اسْمُكَ؟ : « comment t’appelles-tu ? »",
+    "مِنْ أَيْنَ أَنْتَ؟ — أَنَا مِنْ فَرَنْسَا. « D’où es-tu ? — Je suis de France. »"
   ]
 }

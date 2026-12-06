@@ -65,6 +65,25 @@
     },
     {
       "t": "exemple",
+      "ar": "جَ حَ خَ",
+      "fr": "ja, ḥa, kha : la même voyelle a ; seul le point change (dedans, aucun, dessus)."
+    },
+    {
+      "t": "verif",
+      "id": "A-004.v1",
+      "comp": "A004.lettres",
+      "forme": "qcm",
+      "consigne": "Vérifiez : laquelle se lit « kha » ?",
+      "choix": [
+        "خَ",
+        "حَ",
+        "جَ"
+      ],
+      "rep": 0,
+      "corrige": "خَ : le point est au-dessus. جَ a son point à l’intérieur de la courbe ; حَ n’en a pas."
+    },
+    {
+      "t": "exemple",
       "ar": "جَمَلٌ",
       "fr": "« un chameau » (ج au début).",
       "img": "🐪"
@@ -109,6 +128,21 @@
       "t": "exemple",
       "ar": "شُكْرًا",
       "fr": "ـً : on lit « an » à la fin : « merci ». Ce tanwine s'écrit en général avec un alif, qui ne se prononce pas."
+    },
+    {
+      "t": "verif",
+      "id": "A-004.v2",
+      "comp": "A004.signe",
+      "forme": "qcm",
+      "consigne": "Vérifiez : comment se lit la fin de خُبْزٌ ?",
+      "ar": "خُبْزٌ",
+      "choix": [
+        "-un",
+        "-in",
+        "-an"
+      ],
+      "rep": 0,
+      "corrige": "ـٌ (la damma doublée) se lit -un : khubzun."
     }
   ],
   "exercices": [
@@ -124,9 +158,10 @@
             "خ"
           ],
           "rep": 0,
-          "corrige": "ج (jīm).",
+          "corrige": "ج : un point à l’intérieur de la courbe. Ne confondez pas : ح : aucun point. ; خ : un point au-dessus de la courbe.",
           "mot": "ج",
-          "id": "A-004.e0.1"
+          "id": "A-004.e0.1",
+          "comp": "A004.lettres"
         },
         {
           "consigne": "Quelle lettre n'a pas de point ?",
@@ -136,9 +171,10 @@
             "ج"
           ],
           "rep": 0,
-          "corrige": "ح (ḥā').",
+          "corrige": "ح : aucun point. Ne confondez pas : خ : un point au-dessus de la courbe. ; ج : un point à l’intérieur de la courbe.",
           "mot": "ح",
-          "id": "A-004.e0.2"
+          "id": "A-004.e0.2",
+          "comp": "A004.lettres"
         },
         {
           "consigne": "Quelle lettre se lit comme la jota espagnole ?",
@@ -148,9 +184,10 @@
             "ج"
           ],
           "rep": 0,
-          "corrige": "خ (khā') : un point dessus.",
+          "corrige": "خ : un point au-dessus de la courbe. Ne confondez pas : ح : aucun point. ; ج : un point à l’intérieur de la courbe.",
           "mot": "خ",
-          "id": "A-004.e0.3"
+          "id": "A-004.e0.3",
+          "comp": "A004.lettres"
         },
         {
           "consigne": "Par quelle lettre commence ce mot ?",
@@ -163,7 +200,8 @@
           "rep": 0,
           "corrige": "جَمَلٌ commence par ج.",
           "mot": "ج",
-          "id": "A-004.e0.4"
+          "id": "A-004.e0.4",
+          "comp": "A004.lettres"
         }
       ]
     },
@@ -180,7 +218,8 @@
           "rep": 0,
           "corrige": "خَالٌ (khālun) = un oncle maternel ; حَالٌ (ḥālun) = un état.",
           "mot": "خ",
-          "id": "A-004.e1.1"
+          "id": "A-004.e1.1",
+          "comp": "A004.ecoute"
         },
         {
           "audio": "حَالٌ",
@@ -191,7 +230,8 @@
           "rep": 0,
           "corrige": "حَالٌ : h soufflé, sans raclement.",
           "mot": "ح",
-          "id": "A-004.e1.2"
+          "id": "A-004.e1.2",
+          "comp": "A004.ecoute"
         },
         {
           "audio": "مِفْتَاحٌ",
@@ -203,7 +243,8 @@
           "rep": 0,
           "corrige": "مِفْتَاحٌ = une clé.",
           "mot": "ح",
-          "id": "A-004.e1.3"
+          "id": "A-004.e1.3",
+          "comp": "A004.ecoute"
         }
       ]
     },
@@ -217,7 +258,8 @@
           "rep": true,
           "corrige": "Oui : ح à la fin.",
           "mot": "ح",
-          "id": "A-004.e2.1"
+          "id": "A-004.e2.1",
+          "comp": "A004.lettres"
         },
         {
           "ar": "خُبْزٌ",
@@ -225,7 +267,8 @@
           "rep": false,
           "corrige": "Non : خُبْزٌ commence par خ (point dessus).",
           "mot": "خ",
-          "id": "A-004.e2.2"
+          "id": "A-004.e2.2",
+          "comp": "A004.lettres"
         },
         {
           "ar": "مَسْجِدٌ",
@@ -233,7 +276,8 @@
           "rep": true,
           "corrige": "Oui : ج au milieu.",
           "mot": "ج",
-          "id": "A-004.e2.3"
+          "id": "A-004.e2.3",
+          "comp": "A004.lettres"
         }
       ]
     },
@@ -250,7 +294,8 @@
           ],
           "rep": 0,
           "corrige": "ـٌ = un : ḥaqībatun.",
-          "id": "A-004.e3.1"
+          "id": "A-004.e3.1",
+          "comp": "A004.signe"
         },
         {
           "consigne": "Comment se lit la fin de بِخَيْرٍ ?",
@@ -261,7 +306,8 @@
           ],
           "rep": 0,
           "corrige": "ـٍ = in : bikhayrin.",
-          "id": "A-004.e3.2"
+          "id": "A-004.e3.2",
+          "comp": "A004.signe"
         },
         {
           "consigne": "Dans شُكْرًا, l'alif final…",
@@ -271,7 +317,8 @@
           ],
           "rep": 0,
           "corrige": "L'alif accompagne le tanwine ـً sans être prononcé : shukran.",
-          "id": "A-004.e3.3"
+          "id": "A-004.e3.3",
+          "comp": "A004.signe"
         }
       ]
     },
@@ -287,7 +334,8 @@
           ],
           "fr": "jamalun : un chameau",
           "corrige": "جَمَلٌ",
-          "id": "A-004.e4.1"
+          "id": "A-004.e4.1",
+          "comp": "A004.lettres"
         },
         {
           "mots": [
@@ -297,7 +345,8 @@
           ],
           "fr": "khubzun : du pain",
           "corrige": "خُبْزٌ",
-          "id": "A-004.e4.2"
+          "id": "A-004.e4.2",
+          "comp": "A004.lettres"
         }
       ]
     },
@@ -309,13 +358,15 @@
           "audio": "مَسْجِدٌ",
           "fr": "indice : une mosquée",
           "modele": "مَسْجِدٌ",
-          "id": "A-004.e5.1"
+          "id": "A-004.e5.1",
+          "comp": "A004.ecoute"
         },
         {
           "audio": "خُبْزٌ",
           "fr": "indice : du pain",
           "modele": "خُبْزٌ",
-          "id": "A-004.e5.2"
+          "id": "A-004.e5.2",
+          "comp": "A004.ecoute"
         }
       ]
     }
@@ -330,9 +381,10 @@
         "ح"
       ],
       "rep": 0,
-      "corrige": "خ (khā').",
+      "corrige": "خ : un point au-dessus de la courbe. Ne confondez pas : ج : un point à l’intérieur de la courbe. ; ح : aucun point.",
       "mot": "خ",
-      "id": "A-004.q1"
+      "id": "A-004.q1",
+      "comp": "A004.lettres"
     },
     {
       "forme": "qcm",
@@ -343,9 +395,10 @@
         "خ"
       ],
       "rep": 0,
-      "corrige": "ج (jīm).",
+      "corrige": "ج : un point à l’intérieur de la courbe. Ne confondez pas : ح : aucun point. ; خ : un point au-dessus de la courbe.",
       "mot": "ج",
-      "id": "A-004.q2"
+      "id": "A-004.q2",
+      "comp": "A004.lettres"
     },
     {
       "forme": "ecoute",
@@ -358,7 +411,8 @@
       "rep": 0,
       "corrige": "بِخَيْرٍ (bikhayrin) : son rauque et soufflé, donc خ.",
       "mot": "خ",
-      "id": "A-004.q3"
+      "id": "A-004.q3",
+      "comp": "A004.ecoute"
     },
     {
       "forme": "vf",
@@ -367,7 +421,8 @@
       "rep": false,
       "corrige": "Non : حَقِيبَةٌ commence par ح, sans point. ج a un point à l'intérieur.",
       "mot": "ج",
-      "id": "A-004.q4"
+      "id": "A-004.q4",
+      "comp": "A004.lettres"
     },
     {
       "forme": "qcm",
@@ -379,7 +434,8 @@
       ],
       "rep": 0,
       "corrige": "Deux kasras : in.",
-      "id": "A-004.q5"
+      "id": "A-004.q5",
+      "comp": "A004.signe"
     },
     {
       "forme": "qcm",
@@ -391,7 +447,8 @@
       ],
       "rep": 0,
       "corrige": "Il correspond souvent à « un » / « une ».",
-      "id": "A-004.q6"
+      "id": "A-004.q6",
+      "comp": "A004.signe"
     },
     {
       "forme": "ecrire",
@@ -400,7 +457,8 @@
       "fr": "indice : un chameau",
       "rep": "جَمَلٌ",
       "corrige": "جَمَلٌ",
-      "id": "A-004.q7"
+      "id": "A-004.q7",
+      "comp": "A004.ecoute"
     },
     {
       "forme": "ecrire",
@@ -409,7 +467,8 @@
       "fr": "indice : du pain",
       "rep": "خُبْزٌ",
       "corrige": "خُبْزٌ",
-      "id": "A-004.q8"
+      "id": "A-004.q8",
+      "comp": "A004.ecoute"
     }
   ],
   "questions": [
@@ -433,5 +492,11 @@
       "q": "Pourquoi écrit-on parfois un alif après le tanwine -an ?",
       "r": "C'est une règle d'écriture : le tanwine -an ( ـً ) s'écrit le plus souvent avec un alif qui ne se prononce pas, sauf après ة."
     }
-  ]
+  ],
+  "competence": "A004.lettres",
+  "competences": {
+    "A004.lettres": "Reconnaître les lettres de la séance à leur forme",
+    "A004.ecoute": "Distinguer les lettres à l’oreille",
+    "A004.signe": "Le tanwine"
+  }
 }

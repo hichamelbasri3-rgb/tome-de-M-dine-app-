@@ -220,9 +220,22 @@ Guide pour construire les séances suivantes (B-006 et après) :
 - Reste à trancher par l'utilisateur : séances du module B trop longues (estimé 33 à 50 min) : les raccourcir ou les couper en deux.
 - Restent proposés dans le rapport : alléger A-001 et A-003 (signes pas encore vus), expliquer le petit alif de هَٰذَا dès B-001, taille du français réglable.
 
+## Cahier de correction et de conception (6 décembre 2026, lots 0 à 6, puis suite)
+- Le cahier de l'utilisateur est **privé** : il n'est pas dans le dépôt (aucun extrait). Suivi : `docs/suivi_cahier.md` ; rapport final, limites, retour en arrière : `docs/rapport_cahier.md` ; bilan par séance : `python3 -I scripts/bilan_seances.py` → `docs/bilan_seances.md` (dict `ETAT` à tenir à jour) ; protocole de l'essai réel à dix personnes : `docs/protocole_essai_10.md` (aucun résultat).
+- Travail fait dans `main` à la demande de l'utilisateur (« Fais tout dans main »).
+- Chaque question évaluée a un identifiant stable (`<séance>.q<n>`, `.e<g>.<n>`, `.v<n>`, `.r<n>`, `.d`) et une compétence (`comp`, déclarée dans `competences` ; la compétence centrale dans `competence`). Une séance est validée à 80 % de réponses exactes **et** compétence centrale réussie au quiz ; moins de 3/4 de réponses vérifiables = résultat « partiel ». Un item raté revient une fois en fin d'étape. Mes erreurs → « Compétences à reprendre ».
+- Réglages → Cartes → « Délais de révision » : validés (par défaut) ou « essai du cahier ». Bouton « M'arrêter ici pour aujourd'hui » après Comprendre (rythme 15 min).
+- Album : `album.questions` = 3 questions (qcm ou vf), contrôlées.
+- Les 26 séances ont reçu les demandes du cahier (scripts rejouables dans `work/cahier/` : `lot2_ids.py`, `lot3_contenu.py`, `lot5_album.py`, `lot7_tome1.py`, `lot7_alphabet.py`). Séances A : compétences `lettres` (centrale), `ecoute`, `signe` (propre à la séance), `nombres` (A-003, A-007).
+- **À relire par un arabophone** : prononciation de ر (A-006), emphatiques (A-009), غ (A-010) ; textes arabes nouveaux des vérifications, dictées et pilotes.
+- Points laissés « à arbitrer » (décisions antérieures gardées) : délais du cahier en essai seulement, onglets gardés, durées d'étapes non affichées, profil avant l'essai.
+- Recette : `node tests/recette.js` (T01 à T20) ; démonstrations nommées : `node tests/recette.js L3 L4 L4routes L5album` ; `DETAIL=1` donne la pile d'erreur. Captures : `node tests/captures.js <dossier> [noms]`.
+- Non vérifiable ici : Safari, vrais téléphones, voix arabes, lecteur d'écran, vrai changement de jour, essai à dix personnes.
+
 ## Prochaine étape suggérée
 1. ~~Faire trancher les décisions ouvertes~~ (fait).
 2. Trier `banque_tout_a_revoir.json` (en cours, leçon par leçon).
 3. Concevoir le format du contenu de l'application (leçons, exercices, corrigés, cartes), généré à partir des fiches, avec du texte original.
 4. Construire l'unité pilote (fait : B-001, B-002), la faire valider par l'utilisateur, puis étendre.
 5. Faire essayer à l'utilisateur les séances corrigées et les nouveaux exercices, B-006 construite avec le guide ci-dessus (à essayer), puis B-007.
+6. Faire relire par un arabophone les points « à relire » du cahier, puis mener l'essai à dix personnes (`docs/protocole_essai_10.md`).

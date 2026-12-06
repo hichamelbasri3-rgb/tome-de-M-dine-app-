@@ -88,12 +88,41 @@
       "img": "☀️"
     },
     {
+      "t": "verif",
+      "id": "A-007.v1",
+      "comp": "A007.lettres",
+      "forme": "qcm",
+      "consigne": "Vérifiez : quelle est la première lettre de ce mot ?",
+      "ar": "شَجَرَةٌ",
+      "choix": [
+        "ش",
+        "س",
+        "ث"
+      ],
+      "rep": 0,
+      "corrige": "ش : trois dents et trois points dessus. س a les mêmes dents sans point ; ث a trois points mais un corps plat."
+    },
+    {
       "t": "titre",
       "fr": "Ne pas confondre س et ث"
     },
     {
       "t": "texte",
       "fr": "س est un s ordinaire. ث se dit la langue entre les dents (« think »). Les deux n'ont pas du tout la même forme : trois dents pour س, un corps horizontal et trois points pour ث."
+    },
+    {
+      "t": "verif",
+      "id": "A-007.v2",
+      "comp": "A007.ecoute",
+      "forme": "ecoute",
+      "consigne": "Vérifiez à l’oreille : s ordinaire ou th ?",
+      "audio": "دَرْسٌ",
+      "choix": [
+        "س",
+        "ث"
+      ],
+      "rep": 0,
+      "corrige": "دَرْسٌ (darsun) : un s ordinaire, donc س."
     },
     {
       "t": "titre",
@@ -108,6 +137,21 @@
       "t": "exemple",
       "ar": "تِسْعَةٌ، عَشَرَةٌ",
       "fr": "neuf (٩), dix (١٠)"
+    },
+    {
+      "t": "verif",
+      "id": "A-007.v3",
+      "comp": "A007.nombres",
+      "forme": "qcm",
+      "consigne": "Vérifiez : que veut dire تِسْعَةٌ ?",
+      "choix": [
+        "neuf (٩)",
+        "sept (٧)",
+        "dix (١٠)"
+      ],
+      "rep": 0,
+      "corrige": "تِسْعَةٌ = neuf (٩).",
+      "mot": "تِسْعَةٌ"
     },
     {
       "t": "texte",
@@ -128,7 +172,8 @@
           "rep": 0,
           "corrige": "سَمَكٌ : s ordinaire.",
           "mot": "س",
-          "id": "A-007.e0.1"
+          "id": "A-007.e0.1",
+          "comp": "A007.ecoute"
         },
         {
           "audio": "ثَوْبٌ",
@@ -139,7 +184,8 @@
           "rep": 0,
           "corrige": "ثَوْبٌ : th de « think ».",
           "mot": "ث",
-          "id": "A-007.e0.2"
+          "id": "A-007.e0.2",
+          "comp": "A007.ecoute"
         },
         {
           "audio": "دَرْسٌ",
@@ -150,7 +196,8 @@
           "rep": 0,
           "corrige": "دَرْسٌ finit par س.",
           "mot": "س",
-          "id": "A-007.e0.3"
+          "id": "A-007.e0.3",
+          "comp": "A007.ecoute"
         }
       ]
     },
@@ -168,7 +215,8 @@
           "rep": 0,
           "corrige": "ش (shīn) : trois points dessus.",
           "mot": "ش",
-          "id": "A-007.e1.1"
+          "id": "A-007.e1.1",
+          "comp": "A007.lettres"
         },
         {
           "consigne": "Par quelle lettre commence ce mot ?",
@@ -181,7 +229,8 @@
           "rep": 0,
           "corrige": "شَجَرَةٌ commence par ش.",
           "mot": "ش",
-          "id": "A-007.e1.2"
+          "id": "A-007.e1.2",
+          "comp": "A007.lettres"
         },
         {
           "consigne": "Comment dit-on « neuf » ?",
@@ -193,7 +242,8 @@
           "rep": 0,
           "corrige": "تِسْعَةٌ = neuf ; سَبْعَةٌ = sept ; سِتَّةٌ = six.",
           "mot": "تِسْعَةٌ",
-          "id": "A-007.e1.3"
+          "id": "A-007.e1.3",
+          "comp": "A007.nombres"
         }
       ]
     },
@@ -229,7 +279,8 @@
             ]
           ],
           "corrige": "خَمْسَةٌ 5 · سِتَّةٌ 6 · سَبْعَةٌ 7 · ثَمَانِيَةٌ 8 · تِسْعَةٌ 9 · عَشَرَةٌ 10.",
-          "id": "A-007.e2.1"
+          "id": "A-007.e2.1",
+          "comp": "A007.nombres"
         }
       ]
     },
@@ -247,7 +298,8 @@
           "rep": 0,
           "corrige": "عَشَرَةٌ = 10.",
           "mot": "عَشَرَةٌ",
-          "id": "A-007.e3.1"
+          "id": "A-007.e3.1",
+          "comp": "A007.nombres"
         },
         {
           "audio": "ثَمَانِيَةٌ",
@@ -259,7 +311,8 @@
           "rep": 0,
           "corrige": "ثَمَانِيَةٌ = 8 (attention : ثَلَاثَةٌ = 3).",
           "mot": "ثَمَانِيَةٌ",
-          "id": "A-007.e3.2"
+          "id": "A-007.e3.2",
+          "comp": "A007.nombres"
         }
       ]
     },
@@ -275,7 +328,8 @@
           ],
           "fr": "shāyun : du thé",
           "corrige": "شَايٌ",
-          "id": "A-007.e4.1"
+          "id": "A-007.e4.1",
+          "comp": "A007.lettres"
         },
         {
           "mots": [
@@ -285,7 +339,8 @@
           ],
           "fr": "samakun : du poisson",
           "corrige": "سَمَكٌ",
-          "id": "A-007.e4.2"
+          "id": "A-007.e4.2",
+          "comp": "A007.lettres"
         }
       ]
     },
@@ -297,13 +352,15 @@
           "audio": "دَرْسٌ",
           "fr": "indice : une leçon",
           "modele": "دَرْسٌ",
-          "id": "A-007.e5.1"
+          "id": "A-007.e5.1",
+          "comp": "A007.ecoute"
         },
         {
           "audio": "شَجَرَةٌ",
           "fr": "indice : un arbre",
           "modele": "شَجَرَةٌ",
-          "id": "A-007.e5.2"
+          "id": "A-007.e5.2",
+          "comp": "A007.ecoute"
         }
       ]
     }
@@ -320,7 +377,8 @@
       "rep": 0,
       "corrige": "ش (shīn).",
       "mot": "ش",
-      "id": "A-007.q1"
+      "id": "A-007.q1",
+      "comp": "A007.lettres"
     },
     {
       "forme": "ecoute",
@@ -333,7 +391,8 @@
       "rep": 0,
       "corrige": "ثَلَاثَةٌ (thalāthatun) : th de l'anglais « think », donc ث.",
       "mot": "ث",
-      "id": "A-007.q2"
+      "id": "A-007.q2",
+      "comp": "A007.ecoute"
     },
     {
       "forme": "qcm",
@@ -346,7 +405,8 @@
       "rep": 0,
       "corrige": "سَبْعَةٌ = sept.",
       "mot": "سَبْعَةٌ",
-      "id": "A-007.q3"
+      "id": "A-007.q3",
+      "comp": "A007.nombres"
     },
     {
       "forme": "qcm",
@@ -359,7 +419,8 @@
       "rep": 0,
       "corrige": "عَشَرَةٌ = dix.",
       "mot": "عَشَرَةٌ",
-      "id": "A-007.q4"
+      "id": "A-007.q4",
+      "comp": "A007.nombres"
     },
     {
       "forme": "qcm",
@@ -372,7 +433,8 @@
       "rep": 0,
       "corrige": "ثَمَانِيَةٌ = huit.",
       "mot": "ثَمَانِيَةٌ",
-      "id": "A-007.q5"
+      "id": "A-007.q5",
+      "comp": "A007.nombres"
     },
     {
       "forme": "vf",
@@ -381,7 +443,8 @@
       "rep": true,
       "corrige": "Oui : ash-shamsu, « le soleil ».",
       "mot": "ش",
-      "id": "A-007.q6"
+      "id": "A-007.q6",
+      "comp": "A007.lettres"
     },
     {
       "forme": "ecrire",
@@ -390,7 +453,8 @@
       "fr": "indice : du thé",
       "rep": "شَايٌ",
       "corrige": "شَايٌ",
-      "id": "A-007.q7"
+      "id": "A-007.q7",
+      "comp": "A007.ecoute"
     },
     {
       "forme": "ecrire",
@@ -399,7 +463,8 @@
       "fr": "indice : du poisson",
       "rep": "سَمَكٌ",
       "corrige": "سَمَكٌ",
-      "id": "A-007.q8"
+      "id": "A-007.q8",
+      "comp": "A007.ecoute"
     }
   ],
   "questions": [
@@ -423,5 +488,11 @@
       "q": "Les dents de س s'écrivent-elles toujours ?",
       "r": "Oui, dans cette application comme dans les livres d'apprentissage. Certaines écritures soignées les remplacent parfois par un trait, mais pas ici."
     }
-  ]
+  ],
+  "competence": "A007.lettres",
+  "competences": {
+    "A007.lettres": "Reconnaître les lettres de la séance à leur forme",
+    "A007.ecoute": "Distinguer les lettres à l’oreille",
+    "A007.nombres": "Les nombres (à part : un oubli ne change pas le résultat de lecture)"
+  }
 }

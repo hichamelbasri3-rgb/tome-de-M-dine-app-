@@ -76,6 +76,21 @@
       "fr": "« oui » (ن au début, م à la fin)."
     },
     {
+      "t": "verif",
+      "id": "A-013.v1",
+      "comp": "A013.lettres",
+      "forme": "qcm",
+      "consigne": "Vérifiez : quelle est la dernière lettre de ce mot ?",
+      "ar": "نَجْمٌ",
+      "choix": [
+        "م",
+        "ن",
+        "ب"
+      ],
+      "rep": 0,
+      "corrige": "م : une petite boucle avec une queue qui descend. ن a un corps arrondi et un point dessus."
+    },
+    {
       "t": "titre",
       "fr": "Le son ā en fin de mot : ا ou ى"
     },
@@ -92,6 +107,20 @@
       "t": "exemple",
       "ar": "عَلَى، مَتَى، إِلَى",
       "fr": "« sur, quand, vers » : ā écrit avec ى."
+    },
+    {
+      "t": "verif",
+      "id": "A-013.v2",
+      "comp": "A013.signe",
+      "forme": "qcm",
+      "consigne": "Vérifiez : avec quelle lettre s’écrit la fin de عَلَى « sur » ?",
+      "choix": [
+        "ى",
+        "ا",
+        "ي"
+      ],
+      "rep": 0,
+      "corrige": "عَلَى finit par ى (alif maqṣūra) : la forme du yā’, sans ses deux points. ي, avec deux points, serait une autre lettre."
     },
     {
       "t": "texte",
@@ -112,7 +141,8 @@
           "rep": 0,
           "corrige": "ن (nūn).",
           "mot": "ن",
-          "id": "A-013.e0.1"
+          "id": "A-013.e0.1",
+          "comp": "A013.lettres"
         },
         {
           "consigne": "Par quelle lettre finit ce mot ?",
@@ -125,7 +155,8 @@
           "rep": 0,
           "corrige": "قَلَمٌ finit par م.",
           "mot": "م",
-          "id": "A-013.e0.2"
+          "id": "A-013.e0.2",
+          "comp": "A013.lettres"
         },
         {
           "consigne": "Comment se prononce le ى final de عَلَى ?",
@@ -137,7 +168,8 @@
           "rep": 0,
           "corrige": "L'alif maqṣūra se lit ā : ʿalā.",
           "mot": "ى",
-          "id": "A-013.e0.3"
+          "id": "A-013.e0.3",
+          "comp": "A013.signe"
         }
       ]
     },
@@ -155,7 +187,8 @@
           "rep": 0,
           "corrige": "نَعَمْ = oui.",
           "mot": "ن",
-          "id": "A-013.e1.1"
+          "id": "A-013.e1.1",
+          "comp": "A013.ecoute"
         },
         {
           "audio": "مَتَى",
@@ -167,7 +200,8 @@
           "rep": 0,
           "corrige": "مَتَى = quand ?",
           "mot": "ى",
-          "id": "A-013.e1.2"
+          "id": "A-013.e1.2",
+          "comp": "A013.ecoute"
         }
       ]
     },
@@ -180,21 +214,24 @@
           "rep": true,
           "corrige": "Oui : ʿalā, avec ى.",
           "mot": "ى",
-          "id": "A-013.e2.1"
+          "id": "A-013.e2.1",
+          "comp": "A013.lettres"
         },
         {
           "ar": "أَنَا",
           "rep": false,
           "corrige": "Non : أَنَا finit par un alif ordinaire ا.",
           "mot": "ا",
-          "id": "A-013.e2.2"
+          "id": "A-013.e2.2",
+          "comp": "A013.lettres"
         },
         {
           "ar": "إِلَى",
           "rep": true,
           "corrige": "Oui : ilā, avec ى.",
           "mot": "ى",
-          "id": "A-013.e2.3"
+          "id": "A-013.e2.3",
+          "comp": "A013.lettres"
         }
       ]
     },
@@ -210,7 +247,8 @@
           ],
           "fr": "najmun : une étoile",
           "corrige": "نَجْمٌ",
-          "id": "A-013.e3.1"
+          "id": "A-013.e3.1",
+          "comp": "A013.lettres"
         },
         {
           "mots": [
@@ -220,7 +258,8 @@
           ],
           "fr": "naʿam : oui",
           "corrige": "نَعَمْ",
-          "id": "A-013.e3.2"
+          "id": "A-013.e3.2",
+          "comp": "A013.lettres"
         }
       ]
     },
@@ -232,13 +271,28 @@
           "audio": "مَدِينَةٌ",
           "fr": "indice : une ville",
           "modele": "مَدِينَةٌ",
-          "id": "A-013.e4.1"
+          "id": "A-013.e4.1",
+          "comp": "A013.ecoute"
         },
         {
           "audio": "عَلَى",
           "fr": "indice : sur (finit par un alif maqṣūra)",
           "modele": "عَلَى",
-          "id": "A-013.e4.2"
+          "id": "A-013.e4.2",
+          "comp": "A013.ecoute"
+        }
+      ]
+    },
+    {
+      "forme": "libre",
+      "consigne": "Dictée : écoutez, puis écrivez au clavier. La dernière lettre compte : ى et ي ne sont pas la même.",
+      "items": [
+        {
+          "id": "A-013.e5.1",
+          "audio": "عَلَى",
+          "fr": "indice : « sur »",
+          "modele": "عَلَى",
+          "comp": "A013.signe"
         }
       ]
     }
@@ -255,7 +309,8 @@
       "rep": 0,
       "corrige": "م (mīm).",
       "mot": "م",
-      "id": "A-013.q1"
+      "id": "A-013.q1",
+      "comp": "A013.lettres"
     },
     {
       "forme": "qcm",
@@ -268,7 +323,8 @@
       "rep": 0,
       "corrige": "ن (nūn) : un point dessus, un corps arrondi et profond.",
       "mot": "ن",
-      "id": "A-013.q2"
+      "id": "A-013.q2",
+      "comp": "A013.lettres"
     },
     {
       "forme": "qcm",
@@ -280,7 +336,8 @@
       ],
       "rep": 0,
       "corrige": "نَجْمٌ = une étoile.",
-      "id": "A-013.q3"
+      "id": "A-013.q3",
+      "comp": "A013.lettres"
     },
     {
       "forme": "vf",
@@ -289,7 +346,8 @@
       "rep": true,
       "corrige": "Oui : matā.",
       "mot": "ى",
-      "id": "A-013.q4"
+      "id": "A-013.q4",
+      "comp": "A013.signe"
     },
     {
       "forme": "qcm",
@@ -302,7 +360,8 @@
       "rep": 0,
       "corrige": "Un yā' sans ses deux points.",
       "mot": "ى",
-      "id": "A-013.q5"
+      "id": "A-013.q5",
+      "comp": "A013.signe"
     },
     {
       "forme": "ecoute",
@@ -316,7 +375,8 @@
       "rep": 0,
       "corrige": "عَلَى (ʿalā) = sur.",
       "mot": "ع",
-      "id": "A-013.q6"
+      "id": "A-013.q6",
+      "comp": "A013.ecoute"
     },
     {
       "forme": "ecrire",
@@ -325,7 +385,8 @@
       "fr": "indice : une étoile",
       "rep": "نَجْمٌ",
       "corrige": "نَجْمٌ",
-      "id": "A-013.q7"
+      "id": "A-013.q7",
+      "comp": "A013.ecoute"
     },
     {
       "forme": "ecrire",
@@ -334,7 +395,8 @@
       "fr": "indice : oui",
       "rep": "نَعَمْ",
       "corrige": "نَعَمْ",
-      "id": "A-013.q8"
+      "id": "A-013.q8",
+      "comp": "A013.ecoute"
     }
   ],
   "questions": [
@@ -358,5 +420,11 @@
       "q": "Pourquoi l'application ne montre-t-elle pas la Fātiḥa ?",
       "r": "Par respect pour le texte du Coran, l'application ne le reproduit pas. Lisez-la et recopiez-la dans votre propre mushaf."
     }
-  ]
+  ],
+  "competence": "A013.lettres",
+  "competences": {
+    "A013.lettres": "Reconnaître les lettres de la séance à leur forme",
+    "A013.ecoute": "Distinguer les lettres à l’oreille",
+    "A013.signe": "Le son ā final : ا ou ى"
+  }
 }

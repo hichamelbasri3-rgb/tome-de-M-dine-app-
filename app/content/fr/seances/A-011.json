@@ -71,12 +71,27 @@
       "fr": "« pauvre » (ف puis ق)."
     },
     {
+      "t": "verif",
+      "id": "A-011.v1",
+      "comp": "A011.lettres",
+      "forme": "qcm",
+      "consigne": "Vérifiez : quelle est la deuxième lettre de ce mot ?",
+      "ar": "فَقِيرٌ",
+      "choix": [
+        "ق",
+        "ف",
+        "ك"
+      ],
+      "rep": 0,
+      "corrige": "ق : deux points dessus. ف n’en a qu’un."
+    },
+    {
       "t": "titre",
       "fr": "L'article : « le, la, les »"
     },
     {
       "t": "texte",
-      "fr": "Pour dire « le » ou « la », on colle الْ devant le nom. Le nom perd alors son tanwine : il ne garde qu'une seule voyelle finale."
+      "fr": "Pour dire « le » ou « la », on colle الْ devant le nom. Le nom perd alors son tanwine : il ne garde qu’une seule voyelle finale. Dans les exemples ici, le nom est seul ou sujet : il finit par -u. Ailleurs dans la phrase, cette voyelle peut changer : ce sera vu plus tard."
     },
     {
       "t": "exemple",
@@ -102,6 +117,21 @@
     {
       "t": "texte",
       "fr": "L'article n'est jamais suivi du tanwine : on écrit الْقَلَمُ, jamais الْقَلَمٌ."
+    },
+    {
+      "t": "verif",
+      "id": "A-011.v2",
+      "comp": "A011.signe",
+      "forme": "qcm",
+      "consigne": "Vérifiez : « une chemise » se dit قَمِيصٌ. Comment dit-on « la chemise » ?",
+      "choix": [
+        "الْقَمِيصُ",
+        "الْقَمِيصٌ",
+        "قَمِيصُ"
+      ],
+      "rep": 0,
+      "corrige": "On ajoute الْ et le tanwine disparaît : قَمِيصٌ → الْقَمِيصُ.",
+      "mot": "قَمِيصٌ"
     }
   ],
   "exercices": [
@@ -119,7 +149,8 @@
           "rep": 0,
           "corrige": "قَلَمٌ : q profond.",
           "mot": "ق",
-          "id": "A-011.e0.1"
+          "id": "A-011.e0.1",
+          "comp": "A011.ecoute"
         },
         {
           "audio": "غُرْفَةٌ",
@@ -130,7 +161,8 @@
           "rep": 0,
           "corrige": "غُرْفَةٌ : f.",
           "mot": "ف",
-          "id": "A-011.e0.2"
+          "id": "A-011.e0.2",
+          "comp": "A011.ecoute"
         }
       ]
     },
@@ -147,7 +179,8 @@
           "rep": 0,
           "corrige": "ق (qāf).",
           "mot": "ق",
-          "id": "A-011.e1.1"
+          "id": "A-011.e1.1",
+          "comp": "A011.lettres"
         },
         {
           "consigne": "Comment dit-on « le stylo » ?",
@@ -159,7 +192,8 @@
           "rep": 0,
           "corrige": "Article الْ + une seule voyelle : الْقَلَمُ.",
           "mot": "ق",
-          "id": "A-011.e1.2"
+          "id": "A-011.e1.2",
+          "comp": "A011.signe"
         },
         {
           "consigne": "Que devient فَقِيرٌ avec l'article ?",
@@ -171,7 +205,8 @@
           "rep": 0,
           "corrige": "الْفَقِيرُ : l'article remplace le tanwine.",
           "mot": "ف",
-          "id": "A-011.e1.3"
+          "id": "A-011.e1.3",
+          "comp": "A011.signe"
         },
         {
           "consigne": "Que veut dire الْقَمَرُ ?",
@@ -182,7 +217,8 @@
           ],
           "rep": 0,
           "corrige": "الْقَمَرُ = la lune.",
-          "id": "A-011.e1.4"
+          "id": "A-011.e1.4",
+          "comp": "A011.signe"
         }
       ]
     },
@@ -194,13 +230,15 @@
           "ar": "الْقَلَمُ",
           "rep": true,
           "corrige": "Oui : article + une seule voyelle.",
-          "id": "A-011.e2.1"
+          "id": "A-011.e2.1",
+          "comp": "A011.signe"
         },
         {
           "ar": "الْقَلَمٌ",
           "rep": false,
           "corrige": "Non : jamais de tanwine après l'article. On écrit الْقَلَمُ.",
-          "id": "A-011.e2.2"
+          "id": "A-011.e2.2",
+          "comp": "A011.signe"
         }
       ]
     },
@@ -216,7 +254,8 @@
           ],
           "fr": "qalamun : un stylo",
           "corrige": "قَلَمٌ",
-          "id": "A-011.e3.1"
+          "id": "A-011.e3.1",
+          "comp": "A011.lettres"
         },
         {
           "mots": [
@@ -226,7 +265,8 @@
           ],
           "fr": "fīlun : un éléphant",
           "corrige": "فِيلٌ",
-          "id": "A-011.e3.2"
+          "id": "A-011.e3.2",
+          "comp": "A011.lettres"
         }
       ]
     },
@@ -238,13 +278,15 @@
           "audio": "الْقَمَرُ",
           "fr": "indice : la lune",
           "modele": "الْقَمَرُ",
-          "id": "A-011.e4.1"
+          "id": "A-011.e4.1",
+          "comp": "A011.ecoute"
         },
         {
           "audio": "فَقِيرٌ",
           "fr": "indice : pauvre",
           "modele": "فَقِيرٌ",
-          "id": "A-011.e4.2"
+          "id": "A-011.e4.2",
+          "comp": "A011.ecoute"
         }
       ]
     }
@@ -261,7 +303,8 @@
       "rep": 0,
       "corrige": "ق (qāf).",
       "mot": "ق",
-      "id": "A-011.q1"
+      "id": "A-011.q1",
+      "comp": "A011.lettres"
     },
     {
       "forme": "qcm",
@@ -273,7 +316,8 @@
       "rep": 0,
       "corrige": "ف (fā').",
       "mot": "ف",
-      "id": "A-011.q2"
+      "id": "A-011.q2",
+      "comp": "A011.lettres"
     },
     {
       "forme": "ecoute",
@@ -286,7 +330,8 @@
       "rep": 0,
       "corrige": "فَقِيرٌ (faqīrun) : q profond, donc ق.",
       "mot": "ق",
-      "id": "A-011.q3"
+      "id": "A-011.q3",
+      "comp": "A011.ecoute"
     },
     {
       "forme": "qcm",
@@ -298,7 +343,8 @@
       ],
       "rep": 0,
       "corrige": "Avec l'article, plus de tanwine : الْغُرْفَةُ. غُرْفَةٌ = « une chambre ».",
-      "id": "A-011.q4"
+      "id": "A-011.q4",
+      "comp": "A011.signe"
     },
     {
       "forme": "vf",
@@ -306,7 +352,8 @@
       "ar": "الْقَمَرُ",
       "rep": true,
       "corrige": "Oui : article + une seule voyelle.",
-      "id": "A-011.q5"
+      "id": "A-011.q5",
+      "comp": "A011.signe"
     },
     {
       "forme": "qcm",
@@ -318,7 +365,8 @@
       ],
       "rep": 0,
       "corrige": "Il perd le tanwine et garde une seule voyelle finale.",
-      "id": "A-011.q6"
+      "id": "A-011.q6",
+      "comp": "A011.signe"
     },
     {
       "forme": "ecrire",
@@ -327,7 +375,8 @@
       "fr": "indice : un stylo",
       "rep": "قَلَمٌ",
       "corrige": "قَلَمٌ",
-      "id": "A-011.q7"
+      "id": "A-011.q7",
+      "comp": "A011.ecoute"
     },
     {
       "forme": "ecrire",
@@ -336,7 +385,8 @@
       "fr": "indice : un éléphant",
       "rep": "فِيلٌ",
       "corrige": "فِيلٌ",
-      "id": "A-011.q8"
+      "id": "A-011.q8",
+      "comp": "A011.ecoute"
     }
   ],
   "questions": [
@@ -360,5 +410,11 @@
       "q": "L'article s'écrit-il séparé du nom ?",
       "r": "Non : il est toujours attaché au nom, dans le même mot."
     }
-  ]
+  ],
+  "competence": "A011.lettres",
+  "competences": {
+    "A011.lettres": "Reconnaître les lettres de la séance à leur forme",
+    "A011.ecoute": "Distinguer les lettres à l’oreille",
+    "A011.signe": "L’article الْ et la perte du tanwine"
+  }
 }

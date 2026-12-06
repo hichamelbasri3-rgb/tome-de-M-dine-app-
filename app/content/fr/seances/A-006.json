@@ -28,7 +28,7 @@
     {
       "t": "formes",
       "nom": "rā'",
-      "fr": "r roulé, comme en espagnol ou en italien ; pas de point",
+      "fr": "r roulé : la pointe de la langue frappe vite, juste derrière les dents du haut (comme en espagnol ou en italien) ; pas de point",
       "formes": [
         "ر",
         "ر",
@@ -78,6 +78,21 @@
       "img": "🏡"
     },
     {
+      "t": "verif",
+      "id": "A-006.v1",
+      "comp": "A006.lettres",
+      "forme": "qcm",
+      "consigne": "Vérifiez à l’œil : quelle est la première lettre de ce mot ?",
+      "ar": "زَهْرَةٌ",
+      "choix": [
+        "ز",
+        "ر",
+        "ذ"
+      ],
+      "rep": 0,
+      "corrige": "ز : un point dessus, et il descend sous la ligne. ر n’a pas de point ; ذ a un point mais reste posé sur la ligne."
+    },
+    {
       "t": "titre",
       "fr": "Ne pas confondre"
     },
@@ -89,6 +104,20 @@
       "t": "exemple",
       "ar": "زَمِيلٌ — تِلْمِيذٌ",
       "fr": "« un camarade » (z) — « un élève » (dh)."
+    },
+    {
+      "t": "verif",
+      "id": "A-006.v2",
+      "comp": "A006.ecoute",
+      "forme": "ecoute",
+      "consigne": "Vérifiez à l’oreille : quelle lettre entendez-vous à la fin ?",
+      "audio": "تِلْمِيذٌ",
+      "choix": [
+        "ذ",
+        "ز"
+      ],
+      "rep": 0,
+      "corrige": "تِلْمِيذٌ (tilmīdhun) : la langue entre les dents, donc ذ."
     }
   ],
   "exercices": [
@@ -106,7 +135,8 @@
           "rep": 0,
           "corrige": "زَمِيلٌ : zamīlun.",
           "mot": "ز",
-          "id": "A-006.e0.1"
+          "id": "A-006.e0.1",
+          "comp": "A006.ecoute"
         },
         {
           "audio": "تِلْمِيذٌ",
@@ -118,7 +148,8 @@
           "rep": 0,
           "corrige": "تِلْمِيذٌ : tilmīdhun, avec ذ.",
           "mot": "ذ",
-          "id": "A-006.e0.2"
+          "id": "A-006.e0.2",
+          "comp": "A006.ecoute"
         },
         {
           "audio": "رَجُلٌ",
@@ -130,7 +161,8 @@
           "rep": 0,
           "corrige": "رَجُلٌ : rajulun, avec ج.",
           "mot": "ج",
-          "id": "A-006.e0.3"
+          "id": "A-006.e0.3",
+          "comp": "A006.ecoute"
         }
       ]
     },
@@ -148,7 +180,8 @@
           "rep": 0,
           "corrige": "ز (zāy).",
           "mot": "ز",
-          "id": "A-006.e1.1"
+          "id": "A-006.e1.1",
+          "comp": "A006.lettres"
         },
         {
           "consigne": "Quelle lettre n'a pas de point ?",
@@ -160,7 +193,8 @@
           "rep": 0,
           "corrige": "ر (rā').",
           "mot": "ر",
-          "id": "A-006.e1.2"
+          "id": "A-006.e1.2",
+          "comp": "A006.lettres"
         },
         {
           "consigne": "Par quelle lettre commence ce mot ?",
@@ -173,7 +207,8 @@
           "rep": 0,
           "corrige": "زَهْرَةٌ commence par ز.",
           "mot": "ز",
-          "id": "A-006.e1.3"
+          "id": "A-006.e1.3",
+          "comp": "A006.lettres"
         }
       ]
     },
@@ -187,7 +222,8 @@
           "rep": true,
           "corrige": "Oui : ز à la fin.",
           "mot": "ز",
-          "id": "A-006.e2.1"
+          "id": "A-006.e2.1",
+          "comp": "A006.lettres"
         },
         {
           "ar": "هَٰذَا",
@@ -195,7 +231,8 @@
           "rep": false,
           "corrige": "Non : هَٰذَا s'écrit avec ذ.",
           "mot": "ذ",
-          "id": "A-006.e2.2"
+          "id": "A-006.e2.2",
+          "comp": "A006.lettres"
         },
         {
           "ar": "كُرْسِيٌّ",
@@ -203,7 +240,8 @@
           "rep": true,
           "corrige": "Oui : ر au milieu.",
           "mot": "ر",
-          "id": "A-006.e2.3"
+          "id": "A-006.e2.3",
+          "comp": "A006.lettres"
         }
       ]
     },
@@ -219,7 +257,8 @@
           ],
           "fr": "rajulun : un homme",
           "corrige": "رَجُلٌ",
-          "id": "A-006.e3.1"
+          "id": "A-006.e3.1",
+          "comp": "A006.lettres"
         },
         {
           "mots": [
@@ -230,7 +269,8 @@
           ],
           "fr": "manzilun : une demeure",
           "corrige": "مَنْزِلٌ",
-          "id": "A-006.e3.2"
+          "id": "A-006.e3.2",
+          "comp": "A006.lettres"
         }
       ]
     },
@@ -242,13 +282,15 @@
           "audio": "سَرِيرٌ",
           "fr": "indice : un lit",
           "modele": "سَرِيرٌ",
-          "id": "A-006.e4.1"
+          "id": "A-006.e4.1",
+          "comp": "A006.ecoute"
         },
         {
           "audio": "خُبْزٌ",
           "fr": "indice : du pain",
           "modele": "خُبْزٌ",
-          "id": "A-006.e4.2"
+          "id": "A-006.e4.2",
+          "comp": "A006.ecoute"
         }
       ]
     }
@@ -264,7 +306,8 @@
       "rep": 0,
       "corrige": "ز (zāy).",
       "mot": "ز",
-      "id": "A-006.q1"
+      "id": "A-006.q1",
+      "comp": "A006.lettres"
     },
     {
       "forme": "ecoute",
@@ -277,7 +320,8 @@
       "rep": 0,
       "corrige": "خُبْزٌ (khubzun) : z, donc ز.",
       "mot": "ز",
-      "id": "A-006.q2"
+      "id": "A-006.q2",
+      "comp": "A006.ecoute"
     },
     {
       "forme": "qcm",
@@ -289,7 +333,8 @@
       "rep": 0,
       "corrige": "Non : ا د ذ ر ز و ne s'attachent jamais à la suivante.",
       "mot": "ر",
-      "id": "A-006.q3"
+      "id": "A-006.q3",
+      "comp": "A006.lettres"
     },
     {
       "forme": "vf",
@@ -298,7 +343,8 @@
       "rep": true,
       "corrige": "Oui, deux fois.",
       "mot": "ر",
-      "id": "A-006.q4"
+      "id": "A-006.q4",
+      "comp": "A006.lettres"
     },
     {
       "forme": "qcm",
@@ -310,7 +356,8 @@
       ],
       "rep": 0,
       "corrige": "رَجُلٌ = un homme.",
-      "id": "A-006.q5"
+      "id": "A-006.q5",
+      "comp": "A006.lettres"
     },
     {
       "forme": "qcm",
@@ -323,7 +370,8 @@
       "rep": 0,
       "corrige": "Un r roulé ; le r raclé, c'est غ ou خ.",
       "mot": "ر",
-      "id": "A-006.q6"
+      "id": "A-006.q6",
+      "comp": "A006.lettres"
     },
     {
       "forme": "ecrire",
@@ -332,7 +380,8 @@
       "fr": "indice : un homme",
       "rep": "رَجُلٌ",
       "corrige": "رَجُلٌ",
-      "id": "A-006.q7"
+      "id": "A-006.q7",
+      "comp": "A006.ecoute"
     },
     {
       "forme": "ecrire",
@@ -341,7 +390,8 @@
       "fr": "indice : une demeure",
       "rep": "مَنْزِلٌ",
       "corrige": "مَنْزِلٌ",
-      "id": "A-006.q8"
+      "id": "A-006.q8",
+      "comp": "A006.ecoute"
     }
   ],
   "questions": [
@@ -365,5 +415,10 @@
       "q": "Peut-on confondre ز et ذ ?",
       "r": "Oui, car elles ont toutes deux un point dessus. ذ reste posé sur la ligne et se dit la langue entre les dents ; ز descend sous la ligne et se dit comme un z."
     }
-  ]
+  ],
+  "competence": "A006.lettres",
+  "competences": {
+    "A006.lettres": "Reconnaître les lettres de la séance à leur forme",
+    "A006.ecoute": "Distinguer les lettres à l’oreille"
+  }
 }

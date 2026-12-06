@@ -53,6 +53,20 @@
       "fr": "« un visage » (ه à la fin)."
     },
     {
+      "t": "verif",
+      "id": "A-014.v1",
+      "comp": "A014.ecoute",
+      "forme": "ecoute",
+      "consigne": "Vérifiez à l’oreille, avant la hamza : h léger ou h fort ?",
+      "audio": "قَهْوَةٌ",
+      "choix": [
+        "ه",
+        "ح"
+      ],
+      "rep": 0,
+      "corrige": "قَهْوَةٌ (qahwatun) : un souffle léger, donc ه."
+    },
+    {
       "t": "titre",
       "fr": "La hamza ( ء )"
     },
@@ -88,6 +102,21 @@
       "img": "💧"
     },
     {
+      "t": "verif",
+      "id": "A-014.v2",
+      "comp": "A014.signe",
+      "forme": "qcm",
+      "consigne": "Vérifiez : dans مُؤَذِّنٌ, sur quoi la hamza est-elle posée ?",
+      "ar": "مُؤَذِّنٌ",
+      "choix": [
+        "sur le wāw",
+        "sur l’alif",
+        "seule, sur la ligne"
+      ],
+      "rep": 0,
+      "corrige": "ؤ : la hamza est posée sur le wāw."
+    },
+    {
       "t": "titre",
       "fr": "Hamza de coupure et hamza de liaison"
     },
@@ -104,6 +133,21 @@
       "t": "exemple",
       "ar": "ابْنٌ",
       "fr": "« un fils » : ibnun en début de phrase."
+    },
+    {
+      "t": "verif",
+      "id": "A-014.v3",
+      "comp": "A014.signe",
+      "forme": "qcm",
+      "consigne": "Vérifiez : l’alif du début de اسْمٌ porte-t-il une hamza ?",
+      "ar": "اسْمٌ",
+      "choix": [
+        "non : c’est une hamza de liaison",
+        "oui, au-dessus",
+        "oui, au-dessous"
+      ],
+      "rep": 0,
+      "corrige": "اسْمٌ commence par une hamza de liaison : un alif sans hamza écrite, prononcé i en début de phrase seulement."
     }
   ],
   "exercices": [
@@ -120,7 +164,8 @@
           "rep": 0,
           "corrige": "هُوَ : h léger.",
           "mot": "ه",
-          "id": "A-014.e0.1"
+          "id": "A-014.e0.1",
+          "comp": "A014.ecoute"
         },
         {
           "audio": "حَالٌ",
@@ -131,7 +176,8 @@
           "rep": 0,
           "corrige": "حَالٌ : h forcé, du fond de la gorge.",
           "mot": "ح",
-          "id": "A-014.e0.2"
+          "id": "A-014.e0.2",
+          "comp": "A014.ecoute"
         },
         {
           "audio": "عَلِيٌّ",
@@ -142,7 +188,8 @@
           "rep": 0,
           "corrige": "عَلِيٌّ commence par ع (gorge serrée).",
           "mot": "ع",
-          "id": "A-014.e0.3"
+          "id": "A-014.e0.3",
+          "comp": "A014.ecoute"
         },
         {
           "audio": "أَخٌ",
@@ -153,7 +200,8 @@
           "rep": 0,
           "corrige": "أَخٌ commence par une hamza (simple coup de glotte).",
           "mot": "ء",
-          "id": "A-014.e0.4"
+          "id": "A-014.e0.4",
+          "comp": "A014.signe"
         }
       ]
     },
@@ -166,28 +214,32 @@
           "rep": true,
           "corrige": "Oui : أ, toujours prononcée.",
           "mot": "ء",
-          "id": "A-014.e1.1"
+          "id": "A-014.e1.1",
+          "comp": "A014.lettres"
         },
         {
           "ar": "اسْمٌ",
           "rep": false,
           "corrige": "Non : alif de liaison, sans hamza.",
           "mot": "ء",
-          "id": "A-014.e1.2"
+          "id": "A-014.e1.2",
+          "comp": "A014.signe"
         },
         {
           "ar": "إِمَامٌ",
           "rep": true,
           "corrige": "Oui : إ, hamza sous l'alif.",
           "mot": "ء",
-          "id": "A-014.e1.3"
+          "id": "A-014.e1.3",
+          "comp": "A014.signe"
         },
         {
           "ar": "ابْنٌ",
           "rep": false,
           "corrige": "Non : alif de liaison.",
           "mot": "ء",
-          "id": "A-014.e1.4"
+          "id": "A-014.e1.4",
+          "comp": "A014.lettres"
         }
       ]
     },
@@ -205,7 +257,8 @@
           "rep": 0,
           "corrige": "À la fin : ـه.",
           "mot": "ه",
-          "id": "A-014.e2.1"
+          "id": "A-014.e2.1",
+          "comp": "A014.lettres"
         },
         {
           "consigne": "Sur quoi est posée la hamza dans مُؤَذِّنٌ ?",
@@ -217,7 +270,8 @@
           "rep": 0,
           "corrige": "ؤ : hamza sur un wāw.",
           "mot": "ء",
-          "id": "A-014.e2.2"
+          "id": "A-014.e2.2",
+          "comp": "A014.signe"
         },
         {
           "consigne": "La hamza de liaison se prononce…",
@@ -228,7 +282,8 @@
           ],
           "rep": 0,
           "corrige": "En début de phrase seulement ; ailleurs, la voix passe par-dessus.",
-          "id": "A-014.e2.3"
+          "id": "A-014.e2.3",
+          "comp": "A014.signe"
         }
       ]
     },
@@ -244,7 +299,8 @@
           ],
           "fr": "shahrun : un mois",
           "corrige": "شَهْرٌ",
-          "id": "A-014.e3.1"
+          "id": "A-014.e3.1",
+          "comp": "A014.lettres"
         },
         {
           "mots": [
@@ -254,7 +310,8 @@
           ],
           "fr": "wajhun : un visage",
           "corrige": "وَجْهٌ",
-          "id": "A-014.e3.2"
+          "id": "A-014.e3.2",
+          "comp": "A014.lettres"
         }
       ]
     },
@@ -266,13 +323,28 @@
           "audio": "قَهْوَةٌ",
           "fr": "indice : du café",
           "modele": "قَهْوَةٌ",
-          "id": "A-014.e4.1"
+          "id": "A-014.e4.1",
+          "comp": "A014.ecoute"
         },
         {
           "audio": "أُخْتٌ",
           "fr": "indice : une sœur (hamza sur l'alif)",
           "modele": "أُخْتٌ",
-          "id": "A-014.e4.2"
+          "id": "A-014.e4.2",
+          "comp": "A014.ecoute"
+        }
+      ]
+    },
+    {
+      "forme": "libre",
+      "consigne": "Dictée : écoutez, puis écrivez au clavier, avec la hamza sur son support.",
+      "items": [
+        {
+          "id": "A-014.e5.1",
+          "audio": "أَخٌ",
+          "fr": "indice : un frère",
+          "modele": "أَخٌ",
+          "comp": "A014.signe"
         }
       ]
     }
@@ -289,7 +361,8 @@
       "rep": 0,
       "corrige": "ه (hā').",
       "mot": "ه",
-      "id": "A-014.q1"
+      "id": "A-014.q1",
+      "comp": "A014.lettres"
     },
     {
       "forme": "ecoute",
@@ -302,7 +375,8 @@
       "rep": 0,
       "corrige": "وَجْهٌ (wajhun) : h léger à la fin, donc ه.",
       "mot": "ه",
-      "id": "A-014.q2"
+      "id": "A-014.q2",
+      "comp": "A014.ecoute"
     },
     {
       "forme": "qcm",
@@ -315,7 +389,8 @@
       "rep": 0,
       "corrige": "La hamza : un coup de glotte.",
       "mot": "ء",
-      "id": "A-014.q3"
+      "id": "A-014.q3",
+      "comp": "A014.signe"
     },
     {
       "forme": "vf",
@@ -324,7 +399,8 @@
       "rep": true,
       "corrige": "Oui : أ, hamza sur l'alif.",
       "mot": "ء",
-      "id": "A-014.q4"
+      "id": "A-014.q4",
+      "comp": "A014.signe"
     },
     {
       "forme": "qcm",
@@ -336,7 +412,8 @@
       ],
       "rep": 0,
       "corrige": "مَاءٌ = de l'eau.",
-      "id": "A-014.q5"
+      "id": "A-014.q5",
+      "comp": "A014.lettres"
     },
     {
       "forme": "qcm",
@@ -348,7 +425,8 @@
       ],
       "rep": 0,
       "corrige": "قَهْوَةٌ = du café.",
-      "id": "A-014.q6"
+      "id": "A-014.q6",
+      "comp": "A014.lettres"
     },
     {
       "forme": "ecrire",
@@ -357,7 +435,8 @@
       "fr": "indice : un mois",
       "rep": "شَهْرٌ",
       "corrige": "شَهْرٌ",
-      "id": "A-014.q7"
+      "id": "A-014.q7",
+      "comp": "A014.ecoute"
     },
     {
       "forme": "ecrire",
@@ -366,7 +445,8 @@
       "fr": "indice : un visage",
       "rep": "وَجْهٌ",
       "corrige": "وَجْهٌ",
-      "id": "A-014.q8"
+      "id": "A-014.q8",
+      "comp": "A014.ecoute"
     }
   ],
   "questions": [
@@ -390,5 +470,11 @@
       "q": "Quelle différence entre hamza de coupure et hamza de liaison ?",
       "r": "La hamza de coupure ( أ, إ ) se prononce toujours. La hamza de liaison, au début de quelques mots et de l'article, ne se prononce qu'en début de phrase."
     }
-  ]
+  ],
+  "competence": "A014.lettres",
+  "competences": {
+    "A014.lettres": "Reconnaître les lettres de la séance à leur forme",
+    "A014.ecoute": "Distinguer les lettres à l’oreille",
+    "A014.signe": "La hamza"
+  }
 }

@@ -51,6 +51,21 @@
       "img": "🏠"
     },
     {
+      "t": "verif",
+      "id": "A-015.v1",
+      "comp": "A015.signe",
+      "forme": "qcm",
+      "consigne": "Vérifiez : comment se lit يَوْمٌ ?",
+      "ar": "يَوْمٌ",
+      "choix": [
+        "yawmun",
+        "yūmun",
+        "yamun"
+      ],
+      "rep": 0,
+      "corrige": "و avec soukoun après une fatha : la diphtongue aw, yawmun."
+    },
+    {
       "t": "titre",
       "fr": "Le tā' marbūṭa ( ة )"
     },
@@ -73,6 +88,19 @@
       "t": "exemple",
       "ar": "بِنْتٌ — مَدِينَةٌ",
       "fr": "ت ouvert (« une fille ») — ة noué (« une ville »)."
+    },
+    {
+      "t": "verif",
+      "id": "A-015.v2",
+      "comp": "A015.signe",
+      "forme": "qcm",
+      "consigne": "Vérifiez : laquelle de ces deux fins est le tā’ marbūṭa ?",
+      "choix": [
+        "ة",
+        "ه"
+      ],
+      "rep": 0,
+      "corrige": "ة porte deux points : c’est le tā’ marbūṭa. ه, sans points, est la lettre hā’."
     },
     {
       "t": "titre",
@@ -184,8 +212,23 @@
       "fr": "kāf, lām, mīm, nūn, hā', wāw, yā'"
     },
     {
+      "t": "verif",
+      "id": "A-015.v3",
+      "comp": "A015.lettres",
+      "forme": "qcm",
+      "consigne": "Vérifiez la liaison : dans وَلَدٌ, quelle lettre ne touche pas celle qui la suit ?",
+      "ar": "وَلَدٌ",
+      "choix": [
+        "و",
+        "ل",
+        "د"
+      ],
+      "rep": 0,
+      "corrige": "و ne s’attache jamais à la lettre suivante ; ل touche د."
+    },
+    {
       "t": "texte",
-      "fr": "Bravo : vous savez maintenant lire tout l'alphabet. La semaine prochaine commence le Tome 1 : « Ceci » ( هَٰذَا )."
+      "fr": "Vous avez vu toutes les lettres. Le quiz qui suit fait le bilan : il dit ce qui est acquis et ce qui reste à revoir, sans rien bloquer. La semaine prochaine commence le Tome 1 : « Ceci » ( هَٰذَا )."
     }
   ],
   "exercices": [
@@ -198,21 +241,24 @@
           "rep": true,
           "corrige": "Oui : ة, deux points sur un hā' final.",
           "mot": "ة",
-          "id": "A-015.e0.1"
+          "id": "A-015.e0.1",
+          "comp": "A015.lettres"
         },
         {
           "ar": "وَجْهٌ",
           "rep": false,
           "corrige": "Non : ه, sans points.",
           "mot": "ه",
-          "id": "A-015.e0.2"
+          "id": "A-015.e0.2",
+          "comp": "A015.lettres"
         },
         {
           "ar": "بِنْتٌ",
           "rep": false,
           "corrige": "Non : ت ouvert.",
           "mot": "ت",
-          "id": "A-015.e0.3"
+          "id": "A-015.e0.3",
+          "comp": "A015.lettres"
         }
       ]
     },
@@ -230,7 +276,8 @@
           "rep": 0,
           "corrige": "Fatha + و avec soukoun = aw : yawmun.",
           "mot": "و",
-          "id": "A-015.e1.1"
+          "id": "A-015.e1.1",
+          "comp": "A015.signe"
         },
         {
           "consigne": "Laquelle de ces lettres ne s'attache pas à la suivante ?",
@@ -242,7 +289,8 @@
           "rep": 0,
           "corrige": "و : ا د ذ ر ز و ne s'attachent jamais à la suivante.",
           "mot": "و",
-          "id": "A-015.e1.2"
+          "id": "A-015.e1.2",
+          "comp": "A015.lettres"
         },
         {
           "consigne": "Laquelle de ces lettres est emphatique ?",
@@ -254,7 +302,8 @@
           "rep": 0,
           "corrige": "ط : t épais.",
           "mot": "ط",
-          "id": "A-015.e1.3"
+          "id": "A-015.e1.3",
+          "comp": "A015.lettres"
         }
       ]
     },
@@ -290,7 +339,8 @@
             ]
           ],
           "corrige": "ث think · ذ this · خ jota · غ r parisien · ح h de gorge · ع ʿayn.",
-          "id": "A-015.e2.1"
+          "id": "A-015.e2.1",
+          "comp": "A015.lettres"
         },
         {
           "paires": [
@@ -320,7 +370,8 @@
             ]
           ],
           "corrige": "ص ṣ · ض ḍ · ط ṭ · ظ ẓ · ق q · ه h.",
-          "id": "A-015.e2.2"
+          "id": "A-015.e2.2",
+          "comp": "A015.lettres"
         }
       ]
     },
@@ -337,7 +388,8 @@
           "rep": 0,
           "corrige": "طَبِيبٌ : ط.",
           "mot": "ط",
-          "id": "A-015.e3.1"
+          "id": "A-015.e3.1",
+          "comp": "A015.ecoute"
         },
         {
           "audio": "غُرْفَةٌ",
@@ -348,7 +400,8 @@
           "rep": 0,
           "corrige": "غُرْفَةٌ : غ.",
           "mot": "غ",
-          "id": "A-015.e3.2"
+          "id": "A-015.e3.2",
+          "comp": "A015.ecoute"
         },
         {
           "audio": "حَقِيبَةٌ",
@@ -360,7 +413,8 @@
           "rep": 0,
           "corrige": "حَقِيبَةٌ : ح.",
           "mot": "ح",
-          "id": "A-015.e3.3"
+          "id": "A-015.e3.3",
+          "comp": "A015.ecoute"
         },
         {
           "audio": "صَدِيقٌ",
@@ -371,7 +425,8 @@
           "rep": 0,
           "corrige": "صَدِيقٌ : ص.",
           "mot": "ص",
-          "id": "A-015.e3.4"
+          "id": "A-015.e3.4",
+          "comp": "A015.ecoute"
         }
       ]
     },
@@ -387,7 +442,8 @@
           ],
           "fr": "yawmun : un jour",
           "corrige": "يَوْمٌ",
-          "id": "A-015.e4.1"
+          "id": "A-015.e4.1",
+          "comp": "A015.lettres"
         },
         {
           "mots": [
@@ -398,7 +454,8 @@
           ],
           "fr": "shajaratun : un arbre",
           "corrige": "شَجَرَةٌ",
-          "id": "A-015.e4.2"
+          "id": "A-015.e4.2",
+          "comp": "A015.lettres"
         }
       ]
     },
@@ -410,19 +467,22 @@
           "audio": "مَدِينَةٌ",
           "fr": "indice : une ville (tā' marbūṭa)",
           "modele": "مَدِينَةٌ",
-          "id": "A-015.e5.1"
+          "id": "A-015.e5.1",
+          "comp": "A015.ecoute"
         },
         {
           "audio": "يَوْمٌ",
           "fr": "indice : un jour",
           "modele": "يَوْمٌ",
-          "id": "A-015.e5.2"
+          "id": "A-015.e5.2",
+          "comp": "A015.ecoute"
         },
         {
           "audio": "طَائِرَةٌ",
           "fr": "indice : un avion",
           "modele": "طَائِرَةٌ",
-          "id": "A-015.e5.3"
+          "id": "A-015.e5.3",
+          "comp": "A015.ecoute"
         }
       ]
     }
@@ -439,7 +499,8 @@
       "rep": 0,
       "corrige": "ث (thā') : corps horizontal et trois points ; ش a trois dents.",
       "mot": "ث",
-      "id": "A-015.q1"
+      "id": "A-015.q1",
+      "comp": "A015.lettres"
     },
     {
       "forme": "qcm",
@@ -452,7 +513,8 @@
       "rep": 0,
       "corrige": "ج (jīm).",
       "mot": "ج",
-      "id": "A-015.q2"
+      "id": "A-015.q2",
+      "comp": "A015.lettres"
     },
     {
       "forme": "qcm",
@@ -465,7 +527,8 @@
       "rep": 0,
       "corrige": "ض (ḍād).",
       "mot": "ض",
-      "id": "A-015.q3"
+      "id": "A-015.q3",
+      "comp": "A015.lettres"
     },
     {
       "forme": "qcm",
@@ -477,7 +540,8 @@
       "rep": 0,
       "corrige": "ق (qāf).",
       "mot": "ق",
-      "id": "A-015.q4"
+      "id": "A-015.q4",
+      "comp": "A015.lettres"
     },
     {
       "forme": "ecoute",
@@ -490,7 +554,8 @@
       "rep": 0,
       "corrige": "عَيْنٌ : ع.",
       "mot": "ع",
-      "id": "A-015.q5"
+      "id": "A-015.q5",
+      "comp": "A015.ecoute"
     },
     {
       "forme": "vf",
@@ -499,7 +564,8 @@
       "rep": true,
       "corrige": "Oui : ة.",
       "mot": "ة",
-      "id": "A-015.q6"
+      "id": "A-015.q6",
+      "comp": "A015.signe"
     },
     {
       "forme": "qcm",
@@ -511,7 +577,8 @@
       "rep": 0,
       "corrige": "Au début du mot, suivie d'une voyelle, و est la consonne w : waladun.",
       "mot": "و",
-      "id": "A-015.q7"
+      "id": "A-015.q7",
+      "comp": "A015.signe"
     },
     {
       "forme": "qcm",
@@ -522,7 +589,8 @@
       ],
       "rep": 0,
       "corrige": "Elle double la consonne.",
-      "id": "A-015.q8"
+      "id": "A-015.q8",
+      "comp": "A015.signe"
     },
     {
       "forme": "qcm",
@@ -534,7 +602,8 @@
       ],
       "rep": 0,
       "corrige": "ـٌ = un.",
-      "id": "A-015.q9"
+      "id": "A-015.q9",
+      "comp": "A015.signe"
     },
     {
       "forme": "qcm",
@@ -547,7 +616,8 @@
       "rep": 0,
       "corrige": "و : ū.",
       "mot": "و",
-      "id": "A-015.q10"
+      "id": "A-015.q10",
+      "comp": "A015.lettres"
     },
     {
       "forme": "ecrire",
@@ -556,7 +626,8 @@
       "fr": "indice : un jour",
       "rep": "يَوْمٌ",
       "corrige": "يَوْمٌ",
-      "id": "A-015.q11"
+      "id": "A-015.q11",
+      "comp": "A015.ecoute"
     },
     {
       "forme": "ecrire",
@@ -565,7 +636,8 @@
       "fr": "indice : un arbre",
       "rep": "شَجَرَةٌ",
       "corrige": "شَجَرَةٌ",
-      "id": "A-015.q12"
+      "id": "A-015.q12",
+      "comp": "A015.ecoute"
     }
   ],
   "questions": [
@@ -589,5 +661,11 @@
       "q": "Comment réviser tout l'alphabet ?",
       "r": "Regroupez les lettres qui ont le même corps : seuls les points les distinguent. Les fiches des 29 lettres sont dans Lexique → L'alphabet."
     }
-  ]
+  ],
+  "competence": "A015.lettres",
+  "competences": {
+    "A015.lettres": "Reconnaître les lettres de la séance à leur forme",
+    "A015.ecoute": "Distinguer les lettres à l’oreille",
+    "A015.signe": "و et ي consonnes, ay et aw, ة"
+  }
 }

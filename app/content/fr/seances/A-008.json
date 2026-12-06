@@ -79,6 +79,34 @@
       "fr": "س / ص : un s léger contre un s épais. د / ض : un d léger contre un d épais. Ces paires changent le sens des mots."
     },
     {
+      "t": "verif",
+      "id": "A-008.v1",
+      "comp": "A008.ecoute",
+      "forme": "ecoute",
+      "consigne": "Vérifiez à l’oreille : s léger ou s épais ?",
+      "audio": "صَدِيقٌ",
+      "choix": [
+        "ص",
+        "س"
+      ],
+      "rep": 0,
+      "corrige": "صَدِيقٌ (ṣadīqun) : un s épais, donc ص. Réécoutez seulement cette paire si vous hésitez."
+    },
+    {
+      "t": "verif",
+      "id": "A-008.v2",
+      "comp": "A008.ecoute",
+      "forme": "ecoute",
+      "consigne": "Vérifiez à l’oreille : d léger ou d épais ?",
+      "audio": "مَرِيضٌ",
+      "choix": [
+        "ض",
+        "د"
+      ],
+      "rep": 0,
+      "corrige": "مَرِيضٌ (marīḍun) : un d épais, donc ض."
+    },
+    {
       "t": "exemple",
       "ar": "الْفَصْلُ — الْفَضْلُ",
       "fr": "« la classe » — « le mérite »."
@@ -98,7 +126,8 @@
           "rep": 0,
           "corrige": "صَدِيقٌ : ṣ épais.",
           "mot": "ص",
-          "id": "A-008.e0.1"
+          "id": "A-008.e0.1",
+          "comp": "A008.ecoute"
         },
         {
           "audio": "سُوقٌ",
@@ -109,7 +138,8 @@
           "rep": 0,
           "corrige": "سُوقٌ : s léger.",
           "mot": "س",
-          "id": "A-008.e0.2"
+          "id": "A-008.e0.2",
+          "comp": "A008.ecoute"
         },
         {
           "audio": "مَرِيضٌ",
@@ -120,7 +150,8 @@
           "rep": 0,
           "corrige": "مَرِيضٌ : ḍ épais.",
           "mot": "ض",
-          "id": "A-008.e0.3"
+          "id": "A-008.e0.3",
+          "comp": "A008.ecoute"
         },
         {
           "audio": "وَلَدٌ",
@@ -131,7 +162,8 @@
           "rep": 0,
           "corrige": "وَلَدٌ : d léger.",
           "mot": "د",
-          "id": "A-008.e0.4"
+          "id": "A-008.e0.4",
+          "comp": "A008.ecoute"
         }
       ]
     },
@@ -148,7 +180,8 @@
           "rep": 0,
           "corrige": "الْفَصْلُ = la classe (ص).",
           "mot": "ص",
-          "id": "A-008.e1.1"
+          "id": "A-008.e1.1",
+          "comp": "A008.ecoute"
         }
       ]
     },
@@ -165,7 +198,8 @@
           "rep": 0,
           "corrige": "ض (ḍād).",
           "mot": "ض",
-          "id": "A-008.e2.1"
+          "id": "A-008.e2.1",
+          "comp": "A008.lettres"
         },
         {
           "consigne": "Par quelle lettre finit ce mot ?",
@@ -178,7 +212,8 @@
           "rep": 0,
           "corrige": "قَمِيصٌ finit par ص.",
           "mot": "ص",
-          "id": "A-008.e2.2"
+          "id": "A-008.e2.2",
+          "comp": "A008.lettres"
         },
         {
           "consigne": "Comment prononce-t-on une lettre emphatique ?",
@@ -189,7 +224,8 @@
           ],
           "rep": 0,
           "corrige": "Arrière de la langue relevé et reculé : le son est plus plein.",
-          "id": "A-008.e2.3"
+          "id": "A-008.e2.3",
+          "comp": "A008.lettres"
         }
       ]
     },
@@ -206,7 +242,8 @@
           ],
           "fr": "ṣadīqun : un ami",
           "corrige": "صَدِيقٌ",
-          "id": "A-008.e3.1"
+          "id": "A-008.e3.1",
+          "comp": "A008.lettres"
         },
         {
           "mots": [
@@ -217,7 +254,8 @@
           ],
           "fr": "marīḍun : malade",
           "corrige": "مَرِيضٌ",
-          "id": "A-008.e3.2"
+          "id": "A-008.e3.2",
+          "comp": "A008.lettres"
         }
       ]
     },
@@ -229,13 +267,27 @@
           "audio": "بَيْضَةٌ",
           "fr": "indice : un œuf",
           "modele": "بَيْضَةٌ",
-          "id": "A-008.e4.1"
+          "id": "A-008.e4.1",
+          "comp": "A008.ecoute"
         },
         {
           "audio": "قَمِيصٌ",
           "fr": "indice : une chemise",
           "modele": "قَمِيصٌ",
-          "id": "A-008.e4.2"
+          "id": "A-008.e4.2",
+          "comp": "A008.ecoute"
+        }
+      ]
+    },
+    {
+      "forme": "oral",
+      "consigne": "Lisez à voix haute, enregistrez-vous, puis comparez avec le modèle.",
+      "items": [
+        {
+          "id": "A-008.e5.1",
+          "fr": "Lisez la paire : « la classe » — « le mérite ».",
+          "modele": "الْفَصْلُ — الْفَضْلُ",
+          "comp": "A008.ecoute"
         }
       ]
     }
@@ -252,7 +304,8 @@
       "rep": 0,
       "corrige": "ص (ṣād).",
       "mot": "ص",
-      "id": "A-008.q1"
+      "id": "A-008.q1",
+      "comp": "A008.lettres"
     },
     {
       "forme": "qcm",
@@ -265,7 +318,8 @@
       "rep": 0,
       "corrige": "ض (ḍād).",
       "mot": "ض",
-      "id": "A-008.q2"
+      "id": "A-008.q2",
+      "comp": "A008.lettres"
     },
     {
       "forme": "ecoute",
@@ -278,7 +332,8 @@
       "rep": 0,
       "corrige": "قَمِيصٌ (qamīṣun) : s épais à la fin, donc ص.",
       "mot": "ص",
-      "id": "A-008.q3"
+      "id": "A-008.q3",
+      "comp": "A008.ecoute"
     },
     {
       "forme": "vf",
@@ -287,7 +342,8 @@
       "rep": true,
       "corrige": "Oui, au milieu.",
       "mot": "ض",
-      "id": "A-008.q4"
+      "id": "A-008.q4",
+      "comp": "A008.lettres"
     },
     {
       "forme": "qcm",
@@ -299,7 +355,8 @@
       ],
       "rep": 0,
       "corrige": "مَرِيضٌ = malade.",
-      "id": "A-008.q5"
+      "id": "A-008.q5",
+      "comp": "A008.lettres"
     },
     {
       "forme": "qcm",
@@ -311,7 +368,8 @@
       "rep": 0,
       "corrige": "الْفَصْلُ (ص) = la classe ; الْفَضْلُ (ض) = le mérite.",
       "mot": "ص",
-      "id": "A-008.q6"
+      "id": "A-008.q6",
+      "comp": "A008.lettres"
     },
     {
       "forme": "ecrire",
@@ -320,7 +378,8 @@
       "fr": "indice : un ami",
       "rep": "صَدِيقٌ",
       "corrige": "صَدِيقٌ",
-      "id": "A-008.q7"
+      "id": "A-008.q7",
+      "comp": "A008.ecoute"
     },
     {
       "forme": "ecrire",
@@ -329,7 +388,8 @@
       "fr": "indice : malade",
       "rep": "مَرِيضٌ",
       "corrige": "مَرِيضٌ",
-      "id": "A-008.q8"
+      "id": "A-008.q8",
+      "comp": "A008.ecoute"
     }
   ],
   "questions": [
@@ -353,5 +413,10 @@
       "q": "Pourquoi faut-il bien distinguer س et ص ?",
       "r": "Parce que ce sont deux lettres différentes : les remplacer l'une par l'autre change le mot, et parfois le sens."
     }
-  ]
+  ],
+  "competence": "A008.lettres",
+  "competences": {
+    "A008.lettres": "Reconnaître les lettres de la séance à leur forme",
+    "A008.ecoute": "Distinguer les lettres à l’oreille"
+  }
 }
