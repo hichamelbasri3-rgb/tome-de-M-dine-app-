@@ -1,0 +1,823 @@
+{
+  "id": "B-006",
+  "n": 21,
+  "module": "B",
+  "semaine": 5,
+  "type": "grammaire",
+  "fiche": "T1-GRAM-L3",
+  "partie": "1/2",
+  "titre_ar": "الْكِتَابُ جَدِيدٌ",
+  "titre_fr": "L'article الْـ et la phrase nominale : « le livre est neuf »",
+  "rappel": [
+    {
+      "forme": "qcm",
+      "consigne": "Rappel de la séance d'avant : comment dit-on « Je suis français » ?",
+      "choix": [
+        "أَنَا فَرَنْسِيٌّ.",
+        "أَنَا فَرَنْسَا.",
+        "أَنَا مِنْ فَرَنْسِيٌّ."
+      ],
+      "rep": 0,
+      "corrige": "La nationalité se forme avec ـِيٌّ : أَنَا فَرَنْسِيٌّ.",
+      "mot": "فَرَنْسِيٌّ"
+    },
+    {
+      "forme": "completer",
+      "consigne": "Rappel : complétez la question « Est-ce que la leçon est difficile ? ».",
+      "ar": "___ الدَّرْسُ صَعْبٌ؟",
+      "choix": [
+        "هَلِ",
+        "مَا",
+        "مَنْ"
+      ],
+      "rep": 0,
+      "corrige": "هَلْ pose une question à laquelle on répond par oui ou non : هَلِ الدَّرْسُ صَعْبٌ؟",
+      "mot": "صَعْبٌ"
+    },
+    {
+      "forme": "vf",
+      "consigne": "Rappel : cette phrase est-elle juste ?",
+      "ar": "بَارِيسُ عَاصِمَةُ فَرَنْسَا.",
+      "rep": true,
+      "corrige": "Oui : Paris est la capitale de la France.",
+      "mot": "عَاصِمَةٌ"
+    }
+  ],
+  "objectif": [
+    "rendre un nom défini avec l'article الْـ : كِتَابٌ « un livre » → الْكِتَابُ « le livre »",
+    "dire comment est une chose : الْبَيْتُ كَبِيرٌ. « La maison est grande. »",
+    "connaître 12 adjectifs courants, appris par paires de contraires",
+    "relier deux phrases avec وَ « et »"
+  ],
+  "devinette": {
+    "forme": "qcm",
+    "consigne": "À votre avis, que veut dire cette phrase ? Vous n'avez pas encore vu la leçon : devinez !",
+    "img": "🏠",
+    "ar": "الْبَيْتُ كَبِيرٌ.",
+    "choix": [
+      "La maison est grande.",
+      "C'est une maison.",
+      "Où est la maison ?"
+    ],
+    "rep": 0,
+    "corrige": "الْبَيْتُ = « la maison » et كَبِيرٌ = « grand » : « La maison est grande. » La leçon va vous montrer comment se forme cette phrase."
+  },
+  "mots": [
+    {
+      "ar": "جَدِيدٌ",
+      "fr": "neuf, nouveau",
+      "cat": "adjectif",
+      "pluriel": "جُدُدٌ",
+      "racine": "ج د د"
+    },
+    {
+      "ar": "قَدِيمٌ",
+      "fr": "ancien, vieux",
+      "cat": "adjectif",
+      "racine": "ق د م"
+    },
+    {
+      "ar": "نَظِيفٌ",
+      "fr": "propre",
+      "cat": "adjectif",
+      "racine": "ن ظ ف"
+    },
+    {
+      "ar": "وَسِخٌ",
+      "fr": "sale",
+      "cat": "adjectif",
+      "racine": "و س خ"
+    },
+    {
+      "ar": "كَبِيرٌ",
+      "fr": "grand",
+      "cat": "adjectif",
+      "pluriel": "كِبَارٌ",
+      "racine": "ك ب ر"
+    },
+    {
+      "ar": "صَغِيرٌ",
+      "fr": "petit",
+      "cat": "adjectif",
+      "pluriel": "صِغَارٌ",
+      "racine": "ص غ ر"
+    },
+    {
+      "ar": "مَفْتُوحٌ",
+      "fr": "ouvert",
+      "cat": "adjectif",
+      "racine": "ف ت ح"
+    },
+    {
+      "ar": "مَكْسُورٌ",
+      "fr": "cassé",
+      "cat": "adjectif",
+      "racine": "ك س ر"
+    },
+    {
+      "ar": "جَالِسٌ",
+      "releve": "جالِسٌ",
+      "fr": "assis",
+      "cat": "adjectif",
+      "pluriel": "جَالِسُونَ",
+      "racine": "ج ل س"
+    },
+    {
+      "ar": "وَاقِفٌ",
+      "releve": "واقِفٌ",
+      "fr": "debout",
+      "cat": "adjectif",
+      "racine": "و ق ف"
+    },
+    {
+      "ar": "حَارٌّ",
+      "releve": "حارٌّ",
+      "fr": "chaud",
+      "cat": "adjectif",
+      "racine": "ح ر ر"
+    },
+    {
+      "ar": "بَارِدٌ",
+      "releve": "بارِدٌ",
+      "fr": "froid",
+      "cat": "adjectif",
+      "racine": "ب ر د"
+    }
+  ],
+  "contenu": [
+    {
+      "t": "titre",
+      "fr": "L'article الْـ : « le, la »"
+    },
+    {
+      "t": "texte",
+      "fr": "Pour dire « le » ou « la », l'arabe attache الْـ (al-) au début du nom. C'est le même article pour tous les noms, et il s'écrit toujours collé au nom."
+    },
+    {
+      "t": "texte",
+      "fr": "Quand on ajoute الْـ, le tanwine (-un) disparaît : il ne reste qu'une voyelle simple à la fin. Un nom ne porte jamais l'article et le tanwine en même temps."
+    },
+    {
+      "t": "decomposition",
+      "titre": "Un livre, le livre",
+      "parties": [
+        {
+          "ar": "الْـ",
+          "fr": "le"
+        },
+        {
+          "ar": "كِتَابُ",
+          "fr": "livre"
+        }
+      ],
+      "sens": "الْكِتَابُ : « le livre » (al-kitābu)",
+      "note": "كِتَابٌ (kitābun) devient الْكِتَابُ (al-kitābu) : la fin ـٌ (-un) devient ـُ (-u)."
+    },
+    {
+      "t": "exemple",
+      "ar": "مَسْجِدٌ — الْمَسْجِدُ",
+      "fr": "une mosquée — la mosquée",
+      "img": "🕌"
+    },
+    {
+      "t": "exemple",
+      "ar": "مِفْتَاحٌ — الْمِفْتَاحُ",
+      "fr": "une clé — la clé",
+      "img": "🔑"
+    },
+    {
+      "t": "exemple",
+      "ar": "كُرْسِيٌّ — الْكُرْسِيُّ",
+      "fr": "une chaise — la chaise",
+      "img": "🪑"
+    },
+    {
+      "t": "texte",
+      "fr": "Devant la plupart des lettres, on prononce le l de l'article : al-masjidu. Devant certaines lettres, le l ne se prononce pas et la lettre suivante est doublée : السَّرِيرُ (as-sarīru, « le lit »). Ce sont les lettres solaires, vues à la séance 12 ; la prochaine séance y revient en détail."
+    },
+    {
+      "t": "verif",
+      "forme": "qcm",
+      "consigne": "Vérifiez : comment dit-on « la clé » ?",
+      "choix": [
+        "الْمِفْتَاحُ",
+        "مِفْتَاحٌ",
+        "الْمِفْتَاحٌ"
+      ],
+      "rep": 0,
+      "corrige": "Avec l'article, plus de tanwine : الْمِفْتَاحُ (al-miftāḥu). مِفْتَاحٌ = « une clé » ; الْمِفْتَاحٌ n'existe pas."
+    },
+    {
+      "t": "titre",
+      "fr": "La phrase nominale : « la maison est grande »"
+    },
+    {
+      "t": "texte",
+      "fr": "Pour dire comment est une chose, on place d'abord le nom défini (avec الْـ), puis l'adjectif indéfini (avec -un). Comme avec هَٰذَا, il n'y a pas de verbe « être »."
+    },
+    {
+      "t": "decomposition",
+      "titre": "Mot à mot",
+      "parties": [
+        {
+          "ar": "الْبَيْتُ",
+          "fr": "la maison"
+        },
+        {
+          "ar": "كَبِيرٌ",
+          "fr": "grand"
+        }
+      ],
+      "sens": "الْبَيْتُ كَبِيرٌ. : « La maison est grande. »",
+      "note": "Premier mot défini, second mot indéfini : la phrase est complète, sans « est »."
+    },
+    {
+      "t": "texte",
+      "fr": "Les grammairiens arabes donnent un nom à chaque partie. Le premier mot s'appelle الْمُبْتَدَأُ (al-mubtadaʾ, « ce par quoi on commence ») : c'est le sujet. Le second s'appelle الْخَبَرُ (al-khabar, « l'information ») : c'est ce que l'on dit du sujet. Dans ces phrases, le sujet est défini et l'information indéfinie."
+    },
+    {
+      "t": "exemple",
+      "ar": "الْمَسْجِدُ كَبِيرٌ.",
+      "fr": "La mosquée est grande.",
+      "img": "🕌"
+    },
+    {
+      "t": "exemple",
+      "ar": "الْقَمِيصُ نَظِيفٌ.",
+      "fr": "La chemise est propre.",
+      "img": "👕"
+    },
+    {
+      "t": "exemple",
+      "ar": "الْكُرْسِيُّ مَكْسُورٌ.",
+      "fr": "La chaise est cassée.",
+      "img": "🪑"
+    },
+    {
+      "t": "verif",
+      "forme": "qcm",
+      "consigne": "Vérifiez : quelle phrase veut dire « Le livre est neuf. » ?",
+      "choix": [
+        "الْكِتَابُ جَدِيدٌ.",
+        "كِتَابٌ جَدِيدٌ.",
+        "الْكِتَابُ الْجَدِيدُ."
+      ],
+      "rep": 0,
+      "corrige": "Sujet défini, puis adjectif indéfini : الْكِتَابُ جَدِيدٌ. Les deux autres ne forment pas une phrase : « un livre neuf » et « le livre neuf »."
+    },
+    {
+      "t": "titre",
+      "fr": "Des adjectifs par paires, reliés par وَ"
+    },
+    {
+      "t": "texte",
+      "fr": "Les adjectifs s'apprennent mieux avec leur contraire. Pour relier deux phrases, on emploie وَ (wa, « et »), toujours collé au mot qui le suit."
+    },
+    {
+      "t": "texte",
+      "fr": "Devant l'article, le a de الْـ ne se prononce pas : وَالْمَسْجِدُ se lit wa-l-masjidu. On l'écrit quand même. Ce a ne s'entend qu'en début de phrase."
+    },
+    {
+      "t": "exemple",
+      "ar": "الْبَيْتُ قَدِيمٌ وَالْمَسْجِدُ جَدِيدٌ.",
+      "fr": "La maison est ancienne et la mosquée est neuve.",
+      "img": "🏠 🕌"
+    },
+    {
+      "t": "exemple",
+      "ar": "الْقَمِيصُ نَظِيفٌ وَالْمِنْدِيلُ وَسِخٌ.",
+      "fr": "La chemise est propre et le mouchoir est sale."
+    },
+    {
+      "t": "exemple",
+      "ar": "الْكَلْبُ صَغِيرٌ وَالْجَمَلُ كَبِيرٌ.",
+      "fr": "Le chien est petit et le chameau est grand.",
+      "img": "🐕 🐪"
+    },
+    {
+      "t": "exemple",
+      "ar": "الْإِمَامُ وَاقِفٌ وَالْوَلَدُ جَالِسٌ.",
+      "fr": "L'imam est debout et le garçon est assis."
+    },
+    {
+      "t": "exemple",
+      "ar": "الْمَكْتَبُ مَفْتُوحٌ وَالْمُدَرِّسُ جَالِسٌ.",
+      "fr": "Le bureau est ouvert et le professeur est assis."
+    },
+    {
+      "t": "verif",
+      "forme": "qcm",
+      "consigne": "Vérifiez : quel est le contraire de نَظِيفٌ (propre) ?",
+      "choix": [
+        "وَسِخٌ",
+        "جَدِيدٌ",
+        "بَارِدٌ"
+      ],
+      "rep": 0,
+      "corrige": "نَظِيفٌ (propre) ≠ وَسِخٌ (sale)."
+    },
+    {
+      "t": "verif",
+      "forme": "qcm",
+      "consigne": "Vérifiez : comment se lit وَالْوَلَدُ ?",
+      "choix": [
+        "wa-l-waladu",
+        "wa-al-waladu",
+        "wa-l-waladun"
+      ],
+      "rep": 0,
+      "corrige": "Le a de l'article ne se prononce pas après وَ, et l'article enlève le tanwine : wa-l-waladu."
+    },
+    {
+      "t": "carte",
+      "centre": "الْبَيْتُ كَبِيرٌ.",
+      "fr": "L'article et la phrase nominale",
+      "branches": [
+        {
+          "titre": "L'article",
+          "items": [
+            "الْـ = le, la",
+            "كِتَابٌ → الْكِتَابُ",
+            "plus de tanwine"
+          ]
+        },
+        {
+          "titre": "La phrase",
+          "items": [
+            "الْمُبْتَدَأُ : le sujet, défini",
+            "الْخَبَرُ : l'adjectif, indéfini",
+            "pas de verbe « être »"
+          ]
+        },
+        {
+          "titre": "Contraires",
+          "items": [
+            "كَبِيرٌ ≠ صَغِيرٌ",
+            "جَدِيدٌ ≠ قَدِيمٌ",
+            "نَظِيفٌ ≠ وَسِخٌ",
+            "حَارٌّ ≠ بَارِدٌ",
+            "جَالِسٌ ≠ وَاقِفٌ"
+          ]
+        },
+        {
+          "titre": "Relier",
+          "items": [
+            "وَ = et, collé au mot suivant",
+            "وَالْكِتَابُ = wa-l-kitābu"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "forme": "relier",
+      "consigne": "Reliez chaque adjectif à son sens : touchez un mot, puis sa traduction.",
+      "items": [
+        {
+          "paires": [
+            [
+              "جَدِيدٌ",
+              "neuf"
+            ],
+            [
+              "قَدِيمٌ",
+              "ancien"
+            ],
+            [
+              "نَظِيفٌ",
+              "propre"
+            ],
+            [
+              "وَسِخٌ",
+              "sale"
+            ],
+            [
+              "حَارٌّ",
+              "chaud"
+            ],
+            [
+              "بَارِدٌ",
+              "froid"
+            ]
+          ],
+          "corrige": "جَدِيدٌ neuf · قَدِيمٌ ancien · نَظِيفٌ propre · وَسِخٌ sale · حَارٌّ chaud · بَارِدٌ froid."
+        },
+        {
+          "paires": [
+            [
+              "كَبِيرٌ",
+              "grand"
+            ],
+            [
+              "صَغِيرٌ",
+              "petit"
+            ],
+            [
+              "مَفْتُوحٌ",
+              "ouvert"
+            ],
+            [
+              "مَكْسُورٌ",
+              "cassé"
+            ],
+            [
+              "جَالِسٌ",
+              "assis"
+            ],
+            [
+              "وَاقِفٌ",
+              "debout"
+            ]
+          ],
+          "corrige": "كَبِيرٌ grand · صَغِيرٌ petit · مَفْتُوحٌ ouvert · مَكْسُورٌ cassé · جَالِسٌ assis · وَاقِفٌ debout."
+        }
+      ]
+    },
+    {
+      "forme": "tri",
+      "consigne": "Rangez chaque nom dans sa colonne.",
+      "items": [
+        {
+          "colonnes": [
+            "défini (le, la)",
+            "indéfini (un, une)"
+          ],
+          "elements": [
+            [
+              "الْمَسْجِدُ",
+              0
+            ],
+            [
+              "بَابٌ",
+              1
+            ],
+            [
+              "الْقَمِيصُ",
+              0
+            ],
+            [
+              "سَرِيرٌ",
+              1
+            ],
+            [
+              "الْوَلَدُ",
+              0
+            ],
+            [
+              "لَبَنٌ",
+              1
+            ]
+          ],
+          "corrige": "Définis (avec الْـ) : الْمَسْجِدُ, الْقَمِيصُ, الْوَلَدُ. Indéfinis (avec -un) : بَابٌ, سَرِيرٌ, لَبَنٌ."
+        }
+      ]
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Choisissez le contraire.",
+      "items": [
+        {
+          "ar": "كَبِيرٌ",
+          "choix": [
+            "صَغِيرٌ",
+            "جَدِيدٌ",
+            "نَظِيفٌ"
+          ],
+          "rep": 0,
+          "corrige": "كَبِيرٌ (grand) ≠ صَغِيرٌ (petit).",
+          "mot": "صَغِيرٌ"
+        },
+        {
+          "ar": "حَارٌّ",
+          "choix": [
+            "مَكْسُورٌ",
+            "بَارِدٌ",
+            "قَدِيمٌ"
+          ],
+          "rep": 1,
+          "corrige": "حَارٌّ (chaud) ≠ بَارِدٌ (froid).",
+          "mot": "بَارِدٌ"
+        },
+        {
+          "ar": "جَالِسٌ",
+          "choix": [
+            "وَاقِفٌ",
+            "مَفْتُوحٌ",
+            "وَسِخٌ"
+          ],
+          "rep": 0,
+          "corrige": "جَالِسٌ (assis) ≠ وَاقِفٌ (debout).",
+          "mot": "وَاقِفٌ"
+        },
+        {
+          "consigne": "Notion déjà vue : quelle question pose-t-on pour une personne ?",
+          "choix": [
+            "مَنْ هَٰذَا؟",
+            "مَا هَٰذَا؟",
+            "هَٰذَا مَنْ؟"
+          ],
+          "rep": 0,
+          "corrige": "Pour une personne, مَنْ : مَنْ هَٰذَا؟ « Qui est-ce ? »",
+          "mot": "مَنْ",
+          "ancien": true
+        }
+      ]
+    },
+    {
+      "forme": "completer",
+      "consigne": "Choisissez le mot qui convient.",
+      "items": [
+        {
+          "ar": "___ كَبِيرٌ.",
+          "indice": "« La mosquée est grande. »",
+          "choix": [
+            "الْمَسْجِدُ",
+            "مَسْجِدٌ",
+            "الْمَسْجِدٌ"
+          ],
+          "rep": 0,
+          "corrige": "Le sujet est défini, sans tanwine : الْمَسْجِدُ كَبِيرٌ.",
+          "mot": "كَبِيرٌ"
+        },
+        {
+          "ar": "الْكِتَابُ ___.",
+          "indice": "« Le livre est ancien. »",
+          "choix": [
+            "قَدِيمٌ",
+            "الْقَدِيمُ",
+            "قَدِيمُ"
+          ],
+          "rep": 0,
+          "corrige": "L'adjectif (الْخَبَرُ) est indéfini, avec -un : الْكِتَابُ قَدِيمٌ.",
+          "mot": "قَدِيمٌ"
+        },
+        {
+          "ar": "___ حَجَرٌ.",
+          "indice": "« Ça, là-bas, c'est une pierre. »",
+          "choix": [
+            "ذَٰلِكَ",
+            "هَٰذَا",
+            "مَا"
+          ],
+          "rep": 0,
+          "corrige": "Pour une chose éloignée : ذَٰلِكَ حَجَرٌ.",
+          "mot": "حَجَرٌ",
+          "ancien": true
+        }
+      ]
+    },
+    {
+      "forme": "vf",
+      "consigne": "Notion déjà vue : هَٰذَا est-il suivi ici d'un nom indéfini ?",
+      "items": [
+        {
+          "ar": "هَٰذَا بَيْتٌ.",
+          "rep": true,
+          "corrige": "Oui : بَيْتٌ porte le tanwine (-un). هَٰذَا بَيْتٌ. = « C'est une maison. »",
+          "mot": "بَيْتٌ",
+          "ancien": true
+        }
+      ]
+    },
+    {
+      "forme": "erreur",
+      "consigne": "Une erreur s'est glissée : touchez le mot faux, puis choisissez la correction.",
+      "items": [
+        {
+          "mots": [
+            "الْبَيْتُ",
+            "نَظِيفُ",
+            "."
+          ],
+          "faux": 1,
+          "choix": [
+            "نَظِيفٌ",
+            "نَظِيفُ",
+            "نَظِيفِ"
+          ],
+          "rep": 0,
+          "indice": "« La maison est propre. »",
+          "corrige": "L'adjectif (الْخَبَرُ) est indéfini : نَظِيفٌ, avec -un.",
+          "mot": "نَظِيفٌ"
+        },
+        {
+          "mots": [
+            "الْقَلَمٌ",
+            "جَدِيدٌ",
+            "."
+          ],
+          "faux": 0,
+          "choix": [
+            "الْقَلَمُ",
+            "قَلَمٌ",
+            "الْقَلَمَ"
+          ],
+          "rep": 0,
+          "indice": "« Le stylo est neuf. »",
+          "corrige": "Avec l'article, plus de tanwine : الْقَلَمُ.",
+          "mot": "جَدِيدٌ"
+        }
+      ]
+    },
+    {
+      "forme": "ecrire",
+      "consigne": "Écrivez l'adjectif en arabe : touchez les lettres dans l'ordre.",
+      "items": [
+        {
+          "fr": "froid",
+          "rep": "بَارِدٌ",
+          "corrige": "بَارِدٌ (bāridun).",
+          "mot": "بَارِدٌ"
+        },
+        {
+          "fr": "neuf, nouveau",
+          "rep": "جَدِيدٌ",
+          "corrige": "جَدِيدٌ (jadīdun).",
+          "mot": "جَدِيدٌ"
+        }
+      ]
+    },
+    {
+      "forme": "ordre",
+      "consigne": "Touchez les mots dans le bon ordre pour former la phrase.",
+      "items": [
+        {
+          "mots": [
+            "الْبَيْتُ",
+            "صَغِيرٌ"
+          ],
+          "fr": "La maison est petite.",
+          "corrige": "Le sujet défini d'abord, puis l'adjectif : الْبَيْتُ صَغِيرٌ."
+        },
+        {
+          "mots": [
+            "الْمَاءُ",
+            "بَارِدٌ",
+            "وَاللَّبَنُ",
+            "حَارٌّ"
+          ],
+          "fr": "L'eau est froide et le lait est chaud.",
+          "corrige": "الْمَاءُ بَارِدٌ وَاللَّبَنُ حَارٌّ."
+        }
+      ]
+    },
+    {
+      "forme": "libre",
+      "consigne": "Écrivez la phrase en arabe (sur papier ou à l'écran), puis comparez avec le corrigé.",
+      "items": [
+        {
+          "fr": "La chaise est neuve.",
+          "modele": "الْكُرْسِيُّ جَدِيدٌ."
+        },
+        {
+          "fr": "Le livre est ancien et le stylo est neuf.",
+          "modele": "الْكِتَابُ قَدِيمٌ وَالْقَلَمُ جَدِيدٌ."
+        },
+        {
+          "consigne": "Dictée : écoutez la phrase et écrivez-la.",
+          "fr": "La mosquée est propre.",
+          "audio": "الْمَسْجِدُ نَظِيفٌ.",
+          "modele": "الْمَسْجِدُ نَظِيفٌ."
+        }
+      ]
+    }
+  ],
+  "retenir": [
+    "Pour dire « le, la », on attache الْـ au nom, et le tanwine disparaît : كِتَابٌ → الْكِتَابُ.",
+    "Phrase nominale : le sujet défini (الْمُبْتَدَأُ), puis l'adjectif indéfini (الْخَبَرُ), sans verbe « être » : الْبَيْتُ كَبِيرٌ.",
+    "وَ (« et ») se colle au mot suivant ; devant l'article, on lit wa-l- : وَالْمَسْجِدُ."
+  ],
+  "regles": [
+    {
+      "q": "Comment dit-on « le livre » ?",
+      "r": "الْكِتَابُ — l'article الْـ, et le tanwine disparaît (kitābun → al-kitābu)."
+    },
+    {
+      "q": "Comment dit-on « La maison est grande. » ?",
+      "r": "الْبَيْتُ كَبِيرٌ. — le sujet défini (الْمُبْتَدَأُ), puis l'adjectif indéfini (الْخَبَرُ)."
+    },
+    {
+      "q": "Un nom peut-il porter l'article et le tanwine en même temps ?",
+      "r": "Non : الْقَلَمُ (le stylo) ou قَلَمٌ (un stylo), jamais الْقَلَمٌ."
+    }
+  ],
+  "quiz": [
+    {
+      "forme": "qcm",
+      "consigne": "Comment dit-on « la porte » ?",
+      "choix": [
+        "الْبَابُ",
+        "بَابٌ",
+        "الْبَابٌ"
+      ],
+      "rep": 0,
+      "corrige": "L'article الْـ, sans tanwine : الْبَابُ.",
+      "mot": "بَابٌ"
+    },
+    {
+      "forme": "vf",
+      "consigne": "Cette phrase veut-elle dire « La clé est cassée » ?",
+      "ar": "الْمِفْتَاحُ مَكْسُورٌ.",
+      "rep": true,
+      "corrige": "Oui : الْمِفْتَاحُ = la clé, مَكْسُورٌ = cassé.",
+      "mot": "مَكْسُورٌ"
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Quel est le contraire de قَدِيمٌ (ancien) ?",
+      "choix": [
+        "جَدِيدٌ",
+        "كَبِيرٌ",
+        "بَارِدٌ"
+      ],
+      "rep": 0,
+      "corrige": "قَدِيمٌ (ancien) ≠ جَدِيدٌ (neuf).",
+      "mot": "جَدِيدٌ"
+    },
+    {
+      "forme": "completer",
+      "consigne": "Complétez la phrase.",
+      "ar": "الْمَاءُ ___.",
+      "indice": "« L'eau est chaude. »",
+      "choix": [
+        "حَارٌّ",
+        "بَارِدٌ",
+        "وَسِخٌ"
+      ],
+      "rep": 0,
+      "corrige": "الْمَاءُ حَارٌّ. = L'eau est chaude.",
+      "mot": "حَارٌّ"
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Quelle phrase veut dire « Le bureau est ouvert. » ?",
+      "choix": [
+        "الْمَكْتَبُ مَفْتُوحٌ.",
+        "مَكْتَبٌ مَفْتُوحٌ.",
+        "الْمَكْتَبُ الْمَفْتُوحُ."
+      ],
+      "rep": 0,
+      "corrige": "Sujet défini, puis adjectif indéfini : الْمَكْتَبُ مَفْتُوحٌ.",
+      "mot": "مَفْتُوحٌ"
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Comment se lit وَالْبَيْتُ ?",
+      "choix": [
+        "wa-l-baytu",
+        "wa-al-baytun",
+        "wal-baytan"
+      ],
+      "rep": 0,
+      "corrige": "Après وَ, le a de l'article ne se prononce pas, et il n'y a pas de tanwine : wa-l-baytu."
+    },
+    {
+      "forme": "ecrire",
+      "consigne": "Écrivez le mot en arabe : touchez les lettres dans l'ordre.",
+      "fr": "petit",
+      "rep": "صَغِيرٌ",
+      "corrige": "صَغِيرٌ (ṣaghīrun).",
+      "mot": "صَغِيرٌ"
+    },
+    {
+      "forme": "ordre",
+      "consigne": "Touchez les mots dans le bon ordre.",
+      "mots": [
+        "الْإِمَامُ",
+        "وَاقِفٌ"
+      ],
+      "fr": "L'imam est debout.",
+      "corrige": "الْإِمَامُ وَاقِفٌ.",
+      "mot": "وَاقِفٌ"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Pourquoi الْكِتَابُ n'a-t-il plus le -un de كِتَابٌ ?",
+      "r": "Un nom ne porte jamais l'article et le tanwine en même temps. Avec الْـ, la fin devient une voyelle simple : al-kitābu."
+    },
+    {
+      "q": "L'article change-t-il selon le nom ?",
+      "r": "Non : الْـ est le même pour tous les noms. Seule sa prononciation change devant certaines lettres (les lettres solaires, à la séance suivante)."
+    },
+    {
+      "q": "Pourquoi lit-on « wa-l-kitābu » et non « wa-al-kitābu » ?",
+      "r": "Le a de l'article ne s'entend qu'en début de phrase. Après وَ, la voix passe directement au l. On écrit quand même l'alif."
+    },
+    {
+      "q": "Que veulent dire الْمُبْتَدَأُ et الْخَبَرُ ?",
+      "r": "Ce sont les deux parties de la phrase nominale : الْمُبْتَدَأُ est le sujet (الْبَيْتُ), الْخَبَرُ est ce qu'on en dit (كَبِيرٌ)."
+    },
+    {
+      "q": "Comment dire « une grande maison » ?",
+      "r": "Le nom puis l'adjectif, tous deux indéfinis : بَيْتٌ كَبِيرٌ. Ce n'est pas une phrase complète. Cette construction sera étudiée à la leçon 9 du Tome 1."
+    }
+  ],
+  "glossaire": [
+    {
+      "ar": "مَاءٌ",
+      "fr": "de l'eau"
+    }
+  ]
+}

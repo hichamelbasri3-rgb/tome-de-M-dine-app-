@@ -736,6 +736,106 @@
    "essentiel": true,
    "seance": "B-005",
    "racine": "س ه ل"
+  },
+  {
+   "ar": "جَدِيدٌ",
+   "fr": "neuf, nouveau",
+   "cat": "adjectif",
+   "essentiel": true,
+   "seance": "B-006",
+   "pluriel": "جُدُدٌ",
+   "racine": "ج د د"
+  },
+  {
+   "ar": "قَدِيمٌ",
+   "fr": "ancien, vieux",
+   "cat": "adjectif",
+   "essentiel": true,
+   "seance": "B-006",
+   "racine": "ق د م"
+  },
+  {
+   "ar": "نَظِيفٌ",
+   "fr": "propre",
+   "cat": "adjectif",
+   "essentiel": true,
+   "seance": "B-006",
+   "racine": "ن ظ ف"
+  },
+  {
+   "ar": "وَسِخٌ",
+   "fr": "sale",
+   "cat": "adjectif",
+   "essentiel": true,
+   "seance": "B-006",
+   "racine": "و س خ"
+  },
+  {
+   "ar": "كَبِيرٌ",
+   "fr": "grand",
+   "cat": "adjectif",
+   "essentiel": true,
+   "seance": "B-006",
+   "pluriel": "كِبَارٌ",
+   "racine": "ك ب ر"
+  },
+  {
+   "ar": "صَغِيرٌ",
+   "fr": "petit",
+   "cat": "adjectif",
+   "essentiel": true,
+   "seance": "B-006",
+   "pluriel": "صِغَارٌ",
+   "racine": "ص غ ر"
+  },
+  {
+   "ar": "مَفْتُوحٌ",
+   "fr": "ouvert",
+   "cat": "adjectif",
+   "essentiel": true,
+   "seance": "B-006",
+   "racine": "ف ت ح"
+  },
+  {
+   "ar": "مَكْسُورٌ",
+   "fr": "cassé",
+   "cat": "adjectif",
+   "essentiel": true,
+   "seance": "B-006",
+   "racine": "ك س ر"
+  },
+  {
+   "ar": "جَالِسٌ",
+   "fr": "assis",
+   "cat": "adjectif",
+   "essentiel": true,
+   "seance": "B-006",
+   "pluriel": "جَالِسُونَ",
+   "racine": "ج ل س"
+  },
+  {
+   "ar": "وَاقِفٌ",
+   "fr": "debout",
+   "cat": "adjectif",
+   "essentiel": true,
+   "seance": "B-006",
+   "racine": "و ق ف"
+  },
+  {
+   "ar": "حَارٌّ",
+   "fr": "chaud",
+   "cat": "adjectif",
+   "essentiel": true,
+   "seance": "B-006",
+   "racine": "ح ر ر"
+  },
+  {
+   "ar": "بَارِدٌ",
+   "fr": "froid",
+   "cat": "adjectif",
+   "essentiel": true,
+   "seance": "B-006",
+   "racine": "ب ر د"
   }
  ],
  "regles": [
@@ -780,6 +880,24 @@
    "q": "Comment demande-t-on « Qui est-ce (là-bas) ? » ?",
    "r": "مَنْ ذَٰلِكَ؟",
    "seance": "B-003"
+  },
+  {
+   "id": "B-006#1",
+   "q": "Comment dit-on « le livre » ?",
+   "r": "الْكِتَابُ — l'article الْـ, et le tanwine disparaît (kitābun → al-kitābu).",
+   "seance": "B-006"
+  },
+  {
+   "id": "B-006#2",
+   "q": "Comment dit-on « La maison est grande. » ?",
+   "r": "الْبَيْتُ كَبِيرٌ. — le sujet défini (الْمُبْتَدَأُ), puis l'adjectif indéfini (الْخَبَرُ).",
+   "seance": "B-006"
+  },
+  {
+   "id": "B-006#3",
+   "q": "Un nom peut-il porter l'article et le tanwine en même temps ?",
+   "r": "Non : الْقَلَمُ (le stylo) ou قَلَمٌ (un stylo), jamais الْقَلَمٌ.",
+   "seance": "B-006"
   }
  ],
  "phrases": [
@@ -1112,7 +1230,8 @@
    "fr": "Et sur vous la paix, la miséricorde d'Allah et Ses bénédictions. Es-tu un nouvel étudiant ?",
    "seance": "B-004",
    "mots": [
-    "طَالِبٌ"
+    "طَالِبٌ",
+    "جَدِيدٌ"
    ]
   },
   {
@@ -1122,7 +1241,8 @@
    "mots": [
     "نَعَمْ",
     "أَنَا",
-    "طَالِبٌ"
+    "طَالِبٌ",
+    "جَدِيدٌ"
    ]
   },
   {
@@ -1159,6 +1279,7 @@
    "seance": "B-004",
    "mots": [
     "طَالِبٌ",
+    "جَدِيدٌ",
     "مِنْ"
    ]
   },
@@ -1213,7 +1334,8 @@
    "seance": "B-004",
    "mots": [
     "أَنَا",
-    "طَالِبٌ"
+    "طَالِبٌ",
+    "جَدِيدٌ"
    ]
   },
   {
@@ -1222,7 +1344,8 @@
    "seance": "B-004",
    "mots": [
     "أَنَا",
-    "طَالِبٌ"
+    "طَالِبٌ",
+    "جَدِيدٌ"
    ]
   },
   {
@@ -1373,6 +1496,141 @@
     "أَنَا",
     "مِنْ",
     "فَرَنْسِيٌّ"
+   ]
+  },
+  {
+   "ar": "مَسْجِدٌ — الْمَسْجِدُ",
+   "fr": "une mosquée — la mosquée",
+   "seance": "B-006",
+   "mots": [
+    "مَسْجِدٌ"
+   ]
+  },
+  {
+   "ar": "مِفْتَاحٌ — الْمِفْتَاحُ",
+   "fr": "une clé — la clé",
+   "seance": "B-006",
+   "mots": [
+    "مِفْتَاحٌ"
+   ]
+  },
+  {
+   "ar": "كُرْسِيٌّ — الْكُرْسِيُّ",
+   "fr": "une chaise — la chaise",
+   "seance": "B-006",
+   "mots": [
+    "كُرْسِيٌّ"
+   ]
+  },
+  {
+   "ar": "الْمَسْجِدُ كَبِيرٌ.",
+   "fr": "La mosquée est grande.",
+   "seance": "B-006",
+   "mots": [
+    "كَبِيرٌ"
+   ]
+  },
+  {
+   "ar": "الْقَمِيصُ نَظِيفٌ.",
+   "fr": "La chemise est propre.",
+   "seance": "B-006",
+   "mots": [
+    "نَظِيفٌ"
+   ]
+  },
+  {
+   "ar": "الْكُرْسِيُّ مَكْسُورٌ.",
+   "fr": "La chaise est cassée.",
+   "seance": "B-006",
+   "mots": [
+    "مَكْسُورٌ"
+   ]
+  },
+  {
+   "ar": "الْبَيْتُ قَدِيمٌ وَالْمَسْجِدُ جَدِيدٌ.",
+   "fr": "La maison est ancienne et la mosquée est neuve.",
+   "seance": "B-006",
+   "mots": [
+    "قَدِيمٌ",
+    "جَدِيدٌ"
+   ]
+  },
+  {
+   "ar": "الْقَمِيصُ نَظِيفٌ وَالْمِنْدِيلُ وَسِخٌ.",
+   "fr": "La chemise est propre et le mouchoir est sale.",
+   "seance": "B-006",
+   "mots": [
+    "نَظِيفٌ",
+    "وَسِخٌ"
+   ]
+  },
+  {
+   "ar": "الْكَلْبُ صَغِيرٌ وَالْجَمَلُ كَبِيرٌ.",
+   "fr": "Le chien est petit et le chameau est grand.",
+   "seance": "B-006",
+   "mots": [
+    "صَغِيرٌ",
+    "كَبِيرٌ"
+   ]
+  },
+  {
+   "ar": "الْإِمَامُ وَاقِفٌ وَالْوَلَدُ جَالِسٌ.",
+   "fr": "L'imam est debout et le garçon est assis.",
+   "seance": "B-006",
+   "mots": [
+    "وَاقِفٌ",
+    "جَالِسٌ"
+   ]
+  },
+  {
+   "ar": "الْمَكْتَبُ مَفْتُوحٌ وَالْمُدَرِّسُ جَالِسٌ.",
+   "fr": "Le bureau est ouvert et le professeur est assis.",
+   "seance": "B-006",
+   "mots": [
+    "مَفْتُوحٌ",
+    "جَالِسٌ"
+   ]
+  },
+  {
+   "ar": "الْبَيْتُ صَغِيرٌ",
+   "fr": "La maison est petite.",
+   "seance": "B-006",
+   "mots": [
+    "صَغِيرٌ"
+   ]
+  },
+  {
+   "ar": "الْمَاءُ بَارِدٌ وَاللَّبَنُ حَارٌّ",
+   "fr": "L'eau est froide et le lait est chaud.",
+   "seance": "B-006",
+   "mots": [
+    "بَارِدٌ",
+    "حَارٌّ"
+   ]
+  },
+  {
+   "ar": "الْكُرْسِيُّ جَدِيدٌ.",
+   "fr": "La chaise est neuve.",
+   "seance": "B-006",
+   "mots": [
+    "جَدِيدٌ"
+   ]
+  },
+  {
+   "ar": "الْكِتَابُ قَدِيمٌ وَالْقَلَمُ جَدِيدٌ.",
+   "fr": "Le livre est ancien et le stylo est neuf.",
+   "seance": "B-006",
+   "mots": [
+    "قَدِيمٌ",
+    "جَدِيدٌ"
+   ]
+  },
+  {
+   "ar": "الْمَسْجِدُ نَظِيفٌ.",
+   "fr": "La mosquée est propre.",
+   "seance": "B-006",
+   "mots": [
+    "نَظِيفٌ"
    ]
   }
  ],

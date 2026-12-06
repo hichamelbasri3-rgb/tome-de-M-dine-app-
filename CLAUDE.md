@@ -91,9 +91,10 @@
 - `app/content/fr/seances/<id>.json` : une séance = un fichier (contenu **original**). Les numéros `n` suivent `docs/programme_54_semaines.md` (B-001 = séance 16, première de la semaine 4).
 - Après tout ajout ou modification de séance : `python3 -I scripts/build_contenu.py` (contrôle + génère `index.json` et `mots.json`). Résultat attendu : `problemes: aucun`. Puis changer `VERSION` dans `app/sw.js`.
 - Tests : `node --test app/logic.test.mjs` ; essai complet dans un navigateur : `(cd app && python3 -m http.server 8765)` puis `node tests/e2e.js` (joue toutes les séances de `index.json`, une par « jour ») ; `TELEPHONE="iPhone SE" node tests/e2e.js` (ou « Galaxy S9+ », « Pixel 7 »…) rejoue tout avec l'écran, le doigt et le navigateur d'un téléphone (Chromium seulement : Safari ne peut pas être essayé ici). En cas d'échec, capture `ECHEC.png`.
-- Séances construites (semaines 1 à 4, 20 séances) : en attente de l'essai par l'utilisateur.
+- Séances construites (semaines 1 à 4, 20 séances, plus B-006) : en attente de l'essai par l'utilisateur.
   - Module A (alphabet) : A-001 à A-014 = leçons d'écriture T1 L1 à L14 ; A-015 = L15-16 (و ي, ة) + bilan de l'alphabet (le module compte 15 places).
   - B-001, B-002 (grammaire L1 « Ceci »), B-003 (grammaire L2 « Cela »), B-004 (lecture T1 U1 L1-L2), B-005 (expression 1).
+  - B-006 (séance 21, semaine 5, 6 décembre 2026) : grammaire L3, 1re partie, l'article الْـ et la phrase nominale (مُبْتَدَأ, خَبَر), 12 adjectifs ; premier essai du guide ci-dessous. La 2e partie (B-007) traitera des lettres solaires et lunaires et des autres adjectifs de la leçon.
   - R-001 à R-005 (semaine 15, séances 71-75) : révisions du tome 1 et test de fin de château (voir plus bas).
 - **Structure d'une séance (validée par l'utilisateur le 5 décembre 2026)**, 6 étapes, 30 min :
   1. Rappel (5 min) : cartes du jour, puis `rappel` = 2-3 questions sur la séance d'avant (de mémoire) ;
@@ -106,6 +107,7 @@
   - Les erreurs renvoient le mot en boîte 1 : il revient en priorité dans le Rappel suivant (tri des cartes dues : boîte la plus basse, puis la plus en retard). Une révision juste fait baisser le compteur d'erreurs ; à 0, le point sort de la liste.
   - Séance pilote de cette structure : B-001 (en attente de l'essai par l'utilisateur). Les autres séances restent en 4 étapes (Rappel, Comprendre, S'entraîner, Vérifier) jusqu'à leur mise à niveau.
   - Une lettre seule est admise dans toutes les séances (hors relevé, sans voyelle).
+  - L'article devant une lettre solaire n'a pas de soukoun sur le ل, aussi après وَ, فَ, بِ, كَ (وَاللَّبَنُ) : le contrôle l'accepte.
   - `questions` = **5 questions fréquentes** `{"q", "r"}` par séance (demande du 5 décembre 2026), affichées en fin d'étape Comprendre ; la réponse se déplie sous la question (flèche). Les 20 séances les ont ; toute nouvelle séance doit les avoir.
 - **Rédaction : explications classiques** (demande du 5 décembre 2026) : pas d'images ni de métaphores (« barque », « angle », « coupe »…). Décrire les lettres par leur corps, leurs points, leur place sur la ligne ; familles de lettres nommées « Corps de ب » etc.
 - Séances de révision (module R, `"type": "revision"`) : pas de fiche ni de texte propre ; `"source": {"modules", "types"?, "lecons"?: [de, à], "test"?: true}`. À l'ouverture, l'appli compose la séance à partir des séances déjà construites : Rappel = cartes faibles de ces séances (20 au plus), Comprendre = « L'essentiel » de chaque séance + lien « Refaire », S'entraîner = 12 exercices (ceux des mots ratés d'abord), Vérifier = 10 questions de quiz. Test (`test: true`) = 30 questions réparties par type de cours, sans exercice libre ; score par type gardé dans `etat.tests` ; 80 % = « château bâti », rien n'est bloqué.
@@ -209,4 +211,4 @@ Guide pour construire les séances suivantes (B-006 et après) :
 2. Trier `banque_tout_a_revoir.json` (en cours, leçon par leçon).
 3. Concevoir le format du contenu de l'application (leçons, exercices, corrigés, cartes), généré à partir des fiches, avec du texte original.
 4. Construire l'unité pilote (fait : B-001, B-002), la faire valider par l'utilisateur, puis étendre.
-5. Faire essayer à l'utilisateur les séances corrigées et les nouveaux exercices, puis construire B-006 avec le guide ci-dessus.
+5. Faire essayer à l'utilisateur les séances corrigées et les nouveaux exercices, B-006 construite avec le guide ci-dessus (à essayer), puis B-007.

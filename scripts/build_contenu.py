@@ -94,7 +94,8 @@ def lettres_sans_haraka(token):
         avant = groupes[i - 1][1] if i else ""
         if (l == "و" and "\u064F" in avant) or (l == "ي" and "\u0650" in avant):
             continue
-        if l == "ل" and i == 1 and groupes[0][0] == "ا" and i + 1 < len(groupes) and "\u0651" in groupes[i + 1][1]:
+        # article devant une lettre solaire, en début de mot ou après وَ / فَ / بِ / كَ (وَاللَّبَنُ)
+        if l == "ل" and groupes[i - 1][0] == "ا" and (i == 1 or (i == 2 and groupes[0][0] in "وفبك")) and i + 1 < len(groupes) and "\u0651" in groupes[i + 1][1]:
             continue
         manque.append(l)
     return manque
