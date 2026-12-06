@@ -25,7 +25,8 @@ function completer(e) {
   for (const [k, c] of Object.entries(cartes)) if (c && (c.box > 6 || !c.due)) cartes[k] = { ...c, box: Math.min(6, c.box), due: L.aujourdhui() };
   return { ...etatVide(), ...e, cartes, reglages: r };
 }
-let etat, index, mots, regles, phrases, alphabet, familles, grammaire, horsLivre, voixArabe = null;
+let etat, index, mots, regles, phrases, alphabet, familles, grammaire, horsLivre, horsLivreMots = new Map(), voixArabe = null;
+const motDe = (k) => mots.get(k) || horsLivreMots.get(k);
 let freinRetard = 0, enQuiz = false; // cartes en retard qui ont freiné les mots nouveaux ; étape « Vérifier » en cours
 let palier = 0, dicoSeance = new Map(), arreterMicro = null; // palier de voyelles de la séance ouverte ; sens des mots du texte ; enregistrement en cours
 const vue = document.getElementById('vue');
@@ -409,7 +410,7 @@ function revision(liste, fin, { libre = false, entete = (i, n) => barreHaut(i / 
   let i = 0;
   const suivante = () => {
     if (i >= file.length) return fin();
-    const motAr = file[i++], m = mots.get(motAr) || { ar: motAr, fr: '' }, rg = regles.get(motAr);
+    const motAr = file[i++], m = motDe(motAr) || { ar: motAr, fr: '' }, rg = regles.get(motAr);
     const carte = etat.cartes[motAr] || { box: 1 };
     let sens = rg ? 'regle' : L.sensCarte(carte, Math.random, { voix: !!voixArabe, phrase: phrasesDe(motAr).length > 0, pluriel: !!m.pluriel, masdar: !!m.masdar });
     if (sens === 'fr-ar' && L.squelette(m.ar).length > 12) sens = 'fr-ar-oral'; // expression longue : on la dit au lieu de l'écrire
@@ -1380,7 +1381,7 @@ function ecranErreurs() {
   const majBouton = () => { bouton.textContent = `Réviser la sélection (${coches.size})`; bouton.disabled = !coches.size; };
   const ligne = ({ k, info }) => {
     const id = `e-${[...k].map((c) => c.charCodeAt(0).toString(16)).join('')}`;
-    const libelle = regles.has(k) ? h('span', {}, icone('regle'), ' ', ...mixte(regles.get(k).q)) : h('span', {}, ar(k, 'petit'), ' ', h('span', { class: 'doux' }, mots.get(k)?.fr || ''));
+    const libelle = regles.has(k) ? h('span', {}, icone('regle'), ' ', ...mixte(regles.get(k).q)) : h('span', {}, ar(k, 'petit'), ' ', h('span', { class: 'doux' }, motDe(k)?.fr || ''));
     return h('div', { class: `ligne-erreur g-${genre(k)}` }, h('input', { type: 'checkbox', id, checked: coches.has(k), onchange: (e) => { if (e.target.checked) coches.add(k); else coches.delete(k); majBouton(); } }),
       h('label', { for: id }, libelle), h('span', { class: 'petit doux' }, info));
   };
@@ -1604,7 +1605,7 @@ function ecranProgres() {
     h('a', { class: 'lien-ligne', href: '#/erreurs' }, icone('cible'), h('span', {}, h('strong', {}, 'Mes erreurs'), h('span', { class: 'petit doux' }, 'Choisir les points faibles et les mots difficiles à réviser')), icone('droite')),
     faibles.length ? h('div', { class: 'bloc' }, faibles.map(([a, n]) => regles.has(a)
       ? h('div', { class: 'mot sans-image' }, h('div', {}, icone('regle'), ' ', ...mixte(regles.get(a).q)), h('span', { class: 'doux petit' }, pluriel(n, 'erreur')))
-      : blocMot(mots.get(a) || { ar: a, fr: '' }, h('span', { class: 'doux petit' }, pluriel(n, 'erreur')))))
+      : blocMot(motDe(a) || { ar: a, fr: '' }, h('span', { class: 'doux petit' }, pluriel(n, 'erreur')))))
       : h('p', { class: 'doux' }, 'Rien à signaler pour le moment.'),
     h('h2', {}, 'Séances'),
     h('div', { class: 'bloc' }, index.seances.map((s) => {
@@ -1775,6 +1776,7 @@ async function demarrer() {
     alphabet = new Map(a.lettres.map((x) => [x.lettre, x]));
     familles = a.familles;
     mots = new Map(d.mots.map((m) => [m.ar, m]));
+    horsLivreMots = new Map(horsLivre.map((m) => [m.ar, m])); // mis en carte depuis le Lexique avant d'apparaître dans une séance
     regles = new Map((d.regles || []).map((rg) => [rg.id, rg]));
     phrases = d.phrases || [];
   } catch {

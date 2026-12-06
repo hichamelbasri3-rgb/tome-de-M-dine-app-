@@ -1376,5 +1376,762 @@
    ]
   }
  ],
- "hors_livre": []
+ "hors_livre": [
+  {
+   "ar": "لِذَٰلِكَ",
+   "fr": "c'est pourquoi, pour cela",
+   "cat": "particule",
+   "theme": "liens",
+   "hors_livre": true
+  },
+  {
+   "ar": "بَيْنَمَا",
+   "fr": "tandis que, alors que",
+   "cat": "particule",
+   "theme": "liens",
+   "hors_livre": true
+  },
+  {
+   "ar": "رُبَّمَا",
+   "fr": "peut-être",
+   "cat": "particule",
+   "theme": "liens",
+   "hors_livre": true
+  },
+  {
+   "ar": "مَعَ أَنَّ",
+   "fr": "bien que",
+   "cat": "expression",
+   "theme": "liens",
+   "hors_livre": true
+  },
+  {
+   "ar": "عَلَى الرَّغْمِ مِنْ",
+   "fr": "malgré",
+   "cat": "expression",
+   "theme": "liens",
+   "hors_livre": true
+  },
+  {
+   "ar": "إِضَافَةً إِلَى",
+   "fr": "en plus de",
+   "cat": "expression",
+   "theme": "liens",
+   "hors_livre": true
+  },
+  {
+   "ar": "عَلَى سَبِيلِ الْمِثَالِ",
+   "fr": "par exemple",
+   "cat": "expression",
+   "theme": "liens",
+   "hors_livre": true
+  },
+  {
+   "ar": "مِنْ نَاحِيَةٍ",
+   "fr": "d'une part",
+   "cat": "expression",
+   "theme": "liens",
+   "hors_livre": true
+  },
+  {
+   "ar": "مِنْ نَاحِيَةٍ أُخْرَى",
+   "fr": "d'autre part",
+   "cat": "expression",
+   "theme": "liens",
+   "hors_livre": true
+  },
+  {
+   "ar": "فِي النِّهَايَةِ",
+   "fr": "finalement",
+   "cat": "expression",
+   "theme": "liens",
+   "hors_livre": true
+  },
+  {
+   "ar": "فِي الْوَاقِعِ",
+   "fr": "en réalité",
+   "cat": "expression",
+   "theme": "liens",
+   "hors_livre": true
+  },
+  {
+   "ar": "بِشَكْلٍ عَامٍّ",
+   "fr": "en général",
+   "cat": "expression",
+   "theme": "liens",
+   "hors_livre": true
+  },
+  {
+   "ar": "خَاصَّةً",
+   "fr": "surtout, en particulier",
+   "cat": "particule",
+   "theme": "liens",
+   "hors_livre": true
+  },
+  {
+   "ar": "كَمَا أَنَّ",
+   "fr": "de même que, en outre",
+   "cat": "expression",
+   "theme": "liens",
+   "hors_livre": true
+  },
+  {
+   "ar": "حَتَّى لَوْ",
+   "fr": "même si",
+   "cat": "expression",
+   "theme": "liens",
+   "hors_livre": true
+  },
+  {
+   "ar": "فِي حِينِ أَنَّ",
+   "fr": "alors que (opposition)",
+   "cat": "expression",
+   "theme": "liens",
+   "hors_livre": true
+  },
+  {
+   "ar": "أَعْتَقِدُ أَنَّ",
+   "fr": "je crois que",
+   "cat": "expression",
+   "theme": "opinion",
+   "hors_livre": true
+  },
+  {
+   "ar": "أَرَى أَنَّ",
+   "fr": "j'estime que",
+   "cat": "expression",
+   "theme": "opinion",
+   "hors_livre": true
+  },
+  {
+   "ar": "أَظُنُّ أَنَّ",
+   "fr": "je pense que",
+   "cat": "expression",
+   "theme": "opinion",
+   "hors_livre": true
+  },
+  {
+   "ar": "أَتَّفِقُ مَعَ",
+   "fr": "je suis d'accord avec",
+   "cat": "expression",
+   "theme": "opinion",
+   "hors_livre": true
+  },
+  {
+   "ar": "أَخْتَلِفُ مَعَ",
+   "fr": "je ne suis pas d'accord avec",
+   "cat": "expression",
+   "theme": "opinion",
+   "hors_livre": true
+  },
+  {
+   "ar": "مِنْ وِجْهَةِ نَظَرِي",
+   "fr": "de mon point de vue",
+   "cat": "expression",
+   "theme": "opinion",
+   "hors_livre": true
+  },
+  {
+   "ar": "فِي رَأْيِي",
+   "fr": "à mon avis",
+   "cat": "expression",
+   "theme": "opinion",
+   "hors_livre": true
+  },
+  {
+   "ar": "مِنَ الْمُهِمِّ أَنْ",
+   "fr": "il est important de",
+   "cat": "expression",
+   "theme": "opinion",
+   "hors_livre": true
+  },
+  {
+   "ar": "اقْتَرَحَ",
+   "fr": "proposer",
+   "cat": "verbe",
+   "theme": "opinion",
+   "hors_livre": true
+  },
+  {
+   "ar": "نَاقَشَ",
+   "fr": "discuter, débattre",
+   "cat": "verbe",
+   "theme": "opinion",
+   "hors_livre": true
+  },
+  {
+   "ar": "أَقْنَعَ",
+   "fr": "convaincre",
+   "cat": "verbe",
+   "theme": "opinion",
+   "hors_livre": true
+  },
+  {
+   "ar": "رَفَضَ",
+   "fr": "refuser",
+   "cat": "verbe",
+   "theme": "opinion",
+   "hors_livre": true
+  },
+  {
+   "ar": "وَافَقَ عَلَى",
+   "fr": "approuver, accepter",
+   "cat": "expression",
+   "theme": "opinion",
+   "hors_livre": true
+  },
+  {
+   "ar": "مُجْتَمَعٌ",
+   "fr": "une société (ensemble des gens)",
+   "cat": "nom",
+   "theme": "société",
+   "hors_livre": true
+  },
+  {
+   "ar": "انْتِخَابَاتٌ",
+   "fr": "des élections",
+   "cat": "nom",
+   "theme": "société",
+   "hors_livre": true
+  },
+  {
+   "ar": "رَئِيسُ الْوُزَرَاءِ",
+   "fr": "le Premier ministre",
+   "cat": "expression",
+   "theme": "société",
+   "hors_livre": true
+  },
+  {
+   "ar": "بَرْلَمَانٌ",
+   "fr": "un parlement",
+   "cat": "nom",
+   "theme": "société",
+   "hors_livre": true
+  },
+  {
+   "ar": "قَانُونٌ",
+   "fr": "une loi",
+   "cat": "nom",
+   "theme": "société",
+   "hors_livre": true
+  },
+  {
+   "ar": "مُوَاطِنٌ",
+   "fr": "un citoyen",
+   "cat": "nom",
+   "theme": "société",
+   "hors_livre": true
+  },
+  {
+   "ar": "سِيَاسَةٌ",
+   "fr": "la politique",
+   "cat": "nom",
+   "theme": "société",
+   "hors_livre": true
+  },
+  {
+   "ar": "صَحَافَةٌ",
+   "fr": "la presse",
+   "cat": "nom",
+   "theme": "médias",
+   "hors_livre": true
+  },
+  {
+   "ar": "تَقْرِيرٌ",
+   "fr": "un rapport, un reportage",
+   "cat": "nom",
+   "theme": "médias",
+   "hors_livre": true
+  },
+  {
+   "ar": "مُؤْتَمَرٌ صَحَفِيٌّ",
+   "fr": "une conférence de presse",
+   "cat": "expression",
+   "theme": "médias",
+   "hors_livre": true
+  },
+  {
+   "ar": "مُظَاهَرَةٌ",
+   "fr": "une manifestation",
+   "cat": "nom",
+   "theme": "société",
+   "hors_livre": true
+  },
+  {
+   "ar": "حَرْبٌ",
+   "fr": "une guerre",
+   "cat": "nom",
+   "theme": "société",
+   "hors_livre": true
+  },
+  {
+   "ar": "اتِّفَاقِيَّةٌ",
+   "fr": "un accord, une convention",
+   "cat": "nom",
+   "theme": "société",
+   "hors_livre": true
+  },
+  {
+   "ar": "مُنَظَّمَةٌ",
+   "fr": "une organisation",
+   "cat": "nom",
+   "theme": "société",
+   "hors_livre": true
+  },
+  {
+   "ar": "دَوْلِيٌّ",
+   "fr": "international",
+   "cat": "adjectif",
+   "theme": "société",
+   "hors_livre": true
+  },
+  {
+   "ar": "مَحَلِّيٌّ",
+   "fr": "local",
+   "cat": "adjectif",
+   "theme": "société",
+   "hors_livre": true
+  },
+  {
+   "ar": "بَطَالَةٌ",
+   "fr": "le chômage",
+   "cat": "nom",
+   "theme": "société",
+   "hors_livre": true
+  },
+  {
+   "ar": "بِيئَةٌ",
+   "fr": "l'environnement",
+   "cat": "nom",
+   "theme": "environnement",
+   "hors_livre": true
+  },
+  {
+   "ar": "تَلَوُّثٌ",
+   "fr": "la pollution",
+   "cat": "nom",
+   "theme": "environnement",
+   "hors_livre": true
+  },
+  {
+   "ar": "مُنَاخٌ",
+   "fr": "le climat",
+   "cat": "nom",
+   "theme": "environnement",
+   "hors_livre": true
+  },
+  {
+   "ar": "طَاقَةٌ",
+   "fr": "l'énergie",
+   "cat": "nom",
+   "theme": "environnement",
+   "hors_livre": true
+  },
+  {
+   "ar": "تَغَيُّرُ الْمُنَاخِ",
+   "fr": "le changement climatique",
+   "cat": "expression",
+   "theme": "environnement",
+   "hors_livre": true
+  },
+  {
+   "ar": "اقْتِصَادٌ",
+   "fr": "l'économie",
+   "cat": "nom",
+   "theme": "travail",
+   "hors_livre": true
+  },
+  {
+   "ar": "مَشْرُوعٌ",
+   "fr": "un projet",
+   "cat": "nom",
+   "theme": "travail",
+   "hors_livre": true
+  },
+  {
+   "ar": "أَسْعَارٌ",
+   "fr": "des prix",
+   "cat": "nom",
+   "theme": "travail",
+   "hors_livre": true
+  },
+  {
+   "ar": "مِيزَانِيَّةٌ",
+   "fr": "un budget",
+   "cat": "nom",
+   "theme": "travail",
+   "hors_livre": true
+  },
+  {
+   "ar": "اسْتِثْمَارٌ",
+   "fr": "un investissement",
+   "cat": "nom",
+   "theme": "travail",
+   "hors_livre": true
+  },
+  {
+   "ar": "إِنْتَاجٌ",
+   "fr": "la production",
+   "cat": "nom",
+   "theme": "travail",
+   "hors_livre": true
+  },
+  {
+   "ar": "عَمِيلٌ",
+   "fr": "un client",
+   "cat": "nom",
+   "theme": "travail",
+   "hors_livre": true
+  },
+  {
+   "ar": "عَقْدٌ",
+   "fr": "un contrat",
+   "cat": "nom",
+   "theme": "travail",
+   "hors_livre": true
+  },
+  {
+   "ar": "مُقَابَلَةُ عَمَلٍ",
+   "fr": "un entretien d'embauche",
+   "cat": "expression",
+   "theme": "travail",
+   "hors_livre": true
+  },
+  {
+   "ar": "سِيرَةٌ ذَاتِيَّةٌ",
+   "fr": "un CV",
+   "cat": "expression",
+   "theme": "travail",
+   "hors_livre": true
+  },
+  {
+   "ar": "حَاسُوبٌ",
+   "fr": "un ordinateur",
+   "cat": "nom",
+   "theme": "technologie",
+   "hors_livre": true
+  },
+  {
+   "ar": "هَاتِفٌ مَحْمُولٌ",
+   "fr": "un téléphone portable",
+   "cat": "expression",
+   "theme": "technologie",
+   "hors_livre": true
+  },
+  {
+   "ar": "الْإِنْتَرْنِتُ",
+   "fr": "internet",
+   "cat": "nom",
+   "theme": "technologie",
+   "hors_livre": true
+  },
+  {
+   "ar": "مَوْقِعٌ إِلِكْتُرُونِيٌّ",
+   "fr": "un site internet",
+   "cat": "expression",
+   "theme": "technologie",
+   "hors_livre": true
+  },
+  {
+   "ar": "بَرِيدٌ إِلِكْتُرُونِيٌّ",
+   "fr": "un courriel",
+   "cat": "expression",
+   "theme": "technologie",
+   "hors_livre": true
+  },
+  {
+   "ar": "رِسَالَةٌ نَصِّيَّةٌ",
+   "fr": "un SMS",
+   "cat": "expression",
+   "theme": "technologie",
+   "hors_livre": true
+  },
+  {
+   "ar": "شَبَكَةٌ",
+   "fr": "un réseau",
+   "cat": "nom",
+   "theme": "technologie",
+   "hors_livre": true
+  },
+  {
+   "ar": "تِقْنِيَةٌ",
+   "fr": "une technique, la technologie",
+   "cat": "nom",
+   "theme": "technologie",
+   "hors_livre": true
+  },
+  {
+   "ar": "بَرْنَامَجٌ",
+   "fr": "un programme, un logiciel",
+   "cat": "nom",
+   "theme": "technologie",
+   "hors_livre": true
+  },
+  {
+   "ar": "شَاشَةٌ",
+   "fr": "un écran",
+   "cat": "nom",
+   "theme": "technologie",
+   "hors_livre": true
+  },
+  {
+   "ar": "كَلِمَةُ الْمُرُورِ",
+   "fr": "un mot de passe",
+   "cat": "expression",
+   "theme": "technologie",
+   "hors_livre": true
+  },
+  {
+   "ar": "تَحْمِيلٌ",
+   "fr": "un téléchargement",
+   "cat": "nom",
+   "theme": "technologie",
+   "hors_livre": true
+  },
+  {
+   "ar": "وَسَائِلُ التَّوَاصُلِ الِاجْتِمَاعِيِّ",
+   "fr": "les réseaux sociaux",
+   "cat": "expression",
+   "theme": "technologie",
+   "hors_livre": true
+  },
+  {
+   "ar": "ذَكَاءٌ اصْطِنَاعِيٌّ",
+   "fr": "l'intelligence artificielle",
+   "cat": "expression",
+   "theme": "technologie",
+   "hors_livre": true
+  },
+  {
+   "ar": "مُوَاصَلَاتٌ",
+   "fr": "les transports",
+   "cat": "nom",
+   "theme": "vie quotidienne",
+   "hors_livre": true
+  },
+  {
+   "ar": "ازْدِحَامٌ",
+   "fr": "un embouteillage, la foule",
+   "cat": "nom",
+   "theme": "vie quotidienne",
+   "hors_livre": true
+  },
+  {
+   "ar": "إِيجَارٌ",
+   "fr": "un loyer",
+   "cat": "nom",
+   "theme": "vie quotidienne",
+   "hors_livre": true
+  },
+  {
+   "ar": "فَاتُورَةٌ",
+   "fr": "une facture",
+   "cat": "nom",
+   "theme": "vie quotidienne",
+   "hors_livre": true
+  },
+  {
+   "ar": "تَخْفِيضٌ",
+   "fr": "une réduction (de prix)",
+   "cat": "nom",
+   "theme": "vie quotidienne",
+   "hors_livre": true
+  },
+  {
+   "ar": "ضَرُورِيٌّ",
+   "fr": "nécessaire",
+   "cat": "adjectif",
+   "theme": "idées",
+   "hors_livre": true
+  },
+  {
+   "ar": "مُمْكِنٌ",
+   "fr": "possible",
+   "cat": "adjectif",
+   "theme": "idées",
+   "hors_livre": true
+  },
+  {
+   "ar": "إِيجَابِيٌّ",
+   "fr": "positif",
+   "cat": "adjectif",
+   "theme": "idées",
+   "hors_livre": true
+  },
+  {
+   "ar": "سَلْبِيٌّ",
+   "fr": "négatif",
+   "cat": "adjectif",
+   "theme": "idées",
+   "hors_livre": true
+  },
+  {
+   "ar": "فَعَّالٌ",
+   "fr": "efficace",
+   "cat": "adjectif",
+   "theme": "idées",
+   "hors_livre": true
+  },
+  {
+   "ar": "تَطَوُّرٌ",
+   "fr": "une évolution, un progrès",
+   "cat": "nom",
+   "theme": "idées",
+   "hors_livre": true
+  },
+  {
+   "ar": "تَحَدٍّ",
+   "fr": "un défi",
+   "cat": "nom",
+   "theme": "idées",
+   "hors_livre": true
+  },
+  {
+   "ar": "ظَاهِرَةٌ",
+   "fr": "un phénomène",
+   "cat": "nom",
+   "theme": "idées",
+   "hors_livre": true
+  },
+  {
+   "ar": "إِحْصَائِيَّاتٌ",
+   "fr": "des statistiques",
+   "cat": "nom",
+   "theme": "idées",
+   "hors_livre": true
+  },
+  {
+   "ar": "ارْتِفَاعٌ",
+   "fr": "une hausse",
+   "cat": "nom",
+   "theme": "idées",
+   "hors_livre": true
+  },
+  {
+   "ar": "انْخِفَاضٌ",
+   "fr": "une baisse",
+   "cat": "nom",
+   "theme": "idées",
+   "hors_livre": true
+  },
+  {
+   "ar": "تَنْمِيَةٌ",
+   "fr": "le développement",
+   "cat": "nom",
+   "theme": "société",
+   "hors_livre": true
+  },
+  {
+   "ar": "مُسَاوَاةٌ",
+   "fr": "l'égalité",
+   "cat": "nom",
+   "theme": "société",
+   "hors_livre": true
+  },
+  {
+   "ar": "عَدَالَةٌ",
+   "fr": "la justice",
+   "cat": "nom",
+   "theme": "société",
+   "hors_livre": true
+  },
+  {
+   "ar": "ضَرِيبَةٌ",
+   "fr": "un impôt, une taxe",
+   "cat": "nom",
+   "theme": "travail",
+   "hors_livre": true
+  },
+  {
+   "ar": "تَضَخُّمٌ",
+   "fr": "l'inflation",
+   "cat": "nom",
+   "theme": "travail",
+   "hors_livre": true
+  },
+  {
+   "ar": "عُمْلَةٌ",
+   "fr": "une monnaie, une devise",
+   "cat": "nom",
+   "theme": "travail",
+   "hors_livre": true
+  },
+  {
+   "ar": "قَرْضٌ",
+   "fr": "un prêt",
+   "cat": "nom",
+   "theme": "travail",
+   "hors_livre": true
+  },
+  {
+   "ar": "مَجَّانِيٌّ",
+   "fr": "gratuit",
+   "cat": "adjectif",
+   "theme": "vie quotidienne",
+   "hors_livre": true
+  },
+  {
+   "ar": "لَقَاحٌ",
+   "fr": "un vaccin",
+   "cat": "nom",
+   "theme": "santé",
+   "hors_livre": true
+  },
+  {
+   "ar": "وَبَاءٌ",
+   "fr": "une épidémie",
+   "cat": "nom",
+   "theme": "santé",
+   "hors_livre": true
+  },
+  {
+   "ar": "تَأْمِينٌ",
+   "fr": "une assurance",
+   "cat": "nom",
+   "theme": "vie quotidienne",
+   "hors_livre": true
+  },
+  {
+   "ar": "الطَّوَارِئُ",
+   "fr": "les urgences",
+   "cat": "nom",
+   "theme": "santé",
+   "hors_livre": true
+  },
+  {
+   "ar": "مُتَطَوِّعٌ",
+   "fr": "un bénévole",
+   "cat": "nom",
+   "theme": "société",
+   "hors_livre": true
+  },
+  {
+   "ar": "جَمْعِيَّةٌ",
+   "fr": "une association",
+   "cat": "nom",
+   "theme": "société",
+   "hors_livre": true
+  },
+  {
+   "ar": "اسْتِطْلَاعُ رَأْيٍ",
+   "fr": "un sondage",
+   "cat": "expression",
+   "theme": "médias",
+   "hors_livre": true
+  },
+  {
+   "ar": "بِطَاقَةٌ بَنْكِيَّةٌ",
+   "fr": "une carte bancaire",
+   "cat": "expression",
+   "theme": "vie quotidienne",
+   "hors_livre": true
+  },
+  {
+   "ar": "مُحَادَثَةٌ",
+   "fr": "une conversation",
+   "cat": "nom",
+   "theme": "vie quotidienne",
+   "hors_livre": true
+  }
+ ]
 }

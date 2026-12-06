@@ -42,12 +42,13 @@ Une séance n'est pas toujours une leçon entière. Par exemple, 2 leçons de gr
 
 ## 3. Le parcours (repris du programme, sans changement)
 
-- C'est une **suite numérotée de 270 séances de langue** (395 avant le retrait des cours de religion, le 5 décembre 2026), rangées en modules :
+- C'est une **suite numérotée de 300 séances de langue**, rangées en modules. Il y en avait 395 avant le retrait des cours de religion (5 décembre 2026), puis 270 avant l'ajout du module F (6 décembre 2026) :
   - A : alphabet ;
   - B : Tome 1 ;
   - C : Tome 2 ;
   - D : Tome 3 ;
   - E : Tome 4 ;
+  - F : vers le B2 (30 séances, mots courants hors livres marqués) ;
   - R : révisions et tests.
 - **Vous réglez** les minutes par jour, les jours par semaine, la date de départ et les jours d'étude. L'application calcule le calendrier, et un jour manqué décale la suite.
 - **Réglage de départ : 5 jours × 30 min**, soit 54 semaines (autres rythmes : `docs/programme_54_semaines.md`).
@@ -58,7 +59,7 @@ Une séance n'est pas toujours une leçon entière. Par exemple, 2 leçons de gr
 
 | Ce qui est suivi | Comment c'est affiché |
 |---|---|
-| Avancement | « Séance 37 sur 270 », plus le pourcentage par tome et par type de cours |
+| Avancement | « Séance 37 sur 300 », plus le pourcentage par tome et par type de cours |
 | Calendrier | La date de fin prévue, recalculée chaque jour selon votre rythme |
 | Mots | Pour chaque mot : nouveau / en cours / acquis, et le total des mots acquis |
 | Points faibles | Les mots et les règles les plus souvent ratés ; ils reviennent automatiquement dans les cartes et dans les quiz de révision |

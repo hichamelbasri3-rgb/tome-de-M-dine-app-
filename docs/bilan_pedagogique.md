@@ -17,17 +17,17 @@ Repère : « vérifié » = point contrôlé dans les fichiers après la relectu
 
 | # | Où | Problème | Correction proposée | État |
 |---|---|---|---|---|
-| 1 | B-001 (texte, `retenir`, carte de règle 3, question 5) | Le tanwin est présenté comme LA marque de l'indéfini. Faux pour مُحَمَّدٌ (défini avec tanwin) et pour les noms sans tanwin (diptotes) | « Sur un nom commun, le tanwin montre en général qu'il est indéfini ; ـٌ = -u + n » ; une seule orthographe « tanwin » | vérifié |
-| 2 | B-001 | « Le sens vient de l'ordre des mots » : approximatif | « Un mot défini (هَٰذَا) suivi d'un nom indéfini forme une phrase » ; prépare هَٰذَا الْكِتَابُ (« ce livre ») | à reprendre |
-| 3 | A-004, `alphabet.json` (lettre خ) | خ décrit comme « un r raclé » ; c'est غ qui ressemble au r français | « Son rauque et soufflé, comme la jota espagnole ou le ch de "Bach" ; ce n'est pas un r » | vérifié |
-| 4 | A-008, `alphabet.json` | Trois descriptions différentes des lettres emphatiques (ص ض ط ظ) : « abaissée et reculée », « arrière relevé », « creusée » | Une seule formule : « pointe de la langue comme pour س, arrière de la langue relevé et reculé » | vérifié |
-| 5 | A-001 | « 28 lettres », mais 29 fiches dans l'alphabet | « 28 lettres, plus la hamza » | vérifié |
-| 6 | B-005 | آسِيَا : le livre imprime آسْيا ; voyelle changée sans la marque ✎ | Ajouter la marque ✎ (ou garder la forme imprimée) | vérifié |
-| 7 | B-004, B-005 | Catégories incohérentes : أَيْنَ « particule » mais مَا, مَنْ « interrogatif » ; مِنْ « particule » mais فِي « préposition » ; nom propre classé « nom » | Une catégorie par sorte de mot | à reprendre |
-| 8 | B-004, B-005 | Mots non traduits : أَدْرُسُ, اللُّغَةُ, فِي, إِنْجِلْتِرَا | Ajouter la traduction | à reprendre |
-| 9 | B-002 | Image de l'enseignant pour « Est-ce un étudiant ? » : ambiguë ; un item du quiz n'a que 2 choix | Changer l'image ; 3 choix au moins | à reprendre |
-| 10 | A-001, A-003 | Signes utilisés avant d'être expliqués (tanwin, chadda, ة, hamza) | Ajouter « signe expliqué à la séance X » | à reprendre |
-| 11 | B-004 | Le texte suit de près le thème et les tournures du livre | Vérifier sur la page ; sinon changer d'angle (première journée d'un étudiant français) | à vérifier |
+| 1 | B-001 (texte, `retenir`, carte de règle 3, question 5) | Le tanwin est présenté comme LA marque de l'indéfini. Faux pour مُحَمَّدٌ (défini avec tanwin) et pour les noms sans tanwin (diptotes) | « Sur un nom commun, le tanwin montre en général qu'il est indéfini ; ـٌ = -u + n » ; une seule orthographe « tanwin » | corrigé (6 déc.) |
+| 2 | B-001 | « Le sens vient de l'ordre des mots » : approximatif | « Un mot défini (هَٰذَا) suivi d'un nom indéfini forme une phrase » ; prépare هَٰذَا الْكِتَابُ (« ce livre ») | corrigé (6 déc.) |
+| 3 | A-004, `alphabet.json` (lettre خ) | خ décrit comme « un r raclé » ; c'est غ qui ressemble au r français | « Son rauque et soufflé, comme la jota espagnole ou le ch de "Bach" ; ce n'est pas un r » | corrigé (6 déc.) |
+| 4 | A-008, `alphabet.json` | Trois descriptions différentes des lettres emphatiques (ص ض ط ظ) : « abaissée et reculée », « arrière relevé », « creusée » | Une seule formule : « pointe de la langue comme pour س, arrière de la langue relevé et reculé » | corrigé (6 déc.) |
+| 5 | A-001 | « 28 lettres », mais 29 fiches dans l'alphabet | « 28 lettres, plus la hamza » | corrigé (6 déc.) |
+| 6 | B-005 | آسِيَا : le livre imprime آسْيا ; voyelle changée sans la marque ✎ | Ajouter la marque ✎ (ou garder la forme imprimée) | corrigé (6 déc.) |
+| 7 | B-004, B-005 | Catégories incohérentes : أَيْنَ « particule » mais مَا, مَنْ « interrogatif » ; مِنْ « particule » mais فِي « préposition » ; nom propre classé « nom » | Une catégorie par sorte de mot | corrigé (6 déc.) |
+| 8 | B-004, B-005 | Mots non traduits : أَدْرُسُ, اللُّغَةُ, فِي, إِنْجِلْتِرَا | Ajouter la traduction | corrigé (6 déc.) |
+| 9 | B-002 | Image de l'enseignant pour « Est-ce un étudiant ? » : ambiguë ; un item du quiz n'a que 2 choix | Changer l'image ; 3 choix au moins | corrigé (6 déc.) |
+| 10 | A-001, A-003 | Signes utilisés avant d'être expliqués (tanwin, chadda, ة, hamza) | Ajouter « signe expliqué à la séance X » | corrigé (6 déc.) |
+| 11 | B-004 | Le texte suit de près le thème et les tournures du livre | Vérifier sur la page ; sinon changer d'angle (première journée d'un étudiant français) | corrigé (6 déc.) |
 
 Nuance : A-013 donne أَنَا (anā) avec un a long. C'est bien l'écriture ; dans une phrase, on prononce « ana ». Une note suffit.
 
@@ -191,3 +191,39 @@ Une seule démarche pour toutes les leçons :
    - ajouter un module de grammaire complémentaire.
 2. **Voyelles.** Garder « voyelles toujours affichées » partout, ou retirer les voyelles par paliers à partir du Tome 2, avec les voyelles toujours disponibles en touchant le mot.
 3. **Ordre des travaux.** Corriger d'abord les séances construites, puis mettre en place les nouvelles sortes d'exercices, avant de construire B-006 et la suite.
+
+## 9. Ce qui a été fait (6 décembre 2026)
+
+Réponses de l'utilisateur :
+1. **B2** : approuvé ;
+2. **voyelles par paliers** : approuvé, à partir du Tome 2 ; les fichiers restent complets, et toucher un mot fait réapparaître ses voyelles ;
+3. **exercices proposés** : approuvés.
+
+Tout ce qui suit est fait :
+
+- **Erreurs 1 à 11** : corrigées (tableau du § 2).
+  - B-004 est réécrite sur un autre angle : la première journée de Muhammad, venu de France, et de Hasan, venu d'Inde.
+  - B-005 est complétée par un dialogue sur la langue.
+- **Indispensable** :
+  1. Les erreurs sont corrigées.
+  2. B-002 et B-003 ont « L'essentiel » et des cartes de règles.
+  3. En lecture, l'arabe s'affiche seul, et la traduction est repliée. Chaque mot touché donne son sens.
+  4. Chaque séance a au plus 12 mots à apprendre ; les autres sont dans un glossaire sans carte, et les villes ne sont pas en cartes.
+  5. Une carte correspond à un mot de base, avec au dos le pluriel, le masdar et la racine. Les cartes « pluriel de… ? » et « masdar de… ? » viennent dès la boîte 3.
+  6. Il y a un exercice de voyelle finale, et le tableau des cas.
+  7. La dictée et la traduction vers l'arabe sont comparées lettre par lettre, sans les voyelles.
+  8. On peut s'enregistrer et se réécouter.
+  9. Huit tableaux de grammaire sont en place.
+- **Utile** :
+  - Chaque quiz a 2 questions de production, `ecrire` et `ordre`.
+  - De nouveaux exercices sont en place : transformation (`ecrire`), erreur à corriger (`erreur`), rangement (`tri`), contraires et pluriels.
+  - Il y a une rédaction guidée avec grille (`redaction`) et un jeu de rôle (`oral`).
+  - Les familles de mots par racine et les feuilles d'écriture en PDF sont en place.
+- **Plus tard, fait dès maintenant** :
+  - la lecture chronométrée (`rapide`) ;
+  - le module F « Vers le B2 », prévu dans `docs/programme_54_semaines.md` avec 108 mots courants hors livres (`app/content/fr/hors_livre.json`) ;
+  - la liste de lectures pour le C1 (`docs/lectures_conseillees.md`).
+- **Reste à faire** :
+  - construire les 30 séances du module F, une fois les Tomes 1 à 4 construits ;
+  - la piste « Écoute » du Tome 2.
+

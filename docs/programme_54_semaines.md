@@ -4,8 +4,10 @@ D'après le document Claude « Programme annuel d'arabe — 54 semaines » (PDF 
 Elle sert de référence pour ordonner les séances de l'application.
 
 > **Réorganisé le 6 décembre 2026.** L'application n'enseigne que l'arabe (décision du 5 décembre 2026). Les cours de religion du document d'origine (fiqh, hadith, prophètes, tawhid : 115 séances) sont retirés. Le programme compte **270 séances de 30 min**, toutes de langue. Il remplace l'ancien plan de 395 séances.
+>
+> **Ajout du 6 décembre 2026 (bilan des professeurs, décision 1 : viser le B2).** Un module F « Vers le B2 » de 30 séances suit le Tome 4 : le parcours compte désormais **300 séances**. Voir la section « Phase F » plus bas.
 
-## Le programme : 270 séances de langue
+## Le programme : 300 séances de langue
 
 | Module | Château | Contenu | Séances | Semaines (5 j × 30 min) |
 |---|---|---|---|---|
@@ -15,9 +17,10 @@ Elle sert de référence pour ordonner les séances de l'application.
 | D | or | Tome 3 : grammaire, lecture, expression | 60 | 33 à 44 |
 | E | lumière | Tome 4 (langue) | 40 | 46 à 53 |
 | R | | Révisions et tests, une semaine à la fin de chaque tome | 20 | 15, 32, 45, 54 |
-| | | **Total** | **270** | **54 semaines** |
+| F | lumière | Vers le B2 : grammaire complémentaire, textes longs sans voyelles, expression argumentée (mots courants hors livres) | 30 | 55 à 60 |
+| | | **Total** | **300** | **60 semaines** |
 
-- Les séances sont numérotées de 1 à 270 dans cet ordre ; le numéro `n` de chaque fichier de séance le suit (B-001 = séance 16).
+- Les séances sont numérotées de 1 à 300 dans cet ordre (F = séances 271 à 300) ; le numéro `n` de chaque fichier de séance le suit (B-001 = séance 16).
 - L'utilisateur règle ses minutes par jour, ses jours d'étude et sa date de départ. L'application calcule le calendrier ; un jour manqué décale la suite, rien n'est perdu.
 - Piste facultative possible plus tard : **Écoute** (exercices audio du Tome 2, 10 séances), qui ne change pas cette numérotation.
 
@@ -27,10 +30,12 @@ Calculée avec le calendrier de l'application (`planifier()` dans `app/logic.js`
 
 | Minutes par jour | 3 jours | 4 jours | 5 jours | 6 jours | 7 jours |
 |---|---|---|---|---|---|
-| 15 min | 180 | 135 | 108 | 90 | 78 |
-| 30 min | 90 | 68 | **54** | 45 | 39 |
-| 45 min | 60 | 45 | 36 | 30 | 26 |
-| 60 min | 45 | 34 | 27 | 23 | 20 |
+| 15 min | 200 | 150 | 120 | 100 | 86 |
+| 30 min | 100 | 75 | **60** | 50 | 43 |
+| 45 min | 67 | 50 | 40 | 34 | 29 |
+| 60 min | 50 | 38 | 30 | 25 | 22 |
+
+Sans le module F (270 séances), compter 10 % de moins (54 semaines à 5 j × 30 min).
 
 Règles d'enchaînement :
 - Les tomes se suivent dans l'ordre (1 à 4).
@@ -175,6 +180,51 @@ Le tome 4 compte 17 leçons, 2 annexes et des exercices généraux. Cette répar
 **Sem. 54 : révision générale et examen final.**
 - Séances 1 à 4 : révision des tomes 1, 2, 3 puis 4 (cartes et quiz ciblés sur les points faibles).
 - Séance 5 : examen final.
+
+### Phase F : vers le B2 (semaines 55 à 60, séances 271 à 300)
+
+Ajoutée le 6 décembre 2026 (bilan des trois professeurs). Les quatre tomes mènent à un bon B1. Pour viser le B2, le module F ajoute trois choses :
+- les points de grammaire que les tomes laissent de côté ;
+- des textes longs, **sans voyelles** (palier 3) ;
+- l'expression argumentée.
+
+Les textes sont originaux. Ils emploient, en plus des mots des livres, les **mots courants hors livres** de `app/content/fr/hors_livre.json` (108 mots : société, médias, travail, technologie, santé, environnement, mots de liaison, opinion). Chacun est marqué « hors livre » dans l'application. Aucun cours de religion.
+
+**Grammaire complémentaire (12 séances)**
+1. Le verbe hamzé (أَخَذَ، سَأَلَ، قَرَأَ) : conjugaison et écriture de la hamza.
+2. Les verbes faibles aux formes dérivées (أَقَامَ، اسْتَفَادَ، اخْتَارَ).
+3. Le passif des verbes faibles (قِيلَ، بِيعَ، يُقَالُ).
+4. Les noms à finale faible : مَنْقُوص et مَقْصُور (قَاضٍ، مُسْتَشْفًى).
+5. لَا النَّافِيَةُ لِلْجِنْسِ (« aucun… »).
+6. L'apposition (البَدَل) et le complément de nom en chaîne.
+7. Les phrases complexes : relatives longues, propositions enchâssées.
+8. Les conditionnelles (إِنْ، إِذَا، لَوْ) dans un texte suivi.
+9. Le discours rapporté (قَالَ إِنَّ، ذَكَرَ أَنَّ).
+10. Les mots de liaison et la cohésion d'un texte.
+11. Les compléments (مفعول مطلق، مفعول لأجله، حال) dans la langue de la presse.
+12. Les nombres dans un texte : dates, statistiques, pourcentages.
+
+**Lecture (10 séances)** : un texte original d'environ 250 à 400 mots, sans voyelles. Ordre de travail :
+- lecture globale chronométrée (`rapide`) ;
+- questions de compréhension ;
+- mots touchés pour le sens ;
+- résumé en 3 phrases.
+
+Thèmes : la ville d'aujourd'hui, le travail, la technologie, l'environnement, la santé publique, un article de presse, un récit, une lettre officielle, un entretien, un rapport chiffré.
+
+**Expression (8 séances)** :
+1. Donner son avis avec des nuances.
+2. Argumenter pour et contre.
+3. Résumer un texte.
+4. Écrire un courriel formel.
+5. Raconter une expérience.
+6. Débat oral (jeu de rôle).
+7. Entretien d'embauche (jeu de rôle).
+8. Exposé oral de deux minutes et bilan du module.
+
+Les productions se font avec les exercices `redaction` et `oral` (enregistrement de sa voix, puis comparaison avec un modèle).
+
+**Au-delà (C1)** : lire des œuvres authentiques hors de l'application. Liste dans `docs/lectures_conseillees.md`.
 
 ## Grammaire T2 (31 leçons) et T3 (17 leçons) : thèmes
 

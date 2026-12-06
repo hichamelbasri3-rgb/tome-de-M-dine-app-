@@ -35,7 +35,7 @@
 - Langues : français seul pour l'interface et les traductions (d'autres langues possibles plus tard, sans tout refaire).
 - Rythme choisi par l'utilisateur ; l'application calcule le calendrier. Un jour manqué décale la suite, rien n'est perdu.
 - **Décision du 5 décembre 2026 : l'application n'enseigne que l'arabe** (grammaire, vocabulaire, lecture, expression, écriture, écoute). Les cours de religion (fiqh, hadith, prophètes, tawhid) n'y entrent pas, même en option. Si un cours de langue touche à la religion, on n'en garde que l'aspect linguistique (mots, tournures, règles).
-- Plan modulaire, **langue seule : 270 séances de 30 min** (le programme d'origine en comptait 395 avec les cours de religion, retirés) :
+- Plan modulaire, **langue seule : 300 séances de 30 min**. Le programme d'origine en comptait 395 avec les cours de religion, retirés ; puis 270, avant l'ajout du module F le 6 décembre 2026 :
 
   | Module | Séances |
   |---|---|
@@ -44,9 +44,10 @@
   | C | 80 |
   | D | 60 |
   | E | 40 |
+  | F | 30 (vers le B2, séances 271-300) |
   | R | 20 |
 
-  Le détail, semaine par semaine, et la durée selon le rythme (54 semaines à 5 j × 30 min) sont dans `docs/programme_54_semaines.md`, réorganisé le 6 décembre 2026 (source : document Claude « Programme annuel d'arabe — 54 semaines ») ; ses séances de fiqh, hadith, prophètes et tawhid sont hors de l'application. Les fiches de ces cours restent dans `inventaire/` comme relevé, sans usage dans l'appli. La piste facultative « Écoute » (audio du Tome 2, 10 séances) reste possible.
+  Le détail, semaine par semaine, et la durée selon le rythme (60 semaines à 5 j × 30 min ; 54 sans le module F) sont dans `docs/programme_54_semaines.md`, réorganisé le 6 décembre 2026 (source : document Claude « Programme annuel d'arabe — 54 semaines ») ; ses séances de fiqh, hadith, prophètes et tawhid sont hors de l'application. Les fiches de ces cours restent dans `inventaire/` comme relevé, sans usage dans l'appli. La piste facultative « Écoute » (audio du Tome 2, 10 séances) reste possible.
 - Paramètres de l'application : `docs/proposition_parametres.md`, **validés par l'utilisateur le 2 décembre 2026**. Ils font foi.
 
 ## Décisions encore ouvertes
@@ -76,7 +77,7 @@
   - `VERIFIE AU ZOOM : ...` = point contrôlé sur la page ;
   - `NOTE ...` = constat sans action ;
   - « de moi » = voyelle, sens ou réponse **non imprimés** dans le livre. L'application doit pouvoir le signaler.
-- On n'invente jamais un mot : une entrée = un mot imprimé dans le livre.
+- On n'invente jamais un mot : une entrée = un mot imprimé dans le livre. Seule exception : les mots courants de `app/content/fr/hors_livre.json`, admis **dans le module F seulement** (champ `"hors_livre": true` dans la séance) et marqués « hors livre » dans l'appli.
 
 ## Outils
 - Contrôler un fichier : `python3 -I scripts/check_fiches.py inventaire/<fichier>.json`. Résultat attendu : `problemes: aucun`.
@@ -155,8 +156,57 @@
 - **Certificats** (`#/certificat/<château>`, liste dans Progrès) : un par château ; A = ses séances toutes faites ; B à E = test de fin de château réussi à 80 % (date de première réussite `reussiLe` et meilleur score `meilleur` gardés dans `etat.tests`). Prénom et nom saisis par l'utilisateur (`etat.profil.prenom`, `nom`), A4 paysage dessiné sur une toile (`dessinerCertificat()`), téléchargé en PDF (`pdfDepuisJpeg()`, écrit sans bibliothèque) ou en image ; tampon de l'appli (`dessinerTampon()`, à remplacer par le logo) ; mention « sans valeur de diplôme, application indépendante, non affiliée à l'Université islamique de Médine ».
 - Règles : seules les révisions de cartes font monter un mot ; une erreur d'exercice le renvoie en boîte 1. Mots « essentiels » (mis en cartes) = vus dans au moins 2 leçons de langue, ou mots grammaticaux.
 
+## Décisions du 6 décembre 2026 (bilan des trois professeurs, `docs/bilan_pedagogique.md`)
+L'utilisateur a approuvé toutes les suggestions et demandé la correction des erreurs. Trois décisions :
+1. **Viser le B2.** Ajout du module F « Vers le B2 » : 30 séances (12 de grammaire, 10 de lecture, 8 d'expression), décrit dans `docs/programme_54_semaines.md`. Il s'appuie sur `app/content/fr/hors_livre.json` (108 mots courants absents des quatre tomes, champs `ar`, `fr`, `cat`, `theme`, voyelles complètes). Pour aller au C1 : `docs/lectures_conseillees.md`, à lire hors de l'appli.
+2. **Voyelles retirées peu à peu, à l'affichage seulement.** Les fichiers restent entièrement voyellés. `L.PALIERS` = A 0, B 0, C 1, D 2, E 3, F 3 :
+   - palier 1 : sans soukoun, et sans la voyelle placée devant une lettre de prolongation ;
+   - palier 2 : seules les marques de la dernière lettre ;
+   - palier 3 : aucune marque.
+   Toucher un mot fait réapparaître ses voyelles (et le lit). Réglage « Voyelles » : `paliers` (par défaut) ou `toujours`.
+3. **Corriger les séances existantes et ajouter les nouveaux exercices avant B-006.** C'est fait : A-001 à B-005 sont corrigées, et B-004 et B-005 sont réécrites.
+
+Ce qui a été construit :
+- **Six nouvelles formes d'exercice**, contrôlées par `build_contenu.py` :
+  - `ecrire` (`rep`) : écrire un mot avec des lettres à toucher (dictée si `audio`) ;
+  - `erreur` (`mots`, `faux`, `choix`, `rep`) : toucher le mot faux, puis choisir sa correction ;
+  - `tri` (`colonnes`, `elements: [[texte, n° de colonne]]`) : ranger en colonnes ;
+  - `oral` (`modele`, `question`?) : lire à voix haute ou répondre dans un jeu de rôle, puis s'enregistrer et se réécouter ;
+  - `redaction` (`fr`, `modele`, `attendus`, `debuts`?, `phrases`?, `grille`?) : rédaction guidée, avec des contrôles automatiques simples ;
+  - `rapide` (`ar`) : lecture d'une traite, chronométrée (mots par minute).
+  `libre`, `oral`, `redaction` et `rapide` sont jugés par l'élève (`AUTO_EVALUES`), donc absents des tests et des révisions R.
+- **Réponse `libre`** écrite au clavier : comparée lettre par lettre au modèle (`L.comparerLettres`, sans voyelles), lettres manquantes soulignées ; bouton « Ma réponse est juste aussi ».
+- **Mode lecture** (séances de lecture et d'expression) :
+  - chaque mot se touche et affiche son sens (mots + glossaire de la séance ; un mot d'expression donne le sens de l'expression) ;
+  - la traduction est repliée (« Traduction »).
+- **Cartes** :
+  - une carte par mot de base, avec au dos le pluriel, le passé, le présent, le masdar et la racine (champs `pluriel`, `passe`, `present`, `masdar`, `racine`) ;
+  - un pluriel se rattache à son singulier par `singulier` ;
+  - `carte: true/false` force le choix ;
+  - un nom propre n'est jamais mis en carte d'office ;
+  - dès la boîte 3, cartes « pluriel de… ? » et « masdar de… ? » ;
+  - français → arabe : la première lettre est donnée si un autre mot a un sens proche.
+- **Au plus 12 mots à apprendre par séance** (`MAX_MOTS`). Les autres mots du texte vont dans `glossaire` (« Autres mots du texte », sans carte).
+- **Tableaux de grammaire** :
+  - `app/content/fr/grammaire.json` : pronoms, démonstratifs, relatifs, passé-présent, modes, cas, formes I à X, nombres ;
+  - chaque mot vient du relevé, sauf les formes régulières non imprimées, marquées ✎ ;
+  - écrans `#/grammaire` et `#/grammaire/<id>`, depuis le Lexique.
+- **Familles de mots** : `#/famille/<racine>`, en touchant la racine d'un mot.
+- **S'enregistrer** (micro du téléphone, rien n'est gardé) : exercices `oral` et étape Retenir.
+- **Feuille d'écriture** à imprimer (PDF A4), depuis chaque tableau de formes.
+
+Guide pour construire les séances suivantes (B-006 et après) :
+- de 10 à 12 mots à apprendre, les autres dans `glossaire` ; pluriels et racines renseignés quand le relevé les donne ;
+- nommer la fonction des mots dès T1 L3 : مُبْتَدَأ (sujet de la phrase nominale), خَبَر (attribut)… ;
+- au moins un `tri`, un `erreur` et un `ecrire` par séance de grammaire ;
+- en lecture : `rapide` sur le texte de la séance, questions, dictée (`libre` avec `audio`), `oral` ;
+- en expression : `oral` en jeu de rôle et `redaction` ;
+- au quiz, au moins 2 questions de production (`ecrire`, `ordre`) ;
+- les voyelles s'écrivent toujours en entier dans les fichiers : l'appli les retire selon le palier.
+
 ## Prochaine étape suggérée
 1. ~~Faire trancher les décisions ouvertes~~ (fait).
 2. Trier `banque_tout_a_revoir.json` (en cours, leçon par leçon).
 3. Concevoir le format du contenu de l'application (leçons, exercices, corrigés, cartes), généré à partir des fiches, avec du texte original.
 4. Construire l'unité pilote (fait : B-001, B-002), la faire valider par l'utilisateur, puis étendre.
+5. Faire essayer à l'utilisateur les séances corrigées et les nouveaux exercices, puis construire B-006 avec le guide ci-dessus.
