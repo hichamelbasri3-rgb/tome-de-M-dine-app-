@@ -112,6 +112,7 @@ test('agenda : rendez-vous répété aux jours d\'étude, avec alarme', () => {
   assert.ok(lignes.includes('TRIGGER:-PT10M'));
   assert.ok(lignes.includes('DTSTAMP:20261206T080000Z'));
   assert.ok(lignes.includes('SUMMARY:Séance d\'arabe\\, MADINA'));
+  assert.ok(L.agendaIcs({ jours: [1], heure: '08:00', duree: 30, avance: 0, titre: 'a\\b;c', debut: '2026-12-07' }).includes('SUMMARY:a\\\\b\\;c'));
   for (const l of lignes) assert.ok(new TextEncoder().encode(l).length <= 75, l);
   const long = L.agendaIcs({ jours: [1], heure: '07:05', duree: 45, avance: 0, titre: 'é'.repeat(60), debut: '2026-12-07' });
   assert.ok(long.split('\r\n').every((l) => new TextEncoder().encode(l).length <= 75));

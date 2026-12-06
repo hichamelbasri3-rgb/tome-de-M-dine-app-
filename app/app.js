@@ -55,10 +55,12 @@ function majRappelAbsence() {
   rappelMemo = d;
   caches.open('madina-rappel').then((c) => c.put('etat-rappel', new Response(d))).catch(() => {});
 }
-const absenceNotifPossible = () => 'serviceWorker' in navigator && !!navigator.serviceWorker.controller
+const absenceNotifPossible = () => 'serviceWorker' in navigator && location.protocol.startsWith('http')
   && 'periodicSync' in (window.ServiceWorkerRegistration?.prototype || {}) && 'Notification' in window;
 async function activerAbsence(oui, caseEl, msg) {
-  const reg = await navigator.serviceWorker.ready;
+  // sans service worker actif (page d'essai, premier chargement), « ready » n'arrive jamais : on n'attend que 4 s
+  const reg = await Promise.race([navigator.serviceWorker.ready, new Promise((ok) => setTimeout(ok, 4000))]);
+  if (!reg?.periodicSync) { caseEl.checked = false; msg.textContent = 'Impossible pour le moment : installez d’abord l’application sur l’écran d’accueil, puis rouvrez-la.'; return; }
   if (!oui) {
     etat.reglages.absenceNotif = false; sauver();
     await reg.periodicSync.unregister('madina-absence').catch(() => {});
@@ -1274,7 +1276,7 @@ function dessinerCertificat(W, { prenom, nom, m, info }) {
   return toile;
 }
 async function policesCertificat() {
-  await Promise.all(['800 40px Manrope', '600 40px Manrope', '400 20px Inter', '600 20px Inter', '400 40px "Noto Naskh Arabic"'].map((f) => document.fonts.load(f, 'Aé مَدِينَة')));
+  await Promise.all(['800 40px Manrope', '600 40px Manrope', '400 20px Inter', '600 20px Inter', '400 40px "Noto Naskh Arabic"'].map((f) => document.fonts.load(f, 'Aé مَدِينَة'))).catch(() => {}); // police absente : dessin avec la police de secours
 }
 function ecranCertificat(m) {
   if (!CHATEAUX[m]) return ecranProgres();
@@ -1407,7 +1409,7 @@ function ecranReglages() {
           voix.map((v) => h('option', { value: v.name, selected: voixArabe?.name === v.name }, `${v.name} (${v.lang})`)))),
       liste('vitesseVoix', 'Vitesse', [[0.6, 'Lente'], [0.8, 'Posée'], [1, 'Normale']]),
       h('div', { class: 'reglage' }, h('span', {}, 'Essayer la voix'), h('button', { type: 'button', class: 'son-grand', onclick: essai }, icone('son'), 'Écouter')),
-      caseACocher('lectureAuto', 'Lecture automatique des cartes', 'Comme Anki : le mot est lu dès qu’il apparaît sur une carte, puis quand la réponse s’affiche.'),
+      caseACocher('lectureAuto', 'Lecture automatique des cartes', 'Comme Anki : le mot est lu dès qu’il apparaît sur une carte, puis quand la réponse s’affiche. Sur iPhone, la première carte peut rester muette : touchez-la.'),
       h('p', { class: 'aide' }, 'Partout dans l’application, touchez un mot ou une phrase en arabe pour l’entendre.'),
     ] : aideVoix,
     h('h2', {}, 'Rythme'),

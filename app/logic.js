@@ -200,7 +200,7 @@ export function translitterer(texte) {
 // c'est l'agenda du téléphone (iPhone ou Android) qui sonne, sans serveur. Heure « flottante » (sans fuseau) :
 // l'agenda la lit à l'heure locale, même après un changement d'heure.
 const JOURS_ICS = ['SU', 'MO', 'TU', 'WE', 'TH', 'FR', 'SA'];
-const echapperIcs = (t) => t.replace(/[\;,]/g, (c) => '\\' + c).replace(/\r?\n/g, '\\n');
+const echapperIcs = (t) => t.replace(/[\\;,]/g, (c) => '\\' + c).replace(/\r?\n/g, '\\n');
 // Lignes de plus de 75 octets : repliées (norme iCalendar), sans couper un caractère.
 function replier(ligne) {
   const enc = new TextEncoder(), morceaux = [];

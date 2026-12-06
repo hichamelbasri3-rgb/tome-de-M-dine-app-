@@ -44,7 +44,7 @@
   --couleur-ar: var(--encre);
   --sur-encre: #f8f7f2;
   /* Catégories de cours (points du calendrier, cartes mentales) */
-  --t-ecriture: #c5a36a; --t-grammaire: #246b61; --t-lecture: #2f6f8f; --t-expression: #7b5578; --t-revision: #9a7b3f;
+  --t-ecriture: #9a7b3f; --t-grammaire: #246b61; --t-lecture: #2f6f8f; --t-expression: #7b5578; --t-revision: #7a5c22;
   --rayon: 16px;
   --rayon-petit: 12px;
   --ar: 1;                  /* taille de l'arabe, réglable */
@@ -419,6 +419,7 @@ label { display: block; margin: 12px 0 6px; color: var(--encre-2); font-size: 14
 .reglage { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 12px 2px; min-height: 56px; border-bottom: 1px solid var(--trait); }
 h2 + .reglage, h2 + .bloc + .reglage { border-top: 1px solid var(--trait); }
 .reglage label { margin: 0; color: var(--encre); font-size: 16.5px; }
+.reglage:has(> input[type="checkbox"]) > label { flex: 1; align-self: stretch; display: flex; flex-direction: column; justify-content: center; min-height: 44px; cursor: pointer; }
 .reglage label small { display: block; color: var(--encre-3); font-size: 13.5px; margin-top: 2px; }
 .reglage button { min-height: 44px; padding: 8px 16px; }
 .reglage input[type="text"] { min-height: 44px; width: auto; max-width: 55%; text-align: end; background: none; box-shadow: none; padding: 6px 0; color: var(--encre-2); }
