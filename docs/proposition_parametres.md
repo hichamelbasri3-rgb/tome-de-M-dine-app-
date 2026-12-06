@@ -18,7 +18,7 @@ Il y a **4 types de cours de langue**. Les deux premières lignes du tableau ci-
 
 **Le vocabulaire ne fait pas un cours à part : il traverse tout.** Chaque leçon commence par ses mots nouveaux, puis ces mots entrent dans les cartes de révision.
 
-En plus, il y a **deux pistes facultatives**, à activer ou non dans les réglages (le programme les prévoit) :
+En plus, il y avait **deux pistes facultatives** prévues par le programme :
 - ~~**Études islamiques** : fiqh, hadith, prophètes, tawhid, du Tome 2 et du Tome 3 (95 séances).~~ Retirée le 5 décembre 2026 : l'application n'enseigne que l'arabe (voir CLAUDE.md).
 - **Écoute** : exercices audio du Tome 2 (10 séances).
 
@@ -42,15 +42,15 @@ Une séance n'est pas toujours une leçon entière. Par exemple, 2 leçons de gr
 
 ## 3. Le parcours (repris du programme, sans changement)
 
-- C'est une **suite numérotée de 395 séances**, rangées en modules :
+- C'est une **suite numérotée de 270 séances de langue** (395 avant le retrait des cours de religion, le 5 décembre 2026), rangées en modules :
   - A : alphabet ;
   - B : Tome 1 ;
   - C : Tome 2 ;
   - D : Tome 3 ;
   - E : Tome 4 ;
   - R : révisions et tests.
-- **Vous réglez** les minutes par jour, les jours par semaine, la date de départ et les pistes actives. L'application calcule le calendrier, et un jour manqué décale la suite.
-- **Réglage de départ : « langue seule, 5 jours × 30 min »**, soit 270 séances et 54 semaines.
+- **Vous réglez** les minutes par jour, les jours par semaine, la date de départ et les jours d'étude. L'application calcule le calendrier, et un jour manqué décale la suite.
+- **Réglage de départ : 5 jours × 30 min**, soit 54 semaines (autres rythmes : `docs/programme_54_semaines.md`).
 - À la fin de chaque tome, il y a une semaine de révision et un **test** (score et points faibles).
 - L'ordre exact, semaine par semaine, est celui du programme. La leçon pilote, « Ceci », est la première séance de la semaine 4 (module B).
 
@@ -113,12 +113,7 @@ Chaque exercice a un **corrigé expliqué**. Ce qui n'est pas imprimé dans le l
   - la marque « de moi » est posée là où il faut ;
   - aucun mot n'est absent du relevé ;
   - aucun texte des livres n'est recopié.
-- **Études islamiques : précaution.** Le Coran et les hadiths ne sont jamais recopiés. Ces séances enseignent donc :
-  - le vocabulaire ;
-  - les notions, avec la **référence** imprimée ;
-  - une explication originale.
-
-  Une explication religieuse écrite par moi peut contenir des erreurs. C'est une raison de plus pour garder cette piste en version 2, après relecture par vous ou par une personne compétente.
+- ~~**Études islamiques : précaution.**~~ Sans objet depuis le 5 décembre 2026 : l'application n'enseigne que l'arabe.
 
 ## 8. Avant de construire la leçon pilote (« Ceci », هذا)
 

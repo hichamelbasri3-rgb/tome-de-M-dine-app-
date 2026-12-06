@@ -46,7 +46,7 @@
   | E | 40 |
   | R | 20 |
 
-  Le détail, semaine par semaine, est recopié dans `docs/programme_54_semaines.md` (source : document Claude « Programme annuel d'arabe — 54 semaines ») ; ses séances de fiqh, hadith, prophètes et tawhid sont hors de l'application. Les fiches de ces cours restent dans `inventaire/` comme relevé, sans usage dans l'appli. La piste facultative « Écoute » (audio du Tome 2, 10 séances) reste possible.
+  Le détail, semaine par semaine, et la durée selon le rythme (54 semaines à 5 j × 30 min) sont dans `docs/programme_54_semaines.md`, réorganisé le 6 décembre 2026 (source : document Claude « Programme annuel d'arabe — 54 semaines ») ; ses séances de fiqh, hadith, prophètes et tawhid sont hors de l'application. Les fiches de ces cours restent dans `inventaire/` comme relevé, sans usage dans l'appli. La piste facultative « Écoute » (audio du Tome 2, 10 séances) reste possible.
 - Paramètres de l'application : `docs/proposition_parametres.md`, **validés par l'utilisateur le 2 décembre 2026**. Ils font foi.
 
 ## Décisions encore ouvertes

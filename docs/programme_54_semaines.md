@@ -1,61 +1,50 @@
 # Programme d'arabe : plan de référence
 
-Recopie fidèle du document Claude « Programme annuel d'arabe — 54 semaines » (PDF de 12 pages, fourni le 2 décembre 2026, non versionné).
+D'après le document Claude « Programme annuel d'arabe — 54 semaines » (PDF de 12 pages, fourni le 2 décembre 2026, non versionné).
 Elle sert de référence pour ordonner les séances de l'application.
 
-> **5 décembre 2026 :** l'application n'enseigne que l'arabe. Les séances de fiqh, hadith, prophètes et tawhid ci-dessous ne sont pas construites (270 séances de langue, voir CLAUDE.md).
+> **Réorganisé le 6 décembre 2026.** L'application n'enseigne que l'arabe (décision du 5 décembre 2026). Les cours de religion du document d'origine (fiqh, hadith, prophètes, tawhid : 115 séances) sont retirés. Le programme compte **270 séances de 30 min**, toutes de langue. Il remplace l'ancien plan de 395 séances.
 
-## Version 2 : plan modulaire (c'est elle qui fait foi)
+## Le programme : 270 séances de langue
 
-- Le programme est une **suite ordonnée d'environ 395 séances de 30 min**, rangées en modules.
-- L'utilisateur règle :
-  - ses minutes par jour ;
-  - ses jours par semaine ;
-  - sa date de départ ;
-  - ses modules actifs.
-- L'application calcule la durée : nombre de séances × 30 min ÷ (minutes par jour × jours par semaine).
-- Un jour manqué décale simplement la suite.
+| Module | Château | Contenu | Séances | Semaines (5 j × 30 min) |
+|---|---|---|---|---|
+| A | sable | Alphabet et écriture | 15 | 1 à 3 |
+| B | bois | Tome 1 : grammaire, lecture, expression | 55 | 4 à 14 |
+| C | pierre | Tome 2 : grammaire, lecture, expression, orthographe | 80 | 16 à 31 |
+| D | or | Tome 3 : grammaire, lecture, expression | 60 | 33 à 44 |
+| E | lumière | Tome 4 (langue) | 40 | 46 à 53 |
+| R | | Révisions et tests, une semaine à la fin de chaque tome | 20 | 15, 32, 45, 54 |
+| | | **Total** | **270** | **54 semaines** |
 
-| Module | Contenu | Séances |
-|---|---|---|
-| A | Alphabet et écriture | 15 |
-| B | Tome 1 (langue) | 55 |
-| C | Tome 2 : langue 80 · exercices audio 10 · fiqh 10 · hadith 15 · prophètes 20 | 135 |
-| D | Tome 3 : langue 60 · tawhid 12 · fiqh 38 · hadith 20 | 130 |
-| E | Tome 4 (langue) | 40 |
-| R | Révisions et tests (environ 5 %, placés automatiquement) | 20 |
-| | **Total** | **395** |
+- Les séances sont numérotées de 1 à 270 dans cet ordre ; le numéro `n` de chaque fichier de séance le suit (B-001 = séance 16).
+- L'utilisateur règle ses minutes par jour, ses jours d'étude et sa date de départ. L'application calcule le calendrier ; un jour manqué décale la suite, rien n'est perdu.
+- Piste facultative possible plus tard : **Écoute** (exercices audio du Tome 2, 10 séances), qui ne change pas cette numérotation.
 
-Exemples de durée pour le parcours complet (395 séances) :
+## Durée du parcours selon le rythme
 
-| Rythme | Durée |
-|---|---|
-| 5 j × 30 min | environ 79 semaines |
-| 6 j × 30 min | environ 66 semaines |
-| 7 j × 30 min | environ 56 semaines |
-| 5 j × 45 min | environ 53 semaines |
-| 5 j × 60 min | environ 40 semaines |
+Calculée avec le calendrier de l'application (`planifier()` dans `app/logic.js`), en semaines :
 
-Le réglage « langue seule » compte 270 séances. À 5 j × 30 min, cela fait 54 semaines : c'est le calendrier de la version 1 ci-dessous.
+| Minutes par jour | 3 jours | 4 jours | 5 jours | 6 jours | 7 jours |
+|---|---|---|---|---|---|
+| 15 min | 180 | 135 | 108 | 90 | 78 |
+| 30 min | 90 | 68 | **54** | 45 | 39 |
+| 45 min | 60 | 45 | 36 | 30 | 26 |
+| 60 min | 45 | 34 | 27 | 23 | 20 |
 
 Règles d'enchaînement :
 - Les tomes se suivent dans l'ordre (1 à 4).
-- Dans un tome, les pistes avancent en parallèle, selon leur poids :
-  - tome 2 : environ 60 % langue, 33 % islamique, 7 % audio ;
-  - tome 3 : environ moitié langue, moitié islamique.
-- Chaque piste peut être désactivée (par exemple « langue seule »).
+- Dans un tome, grammaire, lecture et expression avancent ensemble, chaque semaine.
 - À la fin de chaque tome : une semaine de révision et un test.
 - Les cartes de révision tournent en continu, avec un plafond de mots nouveaux par jour proportionnel au temps disponible.
-- Le vocabulaire, islamique ou non, vit dans une banque unique, reliée aux séances.
+- Le vocabulaire vit dans une banque unique, reliée aux séances.
 - Chaque séance est un petit bloc de données indépendant et numéroté.
 
-Contenu des modules islamiques :
-- **Fiqh T2** (7 leçons) : ablutions · tayammum · grande ablution · horaires des prières · description de la prière · prière sur le défunt · hajj et omra.
-- **Hadith T2** : 20 hadiths.
-- **Prophètes T2** : Ibrahim (16 chapitres) · Yusuf (25) · Nuh (22).
-- **Tawhid T3** (6 leçons) : Allah notre Seigneur · l'islam notre religion · le tawhid · le shirk et ses catégories · la foi et ses six piliers.
-- **Fiqh T3** : 5 grands chapitres (purification · prière · zakat · jeûne · hajj), environ 19 sujets.
-- **Hadith T3** : 20 hadiths.
+## Textes à thème religieux dans les cours de langue
+
+Certains textes de lecture et d'expression des Tomes 2 et 3 parlent de religion. Ce sont des cours de langue : ils restent au programme, mais **on n'en garde que la langue** (mots, tournures, règles de grammaire). Pas d'explication religieuse, pas de texte recopié, pas de référence de verset.
+- Tome 2, lecture : 1 (المسجد النبوي الشريف), 12 (دعاء السفر), 15 (رحلة إلى وادي بدر) ; expression 8 (في دار الهجرة).
+- Tome 3, lecture : textes 1 (عاقبة الرياء), 3 (الجنة ونعيم أهلها), 4 (النار وعذاب أهلها), 5 (عاقبة الذنوب والمعاصي), 6 (حفظ اللسان), 7 (الذكر والدعاء), 8 (الشيخ محمد بن عبد الوهاب) ; expression 2 (أبو بكر الصديق), 6 (أسرة مسلمة).
 
 ## Séance type (30 min)
 
@@ -66,7 +55,7 @@ Contenu des modules islamiques :
 | 10 min | Exercices avec corrigé expliqué |
 | 5 min | Mini-quiz et bilan |
 
-## Version 1 : piste « langue », 5 j × 30 min, 270 séances
+## Le programme semaine par semaine (5 j × 30 min)
 
 ### Phase A : alphabet et écriture (semaines 1 à 3)
 
