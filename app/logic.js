@@ -183,16 +183,22 @@ function translitMot(mot) {
 const ALLAH = /^(?:([\u0648\u0641\u0628\u0643])([\u064E\u0650]))?\u0627\u0644\u0644[\u0651\u064E\u0670]*\u0647([\u064B-\u0652\u0645؟،.!]*)$/;
 const LILLAH = /^\u0644\u0650\u0644[\u0651\u064E\u0670]*\u0647([\u064B-\u0652\u0645؟،.!]*)$/;
 const finDe = (reste) => translitMot('\u0647' + reste).slice(1); // voyelle finale, « -umma », ponctuation
+// Article : lettre solaire (chadda juste après l'article) = le lām s'assimile, ash-shamsu ; sinon al-qamaru
+function article(m) {
+  const solaire = /^ال([\u0621-\u064A])([\u064B-\u0650]?)\u0651/.exec(m);
+  if (solaire) return 'a' + translitMot(solaire[1]) + '-' + translitMot(solaire[1] + solaire[2] + m.slice(solaire[0].length));
+  if (m.startsWith('ال') && m.length > 2) return 'al-' + translitMot(m.slice(2));
+  return translitMot(m);
+}
 export function translitterer(texte) {
   return texte.split(/\s+/).filter(Boolean).map((m) => {
     const nom = ALLAH.exec(m), li = LILLAH.exec(m);
     if (nom) return (nom[1] ? CONSONNES[nom[1]] + VOYELLES[nom[2]] + 'llāh' : 'allāh') + finDe(nom[3]);
     if (li) return 'lillāh' + finDe(li[1]);
-    // Lettre solaire (chadda juste après l'article) : le lām s'assimile, ash-shamsu
-    const solaire = /^ال([\u0621-\u064A])([\u064B-\u0650]?)\u0651/.exec(m);
-    if (solaire) return 'a' + translitMot(solaire[1]) + '-' + translitMot(solaire[1] + solaire[2] + m.slice(solaire[0].length));
-    if (m.startsWith('ال') && m.length > 2) return 'al-' + translitMot(m.slice(2));
-    return translitMot(m);
+    // وَ, فَ, بِ, كَ collés à l'article : le a de l'article tombe, wa-l-masjidu, wa-sh-shamsu
+    const pre = /^([\u0648\u0641\u0628\u0643])([\u064E\u0650])(ال.+)$/.exec(m);
+    if (pre) return CONSONNES[pre[1]] + VOYELLES[pre[2]] + '-' + article(pre[3]).slice(1);
+    return article(m);
   }).join(' ').replace(/ ([?,.!])/g, '$1');
 }
 

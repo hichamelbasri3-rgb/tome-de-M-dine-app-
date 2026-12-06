@@ -264,14 +264,21 @@ function dessinAlbum(id, classe = 'album-dessin') {
   d.innerHTML = DESSINS[id] || ''; // dessin fixe du dépôt, sans donnée de l'utilisateur
   return d;
 }
+// Texte de la fiche : une ligne par phrase (\n), une ligne vide entre deux groupes (\n\n) ; la traduction suit le même découpage.
+const groupes = (t) => t.split('\n\n').map((g) => g.split('\n'));
 function blocAlbum(a) {
+  const fr = groupes(a.fr);
   return h('div', { class: 'bloc fiche-album' }, dessinAlbum(a.dessin),
     h('div', { class: 'surtitre' }, 'Fiche de l’album'), h('h3', {}, a.titre),
-    h('div', { class: 'phrase-ar' }, h('span', { class: 'ar', lang: 'ar', dir: 'rtl' }, motsTouchables(a.ar)), ' ', boutonSon(a.ar)),
+    h('div', { class: 'album-texte', lang: 'ar', dir: 'rtl' }, groupes(a.ar).map((g) => h('div', { class: 'album-groupe' },
+      g.map((l) => h('div', { class: `album-ligne ar${/؟$/.test(l) ? ' question' : ''}` }, motsTouchables(l)))))),
+    h('div', { class: 'album-outils' }, boutonSon(a.ar.replace(/\n+/g, ' ')), h('span', { class: 'doux petit' }, 'Touchez un mot pour voir son sens.')),
     h('p', { class: 'sens-mot petit', hidden: true, role: 'status' }),
-    h('p', { class: 'doux petit' }, 'Touchez un mot pour voir son sens.'),
-    h('details', { class: 'traduction' }, h('summary', {}, 'Traduction'), R().translit ? h('div', { class: 'translit' }, L.translitterer(a.ar)) : null, h('div', { class: 'fr doux' }, a.fr)),
-    h('details', { class: 'traduction regle-album' }, h('summary', {}, 'La règle'), h('p', {}, ...mixte(a.regle))));
+    h('details', { class: 'traduction' }, h('summary', {}, 'Traduction'),
+      h('div', { class: 'album-trad' }, groupes(a.ar).map((g, i) => h('div', { class: 'album-groupe' }, g.map((l, k) => h('div', {},
+        R().translit ? h('div', { class: 'translit' }, L.translitterer(l)) : null, h('div', { class: 'fr' }, fr[i]?.[k] ?? ''))))))),
+    h('details', { class: 'traduction regle-album' }, h('summary', {}, 'La règle'),
+      h('ul', { class: 'album-regle' }, a.regle.split('\n').map((l) => h('li', {}, ...mixte(l))))));
 }
 function ecranAlbum(id) {
   const avec = index.seances.filter((s) => s.album);

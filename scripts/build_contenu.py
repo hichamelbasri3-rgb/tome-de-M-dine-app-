@@ -337,6 +337,8 @@ def main():
                 problemes.append("%s : dessin d'album inconnu (app/dessins.js) : %s" % (sid, a["dessin"]))
             elif len(a["ar"].split()) > 30:
                 problemes.append("%s : texte d'album trop long (30 mots au plus)" % sid)
+            elif [len(g.split("\n")) for g in a["ar"].split("\n\n")] != [len(g.split("\n")) for g in a["fr"].split("\n\n")]:
+                problemes.append("%s : fiche d'album : la traduction doit suivre les mêmes lignes que l'arabe" % sid)
         for texte in chaines({k: s[k] for k in ("titre_ar", "titre_fr", "mots", "glossaire", "contenu", "exercices", "quiz", "rappel", "objectif", "devinette", "retenir", "regles", "questions", "album") if k in s}):
             # Décision du 5 décembre 2026 : aucune référence de verset dans les séances.
             if verset(texte):

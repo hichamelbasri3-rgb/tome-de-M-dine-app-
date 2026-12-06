@@ -793,8 +793,8 @@
   "album": {
     "titre": "Le repas",
     "dessin": "piece",
-    "ar": "السَّرِيرُ جَدِيدٌ وَالْكُرْسِيُّ صَغِيرٌ. الْمَكْتَبُ كَبِيرٌ. الْخُبْزُ حَارٌّ وَاللَّبَنُ بَارِدٌ.",
-    "fr": "Le lit est neuf et la chaise est petite. Le bureau est grand. Le pain est chaud et le lait est froid.",
-    "regle": "Le sujet défini (الْمُبْتَدَأُ, avec الْـ) + l'adjectif indéfini (الْخَبَرُ, avec -un), sans verbe « être ». وَ relie deux phrases."
+    "ar": "السَّرِيرُ جَدِيدٌ\nوَالْكُرْسِيُّ صَغِيرٌ.\n\nالْمَكْتَبُ كَبِيرٌ.\n\nالْخُبْزُ حَارٌّ\nوَاللَّبَنُ بَارِدٌ.",
+    "fr": "Le lit est neuf,\net la chaise est petite.\n\nLe bureau est grand.\n\nLe pain est chaud,\net le lait est froid.",
+    "regle": "الْمُبْتَدَأُ : le sujet, défini (avec الْـ)\nالْخَبَرُ : ce qu'on en dit, indéfini (tanwine)\nPas de verbe « être »\nوَ (« et ») relie deux phrases"
   }
 }
