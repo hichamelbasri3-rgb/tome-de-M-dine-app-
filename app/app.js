@@ -823,7 +823,7 @@ function dialogue(texte, oui, non = 'Annuler') {
     if (d.showModal) d.showModal(); else { d.remove(); fin(true); }
   });
 }
-const QUITTER = 'Quitter la séance ? Votre avancée dans cette séance ne sera pas gardée.';
+const QUITTER = 'Quitter la séance ? Vous la reprendrez au début de l’étape en cours.';
 // Geste « retour » du téléphone pendant une séance : une entrée d'historique en plus le retient et demande confirmation.
 let gardeSeance = false, seanceFinie = false, adresseGarde = ''; // seanceFinie : bilan affiché, tout est déjà enregistré
 function protegerSeance() {
@@ -905,6 +905,9 @@ async function lancerSeance(id) {
       h('div', { class: 'actions' }, h('a', { class: 'bouton principal large', href: '#/' }, "Retour à l'accueil")));
   }
   const ETAPES = ['Rappel', s.objectif && 'Objectif', 'Comprendre', s.exercices.length && "S'entraîner", s.retenir && 'Retenir', 'Vérifier'].filter(Boolean);
+  // Séance commencée : l'étape atteinte est gardée sur l'appareil, pour la reprendre plus tard (au début de cette étape).
+  // Rien d'autre n'est à garder : les erreurs et les cartes sont enregistrées au fil de l'eau, le bilan ne compte que le quiz.
+  const noter = (etape) => { etat.enCours = { id: s.id, etape, date: L.aujourdhui() }; sauver(); };
   // part : avancée (0 à 1) à l'intérieur de l'étape
   const etapeHaut = (nom, sousTitre = null, part = 0) => {
     const n = ETAPES.indexOf(nom);
@@ -928,6 +931,7 @@ async function lancerSeance(id) {
   };
   // 2. Objectif : ce que l'on saura faire, puis une devinette avant la leçon (une erreur ici ne compte pas)
   const objectif = () => {
+    noter('objectif');
     if (!s.objectif) return comprendre();
     const zone = h('div', {});
     afficher(etapeHaut('Objectif'), titreSeance(),
@@ -939,6 +943,7 @@ async function lancerSeance(id) {
   };
   // 3. Comprendre : la leçon par petits morceaux ; chaque « verif » arrête la lecture jusqu'à la réponse
   const comprendre = () => {
+    noter('comprendre');
     if (s.type === 'revision') return syntheseRevision();
     let premier = null, aRetenir = false; // premier locuteur d'un dialogue ; encadré après « En résumé » / « À retenir »
     const rendre = (b) => {
@@ -992,11 +997,13 @@ async function lancerSeance(id) {
   };
   // 4. S'entraîner : du plus facile (reconnaître) au plus difficile (produire), avec des notions anciennes mêlées
   const entrainer = () => {
+    noter('entrainer');
     const items = s.exercices.flatMap((e) => e.items.map((it) => ({ forme: e.forme, consigne: e.consigne, ...it })));
     suiteItems(items, compteur("S'entraîner"), retenir);
   };
   // 5. Retenir : redire de mémoire, puis comparer avec l'essentiel
   const retenir = () => {
+    noter('retenir');
     if (!s.retenir) {
       return afficher(etapeHaut('Vérifier'), h('div', { class: 'carte-pause' }, h('div', { class: 'pause-icone' }, icone('coche')),
         h('h1', {}, 'Exercices terminés'), h('p', {}, 'Reste le quiz. Il valide la séance à partir de 80 % de bonnes réponses.')),
@@ -1014,7 +1021,7 @@ async function lancerSeance(id) {
     enregistreur(), voir, essentiel);
   };
   // 6. Vérifier : mini-quiz sans aide, puis bilan
-  const verifier = () => { enQuiz = true; suiteItems(s.quiz, compteur('Vérifier'), (res) => { enQuiz = false; bilan(res); }); };
+  const verifier = () => { noter('verifier'); enQuiz = true; suiteItems(s.quiz, compteur('Vérifier'), (res) => { enQuiz = false; bilan(res); }); };
   const bilan = (res) => {
     const date = L.aujourdhui();
     const { pct, valide } = L.score(res.filter((r) => r.juste).length, res.length);
@@ -1037,6 +1044,7 @@ async function lancerSeance(id) {
     // Les cartes de règles entrent tout de suite (peu nombreuses), sans plafond.
     let nbRegles = 0;
     for (const rg of regles.values()) if (rg.seance === s.id && !etat.cartes[rg.id]) { etat.cartes[rg.id] = L.nouvelleCarte(date); nbRegles++; }
+    if (etat.enCours?.id === s.id) delete etat.enCours; // séance finie : plus rien à reprendre
     sauver();
     afficher(etapeHaut('Vérifier', null, 1), h('h1', { class: 'centre' }, 'Bilan de la séance'),
       h('div', { class: 'centre' }, h('div', { class: `score ${valide ? 'valide' : ''}`, style: `--cible:${pct}` }, h('strong', {}, `${pct} %`))),
@@ -1062,7 +1070,7 @@ async function lancerSeance(id) {
   };
   // Fin nette : c'est tout pour aujourd'hui ; la prochaine séance est annoncée selon le rythme choisi (rien n'est bloqué).
   const finDeSeance = () => {
-    const suivante = index.seances.find((x) => !etat.seances[x.id]);
+    const suivante = index.seances.find(aFaire);
     const date = L.planifier(1, R().jours, L.ajouterJours(L.aujourdhui(), 1), 30)[0]?.date;
     return [h('div', { class: 'bloc fin-du-jour centre' }, h('strong', {}, "C'est tout pour aujourd'hui."),
       suivante && date ? h('p', {}, `Prochaine séance conseillée : ${fmtJour(date)}.`) : null),
@@ -1070,7 +1078,13 @@ async function lancerSeance(id) {
     suivante ? h('p', { class: 'centre' }, h('a', { class: 'doux petit', href: `#/seance/${suivante.id}` }, 'Continuer quand même avec la séance suivante')) : null];
   };
   document.body.dataset.theme = s.type; // grammaire : style « fiche de cours » ; lecture et expression : vert
-  rappel();
+  const REPRISE = { objectif: ['Objectif', objectif], comprendre: ['Comprendre', comprendre], entrainer: ["S'entraîner", entrainer], retenir: ['Retenir', retenir], verifier: ['Vérifier (le quiz)', verifier] };
+  const reprise = etat.enCours?.id === s.id ? REPRISE[etat.enCours.etape] : null;
+  if (!reprise) return rappel();
+  afficher(barreHaut(0), titreSeance(),
+    h('div', { class: 'bloc' }, h('p', {}, `Vous avez commencé cette séance ${etat.enCours.date === L.aujourdhui() ? "aujourd'hui" : `le ${fmtJour(etat.enCours.date)}`}, et vous en étiez à l'étape « ${reprise[0]} ».`)),
+    h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: reprise[1] }, ...avecIcone(`Reprendre à l'étape « ${reprise[0]} »`, 'fleche')),
+      h('button', { class: 'large', onclick: rappel }, 'Recommencer depuis le début')));
 }
 
 // iPhone, dans Safari (pas encore sur l'écran d'accueil) : conseil discret, que l'on peut fermer.
@@ -1110,7 +1124,7 @@ function calendrier() {
   const restantes = [];
   for (let n = 1; n <= index.total; n++) {
     const x = parN.get(n);
-    if (!x || !etat.seances[x.id]) restantes.push(x || { n, id: null, titre_fr: 'séance à venir (pas encore construite)', type: 'avenir' });
+    if (!x || x.vide || !etat.seances[x.id]) restantes.push(x && !x.vide ? x : { n, id: null, titre_fr: 'séance à venir (pas encore construite)', type: 'avenir' });
   }
   return { restantes, plan: L.planifier(restantes.length, R().jours, depuisAujourdhui(), R().minParJour) };
 }
@@ -1141,12 +1155,17 @@ function chateau(module, classe = '') {
   d.innerHTML = svgChateau(module); // dessin fixe, sans donnée de l'utilisateur
   return d;
 }
-const chateauActuel = () => { const s = index.seances.find((x) => !etat.seances[x.id]) || index.seances.at(-1); return royaume(s); };
+// Séance à faire : pas encore faite, et pas une révision dont les séances sources ne sont pas encore construites (« vide » dans index.json).
+const aFaire = (x) => !etat.seances[x.id] && !x.vide;
+const chateauActuel = () => { const s = index.seances.find(aFaire) || index.seances.at(-1); return royaume(s); };
 function ecranAccueil() {
-  const prochaine = index.seances.find((s) => !etat.seances[s.id]);
+  const prochaine = index.seances.find(aFaire);
   const dues = L.cartesDues(etat.cartes, L.aujourdhui(), R().revisionsMax).length;
   const nbFaites = Object.keys(etat.seances).length;
-  const rappel = nbFaites && (!etat.dernierExport || L.ecartJours(etat.dernierExport, L.aujourdhui()) >= 7);
+  // Rappel de sauvegarde : au plus un jour par semaine (et toute cette journée-là), tant qu'aucun export n'a moins de 7 jours.
+  const auj = L.aujourdhui(), vieux = (d) => !d || L.ecartJours(d, auj) >= 7;
+  const rappel = nbFaites && vieux(etat.dernierExport) && (etat.rappelExport === auj || vieux(etat.rappelExport));
+  if (rappel && etat.rappelExport !== auj) { etat.rappelExport = auj; sauver(); }
   const serie = serieDuJour(), js = joursSemaine();
   const dernierJour = [...etat.jours].sort().at(-1), absence = dernierJour ? L.ecartJours(dernierJour, L.aujourdhui()) : 0;
   const actuel = chateauActuel(), c = CHATEAUX[actuel];
@@ -1169,7 +1188,7 @@ function ecranAccueil() {
     return h('li', { class: `noeud ${fait ? 'fait' : courant ? 'courant' : ''}` },
       h('a', { class: `etape-lien type-${s.type}`, href: `#/seance/${s.id}`, 'aria-label': titre },
         h('span', { class: 'rond' }, fait ? icone('coche') : courant ? icone('lecture') : String(s.n)),
-        h('span', { class: 'noeud-texte' }, h('span', { class: 'noeud-titre' }, s.titre_fr), h('span', { class: 'petit doux' }, `${NOMS_TYPES[s.type]} · séance ${s.n}`)),
+        h('span', { class: 'noeud-texte' }, h('span', { class: 'noeud-titre' }, s.titre_fr), h('span', { class: 'petit doux' }, `${NOMS_TYPES[s.type]} · séance ${s.n}${s.vide && !fait ? ' · se remplira quand ses leçons seront construites' : ''}`)),
         ar(s.titre_ar, 'petit noeud-ar')));
   };
   const hero = h('section', { class: `hero r-${c.cle}`, 'aria-label': `Niveau ${ordre.indexOf(actuel) + 1} : ${c.nom}` },
@@ -1178,7 +1197,7 @@ function ecranAccueil() {
     prochaine
       ? h('div', { class: 'hero-carte' }, h('div', { class: 'surtitre' }, nbFaites ? 'Séance suivante' : 'Première séance'),
         h('h2', {}, prochaine.titre_fr), h('div', { class: 'hero-meta' }, ar(prochaine.titre_ar, 'petit'), h('span', { class: 'petit doux' }, `${NOMS_TYPES[prochaine.type]} · ${prochaine.n} / ${index.total}`)),
-        h('a', { class: 'bouton principal large', href: `#/seance/${prochaine.id}` }, ...avecIcone('Commencer la séance', 'fleche')))
+        h('a', { class: 'bouton principal large', href: `#/seance/${prochaine.id}` }, ...avecIcone(etat.enCours?.id === prochaine.id ? 'Reprendre la séance' : 'Commencer la séance', 'fleche')))
       : h('div', { class: 'hero-carte' }, h('h2', {}, 'Toutes les séances construites sont faites.'), h('p', { class: 'petit doux' }, 'La suite arrive. D’ici là, vos cartes.'),
         h('a', { class: 'bouton principal large', href: '#/cartes' }, ...avecIcone('Réviser mes cartes', 'fleche'))));
   afficher(

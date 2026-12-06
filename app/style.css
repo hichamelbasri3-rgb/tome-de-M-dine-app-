@@ -217,7 +217,7 @@ body.sans-voix .son { display: none; }
 .salut h1 em { color: var(--lapis); }
 .hero { position: relative; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; color: #102d32; isolation: isolate; background: var(--surface); border: 1px solid var(--trait); }
 /* Le château se voit en entier ; la carte ne recouvre que le sol. */
-.hero .chateau { position: relative; z-index: 0; border-radius: 0; aspect-ratio: 4 / 3; }
+.hero .chateau { position: relative; z-index: 0; border-radius: 0; aspect-ratio: 4 / 3; overflow: hidden; } /* overflow : le dessin suit la hauteur voulue */
 .hero .chateau svg { width: 100%; height: 100%; }
 .hero-niveau { position: absolute; top: 0; left: 0; right: 0; z-index: 1; display: flex; align-items: flex-start; gap: 12px; padding: 18px 20px 0; }
 .hero-n { font: 700 69px/.8 var(--serif); letter-spacing: -.04em; }
@@ -388,7 +388,7 @@ button.choisi { box-shadow: inset 0 0 0 2px var(--lapis); background: var(--lapi
 button.relie, button.relie:disabled { background: var(--vert-doux); color: var(--vert); opacity: 1; box-shadow: none; animation: surgir .35s var(--rebond); }
 .reponse { min-height: 72px; background: var(--surface); border-radius: 18px; padding: 10px; display: flex; flex-wrap: wrap; gap: 8px; direction: rtl; box-shadow: inset 0 0 0 1px var(--trait-fort); }
 .tuiles { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; direction: rtl; }
-.tuiles button, .reponse button { font-size: calc(24px * var(--ar)); font-weight: 400; padding: 6px 18px; min-height: 52px; border-radius: 14px; background: var(--surface); }
+.tuiles button, .reponse button { font-size: calc(24px * var(--ar)); font-weight: 400; padding: 6px 18px; min-height: 52px; min-width: 48px; border-radius: 14px; background: var(--surface); }
 .reponse button { background: var(--lapis-doux); box-shadow: none; animation: surgir .3s var(--rebond); }
 textarea { width: 100%; font-size: calc(24px * var(--ar)); padding: 12px 14px; border-radius: 16px; border: none; background: var(--surface); color: var(--encre); direction: rtl; box-shadow: inset 0 0 0 1px var(--trait-fort); }
 
@@ -431,8 +431,8 @@ input[type="checkbox"] { appearance: none; -webkit-appearance: none; width: 52px
 input[type="checkbox"]::after { content: ""; position: absolute; top: 3px; left: 3px; width: 26px; height: 26px; border-radius: 50%; background: #fff; box-shadow: 0 1px 4px rgba(0, 0, 0, .25); transition: transform .35s var(--rebond); }
 input[type="checkbox"]:checked { background: var(--lapis); box-shadow: none; }
 input[type="checkbox"]:checked::after { transform: translateX(20px); }
-.segments { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 4px; padding: 4px; border-radius: 14px; background: var(--creux); }
-.segments button { min-height: 44px; padding: 6px 8px; font-size: 14.5px; box-shadow: none; min-width: 0; overflow-wrap: anywhere; }
+.segments { display: flex; flex-wrap: wrap; gap: 4px; padding: 4px; border-radius: 14px; background: var(--creux); }
+.segments button { min-height: 44px; padding: 6px 8px; font-size: 14.5px; box-shadow: none; flex: 1 1 auto; overflow-wrap: normal; } /* un mot n'est jamais coupé : la ligne passe à la suivante */
 @media (max-width: 360px) { .segments button { padding: 6px 3px; font-size: 13px; } }
 .segments button[aria-pressed="true"] { background: var(--encre); color: var(--sur-encre); }
 .apercu-ar .ar { transition: font-size .3s var(--doux-ease); }
@@ -522,7 +522,7 @@ canvas.trace { display: block; width: 100%; max-width: 360px; aspect-ratio: 1; m
 .faq details[open] p { animation: deplier .4s var(--doux-ease); }
 
 /* ---------- Jours d'étude, Ma semaine, calendrier ---------- */
-.jours { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+.jours { display: grid; grid-template-columns: repeat(7, 1fr); gap: 2px; }
 .jours .jour { min-height: 44px; padding: 0; border-radius: 12px; font-size: 15px; }
 .jours .jour[aria-pressed="true"] { background: var(--encre); color: var(--sur-encre); box-shadow: none; }
 .semaine { list-style: none; padding: 0; margin: 10px 0 16px; display: grid; grid-template-columns: repeat(7, 1fr); gap: 2px; }
@@ -548,7 +548,7 @@ canvas.trace { display: block; width: 100%; max-width: 360px; aspect-ratio: 1; m
 .mois-entete { display: flex; justify-content: space-between; align-items: center; }
 .mois-entete strong { font: 700 20px/1 var(--serif); }
 .mois-entete .bouton { min-height: 44px; width: 44px; padding: 0; }
-.mois { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; margin: 12px 0; }
+.mois { display: grid; grid-template-columns: repeat(7, 1fr); gap: 2px; margin: 12px 0; }
 .mois-jour { text-align: center; font: 600 11px/1 var(--sans); letter-spacing: .1em; color: var(--encre-3); padding-bottom: 4px; }
 .case-mois { flex-direction: column; gap: 3px; min-height: 50px; padding: 4px 0; border-radius: 12px; font: 700 14px/1 var(--serif); background: var(--surface); box-shadow: none; }
 .case-mois.fait { background: var(--vert-doux); color: var(--vert); }
@@ -712,3 +712,13 @@ details.traduction > summary, details.glossaire > summary { cursor: pointer; col
 .album-regle { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; }
 .album-regle li { padding-left: 14px; position: relative; }
 .album-regle li::before { content: ''; position: absolute; left: 0; top: .65em; width: 6px; height: 6px; border-radius: 50%; background: var(--or, #c5a36a); }
+/* Écrans peu hauts (iPhone SE, iPhone 15 avec la barre de Safari) : le bouton « Commencer la séance » reste visible au premier écran. */
+@media (max-height: 700px) {
+  .salut h1 { font-size: 34px; margin-bottom: 12px; }
+  .hero .chateau { aspect-ratio: 16 / 10; }
+  .hero-carte h2 { font-size: 24px; }
+}
+@media (max-height: 600px) {
+  .hero .chateau { aspect-ratio: 2 / 1; }
+  .hero-carte h2 { font-size: 21px; }
+}

@@ -191,14 +191,16 @@ function article(m) {
   return translitMot(m);
 }
 export function translitterer(texte) {
-  return texte.split(/\s+/).filter(Boolean).map((m) => {
+  // Après un mot prononcé sans pause, le a de l'article tombe (liaison) : hali d-darsu, mina l-hindi, raḥmatu llāhi.
+  return texte.split(/\s+/).filter(Boolean).map((m, i, mots) => {
+    const lie = i > 0 && !/[؟،.!:?,]$/.test(mots[i - 1]);
     const nom = ALLAH.exec(m), li = LILLAH.exec(m);
-    if (nom) return (nom[1] ? CONSONNES[nom[1]] + VOYELLES[nom[2]] + 'llāh' : 'allāh') + finDe(nom[3]);
+    if (nom) return (nom[1] ? CONSONNES[nom[1]] + VOYELLES[nom[2]] + 'llāh' : lie ? 'llāh' : 'allāh') + finDe(nom[3]);
     if (li) return 'lillāh' + finDe(li[1]);
     // وَ, فَ, بِ, كَ collés à l'article : le a de l'article tombe, wa-l-masjidu, wa-sh-shamsu
     const pre = /^([\u0648\u0641\u0628\u0643])([\u064E\u0650])(ال.+)$/.exec(m);
     if (pre) return CONSONNES[pre[1]] + VOYELLES[pre[2]] + '-' + article(pre[3]).slice(1);
-    return article(m);
+    return lie && m.startsWith('ال') ? article(m).slice(1) : article(m);
   }).join(' ').replace(/ ([?,.!])/g, '$1');
 }
 

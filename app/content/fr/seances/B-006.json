@@ -186,7 +186,7 @@
     },
     {
       "t": "texte",
-      "fr": "À l'oral, le l de l'article s'entend devant certaines lettres (الْمَسْجِدُ : al-masjidu) et pas devant d'autres (السَّرِيرُ : as-sarīru). La séance suivante l'explique."
+      "fr": "À l'oral, le l de l'article s'entend devant certaines lettres (الْمَسْجِدُ : al-masjidu) et pas devant d'autres (السَّرِيرُ : as-sarīru) : ce sont les lettres solaires, vues en A-012."
     },
     {
       "t": "verif",
@@ -611,7 +611,7 @@
             "صَغِيرٌ"
           ],
           "fr": "La maison est-elle petite ?",
-          "corrige": "هَلْ en tête, puis la phrase nominale : هَلِ الْبَيْتُ صَغِيرٌ ؟",
+          "corrige": "هَلْ en tête, puis la phrase nominale : هَلِ الْبَيْتُ صَغِيرٌ؟",
           "ancien": true
         },
         {
@@ -765,7 +765,7 @@
     },
     {
       "q": "L'article change-t-il selon le nom ?",
-      "r": "Non : الْـ est le même pour tous les noms. Seule sa prononciation change devant certaines lettres (les lettres solaires, à la séance suivante)."
+      "r": "Non : الْـ est le même pour tous les noms. Seule sa prononciation change devant certaines lettres (les lettres solaires, vues en A-012)."
     },
     {
       "q": "Pourquoi lit-on « wa-l-kitābu » et non « wa-al-kitābu » ?",
@@ -791,7 +791,7 @@
     }
   ],
   "album": {
-    "titre": "Le repas",
+    "titre": "La chambre et le repas",
     "dessin": "piece",
     "ar": "السَّرِيرُ جَدِيدٌ\nوَالْكُرْسِيُّ صَغِيرٌ.\n\nالْمَكْتَبُ كَبِيرٌ.\n\nالْخُبْزُ حَارٌّ\nوَاللَّبَنُ بَارِدٌ.",
     "fr": "Le lit est neuf,\net la chaise est petite.\n\nLe bureau est grand.\n\nLe pain est chaud,\net le lait est froid.",

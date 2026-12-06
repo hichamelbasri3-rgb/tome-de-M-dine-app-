@@ -137,7 +137,9 @@ async function faireSeance(p, id, fauteQuiz = -1) {
   if (s.type === 'revision') return faireRevision(p, id);
   await p.goto(URL + '#/seance/' + id);
   await p.locator('.fermer').waitFor(); // séance affichée (chargement asynchrone)
-  if (await p.getByRole('button', { name: 'Commencer', exact: true }).count()) {
+  const reprendre = p.getByRole('button', { name: /^Reprendre à l’étape|^Reprendre à l'étape/ });
+  if (await reprendre.count()) { console.log('reprise proposée :', await reprendre.innerText()); await reprendre.click(); }
+  else if (await p.getByRole('button', { name: 'Commencer', exact: true }).count()) {
     await p.getByRole('button', { name: 'Commencer', exact: true }).click();
     await reviserCartes(p);
     for (const q of s.rappel || []) await repondre(p, q, q.forme);
@@ -229,6 +231,16 @@ let imageDe = null, page = null, L = null, oralEssaye = false, lectureVue = fals
       await p.goBack(); await p.waitForTimeout(400);
       if (await p.locator('dialog[open]').count()) throw new Error('retour depuis l’accueil : fenêtre « Quitter » inattendue');
       console.log('historique : retour depuis l’accueil →', p.url().split('#')[1] || '/');
+      // Séance quittée après le Rappel : l'accueil propose de la reprendre ; la séance suivante (k = 1) reprend à l'Objectif
+      const s2 = seance(index.seances[1].id);
+      await p.goto(URL + '#/seance/' + s2.id); await p.locator('.fermer').waitFor();
+      if (await p.getByRole('button', { name: 'Commencer', exact: true }).count()) {
+        await p.getByRole('button', { name: 'Commencer', exact: true }).click(); await reviserCartes(p);
+        for (const q of s2.rappel || []) await repondre(p, q, q.forme);
+      }
+      await p.locator('.fermer').click(); await p.locator('dialog[open]').waitFor();
+      await p.getByRole('button', { name: 'Quitter', exact: true }).click(); await p.waitForTimeout(400);
+      if (!(await p.getByText('Reprendre la séance').count())) throw new Error('l’accueil ne propose pas de reprendre la séance quittée');
     }
     const st = await p.evaluate(() => JSON.parse(localStorage.getItem('mam_v1')));
     console.log(`${se.id} (${se.type}) : ${(bilan.match(/\d+ %/) || ['?'])[0]} | cartes ${Object.keys(st.cartes).length} | en attente ${st.enAttente.length} | erreurs ${Object.keys(st.erreurs || {}).length}`);

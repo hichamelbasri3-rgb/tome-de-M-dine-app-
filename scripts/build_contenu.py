@@ -199,6 +199,7 @@ def main():
     connus_hors = {squelette(t.strip(PONCT)) for m in hors for t in m["ar"].split()}
     problemes, seances, mots, regles, exemples = [], [], {}, [], []
     rattaches = []  # (séance, pluriel, singulier)
+    construites = []  # (module, type, leçon) des séances construites, pour repérer les révisions encore vides
     for chemin in sorted(glob.glob(os.path.join(CONTENU, "seances", "*.json"))):
         s = json.load(open(chemin, encoding="utf-8"))
         sid = s.get("id", os.path.basename(chemin))
@@ -357,6 +358,8 @@ def main():
                     exemples.append({"ar": re.sub(r"\s+([؟،.!])", r"\1", " ".join(it["mots"])), "fr": it["fr"], "seance": sid})
                 elif e["forme"] in ("libre", "oral") and fr and it.get("fr"):
                     exemples.append({"ar": it["modele"], "fr": fr.group(1), "seance": sid})
+        fiches_txt = ",".join(s["fiche"]) if isinstance(s["fiche"], list) else s["fiche"]
+        construites.append((s["module"], s["type"], int((re.search(r"-L(\d+)", fiches_txt) or [0, 0])[1])))
         seances.append({**{k: s[k] for k in ("id", "n", "module", "semaine", "type", "titre_fr", "titre_ar")},
                         **({"album": {k: s["album"][k] for k in ("titre", "dessin")}} if "album" in s else {})})
 
@@ -429,6 +432,13 @@ def main():
     print("problemes:", "\n  " + "\n  ".join(problemes) if problemes else "aucun")
     if problemes:
         sys.exit(1)
+    # Révision « vide » : aucune séance construite ne correspond à sa source (comme composerRevision dans app.js).
+    # L'accueil et le calendrier la passent jusqu'à ce que ses séances existent.
+    for x in seances:
+        src = x.get("source")
+        if src and not any(m in src["modules"] and (not src.get("types") or ty in src["types"])
+                           and (not src.get("lecons") or src["lecons"][0] <= l <= src["lecons"][1]) for m, ty, l in construites):
+            x["vide"] = True
     seances.sort(key=lambda x: x["n"])
     ecrire("index.json", {"total": TOTAL, "modules": MODULES, "totaux_types": TOTAUX_TYPES, "seances": seances})
     # Phrases à trou (cartes, dès la boîte 4) : nos phrases d'exemple qui contiennent un mot essentiel d'un seul tenant
