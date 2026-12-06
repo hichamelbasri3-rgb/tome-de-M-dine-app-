@@ -1,6 +1,7 @@
 import * as L from './logic.js';
 import { CHATEAUX, svgChateau } from './chateaux.js';
 import { icone, image } from './icones.js';
+import { DESSINS } from './dessins.js';
 
 const CLE = 'mam_v1';
 const DEFAUTS = {
@@ -222,6 +223,12 @@ function arP(texte, classe = '') {
   return el;
 }
 // Lecture : chaque mot se touche (sens, voyelles complètes, voix) ; le sens vient des mots et du glossaire de la séance.
+function remplirDico(s) {
+  dicoSeance = new Map();
+  for (const m of [...mots.values(), ...(s.mots || []), ...(s.glossaire || [])]) for (const k of [cleSens(m.ar), cleSens(m.ar).replace(/^ال/, '')]) dicoSeance.set(k, m);
+  // mot d'une expression (« السَّلَامُ » de « السَّلَامُ عَلَيْكُمْ ») : le sens de l'expression entière, si le mot seul n'en a pas
+  for (const m of [...(s.mots || []), ...(s.glossaire || [])]) for (const w of m.ar.split(/\s+/).slice(m.ar.includes(' ') ? 0 : 1)) if (!dicoSeance.has(cleSens(w))) dicoSeance.set(cleSens(w), m);
+}
 const cleSens = (t) => L.squelette(t).replace(/[^\u0621-\u064A]/g, '');
 function sensDe(mot) {
   const k = cleSens(mot);
@@ -249,6 +256,42 @@ function blocPhrase(texteAr, texteFr, img, locuteur = null, cote = '', lecture =
     img ? vignette(img, 'img') : null,
     ...(lecture ? [a, h('p', { class: 'sens-mot petit', hidden: true, role: 'status' }), h('details', { class: 'traduction' }, h('summary', {}, 'Traduction'), tr, f)]
       : R().arabeDabord ? [a, tr, f] : [f, a, tr]));
+}
+
+// Fiche d'album (fin de leçon et onglet Album) : un dessin, un texte très court aux mots touchables, la règle à déplier.
+function dessinAlbum(id, classe = 'album-dessin') {
+  const d = h('div', { class: classe, 'aria-hidden': classe === 'album-dessin' ? null : 'true' });
+  d.innerHTML = DESSINS[id] || ''; // dessin fixe du dépôt, sans donnée de l'utilisateur
+  return d;
+}
+function blocAlbum(a) {
+  return h('div', { class: 'bloc fiche-album' }, dessinAlbum(a.dessin),
+    h('div', { class: 'surtitre' }, 'Fiche de l’album'), h('h3', {}, a.titre),
+    h('div', { class: 'phrase-ar' }, h('span', { class: 'ar', lang: 'ar', dir: 'rtl' }, motsTouchables(a.ar)), ' ', boutonSon(a.ar)),
+    h('p', { class: 'sens-mot petit', hidden: true, role: 'status' }),
+    h('p', { class: 'doux petit' }, 'Touchez un mot pour voir son sens.'),
+    h('details', { class: 'traduction' }, h('summary', {}, 'Traduction'), R().translit ? h('div', { class: 'translit' }, L.translitterer(a.ar)) : null, h('div', { class: 'fr doux' }, a.fr)),
+    h('details', { class: 'traduction regle-album' }, h('summary', {}, 'La règle'), h('p', {}, ...mixte(a.regle))));
+}
+function ecranAlbum(id) {
+  const avec = index.seances.filter((s) => s.album);
+  const x = id && avec.find((s) => s.id === id);
+  if (x) return ficheAlbum(x);
+  afficher(h('div', { class: 'surtitre' }, 'Révision'), h('h1', {}, 'Album'),
+    h('p', { class: 'doux' }, 'Une fiche par séance : un dessin, un texte court, la règle. Touchez une fiche pour la revoir.'),
+    avec.length ? h('div', { class: 'grille-album' }, avec.map((s) => h('a', { class: `vignette-album${etat.seances[s.id] ? ' faite' : ''}`, href: `#/album/${s.id}` },
+      dessinAlbum(s.album.dessin, 'album-mini'), h('strong', {}, s.album.titre),
+      h('small', {}, `Séance ${s.n} · `, etat.seances[s.id] ? h('span', { class: 'ok' }, 'faite') : 'pas encore faite'))))
+      : h('p', {}, 'Aucune fiche pour l’instant.'));
+}
+async function ficheAlbum(x) {
+  const s = await (await fetch(`content/fr/seances/${x.id}.json`)).json();
+  if (location.hash !== `#/album/${x.id}`) return; // on a changé de page pendant le chargement
+  remplirDico(s);
+  palier = R().voyelles === 'toujours' ? 0 : L.PALIERS[royaume(s)] ?? 0;
+  afficher(h('a', { href: '#/album', class: 'lien-retour' }, icone('retour'), 'Album'), h('div', { class: 'surtitre' }, `Séance ${s.n}`),
+    h('h1', {}, s.titre_fr), blocAlbum(s.album),
+    h('div', { class: 'actions' }, h('a', { class: 'bouton large', href: `#/seance/${s.id}` }, 'Refaire la séance')));
 }
 
 const POSITIONS = ['seule', 'au début', 'au milieu', 'à la fin'];
@@ -843,10 +886,7 @@ async function lancerSeance(id) {
   protegerSeance();
   palier = R().voyelles === 'toujours' ? 0 : L.PALIERS[royaume(s)] ?? 0;
   ecriture = s.type === 'ecriture';
-  dicoSeance = new Map();
-  for (const m of [...mots.values(), ...(s.mots || []), ...(s.glossaire || [])]) for (const k of [cleSens(m.ar), cleSens(m.ar).replace(/^ال/, '')]) dicoSeance.set(k, m);
-  // mot d'une expression (« السَّلَامُ » de « السَّلَامُ عَلَيْكُمْ ») : le sens de l'expression entière, si le mot seul n'en a pas
-  for (const m of [...(s.mots || []), ...(s.glossaire || [])]) for (const w of m.ar.split(/\s+/).slice(m.ar.includes(' ') ? 0 : 1)) if (!dicoSeance.has(cleSens(w))) dicoSeance.set(cleSens(w), m);
+  remplirDico(s);
   // Rappel : 20 cartes par tranche de 30 min (au moins 10) ; le reste se fait dans l'onglet Cartes.
   // Séance de révision : les cartes faibles (boîtes 1-2, erreurs) des séances révisées, 20 au plus.
   const dues = s.type === 'revision'
@@ -929,7 +969,7 @@ async function lancerSeance(id) {
         lecon.append(h('div', { class: 'verif' }, h('div', { class: 'surtitre' }, 'Vérification'),
           h('h3', { class: 'consigne' }, ...mixte(b.consigne)), enonce(b), zone));
         RENDUS[b.forme](b, () => { zone.lastChild.remove(); avancer(true); }, zone);
-      } else { suite.hidden = false; if (faq) faq.hidden = false; }
+      } else { if (s.album) lecon.append(blocAlbum(s.album)); suite.hidden = false; if (faq) faq.hidden = false; }
       if (defiler) lecon.children[debut]?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     };
     avancer(false);
@@ -1779,7 +1819,7 @@ function router() {
   if (page !== 'seance') delete document.body.dataset.theme;
   if (!etat.profil) return ecranBienvenue();
   if (page === 'seance' && index.seances.some((s) => s.id === param)) return lancerSeance(param);
-  ({ erreurs: ecranErreurs, semaine: ecranSemaine, cartes: ecranCartes, lexique: ecranLexique, alphabet: ecranAlphabet, grammaire: ecranGrammaire, famille: ecranFamille, progres: ecranProgres, certificat: ecranCertificat, reglages: ecranReglages, credits: ecranCredits }[page] || ecranAccueil)(param);
+  ({ erreurs: ecranErreurs, semaine: ecranSemaine, cartes: ecranCartes, lexique: ecranLexique, album: ecranAlbum, alphabet: ecranAlphabet, grammaire: ecranGrammaire, famille: ecranFamille, progres: ecranProgres, certificat: ecranCertificat, reglages: ecranReglages, credits: ecranCredits }[page] || ecranAccueil)(param);
 }
 
 async function demarrer() {

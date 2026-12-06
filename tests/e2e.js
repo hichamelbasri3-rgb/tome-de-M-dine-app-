@@ -269,6 +269,16 @@ let imageDe = null, page = null, L = null, oralEssaye = false, lectureVue = fals
     await p.screenshot({ path: SH + 'page-' + (page.replace(/[^a-z0-9]+/gi, '-') || 'accueil2') + '.png', fullPage: true });
     const t = await p.locator('main').innerText(); if (/\bnull\b|undefined|NaN/.test(t)) throw new Error('texte parasite sur ' + page);
   }
+  // album : une fiche par séance ; un mot touché affiche son sens, la règle se déplie
+  await p.goto(URL + '#/album'); await p.locator('.vignette-album').first().waitFor();
+  const nbFiches = await p.locator('.vignette-album').count();
+  await p.waitForTimeout(900); await p.screenshot({ path: SH + 'album.png', fullPage: true });
+  await p.locator('.vignette-album').last().click(); await p.locator('.fiche-album .mot-lu').first().waitFor();
+  await p.locator('.fiche-album .mot-lu').first().click();
+  if (await p.locator('.fiche-album .sens-mot').isHidden()) throw new Error('album : le sens du mot ne s’affiche pas');
+  await p.locator('.fiche-album summary', { hasText: 'La règle' }).click();
+  await p.waitForTimeout(900); await p.screenshot({ path: SH + 'album-fiche.png', fullPage: true });
+  console.log('album :', nbFiches, 'fiches ; sens :', (await p.locator('.fiche-album .sens-mot').innerText()).replace(/\n/g, ' '));
   // alphabet : liste, fiche d'une lettre, tracé au doigt
   await p.goto(URL + '#/alphabet'); await p.waitForTimeout(300);
   await p.screenshot({ path: SH + 'alphabet.png', fullPage: true });

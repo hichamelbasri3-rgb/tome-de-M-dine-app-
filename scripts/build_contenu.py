@@ -55,6 +55,9 @@ FORMES = {
 }
 SANS_CORRIGE = ("libre", "oral", "redaction", "rapide")  # réponse comparée à un modèle, ou simple mesure
 ALPHABET = set("ابتثجحخدذرزسشصضطظعغفقكلمنهويءىة")
+# Album (demande du 6 décembre 2026) : une fiche par séance, en fin de leçon = un dessin sans être vivant (app/dessins.js),
+# un texte très court avec les mots et règles de la séance, sa traduction, la règle en une phrase.
+DESSINS = set(re.findall(r"^  '?([a-z0-9-]+)'?: ", open(os.path.join(RACINE, "app", "dessins.js"), encoding="utf-8").read(), re.M))
 BLOCS = ("texte", "titre", "exemple", "formes", "verif", "decomposition", "carte")  # verif : vérification ; carte : carte mentale
 TYPES = ("ecriture", "grammaire", "lecture", "expression", "revision")
 # Totaux du programme « langue seule » (docs/programme_54_semaines.md), plus le module F « Vers le B2 » (6 décembre 2026)
@@ -326,7 +329,15 @@ def main():
                 problemes.append("%s : question de quiz n°%d invalide" % (sid, i + 1))
             else:
                 controler_item(q, q["forme"], "%s quiz n°%d" % (sid, i + 1), problemes)
-        for texte in chaines({k: s[k] for k in ("titre_ar", "titre_fr", "mots", "glossaire", "contenu", "exercices", "quiz", "rappel", "objectif", "devinette", "retenir", "regles", "questions") if k in s}):
+        if "album" in s:
+            a = s["album"]
+            if set(a) != {"titre", "dessin", "ar", "fr", "regle"} or not all(isinstance(v, str) and v for v in a.values()):
+                problemes.append("%s : fiche d'album invalide (titre, dessin, ar, fr, regle)" % sid)
+            elif a["dessin"] not in DESSINS:
+                problemes.append("%s : dessin d'album inconnu (app/dessins.js) : %s" % (sid, a["dessin"]))
+            elif len(a["ar"].split()) > 30:
+                problemes.append("%s : texte d'album trop long (30 mots au plus)" % sid)
+        for texte in chaines({k: s[k] for k in ("titre_ar", "titre_fr", "mots", "glossaire", "contenu", "exercices", "quiz", "rappel", "objectif", "devinette", "retenir", "regles", "questions", "album") if k in s}):
             # Décision du 5 décembre 2026 : aucune référence de verset dans les séances.
             if verset(texte):
                 problemes.append("%s : référence de verset interdite : %s" % (sid, texte[:60]))
@@ -344,7 +355,8 @@ def main():
                     exemples.append({"ar": re.sub(r"\s+([؟،.!])", r"\1", " ".join(it["mots"])), "fr": it["fr"], "seance": sid})
                 elif e["forme"] in ("libre", "oral") and fr and it.get("fr"):
                     exemples.append({"ar": it["modele"], "fr": fr.group(1), "seance": sid})
-        seances.append({k: s[k] for k in ("id", "n", "module", "semaine", "type", "titre_fr", "titre_ar")})
+        seances.append({**{k: s[k] for k in ("id", "n", "module", "semaine", "type", "titre_fr", "titre_ar")},
+                        **({"album": {k: s["album"][k] for k in ("titre", "dessin")}} if "album" in s else {})})
 
     # Un exercice qui note un mot (« mot ») doit viser une carte : une lettre, un mot ou une expression d'une séance
     for chemin in sorted(glob.glob(os.path.join(CONTENU, "seances", "*.json"))):

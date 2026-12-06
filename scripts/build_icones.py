@@ -17,7 +17,7 @@ UI = {
     'accueil': 'home-2', 'lexique': 'vocabulary', 'progres': 'chart-line', 'alphabet': 'alphabet-arabic',
     'question': 'help-circle', 'main': 'hand-stop', 'ampoule': 'bulb', 'telecharger': 'download', 'envoyer': 'upload',
     'melanger': 'arrows-shuffle', 'cadenas': 'lock', 'etincelle': 'sparkles', 'horloge': 'clock', 'oreille': 'ear',
-    'micro': 'microphone', 'stop': 'player-stop', 'imprimer': 'printer', 'tableau': 'table', 'famille': 'binary-tree',
+    'micro': 'microphone', 'stop': 'player-stop', 'imprimer': 'printer', 'tableau': 'table', 'famille': 'binary-tree', 'album': 'library-photo',
 }
 # Images des mots (contenu) : émoji du contenu → (icône, nom français pour les lecteurs d'écran)
 IMAGES = {

@@ -383,5 +383,22 @@
       "q": "Les livres arabes écrivent-ils toujours les voyelles brèves ?",
       "r": "Non : la plupart des textes pour adultes les omettent. Les livres d'apprentissage les écrivent, et cette application les affiche toujours."
     }
+  ],
+  "album": {
+    "titre": "Au marché",
+    "dessin": "marche",
+    "ar": "بَابٌ. سُوقٌ. تِينٌ.",
+    "fr": "Une porte. Un marché. Des figues.",
+    "regle": "Voyelle longue = voyelle brève + lettre de prolongation : بَا (ā), بُو (ū), بِي (ī)."
+  },
+  "glossaire": [
+    {
+      "ar": "سُوقٌ",
+      "fr": "un marché"
+    },
+    {
+      "ar": "تِينٌ",
+      "fr": "des figues"
+    }
   ]
 }
