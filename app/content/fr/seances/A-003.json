@@ -161,7 +161,8 @@
           ],
           "rep": 0,
           "corrige": "ث (thā') : trois points dessus.",
-          "mot": "ث"
+          "mot": "ث",
+          "id": "A-003.e0.1"
         },
         {
           "consigne": "Quelle lettre se lit « b » ?",
@@ -172,7 +173,8 @@
           ],
           "rep": 0,
           "corrige": "ب (bā') : un point dessous.",
-          "mot": "ب"
+          "mot": "ب",
+          "id": "A-003.e0.2"
         },
         {
           "consigne": "Quelle lettre se lit « t » ?",
@@ -183,7 +185,8 @@
           ],
           "rep": 0,
           "corrige": "ت (tā') : deux points dessus.",
-          "mot": "ت"
+          "mot": "ت",
+          "id": "A-003.e0.3"
         },
         {
           "consigne": "Quelle est la première lettre de ce mot ?",
@@ -195,7 +198,8 @@
           ],
           "rep": 0,
           "corrige": "ثَوْبٌ commence par ث (th).",
-          "mot": "ث"
+          "mot": "ث",
+          "id": "A-003.e0.4"
         }
       ]
     },
@@ -208,21 +212,24 @@
           "indice": "lettre ت ?",
           "rep": true,
           "corrige": "Oui : ت est au milieu de كِتَابٌ.",
-          "mot": "ت"
+          "mot": "ت",
+          "id": "A-003.e1.1"
         },
         {
           "ar": "بَابٌ",
           "indice": "lettre ث ?",
           "rep": false,
           "corrige": "Non : بَابٌ contient deux fois ب.",
-          "mot": "ب"
+          "mot": "ب",
+          "id": "A-003.e1.2"
         },
         {
           "ar": "بَيْتٌ",
           "indice": "lettre ب ?",
           "rep": true,
           "corrige": "Oui : ب au début.",
-          "mot": "ب"
+          "mot": "ب",
+          "id": "A-003.e1.3"
         }
       ]
     },
@@ -237,7 +244,8 @@
             "ت"
           ],
           "fr": "baytun : une maison",
-          "corrige": "بَيْتٌ"
+          "corrige": "بَيْتٌ",
+          "id": "A-003.e2.1"
         },
         {
           "mots": [
@@ -246,7 +254,8 @@
             "ب"
           ],
           "fr": "thawbun : un vêtement",
-          "corrige": "ثَوْبٌ"
+          "corrige": "ثَوْبٌ",
+          "id": "A-003.e2.2"
         }
       ]
     },
@@ -281,7 +290,8 @@
               "6"
             ]
           ],
-          "corrige": "وَاحِدٌ 1 · اثْنَانِ 2 · ثَلَاثَةٌ 3 · أَرْبَعَةٌ 4 · خَمْسَةٌ 5 · سِتَّةٌ 6."
+          "corrige": "وَاحِدٌ 1 · اثْنَانِ 2 · ثَلَاثَةٌ 3 · أَرْبَعَةٌ 4 · خَمْسَةٌ 5 · سِتَّةٌ 6.",
+          "id": "A-003.e3.1"
         }
       ]
     },
@@ -298,7 +308,8 @@
           ],
           "rep": 0,
           "corrige": "ثَلَاثَةٌ = 3.",
-          "mot": "ثَلَاثَةٌ"
+          "mot": "ثَلَاثَةٌ",
+          "id": "A-003.e4.1"
         },
         {
           "audio": "سِتَّةٌ",
@@ -309,7 +320,8 @@
           ],
           "rep": 0,
           "corrige": "سِتَّةٌ = 6.",
-          "mot": "سِتَّةٌ"
+          "mot": "سِتَّةٌ",
+          "id": "A-003.e4.2"
         }
       ]
     },
@@ -320,12 +332,14 @@
         {
           "audio": "بَيْتٌ",
           "fr": "indice : une maison",
-          "modele": "بَيْتٌ"
+          "modele": "بَيْتٌ",
+          "id": "A-003.e5.1"
         },
         {
           "audio": "كِتَابٌ",
           "fr": "indice : un livre",
-          "modele": "كِتَابٌ"
+          "modele": "كِتَابٌ",
+          "id": "A-003.e5.2"
         }
       ]
     }
@@ -341,7 +355,8 @@
       ],
       "rep": 0,
       "corrige": "ت : deux points dessus.",
-      "mot": "ت"
+      "mot": "ت",
+      "id": "A-003.q1"
     },
     {
       "forme": "qcm",
@@ -353,7 +368,8 @@
       ],
       "rep": 0,
       "corrige": "ث (thā').",
-      "mot": "ث"
+      "mot": "ث",
+      "id": "A-003.q2"
     },
     {
       "forme": "qcm",
@@ -364,7 +380,8 @@
         "voyelle longue"
       ],
       "rep": 0,
-      "corrige": "C'est le soukoun : la lettre n'a pas de voyelle."
+      "corrige": "C'est le soukoun : la lettre n'a pas de voyelle.",
+      "id": "A-003.q3"
     },
     {
       "forme": "qcm",
@@ -376,7 +393,8 @@
       ],
       "rep": 0,
       "corrige": "أَرْبَعَةٌ = quatre.",
-      "mot": "أَرْبَعَةٌ"
+      "mot": "أَرْبَعَةٌ",
+      "id": "A-003.q4"
     },
     {
       "forme": "qcm",
@@ -388,7 +406,8 @@
       ],
       "rep": 0,
       "corrige": "اثْنَانِ = deux.",
-      "mot": "اثْنَانِ"
+      "mot": "اثْنَانِ",
+      "id": "A-003.q5"
     },
     {
       "forme": "vf",
@@ -396,7 +415,8 @@
       "ar": "كِتَابٌ",
       "rep": true,
       "corrige": "Oui : كِتَابٌ finit par ب.",
-      "mot": "ب"
+      "mot": "ب",
+      "id": "A-003.q6"
     },
     {
       "forme": "ecrire",
@@ -404,7 +424,8 @@
       "audio": "بَيْتٌ",
       "fr": "indice : une maison",
       "rep": "بَيْتٌ",
-      "corrige": "بَيْتٌ"
+      "corrige": "بَيْتٌ",
+      "id": "A-003.q7"
     },
     {
       "forme": "ecrire",
@@ -412,7 +433,8 @@
       "audio": "ثَوْبٌ",
       "fr": "indice : un vêtement",
       "rep": "ثَوْبٌ",
-      "corrige": "ثَوْبٌ"
+      "corrige": "ثَوْبٌ",
+      "id": "A-003.q8"
     }
   ],
   "questions": [

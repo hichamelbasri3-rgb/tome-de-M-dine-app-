@@ -114,7 +114,8 @@
           ],
           "rep": 0,
           "corrige": "Le lait est proche : هَٰذَا لَبَنٌ.",
-          "mot": "هَٰذَا"
+          "mot": "هَٰذَا",
+          "id": "B-003.e0.1"
         },
         {
           "img": "⭐",
@@ -126,7 +127,8 @@
           ],
           "rep": 1,
           "corrige": "L'étoile est loin : ذَٰلِكَ نَجْمٌ.",
-          "mot": "ذَٰلِكَ"
+          "mot": "ذَٰلِكَ",
+          "id": "B-003.e0.2"
         },
         {
           "img": "🪨",
@@ -138,7 +140,8 @@
           ],
           "rep": 1,
           "corrige": "La pierre est loin : ذَٰلِكَ حَجَرٌ.",
-          "mot": "ذَٰلِكَ"
+          "mot": "ذَٰلِكَ",
+          "id": "B-003.e0.3"
         },
         {
           "img": "🖊️",
@@ -150,7 +153,8 @@
           ],
           "rep": 0,
           "corrige": "Le stylo est dans ma main : هَٰذَا قَلَمٌ.",
-          "mot": "هَٰذَا"
+          "mot": "هَٰذَا",
+          "id": "B-003.e0.4"
         }
       ]
     },
@@ -169,7 +173,8 @@
           ],
           "rep": 0,
           "corrige": "On répond avec le même démonstratif que la question : ذَٰلِكَ مَسْجِدٌ.",
-          "mot": "ذَٰلِكَ"
+          "mot": "ذَٰلِكَ",
+          "id": "B-003.e1.1"
         },
         {
           "img": "👨",
@@ -182,7 +187,8 @@
           ],
           "rep": 0,
           "corrige": "Un homme, là-bas : ذَٰلِكَ رَجُلٌ. وَلَدٌ = un garçon.",
-          "mot": "رَجُلٌ"
+          "mot": "رَجُلٌ",
+          "id": "B-003.e1.2"
         },
         {
           "img": "🥛",
@@ -195,7 +201,8 @@
           ],
           "rep": 0,
           "corrige": "L'image montre du lait : لَا، ذَٰلِكَ لَبَنٌ.",
-          "mot": "لَبَنٌ"
+          "mot": "لَبَنٌ",
+          "id": "B-003.e1.3"
         }
       ]
     },
@@ -207,7 +214,8 @@
           "fr": "هَٰذَا حَجَرٌ. → … حَجَرٌ. (là-bas)",
           "rep": "ذَٰلِكَ",
           "corrige": "ذَٰلِكَ حَجَرٌ. « C'est une pierre (là-bas). »",
-          "mot": "ذَٰلِكَ"
+          "mot": "ذَٰلِكَ",
+          "id": "B-003.e2.1"
         }
       ]
     },
@@ -224,7 +232,8 @@
           ],
           "rep": 0,
           "corrige": "ذَٰلِكَ حَجَرٌ. = Ça, là-bas, c'est une pierre.",
-          "mot": "حَجَرٌ"
+          "mot": "حَجَرٌ",
+          "id": "B-003.e3.1"
         },
         {
           "audio": "هَٰذَا لَبَنٌ.",
@@ -235,7 +244,8 @@
           ],
           "rep": 0,
           "corrige": "هَٰذَا لَبَنٌ. = Ceci est du lait.",
-          "mot": "لَبَنٌ"
+          "mot": "لَبَنٌ",
+          "id": "B-003.e3.2"
         }
       ]
     },
@@ -259,7 +269,8 @@
           ],
           "rep": 0,
           "corrige": "Une pierre est une chose : مَا ذَٰلِكَ؟",
-          "mot": "ذَٰلِكَ"
+          "mot": "ذَٰلِكَ",
+          "id": "B-003.e4.1"
         }
       ]
     },
@@ -274,7 +285,8 @@
             "؟"
           ],
           "fr": "Qui est-ce, là-bas ?",
-          "corrige": "مَنْ ذَٰلِكَ؟"
+          "corrige": "مَنْ ذَٰلِكَ؟",
+          "id": "B-003.e5.1"
         },
         {
           "mots": [
@@ -284,7 +296,8 @@
             "لَبَنٌ"
           ],
           "fr": "Ceci est du sucre, et cela du lait.",
-          "corrige": "هَٰذَا سُكَّرٌ وَذَٰلِكَ لَبَنٌ."
+          "corrige": "هَٰذَا سُكَّرٌ وَذَٰلِكَ لَبَنٌ.",
+          "id": "B-003.e5.2"
         }
       ]
     },
@@ -319,7 +332,8 @@
               "du lait"
             ]
           ],
-          "corrige": "هَٰذَا ceci · ذَٰلِكَ cela · إِمَامٌ imam · حَجَرٌ pierre · سُكَّرٌ sucre · لَبَنٌ lait."
+          "corrige": "هَٰذَا ceci · ذَٰلِكَ cela · إِمَامٌ imam · حَجَرٌ pierre · سُكَّرٌ sucre · لَبَنٌ lait.",
+          "id": "B-003.e6.1"
         }
       ]
     },
@@ -329,11 +343,13 @@
       "items": [
         {
           "fr": "Qu'est-ce que c'est, là-bas ? — C'est une pierre.",
-          "modele": "مَا ذَٰلِكَ؟ — ذَٰلِكَ حَجَرٌ."
+          "modele": "مَا ذَٰلِكَ؟ — ذَٰلِكَ حَجَرٌ.",
+          "id": "B-003.e7.1"
         },
         {
           "fr": "Ceci est un livre, et cela un stylo.",
-          "modele": "هَٰذَا كِتَابٌ وَذَٰلِكَ قَلَمٌ."
+          "modele": "هَٰذَا كِتَابٌ وَذَٰلِكَ قَلَمٌ.",
+          "id": "B-003.e7.2"
         }
       ]
     }
@@ -352,7 +368,8 @@
       ],
       "rep": 0,
       "corrige": "La mosquée est loin : ذَٰلِكَ مَسْجِدٌ.",
-      "mot": "ذَٰلِكَ"
+      "mot": "ذَٰلِكَ",
+      "id": "B-003.q1"
     },
     {
       "forme": "completer",
@@ -367,7 +384,8 @@
       ],
       "rep": 0,
       "corrige": "La clé est proche : هَٰذَا.",
-      "mot": "هَٰذَا"
+      "mot": "هَٰذَا",
+      "id": "B-003.q2"
     },
     {
       "forme": "vf",
@@ -376,7 +394,8 @@
       "ar": "ذَٰلِكَ لَبَنٌ.",
       "rep": true,
       "corrige": "Oui : لَبَنٌ est du lait.",
-      "mot": "لَبَنٌ"
+      "mot": "لَبَنٌ",
+      "id": "B-003.q3"
     },
     {
       "forme": "vf",
@@ -385,7 +404,8 @@
       "ar": "ذَٰلِكَ سُكَّرٌ.",
       "rep": false,
       "corrige": "Non : c'est une pierre, حَجَرٌ.",
-      "mot": "حَجَرٌ"
+      "mot": "حَجَرٌ",
+      "id": "B-003.q4"
     },
     {
       "forme": "qcm",
@@ -397,7 +417,8 @@
       ],
       "rep": 0,
       "corrige": "Personne → مَنْ ; éloigné → ذَٰلِكَ.",
-      "mot": "ذَٰلِكَ"
+      "mot": "ذَٰلِكَ",
+      "id": "B-003.q5"
     },
     {
       "forme": "qcm",
@@ -409,7 +430,8 @@
       ],
       "rep": 0,
       "corrige": "إِمَامٌ = un imam ; مَسْجِدٌ = une mosquée.",
-      "mot": "إِمَامٌ"
+      "mot": "إِمَامٌ",
+      "id": "B-003.q6"
     },
     {
       "forme": "ecrire",
@@ -417,7 +439,8 @@
       "fr": "du lait",
       "rep": "لَبَنٌ",
       "corrige": "لَبَنٌ (labanun).",
-      "mot": "لَبَنٌ"
+      "mot": "لَبَنٌ",
+      "id": "B-003.q7"
     },
     {
       "forme": "ordre",
@@ -431,7 +454,8 @@
         "."
       ],
       "fr": "Qu'est-ce que c'est (là-bas) ? C'est une pierre.",
-      "corrige": "مَا ذَٰلِكَ؟ ذَٰلِكَ حَجَرٌ."
+      "corrige": "مَا ذَٰلِكَ؟ ذَٰلِكَ حَجَرٌ.",
+      "id": "B-003.q8"
     }
   ],
   "questions": [

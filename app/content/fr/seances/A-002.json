@@ -86,8 +86,22 @@
     },
     {
       "t": "exemple",
-      "ar": "بَا بُو بِي",
-      "fr": "bā · bū · bī : comparez avec ba · bu · bi."
+      "ar": "بَ — بَا",
+      "fr": "ba, puis bā : le son a, puis le même son tenu plus longtemps."
+    },
+    {
+      "t": "exemple",
+      "ar": "بُ — بُو",
+      "fr": "bu, puis bū."
+    },
+    {
+      "t": "exemple",
+      "ar": "بِ — بِي",
+      "fr": "bi, puis bī."
+    },
+    {
+      "t": "texte",
+      "fr": "Attention : ي qui porte un soukoun ( ـْ ) n'allonge pas le son. بَيْ se lit bay, pas bī ; de même, بَوْ se lit baw."
     },
     {
       "t": "titre",
@@ -112,7 +126,7 @@
     },
     {
       "t": "texte",
-      "fr": "Astuce : quand vous lisez, regardez toujours si la voyelle est suivie de ا, و ou ي. Si oui, allongez le son."
+      "fr": "Cherchez les trois associations de cette leçon : la fatha suivie de ا donne ā, la damma suivie de و donne ū, la kasra suivie de ي donne ī."
     }
   ],
   "exercices": [
@@ -147,7 +161,8 @@
               "bī"
             ]
           ],
-          "corrige": "Signe seul = voyelle brève ; signe + ا / و / ي = voyelle longue."
+          "corrige": "Signe seul = voyelle brève ; signe + ا / و / ي = voyelle longue.",
+          "id": "A-002.e0.1"
         }
       ]
     },
@@ -164,7 +179,8 @@
           ],
           "rep": 0,
           "corrige": "Damma + و = ū : بُو.",
-          "mot": "و"
+          "mot": "و",
+          "id": "A-002.e1.1"
         },
         {
           "consigne": "Quelle syllabe se lit « bi » (i bref) ?",
@@ -175,7 +191,8 @@
           ],
           "rep": 0,
           "corrige": "La kasra seule, sous la lettre : بِ.",
-          "mot": "ي"
+          "mot": "ي",
+          "id": "A-002.e1.2"
         },
         {
           "consigne": "Quelle syllabe se lit « bā » (a long) ?",
@@ -186,7 +203,8 @@
           ],
           "rep": 0,
           "corrige": "Fatha + ا = ā : بَا.",
-          "mot": "ا"
+          "mot": "ا",
+          "id": "A-002.e1.3"
         },
         {
           "consigne": "Quel signe donne le son u ?",
@@ -196,7 +214,20 @@
             "la kasra (trait au-dessous)"
           ],
           "rep": 0,
-          "corrige": "La damma ( ـُ ) : son u."
+          "corrige": "La damma ( ـُ ) : son u.",
+          "id": "A-002.e1.4"
+        },
+        {
+          "consigne": "Comment se lit بَيْ ?",
+          "choix": [
+            "bay",
+            "bī",
+            "bā"
+          ],
+          "rep": 0,
+          "corrige": "ي porte un soukoun : il ne prolonge pas le son. Avec la fatha, on lit bay.",
+          "mot": "ي",
+          "id": "A-002.e1.5"
         }
       ]
     },
@@ -213,7 +244,8 @@
           ],
           "rep": 0,
           "corrige": "بَا = bā.",
-          "mot": "ا"
+          "mot": "ا",
+          "id": "A-002.e2.1"
         },
         {
           "audio": "بِي",
@@ -224,7 +256,8 @@
           ],
           "rep": 0,
           "corrige": "بِي = bī.",
-          "mot": "ي"
+          "mot": "ي",
+          "id": "A-002.e2.2"
         },
         {
           "audio": "سُوقٌ",
@@ -235,7 +268,8 @@
           ],
           "rep": 0,
           "corrige": "سُوقٌ = sūqun, « un marché ».",
-          "mot": "و"
+          "mot": "و",
+          "id": "A-002.e2.3"
         }
       ]
     },
@@ -248,21 +282,24 @@
           "indice": "voyelle longue ū ?",
           "rep": true,
           "corrige": "Oui : سُو = sū.",
-          "mot": "و"
+          "mot": "و",
+          "id": "A-002.e3.1"
         },
         {
           "ar": "بَابٌ",
           "indice": "voyelle longue ī ?",
           "rep": false,
           "corrige": "Non : بَا = bā, c'est un ā long.",
-          "mot": "ا"
+          "mot": "ا",
+          "id": "A-002.e3.2"
         },
         {
           "ar": "تِينٌ",
           "indice": "voyelle longue ī ?",
           "rep": true,
           "corrige": "Oui : تِي = tī.",
-          "mot": "ي"
+          "mot": "ي",
+          "id": "A-002.e3.3"
         }
       ]
     },
@@ -272,7 +309,8 @@
       "items": [
         {
           "fr": "Écrivez, de droite à gauche : ba, bā, bu, bū, bi, bī.",
-          "modele": "بَ بَا بُ بُو بِ بِي"
+          "modele": "بَ بَا بُ بُو بِ بِي",
+          "id": "A-002.e4.1"
         }
       ]
     }
@@ -288,7 +326,8 @@
       ],
       "rep": 0,
       "corrige": "ا (alif) : ā.",
-      "mot": "ا"
+      "mot": "ا",
+      "id": "A-002.q1"
     },
     {
       "forme": "qcm",
@@ -300,7 +339,8 @@
       ],
       "rep": 0,
       "corrige": "ي (yā') : ī.",
-      "mot": "ي"
+      "mot": "ي",
+      "id": "A-002.q2"
     },
     {
       "forme": "qcm",
@@ -312,7 +352,8 @@
       ],
       "rep": 0,
       "corrige": "و (wāw) : ū.",
-      "mot": "و"
+      "mot": "و",
+      "id": "A-002.q3"
     },
     {
       "forme": "qcm",
@@ -323,7 +364,8 @@
         "ba"
       ],
       "rep": 0,
-      "corrige": "Damma seule : u bref."
+      "corrige": "Damma seule : u bref.",
+      "id": "A-002.q4"
     },
     {
       "forme": "qcm",
@@ -335,7 +377,8 @@
       ],
       "rep": 0,
       "corrige": "Kasra + ي : ī long.",
-      "mot": "ي"
+      "mot": "ي",
+      "id": "A-002.q5"
     },
     {
       "forme": "vf",
@@ -343,7 +386,8 @@
       "ar": "بَابٌ",
       "rep": true,
       "corrige": "Oui : بَابٌ = bābun.",
-      "mot": "ا"
+      "mot": "ا",
+      "id": "A-002.q6"
     },
     {
       "forme": "ecrire",
@@ -351,7 +395,8 @@
       "audio": "بَابٌ",
       "fr": "indice : une porte (voyelle longue)",
       "rep": "بَابٌ",
-      "corrige": "بَابٌ"
+      "corrige": "بَابٌ",
+      "id": "A-002.q7"
     },
     {
       "forme": "ecrire",
@@ -359,7 +404,8 @@
       "audio": "سُوقٌ",
       "fr": "indice : un marché (voyelle longue)",
       "rep": "سُوقٌ",
-      "corrige": "سُوقٌ"
+      "corrige": "سُوقٌ",
+      "id": "A-002.q8"
     }
   ],
   "questions": [

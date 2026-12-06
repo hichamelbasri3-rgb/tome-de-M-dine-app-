@@ -197,19 +197,22 @@
           "ar": "شَجَرَةٌ",
           "rep": true,
           "corrige": "Oui : ة, deux points sur un hā' final.",
-          "mot": "ة"
+          "mot": "ة",
+          "id": "A-015.e0.1"
         },
         {
           "ar": "وَجْهٌ",
           "rep": false,
           "corrige": "Non : ه, sans points.",
-          "mot": "ه"
+          "mot": "ه",
+          "id": "A-015.e0.2"
         },
         {
           "ar": "بِنْتٌ",
           "rep": false,
           "corrige": "Non : ت ouvert.",
-          "mot": "ت"
+          "mot": "ت",
+          "id": "A-015.e0.3"
         }
       ]
     },
@@ -226,7 +229,8 @@
           ],
           "rep": 0,
           "corrige": "Fatha + و avec soukoun = aw : yawmun.",
-          "mot": "و"
+          "mot": "و",
+          "id": "A-015.e1.1"
         },
         {
           "consigne": "Laquelle de ces lettres ne s'attache pas à la suivante ?",
@@ -237,7 +241,8 @@
           ],
           "rep": 0,
           "corrige": "و : ا د ذ ر ز و ne s'attachent jamais à la suivante.",
-          "mot": "و"
+          "mot": "و",
+          "id": "A-015.e1.2"
         },
         {
           "consigne": "Laquelle de ces lettres est emphatique ?",
@@ -248,7 +253,8 @@
           ],
           "rep": 0,
           "corrige": "ط : t épais.",
-          "mot": "ط"
+          "mot": "ط",
+          "id": "A-015.e1.3"
         }
       ]
     },
@@ -283,7 +289,8 @@
               "gorge serrée"
             ]
           ],
-          "corrige": "ث think · ذ this · خ jota · غ r parisien · ح h de gorge · ع ʿayn."
+          "corrige": "ث think · ذ this · خ jota · غ r parisien · ح h de gorge · ع ʿayn.",
+          "id": "A-015.e2.1"
         },
         {
           "paires": [
@@ -312,7 +319,8 @@
               "h léger"
             ]
           ],
-          "corrige": "ص ṣ · ض ḍ · ط ṭ · ظ ẓ · ق q · ه h."
+          "corrige": "ص ṣ · ض ḍ · ط ṭ · ظ ẓ · ق q · ه h.",
+          "id": "A-015.e2.2"
         }
       ]
     },
@@ -328,7 +336,8 @@
           ],
           "rep": 0,
           "corrige": "طَبِيبٌ : ط.",
-          "mot": "ط"
+          "mot": "ط",
+          "id": "A-015.e3.1"
         },
         {
           "audio": "غُرْفَةٌ",
@@ -338,7 +347,8 @@
           ],
           "rep": 0,
           "corrige": "غُرْفَةٌ : غ.",
-          "mot": "غ"
+          "mot": "غ",
+          "id": "A-015.e3.2"
         },
         {
           "audio": "حَقِيبَةٌ",
@@ -349,7 +359,8 @@
           ],
           "rep": 0,
           "corrige": "حَقِيبَةٌ : ح.",
-          "mot": "ح"
+          "mot": "ح",
+          "id": "A-015.e3.3"
         },
         {
           "audio": "صَدِيقٌ",
@@ -359,7 +370,8 @@
           ],
           "rep": 0,
           "corrige": "صَدِيقٌ : ص.",
-          "mot": "ص"
+          "mot": "ص",
+          "id": "A-015.e3.4"
         }
       ]
     },
@@ -374,7 +386,8 @@
             "م"
           ],
           "fr": "yawmun : un jour",
-          "corrige": "يَوْمٌ"
+          "corrige": "يَوْمٌ",
+          "id": "A-015.e4.1"
         },
         {
           "mots": [
@@ -384,7 +397,8 @@
             "ة"
           ],
           "fr": "shajaratun : un arbre",
-          "corrige": "شَجَرَةٌ"
+          "corrige": "شَجَرَةٌ",
+          "id": "A-015.e4.2"
         }
       ]
     },
@@ -395,17 +409,20 @@
         {
           "audio": "مَدِينَةٌ",
           "fr": "indice : une ville (tā' marbūṭa)",
-          "modele": "مَدِينَةٌ"
+          "modele": "مَدِينَةٌ",
+          "id": "A-015.e5.1"
         },
         {
           "audio": "يَوْمٌ",
           "fr": "indice : un jour",
-          "modele": "يَوْمٌ"
+          "modele": "يَوْمٌ",
+          "id": "A-015.e5.2"
         },
         {
           "audio": "طَائِرَةٌ",
           "fr": "indice : un avion",
-          "modele": "طَائِرَةٌ"
+          "modele": "طَائِرَةٌ",
+          "id": "A-015.e5.3"
         }
       ]
     }
@@ -421,7 +438,8 @@
       ],
       "rep": 0,
       "corrige": "ث (thā') : corps horizontal et trois points ; ش a trois dents.",
-      "mot": "ث"
+      "mot": "ث",
+      "id": "A-015.q1"
     },
     {
       "forme": "qcm",
@@ -433,7 +451,8 @@
       ],
       "rep": 0,
       "corrige": "ج (jīm).",
-      "mot": "ج"
+      "mot": "ج",
+      "id": "A-015.q2"
     },
     {
       "forme": "qcm",
@@ -445,7 +464,8 @@
       ],
       "rep": 0,
       "corrige": "ض (ḍād).",
-      "mot": "ض"
+      "mot": "ض",
+      "id": "A-015.q3"
     },
     {
       "forme": "qcm",
@@ -456,7 +476,8 @@
       ],
       "rep": 0,
       "corrige": "ق (qāf).",
-      "mot": "ق"
+      "mot": "ق",
+      "id": "A-015.q4"
     },
     {
       "forme": "ecoute",
@@ -468,7 +489,8 @@
       ],
       "rep": 0,
       "corrige": "عَيْنٌ : ع.",
-      "mot": "ع"
+      "mot": "ع",
+      "id": "A-015.q5"
     },
     {
       "forme": "vf",
@@ -476,7 +498,8 @@
       "ar": "سَاعَةٌ",
       "rep": true,
       "corrige": "Oui : ة.",
-      "mot": "ة"
+      "mot": "ة",
+      "id": "A-015.q6"
     },
     {
       "forme": "qcm",
@@ -487,7 +510,8 @@
       ],
       "rep": 0,
       "corrige": "Au début du mot, suivie d'une voyelle, و est la consonne w : waladun.",
-      "mot": "و"
+      "mot": "و",
+      "id": "A-015.q7"
     },
     {
       "forme": "qcm",
@@ -497,7 +521,8 @@
         "elle supprime la voyelle"
       ],
       "rep": 0,
-      "corrige": "Elle double la consonne."
+      "corrige": "Elle double la consonne.",
+      "id": "A-015.q8"
     },
     {
       "forme": "qcm",
@@ -508,7 +533,8 @@
         "in"
       ],
       "rep": 0,
-      "corrige": "ـٌ = un."
+      "corrige": "ـٌ = un.",
+      "id": "A-015.q9"
     },
     {
       "forme": "qcm",
@@ -520,7 +546,8 @@
       ],
       "rep": 0,
       "corrige": "و : ū.",
-      "mot": "و"
+      "mot": "و",
+      "id": "A-015.q10"
     },
     {
       "forme": "ecrire",
@@ -528,7 +555,8 @@
       "audio": "يَوْمٌ",
       "fr": "indice : un jour",
       "rep": "يَوْمٌ",
-      "corrige": "يَوْمٌ"
+      "corrige": "يَوْمٌ",
+      "id": "A-015.q11"
     },
     {
       "forme": "ecrire",
@@ -536,7 +564,8 @@
       "audio": "شَجَرَةٌ",
       "fr": "indice : un arbre",
       "rep": "شَجَرَةٌ",
-      "corrige": "شَجَرَةٌ"
+      "corrige": "شَجَرَةٌ",
+      "id": "A-015.q12"
     }
   ],
   "questions": [

@@ -97,7 +97,8 @@
           ],
           "rep": 0,
           "corrige": "صَدِيقٌ : ṣ épais.",
-          "mot": "ص"
+          "mot": "ص",
+          "id": "A-008.e0.1"
         },
         {
           "audio": "سُوقٌ",
@@ -107,7 +108,8 @@
           ],
           "rep": 0,
           "corrige": "سُوقٌ : s léger.",
-          "mot": "س"
+          "mot": "س",
+          "id": "A-008.e0.2"
         },
         {
           "audio": "مَرِيضٌ",
@@ -117,7 +119,8 @@
           ],
           "rep": 0,
           "corrige": "مَرِيضٌ : ḍ épais.",
-          "mot": "ض"
+          "mot": "ض",
+          "id": "A-008.e0.3"
         },
         {
           "audio": "وَلَدٌ",
@@ -127,7 +130,8 @@
           ],
           "rep": 0,
           "corrige": "وَلَدٌ : d léger.",
-          "mot": "د"
+          "mot": "د",
+          "id": "A-008.e0.4"
         }
       ]
     },
@@ -143,7 +147,8 @@
           ],
           "rep": 0,
           "corrige": "الْفَصْلُ = la classe (ص).",
-          "mot": "ص"
+          "mot": "ص",
+          "id": "A-008.e1.1"
         }
       ]
     },
@@ -159,7 +164,8 @@
           ],
           "rep": 0,
           "corrige": "ض (ḍād).",
-          "mot": "ض"
+          "mot": "ض",
+          "id": "A-008.e2.1"
         },
         {
           "consigne": "Par quelle lettre finit ce mot ?",
@@ -171,7 +177,8 @@
           ],
           "rep": 0,
           "corrige": "قَمِيصٌ finit par ص.",
-          "mot": "ص"
+          "mot": "ص",
+          "id": "A-008.e2.2"
         },
         {
           "consigne": "Comment prononce-t-on une lettre emphatique ?",
@@ -181,7 +188,8 @@
             "souffle du fond de la gorge, sans la langue"
           ],
           "rep": 0,
-          "corrige": "Arrière de la langue relevé et reculé : le son est plus plein."
+          "corrige": "Arrière de la langue relevé et reculé : le son est plus plein.",
+          "id": "A-008.e2.3"
         }
       ]
     },
@@ -197,7 +205,8 @@
             "ق"
           ],
           "fr": "ṣadīqun : un ami",
-          "corrige": "صَدِيقٌ"
+          "corrige": "صَدِيقٌ",
+          "id": "A-008.e3.1"
         },
         {
           "mots": [
@@ -207,7 +216,8 @@
             "ض"
           ],
           "fr": "marīḍun : malade",
-          "corrige": "مَرِيضٌ"
+          "corrige": "مَرِيضٌ",
+          "id": "A-008.e3.2"
         }
       ]
     },
@@ -218,12 +228,14 @@
         {
           "audio": "بَيْضَةٌ",
           "fr": "indice : un œuf",
-          "modele": "بَيْضَةٌ"
+          "modele": "بَيْضَةٌ",
+          "id": "A-008.e4.1"
         },
         {
           "audio": "قَمِيصٌ",
           "fr": "indice : une chemise",
-          "modele": "قَمِيصٌ"
+          "modele": "قَمِيصٌ",
+          "id": "A-008.e4.2"
         }
       ]
     }
@@ -239,7 +251,8 @@
       ],
       "rep": 0,
       "corrige": "ص (ṣād).",
-      "mot": "ص"
+      "mot": "ص",
+      "id": "A-008.q1"
     },
     {
       "forme": "qcm",
@@ -251,7 +264,8 @@
       ],
       "rep": 0,
       "corrige": "ض (ḍād).",
-      "mot": "ض"
+      "mot": "ض",
+      "id": "A-008.q2"
     },
     {
       "forme": "ecoute",
@@ -263,7 +277,8 @@
       ],
       "rep": 0,
       "corrige": "قَمِيصٌ (qamīṣun) : s épais à la fin, donc ص.",
-      "mot": "ص"
+      "mot": "ص",
+      "id": "A-008.q3"
     },
     {
       "forme": "vf",
@@ -271,7 +286,8 @@
       "ar": "بَيْضَةٌ",
       "rep": true,
       "corrige": "Oui, au milieu.",
-      "mot": "ض"
+      "mot": "ض",
+      "id": "A-008.q4"
     },
     {
       "forme": "qcm",
@@ -282,7 +298,8 @@
         "une chemise"
       ],
       "rep": 0,
-      "corrige": "مَرِيضٌ = malade."
+      "corrige": "مَرِيضٌ = malade.",
+      "id": "A-008.q5"
     },
     {
       "forme": "qcm",
@@ -293,7 +310,8 @@
       ],
       "rep": 0,
       "corrige": "الْفَصْلُ (ص) = la classe ; الْفَضْلُ (ض) = le mérite.",
-      "mot": "ص"
+      "mot": "ص",
+      "id": "A-008.q6"
     },
     {
       "forme": "ecrire",
@@ -301,7 +319,8 @@
       "audio": "صَدِيقٌ",
       "fr": "indice : un ami",
       "rep": "صَدِيقٌ",
-      "corrige": "صَدِيقٌ"
+      "corrige": "صَدِيقٌ",
+      "id": "A-008.q7"
     },
     {
       "forme": "ecrire",
@@ -309,7 +328,8 @@
       "audio": "مَرِيضٌ",
       "fr": "indice : malade",
       "rep": "مَرِيضٌ",
-      "corrige": "مَرِيضٌ"
+      "corrige": "مَرِيضٌ",
+      "id": "A-008.q8"
     }
   ],
   "questions": [

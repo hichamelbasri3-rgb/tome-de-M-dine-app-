@@ -103,7 +103,8 @@
           ],
           "rep": 0,
           "corrige": "طَالِبٌ : t épais.",
-          "mot": "ط"
+          "mot": "ط",
+          "id": "A-009.e0.1"
         },
         {
           "audio": "بَيْتٌ",
@@ -113,7 +114,8 @@
           ],
           "rep": 0,
           "corrige": "بَيْتٌ : t léger.",
-          "mot": "ت"
+          "mot": "ت",
+          "id": "A-009.e0.2"
         },
         {
           "audio": "نَظِيفٌ",
@@ -124,7 +126,8 @@
           ],
           "rep": 0,
           "corrige": "نَظِيفٌ : ẓ, la langue entre les dents.",
-          "mot": "ظ"
+          "mot": "ظ",
+          "id": "A-009.e0.3"
         }
       ]
     },
@@ -140,7 +143,8 @@
           ],
           "rep": 0,
           "corrige": "الظُّهْرُ = midi ; الزَّهْرُ = la fleur.",
-          "mot": "ظ"
+          "mot": "ظ",
+          "id": "A-009.e1.1"
         }
       ]
     },
@@ -156,7 +160,8 @@
           ],
           "rep": 0,
           "corrige": "ظ (ẓā').",
-          "mot": "ظ"
+          "mot": "ظ",
+          "id": "A-009.e2.1"
         },
         {
           "consigne": "Par quelle lettre commence ce mot ?",
@@ -168,7 +173,8 @@
           ],
           "rep": 0,
           "corrige": "طَبِيبٌ commence par ط.",
-          "mot": "ط"
+          "mot": "ط",
+          "id": "A-009.e2.2"
         },
         {
           "consigne": "Quelles lettres sont emphatiques ?",
@@ -178,7 +184,8 @@
             "ب ت ث"
           ],
           "rep": 0,
-          "corrige": "ص ض ط ظ : les quatre lettres « épaisses »."
+          "corrige": "ص ض ط ظ : les quatre lettres « épaisses ».",
+          "id": "A-009.e2.3"
         }
       ]
     },
@@ -191,14 +198,16 @@
           "indice": "lettre ط ?",
           "rep": true,
           "corrige": "Oui, au milieu.",
-          "mot": "ط"
+          "mot": "ط",
+          "id": "A-009.e3.1"
         },
         {
           "ar": "ظَرْفٌ",
           "indice": "lettre ط ?",
           "rep": false,
           "corrige": "Non : ظَرْفٌ commence par ظ (un point dessus).",
-          "mot": "ظ"
+          "mot": "ظ",
+          "id": "A-009.e3.2"
         }
       ]
     },
@@ -214,7 +223,8 @@
             "ب"
           ],
           "fr": "ṭabībun : un médecin",
-          "corrige": "طَبِيبٌ"
+          "corrige": "طَبِيبٌ",
+          "id": "A-009.e4.1"
         },
         {
           "mots": [
@@ -223,7 +233,8 @@
             "ف"
           ],
           "fr": "ẓarfun : une enveloppe",
-          "corrige": "ظَرْفٌ"
+          "corrige": "ظَرْفٌ",
+          "id": "A-009.e4.2"
         }
       ]
     },
@@ -234,12 +245,14 @@
         {
           "audio": "نَظِيفٌ",
           "fr": "indice : propre",
-          "modele": "نَظِيفٌ"
+          "modele": "نَظِيفٌ",
+          "id": "A-009.e5.1"
         },
         {
           "audio": "مَطْعَمٌ",
           "fr": "indice : un restaurant",
-          "modele": "مَطْعَمٌ"
+          "modele": "مَطْعَمٌ",
+          "id": "A-009.e5.2"
         }
       ]
     }
@@ -255,7 +268,8 @@
       ],
       "rep": 0,
       "corrige": "ط (ṭā').",
-      "mot": "ط"
+      "mot": "ط",
+      "id": "A-009.q1"
     },
     {
       "forme": "ecoute",
@@ -267,7 +281,8 @@
       ],
       "rep": 0,
       "corrige": "مَطْعَمٌ (maṭʿamun) : t épais, donc ط.",
-      "mot": "ط"
+      "mot": "ط",
+      "id": "A-009.q2"
     },
     {
       "forme": "qcm",
@@ -279,7 +294,8 @@
       ],
       "rep": 0,
       "corrige": "ظ (ẓā').",
-      "mot": "ظ"
+      "mot": "ظ",
+      "id": "A-009.q3"
     },
     {
       "forme": "qcm",
@@ -290,7 +306,8 @@
         "un restaurant"
       ],
       "rep": 0,
-      "corrige": "طَائِرَةٌ = un avion."
+      "corrige": "طَائِرَةٌ = un avion.",
+      "id": "A-009.q4"
     },
     {
       "forme": "vf",
@@ -298,7 +315,8 @@
       "ar": "نَظِيفٌ",
       "rep": true,
       "corrige": "Oui, au milieu.",
-      "mot": "ظ"
+      "mot": "ظ",
+      "id": "A-009.q5"
     },
     {
       "forme": "qcm",
@@ -309,7 +327,8 @@
       ],
       "rep": 0,
       "corrige": "الظُّهْرُ (ظ) = midi ; الزَّهْرُ (ز) = la fleur.",
-      "mot": "ظ"
+      "mot": "ظ",
+      "id": "A-009.q6"
     },
     {
       "forme": "ecrire",
@@ -317,7 +336,8 @@
       "audio": "طَبِيبٌ",
       "fr": "indice : un médecin",
       "rep": "طَبِيبٌ",
-      "corrige": "طَبِيبٌ"
+      "corrige": "طَبِيبٌ",
+      "id": "A-009.q7"
     },
     {
       "forme": "ecrire",
@@ -325,7 +345,8 @@
       "audio": "ظَرْفٌ",
       "fr": "indice : une enveloppe",
       "rep": "ظَرْفٌ",
-      "corrige": "ظَرْفٌ"
+      "corrige": "ظَرْفٌ",
+      "id": "A-009.q8"
     }
   ],
   "questions": [

@@ -69,9 +69,9 @@ test('sens des cartes et plafond de mots nouveaux', () => {
 });
 
 test('score et validation à 80 %', () => {
-  assert.deepEqual(L.score(4, 5), { pct: 80, valide: true });
-  assert.deepEqual(L.score(3, 5), { pct: 60, valide: false });
-  assert.deepEqual(L.score(0, 0), { pct: 0, valide: false });
+  assert.deepEqual(L.score(4, 5), { pct: 80, pctTexte: '80', valide: true });
+  assert.deepEqual(L.score(3, 5), { pct: 60, pctTexte: '60', valide: false });
+  assert.deepEqual(L.score(0, 0), { pct: 0, pctTexte: '0', valide: false });
 });
 
 const LV = [1, 2, 3, 4, 5]; // lundi à vendredi

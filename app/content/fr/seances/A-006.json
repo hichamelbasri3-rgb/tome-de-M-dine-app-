@@ -105,7 +105,8 @@
           ],
           "rep": 0,
           "corrige": "زَمِيلٌ : zamīlun.",
-          "mot": "ز"
+          "mot": "ز",
+          "id": "A-006.e0.1"
         },
         {
           "audio": "تِلْمِيذٌ",
@@ -116,7 +117,8 @@
           ],
           "rep": 0,
           "corrige": "تِلْمِيذٌ : tilmīdhun, avec ذ.",
-          "mot": "ذ"
+          "mot": "ذ",
+          "id": "A-006.e0.2"
         },
         {
           "audio": "رَجُلٌ",
@@ -127,7 +129,8 @@
           ],
           "rep": 0,
           "corrige": "رَجُلٌ : rajulun, avec ج.",
-          "mot": "ج"
+          "mot": "ج",
+          "id": "A-006.e0.3"
         }
       ]
     },
@@ -144,7 +147,8 @@
           ],
           "rep": 0,
           "corrige": "ز (zāy).",
-          "mot": "ز"
+          "mot": "ز",
+          "id": "A-006.e1.1"
         },
         {
           "consigne": "Quelle lettre n'a pas de point ?",
@@ -155,7 +159,8 @@
           ],
           "rep": 0,
           "corrige": "ر (rā').",
-          "mot": "ر"
+          "mot": "ر",
+          "id": "A-006.e1.2"
         },
         {
           "consigne": "Par quelle lettre commence ce mot ?",
@@ -167,7 +172,8 @@
           ],
           "rep": 0,
           "corrige": "زَهْرَةٌ commence par ز.",
-          "mot": "ز"
+          "mot": "ز",
+          "id": "A-006.e1.3"
         }
       ]
     },
@@ -180,21 +186,24 @@
           "indice": "lettre ز ?",
           "rep": true,
           "corrige": "Oui : ز à la fin.",
-          "mot": "ز"
+          "mot": "ز",
+          "id": "A-006.e2.1"
         },
         {
           "ar": "هَٰذَا",
           "indice": "lettre ز ?",
           "rep": false,
           "corrige": "Non : هَٰذَا s'écrit avec ذ.",
-          "mot": "ذ"
+          "mot": "ذ",
+          "id": "A-006.e2.2"
         },
         {
           "ar": "كُرْسِيٌّ",
           "indice": "lettre ر ?",
           "rep": true,
           "corrige": "Oui : ر au milieu.",
-          "mot": "ر"
+          "mot": "ر",
+          "id": "A-006.e2.3"
         }
       ]
     },
@@ -209,7 +218,8 @@
             "ل"
           ],
           "fr": "rajulun : un homme",
-          "corrige": "رَجُلٌ"
+          "corrige": "رَجُلٌ",
+          "id": "A-006.e3.1"
         },
         {
           "mots": [
@@ -219,7 +229,8 @@
             "ل"
           ],
           "fr": "manzilun : une demeure",
-          "corrige": "مَنْزِلٌ"
+          "corrige": "مَنْزِلٌ",
+          "id": "A-006.e3.2"
         }
       ]
     },
@@ -230,12 +241,14 @@
         {
           "audio": "سَرِيرٌ",
           "fr": "indice : un lit",
-          "modele": "سَرِيرٌ"
+          "modele": "سَرِيرٌ",
+          "id": "A-006.e4.1"
         },
         {
           "audio": "خُبْزٌ",
           "fr": "indice : du pain",
-          "modele": "خُبْزٌ"
+          "modele": "خُبْزٌ",
+          "id": "A-006.e4.2"
         }
       ]
     }
@@ -250,7 +263,8 @@
       ],
       "rep": 0,
       "corrige": "ز (zāy).",
-      "mot": "ز"
+      "mot": "ز",
+      "id": "A-006.q1"
     },
     {
       "forme": "ecoute",
@@ -262,7 +276,8 @@
       ],
       "rep": 0,
       "corrige": "خُبْزٌ (khubzun) : z, donc ز.",
-      "mot": "ز"
+      "mot": "ز",
+      "id": "A-006.q2"
     },
     {
       "forme": "qcm",
@@ -273,7 +288,8 @@
       ],
       "rep": 0,
       "corrige": "Non : ا د ذ ر ز و ne s'attachent jamais à la suivante.",
-      "mot": "ر"
+      "mot": "ر",
+      "id": "A-006.q3"
     },
     {
       "forme": "vf",
@@ -281,7 +297,8 @@
       "ar": "سَرِيرٌ",
       "rep": true,
       "corrige": "Oui, deux fois.",
-      "mot": "ر"
+      "mot": "ر",
+      "id": "A-006.q4"
     },
     {
       "forme": "qcm",
@@ -292,7 +309,8 @@
         "un garçon"
       ],
       "rep": 0,
-      "corrige": "رَجُلٌ = un homme."
+      "corrige": "رَجُلٌ = un homme.",
+      "id": "A-006.q5"
     },
     {
       "forme": "qcm",
@@ -304,7 +322,8 @@
       ],
       "rep": 0,
       "corrige": "Un r roulé ; le r raclé, c'est غ ou خ.",
-      "mot": "ر"
+      "mot": "ر",
+      "id": "A-006.q6"
     },
     {
       "forme": "ecrire",
@@ -312,7 +331,8 @@
       "audio": "رَجُلٌ",
       "fr": "indice : un homme",
       "rep": "رَجُلٌ",
-      "corrige": "رَجُلٌ"
+      "corrige": "رَجُلٌ",
+      "id": "A-006.q7"
     },
     {
       "forme": "ecrire",
@@ -320,7 +340,8 @@
       "audio": "مَنْزِلٌ",
       "fr": "indice : une demeure",
       "rep": "مَنْزِلٌ",
-      "corrige": "مَنْزِلٌ"
+      "corrige": "مَنْزِلٌ",
+      "id": "A-006.q8"
     }
   ],
   "questions": [

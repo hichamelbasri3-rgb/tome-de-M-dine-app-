@@ -243,7 +243,7 @@ let imageDe = null, page = null, L = null, oralEssaye = false, lectureVue = fals
       if (!(await p.getByText('Reprendre la séance').count())) throw new Error('l’accueil ne propose pas de reprendre la séance quittée');
     }
     const st = await p.evaluate(() => JSON.parse(localStorage.getItem('mam_v1')));
-    console.log(`${se.id} (${se.type}) : ${(bilan.match(/\d+ %/) || ['?'])[0]} | cartes ${Object.keys(st.cartes).length} | en attente ${st.enAttente.length} | erreurs ${Object.keys(st.erreurs || {}).length}`);
+    console.log(`${se.id} (${se.type}) : ${(bilan.match(/\d+(,\d)? %/) || ['?'])[0]} | cartes ${Object.keys(st.cartes).length} | en attente ${st.enAttente.length} | erreurs ${Object.keys(st.erreurs || {}).length}`);
   }
   const st = await p.evaluate(() => JSON.parse(localStorage.getItem('mam_v1')));
   const nbRegles = Object.keys(st.cartes).filter((k) => k.includes('#')).length;

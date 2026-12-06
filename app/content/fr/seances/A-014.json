@@ -119,7 +119,8 @@
           ],
           "rep": 0,
           "corrige": "هُوَ : h léger.",
-          "mot": "ه"
+          "mot": "ه",
+          "id": "A-014.e0.1"
         },
         {
           "audio": "حَالٌ",
@@ -129,7 +130,8 @@
           ],
           "rep": 0,
           "corrige": "حَالٌ : h forcé, du fond de la gorge.",
-          "mot": "ح"
+          "mot": "ح",
+          "id": "A-014.e0.2"
         },
         {
           "audio": "عَلِيٌّ",
@@ -139,7 +141,8 @@
           ],
           "rep": 0,
           "corrige": "عَلِيٌّ commence par ع (gorge serrée).",
-          "mot": "ع"
+          "mot": "ع",
+          "id": "A-014.e0.3"
         },
         {
           "audio": "أَخٌ",
@@ -149,7 +152,8 @@
           ],
           "rep": 0,
           "corrige": "أَخٌ commence par une hamza (simple coup de glotte).",
-          "mot": "ء"
+          "mot": "ء",
+          "id": "A-014.e0.4"
         }
       ]
     },
@@ -161,25 +165,29 @@
           "ar": "أَخٌ",
           "rep": true,
           "corrige": "Oui : أ, toujours prononcée.",
-          "mot": "ء"
+          "mot": "ء",
+          "id": "A-014.e1.1"
         },
         {
           "ar": "اسْمٌ",
           "rep": false,
           "corrige": "Non : alif de liaison, sans hamza.",
-          "mot": "ء"
+          "mot": "ء",
+          "id": "A-014.e1.2"
         },
         {
           "ar": "إِمَامٌ",
           "rep": true,
           "corrige": "Oui : إ, hamza sous l'alif.",
-          "mot": "ء"
+          "mot": "ء",
+          "id": "A-014.e1.3"
         },
         {
           "ar": "ابْنٌ",
           "rep": false,
           "corrige": "Non : alif de liaison.",
-          "mot": "ء"
+          "mot": "ء",
+          "id": "A-014.e1.4"
         }
       ]
     },
@@ -196,7 +204,8 @@
           ],
           "rep": 0,
           "corrige": "À la fin : ـه.",
-          "mot": "ه"
+          "mot": "ه",
+          "id": "A-014.e2.1"
         },
         {
           "consigne": "Sur quoi est posée la hamza dans مُؤَذِّنٌ ?",
@@ -207,7 +216,8 @@
           ],
           "rep": 0,
           "corrige": "ؤ : hamza sur un wāw.",
-          "mot": "ء"
+          "mot": "ء",
+          "id": "A-014.e2.2"
         },
         {
           "consigne": "La hamza de liaison se prononce…",
@@ -217,7 +227,8 @@
             "jamais"
           ],
           "rep": 0,
-          "corrige": "En début de phrase seulement ; ailleurs, la voix passe par-dessus."
+          "corrige": "En début de phrase seulement ; ailleurs, la voix passe par-dessus.",
+          "id": "A-014.e2.3"
         }
       ]
     },
@@ -232,7 +243,8 @@
             "ر"
           ],
           "fr": "shahrun : un mois",
-          "corrige": "شَهْرٌ"
+          "corrige": "شَهْرٌ",
+          "id": "A-014.e3.1"
         },
         {
           "mots": [
@@ -241,7 +253,8 @@
             "ه"
           ],
           "fr": "wajhun : un visage",
-          "corrige": "وَجْهٌ"
+          "corrige": "وَجْهٌ",
+          "id": "A-014.e3.2"
         }
       ]
     },
@@ -252,12 +265,14 @@
         {
           "audio": "قَهْوَةٌ",
           "fr": "indice : du café",
-          "modele": "قَهْوَةٌ"
+          "modele": "قَهْوَةٌ",
+          "id": "A-014.e4.1"
         },
         {
           "audio": "أُخْتٌ",
           "fr": "indice : une sœur (hamza sur l'alif)",
-          "modele": "أُخْتٌ"
+          "modele": "أُخْتٌ",
+          "id": "A-014.e4.2"
         }
       ]
     }
@@ -273,7 +288,8 @@
       ],
       "rep": 0,
       "corrige": "ه (hā').",
-      "mot": "ه"
+      "mot": "ه",
+      "id": "A-014.q1"
     },
     {
       "forme": "ecoute",
@@ -285,7 +301,8 @@
       ],
       "rep": 0,
       "corrige": "وَجْهٌ (wajhun) : h léger à la fin, donc ه.",
-      "mot": "ه"
+      "mot": "ه",
+      "id": "A-014.q2"
     },
     {
       "forme": "qcm",
@@ -297,7 +314,8 @@
       ],
       "rep": 0,
       "corrige": "La hamza : un coup de glotte.",
-      "mot": "ء"
+      "mot": "ء",
+      "id": "A-014.q3"
     },
     {
       "forme": "vf",
@@ -305,7 +323,8 @@
       "ar": "أُخْتٌ",
       "rep": true,
       "corrige": "Oui : أ, hamza sur l'alif.",
-      "mot": "ء"
+      "mot": "ء",
+      "id": "A-014.q4"
     },
     {
       "forme": "qcm",
@@ -316,7 +335,8 @@
         "du café"
       ],
       "rep": 0,
-      "corrige": "مَاءٌ = de l'eau."
+      "corrige": "مَاءٌ = de l'eau.",
+      "id": "A-014.q5"
     },
     {
       "forme": "qcm",
@@ -327,7 +347,8 @@
         "du lait"
       ],
       "rep": 0,
-      "corrige": "قَهْوَةٌ = du café."
+      "corrige": "قَهْوَةٌ = du café.",
+      "id": "A-014.q6"
     },
     {
       "forme": "ecrire",
@@ -335,7 +356,8 @@
       "audio": "شَهْرٌ",
       "fr": "indice : un mois",
       "rep": "شَهْرٌ",
-      "corrige": "شَهْرٌ"
+      "corrige": "شَهْرٌ",
+      "id": "A-014.q7"
     },
     {
       "forme": "ecrire",
@@ -343,7 +365,8 @@
       "audio": "وَجْهٌ",
       "fr": "indice : un visage",
       "rep": "وَجْهٌ",
-      "corrige": "وَجْهٌ"
+      "corrige": "وَجْهٌ",
+      "id": "A-014.q8"
     }
   ],
   "questions": [

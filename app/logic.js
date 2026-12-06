@@ -26,19 +26,26 @@ export function nouvelleCarte(date) {
 // Notes de révision : 0 À revoir (boîte 1), 1 Difficile (même boîte), 2 Bien (+1), 3 Facile (+2, mais +1 depuis la boîte 1).
 // Pour les anciens appels : true = Bien, false = À revoir.
 export const NOTES = ['À revoir', 'Difficile', 'Bien', 'Facile'];
-export function boiteApres(carte, note) {
+// Délais « d'essai » du cahier (page 10), réversibles, à mesurer : délai selon la boîte actuelle (ligne) et la note (colonne).
+// Difficile recule d'une boîte (plancher 1) ; À revoir ramène en boîte 1 ; Bien et Facile progressent comme avant.
+// Les délais validés (1, 3, 7, 14, 30, 90 j ; Difficile = même boîte) restent la règle par défaut.
+export const DELAIS_ESSAI = [[1, 1, 3, 3], [1, 1, 7, 14], [1, 3, 14, 30], [1, 7, 30, 90], [1, 14, 90, 90], [1, 30, 90, 90]];
+export function boiteApres(carte, note, modele = 'valides') {
   if (note === true) note = 2;
   if (!note) return 1;
-  const pas = note === 1 ? 0 : note === 3 && carte.box > 1 ? 2 : 1;
+  if (note === 1) return modele === 'essai' ? Math.max(1, carte.box - 1) : Math.min(6, carte.box);
+  const pas = note === 3 && carte.box > 1 ? 2 : 1;
   return Math.min(6, carte.box + pas);
 }
 // Délai en jours avant la prochaine révision (boîte 6 : 90 jours, à chaque fois).
-export function delaiApres(carte, note) {
+export function delaiApres(carte, note, modele = 'valides') {
+  if (note === true) note = 2;
+  if (modele === 'essai') return DELAIS_ESSAI[Math.min(6, Math.max(1, carte.box)) - 1][note || 0];
   return INTERVALLES[boiteApres(carte, note) - 1];
 }
-export function reviser(carte, note, date) {
+export function reviser(carte, note, date, modele = 'valides') {
   if (note === true) note = 2;
-  const box = boiteApres(carte, note), d = delaiApres(carte, note);
+  const box = boiteApres(carte, note, modele), d = delaiApres(carte, note, modele);
   const juste = !!note;
   return { ...carte, box, due: ajouterJours(date, d), ok: carte.ok + (juste ? 1 : 0), ko: carte.ko + (juste ? 0 : 1), diff: note === 1 || undefined };
 }
@@ -70,9 +77,101 @@ export function plafondNouveaux(nouveauxMax, minParJour, retard = 0) {
 }
 
 // ---- Suivi ----
+// Le seuil se compare à la fraction exacte (47/59 = 79,66 % ne passe pas) ; l'affichage tronque au dixième, sans arrondir vers le haut.
 export function score(justes, total) {
-  const pct = total ? Math.round((100 * justes) / total) : 0;
-  return { pct, valide: pct >= SEUIL_VALIDATION };
+  const exact = total ? (100 * justes) / total : 0;
+  const pct = Math.floor(exact * 10 + 1e-9) / 10;
+  return { pct, pctTexte: String(pct).replace('.', ','), valide: total > 0 && justes * 100 >= SEUIL_VALIDATION * total };
+}
+// Score « vérifié » d'un quiz : seules comptent les réponses jugées par l'application.
+// statut 'auto' = jugée par l'élève (corrigé à comparer, « Ma réponse est juste aussi ») ; 'non-juge' = impossible à juger ici
+// (écoute sans voix arabe). Validation complète : 80 % et au moins 3 réponses vérifiables sur 4 ; sinon bilan partiel.
+export function scoreVerifie(resultats) {
+  const verifiables = resultats.filter((r) => !r.statut || r.statut === 'seul' || r.statut === 'aide');
+  const justes = verifiables.filter((r) => r.juste).length;
+  const s = score(justes, verifiables.length);
+  const partiel = verifiables.length > 0 && verifiables.length * 4 < resultats.length * 3;
+  return { ...s, valide: s.valide && !partiel, partiel, aEvaluer: !verifiables.length, justes, total: verifiables.length,
+    autoevalues: resultats.filter((r) => r.statut === 'auto').length, nonJuges: resultats.filter((r) => r.statut === 'non-juge').length };
+}
+// Séance validée : quiz réussi un jour donné (valideLe) ; anciennes sauvegardes : meilleur score à 80 % au moins.
+export const seanceValidee = (r) => !!r && (!!r.valideLe || r.pct >= SEUIL_VALIDATION);
+
+// ---- Certificats (cahier du 6 décembre 2026 : terminer n'est pas maîtriser) ----
+// Alphabet : « participation » quand toutes les séances sont faites ; « maîtrise » quand toutes sont validées et que
+// la partie écriture d'un test (fait un autre jour que la dernière validation) atteint 80 %.
+// Un parcours fini avant la nouvelle règle (migreLe) n'est pas révoqué : « ancien », vérification proposée.
+export function certificatAlphabet({ ids, prevues, seances, ecriture, migreLe }) {
+  if (ids.length < prevues) return { etat: 'a-venir' };
+  const faites = ids.filter((id) => seances[id]);
+  if (faites.length < ids.length) return { etat: 'en-cours', faites: faites.length, total: ids.length };
+  const fin = faites.map((id) => seances[id].date).sort().at(-1);
+  const validees = ids.filter((id) => seanceValidee(seances[id]));
+  const derniereValidation = validees.map((id) => seances[id].valideLe || seances[id].date).sort().at(-1);
+  if (validees.length === ids.length && ecriture && ecriture.pct >= SEUIL_VALIDATION && ecriture.date > derniereValidation) return { etat: 'maitrise', date: ecriture.date, fin };
+  return { etat: migreLe && fin < migreLe ? 'ancien' : 'participation', date: fin, validees: validees.length, total: ids.length };
+}
+// Tomes : le test de fin réussi ne donne le certificat que si toutes les séances du tome existent ;
+// sinon c'est un diagnostic partiel (ou un « ancien » certificat, réussi avant la nouvelle règle).
+export function certificatTome({ construites, prevues, test, migreLe }) {
+  const reussiLe = test?.reussiLe || (test?.pct >= SEUIL_VALIDATION ? test.date : null);
+  if (!reussiLe) return { etat: 'en-cours' };
+  if (construites < prevues) return { etat: migreLe && reussiLe < migreLe ? 'ancien' : 'diagnostic', date: reussiLe };
+  return { etat: 'obtenu', date: reussiLe };
+}
+
+// ---- Sauvegarde : contrôle complet avant import (aucune donnée n'est remplacée si le fichier est abîmé) ----
+const DATE = /^\d{4}-\d{2}-\d{2}$/;
+const dateValide = (d) => typeof d === 'string' && DATE.test(d) && !Number.isNaN(Date.parse(d + 'T12:00:00Z')) && new Date(d + 'T12:00:00Z').toISOString().startsWith(d);
+const objet = (x) => x !== null && typeof x === 'object' && !Array.isArray(x);
+const entier = (x, min = 0, max = 1e7) => Number.isInteger(x) && x >= min && x <= max;
+export function validerSauvegarde(d) {
+  const err = [];
+  if (!objet(d)) return { ok: false, erreurs: ["Ce fichier n'est pas une sauvegarde de MADINA."] };
+  if (d.version !== 1) err.push(`version de sauvegarde inconnue (${JSON.stringify(d.version)})`);
+  if (d.profil !== null && d.profil !== undefined) {
+    if (!objet(d.profil)) err.push('profil illisible');
+    else if (typeof d.profil.pseudo !== 'string' || d.profil.pseudo.length > 40) err.push('pseudo illisible');
+  }
+  if (d.reglages !== undefined && !objet(d.reglages)) err.push('réglages illisibles');
+  if (!objet(d.seances)) err.push('liste des séances illisible');
+  else {
+    const ids = Object.keys(d.seances);
+    if (ids.length > 2000) err.push('trop de séances');
+    for (const id of ids.slice(0, 2000)) {
+      const s = d.seances[id];
+      if (!/^[A-Z]-\d{3}$/.test(id)) { err.push(`séance inconnue : ${id.slice(0, 20)}`); continue; }
+      if (!objet(s)) { err.push(`séance ${id} illisible`); continue; }
+      if (!dateValide(s.date)) err.push(`séance ${id} : date illisible`);
+      if (typeof s.pct !== 'number' || !(s.pct >= 0 && s.pct <= 100)) err.push(`séance ${id} : score illisible`);
+      if (s.fois !== undefined && !entier(s.fois)) err.push(`séance ${id} : nombre de passages illisible`);
+      if (s.valideLe !== undefined && !dateValide(s.valideLe)) err.push(`séance ${id} : date de validation illisible`);
+    }
+  }
+  if (!objet(d.cartes)) err.push('cartes illisibles');
+  else {
+    const cles = Object.keys(d.cartes);
+    if (cles.length > 50000) err.push('trop de cartes');
+    for (const k of cles.slice(0, 50000)) {
+      const c = d.cartes[k];
+      if (k.length > 200 || !objet(c)) { err.push('carte illisible'); break; }
+      if (!entier(c.box, 1, 7)) { err.push(`carte ${k} : boîte ${JSON.stringify(c.box)} impossible`); break; }
+      if (c.due !== undefined && c.due !== null && !dateValide(c.due)) { err.push(`carte ${k} : date illisible`); break; }
+      if ((c.ok !== undefined && !entier(c.ok)) || (c.ko !== undefined && !entier(c.ko))) { err.push(`carte ${k} : compteurs illisibles`); break; }
+    }
+  }
+  const liste = (nom, x, ok, libelle) => { if (x !== undefined && (!Array.isArray(x) || x.length > 100000 || !x.every(ok))) err.push(libelle); };
+  liste('enAttente', d.enAttente, (m) => typeof m === 'string' && m.length <= 200, 'mots en attente illisibles');
+  liste('jours', d.jours, dateValide, 'jours d’étude illisibles');
+  const compteurs = (x, libelle) => { if (x !== undefined && (!objet(x) || !Object.values(x).every((n) => entier(n)))) err.push(libelle); };
+  compteurs(d.erreurs, 'erreurs illisibles');
+  compteurs(d.introduits, 'compteur de mots nouveaux illisible');
+  if (d.tests !== undefined && (!objet(d.tests) || !Object.values(d.tests).every((t) => objet(t) && typeof t.pct === 'number' && dateValide(t.date)))) err.push('résultats de tests illisibles');
+  if (d.competences !== undefined && (!objet(d.competences) || !Object.values(d.competences).every((c) => objet(c) && entier(c.ko) && entier(c.ok) && Array.isArray(c.items)))) err.push('compétences illisibles');
+  if (d.historique !== undefined && (!objet(d.historique) || !Object.values(d.historique).every((x) => objet(x) && dateValide(x.p) && dateValide(x.d) && entier(x.n)))) err.push('historique des réponses illisible');
+  for (const k of ['dernierExport', 'rappelExport']) if (d[k] !== undefined && d[k] !== null && !dateValide(d[k])) err.push(`date « ${k} » illisible`);
+  const jours = Array.isArray(d.jours) ? [...d.jours].sort() : [];
+  return { ok: !err.length, erreurs: err, resume: { pseudo: d.profil?.pseudo ?? null, seances: objet(d.seances) ? Object.keys(d.seances).length : 0, cartes: objet(d.cartes) ? Object.keys(d.cartes).length : 0, jours: jours.length, dernier: jours.at(-1) ?? null } };
 }
 // ---- Calendrier ----
 // Jour de la semaine d'une date AAAA-MM-JJ : 0 dimanche, 1 lundi … 6 samedi (comme Date.getDay).
@@ -314,24 +413,91 @@ export function devocaliser(texte, palier) {
 }
 export const PALIERS = { A: 0, B: 0, C: 1, D: 2, E: 3, F: 3 };
 
-// ---- Correction d'une réponse écrite (dictée, traduction) : lettre par lettre, sans tenir compte des voyelles ----
-// Rend le modèle découpé en morceaux ; ok = false pour chaque lettre attendue absente de la réponse
-// (plus longue sous-suite commune). juste = mêmes lettres, dans le même ordre.
-// ى/ي comptent pareil ; ة/ه aussi, mais la réponse est alors « presque juste » (orthographe à revoir)
-const normal = (c) => ({ 'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ى': 'ي', 'ة': 'ه' }[c] || c);
-export function comparerLettres(attendu, saisi) {
+// ---- Correction d'une réponse écrite (dictée, traduction) : cahier du 6 décembre 2026, page 8 ----
+// Trois modes, jamais une normalisation unique pour toutes les tâches :
+// - 'lettres' (par défaut) : les lettres et leur ordre ; hamza, ى/ي et ة/ه tolérés mais signalés (« presque juste ») ;
+// - 'orthographe' (dictée) : hamza, ة/ه, ى/ي et espaces entre les mots comptent ;
+// - 'vocalisation' : l'orthographe, plus les signes de chaque lettre (absent ou faux, quel que soit leur ordre Unicode).
+// La saisie est d'abord nettoyée : Unicode normalisé, espaces typographiques ramenés à une espace (sans fusionner deux mots),
+// marques de sens d'écriture et tatweel retirés. Rend le modèle découpé en morceaux ; ok = false pour chaque lettre à revoir.
+const souple = (c) => ({ 'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ء': 'ا', 'ؤ': 'و', 'ئ': 'ي', 'ى': 'ي', 'ة': 'ه' }[c] || c);
+const HAMZA = 'أإآءؤئ';
+export const nettoyerSaisie = (t) => t.normalize('NFC').replace(/[‎‏؜‪-‮⁦-⁩ـ]/g, '')
+  .replace(/[   -​  　\t\n\r]+/g, ' ');
+// Lettres d'un texte, avec leurs signes (triés : l'ordre Unicode ne compte pas) et le numéro du mot.
+function lettresDe(texte) {
+  const out = [];
+  let mot = 0, dansMot = false;
+  for (const x of groupes(texte)) {
+    if (LETTRE_AR.test(x.l)) { out.push({ l: x.l, s: [...x.s].sort().join(''), mot }); dansMot = true; } else if (/\s/.test(x.l) && dansMot) { mot++; dansMot = false; }
+  }
+  return out;
+}
+function aligner(a, b, egal) { // plus longue sous-suite commune : couples (i, j)
+  const T = Array.from({ length: a.length + 1 }, () => new Array(b.length + 1).fill(0));
+  for (let i = a.length - 1; i >= 0; i--) for (let j = b.length - 1; j >= 0; j--) T[i][j] = egal(a[i], b[j]) ? 1 + T[i + 1][j + 1] : Math.max(T[i + 1][j], T[i][j + 1]);
+  const paires = [];
+  let i = 0, j = 0;
+  while (i < a.length && j < b.length) { if (egal(a[i], b[j])) { paires.push([i, j]); i++; j++; } else if (T[i + 1][j] >= T[i][j + 1]) i++; else j++; }
+  return paires;
+}
+export function comparerLettres(attendu, saisi, mode = 'lettres') {
   const g = groupes(attendu).map((x) => ({ t: x.l + x.s, lettre: LETTRE_AR.test(x.l), ok: true }));
   const idx = g.map((x, i) => (x.lettre ? i : -1)).filter((i) => i >= 0);
-  const brutA = idx.map((i) => g[i].t[0]), brutB = [...saisi.replace(/[\u064B-\u065F\u0670\u0640]/g, '')].filter((c) => LETTRE_AR.test(c));
-  const a = brutA.map(normal), b = brutB.map(normal);
-  const T = Array.from({ length: a.length + 1 }, () => new Array(b.length + 1).fill(0));
-  for (let i = a.length - 1; i >= 0; i--) for (let j = b.length - 1; j >= 0; j--) T[i][j] = a[i] === b[j] ? 1 + T[i + 1][j + 1] : Math.max(T[i + 1][j], T[i][j + 1]);
-  let i = 0, j = 0;
+  const A = lettresDe(attendu), B = lettresDe(nettoyerSaisie(saisi));
+  const strict = mode !== 'lettres';
+  const paires = aligner(A, B, (x, y) => souple(x.l) === souple(y.l));
+  const remarques = new Set();
+  let taMarbuta = false, ecarts = 0, espaces = 0;
   const vus = new Set();
-  let taMarbuta = false;
-  while (i < a.length && j < b.length) {
-    if (a[i] === b[j]) { vus.add(i); if ((brutA[i] === 'ة') !== (brutB[j] === 'ة') && 'ةه'.includes(brutA[i])) taMarbuta = true; i++; j++; } else if (T[i + 1][j] >= T[i][j + 1]) i++; else j++;
+  paires.forEach(([i, j], k) => {
+    const a = A[i].l, b = B[j].l;
+    if (a !== b) {
+      if ('ةه'.includes(a) && 'ةه'.includes(b)) { taMarbuta = true; remarques.add(a === 'ة' ? 'Revoyez les deux points de la dernière lettre : ة (tā’ marbūṭa), pas ه.' : 'Revoyez la dernière lettre : ه, sans les deux points de ة.'); }
+      else if (HAMZA.includes(a) || HAMZA.includes(b)) remarques.add(`Revoyez la hamza : ${a}, pas ${b}.`);
+      else remarques.add(a === 'ى' ? 'Revoyez la fin du mot : ى, sans points, pas ي.' : 'Revoyez la fin du mot : ي, avec deux points, pas ى.');
+      if (strict) { ecarts++; return; }
+    }
+    vus.add(i);
+    // Deux lettres de mots différents dans le modèle, collées dans la saisie : un espace manque.
+    const suiv = paires[k + 1];
+    if (suiv && A[suiv[0]].mot !== A[i].mot && B[suiv[1]].mot === B[j].mot) espaces++;
+  });
+  if (espaces) remarques.add(espaces > 1 ? `${espaces} espaces manquent entre des mots.` : 'Un espace manque entre deux mots.');
+  // Vocalisation : signes de chaque lettre retrouvée (une lettre de prolongation sans signe n'est pas évaluée).
+  let signes = null;
+  if (mode === 'vocalisation') {
+    signes = { absents: 0, incorrects: 0 };
+    for (const [i, j] of paires) {
+      if (!vus.has(i) || A[i].s === B[j].s) continue;
+      if (!B[j].s) signes.absents++; else signes.incorrects++;
+      vus.delete(i); g[idx[i]].signe = B[j].s ? 'faux' : 'absent';
+    }
+    if (signes.absents) remarques.add(`${signes.absents} signe${signes.absents > 1 ? 's' : ''} absent${signes.absents > 1 ? 's' : ''} (lettres soulignées).`);
+    if (signes.incorrects) remarques.add(`${signes.incorrects} signe${signes.incorrects > 1 ? 's' : ''} faux (lettres soulignées).`);
   }
   idx.forEach((k, n) => { g[k].ok = vus.has(n); });
-  return { juste: vus.size === a.length && b.length === a.length, taMarbuta, morceaux: g, manquantes: a.length - vus.size, enTrop: b.length - vus.size };
+  const retrouvees = paires.length - (strict ? ecarts : 0);
+  const manquantes = A.length - retrouvees, enTrop = B.length - retrouvees;
+  const juste = !manquantes && !enTrop && (!strict || !espaces) && (!signes || !(signes.absents + signes.incorrects));
+  return { juste, taMarbuta, morceaux: g, manquantes, enTrop, espaces, remarques: [...remarques], signes, mode };
+}
+// Réponse libre : le modèle et ses variantes admises (même crédit), puis des critères observables (« contient… »).
+// verdict : 'juste' | 'incomplet' (critères en partie remplis : messages) | 'a-comparer' (réponse ouverte inconnue : pas de
+// verdict automatique) | 'faux'. mode : item.mode, sinon 'orthographe' pour une dictée, 'lettres' ailleurs.
+const sansSignes = (t) => squelette(nettoyerSaisie(t)).replace(/[^ء-ي]/g, '').replace(/[أإآ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه');
+export function jugerLibre(item, saisi) {
+  const mode = item.mode || (item.audio ? 'orthographe' : 'lettres');
+  const modeles = [item.modele, ...(item.variantes || [])];
+  const essais = modeles.map((m) => ({ m, r: comparerLettres(m, saisi, mode) }));
+  const bon = essais.find((e) => e.r.juste);
+  if (bon) return { verdict: 'juste', mode, modele: bon.m, r: bon.r, messages: [] };
+  const proche = essais.reduce((a, e) => (e.r.manquantes + e.r.enTrop < a.r.manquantes + a.r.enTrop ? e : a));
+  if (item.criteres?.length) {
+    const s = sansSignes(saisi);
+    const etat = item.criteres.map((c) => c.contient.some((x) => s.includes(sansSignes(x))));
+    if (etat.every(Boolean)) return { verdict: 'juste', mode, modele: proche.m, r: proche.r, messages: item.criteres.map((c) => c.ok).filter(Boolean), variante: true };
+    if (etat.some(Boolean)) return { verdict: 'incomplet', mode, modele: proche.m, r: proche.r, messages: item.criteres.map((c, k) => (etat[k] ? c.ok : c.manque)).filter(Boolean) };
+  }
+  return { verdict: item.ouvert ? 'a-comparer' : 'faux', mode, modele: proche.m, r: proche.r, messages: [] };
 }

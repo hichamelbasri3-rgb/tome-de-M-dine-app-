@@ -377,6 +377,8 @@ button.faux, button.faux:disabled { background: var(--brique-doux); color: var(-
 .retour { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 4px 12px; border-radius: 20px; padding: 16px 18px; margin-top: 18px; animation: basculer .5s var(--doux-ease) both; }
 .retour.juste { background: var(--vert-doux); color: var(--vert); }
 .retour.faux { background: var(--brique-doux); color: var(--brique); }
+.retour.neutre { background: var(--lapis-doux); color: var(--lapis-fonce, var(--lapis)); } /* « À comparer » : pas de verdict automatique */
+.tuiles.signes button { font-size: 1.6rem; min-width: 48px; }
 .retour strong { font: 700 21px/1.1 var(--serif); }
 .marque-retour { width: 30px; height: 30px; stroke-width: 2.4; stroke-dasharray: 30; animation: tracer .6s var(--doux-ease) .15s both; }
 .retour .corrige { grid-column: 1 / -1; color: var(--encre); margin-top: 4px; }
@@ -645,6 +647,7 @@ body[data-theme="lecture"] .progression > span, body[data-theme="expression"] .p
 .certificat-cadre { margin: 18px 0 8px; padding: 10px; background: var(--surface); border: 1px solid var(--trait); border-radius: var(--rayon); box-shadow: 0 10px 30px rgba(16, 45, 50, .08); }
 .certificat-apercu { display: block; width: 100%; aspect-ratio: 297 / 210; border-radius: 4px; background: #f8f7f2; }
 .mention-or { background: var(--or-doux); color: var(--or-texte); }
+.mention-vert { background: var(--vert-doux); color: var(--vert); }
 .certificat-annonce { border-color: var(--or); background: linear-gradient(180deg, var(--or-doux), var(--surface) 70%); }
 .lien-ligne .chateau.mini { flex: 0 0 56px; height: 42px; }
 

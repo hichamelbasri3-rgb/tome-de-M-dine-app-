@@ -111,7 +111,8 @@
           ],
           "rep": 0,
           "corrige": "ن (nūn).",
-          "mot": "ن"
+          "mot": "ن",
+          "id": "A-013.e0.1"
         },
         {
           "consigne": "Par quelle lettre finit ce mot ?",
@@ -123,7 +124,8 @@
           ],
           "rep": 0,
           "corrige": "قَلَمٌ finit par م.",
-          "mot": "م"
+          "mot": "م",
+          "id": "A-013.e0.2"
         },
         {
           "consigne": "Comment se prononce le ى final de عَلَى ?",
@@ -134,7 +136,8 @@
           ],
           "rep": 0,
           "corrige": "L'alif maqṣūra se lit ā : ʿalā.",
-          "mot": "ى"
+          "mot": "ى",
+          "id": "A-013.e0.3"
         }
       ]
     },
@@ -151,7 +154,8 @@
           ],
           "rep": 0,
           "corrige": "نَعَمْ = oui.",
-          "mot": "ن"
+          "mot": "ن",
+          "id": "A-013.e1.1"
         },
         {
           "audio": "مَتَى",
@@ -162,7 +166,8 @@
           ],
           "rep": 0,
           "corrige": "مَتَى = quand ?",
-          "mot": "ى"
+          "mot": "ى",
+          "id": "A-013.e1.2"
         }
       ]
     },
@@ -174,19 +179,22 @@
           "ar": "عَلَى",
           "rep": true,
           "corrige": "Oui : ʿalā, avec ى.",
-          "mot": "ى"
+          "mot": "ى",
+          "id": "A-013.e2.1"
         },
         {
           "ar": "أَنَا",
           "rep": false,
           "corrige": "Non : أَنَا finit par un alif ordinaire ا.",
-          "mot": "ا"
+          "mot": "ا",
+          "id": "A-013.e2.2"
         },
         {
           "ar": "إِلَى",
           "rep": true,
           "corrige": "Oui : ilā, avec ى.",
-          "mot": "ى"
+          "mot": "ى",
+          "id": "A-013.e2.3"
         }
       ]
     },
@@ -201,7 +209,8 @@
             "م"
           ],
           "fr": "najmun : une étoile",
-          "corrige": "نَجْمٌ"
+          "corrige": "نَجْمٌ",
+          "id": "A-013.e3.1"
         },
         {
           "mots": [
@@ -210,7 +219,8 @@
             "م"
           ],
           "fr": "naʿam : oui",
-          "corrige": "نَعَمْ"
+          "corrige": "نَعَمْ",
+          "id": "A-013.e3.2"
         }
       ]
     },
@@ -221,12 +231,14 @@
         {
           "audio": "مَدِينَةٌ",
           "fr": "indice : une ville",
-          "modele": "مَدِينَةٌ"
+          "modele": "مَدِينَةٌ",
+          "id": "A-013.e4.1"
         },
         {
           "audio": "عَلَى",
           "fr": "indice : sur (finit par un alif maqṣūra)",
-          "modele": "عَلَى"
+          "modele": "عَلَى",
+          "id": "A-013.e4.2"
         }
       ]
     }
@@ -242,7 +254,8 @@
       ],
       "rep": 0,
       "corrige": "م (mīm).",
-      "mot": "م"
+      "mot": "م",
+      "id": "A-013.q1"
     },
     {
       "forme": "qcm",
@@ -254,7 +267,8 @@
       ],
       "rep": 0,
       "corrige": "ن (nūn) : un point dessus, un corps arrondi et profond.",
-      "mot": "ن"
+      "mot": "ن",
+      "id": "A-013.q2"
     },
     {
       "forme": "qcm",
@@ -265,7 +279,8 @@
         "oui"
       ],
       "rep": 0,
-      "corrige": "نَجْمٌ = une étoile."
+      "corrige": "نَجْمٌ = une étoile.",
+      "id": "A-013.q3"
     },
     {
       "forme": "vf",
@@ -273,7 +288,8 @@
       "ar": "مَتَى",
       "rep": true,
       "corrige": "Oui : matā.",
-      "mot": "ى"
+      "mot": "ى",
+      "id": "A-013.q4"
     },
     {
       "forme": "qcm",
@@ -285,7 +301,8 @@
       ],
       "rep": 0,
       "corrige": "Un yā' sans ses deux points.",
-      "mot": "ى"
+      "mot": "ى",
+      "id": "A-013.q5"
     },
     {
       "forme": "ecoute",
@@ -298,7 +315,8 @@
       ],
       "rep": 0,
       "corrige": "عَلَى (ʿalā) = sur.",
-      "mot": "ع"
+      "mot": "ع",
+      "id": "A-013.q6"
     },
     {
       "forme": "ecrire",
@@ -306,7 +324,8 @@
       "audio": "نَجْمٌ",
       "fr": "indice : une étoile",
       "rep": "نَجْمٌ",
-      "corrige": "نَجْمٌ"
+      "corrige": "نَجْمٌ",
+      "id": "A-013.q7"
     },
     {
       "forme": "ecrire",
@@ -314,7 +333,8 @@
       "audio": "نَعَمْ",
       "fr": "indice : oui",
       "rep": "نَعَمْ",
-      "corrige": "نَعَمْ"
+      "corrige": "نَعَمْ",
+      "id": "A-013.q8"
     }
   ],
   "questions": [

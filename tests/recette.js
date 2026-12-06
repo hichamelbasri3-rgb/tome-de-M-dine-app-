@@ -1,0 +1,405 @@
+// Recette du cahier (page 16) : les vingt cas T01 à T20, joués dans un vrai navigateur (Chromium) sur des profils fictifs.
+// Lancer : (cd app && python3 -m http.server 8765) puis node tests/recette.js [T01 T13 …]
+// Chaque cas dit ce qui a été fait et ce qui a été observé ; un cas non joué est signalé comme tel, jamais compté réussi.
+// CAPTURES=<dossier> garde une capture de l'écran observé pour chaque cas joué.
+const { chromium } = require('playwright');
+const fs = require('fs');
+const os = require('os');
+const path = require('path');
+const URL = process.env.URL || 'http://localhost:8765/';
+const CAPT = process.env.CAPTURES || null;
+const FIXTURE = path.join(__dirname, 'fixtures', 'profil_ancien_v1.json');
+const fixture = () => JSON.parse(fs.readFileSync(FIXTURE, 'utf8'));
+const seance = (id) => JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'app', 'content', 'fr', 'seances', `${id}.json`), 'utf8'));
+const auj = (() => { const d = new Date(), p = (n) => String(n).padStart(2, '0'); return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`; })();
+const neuf = (extra = {}) => ({ version: 1, profil: { pseudo: 'Essai', cree: auj }, reglages: { jours: [1, 2, 3, 4, 5] }, seances: {}, cartes: {}, enAttente: [], introduits: {}, jours: [], erreurs: {}, dernierExport: auj, rappelExport: auj, ...extra });
+const ids15 = Array.from({ length: 15 }, (_, i) => `A-${String(i + 1).padStart(3, '0')}`);
+
+let nav;
+// Contexte neuf avec un état posé dans le stockage local avant le premier chargement (une seule fois).
+// options.horloge : date simulée (« 2026-12-08T10:00:00 ») ; le temps s'écoule normalement à partir de là.
+async function ouvrir(etat, hash = '#/', { horloge, ...options } = {}) {
+  const ctx = await nav.newContext({ viewport: { width: 390, height: 844 }, locale: 'fr-FR', acceptDownloads: true, ...options });
+  if (horloge) await ctx.addInitScript(`(() => { const D = Date, debut = D.now(), fixe = new D('${horloge}').getTime();
+    globalThis.Date = class extends D { constructor(...a) { super(...(a.length ? a : [fixe + D.now() - debut])); } static now() { return fixe + D.now() - debut; } }; })()`);
+  if (etat) await ctx.addInitScript((e) => { if (!sessionStorage.getItem('pose')) { localStorage.setItem('mam_v1', JSON.stringify(e)); sessionStorage.setItem('pose', '1'); } }, etat);
+  const p = await ctx.newPage();
+  p.alertes = [];
+  p.on('dialog', (d) => { p.alertes.push(d.message()); d.accept(); });
+  await p.goto(URL + hash);
+  await p.waitForTimeout(600);
+  return p;
+}
+const texte = (p) => p.locator('main').innerText();
+const lireEtat = (p) => p.evaluate(() => JSON.parse(localStorage.getItem('mam_v1')));
+const logique = (p, code) => p.evaluate(async (c) => { const L = await import('./logic.js'); return new Function('L', c)(L); }, code);
+async function capture(p, nom) { if (CAPT) { fs.mkdirSync(CAPT, { recursive: true }); await p.screenshot({ path: path.join(CAPT, `${nom}.png`), fullPage: true }); } }
+const verifier = (cond, message) => { if (!cond) throw new Error(message); };
+
+const CAS = {
+  async T01() {
+    const p = await ouvrir(neuf({ enCours: { id: 'A-001', etape: 'comprendre', date: auj } }), '#/seance/A-001');
+    await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
+    const t = await texte(p);
+    verifier(/Le dernier ب vient après ا, qui ne s'attache pas : il est seul/.test(t), 'le cours ne dit pas que le dernier ب de بَابٌ est seul');
+    verifier(!/puis ب à la fin/.test(t), 'ancienne phrase fausse encore présente');
+    await capture(p, 'T01');
+    const q = seance('A-001').quiz;
+    const bab = q.find((x) => x.ar === 'بَابٌ'), kalb = q.find((x) => x.ar === 'كَلْبٌ');
+    verifier(bab && /^seule/.test(bab.choix[bab.rep]) && kalb && /^de fin/.test(kalb.choix[kalb.rep]), 'quiz : بَابٌ isolé, كَلْبٌ lié');
+    return 'cours : « il est seul » pour بَابٌ, forme de fin pour كَلْبٌ ; quiz : 2 questions sur ces deux mots';
+  },
+  async T02() {
+    const p = await ouvrir(neuf());
+    const r = await logique(p, "return ['بَا', 'بَيْ', 'يَوْمٌ'].map(L.translitterer)");
+    verifier(JSON.stringify(r) === JSON.stringify(['bā', 'bay', 'yawmun']), 'translittération : ' + r.join(', '));
+    const s = seance('A-002'), t = JSON.stringify(s.contenu);
+    verifier(t.includes('بَيْ se lit bay') && !t.includes('allongez le son'), 'A-002 : mise en garde sur بَيْ absente ou astuce restée');
+    return `بَا → ${r[0]}, بَيْ → ${r[1]}, يَوْمٌ → ${r[2]} ; A-002 prévient que بَيْ se lit bay`;
+  },
+  async T03() {
+    const s = seance('B-006'), cible = s.devinette.choix[s.devinette.rep];
+    const p = await ouvrir(neuf({ enCours: { id: 'B-006', etape: 'objectif', date: auj } }), '#/seance/B-006');
+    await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
+    const objectif = await p.locator('.objectif').innerText(), titre = await p.locator('.titre-seance').innerText();
+    verifier(!objectif.includes(cible) && !titre.includes(cible), 'la réponse de la devinette se lit dans l’objectif ou le titre');
+    verifier(!/porte/i.test(objectif + titre), 'la traduction de la cible se lit dans l’objectif ou le titre');
+    const sansAide = await p.locator('.translit').count();
+    await capture(p, 'T03');
+    return `devinette « ${cible} » : absente du titre et de l’objectif ; ${sansAide} translittération affichée avant la réponse`;
+  },
+  async T04() { return await expression(true); },
+  async T05() { return await expression(false); },
+  async T06() {
+    const p = await ouvrir(neuf());
+    const r = await logique(p, "return L.comparerLettres('هَٰذَا كِتَابٌ', 'هذاكتاب', 'orthographe')");
+    verifier(!r.juste && r.espaces > 0 && /espace/.test(r.remarques.join(' ')), 'espace manquant non signalé : ' + JSON.stringify(r.remarques));
+    return `« هذاكتاب » : refusé, remarque « ${r.remarques[0]} »`;
+  },
+  async T07() {
+    const p = await ouvrir(neuf());
+    const r = await logique(p, `return [
+      L.comparerLettres('مَدْرَسَةٌ', 'مدرسه', 'orthographe'), L.comparerLettres('مَدْرَسَةٌ', 'مدرسه', 'lettres'),
+      L.comparerLettres('أَنَا', 'انا', 'orthographe'), L.comparerLettres('أَنَا', 'انا', 'lettres'),
+      L.comparerLettres('عَلَى', 'علي', 'orthographe'), L.comparerLettres('عَلَى', 'علي', 'lettres')]`);
+    verifier(!r[0].juste && /deux points de la dernière lettre/.test(r[0].remarques.join(' ')), 'ة/ه en orthographe');
+    verifier(r[1].juste && r[1].remarques.length, 'ة/ه toléré en mode lettres, avec remarque');
+    verifier(!r[2].juste && /hamza/.test(r[2].remarques.join(' ')) && r[3].juste, 'hamza');
+    verifier(!r[4].juste && r[5].juste, 'ى/ي');
+    return 'orthographe : ة/ه, أ/ا, ى/ي refusés avec une remarque ciblée ; mode lettres : tolérés et signalés';
+  },
+  async T08() {
+    const p = await ouvrir(neuf());
+    const r = await logique(p, "return [L.comparerLettres('كَتَبَ', 'كُتِبَ', 'vocalisation'), L.comparerLettres('كَتَبَ', 'كتب', 'vocalisation'), L.comparerLettres('كَتَبَ', 'كُتِبَ', 'lettres')]");
+    verifier(!r[0].juste && r[0].signes.incorrects === 2, 'كُتِبَ : 2 signes faux attendus, vu ' + JSON.stringify(r[0].signes));
+    verifier(!r[1].juste && r[1].signes.absents === 3, 'كتب : 3 signes absents attendus');
+    verifier(r[2].juste, 'en mode lettres, la vocalisation n’est pas évaluée');
+    return 'vocalisation : كُتِبَ → 2 signes faux localisés ; كتب → 3 signes absents ; mode lettres : non évalué';
+  },
+  async T09() {
+    const s = seance('A-001'), q = s.quiz.find((x) => !x.mot && x.comp);
+    verifier(q, 'A-001 : aucune question sans mot avec une compétence');
+    const p = await ouvrir(neuf({ enCours: { id: 'A-001', etape: 'verifier', date: auj, tentative: 'essai-T09' } }), '#/seance/A-001');
+    await p.getByRole('button', { name: /Reprendre/ }).click();
+    await jouerQuiz(p, s.quiz, (item) => item !== q);
+    const e = await lireEtat(p);
+    verifier(e.competences?.[q.comp]?.ko >= 1, 'compétence non enregistrée : ' + JSON.stringify(e.competences));
+    await p.goto(URL + '#/erreurs'); await p.waitForTimeout(400);
+    const t = await texte(p);
+    verifier(t.includes(s.competences[q.comp]), 'Mes erreurs ne montre pas la compétence');
+    await capture(p, 'T09');
+    await p.getByRole('button', { name: new RegExp('Reprendre') }).first().click(); await p.waitForTimeout(300);
+    const ecran = await texte(p);
+    verifier(!ecran.includes(q.consigne) || s.quiz.filter((x) => x.comp === q.comp).length + s.exercices.flatMap((g) => g.items).filter((x) => x.comp === q.comp).length === 1, 'la reprise repose la même question alors qu’une autre existe');
+    return `question ratée sans mot → « ${s.competences[q.comp]} » dans Mes erreurs ; reprise sur une autre question de la même compétence`;
+  },
+  async T10() {
+    const p = await ouvrir(neuf());
+    const r = await logique(p, `const c = { box: 6, due: '2026-12-07', ok: 9, ko: 0 };
+      return { essai: L.reviser(c, 1, '2026-12-07', 'essai'), valides: L.reviser(c, 1, '2026-12-07') }`);
+    verifier(r.essai.due === '2027-01-06' && r.essai.box === 5 && r.essai.diff, 'modèle proposé : 30 jours, boîte 5, marquée difficile ; vu ' + JSON.stringify(r.essai));
+    verifier(r.valides.due === '2027-03-07' && r.valides.box === 6, 'délais validés inchangés par défaut');
+    return 'modèle d’essai : Difficile en boîte 6 → 30 jours (boîte 5, marquée) ; délais validés (par défaut) : 90 jours, inchangés';
+  },
+  async T11() {
+    const s = seance('B-006');
+    const p = await ouvrir(neuf({ enCours: { id: 'B-006', etape: 'verifier', date: auj, tentative: 'essai-T11' } }), '#/seance/B-006');
+    await p.getByRole('button', { name: /Reprendre/ }).click();
+    await jouerQuiz(p, s.quiz.slice(0, 2), (item, i) => i !== 1); // la 2e question est ratée
+    const avant = await lireEtat(p);
+    await p.reload(); await p.waitForTimeout(500);
+    await p.getByRole('button', { name: /Reprendre/ }).click();
+    await jouerQuiz(p, s.quiz.slice(0, 2), (item, i) => i !== 1); // même erreur après la reprise
+    const apres = await lireEtat(p);
+    const mot = s.quiz[1].mot;
+    verifier(apres.erreurs[mot] === avant.erreurs[mot] && apres.erreurs[mot] === 1, `erreur comptée ${apres.erreurs[mot]} fois`);
+    return `même question ratée avant et après rechargement : 1 seule erreur (« ${mot} »)`;
+  },
+  async T12() {
+    const p = await ouvrir(neuf());
+    const r = await logique(p, 'return [L.score(6, 8), L.score(7, 8)]');
+    verifier(!r[0].valide && r[1].valide && r[1].pctTexte === '87,5', JSON.stringify(r));
+    return '6/8 = 75 % : non validé ; 7/8 = 87,5 % : validé';
+  },
+  async T13() {
+    const zero = neuf({ migreLe: '2026-01-01', seances: Object.fromEntries(ids15.map((id) => [id, { date: auj, pct: 0, fois: 1 }])) });
+    const p = await ouvrir(zero, '#/certificat/A');
+    const t = await texte(p);
+    verifier(!/Certificat obtenu/.test(t) && /Attestation de participation/i.test(t), 'écran : ' + t.slice(0, 400));
+    await capture(p, 'T13');
+    const q = await ouvrir(fixture(), '#/certificat/A');
+    const t2 = await texte(q);
+    verifier(/Ancien parcours terminé/i.test(t2) && !/Certificat obtenu/.test(t2), 'profil ancien : ' + t2.slice(0, 120));
+    await capture(q, 'T13-ancien');
+    return '15 séances A à 0 % : attestation de participation, pas de certificat ; profil ancien : « Ancien parcours terminé · vérification proposée »';
+  },
+  async T14() {
+    const recent = neuf({ seances: { 'R-005': { date: auj, pct: 90, fois: 1, valideLe: auj } }, tests: { 'R-005': { date: auj, pct: 90, meilleur: 90, reussiLe: auj, parType: {} } } });
+    const p = await ouvrir(recent, '#/certificat/B');
+    const t = await texte(p);
+    verifier(/Diagnostic partiel/i.test(t) && !/Certificat obtenu/.test(t) && !(await p.getByRole('button', { name: /Télécharger/ }).count()), 'écran : ' + t.slice(0, 160));
+    await capture(p, 'T14');
+    return 'R-005 réussi aujourd’hui, tome 1 incomplet : « Diagnostic partiel », rien à télécharger';
+  },
+  async T15() {
+    const p = await ouvrir(neuf(), '#/seance/R-002');
+    const vide = await p.getByText('pas encore construites').count();
+    const accueil = await ouvrir(neuf({ seances: Object.fromEntries(['R-001'].map((id) => [id, { date: auj, pct: 90 }])) }), '#/');
+    const conseil = await accueil.locator('main').innerText();
+    // Arrivée d'une première source (séance de grammaire de la leçon 13, fictive) : la révision n'est plus vide.
+    const ctx = await nav.newContext({ viewport: { width: 390, height: 844 } });
+    const index = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'app', 'content', 'fr', 'index.json'), 'utf8'));
+    const essai = { ...seance('B-006'), id: 'B-099', n: 70, fiche: 'T1-GRAM-L13', titre_fr: 'Séance fictive de la leçon 13' };
+    index.seances.push({ id: 'B-099', n: 70, module: 'B', semaine: 14, type: 'grammaire', titre_fr: essai.titre_fr, titre_ar: essai.titre_ar });
+    index.seances.forEach((s) => { if (s.id === 'R-002') delete s.vide; });
+    await ctx.route('**/content/fr/index.json', (r) => r.fulfill({ json: index }));
+    await ctx.route('**/content/fr/seances/B-099.json', (r) => r.fulfill({ json: essai }));
+    await ctx.addInitScript((e) => { if (!sessionStorage.getItem('pose')) { localStorage.setItem('mam_v1', JSON.stringify(e)); sessionStorage.setItem('pose', '1'); } }, neuf());
+    const q = await ctx.newPage();
+    await q.goto(URL + '#/seance/R-002'); await q.waitForTimeout(800);
+    if (await q.getByRole('button', { name: 'Commencer', exact: true }).count()) { await q.getByRole('button', { name: 'Commencer', exact: true }).click(); }
+    const t = await q.locator('main').innerText();
+    verifier(vide === 1, 'R-002 ouverte directement : message de révision vide absent');
+    verifier(!/R-002|Révision : grammaire du tome 1 \(leçons 13/.test(conseil.split('\n').slice(0, 12).join(' ')), 'l’accueil propose R-002 vide');
+    verifier(/Séance fictive de la leçon 13/.test(t) || /Passer aux exercices|questions/.test(t), 'R-002 ne reprend pas la nouvelle source : ' + t.slice(0, 150));
+    return 'R-002 ouverte directement : « pas encore construites » ; sautée à l’accueil ; avec une source de la leçon 13, elle la reprend';
+  },
+  async T16() {
+    const s = seance('B-006'), q = s.quiz.findIndex((x) => x.forme === 'ecoute');
+    const p = await ouvrir(neuf({ enCours: { id: 'B-006', etape: 'verifier', date: auj } }), '#/seance/B-006', { permissions: [] });
+    await p.addInitScript(() => { Object.defineProperty(window, 'speechSynthesis', { value: undefined }); });
+    await p.evaluate(() => { try { delete window.speechSynthesis; } catch { /* */ } });
+    await p.reload(); await p.waitForTimeout(500);
+    await p.getByRole('button', { name: /Reprendre/ }).click();
+    await jouerQuiz(p, s.quiz, () => true, async (i) => { if (i === q) { const t = await texte(p); verifier(/Écoute à vérifier/.test(t), 'écoute sans voix non signalée'); await capture(p, 'T16'); } });
+    const t = await texte(p);
+    verifier(/écoute à vérifier/.test(t) && /Bilan de la séance/.test(t), 'bilan sans mention de l’écoute non jugée : ' + t.slice(0, 300));
+    return 'sans voix arabe : « Écoute à vérifier », séance finie, écoute hors score au bilan ; micro : non demandé par le quiz';
+  },
+  async T17() {
+    const p = await ouvrir(neuf({ seances: { 'A-001': { date: auj, pct: 100 } } }), '#/reglages');
+    const avant = await p.evaluate(() => localStorage.getItem('mam_v1'));
+    const abime = path.join(os.tmpdir(), 'madina-abime.json');
+    fs.writeFileSync(abime, JSON.stringify({ ...fixture(), cartes: { 'بَابٌ': { box: 12 } } }));
+    await p.locator('input[type=file]').first().setInputFiles(abime); await p.waitForTimeout(400);
+    verifier(p.alertes.some((a) => /ne peut pas être importé/.test(a) && /boîte/.test(a)), 'message de refus absent : ' + p.alertes.join(' | '));
+    verifier(avant === await p.evaluate(() => localStorage.getItem('mam_v1')), 'la progression a changé après un import refusé');
+    // Mémoire pleine : l'écriture échoue ; aucune alerte de réussite, ancienne progression intacte.
+    await p.evaluate(() => { const orig = Storage.prototype.setItem; Storage.prototype.setItem = function (k, v) { if (k === 'mam_v1') throw new DOMException('plein', 'QuotaExceededError'); return orig.call(this, k, v); }; });
+    p.alertes.length = 0;
+    await p.locator('input[type=file]').first().setInputFiles(FIXTURE); await p.waitForTimeout(300);
+    await p.getByRole('button', { name: 'Remplacer' }).click(); await p.waitForTimeout(400);
+    verifier(!p.alertes.some((a) => /Progression importée/.test(a)), 'fausse réussite affichée');
+    verifier(p.alertes.some((a) => /n'a pas pu être enregistré/.test(a)), 'échec non signalé : ' + p.alertes.join(' | '));
+    verifier(avant === await p.evaluate(() => localStorage.getItem('mam_v1')), 'progression modifiée malgré l’échec');
+    await capture(p, 'T17');
+    return 'fichier abîmé (boîte 12) : refusé avec la raison, rien changé ; mémoire pleine : échec annoncé, aucun « Progression importée », ancienne progression intacte';
+  },
+  async T18() {
+    const p = await ouvrir(neuf(), '#/reglages');
+    await p.locator('input[type=file]').first().setInputFiles(FIXTURE); await p.waitForTimeout(300);
+    await p.getByRole('button', { name: 'Remplacer' }).click(); await p.waitForTimeout(500);
+    const e = await lireEtat(p), f = fixture();
+    verifier(Object.keys(e.seances).length === Object.keys(f.seances).length && e.reglages.tailleAr === 1.15 && e.reglages.jours.length === 3, 'séances ou réglages perdus');
+    verifier(e.cartes['بَابٌ'].box === 6 && e.cartes['ب'].due === '2026-11-28' && e.cartes['T1-GRAM-L1#1'].due === '2026-12-01', 'cartes ou échéances perdues : ' + JSON.stringify(e.cartes));
+    await p.goto(URL + '#/reglages'); await p.waitForTimeout(400);
+    const [dl] = await Promise.all([p.waitForEvent('download'), p.getByRole('button', { name: /Exporter ma progression/ }).click()]);
+    const fichier = path.join(os.tmpdir(), 'madina-reexport.json'); await dl.saveAs(fichier);
+    const re = JSON.parse(fs.readFileSync(fichier, 'utf8'));
+    verifier(JSON.stringify(re.seances) === JSON.stringify(e.seances) && JSON.stringify(re.cartes) === JSON.stringify(e.cartes), 'l’export diffère de la progression');
+    await p.locator('input[aria-label="Fichier à vérifier"]').setInputFiles(fichier); await p.waitForTimeout(400);
+    const t = await texte(p);
+    verifier(/Fichier vérifié/.test(t) && /Rien n'a été remplacé/.test(t), 'vérification du fichier absente');
+    await capture(p, 'T18');
+    return 'profil v1 importé : 17 séances, réglages (taille 115 %, 3 jours), échéances gardées ; boîte 7 → boîte 6 ; réexport identique et vérifié sans remplacement';
+  },
+  async T19() {
+    const ctx = await nav.newContext({ viewport: { width: 390, height: 844 } });
+    const p = await ctx.newPage();
+    await p.goto(URL + '#/'); await p.evaluate(() => caches.open('autre-appli').then((c) => c.put('/x', new Response('x'))));
+    await p.evaluate(() => navigator.serviceWorker.ready); await p.reload(); await p.waitForTimeout(800);
+    const caches1 = await p.evaluate(() => caches.keys());
+    await ctx.setOffline(true);
+    await p.reload(); await p.waitForTimeout(800);
+    const horsLigne = await p.locator('main').innerText();
+    await ctx.setOffline(false);
+    verifier(caches1.includes('autre-appli'), 'cache d’une autre application effacé : ' + caches1.join(', '));
+    verifier(/MADINA|Bonjour|Commencer/.test(horsLigne), 'hors ligne, l’application ne s’ouvre pas');
+    // Mise à jour interrompue : un fichier manque, la nouvelle version ne s'installe pas, l'ancienne reste en service.
+    const actif = await p.evaluate(async () => (await navigator.serviceWorker.getRegistration()).active.scriptURL);
+    await ctx.route('**/sw.js', async (r) => { const t = await (await r.fetch()).text(); r.fulfill({ body: t.replace(/const VERSION = '([^']+)'/, "const VERSION = '$1-essai'").replace("'icones.js',", "'icones.js', 'fichier-absent.js',"), contentType: 'text/javascript' }); });
+    const etat = await p.evaluate(async () => { const reg = await navigator.serviceWorker.getRegistration(); try { await reg.update(); } catch { /* */ } await new Promise((f) => setTimeout(f, 1500)); return { attente: !!reg.waiting, installe: !!reg.installing, actif: reg.active.scriptURL }; });
+    const cles = await p.evaluate(() => caches.keys());
+    verifier(!etat.attente && etat.actif === actif && !cles.some((k) => k.endsWith('-essai')), 'mise à jour incomplète installée : ' + JSON.stringify(etat) + ' ' + cles.join(','));
+    await ctx.close();
+    return `cache « autre-appli » préservé ; ouverture hors ligne réussie ; mise à jour avec un fichier manquant refusée, version précédente gardée (${cles.filter((k) => k.startsWith('mam-')).join(', ')})`;
+  },
+  async T20() {
+    const notes = [];
+    for (const largeur of [320, 360, 390, 430, 768]) {
+      for (const sombre of [false, true]) {
+        const ctx = await nav.newContext({ viewport: { width: largeur, height: 740 }, colorScheme: sombre ? 'dark' : 'light' });
+        await ctx.addInitScript((e) => { if (!sessionStorage.getItem('pose')) { localStorage.setItem('mam_v1', JSON.stringify(e)); sessionStorage.setItem('pose', '1'); } }, neuf({ enCours: { id: 'B-006', etape: 'comprendre', date: auj } }));
+        const p = await ctx.newPage();
+        await p.goto(URL + '#/seance/B-006'); await p.waitForTimeout(500);
+        await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
+        const debord = await p.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+        const petites = await p.evaluate(() => [...document.querySelectorAll('button, a.bouton, .choix button')].filter((b) => b.offsetParent && (b.getBoundingClientRect().height < 44 || b.getBoundingClientRect().width < 44)).map((b) => b.textContent.trim().slice(0, 20)));
+        const sansNom = await p.evaluate(() => [...document.querySelectorAll('button')].filter((b) => b.offsetParent && !(b.textContent.trim() || b.getAttribute('aria-label'))).length);
+        if (largeur === 320 && !sombre) await capture(p, 'T20-320');
+        if (largeur === 390 && sombre) await capture(p, 'T20-390-sombre');
+        notes.push({ largeur, sombre, debord, petites: petites.length, sansNom });
+        await ctx.close();
+      }
+    }
+    // Texte agrandi à 200 % (réglage du navigateur simulé par la taille de police de base)
+    const ctx = await nav.newContext({ viewport: { width: 390, height: 740 } });
+    await ctx.addInitScript((e) => { if (!sessionStorage.getItem('pose')) { localStorage.setItem('mam_v1', JSON.stringify(e)); sessionStorage.setItem('pose', '1'); } }, neuf());
+    const p = await ctx.newPage(); await p.goto(URL + '#/'); await p.waitForTimeout(400);
+    await p.addStyleTag({ content: 'html{font-size:200% !important}' }); await p.waitForTimeout(200);
+    const debord200 = await p.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+    await capture(p, 'T20-texte-200');
+    await ctx.close();
+    const mauvais = notes.filter((n) => n.debord > 0 || n.sansNom);
+    verifier(!mauvais.length && debord200 <= 0, 'débordement ou bouton sans nom : ' + JSON.stringify(mauvais) + ` ; 200 % : ${debord200}px`);
+    const petits = notes.reduce((a, n) => a + n.petites, 0);
+    return `5 largeurs × clair/sombre : aucun débordement, aucun bouton sans nom ; texte à 200 % : aucun débordement ; zones < 44 px : ${petits} (voir le rapport) ; lecteur d’écran : non essayé`;
+  },
+};
+
+// Lot 3 · rappel différé (pas un cas du cahier : lancé seulement par « node tests/recette.js L3 »).
+// Jour 1 : B-006 réussie à 7/8, la question ratée porte sur la compétence centrale. Jour 2 : Mes erreurs → Reprendre,
+// d'autres questions de la même compétence, réussies → la compétence sort de la liste, la séance devient « maîtrisée ».
+CAS.L3 = async () => {
+  const s = seance('B-006'), central = s.competence, J1 = '2026-12-07', J2 = '2026-12-08';
+  const iq = s.quiz.findIndex((q) => q.comp === central && q.forme === 'qcm');
+  const p = await ouvrir(neuf({ enCours: { id: 'B-006', etape: 'verifier', date: J1, tentative: 'demo-L3' } }), '#/seance/B-006', { horloge: J1 + 'T10:00:00' });
+  await p.getByRole('button', { name: /Reprendre/ }).click();
+  await jouerQuiz(p, s.quiz, (item, i) => i !== iq);
+  await p.getByText('Bilan de la séance').waitFor();
+  const bilan = await texte(p);
+  verifier(/Séance validée/.test(bilan) && bilan.includes(s.competences[central]), 'bilan du jour 1 : ' + bilan.slice(0, 300));
+  await capture(p, 'L3-jour1-bilan');
+  const e1 = await lireEtat(p);
+  verifier(e1.seances['B-006'].valideLe === J1 && e1.competences[central].ko === 1 && !e1.seances['B-006'].revuLe, 'jour 1 : ' + JSON.stringify(e1.seances['B-006']));
+  const memeJour = await ouvrir(e1, '#/progres', { horloge: J1 + 'T18:00:00' });
+  verifier(!/maîtrisée/i.test(await texte(memeJour)), 'maîtrisée dès le jour 1');
+  delete e1.enCours;
+  const q = await ouvrir(e1, '#/erreurs', { horloge: J2 + 'T10:00:00' });
+  verifier((await texte(q)).includes('Compétences à reprendre'), 'jour 2 : compétence absente de Mes erreurs');
+  await capture(q, 'L3-jour2-erreurs');
+  await q.getByRole('button', { name: 'Reprendre : ' + s.competences[central] }).click();
+  const tous = [...s.quiz, ...s.exercices.flatMap((g) => g.items.map((it) => ({ forme: g.forme, ...it }))), ...s.contenu.filter((b) => b.t === 'verif')];
+  const poses = [];
+  for (;;) {
+    await q.waitForTimeout(200);
+    if (await q.getByText('Reprise terminée').count()) break;
+    const id = await q.locator('[data-item]').first().getAttribute('data-item');
+    const item = tous.find((x) => x.id === id);
+    verifier(item && item.id !== s.quiz[iq].id, 'question reposée ou inconnue : ' + id);
+    poses.push(id);
+    await repondre(q, item, true);
+    const cont = q.getByRole('button', { name: 'Continuer' });
+    if (await cont.count()) await cont.last().click();
+  }
+  await capture(q, 'L3-jour2-reprise');
+  const e2 = await lireEtat(q);
+  verifier(!e2.competences[central].ko && e2.seances['B-006'].revuLe === J2, 'jour 2 : ' + JSON.stringify({ c: e2.competences[central], s: e2.seances['B-006'] }));
+  await q.goto(URL + '#/progres'); await q.waitForTimeout(400);
+  verifier(/maîtrisée/i.test(await texte(q)), 'Progrès ne dit pas « maîtrisée »');
+  await capture(q, 'L3-jour2-progres');
+  return `jour 1 (${J1}) : 7/8, validée, « ${s.competences[central]} » à revoir ; même jour : pas « maîtrisée » ; jour 2 (${J2}) : reprise sur ${poses.join(', ')} (pas ${s.quiz[iq].id}), réussie → compétence sortie de la liste, séance « maîtrisée »`;
+};
+
+// Joue une suite de questions déjà affichée (étape Vérifier) : juste(item, i) dit s'il faut répondre juste.
+async function jouerQuiz(p, items, juste, avant = null) {
+  for (let i = 0; i < items.length; i++) {
+    const item = items[i], j = juste(item, i);
+    await p.locator('h2.consigne').first().waitFor();
+    if (avant) await avant(i);
+    await repondre(p, item, j);
+    const cont = p.getByRole('button', { name: 'Continuer' });
+    if (await cont.count()) await cont.last().click();
+    await p.waitForTimeout(120);
+  }
+}
+const exact = (t) => new RegExp('^' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '$');
+async function repondre(p, item, juste) {
+  const f = item.forme;
+  if (['qcm', 'completer', 'ecoute'].includes(f)) {
+    const c = juste ? item.choix[item.rep] : item.choix.find((x, i) => i !== item.rep);
+    await p.locator('.choix button:not([disabled])').filter({ hasText: exact(c) }).first().click();
+  } else if (f === 'vf') await p.getByRole('button', { name: (item.rep === juste) ? 'Vrai' : 'Faux', exact: true }).click();
+  else if (f === 'ecrire') {
+    if (juste) for (const l of item.rep.replace(/[ً-ٰٟـ؟،.!?\s]/g, '')) await p.locator('.tuiles button:not([disabled])').filter({ hasText: exact(l) }).first().click();
+    await p.getByRole('button', { name: juste ? 'Vérifier' : 'Je ne sais pas' }).click();
+  } else if (f === 'ordre') {
+    for (const m of juste ? item.mots : [...item.mots].reverse()) await p.locator('.tuiles button:not([disabled])').filter({ hasText: exact(m) }).first().click();
+    await p.getByRole('button', { name: 'Vérifier' }).click();
+  } else if (f === 'erreur') {
+    const autre = item.mots.findIndex((m, i) => i !== item.faux && !/^[؟،.!:—-]$/.test(m));
+    await p.locator('.phrase-erreur button').filter({ hasText: exact(item.mots[juste ? item.faux : autre]) }).first().click();
+    if (juste) await p.locator('.choix button:not([disabled])').filter({ hasText: exact(item.choix[item.rep]) }).first().click();
+  } else if (f === 'libre') {
+    await p.locator('textarea').fill(juste ? item.modele : 'لا');
+    await p.getByRole('button', { name: 'Voir le corrigé' }).click();
+    const b = p.getByRole('button', { name: /^(Continuer|Juste|Ma réponse est juste aussi|À revoir|Réussi)$/ });
+    await b.first().waitFor();
+    if (!(await p.getByRole('button', { name: 'Continuer' }).count())) await p.getByRole('button', { name: juste ? /Juste|Réussi|juste aussi/ : /À revoir|À reprendre/ }).first().click();
+  } else if (f === 'tri') {
+    for (const [x, c] of item.elements) { await p.locator('.tuiles button').filter({ hasText: exact(x) }).first().click(); await p.locator('.tri-titre').nth(juste ? c : (c + 1) % item.colonnes.length).click(); }
+  } else if (f === 'relier') {
+    for (const [a, b] of item.paires) { await p.locator('.colonnes button').filter({ hasText: exact(a) }).first().click(); await p.locator('.colonnes button').filter({ hasText: exact(b) }).first().click(); }
+  } else throw new Error('forme non jouée par la recette : ' + f);
+}
+// T04 / T05 : la salutation de B-005, avec ou sans يَا أَخِي, puis sans la question sur l'état.
+async function expression(complete) {
+  const s = seance('B-005');
+  const g = s.exercices.findIndex((e) => e.items.some((it) => /Saluez votre voisin/.test(it.fr || '')));
+  const item = s.exercices[g].items.find((it) => /Saluez votre voisin/.test(it.fr || ''));
+  verifier(item, 'exercice de salutation introuvable');
+  const p = await ouvrir(neuf());
+  const saisie = complete ? 'السَّلَامُ عَلَيْكُمْ. كَيْفَ حَالُكَ؟' : 'السَّلَامُ عَلَيْكُمْ';
+  const r = await p.evaluate(async ({ item, saisie }) => { const L = await import('./logic.js'); return L.jugerLibre(item, saisie); }, { item, saisie });
+  if (complete) {
+    verifier(r.verdict === 'juste', 'salutation sans يَا أَخِي refusée : ' + JSON.stringify(r));
+    return 'السَّلَامُ عَلَيْكُمْ. كَيْفَ حَالُكَ؟ (sans يَا أَخِي) : admise sans pénalité';
+  }
+  verifier(r.verdict === 'incomplet' && r.messages.join(' ') === 'Vous avez salué votre voisin. Ajoutez une question sur son état.', 'message attendu absent : ' + JSON.stringify(r));
+  return '« السَّلَامُ عَلَيْكُمْ » seul : « Vous avez salué votre voisin. Ajoutez une question sur son état. »';
+}
+
+(async () => {
+  nav = await chromium.launch();
+  const voulus = process.argv.slice(2);
+  const res = [];
+  for (const [nom, f] of Object.entries(CAS)) {
+    if (voulus.length ? !voulus.includes(nom) : !/^T/.test(nom)) continue;
+    try { res.push([nom, 'réussi', await f()]); } catch (e) { res.push([nom, 'ÉCHEC', e.message.split('\n')[0]]); }
+    console.log(res.at(-1).join(' | '));
+  }
+  await nav.close();
+  console.log(`\n${res.filter((r) => r[1] === 'réussi').length} réussis sur ${res.length} joués`);
+  if (process.env.RAPPORT) fs.writeFileSync(process.env.RAPPORT, res.map((r) => `| ${r.join(' | ')} |`).join('\n') + '\n');
+  process.exit(res.some((r) => r[1] !== 'réussi') ? 1 : 0);
+})();

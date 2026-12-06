@@ -118,7 +118,8 @@
           ],
           "rep": 0,
           "corrige": "قَلَمٌ : q profond.",
-          "mot": "ق"
+          "mot": "ق",
+          "id": "A-011.e0.1"
         },
         {
           "audio": "غُرْفَةٌ",
@@ -128,7 +129,8 @@
           ],
           "rep": 0,
           "corrige": "غُرْفَةٌ : f.",
-          "mot": "ف"
+          "mot": "ف",
+          "id": "A-011.e0.2"
         }
       ]
     },
@@ -144,7 +146,8 @@
           ],
           "rep": 0,
           "corrige": "ق (qāf).",
-          "mot": "ق"
+          "mot": "ق",
+          "id": "A-011.e1.1"
         },
         {
           "consigne": "Comment dit-on « le stylo » ?",
@@ -155,7 +158,8 @@
           ],
           "rep": 0,
           "corrige": "Article الْ + une seule voyelle : الْقَلَمُ.",
-          "mot": "ق"
+          "mot": "ق",
+          "id": "A-011.e1.2"
         },
         {
           "consigne": "Que devient فَقِيرٌ avec l'article ?",
@@ -166,7 +170,8 @@
           ],
           "rep": 0,
           "corrige": "الْفَقِيرُ : l'article remplace le tanwine.",
-          "mot": "ف"
+          "mot": "ف",
+          "id": "A-011.e1.3"
         },
         {
           "consigne": "Que veut dire الْقَمَرُ ?",
@@ -176,7 +181,8 @@
             "l'aube"
           ],
           "rep": 0,
-          "corrige": "الْقَمَرُ = la lune."
+          "corrige": "الْقَمَرُ = la lune.",
+          "id": "A-011.e1.4"
         }
       ]
     },
@@ -187,12 +193,14 @@
         {
           "ar": "الْقَلَمُ",
           "rep": true,
-          "corrige": "Oui : article + une seule voyelle."
+          "corrige": "Oui : article + une seule voyelle.",
+          "id": "A-011.e2.1"
         },
         {
           "ar": "الْقَلَمٌ",
           "rep": false,
-          "corrige": "Non : jamais de tanwine après l'article. On écrit الْقَلَمُ."
+          "corrige": "Non : jamais de tanwine après l'article. On écrit الْقَلَمُ.",
+          "id": "A-011.e2.2"
         }
       ]
     },
@@ -207,7 +215,8 @@
             "م"
           ],
           "fr": "qalamun : un stylo",
-          "corrige": "قَلَمٌ"
+          "corrige": "قَلَمٌ",
+          "id": "A-011.e3.1"
         },
         {
           "mots": [
@@ -216,7 +225,8 @@
             "ل"
           ],
           "fr": "fīlun : un éléphant",
-          "corrige": "فِيلٌ"
+          "corrige": "فِيلٌ",
+          "id": "A-011.e3.2"
         }
       ]
     },
@@ -227,12 +237,14 @@
         {
           "audio": "الْقَمَرُ",
           "fr": "indice : la lune",
-          "modele": "الْقَمَرُ"
+          "modele": "الْقَمَرُ",
+          "id": "A-011.e4.1"
         },
         {
           "audio": "فَقِيرٌ",
           "fr": "indice : pauvre",
-          "modele": "فَقِيرٌ"
+          "modele": "فَقِيرٌ",
+          "id": "A-011.e4.2"
         }
       ]
     }
@@ -248,7 +260,8 @@
       ],
       "rep": 0,
       "corrige": "ق (qāf).",
-      "mot": "ق"
+      "mot": "ق",
+      "id": "A-011.q1"
     },
     {
       "forme": "qcm",
@@ -259,7 +272,8 @@
       ],
       "rep": 0,
       "corrige": "ف (fā').",
-      "mot": "ف"
+      "mot": "ف",
+      "id": "A-011.q2"
     },
     {
       "forme": "ecoute",
@@ -271,7 +285,8 @@
       ],
       "rep": 0,
       "corrige": "فَقِيرٌ (faqīrun) : q profond, donc ق.",
-      "mot": "ق"
+      "mot": "ق",
+      "id": "A-011.q3"
     },
     {
       "forme": "qcm",
@@ -282,14 +297,16 @@
         "غُرْفَةٌ"
       ],
       "rep": 0,
-      "corrige": "Avec l'article, plus de tanwine : الْغُرْفَةُ. غُرْفَةٌ = « une chambre »."
+      "corrige": "Avec l'article, plus de tanwine : الْغُرْفَةُ. غُرْفَةٌ = « une chambre ».",
+      "id": "A-011.q4"
     },
     {
       "forme": "vf",
       "consigne": "Le mot est-il bien écrit ?",
       "ar": "الْقَمَرُ",
       "rep": true,
-      "corrige": "Oui : article + une seule voyelle."
+      "corrige": "Oui : article + une seule voyelle.",
+      "id": "A-011.q5"
     },
     {
       "forme": "qcm",
@@ -300,7 +317,8 @@
         "perd toutes ses voyelles"
       ],
       "rep": 0,
-      "corrige": "Il perd le tanwine et garde une seule voyelle finale."
+      "corrige": "Il perd le tanwine et garde une seule voyelle finale.",
+      "id": "A-011.q6"
     },
     {
       "forme": "ecrire",
@@ -308,7 +326,8 @@
       "audio": "قَلَمٌ",
       "fr": "indice : un stylo",
       "rep": "قَلَمٌ",
-      "corrige": "قَلَمٌ"
+      "corrige": "قَلَمٌ",
+      "id": "A-011.q7"
     },
     {
       "forme": "ecrire",
@@ -316,7 +335,8 @@
       "audio": "فِيلٌ",
       "fr": "indice : un éléphant",
       "rep": "فِيلٌ",
-      "corrige": "فِيلٌ"
+      "corrige": "فِيلٌ",
+      "id": "A-011.q8"
     }
   ],
   "questions": [

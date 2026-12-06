@@ -40,7 +40,7 @@
     {
       "t": "exemple",
       "ar": "بَابٌ",
-      "fr": "« une porte » : ب au début, puis ا, puis ب à la fin.",
+      "fr": "« une porte » : ب au début, lié à ا. Le dernier ب vient après ا, qui ne s'attache pas : il est seul.",
       "img": "🚪"
     },
     {
@@ -53,7 +53,43 @@
     },
     {
       "t": "texte",
-      "fr": "Six lettres ne se lient jamais à la lettre suivante : ا د ذ ر ز و. Après elles, la lettre suivante prend sa forme de début."
+      "fr": "Six lettres ne se lient jamais à la lettre suivante : ا د ذ ر ز و. Après elles, la lettre suivante commence un nouveau groupe. Si elle se lie à la lettre d'après, elle prend sa forme de début. Sinon, elle reste seule."
+    },
+    {
+      "t": "decomposition",
+      "titre": "Les groupes de بَابٌ",
+      "parties": [
+        {
+          "ar": "بَا",
+          "fr": "1er groupe : ب lié à ا"
+        },
+        {
+          "ar": "بٌ",
+          "fr": "2e groupe : ب seul"
+        }
+      ],
+      "sens": "بَابٌ : « une porte »",
+      "note": "ا ne touche pas la lettre qui le suit : le second ب commence un groupe, et rien ne le suit."
+    },
+    {
+      "t": "verif",
+      "forme": "qcm",
+      "consigne": "Vérifiez : dans كِتَابٌ « un livre », le dernier ب touche-t-il la lettre qui le précède ?",
+      "ar": "كِتَابٌ",
+      "choix": [
+        "non : il suit ا, il est seul",
+        "oui : il est lié à ا",
+        "oui : il est lié à ت"
+      ],
+      "rep": 0,
+      "corrige": "Comme dans بَابٌ, le dernier ب suit ا, qui ne s'attache pas à la lettre suivante : ce ب est seul.",
+      "id": "A-001.v1",
+      "comp": "A001.liaison.apres_alif"
+    },
+    {
+      "t": "exemple",
+      "ar": "كَلْبٌ",
+      "fr": "« un chien » : ici, le dernier ب touche ل, qui s'attache : c'est la forme de fin."
     },
     {
       "t": "exemple",
@@ -91,7 +127,9 @@
             "de haut en bas"
           ],
           "rep": 0,
-          "corrige": "L'arabe s'écrit et se lit de droite à gauche."
+          "corrige": "L'arabe s'écrit et se lit de droite à gauche.",
+          "id": "A-001.e0.1",
+          "comp": "A001.sens"
         },
         {
           "consigne": "Combien de lettres compte l'alphabet arabe ?",
@@ -101,7 +139,9 @@
             "32"
           ],
           "rep": 0,
-          "corrige": "28 lettres, plus la hamza (ء), presque toutes des consonnes."
+          "corrige": "28 lettres, plus la hamza (ء), presque toutes des consonnes.",
+          "id": "A-001.e0.2",
+          "comp": "A001.sens"
         },
         {
           "consigne": "Selon sa place dans le mot, une lettre peut prendre…",
@@ -111,7 +151,9 @@
             "deux formes"
           ],
           "rep": 0,
-          "corrige": "Seule, au début, au milieu, à la fin : quatre formes."
+          "corrige": "Seule, au début, au milieu, à la fin : quatre formes.",
+          "id": "A-001.e0.3",
+          "comp": "A001.formes"
         },
         {
           "consigne": "Où s'écrivent les voyelles brèves ?",
@@ -121,7 +163,9 @@
             "à la fin du mot seulement"
           ],
           "rep": 0,
-          "corrige": "Ce sont de petits signes posés sur ou sous la lettre."
+          "corrige": "Ce sont de petits signes posés sur ou sous la lettre.",
+          "id": "A-001.e0.4",
+          "comp": "A001.sens"
         }
       ]
     },
@@ -136,7 +180,9 @@
             "م"
           ],
           "rep": 0,
-          "corrige": "د fait partie des six lettres qui ne s'attachent pas : ا د ذ ر ز و."
+          "corrige": "د fait partie des six lettres qui ne s'attachent pas : ا د ذ ر ز و.",
+          "id": "A-001.e1.1",
+          "comp": "A001.non_liees"
         },
         {
           "choix": [
@@ -145,7 +191,9 @@
             "ل"
           ],
           "rep": 0,
-          "corrige": "و ne s'attache pas à la suivante."
+          "corrige": "و ne s'attache pas à la suivante.",
+          "id": "A-001.e1.2",
+          "comp": "A001.non_liees"
         },
         {
           "choix": [
@@ -154,7 +202,9 @@
             "ه"
           ],
           "rep": 0,
-          "corrige": "ا (alif) ne s'attache jamais à la lettre qui suit."
+          "corrige": "ا (alif) ne s'attache jamais à la lettre qui suit.",
+          "id": "A-001.e1.3",
+          "comp": "A001.non_liees"
         }
       ]
     },
@@ -181,7 +231,31 @@
               "à la fin"
             ]
           ],
-          "corrige": "ب seule · بـ au début · ـبـ au milieu · ـب à la fin."
+          "corrige": "ب seule · بـ au début · ـبـ au milieu · ـب à la fin.",
+          "id": "A-001.e2.1",
+          "comp": "A001.formes"
+        }
+      ]
+    },
+    {
+      "forme": "ecrire",
+      "consigne": "Copie guidée : recopiez le mot en touchant les lettres dans l'ordre, de droite à gauche.",
+      "items": [
+        {
+          "ar": "بَابٌ",
+          "fr": "une porte",
+          "rep": "بَابٌ",
+          "corrige": "بَابٌ : ب, ا, ب.",
+          "id": "A-001.e3.1",
+          "comp": "A001.liaison.apres_alif"
+        },
+        {
+          "ar": "دَرْسٌ",
+          "fr": "une leçon",
+          "rep": "دَرْسٌ",
+          "corrige": "دَرْسٌ : د, ر, س.",
+          "id": "A-001.e3.2",
+          "comp": "A001.non_liees"
         }
       ]
     },
@@ -191,11 +265,13 @@
       "items": [
         {
           "fr": "Tracez cinq traits horizontaux de droite à gauche, puis recopiez trois fois chacune de ces formes : ا ن و د",
-          "modele": "ا ن و د"
+          "modele": "ا ن و د",
+          "id": "A-001.e4.1"
         },
         {
           "fr": "Recopiez la lettre bā' sous ses quatre formes : seule, au début, au milieu, à la fin.",
-          "modele": "ب بـ ـبـ ـب"
+          "modele": "ب بـ ـبـ ـب",
+          "id": "A-001.e4.2"
         }
       ]
     }
@@ -211,7 +287,9 @@
       ],
       "rep": 0,
       "corrige": "Au début, ب est liée seulement à la lettre suivante (à gauche) : بـ.",
-      "mot": "ب"
+      "mot": "ب",
+      "id": "A-001.q1",
+      "comp": "A001.formes"
     },
     {
       "forme": "qcm",
@@ -222,7 +300,9 @@
         "ـب"
       ],
       "rep": 0,
-      "corrige": "Au milieu, la lettre est liée des deux côtés : ـبـ."
+      "corrige": "Au milieu, la lettre est liée des deux côtés : ـبـ.",
+      "id": "A-001.q2",
+      "comp": "A001.formes"
     },
     {
       "forme": "qcm",
@@ -233,7 +313,9 @@
         "ـبـ"
       ],
       "rep": 0,
-      "corrige": "À la fin, la lettre est liée seulement à droite : ـب."
+      "corrige": "À la fin, la lettre est liée seulement à droite : ـب.",
+      "id": "A-001.q3",
+      "comp": "A001.formes"
     },
     {
       "forme": "qcm",
@@ -244,7 +326,9 @@
         "ك"
       ],
       "rep": 0,
-      "corrige": "ر fait partie de ا د ذ ر ز و."
+      "corrige": "ر fait partie de ا د ذ ر ز و.",
+      "id": "A-001.q4",
+      "comp": "A001.non_liees"
     },
     {
       "forme": "qcm",
@@ -255,7 +339,9 @@
         "huit"
       ],
       "rep": 0,
-      "corrige": "Six : ا د ذ ر ز و."
+      "corrige": "Six : ا د ذ ر ز و.",
+      "id": "A-001.q5",
+      "comp": "A001.non_liees"
     },
     {
       "forme": "qcm",
@@ -267,23 +353,38 @@
       ],
       "rep": 0,
       "corrige": "د fait partie des six lettres qui ne s'attachent pas à la lettre suivante : ا د ذ ر ز و.",
-      "mot": "د"
+      "mot": "د",
+      "id": "A-001.q6",
+      "comp": "A001.non_liees"
     },
     {
-      "forme": "ecrire",
-      "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
-      "audio": "بَابٌ",
-      "fr": "indice : une porte",
-      "rep": "بَابٌ",
-      "corrige": "بَابٌ"
+      "forme": "qcm",
+      "consigne": "Dans بَابٌ, quelle est la forme du dernier ب ?",
+      "ar": "بَابٌ",
+      "choix": [
+        "seule : il ne touche aucune lettre",
+        "de fin : il touche la lettre d'avant",
+        "de milieu : il touche les deux côtés"
+      ],
+      "rep": 0,
+      "corrige": "ا ne s'attache pas à la lettre suivante : le dernier ب de بَابٌ est seul.",
+      "mot": "ب",
+      "id": "A-001.q7",
+      "comp": "A001.liaison.apres_alif"
     },
     {
-      "forme": "ecrire",
-      "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
-      "audio": "دَرْسٌ",
-      "fr": "indice : une leçon",
-      "rep": "دَرْسٌ",
-      "corrige": "دَرْسٌ"
+      "forme": "qcm",
+      "consigne": "Dans كَلْبٌ « un chien », quelle est la forme du dernier ب ?",
+      "ar": "كَلْبٌ",
+      "choix": [
+        "de fin : il touche la lettre d'avant",
+        "seule : il ne touche aucune lettre",
+        "de début : il touche la lettre d'après"
+      ],
+      "rep": 0,
+      "corrige": "ل s'attache à la lettre suivante : le dernier ب est lié à ل, c'est sa forme de fin.",
+      "id": "A-001.q8",
+      "comp": "A001.liaison.apres_alif"
     }
   ],
   "questions": [
@@ -301,11 +402,51 @@
     },
     {
       "q": "Quelles lettres ne s'attachent jamais à la suivante ?",
-      "r": "Six lettres : ا د ذ ر ز و. Après elles, la lettre suivante reprend sa forme de début."
+      "r": "Six lettres : ا د ذ ر ز و. Après elles, la lettre suivante commence un nouveau groupe : forme de début si elle se lie à la lettre d'après, forme seule sinon, comme le dernier ب de بَابٌ."
     },
     {
       "q": "Faut-il écrire à la main pour apprendre ?",
       "r": "Oui, c'est fortement conseillé. Recopier les tracés sur papier, de droite à gauche, fixe la forme des lettres bien mieux que la simple lecture."
+    }
+  ],
+  "competence": "A001.liaison.apres_alif",
+  "competences": {
+    "A001.sens": "Le sens de l'écriture et l'alphabet",
+    "A001.formes": "Les quatre formes d'une lettre",
+    "A001.non_liees": "Les six lettres qui ne s’attachent pas à la suivante",
+    "A001.liaison.apres_alif": "La lettre qui suit ا (et د ذ ر ز و)"
+  },
+  "objectif": [
+    "dire dans quel sens s'écrit et se lit l'arabe",
+    "reconnaître une lettre sous ses quatre formes : seule, au début, au milieu, à la fin",
+    "dire si une lettre touche celle qui la précède, et choisir sa forme"
+  ],
+  "devinette": {
+    "forme": "qcm",
+    "id": "A-001.d",
+    "comp": "A001.formes",
+    "consigne": "À votre avis, combien de formes peut prendre une même lettre arabe dans l'écriture ? Vous n'avez pas encore vu la leçon : l'erreur ne compte pas.",
+    "choix": [
+      "quatre",
+      "une seule",
+      "deux"
+    ],
+    "rep": 0,
+    "corrige": "Quatre : seule, au début, au milieu, à la fin d'un groupe de lettres. La leçon va vous les montrer."
+  },
+  "retenir": [
+    "L'arabe s'écrit et se lit de droite à gauche.",
+    "Une lettre a quatre formes : seule, au début, au milieu, à la fin. Ses points ne changent pas.",
+    "ا د ذ ر ز و ne s'attachent pas à la lettre suivante : après elles, un nouveau groupe commence (بَابٌ : بَا + بٌ)."
+  ],
+  "regles": [
+    {
+      "q": "Quelles sont les six lettres qui ne s'attachent pas à la lettre suivante ?",
+      "r": "ا د ذ ر ز و"
+    },
+    {
+      "q": "Dans بَابٌ, quelle est la forme du dernier ب ?",
+      "r": "Seule : il vient après ا, qui ne s'attache pas à la lettre suivante. Dans كَلْبٌ, au contraire, ب touche ل : forme de fin."
     }
   ]
 }

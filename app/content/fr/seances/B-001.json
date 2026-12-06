@@ -15,7 +15,8 @@
       "ar": "سَاعَةٌ",
       "rep": true,
       "corrige": "Oui : ة, un hā' final avec deux points.",
-      "mot": "ة"
+      "mot": "ة",
+      "id": "B-001.r1"
     },
     {
       "forme": "qcm",
@@ -27,7 +28,8 @@
       ],
       "rep": 0,
       "corrige": "Fatha + و avec soukoun = aw : yawmun, « un jour ».",
-      "mot": "و"
+      "mot": "و",
+      "id": "B-001.r2"
     },
     {
       "forme": "ecoute",
@@ -39,7 +41,8 @@
       ],
       "rep": 0,
       "corrige": "طَبِيبٌ commence par ط, le t épais.",
-      "mot": "ط"
+      "mot": "ط",
+      "id": "B-001.r3"
     }
   ],
   "objectif": [
@@ -58,7 +61,8 @@
       "La clé est petite."
     ],
     "rep": 0,
-    "corrige": "هَٰذَا = « ceci » et مِفْتَاحٌ = « une clé » : « C'est une clé. » La leçon va vous montrer pourquoi."
+    "corrige": "هَٰذَا = « ceci » et مِفْتَاحٌ = « une clé » : « C'est une clé. » La leçon va vous montrer pourquoi.",
+    "id": "B-001.d"
   },
   "mots": [
     {
@@ -198,7 +202,8 @@
         "C'est مَسْجِدٌ."
       ],
       "rep": 0,
-      "corrige": "Pas de verbe « être » : هَٰذَا + nom forme à lui seul la phrase « c'est une mosquée »."
+      "corrige": "Pas de verbe « être » : هَٰذَا + nom forme à lui seul la phrase « c'est une mosquée ».",
+      "id": "B-001.v1"
     },
     {
       "t": "titre",
@@ -238,7 +243,8 @@
         "bayt"
       ],
       "rep": 0,
-      "corrige": "Le signe doublé ـٌ se lit « -un » : baytun, « une maison »."
+      "corrige": "Le signe doublé ـٌ se lit « -un » : baytun, « une maison ».",
+      "id": "B-001.v2"
     },
     {
       "t": "titre",
@@ -286,7 +292,8 @@
         "نَعَمْ"
       ],
       "rep": 0,
-      "corrige": "مَا se place devant هَٰذَا : مَا هَٰذَا؟"
+      "corrige": "مَا se place devant هَٰذَا : مَا هَٰذَا؟",
+      "id": "B-001.v3"
     },
     {
       "t": "carte",
@@ -341,7 +348,8 @@
           ],
           "rep": 0,
           "corrige": "L'image montre une chemise : قَمِيصٌ.",
-          "mot": "قَمِيصٌ"
+          "mot": "قَمِيصٌ",
+          "id": "B-001.e0.1"
         },
         {
           "img": "🛏️",
@@ -353,7 +361,8 @@
           ],
           "rep": 0,
           "corrige": "C'est un lit : سَرِيرٌ. (كُرْسِيٌّ est une chaise.)",
-          "mot": "سَرِيرٌ"
+          "mot": "سَرِيرٌ",
+          "id": "B-001.e0.2"
         },
         {
           "consigne": "La chadda : comment se lit كُرْسِيٌّ ?",
@@ -365,7 +374,8 @@
           "rep": 0,
           "corrige": "La chadda double la lettre : kursiyyun, « une chaise ».",
           "mot": "كُرْسِيٌّ",
-          "ancien": true
+          "ancien": true,
+          "id": "B-001.e0.3"
         },
         {
           "img": "🏠",
@@ -377,7 +387,8 @@
           ],
           "rep": 0,
           "corrige": "C'est une maison : بَيْتٌ.",
-          "mot": "بَيْتٌ"
+          "mot": "بَيْتٌ",
+          "id": "B-001.e0.4"
         },
         {
           "img": "📖",
@@ -389,7 +400,8 @@
           ],
           "rep": 0,
           "corrige": "C'est un livre : كِتَابٌ.",
-          "mot": "كِتَابٌ"
+          "mot": "كِتَابٌ",
+          "id": "B-001.e0.5"
         },
         {
           "consigne": "Le soukoun : dans مَسْجِدٌ, quelle lettre porte le soukoun ( ـْ ) ?",
@@ -401,7 +413,8 @@
           "rep": 0,
           "corrige": "Le س n'a pas de voyelle : il porte le soukoun. On lit mas-jidun.",
           "mot": "مَسْجِدٌ",
-          "ancien": true
+          "ancien": true,
+          "id": "B-001.e0.6"
         }
       ]
     },
@@ -440,7 +453,8 @@
               1
             ]
           ],
-          "corrige": "Meubles : سَرِيرٌ, كُرْسِيٌّ, مَكْتَبٌ. Objets : قَلَمٌ, مِفْتَاحٌ, كِتَابٌ."
+          "corrige": "Meubles : سَرِيرٌ, كُرْسِيٌّ, مَكْتَبٌ. Objets : قَلَمٌ, مِفْتَاحٌ, كِتَابٌ.",
+          "id": "B-001.e1.1"
         }
       ]
     },
@@ -457,7 +471,8 @@
           ],
           "rep": 0,
           "corrige": "هَٰذَا سَرِيرٌ. = C'est un lit.",
-          "mot": "سَرِيرٌ"
+          "mot": "سَرِيرٌ",
+          "id": "B-001.e2.1"
         },
         {
           "audio": "هَٰذَا قَلَمٌ.",
@@ -468,7 +483,8 @@
           ],
           "rep": 0,
           "corrige": "هَٰذَا قَلَمٌ. = C'est un stylo.",
-          "mot": "قَلَمٌ"
+          "mot": "قَلَمٌ",
+          "id": "B-001.e2.2"
         },
         {
           "audio": "هَٰذَا مَسْجِدٌ.",
@@ -479,7 +495,8 @@
           ],
           "rep": 0,
           "corrige": "هَٰذَا مَسْجِدٌ. = C'est une mosquée.",
-          "mot": "مَسْجِدٌ"
+          "mot": "مَسْجِدٌ",
+          "id": "B-001.e2.3"
         }
       ]
     },
@@ -497,7 +514,8 @@
           ],
           "rep": 0,
           "corrige": "Nom indéfini : بَيْتٌ (baytun), avec le tanwine -un.",
-          "mot": "بَيْتٌ"
+          "mot": "بَيْتٌ",
+          "id": "B-001.e3.1"
         },
         {
           "ar": "هَٰذَا قَمِيص___.",
@@ -509,7 +527,8 @@
           ],
           "rep": 1,
           "corrige": "Nom indéfini : قَمِيصٌ (qamīṣun).",
-          "mot": "قَمِيصٌ"
+          "mot": "قَمِيصٌ",
+          "id": "B-001.e3.2"
         }
       ]
     },
@@ -526,7 +545,8 @@
           ],
           "rep": 0,
           "corrige": "س est solaire : le l ne se prononce pas et س est doublée. L'article enlève le tanwine : as-sarīru.",
-          "ancien": true
+          "ancien": true,
+          "id": "B-001.e4.1"
         }
       ]
     },
@@ -549,7 +569,8 @@
           "rep": 0,
           "indice": "« C'est un stylo. »",
           "corrige": "Un nom indéfini se termine par -un : قَلَمٌ.",
-          "mot": "قَلَمٌ"
+          "mot": "قَلَمٌ",
+          "id": "B-001.e5.1"
         }
       ]
     },
@@ -584,7 +605,8 @@
               "une mosquée"
             ]
           ],
-          "corrige": "بَابٌ porte · قَلَمٌ stylo · مَكْتَبٌ bureau · مِنْدِيلٌ mouchoir · كُرْسِيٌّ chaise · مَسْجِدٌ mosquée."
+          "corrige": "بَابٌ porte · قَلَمٌ stylo · مَكْتَبٌ bureau · مِنْدِيلٌ mouchoir · كُرْسِيٌّ chaise · مَسْجِدٌ mosquée.",
+          "id": "B-001.e6.1"
         }
       ]
     },
@@ -599,7 +621,8 @@
             "؟"
           ],
           "fr": "Qu'est-ce que c'est ?",
-          "corrige": "مَا vient en premier, puis هَٰذَا : مَا هَٰذَا؟"
+          "corrige": "مَا vient en premier, puis هَٰذَا : مَا هَٰذَا؟",
+          "id": "B-001.e7.1"
         },
         {
           "mots": [
@@ -607,7 +630,8 @@
             "مَكْتَبٌ"
           ],
           "fr": "C'est un bureau.",
-          "corrige": "هَٰذَا d'abord, puis le nom : هَٰذَا مَكْتَبٌ."
+          "corrige": "هَٰذَا d'abord, puis le nom : هَٰذَا مَكْتَبٌ.",
+          "id": "B-001.e7.2"
         }
       ]
     },
@@ -617,11 +641,13 @@
       "items": [
         {
           "fr": "C'est une porte.",
-          "modele": "هَٰذَا بَابٌ."
+          "modele": "هَٰذَا بَابٌ.",
+          "id": "B-001.e8.1"
         },
         {
           "fr": "Qu'est-ce que c'est ? — C'est une étoile.",
-          "modele": "مَا هَٰذَا؟ — هَٰذَا نَجْمٌ."
+          "modele": "مَا هَٰذَا؟ — هَٰذَا نَجْمٌ.",
+          "id": "B-001.e8.2"
         }
       ]
     }
@@ -658,7 +684,8 @@
       ],
       "rep": 0,
       "corrige": "C'est une porte : بَابٌ.",
-      "mot": "بَابٌ"
+      "mot": "بَابٌ",
+      "id": "B-001.q1"
     },
     {
       "forme": "vf",
@@ -666,7 +693,8 @@
       "img": "⭐",
       "ar": "هَٰذَا نَجْمٌ.",
       "rep": true,
-      "corrige": "Oui : نَجْمٌ est une étoile."
+      "corrige": "Oui : نَجْمٌ est une étoile.",
+      "id": "B-001.q2"
     },
     {
       "forme": "vf",
@@ -675,7 +703,8 @@
       "ar": "هَٰذَا سَرِيرٌ.",
       "rep": false,
       "corrige": "Non : c'est une chaise, كُرْسِيٌّ. سَرِيرٌ est un lit.",
-      "mot": "كُرْسِيٌّ"
+      "mot": "كُرْسِيٌّ",
+      "id": "B-001.q3"
     },
     {
       "forme": "completer",
@@ -689,7 +718,8 @@
       ],
       "rep": 0,
       "corrige": "هَٰذَا مَسْجِدٌ. = C'est une mosquée.",
-      "mot": "مَسْجِدٌ"
+      "mot": "مَسْجِدٌ",
+      "id": "B-001.q4"
     },
     {
       "forme": "qcm",
@@ -701,7 +731,8 @@
       ],
       "rep": 0,
       "corrige": "مَا se place en tête : مَا هَٰذَا؟",
-      "mot": "مَا"
+      "mot": "مَا",
+      "id": "B-001.q5"
     },
     {
       "forme": "qcm",
@@ -712,7 +743,8 @@
         "-a (qalama)"
       ],
       "rep": 0,
-      "corrige": "Le signe doublé ـٌ se lit « -un » : qalamun."
+      "corrige": "Le signe doublé ـٌ se lit « -un » : qalamun.",
+      "id": "B-001.q6"
     },
     {
       "forme": "ecrire",
@@ -720,7 +752,8 @@
       "fr": "une porte",
       "rep": "بَابٌ",
       "corrige": "بَابٌ (bābun).",
-      "mot": "بَابٌ"
+      "mot": "بَابٌ",
+      "id": "B-001.q7"
     },
     {
       "forme": "ordre",
@@ -734,7 +767,8 @@
         "."
       ],
       "fr": "Qu'est-ce que c'est ? C'est une chaise.",
-      "corrige": "مَا هَٰذَا؟ هَٰذَا كُرْسِيٌّ."
+      "corrige": "مَا هَٰذَا؟ هَٰذَا كُرْسِيٌّ.",
+      "id": "B-001.q8"
     }
   ],
   "questions": [

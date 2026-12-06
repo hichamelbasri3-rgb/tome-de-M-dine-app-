@@ -127,7 +127,8 @@
           ],
           "rep": 0,
           "corrige": "سَمَكٌ : s ordinaire.",
-          "mot": "س"
+          "mot": "س",
+          "id": "A-007.e0.1"
         },
         {
           "audio": "ثَوْبٌ",
@@ -137,7 +138,8 @@
           ],
           "rep": 0,
           "corrige": "ثَوْبٌ : th de « think ».",
-          "mot": "ث"
+          "mot": "ث",
+          "id": "A-007.e0.2"
         },
         {
           "audio": "دَرْسٌ",
@@ -147,7 +149,8 @@
           ],
           "rep": 0,
           "corrige": "دَرْسٌ finit par س.",
-          "mot": "س"
+          "mot": "س",
+          "id": "A-007.e0.3"
         }
       ]
     },
@@ -164,7 +167,8 @@
           ],
           "rep": 0,
           "corrige": "ش (shīn) : trois points dessus.",
-          "mot": "ش"
+          "mot": "ش",
+          "id": "A-007.e1.1"
         },
         {
           "consigne": "Par quelle lettre commence ce mot ?",
@@ -176,7 +180,8 @@
           ],
           "rep": 0,
           "corrige": "شَجَرَةٌ commence par ش.",
-          "mot": "ش"
+          "mot": "ش",
+          "id": "A-007.e1.2"
         },
         {
           "consigne": "Comment dit-on « neuf » ?",
@@ -187,7 +192,8 @@
           ],
           "rep": 0,
           "corrige": "تِسْعَةٌ = neuf ; سَبْعَةٌ = sept ; سِتَّةٌ = six.",
-          "mot": "تِسْعَةٌ"
+          "mot": "تِسْعَةٌ",
+          "id": "A-007.e1.3"
         }
       ]
     },
@@ -222,7 +228,8 @@
               "10"
             ]
           ],
-          "corrige": "خَمْسَةٌ 5 · سِتَّةٌ 6 · سَبْعَةٌ 7 · ثَمَانِيَةٌ 8 · تِسْعَةٌ 9 · عَشَرَةٌ 10."
+          "corrige": "خَمْسَةٌ 5 · سِتَّةٌ 6 · سَبْعَةٌ 7 · ثَمَانِيَةٌ 8 · تِسْعَةٌ 9 · عَشَرَةٌ 10.",
+          "id": "A-007.e2.1"
         }
       ]
     },
@@ -239,7 +246,8 @@
           ],
           "rep": 0,
           "corrige": "عَشَرَةٌ = 10.",
-          "mot": "عَشَرَةٌ"
+          "mot": "عَشَرَةٌ",
+          "id": "A-007.e3.1"
         },
         {
           "audio": "ثَمَانِيَةٌ",
@@ -250,7 +258,8 @@
           ],
           "rep": 0,
           "corrige": "ثَمَانِيَةٌ = 8 (attention : ثَلَاثَةٌ = 3).",
-          "mot": "ثَمَانِيَةٌ"
+          "mot": "ثَمَانِيَةٌ",
+          "id": "A-007.e3.2"
         }
       ]
     },
@@ -265,7 +274,8 @@
             "ي"
           ],
           "fr": "shāyun : du thé",
-          "corrige": "شَايٌ"
+          "corrige": "شَايٌ",
+          "id": "A-007.e4.1"
         },
         {
           "mots": [
@@ -274,7 +284,8 @@
             "ك"
           ],
           "fr": "samakun : du poisson",
-          "corrige": "سَمَكٌ"
+          "corrige": "سَمَكٌ",
+          "id": "A-007.e4.2"
         }
       ]
     },
@@ -285,12 +296,14 @@
         {
           "audio": "دَرْسٌ",
           "fr": "indice : une leçon",
-          "modele": "دَرْسٌ"
+          "modele": "دَرْسٌ",
+          "id": "A-007.e5.1"
         },
         {
           "audio": "شَجَرَةٌ",
           "fr": "indice : un arbre",
-          "modele": "شَجَرَةٌ"
+          "modele": "شَجَرَةٌ",
+          "id": "A-007.e5.2"
         }
       ]
     }
@@ -306,7 +319,8 @@
       ],
       "rep": 0,
       "corrige": "ش (shīn).",
-      "mot": "ش"
+      "mot": "ش",
+      "id": "A-007.q1"
     },
     {
       "forme": "ecoute",
@@ -318,7 +332,8 @@
       ],
       "rep": 0,
       "corrige": "ثَلَاثَةٌ (thalāthatun) : th de l'anglais « think », donc ث.",
-      "mot": "ث"
+      "mot": "ث",
+      "id": "A-007.q2"
     },
     {
       "forme": "qcm",
@@ -330,7 +345,8 @@
       ],
       "rep": 0,
       "corrige": "سَبْعَةٌ = sept.",
-      "mot": "سَبْعَةٌ"
+      "mot": "سَبْعَةٌ",
+      "id": "A-007.q3"
     },
     {
       "forme": "qcm",
@@ -342,7 +358,8 @@
       ],
       "rep": 0,
       "corrige": "عَشَرَةٌ = dix.",
-      "mot": "عَشَرَةٌ"
+      "mot": "عَشَرَةٌ",
+      "id": "A-007.q4"
     },
     {
       "forme": "qcm",
@@ -354,7 +371,8 @@
       ],
       "rep": 0,
       "corrige": "ثَمَانِيَةٌ = huit.",
-      "mot": "ثَمَانِيَةٌ"
+      "mot": "ثَمَانِيَةٌ",
+      "id": "A-007.q5"
     },
     {
       "forme": "vf",
@@ -362,7 +380,8 @@
       "ar": "الشَّمْسُ",
       "rep": true,
       "corrige": "Oui : ash-shamsu, « le soleil ».",
-      "mot": "ش"
+      "mot": "ش",
+      "id": "A-007.q6"
     },
     {
       "forme": "ecrire",
@@ -370,7 +389,8 @@
       "audio": "شَايٌ",
       "fr": "indice : du thé",
       "rep": "شَايٌ",
-      "corrige": "شَايٌ"
+      "corrige": "شَايٌ",
+      "id": "A-007.q7"
     },
     {
       "forme": "ecrire",
@@ -378,7 +398,8 @@
       "audio": "سَمَكٌ",
       "fr": "indice : du poisson",
       "rep": "سَمَكٌ",
-      "corrige": "سَمَكٌ"
+      "corrige": "سَمَكٌ",
+      "id": "A-007.q8"
     }
   ],
   "questions": [

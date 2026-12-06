@@ -111,7 +111,8 @@
           ],
           "rep": 0,
           "corrige": "هَٰذَا : hādhā, avec ذ.",
-          "mot": "ذ"
+          "mot": "ذ",
+          "id": "A-005.e0.1"
         },
         {
           "audio": "وَلَدٌ",
@@ -121,7 +122,8 @@
           ],
           "rep": 0,
           "corrige": "وَلَدٌ : waladun, avec د.",
-          "mot": "د"
+          "mot": "د",
+          "id": "A-005.e0.2"
         },
         {
           "audio": "أُذُنٌ",
@@ -131,7 +133,8 @@
           ],
           "rep": 0,
           "corrige": "أُذُنٌ : udhunun, avec ذ.",
-          "mot": "ذ"
+          "mot": "ذ",
+          "id": "A-005.e0.3"
         },
         {
           "audio": "دَفْتَرٌ",
@@ -141,7 +144,8 @@
           ],
           "rep": 0,
           "corrige": "دَفْتَرٌ : daftarun, avec د.",
-          "mot": "د"
+          "mot": "د",
+          "id": "A-005.e0.4"
         }
       ]
     },
@@ -157,7 +161,8 @@
           ],
           "rep": 0,
           "corrige": "ذ (dhāl).",
-          "mot": "ذ"
+          "mot": "ذ",
+          "id": "A-005.e1.1"
         },
         {
           "consigne": "Que fait la chadda ( ـّ ) ?",
@@ -167,7 +172,8 @@
             "elle supprime la voyelle"
           ],
           "rep": 0,
-          "corrige": "La chadda double la consonne : on appuie dessus."
+          "corrige": "La chadda double la consonne : on appuie dessus.",
+          "id": "A-005.e1.2"
         },
         {
           "consigne": "Quelle lettre est doublée dans ce mot ?",
@@ -178,7 +184,8 @@
             "س"
           ],
           "rep": 0,
-          "corrige": "La chadda est sur le ر : mudarrisun."
+          "corrige": "La chadda est sur le ر : mudarrisun.",
+          "id": "A-005.e1.3"
         },
         {
           "consigne": "Quelle lettre est doublée dans ce mot ?",
@@ -189,7 +196,8 @@
             "ر"
           ],
           "rep": 0,
-          "corrige": "La chadda est sur le ك : sukkarun."
+          "corrige": "La chadda est sur le ك : sukkarun.",
+          "id": "A-005.e1.4"
         }
       ]
     },
@@ -200,12 +208,14 @@
         {
           "ar": "مُدَرِّسٌ",
           "rep": true,
-          "corrige": "Oui, sur le ر."
+          "corrige": "Oui, sur le ر.",
+          "id": "A-005.e2.1"
         },
         {
           "ar": "مَدْرَسَةٌ",
           "rep": false,
-          "corrige": "Non : le د porte un soukoun, pas de chadda."
+          "corrige": "Non : le د porte un soukoun, pas de chadda.",
+          "id": "A-005.e2.2"
         }
       ]
     },
@@ -220,7 +230,8 @@
             "د"
           ],
           "fr": "waladun : un garçon",
-          "corrige": "وَلَدٌ"
+          "corrige": "وَلَدٌ",
+          "id": "A-005.e3.1"
         },
         {
           "mots": [
@@ -230,7 +241,8 @@
             "ر"
           ],
           "fr": "daftarun : un cahier",
-          "corrige": "دَفْتَرٌ"
+          "corrige": "دَفْتَرٌ",
+          "id": "A-005.e3.2"
         }
       ]
     },
@@ -241,12 +253,14 @@
         {
           "audio": "دَفْتَرٌ",
           "fr": "indice : un cahier",
-          "modele": "دَفْتَرٌ"
+          "modele": "دَفْتَرٌ",
+          "id": "A-005.e4.1"
         },
         {
           "audio": "سُكَّرٌ",
           "fr": "indice : du sucre (n'oubliez pas la chadda)",
-          "modele": "سُكَّرٌ"
+          "modele": "سُكَّرٌ",
+          "id": "A-005.e4.2"
         }
       ]
     }
@@ -262,7 +276,8 @@
       ],
       "rep": 0,
       "corrige": "ذ (dhāl) ; ث est le « th » de « think ».",
-      "mot": "ذ"
+      "mot": "ذ",
+      "id": "A-005.q1"
     },
     {
       "forme": "ecoute",
@@ -274,7 +289,8 @@
       ],
       "rep": 1,
       "corrige": "دَرْسٌ (darsun) : d ordinaire, donc د.",
-      "mot": "د"
+      "mot": "د",
+      "id": "A-005.q2"
     },
     {
       "forme": "qcm",
@@ -285,7 +301,8 @@
       ],
       "rep": 0,
       "corrige": "Non : د fait partie de ا د ذ ر ز و.",
-      "mot": "د"
+      "mot": "د",
+      "id": "A-005.q3"
     },
     {
       "forme": "qcm",
@@ -296,14 +313,16 @@
         "sūkarun"
       ],
       "rep": 0,
-      "corrige": "La chadda double le k : sukkarun."
+      "corrige": "La chadda double le k : sukkarun.",
+      "id": "A-005.q4"
     },
     {
       "forme": "vf",
       "consigne": "Le mot porte-t-il une chadda ?",
       "ar": "سِتَّةٌ",
       "rep": true,
-      "corrige": "Oui, sur le ت : sittatun, le t est doublé."
+      "corrige": "Oui, sur le ت : sittatun, le t est doublé.",
+      "id": "A-005.q5"
     },
     {
       "forme": "qcm",
@@ -315,7 +334,8 @@
       ],
       "rep": 0,
       "corrige": "Par د (dāl).",
-      "mot": "د"
+      "mot": "د",
+      "id": "A-005.q6"
     },
     {
       "forme": "ecrire",
@@ -323,7 +343,8 @@
       "audio": "وَلَدٌ",
       "fr": "indice : un garçon",
       "rep": "وَلَدٌ",
-      "corrige": "وَلَدٌ"
+      "corrige": "وَلَدٌ",
+      "id": "A-005.q7"
     },
     {
       "forme": "ecrire",
@@ -331,7 +352,8 @@
       "audio": "دَفْتَرٌ",
       "fr": "indice : un cahier",
       "rep": "دَفْتَرٌ",
-      "corrige": "دَفْتَرٌ"
+      "corrige": "دَفْتَرٌ",
+      "id": "A-005.q8"
     }
   ],
   "questions": [

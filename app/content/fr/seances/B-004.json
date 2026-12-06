@@ -167,7 +167,8 @@
       "items": [
         {
           "ar": "مُحَمَّدٌ طَالِبٌ جَدِيدٌ مِنْ فَرَنْسَا. هُوَ فِي الْجَامِعَةِ الْإِسْلَامِيَّةِ، فِي الْمَدِينَةِ الْمُنَوَّرَةِ. هُوَ يَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ فِي كُلِّيَّةِ اللُّغَةِ الْعَرَبِيَّةِ. حَسَنٌ مِنَ الْهِنْدِ، وَخَالِدٌ مِنْ تُرْكِيَا، وَعَلِيٌّ مِنَ الصِّينِ. هُمْ أَيْضًا طُلَّابٌ فِي الْكُلِّيَّةِ.",
-          "fr": "Muhammad à l'université"
+          "fr": "Muhammad à l'université",
+          "id": "B-004.e0.1"
         }
       ]
     },
@@ -182,7 +183,8 @@
             "Une leçon d'arabe en France"
           ],
           "rep": 0,
-          "corrige": "Le texte présente Muhammad, nouvel étudiant à l'Université islamique de Médine."
+          "corrige": "Le texte présente Muhammad, nouvel étudiant à l'Université islamique de Médine.",
+          "id": "B-004.e1.1"
         }
       ]
     },
@@ -193,29 +195,34 @@
         {
           "ar": "مُحَمَّدٌ مِنْ فَرَنْسَا.",
           "rep": true,
-          "corrige": "Vrai : أَنَا مِنْ فَرَنْسَا."
+          "corrige": "Vrai : أَنَا مِنْ فَرَنْسَا.",
+          "id": "B-004.e2.1"
         },
         {
           "ar": "خَالِدٌ مِنَ الصِّينِ.",
           "rep": false,
-          "corrige": "Faux : Khalid est de Turquie, مِنْ تُرْكِيَا ; c'est Ali qui est de Chine."
+          "corrige": "Faux : Khalid est de Turquie, مِنْ تُرْكِيَا ; c'est Ali qui est de Chine.",
+          "id": "B-004.e2.2"
         },
         {
           "ar": "مُحَمَّدٌ مِنَ الْهِنْدِ.",
           "rep": false,
-          "corrige": "Faux : مُحَمَّدٌ مِنْ فَرَنْسَا."
+          "corrige": "Faux : مُحَمَّدٌ مِنْ فَرَنْسَا.",
+          "id": "B-004.e2.3"
         },
         {
           "ar": "مُحَمَّدٌ يَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ.",
           "rep": true,
           "corrige": "Vrai : هُوَ يَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ.",
-          "mot": "يَدْرُسُ"
+          "mot": "يَدْرُسُ",
+          "id": "B-004.e2.4"
         },
         {
           "ar": "حَسَنٌ طَالِبٌ فِي الْكُلِّيَّةِ.",
           "rep": true,
           "corrige": "Vrai : هُمْ أَيْضًا طُلَّابٌ فِي الْكُلِّيَّةِ.",
-          "mot": "كُلِّيَّةٌ"
+          "mot": "كُلِّيَّةٌ",
+          "id": "B-004.e2.5"
         }
       ]
     },
@@ -232,7 +239,8 @@
           ],
           "rep": 0,
           "corrige": "Hasan est d'Inde.",
-          "mot": "مِنْ أَيْنَ"
+          "mot": "مِنْ أَيْنَ",
+          "id": "B-004.e3.1"
         },
         {
           "ar": "مَا اسْمُكَ؟",
@@ -243,7 +251,8 @@
           ],
           "rep": 0,
           "corrige": "On demande votre nom : on répond par اسْمِي (« mon nom »), pas اسْمُكَ (« ton nom »).",
-          "mot": "اسْمٌ"
+          "mot": "اسْمٌ",
+          "id": "B-004.e3.2"
         },
         {
           "ar": "هُوَ يَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ.",
@@ -254,7 +263,8 @@
           ],
           "rep": 0,
           "corrige": "هُوَ = il ; يَدْرُسُ = il étudie.",
-          "mot": "يَدْرُسُ"
+          "mot": "يَدْرُسُ",
+          "id": "B-004.e3.3"
         }
       ]
     },
@@ -271,7 +281,8 @@
           ],
           "rep": 0,
           "corrige": "On répond à la salutation par وَعَلَيْكُمُ السَّلَامُ.",
-          "mot": "وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ"
+          "mot": "وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+          "id": "B-004.e4.1"
         },
         {
           "ar": "___ أَنْتَ؟ — أَنَا مِنْ فَرَنْسَا.",
@@ -282,7 +293,8 @@
           ],
           "rep": 0,
           "corrige": "La réponse donne un pays : la question est مِنْ أَيْنَ أَنْتَ؟",
-          "mot": "مِنْ أَيْنَ"
+          "mot": "مِنْ أَيْنَ",
+          "id": "B-004.e4.2"
         }
       ]
     },
@@ -313,7 +325,8 @@
               "la France"
             ]
           ],
-          "corrige": "الصِّينُ Chine · الْهِنْدُ Inde · الْيَابَانُ Japon · تُرْكِيَا Turquie · فَرَنْسَا France."
+          "corrige": "الصِّينُ Chine · الْهِنْدُ Inde · الْيَابَانُ Japon · تُرْكِيَا Turquie · فَرَنْسَا France.",
+          "id": "B-004.e5.1"
         }
       ]
     },
@@ -329,7 +342,8 @@
             "؟"
           ],
           "fr": "D'où es-tu ?",
-          "corrige": "مِنْ أَيْنَ أَنْتَ؟"
+          "corrige": "مِنْ أَيْنَ أَنْتَ؟",
+          "id": "B-004.e6.1"
         },
         {
           "mots": [
@@ -338,7 +352,8 @@
             "جَدِيدٌ"
           ],
           "fr": "Je suis un nouvel étudiant.",
-          "corrige": "أَنَا طَالِبٌ جَدِيدٌ."
+          "corrige": "أَنَا طَالِبٌ جَدِيدٌ.",
+          "id": "B-004.e6.2"
         }
       ]
     },
@@ -349,7 +364,8 @@
         {
           "fr": "Écrivez ce que vous entendez.",
           "audio": "أَنَا طَالِبٌ جَدِيدٌ.",
-          "modele": "أَنَا طَالِبٌ جَدِيدٌ."
+          "modele": "أَنَا طَالِبٌ جَدِيدٌ.",
+          "id": "B-004.e7.1"
         }
       ]
     },
@@ -359,12 +375,14 @@
       "items": [
         {
           "fr": "Lisez la réplique de Hasan.",
-          "modele": "اسْمِي حَسَنٌ. أَنَا مِنَ الْهِنْدِ."
+          "modele": "اسْمِي حَسَنٌ. أَنَا مِنَ الْهِنْدِ.",
+          "id": "B-004.e8.1"
         },
         {
           "question": "مِنْ أَيْنَ أَنْتَ؟",
           "fr": "Jeu de rôle : on vous demande d'où vous êtes. Répondez : vous êtes de France.",
-          "modele": "أَنَا مِنْ فَرَنْسَا."
+          "modele": "أَنَا مِنْ فَرَنْسَا.",
+          "id": "B-004.e8.2"
         }
       ]
     },
@@ -374,11 +392,13 @@
       "items": [
         {
           "fr": "Présentez-vous : « Je m'appelle Muhammad. Je suis de France. »",
-          "modele": "اسْمِي مُحَمَّدٌ. أَنَا مِنْ فَرَنْسَا."
+          "modele": "اسْمِي مُحَمَّدٌ. أَنَا مِنْ فَرَنْسَا.",
+          "id": "B-004.e9.1"
         },
         {
           "fr": "Accueillez un nouvel étudiant : « Bienvenue à toi ! D'où es-tu ? »",
-          "modele": "مَرْحَبًا بِكَ! مِنْ أَيْنَ أَنْتَ؟"
+          "modele": "مَرْحَبًا بِكَ! مِنْ أَيْنَ أَنْتَ؟",
+          "id": "B-004.e9.2"
         }
       ]
     }
@@ -394,7 +414,8 @@
       ],
       "rep": 0,
       "corrige": "On salue par السَّلَامُ عَلَيْكُمْ ; وَعَلَيْكُمُ السَّلَامُ est la réponse.",
-      "mot": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ"
+      "mot": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+      "id": "B-004.q1"
     },
     {
       "forme": "qcm",
@@ -406,14 +427,16 @@
       ],
       "rep": 0,
       "corrige": "مِنْ أَيْنَ = d'où ; أَنْتَ = tu.",
-      "mot": "مِنْ أَيْنَ"
+      "mot": "مِنْ أَيْنَ",
+      "id": "B-004.q2"
     },
     {
       "forme": "vf",
       "consigne": "D'après le texte, est-ce vrai ?",
       "ar": "عَلِيٌّ مِنَ الْهِنْدِ.",
       "rep": false,
-      "corrige": "Faux : عَلِيٌّ مِنَ الصِّينِ. C'est حَسَنٌ qui est de l'Inde."
+      "corrige": "Faux : عَلِيٌّ مِنَ الصِّينِ. C'est حَسَنٌ qui est de l'Inde.",
+      "id": "B-004.q3"
     },
     {
       "forme": "completer",
@@ -427,7 +450,8 @@
       ],
       "rep": 0,
       "corrige": "« je » = أَنَا.",
-      "mot": "أَنَا"
+      "mot": "أَنَا",
+      "id": "B-004.q4"
     },
     {
       "forme": "qcm",
@@ -439,7 +463,8 @@
       ],
       "rep": 0,
       "corrige": "كُلِّيَّةٌ = une faculté.",
-      "mot": "كُلِّيَّةٌ"
+      "mot": "كُلِّيَّةٌ",
+      "id": "B-004.q5"
     },
     {
       "forme": "ecoute",
@@ -451,7 +476,8 @@
         "🇮🇳"
       ],
       "rep": 0,
-      "corrige": "أَنَا مِنَ الصِّينِ. = Je suis de Chine."
+      "corrige": "أَنَا مِنَ الصِّينِ. = Je suis de Chine.",
+      "id": "B-004.q6"
     },
     {
       "forme": "ecrire",
@@ -459,7 +485,8 @@
       "fr": "où ?",
       "rep": "أَيْنَ",
       "corrige": "أَيْنَ (ayna).",
-      "mot": "أَيْنَ"
+      "mot": "أَيْنَ",
+      "id": "B-004.q7"
     },
     {
       "forme": "ordre",
@@ -471,7 +498,8 @@
         "."
       ],
       "fr": "Je suis de France.",
-      "corrige": "أَنَا مِنْ فَرَنْسَا."
+      "corrige": "أَنَا مِنْ فَرَنْسَا.",
+      "id": "B-004.q8"
     }
   ],
   "questions": [

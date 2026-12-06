@@ -1,6 +1,6 @@
 // Fonctionnement hors ligne : tout est mis en cache à l'installation, puis servi depuis le cache.
 // Changer VERSION à chaque mise à jour du code ou du contenu pour que l'appareil la récupère.
-const VERSION = 'mam-2026-12-06-13';
+const VERSION = 'mam-2026-12-06-16';
 const FICHIERS = [
   './', 'index.html', 'style.css', 'app.js', 'logic.js', 'chateaux.js', 'dessins.js', 'manifest.webmanifest', 'icon.svg', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'fonts/NotoNaskhArabic.ttf', 'icones.js',
   'fonts/inter-latin-wght-normal.woff2', 'fonts/inter-latin-ext-wght-normal.woff2', 'fonts/manrope-latin-wght-normal.woff2', 'fonts/manrope-latin-ext-wght-normal.woff2',
@@ -12,9 +12,15 @@ async function installer() {
   const index = await (await cache.match('content/fr/index.json')).json();
   await cache.addAll(index.seances.map((s) => `content/fr/seances/${s.id}.json`));
 }
-self.addEventListener('install', (e) => e.waitUntil(installer().then(() => self.skipWaiting())));
+// Installation : si un seul fichier manque, l'installation échoue et l'ancienne version reste en service, intacte.
+// La nouvelle version attend ensuite que l'application la demande (message « appliquer »), hors d'une séance :
+// on ne mêle jamais l'ancien moteur et le nouveau contenu pendant une séance.
+self.addEventListener('install', (e) => e.waitUntil(installer()));
+self.addEventListener('message', (e) => { if (e.data === 'appliquer') self.skipWaiting(); });
+// Nettoyage limité aux caches de MADINA (préfixe « mam- ») : ceux d'autres applications du même site restent.
+const DE_MADINA = (k) => k.startsWith('mam-') && k !== VERSION;
 self.addEventListener('activate', (e) => e.waitUntil(
-  caches.keys().then((cles) => Promise.all(cles.filter((k) => k !== VERSION && k !== 'madina-rappel').map((k) => caches.delete(k)))).then(() => self.clients.claim())));
+  caches.keys().then((cles) => Promise.all(cles.filter(DE_MADINA).map((k) => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET') return;
   e.respondWith(caches.match(e.request, { ignoreSearch: true }).then((r) => r || fetch(e.request)));

@@ -122,6 +122,10 @@
       "fr": "Anas : Oui. Au revoir, mon frère."
     },
     {
+      "t": "texte",
+      "fr": "Dans ces dialogues, on s'adresse à un homme (أَنْتَ, كَيْفَ حَالُكَ؟, يَا أَخِي) et l'on parle de soi au masculin (فَرَنْسِيٌّ). Les formes pour s'adresser à une femme viendront plus tard : elles ne sont pas demandées ici."
+    },
+    {
       "t": "titre",
       "fr": "Dialogue : la langue"
     },
@@ -201,7 +205,9 @@
           ],
           "rep": 0,
           "corrige": "بَارِيسُ عَاصِمَةُ فَرَنْسَا.",
-          "mot": "عَاصِمَةٌ"
+          "mot": "عَاصِمَةٌ",
+          "id": "B-005.e0.1",
+          "comp": "B005.capitales"
         },
         {
           "ar": "أَنَا مِنَ الْهِنْدِ. أَنَا ___.",
@@ -211,7 +217,9 @@
             "فَرَنْسِيٌّ"
           ],
           "rep": 0,
-          "corrige": "Pays الْهِنْدُ → nationalité هِنْدِيٌّ (on ajoute ـِيٌّ)."
+          "corrige": "Pays الْهِنْدُ → nationalité هِنْدِيٌّ (on ajoute ـِيٌّ).",
+          "id": "B-005.e0.2",
+          "comp": "B005.nationalites"
         },
         {
           "ar": "كَيْفَ حَالُكَ؟ — ___، الْحَمْدُ لِلَّهِ.",
@@ -222,7 +230,9 @@
           ],
           "rep": 0,
           "corrige": "On répond بِخَيْرٍ، الْحَمْدُ لِلَّهِ : « bien, louange à Allah ».",
-          "mot": "بِخَيْرٍ"
+          "mot": "بِخَيْرٍ",
+          "id": "B-005.e0.3",
+          "comp": "B005.salutations"
         },
         {
           "ar": "دَلْهِي ___ فِي الْهِنْدِ.",
@@ -234,7 +244,9 @@
           ],
           "rep": 0,
           "corrige": "دَلْهِي مَدِينَةٌ فِي الْهِنْدِ.",
-          "mot": "مَدِينَةٌ"
+          "mot": "مَدِينَةٌ",
+          "id": "B-005.e0.4",
+          "comp": "B005.vocabulaire"
         }
       ]
     },
@@ -282,7 +294,9 @@
             ]
           ],
           "corrige": "بَلَدٌ (pays) : فَرَنْسَا, الْهِنْدُ, الْيَابَانُ, تُرْكِيَا. مَدِينَةٌ (ville) : بَارِيسُ, دَلْهِي, طُوكْيُو, أَنْقَرَةُ.",
-          "consigne": "Rangez chaque nom : بَلَدٌ (un pays) ou مَدِينَةٌ (une ville) ?"
+          "consigne": "Rangez chaque nom : بَلَدٌ (un pays) ou مَدِينَةٌ (une ville) ?",
+          "id": "B-005.e1.1",
+          "comp": "B005.vocabulaire"
         }
       ]
     },
@@ -299,7 +313,9 @@
           "rep": 0,
           "corrige": "La ville d'abord, puis عَاصِمَةُ sans tanwine, puis le pays : طُوكْيُو عَاصِمَةُ الْيَابَانِ.",
           "consigne": "Quelle phrase veut dire « Tokyo est la capitale du Japon » ?",
-          "mot": "عَاصِمَةٌ"
+          "mot": "عَاصِمَةٌ",
+          "id": "B-005.e2.1",
+          "comp": "B005.capitales"
         },
         {
           "choix": [
@@ -310,7 +326,9 @@
           "rep": 0,
           "corrige": "عَاصِمَةُ, suivi du pays, ne prend pas de tanwine : أَنْقَرَةُ عَاصِمَةُ تُرْكِيَا.",
           "consigne": "Quelle phrase veut dire « Ankara est la capitale de la Turquie » ?",
-          "mot": "عَاصِمَةٌ"
+          "mot": "عَاصِمَةٌ",
+          "id": "B-005.e2.2",
+          "comp": "B005.capitales"
         }
       ]
     },
@@ -327,7 +345,9 @@
           ],
           "rep": 0,
           "corrige": "صَعْبٌ (difficile) ≠ سَهْلٌ (facile).",
-          "mot": "سَهْلٌ"
+          "mot": "سَهْلٌ",
+          "id": "B-005.e3.1",
+          "comp": "B005.vocabulaire"
         }
       ]
     },
@@ -338,13 +358,17 @@
         {
           "fr": "الْهِنْدُ (l'Inde) → indien",
           "rep": "هِنْدِيٌّ",
-          "corrige": "هِنْدِيٌّ (hindiyyun) : l'article tombe et on ajoute ـِيٌّ."
+          "corrige": "هِنْدِيٌّ (hindiyyun) : l'article tombe et on ajoute ـِيٌّ.",
+          "id": "B-005.e4.1",
+          "comp": "B005.nationalites"
         },
         {
           "fr": "فَرَنْسَا (la France) → français",
           "rep": "فَرَنْسِيٌّ",
           "corrige": "فَرَنْسِيٌّ (faransiyyun) : le ا final tombe et on ajoute ـِيٌّ.",
-          "mot": "فَرَنْسِيٌّ"
+          "mot": "فَرَنْسِيٌّ",
+          "id": "B-005.e4.2",
+          "comp": "B005.nationalites"
         }
       ]
     },
@@ -375,7 +399,9 @@
               "Mon frère"
             ]
           ],
-          "corrige": "كَيْفَ حَالُكَ؟ Comment vas-tu ? · بِخَيْرٍ Bien · الْحَمْدُ لِلَّهِ Louange à Allah · إِلَى اللِّقَاءِ Au revoir · يَا أَخِي Mon frère."
+          "corrige": "كَيْفَ حَالُكَ؟ Comment vas-tu ? · بِخَيْرٍ Bien · الْحَمْدُ لِلَّهِ Louange à Allah · إِلَى اللِّقَاءِ Au revoir · يَا أَخِي Mon frère.",
+          "id": "B-005.e5.1",
+          "comp": "B005.salutations"
         }
       ]
     },
@@ -390,7 +416,9 @@
             "إِنْجِلْتِرَا"
           ],
           "fr": "Londres est la capitale de l'Angleterre.",
-          "corrige": "لَنْدَنُ عَاصِمَةُ إِنْجِلْتِرَا."
+          "corrige": "لَنْدَنُ عَاصِمَةُ إِنْجِلْتِرَا.",
+          "id": "B-005.e6.1",
+          "comp": "B005.capitales"
         },
         {
           "mots": [
@@ -400,7 +428,9 @@
             "أَخِي"
           ],
           "fr": "Au revoir, mon frère.",
-          "corrige": "إِلَى اللِّقَاءِ يَا أَخِي."
+          "corrige": "إِلَى اللِّقَاءِ يَا أَخِي.",
+          "id": "B-005.e6.2",
+          "comp": "B005.salutations"
         }
       ]
     },
@@ -416,7 +446,9 @@
             "🇮🇳"
           ],
           "rep": 0,
-          "corrige": "أَنَا سُعُودِيٌّ. = Je suis saoudien."
+          "corrige": "أَنَا سُعُودِيٌّ. = Je suis saoudien.",
+          "id": "B-005.e7.1",
+          "comp": "B005.nationalites"
         },
         {
           "audio": "أَنَا أَمْرِيكِيٌّ.",
@@ -426,7 +458,9 @@
             "🇫🇷"
           ],
           "rep": 0,
-          "corrige": "أَنَا أَمْرِيكِيٌّ. = Je suis américain."
+          "corrige": "أَنَا أَمْرِيكِيٌّ. = Je suis américain.",
+          "id": "B-005.e7.2",
+          "comp": "B005.nationalites"
         }
       ]
     },
@@ -436,11 +470,34 @@
       "items": [
         {
           "fr": "Saluez votre voisin et demandez-lui comment il va.",
-          "modele": "السَّلَامُ عَلَيْكُمْ يَا أَخِي. كَيْفَ حَالُكَ؟"
+          "modele": "السَّلَامُ عَلَيْكُمْ يَا أَخِي. كَيْفَ حَالُكَ؟",
+          "id": "B-005.e8.1",
+          "variantes": [
+            "السَّلَامُ عَلَيْكُمْ. كَيْفَ حَالُكَ؟"
+          ],
+          "criteres": [
+            {
+              "contient": [
+                "السَّلَامُ عَلَيْكُمْ"
+              ],
+              "ok": "Vous avez salué votre voisin.",
+              "manque": "Saluez votre voisin."
+            },
+            {
+              "contient": [
+                "كَيْفَ حَالُكَ"
+              ],
+              "ok": "Vous avez demandé comment il va.",
+              "manque": "Ajoutez une question sur son état."
+            }
+          ],
+          "comp": "B005.salutations"
         },
         {
           "fr": "« Je suis de France. Je suis français. Paris est la capitale de la France. »",
-          "modele": "أَنَا مِنْ فَرَنْسَا. أَنَا فَرَنْسِيٌّ. بَارِيسُ عَاصِمَةُ فَرَنْسَا."
+          "modele": "أَنَا مِنْ فَرَنْسَا. أَنَا فَرَنْسِيٌّ. بَارِيسُ عَاصِمَةُ فَرَنْسَا.",
+          "id": "B-005.e8.2",
+          "comp": "B005.nationalites"
         }
       ]
     },
@@ -451,12 +508,14 @@
         {
           "question": "كَيْفَ حَالُكَ؟",
           "fr": "Répondez : bien, Dieu merci.",
-          "modele": "بِخَيْرٍ، الْحَمْدُ لِلَّهِ."
+          "modele": "بِخَيْرٍ، الْحَمْدُ لِلَّهِ.",
+          "id": "B-005.e9.1"
         },
         {
           "question": "مِنْ أَيْنَ أَنْتَ؟",
           "fr": "Répondez : vous êtes de France, vous êtes français.",
-          "modele": "أَنَا مِنْ فَرَنْسَا. أَنَا فَرَنْسِيٌّ."
+          "modele": "أَنَا مِنْ فَرَنْسَا. أَنَا فَرَنْسِيٌّ.",
+          "id": "B-005.e9.2"
         }
       ]
     },
@@ -485,7 +544,8 @@
             "J'ai mis l'article الْـ devant اللُّغَةَ الْعَرَبِيَّةَ.",
             "J'ai relu à voix haute."
           ],
-          "modele": "اسْمِي مُحَمَّدٌ. أَنَا مِنْ فَرَنْسَا. أَنَا فَرَنْسِيٌّ. أَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ."
+          "modele": "اسْمِي مُحَمَّدٌ. أَنَا مِنْ فَرَنْسَا. أَنَا فَرَنْسِيٌّ. أَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ.",
+          "id": "B-005.e10.1"
         }
       ]
     }
@@ -501,7 +561,9 @@
       ],
       "rep": 0,
       "corrige": "إِلَى اللِّقَاءِ = au revoir (mot à mot « jusqu'à la rencontre »).",
-      "mot": "إِلَى اللِّقَاءِ"
+      "mot": "إِلَى اللِّقَاءِ",
+      "id": "B-005.q1",
+      "comp": "B005.salutations"
     },
     {
       "forme": "completer",
@@ -513,14 +575,18 @@
         "هِنْدِيٌّ"
       ],
       "rep": 0,
-      "corrige": "Pays الصِّينُ → nationalité صِينِيٌّ : on enlève l'article et on ajoute ـِيٌّ."
+      "corrige": "Pays الصِّينُ → nationalité صِينِيٌّ : on enlève l'article et on ajoute ـِيٌّ.",
+      "id": "B-005.q2",
+      "comp": "B005.nationalites"
     },
     {
       "forme": "vf",
       "consigne": "Cette phrase veut-elle dire « Tokyo est la capitale du Japon » ?",
       "ar": "الْيَابَانُ عَاصِمَةُ طُوكْيُو.",
       "rep": false,
-      "corrige": "Non : elle dit « le Japon est la capitale de Tokyo ». La ville vient d'abord : طُوكْيُو عَاصِمَةُ الْيَابَانِ."
+      "corrige": "Non : elle dit « le Japon est la capitale de Tokyo ». La ville vient d'abord : طُوكْيُو عَاصِمَةُ الْيَابَانِ.",
+      "id": "B-005.q3",
+      "comp": "B005.capitales"
     },
     {
       "forme": "qcm",
@@ -531,7 +597,9 @@
         "des villes"
       ],
       "rep": 0,
-      "corrige": "بِلَادٌ est le pluriel de بَلَدٌ (un pays)."
+      "corrige": "بِلَادٌ est le pluriel de بَلَدٌ (un pays).",
+      "id": "B-005.q4",
+      "comp": "B005.vocabulaire"
     },
     {
       "forme": "qcm",
@@ -543,7 +611,9 @@
       ],
       "rep": 0,
       "corrige": "On donne de ses nouvelles : بِخَيْرٍ، الْحَمْدُ لِلَّهِ.",
-      "mot": "كَيْفَ حَالُكَ؟"
+      "mot": "كَيْفَ حَالُكَ؟",
+      "id": "B-005.q5",
+      "comp": "B005.salutations"
     },
     {
       "forme": "qcm",
@@ -555,7 +625,9 @@
       ],
       "rep": 0,
       "corrige": "مَدِينَةٌ = une ville ; بَلَدٌ = un pays ; عَاصِمَةٌ = une capitale.",
-      "mot": "مَدِينَةٌ"
+      "mot": "مَدِينَةٌ",
+      "id": "B-005.q6",
+      "comp": "B005.vocabulaire"
     },
     {
       "forme": "ecrire",
@@ -563,7 +635,9 @@
       "fr": "une ville",
       "rep": "مَدِينَةٌ",
       "corrige": "مَدِينَةٌ (madīnatun).",
-      "mot": "مَدِينَةٌ"
+      "mot": "مَدِينَةٌ",
+      "id": "B-005.q7",
+      "comp": "B005.vocabulaire"
     },
     {
       "forme": "ordre",
@@ -575,7 +649,9 @@
         "."
       ],
       "fr": "Tokyo est la capitale du Japon.",
-      "corrige": "طُوكْيُو عَاصِمَةُ الْيَابَانِ."
+      "corrige": "طُوكْيُو عَاصِمَةُ الْيَابَانِ.",
+      "id": "B-005.q8",
+      "comp": "B005.capitales"
     }
   ],
   "questions": [
@@ -668,6 +744,76 @@
     {
       "ar": "الدَّرْسُ",
       "fr": "la leçon"
+    }
+  ],
+  "competence": "B005.salutations",
+  "competences": {
+    "B005.salutations": "Saluer et demander des nouvelles",
+    "B005.nationalites": "Dire sa nationalité (ـِيٌّ)",
+    "B005.capitales": "Dire la capitale d’un pays (عَاصِمَةُ)",
+    "B005.vocabulaire": "Les mots de la séance"
+  },
+  "rappel": [
+    {
+      "forme": "qcm",
+      "id": "B-005.r1",
+      "consigne": "Rappel de la séance d'avant : que veut dire مِنْ أَيْنَ أَنْتَ؟ ?",
+      "choix": [
+        "D'où es-tu ?",
+        "Où es-tu ?",
+        "Qui es-tu ?"
+      ],
+      "rep": 0,
+      "corrige": "مِنْ أَيْنَ = d’où ; أَنْتَ = tu.",
+      "mot": "مِنْ أَيْنَ"
+    },
+    {
+      "forme": "completer",
+      "id": "B-005.r2",
+      "consigne": "Rappel : complétez « Je suis du Japon. »",
+      "ar": "___ مِنَ الْيَابَانِ.",
+      "choix": [
+        "أَنَا",
+        "أَنْتَ",
+        "هُوَ"
+      ],
+      "rep": 0,
+      "corrige": "« je » = أَنَا.",
+      "mot": "أَنَا"
+    }
+  ],
+  "objectif": [
+    "saluer quelqu'un, lui demander de ses nouvelles et répondre",
+    "dire de quel pays on vient et sa nationalité",
+    "dire qu'une ville est la capitale d'un pays",
+    "tenir un court dialogue en jouant les deux rôles"
+  ],
+  "devinette": {
+    "forme": "qcm",
+    "id": "B-005.d",
+    "comp": "B005.salutations",
+    "consigne": "On vous demande كَيْفَ حَالُكَ؟ « Comment vas-tu ? ». À votre avis, que répondez-vous ? Vous n'avez pas encore vu la leçon : l'erreur ne compte pas.",
+    "choix": [
+      "بِخَيْرٍ",
+      "إِلَى اللِّقَاءِ",
+      "مَدِينَةٌ"
+    ],
+    "rep": 0,
+    "corrige": "بِخَيْرٍ « bien ». إِلَى اللِّقَاءِ veut dire « au revoir », et مَدِينَةٌ « une ville »."
+  },
+  "retenir": [
+    "On salue avec السَّلَامُ عَلَيْكُمْ, on demande كَيْفَ حَالُكَ؟ et on répond بِخَيْرٍ، الْحَمْدُ لِلَّهِ.",
+    "Nationalité : le nom du pays + ـِيٌّ, sans l’article : الْهِنْدُ → هِنْدِيٌّ ; فَرَنْسَا → فَرَنْسِيٌّ.",
+    "Capitale : ville + عَاصِمَةُ + pays, sans verbe « être » : طُوكْيُو عَاصِمَةُ الْيَابَانِ."
+  ],
+  "regles": [
+    {
+      "q": "Comment dit-on « Je suis français » ?",
+      "r": "أَنَا فَرَنْسِيٌّ. — le nom du pays + ـِيٌّ."
+    },
+    {
+      "q": "Comment dit-on « Tokyo est la capitale du Japon » ?",
+      "r": "طُوكْيُو عَاصِمَةُ الْيَابَانِ. — عَاصِمَةُ sans tanwine, puis le pays."
     }
   ]
 }

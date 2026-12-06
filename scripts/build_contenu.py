@@ -230,6 +230,27 @@ def main():
         vocab = {v["ar"]: v for i in ids for v in fiches[i]["vocabulaire"]}
         ecriture = s["type"] == "ecriture"
         connus_s = connus | connus_hors if s["module"] == "F" else connus
+        # Cahier du 6 décembre 2026 : chaque question évaluée porte un identifiant stable et unique (<séance>.q1, .e0.1…),
+        # et sa compétence (« comp ») est déclarée dans « competences » ; réponse libre : mode, variantes et critères valides.
+        evalues = [*s.get("quiz", []), *[i for e in s.get("exercices", []) for i in e.get("items", [])], *s.get("rappel", []),
+                   *[b for b in s.get("contenu", []) if b.get("t") == "verif"], *([s["devinette"]] if s.get("devinette") else [])]
+        vus_id = set()
+        for it in evalues:
+            if not isinstance(it.get("id"), str) or not it["id"].startswith(sid + "."):
+                problemes.append("%s : question sans identifiant stable (lancer work/cahier/lot2_ids.py) : %s" % (sid, str(it)[:60]))
+            elif it["id"] in vus_id:
+                problemes.append("%s : identifiant en double : %s" % (sid, it["id"]))
+            vus_id.add(it.get("id"))
+            if "comp" in it and it["comp"] not in s.get("competences", {}):
+                problemes.append("%s : compétence non déclarée : %s" % (sid, it["comp"]))
+            if it.get("mode") not in (None, "lettres", "orthographe", "vocalisation"):
+                problemes.append("%s : mode de correction inconnu : %s" % (sid, it["mode"]))
+            if "variantes" in it and not (isinstance(it["variantes"], list) and all(isinstance(v, str) and v for v in it["variantes"])):
+                problemes.append("%s : variantes invalides (liste de réponses admises)" % sid)
+            if "criteres" in it and not (isinstance(it["criteres"], list) and all(isinstance(c, dict) and c.get("contient") and (c.get("ok") or c.get("manque")) for c in it["criteres"])):
+                problemes.append("%s : critères invalides ({contient: [...], ok, manque})" % sid)
+        if s.get("competence") and s["competence"] not in s.get("competences", {}):
+            problemes.append("%s : compétence centrale non déclarée : %s" % (sid, s["competence"]))
         a_apprendre = [m for m in s["mots"] if m.get("cat") != "lettre" and "singulier" not in m]
         if not ecriture and len(a_apprendre) > MAX_MOTS:
             problemes.append("%s : %d mots à apprendre, %d au plus (le reste va dans « glossaire »)" % (sid, len(a_apprendre), MAX_MOTS))

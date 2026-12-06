@@ -840,6 +840,18 @@
  ],
  "regles": [
   {
+   "id": "A-001#1",
+   "q": "Quelles sont les six lettres qui ne s'attachent pas à la lettre suivante ?",
+   "r": "ا د ذ ر ز و",
+   "seance": "A-001"
+  },
+  {
+   "id": "A-001#2",
+   "q": "Dans بَابٌ, quelle est la forme du dernier ب ?",
+   "r": "Seule : il vient après ا, qui ne s'attache pas à la lettre suivante. Dans كَلْبٌ, au contraire, ب touche ل : forme de fin.",
+   "seance": "A-001"
+  },
+  {
    "id": "B-001#1",
    "q": "Comment dit-on « C'est un livre. » ?",
    "r": "هَٰذَا كِتَابٌ. — هَٰذَا + nom, sans verbe « être ».",
@@ -882,6 +894,18 @@
    "seance": "B-003"
   },
   {
+   "id": "B-005#1",
+   "q": "Comment dit-on « Je suis français » ?",
+   "r": "أَنَا فَرَنْسِيٌّ. — le nom du pays + ـِيٌّ.",
+   "seance": "B-005"
+  },
+  {
+   "id": "B-005#2",
+   "q": "Comment dit-on « Tokyo est la capitale du Japon » ?",
+   "r": "طُوكْيُو عَاصِمَةُ الْيَابَانِ. — عَاصِمَةُ sans tanwine, puis le pays.",
+   "seance": "B-005"
+  },
+  {
    "id": "B-006#1",
    "q": "Comment dit-on « le livre » ?",
    "r": "الْكِتَابُ — l'article الْـ, et le tanwine disparaît (kitābun → al-kitābu).",
@@ -890,7 +914,7 @@
   {
    "id": "B-006#2",
    "q": "Comment dit-on « Le bureau est grand. » ?",
-   "r": "الْمَكْتَبُ كَبِيرٌ. — le sujet défini (الْمُبْتَدَأُ), puis l'adjectif indéfini (الْخَبَرُ).",
+   "r": "الْمَكْتَبُ كَبِيرٌ. — ce dont on parle, défini (الْمُبْتَدَأُ), puis l'information (الْخَبَرُ), ici un adjectif indéfini.",
    "seance": "B-006"
   },
   {
@@ -1523,11 +1547,11 @@
    ]
   },
   {
-   "ar": "الْكُرْسِيُّ مَكْسُورٌ.",
-   "fr": "La chaise est cassée.",
+   "ar": "الْبَابُ مَفْتُوحٌ.",
+   "fr": "La porte est ouverte. : une phrase complète.",
    "seance": "B-006",
    "mots": [
-    "مَكْسُورٌ"
+    "مَفْتُوحٌ"
    ]
   },
   {

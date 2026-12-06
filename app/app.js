@@ -12,6 +12,7 @@ const DEFAUTS = {
   jours: null, // jours d'étude choisis (0 dimanche … 6 samedi) ; complété à partir de joursParSemaine
   rappelHeure: '18:00', rappelAvance: 10, rappelTitre: 'Séance d’arabe · MADINA', // rappel posé dans l'agenda du téléphone
   absenceNotif: false, absenceJours: 3, // notification après une absence (Android, application installée) ; message de retour à l'ouverture
+  delais: 'valides', // 'valides' : 1, 3, 7, 14, 30, 90 j (décision du 5 décembre 2026) ; 'essai' : délais proposés par le cahier du 6 décembre 2026
   voyelles: 'paliers', // 'paliers' : voyelles retirées peu à peu à partir du Tome 2 (toucher un mot les fait réapparaître) ; 'toujours'
 };
 const NOMS_JOURS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
@@ -24,7 +25,8 @@ function completer(e) {
   // Anciennes sauvegardes : les cartes « acquises » (boîte 7, sans échéance) reviennent en boîte 6, à revoir aujourd'hui.
   const cartes = { ...e.cartes };
   for (const [k, c] of Object.entries(cartes)) if (c && (c.box > 6 || !c.due)) cartes[k] = { ...c, box: Math.min(6, c.box), due: L.aujourdhui() };
-  return { ...etatVide(), ...e, cartes, reglages: r };
+  // migreLe : premier jour sous les règles du cahier (certificats : un parcours fini avant n'est jamais révoqué en silence)
+  return { ...etatVide(), ...e, cartes, reglages: r, migreLe: e.migreLe || L.aujourdhui() };
 }
 let etat, index, mots, regles, phrases, alphabet, familles, grammaire, horsLivre, horsLivreMots = new Map(), voixArabe = null;
 const motDe = (k) => mots.get(k) || horsLivreMots.get(k);
@@ -37,17 +39,29 @@ const vue = document.getElementById('vue');
 function etatVide() {
   return { version: 1, profil: null, reglages: { ...DEFAUTS }, seances: {}, cartes: {}, enAttente: [], introduits: {}, jours: [], erreurs: {}, dernierExport: null };
 }
+const CLE_ILLISIBLE = 'mam_v1_illisible', CLE_AVANT_IMPORT = 'mam_v1_avant_import';
 function charger() {
+  let texte = null;
   try {
-    const brut = JSON.parse(localStorage.getItem(CLE));
-    if (brut && brut.version === 1) return completer(brut);
-  } catch { /* données illisibles : on repart à neuf, sans écraser tant qu'on n'a rien enregistré */ }
+    texte = localStorage.getItem(CLE);
+    const brut = JSON.parse(texte);
+    if (brut === null || brut?.version === 1) return completer(brut || etatVide());
+  } catch { /* lu plus bas */ }
+  // Données illisibles : mises de côté avant toute écriture, pour ne jamais les écraser (Réglages → Sauvegarde les propose à l'export).
+  try { if (texte && !localStorage.getItem(CLE_ILLISIBLE)) localStorage.setItem(CLE_ILLISIBLE, JSON.stringify({ date: L.aujourdhui(), texte })); } catch { /* mémoire pleine : la copie reste sous CLE */ }
   return completer(etatVide());
 }
+// Renvoie true si l'écriture a réussi. En cas d'échec, l'ancienne progression reste intacte sur l'appareil (rien n'est effacé),
+// et un seul message est montré par ouverture de l'application.
+let echecSignale = false;
 function sauver() {
   majRappelAbsence();
-  try { localStorage.setItem(CLE, JSON.stringify(etat)); }
-  catch { alert("Impossible d'enregistrer la progression sur cet appareil (mémoire pleine ou navigation privée). Pensez à exporter votre sauvegarde."); }
+  try { localStorage.setItem(CLE, JSON.stringify(etat)); return true; }
+  catch {
+    if (!echecSignale) alert("Impossible d'enregistrer la progression sur cet appareil (mémoire pleine ou navigation privée). La dernière progression enregistrée reste intacte. Exportez une sauvegarde depuis Réglages pour ne rien perdre de la suite.");
+    echecSignale = true;
+    return false;
+  }
 }
 
 // Rappel d'absence : le service worker (sw.js) ne lit pas la sauvegarde ; on lui laisse le dernier jour d'étude
@@ -223,15 +237,23 @@ function arP(texte, classe = '') {
   return el;
 }
 // Lecture : chaque mot se touche (sens, voyelles complètes, voix) ; le sens vient des mots et du glossaire de la séance.
+let dicoExact = new Map(); // forme vocalisée exacte → mot
 function remplirDico(s) {
-  dicoSeance = new Map();
+  dicoSeance = new Map(); dicoExact = new Map();
+  for (const m of [...mots.values(), ...(s.mots || []), ...(s.glossaire || [])]) dicoExact.set(m.ar.replace(/[؟،.!:]/g, ''), m);
   for (const m of [...mots.values(), ...(s.mots || []), ...(s.glossaire || [])]) for (const k of [cleSens(m.ar), cleSens(m.ar).replace(/^ال/, '')]) dicoSeance.set(k, m);
   // mot d'une expression (« السَّلَامُ » de « السَّلَامُ عَلَيْكُمْ ») : le sens de l'expression entière, si le mot seul n'en a pas
   for (const m of [...(s.mots || []), ...(s.glossaire || [])]) for (const w of m.ar.split(/\s+/).slice(m.ar.includes(' ') ? 0 : 1)) if (!dicoSeance.has(cleSens(w))) dicoSeance.set(cleSens(w), m);
 }
 const cleSens = (t) => L.squelette(t).replace(/[^\u0621-\u064A]/g, '');
+// Homographes (مِنْ / مَنْ) : même squelette, voyelles différentes. Le mot vocalisé exact passe d'abord ;
+// sinon, si plusieurs sens restent possibles, ils sont donnés ensemble plutôt qu'un seul au hasard.
 function sensDe(mot) {
+  const exact = dicoExact.get(mot.replace(/[؟،.!:]/g, ''));
+  if (exact) return exact;
   const k = cleSens(mot);
+  const memes = [...dicoExact.values()].filter((m) => cleSens(m.ar) === k);
+  if (new Set(memes.map((m) => m.fr)).size > 1) return { ar: mot, fr: memes.map((m) => `${m.ar} : ${m.fr}`).join(' ; ou ') };
   const essais = [k, k.replace(/^[وف]/, ''), k.replace(/^ال/, ''), k.replace(/^[وف]ال/, ''), k.replace(/(ي|ك|ه|ها|نا)$/, ''), k.replace(/^ب/, '')];
   for (const e of essais) { const r = dicoSeance.get(e) || dicoSeance.get(e.replace(/^ال/, '')); if (r) return r; }
   return null;
@@ -425,7 +447,7 @@ function blocCarte(b) {
 function noterCarte(motAr, note) {
   const c = etat.cartes[motAr];
   // Carte pas encore due (révision R, Mes erreurs) : une réponse juste ne la fait pas monter ; une erreur compte.
-  if (c && (!note || !c.due || c.due <= L.aujourdhui())) etat.cartes[motAr] = L.reviser(c, note, L.aujourdhui());
+  if (c && (!note || !c.due || c.due <= L.aujourdhui())) etat.cartes[motAr] = L.reviser(c, note, L.aujourdhui(), R().delais);
   if (!note) etat.erreurs[motAr] = (etat.erreurs[motAr] || 0) + 1;
   else if (etat.erreurs[motAr] && --etat.erreurs[motAr] <= 0) delete etat.erreurs[motAr];
 }
@@ -528,7 +550,8 @@ function revision(liste, fin, { libre = false, entete = (i, n) => barreHaut(i / 
     function notes(choix) {
       return h('div', { class: `notes n${choix.length}` }, choix.map((n) => h('button', { type: 'button', class: 'note', onclick: () => noter(n) },
         h('span', {}, choix.length === 1 ? 'Continuer' : L.NOTES[n]),
-        !libre && choix.length > 1 ? h('small', {}, delaiTexte(L.delaiApres(carte, n))) : null)));
+        // carte pas encore due (Mes erreurs, révision R) : une réussite ne change pas l'échéance, on ne l'annonce donc pas
+        !libre && choix.length > 1 ? h('small', {}, n && carte.due > L.aujourdhui() ? 'échéance inchangée' : delaiTexte(L.delaiApres(carte, n, R().delais))) : null)));
     }
     function noter(n) {
       if (!deuxieme.has(motAr) && !libre) noterCarte(motAr, n);
@@ -632,30 +655,43 @@ function exOrdre(item, fini, zone) {
 const modeleBloc = (t, titre = 'Corrigé modèle', contenu = null) => h('div', { class: 'bloc accent' }, h('div', { class: 'doux petit' }, titre),
   contenu || ar(t, 'grand'), ' ', boutonSon(t), R().translit ? h('div', { class: 'translit' }, L.translitterer(t)) : null);
 // Sans voix arabe, on ne montre pas le mot arabe (ce serait la réponse) : on donne son son en lettres latines.
-const sansVoix = (texte, quoi) => h('div', { class: 'centre' }, h('p', { class: 'doux petit' }, `Pas de voix arabe sur cet appareil : voici le son en lettres latines. ${quoi}`), h('p', { class: 'translit translit-grand' }, L.translitterer(texte)));
+const sansVoix = (texte, quoi) => h('div', { class: 'centre' }, h('p', { class: 'mention' }, 'Écoute à vérifier'), h('p', { class: 'doux petit' }, `Pas de voix arabe sur cet appareil : voici le son en lettres latines. ${quoi} Cette réponse ne compte pas comme une écoute réussie.`), h('p', { class: 'translit translit-grand' }, L.translitterer(texte)));
 const boutonEcouter = (texte) => (voixArabe ? h('div', { class: 'centre' }, h('button', { class: 'principal son-grand', onclick: (e) => parler(texte, e.currentTarget) }, icone('son'), 'Écouter')) : null);
 // Réponse libre (traduction, dictée) : écrite au clavier arabe, elle est comparée lettre par lettre au modèle (sans les voyelles) ;
 // les lettres manquantes ou fausses sont soulignées. Écrite sur papier (champ vide) : on compare soi-même.
+const SIGNES_SAISIE = [['َ', 'fatha'], ['ُ', 'damma'], ['ِ', 'kasra'], ['ْ', 'soukoun'], ['ّ', 'chadda'], ['ً', 'tanwine -an'], ['ٌ', 'tanwine -un'], ['ٍ', 'tanwine -in']];
 function exLibre(item, fini, zone) {
   const voir = h('button', { class: 'principal large', onclick: montrer }, 'Voir le corrigé');
   const champ = h('textarea', { id: 'libre', rows: 2, lang: 'ar', dir: 'rtl' });
+  // Vocalisation évaluée : touches pour les signes, absents de beaucoup de claviers arabes de téléphone
+  const signes = item.mode === 'vocalisation' ? h('div', { class: 'tuiles signes', role: 'group', 'aria-label': 'Signes à ajouter' }, SIGNES_SAISIE.map(([c, nom]) =>
+    h('button', { type: 'button', class: 'ar', 'aria-label': nom, onclick: () => { const d = champ.selectionStart ?? champ.value.length; champ.value = champ.value.slice(0, d) + c + champ.value.slice(champ.selectionEnd ?? d); champ.focus(); champ.selectionStart = champ.selectionEnd = d + 1; } }, `ـ${c}`))) : null;
   zone.append(...[h('p', { class: 'fr' }, `« ${item.fr} »`),
     item.audio ? (boutonEcouter(item.audio) || sansVoix(item.audio, 'Écrivez-le en arabe.')) : null,
-    h('label', { for: 'libre' }, 'Votre réponse au clavier arabe (ou sur papier)'), champ, h('div', { class: 'actions' }, voir)].filter(Boolean));
+    h('label', { for: 'libre' }, 'Votre réponse au clavier arabe (ou sur papier)'), champ, signes, h('div', { class: 'actions' }, voir)].filter(Boolean));
   if (item.audio && voixArabe) setTimeout(() => parler(item.audio), 300);
   function montrer() {
-    voir.remove(); champ.readOnly = true;
+    voir.remove(); champ.readOnly = true; signes?.remove();
     if (!champ.value.trim()) {
       return zone.append(modeleBloc(item.modele), h('p', {}, 'Comparez avec votre réponse :'),
-        h('div', { class: 'actions' }, h('button', { onclick: () => fini(false) }, 'À revoir'), h('button', { class: 'principal', onclick: () => fini(true) }, 'Juste')));
+        h('div', { class: 'actions' }, h('button', { onclick: () => fini(false, 'auto') }, 'À revoir'), h('button', { class: 'principal', onclick: () => fini(true, 'auto') }, 'Juste')));
     }
-    const r = L.comparerLettres(item.modele, champ.value);
+    // Retour en trois temps : ce qui est juste, la différence localisée, puis le modèle (cahier, page 8).
+    const v = L.jugerLibre(item, champ.value), r = v.r;
     const souligne = h('span', { class: 'ar grand', lang: 'ar', dir: 'rtl' }, r.morceaux.map((x) => (x.ok ? x.t : h('span', { class: 'lettre-fausse' }, x.t))));
-    const detail = r.juste ? (r.taMarbuta ? 'Toutes les lettres y sont, mais attention : ة (tā’ marbūṭa) et ه ne s’écrivent pas pareil.' : 'Toutes les lettres y sont.') : [r.manquantes && `${pluriel(r.manquantes, 'lettre')} manquante${r.manquantes > 1 ? 's' : ''} ou fausse${r.manquantes > 1 ? 's' : ''} (soulignée${r.manquantes > 1 ? 's' : ''})`, r.enTrop && `${pluriel(r.enTrop, 'lettre')} en trop`].filter(Boolean).join(' ; ') + '.';
-    zone.append(h('div', { class: `retour ${r.juste ? 'juste' : 'faux'}`, role: 'status' }, icone(r.juste ? 'coche' : 'refaire', 'icone marque-retour'), h('strong', {}, r.juste ? (r.taMarbuta ? 'Presque juste' : 'Juste') : 'Pas tout à fait'), h('div', { class: 'corrige' }, detail)),
-      modeleBloc(item.modele, 'Corrigé modèle', souligne),
-      r.juste ? h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => fini(true) }, 'Continuer'))
-        : h('div', { class: 'actions' }, h('button', { onclick: () => fini(true) }, 'Ma réponse est juste aussi'), h('button', { class: 'principal', onclick: () => fini(false) }, 'Continuer')));
+    const lettres = [r.manquantes && `${pluriel(r.manquantes, 'lettre')} manquante${r.manquantes > 1 ? 's' : ''} ou fausse${r.manquantes > 1 ? 's' : ''} (soulignée${r.manquantes > 1 ? 's' : ''})`, r.enTrop && `${pluriel(r.enTrop, 'lettre')} en trop`].filter(Boolean).join(' ; ');
+    const detail = v.verdict === 'juste' ? [v.variante ? 'Réponse admise : elle remplit chaque point demandé.' : 'Toutes les lettres y sont.', ...v.messages, ...r.remarques].join(' ')
+      : v.verdict === 'incomplet' ? v.messages.join(' ')
+      : v.verdict === 'a-comparer' ? 'Réponse libre : comparez-la avec ce modèle, qui n’est qu’une possibilité parmi d’autres.'
+      : [lettres && lettres + '.', ...r.remarques].filter(Boolean).join(' ');
+    const presque = v.verdict === 'juste' && r.remarques.length;
+    const titre = { juste: presque ? 'Presque juste' : 'Juste', incomplet: 'À compléter', 'a-comparer': 'À comparer', faux: 'Pas tout à fait' }[v.verdict];
+    const classe = v.verdict === 'juste' ? 'juste' : v.verdict === 'a-comparer' ? 'neutre' : 'faux';
+    zone.append(h('div', { class: `retour ${classe}`, role: 'status' }, icone(v.verdict === 'juste' ? 'coche' : 'refaire', 'icone marque-retour'), h('strong', {}, titre), h('div', { class: 'corrige' }, ...mixte(detail))),
+      modeleBloc(v.modele, v.verdict === 'a-comparer' ? 'Un modèle possible' : 'Corrigé modèle', v.verdict === 'a-comparer' ? null : souligne),
+      v.verdict === 'juste' ? h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => fini(true) }, 'Continuer'))
+        : v.verdict === 'a-comparer' ? h('div', { class: 'actions' }, h('button', { onclick: () => fini(false, 'auto') }, 'À revoir'), h('button', { class: 'principal', onclick: () => fini(true, 'auto') }, 'Ma réponse convient'))
+        : h('div', { class: 'actions' }, h('button', { onclick: () => fini(true, 'auto') }, 'Ma réponse est juste aussi'), h('button', { class: 'principal', onclick: () => fini(false) }, 'Continuer')));
   }
 }
 // Écrire un mot avec les lettres à toucher : dictée de mot (audio), nationalité, conjugaison, transformation.
@@ -789,20 +825,63 @@ const RENDUS = { qcm: exChoix, completer: exChoix, ecoute: exChoix, vf: exVraiFa
   ecrire: exEcrire, erreur: exErreur, tri: exTri, oral: exOral, redaction: exRedaction, rapide: exRapide };
 const AUTO_EVALUES = ['libre', 'oral', 'redaction', 'rapide']; // réponse jugée par l'élève : pas dans les tests ni les révisions R
 
-function suiteItems(items, entete, fin) {
+// ---------- Suivi par compétence (cahier du 6 décembre 2026, page 10) ----------
+// Chaque question porte un identifiant stable (item.id) et une compétence (item.comp, sinon la compétence générale de sa séance).
+// etat.historique[id] : premier essai (date p, résultat pj, forme f, statut s) gardé tel quel, puis nombre d'essais et dernier résultat.
+// etat.competences[comp] : erreurs vérifiées en cours (ko), réussites (ok), questions ratées (items), séance et libellé.
+// Une réussite fait baisser ko seulement lors d'une reprise ciblée ou un autre jour que l'erreur (pas dans la même série).
+let seanceOuverte = null; // { id, n, titre_fr, competence, competences } de la séance jouée (ou reprise)
+const compDe = (item, sid) => item.comp || `${sid.replace('-', '')}.general`;
+function libelleCompetence(comp, sid, comps, titre, n) {
+  return comps?.[comp] || (comp.endsWith('.general') ? `${titre || sid}${n ? ` (séance ${n})` : ''}` : comp);
+}
+function enregistrerTentative(item, juste, statut, reprise) {
+  const date = L.aujourdhui(), sid = item._seance || seanceOuverte?.id;
+  if (!sid) return null;
+  if (item.id) {
+    const hist = (etat.historique ||= {}), x = hist[item.id];
+    hist[item.id] = x ? { ...x, n: x.n + 1, d: date, dj: juste } : { p: date, pj: juste, f: item.forme, ...(statut ? { s: statut } : {}), n: 1, d: date, dj: juste };
+  }
+  if (statut === 'auto' || statut === 'non-juge') return null; // compétences : réponses vérifiées seulement
+  const comp = compDe(item, sid);
+  const libelle = libelleCompetence(comp, sid, item._comps || seanceOuverte?.competences, item._titre || seanceOuverte?.titre_fr, item._n || seanceOuverte?.n);
+  const c = ((etat.competences ||= {})[comp] ||= { ko: 0, ok: 0, items: [], seance: sid, libelle });
+  c.libelle = libelle;
+  if (!juste) { c.ko++; c.dernierKo = date; if (item.id && !c.items.includes(item.id)) c.items.push(item.id); }
+  else {
+    c.ok++; c.dernierOk = date;
+    if (c.ko && (reprise || (c.dernierKo && c.dernierKo < date))) { c.ko--; if (!c.ko) c.items = []; }
+    // Maîtrise différée : la compétence centrale réussie sans aide un autre jour que la validation de la séance.
+    const r = etat.seances[sid], central = '_central' in item ? item._central : seanceOuverte?.competence;
+    if (r && L.seanceValidee(r) && date > (r.valideLe || r.date) && (!central || comp === central)) r.revuLe = date;
+  }
+  return { comp, libelle };
+}
+
+// tentative : état de la séance en cours (etat.enCours), dont la liste « vus » évite de compter deux fois la même
+// question dans une même tentative (reprise après une sortie ou un rechargement). reprise : reprise ciblée (Mes erreurs).
+// reessai : une question ratée revient une fois, après deux autres activités (le premier essai reste celui qui compte).
+function suiteItems(items, entete, fin, { tentative = null, reprise = false, reessai = false } = {}) {
   // items : [{ forme, consigne, ...item }]
+  items = [...items];
   const resultats = [];
   let i = 0;
   const suivant = () => {
     if (i >= items.length) return fin(resultats);
     const item = items[i];
-    const zone = h('div', {});
-    afficher(entete(i, items.length), item.ancien ? h('div', { class: 'badge-ancien' }, icone('refaire'), 'Notion déjà vue') : null,
+    const zone = h('div', { 'data-item': item.id || '' }); // identifiant de la question (essais automatiques)
+    afficher(entete(i, items.length), item._reessai ? h('div', { class: 'badge-ancien' }, icone('refaire'), 'Nouvel essai') : item.ancien ? h('div', { class: 'badge-ancien' }, icone('refaire'), 'Notion déjà vue') : null,
       h('h2', { class: 'consigne' }, ...mixte(item.consigne)), enonce(item), zone);
-    RENDUS[item.forme](item, (juste) => {
-      resultats.push({ juste, mot: item.mot, type: item._type, seance: item._seance });
-      // Seules les révisions de cartes font monter un mot ; une erreur d'exercice le renvoie en boîte 1.
-      if (item.mot && !juste) noterCarte(item.mot, false);
+    RENDUS[item.forme](item, (juste, statut) => {
+      // statut : 'auto' = jugé par l'élève ; 'non-juge' = écoute impossible ici (sans voix arabe) ; sinon jugé par l'application
+      statut ??= AUTO_EVALUES.includes(item.forme) ? 'auto' : item.audio && !voixArabe ? 'non-juge' : undefined;
+      if (reessai && !juste && !statut && !item._reessai) items.splice(Math.min(i + 3, items.length), 0, { ...item, _reessai: true });
+      const deja = !!item._reessai || !!(tentative && item.id && tentative.vus?.includes(item.id));
+      if (tentative && item.id && !deja) tentative.vus = [...(tentative.vus || []), item.id];
+      const suivi = deja ? { comp: compDe(item, item._seance || seanceOuverte?.id || ''), libelle: null } : enregistrerTentative(item, juste, statut, reprise);
+      resultats.push({ juste, statut, mot: item.mot, type: item._type, seance: item._seance, comp: suivi?.comp, libelle: suivi?.libelle });
+      // Seules les révisions de cartes font monter un mot ; une erreur d'exercice le renvoie en boîte 1 (une fois par tentative).
+      if (item.mot && !juste && !deja) noterCarte(item.mot, false);
       sauver(); i++; suivant();
     }, zone);
   };
@@ -830,10 +909,10 @@ function protegerSeance() {
   if (!gardeSeance) { history.pushState({ garde: true }, '', location.href); gardeSeance = true; adresseGarde = location.href; }
 }
 // Quitter ou Terminer : on retire la garde puis on remplace la séance par l'Accueil (le retour ne la relance pas).
-function sortirDeSeance() {
-  if (!gardeSeance) return location.replace('#/');
+function sortirDeSeance(cible = '#/') {
+  if (!gardeSeance) return location.replace(cible);
   gardeSeance = false;
-  window.addEventListener('popstate', () => location.replace('#/'), { once: true });
+  window.addEventListener('popstate', () => location.replace(cible), { once: true });
   history.back();
 }
 window.addEventListener('popstate', async () => {
@@ -872,7 +951,7 @@ async function composerRevision(s) {
   const choisies = index.seances.filter((x) => x.type !== 'revision' && src.modules.includes(x.module) && (!src.types || src.types.includes(x.type)));
   const sources = (await Promise.all(choisies.map((x) => fetch(`content/fr/seances/${x.id}.json`).then((r) => r.json()))))
     .filter((x) => !src.lecons || (lecon(x) >= src.lecons[0] && lecon(x) <= src.lecons[1]));
-  const marque = (x, it, forme, consigne) => ({ forme, consigne, ...it, _type: x.type, _seance: x.id, ancien: undefined });
+  const marque = (x, it, forme, consigne) => ({ forme, consigne, ...it, _type: x.type, _seance: x.id, _central: x.competence || null, _comps: x.competences, _titre: x.titre_fr, _n: x.n, ancien: undefined });
   const exos = sources.flatMap((x) => x.exercices.flatMap((e) => e.items.map((it) => marque(x, it, e.forme, e.consigne))));
   const quiz = sources.flatMap((x) => x.quiz.map((q) => marque(x, q, q.forme, q.consigne)));
   const rate = (it) => (it.mot && etat.erreurs[it.mot] ? 0 : 1);
@@ -886,11 +965,16 @@ async function composerRevision(s) {
     retenir: null,
   };
 }
+// Une séance peut être demandée deux fois de suite (deux événements de navigation) : seul le dernier chargement s'affiche,
+// sinon le premier, déjà commencé, ferait proposer « Reprendre » par le second (défaut vu sur R-004, plus lente à composer).
+let chargementSeance = 0;
 async function lancerSeance(id) {
+  const jeton = ++chargementSeance;
   let s = await (await fetch(`content/fr/seances/${id}.json`)).json();
   if (s.type === 'revision') s = await composerRevision(s);
-  if (location.hash !== `#/seance/${id}`) return; // on a changé de page pendant le chargement
+  if (jeton !== chargementSeance || location.hash !== `#/seance/${id}`) return; // autre chargement plus récent, ou autre page
   protegerSeance();
+  seanceOuverte = { id: s.id, n: s.n, titre_fr: s.titre_fr, competence: s.competence || null, competences: s.competences };
   palier = R().voyelles === 'toujours' ? 0 : L.PALIERS[royaume(s)] ?? 0;
   ecriture = s.type === 'ecriture';
   remplirDico(s);
@@ -907,7 +991,9 @@ async function lancerSeance(id) {
   const ETAPES = ['Rappel', s.objectif && 'Objectif', 'Comprendre', s.exercices.length && "S'entraîner", s.retenir && 'Retenir', 'Vérifier'].filter(Boolean);
   // Séance commencée : l'étape atteinte est gardée sur l'appareil, pour la reprendre plus tard (au début de cette étape).
   // Rien d'autre n'est à garder : les erreurs et les cartes sont enregistrées au fil de l'eau, le bilan ne compte que le quiz.
-  const noter = (etape) => { etat.enCours = { id: s.id, etape, date: L.aujourdhui() }; sauver(); };
+  // tentative : identité stable d'un passage, gardée à la reprise ; vus : questions déjà comptées dans ce passage
+  const tentative = () => (etat.enCours?.id === s.id ? etat.enCours : null);
+  const noter = (etape) => { etat.enCours = { tentative: `${s.id}@${Date.now()}`, vus: [], ...tentative(), id: s.id, etape, date: L.aujourdhui() }; sauver(); };
   // part : avancée (0 à 1) à l'intérieur de l'étape
   const etapeHaut = (nom, sousTitre = null, part = 0) => {
     const n = ETAPES.indexOf(nom);
@@ -922,7 +1008,8 @@ async function lancerSeance(id) {
   // 1. Rappel : cartes du jour, puis questions sur la séance d'avant (de mémoire)
   const rappel = () => {
     const nq = s.rappel?.length || 0;
-    const questions = () => (nq ? suiteItems(s.rappel, compteur('Rappel'), objectif) : objectif());
+    if (!tentative()) noter('rappel'); // nouveau passage (pas une reprise) : nouvelle tentative
+    const questions = () => (nq ? suiteItems(s.rappel, compteur('Rappel'), objectif, { tentative: tentative() }) : objectif());
     if (!dues.length && !nq) return objectif();
     afficher(etapeHaut('Rappel'), h('h1', {}, 'Rappel'), h('p', { class: 'chapeau' }, 'De mémoire, avant la nouveauté.'),
       h('ul', { class: 'liste-sobre' }, dues.length ? h('li', {}, h('strong', {}, String(dues.length)), ` carte${dues.length > 1 ? 's' : ''} à revoir aujourd'hui`) : null,
@@ -999,7 +1086,7 @@ async function lancerSeance(id) {
   const entrainer = () => {
     noter('entrainer');
     const items = s.exercices.flatMap((e) => e.items.map((it) => ({ forme: e.forme, consigne: e.consigne, ...it })));
-    suiteItems(items, compteur("S'entraîner"), retenir);
+    suiteItems(items, compteur("S'entraîner"), retenir, { tentative: tentative(), reessai: true });
   };
   // 5. Retenir : redire de mémoire, puis comparer avec l'essentiel
   const retenir = () => {
@@ -1021,10 +1108,15 @@ async function lancerSeance(id) {
     enregistreur(), voir, essentiel);
   };
   // 6. Vérifier : mini-quiz sans aide, puis bilan
-  const verifier = () => { noter('verifier'); enQuiz = true; suiteItems(s.quiz, compteur('Vérifier'), (res) => { enQuiz = false; bilan(res); }); };
+  const verifier = () => { noter('verifier'); enQuiz = true; suiteItems(s.quiz, compteur('Vérifier'), (res) => { enQuiz = false; bilan(res); }, { tentative: tentative() }); };
   const bilan = (res) => {
     const date = L.aujourdhui();
-    const { pct, valide } = L.score(res.filter((r) => r.juste).length, res.length);
+    const sv = L.scoreVerifie(res), { pct } = sv;
+    // Pilotes : la compétence centrale déclarée doit être réussie au moins une fois au quiz (réponse vérifiée) ; sinon bilan partiel.
+    const centrale = s.competence && res.some((r) => r.comp === s.competence) ? res.some((r) => r.comp === s.competence && r.juste && !r.statut) : true;
+    const valide = sv.valide && centrale;
+    if (!centrale) sv.partiel = true;
+    const ratees = [...new Set(res.filter((r) => !r.juste && !r.statut && r.libelle).map((r) => r.libelle))];
     if (s.source?.test) {
       const parType = {};
       for (const r of res) { const t = (parType[r.type] ||= { justes: 0, total: 0 }); t.total++; if (r.juste) t.justes++; }
@@ -1033,7 +1125,9 @@ async function lancerSeance(id) {
         meilleur: Math.max(pct, avant?.meilleur ?? avant?.pct ?? 0), reussiLe: avant?.reussiLe || (pct >= L.SEUIL_VALIDATION ? date : (avant?.pct >= L.SEUIL_VALIDATION ? avant.date : null)) } };
     }
     const ancienne = etat.seances[s.id];
-    etat.seances[s.id] = { date, pct: Math.max(pct, ancienne?.pct ?? 0), fois: (ancienne?.fois ?? 0) + 1 };
+    // pct = meilleur score ; dernier = ce passage ; valideLe = premier jour de validation (garde la trace d'une réussite)
+    etat.seances[s.id] = { date, pct: Math.max(pct, ancienne?.pct ?? 0), dernier: pct, fois: (ancienne?.fois ?? 0) + 1, valideLe: ancienne?.valideLe || (valide ? date : undefined) };
+    if (!etat.seances[s.id].valideLe) delete etat.seances[s.id].valideLe;
     if (!etat.jours.includes(date)) etat.jours.push(date);
     for (const m of s.mots) {
       const w = mots.get(m.ar);
@@ -1047,8 +1141,13 @@ async function lancerSeance(id) {
     if (etat.enCours?.id === s.id) delete etat.enCours; // séance finie : plus rien à reprendre
     sauver();
     afficher(etapeHaut('Vérifier', null, 1), h('h1', { class: 'centre' }, 'Bilan de la séance'),
-      h('div', { class: 'centre' }, h('div', { class: `score ${valide ? 'valide' : ''}`, style: `--cible:${pct}` }, h('strong', {}, `${pct} %`))),
-      h('p', { class: 'centre verdict' }, valide ? 'Séance validée.' : [h('span', { class: 'mention' }, 'À consolider'), ' Les points manqués reviendront dans vos révisions. La séance peut se refaire quand vous voulez.']),
+      h('div', { class: 'centre' }, h('div', { class: `score ${valide ? 'valide' : ''}`, style: `--cible:${pct}` }, h('strong', {}, sv.aEvaluer ? '—' : `${sv.pctTexte} %`))),
+      h('p', { class: 'centre' }, sv.aEvaluer ? 'Aucune réponse de ce quiz ne peut être jugée par l’application.' : `${sv.justes} réponse${sv.justes > 1 ? 's' : ''} juste${sv.justes > 1 ? 's' : ''} sur ${sv.total} vérifiée${sv.total > 1 ? 's' : ''}.`,
+        sv.autoevalues ? ` ${sv.autoevalues} jugée${sv.autoevalues > 1 ? 's' : ''} par vous-même, hors score.` : '', sv.nonJuges ? ` ${sv.nonJuges} écoute${sv.nonJuges > 1 ? 's' : ''} à vérifier (pas de voix arabe), hors score.` : ''),
+      ancienne ? h('p', { class: 'centre doux petit' }, `Meilleur résultat : ${etat.seances[s.id].pct} %. Validée ${etat.seances[s.id].valideLe ? `le ${fmtDate(etat.seances[s.id].valideLe)}` : 'pas encore'}.`) : null,
+      h('p', { class: 'centre verdict' }, valide ? 'Séance validée.' : sv.aEvaluer ? [h('span', { class: 'mention' }, 'À évaluer'), ' Comparez vos réponses avec les corrigés.']
+        : sv.partiel ? [h('span', { class: 'mention' }, 'Bilan partiel'), centrale ? ' Trop peu de réponses ont pu être vérifiées pour valider la séance.' : ` Le point central (${s.competences?.[s.competence] || s.competence}) n’a pas encore été réussi au quiz.`]
+        : [h('span', { class: 'mention' }, 'À consolider'), ' Les points manqués reviendront dans vos révisions. La séance peut se refaire quand vous voulez.']),
       s.source?.test ? h('div', { class: 'bloc' }, h('div', { class: 'surtitre' }, 'Par type de cours'),
         Object.entries(etat.tests[s.id].parType).map(([t, v]) => h('div', { class: 'pile', style: 'margin:.5rem 0' },
           h('div', { class: 'ligne petit' }, NOMS_TYPES[t], h('span', { class: 'doux' }, `${v.justes} / ${v.total}`)), barre(v.justes, v.total))),
@@ -1060,9 +1159,11 @@ async function lancerSeance(id) {
         h('ul', { class: 'coches' }, s.objectif.map((o) => h('li', {}, ...mixte(o))))) : null,
       s.type === 'revision' && !nouveaux ? null : h('p', {}, nouveaux ? `${nouveaux} nouvelle${nouveaux > 1 ? 's' : ''} carte${nouveaux > 1 ? 's' : ''} de mots ajoutée${nouveaux > 1 ? 's' : ''} à vos révisions.` : freinRetard ? 'Aucune nouvelle carte de mot aujourd\'hui.' : 'Aucune nouvelle carte de mot aujourd\'hui (plafond du jour atteint).'),
       freinRetard ? h('p', { class: 'doux petit' }, `${freinRetard} cartes attendent une révision : les mots nouveaux arrivent moins vite le temps de les rattraper. Rien n'est perdu.`) : null,
-      (s.source?.test || s.module === 'A') && certificat(royaume(s)).etat === 'obtenu' ? h('div', { class: 'bloc certificat-annonce' }, h('div', { class: 'surtitre' }, 'Certificat'),
-        h('p', {}, `Le ${CHATEAUX[royaume(s)].nom.toLocaleLowerCase('fr-FR')} est bâti : votre certificat est prêt.`),
+      (s.source?.test || s.module === 'A') && ['obtenu', 'participation'].includes(certificat(royaume(s)).etat) ? h('div', { class: 'bloc certificat-annonce' }, h('div', { class: 'surtitre' }, 'Certificat'),
+        h('p', {}, certificat(royaume(s)).etat === 'obtenu' ? `Le ${CHATEAUX[royaume(s)].nom.toLocaleLowerCase('fr-FR')} est bâti : votre certificat est prêt.` : 'Toutes les séances de l’alphabet sont faites : votre attestation de participation est prête.'),
         h('a', { class: 'bouton principal large', href: `#/certificat/${royaume(s)}` }, ...avecIcone('Obtenir mon certificat', 'fleche'))) : null,
+      ratees.length ? h('div', { class: 'bloc' }, h('p', {}, 'À revoir avec un autre exemple : ', ratees.join(' ; '), '.'),
+        h('div', { class: 'actions' }, h('a', { class: 'bouton large', href: '#/erreurs', onclick: (e) => { e.preventDefault(); sortirDeSeance('#/erreurs'); } }, 'Revoir mes erreurs'))) : null,
       nbRegles ? h('p', {}, `${pluriel(nbRegles, 'carte')} de règle${nbRegles > 1 ? 's' : ''} ajoutée${nbRegles > 1 ? 's' : ''}.`) : null,
       nouveaux || nbRegles ? h('p', { class: 'doux petit' }, 'Première révision : demain, dans l’étape « Rappel » de votre prochaine séance ou dans l’onglet Cartes.') : null,
       etat.enAttente.length ? h('p', { class: 'doux petit' }, `${pluriel(etat.enAttente.length, 'mot')} en attente : ils entreront dans les cartes lors des prochaines séances.`) : null,
@@ -1459,6 +1560,28 @@ function barre(fait, total) {
 const NOMS_MODULES = { A: 'A · Alphabet et écriture', B: 'B · Tome 1', C: 'C · Tome 2', D: 'D · Tome 3', E: 'E · Tome 4', F: 'F · Vers le B2', R: 'R · Révisions et tests' };
 const NOMS_TYPES = { ecriture: 'Écriture et orthographe', grammaire: 'Grammaire', lecture: 'Lecture', expression: 'Expression', revision: 'Révisions et tests' };
 // ---------- Mes erreurs : choisir ses points faibles et ses mots difficiles, puis les réviser ----------
+// Reprise ciblée d'une compétence : d'autres questions de la même compétence que celles ratées (pas le même corrigé),
+// trois au plus ; une réussite fait baisser le compteur d'erreurs de la compétence.
+async function reprendreCompetence(comp) {
+  const c = etat.competences[comp], s = await (await fetch(`content/fr/seances/${c.seance}.json`)).json();
+  const tous = [...s.quiz.map((q) => ({ ...q })), ...s.exercices.flatMap((e) => e.items.map((it) => ({ forme: e.forme, consigne: e.consigne, ...it }))),
+    ...s.contenu.filter((b) => b.t === 'verif').map((b) => ({ ...b }))].filter((it) => !AUTO_EVALUES.includes(it.forme) && compDe(it, s.id) === comp);
+  const autres = tous.filter((it) => !c.items.includes(it.id));
+  const items = melanger(autres.length ? autres : tous).slice(0, 3).map((it) => ({ ...it, ancien: undefined }));
+  if (!items.length) return alert('Aucune autre question de cette compétence pour le moment.');
+  seanceOuverte = { id: s.id, n: s.n, titre_fr: s.titre_fr, competence: s.competence || null, competences: s.competences };
+  remplirDico(s); ecriture = s.type === 'ecriture'; palier = R().voyelles === 'toujours' ? 0 : L.PALIERS[royaume(s)] ?? 0;
+  suiteItems(items, (i, n) => barreHaut(i / n, `${i + 1} / ${n}`), (res) => {
+    seanceOuverte = null; ecriture = false; palier = 0;
+    if (!etat.jours.includes(L.aujourdhui())) etat.jours.push(L.aujourdhui());
+    sauver();
+    const justes = res.filter((r) => r.juste && !r.statut).length;
+    afficher(h('div', { class: 'carte-pause' }, h('div', { class: 'pause-icone' }, icone('coche')), h('h1', {}, 'Reprise terminée'),
+      h('p', {}, `${c.libelle} : ${justes} réponse${justes > 1 ? 's' : ''} juste${justes > 1 ? 's' : ''} sur ${res.length}.`),
+      h('p', { class: 'doux petit' }, etat.competences[comp]?.ko ? 'Ce point reste à consolider : il reviendra.' : 'Ce point sort de la liste à reprendre.')),
+    h('div', { class: 'actions' }, h('a', { class: 'bouton principal large', href: '#/erreurs' }, 'Retour à Mes erreurs')));
+  }, { reprise: true });
+}
 function ecranErreurs() {
   const genre = (k) => (regles.has(k) ? 'regle' : mots.get(k)?.cat === 'lettre' ? 'lettre' : 'mot');
   const aConsolider = Object.entries(etat.erreurs).sort((a, b) => b[1] - a[1]).map(([k, n]) => ({ k, info: pluriel(n, 'erreur') }));
@@ -1478,7 +1601,12 @@ function ecranErreurs() {
   const remplir = () => {
     const garde = (x) => filtre === 'tous' || genre(x.k) === filtre;
     const a = aConsolider.filter(garde), d = difficiles.filter(garde);
+    const comps = Object.entries(etat.competences || {}).filter(([, c]) => c.ko > 0).sort((a, b) => b[1].ko - a[1].ko);
     listes.replaceChildren(
+      filtre === 'tous' && comps.length ? h('h2', {}, 'Compétences à reprendre') : null,
+      filtre === 'tous' && comps.length ? h('div', { class: 'bloc liste-erreurs' }, comps.map(([k, c]) => h('div', { class: 'ligne-erreur' },
+        h('span', {}, h('strong', {}, ...mixte(c.libelle)), h('span', { class: 'petit doux' }, ` · séance ${index.seances.find((x) => x.id === c.seance)?.n ?? c.seance} · ${pluriel(c.ko, 'erreur')}`)),
+        h('button', { type: 'button', 'aria-label': `Reprendre : ${c.libelle}`, onclick: () => reprendreCompetence(k) }, 'Reprendre')))) : null,
       h('h2', {}, 'À consolider'), a.length ? h('div', { class: 'bloc liste-erreurs' }, a.map(ligne)) : h('p', { class: 'doux' }, 'Aucune erreur à reprendre ici.'),
       h('h2', {}, 'Mots difficiles'), d.length ? h('div', { class: 'bloc liste-erreurs' }, d.map(ligne)) : h('p', { class: 'doux' }, 'Aucun pour le moment : les cartes notées « Difficile » ou oubliées plusieurs fois apparaîtront ici.'));
   };
@@ -1532,19 +1660,34 @@ function statistiques(cartes) {
 
 // ---------- Certificats : un par château ----------
 // Alphabet (A) : ses séances toutes faites. Tomes (B à E) : test de fin de château réussi (80 % au moins).
+// États d'un certificat : 'a-venir', 'en-cours', 'diagnostic' (tome incomplet : rien à télécharger),
+// 'participation' (alphabet fini, maîtrise pas encore démontrée), 'ancien' (obtenu avant les règles du cahier :
+// gardé tel quel, vérification proposée), 'obtenu'. Seuls 'participation', 'ancien' et 'obtenu' se téléchargent.
+const TELECHARGEABLES = ['obtenu', 'participation', 'ancien'];
 function certificat(m) {
+  const test = index.seances.find((s) => s.source?.test && royaume(s) === m) || (m === 'A' ? index.seances.find((s) => s.source?.test && s.source.modules.includes('A')) : null);
+  const t = test ? etat.tests?.[test.id] : null;
   if (m === 'A') {
-    const liste = index.seances.filter((s) => s.module === 'A'), faites = liste.filter((s) => etat.seances[s.id]);
-    if (liste.length < (index.modules.A || 0)) return { etat: 'a-venir', condition: 'Les séances de ce château arrivent.' };
-    if (faites.length < liste.length) return { etat: 'en-cours', condition: `Faites les ${liste.length} séances de l’alphabet (${faites.length} / ${liste.length}).` };
-    return { etat: 'obtenu', date: faites.map((s) => etat.seances[s.id].date).sort().at(-1), detail: `Les ${liste.length} séances de l’alphabet et de l’écriture sont faites.` };
+    const ids = index.seances.filter((s) => s.module === 'A').map((s) => s.id);
+    const e = t?.parType?.ecriture;
+    const ecriture = e?.total ? { pct: (100 * e.justes) / e.total, date: t.date } : null;
+    const c = L.certificatAlphabet({ ids, prevues: index.modules.A || 0, seances: etat.seances, ecriture, migreLe: etat.migreLe });
+    const nbValidees = ids.filter((id) => L.seanceValidee(etat.seances[id])).length;
+    const maitrise = `Certificat de maîtrise : validez chaque séance à ${L.SEUIL_VALIDATION} % au moins (${nbValidees} / ${ids.length}), puis réussissez la partie écriture du test de fin du tome 1${test ? ` (séance ${test.n})` : ''} un autre jour.`;
+    if (c.etat === 'a-venir') return { etat: 'a-venir', condition: 'Les séances de ce château arrivent.' };
+    if (c.etat === 'en-cours') return { etat: 'en-cours', condition: `Faites les ${c.total} séances de l’alphabet (${c.faites} / ${c.total}).` };
+    if (c.etat === 'maitrise') return { etat: 'obtenu', date: c.date, detail: `Les ${ids.length} séances validées ; écriture vérifiée à ${L.score(e.justes, e.total).pctTexte} % au test.` };
+    if (c.etat === 'ancien') return { etat: 'ancien', date: c.date, test, detail: `Les ${ids.length} séances de l’alphabet et de l’écriture sont faites.`, condition: maitrise };
+    return { etat: 'participation', date: c.date, test, titre: 'Attestation de participation', titreAr: 'شَهَادَةُ الْحُضُورِ', mention: 'pour avoir suivi le niveau 01 du parcours d’arabe classique MADINA :',
+      detail: `Les ${ids.length} séances de l’alphabet et de l’écriture sont faites.`, condition: maitrise };
   }
-  const test = index.seances.find((s) => s.source?.test && royaume(s) === m);
   if (!test) return { etat: 'a-venir', condition: 'Le test de fin de château arrive avec ses séances.' };
-  const t = etat.tests?.[test.id];
-  const reussiLe = t?.reussiLe || (t?.pct >= L.SEUIL_VALIDATION ? t.date : null); // anciennes sauvegardes : sans reussiLe
-  if (!reussiLe) return { etat: 'en-cours', test, condition: `Réussissez le test de fin de château (séance ${test.n}) à ${L.SEUIL_VALIDATION} % au moins${t ? ` ; dernier essai : ${t.pct} %` : ''}.` };
-  return { etat: 'obtenu', date: reussiLe, detail: `Test de fin de château réussi à ${t.meilleur ?? t.pct} %.` };
+  const construites = index.seances.filter((s) => royaume(s) === m && s.type !== 'revision').length, prevues = index.modules[m] || 0;
+  const c = L.certificatTome({ construites, prevues, test: t, migreLe: etat.migreLe });
+  if (c.etat === 'en-cours') return { etat: 'en-cours', test, condition: `Réussissez le test de fin de château (séance ${test.n}) à ${L.SEUIL_VALIDATION} % au moins${t ? ` ; dernier essai : ${t.pct} %` : ''}.` };
+  const incomplet = `Le tome n'est pas encore complet dans l'application (${construites} / ${prevues} séances) : le certificat attendra le test complet.`;
+  if (c.etat === 'diagnostic') return { etat: 'diagnostic', test, date: c.date, condition: `Diagnostic partiel réussi le ${fmtDate(c.date)} (${t.meilleur ?? t.pct} %), sur les séances déjà disponibles. ${incomplet}` };
+  return { etat: c.etat, test, date: c.date, detail: `Test de fin de château réussi à ${t.meilleur ?? t.pct} %.`, condition: incomplet };
 }
 // Tampon de l'application. shortcut: dessin d'attente (arc et ع) ; à remplacer par le logo quand il sera fait.
 function dessinerTampon(ctx, x, y, r) {
@@ -1595,8 +1738,8 @@ function dessinerCertificat(W, { prenom, nom, m, info }) {
   ctx.direction = 'rtl'; ctx.font = `400 ${7.5 * u}px "Noto Naskh Arabic", serif`; ctx.fillStyle = O; ctx.fillText('مَدِينَة', W / 2, 45 * u);
   ligne('MON ARABE DE MÉDINE', 52, `600 ${2.9 * u}px Inter, sans-serif`, GRIS, 1.1);
   ctx.strokeStyle = OC; ctx.lineWidth = 0.3 * u; ctx.beginPath(); ctx.moveTo(W / 2 - 22 * u, 58 * u); ctx.lineTo(W / 2 + 22 * u, 58 * u); ctx.stroke();
-  ligne('Certificat de réussite', 75, `700 ${12.5 * u}px Manrope, sans-serif`, P, -0.2);
-  ctx.direction = 'rtl'; ctx.font = `400 ${6 * u}px "Noto Naskh Arabic", serif`; ctx.fillStyle = E; ctx.fillText('شَهَادَةُ النَّجَاحِ', W / 2, 86 * u);
+  ligne(info.titre || 'Certificat de réussite', 75, `700 ${12.5 * u}px Manrope, sans-serif`, P, -0.2);
+  ctx.direction = 'rtl'; ctx.font = `400 ${6 * u}px "Noto Naskh Arabic", serif`; ctx.fillStyle = E; ctx.fillText(info.titreAr || 'شَهَادَةُ النَّجَاحِ', W / 2, 86 * u);
   ligne('DÉCERNÉ À', 100, `600 ${3 * u}px Inter, sans-serif`, GRIS, 1.4);
   const plein = `${prenom} ${nom.toLocaleUpperCase('fr-FR')}`.trim();
   let taille = 13;
@@ -1604,7 +1747,7 @@ function dessinerCertificat(W, { prenom, nom, m, info }) {
   while (ctx.measureText(plein).width > 220 * u && taille > 7) ctx.font = `600 ${(taille -= 0.5) * u}px Manrope, sans-serif`;
   ligne(plein, 116, ctx.font, P);
   ctx.strokeStyle = OC; ctx.lineWidth = 0.4 * u; ctx.beginPath(); ctx.moveTo(W / 2 - 80 * u, 121 * u); ctx.lineTo(W / 2 + 80 * u, 121 * u); ctx.stroke();
-  ligne(`pour avoir mené à bien le niveau ${String(niveau).padStart(2, '0')} du parcours d’arabe classique MADINA :`, 132, `400 ${4 * u}px Inter, sans-serif`, '#3d5357');
+  ligne(info.mention || `pour avoir mené à bien le niveau ${String(niveau).padStart(2, '0')} du parcours d’arabe classique MADINA :`, 132, `400 ${4 * u}px Inter, sans-serif`, '#3d5357');
   ligne(`${c.nom} · ${c.sous}`, 143, `700 ${5.6 * u}px Manrope, sans-serif`, E);
   ligne(info.detail, 152, `400 ${3.7 * u}px Inter, sans-serif`, '#3d5357');
   // bas de page : date et numéro à gauche, tampon à droite
@@ -1625,10 +1768,10 @@ function ecranCertificat(m) {
   if (!CHATEAUX[m]) return ecranProgres();
   const c = CHATEAUX[m], info = certificat(m), p = etat.profil;
   const retour = h('a', { class: 'lien-retour', href: '#/progres' }, icone('gauche'), 'Progrès');
-  if (info.etat !== 'obtenu') {
-    return afficher(retour, h('div', { class: 'surtitre' }, 'Certificat'), h('h1', {}, c.nom),
-      h('div', { class: 'bloc' }, h('p', {}, info.condition),
-        info.test ? h('div', { class: 'actions' }, h('a', { class: 'bouton principal large', href: `#/seance/${info.test.id}` }, ...avecIcone('Passer le test', 'fleche'))) : null));
+  const lienTest = info.test ? h('div', { class: 'actions' }, h('a', { class: 'bouton principal large', href: `#/seance/${info.test.id}` }, ...avecIcone(info.etat === 'en-cours' ? 'Passer le test' : 'Passer la vérification', 'fleche'))) : null;
+  if (!TELECHARGEABLES.includes(info.etat)) {
+    return afficher(retour, h('div', { class: 'surtitre' }, info.etat === 'diagnostic' ? 'Diagnostic partiel' : 'Certificat'), h('h1', {}, c.nom),
+      h('div', { class: 'bloc' }, h('p', {}, info.condition), lienTest));
   }
   const apercu = h('img', { class: 'certificat-apercu', alt: `Aperçu du certificat : ${c.nom}` });
   const champ = (cle, texte) => h('div', { class: 'reglage colonne' }, h('label', { for: cle }, texte),
@@ -1654,8 +1797,9 @@ function ecranCertificat(m) {
     if (type === 'png') return toile.toBlob((b) => telecharger(b, `${nomFichier}.png`), 'image/png');
     toile.toBlob(async (b) => telecharger(new Blob([L.pdfDepuisJpeg(new Uint8Array(await b.arrayBuffer()), toile.width, toile.height)], { type: 'application/pdf' }), `${nomFichier}.pdf`), 'image/jpeg', 0.93);
   }
-  afficher(retour, h('div', { class: 'surtitre' }, 'Certificat obtenu'), h('h1', {}, c.nom),
+  afficher(retour, h('div', { class: 'surtitre' }, { obtenu: 'Certificat obtenu', participation: 'Attestation de participation', ancien: 'Ancien parcours terminé · vérification proposée' }[info.etat]), h('h1', {}, c.nom),
     h('p', { class: 'chapeau' }, info.detail),
+    info.etat === 'obtenu' ? null : h('div', { class: 'bloc' }, h('p', {}, info.etat === 'ancien' ? `Ce document a été obtenu avant les règles actuelles : il reste à vous. ${info.condition}` : info.condition), lienTest),
     h('div', { class: 'certificat-cadre' }, apercu),
     h('h2', {}, 'À votre nom'),
     champ('prenom', 'Prénom'), champ('nom', 'Nom'),
@@ -1668,8 +1812,9 @@ function listeCertificats() {
   return Object.keys(CHATEAUX).map((m) => {
     const info = certificat(m);
     return h('a', { class: `lien-ligne certificat-${info.etat}`, href: `#/certificat/${m}` }, chateau(m, 'mini'),
-      h('span', {}, h('strong', {}, CHATEAUX[m].nom), h('span', { class: 'petit doux' }, info.etat === 'obtenu' ? `Obtenu le ${fmtDate(info.date)} : à télécharger` : info.condition)),
-      info.etat === 'obtenu' ? h('span', { class: 'mention mention-or' }, 'Obtenu') : null, icone('droite'));
+      h('span', {}, h('strong', {}, CHATEAUX[m].nom), h('span', { class: 'petit doux' }, info.etat === 'obtenu' ? `Obtenu le ${fmtDate(info.date)} : à télécharger`
+        : info.etat === 'participation' ? `Attestation de participation à télécharger. ${info.condition}` : info.etat === 'ancien' ? `Ancien parcours terminé · vérification proposée` : info.condition)),
+      info.etat === 'obtenu' ? h('span', { class: 'mention mention-or' }, 'Obtenu') : info.etat === 'diagnostic' ? h('span', { class: 'mention' }, 'Partiel') : null, icone('droite'));
   });
 }
 function ecranProgres() {
@@ -1701,7 +1846,7 @@ function ecranProgres() {
       const r = etat.seances[s.id];
       return h('div', { class: 'ligne', style: 'justify-content:space-between;padding:.4rem 0' },
         h('span', { class: r ? 'fait' : '' }, r ? icone('coche') : null, `n° ${s.n} · `, ar(s.titre_ar, 'petit')),
-        h('span', { class: 'ligne' }, r ? h('span', { class: 'doux petit' }, `${r.pct} %`) : null, r && r.pct < L.SEUIL_VALIDATION ? h('span', { class: 'mention' }, 'à consolider') : null,
+        h('span', { class: 'ligne' }, r ? h('span', { class: 'doux petit' }, `${r.pct} %`) : null, r && !L.seanceValidee(r) ? h('span', { class: 'mention' }, 'à consolider') : r?.revuLe ? h('span', { class: 'mention mention-vert' }, 'maîtrisée') : null,
           h('a', { href: `#/seance/${s.id}`, class: 'lien-faire' }, r ? 'Refaire' : 'Faire')));
     })));
 }
@@ -1721,6 +1866,8 @@ function ecranReglages() {
     h('select', { id: cle, onchange: (e) => { changer(cle, Number(e.target.value)); quand?.(); } },
       options.map(([v, t]) => h('option', { value: v, selected: R()[cle] === v }, t))));
   const fichier = h('input', { type: 'file', accept: 'application/json,.json', style: 'display:none', onchange: importer });
+  const msgControle = h('p', { class: 'aide', role: 'status' });
+  const controle = h('input', { type: 'file', accept: 'application/json,.json', style: 'display:none', 'aria-label': 'Fichier à vérifier', onchange: (e) => verifierFichier(e, msgControle) });
   const voix = voixArabes();
   const essai = (e) => parler('هَٰذَا كِتَابٌ.', e.currentTarget);
   // Aucune voix arabe : où l'installer (les menus changent selon le modèle et la version du système).
@@ -1786,30 +1933,70 @@ function ecranReglages() {
     h('h2', {}, 'Cartes'),
     liste('nouveauxMax', 'Mots nouveaux par tranche de 30 min', [[5, '5'], [10, '10'], [15, '15'], [20, '20']]),
     liste('revisionsMax', 'Révisions au maximum par jour', [[30, '30'], [60, '60'], [100, '100'], [200, '200']]),
+    h('div', { class: 'reglage' }, h('label', { for: 'delais' }, 'Délais de révision', h('small', {}, 'Validés : 1, 3, 7, 14, 30, 90 jours, « Difficile » garde la boîte. Essai : délais proposés par le cahier du 6 décembre 2026, « Difficile » recule d’une boîte. Réversible à tout moment.')),
+      h('select', { id: 'delais', onchange: (e) => changer('delais', e.target.value) }, [['valides', 'Validés'], ['essai', 'Essai du cahier']].map(([v, x]) => h('option', { value: v, selected: R().delais === v }, x)))),
     h('p', { class: 'aide' }, "En cas de retard dans les cartes, les mots nouveaux arrivent moins vite le temps de rattraper. Un mot acquis revient tous les 90 jours."),
     h('h2', {}, 'Sauvegarde'),
     h('p', { class: 'aide' }, "Votre progression est enregistrée uniquement sur cet appareil. Exportez-la régulièrement : le fichier permet de la retrouver sur un autre appareil, ou après avoir vidé le navigateur."),
     h('div', { class: 'actions' }, h('button', { class: 'principal', onclick: exporter }, icone('telecharger'), 'Exporter ma progression'), h('button', { onclick: () => fichier.click() }, icone('envoyer'), 'Importer')), fichier,
-    etat.dernierExport ? h('p', { class: 'aide' }, `Dernier export : ${fmtDate(etat.dernierExport)}`) : null,
+    etat.dernierExport ? h('p', { class: 'aide' }, `Dernier export demandé le ${fmtDate(etat.dernierExport)}. Pour être sûr du fichier enregistré, vérifiez-le ci-dessous.`) : null,
+    h('div', { class: 'actions' }, h('button', { onclick: () => controle.click() }, 'Vérifier un fichier de sauvegarde')), controle, msgControle,
+    localStorage.getItem(CLE_AVANT_IMPORT) ? h('div', { class: 'actions' }, h('button', { onclick: restaurerAvantImport }, `Revenir à la progression d'avant l'import (${fmtDate(JSON.parse(localStorage.getItem(CLE_AVANT_IMPORT)).date)})`)) : null,
+    localStorage.getItem(CLE_ILLISIBLE) ? h('div', { class: 'bloc' }, h('p', { class: 'petit' }, "Une ancienne sauvegarde illisible a été trouvée sur cet appareil. Elle a été mise de côté, sans être effacée."),
+      h('div', { class: 'actions' }, h('button', { onclick: exporterIllisible }, icone('telecharger'), 'Télécharger cette copie'))) : null,
     h('h2', {}, 'À propos'),
     h('a', { class: 'lien-ligne', href: '#/credits' }, icone('livre'), h('span', {}, h('strong', {}, 'Sources et crédits')), icone('droite')),
     h('div', { class: 'actions' }, h('button', { class: 'danger', onclick: reinitialiser }, 'Tout effacer et recommencer')));
 }
+// Export : le navigateur reçoit le fichier ; l'application ne peut pas savoir s'il a bien été enregistré.
+// On note donc un « export demandé », et l'on propose de vérifier le fichier (relu sans rien remplacer).
 function exporter() {
   etat.dernierExport = L.aujourdhui(); sauver();
   telecharger(new Blob([JSON.stringify(etat, null, 1)], { type: 'application/json' }), `madina-sauvegarde-${L.aujourdhui()}.json`);
   ecranReglages();
 }
-async function importer(ev) {
-  const f = ev.target.files[0];
+const resumeSauvegarde = (r) => `${r.pseudo ? `profil « ${r.pseudo} », ` : ''}${pluriel(r.seances, 'séance')} faite${r.seances > 1 ? 's' : ''}, ${pluriel(r.cartes, 'carte')}, ${pluriel(r.jours, "jour")} d'étude${r.dernier ? ` (dernier : ${fmtDate(r.dernier)})` : ''}`;
+// Lecture et contrôle complet d'un fichier : renvoie { d, v } ou un message d'erreur.
+async function lireSauvegarde(f) {
+  if (f.size > 5e6) return { erreur: 'Ce fichier est trop gros pour être une sauvegarde de MADINA.' };
+  let d;
+  try { d = JSON.parse(await f.text()); } catch { return { erreur: "Ce fichier n'est pas une sauvegarde de MADINA (Mon arabe de Médine) : il est illisible." }; }
+  const v = L.validerSauvegarde(d);
+  if (!v.ok) return { erreur: `Ce fichier ne peut pas être importé : ${v.erreurs.slice(0, 3).join(' ; ')}${v.erreurs.length > 3 ? '…' : ''}. Votre progression n'a pas été modifiée.` };
+  return { d, v };
+}
+async function verifierFichier(ev, msg) {
+  const f = ev.target.files[0]; ev.target.value = '';
   if (!f) return;
-  try {
-    const d = JSON.parse(await f.text());
-    if (d.version !== 1 || typeof d.cartes !== 'object' || typeof d.seances !== 'object') throw new Error('format');
-    if (!confirm('Remplacer la progression actuelle par celle du fichier ?')) return;
-    etat = completer(d);
-    sauver(); appliquerApparence(); alert('Progression importée.'); location.hash = '#/'; router();
-  } catch { alert("Ce fichier n'est pas une sauvegarde de MADINA (Mon arabe de Médine)."); }
+  const r = await lireSauvegarde(f);
+  msg.textContent = r.erreur || `Fichier vérifié : ${resumeSauvegarde(r.v.resume)}. Rien n'a été remplacé.`;
+}
+async function importer(ev) {
+  const f = ev.target.files[0]; ev.target.value = '';
+  if (!f) return;
+  const r = await lireSauvegarde(f);
+  if (r.erreur) return alert(r.erreur);
+  if (!(await dialogue(`Remplacer la progression actuelle par celle du fichier : ${resumeSauvegarde(r.v.resume)} ? La progression actuelle est gardée de côté : elle pourra être restaurée depuis Réglages.`, 'Remplacer'))) return;
+  const avant = JSON.stringify(etat);
+  try { localStorage.setItem(CLE_AVANT_IMPORT, JSON.stringify({ date: L.aujourdhui(), texte: avant })); }
+  catch { return alert("Import annulé : la mémoire de l'appareil est pleine, la progression actuelle n'a pas pu être mise de côté. Rien n'a été modifié."); }
+  etat = completer(r.d);
+  if (!sauver()) { etat = completer(JSON.parse(avant)); return alert("L'import n'a pas pu être enregistré. Votre progression n'a pas été modifiée."); }
+  appliquerApparence(); alert('Progression importée.'); location.hash = '#/'; router();
+}
+async function restaurerAvantImport() {
+  const copie = JSON.parse(localStorage.getItem(CLE_AVANT_IMPORT) || 'null');
+  if (!copie || !(await dialogue(`Revenir à la progression d'avant l'import du ${fmtDate(copie.date)} ? La progression actuelle sera remplacée.`, 'Revenir'))) return;
+  const avant = etat;
+  etat = completer(JSON.parse(copie.texte));
+  if (!sauver()) { etat = avant; return alert("Le retour n'a pas pu être enregistré. Rien n'a été modifié."); }
+  localStorage.removeItem(CLE_AVANT_IMPORT);
+  appliquerApparence(); location.hash = '#/'; router();
+}
+// Sauvegarde illisible trouvée au démarrage : on la rend au propriétaire sous forme de fichier, telle quelle.
+function exporterIllisible() {
+  const copie = JSON.parse(localStorage.getItem(CLE_ILLISIBLE) || 'null');
+  if (copie) telecharger(new Blob([copie.texte], { type: 'application/json' }), `madina-sauvegarde-illisible-${copie.date}.json`);
 }
 function reinitialiser() {
   if (!confirm('Effacer toute votre progression sur cet appareil ? Cette action est définitive (sauf si vous avez exporté une sauvegarde).')) return;
@@ -1843,7 +2030,7 @@ function router() {
   document.querySelector('.menu')?.style.setProperty('--i', Math.max(0, liens.findIndex((a) => a.dataset.route === onglet)));
   document.body.classList.toggle('en-seance', page === 'seance' || !etat.profil);
   gardeSeance = false; seanceFinie = false; enQuiz = false; palier = 0; ecriture = false; // la séance qui s'ouvre posera sa propre garde ; un quiz quitté ne masque plus la translittération ailleurs
-  if (page !== 'seance') delete document.body.dataset.theme;
+  if (page !== 'seance') { delete document.body.dataset.theme; appliquerMiseAJour(); }
   if (!etat.profil) return ecranBienvenue();
   if (page === 'seance' && index.seances.some((s) => s.id === param)) return lancerSeance(param);
   ({ erreurs: ecranErreurs, semaine: ecranSemaine, cartes: ecranCartes, lexique: ecranLexique, album: ecranAlbum, alphabet: ecranAlphabet, grammaire: ecranGrammaire, famille: ecranFamille, progres: ecranProgres, certificat: ecranCertificat, reglages: ecranReglages, credits: ecranCredits }[page] || ecranAccueil)(param);
@@ -1876,6 +2063,16 @@ async function demarrer() {
   if ('speechSynthesis' in window) speechSynthesis.addEventListener?.('voiceschanged', () => { chercherVoix(); if (location.hash === '#/reglages') router(); }); // voix arrivées en retard (iPhone) : l'écran Voix se met à jour
   window.addEventListener('hashchange', router);
   router();
-  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
+  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+    navigator.serviceWorker.register('sw.js').then((reg) => { inscription = reg; reg.addEventListener('updatefound', () => reg.installing?.addEventListener('statechange', appliquerMiseAJour)); appliquerMiseAJour(); }).catch(() => {});
+    // La nouvelle version a pris la main : on recharge, hors séance seulement (appliquerMiseAJour ne l'a demandée qu'à ce moment-là).
+    let recharge = false;
+    navigator.serviceWorker.addEventListener('controllerchange', () => { if (!recharge && navigator.serviceWorker.controller && !location.hash.startsWith('#/seance')) { recharge = true; location.reload(); } });
+  }
+}
+// Mise à jour hors ligne : une version téléchargée attend la sortie de la séance pour s'appliquer.
+let inscription = null;
+function appliquerMiseAJour() {
+  if (inscription?.waiting && navigator.serviceWorker.controller && !location.hash.startsWith('#/seance')) inscription.waiting.postMessage('appliquer');
 }
 demarrer();
