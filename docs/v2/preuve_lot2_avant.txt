@@ -1,0 +1,15 @@
+not ok 1 - V10 : les six entrées de B-005
+    + actual - expected
+  expected: 'juste'
+  actual: 'incomplet'
+not ok 2 - V11 : ponctuation, espaces, formes Unicode, voyelles, ordre des mots
+    + actual - expected
+  expected: 'juste'
+  actual: 'incomplet'
+not ok 3 - V11 : espaces utiles et lettres en trop dans une phrase (mode lettres)
+    Expected "actual" to be strictly unequal to:
+  expected: 'juste'
+  actual: 'juste'
+ok 4 - V11 : orthographe (dictées) et vocalisation
+# pass 1
+# fail 3

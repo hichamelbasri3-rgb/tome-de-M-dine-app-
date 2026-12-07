@@ -511,7 +511,9 @@ export const PALIERS = { A: 0, B: 0, C: 1, D: 2, E: 3, F: 3 };
 // marques de sens d'écriture et tatweel retirés. Rend le modèle découpé en morceaux ; ok = false pour chaque lettre à revoir.
 const souple = (c) => ({ 'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ء': 'ا', 'ؤ': 'و', 'ئ': 'ي', 'ى': 'ي', 'ة': 'ه' }[c] || c);
 const HAMZA = 'أإآءؤئ';
-export const nettoyerSaisie = (t) => t.normalize('NFC').replace(/[‎‏؜‪-‮⁦-⁩ـ]/g, '')
+// Formes de présentation (claviers anciens, copier-coller) ramenées aux lettres ; ی et ک des claviers persans → ي et ك.
+export const nettoyerSaisie = (t) => t.replace(/[ﭐ-﷿ﹰ-﻿]/g, (c) => c.normalize('NFKC')).normalize('NFC')
+  .replace(/ی/g, 'ي').replace(/ک/g, 'ك').replace(/[‎‏؜‪-‮⁦-⁩ـ﻿]/g, '')
   .replace(/[   -​  　\t\n\r]+/g, ' ');
 // Lettres d'un texte, avec leurs signes (triés : l'ordre Unicode ne compte pas) et le numéro du mot.
 function lettresDe(texte) {
@@ -574,19 +576,73 @@ export function comparerLettres(attendu, saisi, mode = 'lettres') {
 // Réponse libre : le modèle et ses variantes admises (même crédit), puis des critères observables (« contient… »).
 // verdict : 'juste' | 'incomplet' (critères en partie remplis : messages) | 'a-comparer' (réponse ouverte inconnue : pas de
 // verdict automatique) | 'faux'. mode : item.mode, sinon 'orthographe' pour une dictée, 'lettres' ailleurs.
-const sansSignes = (t) => squelette(nettoyerSaisie(t)).replace(/[^ء-ي]/g, '').replace(/[أإآ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه');
+// Mots entiers d'une saisie : ponctuation arabe ou française et espaces multiples séparent ; texte d'origine gardé (brut).
+// cle : lettres seules, hamza, ة et ى ramenées à une forme (les critères portent sur le sens ; l'orthographe exacte est
+// jugée par le modèle, avec comparerLettres).
+const PONCT_MOTS = /[\s،,.؟?!؛;:«»"“”()…—–-]+/;
+export const motsDe = (t) => nettoyerSaisie(t).split(PONCT_MOTS).filter((w) => /[ء-ي]/.test(w))
+  .map((brut) => ({ brut, cle: [...brut.replace(/[^ء-ي]/g, '')].map(souple).join('') }));
+function lcs(a, b) { // longueur de la plus longue sous-suite commune de deux mots
+  let p = new Array(b.length + 1).fill(0);
+  for (const x of a) { const q = [0]; for (let j = 0; j < b.length; j++) q.push(x === b[j] ? p[j] + 1 : Math.max(p[j + 1], q[j])); p = q; }
+  return p[b.length];
+}
+// Mot saisi presque identique au mot attendu : 'en-trop' (lettres ajoutées), 'manque' (lettres oubliées), 'faute' (une lettre changée).
+function presque(attendu, saisi) {
+  if (attendu === saisi || attendu.length < 2) return null;
+  const c = lcs(attendu, saisi);
+  if (c === attendu.length && saisi.length > attendu.length) return 'en-trop';
+  if (c === saisi.length && attendu.length - saisi.length <= 2 && saisi.length >= 2) return 'manque';
+  if (c >= attendu.length - 1 && Math.abs(attendu.length - saisi.length) <= 1) return 'faute';
+  return null;
+}
+// Une suite de mots attendue, cherchée d'un bloc dans la saisie (mêmes mots, même ordre) : exacte, sinon presque.
+function chercherSuite(W, P, libres) {
+  for (const exact of [true, false]) {
+    for (let i = 0; i + P.length <= W.length; i++) {
+      const fenetre = W.slice(i, i + P.length);
+      if (fenetre.some((_, k) => !libres.has(i + k))) continue;
+      const ecarts = fenetre.map((w, k) => (w.cle === P[k].cle ? null : presque(P[k].cle, w.cle)));
+      if (exact ? fenetre.every((w, k) => w.cle === P[k].cle) : fenetre.every((w, k) => w.cle === P[k].cle || ecarts[k]))
+        return { debut: i, ecarts: fenetre.map((w, k) => ecarts[k] && { saisi: w.brut, attendu: P[k].brut, sorte: ecarts[k] }).filter(Boolean) };
+    }
+  }
+  return null;
+}
+const ECARTS = { 'en-trop': 'lettres en trop', manque: 'lettres manquantes', faute: 'une lettre à revoir' };
+// Une phrase (au moins deux mots dont un de deux lettres) : l'espace entre les mots fait partie de la réponse.
+const estPhrase = (m) => { const w = motsDe(m); return w.length > 1 && w.some((x) => x.cle.length > 1); };
 export function jugerLibre(item, saisi) {
   const mode = item.mode || (item.audio ? 'orthographe' : 'lettres');
   const modeles = [item.modele, ...(item.variantes || [])];
   const essais = modeles.map((m) => ({ m, r: comparerLettres(m, saisi, mode) }));
-  const bon = essais.find((e) => e.r.juste);
+  const bon = essais.find((e) => e.r.juste && !(e.r.espaces && estPhrase(e.m)));
   if (bon) return { verdict: 'juste', mode, modele: bon.m, r: bon.r, messages: [] };
   const proche = essais.reduce((a, e) => (e.r.manquantes + e.r.enTrop < a.r.manquantes + a.r.enTrop ? e : a));
+  const base = { mode, modele: proche.m, r: proche.r };
   if (item.criteres?.length) {
-    const s = sansSignes(saisi);
-    const etat = item.criteres.map((c) => c.contient.some((x) => s.includes(sansSignes(x))));
-    if (etat.every(Boolean)) return { verdict: 'juste', mode, modele: proche.m, r: proche.r, messages: item.criteres.map((c) => c.ok).filter(Boolean), variante: true };
-    if (etat.some(Boolean)) return { verdict: 'incomplet', mode, modele: proche.m, r: proche.r, messages: item.criteres.map((c, k) => (etat[k] ? c.ok : c.manque)).filter(Boolean) };
+    // Critères : chacun est une suite de mots entiers, dans l'ordre (jamais une simple présence de fragments) ;
+    // les critères eux-mêmes peuvent venir dans un autre ordre (deux phrases intactes, cahier T04).
+    const W = motsDe(saisi), libres = new Set(W.map((_, i) => i));
+    const etat = item.criteres.map((c) => {
+      for (const alt of c.contient) {
+        const P = motsDe(alt), t = chercherSuite(W, P, libres);
+        if (t) { P.forEach((_, k) => libres.delete(t.debut + k)); return t; }
+      }
+      return null;
+    });
+    const permis = new Set(modeles.flatMap((m) => motsDe(m).map((w) => w.cle)));
+    const enPlus = [...libres].filter((i) => !permis.has(W[i].cle)).map((i) => W[i].brut);
+    const ecarts = etat.flatMap((t) => t?.ecarts || []);
+    const dits = item.criteres.map((c, k) => (etat[k] ? (etat[k].ecarts.length ? null : c.ok) : c.manque)).filter(Boolean);
+    if (ecarts.length) {
+      return { ...base, verdict: 'a-corriger', messages: [...dits, ...ecarts.map((e) => `« ${e.saisi} » : ${ECARTS[e.sorte]} (attendu : ${e.attendu}).`)] };
+    }
+    if (etat.every(Boolean) && enPlus.length) {
+      return { ...base, verdict: 'a-comparer', messages: [...dits, `Une partie n’est pas demandée : « ${enPlus.join(' ')} ». Comparez avec le modèle.`] };
+    }
+    if (etat.every(Boolean)) return { ...base, verdict: 'juste', messages: dits, variante: true };
+    if (etat.some(Boolean)) return { ...base, verdict: 'incomplet', messages: dits };
   }
-  return { verdict: item.ouvert ? 'a-comparer' : 'faux', mode, modele: proche.m, r: proche.r, messages: [] };
+  return { ...base, verdict: item.ouvert ? 'a-comparer' : 'faux', messages: [] };
 }

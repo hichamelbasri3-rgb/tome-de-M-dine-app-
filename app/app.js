@@ -691,28 +691,54 @@ function exLibre(item, fini, zone) {
     item.audio ? (boutonEcouter(item.audio, item) || sansVoix(item.audio, 'Écrivez-le en arabe.')) : null,
     h('label', { for: 'libre' }, 'Votre réponse au clavier arabe (ou sur papier)'), champ, signes, h('div', { class: 'actions' }, voir)].filter(Boolean));
   if (item.audio && voixArabe) setTimeout(() => parler(item.audio), 300);
+  // Premier essai : il compte pour le bilan. Un essai à reprendre ouvre un second essai avant le modèle (V2, lot 2).
+  let premier = null;
+  const autoeval = h('p', { class: 'doux petit', 'data-autoeval': '' }, 'C’est vous qui jugez : votre choix comptera comme une réponse autoévaluée, pas comme une réussite vérifiée par l’application.');
   function montrer() {
     voir.remove(); champ.readOnly = true; signes?.remove();
+    zone.querySelector('.retour')?.remove();
     if (!champ.value.trim()) {
-      return zone.append(modeleBloc(item.modele), h('p', {}, 'Comparez avec votre réponse :'),
+      return zone.append(modeleBloc(item.modele), h('p', {}, 'Comparez avec votre réponse :'), autoeval,
         h('div', { class: 'actions' }, h('button', { onclick: () => fini(false, 'auto') }, 'À revoir'), h('button', { class: 'principal', onclick: () => fini(true, 'auto') }, 'Juste')));
     }
     // Retour en trois temps : ce qui est juste, la différence localisée, puis le modèle (cahier, page 8).
     const v = L.jugerLibre(item, champ.value), r = v.r;
+    const second = !!premier;
+    premier ??= v;
     const souligne = h('span', { class: 'ar grand', lang: 'ar', dir: 'rtl' }, r.morceaux.map((x) => (x.ok ? x.t : h('span', { class: 'lettre-fausse' }, x.t))));
     const lettres = [r.manquantes && `${pluriel(r.manquantes, 'lettre')} manquante${r.manquantes > 1 ? 's' : ''} ou fausse${r.manquantes > 1 ? 's' : ''} (soulignée${r.manquantes > 1 ? 's' : ''})`, r.enTrop && `${pluriel(r.enTrop, 'lettre')} en trop`].filter(Boolean).join(' ; ');
     const detail = v.verdict === 'juste' ? [v.variante ? 'Réponse admise : elle remplit chaque point demandé.' : 'Toutes les lettres y sont.', ...v.messages, ...r.remarques].join(' ')
-      : v.verdict === 'incomplet' ? v.messages.join(' ')
-      : v.verdict === 'a-comparer' ? 'Réponse libre : comparez-la avec ce modèle, qui n’est qu’une possibilité parmi d’autres.'
+      : ['incomplet', 'a-corriger'].includes(v.verdict) ? v.messages.join(' ')
+      : v.verdict === 'a-comparer' ? [...v.messages, v.messages.length ? '' : 'Réponse libre : comparez-la avec ce modèle, qui n’est qu’une possibilité parmi d’autres.'].filter(Boolean).join(' ')
       : [lettres && lettres + '.', ...r.remarques].filter(Boolean).join(' ');
     const presque = v.verdict === 'juste' && r.remarques.length;
-    const titre = { juste: presque ? 'Presque juste' : 'Juste', incomplet: 'À compléter', 'a-comparer': 'À comparer', faux: 'Pas tout à fait' }[v.verdict];
+    const titre = { juste: presque ? 'Presque juste' : 'Juste', incomplet: 'À compléter', 'a-corriger': 'À corriger', 'a-comparer': 'À comparer', faux: 'Pas tout à fait' }[v.verdict];
     const classe = v.verdict === 'juste' ? 'juste' : v.verdict === 'a-comparer' ? 'neutre' : 'faux';
-    zone.append(h('div', { class: `retour ${classe}`, role: 'status' }, icone(v.verdict === 'juste' ? 'coche' : 'refaire', 'icone marque-retour'), h('strong', {}, titre), h('div', { class: 'corrige' }, ...mixte(detail))),
-      modeleBloc(v.modele, v.verdict === 'a-comparer' ? 'Un modèle possible' : 'Corrigé modèle', v.verdict === 'a-comparer' ? null : souligne),
-      v.verdict === 'juste' ? h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => fini(true) }, 'Continuer'))
+    const boite = h('div', { class: `retour ${classe}`, role: 'status', 'data-verdict': v.verdict }, icone(v.verdict === 'juste' ? 'coche' : 'refaire', 'icone marque-retour'), h('strong', {}, titre), h('div', { class: 'corrige' }, ...mixte(detail)));
+    const aReprendre = ['incomplet', 'a-corriger', 'faux'].includes(v.verdict);
+    if (aReprendre && !second) { // second essai, avant tout modèle
+      const reessayer = h('button', { class: 'principal', onclick: () => {
+        zone.querySelectorAll('.retour, .actions-essai').forEach((x) => x.remove());
+        champ.readOnly = false; champ.focus();
+        zone.append(h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: (e) => { e.currentTarget.parentNode.remove(); montrer(); } }, 'Vérifier mon second essai')));
+      } }, 'Réessayer');
+      return zone.append(boite, h('p', { class: 'doux petit actions-essai' }, 'Essayez de corriger avant d’ouvrir le modèle. Le premier essai reste celui qui compte.'),
+        h('div', { class: 'actions actions-essai' }, h('button', { onclick: () => { zone.querySelectorAll('.actions-essai').forEach((x) => x.remove()); fin(v, souligne, false); } }, 'Voir le modèle'), reessayer));
+    }
+    zone.append(boite);
+    fin(v, souligne, second);
+  }
+  // Modèle expliqué, puis la décision : premier résultat gardé ; autoévaluation signalée comme telle.
+  function fin(v, souligne, apresEssai) {
+    const p = premier, garde = apresEssai && p.verdict !== 'juste';
+    zone.append(modeleBloc(v.modele, v.verdict === 'a-comparer' ? 'Un modèle possible' : 'Corrigé modèle', v.verdict === 'a-comparer' ? null : souligne),
+      item.explication ? h('p', { class: 'explication' }, ...mixte(item.explication)) : null,
+      garde && v.verdict === 'juste' ? h('p', { class: 'doux petit' }, 'Juste au second essai. Le premier essai reste celui qui compte pour le bilan ; ce point reviendra.') : null);
+    if (garde) return zone.append(h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => fini(false, 'seul') }, 'Continuer')));
+    zone.append(...[v.verdict === 'a-comparer' || v.verdict === 'faux' ? autoeval : null,
+      v.verdict === 'juste' ? h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => fini(true, 'seul') }, 'Continuer'))
         : v.verdict === 'a-comparer' ? h('div', { class: 'actions' }, h('button', { onclick: () => fini(false, 'auto') }, 'À revoir'), h('button', { class: 'principal', onclick: () => fini(true, 'auto') }, 'Ma réponse convient'))
-        : h('div', { class: 'actions' }, h('button', { onclick: () => fini(true, 'auto') }, 'Ma réponse est juste aussi'), h('button', { class: 'principal', onclick: () => fini(false) }, 'Continuer')));
+        : h('div', { class: 'actions' }, h('button', { onclick: () => fini(true, 'auto') }, 'Ma réponse est juste aussi'), h('button', { class: 'principal', onclick: () => fini(false, 'seul') }, 'Continuer'))].filter(Boolean));
   }
 }
 // Écrire un mot avec les lettres à toucher : dictée de mot (audio), nationalité, conjugaison, transformation.
@@ -905,6 +931,7 @@ function suiteItems(items, entete, fin, { tentative = null, reprise = false, ree
     RENDUS[item.forme](item, (juste, statut) => {
       // statut : 'auto' = jugé par l'élève ; 'non-juge' = écoute impossible ici (sans voix arabe) ; sinon jugé par l'application
       statut ??= AUTO_EVALUES.includes(item.forme) ? 'auto' : item.audio && (!voixArabe || item._voixEchouee) ? 'non-juge' : undefined;
+      if (statut === 'seul') statut = undefined; // réponse libre jugée par l'application (règles fiables) : vérifiée, pas autoévaluée
       if (reessai && !juste && !statut && !item._reessai) items.splice(Math.min(i + 3, items.length), 0, { ...item, _reessai: true });
       let deja = !!item._reessai;
       if (tentative && item.id && !item._reessai) {

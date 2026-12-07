@@ -473,12 +473,14 @@
           "modele": "السَّلَامُ عَلَيْكُمْ يَا أَخِي. كَيْفَ حَالُكَ؟",
           "id": "B-005.e8.1",
           "variantes": [
-            "السَّلَامُ عَلَيْكُمْ. كَيْفَ حَالُكَ؟"
+            "السَّلَامُ عَلَيْكُمْ. كَيْفَ حَالُكَ؟",
+            "مَرْحَبًا، كَيْفَ حَالُكَ؟"
           ],
           "criteres": [
             {
               "contient": [
-                "السَّلَامُ عَلَيْكُمْ"
+                "السَّلَامُ عَلَيْكُمْ",
+                "مَرْحَبًا"
               ],
               "ok": "Vous avez salué votre voisin.",
               "manque": "Saluez votre voisin."
@@ -491,7 +493,8 @@
               "manque": "Ajoutez une question sur son état."
             }
           ],
-          "comp": "B005.salutations"
+          "comp": "B005.salutations",
+          "explication": "Le modèle a deux parties. D'abord le salut : السَّلَامُ عَلَيْكُمْ. On peut aussi saluer avec مَرْحَبًا. Ensuite la question : كَيْفَ حَالُكَ. Les mots يَا أَخِي sont facultatifs."
         },
         {
           "fr": "« Je suis de France. Je suis français. Paris est la capitale de la France. »",

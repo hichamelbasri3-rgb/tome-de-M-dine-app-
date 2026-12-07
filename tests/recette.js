@@ -15,7 +15,7 @@ const auj = (() => { const d = new Date(), p = (n) => String(n).padStart(2, '0')
 const neuf = (extra = {}) => ({ version: 1, profil: { pseudo: 'Essai', cree: auj }, reglages: { jours: [1, 2, 3, 4, 5] }, seances: {}, cartes: {}, enAttente: [], introduits: {}, jours: [], erreurs: {}, dernierExport: auj, rappelExport: auj, ...extra });
 const ids15 = Array.from({ length: 15 }, (_, i) => `A-${String(i + 1).padStart(3, '0')}`);
 
-let nav;
+let nav, imageDe = null;
 // Contexte neuf avec un état posé dans le stockage local avant le premier chargement (une seule fois).
 // options.horloge : date simulée (« 2026-12-08T10:00:00 ») ; le temps s'écoule normalement à partir de là.
 async function ouvrir(etat, hash = '#/', { horloge, init, ...options } = {}) {
@@ -387,6 +387,57 @@ CAS.V18 = async () => {
   verifier(neufDelais === 'essai' && ecranNeuf === 'essai' && ecranAncien === 'valides', `nouveau : ${neufDelais}/${ecranNeuf} ; ancien : ${ecranAncien}`);
   return `profil créé : délais « ${ecranNeuf} » (enregistré : ${neufDelais}) ; ancien profil sans ce réglage : « ${ecranAncien} », inchangé`;
 };
+// V10 / V12 : B-005, « Saluez votre voisin » joué dans l'écran. Les exercices d'avant sont répondus justes.
+async function jusquA(p, s, cible) {
+  const tous = s.exercices.flatMap((g) => g.items.map((it) => ({ forme: g.forme, consigne: g.consigne, ...it })));
+  for (;;) {
+    await p.locator('[data-item]').first().waitFor();
+    const id = await p.locator('[data-item]').first().getAttribute('data-item');
+    if (id === cible) return tous.find((x) => x.id === id);
+    await repondre(p, tous.find((x) => x.id === id), true);
+    const cont = p.getByRole('button', { name: 'Continuer' });
+    if (await cont.count()) await cont.last().click();
+    await p.waitForTimeout(120);
+  }
+}
+CAS.V12 = async () => {
+  const s = seance('B-005'), cible = 'B-005.e8.1';
+  const ouvrirExercice = async (nom) => {
+    const p = await ouvrir(neuf({ enCours: { id: 'B-005', etape: 'entrainer', date: auj, tentative: nom } }), '#/seance/B-005');
+    await p.getByRole('button', { name: /Reprendre/ }).click();
+    await jusquA(p, s, cible);
+    return p;
+  };
+  // 1. Salut seul → « À compléter », second essai proposé avant tout modèle ; second essai juste → le premier compte.
+  const p = await ouvrirExercice('v12-a');
+  await p.locator('textarea').fill('السَّلَامُ عَلَيْكُمْ');
+  await p.getByRole('button', { name: 'Voir le corrigé' }).click();
+  const v1 = await p.locator('[data-verdict]').getAttribute('data-verdict'), t1 = await texte(p);
+  const modeles1 = await p.locator('[data-item] .bloc.accent').count();
+  verifier(v1 === 'incomplet' && /Ajoutez une question sur son état/.test(t1) && !modeles1, `1er essai : ${v1} ; ${t1.slice(-300).replace(/\n/g, " | ")}`);
+  await p.waitForTimeout(600); await capture(p, 'V12-premier-essai');
+  await p.getByRole('button', { name: 'Réessayer' }).click();
+  await p.locator('textarea').fill('السَّلَامُ عَلَيْكُمْ. كَيْفَ حَالُكَ؟');
+  await p.getByRole('button', { name: 'Vérifier mon second essai' }).click();
+  const t2 = await texte(p);
+  verifier(/Juste au second essai/.test(t2) && /Corrigé modèle/i.test(t2) && /يَا أَخِي sont facultatifs/.test(t2), 'second essai : ' + t2.slice(-400));
+  await p.waitForTimeout(600); await capture(p, 'V12-second-essai');
+  await p.getByRole('button', { name: 'Continuer' }).last().click(); await p.waitForTimeout(200);
+  const e = await lireEtat(p), hist = e.historique?.[cible];
+  verifier(hist && hist.pj === false && !hist.s && e.competences['B005.salutations']?.ko === 1, 'premier résultat non gardé : ' + JSON.stringify({ hist, c: e.competences['B005.salutations'] }));
+  // 2. Phrase en plus → « À comparer », autoévaluation annoncée ; le choix est noté « auto », pas réussite vérifiée.
+  const q = await ouvrirExercice('v12-b');
+  await q.locator('textarea').fill('السَّلَامُ عَلَيْكُمْ، هَذَا كِتَابٌ، كَيْفَ حَالُكَ؟');
+  await q.getByRole('button', { name: 'Voir le corrigé' }).click();
+  const v2 = await q.locator('[data-verdict]').getAttribute('data-verdict');
+  verifier(v2 === 'a-comparer' && await q.locator('[data-autoeval]').count() && /هَذَا كِتَابٌ/.test(await texte(q)), 'phrase en plus : ' + v2);
+  await q.waitForTimeout(600); await capture(q, 'V12-a-comparer');
+  const okAvant = (await lireEtat(q)).competences?.['B005.salutations']?.ok || 0;
+  await q.getByRole('button', { name: 'Ma réponse convient' }).click(); await q.waitForTimeout(200);
+  const e2 = await lireEtat(q), h2 = e2.historique?.[cible];
+  verifier(h2 && h2.s === 'auto' && (e2.competences?.['B005.salutations']?.ok || 0) === okAvant, 'autoévaluation comptée comme réussite : ' + JSON.stringify({ h2, c: e2.competences?.['B005.salutations'] }));
+  return `salut seul : « À compléter », second essai sans modèle ; second essai juste : « Juste au second essai », modèle expliqué, premier résultat gardé (faux, 1 erreur de compétence) ; phrase en plus : « À comparer », autoévaluation annoncée, notée « auto » (aucune réussite vérifiée)`;
+};
 // Voix arabe simulée : « muette » (annoncée, ne parle jamais) ou « parlante » (démarre puis finit).
 const voixSimulee = (mode) => `(() => {
   const voix = [{ name: 'Simulée', lang: 'ar-SA', localService: true, default: false, voiceURI: 'simulee' }];
@@ -409,7 +460,8 @@ CAS.V04 = async () => {
   await p.getByText('Bilan de la séance').waitFor();
   const dec = await p.locator('[data-decision]').first().getAttribute('data-decision');
   const [, verifie, prevu] = dec.split('/').map(Number);
-  const auto = s.quiz.filter((x) => ['libre', 'oral', 'redaction', 'rapide'].includes(x.forme)).length;
+  // Autoévaluées : oral, rédaction, lecture rapide. Une réponse libre donnée exactement est jugée par l'application (lot 2).
+  const auto = s.quiz.filter((x) => ['oral', 'redaction', 'rapide'].includes(x.forme)).length;
   verifier(vu && verifie === prevu - auto - 1, `voix muette : message ${vu}, décision ${dec}`);
   await capture(p, 'V04-bilan');
   const e1 = await lireEtat(p);
@@ -426,7 +478,7 @@ CAS.V04 = async () => {
   await q.getByText('Écoutes reprises').waitFor();
   const fin = await texte(q), e2 = await lireEtat(q);
   verifier(/1 écoute réussie sur 1 jugée/.test(fin) && !e2.ecoutes?.[idE], 'jour 2 : ' + fin.slice(0, 200));
-  return `voix muette (jour 1) : « La voix arabe de l’appareil ne répond pas », écoute « à vérifier », bilan ${dec} (l’écoute et ${auto} réponse auto-évaluée hors du compte), aucune erreur notée ; même jour : pas proposée ; jour 2 avec une voix qui répond : « Écoutes à vérifier » → reprise jugée, 1/1, sortie de la liste`;
+  return `voix muette (jour 1) : « La voix arabe de l’appareil ne répond pas », écoute « à vérifier », bilan ${dec} (seule l’écoute est hors du compte ; ${auto} réponse autoévaluée), aucune erreur notée ; même jour : pas proposée ; jour 2 avec une voix qui répond : « Écoutes à vérifier » → reprise jugée, 1/1, sortie de la liste`;
 };
 // V09 : 2e question ratée, page rechargée : elle ne revient pas, et le bilan garde la première réponse (7/8).
 CAS.V09 = async () => {
@@ -561,7 +613,9 @@ async function repondre(p, item, juste) {
   const f = item.forme;
   if (['qcm', 'completer', 'ecoute'].includes(f)) {
     const c = juste ? item.choix[item.rep] : item.choix.find((x, i) => i !== item.rep);
-    await p.locator('.choix button:not([disabled])').filter({ hasText: exact(c) }).first().click();
+    imageDe ??= (await import(path.join(__dirname, '..', 'app', 'icones.js'))).imageDe;
+    const nom = imageDe(c)?.[1]; // un émoji du contenu s'affiche en dessin nommé (aria-label)
+    await p.locator('.choix button:not([disabled])').filter(nom ? { has: p.locator(`svg[aria-label="${nom}"]`) } : { hasText: exact(c) }).first().click();
   } else if (f === 'vf') await p.getByRole('button', { name: (item.rep === juste) ? 'Vrai' : 'Faux', exact: true }).click();
   else if (f === 'ecrire') {
     if (juste) for (const l of item.rep.replace(/[ً-ٰٟـ؟،.!?\s]/g, '')) await p.locator('.tuiles button:not([disabled])').filter({ hasText: exact(l) }).first().click();
@@ -576,13 +630,24 @@ async function repondre(p, item, juste) {
   } else if (f === 'libre') {
     await p.locator('textarea').fill(juste ? item.modele : 'لا');
     await p.getByRole('button', { name: 'Voir le corrigé' }).click();
-    const b = p.getByRole('button', { name: /^(Continuer|Juste|Ma réponse est juste aussi|À revoir|Réussi)$/ });
+    const b = p.getByRole('button', { name: /^(Continuer|Juste|Ma réponse est juste aussi|À revoir|Réussi|Voir le modèle)$/ });
     await b.first().waitFor();
+    if (await p.getByRole('button', { name: 'Voir le modèle' }).count()) { await p.getByRole('button', { name: 'Voir le modèle' }).click(); await b.first().waitFor(); }
     if (!(await p.getByRole('button', { name: 'Continuer' }).count())) await p.getByRole('button', { name: juste ? /Juste|Réussi|juste aussi/ : /À revoir|À reprendre/ }).first().click();
   } else if (f === 'tri') {
     for (const [x, c] of item.elements) { await p.locator('.tuiles button').filter({ hasText: exact(x) }).first().click(); await p.locator('.tri-titre').nth(juste ? c : (c + 1) % item.colonnes.length).click(); }
   } else if (f === 'relier') {
     for (const [a, b] of item.paires) { await p.locator('.colonnes button').filter({ hasText: exact(a) }).first().click(); await p.locator('.colonnes button').filter({ hasText: exact(b) }).first().click(); }
+  } else if (f === 'oral') {
+    await p.getByRole('button', { name: /J’ai fini|Voir la réponse modèle/ }).click();
+    await p.getByRole('button', { name: juste ? 'Réussi' : 'À revoir' }).click();
+  } else if (f === 'redaction') {
+    await p.locator('textarea').fill(item.modele);
+    await p.getByRole('button', { name: 'Vérifier mon texte' }).click();
+    await p.getByRole('button', { name: juste ? 'Réussi' : 'À reprendre' }).click();
+  } else if (f === 'rapide') {
+    await p.getByRole('button', { name: 'Commencer', exact: true }).click();
+    await p.getByRole('button', { name: 'J’ai fini' }).click();
   } else throw new Error('forme non jouée par la recette : ' + f);
 }
 // T04 / T05 : la salutation de B-005, avec ou sans يَا أَخِي, puis sans la question sur l'état.
