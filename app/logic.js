@@ -73,24 +73,61 @@ export function nouveauxDuJour({ cartes, enAttente, introduits }, date, plafond)
   }
   return { cartes: c, enAttente: attente, introduits: { [date]: deja }, n };
 }
-// Difficultés : quatre modalités au moins, pour dire pourquoi un mot revient et sous quelle forme.
-export const MODALITES = ['reconnaissance', 'ecriture', 'ecoute', 'reemploi'];
-const MOD_SENS = { 'ar-fr': 'reconnaissance', regle: 'reconnaissance', 'fr-ar': 'ecriture', ecoute: 'ecoute', 'fr-ar-oral': 'reemploi', phrase: 'reemploi', pluriel: 'reemploi', masdar: 'reemploi' };
+// Difficultés : cinq compétences suivies séparément (V4, V27) ; une réussite dans l'une ne consolide pas les autres.
+export const MODALITES = ['reconnaissance', 'ecoute', 'ecriture', 'prononciation', 'reemploi'];
+const MOD_SENS = { 'ar-fr': 'reconnaissance', regle: 'reconnaissance', 'fr-ar': 'ecriture', ecoute: 'ecoute', 'fr-ar-oral': 'prononciation', phrase: 'reemploi', pluriel: 'reemploi', masdar: 'reemploi' };
 export const modaliteSens = (sens) => MOD_SENS[sens];
 export function modaliteItem(item) {
   if (item.audio || item.forme === 'ecoute') return 'ecoute';
   if (['ecrire', 'libre'].includes(item.forme)) return 'ecriture';
-  if (['completer', 'erreur', 'tri', 'ordre', 'oral', 'redaction'].includes(item.forme)) return 'reemploi';
+  if (['oral', 'rapide'].includes(item.forme)) return 'prononciation';
+  if (['completer', 'erreur', 'tri', 'ordre', 'redaction'].includes(item.forme)) return 'reemploi';
   return 'reconnaissance';
 }
+// La prononciation n'est jamais jugée par l'appli : l'élève s'évalue (enregistrement non noté).
+export const AUTO_EVALUEE = new Set(['prononciation']);
 // dispo : { voix, phrase, pluriel, masdar, long, regle } ; long = expression à dire plutôt qu'à écrire.
 const ecrit = (d) => (d.long ? 'fr-ar-oral' : 'fr-ar');
-// À distance (le jour où la carte revient) : la forme ratée, si elle est possible ici.
+// À distance (le jour où la carte revient) : la forme ratée, si une carte peut l'évaluer ici ; sinon null.
 export function sensReprise(mod, d = {}) {
   if (d.regle) return 'regle';
-  return { reconnaissance: 'ar-fr', ecriture: ecrit(d), ecoute: d.voix ? 'ecoute' : null,
-    reemploi: d.phrase ? 'phrase' : d.pluriel ? 'pluriel' : d.masdar ? 'masdar' : 'fr-ar-oral' }[mod] ?? null;
+  return { reconnaissance: 'ar-fr', ecriture: ecrit(d), ecoute: d.voix ? 'ecoute' : null, prononciation: 'fr-ar-oral',
+    reemploi: d.phrase ? 'phrase' : d.pluriel ? 'pluriel' : d.masdar ? 'masdar' : null }[mod] ?? null;
 }
+// Raisons d'un mot : { [compétence]: { le, src, n, seance?, diff?, auto? } }. Note 0 = erreur, 1 = Difficile, 2-3 = réussite.
+// Seule une activité de la même compétence la consolide (réussite = la raison de cette compétence disparaît).
+export function noterRaison(r, mod, note, date, { src, seance, auto } = {}) {
+  const out = { ...(r || {}) };
+  if (!MODALITES.includes(mod)) return out;
+  if (note >= 2) { delete out[mod]; return out; }
+  const avant = out[mod];
+  const x = { le: date, src, n: (avant?.n || 0) + 1 };
+  if (seance) x.seance = seance;
+  if (note === 1 || avant?.diff) x.diff = true;
+  if (auto || AUTO_EVALUEE.has(mod)) x.auto = true;
+  out[mod] = x;
+  return out;
+}
+// La plus ancienne difficulté qu'une carte peut reprendre ici (sans voix, l'écoute attend).
+export function modaliteAReprendre(r, d = {}) {
+  return Object.entries(r || {}).filter(([m]) => sensReprise(m, d)).sort((a, b) => (a[1].le < b[1].le ? -1 : a[1].le > b[1].le ? 1 : 0))[0]?.[0] ?? null;
+}
+// Raisons du lot 4 ({ mod, le, src, diff? }, une seule par mot) → une raison par compétence. Idempotente.
+export function migrerRaisons(old) {
+  const out = {};
+  for (const [mot, v] of Object.entries(old || {})) {
+    if (!objet(v)) continue;
+    if (typeof v.mod === 'string') {
+      const { mod, ...reste } = v;
+      out[mot] = { [mod]: { ...reste, n: reste.n || 1 } };
+    } else out[mot] = v;
+  }
+  return out;
+}
+// Deux onglets : le compte du jour le plus grand est gardé (jamais moins de révisions comptées que faites).
+export const fusionRevues = (a, b, date) => ({ [date]: Math.max((a || {})[date] || 0, (b || {})[date] || 0) });
+// Modèle de délais d'une sauvegarde : celui choisi, sinon les délais validés (ancien profil, réglages absents ou abîmés).
+export const delaisDe = (e) => (['essai', 'valides'].includes(e?.reglages?.delais) ? e.reglages.delais : 'valides');
 // Juste après un échec (après deux autres cartes) : une autre forme que celle ratée ; null si la carte n'en a qu'une.
 export function sensVariante(rate, d = {}) {
   if (rate === 'regle' || d.regle) return null;
@@ -305,6 +342,17 @@ export function validerSauvegarde(d) {
   if (d.tests !== undefined && (!objet(d.tests) || !Object.values(d.tests).every((t) => objet(t) && typeof t.pct === 'number' && dateValide(t.date)))) err.push('résultats de tests illisibles');
   if (d.competences !== undefined && (!objet(d.competences) || !Object.values(d.competences).every((c) => objet(c) && entier(c.ko) && entier(c.ok) && Array.isArray(c.items)))) err.push('compétences illisibles');
   if (d.historique !== undefined && (!objet(d.historique) || !Object.values(d.historique).every((x) => objet(x) && dateValide(x.p) && dateValide(x.d) && entier(x.n)))) err.push('historique des réponses illisible');
+  if (d.revues !== undefined && (!objet(d.revues) || !Object.entries(d.revues).every(([k, n]) => dateValide(k) && entier(n)))) err.push('compteur de révisions illisible');
+  if (d.choixDelais !== undefined && d.choixDelais !== null && !(objet(d.choixDelais) && ['essai', 'valides'].includes(d.choixDelais.choix) && dateValide(d.choixDelais.date))) err.push('choix des délais illisible');
+  if (d.reglages?.delais !== undefined && !['essai', 'valides'].includes(d.reglages.delais)) err.push('modèle de délais inconnu');
+  if (d.raisons !== undefined) {
+    const uneRaison = (x) => objet(x) && dateValide(x.le) && (x.n === undefined || entier(x.n, 1)) && Object.keys(x).every((k) => ['le', 'src', 'n', 'seance', 'diff', 'auto'].includes(k));
+    const ok = objet(d.raisons) && Object.values(d.raisons).every((v) => objet(v) && (typeof v.mod === 'string'
+      ? MODALITES.includes(v.mod) && dateValide(v.le)
+      : Object.entries(v).every(([m, x]) => MODALITES.includes(m) && uneRaison(x))));
+    if (!ok) err.push('raisons des difficultés illisibles');
+  }
+  if (d.ecoutes !== undefined && (!objet(d.ecoutes) || !Object.values(d.ecoutes).every((x) => objet(x)))) err.push('écoutes à vérifier illisibles');
   for (const k of ['dernierExport', 'rappelExport']) if (d[k] !== undefined && d[k] !== null && !dateValide(d[k])) err.push(`date « ${k} » illisible`);
   const jours = Array.isArray(d.jours) ? [...d.jours].sort() : [];
   return { ok: !err.length, erreurs: err, resume: { pseudo: d.profil?.pseudo ?? null, seances: objet(d.seances) ? Object.keys(d.seances).length : 0, cartes: objet(d.cartes) ? Object.keys(d.cartes).length : 0, jours: jours.length, dernier: jours.at(-1) ?? null } };

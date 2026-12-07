@@ -1,0 +1,55 @@
+# Lot 4 bis et 5A : recette après correction (7 décembre 2026, Chromium sans tête)
+
+## Recette T (node tests/recette.js)
+T01 | réussi | cours : « il est seul » pour بَابٌ, forme de fin pour كَلْبٌ ; quiz : 2 questions sur ces deux mots
+T02 | réussi | بَا → bā, بَيْ → bay, يَوْمٌ → yawmun ; A-002 prévient que بَيْ se lit bay
+T03 | réussi | devinette « الْبَابُ » : absente du titre et de l’objectif ; 0 translittération affichée avant la réponse
+T04 | réussi | السَّلَامُ عَلَيْكُمْ. كَيْفَ حَالُكَ؟ (sans يَا أَخِي) : admise sans pénalité
+T05 | réussi | « السَّلَامُ عَلَيْكُمْ » seul : « Vous avez salué votre voisin. Ajoutez une question sur son état. »
+T06 | réussi | « هذاكتاب » : refusé, remarque « Un espace manque entre deux mots. »
+T07 | réussi | orthographe : ة/ه, أ/ا, ى/ي refusés avec une remarque ciblée ; mode lettres : tolérés et signalés
+T08 | réussi | vocalisation : كُتِبَ → 2 signes faux localisés ; كتب → 3 signes absents ; mode lettres : non évalué
+T09 | réussi | question ratée sans mot → « Les quatre formes d'une lettre » dans Mes erreurs ; reprise sur une autre question de la même compétence
+T10 | réussi | modèle d’essai : Difficile en boîte 6 → 30 jours (boîte 5, marquée) ; délais validés (par défaut) : 90 jours, inchangés
+T11 | réussi | 2e question ratée puis rechargement : elle ne revient pas, la reprise ouvre la 3e ; 1 seule erreur (« كَبِيرٌ »)
+T12 | réussi | 6/8 = 75 % : non validé ; 7/8 = 87,5 % : validé
+T13 | réussi | 15 séances A à 0 % : attestation de participation, pas de certificat ; profil ancien : « Ancien parcours terminé · vérification proposée »
+T14 | réussi | R-005 réussi aujourd’hui, tome 1 incomplet : « Diagnostic partiel », rien à télécharger
+T15 | réussi | R-002 ouverte directement : « pas encore construites » ; sautée à l’accueil ; avec une source de la leçon 13, elle la reprend
+T16 | réussi | sans voix arabe : « Écoute à vérifier », séance finie, écoute hors score au bilan ; micro refusé : « Micro refusé : autorisez-le pour cette application dans les réglages du téléphone, ou dites-le simplement à voix haute. », la séance continue
+T17 | réussi | fichier abîmé (boîte 12) : refusé avec la raison, rien changé ; mémoire pleine : échec annoncé, aucun « Progression importée », ancienne progression intacte
+T18 | réussi | profil v1 importé : 17 séances, réglages (taille 115 %, 3 jours), échéances gardées ; boîte 7 → boîte 6 ; réexport identique et vérifié sans remplacement
+T19 | réussi | cache « autre-appli » préservé ; ouverture hors ligne réussie ; mise à jour avec un fichier manquant refusée, version précédente gardée (mam-2026-12-07-v4-1)
+T20 | réussi | 5 largeurs × clair/sombre : aucun débordement, aucun bouton sans nom ; texte à 200 % : aucun débordement ; zones < 44 px : 0 (voir le rapport) ; lecteur d’écran : non essayé
+20 réussis sur 20 joués
+
+## Essais V (V01 … V33, L3, L4, L4routes, L5album)
+V01 | réussi | sans voix, 10 séances jouées justes : A-004 5/5/8/partiel ; A-005 5/5/8/partiel ; A-006 5/5/8/partiel ; A-007 5/5/8/partiel ; A-008 5/5/8/partiel ; A-009 5/5/8/partiel ; A-010 5/5/8/partiel ; A-011 5/5/8/partiel ; A-013 5/5/8/partiel ; A-014 5/5/8/partiel ; aucune validée (valideLe absent) ; après réouverture, Progrès et Cartes : « bilan partiel » ; certificat A non obtenu
+V06 | réussi | 15 séances validées le 2026-12-07, sans épreuve : état « participation » ; épreuve réussie le même jour : « participation » ; 2026-12-08, épreuve à 8/12 : « participation » ; épreuve réussie (12/12) : « obtenu » (Certificat obtenu)
+V18 | réussi | profil créé : délais « essai » (enregistré : essai) ; ancien profil sans ce réglage : « valides », inchangé
+V18delais | réussi | 48 combinaisons jouées dans l'écran, délai écrit = délai appliqué = logique ; valides/À revoir : demain, demain, demain, demain, demain, demain ; valides/Difficile : demain, 3 jours, 7 jours, 14 jours, 30 jours, 90 jours ; valides/Bien : 3 jours, 7 jours, 14 jours, 30 jours, 90 jours, 90 jours ; valides/Facile : 3 jours, 14 jours, 30 jours, 90 jours, 90 jours, 90 jours ; essai/À revoir : demain, demain, demain, demain, demain, demain ; essai/Difficile : demain, demain, 3 jours, 7 jours, 14 jours, 30 jours ; essai/Bien : 3 jours, 7 jours, 14 jours, 30 jours, 90 jou
+V18offre | réussi | ancien profil : proposition affichée une fois ; « Garder » : délais validés, cartes identiques, plus de proposition après rechargement ; « Essayer » : modèle du cahier, échéances, plafond et jours d’étude identiques ; retour aux délais validés dans Réglages ; profil neuf : aucune proposition
+V19 | ÉCHEC | Mes erreurs : erreur en révision, sens non retrouvé en lisant le mot. Reprise : carte de règle.
+V12 | réussi | salut seul : « À compléter », second essai sans modèle ; second essai juste : « Juste au second essai », modèle expliqué, premier résultat gardé (faux, 1 erreur de compétence) ; phrase en plus : « À comparer », autoévaluation annoncée, notée « auto » (aucune réussite vérifiée)
+V14 | réussi | مَا choisi pour « un homme » → 3 activités plus loin, « Nouvel essai : même point, autre question » (image : un garçon, choix مَنْ / مَا) ; réponse juste à la variante : l'erreur reste comptée une fois, le premier essai reste faux
+V16 | réussi | 66 questions contrôlées à l'écran (exercices et quiz de A-001, A-002, A-005, B-006) : aucune réponse visible hors des options
+V17 | réussi | R-001 : sources B-001, B-002, B-003, B-006 ; R-002 : vide (« pas encore construites »), puis alimentée par la seule copie fictive de leçon 13 ; R-003 : 6 exercices de lecture, 6 d'écriture ; R-004 : oral et redaction « hors score », ratés ; quiz de 8 questions juste → valide, 100 % ; R-005 : diagnostic partiel tant que le tome 1 est incomplet (cas T14)
+V04 | réussi | voix muette (jour 1) : « La voix arabe de l’appareil ne répond pas », écoute « à vérifier », bilan 7/7/8/valide (seule l’écoute est hors du compte ; 0 réponse autoévaluée), aucune erreur notée ; même jour : pas proposée ; jour 2 avec une voix qui répond : « Écoutes à vérifier » → reprise jugée, 1/1, sortie de la liste
+V09 | réussi | 2e question ratée, rechargement, reste juste : bilan 7/8/8/valide (la première réponse est gardée, rien n’est rejoué)
+L3 | réussi | jour 1 (2026-12-07) : 7/8, validée, « La phrase nominale : ce dont on parle, puis l’information » à revoir ; même jour : pas « maîtrisée » ; jour 2 (2026-12-08) : reprise sur B-006.e4.1, B-006.e6.1, B-006.q3 (pas B-006.q2), réussie → compétence sortie de la liste, séance « maîtrisée »
+L4 | réussi | rythme 15 min : « M’arrêter ici pour aujourd’hui » après Comprendre → jour d’étude compté, reprise proposée à « S’entraîner »
+L4routes | ÉCHEC | #/lexique : RETROUVER UN MOT, L’ÉCOUTER, REVOIR SES CARTES
+L5album | réussi | A-002 « Au marché » : 3 questions justes ; B-001 « Dans la maison » : 3 questions justes ; B-006 « La chambre » : 3 questions justes ; traductions repliées
+V25 | réussi | absente/juste : à vérifier, carte inchangée ; absente/faux : à vérifier, carte inchangée ; muette/juste : à vérifier, carte inchangée ; muette/faux : à vérifier, carte inchangée ; panne/juste : à vérifier, carte inchangée ; panne/faux : à vérifier, carte inchangée ; carte d'écoute, voix muette : à vérifier, rien compté ; carte d'écoute, voix panne : à vérifier, rien compté
+V26 | réussi | 30 : 29+1, puis Cartes (2), Mes erreurs (2) et R-001 (2) en entraînement libre ; compteur 30 ; 60 : 59+1, puis Cartes (2), Mes erreurs (2) et R-001 (2) en entraînement libre ; compteur 60 ; 100 : 99+1, puis Cartes (2), Mes erreurs (2) et R-001 (2) en entraînement libre ; compteur 100 ; 200 : 199+1, puis Cartes (2), Mes erreurs (2) et R-001 (2) en entraînement libre ; compteur 200 ; deux onglets : A 28 → 30 ; B en entraînement libre, ses cartes inchangées ; les révisions de A gardées
+V27 | réussi | J1 : écoute ratée, écriture ratée, lecture juste → ecoute + ecriture restent (Mes erreurs : ecoute ecriture) ; J2 sans voix : reprise à l’écrit, juste → écoute seule reste, annoncée pour une voix qui répond
+V29 | réussi | profil sans « reglages » : délais validés gardés, choix réversible proposé à l’Accueil
+V30 | réussi | revues négatives : refusé ; choix de délais inconnu : refusé ; raison abîmée : refusé ; compteur décimal : refusé ; date illisible : refusé ; sauvegarde du lot 4 incomplète : acceptée, raison migrée par compétence, délais validés
+V31 | réussi | J1 : écrit raté (boîte 1, demain), variante en lecture réussie sans effet ; fermé ; J2 : revient à écrire, écrit juste → boîte 2, difficulté soldée
+V32 | réussi | 23:59:40, 0carte (plafond de la veille atteint) ; après minuit sans recharger : 2026-12-08, 3 cartes dues, révisées et comptées sur le nouveau jour
+V33 | réussi | révision : ratée deux fois de suite (reprise immédiate) → [échecs, erreurs, révisions, n] [1,1,1,[1]] ; nouvelle tentative dans Mes erreurs → [2,2,2]
+22 réussis sur 24 joués
+
+## Rejeu après correction des deux libellés (« Raison : » dans Mes erreurs ; intitulé « Lexique » sous Vocabulaire)
+V19 | réussi
+L4routes | réussi | 16 adresses ouvertes, chacune sur son écran, aucune erreur de page

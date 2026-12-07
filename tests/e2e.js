@@ -215,8 +215,12 @@ let imageDe = null, page = null, L = null, oralEssaye = false, lectureVue = fals
   await p.fill('#pseudo', '  Testeur  '); await p.getByRole('button', { name: "C'est parti" }).click();
   await p.getByText('Commencer la séance').waitFor();
   if (!(await p.locator('h1').innerText()).includes('Bonjour, Testeur')) throw new Error('pseudo absent de l’accueil');
-  if (!(await p.locator('a[href="#/seance/B-005"]').count())) throw new Error('les séances ne sont pas toutes ouvertes');
   await p.screenshot({ path: SH + 'accueil.png', fullPage: true });
+  // V4 (5A) : le chemin des séances est dans l'espace Parcours ; l'Accueil garde l'action principale
+  await p.goto(URL + '#/parcours'); await p.locator('a[href="#/seance/B-005"]').first().waitFor({ timeout: 5000 }).catch(() => {});
+  if (!(await p.locator('a[href="#/seance/B-005"]').count())) throw new Error('les séances ne sont pas toutes ouvertes');
+  await p.screenshot({ path: SH + 'parcours.png', fullPage: true });
+  await p.goto(URL + '#/'); await p.getByText('Commencer la séance').waitFor();
   await p.evaluate(() => document.fonts.ready);
   const police = await p.evaluate(() => [...document.fonts].filter((f) => f.family.includes('Noto Naskh Arabic')).map((f) => f.status));
   console.log('police Noto Naskh Arabic :', police);

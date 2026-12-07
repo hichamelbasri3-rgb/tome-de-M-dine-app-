@@ -47,9 +47,10 @@ test('V19 : plafond des révisions sur toute la journée, quel que soit le nombr
   assert.equal(L.resteRevisions(60, { '2026-12-06': 60 }, AUJ), 60); // la veille ne compte pas
 });
 
-test('Lot 4 : quatre modalités distinctes (reconnaissance, écriture, écoute, réemploi)', () => {
-  assert.deepEqual(L.MODALITES, ['reconnaissance', 'ecriture', 'ecoute', 'reemploi']);
-  const sens = { 'ar-fr': 'reconnaissance', regle: 'reconnaissance', 'fr-ar': 'ecriture', ecoute: 'ecoute', phrase: 'reemploi', pluriel: 'reemploi', masdar: 'reemploi', 'fr-ar-oral': 'reemploi' };
+// V4 (V27) remplace les quatre modalités du lot 4 par cinq : la prononciation est séparée du réemploi (journal_decisions.md, J1).
+test('Lot 4 → V4 : modalités distinctes (reconnaissance, écoute, écriture, prononciation, réemploi)', () => {
+  assert.deepEqual(L.MODALITES, ['reconnaissance', 'ecoute', 'ecriture', 'prononciation', 'reemploi']);
+  const sens = { 'ar-fr': 'reconnaissance', regle: 'reconnaissance', 'fr-ar': 'ecriture', ecoute: 'ecoute', phrase: 'reemploi', pluriel: 'reemploi', masdar: 'reemploi', 'fr-ar-oral': 'prononciation' };
   for (const [s, m] of Object.entries(sens)) assert.equal(L.modaliteSens(s), m, s);
   const items = [[{ forme: 'qcm' }, 'reconnaissance'], [{ forme: 'qcm', audio: 'بَابٌ' }, 'ecoute'], [{ forme: 'ecoute' }, 'ecoute'],
     [{ forme: 'ecrire' }, 'ecriture'], [{ forme: 'ecrire', audio: 'بَابٌ' }, 'ecoute'], [{ forme: 'completer' }, 'reemploi'],

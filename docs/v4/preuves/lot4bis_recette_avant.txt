@@ -1,0 +1,14 @@
+# Lot 4 bis : essais joués sur la version de départ (cd1f726, servie sur :8766), mêmes données fictives
+# Commande : URL=http://localhost:8766/ node tests/recette.js V25 V26 V27 V29 V30 V31 V32 V33
+
+V25 | ÉCHEC | absente, réponse fausse : carte {"box":1,"due":"2026-12-08","ok":3,"ko":2} au lieu de {"box":4,"due":"2026-12-13","ok":3,"ko":1,"diff":true}
+V27 | ÉCHEC | après écoute et écriture ratées puis lecture juste : {"mod":"ecriture","le":"2026-12-07","src":"exercice"}
+V29 | ÉCHEC | ancien profil sans réglages : délais « essai », proposition 0
+V30 | ÉCHEC | revues négatives : accepté ()
+V32 | ÉCHEC | page.waitForFunction: Timeout 50000ms exceeded.
+V33 | réussi | révision : ratée deux fois de suite (reprise immédiate) → [échecs, erreurs, révisions, n] [1,1,1,[null,null,null]] ; nouvelle tentative dans Mes erreurs → [2,2,2]
+
+V26 | ÉCHEC | plafond 30, Mes erreurs après 30/30 : compteur 32, cartes changées
+V31 | réussi | (déjà juste au lot 4 : essai de non-régression)
+
+Bilan : 6 défauts reproduits (V25, V26, V27, V29, V30, V32) ; V31 et V33 déjà justes sur cd1f726 (non-régression).

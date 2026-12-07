@@ -1,0 +1,10 @@
+# Avant correctif (cd1f726) : node --test app/lot4bis.test.mjs
+not ok 1 - V27 : cinq compétences suivies séparément
+not ok 2 - V27 / V28 : كِتَابٌ reconnu, raté à l’écoute puis à l’écrit, relu juste : écoute et écriture restent
+not ok 3 - V27 : « Difficile » est noté sans être une erreur ; la prononciation autoévaluée garde son statut
+not ok 4 - V28 : migration des raisons du lot 4 (une seule par mot) vers une raison par compétence
+not ok 5 - V26 : plafond commun à plusieurs onglets : le plus grand compte du jour est gardé
+not ok 6 - V29 : un ancien profil sans réglages garde les délais validés ; un profil neuf a le modèle du cahier
+not ok 7 - V30 : les nouvelles données sont contrôlées à l’import
+# pass 0
+# fail 7

@@ -731,12 +731,14 @@ CAS.V17 = async () => {
   r.push('R-005 : diagnostic partiel tant que le tome 1 est incomplet (cas T14)');
   return r.join(' ; ');
 };
-// Voix arabe simulée : « muette » (annoncée, ne parle jamais) ou « parlante » (démarre puis finit).
+// Voix arabe simulée : « muette » (annoncée, ne parle jamais), « parlante » (démarre puis finit),
+// « panne » (annoncée, échoue aussitôt) ou « absente » (aucune voix arabe sur l'appareil).
 const voixSimulee = (mode) => `(() => {
   const voix = [{ name: 'Simulée', lang: 'ar-SA', localService: true, default: false, voiceURI: 'simulee' }];
   window.SpeechSynthesisUtterance = class { constructor(t) { this.text = t; } };
-  const speak = ${mode === 'parlante'} ? (u) => setTimeout(() => { u.onstart?.(); setTimeout(() => u.onend?.(), 50); }, 20) : () => {};
-  Object.defineProperty(window, 'speechSynthesis', { value: { getVoices: () => voix, speak, cancel() {}, pause() {}, resume() {}, speaking: false, addEventListener() {}, onvoiceschanged: null } });
+  const speak = ${mode === 'parlante'} ? (u) => setTimeout(() => { u.onstart?.(); setTimeout(() => u.onend?.(), 50); }, 20)
+    : ${mode === 'panne'} ? (u) => setTimeout(() => u.onerror?.({ error: 'synthesis-failed' }), 20) : () => {};
+  Object.defineProperty(window, 'speechSynthesis', { value: { getVoices: () => (${mode === 'absente'} ? [] : voix), speak, cancel() {}, pause() {}, resume() {}, speaking: false, addEventListener() {}, onvoiceschanged: null } });
 })()`;
 // V04 : voix annoncée mais muette → écoute « à vérifier », hors score ; le lendemain, avec une voix qui répond, elle revient dans Mes erreurs.
 CAS.V04 = async () => {
@@ -889,6 +891,226 @@ CAS.L5album = async () => {
   return notes.join(' ; ') + ' ; traductions repliées';
 };
 
+
+// ---------- V4, lot 4 bis : chaque cas est joué sur la version de départ (cd1f726, URL=…:8766) puis sur le correctif ----------
+const J1 = '2026-12-07', J2 = '2026-12-08';
+const KITAB = 'كِتَابٌ';
+// Changer d'écran comme à la réouverture de l'appli (un écran de séance retient le geste retour ; même adresse = pas de rechargement).
+const aller = async (p, hash) => { await p.goto(URL + hash); await p.reload(); await p.waitForTimeout(500); };
+const motsDe = (sid, n) => MOTS.mots.filter((m) => m.seance === sid && m.cat !== 'lettre').slice(0, n).map((m) => m.ar);
+// V25 : écoute indisponible (voix absente, muette, en panne) : « à vérifier » seulement ; boîte, échéance, compteurs, difficultés gardés.
+CAS.V25 = async () => {
+  const s = seance('A-004'), iq = s.quiz.findIndex((q) => q.id === 'A-004.q3'), mot = s.quiz[iq].mot;
+  const carte0 = { box: 4, due: jours(J1, 6), ok: 3, ko: 1, diff: true }, obs = [];
+  for (const mode of ['absente', 'muette', 'panne']) for (const juste of [true, false]) {
+    const p = await ouvrir(neuf({ cartes: { [mot]: carte0 }, enCours: { id: 'A-004', etape: 'verifier', date: J1, tentative: `v25${mode}${juste}` } }), '#/seance/A-004', { horloge: J1 + 'T10:00:00', init: voixSimulee(mode) });
+    await p.getByRole('button', { name: /Reprendre/ }).click();
+    await jouerQuiz(p, s.quiz, (it, i) => (i === iq ? juste : true), async (i) => { if (i === iq) { await p.locator('[data-ecoute="a-verifier"]').waitFor({ timeout: 8000 }); if (mode === 'panne' && !juste) await capture(p, 'V25-exercice'); } });
+    await p.getByText('Bilan de la séance').waitFor();
+    const e = await lireEtat(p);
+    verifier(JSON.stringify(e.cartes[mot]) === JSON.stringify(carte0), `${mode}, réponse ${juste ? 'juste' : 'fausse'} : carte ${JSON.stringify(e.cartes[mot])} au lieu de ${JSON.stringify(carte0)}`);
+    verifier(!e.erreurs[mot] && !Object.keys(e.raisons?.[mot] || {}).length, `${mode}/${juste} : erreur ${e.erreurs[mot]}, raison ${JSON.stringify(e.raisons?.[mot])}`);
+    verifier(e.ecoutes?.['A-004.q3'], `${mode}/${juste} : écoute non mise « à vérifier »`);
+    obs.push(`${mode}/${juste ? 'juste' : 'faux'} : à vérifier, carte inchangée`);
+    await p.context().close();
+  }
+  // Carte d'écoute en révision : la voix annoncée ne répond pas → « Écoute à vérifier », sans note ni effet.
+  for (const mode of ['muette', 'panne']) {
+    const c0 = { box: 4, due: J1, ok: 2, ko: 1 }, r0 = { [KITAB]: { ecoute: { le: '2026-12-01', src: 'revision', n: 1 } } };
+    const p = await ouvrir(neuf({ cartes: { [KITAB]: c0 }, raisons: r0 }), '#/cartes', { horloge: J1 + 'T10:00:00', init: voixSimulee(mode) });
+    await p.getByRole('button', { name: /Commencer/ }).click();
+    await p.locator('[data-ecoute="a-verifier"]').waitFor({ timeout: 8000 });
+    if (mode === 'muette') await capture(p, 'V25-carte');
+    await p.getByRole('button', { name: 'Continuer' }).click(); await p.waitForTimeout(300);
+    const e = await lireEtat(p);
+    verifier(JSON.stringify(e.cartes[KITAB]) === JSON.stringify(c0) && JSON.stringify(e.raisons) === JSON.stringify(r0) && !(e.revues || {})[J1], `carte d'écoute, voix ${mode} : ${JSON.stringify([e.cartes[KITAB], e.raisons, e.revues])}`);
+    obs.push(`carte d'écoute, voix ${mode} : à vérifier, rien compté`);
+    await p.context().close();
+  }
+  return obs.join(' ; ');
+};
+// V26 : plafond commun à toutes les entrées (Cartes, Mes erreurs, révision R), plusieurs ouvertures, plafonds 30/60/100/200.
+CAS.V26 = async () => {
+  const obs = [], ws = motsDe('B-001', 3);
+  for (const cap of [30, 60, 100, 200]) {
+    const cartes = Object.fromEntries(ws.map((k) => [k, { box: 2, due: J1, ok: 1, ko: 0 }]));
+    const p = await ouvrir(neuf({ cartes, erreurs: Object.fromEntries(ws.map((k) => [k, 1])), revues: { [J1]: cap - 1 }, reglages: { jours: [1, 2, 3, 4, 5], revisionsMax: cap }, seances: { 'B-001': { date: J1, pct: 100 } } }), '#/cartes', { horloge: J1 + 'T10:00:00' });
+    await p.getByRole('button', { name: /Commencer/ }).click();
+    const vus = await reviserTout(p, 2);
+    let e = await lireEtat(p);
+    verifier(vus.length === 1 && e.revues[J1] === cap, `plafond ${cap}, Cartes : ${vus.length} cartes, compteur ${e.revues[J1]}`);
+    const apres = JSON.stringify(e.cartes);
+    // Mes erreurs : annoncé, puis sans effet
+    await aller(p, '#/erreurs');
+    const annonce = await p.locator('[data-libre]').count();
+    if (cap === 30) await capture(p, 'V26-erreurs');
+    await p.getByRole('button', { name: /Réviser la sélection/ }).click();
+    const erreursVus = await reviserTout(p, 2);
+    e = await lireEtat(p);
+    verifier(e.revues[J1] === cap && JSON.stringify(e.cartes) === apres, `plafond ${cap}, Mes erreurs après ${cap}/${cap} : compteur ${e.revues[J1]}, cartes ${JSON.stringify(e.cartes) === apres ? 'inchangées' : 'changées'}`);
+    verifier(annonce === 1, `plafond ${cap} : Mes erreurs ne l'annonce pas`);
+    // Cartes : à plafond, entraînement libre annoncé, sans effet
+    await aller(p, '#/cartes');
+    await p.locator('[data-entrainement-libre]').click();
+    const libres = await reviserTout(p, 2);
+    // Révision R (rappel des cartes faibles du tome 1)
+    await aller(p, '#/seance/R-001');
+    let rVus = [];
+    const commencer = p.getByRole('button', { name: 'Commencer', exact: true });
+    if (await commencer.count()) { await commencer.click(); await p.locator('[data-libre]').first().waitFor(); rVus = await reviserTout(p, 2); }
+    // nouvelle ouverture
+    await p.reload(); await p.waitForTimeout(500);
+    e = await lireEtat(p);
+    verifier(libres.length && libres.every((v) => v.delai === null) && erreursVus.length && erreursVus.every((v) => v.delai === null) && rVus.every((v) => v.delai === null), `plafond ${cap} : délai affiché en entraînement libre`);
+    verifier(e.revues[J1] === cap && JSON.stringify(e.cartes) === apres, `plafond ${cap} : compteur ${e.revues[J1]}, cartes ${JSON.stringify(e.cartes) === apres ? 'inchangées' : 'changées'}`);
+    obs.push(`${cap} : ${cap - 1}+1, puis Cartes (${libres.length}), Mes erreurs (${erreursVus.length}) et R-001 (${rVus.length}) en entraînement libre ; compteur ${e.revues[J1]}`);
+    await p.context().close();
+  }
+  // Deux onglets : A atteint le plafond pendant que B révise d'autres cartes depuis Mes erreurs.
+  const w = motsDe('B-001', 4), cartes = Object.fromEntries(w.map((k) => [k, { box: 2, due: J1, ok: 1, ko: 0 }]));
+  const a = await ouvrir(neuf({ cartes, erreurs: Object.fromEntries(w.map((k) => [k, 1])), revues: { [J1]: 28 }, reglages: { jours: [1, 2, 3, 4, 5], revisionsMax: 30 } }), '#/cartes', { horloge: J1 + 'T10:00:00' });
+  const b = await a.context().newPage(); await b.goto(URL + '#/erreurs'); await b.waitForTimeout(500);
+  for (const k of w.slice(0, 2)) { const id = `e-${[...k].map((c) => c.charCodeAt(0).toString(16)).join('')}`; if (await b.locator(`#${id}`).isChecked()) await b.locator(`#${id}`).uncheck(); }
+  await a.getByRole('button', { name: /Commencer/ }).click();
+  const vusA = await reviserTout(a, 2);
+  await b.getByRole('button', { name: /Réviser la sélection/ }).click();
+  const vusB = await reviserTout(b, 2);
+  await capture(b, 'V26-onglets');
+  await b.waitForTimeout(300);
+  const e = await lireEtat(a);
+  verifier(vusA.length === 2 && e.revues[J1] === 30, `deux onglets : compteur ${e.revues[J1]} (A ${vusA.length}, B ${vusB.length})`);
+  verifier(w.slice(0, 2).every((k) => e.cartes[k].box === 3 && e.cartes[k].ok === 2) && w.slice(2).every((k) => JSON.stringify(e.cartes[k]) === JSON.stringify(cartes[k])), `deux onglets : cartes ${JSON.stringify(e.cartes)}`);
+  verifier(vusB.length === 2 && vusB.every((v) => v.delai === null), `onglet B : ${JSON.stringify(vusB)}`);
+  obs.push('deux onglets : A 28 → 30 ; B en entraînement libre, ses cartes inchangées ; les révisions de A gardées');
+  return obs.join(' ; ');
+};
+// V27 / V28 : copie d'essai de B-001 (trois items sur كِتَابٌ en tête) ; écoute puis écriture ratées, lecture juste.
+CAS.V27 = async () => {
+  const copie = seance('B-001');
+  copie.exercices.unshift(
+    { forme: 'ecoute', consigne: 'Écoutez, puis choisissez le mot entendu.', items: [{ id: 'B-001.t1', audio: KITAB, mot: KITAB, choix: [KITAB, 'بَابٌ'], rep: 0, corrige: 'كِتَابٌ = un livre.', comp: 'B001.ecoute' }] },
+    { forme: 'ecrire', consigne: 'Écrivez le mot en touchant les lettres.', items: [{ id: 'B-001.t2', fr: 'un livre', rep: KITAB, mot: KITAB, corrige: 'كِتَابٌ = un livre.', comp: 'B001.vocab' }] },
+    { forme: 'qcm', consigne: 'Que veut dire ce mot ?', items: [{ id: 'B-001.t3', ar: KITAB, choix: ['un livre', 'une porte'], rep: 0, mot: KITAB, corrige: 'كِتَابٌ = un livre.', comp: 'B001.vocab' }] });
+  const avant = (ctx) => ctx.route('**/content/fr/seances/B-001.json', (r) => r.fulfill({ json: copie }));
+  const p = await ouvrir(neuf({ cartes: { [KITAB]: { box: 3, due: jours(J1, 4), ok: 2, ko: 0 } }, enCours: { id: 'B-001', etape: 'entrainer', date: J1, tentative: 'v27' } }), '#/seance/B-001', { horloge: J1 + 'T10:00:00', init: voixSimulee('parlante'), avant });
+  await p.getByRole('button', { name: /Reprendre/ }).click();
+  const items = copie.exercices.slice(0, 3).map((g) => ({ forme: g.forme, ...g.items[0] }));
+  for (const [it, juste] of [[items[0], false], [items[1], false], [items[2], true]]) {
+    await p.locator(`[data-item="${it.id}"]`).waitFor();
+    await repondre(p, it, juste);
+    await p.getByRole('button', { name: 'Continuer' }).last().click(); await p.waitForTimeout(150);
+  }
+  let e = await lireEtat(p);
+  const r1 = e.raisons?.[KITAB] || {};
+  verifier(r1.ecoute && r1.ecriture && r1.ecriture.seance === 'B-001', `après écoute et écriture ratées puis lecture juste : ${JSON.stringify(r1)}`);
+  await aller(p, '#/erreurs');
+  const mods = await p.locator('.detail-difficulte[data-modalite]').first().getAttribute('data-modalite');
+  verifier(/ecoute/.test(mods) && /ecriture/.test(mods), `Mes erreurs : ${mods}`);
+  await capture(p, 'V27-erreurs');
+  await p.context().close();
+  // J2, sans voix : la reprise est l'écriture (l'écoute attend une voix) ; écrit juste → seule l'écriture est consolidée.
+  const q = await ouvrir(e, '#/cartes', { horloge: J2 + 'T10:00:00', init: voixSimulee('absente') });
+  await q.getByRole('button', { name: /Commencer/ }).click();
+  await q.getByText('Écrivez-le en arabe').waitFor();
+  for (const l of KITAB.replace(/[ً-ٰٟ]/g, '')) await q.locator('.tuiles button:not([disabled])').filter({ hasText: exact(l) }).first().click();
+  await q.getByRole('button', { name: 'Vérifier' }).click();
+  await q.locator('.notes button.note').nth(1).click(); await q.waitForTimeout(300);
+  e = await lireEtat(q);
+  verifier(e.raisons?.[KITAB]?.ecoute && !e.raisons[KITAB].ecriture, `J2, écrit juste : ${JSON.stringify(e.raisons?.[KITAB])}`);
+  await aller(q, '#/erreurs');
+  const t = await texte(q);
+  verifier(/mot non reconnu à l’écoute/.test(t) && /voix arabe qui répond/.test(t), 'J2 : l’écoute ratée n’est plus visible');
+  await capture(q, 'V27-J2');
+  return `J1 : écoute ratée, écriture ratée, lecture juste → ${Object.keys(r1).join(' + ')} restent (Mes erreurs : ${mods}) ; J2 sans voix : reprise à l’écrit, juste → écoute seule reste, annoncée pour une voix qui répond`;
+};
+// V29 / V30 : ancien profil sans réglages ; imports incomplets, incohérents, abîmés : la progression reste entière.
+CAS.V29 = async () => {
+  const ancien = neuf({ cartes: { [KITAB]: { box: 3, due: jours(J1, 2), ok: 2, ko: 0 } } }); delete ancien.reglages;
+  const p = await ouvrir(ancien, '#/reglages', { horloge: J1 + 'T10:00:00' });
+  const ecran = await p.locator('#delais').inputValue();
+  await p.goto(URL + '#/'); await p.waitForTimeout(500);
+  verifier(ecran === 'valides' && await p.locator('[data-offre="delais"]').count() === 1, `ancien profil sans réglages : délais « ${ecran} », proposition ${await p.locator('[data-offre="delais"]').count()}`);
+  return 'profil sans « reglages » : délais validés gardés, choix réversible proposé à l’Accueil';
+};
+CAS.V30 = async () => {
+  const p = await ouvrir(neuf({ cartes: { [KITAB]: { box: 3, due: jours(J1, 2), ok: 2, ko: 0 } }, revues: { [J1]: 4 } }), '#/reglages', { horloge: J1 + 'T10:00:00' });
+  const avant = await p.evaluate(() => localStorage.getItem('mam_v1'));
+  const base = { version: 1, profil: { pseudo: 'Import' }, seances: {}, cartes: { 'بَابٌ': { box: 2, due: J1, ok: 1, ko: 0 } }, jours: [J1] };
+  const refus = { 'revues négatives': { revues: { [J1]: -3 } }, 'choix de délais inconnu': { choixDelais: { choix: 'rapide', date: J1 } },
+    'raison abîmée': { raisons: { 'بَابٌ': { danse: { le: J1, n: 1 } } } }, 'compteur décimal': { cartes: { 'بَابٌ': { box: 2, due: J1, ok: 1.5, ko: 0 } } },
+    'date illisible': { seances: { 'A-001': { date: J1, pct: 100, revuLe: '07/12/2026' } } } };
+  const obs = [];
+  for (const [nom, x] of Object.entries(refus)) {
+    const f = path.join(os.tmpdir(), 'madina-v30.json'); fs.writeFileSync(f, JSON.stringify({ ...base, ...x }));
+    p.alertes.length = 0;
+    await p.locator('input[type=file]').first().setInputFiles(f); await p.waitForTimeout(300);
+    verifier(p.alertes.some((a) => /ne peut pas être importé/.test(a)), `${nom} : accepté (${p.alertes.join(' | ')})`);
+    verifier(avant === await p.evaluate(() => localStorage.getItem('mam_v1')), `${nom} : progression changée`);
+    obs.push(`${nom} : refusé`);
+  }
+  // fichier du lot 4 (raisons à l'ancienne, sans « reglages ») : accepté, migré, délais validés
+  const f = path.join(os.tmpdir(), 'madina-v30-ok.json');
+  fs.writeFileSync(f, JSON.stringify({ ...base, raisons: { 'بَابٌ': { mod: 'ecriture', le: J1, src: 'revision' } } }));
+  await p.locator('input[type=file]').first().setInputFiles(f); await p.waitForTimeout(300);
+  await p.getByRole('button', { name: 'Remplacer' }).click(); await p.waitForTimeout(500);
+  const e = await lireEtat(p);
+  verifier(e.raisons['بَابٌ']?.ecriture?.n === 1 && e.reglages.delais === 'valides' && e.cartes['بَابٌ'].box === 2, `import du lot 4 : ${JSON.stringify([e.raisons, e.reglages.delais])}`);
+  obs.push('sauvegarde du lot 4 incomplète : acceptée, raison migrée par compétence, délais validés');
+  return obs.join(' ; ');
+};
+// V31 : raté à l'écrit, variante réussie, fermeture, réouverture le lendemain : le mot revient à écrire.
+CAS.V31 = async () => {
+  const c0 = { box: 3, due: J1, ok: 2, ko: 0 };
+  const p = await ouvrir(neuf({ cartes: { [KITAB]: c0 } }), '#/cartes', { horloge: J1 + 'T10:00:00', init: 'Math.random = () => 0;' });
+  await p.getByRole('button', { name: /Commencer/ }).click();
+  await p.getByText('Écrivez-le en arabe').waitFor();
+  const vus = await reviserTout(p, 0, 2); // « Je ne sais pas », puis la variante (lecture) : « Bien »
+  let e = await lireEtat(p);
+  verifier(vus.length === 2 && vus[0].ecrire && vus[1].repasse && vus[1].forme !== 'fr-ar', `J1 : ${JSON.stringify(vus)}`);
+  verifier(e.cartes[KITAB].box === 1 && e.cartes[KITAB].due === J2 && (e.raisons[KITAB]?.ecriture || e.raisons[KITAB]?.mod === 'ecriture'), `J1 : ${JSON.stringify([e.cartes[KITAB], e.raisons])}`);
+  await p.context().close(); // fermeture
+  const q = await ouvrir(e, '#/cartes', { horloge: J2 + 'T09:00:00' });
+  await q.getByRole('button', { name: /Commencer/ }).click();
+  await q.getByText('Écrivez-le en arabe').waitFor();
+  await capture(q, 'V31-J2');
+  for (const l of KITAB.replace(/[ً-ٰٟ]/g, '')) await q.locator('.tuiles button:not([disabled])').filter({ hasText: exact(l) }).first().click();
+  await q.getByRole('button', { name: 'Vérifier' }).click();
+  await q.locator('.notes button.note').nth(1).click(); await q.waitForTimeout(300);
+  e = await lireEtat(q);
+  verifier(!e.raisons[KITAB] && e.cartes[KITAB].box === 2 && !e.erreurs[KITAB], `J2 : ${JSON.stringify([e.cartes[KITAB], e.raisons, e.erreurs])}`);
+  return 'J1 : écrit raté (boîte 1, demain), variante en lecture réussie sans effet ; fermé ; J2 : revient à écrire, écrit juste → boîte 2, difficulté soldée';
+};
+// V32 : minuit passe, application ouverte : date locale et plafonds du nouveau jour.
+CAS.V32 = async () => {
+  const ws = motsDe('B-001', 3), cartes = Object.fromEntries(ws.map((k) => [k, { box: 2, due: J2, ok: 1, ko: 0 }]));
+  const p = await ouvrir(neuf({ cartes, revues: { [J1]: 30 }, reglages: { jours: [1, 2, 3, 4, 5], revisionsMax: 30 } }), '#/cartes', { horloge: J1 + 'T23:59:40' });
+  const avantMinuit = await p.locator('.grand-chiffre').innerText();
+  await p.waitForFunction(() => /^3/.test(document.querySelector('.grand-chiffre')?.innerText || ''), null, { timeout: 50000 });
+  const date = await logique(p, 'return L.aujourdhui()');
+  await p.getByRole('button', { name: /Commencer/ }).click();
+  const vus = await reviserTout(p, 2);
+  const e = await lireEtat(p);
+  verifier(date === J2 && vus.length === 3 && vus.every((v) => v.delai) && e.revues[J2] === 3 && !e.revues[J1], `après minuit : date ${date}, ${vus.length} cartes, compteur ${JSON.stringify(e.revues)}`);
+  await capture(p, 'V32');
+  return `23:59:40, ${avantMinuit.replace(/\s+/g, ' ')} (plafond de la veille atteint) ; après minuit sans recharger : ${date}, 3 cartes dues, révisées et comptées sur le nouveau jour`;
+};
+// V33 : la même carte ratée plusieurs fois : la reprise immédiate ne compte pas ; une nouvelle tentative, si.
+CAS.V33 = async () => {
+  const p = await ouvrir(neuf({ cartes: { [KITAB]: { box: 3, due: J1, ok: 2, ko: 0 } } }), '#/cartes', { horloge: J1 + 'T10:00:00', init: 'Math.random = () => 0.4;' });
+  await p.getByRole('button', { name: /Commencer/ }).click();
+  const vus = await reviserTout(p, 0, 0); // raté, puis raté encore à la reprise immédiate
+  let e = await lireEtat(p);
+  const r1 = JSON.stringify([e.cartes[KITAB].ko, e.erreurs[KITAB], e.revues[J1], Object.values(e.raisons[KITAB]).map((x) => x.n)]);
+  verifier(vus.length === 2 && e.cartes[KITAB].ko === 1 && e.erreurs[KITAB] === 1 && e.revues[J1] === 1, `reprise immédiate comptée : ${r1}`);
+  // nouvelle tentative le même jour (Mes erreurs) : comptée une fois de plus
+  await aller(p, '#/erreurs');
+  await p.getByRole('button', { name: /Réviser la sélection/ }).click();
+  await reviserTout(p, 0, 0);
+  e = await lireEtat(p);
+  const r2 = JSON.stringify([e.cartes[KITAB].ko, e.erreurs[KITAB], e.revues[J1]]);
+  verifier(e.cartes[KITAB].ko === 2 && e.erreurs[KITAB] === 2 && e.revues[J1] === 2, `nouvelle tentative : ${r2}`);
+  return `révision : ratée deux fois de suite (reprise immédiate) → [échecs, erreurs, révisions, n] ${r1} ; nouvelle tentative dans Mes erreurs → ${r2}`;
+};
 // Joue une suite de questions déjà affichée (étape Vérifier) : juste(item, i) dit s'il faut répondre juste.
 async function jouerQuiz(p, items, juste, avant = null) {
   for (let i = 0; i < items.length; i++) {

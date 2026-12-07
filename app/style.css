@@ -356,6 +356,7 @@ body.sans-voix .son { display: none; }
 .verif { background: var(--surface); border-radius: var(--rayon); padding: 18px; margin: 20px 0; border: 1.5px dashed var(--lapis); }
 .verif .surtitre { color: var(--lapis); }
 .verif .consigne { font-size: 22px; margin: 6px 0 10px; }
+.bandeau-libre { margin: 8px 0 0; padding: 8px 12px; border-radius: 12px; background: var(--lapis-doux); color: var(--encre); text-align: center; }
 .badge-ancien { display: flex; width: fit-content; align-items: center; gap: 6px; margin: 4px auto 0; background: var(--lapis-doux); color: var(--lapis); font: 650 12px/1 var(--sans); letter-spacing: .06em; text-transform: uppercase; border-radius: 999px; padding: 6px 12px; }
 .badge-ancien .icone { width: 14px; height: 14px; }
 .encadre-retenir { border-color: var(--lapis); }
@@ -727,3 +728,7 @@ details.traduction > summary, details.glossaire > summary { cursor: pointer; col
 /* Album : les trois questions sont un entraînement libre, sans bouton « Continuer » */
 .question-album .actions { display: none; }
 .question-album { margin-top: 1rem; }
+/* V4, 5A : choix du point de départ */
+.choix-depart { display: grid; gap: 10px; margin: 8px 0 16px; }
+.choix-depart button { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; text-align: left; min-height: 64px; padding: 12px 16px; }
+.choix-depart small { opacity: .75; font-weight: 400; }
