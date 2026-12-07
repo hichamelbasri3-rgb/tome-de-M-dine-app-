@@ -94,30 +94,116 @@ export function scoreVerifie(resultats) {
   return { ...s, valide: s.valide && !partiel, partiel, aEvaluer: !verifiables.length, justes, total: verifiables.length,
     autoevalues: resultats.filter((r) => r.statut === 'auto').length, nonJuges: resultats.filter((r) => r.statut === 'non-juge').length };
 }
-// Séance validée : quiz réussi un jour donné (valideLe) ; anciennes sauvegardes : meilleur score à 80 % au moins.
-export const seanceValidee = (r) => !!r && (!!r.valideLe || r.pct >= SEUIL_VALIDATION);
+// ---- Décision unique d'une tentative (ordres V2, 7 décembre 2026) ----
+// Tous les écrans (bilan, parcours, progrès, reprise, rapport, certificats) lisent ce verdict enregistré ; aucun ne
+// recalcule une réussite à partir d'un pourcentage. Fractions exactes ; l'affichage arrondit ensuite.
+// verdict : 'valide' | 'partiel' (moins de 3/4 de réponses vérifiables, ou compétence centrale absente du quiz) |
+// 'a-consolider' (moins de 80 %, ou compétence centrale ou modalité indispensable non réussie seul) | 'a-evaluer' (rien de vérifiable).
+const verifiable = (x) => !x.statut || x.statut === 'seul' || x.statut === 'aide';
+export function decision(res, { central = null, indispensables = [] } = {}) {
+  const prevu = res.length, verifies = res.filter(verifiable), correct = verifies.filter((x) => x.juste).length;
+  const s = score(correct, verifies.length);
+  const motifs = [], partiel = [];
+  if (!verifies.length) partiel.push('aucune réponse vérifiable');
+  else if (verifies.length * 4 < prevu * 3) partiel.push(`trop peu de réponses vérifiables (${verifies.length} sur ${prevu})`);
+  if (central) {
+    const mesure = res.filter((x) => x.comp === central && verifiable(x));
+    if (!mesure.length) partiel.push('compétence centrale absente du quiz');
+    else if (!mesure.some((x) => x.juste && x.statut !== 'aide')) motifs.push('compétence centrale non réussie sans aide');
+  }
+  for (const m of indispensables) {
+    const l = res.filter((x) => x.comp === m);
+    if (!l.length || !l.some(verifiable)) continue; // modalité indisponible (pas de voix…) : non pénalisée
+    if (!l.some((x) => verifiable(x) && x.juste && x.statut !== 'aide')) motifs.push(`modalité indispensable non réussie : ${m}`);
+  }
+  if (verifies.length && correct * 100 < SEUIL_VALIDATION * verifies.length) motifs.push(`moins de ${SEUIL_VALIDATION} %`);
+  const verdict = !verifies.length ? 'a-evaluer' : partiel.length ? 'partiel' : motifs.length ? 'a-consolider' : 'valide';
+  return { correct, verifie: verifies.length, prevu, pct: s.pct, pctTexte: s.pctTexte, verdict, motifs: [...partiel, ...motifs],
+    assistees: res.filter((x) => x.statut === 'aide').length, autoevaluees: res.filter((x) => x.statut === 'auto').length,
+    nonJuges: res.filter((x) => x.statut === 'non-juge').length, centrale: central };
+}
+const resume = (d, date) => ({ date, correct: d.correct, verifie: d.verifie, prevu: d.prevu, pct: d.pct, verdict: d.verdict,
+  ...(d.assistees ? { assistees: d.assistees } : {}), ...(d.motifs?.length ? { motifs: d.motifs } : {}) });
+// Enregistrement d'une séance (format 2) : chaque tentative utile, la dernière, le meilleur score, la première validation
+// complète (valideLe) et la preuve de maîtrise différée (revuLe), jamais effacée quand on refait la séance.
+export function noterSeance(ancienne, d, date) {
+  const a = ancienne ? migrerSeance(ancienne) : null, t = resume(d, date);
+  const meilleur = !a?.meilleur || t.pct > a.meilleur.pct ? { pct: t.pct, date } : a.meilleur;
+  return { ...a, v: 2, date, pct: meilleur.pct, meilleur, dernier: t, tentatives: [...(a?.tentatives || []), t].slice(-20),
+    fois: (a?.fois ?? 0) + 1, ...((a?.valideLe || d.verdict === 'valide') ? { valideLe: a?.valideLe || date } : {}) };
+}
+// Anciennes sauvegardes : rien n'est perdu (dates, scores, validations). Sans preuve (format d'avant le cahier, 80 % et
+// plus) : « ancien », vérification proposée. Format du cahier sans valideLe : la réussite n'était pas prouvée. Idempotente.
+export function migrerSeance(r) {
+  if (!r || r.v === 2) return r;
+  const pct = Number(r.pct) || 0, dernierPct = typeof r.dernier === 'number' ? r.dernier : pct;
+  const sansPreuve = !r.valideLe && !('fois' in r) && pct >= SEUIL_VALIDATION;
+  const dernier = { date: r.date, pct: dernierPct, verdict: r.valideLe && dernierPct >= SEUIL_VALIDATION ? 'valide' : sansPreuve ? 'ancien' : dernierPct >= SEUIL_VALIDATION ? 'partiel' : 'a-consolider', migre: true };
+  const { dernier: _d, ...reste } = r;
+  return { ...reste, v: 2, pct, meilleur: { pct, date: r.date }, dernier, tentatives: [], fois: r.fois ?? 1, ...(sansPreuve ? { ancien: true } : {}) };
+}
+export const seanceValidee = (r) => !!r?.valideLe;
+// État affiché partout : 'maitrise' (validée, puis compétence centrale réussie un autre jour), 'valide', 'ancien',
+// 'partiel', 'a-consolider', 'a-evaluer'. consolider : la dernière tentative a échoué après une validation.
+export function statutSeance(r) {
+  if (!r) return { etat: 'a-faire', consolider: false };
+  r = migrerSeance(r);
+  const consolider = !!r.valideLe && r.dernier?.verdict === 'a-consolider' && r.dernier.date >= r.valideLe;
+  if (r.valideLe && r.revuLe) return { etat: 'maitrise', consolider, date: r.revuLe };
+  if (r.valideLe) return { etat: 'valide', consolider, date: r.valideLe };
+  if (r.ancien) return { etat: 'ancien', consolider: false, date: r.date };
+  return { etat: r.dernier?.verdict === 'ancien' ? 'ancien' : r.dernier?.verdict || 'a-consolider', consolider: false, date: r.date };
+}
+// Maîtrise différée : la compétence centrale réussie un autre jour que la validation, sans indice, sans autoévaluation,
+// sur une question dont l'élève n'a jamais vu le corrigé (premiereFois).
+export function noterMaitrise(r, { comp, central, date, juste, statut, premiereFois }) {
+  if (!r?.valideLe || r.revuLe || !juste || statut || !premiereFois || !central || comp !== central || date <= r.valideLe) return r;
+  return { ...r, revuLe: date };
+}
+// Reprise d'une tentative : la première réponse à une question est gardée (une erreur ne devient pas réussite au rechargement).
+export function premiereReponse(t, id, rep) {
+  t.reponses ||= {};
+  if (id in t.reponses) return { ...t.reponses[id], deja: true };
+  t.reponses[id] = { juste: rep.juste, ...(rep.statut ? { statut: rep.statut } : {}) };
+  t.vus = [...new Set([...(t.vus || []), id])];
+  return { ...t.reponses[id], deja: false };
+}
+// Test de fin de château : statut figé le jour de la passation ('diagnostic' si le tome était incomplet ou si l'épreuve
+// n'est pas certifiante ; 'definitif' sinon), avec la version du programme et les compétences évaluées.
+export function noterTest(avant, d, date, { construites, prevues, certifiante = false, version = '', competences = [], parType } = {}) {
+  const statut = certifiante && construites >= prevues ? 'definitif' : 'diagnostic';
+  const reussi = d.verdict === 'valide';
+  const passe = { ...resume(d, date), statut, construites, prevues, version, competences };
+  const meilleurs = [avant?.meilleur ?? avant?.pct ?? 0, d.pct];
+  const def = reussi && statut === 'definitif' ? date : null;
+  return { ...avant, v: 2, date, pct: d.pct, ...(parType ? { parType } : {}), statut: avant?.definitifLe || def ? 'definitif' : statut,
+    meilleur: Math.max(...meilleurs), reussiLe: avant?.reussiLe || (reussi ? date : null), definitifLe: avant?.definitifLe || def,
+    passations: [...(avant?.passations || []), passe].slice(-20) };
+}
+export const reglagesInitiaux = () => ({ delais: 'essai' }); // nouveaux profils : modèle de révision du cahier (ordres V2)
 
-// ---- Certificats (cahier du 6 décembre 2026 : terminer n'est pas maîtriser) ----
-// Alphabet : « participation » quand toutes les séances sont faites ; « maîtrise » quand toutes sont validées et que
-// la partie écriture d'un test (fait un autre jour que la dernière validation) atteint 80 %.
+// ---- Certificats (terminer n'est pas maîtriser) ----
+// Alphabet : « participation » quand toutes les séances sont faites ; « maîtrise » quand toutes sont validées et qu'une
+// épreuve distincte de l'alphabet (banque indépendante) est réussie complètement un autre jour que la dernière validation.
 // Un parcours fini avant la nouvelle règle (migreLe) n'est pas révoqué : « ancien », vérification proposée.
-export function certificatAlphabet({ ids, prevues, seances, ecriture, migreLe }) {
+export function certificatAlphabet({ ids, prevues, seances, epreuve, migreLe }) {
   if (ids.length < prevues) return { etat: 'a-venir' };
   const faites = ids.filter((id) => seances[id]);
   if (faites.length < ids.length) return { etat: 'en-cours', faites: faites.length, total: ids.length };
   const fin = faites.map((id) => seances[id].date).sort().at(-1);
   const validees = ids.filter((id) => seanceValidee(seances[id]));
-  const derniereValidation = validees.map((id) => seances[id].valideLe || seances[id].date).sort().at(-1);
-  if (validees.length === ids.length && ecriture && ecriture.pct >= SEUIL_VALIDATION && ecriture.date > derniereValidation) return { etat: 'maitrise', date: ecriture.date, fin };
+  const derniereValidation = validees.map((id) => seances[id].valideLe).sort().at(-1);
+  if (validees.length === ids.length && epreuve?.verdict === 'valide' && epreuve.date > derniereValidation) return { etat: 'maitrise', date: epreuve.date, fin };
   return { etat: migreLe && fin < migreLe ? 'ancien' : 'participation', date: fin, validees: validees.length, total: ids.length };
 }
-// Tomes : le test de fin réussi ne donne le certificat que si toutes les séances du tome existent ;
-// sinon c'est un diagnostic partiel (ou un « ancien » certificat, réussi avant la nouvelle règle).
-export function certificatTome({ construites, prevues, test, migreLe }) {
-  const reussiLe = test?.reussiLe || (test?.pct >= SEUIL_VALIDATION ? test.date : null);
+// Tomes : le certificat ne vient que d'un examen enregistré comme définitif le jour de sa passation (tome complet,
+// épreuve certifiante). Ajouter des séances ensuite ne transforme jamais un diagnostic en certificat.
+export function certificatTome({ test, migreLe }) {
+  if (test?.definitifLe) return { etat: 'obtenu', date: test.definitifLe };
+  const reussiLe = test?.reussiLe || null;
   if (!reussiLe) return { etat: 'en-cours' };
-  if (construites < prevues) return { etat: migreLe && reussiLe < migreLe ? 'ancien' : 'diagnostic', date: reussiLe };
-  return { etat: 'obtenu', date: reussiLe };
+  if (test.v !== 2 && migreLe && reussiLe < migreLe) return { etat: 'ancien', date: reussiLe };
+  return { etat: 'diagnostic', date: reussiLe };
 }
 
 // ---- Sauvegarde : contrôle complet avant import (aucune donnée n'est remplacée si le fichier est abîmé) ----
@@ -146,6 +232,8 @@ export function validerSauvegarde(d) {
       if (typeof s.pct !== 'number' || !(s.pct >= 0 && s.pct <= 100)) err.push(`séance ${id} : score illisible`);
       if (s.fois !== undefined && !entier(s.fois)) err.push(`séance ${id} : nombre de passages illisible`);
       if (s.valideLe !== undefined && !dateValide(s.valideLe)) err.push(`séance ${id} : date de validation illisible`);
+      if (s.revuLe !== undefined && !dateValide(s.revuLe)) err.push(`séance ${id} : date de maîtrise illisible`);
+      if (s.v === 2 && !(objet(s.dernier) && typeof s.dernier.verdict === 'string' && Array.isArray(s.tentatives))) err.push(`séance ${id} : tentatives illisibles`);
     }
   }
   if (!objet(d.cartes)) err.push('cartes illisibles');
@@ -166,6 +254,7 @@ export function validerSauvegarde(d) {
   const compteurs = (x, libelle) => { if (x !== undefined && (!objet(x) || !Object.values(x).every((n) => entier(n)))) err.push(libelle); };
   compteurs(d.erreurs, 'erreurs illisibles');
   compteurs(d.introduits, 'compteur de mots nouveaux illisible');
+  if (d.epreuves !== undefined && (!objet(d.epreuves) || !Object.values(d.epreuves).every((t) => objet(t) && dateValide(t.date) && typeof t.verdict === 'string'))) err.push('résultats d’épreuves illisibles');
   if (d.tests !== undefined && (!objet(d.tests) || !Object.values(d.tests).every((t) => objet(t) && typeof t.pct === 'number' && dateValide(t.date)))) err.push('résultats de tests illisibles');
   if (d.competences !== undefined && (!objet(d.competences) || !Object.values(d.competences).every((c) => objet(c) && entier(c.ko) && entier(c.ok) && Array.isArray(c.items)))) err.push('compétences illisibles');
   if (d.historique !== undefined && (!objet(d.historique) || !Object.values(d.historique).every((x) => objet(x) && dateValide(x.p) && dateValide(x.d) && entier(x.n)))) err.push('historique des réponses illisible');

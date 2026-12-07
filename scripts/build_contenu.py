@@ -25,6 +25,7 @@ Contrôles :
 Le contrôle ne peut pas vérifier qu'aucune phrase n'est recopiée d'un livre : cela reste une relecture humaine.
 """
 import glob
+import hashlib
 import json
 import os
 import re
@@ -236,7 +237,7 @@ def main():
             continue
         if revision:
             src = s["source"]
-            if s["module"] != "R" or not src.get("modules") or set(src) - {"modules", "types", "lecons", "test"} or any(k in src and not src[k] for k in ("types", "lecons")) or any(s[k] for k in ("mots", "contenu", "exercices", "quiz")):
+            if s["module"] != "R" or not src.get("modules") or set(src) - {"modules", "types", "lecons", "test", "certifiante"} or any(k in src and not src[k] for k in ("types", "lecons")) or any(s[k] for k in ("mots", "contenu", "exercices", "quiz")):
                 problemes.append("%s : séance de révision invalide (module R, source {modules, types?, lecons?, test?}, sans contenu propre)" % sid)
             if verset(s["titre_fr"]):
                 problemes.append("%s : référence de verset interdite : %s" % (sid, s["titre_fr"]))
@@ -415,6 +416,39 @@ def main():
         seances.append({**{k: s[k] for k in ("id", "n", "module", "semaine", "type", "titre_fr", "titre_ar")},
                         **({"album": {k: s["album"][k] for k in ("titre", "dessin")}} if "album" in s else {})})
 
+    # Épreuves indépendantes (ordres V2 : banque distincte des séances, ex. épreuve de l'alphabet EPR-A) :
+    # questions toutes vérifiables, identifiants stables, compétences déclarées, mots du relevé entièrement voyellés.
+    epreuves = []
+    for chemin in sorted(glob.glob(os.path.join(CONTENU, "epreuves", "*.json"))):
+        ep = json.load(open(chemin, encoding="utf-8"))
+        eid = ep.get("id", os.path.basename(chemin))
+        if set(ep) - {"id", "module", "titre_fr", "consigne", "competence", "competences", "quiz"}:
+            problemes.append("%s : clé inconnue (%s)" % (eid, ", ".join(set(ep) - {"id", "module", "titre_fr", "consigne", "competence", "competences", "quiz"})))
+        if ep.get("competence") not in ep.get("competences", {}):
+            problemes.append("%s : compétence centrale non déclarée" % eid)
+        vus = set()
+        for it in ep.get("quiz", []):
+            if not str(it.get("id", "")).startswith(eid + ".") or it["id"] in vus:
+                problemes.append("%s : identifiant absent ou en double : %s" % (eid, it.get("id")))
+            vus.add(it.get("id"))
+            if it.get("comp") not in ep.get("competences", {}):
+                problemes.append("%s : compétence non déclarée : %s" % (eid, it.get("comp")))
+            if it.get("forme") not in ("qcm", "vf", "ordre", "ecrire") or it.get("audio"):
+                problemes.append("%s : %s doit être jugée par l'application, sans son" % (eid, it.get("id")))
+            controler_item(it, it.get("forme"), "%s %s" % (eid, it.get("id")), problemes)
+        if not any(it.get("comp") == ep.get("competence") for it in ep.get("quiz", [])):
+            problemes.append("%s : la compétence centrale n'est pas évaluée" % eid)
+        for texte in chaines(ep):
+            if verset(texte):
+                problemes.append("%s : référence de verset interdite" % eid)
+            for tk in tokens_arabes(texte):
+                n = len(squelette(tk))
+                if not connu(tk, connus) and not (n == 1 and squelette(tk) in ALPHABET):
+                    problemes.append("%s : mot inconnu du relevé : %s" % (eid, tk))
+                if lettres_sans_haraka(tk) and n != 1:
+                    problemes.append("%s : harakat incomplets dans %s" % (eid, tk))
+        epreuves.append({"id": eid, "module": ep.get("module"), "titre_fr": ep.get("titre_fr"), "questions": len(ep.get("quiz", []))})
+
     # Un exercice qui note un mot (« mot ») doit viser une carte : une lettre, un mot ou une expression d'une séance
     for chemin in sorted(glob.glob(os.path.join(CONTENU, "seances", "*.json"))):
         s = json.load(open(chemin, encoding="utf-8"))
@@ -492,7 +526,9 @@ def main():
                            and (not src.get("lecons") or src["lecons"][0] <= l <= src["lecons"][1]) for m, ty, l in construites):
             x["vide"] = True
     seances.sort(key=lambda x: x["n"])
-    ecrire("index.json", {"total": TOTAL, "modules": MODULES, "totaux_types": TOTAUX_TYPES, "seances": seances})
+    # version du programme et de la banque, gardée avec chaque examen (ordres V2) : empreinte des séances et épreuves
+    empreinte = hashlib.sha1(b"".join(open(f, "rb").read() for f in sorted(glob.glob(os.path.join(CONTENU, "seances", "*.json")) + glob.glob(os.path.join(CONTENU, "epreuves", "*.json"))))).hexdigest()[:10]
+    ecrire("index.json", {"total": TOTAL, "modules": MODULES, "totaux_types": TOTAUX_TYPES, "version": empreinte, "seances": seances, "epreuves": epreuves})
     # Phrases à trou (cartes, dès la boîte 4) : nos phrases d'exemple qui contiennent un mot essentiel d'un seul tenant
     simples = {m["ar"] for m in mots.values() if m["essentiel"] and m["cat"] != "lettre" and " " not in m["ar"]}
     phrases = []

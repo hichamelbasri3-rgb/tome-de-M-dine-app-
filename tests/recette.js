@@ -18,8 +18,9 @@ const ids15 = Array.from({ length: 15 }, (_, i) => `A-${String(i + 1).padStart(3
 let nav;
 // Contexte neuf avec un état posé dans le stockage local avant le premier chargement (une seule fois).
 // options.horloge : date simulée (« 2026-12-08T10:00:00 ») ; le temps s'écoule normalement à partir de là.
-async function ouvrir(etat, hash = '#/', { horloge, ...options } = {}) {
+async function ouvrir(etat, hash = '#/', { horloge, init, ...options } = {}) {
   const ctx = await nav.newContext({ viewport: { width: 390, height: 844 }, locale: 'fr-FR', acceptDownloads: true, ...options });
+  if (init) await ctx.addInitScript(init);
   if (horloge) await ctx.addInitScript(`(() => { const D = Date, debut = D.now(), fixe = new D('${horloge}').getTime();
     globalThis.Date = class extends D { constructor(...a) { super(...(a.length ? a : [fixe + D.now() - debut])); } static now() { return fixe + D.now() - debut; } }; })()`);
   if (etat) await ctx.addInitScript((e) => { if (!sessionStorage.getItem('pose')) { localStorage.setItem('mam_v1', JSON.stringify(e)); sessionStorage.setItem('pose', '1'); } }, etat);
@@ -34,6 +35,7 @@ const texte = (p) => p.locator('main').innerText();
 const lireEtat = (p) => p.evaluate(() => JSON.parse(localStorage.getItem('mam_v1')));
 const logique = (p, code) => p.evaluate(async (c) => { const L = await import('./logic.js'); return new Function('L', c)(L); }, code);
 async function capture(p, nom) { if (CAPT) { fs.mkdirSync(CAPT, { recursive: true }); await p.screenshot({ path: path.join(CAPT, `${nom}.png`), fullPage: true }); } }
+const etatCertificat = async (p) => { await p.locator('[data-certificat]').first().waitFor(); return p.locator('[data-certificat]').first().getAttribute('data-certificat'); };
 const verifier = (cond, message) => { if (!cond) throw new Error(message); };
 
 const CAS = {
@@ -129,11 +131,12 @@ const CAS = {
     const avant = await lireEtat(p);
     await p.reload(); await p.waitForTimeout(500);
     await p.getByRole('button', { name: /Reprendre/ }).click();
-    await jouerQuiz(p, s.quiz.slice(0, 2), (item, i) => i !== 1); // même erreur après la reprise
+    // V2 (V09) : les deux questions déjà jugées ne reviennent pas ; la reprise ouvre la 3e, la première réponse reste.
+    await jouerQuiz(p, s.quiz.slice(2, 3), () => true);
     const apres = await lireEtat(p);
     const mot = s.quiz[1].mot;
     verifier(apres.erreurs[mot] === avant.erreurs[mot] && apres.erreurs[mot] === 1, `erreur comptée ${apres.erreurs[mot]} fois`);
-    return `même question ratée avant et après rechargement : 1 seule erreur (« ${mot} »)`;
+    return `2e question ratée puis rechargement : elle ne revient pas, la reprise ouvre la 3e ; 1 seule erreur (« ${mot} »)`;
   },
   async T12() {
     const p = await ouvrir(neuf());
@@ -144,12 +147,13 @@ const CAS = {
   async T13() {
     const zero = neuf({ migreLe: '2026-01-01', seances: Object.fromEntries(ids15.map((id) => [id, { date: auj, pct: 0, fois: 1 }])) });
     const p = await ouvrir(zero, '#/certificat/A');
-    const t = await texte(p);
-    verifier(!/Certificat obtenu/.test(t) && /Attestation de participation/i.test(t), 'écran : ' + t.slice(0, 400));
+    const t = await texte(p), ec = await etatCertificat(p);
+    verifier(ec === 'participation' && /Attestation de participation/i.test(t), `écran (${ec}) : ` + t.slice(0, 400));
     await capture(p, 'T13');
     const q = await ouvrir(fixture(), '#/certificat/A');
     const t2 = await texte(q);
-    verifier(/Ancien parcours terminé/i.test(t2) && !/Certificat obtenu/.test(t2), 'profil ancien : ' + t2.slice(0, 120));
+    const ec2 = await etatCertificat(q);
+    verifier(/Ancien parcours terminé/i.test(t2) && ec2 === 'ancien', `profil ancien (${ec2}) : ` + t2.slice(0, 120));
     await capture(q, 'T13-ancien');
     return '15 séances A à 0 % : attestation de participation, pas de certificat ; profil ancien : « Ancien parcours terminé · vérification proposée »';
   },
@@ -157,7 +161,7 @@ const CAS = {
     const recent = neuf({ seances: { 'R-005': { date: auj, pct: 90, fois: 1, valideLe: auj } }, tests: { 'R-005': { date: auj, pct: 90, meilleur: 90, reussiLe: auj, parType: {} } } });
     const p = await ouvrir(recent, '#/certificat/B');
     const t = await texte(p);
-    verifier(/Diagnostic partiel/i.test(t) && !/Certificat obtenu/.test(t) && !(await p.getByRole('button', { name: /Télécharger/ }).count()), 'écran : ' + t.slice(0, 160));
+    verifier(/Diagnostic partiel/i.test(t) && (await etatCertificat(p)) === 'diagnostic' && !(await p.getByRole('button', { name: /Télécharger/ }).count()), 'écran : ' + t.slice(0, 160));
     await capture(p, 'T14');
     return 'R-005 réussi aujourd’hui, tome 1 incomplet : « Diagnostic partiel », rien à télécharger';
   },
@@ -294,6 +298,150 @@ const CAS = {
     const petits = notes.reduce((a, n) => a + n.petites, 0);
     return `5 largeurs × clair/sombre : aucun débordement, aucun bouton sans nom ; texte à 200 % : aucun débordement ; zones < 44 px : ${petits} (voir le rapport) ; lecteur d’écran : non essayé`;
   },
+};
+
+// V2 · lot 1 : cas joués dans le navigateur (« node tests/recette.js V01 V04 V09 »).
+const sansVoixDuTout = async (p) => {
+  await p.addInitScript(() => { Object.defineProperty(window, 'speechSynthesis', { value: undefined }); });
+  await p.reload(); await p.waitForTimeout(500);
+};
+// V01 : sans voix arabe, les dix séances qui ont 3 écoutes sur 8 questions, jouées justes → 5 vérifiées sur 8 :
+// bilan partiel pour chacune, rien de validé, même après réouverture (Progrès, Cartes, certificat).
+CAS.V01 = async () => {
+  const dir = path.join(__dirname, '..', 'app', 'content', 'fr', 'seances');
+  const ids = fs.readdirSync(dir).map((f) => f.slice(0, -5)).filter((id) => { const q = seance(id).quiz || []; return q.length === 8 && q.filter((x) => x.audio).length === 3; }).sort();
+  verifier(ids.length === 10, 'séances concernées : ' + ids.join(','));
+  let e = neuf();
+  const vus = [];
+  for (const id of ids) {
+    const s = seance(id);
+    const p = await ouvrir({ ...e, enCours: { id, etape: 'verifier', date: auj, tentative: 'v01-' + id } }, '#/seance/' + id);
+    await sansVoixDuTout(p);
+    await p.getByRole('button', { name: /Reprendre/ }).click();
+    await jouerQuiz(p, s.quiz, () => true);
+    await p.getByText('Bilan de la séance').waitFor();
+    const dec = await p.locator('[data-decision]').first().getAttribute('data-decision');
+    const t = await texte(p);
+    verifier(dec === '5/5/8/partiel' && /Bilan partiel/i.test(t) && !/Séance validée/i.test(t), `${id} : ${dec}`);
+    if (id === ids[0]) await capture(p, 'V01-bilan');
+    e = await lireEtat(p); delete e.enCours;
+    verifier(!e.seances[id].valideLe && e.seances[id].dernier.verdict === 'partiel', `${id} enregistré : ` + JSON.stringify(e.seances[id]));
+    vus.push(`${id} ${dec}`);
+    await p.context().close();
+  }
+  for (const page of ['#/progres', '#/cartes']) {
+    const q = await ouvrir(e, page);
+    const st = await q.locator('[data-statut]').evaluateAll((l) => l.map((x) => x.dataset.statut));
+    verifier(st.filter((x) => x === 'partiel').length >= ids.length && !st.includes('valide') && !st.includes('maitrise'), `${page} après réouverture : ${st.join(',')}`);
+    await capture(q, 'V01-' + page.slice(2));
+    await q.context().close();
+  }
+  const c = await ouvrir(e, '#/certificat/A');
+  const ec = await etatCertificat(c);
+  verifier(ec !== 'obtenu' && ec !== 'maitrise', 'certificat A : ' + ec);
+  return `sans voix, ${ids.length} séances jouées justes : ${vus.join(' ; ')} ; aucune validée (valideLe absent) ; après réouverture, Progrès et Cartes : « bilan partiel » ; certificat A non obtenu`;
+};
+// V06 : A terminé avec toutes les preuves (15 séances validées le jour 1), puis épreuve distincte : le jour même → pas de
+// certificat ; le jour 2, épreuve ratée → pas de certificat ; épreuve réussie → certificat (dates gardées).
+CAS.V06 = async () => {
+  const ep = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'app', 'content', 'fr', 'epreuves', 'EPR-A.json'), 'utf8'));
+  const J1 = '2026-12-07', J2 = '2026-12-08';
+  const valide = { v: 2, date: J1, pct: 100, valideLe: J1, fois: 1, meilleur: { pct: 100, date: J1 }, dernier: { date: J1, correct: 8, verifie: 8, prevu: 8, pct: 100, verdict: 'valide' }, tentatives: [] };
+  const e0 = neuf({ seances: Object.fromEntries(ids15.map((id) => [id, valide])) });
+  const passer = async (date, juste) => {
+    const p = await ouvrir(e0Courant, '#/epreuve/EPR-A', { horloge: date + 'T10:00:00' });
+    await p.getByRole('button', { name: /Commencer|Reprendre l’épreuve/ }).click();
+    await jouerQuiz(p, ep.quiz, juste);
+    await p.getByRole('button', { name: 'Voir le certificat' }).click();
+    const ec = await etatCertificat(p), t = await texte(p), e = await lireEtat(p);
+    await p.context().close();
+    return { t, e, ec };
+  };
+  let e0Courant = e0;
+  const avant = await ouvrir(e0, '#/certificat/A', { horloge: J1 + 'T09:00:00' });
+  const t0 = await texte(avant), ec0 = await etatCertificat(avant);
+  verifier(ec0 !== 'obtenu' && /épreuve/i.test(t0), `15 séances validées sans épreuve (${ec0}) : ` + t0.slice(0, 300));
+  await capture(avant, 'V06-sans-epreuve'); await avant.context().close();
+  const r1 = await passer(J1, () => true);
+  verifier(r1.ec !== 'obtenu', 'épreuve réussie le jour de la dernière validation : certificat donné');
+  e0Courant = r1.e;
+  const r2 = await passer(J2, (it, i) => i > 3);
+  verifier(r2.ec !== 'obtenu' && r2.e.epreuves['EPR-A'].dernier.verdict !== 'valide', 'épreuve ratée le jour 2 : ' + JSON.stringify(r2.e.epreuves['EPR-A'].dernier));
+  e0Courant = r2.e;
+  const r3 = await passer(J2, () => true);
+  verifier(r3.ec === 'obtenu' && r3.e.epreuves['EPR-A'].dernierValide === J2, `épreuve réussie le jour 2 (${r3.ec}) : ` + JSON.stringify(r3.e.epreuves['EPR-A']).slice(0, 600));
+  const q = await ouvrir(r3.e, '#/certificat/A'); await capture(q, 'V06-certificat');
+  return `15 séances validées le ${J1}, sans épreuve : état « ${ec0} » ; épreuve réussie le même jour : « ${r1.ec} » ; ${J2}, épreuve à ${r2.e.epreuves['EPR-A'].dernier.correct}/${ep.quiz.length} : « ${r2.ec} » ; épreuve réussie (${r3.e.epreuves['EPR-A'].dernier.correct}/${ep.quiz.length}) : « ${r3.ec} » (Certificat obtenu)`;
+};
+// V18 (partie déjà construite) : un profil créé aujourd'hui prend les délais du cahier ; un ancien profil garde les siens.
+CAS.V18 = async () => {
+  const p = await ouvrir(null, '#/');
+  await p.getByRole('button', { name: 'Créer mon profil' }).click();
+  await p.fill('#pseudo', 'Essai'); await p.getByRole('button', { name: "C'est parti" }).click();
+  await p.getByText('Commencer la séance').waitFor();
+  const neufDelais = (await lireEtat(p)).reglages.delais;
+  await p.goto(URL + '#/reglages'); await p.waitForTimeout(300);
+  const ecranNeuf = await p.locator('#delais').inputValue();
+  const q = await ouvrir(neuf(), '#/reglages');
+  const ecranAncien = await q.locator('#delais').inputValue();
+  verifier(neufDelais === 'essai' && ecranNeuf === 'essai' && ecranAncien === 'valides', `nouveau : ${neufDelais}/${ecranNeuf} ; ancien : ${ecranAncien}`);
+  return `profil créé : délais « ${ecranNeuf} » (enregistré : ${neufDelais}) ; ancien profil sans ce réglage : « ${ecranAncien} », inchangé`;
+};
+// Voix arabe simulée : « muette » (annoncée, ne parle jamais) ou « parlante » (démarre puis finit).
+const voixSimulee = (mode) => `(() => {
+  const voix = [{ name: 'Simulée', lang: 'ar-SA', localService: true, default: false, voiceURI: 'simulee' }];
+  window.SpeechSynthesisUtterance = class { constructor(t) { this.text = t; } };
+  const speak = ${mode === 'parlante'} ? (u) => setTimeout(() => { u.onstart?.(); setTimeout(() => u.onend?.(), 50); }, 20) : () => {};
+  Object.defineProperty(window, 'speechSynthesis', { value: { getVoices: () => voix, speak, cancel() {}, pause() {}, resume() {}, speaking: false, addEventListener() {}, onvoiceschanged: null } });
+})()`;
+// V04 : voix annoncée mais muette → écoute « à vérifier », hors score ; le lendemain, avec une voix qui répond, elle revient dans Mes erreurs.
+CAS.V04 = async () => {
+  const s = seance('B-006'), ie = s.quiz.findIndex((x) => x.forme === 'ecoute');
+  const J1 = '2026-12-07', J2 = '2026-12-08';
+  const p = await ouvrir(neuf({ enCours: { id: 'B-006', etape: 'verifier', date: J1, tentative: 'v04' } }), '#/seance/B-006', { horloge: J1 + 'T10:00:00', init: voixSimulee('muette') });
+  await p.getByRole('button', { name: /Reprendre/ }).click();
+  let vu = false;
+  await jouerQuiz(p, s.quiz, () => true, async (i) => {
+    if (i !== ie) return;
+    await p.locator('[data-ecoute="a-verifier"]').waitFor({ timeout: 8000 });
+    vu = /ne répond pas/.test(await texte(p)); await capture(p, 'V04-ecoute');
+  });
+  await p.getByText('Bilan de la séance').waitFor();
+  const dec = await p.locator('[data-decision]').first().getAttribute('data-decision');
+  const [, verifie, prevu] = dec.split('/').map(Number);
+  const auto = s.quiz.filter((x) => ['libre', 'oral', 'redaction', 'rapide'].includes(x.forme)).length;
+  verifier(vu && verifie === prevu - auto - 1, `voix muette : message ${vu}, décision ${dec}`);
+  await capture(p, 'V04-bilan');
+  const e1 = await lireEtat(p);
+  const idE = s.quiz[ie].id;
+  verifier(e1.ecoutes?.[idE]?.date === J1 && !(e1.competences?.[s.quiz[ie].comp || s.competence]?.ko), 'écoute non notée à reprendre, ou comptée comme erreur : ' + JSON.stringify(e1.ecoutes));
+  delete e1.enCours;
+  const memeJour = await ouvrir(e1, '#/erreurs', { horloge: J1 + 'T18:00:00', init: voixSimulee('parlante') });
+  verifier(!(await memeJour.locator('[data-ecoutes]').count()), 'écoute proposée le jour même');
+  const q = await ouvrir(e1, '#/erreurs', { horloge: J2 + 'T10:00:00', init: voixSimulee('parlante') });
+  verifier(await q.locator('[data-ecoutes]').count(), 'jour 2 : « Écoutes à vérifier » absent');
+  await capture(q, 'V04-jour2-erreurs');
+  await q.getByRole('button', { name: 'Reprendre les écoutes' }).click();
+  await jouerQuiz(q, [s.quiz[ie]], () => true);
+  await q.getByText('Écoutes reprises').waitFor();
+  const fin = await texte(q), e2 = await lireEtat(q);
+  verifier(/1 écoute réussie sur 1 jugée/.test(fin) && !e2.ecoutes?.[idE], 'jour 2 : ' + fin.slice(0, 200));
+  return `voix muette (jour 1) : « La voix arabe de l’appareil ne répond pas », écoute « à vérifier », bilan ${dec} (l’écoute et ${auto} réponse auto-évaluée hors du compte), aucune erreur notée ; même jour : pas proposée ; jour 2 avec une voix qui répond : « Écoutes à vérifier » → reprise jugée, 1/1, sortie de la liste`;
+};
+// V09 : 2e question ratée, page rechargée : elle ne revient pas, et le bilan garde la première réponse (7/8).
+CAS.V09 = async () => {
+  const s = seance('B-001');
+  const p = await ouvrir(neuf({ enCours: { id: 'B-001', etape: 'verifier', date: auj, tentative: 'v09' } }), '#/seance/B-001');
+  await p.getByRole('button', { name: /Reprendre/ }).click();
+  await jouerQuiz(p, s.quiz.slice(0, 2), (item, i) => i !== 1);
+  await p.reload(); await p.waitForTimeout(500);
+  await p.getByRole('button', { name: /Reprendre/ }).click();
+  await jouerQuiz(p, s.quiz.slice(2), () => true);
+  await p.getByText('Bilan de la séance').waitFor();
+  const dec = await p.locator('[data-decision]').first().getAttribute('data-decision');
+  verifier(dec.startsWith('7/8/8/'), 'bilan après rechargement : ' + dec);
+  await capture(p, 'V09-bilan');
+  return `2e question ratée, rechargement, reste juste : bilan ${dec} (la première réponse est gardée, rien n’est rejoué)`;
 };
 
 // Lot 3 · rappel différé (pas un cas du cahier : lancé seulement par « node tests/recette.js L3 »).

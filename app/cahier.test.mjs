@@ -37,20 +37,21 @@ test('score vérifié : réponses jugées par l’élève et écoutes sans voix 
 test('T13 : quinze séances A à zéro ne donnent pas la maîtrise', () => {
   const ids = Array.from({ length: 15 }, (_, i) => `A-${String(i + 1).padStart(3, '0')}`);
   const zero = Object.fromEntries(ids.map((id) => [id, { date: '2026-11-02', pct: 0, fois: 1 }]));
-  const a = L.certificatAlphabet({ ids, prevues: 15, seances: zero, ecriture: null, migreLe: '2026-12-06' });
+  const a = L.certificatAlphabet({ ids, prevues: 15, seances: zero, epreuve: null, migreLe: '2026-12-06' });
   assert.equal(a.etat, 'ancien'); // parcours fini avant la nouvelle règle : vérification proposée, rien de révoqué
-  assert.equal(L.certificatAlphabet({ ids, prevues: 15, seances: zero, ecriture: null, migreLe: '2026-10-01' }).etat, 'participation');
+  assert.equal(L.certificatAlphabet({ ids, prevues: 15, seances: zero, epreuve: null, migreLe: '2026-10-01' }).etat, 'participation');
   const bons = Object.fromEntries(ids.map((id) => [id, { date: '2026-12-07', pct: 100, valideLe: '2026-12-07', fois: 1 }]));
-  assert.equal(L.certificatAlphabet({ ids, prevues: 15, seances: bons, ecriture: null, migreLe: '2026-12-06' }).etat, 'participation');
-  assert.equal(L.certificatAlphabet({ ids, prevues: 15, seances: bons, ecriture: { pct: 85, date: '2026-12-09' }, migreLe: '2026-12-06' }).etat, 'maitrise');
-  assert.equal(L.certificatAlphabet({ ids: ids.slice(1), prevues: 15, seances: bons, ecriture: null, migreLe: '2026-12-06' }).etat, 'a-venir');
+  assert.equal(L.certificatAlphabet({ ids, prevues: 15, seances: bons, epreuve: null, migreLe: '2026-12-06' }).etat, 'participation');
+  assert.equal(L.certificatAlphabet({ ids, prevues: 15, seances: bons, epreuve: { verdict: 'valide', date: '2026-12-09' }, migreLe: '2026-12-06' }).etat, 'maitrise');
+  assert.equal(L.certificatAlphabet({ ids: ids.slice(1), prevues: 15, seances: bons, epreuve: null, migreLe: '2026-12-06' }).etat, 'a-venir');
 });
 
 test('T14 : test du tome réussi alors que le tome est incomplet = diagnostic partiel', () => {
   const t = { date: '2026-12-08', pct: 90, reussiLe: '2026-12-08', meilleur: 90 };
   assert.equal(L.certificatTome({ construites: 6, prevues: 55, test: t, migreLe: '2026-12-06' }).etat, 'diagnostic');
   assert.equal(L.certificatTome({ construites: 6, prevues: 55, test: { ...t, reussiLe: '2026-11-25' }, migreLe: '2026-12-06' }).etat, 'ancien');
-  assert.equal(L.certificatTome({ construites: 55, prevues: 55, test: t, migreLe: '2026-12-06' }).etat, 'obtenu');
+  // Ordres V2 : l'ancienne attente « obtenu » (55 séances ajoutées après coup) était le certificat rétroactif à corriger.
+  assert.equal(L.certificatTome({ construites: 55, prevues: 55, test: t, migreLe: '2026-12-06' }).etat, 'diagnostic');
   assert.equal(L.certificatTome({ construites: 55, prevues: 55, test: { date: '2026-12-08', pct: 70 }, migreLe: '2026-12-06' }).etat, 'en-cours');
   assert.equal(L.certificatTome({ construites: 6, prevues: 55, test: null, migreLe: '2026-12-06' }).etat, 'en-cours');
 });

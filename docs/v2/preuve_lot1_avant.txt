@@ -1,0 +1,18 @@
+not ok 1 - V01 : 5 réponses vérifiées sur 8 sans voix = partiel, partout, même après réouverture
+not ok 2 - V02 : 100 % sur trop peu d’items ne crée aucun droit (bilan, progression, migration, certificat)
+not ok 3 - V03 : 6/8, 7/8, seuil exact, zéro vérifiable, compétence centrale absente ou ratée
+not ok 4 - V03 bis : modalité indispensable ratée ; modalité indisponible non pénalisée
+not ok 5 - V05 : diagnostic réussi avec 6 séances, toujours partiel quand le tome est complet ; seul un examen complet certifie
+not ok 6 - V05 bis : un test partiel (écoutes non jugées) ne réussit pas
+not ok 7 - V06 : alphabet à zéro, puis bilans partiels, puis toutes les preuves avec une épreuve distincte un autre jour
+not ok 8 - V07 / migration : deux migrations successives donnent le même résultat ; dates et scores gardés
+not ok 9 - V08 : maîtrise différée gardée quand on refait la séance ; difficulté nouvelle signalée à part
+not ok 10 - V08 bis : la maîtrise différée exige une variante centrale, un autre jour, seul, jamais vue corrigée
+not ok 11 - V09 : une première erreur gardée après rechargement, sans doublon
+not ok 12 - V18 : deux modèles de révision ; boîte 6 « Difficile » = 30 j et recul en boîte 5 (modèle du cahier)
+# pass 0
+# fail 12
+Ancienne logique, sans voix, 5 vérifiées sur 8 : {"pct":100,"partiel":true,"valide":false}
+Enregistrement produit par le bilan : {"date":"2026-12-07","pct":100,"dernier":100,"fois":1} -> seanceValidee = true
+certificatAlphabet avec écriture 85 % un autre jour : maitrise
+Diagnostic avec 6 séances : diagnostic ; même test, 55 séances ajoutées plus tard : obtenu

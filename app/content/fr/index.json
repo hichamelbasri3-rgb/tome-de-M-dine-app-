@@ -16,6 +16,7 @@
   "expression": 39,
   "revision": 20
  },
+ "version": "6441c2afff",
  "seances": [
   {
    "id": "A-001",
@@ -312,6 +313,14 @@
     ],
     "test": true
    }
+  }
+ ],
+ "epreuves": [
+  {
+   "id": "EPR-A",
+   "module": "A",
+   "titre_fr": "Épreuve de l’alphabet",
+   "questions": 12
   }
  ]
 }

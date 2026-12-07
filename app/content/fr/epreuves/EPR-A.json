@@ -1,0 +1,181 @@
+{
+  "id": "EPR-A",
+  "module": "A",
+  "titre_fr": "Épreuve de l’alphabet",
+  "consigne": "Douze questions sur des mots que vous n’avez pas encore lus dans les séances. Sans aide, sans son. Il faut 80 % pour réussir ; l’épreuve se refait quand vous voulez.",
+  "competence": "EPRA.lettres",
+  "competences": {
+    "EPRA.lettres": "Reconnaître les lettres et leurs liaisons dans un mot nouveau",
+    "EPRA.signes": "Lire les signes : article, chadda"
+  },
+  "quiz": [
+    {
+      "id": "EPR-A.q1",
+      "forme": "qcm",
+      "comp": "EPRA.lettres",
+      "consigne": "Après l’article, quelle est la première lettre du nom ?",
+      "ar": "الْقُفْلُ",
+      "choix": [
+        "ق",
+        "ف",
+        "ك"
+      ],
+      "rep": 0,
+      "corrige": "ق : deux points au-dessus. ف n’en a qu’un ; ك n’a pas de point."
+    },
+    {
+      "id": "EPR-A.q2",
+      "forme": "qcm",
+      "comp": "EPRA.lettres",
+      "consigne": "Après l’article, quelle est la première lettre du nom ?",
+      "ar": "الْهِلَالُ",
+      "choix": [
+        "ه",
+        "ح",
+        "ة"
+      ],
+      "rep": 0,
+      "corrige": "ه au début du mot. ح n’a pas la même forme ; ة ne se trouve qu’à la fin d’un mot."
+    },
+    {
+      "id": "EPR-A.q3",
+      "forme": "qcm",
+      "comp": "EPRA.lettres",
+      "consigne": "Après l’article, quelle est la première lettre du nom ?",
+      "ar": "الثَّمَرُ",
+      "choix": [
+        "ث",
+        "ت",
+        "ن"
+      ],
+      "rep": 0,
+      "corrige": "ث : trois points au-dessus. ت en a deux ; ن un seul."
+    },
+    {
+      "id": "EPR-A.q4",
+      "forme": "qcm",
+      "comp": "EPRA.lettres",
+      "consigne": "Après l’article, quelle est la première lettre du nom ?",
+      "ar": "الذُّرَةُ",
+      "choix": [
+        "ذ",
+        "د",
+        "ز"
+      ],
+      "rep": 0,
+      "corrige": "ذ : un point au-dessus, posée sur la ligne. د n’a pas de point ; ز descend sous la ligne."
+    },
+    {
+      "id": "EPR-A.q5",
+      "forme": "qcm",
+      "comp": "EPRA.lettres",
+      "consigne": "Après l’article, quelle est la première lettre du nom ?",
+      "ar": "الْغَزَالُ",
+      "choix": [
+        "غ",
+        "ع",
+        "ف"
+      ],
+      "rep": 0,
+      "corrige": "غ : la forme de ع avec un point au-dessus."
+    },
+    {
+      "id": "EPR-A.q6",
+      "forme": "qcm",
+      "comp": "EPRA.lettres",
+      "consigne": "Quelle est la dernière lettre de ce mot ?",
+      "ar": "الشَّفَةُ",
+      "choix": [
+        "ة",
+        "ه",
+        "ت"
+      ],
+      "rep": 0,
+      "corrige": "ة : la forme de ه avec deux points au-dessus (tā’ marbūṭa)."
+    },
+    {
+      "id": "EPR-A.q7",
+      "forme": "qcm",
+      "comp": "EPRA.lettres",
+      "consigne": "Quelle lettre vient juste après ق dans ce mot ?",
+      "ar": "الْحَقِيبَةُ",
+      "choix": [
+        "ي",
+        "ب",
+        "ن"
+      ],
+      "rep": 0,
+      "corrige": "ي au milieu du mot : deux points au-dessous. ب n’a qu’un point au-dessous ; ن a son point au-dessus."
+    },
+    {
+      "id": "EPR-A.q8",
+      "forme": "qcm",
+      "comp": "EPRA.lettres",
+      "consigne": "Quelle lettre de ce mot ne s’attache jamais à la lettre qui la suit ?",
+      "ar": "الْوَعْدُ",
+      "choix": [
+        "و",
+        "ع",
+        "ل"
+      ],
+      "rep": 0,
+      "corrige": "و, comme ا, د, ذ, ر et ز, ne s’attache pas à la lettre suivante."
+    },
+    {
+      "id": "EPR-A.q9",
+      "forme": "qcm",
+      "comp": "EPRA.signes",
+      "consigne": "Comment se lit le début de ce mot ?",
+      "ar": "الرَّبِيعُ",
+      "choix": [
+        "ar-rabīʿu",
+        "al-rabīʿu",
+        "a-rabīʿu"
+      ],
+      "rep": 0,
+      "corrige": "ر est une lettre solaire : le lām de l’article ne se prononce pas et ر est doublée (chadda)."
+    },
+    {
+      "id": "EPR-A.q10",
+      "forme": "qcm",
+      "comp": "EPRA.signes",
+      "consigne": "Comment se lit le début de ce mot ?",
+      "ar": "الْعِلْمُ",
+      "choix": [
+        "al-ʿilmu",
+        "aʿ-ʿilmu",
+        "a-ʿilmu"
+      ],
+      "rep": 0,
+      "corrige": "ع est une lettre lunaire : le lām de l’article porte un soukoun et se prononce."
+    },
+    {
+      "id": "EPR-A.q11",
+      "forme": "qcm",
+      "comp": "EPRA.signes",
+      "consigne": "Dans ce mot, quel signe double la lettre ي ?",
+      "ar": "السَّيَّارَةُ",
+      "choix": [
+        "la chadda",
+        "le soukoun",
+        "le tanwine"
+      ],
+      "rep": 0,
+      "corrige": "La chadda (petit signe en forme de w) sur ي : say-yā-ra-tu."
+    },
+    {
+      "id": "EPR-A.q12",
+      "forme": "qcm",
+      "comp": "EPRA.signes",
+      "consigne": "Dans ce mot, quelle lettre porte la chadda ?",
+      "ar": "الْفَلَّاحُ",
+      "choix": [
+        "ل",
+        "ف",
+        "ح"
+      ],
+      "rep": 0,
+      "corrige": "La chadda est sur le deuxième ل : fal-lā-ḥu."
+    }
+  ]
+}
