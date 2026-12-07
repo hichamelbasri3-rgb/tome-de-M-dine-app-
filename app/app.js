@@ -40,7 +40,7 @@ const vue = document.getElementById('vue');
 
 // ---------- Données enregistrées sur l'appareil ----------
 function etatVide() {
-  return { version: 1, profil: null, reglages: { ...DEFAUTS }, seances: {}, cartes: {}, enAttente: [], introduits: {}, jours: [], erreurs: {}, dernierExport: null };
+  return { version: 1, profil: null, reglages: { ...DEFAUTS }, seances: {}, cartes: {}, enAttente: [], introduits: {}, jours: [], erreurs: {}, dernierExport: null, revues: {}, raisons: {} };
 }
 const CLE_ILLISIBLE = 'mam_v1_illisible', CLE_AVANT_IMPORT = 'mam_v1_avant_import';
 function charger() {
@@ -457,28 +457,34 @@ function blocCarte(b) {
 // ---------- Cartes ----------
 // note : 0 À revoir, 1 Difficile, 2 Bien, 3 Facile (false = erreur d'exercice). Une réponse juste en révision
 // fait baisser le compteur d'erreurs : à 0, le mot sort des points faibles.
-function noterCarte(motAr, note) {
-  const c = etat.cartes[motAr];
+// mod : modalité de la réponse (reconnaissance, écriture, écoute, réemploi) ; src : révision ou exercice ;
+// repasse : carte ratée revue dans la même révision (aucun effet : le rappel du lendemain reste, rien n'est compté deux fois).
+function noterCarte(motAr, note, { mod = null, src = 'revision', repasse = false } = {}) {
+  const date = L.aujourdhui(), r = L.effetNote(etat.cartes[motAr], note, date, R().delais, { repasse });
+  if (repasse) return;
   // Carte pas encore due (révision R, Mes erreurs) : une réponse juste ne la fait pas monter ; une erreur compte.
-  if (c && (!note || !c.due || c.due <= L.aujourdhui())) etat.cartes[motAr] = L.reviser(c, note, L.aujourdhui(), R().delais);
+  if (r.change) etat.cartes[motAr] = r.carte;
+  if (r.change && note !== false) etat.revues = { [date]: ((etat.revues || {})[date] || 0) + 1 }; // plafond du jour, toutes ouvertures comprises
+  // Raison de la difficulté (Mes erreurs) ; une réussite dans la même modalité la retire.
+  if (mod && (!note || note === 1)) (etat.raisons ||= {})[motAr] = { mod, le: date, src, ...(note === 1 ? { diff: true } : {}) };
+  else if (mod && note && etat.raisons?.[motAr]?.mod === mod) delete etat.raisons[motAr];
   if (!note) etat.erreurs[motAr] = (etat.erreurs[motAr] || 0) + 1;
   else if (etat.erreurs[motAr] && --etat.erreurs[motAr] <= 0) delete etat.erreurs[motAr];
 }
-const delaiTexte = (d) => (d === 1 ? 'demain' : `${d} jours`);
+const delaiTexte = (d) => (d <= 0 ? 'aujourd’hui' : d === 1 ? 'demain' : `${d} jours`);
+const resteJour = () => L.resteRevisions(R().revisionsMax, etat.revues, L.aujourdhui()); // révisions encore possibles aujourd'hui
+// Ce que la carte permet ici : voix, phrase d'exemple, pluriel, masdar ; expression longue = à dire ; règle = une seule forme.
+const dispoCarte = (k) => { const m = motDe(k) || { ar: k }; return { voix: !!voixArabe, phrase: phrasesDe(k).length > 0, pluriel: !!m.pluriel, masdar: !!m.masdar, long: L.squelette(m.ar).length > 12, regle: regles.has(k) }; };
 function introduireNouveaux() {
   const date = L.aujourdhui();
   const retard = L.cartesDues(etat.cartes, date, Infinity).length;
   const plafond = L.plafondNouveaux(R().nouveauxMax, R().minParJour, retard);
   freinRetard = plafond < L.plafondNouveaux(R().nouveauxMax, R().minParJour) ? retard : 0;
-  let deja = etat.introduits[date] || 0, n = 0;
-  while (deja < plafond && etat.enAttente.length) {
-    const m = etat.enAttente.shift();
-    if (!etat.cartes[m]) { etat.cartes[m] = L.nouvelleCarte(date); deja++; n++; }
-  }
-  etat.introduits = { [date]: deja };
-  return n;
+  const r = L.nouveauxDuJour(etat, date, plafond);
+  Object.assign(etat, { cartes: r.cartes, enAttente: r.enAttente, introduits: r.introduits });
+  return r.n;
 }
-// Révision : une carte ratée revient une fois en fin de liste.
+// Révision : une carte ratée revient après deux autres, sous une autre forme si possible (une fois).
 // libre = entraînement : ne change pas le calendrier des cartes.
 // Sens de la carte (selon sa boîte) : arabe → français, français → arabe écrit, écoute → sens, phrase à trou.
 const phrasesDe = (motAr) => phrases.filter((p) => p.mots.includes(motAr));
@@ -501,14 +507,17 @@ function clavierLettres(motAr) {
 const motsCles = (fr) => fr.toLowerCase().split(/[^a-zà-ÿ]+/).filter((w) => w.length > 3);
 const ambigu = (m) => [...mots.values()].some((x) => x.ar !== m.ar && x.cat !== 'lettre' && etat.cartes[x.ar] && motsCles(x.fr).some((w) => motsCles(m.fr).includes(w)));
 function revision(liste, fin, { libre = false, entete = (i, n) => barreHaut(i / n, `${i} / ${n}`) } = {}) {
-  const file = [...liste], deuxieme = new Set();
+  const file = [...liste], deuxieme = new Set(), rates = new Map(); // rates : forme ratée, pour présenter une autre forme ensuite
   let i = 0;
   const suivante = () => {
     if (i >= file.length) return fin();
     const motAr = file[i++], m = motDe(motAr) || { ar: motAr, fr: '' }, rg = regles.get(motAr);
-    const carte = etat.cartes[motAr] || { box: 1 };
-    let sens = rg ? 'regle' : L.sensCarte(carte, Math.random, { voix: !!voixArabe, phrase: phrasesDe(motAr).length > 0, pluriel: !!m.pluriel, masdar: !!m.masdar });
-    if (sens === 'fr-ar' && L.squelette(m.ar).length > 12) sens = 'fr-ar-oral'; // expression longue : on la dit au lieu de l'écrire
+    const carte = etat.cartes[motAr] || { box: 1 }, dispo = dispoCarte(motAr), repasse = deuxieme.has(motAr), raison = etat.raisons?.[motAr];
+    let sens = rg ? 'regle' : L.sensCarte(carte, Math.random, dispo);
+    // Juste après un échec : une autre forme que celle ratée ; à distance : la forme ratée (raison enregistrée), si elle est possible ici.
+    if (repasse) sens = L.sensVariante(rates.get(motAr), dispo) || sens;
+    else if (raison && !libre) sens = L.sensReprise(raison.mod, dispo) || sens;
+    if (sens === 'fr-ar' && dispo.long) sens = 'fr-ar-oral'; // expression longue : on la dit au lieu de l'écrire
     const zone = h('div', {});
     const consignes = {
       regle: 'Répondez de mémoire, puis vérifiez.',
@@ -534,6 +543,7 @@ function revision(liste, fin, { libre = false, entete = (i, n) => barreHaut(i / 
     }[sens]();
     afficher(
       entete(i - 1, file.length),
+      repasse ? h('div', { class: 'badge-ancien', 'data-repasse': sens }, icone('refaire'), sens !== rates.get(motAr) ? 'Nouvel essai : même mot, autre forme' : 'Nouvel essai') : null,
       h('div', { class: 'carte-revision' }, rg ? h('div', { class: 'surtitre' }, 'Règle') : null,
         m.img && !rg && sens !== 'ecoute' ? vignette(m.img) : null, question,
         h('p', { class: 'doux petit' }, consignes[sens])),
@@ -563,12 +573,17 @@ function revision(liste, fin, { libre = false, entete = (i, n) => barreHaut(i / 
     function notes(choix) {
       return h('div', { class: `notes n${choix.length}` }, choix.map((n) => h('button', { type: 'button', class: 'note', onclick: () => noter(n) },
         h('span', {}, choix.length === 1 ? 'Continuer' : L.NOTES[n]),
-        // carte pas encore due (Mes erreurs, révision R) : une réussite ne change pas l'échéance, on ne l'annonce donc pas
-        !libre && choix.length > 1 ? h('small', {}, n && carte.due > L.aujourdhui() ? 'échéance inchangée' : delaiTexte(L.delaiApres(carte, n, R().delais))) : null)));
+        // le délai réellement appliqué (L.effetNote) : carte pas encore due ou reprise immédiate = échéance inchangée, dite telle quelle
+        !libre ? h('small', { 'data-delai': '' }, delaiBouton(n)) : null)));
+    }
+    function delaiBouton(n) {
+      const c = etat.cartes[motAr], auj = L.aujourdhui(), d = L.delaiAffiche(c, n, auj, R().delais, { repasse });
+      return d !== null ? delaiTexte(d) : c?.due ? `inchangée : ${delaiTexte(L.ecartJours(auj, c.due))}` : 'inchangée';
     }
     function noter(n) {
-      if (!deuxieme.has(motAr) && !libre) noterCarte(motAr, n);
-      if (!n && !deuxieme.has(motAr)) { deuxieme.add(motAr); file.push(motAr); }
+      if (!libre) noterCarte(motAr, n, { mod: L.modaliteSens(sens), repasse });
+      // échec : la même carte revient après deux autres (si possible), sous une autre forme ; puis demain (boîte 1)
+      if (!n && !repasse) { deuxieme.add(motAr); rates.set(motAr, sens); file.splice(Math.min(i + 2, file.length), 0, motAr); }
       sauver(); suivante();
     }
   };
@@ -944,7 +959,7 @@ function suiteItems(items, entete, fin, { tentative = null, reprise = false, ree
       const suivi = deja ? { comp: compDe(item, item._seance || seanceOuverte?.id || ''), libelle: null } : enregistrerTentative(item, juste, statut, reprise);
       resultats.push({ juste, statut, mot: item.mot, type: item._type, seance: item._seance, comp: suivi?.comp, libelle: suivi?.libelle });
       // Seules les révisions de cartes font monter un mot ; une erreur d'exercice le renvoie en boîte 1 (une fois par tentative).
-      if (item.mot && !juste && !deja) noterCarte(item.mot, false);
+      if (item.mot && !juste && !deja) noterCarte(item.mot, false, { mod: L.modaliteItem(item), src: 'exercice' });
       sauver(); i++; suivant();
     }, zone);
   };
@@ -1066,7 +1081,7 @@ async function lancerSeance(id) {
   // Séance de révision : les cartes faibles (boîtes 1-2, erreurs) des séances révisées, 20 au plus.
   const dues = s.type === 'revision'
     ? s.cles.filter((k) => etat.cartes[k] && (etat.cartes[k].box <= 2 || etat.erreurs[k])).sort((a, b) => (etat.erreurs[b] || 0) - (etat.erreurs[a] || 0)).slice(0, 20)
-    : L.cartesDues(etat.cartes, L.aujourdhui(), Math.min(R().revisionsMax, L.plafondRappel(R().minParJour)));
+    : L.cartesDues(etat.cartes, L.aujourdhui(), Math.min(resteJour(), L.plafondRappel(R().minParJour)));
   if (s.type === 'revision' && !s.quiz.length) {
     document.body.dataset.theme = s.type;
     return afficher(barreHaut(0), h('h1', {}, s.titre_fr), h('p', {}, 'Les séances que cette révision reprend ne sont pas encore construites. Elle se remplira au fur et à mesure.'),
@@ -1350,7 +1365,7 @@ const aFaire = (x) => !etat.seances[x.id] && !x.vide;
 const chateauActuel = () => { const s = index.seances.find(aFaire) || index.seances.at(-1); return royaume(s); };
 function ecranAccueil() {
   const prochaine = index.seances.find(aFaire);
-  const dues = L.cartesDues(etat.cartes, L.aujourdhui(), R().revisionsMax).length;
+  const dues = L.cartesDues(etat.cartes, L.aujourdhui(), resteJour()).length;
   const nbFaites = Object.keys(etat.seances).length;
   // Rappel de sauvegarde : au plus un jour par semaine (et toute cette journée-là), tant qu'aucun export n'a moins de 7 jours.
   const auj = L.aujourdhui(), vieux = (d) => !d || L.ecartJours(d, auj) >= 7;
@@ -1393,6 +1408,7 @@ function ecranAccueil() {
   afficher(
     h('div', { class: 'salut' }, h('div', { class: 'surtitre' }, fmtJour(L.aujourdhui())), h('h1', {}, 'Bonjour, ', h('em', {}, etat.profil.pseudo), '.')),
     hero, // d'abord la séance à faire ; le message de retour vient dessous
+    offreDelais(),
     absence >= R().absenceJours ? h('div', { class: 'bandeau retour-absence', role: 'status' }, h('strong', {}, 'Bon retour. '),
       `Votre dernière séance remonte à ${absence} jours. Rien n’est perdu : commencez par vos cartes, puis reprenez le parcours là où il vous attend.`) : null,
     h('div', { class: 'indicateurs' },
@@ -1416,6 +1432,17 @@ function ecranAccueil() {
             h('span', { class: 'compte' }, `${liste.filter((x) => etat.seances[x.id]).length} / ${liste.length}`)),
           h('ol', { class: 'chemin' }, liste.map(noeud))))
         : h('p', { class: 'petit doux a-venir' }, 'Séances à venir.'))));
+}
+
+// Ordres V2 : un ancien profil garde ses délais ; on lui propose une fois, explicitement, le nouveau modèle (réversible).
+function offreDelais() {
+  if (R().delais !== 'valides' || etat.choixDelais) return null;
+  const choisir = (v) => { etat.choixDelais = { choix: v, date: L.aujourdhui() }; etat.reglages.delais = v; sauver(); ecranAccueil(); };
+  return h('div', { class: 'bloc', 'data-offre': 'delais' }, h('h2', {}, 'Nouveaux délais de révision'),
+    h('p', {}, 'Vos cartes suivent les délais validés : 1, 3, 7, 14, 30, 90 jours. Un autre modèle est proposé : le délai dépend de la boîte et du bouton choisi, et « Difficile » fait reculer la carte d’une boîte (une carte de 90 jours notée « Difficile » revient dans 30 jours).'),
+    h('p', { class: 'doux petit' }, 'Vos échéances actuelles ne bougent pas : le modèle choisi s’applique à la prochaine révision de chaque carte. Réversible à tout moment dans Réglages, rubrique Cartes.'),
+    h('div', { class: 'actions' }, h('button', { type: 'button', class: 'principal', onclick: () => choisir('essai') }, 'Essayer le nouveau modèle'),
+      h('button', { type: 'button', onclick: () => choisir('valides') }, 'Garder mes délais')));
 }
 
 // Premier lancement : présentation, puis création du profil (gardé sur l'appareil uniquement).
@@ -1465,7 +1492,7 @@ function ecranBienvenue(etape = 1) {
 }
 
 function ecranCartes() {
-  const dues = L.cartesDues(etat.cartes, L.aujourdhui(), R().revisionsMax);
+  const dues = L.cartesDues(etat.cartes, L.aujourdhui(), resteJour()), enAttente = L.cartesDues(etat.cartes, L.aujourdhui(), Infinity).length - dues.length;
   const parSeance = new Map();
   for (const m of [...mots.values(), ...[...regles.values()].map((rg) => ({ seance: rg.seance, ar: rg.id }))]) parSeance.set(m.seance, [...(parSeance.get(m.seance) || []), m.ar]);
   const finRevision = () => {
@@ -1481,7 +1508,8 @@ function ecranCartes() {
   afficher(h('div', { class: 'surtitre' }, 'Répétition espacée'), h('h1', {}, 'Cartes'),
     h('div', { class: 'reprendre' }, h('div', { class: 'surtitre' }, "À réviser aujourd'hui"),
       h('div', { class: 'grand-chiffre' }, String(dues.length), h('span', {}, dues.length > 1 ? 'cartes' : 'carte')),
-      h('p', { class: 'petit' }, dues.length ? 'Chaque mot revient juste avant d’être oublié.' : total ? 'Rien d’autre aujourd’hui.' : 'Vos premières cartes apparaîtront après votre première séance.'),
+      h('p', { class: 'petit' }, dues.length ? 'Chaque mot revient juste avant d’être oublié.' : enAttente ? 'Plafond du jour atteint.' : total ? 'Rien d’autre aujourd’hui.' : 'Vos premières cartes apparaîtront après votre première séance.'),
+      enAttente ? h('p', { class: 'petit doux', 'data-plafond': enAttente }, `Plafond : ${R().revisionsMax} révisions par jour, toutes ouvertures comprises (${(etat.revues || {})[L.aujourdhui()] || 0} faites aujourd’hui). ${pluriel(enAttente, 'carte')} en attente reviendr${enAttente > 1 ? 'ont' : 'a'} les jours suivants, sans rien perdre (Réglages → Cartes).`) : null,
       dues.length ? h('button', { class: 'bouton principal large', onclick: () => revision(dues, finRevision) }, ...avecIcone('Commencer', 'fleche')) : null),
     h('a', { class: 'lien-ligne', href: '#/erreurs' }, icone('cible'), h('span', {}, h('strong', {}, 'Mes erreurs'), h('span', { class: 'petit doux' }, 'Choisir ce que vous voulez revoir')), icone('droite')),
     h('div', { class: 'rubrique' }, h('span', {}, 'Mots par séance'), h('span', {}, String(seances.length))),
@@ -1692,6 +1720,20 @@ async function reprendreEcoutes(liste) {
     h('div', { class: 'actions' }, h('a', { class: 'bouton principal large', href: '#/erreurs' }, 'Retour à Mes erreurs')));
   }, { reprise: true });
 }
+// Lot 4 : pour chaque difficulté, une raison compréhensible, une activité de reprise et sa prochaine échéance.
+const RAISONS = { reconnaissance: 'sens non retrouvé en lisant le mot', ecriture: 'lettres ou ordre des lettres à revoir en l’écrivant',
+  ecoute: 'mot non reconnu à l’écoute', reemploi: 'mot non retrouvé dans une phrase ou une forme liée' };
+const REPRISES = { 'ar-fr': 'carte arabe → français', 'fr-ar': 'carte à écrire (lettres à toucher)', 'fr-ar-oral': 'carte à dire à voix haute',
+  ecoute: 'carte à écouter', phrase: 'phrase à compléter', pluriel: 'pluriel à retrouver', masdar: 'masdar à retrouver', regle: 'carte de règle' };
+const echeance = (d) => { const j = L.ecartJours(L.aujourdhui(), d); return j <= 0 ? 'aujourd’hui' : j === 1 ? 'demain' : `le ${fmtDate(d)}`; };
+function detailDifficulte(k) {
+  const r = etat.raisons?.[k], c = etat.cartes[k];
+  const raison = r ? `${r.diff ? 'noté « Difficile »' : r.src === 'exercice' ? 'erreur en exercice' : 'erreur en révision'}, ${RAISONS[r.mod]}` : 'non enregistrée (erreur antérieure à ce suivi)';
+  const sens = (r && L.sensReprise(r.mod, dispoCarte(k))) || (regles.has(k) ? 'regle' : 'ar-fr');
+  const reprise = REPRISES[sens] + (r?.mod === 'ecoute' && sens !== 'ecoute' ? ' (l’écoute reviendra avec une voix arabe qui répond)' : '');
+  return h('span', { class: 'petit doux detail-difficulte', 'data-modalite': r?.mod || '' },
+    `Raison : ${raison}. Reprise : ${reprise}. Prochaine échéance : ${c?.due ? echeance(c.due) : 'la révision lancée ici (la carte sera créée)'}.`);
+}
 function ecranErreurs() {
   const genre = (k) => (regles.has(k) ? 'regle' : mots.get(k)?.cat === 'lettre' ? 'lettre' : 'mot');
   const aConsolider = Object.entries(etat.erreurs).sort((a, b) => b[1] - a[1]).map(([k, n]) => ({ k, info: pluriel(n, 'erreur') }));
@@ -1705,7 +1747,7 @@ function ecranErreurs() {
     const id = `e-${[...k].map((c) => c.charCodeAt(0).toString(16)).join('')}`;
     const libelle = regles.has(k) ? h('span', {}, icone('regle'), ' ', ...mixte(regles.get(k).q)) : h('span', {}, ar(k, 'petit'), ' ', h('span', { class: 'doux' }, motDe(k)?.fr || ''));
     return h('div', { class: `ligne-erreur g-${genre(k)}` }, h('input', { type: 'checkbox', id, checked: coches.has(k), onchange: (e) => { if (e.target.checked) coches.add(k); else coches.delete(k); majBouton(); } }),
-      h('label', { for: id }, libelle), h('span', { class: 'petit doux' }, info));
+      h('label', { for: id }, libelle, h('br'), detailDifficulte(k)), h('span', { class: 'petit doux' }, info));
   };
   const listes = h('div', {});
   const remplir = () => {
@@ -1713,7 +1755,7 @@ function ecranErreurs() {
     const a = aConsolider.filter(garde), d = difficiles.filter(garde);
     const comps = Object.entries(etat.competences || {}).filter(([, c]) => c.ko > 0).sort((a, b) => b[1].ko - a[1].ko);
     const ecoutes = Object.entries(etat.ecoutes || {}).filter(([, e]) => e.date < L.aujourdhui());
-    listes.replaceChildren(
+    listes.replaceChildren(...[
       filtre === 'tous' && ecoutes.length ? h('h2', {}, 'Écoutes à vérifier') : null,
       filtre === 'tous' && ecoutes.length ? h('div', { class: 'bloc', 'data-ecoutes': ecoutes.length },
         h('p', {}, `${pluriel(ecoutes.length, 'écoute')} n’${ecoutes.length > 1 ? 'ont' : 'a'} pas pu être jugée${ecoutes.length > 1 ? 's' : ''} : la voix arabe ne répondait pas. Elle${ecoutes.length > 1 ? 's' : ''} ne compte${ecoutes.length > 1 ? 'nt' : ''} ni comme réussite ni comme erreur.`),
@@ -1721,10 +1763,12 @@ function ecranErreurs() {
           : h('p', { class: 'doux petit' }, 'Pour les reprendre, il faut une voix arabe qui répond (Réglages → Voix).')) : null,
       filtre === 'tous' && comps.length ? h('h2', {}, 'Compétences à reprendre') : null,
       filtre === 'tous' && comps.length ? h('div', { class: 'bloc liste-erreurs' }, comps.map(([k, c]) => h('div', { class: 'ligne-erreur' },
-        h('span', {}, h('strong', {}, ...mixte(c.libelle)), h('span', { class: 'petit doux' }, ` · séance ${index.seances.find((x) => x.id === c.seance)?.n ?? c.seance} · ${pluriel(c.ko, 'erreur')}`)),
+        h('span', {}, h('strong', {}, ...mixte(c.libelle)), h('span', { class: 'petit doux' }, ` · séance ${index.seances.find((x) => x.id === c.seance)?.n ?? c.seance} · ${pluriel(c.ko, 'erreur')}`),
+          h('br'), h('span', { class: 'petit doux detail-difficulte' }, `Raison : ${c.items.length || c.ko} question${(c.items.length || c.ko) > 1 ? 's ratées' : ' ratée'} sur ce point. Reprise : jusqu’à 3 autres questions du même point. Prochaine échéance conseillée : ${echeance(c.dernierKo ? L.ajouterJours(c.dernierKo, 1) : L.aujourdhui())}.`)),
         h('button', { type: 'button', 'aria-label': `Reprendre : ${c.libelle}`, onclick: () => reprendreCompetence(k) }, 'Reprendre')))) : null,
       h('h2', {}, 'À consolider'), a.length ? h('div', { class: 'bloc liste-erreurs' }, a.map(ligne)) : h('p', { class: 'doux' }, 'Aucune erreur à reprendre ici.'),
-      h('h2', {}, 'Mots difficiles'), d.length ? h('div', { class: 'bloc liste-erreurs' }, d.map(ligne)) : h('p', { class: 'doux' }, 'Aucun pour le moment : les cartes notées « Difficile » ou oubliées plusieurs fois apparaîtront ici.'));
+      h('h2', {}, 'Mots difficiles'), d.length ? h('div', { class: 'bloc liste-erreurs' }, d.map(ligne)) : h('p', { class: 'doux' }, 'Aucun pour le moment : les cartes notées « Difficile » ou oubliées plusieurs fois apparaîtront ici.')]
+      .filter(Boolean)); // replaceChildren écrirait « null » en texte
   };
   const filtres = h('div', { class: 'filtres', role: 'group', 'aria-label': 'Filtrer' }, [['tous', 'Tout'], ['lettre', 'Lettres'], ['mot', 'Mots'], ['regle', 'Règles']].map(([v, t]) =>
     h('button', { type: 'button', 'aria-pressed': String(v === filtre), onclick: (e) => { filtre = v; filtres.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b === e.currentTarget))); remplir(); } }, t)));
@@ -2078,7 +2122,7 @@ function ecranReglages() {
     liste('nouveauxMax', 'Mots nouveaux par tranche de 30 min', [[5, '5'], [10, '10'], [15, '15'], [20, '20']]),
     liste('revisionsMax', 'Révisions au maximum par jour', [[30, '30'], [60, '60'], [100, '100'], [200, '200']]),
     h('div', { class: 'reglage' }, h('label', { for: 'delais' }, 'Délais de révision', h('small', {}, 'Validés : 1, 3, 7, 14, 30, 90 jours, « Difficile » garde la boîte. Essai : délais proposés par le cahier du 6 décembre 2026, « Difficile » recule d’une boîte. Réversible à tout moment.')),
-      h('select', { id: 'delais', onchange: (e) => changer('delais', e.target.value) }, [['valides', 'Validés'], ['essai', 'Essai du cahier']].map(([v, x]) => h('option', { value: v, selected: R().delais === v }, x)))),
+      h('select', { id: 'delais', onchange: (e) => { etat.choixDelais = { choix: e.target.value, date: L.aujourdhui() }; changer('delais', e.target.value); } }, [['valides', 'Validés'], ['essai', 'Essai du cahier']].map(([v, x]) => h('option', { value: v, selected: R().delais === v }, x)))),
     h('p', { class: 'aide' }, "En cas de retard dans les cartes, les mots nouveaux arrivent moins vite le temps de rattraper. Un mot acquis revient tous les 90 jours."),
     h('h2', {}, 'Sauvegarde'),
     h('p', { class: 'aide' }, "Votre progression est enregistrée uniquement sur cet appareil. Exportez-la régulièrement : le fichier permet de la retrouver sur un autre appareil, ou après avoir vidé le navigateur."),

@@ -154,6 +154,64 @@ Un test ne vaut que pour ce qu'il vérifie : la colonne « Preuve » dit lequel.
 - Captures : `docs/v2/captures_lot3/`.
 - Attendus anciens : aucun n'a été changé. Les cas déjà écrits passent sans modification de leurs attendus.
 
+## Lot 4 : révisions et autonomie
+
+### Ce qui a été modifié
+- **Choix des délais** (section 1 des ordres) :
+  - un profil créé maintenant reçoit le nouveau modèle (« Essai du cahier »), comme depuis le lot 1 ;
+  - un ancien profil garde ses délais. L'Accueil lui propose une fois le nouveau modèle, avec deux boutons : « Essayer le nouveau modèle » et « Garder mes délais » ;
+  - le choix est enregistré (`etat.choixDelais`). Les échéances, les cartes et les autres réglages ne bougent pas : le modèle choisi s'applique à la prochaine révision de chaque carte ;
+  - réversible dans Réglages, rubrique Cartes. Un changement fait là compte comme un choix : la proposition ne revient pas.
+- **Délai écrit sous chaque bouton = délai appliqué** :
+  - une seule fonction décide de l'effet d'une note (`L.effetNote`) ; le texte sous le bouton en vient (`L.delaiAffiche`) ;
+  - défaut corrigé : quand une carte ratée revenait dans la même révision, le bouton annonçait « 3 jours » alors que rien ne changeait. Il dit maintenant « inchangée : demain » ;
+  - une carte pas encore due (Mes erreurs) dit « inchangée : 5 jours » au lieu de « échéance inchangée » sans date ;
+  - le bouton « Continuer » (mot écrit faux) affiche aussi son délai.
+- **Plafond du jour, toutes ouvertures comprises** :
+  - les révisions faites dans la journée sont comptées (`etat.revues`) ; l'Accueil, l'onglet Cartes et le Rappel ne proposent que ce qui reste ;
+  - avant, le plafond (60) valait pour chaque liste : chaque nouvelle ouverture proposait 60 cartes de plus ;
+  - l'onglet Cartes dit combien de cartes attendent les jours suivants (rien n'est perdu).
+- **Mots nouveaux** : le calcul est déplacé dans `L.nouveauxDuJour` (même règle, testée sur plusieurs ouvertures et au changement de jour).
+- **Quatre modalités** : reconnaissance, écriture, écoute, réemploi (`L.MODALITES`).
+  - Chaque erreur (révision ou exercice) et chaque « Difficile » enregistre sa raison : modalité, date, origine (`etat.raisons`) ;
+  - une réussite dans la même modalité retire la raison.
+- **Mes erreurs** :
+  - pour chaque mot ou règle : « Raison », « Reprise » (l'activité proposée) et « Prochaine échéance » ;
+  - pour chaque compétence : questions ratées, reprise par 3 autres questions, échéance conseillée (lendemain de l'erreur) ;
+  - une écoute ratée sans voix arabe est reprise en lecture, avec la mention que l'écoute reviendra avec une voix qui répond.
+- **Pas de cartes en plus** : une difficulté reste une seule carte, qui revient sous une autre forme.
+- **Après un échec** :
+  - dans la même révision, la carte revient après deux autres (si possible), sous une autre forme (`L.sensVariante`) ;
+  - cette reprise immédiate ne change ni l'échéance ni les compteurs : le rappel du lendemain reste ;
+  - à distance, le jour où la carte revient, elle est posée sous la forme ratée (`L.sensReprise`), si cette forme est possible ici. Exemple : pas d'écoute sans voix.
+
+### Preuves
+- Avant : `docs/v2/preuve_lot4_avant.txt`. Les nouveaux essais joués sur la version précédente (servie à part) échouent :
+  - V18delais : la carte ratée revient sans marque et la reprise annonce un délai ;
+  - V18offre : aucune proposition ;
+  - V19 : ni raison ni échéance dans Mes erreurs ;
+  - `app/lot4.test.mjs` : 6 échecs sur 6.
+- Après :
+  - `docs/v2/lot4_build.txt` : « problemes: aucun » ;
+  - `docs/v2/lot4_profils.txt` : 0 échec ;
+  - `docs/v2/lot4_unitaires.txt` : 51 tests sur 51 (dont les 6 de `app/lot4.test.mjs`) ;
+  - `docs/v2/lot4_recette_T.txt` : 20 sur 20 ;
+  - `docs/v2/lot4_recette_V_L.txt` : 16 sur 16 (V01, V04, V06, V09, V12, V14, V16, V17, V18, V18delais, V18offre, V19, L3, L4, L4routes, L5album) ;
+  - `docs/v2/lot4_e2e.txt` : essai complet des 26 séances, aucune erreur de console ;
+- Défaut ancien trouvé par les captures et corrigé : Mes erreurs affichait « nullnullnullnull » sous les filtres quand une rubrique était vide (`replaceChildren` écrit `null` en texte). V19 vérifie désormais qu'aucun « null » ni « undefined » ne s'affiche.
+- Incident pendant les essais : ma première version de ce correctif contenait une faute de syntaxe (une parenthèse au lieu d'un crochet). Mon contrôle de syntaxe ne lisait pas le fichier comme un module et ne l'a pas vue ; la recette T rejouée l'a révélée (10 échecs, écran « Chargement… »). Faute corrigée, contrôle refait en mode module (`node --input-type=module --check`), puis **tous** les essais ci-dessus rejoués après la correction : ce sont ces résultats qui sont donnés.
+- Captures : `docs/v2/captures_lot4/` (`V18-offre`, `V18-delais`, `V19-mes-erreurs`, `V19-plafond`, et celles des cas rejoués).
+- Attendus anciens : aucun n'a été changé.
+- Une seule correction de mon nouveau test V19, avant toute validation : j'attendais une échéance à 1 jour pour « Bien » en boîte 1, or un ancien profil garde les délais validés (3 jours). L'application était juste ; l'attendu est corrigé. Message d'échec gardé pour mémoire : « absence : bandeau 1, accueil « 60 cartes à revoir », Rappel 20, revues {"2026-12-07":20}, Cartes « 40 cartes » » (tout juste, sauf l'échéance que j'attendais).
+
+### Limites
+- Une règle n'a qu'une forme : sa reprise immédiate reste la même carte.
+- « Dire en arabe » (expression longue) compte comme réemploi ; il est jugé par l'élève.
+- Le plafond compte toute révision qui change une échéance, y compris une erreur sur une carte pas encore due (Mes erreurs).
+- L'échéance d'une compétence est « conseillée » : elle n'est pas planifiée dans le calendrier des cartes.
+- Une erreur antérieure au lot 4 n'a pas de raison enregistrée : Mes erreurs le dit (« non enregistrée »).
+- Le vrai changement de jour (minuit) et un téléphone réel ne sont pas essayés ici : la date est simulée dans le navigateur.
+
 ## Tableau V01 à V24
 
 | Cas | Statut | Preuve | Reste |
@@ -175,8 +233,8 @@ Un test ne vaut que pour ce qu'il vérifie : la colonne « Preuve » dit lequel.
 | V15 | vérifié | `lot3_autonomie.md` : les quatre degrés comptés par séance ; pour chaque séance B, la réponse sans liste et la tâche de transfert sont nommées. | Le transfert de B-004 (« Accueillez un nouvel étudiant ») reste une phrase guidée. |
 | V16 | vérifié | Unitaire V16 : aucune réponse visible dans les 21 leçons (consigne, énoncé, indice, sens, nom de l'image, translittération ; devinette contre titre et objectif) ; contre-exemples sur A-001, A-002, A-005, B-006 refusés. Navigateur V16 : 66 questions de A-001, A-002, A-005, B-006 contrôlées à l'écran avant réponse. Deux défauts trouvés et corrigés (devinettes de A-001 et A-007), un dans l'application (translittération de B-006.e5.1). | |
 | V17 | vérifié | Navigateur V17 : R-001 = B-001, B-002, B-003, B-006 ; R-002 vide, puis alimentée par une copie fictive de leçon 13 (réseau simulé) ; R-003 : 6 exercices de lecture, 6 d'écriture ; R-004 : oral et rédaction « hors score », ratés exprès, quiz juste → validée à 100 % ; R-005 : diagnostic partiel (T14). | |
-| V18 | vérifié en partie | Unitaire V18 : 2 modèles × 6 boîtes × 4 boutons, boîte 6 « Difficile » = 30 j, retour en boîte 5. Navigateur V18 : nouveau profil sur « essai », ancien profil sur « valides ». | Offre explicite et réversible aux anciens profils : lot 4. |
-| V19 | non exécuté | | Lot 4. |
+| V18 | vérifié | Unitaires V18 (lot 1 et lot 4) : 2 modèles × 6 boîtes × 4 boutons, délai écrit = délai appliqué, boîte 6 « Difficile » = 30 j et boîte 5. Navigateur V18 : nouveau profil sur « essai », ancien sur « valides ». V18delais : les 48 combinaisons jouées à l'écran, texte sous le bouton = échéance enregistrée = logique ; reprise immédiate « inchangée : demain ». V18offre : proposition une fois, « Garder » et « Essayer » sans changer cartes ni réglages, retour arrière dans Réglages, rien pour un profil neuf. | Essai sur téléphone réel. |
+| V19 | vérifié | Navigateur V19 : carte due dans 5 jours revue juste → « inchangée : 5 jours », rien ne change ; entraînement libre → aucune échéance, erreur ni révision comptée, chaque carte ratée revient une fois sous une autre forme ; plafond 30, deux ouvertures → 30 puis 0 (10 en attente) ; absence de 12 jours, 80 cartes en retard → « Bon retour », 60 à l'Accueil, 20 au Rappel, 40 ensuite ; mot raté à l'écrit revient à écrire, juste → raison retirée. Unitaires V19 : mots nouveaux sur plusieurs ouvertures, plafond du jour, reprise immédiate. | Vrai changement de jour et téléphone réel. |
 | V20 à V22 | non exécuté | | Lot 5. |
 | V23 | non exécuté (T19 couvre déjà caches voisins, hors ligne, mise à jour interrompue) | | Lot 6. |
 | V24 | non exécuté | | Lot 6. |
@@ -185,6 +243,7 @@ Aucun pourcentage global n'est donné ici.
 
 ## Note de reprise (si la session s'interrompt)
 1. Démarrer le serveur : `(cd app && python3 -m http.server 8765)`.
-2. Contrôles : `python3 -I scripts/build_contenu.py` (« problemes: aucun ») et `python3 -I scripts/test_profils.py` (« 0 échec »).
-3. Tests : `node --test app/*.test.mjs`, puis `node tests/recette.js V01 V04 V06 V09 V12 V14 V16 V17 V18`, puis `node tests/recette.js`. Tous doivent finir sans échec.
-4. Ensuite : lot 4 (offre explicite et réversible du modèle de révision aux anciens profils ; V18 complet, V19).
+2. Syntaxe : `node --input-type=module --check < app/app.js` (même chose pour `logic.js`). Contrôles : `python3 -I scripts/build_contenu.py` (« problemes: aucun ») et `python3 -I scripts/test_profils.py` (« 0 échec »).
+3. Tests : `node --test app/*.test.mjs`, puis `node tests/recette.js V01 V04 V06 V09 V12 V14 V16 V17 V18 V18delais V18offre V19`, puis `node tests/recette.js`. Tous doivent finir sans échec.
+4. Ajouter aux essais nommés : `V18delais V18offre V19` (lot 4).
+5. Ensuite : lot 5 (première activité avant le profil, cinq onglets, leçon guidée, Album pour toutes les leçons, V20 à V22, A01 à A10).

@@ -1,0 +1,13 @@
+V18delais | ÉCHEC | valides/0 : 12 cartes vues
+V18offre | ÉCHEC | ancien profil : pas de proposition
+V19 | ÉCHEC | locator.innerText: Timeout 30000ms exceeded.
+
+0 réussis sur 3 joués
+not ok 1 - V18 : sous chaque bouton, le délai affiché est celui appliqué (2 modèles × 6 boîtes × 4 réponses)
+not ok 2 - V19 : carte pas encore due, reprise immédiate : rien ne change et le bouton le dit
+not ok 3 - V19 : plafond des révisions sur toute la journée, quelle que soit le nombre d’ouvertures
+not ok 4 - Lot 4 : quatre modalités distinctes (reconnaissance, écriture, écoute, réemploi)
+not ok 5 - Lot 4 : une difficulté revient sous la forme ratée (à distance), et sous une autre forme juste après l’échec
+not ok 6 - V19 : mots nouveaux, plafond de la journée sur plusieurs ouvertures (et remis à zéro le lendemain)
+# pass 0
+# fail 6

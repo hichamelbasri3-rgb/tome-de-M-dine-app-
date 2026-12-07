@@ -1,0 +1,42 @@
+police Noto Naskh Arabic : [ 'loaded' ]
+feuille d’écriture : madina-ecriture-b.pdf
+historique : retour depuis l’accueil → /seance/A-001
+A-001 (ecriture) : 100 % | cartes 2 | en attente 0 | erreurs 0
+reprise proposée : Reprendre à l'étape « Objectif »
+mot touché en lecture : بَابٌ : une porte
+A-002 (ecriture) : 83,3 % | cartes 5 | en attente 0 | erreurs 1
+A-003 (ecriture) : 83,3 % | cartes 14 | en attente 0 | erreurs 0
+A-004 (ecriture) : 100 % | cartes 17 | en attente 0 | erreurs 1
+A-005 (ecriture) : 80 % | cartes 19 | en attente 0 | erreurs 4
+A-006 (ecriture) : 80 % | cartes 21 | en attente 0 | erreurs 8
+A-007 (ecriture) : 80 % | cartes 27 | en attente 0 | erreurs 9
+enregistrement de la voix : ok
+A-008 (ecriture) : 100 % | cartes 29 | en attente 0 | erreurs 10
+A-009 (ecriture) : 80 % | cartes 31 | en attente 0 | erreurs 11
+A-010 (ecriture) : 80 % | cartes 33 | en attente 0 | erreurs 12
+A-011 (ecriture) : 100 % | cartes 35 | en attente 0 | erreurs 13
+A-012 (ecriture) : 83,3 % | cartes 37 | en attente 0 | erreurs 14
+A-013 (ecriture) : 80 % | cartes 40 | en attente 0 | erreurs 14
+A-014 (ecriture) : 80 % | cartes 42 | en attente 0 | erreurs 15
+A-015 (ecriture) : 88,8 % | cartes 42 | en attente 1 | erreurs 16
+B-001 (grammaire) : 87,5 % | cartes 45 | en attente 13 | erreurs 17
+B-002 (grammaire) : 87,5 % | cartes 47 | en attente 25 | erreurs 18
+B-003 (grammaire) : 87,5 % | cartes 49 | en attente 30 | erreurs 19
+B-004 (lecture) : 85,7 % | cartes 49 | en attente 42 | erreurs 19
+B-005 (expression) : 87,5 % | cartes 51 | en attente 54 | erreurs 19
+B-006 (grammaire) : 85,7 % | cartes 54 | en attente 66 | erreurs 20
+R-001 (revision) : 55,5 % | cartes 54 | en attente 66 | erreurs 25
+R-002 (revision) : ? | cartes 54 | en attente 66 | erreurs 25
+R-003 (revision) : 28,5 % | cartes 59 | en attente 61 | erreurs 23
+R-004 (revision) : 12,5 % | cartes 59 | en attente 61 | erreurs 29
+R-005 (revision) : 25,9 % | cartes 64 | en attente 56 | erreurs 30
+cartes de règles : 14
+sortes de cartes vues : { 'ar-fr': 112, 'fr-ar': 27, phrase: 0 }
+test de fin de château : {"R-005":{"v":2,"date":"2026-12-07","pct":25.9,"parType":{"expression":{"justes":2,"total":8},"ecriture":{"justes":2,"total":6},"grammaire":{"justes":2,"total":7},"lecture":{"justes":1,"total":6}},"statut":"diagnostic","meilleur":25.9,"reussiLe":null,"definitifLe":null,"passations":[{"date":"2026-12-07","correct":7,"verifie":27,"prevu":30,"pct":25.9,"verdict":"a-consolider","motifs":["moins de 80 %"],"statut":"diagnostic","construites":6,"prevues":55,"version":"d1a8dc01c7","competences":["B005.capitales","B005.salutations","A015.lettres","B005.vocabulaire","B005.nationalites","A006.lettres","B003.vocab","B006.article.tanwine","A002.longues","B004.vocab","A010.lettres","B001.reponse","B003.distance","B006.phrase.nominale","B004.interlocuteurs","B004.salut","B004.detail","B002.fermee"]}],"aRefaire":["B-005","A-015","A-006","B-003","B-006","B-004","A-010","B-001","A-002"]}}
+Mes erreurs : lignes 62 | cochées 5
+album : 3 fiches ; sens : السَّرِيرُ : un lit (سَرِيرٌ)
+lexique "chat": ش | shīn : le son ch de « chat » (trois points dessus) | en cours (boîte 3) | قِطٌّ | qiṭṭun | un chat | racine ق ط ط | en attente
+lexique sans translit, fr d’abord: alif : allonge le son a → ā | ا | en cours (boîte 2)
+export: madina-sauvegarde-2026-12-07.json
+SW actif: true | hors ligne, titre: Réglages
+ERREURS CONSOLE: aucune

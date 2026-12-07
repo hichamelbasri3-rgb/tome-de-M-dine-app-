@@ -388,6 +388,164 @@ CAS.V18 = async () => {
   verifier(neufDelais === 'essai' && ecranNeuf === 'essai' && ecranAncien === 'valides', `nouveau : ${neufDelais}/${ecranNeuf} ; ancien : ${ecranAncien}`);
   return `profil créé : délais « ${ecranNeuf} » (enregistré : ${neufDelais}) ; ancien profil sans ce réglage : « ${ecranAncien} », inchangé`;
 };
+// ---------- Lot 4 : révisions et autonomie ----------
+const MOTS = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'app', 'content', 'fr', 'mots.json'), 'utf8'));
+const jours = (d, n) => { const x = new Date(d + 'T12:00'); x.setDate(x.getDate() + n); const q = (k) => String(k).padStart(2, '0'); return `${x.getFullYear()}-${q(x.getMonth() + 1)}-${q(x.getDate())}`; };
+const ecart = (a, b) => Math.round((new Date(b + 'T12:00') - new Date(a + 'T12:00')) / 864e5);
+const texteDelai = (d) => (d <= 0 ? 'aujourd’hui' : d === 1 ? 'demain' : `${d} jours`);
+// Révise les cartes affichées (« Voir la réponse » puis le bouton n° note) jusqu'à ce qu'il n'y en ait plus ;
+// noteRepasse : bouton choisi quand une carte ratée revient dans la même révision. Rend ce qui était écrit sous le bouton.
+async function reviserTout(p, note, noteRepasse = note) {
+  const vus = [];
+  for (;;) {
+    // « Voir la réponse » (carte à lire) ou « Je ne sais pas » (carte à écrire, par exemple la variante d'une carte ratée)
+    const voir = p.getByRole('button', { name: /^(Voir la réponse|Je ne sais pas)$/ });
+    if (!(await voir.first().waitFor({ timeout: 2500 }).then(() => true, () => false))) return vus;
+    const repasse = (await p.locator('[data-repasse]').count()) > 0, forme = repasse ? await p.locator('[data-repasse]').getAttribute('data-repasse') : null;
+    const ecrire = (await voir.first().innerText()) === 'Je ne sais pas';
+    await voir.first().click();
+    const b = p.locator('.notes button.note').nth(ecrire ? 0 : repasse ? noteRepasse : note);
+    vus.push({ repasse, forme, ecrire, delai: (await b.locator('small').count()) ? await b.locator('small').innerText() : null });
+    await b.click();
+  }
+}
+// V18 (lot 4) : dans l'écran, le délai écrit sous chaque bouton est celui appliqué ; 2 modèles × 6 boîtes × 4 boutons.
+// Six cartes de règle (une seule forme, donc toujours « Voir la réponse »), une par boîte, dues aujourd'hui.
+CAS.V18delais = async () => {
+  const cles = MOTS.regles.slice(0, 6).map((r) => r.id);
+  let n = 0;
+  const lignes = [];
+  for (const modele of ['valides', 'essai']) for (let note = 0; note < 4; note++) {
+    const cartes = Object.fromEntries(cles.map((k, i) => [k, { box: i + 1, due: auj, ok: 0, ko: 0 }]));
+    const p = await ouvrir(neuf({ cartes, reglages: { jours: [1, 2, 3, 4, 5], delais: modele }, choixDelais: { choix: modele, date: auj } }), '#/cartes');
+    await p.getByRole('button', { name: /Commencer/ }).click();
+    const vus = await reviserTout(p, note, 2); // une carte ratée revient : « Bien » à la reprise immédiate
+    const e = await lireEtat(p);
+    const attendu = await logique(p, `return [1, 2, 3, 4, 5, 6].map((box) => [L.boiteApres({ box }, ${note}, '${modele}'), L.delaiApres({ box }, ${note}, '${modele}')])`);
+    const premiers = vus.filter((v) => !v.repasse), reprises = vus.filter((v) => v.repasse);
+    verifier(premiers.length === 6, `${modele}/${note} : ${premiers.length} cartes vues`);
+    cles.forEach((k, i) => {
+      const c = e.cartes[k], d = ecart(auj, c.due);
+      verifier(premiers[i].delai === texteDelai(d), `${modele}, boîte ${i + 1}, bouton ${note} : écrit « ${premiers[i].delai} », appliqué ${d} j`);
+      verifier(d === attendu[i][1] && c.box === attendu[i][0], `${modele}, boîte ${i + 1}, bouton ${note} : ${c.box}/${d} j au lieu de ${attendu[i]}`);
+      verifier(c.ok + c.ko === 1, `${modele}, boîte ${i + 1} : ${c.ok + c.ko} révisions comptées pour une`);
+      n++;
+    });
+    // ratée puis réussie tout de suite : la reprise est annoncée sans effet et ne remplace pas le rappel du lendemain
+    if (note === 0) verifier(reprises.length === 6 && reprises.every((v) => v.delai === 'inchangée : demain') && cles.every((k) => e.cartes[k].box === 1 && e.cartes[k].due === jours(auj, 1)),
+      `reprise immédiate : ${JSON.stringify(reprises)}`);
+    verifier((e.revues || {})[auj] === 6, `révisions du jour comptées : ${JSON.stringify(e.revues)}`);
+    lignes.push(`${modele}/${['À revoir', 'Difficile', 'Bien', 'Facile'][note]} : ${premiers.map((v) => v.delai).join(', ')}`);
+    if (modele === 'essai' && note === 1) await capture(p, 'V18-delais');
+    await p.context().close();
+  }
+  return `${n} combinaisons jouées dans l'écran, délai écrit = délai appliqué = logique ; ${lignes.join(' ; ')} ; reprise immédiate après « À revoir » : « inchangée : demain », boîte 1, due demain`;
+};
+// V18 (lot 4) : proposition explicite et réversible aux anciens profils ; échéances et préférences gardées.
+CAS.V18offre = async () => {
+  const cles = MOTS.regles.slice(0, 3).map((r) => r.id);
+  const cartes = Object.fromEntries(cles.map((k, i) => [k, { box: i + 2, due: jours(auj, 3 + i), ok: 1, ko: 0 }]));
+  const p = await ouvrir(neuf({ cartes, reglages: { jours: [1, 3, 5], revisionsMax: 100 } }), '#/');
+  verifier(await p.locator('[data-offre="delais"]').count() === 1, 'ancien profil : pas de proposition');
+  await capture(p, 'V18-offre');
+  await p.getByRole('button', { name: 'Garder mes délais' }).click();
+  let e = await lireEtat(p);
+  verifier(e.reglages.delais === 'valides' && e.choixDelais?.choix === 'valides' && JSON.stringify(e.cartes) === JSON.stringify(cartes), 'garder : ' + JSON.stringify(e.reglages.delais));
+  await p.reload(); await p.waitForTimeout(500);
+  verifier(await p.locator('[data-offre="delais"]').count() === 0, 'la proposition revient après un refus');
+  const q = await ouvrir(neuf({ cartes, reglages: { jours: [1, 3, 5], revisionsMax: 100 } }), '#/');
+  await q.getByRole('button', { name: 'Essayer le nouveau modèle' }).click();
+  e = await lireEtat(q);
+  verifier(e.reglages.delais === 'essai' && JSON.stringify(e.cartes) === JSON.stringify(cartes) && e.reglages.revisionsMax === 100 && e.reglages.jours.join() === '1,3,5', 'essayer : ' + JSON.stringify(e.reglages));
+  await q.goto(URL + '#/reglages'); await q.waitForTimeout(300);
+  const ecran = await q.locator('#delais').inputValue();
+  await q.locator('#delais').selectOption('valides'); await q.waitForTimeout(200);
+  e = await lireEtat(q);
+  await q.goto(URL + '#/'); await q.waitForTimeout(300);
+  verifier(ecran === 'essai' && e.reglages.delais === 'valides' && await q.locator('[data-offre="delais"]').count() === 0, `retour arrière : écran ${ecran}, enregistré ${e.reglages.delais}`);
+  const r = await ouvrir(null, '#/');
+  await r.getByRole('button', { name: 'Créer mon profil' }).click();
+  await r.fill('#pseudo', 'Essai'); await r.getByRole('button', { name: "C'est parti" }).click();
+  await r.getByText('Commencer la séance').waitFor();
+  verifier(await r.locator('[data-offre="delais"]').count() === 0, 'proposition montrée à un profil neuf');
+  return 'ancien profil : proposition affichée une fois ; « Garder » : délais validés, cartes identiques, plus de proposition après rechargement ; « Essayer » : modèle du cahier, échéances, plafond et jours d’étude identiques ; retour aux délais validés dans Réglages ; profil neuf : aucune proposition';
+};
+// V19 : carte hors échéance, entraînement libre, deux ouvertures, retour après une absence ; aucun double comptage.
+CAS.V19 = async () => {
+  const obs = [];
+  // 1. carte pas encore due, revue depuis Mes erreurs
+  const k = MOTS.regles[0].id, dans5 = jours(auj, 5);
+  let p = await ouvrir(neuf({ cartes: { [k]: { box: 3, due: dans5, ok: 2, ko: 1 } }, erreurs: { [k]: 1 }, raisons: { [k]: { mod: 'reconnaissance', le: jours(auj, -2), src: 'revision' } } }), '#/erreurs');
+  const detail = await p.locator('.detail-difficulte').first().innerText();
+  verifier(/Raison : erreur en révision, sens non retrouvé/.test(detail) && /Reprise : carte de règle/.test(detail) && new RegExp(`Prochaine échéance : le `).test(detail), 'Mes erreurs : ' + detail);
+  verifier(!/null|undefined/.test(await texte(p)), 'Mes erreurs affiche « null » ou « undefined »');
+  await capture(p, 'V19-mes-erreurs');
+  await p.getByRole('button', { name: /Réviser la sélection/ }).click();
+  const vus1 = await reviserTout(p, 2);
+  let e = await lireEtat(p);
+  verifier(vus1[0].delai === 'inchangée : 5 jours' && e.cartes[k].due === dans5 && e.cartes[k].ok === 2 && !(e.revues || {})[auj] && !e.erreurs[k], `hors échéance : « ${vus1[0].delai} », ${JSON.stringify(e.cartes[k])}, revues ${JSON.stringify(e.revues)}`);
+  obs.push(`carte due dans 5 jours revue (Bien) : bouton « ${vus1[0].delai} », échéance et compteurs inchangés, erreur retirée`);
+  await p.context().close();
+  // 2. entraînement libre (séance B-001 faite) : rien ne bouge
+  const deB = MOTS.mots.filter((m) => m.seance === 'B-001').map((m) => m.ar);
+  const cartesB = Object.fromEntries(deB.map((x) => [x, { box: 2, due: jours(auj, 3), ok: 1, ko: 0 }]));
+  p = await ouvrir(neuf({ cartes: cartesB, seances: { 'B-001': fixture().seances?.['B-001'] || { date: auj, score: 100 } } }), '#/cartes');
+  await p.locator('.chapitre', { hasText: seance('B-001').titre_fr }).getByRole('button', { name: /Entraînement/ }).click();
+  const vus2 = await reviserTout(p, 0);
+  e = await lireEtat(p);
+  verifier(vus2.length >= deB.length && vus2.every((v) => v.delai === null) && JSON.stringify(e.cartes) === JSON.stringify(cartesB) && !(e.revues || {})[auj] && !Object.keys(e.erreurs).length && !Object.keys(e.raisons || {}).length,
+    `entraînement : ${vus2.length} cartes, ${JSON.stringify(e.revues)}, ${JSON.stringify(e.erreurs)}`);
+  const variantes = vus2.filter((v) => v.repasse);
+  verifier(variantes.length === deB.length + 3 && variantes.every((v) => v.forme && v.forme !== 'ar-fr' || v.forme === null), 'variantes : ' + JSON.stringify(variantes.slice(0, 3)));
+  obs.push(`entraînement libre : ${vus2.length - variantes.length} cartes notées « À revoir », chacune revenue une fois après deux autres sous une autre forme (${[...new Set(variantes.map((v) => v.forme || 'règle'))].join(', ')}), aucune échéance, erreur ni révision comptée`);
+  await p.context().close();
+  // 3. deux ouvertures le même jour, plafond de 30 révisions : la seconde n'en propose plus
+  const quarante = MOTS.mots.slice(0, 40).map((m) => m.ar);
+  const cartes40 = Object.fromEntries(quarante.map((x) => [x, { box: 1, due: auj, ok: 0, ko: 0 }]));
+  p = await ouvrir(neuf({ cartes: cartes40, reglages: { jours: [1, 2, 3, 4, 5], revisionsMax: 30 } }), '#/cartes');
+  const avant = await p.locator('.grand-chiffre').innerText();
+  await p.getByRole('button', { name: /Commencer/ }).click();
+  const vus3 = await reviserTout(p, 2);
+  e = await lireEtat(p);
+  await p.context().close();
+  const q = await ouvrir(e, '#/cartes');
+  const apres = await q.locator('.grand-chiffre').innerText(), attente = await q.locator('[data-plafond]').getAttribute('data-plafond');
+  await capture(q, 'V19-plafond');
+  await q.goto(URL + '#/'); await q.waitForTimeout(300);
+  const accueil = await q.locator('.indicateur').nth(1).innerText();
+  verifier(vus3.length === 30 && (e.revues || {})[auj] === 30 && /^0/.test(apres) && attente === '10' && /^0/.test(accueil),
+    `deux ouvertures : 1re ${avant} (${vus3.length} revues), 2e « ${apres} », en attente ${attente}, accueil « ${accueil} »`);
+  obs.push(`plafond 30 : 1re ouverture ${avant.replace(/\s+/g, ' ')}, 30 revues ; 2e ouverture : 0 à réviser, 10 en attente (avant le lot 4 : 10 de plus)`);
+  // 4. retour après 12 jours : 80 cartes en retard ; Rappel de séance (20 au plus) puis onglet Cartes, total du jour ≤ 60
+  const quatreVingts = MOTS.mots.slice(0, 80).map((m) => m.ar);
+  const cartes80 = Object.fromEntries(quatreVingts.map((x) => [x, { box: 1, due: jours(auj, -10), ok: 0, ko: 0 }]));
+  p = await ouvrir(neuf({ cartes: cartes80, jours: [jours(auj, -12)], seances: { 'A-001': { date: jours(auj, -12) } } }), '#/');
+  const bandeau = await p.locator('.retour-absence').count(), indic = await p.locator('.indicateur').nth(1).innerText();
+  await p.goto(URL + '#/seance/B-001'); await p.waitForTimeout(400);
+  await p.getByRole('button', { name: 'Commencer', exact: true }).click();
+  const vus4 = await reviserTout(p, 2);
+  e = await lireEtat(p);
+  await p.context().close();
+  const r = await ouvrir(e, '#/cartes');
+  const reste = await r.locator('.grand-chiffre').innerText();
+  const revu = Object.entries(e.cartes).filter(([, c]) => c.due > auj);
+  verifier(bandeau === 1 && /^60/.test(indic) && vus4.length === 20 && (e.revues || {})[auj] === 20 && new RegExp(`^${60 - 20}`).test(reste) && revu.length === 20 && revu.every(([, c]) => c.due === jours(auj, 3) && c.box === 2 && c.ok === 1),
+    `absence : bandeau ${bandeau}, accueil « ${indic.replace(/\s+/g, " ")} », Rappel ${vus4.length}, revues ${JSON.stringify(e.revues)}, Cartes « ${reste.replace(/\s+/g, " ")} »`);
+  obs.push(`absence de 12 jours, 80 cartes en retard : « Bon retour », accueil ${indic.replace(/\s+/g, ' ')} ; Rappel : 20 ; Cartes ensuite : ${reste.replace(/\s+/g, ' ')} (60 − 20) ; chaque carte revue une fois (boîte 2, échéance dans 3 jours comptée depuis aujourd’hui)`);
+  // 5. à distance, la forme ratée : بَابٌ raté à l'écrit revient à écrire ; écrit juste, la raison sort de la liste
+  const bab = 'بَابٌ';
+  p = await ouvrir(neuf({ cartes: { [bab]: { box: 1, due: auj, ok: 0, ko: 1 } }, erreurs: { [bab]: 1 }, raisons: { [bab]: { mod: 'ecriture', le: jours(auj, -1), src: 'revision' } } }), '#/cartes');
+  await p.getByRole('button', { name: /Commencer/ }).click();
+  await p.getByRole('button', { name: 'Je ne sais pas' }).waitFor();
+  for (const l of ['ب', 'ا', 'ب']) await p.locator('.tuiles button:not([disabled])', { hasText: l }).first().click();
+  await p.getByRole('button', { name: 'Vérifier' }).click();
+  const juste = await p.locator('.retour.juste').count();
+  await p.locator('.notes button.note', { hasText: 'Bien' }).click(); await p.waitForTimeout(200);
+  e = await lireEtat(p);
+  verifier(juste === 1 && !e.raisons?.[bab] && !e.erreurs[bab] && e.cartes[bab].box === 2, `reprise à l'écrit : juste ${juste}, ${JSON.stringify(e.raisons)}, ${JSON.stringify(e.cartes[bab])}`);
+  obs.push('بَابٌ raté à l’écrit la veille : revient comme carte à écrire ; écrit juste puis « Bien » → raison et erreur retirées, boîte 2');
+  return obs.join(' ; ');
+};
 // V10 / V12 : B-005, « Saluez votre voisin » joué dans l'écran. Les exercices d'avant sont répondus justes.
 async function jusquA(p, s, cible) {
   const tous = s.exercices.flatMap((g) => g.items.map((it) => ({ forme: g.forme, consigne: g.consigne, ...it })));

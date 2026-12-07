@@ -49,6 +49,53 @@ export function reviser(carte, note, date, modele = 'valides') {
   const juste = !!note;
   return { ...carte, box, due: ajouterJours(date, d), ok: carte.ok + (juste ? 1 : 0), ko: carte.ko + (juste ? 0 : 1), diff: note === 1 || undefined };
 }
+// V2 · lot 4 : effet réel d'une note ; le délai affiché sous chaque bouton vient de cette fonction.
+// Carte pas encore due (Mes erreurs, révision R) : une réussite ne la fait pas monter ; une erreur compte.
+// repasse : la carte ratée revient dans la même révision ; cette reprise immédiate ne change rien (le rappel du lendemain reste).
+export function effetNote(carte, note, date, modele = 'valides', { repasse = false } = {}) {
+  const change = !!carte && !repasse && (!note || !carte.due || carte.due <= date);
+  return { change, carte: change ? reviser(carte, note, date, modele) : carte };
+}
+// Jours jusqu'à la nouvelle échéance, ou null si la note ne change rien.
+export function delaiAffiche(carte, note, date, modele, ctx) {
+  const r = effetNote(carte, note, date, modele, ctx);
+  return r.change ? ecartJours(date, r.carte.due) : null;
+}
+// Plafond des révisions du jour, compté sur toutes les ouvertures de la journée (revues : { date: nombre }).
+export const resteRevisions = (max, revues, date) => Math.max(0, max - ((revues || {})[date] || 0));
+// Mots nouveaux du jour : le plafond vaut pour la journée, toutes ouvertures et séances comprises (introduits : { date: nombre }).
+export function nouveauxDuJour({ cartes, enAttente, introduits }, date, plafond) {
+  const c = { ...cartes }, attente = [...enAttente];
+  let deja = (introduits || {})[date] || 0, n = 0;
+  while (deja < plafond && attente.length) {
+    const m = attente.shift();
+    if (!c[m]) { c[m] = nouvelleCarte(date); deja++; n++; }
+  }
+  return { cartes: c, enAttente: attente, introduits: { [date]: deja }, n };
+}
+// Difficultés : quatre modalités au moins, pour dire pourquoi un mot revient et sous quelle forme.
+export const MODALITES = ['reconnaissance', 'ecriture', 'ecoute', 'reemploi'];
+const MOD_SENS = { 'ar-fr': 'reconnaissance', regle: 'reconnaissance', 'fr-ar': 'ecriture', ecoute: 'ecoute', 'fr-ar-oral': 'reemploi', phrase: 'reemploi', pluriel: 'reemploi', masdar: 'reemploi' };
+export const modaliteSens = (sens) => MOD_SENS[sens];
+export function modaliteItem(item) {
+  if (item.audio || item.forme === 'ecoute') return 'ecoute';
+  if (['ecrire', 'libre'].includes(item.forme)) return 'ecriture';
+  if (['completer', 'erreur', 'tri', 'ordre', 'oral', 'redaction'].includes(item.forme)) return 'reemploi';
+  return 'reconnaissance';
+}
+// dispo : { voix, phrase, pluriel, masdar, long, regle } ; long = expression à dire plutôt qu'à écrire.
+const ecrit = (d) => (d.long ? 'fr-ar-oral' : 'fr-ar');
+// À distance (le jour où la carte revient) : la forme ratée, si elle est possible ici.
+export function sensReprise(mod, d = {}) {
+  if (d.regle) return 'regle';
+  return { reconnaissance: 'ar-fr', ecriture: ecrit(d), ecoute: d.voix ? 'ecoute' : null,
+    reemploi: d.phrase ? 'phrase' : d.pluriel ? 'pluriel' : d.masdar ? 'masdar' : 'fr-ar-oral' }[mod] ?? null;
+}
+// Juste après un échec (après deux autres cartes) : une autre forme que celle ratée ; null si la carte n'en a qu'une.
+export function sensVariante(rate, d = {}) {
+  if (rate === 'regle' || d.regle) return null;
+  return ['ar-fr', d.voix && 'ecoute', ecrit(d), d.phrase && 'phrase'].find((x) => x && x !== rate) || null;
+}
 // cartes : objet { motArabe: carte } ; renvoie les mots dus : boîte la plus basse d'abord (les erreurs récentes), puis les plus en retard.
 export function cartesDues(cartes, date, max) {
   return Object.entries(cartes)
