@@ -1,0 +1,280 @@
+TAP version 13
+# Subtest: T02 : ā, ay et aw distingués
+ok 1 - T02 : ā, ay et aw distingués
+  ---
+  duration_ms: 1.197859
+  type: 'test'
+  ...
+# Subtest: T12 : seuil de 80 % sur la fraction exacte
+ok 2 - T12 : seuil de 80 % sur la fraction exacte
+  ---
+  duration_ms: 0.188916
+  type: 'test'
+  ...
+# Subtest: score vérifié : réponses jugées par l’élève et écoutes sans voix mises à part
+ok 3 - score vérifié : réponses jugées par l’élève et écoutes sans voix mises à part
+  ---
+  duration_ms: 0.321416
+  type: 'test'
+  ...
+# Subtest: T13 : quinze séances A à zéro ne donnent pas la maîtrise
+ok 4 - T13 : quinze séances A à zéro ne donnent pas la maîtrise
+  ---
+  duration_ms: 0.351428
+  type: 'test'
+  ...
+# Subtest: T14 : test du tome réussi alors que le tome est incomplet = diagnostic partiel
+ok 5 - T14 : test du tome réussi alors que le tome est incomplet = diagnostic partiel
+  ---
+  duration_ms: 0.125646
+  type: 'test'
+  ...
+# Subtest: T17 : une sauvegarde abîmée est refusée avec la raison
+ok 6 - T17 : une sauvegarde abîmée est refusée avec la raison
+  ---
+  duration_ms: 4.816022
+  type: 'test'
+  ...
+# Subtest: T06 : espace manquant signalé
+ok 7 - T06 : espace manquant signalé
+  ---
+  duration_ms: 1.065205
+  type: 'test'
+  ...
+# Subtest: T07 : ة/ه, hamza et ى/ي selon la tâche
+ok 8 - T07 : ة/ه, hamza et ى/ي selon la tâche
+  ---
+  duration_ms: 0.402058
+  type: 'test'
+  ...
+# Subtest: T08 : vocalisation, signes absents et faux distingués
+ok 9 - T08 : vocalisation, signes absents et faux distingués
+  ---
+  duration_ms: 0.664052
+  type: 'test'
+  ...
+# Subtest: T04 et T05 : salutation de B-005, variantes et critères
+ok 10 - T04 et T05 : salutation de B-005, variantes et critères
+  ---
+  duration_ms: 3.017051
+  type: 'test'
+  ...
+# Subtest: T10 : délais d’essai du cahier, réversibles
+ok 11 - T10 : délais d’essai du cahier, réversibles
+  ---
+  duration_ms: 0.439357
+  type: 'test'
+  ...
+# Subtest: translittération des mots de la leçon pilote
+ok 12 - translittération des mots de la leçon pilote
+  ---
+  duration_ms: 1.559981
+  type: 'test'
+  ...
+# Subtest: cartes : monter, retomber, rester en rappel tous les 90 jours
+ok 13 - cartes : monter, retomber, rester en rappel tous les 90 jours
+  ---
+  duration_ms: 1.921897
+  type: 'test'
+  ...
+# Subtest: quatre notes : À revoir, Difficile, Bien, Facile
+ok 14 - quatre notes : À revoir, Difficile, Bien, Facile
+  ---
+  duration_ms: 0.227665
+  type: 'test'
+  ...
+# Subtest: cartes dues : boîte la plus basse d’abord, plafond
+ok 15 - cartes dues : boîte la plus basse d’abord, plafond
+  ---
+  duration_ms: 0.198758
+  type: 'test'
+  ...
+# Subtest: sens des cartes et plafond de mots nouveaux
+ok 16 - sens des cartes et plafond de mots nouveaux
+  ---
+  duration_ms: 0.241666
+  type: 'test'
+  ...
+# Subtest: score et validation à 80 %
+ok 17 - score et validation à 80 %
+  ---
+  duration_ms: 0.134743
+  type: 'test'
+  ...
+# Subtest: calendrier : jours choisis, 15 ou 60 min par jour
+ok 18 - calendrier : jours choisis, 15 ou 60 min par jour
+  ---
+  duration_ms: 0.740165
+  type: 'test'
+  ...
+# Subtest: série de jours : jours choisis, repos neutres, rattrapage dans la semaine
+ok 19 - série de jours : jours choisis, repos neutres, rattrapage dans la semaine
+  ---
+  duration_ms: 0.314071
+  type: 'test'
+  ...
+# Subtest: dates : passage de mois et d’année
+ok 20 - dates : passage de mois et d’année
+  ---
+  duration_ms: 0.245581
+  type: 'test'
+  ...
+# Subtest: agenda : rendez-vous répété aux jours d'étude, avec alarme
+ok 21 - agenda : rendez-vous répété aux jours d'étude, avec alarme
+  ---
+  duration_ms: 1.991406
+  type: 'test'
+  ...
+# Subtest: certificat : PDF valide autour d'une image, numéro stable
+ok 22 - certificat : PDF valide autour d'une image, numéro stable
+  ---
+  duration_ms: 0.601066
+  type: 'test'
+  ...
+# Subtest: voyelles par paliers
+ok 23 - voyelles par paliers
+  ---
+  duration_ms: 0.392781
+  type: 'test'
+  ...
+# Subtest: correction lettre par lettre
+ok 24 - correction lettre par lettre
+  ---
+  duration_ms: 0.916102
+  type: 'test'
+  ...
+# Subtest: cartes dérivées : pluriel et masdar dès la boîte 3
+ok 25 - cartes dérivées : pluriel et masdar dès la boîte 3
+  ---
+  duration_ms: 0.137053
+  type: 'test'
+  ...
+# Subtest: V10 : les six entrées de B-005
+ok 26 - V10 : les six entrées de B-005
+  ---
+  duration_ms: 8.51642
+  type: 'test'
+  ...
+# Subtest: V11 : ponctuation, espaces, formes Unicode, voyelles, ordre des mots
+ok 27 - V11 : ponctuation, espaces, formes Unicode, voyelles, ordre des mots
+  ---
+  duration_ms: 3.508985
+  type: 'test'
+  ...
+# Subtest: V11 : espaces utiles et lettres en trop dans une phrase (mode lettres)
+ok 28 - V11 : espaces utiles et lettres en trop dans une phrase (mode lettres)
+  ---
+  duration_ms: 1.069152
+  type: 'test'
+  ...
+# Subtest: V12 : autoévaluation et aide ne prouvent pas une réussite autonome
+ok 29 - V12 : autoévaluation et aide ne prouvent pas une réussite autonome
+  ---
+  duration_ms: 0.744719
+  type: 'test'
+  ...
+# Subtest: V11 : orthographe (dictées) et vocalisation
+ok 30 - V11 : orthographe (dictées) et vocalisation
+  ---
+  duration_ms: 1.646574
+  type: 'test'
+  ...
+# Subtest: V16 : aucune réponse visible par mégarde, dans les 21 leçons
+ok 31 - V16 : aucune réponse visible par mégarde, dans les 21 leçons
+  ---
+  duration_ms: 9.378256
+  type: 'test'
+  ...
+# Subtest: V16 : contre-exemples sur A-001, A-002, A-005 et B-006 (le contrôle les refuse)
+ok 32 - V16 : contre-exemples sur A-001, A-002, A-005 et B-006 (le contrôle les refuse)
+  ---
+  duration_ms: 4.273283
+  type: 'test'
+  ...
+# Subtest: V14 : chaque question مَنْ / مَا de B-002 a une variante sur la même distinction
+ok 33 - V14 : chaque question مَنْ / مَا de B-002 a une variante sur la même distinction
+  ---
+  duration_ms: 0.800158
+  type: 'test'
+  ...
+# Subtest: V01 : 5 réponses vérifiées sur 8 sans voix = partiel, partout, même après réouverture
+ok 34 - V01 : 5 réponses vérifiées sur 8 sans voix = partiel, partout, même après réouverture
+  ---
+  duration_ms: 2.541098
+  type: 'test'
+  ...
+# Subtest: V02 : 100 % sur trop peu d’items ne crée aucun droit (bilan, progression, migration, certificat)
+ok 35 - V02 : 100 % sur trop peu d’items ne crée aucun droit (bilan, progression, migration, certificat)
+  ---
+  duration_ms: 0.553246
+  type: 'test'
+  ...
+# Subtest: V03 : 6/8, 7/8, seuil exact, zéro vérifiable, compétence centrale absente ou ratée
+ok 36 - V03 : 6/8, 7/8, seuil exact, zéro vérifiable, compétence centrale absente ou ratée
+  ---
+  duration_ms: 0.573519
+  type: 'test'
+  ...
+# Subtest: V03 bis : modalité indispensable ratée ; modalité indisponible non pénalisée
+ok 37 - V03 bis : modalité indispensable ratée ; modalité indisponible non pénalisée
+  ---
+  duration_ms: 0.299626
+  type: 'test'
+  ...
+# Subtest: V05 : diagnostic réussi avec 6 séances, toujours partiel quand le tome est complet ; seul un examen complet certifie
+ok 38 - V05 : diagnostic réussi avec 6 séances, toujours partiel quand le tome est complet ; seul un examen complet certifie
+  ---
+  duration_ms: 0.604002
+  type: 'test'
+  ...
+# Subtest: V05 bis : un test partiel (écoutes non jugées) ne réussit pas
+ok 39 - V05 bis : un test partiel (écoutes non jugées) ne réussit pas
+  ---
+  duration_ms: 0.291454
+  type: 'test'
+  ...
+# Subtest: V06 : alphabet à zéro, puis bilans partiels, puis toutes les preuves avec une épreuve distincte un autre jour
+ok 40 - V06 : alphabet à zéro, puis bilans partiels, puis toutes les preuves avec une épreuve distincte un autre jour
+  ---
+  duration_ms: 0.516636
+  type: 'test'
+  ...
+# Subtest: V07 / migration : deux migrations successives donnent le même résultat ; dates et scores gardés
+ok 41 - V07 / migration : deux migrations successives donnent le même résultat ; dates et scores gardés
+  ---
+  duration_ms: 0.539667
+  type: 'test'
+  ...
+# Subtest: V08 : maîtrise différée gardée quand on refait la séance ; difficulté nouvelle signalée à part
+ok 42 - V08 : maîtrise différée gardée quand on refait la séance ; difficulté nouvelle signalée à part
+  ---
+  duration_ms: 0.402396
+  type: 'test'
+  ...
+# Subtest: V08 bis : la maîtrise différée exige une variante centrale, un autre jour, seul, jamais vue corrigée
+ok 43 - V08 bis : la maîtrise différée exige une variante centrale, un autre jour, seul, jamais vue corrigée
+  ---
+  duration_ms: 0.47327
+  type: 'test'
+  ...
+# Subtest: V09 : une première erreur gardée après rechargement, sans doublon
+ok 44 - V09 : une première erreur gardée après rechargement, sans doublon
+  ---
+  duration_ms: 0.347111
+  type: 'test'
+  ...
+# Subtest: V18 : deux modèles de révision ; boîte 6 « Difficile » = 30 j et recul en boîte 5 (modèle du cahier)
+ok 45 - V18 : deux modèles de révision ; boîte 6 « Difficile » = 30 j et recul en boîte 5 (modèle du cahier)
+  ---
+  duration_ms: 0.489596
+  type: 'test'
+  ...
+1..45
+# tests 45
+# suites 0
+# pass 45
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 143.610225

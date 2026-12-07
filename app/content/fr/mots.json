@@ -37,7 +37,7 @@
   },
   {
    "ar": "ث",
-   "fr": "thā' : le son th de l'anglais « think » (trois points dessus)",
+   "fr": "thā' : la pointe de la langue posée légèrement entre les dents, l'air passe sans que la gorge vibre (trois points dessus)",
    "cat": "lettre",
    "essentiel": true,
    "seance": "A-003"
@@ -100,7 +100,7 @@
   },
   {
    "ar": "خ",
-   "fr": "khā' : son rauque et soufflé, comme la jota espagnole ; ce n'est pas un r (un point dessus)",
+   "fr": "khā' : son rauque et soufflé, l'air frotte au fond du palais ; ce n'est pas un r (un point dessus)",
    "cat": "lettre",
    "essentiel": true,
    "seance": "A-004"
@@ -114,7 +114,7 @@
   },
   {
    "ar": "ذ",
-   "fr": "dhāl : le th de l'anglais « this » (un point dessus)",
+   "fr": "dhāl : la même position que ث, mais la gorge vibre (un point dessus)",
    "cat": "lettre",
    "essentiel": true,
    "seance": "A-005"
@@ -268,7 +268,7 @@
   },
   {
    "ar": "ه",
-   "fr": "hā' : un h léger et expiré, comme en anglais « house »",
+   "fr": "hā' : un h léger que l'on entend : un simple souffle expiré",
    "cat": "lettre",
    "essentiel": true,
    "seance": "A-014"
@@ -1250,6 +1250,16 @@
    ]
   },
   {
+   "ar": "مَا ذَٰلِكَ؟ — ذَٰلِكَ جَمَلٌ.",
+   "fr": "Un chameau est loin de vous. Demandez ce que c'est, puis répondez.",
+   "seance": "B-003",
+   "mots": [
+    "مَا",
+    "ذَٰلِكَ",
+    "جَمَلٌ"
+   ]
+  },
+  {
    "ar": "وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. أَأَنْتَ طَالِبٌ جَدِيدٌ؟",
    "fr": "Et sur vous la paix, la miséricorde d'Allah et Ses bénédictions. Es-tu un nouvel étudiant ?",
    "seance": "B-004",
@@ -1495,16 +1505,6 @@
    ]
   },
   {
-   "ar": "أَنَا مِنْ فَرَنْسَا. أَنَا فَرَنْسِيٌّ. بَارِيسُ عَاصِمَةُ فَرَنْسَا.",
-   "fr": "Je suis de France. Je suis français. Paris est la capitale de la France.",
-   "seance": "B-005",
-   "mots": [
-    "أَنَا",
-    "مِنْ",
-    "فَرَنْسِيٌّ"
-   ]
-  },
-  {
    "ar": "بِخَيْرٍ، الْحَمْدُ لِلَّهِ.",
    "fr": "Répondez : bien, Dieu merci.",
    "seance": "B-005",
@@ -1515,6 +1515,16 @@
   {
    "ar": "أَنَا مِنْ فَرَنْسَا. أَنَا فَرَنْسِيٌّ.",
    "fr": "Répondez : vous êtes de France, vous êtes français.",
+   "seance": "B-005",
+   "mots": [
+    "أَنَا",
+    "مِنْ",
+    "فَرَنْسِيٌّ"
+   ]
+  },
+  {
+   "ar": "أَنَا مِنْ فَرَنْسَا. أَنَا فَرَنْسِيٌّ. بَارِيسُ عَاصِمَةُ فَرَنْسَا.",
+   "fr": "Je suis de France. Je suis français. Paris est la capitale de la France.",
    "seance": "B-005",
    "mots": [
     "أَنَا",

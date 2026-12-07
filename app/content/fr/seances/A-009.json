@@ -424,5 +424,27 @@
   "competences": {
     "A009.lettres": "Reconnaître les lettres de la séance à leur forme",
     "A009.ecoute": "Distinguer les lettres à l’oreille"
-  }
+  },
+  "objectif": [
+    "reconnaître ط et ظ à leur haute barre droite",
+    "distinguer à l'oreille ت de ط, et ذ de ظ"
+  ],
+  "devinette": {
+    "forme": "qcm",
+    "id": "A-009.d",
+    "comp": "A009.lettres",
+    "consigne": "ط et ظ ont le même corps, avec une haute barre droite. À votre avis, qu'est-ce qui les distingue à l'écrit ? Vous n'avez pas encore vu la leçon : l'erreur ne compte pas.",
+    "choix": [
+      "un point sur ظ",
+      "la longueur de la barre",
+      "un point sous ط"
+    ],
+    "rep": 0,
+    "corrige": "Un point : ظ en a un dessus, ط n'en a pas."
+  },
+  "retenir": [
+    "ط : pas de point ; ظ : même corps, un point dessus.",
+    "ت / ط : t léger, t épais. ذ / ظ : dh léger, dh épais, la langue entre les dents.",
+    "ض est un d épais (langue derrière les dents) ; ظ est un dh épais (langue entre les dents)."
+  ]
 }

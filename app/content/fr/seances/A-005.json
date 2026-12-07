@@ -17,7 +17,7 @@
     {
       "ar": "ذ",
       "cat": "lettre",
-      "fr": "dhāl : le th de l'anglais « this » (un point dessus)"
+      "fr": "dhāl : la même position que ث, mais la gorge vibre (un point dessus)"
     }
   ],
   "contenu": [
@@ -39,7 +39,7 @@
     {
       "t": "formes",
       "nom": "dhāl",
-      "fr": "son th de l'anglais « this », langue entre les dents ; un point dessus",
+      "fr": "la même position que ث, mais la gorge vibre ; un point dessus",
       "formes": [
         "ذ",
         "ذ",
@@ -86,7 +86,7 @@
     },
     {
       "t": "texte",
-      "fr": "Attention : ذ (dhāl, « this ») et ث (thā', « think ») se prononcent tous deux la langue entre les dents. ذ est sonore, ث est soufflé."
+      "fr": "Attention : ذ (dhāl) et ث (thā') se prononcent tous deux la pointe de la langue entre les dents. Posez doucement deux doigts sur la gorge : avec ذ, elle vibre ; avec ث, rien ne vibre. Écoutez, imitez, puis comparez."
     },
     {
       "t": "titre",
@@ -130,7 +130,7 @@
   "exercices": [
     {
       "forme": "ecoute",
-      "consigne": "Écoutez le mot : entendez-vous د (d) ou ذ (th de « this ») ?",
+      "consigne": "Écoutez le mot : entendez-vous د (d) ou ذ (langue entre les dents) ?",
       "items": [
         {
           "audio": "هَٰذَا",
@@ -325,14 +325,14 @@
   "quiz": [
     {
       "forme": "qcm",
-      "consigne": "Quelle lettre se lit comme le « th » de « this » ?",
+      "consigne": "Pour quelle lettre pose-t-on la langue entre les dents en faisant vibrer la gorge ?",
       "choix": [
         "ذ",
         "د",
         "ث"
       ],
       "rep": 0,
-      "corrige": "ذ (dhāl) ; ث est le « th » de « think ».",
+      "corrige": "ذ (dhāl) : langue entre les dents, gorge qui vibre. ث : même position, gorge immobile.",
       "mot": "ذ",
       "id": "A-005.q1",
       "comp": "A005.lettres"
@@ -428,7 +428,7 @@
     },
     {
       "q": "Comment se prononce ذ ?",
-      "r": "Comme le th de l'anglais « this » : la langue entre les dents, avec la voix."
+      "r": "Gardez la position de ث (la pointe de la langue entre les dents), puis faites vibrer la gorge en laissant passer l'air."
     },
     {
       "q": "د et ذ s'attachent-elles à la lettre suivante ?",
@@ -448,5 +448,29 @@
     "A005.lettres": "Reconnaître les lettres de la séance à leur forme",
     "A005.ecoute": "Distinguer les lettres à l’oreille",
     "A005.signe": "La chadda"
-  }
+  },
+  "objectif": [
+    "reconnaître د et ذ à leur point",
+    "distinguer à l'oreille ذ et ث, qui se disent la langue entre les dents",
+    "lire une consonne qui porte une chadda"
+  ],
+  "devinette": {
+    "forme": "qcm",
+    "id": "A-005.d",
+    "comp": "A005.signe",
+    "consigne": "Dans مُدَرِّسٌ « un enseignant », un petit signe en forme de w est posé sur le ر. À votre avis, que demande-t-il ? Vous n'avez pas encore vu la leçon : l'erreur ne compte pas.",
+    "choix": [
+      "prononcer la lettre deux fois",
+      "allonger la voyelle",
+      "ne pas prononcer la lettre"
+    ],
+    "rep": 0,
+    "corrige": "C'est la chadda : la consonne est doublée. مُدَرِّسٌ = mu-dar-ri-sun.",
+    "ar": "مُدَرِّسٌ"
+  },
+  "retenir": [
+    "د : pas de point ; ذ : un point dessus. Les deux ne s'attachent pas à la lettre suivante.",
+    "ذ et ث : la langue entre les dents ; la gorge vibre pour ذ, elle reste immobile pour ث.",
+    "La chadda ( ـّ ) double la consonne : سُكَّرٌ = suk-ka-run."
+  ]
 }

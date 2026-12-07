@@ -266,12 +266,14 @@
         {
           "fr": "Tracez cinq traits horizontaux de droite à gauche, puis recopiez trois fois chacune de ces formes : ا ن و د",
           "modele": "ا ن و د",
-          "id": "A-001.e4.1"
+          "id": "A-001.e4.1",
+          "comp": "A001.formes"
         },
         {
           "fr": "Recopiez la lettre bā' sous ses quatre formes : seule, au début, au milieu, à la fin.",
           "modele": "ب بـ ـبـ ـب",
-          "id": "A-001.e4.2"
+          "id": "A-001.e4.2",
+          "comp": "A001.formes"
         }
       ]
     }
@@ -305,17 +307,13 @@
       "comp": "A001.formes"
     },
     {
-      "forme": "qcm",
-      "consigne": "Quelle est la forme de bā' à la fin d'un mot ?",
-      "choix": [
-        "ـب",
-        "بـ",
-        "ـبـ"
-      ],
-      "rep": 0,
-      "corrige": "À la fin, la lettre est liée seulement à droite : ـب.",
+      "forme": "ecrire",
       "id": "A-001.q3",
-      "comp": "A001.formes"
+      "comp": "A001.liaison.apres_alif",
+      "consigne": "Écrivez le mot « une porte » en touchant ces lettres dans l'ordre : bā', puis alif, puis bā'.",
+      "fr": "une porte (bābun)",
+      "rep": "بَابٌ",
+      "corrige": "بَابٌ : ب au début, lié à ا ; ا ne s'attache pas à la suite, donc le dernier ب est seul."
     },
     {
       "forme": "qcm",
@@ -331,17 +329,13 @@
       "comp": "A001.non_liees"
     },
     {
-      "forme": "qcm",
-      "consigne": "Combien de lettres ne s'attachent jamais à la suivante ?",
-      "choix": [
-        "six",
-        "quatre",
-        "huit"
-      ],
-      "rep": 0,
-      "corrige": "Six : ا د ذ ر ز و.",
+      "forme": "ecrire",
       "id": "A-001.q5",
-      "comp": "A001.non_liees"
+      "comp": "A001.non_liees",
+      "consigne": "Écrivez le mot « une leçon » en touchant ces lettres dans l'ordre : dāl, puis rā', puis sīn.",
+      "fr": "une leçon (darsun)",
+      "rep": "دَرْسٌ",
+      "corrige": "دَرْسٌ : د et ر ne s'attachent pas à la lettre suivante ; les trois lettres restent séparées."
     },
     {
       "forme": "qcm",
@@ -418,7 +412,7 @@
   },
   "objectif": [
     "dire dans quel sens s'écrit et se lit l'arabe",
-    "reconnaître une lettre sous ses quatre formes : seule, au début, au milieu, à la fin",
+    "reconnaître une même lettre selon sa place dans le mot",
     "dire si une lettre touche celle qui la précède, et choisir sa forme"
   ],
   "devinette": {
@@ -448,5 +442,9 @@
       "q": "Dans بَابٌ, quelle est la forme du dernier ب ?",
       "r": "Seule : il vient après ا, qui ne s'attache pas à la lettre suivante. Dans كَلْبٌ, au contraire, ب touche ل : forme de fin."
     }
+  ],
+  "secondaires": [
+    "A001.formes",
+    "A001.non_liees"
   ]
 }

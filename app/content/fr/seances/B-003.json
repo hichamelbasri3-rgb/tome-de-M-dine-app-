@@ -88,7 +88,8 @@
       ],
       "rep": 0,
       "corrige": "Loin : ذَٰلِكَ مِفْتَاحٌ.",
-      "mot": "ذَٰلِكَ"
+      "mot": "ذَٰلِكَ",
+      "comp": "B003.distance"
     },
     {
       "t": "exemple",
@@ -133,7 +134,8 @@
         "مَنْ هَٰذَا؟"
       ],
       "rep": 0,
-      "corrige": "Une personne, loin : مَنْ ذَٰلِكَ؟"
+      "corrige": "Une personne, loin : مَنْ ذَٰلِكَ؟",
+      "comp": "B003.questions"
     },
     {
       "t": "titre",
@@ -160,7 +162,8 @@
           "rep": 0,
           "corrige": "Le lait est proche : هَٰذَا لَبَنٌ.",
           "mot": "هَٰذَا",
-          "id": "B-003.e0.1"
+          "id": "B-003.e0.1",
+          "comp": "B003.distance"
         },
         {
           "img": "⭐",
@@ -173,7 +176,8 @@
           "rep": 1,
           "corrige": "L'étoile est loin : ذَٰلِكَ نَجْمٌ.",
           "mot": "ذَٰلِكَ",
-          "id": "B-003.e0.2"
+          "id": "B-003.e0.2",
+          "comp": "B003.distance"
         },
         {
           "img": "🪨",
@@ -186,7 +190,8 @@
           "rep": 1,
           "corrige": "La pierre est loin : ذَٰلِكَ حَجَرٌ.",
           "mot": "ذَٰلِكَ",
-          "id": "B-003.e0.3"
+          "id": "B-003.e0.3",
+          "comp": "B003.distance"
         },
         {
           "img": "🖊️",
@@ -199,7 +204,49 @@
           "rep": 0,
           "corrige": "Le stylo est dans ma main : هَٰذَا قَلَمٌ.",
           "mot": "هَٰذَا",
-          "id": "B-003.e0.4"
+          "id": "B-003.e0.4",
+          "comp": "B003.distance"
+        }
+      ]
+    },
+    {
+      "forme": "tri",
+      "consigne": "Proche ou éloigné ? Rangez chaque situation sous le mot qui convient.",
+      "items": [
+        {
+          "colonnes": [
+            "هَٰذَا (proche)",
+            "ذَٰلِكَ (éloigné)"
+          ],
+          "elements": [
+            [
+              "le stylo dans votre main",
+              0
+            ],
+            [
+              "l'étoile dans le ciel",
+              1
+            ],
+            [
+              "le lait dans votre verre",
+              0
+            ],
+            [
+              "la mosquée au bout de la rue",
+              1
+            ],
+            [
+              "le livre ouvert devant vous",
+              0
+            ],
+            [
+              "l'homme de l'autre côté de la place",
+              1
+            ]
+          ],
+          "corrige": "Ce qui est à portée de main : هَٰذَا. Ce qui est loin de vous : ذَٰلِكَ.",
+          "id": "B-003.e8.1",
+          "comp": "B003.distance"
         }
       ]
     },
@@ -219,7 +266,8 @@
           "rep": 0,
           "corrige": "On répond avec le même démonstratif que la question : ذَٰلِكَ مَسْجِدٌ.",
           "mot": "ذَٰلِكَ",
-          "id": "B-003.e1.1"
+          "id": "B-003.e1.1",
+          "comp": "B003.distance"
         },
         {
           "img": "👨",
@@ -233,7 +281,8 @@
           "rep": 0,
           "corrige": "Un homme, là-bas : ذَٰلِكَ رَجُلٌ. وَلَدٌ = un garçon.",
           "mot": "رَجُلٌ",
-          "id": "B-003.e1.2"
+          "id": "B-003.e1.2",
+          "comp": "B003.questions"
         },
         {
           "img": "🥛",
@@ -247,7 +296,8 @@
           "rep": 0,
           "corrige": "L'image montre du lait : لَا، ذَٰلِكَ لَبَنٌ.",
           "mot": "لَبَنٌ",
-          "id": "B-003.e1.3"
+          "id": "B-003.e1.3",
+          "comp": "B003.questions"
         }
       ]
     },
@@ -260,7 +310,8 @@
           "rep": "ذَٰلِكَ",
           "corrige": "ذَٰلِكَ حَجَرٌ. « C'est une pierre (là-bas). »",
           "mot": "ذَٰلِكَ",
-          "id": "B-003.e2.1"
+          "id": "B-003.e2.1",
+          "comp": "B003.distance"
         }
       ]
     },
@@ -278,7 +329,8 @@
           "rep": 0,
           "corrige": "ذَٰلِكَ حَجَرٌ. = Ça, là-bas, c'est une pierre.",
           "mot": "حَجَرٌ",
-          "id": "B-003.e3.1"
+          "id": "B-003.e3.1",
+          "comp": "B003.ecoute"
         },
         {
           "audio": "هَٰذَا لَبَنٌ.",
@@ -290,7 +342,8 @@
           "rep": 0,
           "corrige": "هَٰذَا لَبَنٌ. = Ceci est du lait.",
           "mot": "لَبَنٌ",
-          "id": "B-003.e3.2"
+          "id": "B-003.e3.2",
+          "comp": "B003.ecoute"
         }
       ]
     },
@@ -315,7 +368,8 @@
           "rep": 0,
           "corrige": "Une pierre est une chose : مَا ذَٰلِكَ؟",
           "mot": "ذَٰلِكَ",
-          "id": "B-003.e4.1"
+          "id": "B-003.e4.1",
+          "comp": "B003.questions"
         }
       ]
     },
@@ -331,7 +385,8 @@
           ],
           "fr": "Qui est-ce, là-bas ?",
           "corrige": "مَنْ ذَٰلِكَ؟",
-          "id": "B-003.e5.1"
+          "id": "B-003.e5.1",
+          "comp": "B003.questions"
         },
         {
           "mots": [
@@ -342,7 +397,8 @@
           ],
           "fr": "Ceci est du sucre, et cela du lait.",
           "corrige": "هَٰذَا سُكَّرٌ وَذَٰلِكَ لَبَنٌ.",
-          "id": "B-003.e5.2"
+          "id": "B-003.e5.2",
+          "comp": "B003.distance"
         }
       ]
     },
@@ -378,7 +434,8 @@
             ]
           ],
           "corrige": "هَٰذَا ceci · ذَٰلِكَ cela · إِمَامٌ imam · حَجَرٌ pierre · سُكَّرٌ sucre · لَبَنٌ lait.",
-          "id": "B-003.e6.1"
+          "id": "B-003.e6.1",
+          "comp": "B003.vocab"
         }
       ]
     },
@@ -389,12 +446,29 @@
         {
           "fr": "Qu'est-ce que c'est, là-bas ? — C'est une pierre.",
           "modele": "مَا ذَٰلِكَ؟ — ذَٰلِكَ حَجَرٌ.",
-          "id": "B-003.e7.1"
+          "id": "B-003.e7.1",
+          "comp": "B003.questions"
         },
         {
           "fr": "Ceci est un livre, et cela un stylo.",
           "modele": "هَٰذَا كِتَابٌ وَذَٰلِكَ قَلَمٌ.",
-          "id": "B-003.e7.2"
+          "id": "B-003.e7.2",
+          "comp": "B003.distance"
+        }
+      ]
+    },
+    {
+      "forme": "libre",
+      "consigne": "Un autre objet : écrivez la question et la réponse (sur papier ou à l'écran), puis comparez.",
+      "items": [
+        {
+          "img": "🐪",
+          "fr": "Un chameau est loin de vous. Demandez ce que c'est, puis répondez.",
+          "modele": "مَا ذَٰلِكَ؟ — ذَٰلِكَ جَمَلٌ.",
+          "transfert": true,
+          "corrige": "Loin de vous : ذَٰلِكَ, dans la question comme dans la réponse. Un chameau est un animal : مَا.",
+          "id": "B-003.e9.1",
+          "comp": "B003.distance"
         }
       ]
     }
@@ -414,7 +488,8 @@
       "rep": 0,
       "corrige": "La mosquée est loin : ذَٰلِكَ مَسْجِدٌ.",
       "mot": "ذَٰلِكَ",
-      "id": "B-003.q1"
+      "id": "B-003.q1",
+      "comp": "B003.distance"
     },
     {
       "forme": "completer",
@@ -430,7 +505,8 @@
       "rep": 0,
       "corrige": "La clé est proche : هَٰذَا.",
       "mot": "هَٰذَا",
-      "id": "B-003.q2"
+      "id": "B-003.q2",
+      "comp": "B003.distance"
     },
     {
       "forme": "vf",
@@ -440,7 +516,8 @@
       "rep": true,
       "corrige": "Oui : لَبَنٌ est du lait.",
       "mot": "لَبَنٌ",
-      "id": "B-003.q3"
+      "id": "B-003.q3",
+      "comp": "B003.vocab"
     },
     {
       "forme": "vf",
@@ -450,7 +527,8 @@
       "rep": false,
       "corrige": "Non : c'est une pierre, حَجَرٌ.",
       "mot": "حَجَرٌ",
-      "id": "B-003.q4"
+      "id": "B-003.q4",
+      "comp": "B003.vocab"
     },
     {
       "forme": "qcm",
@@ -463,7 +541,8 @@
       "rep": 0,
       "corrige": "Personne → مَنْ ; éloigné → ذَٰلِكَ.",
       "mot": "ذَٰلِكَ",
-      "id": "B-003.q5"
+      "id": "B-003.q5",
+      "comp": "B003.questions"
     },
     {
       "forme": "qcm",
@@ -476,7 +555,8 @@
       "rep": 0,
       "corrige": "إِمَامٌ = un imam ; مَسْجِدٌ = une mosquée.",
       "mot": "إِمَامٌ",
-      "id": "B-003.q6"
+      "id": "B-003.q6",
+      "comp": "B003.vocab"
     },
     {
       "forme": "ecrire",
@@ -485,7 +565,8 @@
       "rep": "لَبَنٌ",
       "corrige": "لَبَنٌ (labanun).",
       "mot": "لَبَنٌ",
-      "id": "B-003.q7"
+      "id": "B-003.q7",
+      "comp": "B003.vocab"
     },
     {
       "forme": "ordre",
@@ -500,7 +581,8 @@
       ],
       "fr": "Qu'est-ce que c'est (là-bas) ? C'est une pierre.",
       "corrige": "مَا ذَٰلِكَ؟ ذَٰلِكَ حَجَرٌ.",
-      "id": "B-003.q8"
+      "id": "B-003.q8",
+      "comp": "B003.questions"
     }
   ],
   "questions": [
@@ -559,5 +641,43 @@
     ],
     "rep": 0,
     "corrige": "Pour ce qui est loin : ذَٰلِكَ نَجْمٌ. La leçon va vous le montrer."
-  }
+  },
+  "competence": "B003.distance",
+  "competences": {
+    "B003.distance": "Choisir هَٰذَا (proche) ou ذَٰلِكَ (éloigné)",
+    "B003.questions": "Poser مَا, مَنْ et أَ sur une chose éloignée",
+    "B003.vocab": "Les mots de la séance",
+    "B003.ecoute": "Comprendre à l'oreille"
+  },
+  "secondaires": [
+    "B003.questions"
+  ],
+  "rappel": [
+    {
+      "forme": "qcm",
+      "id": "B-003.r1",
+      "consigne": "Rappel de la séance d'avant : on montre un enseignant. Quelle question pose-t-on ?",
+      "choix": [
+        "مَنْ هَٰذَا؟",
+        "مَا هَٰذَا؟"
+      ],
+      "rep": 0,
+      "corrige": "Pour une personne : مَنْ هَٰذَا؟",
+      "mot": "مَنْ"
+    },
+    {
+      "forme": "qcm",
+      "id": "B-003.r2",
+      "consigne": "Rappel : l'image montre un chameau. Que répond-on ?",
+      "ar": "أَهَٰذَا حِصَانٌ؟",
+      "img": "🐪",
+      "choix": [
+        "لَا، هَٰذَا جَمَلٌ.",
+        "نَعَمْ، هَٰذَا جَمَلٌ.",
+        "لَا، هَٰذَا حِصَانٌ."
+      ],
+      "rep": 0,
+      "corrige": "La désignation est fausse : لَا, puis la bonne réponse, هَٰذَا جَمَلٌ."
+    }
+  ]
 }

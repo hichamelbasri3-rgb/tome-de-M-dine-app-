@@ -12,7 +12,7 @@
     {
       "ar": "ه",
       "cat": "lettre",
-      "fr": "hā' : un h léger et expiré, comme en anglais « house »"
+      "fr": "hā' : un h léger que l'on entend : un simple souffle expiré"
     },
     {
       "ar": "ء",
@@ -452,7 +452,7 @@
   "questions": [
     {
       "q": "Comment distinguer ه et ح ?",
-      "r": "ه est un souffle léger, comme le h anglais de « house » ; ح est un souffle forcé, du fond de la gorge."
+      "r": "ه est un souffle léger que l'on entend (le h du français, lui, ne se prononce pas) ; ح est un souffle forcé, du fond de la gorge."
     },
     {
       "q": "Pourquoi ه change-t-il tant de forme ?",
@@ -476,5 +476,29 @@
     "A014.lettres": "Reconnaître les lettres de la séance à leur forme",
     "A014.ecoute": "Distinguer les lettres à l’oreille",
     "A014.signe": "La hamza"
-  }
+  },
+  "objectif": [
+    "reconnaître ه sous ses quatre formes, sans la confondre avec ح",
+    "lire la hamza, seule ou posée sur son support",
+    "savoir quand l'alif du début d'un mot se prononce"
+  ],
+  "devinette": {
+    "forme": "qcm",
+    "id": "A-014.d",
+    "comp": "A014.signe",
+    "consigne": "Dans أَخٌ « un frère », un petit signe est posé sur l'alif. À votre avis, qu'indique-t-il ? Vous n'avez pas encore vu la leçon : l'erreur ne compte pas.",
+    "choix": [
+      "un léger arrêt de la voix",
+      "un a long",
+      "une lettre muette"
+    ],
+    "rep": 0,
+    "corrige": "C'est la hamza : un léger arrêt de la voix, une vraie consonne.",
+    "ar": "أَخٌ"
+  },
+  "retenir": [
+    "ه : souffle léger ; ح : souffle forcé du fond de la gorge.",
+    "La hamza est un léger arrêt de la voix : seule ( ء ) ou sur un alif, un wāw, un yā' sans points ( أ إ ؤ ئ ).",
+    "Hamza de liaison (اسْمٌ, ابْنٌ, l'article) : on ne la prononce qu'en début de phrase."
+  ]
 }

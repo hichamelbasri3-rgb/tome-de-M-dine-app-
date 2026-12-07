@@ -22,7 +22,7 @@
     {
       "ar": "ث",
       "cat": "lettre",
-      "fr": "thā' : le son th de l'anglais « think » (trois points dessus)"
+      "fr": "thā' : la pointe de la langue posée légèrement entre les dents, l'air passe sans que la gorge vibre (trois points dessus)"
     },
     {
       "ar": "وَاحِدٌ",
@@ -81,7 +81,7 @@
     {
       "t": "formes",
       "nom": "thā'",
-      "fr": "son th de l'anglais « think », langue entre les dents ; trois points dessus",
+      "fr": "la pointe de la langue posée légèrement entre les dents, l'air passe sans que la gorge vibre ; trois points dessus",
       "formes": [
         "ث",
         "ثـ",
@@ -420,7 +420,7 @@
     },
     {
       "forme": "qcm",
-      "consigne": "Quelle lettre se lit comme le « th » de « think » ?",
+      "consigne": "Pour quelle lettre pose-t-on la pointe de la langue entre les dents, sans que la gorge vibre ?",
       "choix": [
         "ث",
         "ت",
@@ -515,7 +515,7 @@
     },
     {
       "q": "Comment se prononce ث ?",
-      "r": "Comme le th de l'anglais « think » : le bout de la langue entre les dents, sans voix."
+      "r": "Placez légèrement la pointe de la langue entre les dents. Laissez passer l'air sans faire vibrer la gorge. Posez deux doigts sur la gorge : rien ne vibre."
     },
     {
       "q": "Les chiffres arabes s'écrivent-ils comme les nôtres ?",
@@ -532,5 +532,31 @@
     "A003.ecoute": "Distinguer les lettres à l’oreille",
     "A003.signe": "Le soukoun",
     "A003.nombres": "Les nombres (à part : un oubli ne change pas le résultat de lecture)"
-  }
+  },
+  "objectif": [
+    "reconnaître ب, ت et ث sous leurs quatre formes",
+    "lire une lettre qui porte un soukoun",
+    "reconnaître les nombres de 1 à 6 (à part : sans effet sur le résultat de lecture)"
+  ],
+  "devinette": {
+    "forme": "qcm",
+    "id": "A-003.d",
+    "comp": "A003.lettres",
+    "consigne": "Les lettres ب ت ث ont le même corps. À votre avis, comment les distingue-t-on ? Vous n'avez pas encore vu la leçon : l'erreur ne compte pas.",
+    "choix": [
+      "par leurs points",
+      "par leur longueur",
+      "par leur place sur la ligne"
+    ],
+    "rep": 0,
+    "corrige": "Par leurs points : un dessous pour ب, deux dessus pour ت, trois dessus pour ث."
+  },
+  "retenir": [
+    "ب : un point dessous. ت : deux points dessus. ث : trois points dessus. Le corps est le même.",
+    "Le soukoun ( ـْ ) : la lettre se prononce sans voyelle, collée à la syllabe d'avant (بَيْتٌ = bay-tun)."
+  ],
+  "secondaires": [
+    "A003.ecoute",
+    "A003.signe"
+  ]
 }

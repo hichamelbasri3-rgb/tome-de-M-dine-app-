@@ -590,7 +590,7 @@ function enonce(item) {
     item.img ? vignette(item.img) : null,
     item.indice ? h('div', { class: 'doux petit' }, ...mixte(item.indice)) : null,
     item.ar && item.forme !== 'rapide' ? h('div', {}, arP(item.ar, 'grand'), item.forme === 'completer' ? null : boutonSon(item.ar)) : null,
-    item.ar && R().translit && !ecriture && item._type !== 'ecriture' && !(enQuiz && !R().translitQuiz) && !['completer', 'rapide'].includes(item.forme) ? h('div', { class: 'translit' }, L.translitterer(item.ar)) : null);
+    item.ar && R().translit && !ecriture && item._type !== 'ecriture' && !(enQuiz && !R().translitQuiz) && !['completer', 'rapide'].includes(item.forme) && !L.translitTrahit(item) ? h('div', { class: 'translit' }, L.translitterer(item.ar)) : null);
 }
 function exChoix(item, fini, zone) {
   const images = item.forme === 'ecoute';
@@ -825,7 +825,8 @@ function exOral(item, fini, zone) {
   const fin = h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => { fin.remove(); juger(); } }, item.question ? 'Voir la réponse modèle' : 'J’ai fini'));
   zone.append(...[item.question ? h('div', { class: 'bloc centre' }, h('div', { class: 'surtitre' }, 'On vous demande'), arP(item.question, 'grand'), ' ', boutonSon(item.question)) : null,
     item.fr ? h('p', { class: 'fr' }, ...mixte(item.fr)) : null, item.question ? null : modeleBloc(item.modele, 'À lire à voix haute', arP(item.modele, 'grand')),
-    enregistreur(), fin].filter(Boolean));
+    item.debuts ? h('div', { class: 'bloc' }, h('div', { class: 'surtitre' }, 'Pour préparer votre réponse'), h('ul', { class: 'liste-sobre debuts' }, item.debuts.map((d) => h('li', {}, ar(d))))) : null,
+    enregistreur(), item.question ? h('p', { class: 'doux petit' }, 'Sans micro : écrivez votre réponse sur papier, puis comparez avec le modèle.') : null, fin].filter(Boolean));
   if (item.question && voixArabe) setTimeout(() => parler(item.question), 300);
   function juger() {
     zone.append(...[item.question ? modeleBloc(item.modele, 'Réponse modèle') : null, h('p', {}, 'Écoutez le modèle, réécoutez-vous, puis jugez :'),
@@ -925,14 +926,15 @@ function suiteItems(items, entete, fin, { tentative = null, reprise = false, ree
       resultats.push({ juste: dejaJugee.juste, statut: dejaJugee.statut, mot: item.mot, type: item._type, seance: item._seance, comp: compDe(item, item._seance || seanceOuverte?.id || ''), libelle: null });
       i++; return suivant();
     }
-    const zone = h('div', { 'data-item': item.id || '' }); // identifiant de la question (essais automatiques)
-    afficher(entete(i, items.length), item._reessai ? h('div', { class: 'badge-ancien' }, icone('refaire'), 'Nouvel essai') : item.ancien ? h('div', { class: 'badge-ancien' }, icone('refaire'), 'Notion déjà vue') : null,
+    const zone = h('div', { 'data-item': item.id || '', 'data-variante': item._variante ? '' : null }); // identifiant de la question (essais automatiques)
+    afficher(entete(i, items.length), item._reessai ? h('div', { class: 'badge-ancien' }, icone('refaire'), item._variante ? 'Nouvel essai : même point, autre question' : 'Nouvel essai') : item.ancien ? h('div', { class: 'badge-ancien' }, icone('refaire'), 'Notion déjà vue') : null,
       h('h2', { class: 'consigne' }, ...mixte(item.consigne)), enonce(item), zone);
     RENDUS[item.forme](item, (juste, statut) => {
       // statut : 'auto' = jugé par l'élève ; 'non-juge' = écoute impossible ici (sans voix arabe) ; sinon jugé par l'application
       statut ??= AUTO_EVALUES.includes(item.forme) ? 'auto' : item.audio && (!voixArabe || item._voixEchouee) ? 'non-juge' : undefined;
       if (statut === 'seul') statut = undefined; // réponse libre jugée par l'application (règles fiables) : vérifiée, pas autoévaluée
-      if (reessai && !juste && !statut && !item._reessai) items.splice(Math.min(i + 3, items.length), 0, { ...item, _reessai: true });
+      // Nouvel essai : la variante prévue (autre question sur la même distinction) si la séance en a une, sinon la même question.
+      if (reessai && !juste && !statut && !item._reessai) items.splice(Math.min(i + 3, items.length), 0, { ...item, ...item.variante, _reessai: true, _variante: !!item.variante });
       let deja = !!item._reessai;
       if (tentative && item.id && !item._reessai) {
         const vueAvant = tentative.vus?.includes(item.id) && !tentative.reponses?.[item.id]; // tentative d'une version précédente

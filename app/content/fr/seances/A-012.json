@@ -436,5 +436,27 @@
     "A012.lettres": "Reconnaître les lettres de la séance à leur forme",
     "A012.ecoute": "Distinguer les lettres à l’oreille",
     "A012.signe": "Lettres lunaires et solaires"
-  }
+  },
+  "objectif": [
+    "reconnaître ك et ل, et la forme لَا",
+    "dire si le lām de l'article se prononce, selon la lettre qui le suit"
+  ],
+  "devinette": {
+    "forme": "qcm",
+    "id": "A-012.d",
+    "comp": "A012.signe",
+    "consigne": "Dans الشَّمْسُ « le soleil », regardez le ل de l'article. À votre avis, se prononce-t-il ? Vous n'avez pas encore vu la leçon : l'erreur ne compte pas.",
+    "choix": [
+      "non : on ne l'entend pas",
+      "oui : on l'entend",
+      "seulement en fin de phrase"
+    ],
+    "rep": 0,
+    "corrige": "Non : devant ش, le lām est muet, et ش porte une chadda. C'est une lettre « solaire ».",
+    "ar": "الشَّمْسُ"
+  },
+  "retenir": [
+    "ك : petit signe à l'intérieur ; ل descend sous la ligne à la fin. ل suivi de ا s'écrit لَا.",
+    "Lettre lunaire : le lām se prononce (الْقَمَرُ). Lettre solaire : le lām est muet, la lettre suivante porte une chadda (الشَّمْسُ)."
+  ]
 }

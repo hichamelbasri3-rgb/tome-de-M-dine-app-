@@ -108,7 +108,7 @@
     },
     {
       "t": "texte",
-      "fr": "س est un s ordinaire. ث se dit la langue entre les dents (« think »). Les deux n'ont pas du tout la même forme : trois dents pour س, un corps horizontal et trois points pour ث."
+      "fr": "س est un s ordinaire. ث se dit la pointe de la langue entre les dents, sans que la gorge vibre. Les deux n'ont pas du tout la même forme : trois dents pour س, un corps horizontal et trois points pour ث."
     },
     {
       "t": "verif",
@@ -182,7 +182,7 @@
             "س"
           ],
           "rep": 0,
-          "corrige": "ثَوْبٌ : th de « think ».",
+          "corrige": "ثَوْبٌ : langue entre les dents, donc ث.",
           "mot": "ث",
           "id": "A-007.e0.2",
           "comp": "A007.ecoute"
@@ -389,7 +389,7 @@
         "س"
       ],
       "rep": 0,
-      "corrige": "ثَلَاثَةٌ (thalāthatun) : th de l'anglais « think », donc ث.",
+      "corrige": "ثَلَاثَةٌ (thalāthatun) : langue entre les dents, gorge immobile, donc ث.",
       "mot": "ث",
       "id": "A-007.q2",
       "comp": "A007.ecoute"
@@ -494,5 +494,27 @@
     "A007.lettres": "Reconnaître les lettres de la séance à leur forme",
     "A007.ecoute": "Distinguer les lettres à l’oreille",
     "A007.nombres": "Les nombres (à part : un oubli ne change pas le résultat de lecture)"
-  }
+  },
+  "objectif": [
+    "reconnaître س et ش sous leurs quatre formes",
+    "distinguer à l'œil et à l'oreille س et ث",
+    "reconnaître les nombres de 7 à 10 (à part : sans effet sur le résultat de lecture)"
+  ],
+  "devinette": {
+    "forme": "qcm",
+    "id": "A-007.d",
+    "comp": "A007.lettres",
+    "consigne": "س et ش ont le même corps, avec de petites dents. À votre avis, combien de points porte ش ? Vous n'avez pas encore vu la leçon : l'erreur ne compte pas.",
+    "choix": [
+      "trois",
+      "un",
+      "deux"
+    ],
+    "rep": 0,
+    "corrige": "Trois points dessus. س n'en a pas."
+  },
+  "retenir": [
+    "س : trois dents, pas de point ; ش : même corps, trois points dessus.",
+    "س est un s ordinaire ; ث se dit la langue entre les dents. Leurs formes n'ont rien de commun."
+  ]
 }

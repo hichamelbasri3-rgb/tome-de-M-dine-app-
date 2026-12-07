@@ -315,15 +315,15 @@
           "paires": [
             [
               "ث",
-              "th de « think »"
+              "langue entre les dents, gorge immobile"
             ],
             [
               "ذ",
-              "th de « this »"
+              "langue entre les dents, gorge qui vibre"
             ],
             [
               "خ",
-              "jota espagnole"
+              "air qui frotte au fond du palais"
             ],
             [
               "غ",
@@ -338,7 +338,7 @@
               "gorge serrée"
             ]
           ],
-          "corrige": "ث think · ذ this · خ jota · غ r parisien · ح h de gorge · ع ʿayn.",
+          "corrige": "ث gorge immobile · ذ gorge qui vibre · خ air au fond du palais · غ r parisien · ح h de gorge · ع ʿayn.",
           "id": "A-015.e2.1",
           "comp": "A015.lettres"
         },
@@ -667,5 +667,29 @@
     "A015.lettres": "Reconnaître les lettres de la séance à leur forme",
     "A015.ecoute": "Distinguer les lettres à l’oreille",
     "A015.signe": "و et ي consonnes, ay et aw, ة"
-  }
+  },
+  "objectif": [
+    "lire و et ي quand elles portent une voyelle ou un soukoun",
+    "reconnaître ة et le distinguer de ه et de ت",
+    "faire le bilan des 28 lettres de l'alphabet"
+  ],
+  "devinette": {
+    "forme": "qcm",
+    "id": "A-015.d",
+    "comp": "A015.signe",
+    "consigne": "Dans وَلَدٌ « un garçon », و porte une fatha. À votre avis, comment se lit-il ? Vous n'avez pas encore vu la leçon : l'erreur ne compte pas.",
+    "choix": [
+      "w, une consonne",
+      "ū, une voyelle longue",
+      "il ne se prononce pas"
+    ],
+    "rep": 0,
+    "corrige": "Avec une voyelle, و est une consonne : وَلَدٌ = waladun.",
+    "ar": "وَلَدٌ"
+  },
+  "retenir": [
+    "و et ي avec une voyelle sont des consonnes : وَلَدٌ (w), يَدٌ (y). Après une fatha, avec un soukoun : aw, ay (يَوْمٌ, بَيْتٌ).",
+    "ة : la forme finale de ه avec deux points ; il se lit t, et h léger à la pause.",
+    "Les lettres de même corps ne se distinguent que par leurs points : regardez-les toujours."
+  ]
 }

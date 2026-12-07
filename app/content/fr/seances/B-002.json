@@ -122,7 +122,8 @@
       ],
       "rep": 0,
       "corrige": "أَ collé devant la phrase : أَهَٰذَا جَمَلٌ؟",
-      "mot": "جَمَلٌ"
+      "mot": "جَمَلٌ",
+      "comp": "B002.fermee"
     },
     {
       "t": "texte",
@@ -153,7 +154,8 @@
         "لَا، هَٰذَا كَلْبٌ."
       ],
       "rep": 0,
-      "corrige": "لَا, puis la bonne désignation : لَا، هَٰذَا دِيكٌ."
+      "corrige": "لَا, puis la bonne désignation : لَا، هَٰذَا دِيكٌ.",
+      "comp": "B002.rectifier"
     },
     {
       "t": "titre",
@@ -188,7 +190,8 @@
       ],
       "rep": 0,
       "corrige": "Une personne : مَنْ هَٰذَا؟",
-      "mot": "مَنْ"
+      "mot": "مَنْ",
+      "comp": "B002.choix"
     },
     {
       "t": "titre",
@@ -221,7 +224,8 @@
           "rep": 0,
           "corrige": "L'image montre un chameau : لَا، هَٰذَا جَمَلٌ.",
           "mot": "جَمَلٌ",
-          "id": "B-002.e0.1"
+          "id": "B-002.e0.1",
+          "comp": "B002.rectifier"
         },
         {
           "img": "🐈",
@@ -234,7 +238,8 @@
           "rep": 0,
           "corrige": "C'est bien un chat : on répond نَعَمْ.",
           "mot": "قِطٌّ",
-          "id": "B-002.e0.2"
+          "id": "B-002.e0.2",
+          "comp": "B002.fermee"
         },
         {
           "img": "🐓",
@@ -246,7 +251,8 @@
           ],
           "rep": 0,
           "corrige": "C'est un coq : لَا، هَٰذَا دِيكٌ.",
-          "id": "B-002.e0.3"
+          "id": "B-002.e0.3",
+          "comp": "B002.rectifier"
         },
         {
           "img": "🐈",
@@ -259,7 +265,8 @@
           "rep": 0,
           "corrige": "C'est un chat : لَا، هَٰذَا قِطٌّ.",
           "mot": "قِطٌّ",
-          "id": "B-002.e0.4"
+          "id": "B-002.e0.4",
+          "comp": "B002.rectifier"
         }
       ]
     },
@@ -277,7 +284,12 @@
           "rep": 0,
           "corrige": "Un homme est une personne : مَنْ هَٰذَا؟",
           "mot": "مَنْ",
-          "id": "B-002.e1.1"
+          "id": "B-002.e1.1",
+          "variante": {
+            "img": "👦",
+            "corrige": "Un garçon est une personne : مَنْ هَٰذَا؟"
+          },
+          "comp": "B002.choix"
         },
         {
           "img": "🐎",
@@ -289,7 +301,12 @@
           "rep": 1,
           "corrige": "Un cheval est un animal : مَا هَٰذَا؟",
           "mot": "مَا",
-          "id": "B-002.e1.2"
+          "id": "B-002.e1.2",
+          "variante": {
+            "img": "🐪",
+            "corrige": "Un chameau est un animal : مَا هَٰذَا؟"
+          },
+          "comp": "B002.choix"
         },
         {
           "img": "📖",
@@ -301,7 +318,12 @@
           "rep": 1,
           "corrige": "Un livre est une chose : مَا هَٰذَا؟",
           "mot": "مَا",
-          "id": "B-002.e1.3"
+          "id": "B-002.e1.3",
+          "variante": {
+            "img": "🔑",
+            "corrige": "Une clé est une chose : مَا هَٰذَا؟"
+          },
+          "comp": "B002.choix"
         },
         {
           "img": "🧑‍🎓",
@@ -313,7 +335,12 @@
           "rep": 0,
           "corrige": "Un étudiant est une personne : مَنْ هَٰذَا؟",
           "mot": "مَنْ",
-          "id": "B-002.e1.4"
+          "id": "B-002.e1.4",
+          "variante": {
+            "img": "🧑‍🏫",
+            "corrige": "Un enseignant est une personne : مَنْ هَٰذَا؟"
+          },
+          "comp": "B002.choix"
         }
       ]
     },
@@ -353,7 +380,8 @@
             ]
           ],
           "corrige": "مَنْ pour une personne (رَجُلٌ, طَبِيبٌ, وَلَدٌ) ; مَا pour un animal ou une chose (كَلْبٌ, جَمَلٌ, بَيْتٌ).",
-          "id": "B-002.e2.1"
+          "id": "B-002.e2.1",
+          "comp": "B002.choix"
         }
       ]
     },
@@ -371,7 +399,8 @@
           "rep": 0,
           "corrige": "هَٰذَا وَلَدٌ. = C'est un garçon.",
           "mot": "وَلَدٌ",
-          "id": "B-002.e3.1"
+          "id": "B-002.e3.1",
+          "comp": "B002.ecoute"
         },
         {
           "audio": "هَٰذَا حِمَارٌ.",
@@ -382,7 +411,8 @@
           ],
           "rep": 0,
           "corrige": "هَٰذَا حِمَارٌ. = C'est un âne.",
-          "id": "B-002.e3.2"
+          "id": "B-002.e3.2",
+          "comp": "B002.ecoute"
         },
         {
           "audio": "مَنْ هَٰذَا؟ هَٰذَا طَبِيبٌ.",
@@ -394,7 +424,8 @@
           "rep": 0,
           "corrige": "هَٰذَا طَبِيبٌ. = C'est un médecin.",
           "mot": "طَبِيبٌ",
-          "id": "B-002.e3.3"
+          "id": "B-002.e3.3",
+          "comp": "B002.ecoute"
         }
       ]
     },
@@ -421,7 +452,20 @@
           "rep": 0,
           "corrige": "Un médecin est une personne : on demande مَنْ هَٰذَا؟",
           "mot": "مَنْ",
-          "id": "B-002.e4.1"
+          "id": "B-002.e4.1",
+          "variante": {
+            "mots": [
+              "مَا",
+              "هَٰذَا",
+              "؟",
+              "—",
+              "هَٰذَا",
+              "وَلَدٌ",
+              "."
+            ],
+            "corrige": "Un garçon est une personne : on demande مَنْ هَٰذَا؟"
+          },
+          "comp": "B002.choix"
         }
       ]
     },
@@ -437,7 +481,8 @@
           ],
           "fr": "Est-ce un coq ?",
           "corrige": "أَهَٰذَا دِيكٌ؟",
-          "id": "B-002.e5.1"
+          "id": "B-002.e5.1",
+          "comp": "B002.fermee"
         },
         {
           "mots": [
@@ -448,7 +493,8 @@
           ],
           "fr": "Non, c'est un commerçant.",
           "corrige": "لَا، هَٰذَا تَاجِرٌ.",
-          "id": "B-002.e5.2"
+          "id": "B-002.e5.2",
+          "comp": "B002.rectifier"
         },
         {
           "mots": [
@@ -459,7 +505,8 @@
           ],
           "fr": "Voici un homme, et voici un garçon.",
           "corrige": "هَٰذَا رَجُلٌ وَهَٰذَا وَلَدٌ.",
-          "id": "B-002.e5.3"
+          "id": "B-002.e5.3",
+          "comp": "B002.wa"
         }
       ]
     },
@@ -495,7 +542,31 @@
             ]
           ],
           "corrige": "كَلْبٌ chien · حِصَانٌ cheval · جَمَلٌ chameau · تَاجِرٌ commerçant · طَالِبٌ étudiant · رَجُلٌ homme.",
-          "id": "B-002.e6.1"
+          "id": "B-002.e6.1",
+          "comp": "B002.vocab"
+        }
+      ]
+    },
+    {
+      "forme": "ecrire",
+      "consigne": "Écrivez en arabe : touchez les lettres dans l'ordre.",
+      "items": [
+        {
+          "img": "👦",
+          "fr": "Demandez qui c'est.",
+          "rep": "مَنْ هَٰذَا؟",
+          "corrige": "Un garçon est une personne : مَنْ هَٰذَا؟ (avec un ن, pas مَا).",
+          "id": "B-002.e8.1",
+          "comp": "B002.choix"
+        },
+        {
+          "img": "🐈",
+          "ar": "أَهَٰذَا قِطٌّ؟",
+          "fr": "Répondez « oui ».",
+          "rep": "نَعَمْ",
+          "corrige": "نَعَمْ « oui » : ن, ع, م.",
+          "id": "B-002.e8.2",
+          "comp": "B002.fermee"
         }
       ]
     },
@@ -506,12 +577,15 @@
         {
           "fr": "Qui est-ce ? — C'est un enseignant.",
           "modele": "مَنْ هَٰذَا؟ — هَٰذَا مُدَرِّسٌ.",
-          "id": "B-002.e7.1"
+          "id": "B-002.e7.1",
+          "comp": "B002.choix"
         },
         {
           "fr": "Est-ce une maison ? — Non, c'est une mosquée.",
           "modele": "أَهَٰذَا بَيْتٌ؟ — لَا، هَٰذَا مَسْجِدٌ.",
-          "id": "B-002.e7.2"
+          "id": "B-002.e7.2",
+          "comp": "B002.rectifier",
+          "transfert": true
         }
       ]
     }
@@ -530,7 +604,8 @@
       "rep": 0,
       "corrige": "Un chien est un animal : on demande مَا.",
       "mot": "مَا",
-      "id": "B-002.q1"
+      "id": "B-002.q1",
+      "comp": "B002.choix"
     },
     {
       "forme": "completer",
@@ -545,7 +620,8 @@
       "rep": 0,
       "corrige": "Un médecin est une personne : مَنْ هَٰذَا؟",
       "mot": "مَنْ",
-      "id": "B-002.q2"
+      "id": "B-002.q2",
+      "comp": "B002.choix"
     },
     {
       "forme": "vf",
@@ -555,7 +631,8 @@
       "rep": true,
       "corrige": "Oui : حِصَانٌ est un cheval.",
       "mot": "حِصَانٌ",
-      "id": "B-002.q3"
+      "id": "B-002.q3",
+      "comp": "B002.fermee"
     },
     {
       "forme": "vf",
@@ -565,7 +642,8 @@
       "rep": false,
       "corrige": "Non : c'est un coq, دِيكٌ. جَمَلٌ est un chameau.",
       "mot": "جَمَلٌ",
-      "id": "B-002.q4"
+      "id": "B-002.q4",
+      "comp": "B002.vocab"
     },
     {
       "forme": "qcm",
@@ -580,7 +658,8 @@
       ],
       "rep": 0,
       "corrige": "Ce n’est pas un chameau : لَا، هَٰذَا حِصَانٌ.",
-      "mot": "لَا"
+      "mot": "لَا",
+      "comp": "B002.rectifier"
     },
     {
       "forme": "qcm",
@@ -595,7 +674,8 @@
       "rep": 0,
       "corrige": "C'est bien un chameau : نَعَمْ، هَٰذَا جَمَلٌ.",
       "mot": "جَمَلٌ",
-      "id": "B-002.q6"
+      "id": "B-002.q6",
+      "comp": "B002.fermee"
     },
     {
       "forme": "ecrire",
@@ -604,7 +684,8 @@
       "rep": "كَلْبٌ",
       "corrige": "كَلْبٌ (kalbun).",
       "mot": "كَلْبٌ",
-      "id": "B-002.q7"
+      "id": "B-002.q7",
+      "comp": "B002.vocab"
     },
     {
       "forme": "ordre",
@@ -619,7 +700,8 @@
       ],
       "fr": "Qui est-ce ? C'est un étudiant.",
       "corrige": "مَنْ هَٰذَا؟ هَٰذَا طَالِبٌ.",
-      "id": "B-002.q8"
+      "id": "B-002.q8",
+      "comp": "B002.choix"
     }
   ],
   "questions": [
@@ -691,5 +773,45 @@
     ],
     "rep": 0,
     "corrige": "أَ devant la phrase en fait une question : « Est-ce un chien ? ». La leçon va vous le montrer."
-  }
+  },
+  "competence": "B002.fermee",
+  "competences": {
+    "B002.fermee": "Poser une question fermée avec أَ et répondre نَعَمْ ou لَا",
+    "B002.rectifier": "Corriger une désignation fausse : لَا، هَٰذَا…",
+    "B002.choix": "Choisir مَنْ (personne) ou مَا (animal, chose)",
+    "B002.wa": "Relier avec وَ « et »",
+    "B002.vocab": "Les noms de personnes et d'animaux de la séance",
+    "B002.ecoute": "Comprendre à l'oreille"
+  },
+  "secondaires": [
+    "B002.rectifier",
+    "B002.choix"
+  ],
+  "rappel": [
+    {
+      "forme": "qcm",
+      "id": "B-002.r1",
+      "consigne": "Rappel de la séance d'avant : comment demande-t-on « Qu'est-ce que c'est ? » ?",
+      "choix": [
+        "مَا هَٰذَا؟",
+        "هَٰذَا مَا؟"
+      ],
+      "rep": 0,
+      "corrige": "مَا vient en premier : مَا هَٰذَا؟",
+      "mot": "مَا"
+    },
+    {
+      "forme": "qcm",
+      "id": "B-002.r2",
+      "consigne": "Rappel : comment se lit la fin de بَابٌ ?",
+      "ar": "بَابٌ",
+      "choix": [
+        "-un : bābun",
+        "-u : bābu",
+        "-a : bāba"
+      ],
+      "rep": 0,
+      "corrige": "Le signe doublé ـٌ se lit -un : bābun, « une porte »."
+    }
+  ]
 }

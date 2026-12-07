@@ -392,6 +392,14 @@ export function translitterer(texte) {
     return lie && m.startsWith('ال') ? article(m).slice(1) : article(m);
   }).join(' ').replace(/ ([?,.!])/g, '$1');
 }
+// V16 : la translittération affichée sous l'énoncé ne doit pas donner la réponse (question « comment se lit… ? »).
+const latin = (t) => String(t).toLowerCase().normalize('NFD').replace(/[^a-z]/g, '');
+export function translitTrahit(item) {
+  if (!item?.ar || !Array.isArray(item.choix) || typeof item.rep !== 'number') return false;
+  const rep = item.choix[item.rep];
+  if (/[\u0621-\u064A]/.test(rep) || latin(rep).length < 2) return false;
+  return latin(translitterer(item.ar)).includes(latin(rep));
+}
 
 // ---- Agenda : fichier .ics pour l'agenda du téléphone ----
 // Un rendez-vous répété chaque semaine sur les jours d'étude, à l'heure choisie, avec une alarme :

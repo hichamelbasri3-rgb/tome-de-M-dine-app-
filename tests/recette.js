@@ -18,9 +18,10 @@ const ids15 = Array.from({ length: 15 }, (_, i) => `A-${String(i + 1).padStart(3
 let nav, imageDe = null;
 // Contexte neuf avec un état posé dans le stockage local avant le premier chargement (une seule fois).
 // options.horloge : date simulée (« 2026-12-08T10:00:00 ») ; le temps s'écoule normalement à partir de là.
-async function ouvrir(etat, hash = '#/', { horloge, init, ...options } = {}) {
+async function ouvrir(etat, hash = '#/', { horloge, init, avant, ...options } = {}) {
   const ctx = await nav.newContext({ viewport: { width: 390, height: 844 }, locale: 'fr-FR', acceptDownloads: true, ...options });
   if (init) await ctx.addInitScript(init);
+  if (avant) await avant(ctx); // ex. réponses réseau simulées (copie fictive d'une séance)
   if (horloge) await ctx.addInitScript(`(() => { const D = Date, debut = D.now(), fixe = new D('${horloge}').getTime();
     globalThis.Date = class extends D { constructor(...a) { super(...(a.length ? a : [fixe + D.now() - debut])); } static now() { return fixe + D.now() - debut; } }; })()`);
   if (etat) await ctx.addInitScript((e) => { if (!sessionStorage.getItem('pose')) { localStorage.setItem('mam_v1', JSON.stringify(e)); sessionStorage.setItem('pose', '1'); } }, etat);
@@ -437,6 +438,140 @@ CAS.V12 = async () => {
   const e2 = await lireEtat(q), h2 = e2.historique?.[cible];
   verifier(h2 && h2.s === 'auto' && (e2.competences?.['B005.salutations']?.ok || 0) === okAvant, 'autoévaluation comptée comme réussite : ' + JSON.stringify({ h2, c: e2.competences?.['B005.salutations'] }));
   return `salut seul : « À compléter », second essai sans modèle ; second essai juste : « Juste au second essai », modèle expliqué, premier résultat gardé (faux, 1 erreur de compétence) ; phrase en plus : « À comparer », autoévaluation annoncée, notée « auto » (aucune réussite vérifiée)`;
+};
+// V14 : rater مَنْ (B-002) fait revenir, en fin de série, une autre question sur le même choix (variante), sans compter deux fois.
+CAS.V14 = async () => {
+  const s = seance('B-002'), cible = 'B-002.e1.1';
+  const tous = s.exercices.flatMap((g) => g.items.map((it) => ({ forme: g.forme, consigne: g.consigne, ...it })));
+  const p = await ouvrir(neuf({ enCours: { id: 'B-002', etape: 'entrainer', date: auj, tentative: 'v14' } }), '#/seance/B-002');
+  await p.getByRole('button', { name: /Reprendre/ }).click();
+  const item = await jusquA(p, s, cible);
+  const imgAvant = await p.locator('.centre svg[aria-label]').first().getAttribute('aria-label');
+  await repondre(p, item, false); // مَا au lieu de مَنْ
+  await p.getByRole('button', { name: 'Continuer' }).last().click(); await p.waitForTimeout(150);
+  for (let n = 0; n < 6 && !(await p.locator('[data-variante]').count()); n++) {
+    const id = await p.locator('[data-item]').first().getAttribute('data-item');
+    await repondre(p, tous.find((x) => x.id === id), true);
+    const cont = p.getByRole('button', { name: 'Continuer' });
+    if (await cont.count()) await cont.last().click();
+    await p.waitForTimeout(150);
+  }
+  verifier(await p.locator('[data-variante]').count(), 'aucune variante après l’erreur sur مَنْ');
+  const t = await texte(p), imgApres = await p.locator('.centre svg[aria-label]').first().getAttribute('aria-label');
+  verifier(/Nouvel essai : même point, autre question/i.test(t) && /مَنْ/.test(t) && /مَا/.test(t), 'variante sans le même choix : ' + t.replace(/\n/g, ' | ').slice(0, 300));
+  verifier(imgApres === 'un garçon' && imgApres !== imgAvant, `image de la variante : ${imgAvant} → ${imgApres}`);
+  await capture(p, 'V14-variante');
+  await repondre(p, { ...item, ...item.variante }, true);
+  await p.waitForTimeout(200);
+  const e = await lireEtat(p), c = e.competences?.['B002.choix'];
+  verifier(c?.ko === 1 && e.historique?.[cible]?.pj === false, 'erreur comptée deux fois ou effacée : ' + JSON.stringify({ c, h: e.historique?.[cible] }));
+  return `مَا choisi pour « un homme » → 3 activités plus loin, « Nouvel essai : même point, autre question » (image : ${imgApres}, choix مَنْ / مَا) ; réponse juste à la variante : l'erreur reste comptée une fois, le premier essai reste faux`;
+};
+// V16 : A-001, A-002, A-005, B-006 jouées dans le navigateur ; avant chaque réponse, l'écran (hors options) ne montre pas la réponse.
+CAS.V16 = async () => {
+  const reponse = (it) => (['qcm', 'completer', 'ecoute', 'erreur'].includes(it.forme) && it.choix ? it.choix[it.rep] : it.forme === 'ecrire' ? it.rep : null);
+  const mots = (x) => String(x).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').split(/[^a-z-]+/).map((m) => m.replace(/-/g, '')).filter(Boolean);
+  const voy = (x) => x.replace(/[ـ؟،.!?\s]/g, '');
+  // une lettre seule (« par quelle lettre finit وَلَدٌ ? ») n'est visible que si elle est écrite à part, pas dans le mot à analyser
+  const montre = (ecran, c) => (/[\u0621-\u064A]/.test(c) ? (voy(c).length === 1 ? ecran.split(/[\s،؟.!:()«»]+/).includes(c) : voy(ecran).includes(voy(c))) : ((a, b) => a.some((_, i) => b.every((m, k) => a[i + k] === m)))(mots(ecran), mots(c)));
+  let vus = 0;
+  const controler = async (p, it) => {
+    const rep = reponse(it);
+    if (!rep || (it.forme === 'ecrire' && /copi/i.test(it.consigne || ''))) return;
+    const ecran = await p.evaluate(() => { // texte et noms d'images de l'écran, sans les boutons de réponse
+      const m = document.querySelector('main').cloneNode(true);
+      m.querySelectorAll('button, .tuiles, .choix, .phrase-erreur, .colonnes, .tri-cols').forEach((x) => x.remove());
+      return [m.innerText, ...[...m.querySelectorAll('[aria-label]')].map((x) => x.getAttribute('aria-label'))].join(' \n ');
+    });
+    vus++;
+    if (montre(ecran, rep) && !(it.choix || []).every((c) => montre(ecran, c))) throw new Error(`${it.id} : la réponse « ${rep} » est visible avant validation`);
+  };
+  const jouer = async (p, items) => {
+    for (const it of items) {
+      await p.locator('h2.consigne').first().waitFor();
+      const id = await p.locator('[data-item]').first().getAttribute('data-item');
+      const item = items.find((x) => x.id === id) || it;
+      await controler(p, item);
+      await repondre(p, item, true);
+      const cont = p.getByRole('button', { name: 'Continuer' });
+      if (await cont.count()) await cont.last().click();
+      await p.waitForTimeout(100);
+    }
+  };
+  for (const sid of ['A-001', 'A-002', 'A-005', 'B-006']) {
+    const s = seance(sid);
+    const ex = s.exercices.flatMap((g) => g.items.map((it) => ({ forme: g.forme, consigne: g.consigne, ...it })));
+    const p = await ouvrir(neuf({ enCours: { id: sid, etape: 'entrainer', date: auj, tentative: 'v16-' + sid } }), '#/seance/' + sid);
+    await p.getByRole('button', { name: /Reprendre/ }).click();
+    await jouer(p, ex);
+    const q = await ouvrir(neuf({ enCours: { id: sid, etape: 'verifier', date: auj, tentative: 'v16q-' + sid } }), '#/seance/' + sid);
+    await q.getByRole('button', { name: /Reprendre/ }).click();
+    await jouer(q, s.quiz);
+  }
+  return `${vus} questions contrôlées à l'écran (exercices et quiz de A-001, A-002, A-005, B-006) : aucune réponse visible hors des options`;
+};
+// V17 : les révisions R-001 à R-005, composées à partir des séances construites.
+CAS.V17 = async () => {
+  const ids = fs.readdirSync(path.join(__dirname, '..', 'app', 'content', 'fr', 'seances')).filter((f) => /^[AB]-/.test(f)).map((f) => f.slice(0, -5));
+  const pool = Object.fromEntries(ids.flatMap((id) => { const s = seance(id); return [...s.quiz, ...s.exercices.flatMap((g) => g.items.map((it) => ({ forme: g.forme, consigne: g.consigne, ...it })))].map((it) => [it.id, it]); }));
+  const jouer = async (p, juste, vus = []) => { // joue l'étape en cours jusqu'à l'écran suivant ; juste(item) décide de la réponse
+    for (;;) {
+      await p.waitForTimeout(150);
+      if (!(await p.locator('[data-item]').count())) return vus;
+      const id = await p.locator('[data-item]').first().getAttribute('data-item'), it = pool[id];
+      vus.push({ id, consigne: await p.locator('h2.consigne').first().innerText() });
+      await repondre(p, it, juste(it));
+      const cont = p.getByRole('button', { name: 'Continuer' });
+      if (await cont.count()) await cont.last().click();
+    }
+  };
+  const index = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'app', 'content', 'fr', 'index.json'), 'utf8'));
+  const r = [];
+  // R-001 : sources = séances de grammaire du tome 1, leçons 1 à 12 (fiches T1-GRAM-L1 à L12)
+  const attendues = ids.filter((id) => { const s = seance(id); return s.type === 'grammaire' && +(/-L(\d+)/.exec(s.fiche)?.[1]) <= 12; });
+  let p = await ouvrir(neuf({ enCours: { id: 'R-001', etape: 'comprendre', date: auj } }), '#/seance/R-001');
+  await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
+  const liens = (await p.locator('a', { hasText: 'Refaire cette séance' }).evaluateAll((l) => l.map((a) => a.getAttribute('href').split('/').pop()))).sort();
+  verifier(JSON.stringify(liens) === JSON.stringify(attendues.sort()), `R-001 : sources ${liens} au lieu de ${attendues}`);
+  r.push(`R-001 : sources ${liens.join(', ')}`);
+  // R-002 : vide (aucune leçon 13 à 23 construite), puis alimentée par une copie fictive de leçon 13
+  verifier(index.seances.find((x) => x.id === 'R-002').vide === true, 'R-002 non marquée vide');
+  p = await ouvrir(neuf(), '#/seance/R-002');
+  verifier(/pas encore construites/.test(await texte(p)), 'R-002 vide : ' + (await texte(p)).slice(0, 200));
+  const fictive = { ...seance('B-006'), id: 'B-900', n: 22, fiche: 'T1-GRAM-L13', titre_fr: 'Copie fictive (leçon 13)' };
+  const avant = async (ctx) => {
+    await ctx.route('**/content/fr/index.json', async (rt) => { const i = JSON.parse(JSON.stringify(index)); i.seances.find((x) => x.id === 'R-002').vide = false;
+      i.seances.push({ id: 'B-900', n: 22, module: 'B', semaine: 5, type: 'grammaire', titre_fr: fictive.titre_fr, titre_ar: fictive.titre_ar }); await rt.fulfill({ json: i }); });
+    await ctx.route('**/content/fr/seances/B-900.json', (rt) => rt.fulfill({ json: fictive }));
+  };
+  p = await ouvrir(neuf({ enCours: { id: 'R-002', etape: 'comprendre', date: auj } }), '#/seance/R-002', { avant, serviceWorkers: 'block' });
+  await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
+  const t2 = await texte(p), l2 = await p.locator('a', { hasText: 'Refaire cette séance' }).evaluateAll((l) => l.map((a) => a.getAttribute('href')));
+  verifier(/Copie fictive/.test(t2) && l2.length === 1 && l2[0].endsWith('B-900'), 'R-002 alimentée : ' + l2);
+  await capture(p, 'V17-R002-alimentee');
+  r.push('R-002 : vide (« pas encore construites »), puis alimentée par la seule copie fictive de leçon 13');
+  // R-003 : lecture et écriture à parts égales dans les 12 exercices vérifiables
+  p = await ouvrir(neuf({ enCours: { id: 'R-003', etape: 'entrainer', date: auj } }), '#/seance/R-003');
+  await p.getByRole('button', { name: /Reprendre/ }).click();
+  const v3 = (await jouer(p, () => true)).filter((x) => !/hors score/.test(x.consigne)).slice(0, 12);
+  const lect = v3.filter((x) => x.id.startsWith('B-')).length, ecr = v3.filter((x) => x.id.startsWith('A-')).length;
+  verifier(lect === 6 && ecr === 6, `R-003 : ${lect} lecture / ${ecr} écriture`);
+  r.push(`R-003 : ${lect} exercices de lecture, ${ecr} d'écriture`);
+  // R-004 : prise de parole et écrit présentés « hors score » ; ratés exprès, quiz juste → séance validée à 100 %
+  p = await ouvrir(neuf({ enCours: { id: 'R-004', etape: 'entrainer', date: auj } }), '#/seance/R-004');
+  await p.getByRole('button', { name: /Reprendre/ }).click();
+  const v4 = await jouer(p, (it) => !['oral', 'redaction'].includes(it.forme));
+  const hors = v4.filter((x) => /hors score/.test(x.consigne));
+  verifier(hors.length === 2 && hors.every((x) => ['oral', 'redaction'].includes(pool[x.id].forme)), 'R-004 : activités hors score ' + JSON.stringify(hors.map((x) => x.id)));
+  const quizBtn = p.getByRole('button', { name: /quiz|Vérifier|Commencer/i });
+  if (await quizBtn.count()) await quizBtn.first().click();
+  const q4 = await jouer(p, () => true);
+  await p.waitForTimeout(400);
+  const e4 = (await lireEtat(p)).seances['R-004'];
+  verifier(q4.length && e4 && e4.pct === 100 && e4.dernier?.verdict === 'valide', 'R-004 : ' + JSON.stringify(e4));
+  r.push(`R-004 : ${hors.map((x) => pool[x.id].forme).join(' et ')} « hors score », ratés ; quiz de ${q4.length} questions juste → ${e4.dernier.verdict}, ${e4.pct} %`);
+  r.push('R-005 : diagnostic partiel tant que le tome 1 est incomplet (cas T14)');
+  return r.join(' ; ');
 };
 // Voix arabe simulée : « muette » (annoncée, ne parle jamais) ou « parlante » (démarre puis finit).
 const voixSimulee = (mode) => `(() => {

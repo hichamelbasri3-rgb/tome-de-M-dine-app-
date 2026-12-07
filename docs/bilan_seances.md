@@ -5,27 +5,27 @@ Légende : *vérif.* = questions jugées par l’application (hors réponses jug
 
 | Séance | Étapes | Quiz (vérif. / total) | Prod. | Éc. | Exercices (dont jugés par l’élève) | Vérifications du cours | Questions évaluées avec identifiant | Compétences (détaillées) | Questions fréquentes | Album |
 |---|---|---|---|---|---|---|---|---|---|---|
-| A-001 | 6 | 8 / 8 | 0 | 0 | 12 (2) | 1 | 20 / 20 | 4 (20 questions rattachées) | 5 |  |
-| A-002 | 4 | 8 / 8 | 2 | 2 | 13 (1) | 0 | 20 / 20 | générale (1 par séance) | 5 | oui |
-| A-003 | 4 | 8 / 8 | 2 | 2 | 14 (2) | 3 | 23 / 23 | 4 (23 questions rattachées) | 5 |  |
-| A-004 | 4 | 8 / 8 | 2 | 3 | 17 (2) | 2 | 25 / 25 | 3 (25 questions rattachées) | 5 |  |
-| A-005 | 4 | 8 / 8 | 2 | 3 | 15 (3) | 2 | 22 / 22 | 3 (22 questions rattachées) | 5 |  |
-| A-006 | 4 | 8 / 8 | 2 | 3 | 13 (2) | 2 | 21 / 21 | 2 (21 questions rattachées) | 5 |  |
-| A-007 | 4 | 8 / 8 | 2 | 3 | 13 (2) | 3 | 22 / 22 | 3 (22 questions rattachées) | 5 |  |
-| A-008 | 4 | 8 / 8 | 2 | 3 | 13 (3) | 2 | 20 / 20 | 2 (20 questions rattachées) | 5 |  |
-| A-009 | 4 | 8 / 8 | 2 | 3 | 13 (2) | 2 | 21 / 21 | 2 (21 questions rattachées) | 5 |  |
-| A-010 | 4 | 8 / 8 | 2 | 3 | 13 (2) | 2 | 21 / 21 | 2 (21 questions rattachées) | 5 |  |
-| A-011 | 4 | 8 / 8 | 2 | 3 | 12 (2) | 2 | 20 / 20 | 3 (20 questions rattachées) | 5 |  |
-| A-012 | 4 | 8 / 8 | 2 | 2 | 15 (2) | 2 | 23 / 23 | 3 (23 questions rattachées) | 5 |  |
-| A-013 | 4 | 8 / 8 | 2 | 3 | 13 (3) | 2 | 20 / 20 | 3 (20 questions rattachées) | 5 |  |
-| A-014 | 4 | 8 / 8 | 2 | 3 | 16 (3) | 3 | 24 / 24 | 3 (24 questions rattachées) | 5 |  |
-| A-015 | 4 | 12 / 12 | 2 | 3 | 17 (3) | 3 | 29 / 29 | 3 (29 questions rattachées) | 5 |  |
-| B-001 | 6 | 8 / 8 | 2 | 0 | 19 (2) | 3 | 32 / 32 | générale (1 par séance) | 5 | oui |
-| B-002 | 6 | 8 / 8 | 2 | 0 | 19 (2) | 3 | 29 / 29 | générale (1 par séance) | 5 |  |
-| B-003 | 6 | 8 / 8 | 2 | 0 | 16 (2) | 2 | 25 / 25 | générale (1 par séance) | 5 |  |
-| B-004 | 6 | 8 / 8 | 2 | 1 | 20 (6) | 2 | 25 / 25 | générale (1 par séance) | 5 |  |
-| B-005 | 6 | 8 / 8 | 2 | 0 | 20 (5) | 0 | 26 / 26 | 4 (24 questions rattachées) | 5 |  |
-| B-006 | 6 | 7 / 8 | 3 | 1 | 23 (3) | 3 | 34 / 34 | 4 (28 questions rattachées) | 5 | oui |
+| A-001 | 6 | 8 / 8 | 2 | 0 | 12 (2) | 1 | 20 / 20 | 4 (20 questions rattachées) | 5 |  |
+| A-002 | 6 | 8 / 8 | 2 | 2 | 13 (1) | 3 | 24 / 24 | 4 (24 questions rattachées) | 5 | oui |
+| A-003 | 6 | 8 / 8 | 2 | 2 | 14 (2) | 3 | 24 / 24 | 4 (24 questions rattachées) | 5 |  |
+| A-004 | 6 | 8 / 8 | 2 | 3 | 17 (2) | 2 | 26 / 26 | 3 (26 questions rattachées) | 5 |  |
+| A-005 | 6 | 8 / 8 | 2 | 3 | 15 (3) | 2 | 23 / 23 | 3 (23 questions rattachées) | 5 |  |
+| A-006 | 6 | 8 / 8 | 2 | 3 | 13 (2) | 2 | 22 / 22 | 2 (22 questions rattachées) | 5 |  |
+| A-007 | 6 | 8 / 8 | 2 | 3 | 13 (2) | 3 | 23 / 23 | 3 (23 questions rattachées) | 5 |  |
+| A-008 | 6 | 8 / 8 | 2 | 3 | 13 (3) | 2 | 21 / 21 | 2 (21 questions rattachées) | 5 |  |
+| A-009 | 6 | 8 / 8 | 2 | 3 | 13 (2) | 2 | 22 / 22 | 2 (22 questions rattachées) | 5 |  |
+| A-010 | 6 | 8 / 8 | 2 | 3 | 13 (2) | 2 | 22 / 22 | 2 (22 questions rattachées) | 5 |  |
+| A-011 | 6 | 8 / 8 | 2 | 3 | 12 (2) | 2 | 21 / 21 | 3 (21 questions rattachées) | 5 |  |
+| A-012 | 6 | 8 / 8 | 2 | 2 | 15 (2) | 2 | 24 / 24 | 3 (24 questions rattachées) | 5 |  |
+| A-013 | 6 | 8 / 8 | 2 | 3 | 13 (3) | 2 | 21 / 21 | 3 (21 questions rattachées) | 5 |  |
+| A-014 | 6 | 8 / 8 | 2 | 3 | 16 (3) | 3 | 25 / 25 | 3 (25 questions rattachées) | 5 |  |
+| A-015 | 6 | 12 / 12 | 2 | 3 | 17 (3) | 3 | 30 / 30 | 3 (30 questions rattachées) | 5 |  |
+| B-001 | 6 | 8 / 8 | 2 | 0 | 21 (2) | 3 | 34 / 34 | 7 (30 questions rattachées) | 5 | oui |
+| B-002 | 6 | 8 / 8 | 2 | 0 | 21 (2) | 3 | 33 / 33 | 6 (30 questions rattachées) | 5 |  |
+| B-003 | 6 | 8 / 8 | 2 | 0 | 18 (3) | 2 | 28 / 28 | 4 (25 questions rattachées) | 5 |  |
+| B-004 | 6 | 8 / 8 | 2 | 1 | 20 (6) | 2 | 27 / 27 | 8 (24 questions rattachées) | 5 |  |
+| B-005 | 6 | 8 / 8 | 2 | 0 | 20 (5) | 3 | 29 / 29 | 4 (27 questions rattachées) | 5 |  |
+| B-006 | 6 | 7 / 8 | 3 | 1 | 23 (3) | 3 | 34 / 34 | 5 (31 questions rattachées) | 5 | oui |
 | R-001 | révision | composée à l’ouverture | — | — | — | — | — | par séance source | — | — |
 | R-002 | révision | composée à l’ouverture | — | — | — | — | — | par séance source | — | — |
 | R-003 | révision | composée à l’ouverture | — | — | — | — | — | par séance source | — | — |
@@ -38,8 +38,8 @@ Le texte des demandes est dans le cahier (document privé, non versé au dépôt
 
 | Séance | État | Ce qui a été fait ou reste |
 |---|---|---|
-| A-001 | **fait** | Lots 1 et 3 : règle, بَابٌ / كِتَابٌ / كَلْبٌ, vérification, dictées en copie guidée, 6 étapes. |
-| A-002 | **fait** | Lot 1 : astuce retirée, trois associations, بَيْ = bay. |
+| A-001 | **fait** | Lots 1 et 3 : règle, بَابٌ / كِتَابٌ / كَلْبٌ, vérification, dictées en copie guidée, 6 étapes. V2 lot 3 : 2 productions au quiz, objectif qui ne donne plus la réponse de la devinette. |
+| A-002 | **fait** | Lot 1 : astuce retirée, trois associations, بَيْ = bay. V2 lot 3 : 6 étapes, 3 vérifications, compétences brèves / longues / ay-aw. |
 | A-003 | **fait** | Écoute de بَيْتٌ avant l’explication ; 3 vérifications (lettre, soukoun, nombre) ; nombres en compétence à part. |
 | A-004 | **fait** | Exemple جَ حَ خَ (seul le point change) ; 2 vérifications ; corrigés qui disent quel point a été confondu. |
 | A-005 | **fait** | 2 vérifications (د ne s’attache pas ; chadda) ; écriture de سُكَّرٌ avec ses signes. |
@@ -53,11 +53,11 @@ Le texte des demandes est dans le cahier (document privé, non versé au dépôt
 | A-013 | **fait** | 2 vérifications (م final, ى de عَلَى) ; dictée de عَلَى. |
 | A-014 | **fait** | 3 vérifications (ه / ح à l’oreille, hamza sur و, hamza de liaison) ; dictée de أَخٌ. |
 | A-015 | **fait** | Conclusion remplacée par un vrai bilan (le quiz dit l’acquis et le reste) ; 3 vérifications (aw, ة, و qui ne touche pas). |
-| B-001 | **fait** | Lecture de la fin du mot (-un, muet à la pause) ; une question de production (هَٰذَا مِفْتَاحٌ.). |
-| B-002 | **fait** | Objectif et devinette ; réponse à « أَ…؟ » : oui / non, puis rectifier ; 3 vérifications ; quiz de rectification. |
-| B-003 | **fait** | Objectif et devinette ; même objet près puis loin ; 2 vérifications (ذَٰلِكَ, مَنْ ذَٰلِكَ). |
-| B-004 | **fait** | Lecture globale avant l’aide ; objectif, devinette, « L’essentiel » ; 2 vérifications. Dictionnaire : forme voyellée exacte d’abord (lot 2). |
-| B-005 | **fait** | Lots 2 et 3 : variantes, critères, formes masculines signalées, 6 étapes. |
+| B-001 | **fait** | Lecture de la fin du mot (-un, muet à la pause) ; production (هَٰذَا مِفْتَاحٌ.). V2 lot 3 : démonstratif, question, réponse nominale distingués ; écriture guidée ; transfert. |
+| B-002 | **fait** | Objectif et devinette ; oui / non, puis rectifier ; 3 vérifications. V2 lot 3 : rappel, écriture, variantes مَنْ / مَا après une erreur (V14). |
+| B-003 | **fait** | Objectif et devinette ; même objet près puis loin ; 2 vérifications. V2 lot 3 : rappel, tri proche / éloigné en situations, réponse libre avec un autre objet. |
+| B-004 | **fait** | Lecture globale avant l’aide ; 2 vérifications. V2 lot 3 : rappel ; idée générale, détail, interlocuteurs, vocabulaire séparés. |
+| B-005 | **fait** | Lots 2 et 3 : variantes, critères, 6 étapes. V2 lot 3 : 3 vérifications, oral guidé avec amorces avant l’écrit. |
 | B-006 | **fait** | Lots 1 à 3 : objectif sans réponse, contraste الْبَابُ مَفْتُوحٌ / الْبَابُ الْمَفْتُوحُ, quiz de 8 items, album « La chambre ». |
 | R-001 | **fait** | Lot 5 : séances disponibles annoncées, « consolidation, pas une couverture complète ». |
 | R-002 | **fait** | Saut automatique ; ouverture directe et arrivée d’une source essayées (T15). |

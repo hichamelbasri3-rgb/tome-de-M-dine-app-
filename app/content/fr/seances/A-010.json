@@ -422,5 +422,26 @@
   "competences": {
     "A010.lettres": "Reconnaître les lettres de la séance à leur forme",
     "A010.ecoute": "Distinguer les lettres à l’oreille"
-  }
+  },
+  "objectif": [
+    "reconnaître ع et غ au début, au milieu et à la fin du mot",
+    "distinguer à l'oreille غ et خ"
+  ],
+  "devinette": {
+    "forme": "qcm",
+    "id": "A-010.d",
+    "comp": "A010.lettres",
+    "consigne": "ع change de forme selon sa place dans le mot. À votre avis, comment est-il au milieu d'un mot ? Vous n'avez pas encore vu la leçon : l'erreur ne compte pas.",
+    "choix": [
+      "fermé en boucle",
+      "ouvert, comme au début",
+      "identique à sa forme seule"
+    ],
+    "rep": 0,
+    "corrige": "Fermé en boucle : regardez سَاعَةٌ. Au début, il est ouvert : عَيْنٌ."
+  },
+  "retenir": [
+    "ع : pas de point ; غ : même corps, un point dessus. Ouverts au début, fermés en boucle au milieu.",
+    "خ : raclement soufflé. غ : le même geste, avec la voix (خَالٌ « un oncle maternel », غَالٍ « cher »)."
+  ]
 }

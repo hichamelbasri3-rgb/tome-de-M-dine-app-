@@ -141,31 +141,99 @@ def base(mot):
     return s[2:] if s.startswith("ال") and len(s) > 3 else s
 
 
-PREMIERE_NOUVELLE = 22  # séances construites après B-006 (n = 21) : règles du cahier du 6 décembre 2026 obligatoires
 PRODUCTION = {"ecrire", "ordre"}
-EXIGES = {"grammaire": {"tri", "erreur", "ecrire"}, "lecture": {"rapide", "libre", "oral"}, "expression": {"oral", "redaction"}}
+# V2, lot 3 : plus d'exemption par numéro. Toute leçon suit le socle commun, puis le profil de son type.
+# Une règle assouplie dans un profil ou une exception dit pourquoi, et par quel contrôle elle est remplacée.
+PROFILS = {
+    "ecriture": {"exiges": {"libre"}, "rappel": False, "b": False,
+                 "note": "Rappel facultatif : en module A, le rappel est fait par les cartes des lettres du jour (étape Rappel) ; "
+                         "la première séance n'a rien à revoir. Contrôle de remplacement : copie ou dictée (libre) exigée."},
+    "grammaire": {"exiges": {"tri", "erreur", "ecrire"}, "rappel": True, "b": True},
+    "lecture": {"exiges": {"rapide", "libre", "oral"}, "rappel": True, "b": True, "dictee": True},
+    "expression": {"exiges": {"oral", "redaction"}, "rappel": True, "b": True},
+}
+EXCEPTIONS = {
+    ("A-015", "quiz"): (12, "Bilan de l'alphabet : 12 questions pour couvrir les 29 lettres et les signes (ordres V2, lot 3). "
+                            "Contrôle de remplacement : exactement 12 questions, dont 2 productions."),
+}
+# Degrés d'autonomie (V15) : reconnaître, reconstruire (lettres ou mots proposés), produire avec guidage, produire sans choix.
+DEGRES = ("reconnaitre", "reconstruire", "guide", "sans_choix")
+def degre(item, forme):
+    if forme in ("ecrire", "ordre"): return "reconstruire"
+    if forme == "libre": return "guide" if item.get("audio") else "sans_choix"
+    if forme == "redaction": return "guide" if item.get("debuts") else "sans_choix"
+    if forme in ("oral", "rapide"): return "guide"
+    return "reconnaitre"
 
 
-def regles_nouvelle_seance(s, sid, problemes):
-    """Structure exigée de toute nouvelle séance : 6 étapes, vérifications, compétences, quiz de 8 dont 2 productions."""
-    def p(msg): problemes.append("%s (nouvelle séance) : %s" % (sid, msg))
+def items_evalues(s):
+    for e in s.get("exercices", []):
+        for it in e.get("items", []):
+            yield it.get("forme", e["forme"]), it, "exercice"
+    for q in s.get("quiz", []):
+        yield q["forme"], q, "quiz"
+    for b in s.get("contenu", []):
+        if b.get("t") == "verif":
+            yield b["forme"], b, "verification"
+
+
+def autonomie(s):
+    n = dict.fromkeys(DEGRES, 0)
+    for forme, it, _ in items_evalues(s):
+        n[degre(it, forme)] += 1
+    return n
+
+
+def controler_profil(s, sid, problemes):
+    """Socle commun + profil du type de séance (révisions : profil propre). Remplace l'ancienne exemption par numéro."""
+    def p(msg): problemes.append("%s (profil %s) : %s" % (sid, s["type"], msg))
+    if s["type"] == "revision":
+        src = s.get("source", {})
+        if not src.get("modules"): p("une révision dit de quels modules elle part (source.modules)")
+        for cle in ("contenu", "quiz", "exercices"):
+            if s.get(cle): p("une révision n'a pas de « %s » propre : elle est composée à partir des séances" % cle)
+        return
+    prof = PROFILS[s["type"]]
     for cle in ("objectif", "devinette", "retenir"):
         if not s.get(cle): p("« %s » manquant (séance en 6 étapes)" % cle)
     if len(s.get("questions", [])) != 5: p("5 questions fréquentes attendues")
     nv = sum(b.get("t") == "verif" for b in s.get("contenu", []))
     if not 1 <= nv <= 3: p("%d vérification(s) dans la leçon : une par partie, 3 parties au plus" % nv)
+    if prof["rappel"] and not 2 <= len(s.get("rappel", [])) <= 3: p("rappel de 2 ou 3 questions attendu")
     comps = s.get("competences", {})
-    if not s.get("competence") or not 1 <= len(comps) <= 3: p("une compétence centrale et au plus deux secondaires")
+    central = s.get("competence")
+    if not central or central not in comps: p("compétence centrale manquante ou non déclarée")
+    sec = s.get("secondaires", [c for c in comps if c != central])
+    if len(sec) > 2 or central in sec or any(c not in comps for c in sec):
+        p("au plus deux objectifs secondaires, déclarés (les autres compétences sont des étiquettes de diagnostic)")
+    for forme, it, ou in items_evalues(s):
+        if not it.get("comp"): p("%s %s sans compétence (pas de rattachement générique au titre)" % (ou, it.get("id")))
     quiz = s.get("quiz", [])
-    if len(quiz) != 8: p("quiz de %d questions, 8 attendues" % len(quiz))
+    exc = EXCEPTIONS.get((sid, "quiz"))
+    if len(quiz) != (exc[0] if exc else 8): p("quiz de %d questions, %d attendues" % (len(quiz), exc[0] if exc else 8))
     if sum(q.get("forme") in PRODUCTION for q in quiz) < 2: p("au moins 2 questions de production au quiz (écrire, remettre en ordre)")
-    if s.get("competence") and not any(q.get("comp") == s["competence"] for q in quiz): p("la compétence centrale doit être mesurée au quiz")
-    formes = {e.get("forme") for e in s.get("exercices", [])} | {i.get("forme") for e in s.get("exercices", []) for i in e.get("items", [])}
-    manque = EXIGES.get(s["type"], set()) - formes
-    if manque: p("exercices attendus pour une séance de %s : %s" % (s["type"], ", ".join(sorted(manque))))
+    if central and not any(q.get("comp") == central for q in quiz): p("la compétence centrale doit être mesurée au quiz")
+    formes = {f for f, _, ou in items_evalues(s) if ou == "exercice"}
+    manque = prof["exiges"] - formes
+    if manque: p("exercices attendus pour ce type : %s" % ", ".join(sorted(manque)))
+    if prof.get("dictee") and not any(f == "libre" and it.get("audio") for f, it, ou in items_evalues(s) if ou == "exercice"):
+        p("dictée attendue (libre avec audio)")
+    if prof["b"]:
+        ex = [(f, it) for f, it, ou in items_evalues(s) if ou == "exercice"]
+        if not any(degre(it, f) == "sans_choix" for f, it in ex): p("au moins une réponse personnelle sans liste (libre ou rédaction sans amorces)")
+        if not any(it.get("transfert") for _, it in ex): p("au moins une tâche de transfert (« transfert »: true)")
 
 
 def controler_item(item, forme, ou, problemes):
+    # variante (V14) : autre question sur la même distinction, rejouée après une erreur ; même forme et même compétence.
+    if "variante" in item:
+        v = item["variante"]
+        if not isinstance(v, dict) or not v or set(v) & {"id", "forme", "comp", "variante"}:
+            problemes.append("%s : variante invalide (ni id, ni forme, ni compétence propres)" % ou)
+        elif all(item.get(k) == x for k, x in v.items() if k != "corrige"):
+            problemes.append("%s : la variante ne change que le corrigé" % ou)
+        else:
+            controler_item({k: x for k, x in {**item, **v}.items() if k != "variante"}, forme, ou + " (variante)", problemes)
     for k in FORMES[forme]:
         if k not in item:
             problemes.append("%s : clé « %s » manquante" % (ou, k))
@@ -276,8 +344,7 @@ def main():
                 problemes.append("%s : critères invalides ({contient: [...], ok, manque})" % sid)
         if s.get("competence") and s["competence"] not in s.get("competences", {}):
             problemes.append("%s : compétence centrale non déclarée : %s" % (sid, s["competence"]))
-        if s.get("n", 0) >= PREMIERE_NOUVELLE and s["type"] != "revision":
-            regles_nouvelle_seance(s, sid, problemes)
+        controler_profil(s, sid, problemes)
         a_apprendre = [m for m in s["mots"] if m.get("cat") != "lettre" and "singulier" not in m]
         if not ecriture and len(a_apprendre) > MAX_MOTS:
             problemes.append("%s : %d mots à apprendre, %d au plus (le reste va dans « glossaire »)" % (sid, len(a_apprendre), MAX_MOTS))

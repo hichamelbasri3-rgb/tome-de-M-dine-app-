@@ -1,0 +1,110 @@
+# Preuve « avant » du lot 3 (contenu et contrôle du commit 5cd2e1c)
+
+## Ancien contrôle (exemption PREMIERE_NOUVELLE = 22) sur l'ancien contenu
+seances: 26 | mots: 106 | essentiels: 106
+problemes: aucun
+
+## Contrôle par profil (nouveau) sur l'ancien contenu
+211 problèmes
+     28   B-004 (profil lecture) : item sans compétence
+     27   B-002 (profil grammaire) : item sans compétence
+     27   B-001 (profil grammaire) : item sans compétence
+     24   B-003 (profil grammaire) : item sans compétence
+     21   A-002 (profil ecriture) : item sans compétence
+      3   B-006 (profil grammaire) : item sans compétence
+      3   B-005 (profil expression) : item sans compétence
+      2   A-001 (profil ecriture) : item sans compétence
+      1   B-006 (profil grammaire) : au plus deux objectifs secondaires, déclarés (les autres compétences sont des étiquettes de diagnostic)
+      1   B-006 (profil grammaire) : au moins une tâche de transfert (« transfert »: true)
+      1   B-005 (profil expression) : au plus deux objectifs secondaires, déclarés (les autres compétences sont des étiquettes de diagnostic)
+      1   B-005 (profil expression) : au moins une tâche de transfert (« transfert »: true)
+      1   B-005 (profil expression) : 0 vérification(s) dans la leçon : une par partie, 3 parties au plus
+      1   B-004 (profil lecture) : verification B-004.v2 sans compétence (pas de rattachement générique au titre)
+      1   B-004 (profil lecture) : verification B-004.v1 sans compétence (pas de rattachement générique au titre)
+      1   B-004 (profil lecture) : rappel de 2 ou 3 questions attendu
+      1   B-004 (profil lecture) : compétence centrale manquante ou non déclarée
+      1   B-004 (profil lecture) : au moins une tâche de transfert (« transfert »: true)
+      1   B-003 (profil grammaire) : verification B-003.v2 sans compétence (pas de rattachement générique au titre)
+      1   B-003 (profil grammaire) : verification B-003.v1 sans compétence (pas de rattachement générique au titre)
+      1   B-003 (profil grammaire) : rappel de 2 ou 3 questions attendu
+      1   B-003 (profil grammaire) : exercices attendus pour ce type : tri
+      1   B-003 (profil grammaire) : compétence centrale manquante ou non déclarée
+      1   B-003 (profil grammaire) : au moins une tâche de transfert (« transfert »: true)
+      1   B-002 (profil grammaire) : verification B-002.v3 sans compétence (pas de rattachement générique au titre)
+      1   B-002 (profil grammaire) : verification B-002.v2 sans compétence (pas de rattachement générique au titre)
+      1   B-002 (profil grammaire) : verification B-002.v1 sans compétence (pas de rattachement générique au titre)
+      1   B-002 (profil grammaire) : rappel de 2 ou 3 questions attendu
+      1   B-002 (profil grammaire) : exercices attendus pour ce type : ecrire
+      1   B-002 (profil grammaire) : compétence centrale manquante ou non déclarée
+      1   B-002 (profil grammaire) : au moins une tâche de transfert (« transfert »: true)
+      1   B-001 (profil grammaire) : verification B-001.v3 sans compétence (pas de rattachement générique au titre)
+      1   B-001 (profil grammaire) : verification B-001.v2 sans compétence (pas de rattachement générique au titre)
+      1   B-001 (profil grammaire) : verification B-001.v1 sans compétence (pas de rattachement générique au titre)
+      1   B-001 (profil grammaire) : exercices attendus pour ce type : ecrire
+      1   B-001 (profil grammaire) : compétence centrale manquante ou non déclarée
+      1   B-001 (profil grammaire) : au moins une tâche de transfert (« transfert »: true)
+      1   A-015 (profil ecriture) : « retenir » manquant (séance en 6 étapes)
+      1   A-015 (profil ecriture) : « objectif » manquant (séance en 6 étapes)
+      1   A-015 (profil ecriture) : « devinette » manquant (séance en 6 étapes)
+      1   A-014 (profil ecriture) : « retenir » manquant (séance en 6 étapes)
+      1   A-014 (profil ecriture) : « objectif » manquant (séance en 6 étapes)
+      1   A-014 (profil ecriture) : « devinette » manquant (séance en 6 étapes)
+      1   A-013 (profil ecriture) : « retenir » manquant (séance en 6 étapes)
+      1   A-013 (profil ecriture) : « objectif » manquant (séance en 6 étapes)
+      1   A-013 (profil ecriture) : « devinette » manquant (séance en 6 étapes)
+      1   A-012 (profil ecriture) : « retenir » manquant (séance en 6 étapes)
+      1   A-012 (profil ecriture) : « objectif » manquant (séance en 6 étapes)
+      1   A-012 (profil ecriture) : « devinette » manquant (séance en 6 étapes)
+      1   A-011 (profil ecriture) : « retenir » manquant (séance en 6 étapes)
+      1   A-011 (profil ecriture) : « objectif » manquant (séance en 6 étapes)
+      1   A-011 (profil ecriture) : « devinette » manquant (séance en 6 étapes)
+      1   A-010 (profil ecriture) : « retenir » manquant (séance en 6 étapes)
+      1   A-010 (profil ecriture) : « objectif » manquant (séance en 6 étapes)
+      1   A-010 (profil ecriture) : « devinette » manquant (séance en 6 étapes)
+      1   A-009 (profil ecriture) : « retenir » manquant (séance en 6 étapes)
+      1   A-009 (profil ecriture) : « objectif » manquant (séance en 6 étapes)
+      1   A-009 (profil ecriture) : « devinette » manquant (séance en 6 étapes)
+      1   A-008 (profil ecriture) : « retenir » manquant (séance en 6 étapes)
+      1   A-008 (profil ecriture) : « objectif » manquant (séance en 6 étapes)
+      1   A-008 (profil ecriture) : « devinette » manquant (séance en 6 étapes)
+      1   A-007 (profil ecriture) : « retenir » manquant (séance en 6 étapes)
+      1   A-007 (profil ecriture) : « objectif » manquant (séance en 6 étapes)
+      1   A-007 (profil ecriture) : « devinette » manquant (séance en 6 étapes)
+      1   A-006 (profil ecriture) : « retenir » manquant (séance en 6 étapes)
+      1   A-006 (profil ecriture) : « objectif » manquant (séance en 6 étapes)
+      1   A-006 (profil ecriture) : « devinette » manquant (séance en 6 étapes)
+      1   A-005 (profil ecriture) : « retenir » manquant (séance en 6 étapes)
+      1   A-005 (profil ecriture) : « objectif » manquant (séance en 6 étapes)
+      1   A-005 (profil ecriture) : « devinette » manquant (séance en 6 étapes)
+      1   A-004 (profil ecriture) : « retenir » manquant (séance en 6 étapes)
+      1   A-004 (profil ecriture) : « objectif » manquant (séance en 6 étapes)
+      1   A-004 (profil ecriture) : « devinette » manquant (séance en 6 étapes)
+      1   A-003 (profil ecriture) : « retenir » manquant (séance en 6 étapes)
+      1   A-003 (profil ecriture) : « objectif » manquant (séance en 6 étapes)
+      1   A-003 (profil ecriture) : « devinette » manquant (séance en 6 étapes)
+      1   A-003 (profil ecriture) : au plus deux objectifs secondaires, déclarés (les autres compétences sont des étiquettes de diagnostic)
+      1   A-002 (profil ecriture) : « retenir » manquant (séance en 6 étapes)
+      1   A-002 (profil ecriture) : « objectif » manquant (séance en 6 étapes)
+      1   A-002 (profil ecriture) : « devinette » manquant (séance en 6 étapes)
+      1   A-002 (profil ecriture) : compétence centrale manquante ou non déclarée
+      1   A-002 (profil ecriture) : 0 vérification(s) dans la leçon : une par partie, 3 parties au plus
+      1   A-001 (profil ecriture) : au plus deux objectifs secondaires, déclarés (les autres compétences sont des étiquettes de diagnostic)
+      1   A-001 (profil ecriture) : au moins 2 questions de production au quiz (écrire, remettre en ordre)
+
+## V16 dans le navigateur, sans le masquage de la translittération (ancienne logique de l'énoncé)
+V16 | ÉCHEC | B-006.e5.1 : la réponse « wa-l-baytu » est visible avant validation
+
+0 réussis sur 1 joués
+
+## V14 dans le navigateur, avec l'ancien nouvel essai (la même question revient)
+V14 | ÉCHEC | aucune variante après l’erreur sur مَنْ
+
+0 réussis sur 1 joués
+
+## Tests unitaires du lot 3 sur l'ancien contenu (A-001, A-007 : devinettes ; B-002 : variantes)
+not ok 1 - V16 : aucune réponse visible par mégarde, dans les 21 leçons
+    +   'A-001.d : la réponse « quatre » se lit dans « reconnaître une lettre sous ses quatre formes : seule, au début, au milieu, à la fin »'
+not ok 2 - V16 : contre-exemples sur A-001, A-002, A-005 et B-006 (le contrôle les refuse)
+not ok 3 - V14 : chaque question مَنْ / مَا de B-002 a une variante sur la même distinction
+# pass 0
+# fail 3

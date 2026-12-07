@@ -28,7 +28,7 @@
     {
       "t": "formes",
       "nom": "rā'",
-      "fr": "r roulé : la pointe de la langue frappe vite, juste derrière les dents du haut (comme en espagnol ou en italien) ; pas de point",
+      "fr": "r roulé : la pointe de la langue frappe vite, juste derrière les dents du haut ; pas de point",
       "formes": [
         "ر",
         "ر",
@@ -98,7 +98,7 @@
     },
     {
       "t": "texte",
-      "fr": "ز (z) et ذ (th de « this ») ont tous deux un point dessus, mais ذ reste posé sur la ligne et se dit la langue entre les dents. Ne confondez pas non plus ز (z) et ج (dj) à l'oreille : écoutez bien la différence."
+      "fr": "ز (z) et ذ (langue entre les dents) ont tous deux un point dessus, mais ذ reste posé sur la ligne et se dit la langue entre les dents. Ne confondez pas non plus ز (z) et ج (dj) à l'oreille : écoutez bien la différence."
     },
     {
       "t": "exemple",
@@ -365,7 +365,7 @@
       "choix": [
         "r roulé du bout de la langue",
         "r raclé de la gorge, comme en français",
-        "r à l'anglaise, sans toucher le palais"
+        "r sans toucher le palais, la langue retenue en arrière"
       ],
       "rep": 0,
       "corrige": "Un r roulé ; le r raclé, c'est غ ou خ.",
@@ -401,7 +401,7 @@
     },
     {
       "q": "Comment se prononce ر ?",
-      "r": "C'est un r roulé du bout de la langue, comme en espagnol ou en italien."
+      "r": "C'est un r roulé : la pointe de la langue frappe une ou deux fois juste derrière les dents du haut."
     },
     {
       "q": "ر et ز s'attachent-elles à la lettre suivante ?",
@@ -420,5 +420,26 @@
   "competences": {
     "A006.lettres": "Reconnaître les lettres de la séance à leur forme",
     "A006.ecoute": "Distinguer les lettres à l’oreille"
-  }
+  },
+  "objectif": [
+    "reconnaître ر et ز à leur point et à leur place sur la ligne",
+    "distinguer à l'oreille ز de ذ et de ج"
+  ],
+  "devinette": {
+    "forme": "qcm",
+    "id": "A-006.d",
+    "comp": "A006.lettres",
+    "consigne": "ر et ز ont le même corps. À votre avis, s'attachent-elles à la lettre qui les suit ? Vous n'avez pas encore vu la leçon : l'erreur ne compte pas.",
+    "choix": [
+      "non, jamais",
+      "oui, toujours",
+      "seulement au début d'un mot"
+    ],
+    "rep": 0,
+    "corrige": "Non : comme ا, د et ذ, elles ne s'attachent jamais à la lettre suivante."
+  },
+  "retenir": [
+    "ر : pas de point ; ز : un point dessus. Les deux descendent sous la ligne et ne s'attachent pas à la lettre suivante.",
+    "ز (z) descend sous la ligne ; ذ (langue entre les dents) reste posé sur la ligne."
+  ]
 }

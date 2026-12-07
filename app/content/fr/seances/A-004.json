@@ -22,7 +22,7 @@
     {
       "ar": "خ",
       "cat": "lettre",
-      "fr": "khā' : son rauque et soufflé, comme la jota espagnole ; ce n'est pas un r (un point dessus)"
+      "fr": "khā' : son rauque et soufflé, l'air frotte au fond du palais ; ce n'est pas un r (un point dessus)"
     }
   ],
   "contenu": [
@@ -55,7 +55,7 @@
     {
       "t": "formes",
       "nom": "khā'",
-      "fr": "son rauque et soufflé au fond de la bouche, comme la jota espagnole (ce n'est pas un r) ; un point dessus",
+      "fr": "son rauque et soufflé : l'air frotte au fond du palais, sans que la gorge vibre (ce n'est pas un r) ; un point dessus",
       "formes": [
         "خ",
         "خـ",
@@ -177,7 +177,7 @@
           "comp": "A004.lettres"
         },
         {
-          "consigne": "Quelle lettre se lit comme la jota espagnole ?",
+          "consigne": "Quelle lettre a un son rauque et soufflé, l'air frottant au fond du palais ?",
           "choix": [
             "خ",
             "ح",
@@ -498,5 +498,28 @@
     "A004.lettres": "Reconnaître les lettres de la séance à leur forme",
     "A004.ecoute": "Distinguer les lettres à l’oreille",
     "A004.signe": "Le tanwine"
-  }
+  },
+  "objectif": [
+    "reconnaître ج, ح et خ sous leurs quatre formes",
+    "distinguer à l'oreille le souffle de ح et le son rauque de خ",
+    "lire la fin d'un nom qui porte le tanwine"
+  ],
+  "devinette": {
+    "forme": "qcm",
+    "id": "A-004.d",
+    "comp": "A004.signe",
+    "consigne": "Regardez la fin de جَمَلٌ « un chameau » : la voyelle y est écrite deux fois. À votre avis, comment se lit cette fin ? Vous n'avez pas encore vu la leçon : l'erreur ne compte pas.",
+    "choix": [
+      "-un : la voyelle, puis un son n",
+      "-ū : un u long",
+      "-u : un u bref"
+    ],
+    "rep": 0,
+    "corrige": "On lit -un : جَمَلٌ = jamalun. C'est le tanwine, présenté dans la leçon.",
+    "ar": "جَمَلٌ"
+  },
+  "retenir": [
+    "Même corps : ج a un point dedans, ح n'a pas de point, خ a un point dessus.",
+    "Tanwine : ـٌ = -un, ـٍ = -in, ـً = -an (souvent suivi d'un alif : شُكْرًا)."
+  ]
 }

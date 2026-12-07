@@ -416,5 +416,27 @@
     "A011.lettres": "Reconnaître les lettres de la séance à leur forme",
     "A011.ecoute": "Distinguer les lettres à l’oreille",
     "A011.signe": "L’article الْ et la perte du tanwine"
-  }
+  },
+  "objectif": [
+    "reconnaître ف et ق, en particulier à la fin du mot",
+    "dire « le, la » en ajoutant l'article الْ devant un nom"
+  ],
+  "devinette": {
+    "forme": "qcm",
+    "id": "A-011.d",
+    "comp": "A011.signe",
+    "consigne": "« Un stylo » se dit قَلَمٌ. À votre avis, que devient la fin du mot quand on ajoute « le » ? Vous n'avez pas encore vu la leçon : l'erreur ne compte pas.",
+    "choix": [
+      "une seule voyelle : -u",
+      "le tanwine reste : -un",
+      "plus aucune voyelle"
+    ],
+    "rep": 0,
+    "corrige": "Le nom perd son tanwine : الْقَلَمُ « le stylo » finit par -u.",
+    "ar": "قَلَمٌ"
+  },
+  "retenir": [
+    "ف : un point dessus, queue plate à la fin. ق : deux points dessus, courbe profonde sous la ligne à la fin.",
+    "Avec l'article الْ, le nom perd son tanwine : قَلَمٌ → الْقَلَمُ."
+  ]
 }

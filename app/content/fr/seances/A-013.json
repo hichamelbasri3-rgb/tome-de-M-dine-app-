@@ -426,5 +426,26 @@
     "A013.lettres": "Reconnaître les lettres de la séance à leur forme",
     "A013.ecoute": "Distinguer les lettres à l’oreille",
     "A013.signe": "Le son ā final : ا ou ى"
-  }
+  },
+  "objectif": [
+    "reconnaître م et ن sous leurs quatre formes",
+    "lire le son ā à la fin d'un mot, quelle que soit la lettre qui l'écrit"
+  ],
+  "devinette": {
+    "forme": "qcm",
+    "id": "A-013.d",
+    "comp": "A013.signe",
+    "consigne": "À votre avis, en fin de mot, le son ā s'écrit-il toujours avec ا ? Vous n'avez pas encore vu la leçon : l'erreur ne compte pas.",
+    "choix": [
+      "non : parfois avec un yā' sans points",
+      "oui, toujours",
+      "non : parfois avec و"
+    ],
+    "rep": 0,
+    "corrige": "Non : il s'écrit aussi ى, un yā' sans ses deux points (عَلَى « sur »)."
+  },
+  "retenir": [
+    "م : petite boucle, queue qui descend. ن : corps arrondi, un point dessus.",
+    "Le son ā final s'écrit ا (لَا, أَنَا) ou ى, sans points (عَلَى, إِلَى). Les deux se lisent ā."
+  ]
 }

@@ -122,6 +122,21 @@
       "fr": "Anas : Oui. Au revoir, mon frère."
     },
     {
+      "t": "verif",
+      "id": "B-005.v1",
+      "comp": "B005.salutations",
+      "forme": "qcm",
+      "consigne": "Vérifiez : que veut dire cette question ?",
+      "ar": "كَيْفَ حَالُكَ؟",
+      "choix": [
+        "Comment vas-tu ?",
+        "D'où es-tu ?",
+        "Quelle est ta langue ?"
+      ],
+      "rep": 0,
+      "corrige": "كَيْفَ حَالُكَ؟ : « Comment vas-tu ? ». On y répond بِخَيْرٍ « bien »."
+    },
+    {
       "t": "texte",
       "fr": "Dans ces dialogues, on s'adresse à un homme (أَنْتَ, كَيْفَ حَالُكَ؟, يَا أَخِي) et l'on parle de soi au masculin (فَرَنْسِيٌّ). Les formes pour s'adresser à une femme viendront plus tard : elles ne sont pas demandées ici."
     },
@@ -177,6 +192,20 @@
       "fr": "La Chine est en Asie."
     },
     {
+      "t": "verif",
+      "id": "B-005.v2",
+      "comp": "B005.capitales",
+      "forme": "qcm",
+      "consigne": "Vérifiez avec un autre pays : quelle phrase veut dire « Le Caire est la capitale de l'Égypte » ?",
+      "choix": [
+        "الْقَاهِرَةُ عَاصِمَةُ مِصْرَ.",
+        "مِصْرُ عَاصِمَةُ الْقَاهِرَةِ.",
+        "الْقَاهِرَةُ عَاصِمَةٌ مِصْرَ."
+      ],
+      "rep": 0,
+      "corrige": "La ville d'abord, puis عَاصِمَةُ (sans tanwine), puis le pays : الْقَاهِرَةُ عَاصِمَةُ مِصْرَ."
+    },
+    {
       "t": "titre",
       "fr": "Dire sa nationalité"
     },
@@ -188,6 +217,21 @@
       "t": "exemple",
       "ar": "أَنَا مِنَ الْهِنْدِ. أَنَا هِنْدِيٌّ.",
       "fr": "Je suis d'Inde. Je suis indien."
+    },
+    {
+      "t": "verif",
+      "id": "B-005.v3",
+      "comp": "B005.nationalites",
+      "forme": "completer",
+      "consigne": "Vérifiez avec un autre pays : « Je suis du Pakistan. Je suis pakistanais. »",
+      "ar": "أَنَا مِنْ بَاكِسْتَانَ. أَنَا ___.",
+      "choix": [
+        "بَاكِسْتَانِيٌّ",
+        "بَاكِسْتَانُ",
+        "هِنْدِيٌّ"
+      ],
+      "rep": 0,
+      "corrige": "Le nom du pays, puis ـِيٌّ : بَاكِسْتَانِيٌّ."
     }
   ],
   "exercices": [
@@ -465,6 +509,33 @@
       ]
     },
     {
+      "forme": "oral",
+      "consigne": "Échange oral guidé : écoutez la question, préparez votre réponse avec les amorces, dites-la en vous enregistrant, puis comparez avec le modèle. Sans micro : écrivez votre réponse sur papier, puis comparez.",
+      "items": [
+        {
+          "question": "كَيْفَ حَالُكَ؟",
+          "fr": "Répondez : bien, Dieu merci.",
+          "modele": "بِخَيْرٍ، الْحَمْدُ لِلَّهِ.",
+          "id": "B-005.e9.1",
+          "comp": "B005.salutations",
+          "debuts": [
+            "بِخَيْرٍ …"
+          ]
+        },
+        {
+          "question": "مِنْ أَيْنَ أَنْتَ؟",
+          "fr": "Répondez : vous êtes de France, vous êtes français.",
+          "modele": "أَنَا مِنْ فَرَنْسَا. أَنَا فَرَنْسِيٌّ.",
+          "id": "B-005.e9.2",
+          "comp": "B005.nationalites",
+          "debuts": [
+            "أَنَا مِنْ …",
+            "أَنَا …ـِيٌّ"
+          ]
+        }
+      ]
+    },
+    {
       "forme": "libre",
       "consigne": "À vous : écrivez (ou dites à voix haute), puis comparez avec le corrigé modèle.",
       "items": [
@@ -505,24 +576,6 @@
       ]
     },
     {
-      "forme": "oral",
-      "consigne": "Jeu de rôle : écoutez la question, répondez à voix haute en vous enregistrant, puis comparez.",
-      "items": [
-        {
-          "question": "كَيْفَ حَالُكَ؟",
-          "fr": "Répondez : bien, Dieu merci.",
-          "modele": "بِخَيْرٍ، الْحَمْدُ لِلَّهِ.",
-          "id": "B-005.e9.1"
-        },
-        {
-          "question": "مِنْ أَيْنَ أَنْتَ؟",
-          "fr": "Répondez : vous êtes de France, vous êtes français.",
-          "modele": "أَنَا مِنْ فَرَنْسَا. أَنَا فَرَنْسِيٌّ.",
-          "id": "B-005.e9.2"
-        }
-      ]
-    },
-    {
       "forme": "redaction",
       "consigne": "Rédaction guidée : présentez-vous.",
       "items": [
@@ -548,7 +601,9 @@
             "J'ai relu à voix haute."
           ],
           "modele": "اسْمِي مُحَمَّدٌ. أَنَا مِنْ فَرَنْسَا. أَنَا فَرَنْسِيٌّ. أَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ.",
-          "id": "B-005.e10.1"
+          "id": "B-005.e10.1",
+          "comp": "B005.nationalites",
+          "transfert": true
         }
       ]
     }
@@ -818,5 +873,9 @@
       "q": "Comment dit-on « Tokyo est la capitale du Japon » ?",
       "r": "طُوكْيُو عَاصِمَةُ الْيَابَانِ. — عَاصِمَةُ sans tanwine, puis le pays."
     }
+  ],
+  "secondaires": [
+    "B005.nationalites",
+    "B005.capitales"
   ]
 }

@@ -506,7 +506,8 @@
           "corrige": "Pour une personne, مَنْ : مَنْ هَٰذَا؟ « Qui est-ce ? »",
           "mot": "مَنْ",
           "ancien": true,
-          "id": "B-006.e2.4"
+          "id": "B-006.e2.4",
+          "comp": "B006.ancien"
         },
         {
           "ar": "قَدِيمٌ",
@@ -539,7 +540,8 @@
           "corrige": "On demande ce qu'est la chose : هَٰذَا مِفْتَاحٌ. (« C'est une clé. »). الْمِفْتَاحُ جَدِيدٌ. dit comment elle est.",
           "mot": "مِفْتَاحٌ",
           "ancien": true,
-          "id": "B-006.e3.1"
+          "id": "B-006.e3.1",
+          "comp": "B006.ancien"
         }
       ]
     },
@@ -587,7 +589,8 @@
           "corrige": "Pour une chose éloignée : ذَٰلِكَ حَجَرٌ.",
           "mot": "حَجَرٌ",
           "ancien": true,
-          "id": "B-006.e4.3"
+          "id": "B-006.e4.3",
+          "comp": "B006.ancien"
         },
         {
           "ar": "الْخُبْزُ ___.",
@@ -726,7 +729,8 @@
           "fr": "La chaise est neuve.",
           "modele": "الْكُرْسِيُّ جَدِيدٌ.",
           "id": "B-006.e9.1",
-          "comp": "B006.phrase.nominale"
+          "comp": "B006.phrase.nominale",
+          "transfert": true
         },
         {
           "fr": "Le lit est ancien et le bureau est neuf.",
@@ -951,6 +955,11 @@
     "B006.article.tanwine": "L’article الْـ et la perte du tanwine",
     "B006.phrase.nominale": "La phrase nominale : ce dont on parle, puis l’information",
     "B006.vocabulaire": "Les 12 adjectifs de la séance",
-    "B006.wa": "Relier deux phrases avec وَ"
-  }
+    "B006.wa": "Relier deux phrases avec وَ",
+    "B006.ancien": "Notions déjà vues (séances 17 et 18)"
+  },
+  "secondaires": [
+    "B006.article.tanwine",
+    "B006.wa"
+  ]
 }

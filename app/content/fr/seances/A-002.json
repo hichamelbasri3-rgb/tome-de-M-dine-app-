@@ -44,6 +44,21 @@
       "fr": "ba · bu · bi (avec la lettre bā', que vous étudierez en détail à la séance suivante)"
     },
     {
+      "t": "verif",
+      "id": "A-002.v1",
+      "comp": "A002.breves",
+      "forme": "qcm",
+      "consigne": "Vérifiez : le signe est sous la lettre. Comment se lit cette syllabe ?",
+      "ar": "بِ",
+      "choix": [
+        "bi",
+        "ba",
+        "bu"
+      ],
+      "rep": 0,
+      "corrige": "Un trait sous la lettre, c'est la kasra : son i bref. بِ = bi."
+    },
+    {
       "t": "titre",
       "fr": "Les trois voyelles longues"
     },
@@ -104,6 +119,21 @@
       "fr": "Attention : ي qui porte un soukoun ( ـْ ) n'allonge pas le son. بَيْ se lit bay, pas bī ; de même, بَوْ se lit baw."
     },
     {
+      "t": "verif",
+      "id": "A-002.v2",
+      "comp": "A002.ay",
+      "forme": "qcm",
+      "consigne": "Vérifiez : و porte un soukoun. Comment se lit cette syllabe ?",
+      "ar": "بَوْ",
+      "choix": [
+        "baw",
+        "bū",
+        "bā"
+      ],
+      "rep": 0,
+      "corrige": "و avec soukoun n'allonge pas : après la fatha, on lit baw. Comparez : بُو = bū (damma, puis و sans signe)."
+    },
+    {
       "t": "titre",
       "fr": "Dans de vrais mots"
     },
@@ -127,6 +157,21 @@
     {
       "t": "texte",
       "fr": "Cherchez les trois associations de cette leçon : la fatha suivie de ا donne ā, la damma suivie de و donne ū, la kasra suivie de ي donne ī."
+    },
+    {
+      "t": "verif",
+      "id": "A-002.v3",
+      "comp": "A002.longues",
+      "forme": "qcm",
+      "consigne": "Vérifiez avec un mot nouveau, فِيلٌ « un éléphant » : quelle voyelle longue contient-il ?",
+      "ar": "فِيلٌ",
+      "choix": [
+        "ī",
+        "ā",
+        "ū"
+      ],
+      "rep": 0,
+      "corrige": "Kasra, puis ي sans signe : ī long. فِيلٌ = fīlun. Les autres lettres viendront plus tard."
     }
   ],
   "exercices": [
@@ -162,7 +207,8 @@
             ]
           ],
           "corrige": "Signe seul = voyelle brève ; signe + ا / و / ي = voyelle longue.",
-          "id": "A-002.e0.1"
+          "id": "A-002.e0.1",
+          "comp": "A002.longues"
         }
       ]
     },
@@ -180,7 +226,8 @@
           "rep": 0,
           "corrige": "Damma + و = ū : بُو.",
           "mot": "و",
-          "id": "A-002.e1.1"
+          "id": "A-002.e1.1",
+          "comp": "A002.longues"
         },
         {
           "consigne": "Quelle syllabe se lit « bi » (i bref) ?",
@@ -192,7 +239,8 @@
           "rep": 0,
           "corrige": "La kasra seule, sous la lettre : بِ.",
           "mot": "ي",
-          "id": "A-002.e1.2"
+          "id": "A-002.e1.2",
+          "comp": "A002.breves"
         },
         {
           "consigne": "Quelle syllabe se lit « bā » (a long) ?",
@@ -204,7 +252,8 @@
           "rep": 0,
           "corrige": "Fatha + ا = ā : بَا.",
           "mot": "ا",
-          "id": "A-002.e1.3"
+          "id": "A-002.e1.3",
+          "comp": "A002.longues"
         },
         {
           "consigne": "Quel signe donne le son u ?",
@@ -215,7 +264,8 @@
           ],
           "rep": 0,
           "corrige": "La damma ( ـُ ) : son u.",
-          "id": "A-002.e1.4"
+          "id": "A-002.e1.4",
+          "comp": "A002.breves"
         },
         {
           "consigne": "Comment se lit بَيْ ?",
@@ -227,7 +277,8 @@
           "rep": 0,
           "corrige": "ي porte un soukoun : il ne prolonge pas le son. Avec la fatha, on lit bay.",
           "mot": "ي",
-          "id": "A-002.e1.5"
+          "id": "A-002.e1.5",
+          "comp": "A002.ay"
         }
       ]
     },
@@ -245,7 +296,8 @@
           "rep": 0,
           "corrige": "بَا = bā.",
           "mot": "ا",
-          "id": "A-002.e2.1"
+          "id": "A-002.e2.1",
+          "comp": "A002.ecoute"
         },
         {
           "audio": "بِي",
@@ -257,7 +309,8 @@
           "rep": 0,
           "corrige": "بِي = bī.",
           "mot": "ي",
-          "id": "A-002.e2.2"
+          "id": "A-002.e2.2",
+          "comp": "A002.ecoute"
         },
         {
           "audio": "سُوقٌ",
@@ -269,7 +322,8 @@
           "rep": 0,
           "corrige": "سُوقٌ = sūqun, « un marché ».",
           "mot": "و",
-          "id": "A-002.e2.3"
+          "id": "A-002.e2.3",
+          "comp": "A002.ecoute"
         }
       ]
     },
@@ -283,7 +337,8 @@
           "rep": true,
           "corrige": "Oui : سُو = sū.",
           "mot": "و",
-          "id": "A-002.e3.1"
+          "id": "A-002.e3.1",
+          "comp": "A002.longues"
         },
         {
           "ar": "بَابٌ",
@@ -291,7 +346,8 @@
           "rep": false,
           "corrige": "Non : بَا = bā, c'est un ā long.",
           "mot": "ا",
-          "id": "A-002.e3.2"
+          "id": "A-002.e3.2",
+          "comp": "A002.longues"
         },
         {
           "ar": "تِينٌ",
@@ -299,7 +355,8 @@
           "rep": true,
           "corrige": "Oui : تِي = tī.",
           "mot": "ي",
-          "id": "A-002.e3.3"
+          "id": "A-002.e3.3",
+          "comp": "A002.longues"
         }
       ]
     },
@@ -310,7 +367,8 @@
         {
           "fr": "Écrivez, de droite à gauche : ba, bā, bu, bū, bi, bī.",
           "modele": "بَ بَا بُ بُو بِ بِي",
-          "id": "A-002.e4.1"
+          "id": "A-002.e4.1",
+          "comp": "A002.longues"
         }
       ]
     }
@@ -327,7 +385,8 @@
       "rep": 0,
       "corrige": "ا (alif) : ā.",
       "mot": "ا",
-      "id": "A-002.q1"
+      "id": "A-002.q1",
+      "comp": "A002.longues"
     },
     {
       "forme": "qcm",
@@ -340,7 +399,8 @@
       "rep": 0,
       "corrige": "ي (yā') : ī.",
       "mot": "ي",
-      "id": "A-002.q2"
+      "id": "A-002.q2",
+      "comp": "A002.longues"
     },
     {
       "forme": "qcm",
@@ -353,7 +413,8 @@
       "rep": 0,
       "corrige": "و (wāw) : ū.",
       "mot": "و",
-      "id": "A-002.q3"
+      "id": "A-002.q3",
+      "comp": "A002.longues"
     },
     {
       "forme": "qcm",
@@ -365,7 +426,8 @@
       ],
       "rep": 0,
       "corrige": "Damma seule : u bref.",
-      "id": "A-002.q4"
+      "id": "A-002.q4",
+      "comp": "A002.breves"
     },
     {
       "forme": "qcm",
@@ -378,7 +440,8 @@
       "rep": 0,
       "corrige": "Kasra + ي : ī long.",
       "mot": "ي",
-      "id": "A-002.q5"
+      "id": "A-002.q5",
+      "comp": "A002.longues"
     },
     {
       "forme": "vf",
@@ -387,7 +450,8 @@
       "rep": true,
       "corrige": "Oui : بَابٌ = bābun.",
       "mot": "ا",
-      "id": "A-002.q6"
+      "id": "A-002.q6",
+      "comp": "A002.longues"
     },
     {
       "forme": "ecrire",
@@ -396,7 +460,8 @@
       "fr": "indice : une porte (voyelle longue)",
       "rep": "بَابٌ",
       "corrige": "بَابٌ",
-      "id": "A-002.q7"
+      "id": "A-002.q7",
+      "comp": "A002.longues"
     },
     {
       "forme": "ecrire",
@@ -405,7 +470,8 @@
       "fr": "indice : un marché (voyelle longue)",
       "rep": "سُوقٌ",
       "corrige": "سُوقٌ",
-      "id": "A-002.q8"
+      "id": "A-002.q8",
+      "comp": "A002.longues"
     }
   ],
   "questions": [
@@ -481,5 +547,39 @@
       "ar": "تِينٌ",
       "fr": "des figues"
     }
+  ],
+  "competence": "A002.longues",
+  "competences": {
+    "A002.longues": "Distinguer une voyelle brève d'une voyelle longue",
+    "A002.breves": "Lire les trois voyelles brèves",
+    "A002.ay": "Lire ay et aw (ي ou و avec soukoun)",
+    "A002.ecoute": "Distinguer les voyelles à l'oreille"
+  },
+  "secondaires": [
+    "A002.breves",
+    "A002.ay"
+  ],
+  "objectif": [
+    "distinguer à l'œil une voyelle brève d'une voyelle longue",
+    "lire les trois voyelles brèves : a, u, i",
+    "lire une syllabe où ي ou و porte un soukoun"
+  ],
+  "devinette": {
+    "forme": "qcm",
+    "id": "A-002.d",
+    "comp": "A002.breves",
+    "consigne": "À votre avis, combien de voyelles l'arabe a-t-il ? Vous n'avez pas encore vu la leçon : l'erreur ne compte pas.",
+    "choix": [
+      "trois, chacune brève ou longue",
+      "cinq",
+      "dix"
+    ],
+    "rep": 0,
+    "corrige": "Trois : a, u, i. Chacune existe en version brève et en version longue. La leçon montre comment on les écrit."
+  },
+  "retenir": [
+    "Fatha ( ـَ ) = a, damma ( ـُ ) = u, kasra ( ـِ ) = i : ce sont les voyelles brèves.",
+    "ا après la fatha, و après la damma, ي après la kasra allongent le son : ā, ū, ī.",
+    "Avec un soukoun, ي et و n'allongent pas : بَيْ = bay, بَوْ = baw."
   ]
 }

@@ -86,6 +86,74 @@ Un test ne vaut que pour ce qu'il vérifie : la colonne « Preuve » dit lequel.
   - V04 compte maintenant comme vérifiée la réponse libre donnée exactement (conséquence du défaut corrigé) ; l'écoute reste hors du compte ;
   - l'aide de la recette passe par « Voir le modèle » pour une mauvaise réponse.
 
+## Lot 3 : les 21 leçons et les 5 révisions contrôlées par type de séance
+
+### Ce qui a été modifié
+- `scripts/build_contenu.py` : l'exemption par numéro (`PREMIERE_NOUVELLE = 22`) est supprimée. Chaque séance passe par `controler_profil()` :
+  - **socle commun** :
+    - objectif, devinette, « L'essentiel » ;
+    - 5 questions fréquentes, 1 à 3 vérifications ;
+    - une compétence centrale déclarée, deux objectifs secondaires au plus (les autres compétences sont des étiquettes de diagnostic) ;
+    - une compétence sur chaque item évalué ;
+    - quiz de 8 questions, dont 2 productions, avec la compétence centrale mesurée ;
+  - **profil du type** :
+    - écriture : copie ou dictée ;
+    - grammaire : tri, erreur, écrire ;
+    - lecture : lecture d'une traite, dictée, oral ;
+    - expression : oral, rédaction ;
+    - séances B : rappel de 2 ou 3 questions, une réponse sans liste, une tâche de transfert ;
+    - révisions : une source, pas de contenu propre.
+  - Règles désactivées, chacune avec sa justification et son contrôle de remplacement (liste dans `docs/v2/lot3_profils.txt`) :
+    - le rappel est facultatif en module A ;
+    - A-015 garde un bilan de 12 questions.
+  - Une `variante` est contrôlée comme une question : même forme, même compétence, et elle doit changer autre chose que le corrigé.
+- **Contenu** (scripts rejouables `work/cahier/lot3_A.py`, `lot3_B.py`, `lot3_prononciation.py`) :
+  - A-002 (priorité) :
+    - compétences distinctes : brève / longue (centrale), voyelles brèves, ay-aw ;
+    - objectif, devinette, « L'essentiel » ;
+    - 3 vérifications, dont une sur بَوْ et une sur un mot nouveau ;
+  - A-001 :
+    - deux productions au quiz (écrire بَابٌ et دَرْسٌ à partir des noms des lettres) ;
+    - les QCM de بَابٌ / كَلْبٌ sont gardés ;
+  - A-003 à A-015 : objectif, devinette, « L'essentiel », adaptés à chaque séance ;
+  - prononciation (V3 § 8) : plus aucune comparaison avec l'anglais, l'espagnol ou l'allemand. On décrit le geste : place de la langue, gorge qui vibre ou non (34 textes, dont `alphabet.json`) ;
+  - B-001 : démonstratif proche, question مَا et réponse nominale distingués ; écriture guidée ; transfert sur نَجْمٌ ;
+  - B-002 :
+    - question fermée, rectification et choix مَنْ / مَا distingués ;
+    - rappel, écriture ;
+    - une **variante** pour chaque question مَنْ / مَا ;
+  - B-003 : rappel ; tri proche / éloigné dans six situations ; réponse libre avec un autre objet (transfert) ;
+  - B-004 : idée générale, détail (compétence centrale : retrouver une information avant la traduction), interlocuteurs et vocabulaire séparés ; rappel ;
+  - B-005 :
+    - 3 vérifications (القاهرة / مصر et باكستان, pris dans le relevé) ;
+    - échange oral guidé avec amorces, placé avant l'écrit, avec une voie sur papier sans micro ;
+    - deux objectifs secondaires ;
+  - B-006 : deux objectifs secondaires ; étiquette « notions déjà vues » ; transfert.
+- **Application** :
+  - nouvel essai d'une question ratée : la variante prévue par la séance (« Nouvel essai : même point, autre question »), sinon la même question. Le premier essai reste celui qui compte ;
+  - la translittération sous l'énoncé est masquée quand elle donnerait la réponse (`translitTrahit`, défaut trouvé par V16 sur B-006.e5.1 : وَالْبَيْتُ → « wa-l-baytu ») ;
+  - oral : amorces affichées, voie sur papier annoncée.
+- Défauts de contenu trouvés par le contrôle des réponses visibles, et corrigés :
+  - A-001 : l'objectif disait « quatre formes », réponse de la devinette ;
+  - A-007 : la consigne de la devinette contenait « trois ».
+- `app/sw.js` : version `mam-2026-12-07-v2-4`.
+
+### Preuves
+- Avant : `docs/v2/preuve_lot3_avant.txt`.
+  - L'ancien contrôle disait « problemes: aucun » sur l'ancien contenu ; le contrôle par profil y trouve 211 problèmes (dont 40 questions de quiz sans compétence dans A-002 et B-001 à B-004).
+  - V16 (navigateur) échoue sans le masquage de la translittération ; V14 échoue avec l'ancien nouvel essai.
+  - Les tests `app/lot3.test.mjs` donnent 3 échecs sur 3 sur l'ancien contenu.
+- Après :
+  - `docs/v2/lot3_build.txt` : « problemes: aucun » ;
+  - `docs/v2/lot3_profils.txt` : 6 séances témoins conformes, 20 atteintes volontaires refusées, 0 échec ;
+  - `docs/v2/lot3_unitaires.txt` : 45 tests sur 45 ;
+  - `docs/v2/lot3_recette_T.txt` : 20 sur 20 ;
+  - `docs/v2/lot3_recette_V_L.txt` : 13 sur 13 ;
+  - `docs/v2/lot3_e2e.txt` : essai complet des 26 séances, aucune erreur de console.
+- Degrés d'autonomie : `docs/v2/lot3_autonomie.md`.
+- Captures : `docs/v2/captures_lot3/`.
+- Attendus anciens : aucun n'a été changé. Les cas déjà écrits passent sans modification de leurs attendus.
+
 ## Tableau V01 à V24
 
 | Cas | Statut | Preuve | Reste |
@@ -101,8 +169,12 @@ Un test ne vaut que pour ce qu'il vérifie : la colonne « Preuve » dit lequel.
 | V09 | vérifié | Unitaire V09. Navigateur V09 : la 2e question est ratée, la page rechargée, le reste répondu juste → bilan `7/8/8` (la première réponse est gardée). T11 : une seule erreur comptée. | |
 | V10 | vérifié | Les six entrées de B-005 (`lot2_verdicts_b005.md`, unitaire V10) : <br>1. sans يَا أَخِي : juste ; <br>2. avec يَا أَخِي : juste, sans bonus ; <br>3. مَرْحَبًا : juste ; <br>4. salut seul : à compléter, « Ajoutez une question sur son état. » ; <br>5. حَالُكَككك : à corriger, « lettres en trop (attendu : حَالُكَ) » ; <br>6. phrase en plus : à comparer, « Une partie n'est pas demandée : هَذَا كِتَابٌ ». | |
 | V11 | vérifié | Unitaires V11 : ponctuation française, espaces multiples et retour à la ligne, formes de présentation, mots inversés refusés, espace manquant (هذاباب) refusé, lettre en trop refusée, ة/ه, ى/ي, أ/ا en dictée, signe faux et signes absents distingués. Navigateur : T06 à T08. | |
-| V12 | vérifié | Unitaire V12 : réussite aidée → à consolider ; compétence centrale seulement autoévaluée → partiel ; tout autoévalué → à évaluer ; ni aide ni autoévaluation ne donnent la maîtrise différée. Navigateur V12 : salut seul → second essai sans modèle ; second essai juste → « Juste au second essai », premier résultat gardé (faux, 1 erreur de compétence) ; phrase en plus → « À comparer », autoévaluation annoncée, notée « auto », aucune réussite vérifiée. T16 : micro refusé. | Variante de transfert après le modèle : lot 3, avec les tâches de transfert des séances B. |
-| V13 à V17 | non exécuté | | Lot 3. |
+| V12 | vérifié | Unitaire V12 : réussite aidée → à consolider ; compétence centrale seulement autoévaluée → partiel ; tout autoévalué → à évaluer ; ni aide ni autoévaluation ne donnent la maîtrise différée. Navigateur V12 : salut seul → second essai sans modèle ; second essai juste → « Juste au second essai », premier résultat gardé (faux, 1 erreur de compétence) ; phrase en plus → « À comparer », autoévaluation annoncée, notée « auto », aucune réussite vérifiée. T16 : micro refusé. | |
+| V13 | vérifié | `scripts/test_profils.py` (`lot3_profils.txt`) : les 21 leçons et les 5 révisions passent leur profil (`lot3_build.txt`) ; une séance témoin par profil (écriture, grammaire, lecture, expression, révision, exception A-015) est abîmée volontairement de 20 façons, et chaque atteinte est refusée avec son motif. Exceptions listées avec leur justification. | |
+| V14 | vérifié | Les 40 questions de quiz autrefois sans compétence en ont une, propre (`lot3_build.txt`, aucun « sans compétence »). Unitaire V14 : chaque question مَنْ / مَا de B-002 a une variante de même compétence. Navigateur V14 : مَا choisi pour « un homme » → « Nouvel essai : même point, autre question » (un garçon) ; l'erreur reste comptée une fois. | |
+| V15 | vérifié | `lot3_autonomie.md` : les quatre degrés comptés par séance ; pour chaque séance B, la réponse sans liste et la tâche de transfert sont nommées. | Le transfert de B-004 (« Accueillez un nouvel étudiant ») reste une phrase guidée. |
+| V16 | vérifié | Unitaire V16 : aucune réponse visible dans les 21 leçons (consigne, énoncé, indice, sens, nom de l'image, translittération ; devinette contre titre et objectif) ; contre-exemples sur A-001, A-002, A-005, B-006 refusés. Navigateur V16 : 66 questions de A-001, A-002, A-005, B-006 contrôlées à l'écran avant réponse. Deux défauts trouvés et corrigés (devinettes de A-001 et A-007), un dans l'application (translittération de B-006.e5.1). | |
+| V17 | vérifié | Navigateur V17 : R-001 = B-001, B-002, B-003, B-006 ; R-002 vide, puis alimentée par une copie fictive de leçon 13 (réseau simulé) ; R-003 : 6 exercices de lecture, 6 d'écriture ; R-004 : oral et rédaction « hors score », ratés exprès, quiz juste → validée à 100 % ; R-005 : diagnostic partiel (T14). | |
 | V18 | vérifié en partie | Unitaire V18 : 2 modèles × 6 boîtes × 4 boutons, boîte 6 « Difficile » = 30 j, retour en boîte 5. Navigateur V18 : nouveau profil sur « essai », ancien profil sur « valides ». | Offre explicite et réversible aux anciens profils : lot 4. |
 | V19 | non exécuté | | Lot 4. |
 | V20 à V22 | non exécuté | | Lot 5. |
@@ -113,5 +185,6 @@ Aucun pourcentage global n'est donné ici.
 
 ## Note de reprise (si la session s'interrompt)
 1. Démarrer le serveur : `(cd app && python3 -m http.server 8765)`.
-2. Prochain test à lancer : `node tests/recette.js V01 V04 V06 V09 V12 V18`, puis `node tests/recette.js`. Les deux doivent finir sans échec.
-3. Ensuite : lot 3 (contrôle par type de séance appliqué à toutes les séances, contenu des 21 leçons et des 5 révisions : V13 à V17).
+2. Contrôles : `python3 -I scripts/build_contenu.py` (« problemes: aucun ») et `python3 -I scripts/test_profils.py` (« 0 échec »).
+3. Tests : `node --test app/*.test.mjs`, puis `node tests/recette.js V01 V04 V06 V09 V12 V14 V16 V17 V18`, puis `node tests/recette.js`. Tous doivent finir sans échec.
+4. Ensuite : lot 4 (offre explicite et réversible du modèle de révision aux anciens profils ; V18 complet, V19).

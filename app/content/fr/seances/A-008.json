@@ -418,5 +418,27 @@
   "competences": {
     "A008.lettres": "Reconnaître les lettres de la séance à leur forme",
     "A008.ecoute": "Distinguer les lettres à l’oreille"
-  }
+  },
+  "objectif": [
+    "reconnaître ص et ض : une boucle, puis une petite dent",
+    "distinguer à l'oreille س de ص, et د de ض"
+  ],
+  "devinette": {
+    "forme": "qcm",
+    "id": "A-008.d",
+    "comp": "A008.ecoute",
+    "consigne": "Les lettres de cette séance sont dites « emphatiques ». À votre avis, qu'est-ce qui change dans leur son ? Vous n'avez pas encore vu la leçon : l'erreur ne compte pas.",
+    "choix": [
+      "il devient plus grave et plus plein",
+      "il devient plus long",
+      "il ne se prononce pas"
+    ],
+    "rep": 0,
+    "corrige": "Le son devient plus grave et plus plein : l'arrière de la langue se relève et recule."
+  },
+  "retenir": [
+    "ص : pas de point ; ض : même corps, un point dessus.",
+    "Emphatique : l'arrière de la langue se relève et recule ; le son et les voyelles voisines deviennent plus graves.",
+    "س / ص et د / ض changent le sens : الْفَصْلُ « la classe », الْفَضْلُ « le mérite »."
+  ]
 }

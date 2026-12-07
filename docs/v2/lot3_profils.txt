@@ -1,0 +1,32 @@
+A-002 conforme : oui
+A-015 conforme : oui
+B-001 conforme : oui
+B-004 conforme : oui
+B-005 conforme : oui
+R-002 conforme : oui
+ok  A-002 · objectif retiré → A-002 (profil ecriture) : « objectif » manquant (séance en 6 étapes)
+ok  A-002 · synthèse retirée → A-002 (profil ecriture) : « retenir » manquant (séance en 6 étapes)
+ok  A-002 · vérifications retirées → A-002 (profil ecriture) : 0 vérification(s) dans la leçon : une par partie, 3 parties au plus
+ok  A-002 · compétence ôtée à un item → A-002 (profil ecriture) : quiz A-002.q1 sans compétence (pas de rattachement générique au titre)
+ok  A-002 · trois objectifs secondaires → A-002 (profil ecriture) : au plus deux objectifs secondaires, déclarés (les autres compétences sont des étiquettes de diagnostic)
+ok  A-002 · quiz de 7 questions → A-002 (profil ecriture) : quiz de 7 questions, 8 attendues
+ok  A-002 · copie ou dictée retirée → A-002 (profil ecriture) : exercices attendus pour ce type : libre
+ok  A-015 · bilan de 11 questions (exception : 12) → A-015 (profil ecriture) : quiz de 11 questions, 12 attendues
+ok  B-001 · tri retiré (grammaire) → B-001 (profil grammaire) : exercices attendus pour ce type : tri
+ok  B-001 · rappel retiré (grammaire) → B-001 (profil grammaire) : rappel de 2 ou 3 questions attendu
+ok  B-001 · transfert retiré → B-001 (profil grammaire) : au moins une tâche de transfert (« transfert »: true)
+ok  B-001 · production sans liste retirée → B-001 (profil grammaire) : au moins une réponse personnelle sans liste (libre ou rédaction sans amorces)
+ok  B-001 · compétence centrale absente du quiz → B-001 (profil grammaire) : la compétence centrale doit être mesurée au quiz
+ok  B-001 · une seule production au quiz → B-001 (profil grammaire) : au moins 2 questions de production au quiz (écrire, remettre en ordre)
+ok  B-004 · dictée retirée (lecture) → B-004 (profil lecture) : dictée attendue (libre avec audio)
+ok  B-004 · lecture rapide retirée (lecture) → B-004 (profil lecture) : exercices attendus pour ce type : rapide
+ok  B-005 · rédaction retirée (expression) → B-005 (profil expression) : exercices attendus pour ce type : redaction
+ok  B-005 · oral retiré (expression) → B-005 (profil expression) : exercices attendus pour ce type : oral
+ok  R-002 · révision sans source → R-002 (profil revision) : une révision dit de quels modules elle part (source.modules)
+ok  R-002 · révision avec un quiz propre → R-002 (profil revision) : une révision n'a pas de « quiz » propre : elle est composée à partir des séances
+
+Exceptions et règles désactivées :
+- A-015, quiz = 12 : Bilan de l'alphabet : 12 questions pour couvrir les 29 lettres et les signes (ordres V2, lot 3). Contrôle de remplacement : exactement 12 questions, dont 2 productions.
+- profil ecriture : Rappel facultatif : en module A, le rappel est fait par les cartes des lettres du jour (étape Rappel) ; la première séance n'a rien à revoir. Contrôle de remplacement : copie ou dictée (libre) exigée.
+
+0 échec
