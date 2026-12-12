@@ -316,7 +316,10 @@ let imageDe = null, page = null, L = null, oralEssaye = false, lectureVue = fals
   await p.locator('.vignette-album').last().click(); await p.locator('.fiche-album .mot-lu').first().waitFor();
   await p.locator('.fiche-album .mot-lu').first().click();
   if (await p.locator('.fiche-album .sens-mot').isHidden()) throw new Error('album : le sens du mot ne s’affiche pas');
-  await p.locator('.fiche-album summary', { hasText: 'La règle' }).click();
+  // V4 5I : la règle de l'album s'ouvre après le schéma à reconstruire (journal J12) ; elle est alors dépliée.
+  if (await p.locator('.fiche-album [data-schema] button').count()) await p.locator('.fiche-album [data-schema] button').click();
+  else await p.locator('.fiche-album summary', { hasText: 'La règle' }).click();
+  if (!(await p.locator('.fiche-album details.regle-album').evaluate((d) => !d.hidden && d.open))) throw new Error('album : la règle ne s’ouvre pas après le schéma');
   await p.waitForTimeout(900); await p.screenshot({ path: SH + 'album-fiche.png', fullPage: true });
   console.log('album :', nbFiches, 'fiches ; sens :', (await p.locator('.fiche-album .sens-mot').innerText()).replace(/\n/g, ' '));
   // alphabet : liste, fiche d'une lettre, tracé au doigt

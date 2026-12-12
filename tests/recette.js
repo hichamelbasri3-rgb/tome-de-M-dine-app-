@@ -473,6 +473,24 @@ CAS.V18offre = async () => {
   return 'ancien profil : proposition affichée une fois ; « Garder » : délais validés, cartes identiques, plus de proposition après rechargement ; « Essayer » : modèle du cahier, échéances, plafond et jours d’étude identiques ; retour aux délais validés dans Réglages ; profil neuf : aucune proposition';
 };
 // V19 : carte hors échéance, entraînement libre, deux ouvertures, retour après une absence ; aucun double comptage.
+// D9 (lot 5J) : la barre « Réviser la sélection » ne laisse pas voir le texte qu'elle recouvre (clair et sombre, 320 et 390 px).
+CAS.V4d9 = async () => {
+  const k = MOTS.regles[0].id, obs = [];
+  for (const [w, hgt, theme] of [[390, 844, 'clair'], [320, 568, 'sombre']]) {
+    const p = await ouvrir(neuf({ reglages: { jours: [1, 2, 3, 4, 5], mode: theme }, cartes: { [k]: { box: 3, due: jours(auj, 5), ok: 2, ko: 1 } }, erreurs: { [k]: 1 }, raisons: { [k]: { mod: 'reconnaissance', le: auj, src: 'revision' } } }), '#/erreurs', { viewport: { width: w, height: hgt } });
+    const r = await p.evaluate(() => {
+      const el = document.querySelector('.barre-action'), bar = el.getBoundingClientRect(), fond = getComputedStyle(el).backgroundColor;
+      const dessous = [...document.querySelectorAll('main h2, main p, main label')].filter((e) => { const q = e.getBoundingClientRect(); return q.height && q.bottom > bar.top + 2 && q.top < bar.bottom - 2 && !el.contains(e); }).length;
+      const a = fond.match(/rgba?\(([^)]+)\)/)[1].split(',').map(Number);
+      return { fond, opaque: a.length < 4 || a[3] === 1, dessous };
+    });
+    verifier(!r.dessous || r.opaque, `${w} px ${r.theme || theme} : barre transparente au-dessus de ${r.dessous} texte(s) (fond ${r.fond})`);
+    await capture(p, `V4d9-${w}`);
+    obs.push(`${w} px ${theme} : fond ${r.fond}, ${r.dessous} texte(s) recouvert(s)`);
+    await p.context().close();
+  }
+  return obs.join(' ; ');
+};
 CAS.V19 = async () => {
   const obs = [];
   // 1. carte pas encore due, revue depuis Mes erreurs

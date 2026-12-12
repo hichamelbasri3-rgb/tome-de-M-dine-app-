@@ -1351,8 +1351,7 @@ async function lancerSeance(id) {
     const avancer = (defiler) => {
       const debut = lecon.children.length;
       while (i < s.contenu.length && s.contenu[i].t !== 'verif') lecon.append(rendre(s.contenu[i++]));
-      const aide = s.aides?.find((a) => a.partie === partie + 1);
-      if (aide) lecon.append(blocPasCompris(aide));
+      for (const aide of s.aides?.filter((a) => a.partie === partie + 1) || []) lecon.append(blocPasCompris(aide)); // une aide par notion, même si deux notions partagent une partie
       if (i < s.contenu.length && partie < dejaFaites) { i++; partie++; lecon.append(h('p', { class: 'doux petit' }, 'Vérification déjà faite.')); return avancer(defiler); }
       if (i < s.contenu.length) {
         const b = s.contenu[i++], zone = h('div', {});
@@ -2003,7 +2002,7 @@ function ecranLettre(lettres, k) {
     h('a', { href: '#/alphabet', class: 'lien-retour' }, icone('retour'), 'Toutes les lettres'),
     h('div', { class: 'surtitre' }, `Lettre ${k + 1} sur ${lettres.length}`),
     f.nom_ar ? h('div', { class: 'nom-lettre' }, arP(f.nom_ar, 'grand'), ' ', boutonSon(f.nom_ar), h('span', { class: 'translit' }, L.translitterer(f.nom_ar)),
-      h('span', { class: 'doux petit' }, ' · nom de la lettre (à relire par un arabophone)')) : null,
+      h('span', { class: 'doux petit', style: 'flex-basis: 100%' }, 'Nom de la lettre (à relire par un arabophone)')) : null,
     l === 'ء'
       ? h('div', { class: 'bloc fiche-lettre' }, h('div', { class: 'ligne' }, ar(l, 'grand'), h('div', {}, h('strong', {}, f.nom), h('div', { class: 'doux petit' }, ...mixte(f.son)))),
         h('div', { class: 'formes', dir: 'rtl' }, [['ء', 'seule'], ['أ', 'sur alif'], ['إ', 'sous alif'], ['ؤ', 'sur wāw'], ['ئ', 'sur yā’']].map(([x, t]) => h('div', {}, ar(x), h('div', { class: 'doux petit', dir: 'ltr' }, t)))),
