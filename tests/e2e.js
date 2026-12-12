@@ -158,7 +158,10 @@ async function faireSeance(p, id, fauteQuiz = -1) {
     if (b === s.contenu.find((x) => x.t === 'verif')) await p.screenshot({ path: SH + id + '-verif.png', fullPage: true });
     await repondre(p, b, b.forme);
   }
-  await p.getByRole('button', { name: 'Passer aux exercices' }).waitFor();
+  // V4 (5B) : une séance pilote passe par le volet « Exemples corrigés » avant les exercices
+  const versSuite = s.exemples_corriges ? 'Voir les exemples corrigés' : 'Passer aux exercices';
+  await p.getByRole('button', { name: versSuite }).waitFor();
+  if (s.aides && (await p.locator('details.pas-compris').count()) !== s.aides.length) throw new Error('il faut un « Je n’ai pas compris » par partie');
   if (s.questions) { // questions fréquentes : la réponse se déplie sous la question
     if ((await p.locator('.faq details').count()) !== 5) throw new Error('il faut 5 questions');
     await p.locator('.faq summary').first().click();
@@ -175,7 +178,14 @@ async function faireSeance(p, id, fauteQuiz = -1) {
     console.log('feuille d’écriture :', pdf.suggestedFilename());
   }
   await p.screenshot({ path: SH + id + '-contenu.png', fullPage: true });
-  await p.getByRole('button', { name: 'Passer aux exercices' }).click();
+  await p.getByRole('button', { name: versSuite }).click();
+  if (s.exemples_corriges) {
+    const n = s.exemples_corriges.reduce((t, x) => t + x.items.length, 0);
+    if ((await p.locator('.exemple-corrige').count()) !== n) throw new Error('exemples corrigés manquants');
+    if (await p.locator('.raisonnement[hidden]').count()) throw new Error('la correction doit être visible à l’ouverture');
+    await p.screenshot({ path: SH + id + '-exemples.png', fullPage: true });
+    await p.getByRole('button', { name: 'Passer aux exercices' }).click();
+  }
   let k = 0;
   for (const e of s.exercices) for (const it of e.items) {
     if (k++ === 0) await p.screenshot({ path: SH + id + '-ex1.png' });
@@ -185,7 +195,16 @@ async function faireSeance(p, id, fauteQuiz = -1) {
     if (['ecrire', 'erreur', 'tri', 'oral', 'redaction', 'rapide'].includes(e.forme) && it === e.items[0]) { await p.waitForTimeout(900); await p.screenshot({ path: SH + id + '-' + e.forme + '.png', fullPage: true }); }
     await repondre(p, it, e.forme);
   }
+  if (s.a_toi) for (const a of [s.a_toi, s.a_toi.inedite].filter(Boolean)) { // « À vous de jouer », puis la phrase inédite
+    if (a === s.a_toi) await p.screenshot({ path: SH + id + '-a-toi.png', fullPage: true });
+    await repondre(p, a, a.forme);
+  }
   if (s.retenir) {
+    if (s.album?.schema) { // V4 (5I) : schéma à reconstruire avant la synthèse complète
+      for (const l of await p.locator('.schema-album select').all()) await l.selectOption(await l.getAttribute('data-attendu'));
+      await p.getByRole('button', { name: 'Vérifier mon schéma' }).click();
+      if (!/retrouvés? de mémoire/.test(await p.locator('.schema-album [role=status]').innerText())) throw new Error('schéma : pas de résultat');
+    }
     await p.getByRole('button', { name: "Voir l'essentiel" }).click();
     await p.screenshot({ path: SH + id + '-retenir.png', fullPage: true });
   }

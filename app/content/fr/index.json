@@ -16,7 +16,7 @@
   "expression": 39,
   "revision": 20
  },
- "version": "d1a8dc01c7",
+ "version": "14c5aa0d1d",
  "seances": [
   {
    "id": "A-001",
@@ -25,7 +25,11 @@
    "semaine": 1,
    "type": "ecriture",
    "titre_fr": "Avant d'écrire : le sens et les formes des lettres",
-   "titre_ar": "الْحُرُوفُ"
+   "titre_ar": "الْحُرُوفُ",
+   "album": {
+    "titre": "La porte de la maison",
+    "dessin": "maison"
+   }
   },
   {
    "id": "A-002",
@@ -56,7 +60,11 @@
    "semaine": 1,
    "type": "ecriture",
    "titre_fr": "Les lettres jīm, ḥā', khā' ; le tanwine",
-   "titre_ar": "ج ح خ"
+   "titre_ar": "ج ح خ",
+   "album": {
+    "titre": "Un corps, trois lettres",
+    "dessin": "piece"
+   }
   },
   {
    "id": "A-005",

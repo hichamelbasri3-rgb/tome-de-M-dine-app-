@@ -904,7 +904,46 @@
         "rep": 0,
         "corrige": "هَٰذَا + le nom : هَٰذَا بَابٌ. « C’est une porte. »"
       }
-    ]
+    ],
+    "schema": {
+      "titre": "Montrer et demander",
+      "branches": [
+        {
+          "titre": "Montrer",
+          "items": [
+            "هَٰذَا + nom",
+            "هَٰذَا قَلَمٌ."
+          ]
+        },
+        {
+          "titre": "Demander",
+          "items": [
+            "مَا هَٰذَا؟"
+          ]
+        },
+        {
+          "titre": "Fin du nom",
+          "items": [
+            "ـٌ -un",
+            "« un, une »"
+          ]
+        }
+      ],
+      "trous": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    }
   },
   "competence": "B001.reponse",
   "competences": {
@@ -919,5 +958,178 @@
   "secondaires": [
     "B001.question",
     "B001.demonstratif"
+  ],
+  "exemples_corriges": [
+    {
+      "notion": "هَٰذَا + nom : « c'est un… »",
+      "comp": "B001.reponse",
+      "items": [
+        {
+          "id": "B-001.x1",
+          "sorte": "direct",
+          "consigne": "Un stylo est posé devant vous. Comment dire « C'est un stylo » ?",
+          "ar": "هَٰذَا قَلَمٌ.",
+          "fr": "C'est un stylo.",
+          "raisonnement": [
+            "On montre une chose proche : هَٰذَا « ceci ».",
+            "On ajoute le nom de la chose : قَلَمٌ, avec sa fin -un (un stylo).",
+            "Pas de verbe « être » : هَٰذَا قَلَمٌ. est une phrase complète."
+          ],
+          "img": "🖊️"
+        },
+        {
+          "id": "B-001.x2",
+          "sorte": "variation",
+          "consigne": "Le stylo laisse la place à un livre. Qu'est-ce qui change dans la phrase ?",
+          "ar": "هَٰذَا كِتَابٌ.",
+          "fr": "C'est un livre.",
+          "raisonnement": [
+            "هَٰذَا reste le même : on montre toujours une chose proche.",
+            "Seul le nom change : قَلَمٌ devient كِتَابٌ.",
+            "La fin -un reste : كِتَابٌ = kitābun, « un livre »."
+          ],
+          "img": "📖"
+        },
+        {
+          "id": "B-001.x3",
+          "sorte": "contraste",
+          "consigne": "« C'est une porte » : faut-il un mot pour « une » et un autre pour « est » ?",
+          "ar": "هَٰذَا بَابٌ.",
+          "fr": "C'est une porte.",
+          "raisonnement": [
+            "« Une » est déjà dans la fin -un de بَابٌ : pas de mot à part.",
+            "« Est » ne s'écrit pas : هَٰذَا + nom suffit.",
+            "Porte est féminin en français, mais بَابٌ est masculin en arabe : on garde هَٰذَا.",
+            "Piège fréquent : chercher à traduire mot à mot « c'est une ». En arabe, deux mots suffisent."
+          ],
+          "contraste": {
+            "ar": "هَٰذَا قَلَمٌ.",
+            "fr": "C'est un stylo. (masculin en français : même هَٰذَا)"
+          },
+          "img": "🚪"
+        }
+      ]
+    },
+    {
+      "notion": "مَا هَٰذَا؟ : demander, puis répondre",
+      "comp": "B001.question",
+      "items": [
+        {
+          "id": "B-001.x4",
+          "sorte": "direct",
+          "consigne": "Une clé apparaît. Posez la question, puis répondez.",
+          "ar": "مَا هَٰذَا؟ — هَٰذَا مِفْتَاحٌ.",
+          "fr": "Qu'est-ce que c'est ? — C'est une clé.",
+          "raisonnement": [
+            "Pour demander ce qu'est une chose : مَا « qu'est-ce que » + هَٰذَا.",
+            "Le point d'interrogation arabe est retourné : ؟",
+            "On répond en reprenant هَٰذَا et en donnant le nom : هَٰذَا مِفْتَاحٌ."
+          ],
+          "img": "🔑"
+        },
+        {
+          "id": "B-001.x5",
+          "sorte": "variation",
+          "consigne": "Même question devant une maison.",
+          "ar": "مَا هَٰذَا؟ — هَٰذَا بَيْتٌ.",
+          "fr": "Qu'est-ce que c'est ? — C'est une maison.",
+          "raisonnement": [
+            "La question ne change pas : مَا هَٰذَا؟",
+            "La réponse garde هَٰذَا ; seul le nom change : بَيْتٌ.",
+            "Substitution : la structure reste, un seul mot change."
+          ],
+          "img": "🏠"
+        },
+        {
+          "id": "B-001.x6",
+          "sorte": "contraste",
+          "consigne": "Comparez la question et la réponse : quel mot disparaît dans la réponse ?",
+          "ar": "هَٰذَا مَسْجِدٌ.",
+          "fr": "C'est une mosquée.",
+          "raisonnement": [
+            "Question : مَا هَٰذَا؟ — trois éléments : مَا, هَٰذَا, ؟",
+            "Réponse : هَٰذَا مَسْجِدٌ. — مَا disparaît, le nom prend sa place.",
+            "Piège fréquent : répondre مَا هَٰذَا مَسْجِدٌ. مَا sert seulement à demander."
+          ],
+          "contraste": {
+            "ar": "مَا هَٰذَا؟",
+            "fr": "Qu'est-ce que c'est ?"
+          },
+          "img": "🕌"
+        }
+      ]
+    }
+  ],
+  "a_toi": {
+    "id": "B-001.t1",
+    "forme": "libre",
+    "consigne": "À vous : on vous montre un lit et l'on demande مَا هَٰذَا؟. Répondez en arabe.",
+    "fr": "C'est un lit.",
+    "modele": "هَٰذَا سَرِيرٌ.",
+    "comp": "B001.reponse",
+    "mode": "lettres",
+    "img": "🛏️",
+    "indice": "Gardez هَٰذَا, puis le nom de l'objet : il commence par س.",
+    "rappel": "Réponse = هَٰذَا + nom avec la fin -un, sans verbe « être ».",
+    "correction": "هَٰذَا سَرِيرٌ. : هَٰذَا montre l'objet, سَرِيرٌ le nomme, la fin -un dit « un ».",
+    "inedite": {
+      "id": "B-001.t2",
+      "forme": "libre",
+      "consigne": "À votre tour de demander : posez la question sur un objet proche, en arabe.",
+      "fr": "Qu'est-ce que c'est ?",
+      "modele": "مَا هَٰذَا؟",
+      "comp": "B001.question",
+      "mode": "lettres",
+      "correction": "مَا هَٰذَا؟ : مَا pour demander, هَٰذَا pour l'objet proche, et le point d'interrogation retourné."
+    }
+  },
+  "aides": [
+    {
+      "partie": 1,
+      "notion": "هَٰذَا + nom",
+      "simple": "هَٰذَا veut dire « ceci ». On le fait suivre du nom de la chose. C'est tout : pas de verbe.",
+      "exemple": {
+        "ar": "هَٰذَا مَكْتَبٌ.",
+        "fr": "C'est un bureau.",
+        "explication": "هَٰذَا, puis le nom : une phrase complète."
+      },
+      "compare": "En français : « C'est un bureau » (4 mots). En arabe : هَٰذَا مَكْتَبٌ (2 mots) : « c'est » et « un » sont déjà compris.",
+      "erreur": "Confusion fréquente : ajouter un mot pour « est ». La phrase arabe n'en a pas besoin au présent.",
+      "prerequis": {
+        "texte": "Lire la fin -un (tanwine) d'un nom.",
+        "seance": "A-004"
+      }
+    },
+    {
+      "partie": 2,
+      "notion": "La fin -un",
+      "simple": "Le signe doublé à la fin d'un nom se lit -un. Il veut souvent dire « un » ou « une ».",
+      "exemple": {
+        "ar": "قَمِيصٌ",
+        "fr": "une chemise",
+        "explication": "قَمِيصٌ = qamīṣun : la fin -un dit « une »."
+      },
+      "compare": "Le français met « un » devant le nom ; l'arabe met -un à la fin du nom.",
+      "erreur": "Confusion fréquente : oublier le n final. Lisez la voyelle u, puis n.",
+      "prerequis": {
+        "texte": "Le tanwine : ـٌ -un, ـٍ -in, ـً -an.",
+        "seance": "A-004"
+      }
+    },
+    {
+      "partie": 3,
+      "notion": "مَا هَٰذَا؟",
+      "simple": "Pour demander ce qu'est une chose : مَا هَٰذَا؟. Pour répondre : هَٰذَا + le nom.",
+      "exemple": {
+        "ar": "مَا هَٰذَا؟ — هَٰذَا كُرْسِيٌّ.",
+        "fr": "Qu'est-ce que c'est ? — C'est une chaise.",
+        "explication": "La réponse reprend هَٰذَا et nomme l'objet."
+      },
+      "compare": "Question et réponse ont le même ordre : مَا prend la place du nom que l'on cherche.",
+      "erreur": "Confusion fréquente : garder مَا dans la réponse. مَا ne sert qu'à demander.",
+      "prerequis": {
+        "texte": "هَٰذَا + nom (partie 1 de cette séance)."
+      }
+    }
   ]
 }

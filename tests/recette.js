@@ -847,11 +847,13 @@ CAS.L4 = async () => {
   }
   await p.getByRole('button', { name: 'M’arrêter ici pour aujourd’hui' }).click(); await p.waitForTimeout(500);
   const e = await lireEtat(p);
-  verifier(e.enCours?.etape === 'entrainer' && e.jours.includes(auj), 'état après l’arrêt : ' + JSON.stringify(e.enCours));
+  // V4 (5B) : la séance reprend au volet qui suit la leçon (« Exemples corrigés » dans une séance pilote, sinon « Exercices »)
+  const [suite, nom] = s.exemples_corriges ? ['exemples', 'Exemples corrigés'] : ['entrainer', 'Exercices'];
+  verifier(e.enCours?.etape === suite && e.jours.includes(auj), 'état après l’arrêt : ' + JSON.stringify(e.enCours));
   await p.goto(URL + '#/seance/A-001'); await p.waitForTimeout(500);
-  verifier(/Reprendre à l'étape « S'entraîner »/.test(await texte(p)), 'la reprise ne propose pas les exercices');
+  verifier((await texte(p)).includes(`Reprendre à l'étape « ${nom} »`), 'la reprise ne propose pas le volet suivant');
   await capture(p, 'L4-arret');
-  return 'rythme 15 min : « M’arrêter ici pour aujourd’hui » après Comprendre → jour d’étude compté, reprise proposée à « S’entraîner »';
+  return `rythme 15 min : « M’arrêter ici pour aujourd’hui » après la leçon → jour d’étude compté, reprise proposée à « ${nom} »`;
 };
 
 // Lot 4 · anciennes adresses : chacune ouvre encore son écran, sans erreur (« node tests/recette.js L4routes »).
@@ -1111,6 +1113,97 @@ CAS.V33 = async () => {
   verifier(e.cartes[KITAB].ko === 2 && e.erreurs[KITAB] === 2 && e.revues[J1] === 2, `nouvelle tentative : ${r2}`);
   return `révision : ratée deux fois de suite (reprise immédiate) → [échecs, erreurs, révisions, n] ${r1} ; nouvelle tentative dans Mes erreurs → ${r2}`;
 };
+// V4 · lots 5B, 5C, 5H sur B-006 : volets, aides « Je n'ai pas compris », exemples corrigés (P04), reprise au bon volet,
+// « Revoir la règle » puis retour à la même question, « À vous de jouer » avec indice (réussite accompagnée) puis inédite seule.
+CAS.V4volets = async () => {
+  const s = seance('B-006'), obs = [];
+  const p = await ouvrir(neuf({ enCours: { id: 'B-006', etape: 'comprendre', date: auj } }), '#/seance/B-006');
+  await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
+  verifier(/Leçon/i.test(await p.locator('.tete-etape').first().innerText()), 'en-tête : volet « Leçon » attendu');
+  // cinq aides sous la première notion, ouvertes sur place
+  await p.locator('details.pas-compris summary').first().click();
+  for (const k of ['simple', 'exemple', 'compare', 'erreur', 'prerequis']) {
+    await p.locator('details.pas-compris').first().locator(`[data-aide="${k}"]`).click(); await p.waitForTimeout(150);
+    const t = await p.locator('details.pas-compris .aide-contenu').first().innerText();
+    verifier(t.trim().length > 10 && !/null|undefined/.test(t), `aide « ${k} » vide : ${t}`);
+  }
+  let e = await lireEtat(p);
+  verifier((e.enCours.aides || []).length === 5 && e.enCours.etape === 'comprendre', 'aides consultées non notées : ' + JSON.stringify(e.enCours.aides));
+  obs.push('« Je n’ai pas compris » : 5 aides ouvertes sur place, notées dans la séance en cours');
+  for (const v of s.contenu.filter((b) => b.t === 'verif')) {
+    await repondre(p, v, true);
+    const cont = p.getByRole('button', { name: 'Continuer' }); if (await cont.count()) await cont.last().click();
+    await p.waitForTimeout(200);
+  }
+  verifier((await p.locator('details.pas-compris').count()) === s.aides.length, 'une aide par partie attendue');
+  const compAvant = JSON.stringify((await lireEtat(p)).competences || {});
+  await p.getByRole('button', { name: 'Voir les exemples corrigés' }).click(); await p.waitForTimeout(300);
+  const nEx = s.exemples_corriges.reduce((t, n) => t + n.items.length, 0);
+  verifier((await p.locator('.exemple-corrige').count()) === nEx && (await p.locator('.raisonnement:not([hidden])').count()) === nEx, 'exemples ou corrections invisibles à l’ouverture');
+  await p.locator('[data-masquer]').first().click();
+  verifier((await p.locator('.raisonnement[hidden]').count()) === 1 && /Afficher la correction/.test(await p.locator('[data-masquer]').first().innerText()), '« Masquer la correction » sans effet');
+  await capture(p, 'V4-exemples');
+  e = await lireEtat(p);
+  verifier(JSON.stringify(e.competences || {}) === compAvant && e.enCours.etape === 'exemples', 'étudier un exemple a changé les compétences (P04) ou la position');
+  obs.push(`${nEx} exemples corrigés, correction visible puis masquable, aucune compétence modifiée (P04)`);
+  // reprise après rechargement : au volet « Exemples corrigés »
+  await p.reload(); await p.waitForTimeout(400);
+  verifier((await texte(p)).includes('Reprendre à l\'étape « Exemples corrigés »'), 'reprise : volet perdu');
+  await p.getByRole('button', { name: /Reprendre/ }).click();
+  await p.getByRole('button', { name: 'Passer aux exercices' }).click(); await p.waitForTimeout(300);
+  // « Revoir la règle » : fenêtre, puis retour à la même question ; réussite comptée « avec aide »
+  const id1 = await p.locator('[data-item]').first().getAttribute('data-item');
+  await p.getByRole('button', { name: 'Revoir la règle' }).click();
+  verifier(await p.locator('dialog.regle-dialogue[open]').count(), 'la règle ne s’ouvre pas');
+  await p.getByRole('button', { name: 'Revenir à la question' }).click(); await p.waitForTimeout(150);
+  verifier(!(await p.locator('dialog[open]').count()) && (await p.locator('[data-item]').first().getAttribute('data-item')) === id1, 'retour à une autre question');
+  const aToi = (a) => ({ ...a });
+  const tous = [...s.exercices.flatMap((g) => g.items.map((it) => ({ forme: g.forme, consigne: g.consigne, ...it }))), aToi(s.a_toi), aToi(s.a_toi.inedite)];
+  for (;;) {
+    await p.locator('[data-item]').first().waitFor();
+    const id = await p.locator('[data-item]').first().getAttribute('data-item');
+    if (id === s.a_toi.id) { await p.locator('[data-aide="indice"]').click(); await capture(p, 'V4-a-toi'); }
+    await repondre(p, tous.find((x) => x.id === id), true);
+    const cont = p.getByRole('button', { name: 'Continuer' }); if (await cont.count()) await cont.last().click();
+    await p.waitForTimeout(150);
+    if (id === s.a_toi.inedite.id) break;
+  }
+  e = await lireEtat(p);
+  const r = e.enCours.reponses || {};
+  verifier(r[id1]?.juste && r[id1]?.statut === 'aide', `question après « Revoir la règle » : ${JSON.stringify(r[id1])}`);
+  verifier(r[s.a_toi.id]?.juste && r[s.a_toi.id]?.statut === 'aide' && r[s.a_toi.inedite.id]?.juste && !r[s.a_toi.inedite.id]?.statut,
+    `« À vous de jouer » : ${JSON.stringify([r[s.a_toi.id], r[s.a_toi.inedite.id]])}`);
+  verifier(['comprendre', 'exemples'].every((k) => k in (e.enCours.durees || {})), 'durées par volet non mesurées : ' + JSON.stringify(e.enCours.durees));
+  obs.push(`« Revoir la règle » : retour à ${id1}, réponse juste notée « avec aide » ; « À vous de jouer » avec indice : juste avec aide ; phrase inédite seule : juste, autonome ; durées mesurées par volet (${Object.keys(e.enCours.durees).join(', ')})`);
+  return obs.join(' ; ');
+};
+
+// V4 · lot 5I : fiche d'album avec schéma à reconstruire avant la règle, trois questions, accès aux erreurs de la séance.
+CAS.V4album = async () => {
+  const obs = [];
+  for (const id of ['A-001', 'A-002', 'A-004', 'B-001', 'B-006']) {
+    const a = seance(id).album;
+    const p = await ouvrir(neuf({ competences: { [`${id}.essai`]: { ko: 1, ok: 0, items: [], seance: id, libelle: 'essai' } } }), '#/album/' + id); await p.waitForTimeout(400);
+    verifier(await p.locator('.regle-album').evaluate((d) => d.hidden), `${id} : règle visible avant le schéma`);
+    const listes = await p.locator('.schema-album select').all();
+    verifier(listes.length === a.schema.trous.length, `${id} : ${listes.length} cases vides au lieu de ${a.schema.trous.length}`);
+    // une case fausse exprès : le corrigé de la case s'affiche, la règle s'ouvre quand même
+    for (const [i, l] of listes.entries()) {
+      const att = await l.getAttribute('data-attendu');
+      const autre = (await l.locator('option').allInnerTexts()).find((o) => o !== att && o !== '…');
+      await l.selectOption(i === 0 && autre ? autre : att);
+    }
+    await p.getByRole('button', { name: 'Vérifier mon schéma' }).click(); await p.waitForTimeout(150);
+    const res = await p.locator('.schema-album [role=status]').innerText();
+    verifier(!(await p.locator('.regle-album').evaluate((d) => d.hidden)) && (await p.locator('.corrige-trou').count()) === 1, `${id} : après le schéma : ${res}`);
+    verifier((await p.locator('[data-erreurs-seance]').getAttribute('data-erreurs-seance')).endsWith('/1'), `${id} : erreur personnelle non signalée`);
+    if (id === 'B-006') await capture(p, 'V4-album-schema');
+    obs.push(`${id} : ${listes.length} cases, ${res.split('.')[0]}`);
+    await p.context().close();
+  }
+  return obs.join(' ; ') + ' ; règle ouverte après le schéma, une erreur personnelle signalée avec lien vers « Mes erreurs »';
+};
+
 // Joue une suite de questions déjà affichée (étape Vérifier) : juste(item, i) dit s'il faut répondre juste.
 async function jouerQuiz(p, items, juste, avant = null) {
   for (let i = 0; i < items.length; i++) {

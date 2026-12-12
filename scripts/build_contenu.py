@@ -224,6 +224,72 @@ def controler_profil(s, sid, problemes):
         if not any(it.get("transfert") for _, it in ex): p("au moins une tâche de transfert (« transfert »: true)")
 
 
+# V4 (lots 5C, 5H, 5I) : les cinq leçons pilotes ont des exemples corrigés, « À vous de jouer », les aides
+# « Je n'ai pas compris » et un schéma d'album à reconstruire. Les autres séances les recevront après validation.
+PILOTES = ("A-001", "A-002", "A-004", "B-001", "B-006")
+SORTES = ("direct", "variation", "contraste")
+CHAMPS_AIDE = ("simple", "exemple", "compare", "erreur", "prerequis")
+
+
+def controler_v4(s, sid, problemes, ids_seances):
+    """P01 (3 exemples par notion), P02 (raisonnement), P05/P06 (aides graduées, production autonome), 5H, 5I."""
+    def p(msg): problemes.append("%s (V4) : %s" % (sid, msg))
+    pilote = sid in PILOTES
+    ec = s.get("exemples_corriges")
+    if pilote and not ec: p("leçon pilote sans exemples corrigés (P01)")
+    vus = set()
+    for k, n in enumerate(ec or [], 1):
+        items = n.get("items", [])
+        if not n.get("notion") or n.get("comp") not in s.get("competences", {}):
+            p("notion %d : titre ou compétence déclarée manquant" % k)
+        if len(items) < 3: p("notion « %s » : %d exemple(s) corrigé(s), 3 au minimum (P01)" % (n.get("notion"), len(items)))
+        if {x.get("sorte") for x in items} != set(SORTES): p("notion « %s » : il faut une application directe, une variation et un contraste" % n.get("notion"))
+        for x in items:
+            if not str(x.get("id", "")).startswith(sid + ".x") or x["id"] in vus: p("exemple sans identifiant stable ou en double : %s" % x.get("id"))
+            vus.add(x.get("id"))
+            if set(x) - {"id", "sorte", "consigne", "ar", "fr", "raisonnement", "contraste", "img"}: p("clé inconnue dans l'exemple %s" % x.get("id"))
+            if not (x.get("consigne") and x.get("ar") and x.get("fr")): p("exemple %s : consigne, modèle arabe et traduction obligatoires" % x.get("id"))
+            r = x.get("raisonnement")
+            if not (isinstance(r, list) and len(r) >= 2 and all(isinstance(t, str) and len(t) >= 15 for t in r)):
+                p("exemple %s : raisonnement en 2 étapes au moins (P02)" % x.get("id"))
+            if x.get("sorte") == "contraste" and not (isinstance(x.get("contraste"), dict) and x["contraste"].get("ar") and x["contraste"].get("fr")):
+                p("exemple %s : un contraste montre la forme comparée (contraste.ar, contraste.fr)" % x.get("id"))
+    t = s.get("a_toi")
+    if pilote and not t: p("leçon pilote sans « À vous de jouer » (production autonome, P06)")
+    if t:
+        for cle in ("id", "forme", "consigne", "indice", "rappel", "correction", "inedite"):
+            if not t.get(cle): p("« À vous de jouer » : %s manquant (indice, rappel, correction expliquée, phrase inédite)" % cle)
+        for it, ou in ((t, "a_toi"), (t.get("inedite") or {}, "a_toi.inedite")):
+            if it.get("forme") not in ("libre", "ecrire", "qcm"): p("%s : forme libre, ecrire ou qcm" % ou)
+            elif it.get("comp") not in s.get("competences", {}): p("%s : compétence non déclarée" % ou)
+            else: controler_item({**it, "corrige": it.get("correction")}, it["forme"], "%s %s" % (sid, ou), problemes)  # V4 : « correction » expliquée
+            if not str(it.get("id", "")).startswith(sid + ".t"): p("%s : identifiant <séance>.t<n> attendu" % ou)
+        cible = lambda x: tuple(x.get(k) for k in ("consigne", "ar", "fr", "modele", "rep", "choix"))
+        if cible(t.get("inedite") or {})[1:] == cible(t)[1:] or (t.get("inedite") or {}).get("modele", (t.get("inedite") or {}).get("rep", 0)) in (t.get("modele"), t.get("rep")) and (t.get("modele") or t.get("rep")):
+            p("« À vous de jouer » : la phrase inédite doit différer de la première (transfert, P14)")
+    aides = s.get("aides")
+    if pilote and not aides: p("leçon pilote sans aides « Je n'ai pas compris » (5H)")
+    nv = sum(b.get("t") == "verif" for b in s.get("contenu", []))
+    for a in aides or []:
+        if not (isinstance(a.get("partie"), int) and 1 <= a["partie"] <= max(nv, 1)) or not a.get("notion"):
+            p("aide : partie (1 à %d) et notion attendues" % max(nv, 1))
+        if any(not a.get(c) for c in CHAMPS_AIDE) or set(a) - {"partie", "notion", *CHAMPS_AIDE}:
+            p("aide « %s » : les cinq aides attendues (%s), sans autre clé" % (a.get("notion"), ", ".join(CHAMPS_AIDE)))
+            continue
+        if not (a["exemple"].get("ar") and a["exemple"].get("fr") and a["exemple"].get("explication")): p("aide « %s » : exemple incomplet (ar, fr, explication)" % a["notion"])
+        if a["prerequis"].get("seance") and a["prerequis"]["seance"] not in ids_seances: p("aide « %s » : séance du prérequis introuvable" % a["notion"])
+    if pilote and aides and not set(range(1, nv + 1)) <= {a["partie"] for a in aides if isinstance(a.get("partie"), int)}:
+        p("une aide par partie de la leçon (%d parties)" % nv)
+    sc = (s.get("album") or {}).get("schema")
+    if pilote and not sc: p("fiche d'album sans schéma à reconstruire (5I)")
+    if sc:
+        br = sc.get("branches", [])
+        ok = sc.get("titre") and 2 <= len(br) <= 6 and all(b.get("titre") and 1 <= len(b.get("items", [])) <= 5 for b in br)
+        trous = sc.get("trous", [])
+        if not ok or not (2 <= len(trous) <= 6) or any(not (isinstance(x, list) and len(x) == 2 and 0 <= x[0] < len(br) and 0 <= x[1] < len(br[x[0]]["items"])) for x in trous):
+            p("schéma d'album invalide (titre, 2 à 6 branches de 1 à 5 points, 2 à 6 trous [branche, point])")
+
+
 def controler_item(item, forme, ou, problemes):
     # variante (V14) : autre question sur la même distinction, rejouée après une erreur ; même forme et même compétence.
     if "variante" in item:
@@ -293,6 +359,7 @@ def main():
     problemes, seances, mots, regles, exemples = [], [], {}, [], []
     rattaches = []  # (séance, pluriel, singulier)
     construites = []  # (module, type, leçon) des séances construites, pour repérer les révisions encore vides
+    ids_seances = {os.path.basename(c)[:-5] for c in glob.glob(os.path.join(CONTENU, "seances", "*.json"))}
     for chemin in sorted(glob.glob(os.path.join(CONTENU, "seances", "*.json"))):
         s = json.load(open(chemin, encoding="utf-8"))
         sid = s.get("id", os.path.basename(chemin))
@@ -345,6 +412,7 @@ def main():
         if s.get("competence") and s["competence"] not in s.get("competences", {}):
             problemes.append("%s : compétence centrale non déclarée : %s" % (sid, s["competence"]))
         controler_profil(s, sid, problemes)
+        controler_v4(s, sid, problemes, ids_seances)
         a_apprendre = [m for m in s["mots"] if m.get("cat") != "lettre" and "singulier" not in m]
         if not ecriture and len(a_apprendre) > MAX_MOTS:
             problemes.append("%s : %d mots à apprendre, %d au plus (le reste va dans « glossaire »)" % (sid, len(a_apprendre), MAX_MOTS))
@@ -448,7 +516,7 @@ def main():
         if "album" in s:
             a = s["album"]
             cles_album = {"titre", "dessin", "ar", "fr", "regle"}
-            if not cles_album <= set(a) <= cles_album | {"questions"} or not all(isinstance(a[k], str) and a[k] for k in cles_album):
+            if not cles_album <= set(a) <= cles_album | {"questions", "schema"} or not all(isinstance(a[k], str) and a[k] for k in cles_album):
                 problemes.append("%s : fiche d'album invalide (titre, dessin, ar, fr, regle, questions?)" % sid)
             elif "questions" in a and (not isinstance(a["questions"], list) or len(a["questions"]) != 3 or any(q.get("forme") not in ("qcm", "vf") for q in a["questions"])):
                 problemes.append("%s : fiche d'album : 3 questions attendues (globale, détail, réutilisation), en qcm ou vf" % sid)
@@ -460,7 +528,7 @@ def main():
                 problemes.append("%s : texte d'album trop long (30 mots au plus)" % sid)
             elif [len(g.split("\n")) for g in a["ar"].split("\n\n")] != [len(g.split("\n")) for g in a["fr"].split("\n\n")]:
                 problemes.append("%s : fiche d'album : la traduction doit suivre les mêmes lignes que l'arabe" % sid)
-        for texte in chaines({k: s[k] for k in ("titre_ar", "titre_fr", "mots", "glossaire", "contenu", "exercices", "quiz", "rappel", "objectif", "devinette", "retenir", "regles", "questions", "album") if k in s}):
+        for texte in chaines({k: s[k] for k in ("titre_ar", "titre_fr", "mots", "glossaire", "contenu", "exercices", "quiz", "rappel", "objectif", "devinette", "retenir", "regles", "questions", "album", "exemples_corriges", "a_toi", "aides") if k in s}):
             # Décision du 5 décembre 2026 : aucune référence de verset dans les séances.
             if verset(texte):
                 problemes.append("%s : référence de verset interdite : %s" % (sid, texte[:60]))
@@ -516,6 +584,25 @@ def main():
                     problemes.append("%s : harakat incomplets dans %s" % (eid, tk))
         epreuves.append({"id": eid, "module": ep.get("module"), "titre_fr": ep.get("titre_fr"), "questions": len(ep.get("quiz", []))})
 
+    # P03 (V4) : les exemples corrigés, « À vous de jouer » et les aides d'une leçon pilote de module B n'emploient
+    # que des mots déjà montrés (dans cette séance ou une séance d'avant). Module A : les mots sont montrés comme des formes.
+    vus_par_n = []
+    for chemin in glob.glob(os.path.join(CONTENU, "seances", "*.json")):
+        s = json.load(open(chemin, encoding="utf-8"))
+        if s.get("type") == "revision":
+            continue
+        txt = chaines({k: s[k] for k in ("titre_ar", "mots", "glossaire", "contenu", "exercices", "quiz", "rappel", "album") if k in s})
+        vus_par_n.append((s["n"], s["id"], {base(t) for x in txt for t in tokens_arabes(x)}))
+    for n, sid, _ in vus_par_n:
+        if sid not in PILOTES or not sid.startswith("B-"):
+            continue
+        deja = set().union(*(v for m, _, v in vus_par_n if m <= n))
+        s = json.load(open(os.path.join(CONTENU, "seances", sid + ".json"), encoding="utf-8"))
+        for x in chaines({k: s[k] for k in ("exemples_corriges", "a_toi", "aides") if k in s}):
+            for t in tokens_arabes(x):
+                # « وَ » ou « فَ » collé au mot (وَالْكِتَابُ) : c'est le mot qui doit avoir été montré
+                if base(t) not in deja and base(re.sub("^[وف][\u064B-\u0652]*", "", t)) not in deja:
+                    problemes.append("%s (V4, P03) : mot jamais montré avant cette séance : %s" % (sid, t))
     # Un exercice qui note un mot (« mot ») doit viser une carte : une lettre, un mot ou une expression d'une séance
     for chemin in sorted(glob.glob(os.path.join(CONTENU, "seances", "*.json"))):
         s = json.load(open(chemin, encoding="utf-8"))
@@ -568,10 +655,23 @@ def main():
     for x in alpha["lettres"]:
         if any(not x.get(k) for k in ("nom", "son", "point", "trace")) or not x.get("exemple", {}).get("ar"):
             problemes.append("alphabet.json : fiche incomplète pour %s" % x["lettre"])
+    # V4 (5D) : nom vocalisé de la lettre (nom_ar) = métalangue, hors relevé (décision J10, « à relire ») mais voyelles complètes ;
+    # mots = la lettre au début, au milieu, à la fin (place, i = position de la lettre dans le mot vocalisé)
+    noms_lettres = set()
+    for x in alpha["lettres"]:
+        if x.get("nom_ar"):
+            noms_lettres.add(x["nom_ar"])
+            if lettres_sans_haraka(x["nom_ar"]): problemes.append("alphabet.json : harakat incomplets dans le nom %s" % x["nom_ar"])
+        formes_l = {"ء": "ءأإؤئ"}.get(x["lettre"], x["lettre"])
+        for m in x.get("mots", []):
+            if m.get("place") not in ("debut", "milieu", "fin") or not m.get("fr") or not (isinstance(m.get("i"), int) and 0 <= m["i"] < len(m.get("ar", "")) and m["ar"][m["i"]] in formes_l):
+                problemes.append("alphabet.json : mot de la lettre %s invalide : %s" % (x["lettre"], m.get("ar")))
     for texte in chaines(alpha):
         if verset(texte):
             problemes.append("alphabet.json : référence de verset interdite : %s" % texte[:60])
         for t in tokens_arabes(texte):
+            if t in noms_lettres:
+                continue
             if len(squelette(t)) > 1 and not connu(t, connus):
                 problemes.append("alphabet.json : mot inconnu du relevé : %s" % t)
             if lettres_sans_haraka(t) and len(squelette(t)) > 1 and t not in ("لا",):

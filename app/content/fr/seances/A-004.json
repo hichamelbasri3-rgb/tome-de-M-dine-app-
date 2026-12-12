@@ -521,5 +521,257 @@
   "retenir": [
     "Même corps : ج a un point dedans, ح n'a pas de point, خ a un point dessus.",
     "Tanwine : ـٌ = -un, ـٍ = -in, ـً = -an (souvent suivi d'un alif : شُكْرًا)."
-  ]
+  ],
+  "exemples_corriges": [
+    {
+      "notion": "Trois lettres au même corps : ج ح خ",
+      "comp": "A004.lettres",
+      "items": [
+        {
+          "id": "A-004.x1",
+          "sorte": "direct",
+          "consigne": "Quelle lettre commence جَمَلٌ « un chameau » ?",
+          "ar": "جَمَلٌ",
+          "fr": "un chameau",
+          "raisonnement": [
+            "Le premier groupe, à droite, a le corps commun : un trait en haut, une courbe.",
+            "Le point est dans la courbe : c'est ج (jīm).",
+            "On lit ja-ma-lun."
+          ]
+        },
+        {
+          "id": "A-004.x2",
+          "sorte": "variation",
+          "consigne": "Quelle lettre termine مِفْتَاحٌ « une clé » ?",
+          "ar": "مِفْتَاحٌ",
+          "fr": "une clé",
+          "raisonnement": [
+            "La dernière lettre est seule, après ا qui ne s'attache pas.",
+            "Elle a le même corps, sans aucun point : c'est ح (ḥāʾ).",
+            "On lit miftāḥun : un souffle serré dans la gorge à la fin."
+          ]
+        },
+        {
+          "id": "A-004.x3",
+          "sorte": "contraste",
+          "consigne": "Comparez خُبْزٌ « du pain » et حَقِيبَةٌ « un sac » : quelle est la première lettre de chacun ?",
+          "ar": "خُبْزٌ",
+          "fr": "du pain",
+          "raisonnement": [
+            "خُبْزٌ commence par le corps commun avec un point au-dessus : خ (khāʾ), son rauque.",
+            "حَقِيبَةٌ commence par le même corps sans point : ح (ḥāʾ), souffle sans frottement rauque.",
+            "Piège fréquent pour un francophone : prononcer ح comme un h français. ح se souffle du fond de la gorge, sans frottement ; خ frotte au fond de la bouche (indication approchée, à relire par un arabophone)."
+          ],
+          "contraste": {
+            "ar": "حَقِيبَةٌ",
+            "fr": "un sac"
+          }
+        }
+      ]
+    },
+    {
+      "notion": "Le tanwine : la voyelle doublée",
+      "comp": "A004.signe",
+      "items": [
+        {
+          "id": "A-004.x4",
+          "sorte": "direct",
+          "consigne": "Comment se lit la fin de جَمَلٌ ?",
+          "ar": "جَمَلٌ",
+          "fr": "un chameau",
+          "raisonnement": [
+            "Le signe final est une damma doublée : ـٌ.",
+            "Doublée, la voyelle ajoute un n : -un.",
+            "On lit jamalun."
+          ]
+        },
+        {
+          "id": "A-004.x5",
+          "sorte": "variation",
+          "consigne": "Comment se lit la fin de بِخَيْرٍ « bien » ?",
+          "ar": "بِخَيْرٍ",
+          "fr": "bien, en bonne santé",
+          "raisonnement": [
+            "Le signe final est sous la lettre, doublé : kasra doublée ـٍ.",
+            "Elle se lit -in.",
+            "On lit bi-khayrin."
+          ]
+        },
+        {
+          "id": "A-004.x6",
+          "sorte": "contraste",
+          "consigne": "Comparez la fin de شُكْرًا « merci » et celle de خُبْزٌ.",
+          "ar": "شُكْرًا",
+          "fr": "merci",
+          "raisonnement": [
+            "شُكْرًا finit par une fatha doublée ـً, suivie d'un alif écrit mais non prononcé : -an.",
+            "خُبْزٌ finit par une damma doublée : -un.",
+            "Piège fréquent : prononcer l'alif final de شُكْرًا. Il porte seulement le tanwine -an."
+          ],
+          "contraste": {
+            "ar": "خُبْزٌ",
+            "fr": "du pain"
+          }
+        }
+      ]
+    }
+  ],
+  "a_toi": {
+    "id": "A-004.t1",
+    "forme": "qcm",
+    "consigne": "À vous : quelle lettre commence خَيْرٌ « un bien » ?",
+    "ar": "خَيْرٌ",
+    "choix": [
+      "خ",
+      "ح",
+      "ج"
+    ],
+    "rep": 0,
+    "comp": "A004.lettres",
+    "indice": "Regardez où est le point : dedans, dessus, ou nulle part ?",
+    "rappel": "ج : point dedans ; ح : pas de point ; خ : point dessus.",
+    "correction": "Le point est au-dessus du corps : خ (khāʾ). On lit khayrun.",
+    "inedite": {
+      "id": "A-004.t2",
+      "forme": "qcm",
+      "consigne": "Nouveau mot : comment se lit la fin de حَجَرٌ « une pierre » ?",
+      "ar": "حَجَرٌ",
+      "choix": [
+        "-un",
+        "-in",
+        "-an"
+      ],
+      "rep": 0,
+      "comp": "A004.signe",
+      "correction": "Damma doublée ـٌ : -un. On lit ḥajarun."
+    }
+  },
+  "aides": [
+    {
+      "partie": 1,
+      "notion": "ج ح خ",
+      "simple": "Les trois lettres ont le même corps. Seul le point change : dedans pour ج, aucun pour ح, dessus pour خ.",
+      "exemple": {
+        "ar": "حَجَرٌ",
+        "fr": "une pierre",
+        "explication": "Première lettre sans point : ح ; deuxième avec un point dedans : ج."
+      },
+      "compare": "Comme ب, ت, ث (séance 3) : un même corps, et les points font la différence.",
+      "erreur": "Confusion fréquente : ح et خ. Regardez d'abord s'il y a un point au-dessus. À l'oreille, خ frotte, ح souffle.",
+      "prerequis": {
+        "texte": "Lire une lettre selon ses points (ب ت ث, séance 3).",
+        "seance": "A-003"
+      }
+    },
+    {
+      "partie": 2,
+      "notion": "Le tanwine",
+      "simple": "À la fin d'un nom, une voyelle écrite deux fois ajoute un n : -un, -in, -an.",
+      "exemple": {
+        "ar": "حَقِيبَةٌ",
+        "fr": "un sac",
+        "explication": "Damma doublée à la fin : -un, ḥaqībatun."
+      },
+      "compare": "بُ se lit bu ; avec la damma doublée, la fin d'un nom se lit -un. Même voyelle, plus un n.",
+      "erreur": "Confusion fréquente : lire deux voyelles (u-u). Le signe doublé se lit une voyelle suivie de n.",
+      "prerequis": {
+        "texte": "Les trois voyelles brèves : fatha a, kasra i, damma u (séance 2).",
+        "seance": "A-002"
+      }
+    }
+  ],
+  "album": {
+    "titre": "Un corps, trois lettres",
+    "dessin": "piece",
+    "ar": "خُبْزٌ\nجَمَلٌ\n\nمِفْتَاحٌ",
+    "fr": "du pain\nun chameau\n\nune clé",
+    "regle": "ج : un point dedans\nح : pas de point\nخ : un point dessus\nـٌ à la fin d'un nom : -un",
+    "schema": {
+      "titre": "Un corps, trois lettres",
+      "branches": [
+        {
+          "titre": "Point dedans",
+          "items": [
+            "ج",
+            "جَمَلٌ"
+          ]
+        },
+        {
+          "titre": "Sans point",
+          "items": [
+            "ح",
+            "مِفْتَاحٌ"
+          ]
+        },
+        {
+          "titre": "Point dessus",
+          "items": [
+            "خ",
+            "خُبْزٌ"
+          ]
+        },
+        {
+          "titre": "Tanwine",
+          "items": [
+            "ـٌ -un",
+            "ـٍ -in",
+            "ـً -an"
+          ]
+        }
+      ],
+      "trous": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "forme": "qcm",
+        "consigne": "Question globale : qu'ont en commun les trois mots ?",
+        "choix": [
+          "ils finissent par -un",
+          "ils commencent par la même lettre",
+          "ils n'ont pas de point"
+        ],
+        "rep": 0,
+        "corrige": "Les trois finissent par la damma doublée ـٌ : -un."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Détail : quelle lettre finit مِفْتَاحٌ ?",
+        "choix": [
+          "ح",
+          "خ",
+          "ج"
+        ],
+        "rep": 0,
+        "corrige": "ح : le corps commun sans aucun point."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Réemploi : comment se lit la fin de جَمَلٌ ?",
+        "choix": [
+          "-un",
+          "-an",
+          "-in"
+        ],
+        "rep": 0,
+        "corrige": "ـٌ : -un, jamalun."
+      }
+    ]
+  }
 }

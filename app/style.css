@@ -732,3 +732,41 @@ details.traduction > summary, details.glossaire > summary { cursor: pointer; col
 .choix-depart { display: grid; gap: 10px; margin: 8px 0 16px; }
 .choix-depart button { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; text-align: left; min-height: 64px; padding: 12px 16px; }
 .choix-depart small { opacity: .75; font-weight: 400; }
+
+/* V4 (5C, 5H) : exemples corrigés, « À vous de jouer », « Revoir la règle », « Je n'ai pas compris » */
+.exemple-corrige h3 { margin: 6px 0 10px; }
+.exemple-corrige .phrase-ar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.raisonnement { margin-top: 10px; padding: 10px 14px; border-inline-start: 3px solid var(--lapis); background: var(--lapis-doux); border-radius: var(--rayon-petit); }
+.raisonnement ol { margin: 6px 0 0; padding-inline-start: 22px; }
+.raisonnement li { margin: 6px 0; }
+.contraste { margin-top: 8px; }
+.son.lent { display: inline-flex; align-items: center; gap: 4px; min-width: 44px; min-height: 44px; }
+.pas-compris { margin: 12px 0; border: 1px solid var(--trait-fort); border-radius: var(--rayon-petit); padding: 4px 12px; }
+.pas-compris summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 600; }
+.choix-aides, .aides-question { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; justify-content: center; }
+.choix-aides button, .aides-question button, .revoir-regle button { min-height: 44px; }
+.aide-contenu:not(:empty) { margin: 8px 0 10px; padding: 10px 14px; background: var(--lapis-doux); border-radius: var(--rayon-petit); }
+.aide-question { flex-basis: 100%; margin: 0; padding: 8px 12px; background: var(--lapis-doux); border-radius: var(--rayon-petit); }
+.revoir-regle { text-align: center; margin: 4px 0; }
+.regle-dialogue { max-width: min(560px, 94vw); max-height: 88vh; overflow: auto; }
+.regle-dialogue p { font: inherit; margin: 0 0 10px; }
+/* V4 (5I) : schéma d'album à reconstruire */
+.schema-branches { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin: 10px 0; }
+.schema-branche { border: 1px solid var(--trait-fort); border-radius: var(--rayon-petit); padding: 8px 10px; }
+.schema-branche ul { margin: 6px 0 0; padding-inline-start: 18px; }
+.schema-branche select { min-height: 44px; max-width: 100%; font: inherit; }
+.schema-branche select.juste { outline: 2px solid var(--vert); }
+.schema-branche select.faux { outline: 2px solid var(--brique); }
+/* V4 (5D) : fiches de lettres */
+.nom-lettre { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 6px 0 12px; }
+.lettre-cible { color: var(--lapis); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.mot-place { gap: 10px; flex-wrap: wrap; padding: 6px 0; border-bottom: 1px solid var(--trait); }
+.mot-place .ar { font-size: calc(1.6rem * var(--ar, 1)); }
+.piste { margin: 12px 0; }
+.boutons-piste { display: flex; justify-content: center; gap: 4px; flex-wrap: wrap; }
+.boutons-piste .son { min-width: 44px; min-height: 44px; }
+.temps-trace { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 8px 0; }
+.temps-trace button { min-height: 44px; }
+.temps-trace button[aria-pressed="true"] { background: var(--lapis); color: var(--sur-lapis); border-color: var(--lapis); }
+.modele-trace { text-align: center; margin: 6px 0; }
+.comparaison-trace { margin: 8px 0; padding: 10px 14px; background: var(--or-doux); border-radius: var(--rayon-petit); }

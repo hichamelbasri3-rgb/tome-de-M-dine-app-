@@ -536,7 +536,49 @@
         "rep": 0,
         "corrige": "ي après la kasra allonge le i : تِي = tī."
       }
-    ]
+    ],
+    "schema": {
+      "titre": "Les voyelles",
+      "branches": [
+        {
+          "titre": "Brèves (un signe)",
+          "items": [
+            "ـَ a",
+            "ـُ u",
+            "ـِ i"
+          ]
+        },
+        {
+          "titre": "Longues (une lettre en plus)",
+          "items": [
+            "ـَا ā",
+            "ـُو ū",
+            "ـِي ī"
+          ]
+        },
+        {
+          "titre": "Avec soukoun",
+          "items": [
+            "بَيْ bay",
+            "بَوْ baw"
+          ]
+        }
+      ],
+      "trous": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    }
   },
   "glossaire": [
     {
@@ -581,5 +623,177 @@
     "Fatha ( ـَ ) = a, damma ( ـُ ) = u, kasra ( ـِ ) = i : ce sont les voyelles brèves.",
     "ا après la fatha, و après la damma, ي après la kasra allongent le son : ā, ū, ī.",
     "Avec un soukoun, ي et و n'allongent pas : بَيْ = bay, بَوْ = baw."
+  ],
+  "exemples_corriges": [
+    {
+      "notion": "Les voyelles brèves : un petit signe",
+      "comp": "A002.breves",
+      "items": [
+        {
+          "id": "A-002.x1",
+          "sorte": "direct",
+          "consigne": "Comment se lit بَ ?",
+          "ar": "بَ",
+          "fr": "ba",
+          "raisonnement": [
+            "Le petit trait est au-dessus de la lettre : c'est la fatha.",
+            "La fatha donne le son a, court.",
+            "ب suivi du son a se lit ba : une syllabe courte."
+          ]
+        },
+        {
+          "id": "A-002.x2",
+          "sorte": "variation",
+          "consigne": "Comment se lit بِ ?",
+          "ar": "بِ",
+          "fr": "bi",
+          "raisonnement": [
+            "Le petit trait est cette fois sous la lettre : c'est la kasra.",
+            "La kasra donne le son i, court.",
+            "ب + i = bi. Seule la place du trait a changé."
+          ]
+        },
+        {
+          "id": "A-002.x3",
+          "sorte": "contraste",
+          "consigne": "Comparez بُ et بَ.",
+          "ar": "بُ",
+          "fr": "bu",
+          "raisonnement": [
+            "Sur بُ, le signe est un petit و posé au-dessus : c'est la damma, son u (« ou »).",
+            "Sur بَ, c'est un trait droit : fatha, son a.",
+            "Piège fréquent : confondre la damma avec une virgule ou un point. Regardez sa petite boucle."
+          ],
+          "contraste": {
+            "ar": "بَ",
+            "fr": "ba"
+          }
+        }
+      ]
+    },
+    {
+      "notion": "Les voyelles longues : une lettre en plus",
+      "comp": "A002.longues",
+      "items": [
+        {
+          "id": "A-002.x4",
+          "sorte": "direct",
+          "consigne": "Comment se lit بَا ?",
+          "ar": "بَا",
+          "fr": "bā",
+          "raisonnement": [
+            "ب porte une fatha : son a.",
+            "ا vient après la fatha : il allonge le son, a devient ā.",
+            "On tient le son deux fois plus longtemps : bā."
+          ]
+        },
+        {
+          "id": "A-002.x5",
+          "sorte": "variation",
+          "consigne": "Dans سُوقٌ « un marché », quel son est long ?",
+          "ar": "سُوقٌ",
+          "fr": "un marché",
+          "raisonnement": [
+            "س porte une damma : son u.",
+            "و vient après la damma, sans signe : il allonge le u en ū.",
+            "On lit sūqun : le son long est ū."
+          ]
+        },
+        {
+          "id": "A-002.x6",
+          "sorte": "contraste",
+          "consigne": "Comparez بِي et بَيْ.",
+          "ar": "بِي",
+          "fr": "bī",
+          "raisonnement": [
+            "Dans بِي, ي suit une kasra et ne porte rien : il allonge le i, bī.",
+            "Dans بَيْ, ي porte un soukoun et suit une fatha : il n'allonge pas, on lit bay.",
+            "Piège fréquent : lire toujours ī quand on voit ي. Regardez la voyelle d'avant et le soukoun."
+          ],
+          "contraste": {
+            "ar": "بَيْ",
+            "fr": "bay"
+          }
+        }
+      ]
+    }
+  ],
+  "a_toi": {
+    "id": "A-002.t1",
+    "forme": "qcm",
+    "consigne": "À vous : comment se lit بُو ?",
+    "ar": "بُو",
+    "choix": [
+      "bū",
+      "bu",
+      "baw"
+    ],
+    "rep": 0,
+    "comp": "A002.longues",
+    "indice": "Regardez le signe sur ب, puis la lettre qui suit.",
+    "rappel": "و après la damma, sans soukoun, allonge le u.",
+    "correction": "بُو : damma sur ب (u), puis و sans signe : le u devient long, bū.",
+    "inedite": {
+      "id": "A-002.t2",
+      "forme": "qcm",
+      "consigne": "Nouveau mot : dans نُورٌ « la lumière », quel son est long ?",
+      "ar": "نُورٌ",
+      "choix": [
+        "ū",
+        "ī",
+        "ā"
+      ],
+      "rep": 0,
+      "comp": "A002.longues",
+      "correction": "نُو : damma puis و sans signe : ū long. On lit nūrun."
+    }
+  },
+  "aides": [
+    {
+      "partie": 1,
+      "notion": "Les voyelles brèves",
+      "simple": "Une voyelle brève est un petit signe. Au-dessus en trait : a. Au-dessous en trait : i. Au-dessus en petit و : u.",
+      "exemple": {
+        "ar": "بِ",
+        "fr": "bi",
+        "explication": "Le trait est sous la lettre : kasra, son i."
+      },
+      "compare": "En français, on écrit les voyelles comme des lettres. En arabe, les voyelles brèves sont des signes ajoutés à la consonne.",
+      "erreur": "Confusion fréquente : fatha et kasra se ressemblent. Seule la place change : dessus = a, dessous = i.",
+      "prerequis": {
+        "texte": "Savoir que l'arabe se lit de droite à gauche et que chaque lettre a plusieurs formes (séance 1).",
+        "seance": "A-001"
+      }
+    },
+    {
+      "partie": 2,
+      "notion": "Les voyelles longues",
+      "simple": "Pour un son long, on ajoute une lettre : ا après a, و après u, ي après i. On tient le son plus longtemps.",
+      "exemple": {
+        "ar": "تِينٌ",
+        "fr": "des figues",
+        "explication": "Kasra sur ت, puis ي sans signe : ī long, tīnun."
+      },
+      "compare": "بَ (ba) et بَا (bā) : même son, mais le second dure deux fois plus. La différence change le sens des mots.",
+      "erreur": "Confusion fréquente : lire bī dans بَيْ. Avec un soukoun, ي n'allonge pas : on lit bay.",
+      "prerequis": {
+        "texte": "Les trois voyelles brèves (partie 1 de cette séance)."
+      }
+    },
+    {
+      "partie": 3,
+      "notion": "Les voyelles longues dans un mot",
+      "simple": "Dans un mot, cherchez une voyelle suivie de ا, و ou ي sans signe : ce son-là est long.",
+      "exemple": {
+        "ar": "سُوقٌ",
+        "fr": "un marché",
+        "explication": "Damma sur س, puis و sans signe : ū long, sūqun."
+      },
+      "compare": "Brève : بُ (bu). Longue : بُو (bū). Le mot سُوقٌ contient la même longue ū, après س.",
+      "erreur": "Confusion fréquente : prendre و ou ي avec soukoun pour un son long. بَيْ se lit bay, pas bī.",
+      "prerequis": {
+        "texte": "Les voyelles longues seules (partie 2 de cette séance)."
+      }
+    }
   ]
 }

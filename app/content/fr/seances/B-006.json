@@ -948,7 +948,47 @@
         "rep": 0,
         "corrige": "Ce dont on parle, défini, puis l’information, indéfinie : السَّرِيرُ كَبِيرٌ. (السَّرِيرُ الْكَبِيرُ = « le grand lit », un groupe de mots.)"
       }
-    ]
+    ],
+    "schema": {
+      "titre": "La phrase nominale",
+      "branches": [
+        {
+          "titre": "الْمُبْتَدَأُ",
+          "items": [
+            "défini : الْـ",
+            "الْكِتَابُ"
+          ]
+        },
+        {
+          "titre": "الْخَبَرُ",
+          "items": [
+            "indéfini : -un",
+            "جَدِيدٌ"
+          ]
+        },
+        {
+          "titre": "Pas une phrase",
+          "items": [
+            "الْكِتَابُ الْجَدِيدُ",
+            "« le livre neuf »"
+          ]
+        }
+      ],
+      "trous": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    }
   },
   "competence": "B006.phrase.nominale",
   "competences": {
@@ -961,5 +1001,174 @@
   "secondaires": [
     "B006.article.tanwine",
     "B006.wa"
+  ],
+  "exemples_corriges": [
+    {
+      "notion": "La phrase nominale : الْمُبْتَدَأُ puis الْخَبَرُ",
+      "comp": "B006.phrase.nominale",
+      "items": [
+        {
+          "id": "B-006.x1",
+          "sorte": "direct",
+          "consigne": "Comment dire « Le livre est neuf » ?",
+          "ar": "الْكِتَابُ جَدِيدٌ.",
+          "fr": "Le livre est neuf.",
+          "raisonnement": [
+            "Commencez par le sujet الْكِتَابُ « le livre », appelé الْمُبْتَدَأُ : l'article désigne un livre précis.",
+            "Donnez ensuite l'information جَدِيدٌ « neuf », appelée الْخَبَرُ.",
+            "Dans cette construction, l'attribut reste indéfini (-un) et le verbe « être » au présent est sous-entendu."
+          ],
+          "img": "📖"
+        },
+        {
+          "id": "B-006.x2",
+          "sorte": "variation",
+          "consigne": "Autre situation : comment dire « La porte est ouverte » ?",
+          "ar": "الْبَابُ مَفْتُوحٌ.",
+          "fr": "La porte est ouverte.",
+          "raisonnement": [
+            "Sujet défini : الْبَابُ « la porte ».",
+            "En français, « porte » est féminin ; en arabe, بَابٌ est masculin : on emploie donc le masculin مَفْتُوحٌ.",
+            "Information indéfinie, sans verbe : الْبَابُ مَفْتُوحٌ."
+          ],
+          "img": "🚪"
+        },
+        {
+          "id": "B-006.x3",
+          "sorte": "contraste",
+          "consigne": "Phrase ou groupe de mots ? Comparez الْكِتَابُ جَدِيدٌ. et الْكِتَابُ الْجَدِيدُ",
+          "ar": "الْكِتَابُ جَدِيدٌ.",
+          "fr": "Le livre est neuf. (phrase complète)",
+          "raisonnement": [
+            "Regardez l'article du deuxième mot : جَدِيدٌ n'en a pas, الْجَدِيدُ en a un.",
+            "Sans article, le deuxième mot apprend quelque chose sur le livre : c'est une phrase complète.",
+            "Avec l'article, l'adjectif précise de quel livre on parle : « le livre neuf », un groupe de mots, pas une phrase."
+          ],
+          "contraste": {
+            "ar": "الْكِتَابُ الْجَدِيدُ",
+            "fr": "le livre neuf (groupe nominal)"
+          }
+        }
+      ]
+    },
+    {
+      "notion": "L'article الْـ : « le, la »",
+      "comp": "B006.article.tanwine",
+      "items": [
+        {
+          "id": "B-006.x4",
+          "sorte": "direct",
+          "consigne": "Comment dire « la maison » à partir de بَيْتٌ « une maison » ?",
+          "ar": "الْبَيْتُ",
+          "fr": "la maison",
+          "raisonnement": [
+            "On attache الْـ au début du nom.",
+            "Le tanwine disparaît : -un devient -u.",
+            "بَيْتٌ (baytun) → الْبَيْتُ (al-baytu)."
+          ]
+        },
+        {
+          "id": "B-006.x5",
+          "sorte": "variation",
+          "consigne": "Même règle avec قَلَمٌ « un stylo ».",
+          "ar": "الْقَلَمُ",
+          "fr": "le stylo",
+          "raisonnement": [
+            "الْـ s'attache au nom.",
+            "La fin -un devient -u : qalamun → al-qalamu.",
+            "Un nom ne prend jamais à la fois l'article et le tanwine."
+          ]
+        },
+        {
+          "id": "B-006.x6",
+          "sorte": "contraste",
+          "consigne": "Comparez السَّرِيرُ et الْقَمِيصُ : entend-on le l de l'article ?",
+          "ar": "السَّرِيرُ",
+          "fr": "le lit",
+          "raisonnement": [
+            "Devant س (lettre solaire), le l ne se prononce pas : la lettre suivante est doublée, as-sarīru.",
+            "Devant ق (lettre lunaire), on entend le l : al-qamīṣu.",
+            "Le l s'écrit toujours ; seule la prononciation change (vu en détail à la séance suivante)."
+          ],
+          "contraste": {
+            "ar": "الْقَمِيصُ",
+            "fr": "la chemise"
+          }
+        }
+      ]
+    }
+  ],
+  "a_toi": {
+    "id": "B-006.t1",
+    "forme": "libre",
+    "consigne": "À vous : comment dire que la maison est grande ?",
+    "fr": "La maison est grande.",
+    "modele": "الْبَيْتُ كَبِيرٌ.",
+    "comp": "B006.phrase.nominale",
+    "mode": "lettres",
+    "img": "🏠",
+    "indice": "Deux mots : « la maison » avec l'article, puis « grand » sans article.",
+    "rappel": "الْمُبْتَدَأُ défini (avec الْـ), puis الْخَبَرُ indéfini (-un), sans verbe « être ».",
+    "correction": "الْبَيْتُ كَبِيرٌ. : الْبَيْتُ est le sujet défini ; كَبِيرٌ, sans article, est l'information. بَيْتٌ est masculin : كَبِيرٌ au masculin.",
+    "inedite": {
+      "id": "B-006.t2",
+      "forme": "libre",
+      "consigne": "Phrase nouvelle : dites que le stylo est cassé.",
+      "fr": "Le stylo est cassé.",
+      "modele": "الْقَلَمُ مَكْسُورٌ.",
+      "comp": "B006.phrase.nominale",
+      "mode": "lettres",
+      "transfert": true,
+      "correction": "الْقَلَمُ مَكْسُورٌ. : sujet défini, puis l'information sans article."
+    }
+  },
+  "aides": [
+    {
+      "partie": 1,
+      "notion": "L'article الْـ",
+      "simple": "الْـ veut dire « le » ou « la ». On le colle au nom. Le nom perd alors son -un.",
+      "exemple": {
+        "ar": "الْمِفْتَاحُ",
+        "fr": "la clé",
+        "explication": "مِفْتَاحٌ → الْمِفْتَاحُ : l'article arrive, -un devient -u."
+      },
+      "compare": "Le français met « le » à part ; l'arabe colle الْـ au nom.",
+      "erreur": "Confusion fréquente : garder le tanwine après l'article (الْكِتَابٌ). Un nom défini perd -un.",
+      "prerequis": {
+        "texte": "La fin -un d'un nom indéfini.",
+        "seance": "B-001"
+      }
+    },
+    {
+      "partie": 2,
+      "notion": "La phrase nominale",
+      "simple": "Une phrase arabe peut n'avoir que deux mots : ce dont on parle (défini), puis ce qu'on en dit (indéfini).",
+      "exemple": {
+        "ar": "الْمَاءُ بَارِدٌ.",
+        "fr": "L'eau est froide.",
+        "explication": "الْمَاءُ défini, بَارِدٌ indéfini : une phrase, sans verbe."
+      },
+      "compare": "هَٰذَا كِتَابٌ. (séance 16) a la même construction : un mot défini, puis un nom indéfini.",
+      "erreur": "Confusion fréquente : mettre l'article sur les deux mots. الْبَيْتُ الْكَبِيرُ = « la grande maison », pas une phrase.",
+      "prerequis": {
+        "texte": "هَٰذَا + nom : une phrase sans verbe « être ».",
+        "seance": "B-001"
+      }
+    },
+    {
+      "partie": 3,
+      "notion": "وَ « et »",
+      "simple": "وَ veut dire « et ». Il se colle au mot qui suit.",
+      "exemple": {
+        "ar": "الْقَلَمُ جَدِيدٌ وَالْكِتَابُ قَدِيمٌ.",
+        "fr": "Le stylo est neuf et le livre est ancien.",
+        "explication": "وَ se colle à الْكِتَابُ : on lit wa-l-kitābu."
+      },
+      "compare": "En français, « et » est un mot séparé ; en arabe, وَ s'écrit attaché.",
+      "erreur": "Confusion fréquente : lire wa-al-. Devant l'article, le a de الْـ ne se prononce pas : wa-l-.",
+      "prerequis": {
+        "texte": "L'article الْـ (partie 1 de cette séance)."
+      }
+    }
   ]
 }

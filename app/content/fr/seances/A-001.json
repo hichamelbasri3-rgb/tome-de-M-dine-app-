@@ -446,5 +446,231 @@
   "secondaires": [
     "A001.formes",
     "A001.non_liees"
-  ]
+  ],
+  "exemples_corriges": [
+    {
+      "notion": "Une lettre change de forme selon sa place",
+      "comp": "A001.formes",
+      "items": [
+        {
+          "id": "A-001.x1",
+          "sorte": "direct",
+          "consigne": "Dans بَابٌ « une porte », trouvez les deux ب.",
+          "ar": "بَابٌ",
+          "fr": "une porte",
+          "raisonnement": [
+            "On lit de droite à gauche : le premier ب est le plus à droite.",
+            "Au début du mot, ب est court et s'attache à ا, à sa gauche.",
+            "Le dernier ب vient après ا, qui ne s'attache jamais à la lettre suivante : ce ب est écrit seul, en entier.",
+            "Les deux ب gardent un seul point dessous : la forme change, le point reste."
+          ]
+        },
+        {
+          "id": "A-001.x2",
+          "sorte": "variation",
+          "consigne": "Dans كِتَابٌ « un livre », où est ب ?",
+          "ar": "كِتَابٌ",
+          "fr": "un livre",
+          "raisonnement": [
+            "De droite à gauche : ك, puis ت, puis ا, puis ب.",
+            "ب est à la fin, juste après ا : il est donc seul, en entier, comme à la fin de بَابٌ.",
+            "ت a le même corps que ب, mais deux points dessus ; ب a un point dessous."
+          ]
+        },
+        {
+          "id": "A-001.x3",
+          "sorte": "contraste",
+          "consigne": "Comparez le dernier ب de كَلْبٌ « un chien » et celui de بَابٌ.",
+          "ar": "كَلْبٌ",
+          "fr": "un chien",
+          "raisonnement": [
+            "Dans كَلْبٌ, la lettre avant ب est ل, qui s'attache à la suivante : ب prend sa forme de fin, collée à ل.",
+            "Dans بَابٌ, la lettre avant ب est ا, qui ne s'attache pas : ب est seul.",
+            "Piège fréquent : croire qu'une lettre finale a toujours la même forme. Tout dépend de la lettre qui la précède."
+          ],
+          "contraste": {
+            "ar": "بَابٌ",
+            "fr": "une porte"
+          }
+        }
+      ]
+    },
+    {
+      "notion": "Six lettres ne s'attachent pas à la suivante",
+      "comp": "A001.liaison.apres_alif",
+      "items": [
+        {
+          "id": "A-001.x4",
+          "sorte": "direct",
+          "consigne": "Combien de groupes de lettres dans دَرْسٌ « une leçon » ?",
+          "ar": "دَرْسٌ",
+          "fr": "une leçon",
+          "raisonnement": [
+            "د ne s'attache pas à la lettre suivante : le premier groupe s'arrête après د.",
+            "ر non plus : un deuxième groupe s'arrête après ر.",
+            "س est seul à la fin : trois groupes, د · ر · سٌ."
+          ]
+        },
+        {
+          "id": "A-001.x5",
+          "sorte": "variation",
+          "consigne": "Regardez وَرْدٌ « des roses » : quelles lettres se touchent ?",
+          "ar": "وَرْدٌ",
+          "fr": "des roses",
+          "raisonnement": [
+            "و, ر et د sont trois des six lettres qui ne s'attachent pas à la suivante.",
+            "Aucune lettre de ce mot ne touche donc sa voisine de gauche : chaque lettre est seule.",
+            "Le mot reste un seul mot : l'espace entre deux mots est plus large que l'écart entre deux groupes."
+          ]
+        },
+        {
+          "id": "A-001.x6",
+          "sorte": "contraste",
+          "consigne": "Dans دَارٌ « une maison », ا touche-t-il د ?",
+          "ar": "دَارٌ",
+          "fr": "une maison",
+          "raisonnement": [
+            "د ne s'attache jamais à la lettre qui le suit : ا est donc séparé de د.",
+            "ا ne s'attache pas non plus à ر.",
+            "Contraste avec بَابٌ : là, ا touche le ب qui le précède, parce que ب s'attache à la suivante."
+          ],
+          "contraste": {
+            "ar": "بَابٌ",
+            "fr": "une porte"
+          }
+        }
+      ]
+    }
+  ],
+  "a_toi": {
+    "id": "A-001.t1",
+    "forme": "ecrire",
+    "consigne": "À vous : recomposez « une porte » de droite à gauche, en touchant les lettres.",
+    "fr": "une porte",
+    "rep": "بَابٌ",
+    "comp": "A001.formes",
+    "indice": "Trois lettres : la même lettre au début et à la fin, et ا au milieu.",
+    "rappel": "On écrit de droite à gauche. ا ne s'attache pas à la lettre suivante.",
+    "correction": "بَابٌ : ب au début, attaché à ا ; ا ne s'attache pas ; le dernier ب est donc seul.",
+    "inedite": {
+      "id": "A-001.t2",
+      "forme": "ecrire",
+      "consigne": "Nouveau mot, sans modèle : recomposez « le froid ». Il s'écrit avec bāʾ, rāʾ, puis dāl.",
+      "fr": "le froid",
+      "rep": "بَرْدٌ",
+      "comp": "A001.liaison.apres_alif",
+      "correction": "بَرْدٌ : ب s'attache à ر ; ر ne s'attache pas à د ; د est seul. Deux groupes : بَرْ · دٌ."
+    }
+  },
+  "aides": [
+    {
+      "partie": 1,
+      "notion": "Les formes d'une lettre",
+      "simple": "Une lettre arabe se colle à ses voisines. Pour se coller, elle se raccourcit. Son point ne change pas.",
+      "exemple": {
+        "ar": "كِتَابٌ",
+        "fr": "un livre",
+        "explication": "Le ب de la fin est entier, car ا avant lui ne s'attache pas."
+      },
+      "compare": "En français manuscrit, les lettres se lient aussi, mais gardent la même forme. En arabe, la forme change selon la place : seule, début, milieu, fin.",
+      "erreur": "Confusion fréquente : regarder la lettre elle-même au lieu de la lettre d'avant. Pour une lettre finale, regardez d'abord sa voisine de droite.",
+      "prerequis": {
+        "texte": "Aucune connaissance préalable : c'est la première séance. Retenez seulement que l'on lit de droite à gauche."
+      }
+    },
+    {
+      "partie": 1,
+      "notion": "Les lettres qui ne s'attachent pas",
+      "simple": "Six lettres ne s'attachent jamais à la lettre qui les suit : ا د ذ ر ز و. Après elles, on recommence un groupe.",
+      "exemple": {
+        "ar": "دَرْسٌ",
+        "fr": "une leçon",
+        "explication": "د et ر ne s'attachent pas : trois groupes, د · ر · سٌ."
+      },
+      "compare": "ب s'attache des deux côtés ; ا ne s'attache qu'à la lettre d'avant. بَابٌ : بَا (attachés) puis بٌ (seul).",
+      "erreur": "Confusion fréquente : croire que la lettre après ا se colle à ا. C'est l'inverse : ا ne s'attache jamais à la suivante.",
+      "prerequis": {
+        "texte": "Savoir qu'une lettre change de forme selon sa place (partie 1 de cette séance)."
+      }
+    }
+  ],
+  "album": {
+    "titre": "La porte de la maison",
+    "dessin": "maison",
+    "ar": "بَابٌ\nدَارٌ\n\nدَرْسٌ",
+    "fr": "une porte\nune maison\n\nune leçon",
+    "regle": "On lit de droite à gauche\nUne lettre change de forme selon sa place\nا د ذ ر ز و ne s'attachent pas à la suivante",
+    "schema": {
+      "titre": "Une lettre dans le mot",
+      "branches": [
+        {
+          "titre": "Sens",
+          "items": [
+            "de droite à gauche"
+          ]
+        },
+        {
+          "titre": "Quatre formes",
+          "items": [
+            "seule",
+            "début",
+            "milieu",
+            "fin"
+          ]
+        },
+        {
+          "titre": "Ne s'attachent pas à la suivante",
+          "items": [
+            "ا د ذ",
+            "ر ز و"
+          ]
+        }
+      ],
+      "trous": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "forme": "qcm",
+        "consigne": "Question globale : qu'ont en commun بَابٌ et دَارٌ ?",
+        "choix": [
+          "une lettre qui ne s'attache pas à la suivante",
+          "aucune lettre liée",
+          "trois fois la même lettre"
+        ],
+        "rep": 0,
+        "corrige": "Les deux ont ا, qui ne s'attache pas à la lettre suivante ; دَارٌ a aussi د et ر."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Détail : combien de groupes de lettres dans دَرْسٌ ?",
+        "choix": [
+          "trois",
+          "un",
+          "deux"
+        ],
+        "rep": 0,
+        "corrige": "Trois : د · ر · سٌ. د et ر ne s'attachent pas à la suivante."
+      },
+      {
+        "forme": "vf",
+        "consigne": "Réemploi : dans ce mot, le dernier ب touche ا.",
+        "ar": "بَابٌ",
+        "rep": false,
+        "corrige": "Faux : ا ne s'attache jamais à la lettre suivante, le dernier ب est seul."
+      }
+    ]
+  }
 }

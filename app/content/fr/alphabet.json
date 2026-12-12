@@ -12,6 +12,33 @@
     "ar": "بَابٌ",
     "fr": "une porte (ā long)",
     "img": "🚪"
+   },
+   "nom_ar": "أَلِفٌ",
+   "mots": [
+    {
+     "place": "milieu",
+     "ar": "رِيالٌ",
+     "fr": "riyal",
+     "i": 3
+    },
+    {
+     "place": "fin",
+     "ar": "إِلّا",
+     "fr": "moins (pour l'heure), sauf",
+     "i": 4
+    }
+   ],
+   "confusions": {
+    "son": [],
+    "forme": [
+     "ك",
+     "ل",
+     "م",
+     "ن",
+     "ه",
+     "و",
+     "ي"
+    ]
    }
   },
   {
@@ -25,6 +52,34 @@
     "ar": "بَيْتٌ",
     "fr": "une maison",
     "img": "🏠"
+   },
+   "nom_ar": "بَاءٌ",
+   "mots": [
+    {
+     "place": "debut",
+     "ar": "بَيْتٌ",
+     "fr": "maison, chez soi",
+     "i": 0
+    },
+    {
+     "place": "milieu",
+     "ar": "حَقِيبَةٌ",
+     "fr": "valise, sac",
+     "i": 5
+    },
+    {
+     "place": "fin",
+     "ar": "ذَهَبَ",
+     "fr": "il est alle",
+     "i": 4
+    }
+   ],
+   "confusions": {
+    "son": [],
+    "forme": [
+     "ت",
+     "ث"
+    ]
    }
   },
   {
@@ -37,6 +92,36 @@
    "exemple": {
     "ar": "تِينٌ",
     "fr": "des figues"
+   },
+   "nom_ar": "تَاءٌ",
+   "mots": [
+    {
+     "place": "debut",
+     "ar": "تَرَكَ",
+     "fr": "il a laisse",
+     "i": 0
+    },
+    {
+     "place": "milieu",
+     "ar": "دَفْتَرٌ",
+     "fr": "cahier",
+     "i": 4
+    },
+    {
+     "place": "fin",
+     "ar": "بَيْتٌ",
+     "fr": "maison, chez soi",
+     "i": 4
+    }
+   ],
+   "confusions": {
+    "son": [
+     "ط"
+    ],
+    "forme": [
+     "ب",
+     "ث"
+    ]
    }
   },
   {
@@ -50,6 +135,36 @@
     "ar": "ثَوْبٌ",
     "fr": "un vêtement",
     "img": "👕"
+   },
+   "nom_ar": "ثَاءٌ",
+   "mots": [
+    {
+     "place": "debut",
+     "ar": "ثَمَنٌ",
+     "fr": "prix",
+     "i": 0
+    },
+    {
+     "place": "milieu",
+     "ar": "كَثِيرٌ",
+     "fr": "nombreux, beaucoup",
+     "i": 2
+    },
+    {
+     "place": "fin",
+     "ar": "حَدِيثٌ",
+     "fr": "hadith, propos",
+     "i": 5
+    }
+   ],
+   "confusions": {
+    "son": [
+     "س"
+    ],
+    "forme": [
+     "ب",
+     "ت"
+    ]
    }
   },
   {
@@ -63,6 +178,34 @@
     "ar": "جَمَلٌ",
     "fr": "un chameau",
     "img": "🐪"
+   },
+   "nom_ar": "جِيمٌ",
+   "mots": [
+    {
+     "place": "debut",
+     "ar": "جَلَسَ",
+     "fr": "il s'est assis",
+     "i": 0
+    },
+    {
+     "place": "milieu",
+     "ar": "رَجُلٌ",
+     "fr": "homme",
+     "i": 2
+    },
+    {
+     "place": "fin",
+     "ar": "خَرَجَ",
+     "fr": "il est sorti",
+     "i": 4
+    }
+   ],
+   "confusions": {
+    "son": [],
+    "forme": [
+     "ح",
+     "خ"
+    ]
    }
   },
   {
@@ -76,6 +219,37 @@
     "ar": "حَقِيبَةٌ",
     "fr": "un sac",
     "img": "👜"
+   },
+   "nom_ar": "حَاءٌ",
+   "mots": [
+    {
+     "place": "debut",
+     "ar": "حَقِيبَةٌ",
+     "fr": "valise, sac",
+     "i": 0
+    },
+    {
+     "place": "milieu",
+     "ar": "أَحَدٌ",
+     "fr": "quelqu'un ; (apres negation) personne",
+     "i": 2
+    },
+    {
+     "place": "fin",
+     "ar": "فَتَحَ",
+     "fr": "il a ouvert",
+     "i": 4
+    }
+   ],
+   "confusions": {
+    "son": [
+     "خ",
+     "ه"
+    ],
+    "forme": [
+     "ج",
+     "خ"
+    ]
    }
   },
   {
@@ -89,6 +263,36 @@
     "ar": "خُبْزٌ",
     "fr": "du pain",
     "img": "🍞"
+   },
+   "nom_ar": "خَاءٌ",
+   "mots": [
+    {
+     "place": "debut",
+     "ar": "خَرَجَ",
+     "fr": "il est sorti",
+     "i": 0
+    },
+    {
+     "place": "milieu",
+     "ar": "دَخَلَ",
+     "fr": "il est entre",
+     "i": 2
+    },
+    {
+     "place": "fin",
+     "ar": "شَيْخٌ",
+     "fr": "cheikh, homme age ou savant",
+     "i": 4
+    }
+   ],
+   "confusions": {
+    "son": [
+     "ح"
+    ],
+    "forme": [
+     "ج",
+     "ح"
+    ]
    }
   },
   {
@@ -102,6 +306,36 @@
     "ar": "دَفْتَرٌ",
     "fr": "un cahier",
     "img": "📒"
+   },
+   "nom_ar": "دَالٌ",
+   "mots": [
+    {
+     "place": "debut",
+     "ar": "دَفْتَرٌ",
+     "fr": "cahier",
+     "i": 0
+    },
+    {
+     "place": "milieu",
+     "ar": "مُدَرِّسٌ",
+     "fr": "enseignant",
+     "i": 2
+    },
+    {
+     "place": "fin",
+     "ar": "مَسْجِدٌ",
+     "fr": "mosquee",
+     "i": 6
+    }
+   ],
+   "confusions": {
+    "son": [
+     "ذ",
+     "ض"
+    ],
+    "forme": [
+     "ذ"
+    ]
    }
   },
   {
@@ -115,6 +349,37 @@
     "ar": "أُذُنٌ",
     "fr": "une oreille",
     "img": "👂"
+   },
+   "nom_ar": "ذَالٌ",
+   "mots": [
+    {
+     "place": "debut",
+     "ar": "ذَهَبَ",
+     "fr": "il est alle",
+     "i": 0
+    },
+    {
+     "place": "milieu",
+     "ar": "يَذْهَبُ",
+     "fr": "il va",
+     "i": 2
+    },
+    {
+     "place": "fin",
+     "ar": "مُنْذُ",
+     "fr": "depuis",
+     "i": 4
+    }
+   ],
+   "confusions": {
+    "son": [
+     "د",
+     "ز",
+     "ظ"
+    ],
+    "forme": [
+     "د"
+    ]
    }
   },
   {
@@ -128,6 +393,33 @@
     "ar": "رَجُلٌ",
     "fr": "un homme",
     "img": "👨"
+   },
+   "nom_ar": "رَاءٌ",
+   "mots": [
+    {
+     "place": "debut",
+     "ar": "رَجُلٌ",
+     "fr": "homme",
+     "i": 0
+    },
+    {
+     "place": "milieu",
+     "ar": "خَرَجَ",
+     "fr": "il est sorti",
+     "i": 2
+    },
+    {
+     "place": "fin",
+     "ar": "دَفْتَرٌ",
+     "fr": "cahier",
+     "i": 6
+    }
+   ],
+   "confusions": {
+    "son": [],
+    "forme": [
+     "ز"
+    ]
    }
   },
   {
@@ -141,6 +433,35 @@
     "ar": "زَهْرَةٌ",
     "fr": "une fleur",
     "img": "🌸"
+   },
+   "nom_ar": "زَايٌ",
+   "mots": [
+    {
+     "place": "debut",
+     "ar": "زَمِيلٌ",
+     "fr": "camarade, collegue",
+     "i": 0
+    },
+    {
+     "place": "milieu",
+     "ar": "نَزَلَ",
+     "fr": "il est descendu",
+     "i": 2
+    },
+    {
+     "place": "fin",
+     "ar": "خُبْزٌ",
+     "fr": "pain",
+     "i": 4
+    }
+   ],
+   "confusions": {
+    "son": [
+     "ذ"
+    ],
+    "forme": [
+     "ر"
+    ]
    }
   },
   {
@@ -154,6 +475,36 @@
     "ar": "سَمَكٌ",
     "fr": "du poisson",
     "img": "🐟"
+   },
+   "nom_ar": "سِينٌ",
+   "mots": [
+    {
+     "place": "debut",
+     "ar": "سَمِعَ",
+     "fr": "il a entendu",
+     "i": 0
+    },
+    {
+     "place": "milieu",
+     "ar": "مَسْجِدٌ",
+     "fr": "mosquee",
+     "i": 2
+    },
+    {
+     "place": "fin",
+     "ar": "مُدَرِّسٌ",
+     "fr": "enseignant",
+     "i": 7
+    }
+   ],
+   "confusions": {
+    "son": [
+     "ث",
+     "ص"
+    ],
+    "forme": [
+     "ش"
+    ]
    }
   },
   {
@@ -167,6 +518,33 @@
     "ar": "شَجَرَةٌ",
     "fr": "un arbre",
     "img": "🌳"
+   },
+   "nom_ar": "شِينٌ",
+   "mots": [
+    {
+     "place": "debut",
+     "ar": "شَرِبَ",
+     "fr": "il a bu",
+     "i": 0
+    },
+    {
+     "place": "milieu",
+     "ar": "الشَّمْسُ",
+     "fr": "le soleil",
+     "i": 2
+    },
+    {
+     "place": "fin",
+     "ar": "قِرْشٌ",
+     "fr": "piastre (petite monnaie)",
+     "i": 4
+    }
+   ],
+   "confusions": {
+    "son": [],
+    "forme": [
+     "س"
+    ]
    }
   },
   {
@@ -179,6 +557,35 @@
    "exemple": {
     "ar": "صَدِيقٌ",
     "fr": "un ami"
+   },
+   "nom_ar": "صَادٌ",
+   "mots": [
+    {
+     "place": "debut",
+     "ar": "صَغِيرٌ",
+     "fr": "petit",
+     "i": 0
+    },
+    {
+     "place": "milieu",
+     "ar": "فَصْلٌ",
+     "fr": "salle de classe, classe",
+     "i": 2
+    },
+    {
+     "place": "fin",
+     "ar": "قَمِيصٌ",
+     "fr": "chemise",
+     "i": 5
+    }
+   ],
+   "confusions": {
+    "son": [
+     "س"
+    ],
+    "forme": [
+     "ض"
+    ]
    }
   },
   {
@@ -192,6 +599,35 @@
     "ar": "بَيْضَةٌ",
     "fr": "un œuf",
     "img": "🥚"
+   },
+   "nom_ar": "ضَادٌ",
+   "mots": [
+    {
+     "place": "debut",
+     "ar": "ضَعِيفٌ",
+     "fr": "faible",
+     "i": 0
+    },
+    {
+     "place": "milieu",
+     "ar": "وَضَعَ",
+     "fr": "il a pose",
+     "i": 2
+    },
+    {
+     "place": "fin",
+     "ar": "مَرِيضٌ",
+     "fr": "malade, patient",
+     "i": 5
+    }
+   ],
+   "confusions": {
+    "son": [
+     "د"
+    ],
+    "forme": [
+     "ص"
+    ]
    }
   },
   {
@@ -205,6 +641,35 @@
     "ar": "طَبِيبٌ",
     "fr": "un médecin",
     "img": "🩺"
+   },
+   "nom_ar": "طَاءٌ",
+   "mots": [
+    {
+     "place": "debut",
+     "ar": "طَوِيلٌ",
+     "fr": "long, grand (de taille)",
+     "i": 0
+    },
+    {
+     "place": "milieu",
+     "ar": "الطَّبِيبُ",
+     "fr": "le medecin",
+     "i": 2
+    },
+    {
+     "place": "fin",
+     "ar": "فَقَطْ",
+     "fr": "seulement",
+     "i": 4
+    }
+   ],
+   "confusions": {
+    "son": [
+     "ت"
+    ],
+    "forme": [
+     "ظ"
+    ]
    }
   },
   {
@@ -218,6 +683,35 @@
     "ar": "ظَرْفٌ",
     "fr": "une enveloppe",
     "img": "✉️"
+   },
+   "nom_ar": "ظَاءٌ",
+   "mots": [
+    {
+     "place": "debut",
+     "ar": "ظَرْفٌ",
+     "fr": "enveloppe",
+     "i": 0
+    },
+    {
+     "place": "milieu",
+     "ar": "الظُّهْرُ",
+     "fr": "midi, la priere de midi",
+     "i": 2
+    },
+    {
+     "place": "fin",
+     "ar": "حَفِظَ",
+     "fr": "il a memorise",
+     "i": 4
+    }
+   ],
+   "confusions": {
+    "son": [
+     "ذ"
+    ],
+    "forme": [
+     "ط"
+    ]
    }
   },
   {
@@ -231,6 +725,35 @@
     "ar": "عَيْنٌ",
     "fr": "un œil",
     "img": "👁️"
+   },
+   "nom_ar": "عَيْنٌ",
+   "mots": [
+    {
+     "place": "debut",
+     "ar": "عِنْدَ",
+     "fr": "chez, aupres de",
+     "i": 0
+    },
+    {
+     "place": "milieu",
+     "ar": "نَعَمْ",
+     "fr": "oui",
+     "i": 2
+    },
+    {
+     "place": "fin",
+     "ar": "سَمِعَ",
+     "fr": "il a entendu",
+     "i": 4
+    }
+   ],
+   "confusions": {
+    "son": [
+     "ء"
+    ],
+    "forme": [
+     "غ"
+    ]
    }
   },
   {
@@ -244,6 +767,33 @@
     "ar": "غُرْفَةٌ",
     "fr": "une chambre",
     "img": "🛏️"
+   },
+   "nom_ar": "غَيْنٌ",
+   "mots": [
+    {
+     "place": "debut",
+     "ar": "غُرْفَةٌ",
+     "fr": "chambre",
+     "i": 0
+    },
+    {
+     "place": "milieu",
+     "ar": "صَغِيرٌ",
+     "fr": "petit",
+     "i": 2
+    },
+    {
+     "place": "fin",
+     "ar": "يُبَلِّغُ",
+     "fr": "il transmet",
+     "i": 7
+    }
+   ],
+   "confusions": {
+    "son": [],
+    "forme": [
+     "ع"
+    ]
    }
   },
   {
@@ -257,6 +807,33 @@
     "ar": "فِيلٌ",
     "fr": "un éléphant",
     "img": "🐘"
+   },
+   "nom_ar": "فَاءٌ",
+   "mots": [
+    {
+     "place": "debut",
+     "ar": "فَهِمَ",
+     "fr": "il a compris",
+     "i": 0
+    },
+    {
+     "place": "milieu",
+     "ar": "غُرْفَةٌ",
+     "fr": "chambre",
+     "i": 4
+    },
+    {
+     "place": "fin",
+     "ar": "كَيْفَ",
+     "fr": "comment ?",
+     "i": 4
+    }
+   ],
+   "confusions": {
+    "son": [],
+    "forme": [
+     "ق"
+    ]
    }
   },
   {
@@ -270,6 +847,35 @@
     "ar": "قَلَمٌ",
     "fr": "un stylo",
     "img": "🖊️"
+   },
+   "nom_ar": "قَافٌ",
+   "mots": [
+    {
+     "place": "debut",
+     "ar": "قَلَمٌ",
+     "fr": "stylo",
+     "i": 0
+    },
+    {
+     "place": "milieu",
+     "ar": "حَقِيبَةٌ",
+     "fr": "valise, sac",
+     "i": 2
+    },
+    {
+     "place": "fin",
+     "ar": "صَدِيقٌ",
+     "fr": "ami",
+     "i": 5
+    }
+   ],
+   "confusions": {
+    "son": [
+     "ك"
+    ],
+    "forme": [
+     "ف"
+    ]
    }
   },
   {
@@ -283,6 +889,41 @@
     "ar": "كِتَابٌ",
     "fr": "un livre",
     "img": "📖"
+   },
+   "nom_ar": "كَافٌ",
+   "mots": [
+    {
+     "place": "debut",
+     "ar": "كَيْفَ",
+     "fr": "comment ?",
+     "i": 0
+    },
+    {
+     "place": "milieu",
+     "ar": "مَكْتَبٌ",
+     "fr": "bureau (meuble)",
+     "i": 2
+    },
+    {
+     "place": "fin",
+     "ar": "تَرَكَ",
+     "fr": "il a laisse",
+     "i": 4
+    }
+   ],
+   "confusions": {
+    "son": [
+     "ق"
+    ],
+    "forme": [
+     "ا",
+     "ل",
+     "م",
+     "ن",
+     "ه",
+     "و",
+     "ي"
+    ]
    }
   },
   {
@@ -296,6 +937,39 @@
     "ar": "لَبَنٌ",
     "fr": "du lait",
     "img": "🥛"
+   },
+   "nom_ar": "لَامٌ",
+   "mots": [
+    {
+     "place": "debut",
+     "ar": "لُغَةٌ",
+     "fr": "langue",
+     "i": 0
+    },
+    {
+     "place": "milieu",
+     "ar": "قَلَمٌ",
+     "fr": "stylo",
+     "i": 2
+    },
+    {
+     "place": "fin",
+     "ar": "سَأَلَ",
+     "fr": "il a demande",
+     "i": 4
+    }
+   ],
+   "confusions": {
+    "son": [],
+    "forme": [
+     "ا",
+     "ك",
+     "م",
+     "ن",
+     "ه",
+     "و",
+     "ي"
+    ]
    }
   },
   {
@@ -309,6 +983,39 @@
     "ar": "مَدِينَةٌ",
     "fr": "une ville",
     "img": "🏙️"
+   },
+   "nom_ar": "مِيمٌ",
+   "mots": [
+    {
+     "place": "debut",
+     "ar": "مَرِيضٌ",
+     "fr": "malade, patient",
+     "i": 0
+    },
+    {
+     "place": "milieu",
+     "ar": "سَمِعَ",
+     "fr": "il a entendu",
+     "i": 2
+    },
+    {
+     "place": "fin",
+     "ar": "قَلَمٌ",
+     "fr": "stylo",
+     "i": 4
+    }
+   ],
+   "confusions": {
+    "son": [],
+    "forme": [
+     "ا",
+     "ك",
+     "ل",
+     "ن",
+     "ه",
+     "و",
+     "ي"
+    ]
    }
   },
   {
@@ -322,6 +1029,39 @@
     "ar": "نَجْمٌ",
     "fr": "une étoile",
     "img": "⭐"
+   },
+   "nom_ar": "نُونٌ",
+   "mots": [
+    {
+     "place": "debut",
+     "ar": "نَعَمْ",
+     "fr": "oui",
+     "i": 0
+    },
+    {
+     "place": "milieu",
+     "ar": "عِنْدَ",
+     "fr": "chez, aupres de",
+     "i": 2
+    },
+    {
+     "place": "fin",
+     "ar": "أَيْنَ",
+     "fr": "ou ?",
+     "i": 4
+    }
+   ],
+   "confusions": {
+    "son": [],
+    "forme": [
+     "ا",
+     "ك",
+     "ل",
+     "م",
+     "ه",
+     "و",
+     "ي"
+    ]
    }
   },
   {
@@ -335,6 +1075,41 @@
     "ar": "قَهْوَةٌ",
     "fr": "du café",
     "img": "☕"
+   },
+   "nom_ar": "هَاءٌ",
+   "mots": [
+    {
+     "place": "debut",
+     "ar": "هِنْدِيٌّ",
+     "fr": "indien",
+     "i": 0
+    },
+    {
+     "place": "milieu",
+     "ar": "ذَهَبَ",
+     "fr": "il est alle",
+     "i": 2
+    },
+    {
+     "place": "fin",
+     "ar": "وَجْهٌ",
+     "fr": "visage",
+     "i": 4
+    }
+   ],
+   "confusions": {
+    "son": [
+     "ح"
+    ],
+    "forme": [
+     "ا",
+     "ك",
+     "ل",
+     "م",
+     "ن",
+     "و",
+     "ي"
+    ]
    }
   },
   {
@@ -348,6 +1123,39 @@
     "ar": "وَلَدٌ",
     "fr": "un garçon",
     "img": "👦"
+   },
+   "nom_ar": "وَاوٌ",
+   "mots": [
+    {
+     "place": "debut",
+     "ar": "وَضَعَ",
+     "fr": "il a pose",
+     "i": 0
+    },
+    {
+     "place": "milieu",
+     "ar": "إِخْوَةٌ",
+     "fr": "freres (pluriel)",
+     "i": 4
+    },
+    {
+     "place": "fin",
+     "ar": "النَّحْوُ",
+     "fr": "la grammaire (syntaxe)",
+     "i": 7
+    }
+   ],
+   "confusions": {
+    "son": [],
+    "forme": [
+     "ا",
+     "ك",
+     "ل",
+     "م",
+     "ن",
+     "ه",
+     "ي"
+    ]
    }
   },
   {
@@ -361,6 +1169,39 @@
     "ar": "يَدٌ",
     "fr": "une main",
     "img": "✋"
+   },
+   "nom_ar": "يَاءٌ",
+   "mots": [
+    {
+     "place": "debut",
+     "ar": "يَجْلِسُ",
+     "fr": "il est assis, il s'assoit",
+     "i": 0
+    },
+    {
+     "place": "milieu",
+     "ar": "مَرِيضٌ",
+     "fr": "malade, patient",
+     "i": 4
+    },
+    {
+     "place": "fin",
+     "ar": "النَّبِيُّ",
+     "fr": "le Prophete",
+     "i": 7
+    }
+   ],
+   "confusions": {
+    "son": [],
+    "forme": [
+     "ا",
+     "ك",
+     "ل",
+     "م",
+     "ن",
+     "ه",
+     "و"
+    ]
    }
   },
   {
@@ -374,6 +1215,33 @@
     "ar": "مَاءٌ",
     "fr": "de l'eau",
     "img": "💧"
+   },
+   "nom_ar": "هَمْزَةٌ",
+   "mots": [
+    {
+     "place": "debut",
+     "ar": "أَيْنَ",
+     "fr": "ou ?",
+     "i": 0
+    },
+    {
+     "place": "milieu",
+     "ar": "سَأَلَ",
+     "fr": "il a demande",
+     "i": 2
+    },
+    {
+     "place": "fin",
+     "ar": "قَرَأَ",
+     "fr": "il a lu",
+     "i": 4
+    }
+   ],
+   "confusions": {
+    "son": [
+     "ع"
+    ],
+    "forme": []
    }
   }
  ],
