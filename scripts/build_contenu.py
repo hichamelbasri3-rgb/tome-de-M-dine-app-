@@ -31,6 +31,9 @@ import os
 import re
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import duree  # noqa: E402  (durée estimée, même formule que les rapports)
+
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 INV = os.path.join(RACINE, "inventaire")
 CONTENU = os.path.join(RACINE, "app", "content", "fr")
@@ -549,7 +552,8 @@ def main():
         fiches_txt = ",".join(s["fiche"]) if isinstance(s["fiche"], list) else s["fiche"]
         construites.append((s["module"], s["type"], int((re.search(r"-L(\d+)", fiches_txt) or [0, 0])[1])))
         seances.append({**{k: s[k] for k in ("id", "n", "module", "semaine", "type", "titre_fr", "titre_ar")},
-                        **({"album": {k: s["album"][k] for k in ("titre", "dessin")}} if "album" in s else {})})
+                        **({"album": {k: s["album"][k] for k in ("titre", "dessin")}} if "album" in s else {}),
+                        "duree": duree.estimer(s)})
 
     # Épreuves indépendantes (ordres V2 : banque distincte des séances, ex. épreuve de l'alphabet EPR-A) :
     # questions toutes vérifiables, identifiants stables, compétences déclarées, mots du relevé entièrement voyellés.

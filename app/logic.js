@@ -749,3 +749,25 @@ export function jugerLibre(item, saisi) {
   }
   return { ...base, verdict: item.ouvert ? 'a-comparer' : 'faux', messages: [] };
 }
+
+// Généralisation V4 : façon de faire une séance. fractionne = 15 min (trois temps, reprise automatique) ;
+// standard = 30 min (un arrêt naturel) ; approfondi = 45 min (exercices supplémentaires) ; libre = sans repère de temps.
+export const PARCOURS = ['fractionne', 'standard', 'approfondi', 'libre'];
+export function parcoursDe(reglages = {}) {
+  if (PARCOURS.includes(reglages.parcours)) return reglages.parcours;
+  const m = Number(reglages.minParJour) || 30;
+  return m <= 15 ? 'fractionne' : m >= 45 ? 'approfondi' : 'standard';
+}
+// Point d'arrêt après un volet : 'conseille' (message et bouton), 'possible' (bouton discret) ou null.
+export function arretApres(parcours, etape, aExemples) {
+  if (etape !== 'comprendre' && etape !== 'exemples') return null;
+  if (parcours === 'fractionne') return 'conseille';
+  if (parcours === 'libre') return 'possible';
+  const naturel = aExemples ? 'exemples' : 'comprendre';
+  return etape === naturel ? 'conseille' : 'possible';
+}
+export const minutesMesurees = (durees) => (durees && Object.keys(durees).length ? Math.round(Object.values(durees).reduce((a, b) => a + b, 0) / 60) : null);
+export function texteDuree(estimee, secondesMesurees) {
+  const e = estimee < 1 ? 'moins d’une minute (estimation)' : `environ ${Math.round(estimee)} min (estimation)`;
+  return secondesMesurees ? `${e} · ${Math.round(secondesMesurees / 60)} min mesurées` : e;
+}

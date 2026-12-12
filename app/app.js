@@ -1250,8 +1250,12 @@ async function lancerSeance(id) {
       h('p', { class: 'etape' }, h('span', { class: 'sr-only' }, `Étape ${n + 1} sur ${ETAPES.length} : ${nom}`), h('span', { class: 'etape-n', 'aria-hidden': 'true' }, `${deux(n + 1)} / ${deux(ETAPES.length)}`), h('span', { 'aria-hidden': 'true' }, nom)));
   };
   const compteur = (nom) => (i, n) => etapeHaut(nom, `${i + 1} / ${n}`, i / n);
+  // Durée : estimation (index.json, scripts/duree.py) distinguée de la durée mesurée lors du dernier passage complet.
+  const secondesMesurees = () => Object.values(etat.durees?.[s.id]?.durees || {}).reduce((a, b) => a + b, 0);
+  const ligneDuree = () => { const e = index.seances.find((x) => x.id === s.id)?.duree?.['Séance'];
+    return e ? h('p', { class: 'doux petit', 'data-duree': '' }, 'Durée : ', L.texteDuree(e, secondesMesurees())) : null; };
   const titreSeance = () => h('div', { class: 'titre-seance' }, h('div', { class: 'surtitre' }, `${NOMS_TYPES[s.type]} · séance ${s.n}`),
-    h('div', {}, ar(s.titre_ar, 'titre-ar')), h('h1', {}, s.titre_fr));
+    h('div', {}, ar(s.titre_ar, 'titre-ar')), h('h1', {}, s.titre_fr), ligneDuree());
 
   // 1. Rappel : cartes du jour, puis questions sur la séance d'avant (de mémoire)
   const rappel = () => {
@@ -1259,7 +1263,7 @@ async function lancerSeance(id) {
     if (!tentative()) noter('rappel'); // nouveau passage (pas une reprise) : nouvelle tentative
     const questions = () => (nq ? suiteItems(s.rappel, compteur('Rappel'), objectif, { tentative: tentative() }) : objectif());
     if (!dues.length && !nq) return objectif();
-    afficher(etapeHaut('Rappel'), h('h1', {}, 'Rappel'), h('p', { class: 'chapeau' }, 'De mémoire, avant la nouveauté.'),
+    afficher(etapeHaut('Rappel'), h('h1', {}, 'Rappel'), h('p', { class: 'chapeau' }, 'De mémoire, avant la nouveauté.'), ligneDuree(),
       h('ul', { class: 'liste-sobre' }, dues.length ? h('li', {}, h('strong', {}, String(dues.length)), ` carte${dues.length > 1 ? 's' : ''} à revoir aujourd'hui`) : null,
         nq ? h('li', {}, h('strong', {}, String(nq)), ` question${nq > 1 ? 's' : ''} sur la séance d'avant`) : null),
       h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => (dues.length ? revision(dues, questions, { entete: compteur('Rappel') }) : questions()) }, 'Commencer')));
@@ -1328,13 +1332,7 @@ async function lancerSeance(id) {
     if (s.type === 'revision') return syntheseRevision();
     premier = null; aRetenir = false;
     const lecon = h('div', { class: 'lecon' }, h('h2', {}, 'La leçon'));
-    // Point d'arrêt (rythme de 15 minutes) : la séance reprendra aux exercices ; la journée compte comme jour d'étude.
-    const apres = s.exemples_corriges?.length ? 'exemples' : 'entrainer';
-    const arret = () => { noter(apres); if (!etat.jours.includes(L.aujourdhui())) etat.jours.push(L.aujourdhui()); sauver(); sortirDeSeance(); };
-    const suite = h('div', { hidden: true },
-      R().minParJour <= 15 ? h('p', { class: 'doux petit centre' }, `Rythme de 15 minutes : vous pouvez vous arrêter ici. La prochaine fois, la séance reprendra ${apres === 'exemples' ? 'aux exemples corrigés' : 'aux exercices'}.`) : null,
-      h('div', { class: 'actions' }, apres === 'exemples' ? h('button', { class: 'principal large', onclick: exemples }, 'Voir les exemples corrigés') : h('button', { class: 'principal large', onclick: entrainer }, 'Passer aux exercices'),
-        h('button', { type: 'button', class: 'large', onclick: arret }, 'M’arrêter ici pour aujourd’hui')));
+    const suite = h('div', { hidden: true }, ...(s.exemples_corriges?.length ? pointArret('comprendre', exemples, 'exemples', 'Voir les exemples corrigés') : pointArret('comprendre', entrainer, 'entrainer', 'Passer aux exercices')));
     // Questions fréquentes : la réponse se déplie sous la question (flèche ⌄)
     const faq = s.questions ? h('section', { class: 'faq', hidden: true }, h('h2', {}, 'Questions fréquentes'),
       h('p', { class: 'doux petit' }, 'Touchez une question pour déplier la réponse.'),
@@ -1362,6 +1360,15 @@ async function lancerSeance(id) {
       if (defiler) lecon.children[debut]?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     };
     avancer(false);
+  };
+  // Points d'arrêt (G1) : après la Leçon et après les Exemples corrigés. Le parcours choisi dit lequel est conseillé ;
+  // s'arrêter garde l'étape suivante pour la reprise, et la journée compte comme jour d'étude.
+  const pointArret = (etape, suivant, cleSuivante, libelle) => {
+    const niveau = L.arretApres(L.parcoursDe(R()), etape, !!s.exemples_corriges?.length);
+    const arret = () => { noter(cleSuivante); if (!etat.jours.includes(L.aujourdhui())) etat.jours.push(L.aujourdhui()); sauver(); sortirDeSeance(); };
+    return [niveau === 'conseille' ? h('p', { class: 'doux petit centre', 'data-arret-conseille': etape }, `Point d’arrêt conseillé pour votre parcours. Si vous vous arrêtez, la séance reprendra ${cleSuivante === 'exemples' ? 'aux exemples corrigés' : 'aux exercices'}.`) : null,
+      h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: suivant }, libelle),
+        niveau ? h('button', { type: 'button', class: 'large', 'data-arret': etape, onclick: arret }, 'M’arrêter ici pour aujourd’hui') : null)];
   };
   const syntheseRevision = () => {
     afficher(etapeHaut('Comprendre'), titreSeance(),
@@ -1391,7 +1398,7 @@ async function lancerSeance(id) {
       h('p', { class: 'chapeau' }, 'Trois applications expliquées pour chaque notion. La correction est affichée ; masquez-la pour chercher d’abord.'),
       h('p', { class: 'doux petit', 'data-p04': '' }, 'Étudier un exemple sert à apprendre : rien n’est noté ici. Les exercices et le quiz vérifient ce que vous savez faire seul.'),
       ...s.exemples_corriges.flatMap((n) => [h('h2', {}, ...mixte(n.notion)), ...n.items.map(carte)]),
-      h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: entrainer }, 'Passer aux exercices')));
+      ...pointArret('exemples', entrainer, 'entrainer', 'Passer aux exercices'));
   };
   // « À vous de jouer » (5C) : production seule, indice et rappel à la demande, correction expliquée, puis une phrase inédite (transfert).
   const aToi = (a, n) => ({ ...a, consigne: a.consigne, indice: undefined, rappel: undefined, _indice: a.indice, _rappel: a.rappel,
@@ -1401,7 +1408,21 @@ async function lancerSeance(id) {
     noter('entrainer');
     const items = [...s.exercices.flatMap((e) => e.items.map((it) => ({ forme: e.forme, consigne: e.consigne, ...it }))),
       ...(s.a_toi ? [aToi(s.a_toi, 1), ...(s.a_toi.inedite ? [aToi(s.a_toi.inedite, 2)] : [])] : [])];
-    suiteItems(items, compteur("S'entraîner"), retenir, { tentative: tentative(), reessai: true, regle: s.contenu?.length ? revoirRegle : null });
+    suiteItems(items, compteur("S'entraîner"), L.parcoursDe(R()) === 'approfondi' ? approfondir : retenir, { tentative: tentative(), reessai: true, regle: s.contenu?.length ? revoirRegle : null });
+  };
+  // Parcours approfondi (45 min, G1) : exercices facultatifs pris dans les deux séances précédentes du même module
+  // (pratique espacée et entrelacée), comptés pour ces séances-là comme dans une révision ; jamais pour la validation de celle-ci.
+  const approfondir = async () => {
+    noter('approfondir');
+    const avant = index.seances.filter((x) => x.module === s.module && x.type !== 'revision' && x.n < s.n).slice(-2);
+    const sources = await Promise.all(avant.map((x) => fetch(`content/fr/seances/${x.id}.json`).then((r) => r.json())));
+    const items = melanger(sources.flatMap((x) => x.exercices.flatMap((e) => e.items.filter((it) => !AUTO_EVALUES.includes(e.forme) && !it.audio)
+      .map((it) => ({ forme: e.forme, consigne: e.consigne, ...it, _type: x.type, _seance: x.id, _central: x.competence || null, _comps: x.competences, ancien: true }))))).slice(0, 6);
+    if (!items.length) return retenir();
+    afficher(etapeHaut("S'entraîner"), h('div', { class: 'carte-pause', 'data-approfondir': '' }, h('div', { class: 'pause-icone' }, icone('refaire')),
+      h('h1', {}, 'Pour aller plus loin'), h('p', {}, `Facultatif : ${pluriel(items.length, 'exercice')} des séances précédentes (${avant.map((x) => x.n).join(' et ')}), pour garder en mémoire ce qui est déjà appris. Ils ne changent pas la validation de cette séance.`)),
+    h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => suiteItems(items, compteur('Pour aller plus loin'), retenir, {}) }, 'Faire ces exercices'),
+      h('button', { type: 'button', class: 'large', 'data-passer': 'approfondir', onclick: retenir }, 'Passer à la synthèse')));
   };
   // 5. Retenir : redire de mémoire, puis comparer avec l'essentiel
   const retenir = () => {
@@ -1476,6 +1497,7 @@ async function lancerSeance(id) {
           const x = index.seances.find((y) => y.id === k); return [i ? ', ' : '', h('a', { href: `#/seance/${k}` }, `séance ${x?.n ?? k}`)];
         })) : h('p', { class: 'petit' }, 'Aucune erreur.'),
         h('p', {}, valide ? 'Test réussi.' : 'Les séances ci-dessus sont à revoir ; le test peut se refaire quand vous voulez.')) : null,
+      ligneDuree(),
       s.objectif && valide ? h('div', { class: 'bloc objectif' }, h('div', { class: 'surtitre' }, 'Vous savez maintenant'),
         h('ul', { class: 'coches' }, s.objectif.map((o) => h('li', {}, ...mixte(o))))) : null,
       s.type === 'revision' && !nouveaux ? null : h('p', {}, nouveaux ? `${nouveaux} nouvelle${nouveaux > 1 ? 's' : ''} carte${nouveaux > 1 ? 's' : ''} de mots ajoutée${nouveaux > 1 ? 's' : ''} à vos révisions.` : freinRetard ? 'Aucune nouvelle carte de mot aujourd\'hui.' : 'Aucune nouvelle carte de mot aujourd\'hui (plafond du jour atteint).'),
@@ -1500,7 +1522,7 @@ async function lancerSeance(id) {
     suivante ? h('p', { class: 'centre' }, h('a', { class: 'doux petit', href: `#/seance/${suivante.id}` }, 'Continuer quand même avec la séance suivante')) : null];
   };
   document.body.dataset.theme = s.type; // grammaire : style « fiche de cours » ; lecture et expression : vert
-  const REPRISE = { objectif: ['Leçon', objectif], comprendre: ['Leçon', comprendre], exemples: ['Exemples corrigés', exemples], entrainer: ['Exercices', entrainer], retenir: ['Synthèse', retenir], verifier: ['Quiz', verifier] };
+  const REPRISE = { objectif: ['Leçon', objectif], comprendre: ['Leçon', comprendre], exemples: ['Exemples corrigés', exemples], entrainer: ['Exercices', entrainer], approfondir: ['Exercices', approfondir], retenir: ['Synthèse', retenir], verifier: ['Quiz', verifier] };
   const ec = etat.enCours; // vérifié : une sauvegarde importée peut être abîmée
   const reprise = ec?.id === s.id && Object.hasOwn(REPRISE, ec.etape) && /^\d{4}-\d\d-\d\d$/.test(ec.date) ? REPRISE[ec.etape] : null;
   if (!reprise) return rappel();
@@ -2425,8 +2447,8 @@ function ecranReglages() {
   const caseACocher = (cle, texte, aide = null) => h('div', { class: 'reglage' }, h('label', { for: cle }, texte, aide ? h('small', {}, aide) : null),
     h('input', { type: 'checkbox', id: cle, checked: R()[cle], onchange: (e) => changer(cle, e.target.checked) }));
   const liste = (cle, texte, options, quand = null) => h('div', { class: 'reglage' }, h('label', { for: cle }, texte),
-    h('select', { id: cle, onchange: (e) => { changer(cle, Number(e.target.value)); quand?.(); } },
-      options.map(([v, t]) => h('option', { value: v, selected: R()[cle] === v }, t))));
+    h('select', { id: cle, onchange: (e) => { changer(cle, typeof options[0][0] === 'number' ? Number(e.target.value) : e.target.value); quand?.(); } },
+      options.map(([v, t]) => h('option', { value: v, selected: (cle === 'parcours' ? L.parcoursDe(R()) : R()[cle]) === v }, t))));
   const fichier = h('input', { type: 'file', accept: 'application/json,.json', style: 'display:none', onchange: importer });
   const msgControle = h('p', { class: 'aide', role: 'status' });
   const controle = h('input', { type: 'file', accept: 'application/json,.json', style: 'display:none', 'aria-label': 'Fichier à vérifier', onchange: (e) => verifierFichier(e, msgControle) });
@@ -2468,6 +2490,8 @@ function ecranReglages() {
     ] : aideVoix,
     h('h2', {}, 'Rythme'),
     liste('minParJour', 'Minutes par jour', [[15, '15 min'], [30, '30 min'], [45, '45 min'], [60, '60 min']]),
+    liste('parcours', 'Parcours d’une séance', [['fractionne', '15 min : séance fractionnée'], ['standard', '30 min : séance standard'], ['approfondi', '45 min : exercices en plus'], ['libre', 'Durée libre']]),
+    h('p', { class: 'aide' }, 'Une séance dure environ 30 min, parfois 35 à 40 : rien n’est coupé pour tenir un temps. Fractionnée : arrêt conseillé après la leçon, reprise exacte la fois suivante. Standard : arrêt conseillé après les exemples corrigés. Approfondi : exercices facultatifs en plus. Libre : vous vous arrêtez où vous voulez.'),
     h('div', { class: 'reglage colonne' }, h('span', {}, "Jours d'étude"), choixJours(R().jours, (j) => { etat.reglages.jours = j; etat.reglages.joursParSemaine = j.length; sauver(); })),
     h('div', { class: 'reglage' }, h('label', { for: 'depart' }, 'Date de départ'),
       h('input', { type: 'date', id: 'depart', value: R().depart, onchange: (e) => e.target.value && changer('depart', e.target.value) })),

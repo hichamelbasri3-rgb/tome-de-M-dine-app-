@@ -1156,6 +1156,57 @@ CAS.V33 = async () => {
 };
 // V4 · lots 5B, 5C, 5H sur B-006 : volets, aides « Je n'ai pas compris », exemples corrigés (P04), reprise au bon volet,
 // « Revoir la règle » puis retour à la même question, « À vous de jouer » avec indice (réussite accompagnée) puis inédite seule.
+// G1 (12 décembre 2026) : parcours 15 / 30 / 45 min / libre, points d'arrêt après la Leçon et après les Exemples corrigés,
+// exercices facultatifs du parcours approfondi, durée estimée distinguée de la durée mesurée.
+CAS.G1parcours = async () => {
+  const s = seance('B-006'), obs = [];
+  // Réglages : quatre parcours ; sans choix, 30 min par jour donne « standard » ; le choix est gardé en texte
+  let p = await ouvrir(neuf(), '#/reglages');
+  const opts = await p.locator('#parcours option').evaluateAll((l) => l.map((o) => o.value));
+  verifier(JSON.stringify(opts) === '["fractionne","standard","approfondi","libre"]', 'parcours proposés : ' + opts);
+  verifier(await p.locator('#parcours').inputValue() === 'standard', 'parcours par défaut');
+  await p.selectOption('#parcours', 'fractionne');
+  verifier((await lireEtat(p)).reglages.parcours === 'fractionne', 'choix du parcours non gardé');
+  obs.push('Réglages : 4 parcours, standard par défaut, choix gardé');
+  // Fractionné : arrêt conseillé après la leçon ; s'arrêter garde « Exemples corrigés » pour la reprise
+  p = await ouvrir(neuf({ reglages: { jours: [1, 2, 3, 4, 5], parcours: 'fractionne' }, enCours: { id: 'B-006', etape: 'comprendre', date: auj } }), '#/seance/B-006');
+  await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
+  for (const v of s.contenu.filter((b) => b.t === 'verif')) {
+    await repondre(p, v, true);
+    const cont = p.getByRole('button', { name: 'Continuer' }); if (await cont.count()) await cont.last().click();
+    await p.waitForTimeout(200);
+  }
+  verifier(await p.locator('[data-arret-conseille="comprendre"]').count() === 1, 'fractionné : arrêt conseillé après la leçon absent');
+  await p.locator('[data-arret="comprendre"]').click(); await p.waitForTimeout(300);
+  let e = await lireEtat(p);
+  verifier(e.enCours.etape === 'exemples' && e.jours.includes(auj), 'arrêt après la leçon : reprise ou jour d’étude perdus ' + JSON.stringify(e.enCours.etape));
+  obs.push('fractionné : arrêt conseillé après la leçon, reprise aux exemples corrigés');
+  // Standard : l'arrêt conseillé est après les exemples ; il reprend aux exercices
+  p = await ouvrir(neuf({ reglages: { jours: [1, 2, 3, 4, 5], parcours: 'standard' }, enCours: { id: 'B-006', etape: 'exemples', date: auj } }), '#/seance/B-006');
+  await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
+  verifier(await p.locator('[data-arret-conseille="exemples"]').count() === 1 && await p.locator('[data-arret="exemples"]').count() === 1, 'standard : arrêt après les exemples absent');
+  await p.locator('[data-arret="exemples"]').click(); await p.waitForTimeout(300);
+  verifier((await lireEtat(p)).enCours.etape === 'entrainer', 'arrêt après les exemples : reprise perdue');
+  obs.push('standard : arrêt conseillé après les exemples corrigés, reprise aux exercices');
+  // Libre : arrêt possible, jamais « conseillé »
+  p = await ouvrir(neuf({ reglages: { jours: [1, 2, 3, 4, 5], parcours: 'libre' }, enCours: { id: 'B-006', etape: 'exemples', date: auj } }), '#/seance/B-006');
+  await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
+  verifier(await p.locator('[data-arret="exemples"]').count() === 1 && !(await p.locator('[data-arret-conseille]').count()), 'libre : arrêt possible sans conseil attendu');
+  // Approfondi : exercices facultatifs des séances précédentes, que l'on peut passer
+  p = await ouvrir(neuf({ reglages: { jours: [1, 2, 3, 4, 5], parcours: 'approfondi' }, enCours: { id: 'B-006', etape: 'approfondir', date: auj } }), '#/seance/B-006');
+  await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(500);
+  verifier(await p.locator('[data-approfondir]').count() === 1 && /Facultatif/.test(await texte(p)), 'approfondi : exercices facultatifs absents');
+  await p.locator('[data-passer="approfondir"]').click(); await p.waitForTimeout(300);
+  verifier((await texte(p)).includes('Redire de mémoire'), 'passer les exercices facultatifs ne mène pas à la synthèse');
+  obs.push('approfondi : exercices facultatifs proposés, que l’on peut passer');
+  // Durée : estimation affichée au début ; durée mesurée distinguée après un passage complet
+  p = await ouvrir(neuf({ durees: { 'B-006': { le: auj, durees: { comprendre: 900, entrainer: 900 }, aides: 0 } } }), '#/seance/B-006');
+  const d = await p.locator('[data-duree]').first().innerText();
+  verifier(/environ \d+ min \(estimation\)/.test(d) && /30 min mesurées/.test(d), 'durée : ' + d);
+  obs.push('durée : « ' + d + ' »');
+  return obs;
+};
+
 CAS.V4volets = async () => {
   const s = seance('B-006'), obs = [];
   const p = await ouvrir(neuf({ enCours: { id: 'B-006', etape: 'comprendre', date: auj } }), '#/seance/B-006');
