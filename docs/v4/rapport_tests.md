@@ -13,13 +13,13 @@ Date : 12 décembre 2026. Branche `ccr-ceb0d18e-now3g9` (rien n'est fusionné da
 |---|---|---|
 | Contrôle du contenu | `python3 -I scripts/build_contenu.py` | problemes: aucun (26 séances) |
 | Refus par type de séance (V2) | `python3 -I scripts/test_profils.py` | 0 échec |
-| Défauts provoqués V4 (lot 6) | `python3 -I scripts/test_v4.py` | {TEST_V4} |
-| Tests unitaires | `node --test app/*.test.mjs` | {UNIT} |
-| Recette T01 à T20 | `node tests/recette.js` | {T} |
-| Recette V01 à V34, V4 et démonstrations L | `node tests/recette.js <cas V et L>` | {V} |
+| Défauts provoqués V4 (lot 6) | `python3 -I scripts/test_v4.py` | 0 échec : 17 défauts provoqués, tous refusés ; 5 pilotes intacts conformes (`preuves/lot6_defauts_provoques.txt`) |
+| Tests unitaires | `node --test app/*.test.mjs` | 58 réussis, 0 échec |
+| Recette T01 à T20 | `node tests/recette.js` | 20 réussis sur 20 (`preuves/lot6_recette_T.txt`) |
+| Recette V01 à V34, V4 et démonstrations L | `node tests/recette.js <cas V et L>` | 28 réussis sur 28, dont V4volets, V4album, V4d9, V4lettres (`preuves/lot6_recette_V.txt`) |
 | Essais d'affichage (5J) | `node tests/affichage.js` | 0 défaut sur 96 cas (2 thèmes × 8 formats × 6 écrans) |
-| Essai complet, ordinateur | `node tests/e2e.js` | {E2E} |
-| Essai complet, iPhone SE simulé | `TELEPHONE="iPhone SE" node tests/e2e.js` | {SE} |
+| Essai complet, ordinateur | `node tests/e2e.js` | réussi : toutes les séances jouées, aucune erreur console, service worker actif, ouverture hors ligne |
+| Essai complet, iPhone SE simulé | `TELEPHONE="iPhone SE" node tests/e2e.js` | réussi : mêmes constats |
 | Captures avant / après des pilotes | `node tests/captures_pilotes.js` | 27 écrans, `captures/pilotes/` |
 
 Preuves « avant / après » : `preuves/lot4bis_*` (V25 à V33 : défauts reproduits sur l'ancien code, puis corrigés), `preuves/lot5j_affichage_*` (5J), `preuves/lot5k_durees.md` (durées).
