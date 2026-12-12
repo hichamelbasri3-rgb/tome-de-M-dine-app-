@@ -236,15 +236,16 @@
         {
           "audio": "مِفْتَاحٌ",
           "choix": [
-            "مِفْتَاحٌ",
-            "مَسْجِدٌ",
-            "خُبْزٌ"
+            "ح",
+            "خ",
+            "ج"
           ],
           "rep": 0,
-          "corrige": "مِفْتَاحٌ = une clé.",
+          "corrige": "مِفْتَاحٌ = une clé ; le mot finit par ح (ḥāʾ).",
           "mot": "ح",
           "id": "A-004.e1.3",
-          "comp": "A004.ecoute"
+          "comp": "A004.ecoute",
+          "consigne": "Écoutez le mot, puis choisissez la lettre que vous entendez à la fin."
         }
       ]
     },
@@ -355,16 +356,16 @@
       "consigne": "Dictée : écoutez le mot et écrivez-le.",
       "items": [
         {
-          "audio": "مَسْجِدٌ",
-          "fr": "indice : une mosquée",
-          "modele": "مَسْجِدٌ",
+          "audio": "جَيْبٌ",
+          "fr": "indice : une poche",
+          "modele": "جَيْبٌ",
           "id": "A-004.e5.1",
           "comp": "A004.ecoute"
         },
         {
-          "audio": "خُبْزٌ",
-          "fr": "indice : du pain",
-          "modele": "خُبْزٌ",
+          "audio": "تَحْتَ",
+          "fr": "indice : sous",
+          "modele": "تَحْتَ",
           "id": "A-004.e5.2",
           "comp": "A004.ecoute"
         }
@@ -453,20 +454,20 @@
     {
       "forme": "ecrire",
       "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
-      "audio": "جَمَلٌ",
-      "fr": "indice : un chameau",
-      "rep": "جَمَلٌ",
-      "corrige": "جَمَلٌ",
+      "audio": "حَبِيبٌ",
+      "fr": "indice : cher, bien-aimé",
+      "rep": "حَبِيبٌ",
+      "corrige": "حَبِيبٌ : ح, ب, ي, ب.",
       "id": "A-004.q7",
       "comp": "A004.ecoute"
     },
     {
       "forme": "ecrire",
       "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
-      "audio": "خُبْزٌ",
-      "fr": "indice : du pain",
-      "rep": "خُبْزٌ",
-      "corrige": "خُبْزٌ",
+      "audio": "خَابَ",
+      "fr": "indice : il a échoué",
+      "rep": "خَابَ",
+      "corrige": "خَابَ : خ, ا, ب.",
       "id": "A-004.q8",
       "comp": "A004.ecoute"
     }
@@ -773,5 +774,31 @@
         "corrige": "ـٌ : -un, jamalun."
       }
     ]
-  }
+  },
+  "glossaire": [
+    {
+      "ar": "خُبْزٌ",
+      "fr": "du pain"
+    },
+    {
+      "ar": "حَقِيبَةٌ",
+      "fr": "un sac"
+    },
+    {
+      "ar": "شُكْرًا",
+      "fr": "merci"
+    },
+    {
+      "ar": "خَالٌ",
+      "fr": "un oncle maternel"
+    },
+    {
+      "ar": "حَالٌ",
+      "fr": "un état"
+    },
+    {
+      "ar": "خَيْرٌ",
+      "fr": "le bien"
+    }
+  ]
 }

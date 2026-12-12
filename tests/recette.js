@@ -1207,6 +1207,49 @@ CAS.G1parcours = async () => {
   return obs;
 };
 
+// G1b (12 décembre 2026) : mots de découverte de l'alphabet, montrés avec aide, jamais exigés.
+CAS.G1bdecouverte = async () => {
+  const s = seance('A-004'), obs = [];
+  const idx = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'app', 'content', 'fr', 'index.json'), 'utf8')).seances.find((x) => x.id === 'A-004');
+  verifier(idx.decouverte && idx.cibles === 'جحخ', 'index.json : mots de découverte de A-004 absents');
+  // Album : mot souligné, lettre étudiée en couleur, liaisons gardées (même largeur qu'un mot sans couleur), sens et son sur demande
+  let p = await ouvrir(neuf(), '#/album/A-004');
+  await p.locator('.decouverte').first().waitFor();
+  verifier(await p.locator('.note-decouverte').count() === 1, 'album : note sur les mots de découverte absente');
+  const d = p.locator('.decouverte', { has: p.locator('.lettre-cible') }).first();
+  const mot = await d.getAttribute('data-mot');
+  verifier(Object.keys(idx.decouverte).includes(mot), 'mot marqué hors de la liste : ' + mot);
+  const ecart = await d.evaluate((el) => { const t = document.createElement('span'); t.className = el.closest('.ar').className; t.textContent = el.textContent; el.closest('.ar').after(t);
+    const r = Math.abs(t.getBoundingClientRect().width - el.getBoundingClientRect().width); t.remove(); return r; });
+  verifier(ecart < 2, `liaisons rompues par la couleur : écart de ${ecart.toFixed(1)} px`);
+  await d.click(); await p.waitForTimeout(150);
+  const sens = await p.locator('.sens-mot:not([hidden]), .sens-decouverte').first().innerText();
+  verifier(sens.includes(idx.decouverte[mot]) && /lettre en couleur/.test(sens), 'album : sens du mot de découverte absent : ' + sens);
+  obs.push(`album : « ${mot} » souligné, lettre étudiée en couleur sans rompre les liaisons (écart ${ecart.toFixed(1)} px), sens « ${idx.decouverte[mot]} » sur demande`);
+  // Exercices : dans une question, ni couleur ni sens ; seulement le son et « seule la lettre étudiée compte »
+  p = await ouvrir(neuf({ enCours: { id: 'A-004', etape: 'entrainer', date: auj } }), '#/seance/A-004');
+  await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
+  const tous = s.exercices.flatMap((g) => g.items.map((it) => ({ forme: g.forme, consigne: g.consigne, ...it })));
+  let vu = false;
+  for (let k = 0; k < 30 && !vu; k++) {
+    await p.locator('[data-item]').first().waitFor();
+    if (await p.locator('.decouverte').count()) {
+      verifier(!(await p.locator('.decouverte .lettre-cible').count()), 'question : la lettre étudiée est colorée (réponse lisible dans l’énoncé)');
+      await p.locator('.decouverte').first().click(); await p.waitForTimeout(150);
+      const t = await p.locator('.sens-decouverte').first().innerText();
+      verifier(/seule la lettre étudiée compte/.test(t) && !Object.values(idx.decouverte).some((f) => t.includes(f)), 'question : sens montré ou consigne absente : ' + t);
+      vu = true; break;
+    }
+    const id = await p.locator('[data-item]').first().getAttribute('data-item');
+    await repondre(p, tous.find((x) => x.id === id), true);
+    const cont = p.getByRole('button', { name: 'Continuer' }); if (await cont.count()) await cont.last().click();
+    await p.waitForTimeout(150);
+  }
+  verifier(vu, 'aucun mot de découverte rencontré dans les exercices de A-004');
+  obs.push('question : mot de découverte sans couleur ni sens, « seule la lettre étudiée compte »');
+  return obs;
+};
+
 CAS.V4volets = async () => {
   const s = seance('B-006'), obs = [];
   const p = await ouvrir(neuf({ enCours: { id: 'B-006', etape: 'comprendre', date: auj } }), '#/seance/B-006');

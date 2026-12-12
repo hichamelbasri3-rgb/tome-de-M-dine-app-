@@ -770,3 +770,9 @@ details.traduction > summary, details.glossaire > summary { cursor: pointer; col
 .temps-trace button[aria-pressed="true"] { background: var(--lapis); color: var(--sur-lapis); border-color: var(--lapis); }
 .modele-trace { text-align: center; margin: 6px 0; }
 .comparaison-trace { margin: 8px 0; padding: 10px 14px; background: var(--or-doux); border-radius: var(--rayon-petit); }
+
+/* G1b : mots de découverte de l'alphabet (lettre pas encore apprise), montrés avec aide ; la couleur seule garde les liaisons */
+.decouverte { text-decoration: underline dotted; text-decoration-thickness: 2px; text-underline-offset: 8px; cursor: pointer; }
+.decouverte .lettre-cible { text-decoration: none; }
+.decouverte:focus-visible { outline: 2px solid var(--lapis); outline-offset: 2px; border-radius: 4px; }
+.sens-decouverte { display: block; margin: .25rem 0 .5rem; padding: .4rem .6rem; border-radius: 10px; background: color-mix(in srgb, var(--lapis) 10%, transparent); font-size: .9rem; }

@@ -545,11 +545,11 @@
   "a_toi": {
     "id": "A-001.t1",
     "forme": "ecrire",
-    "consigne": "À vous : recomposez « une porte » de droite à gauche, en touchant les lettres.",
+    "consigne": "À vous : recomposez « une porte » avec bāʾ, alif, puis bāʾ, de droite à gauche, en touchant les lettres.",
     "fr": "une porte",
     "rep": "بَابٌ",
     "comp": "A001.formes",
-    "indice": "Trois lettres : la même lettre au début et à la fin, et ا au milieu.",
+    "indice": "Regardez où le mot se coupe : une lettre ne s'attache pas à celle qui la suit.",
     "rappel": "On écrit de droite à gauche. ا ne s'attache pas à la lettre suivante.",
     "correction": "بَابٌ : ب au début, attaché à ا ; ا ne s'attache pas ; le dernier ب est donc seul.",
     "inedite": {
@@ -672,5 +672,23 @@
         "corrige": "Faux : ا ne s'attache jamais à la lettre suivante, le dernier ب est seul."
       }
     ]
-  }
+  },
+  "glossaire": [
+    {
+      "ar": "دَارٌ",
+      "fr": "une maison"
+    },
+    {
+      "ar": "دَرْسٌ",
+      "fr": "une leçon"
+    },
+    {
+      "ar": "وَرْدٌ",
+      "fr": "des roses"
+    },
+    {
+      "ar": "بَرْدٌ",
+      "fr": "le froid"
+    }
+  ]
 }

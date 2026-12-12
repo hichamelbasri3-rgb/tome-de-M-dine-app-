@@ -230,6 +230,14 @@ def controler_profil(s, sid, problemes):
 # V4 (lots 5C, 5H, 5I) : les cinq leçons pilotes ont des exemples corrigés, « À vous de jouer », les aides
 # « Je n'ai pas compris » et un schéma d'album à reconstruire. Les autres séances les recevront après validation.
 PILOTES = ("A-001", "A-002", "A-004", "B-001", "B-006")
+DECOUVERTE = ("A-001", "A-002", "A-004")  # G1b : séances de l'alphabet soumises aux trois niveaux (étendu au fil de la généralisation)
+# Lettres d'un mot pour les niveaux de l'alphabet : hamza portée = sa lettre support + ء ; ى et ة restent des lettres à part.
+SUPPORTS = {"أ": "اء", "إ": "اء", "آ": "اء", "ؤ": "وء", "ئ": "يء"}
+
+
+def lettres_de(mot):
+    return set("".join(SUPPORTS.get(c, c) for c in squelette(mot) if LETTRE.search(c)))
+
 SORTES = ("direct", "variation", "contraste")
 CHAMPS_AIDE = ("simple", "exemple", "compare", "erreur", "prerequis")
 
@@ -616,6 +624,59 @@ def main():
         for t in tokens_arabes(album["ar"]):
             if base(t) not in deja and base(re.sub("^[وف][\u064B-\u0652]*", "", t)) not in deja:
                 problemes.append("%s (V4, P13) : mot d'album jamais montré : %s" % (sid, t))
+    # G1b (arbitrage du 12 décembre 2026) : trois niveaux de vocabulaire dans l'alphabet (module A).
+    #   acquis = lisible avec les lettres des séances d'avant (ou mot appris avant) ; en apprentissage = mot ou lettres
+    #   de la séance ; découverte = contient une lettre pas encore apprise. Un mot de découverte se montre avec aide
+    #   (son, sens sur demande, lettre étudiée mise en évidence) ; une question notée n'en exige jamais le déchiffrage :
+    #   seule la lettre ciblée est demandée (choix qui ne diffèrent que par elle, copie d'un modèle, lettres nommées).
+    noms_lettres = {x["lettre"]: x["nom"] for x in json.load(open(os.path.join(CONTENU, "alphabet.json"), encoding="utf-8"))["lettres"]}
+    seances_a = sorted((json.load(open(c, encoding="utf-8")) for c in glob.glob(os.path.join(CONTENU, "seances", "A-*.json"))), key=lambda s: s["n"])
+    appris, mots_avant = set(), set()
+    for s in seances_a:
+        sid = s["id"]
+        cibles = set().union(set(), *(lettres_de(m["ar"]) for m in s["mots"] if m.get("cat") == "lettre"),
+                             *(lettres_de(b["formes"][0]) for b in s.get("contenu", []) if b.get("t") == "formes"))
+        avant, ici = set(appris), appris | cibles
+        mots_ici = {base(m["ar"]) for m in s["mots"]}
+        def niveau(t):
+            if base(t) in mots_avant or lettres_de(t) <= avant:
+                return "acquis"
+            return "apprentissage" if base(t) in mots_ici or lettres_de(t) <= ici else "decouverte"
+        appris, mots_avant = ici, mots_avant | mots_ici
+        if sid not in DECOUVERTE:
+            continue
+        sens = {base(g["ar"]): g["fr"] for g in s.get("glossaire", [])}
+        trouves = {}
+        for x in chaines({k: s[k] for k in ("album", "exemples_corriges", "contenu", "exercices", "quiz", "rappel", "devinette", "a_toi", "aides") if k in s}):
+            for tk in tokens_arabes(x):
+                if niveau(tk) == "decouverte" and len(lettres_de(tk)) > 2:  # syllabe ou lettre : du son, pas de sens
+                    fr = sens.get(base(tk)) or (mots.get(tk) or {}).get("fr")
+                    if not fr:
+                        problemes.append("%s (G1b, découverte) : mot de découverte sans traduction (à mettre dans le glossaire) : %s" % (sid, tk))
+                    trouves[tk] = fr
+        items = [({"forme": e["forme"], "consigne": e.get("consigne", ""), **it}) for e in s.get("exercices", []) for it in e["items"]]
+        items += s.get("quiz", []) + s.get("rappel", []) + [b for b in s.get("contenu", []) if b.get("t") == "verif"]
+        items += [x for x in (s.get("a_toi"), (s.get("a_toi") or {}).get("inedite")) if x]
+        for it in items:
+            for champ in ("rep", "modele", "mot", "paires", "elements", "mots", "choix"):
+                if champ not in it or (champ == "rep" and not isinstance(it[champ], str)):
+                    continue
+                durs = sorted({tk for x in chaines(it[champ]) for tk in tokens_arabes(x) if len(squelette(tk)) > 1 and niveau(tk) == "decouverte"})  # une lettre seule est l'objet même de l'alphabet
+                if not durs:
+                    continue
+                if champ == "choix":  # choix qui ne diffèrent que par la lettre ciblée : on ne reconnaît qu'elle
+                    reste = {"".join(c for c in squelette(str(c_)) if c not in cibles) for c_ in it["choix"]}
+                    if len(reste) == 1:
+                        continue
+                if champ in ("rep", "modele"):  # copie d'un modèle affiché, ou lettres nommées une à une dans la consigne
+                    copie = squelette(it.get("ar", "")) == squelette(it[champ])
+                    nommees = all(noms_lettres.get(c, "\0") in re.sub("[ʾ’]", "'", it.get("consigne", "")) for c in squelette(it[champ]) if c in noms_lettres)
+                    if copie or nommees:
+                        continue
+                problemes.append("%s (G1b, découverte) : %s demande de déchiffrer un mot de découverte (%s) : %s" % (sid, it.get("id", "?"), champ, " ".join(durs)))
+        for x in seances:
+            if x["id"] == sid:
+                x["decouverte"], x["cibles"] = dict(sorted(trouves.items())), "".join(sorted(cibles))
     # Un exercice qui note un mot (« mot ») doit viser une carte : une lettre, un mot ou une expression d'une séance
     for chemin in sorted(glob.glob(os.path.join(CONTENU, "seances", "*.json"))):
         s = json.load(open(chemin, encoding="utf-8"))

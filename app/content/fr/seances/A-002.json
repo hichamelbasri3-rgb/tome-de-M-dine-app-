@@ -315,15 +315,16 @@
         {
           "audio": "سُوقٌ",
           "choix": [
-            "سُوقٌ",
-            "بَابٌ",
-            "تِينٌ"
+            "ا",
+            "و",
+            "ي"
           ],
-          "rep": 0,
-          "corrige": "سُوقٌ = sūqun, « un marché ».",
+          "rep": 1,
+          "corrige": "سُوقٌ = sūqun, « un marché » : on entend ū, écrit avec و.",
           "mot": "و",
           "id": "A-002.e2.3",
-          "comp": "A002.ecoute"
+          "comp": "A002.ecoute",
+          "consigne": "Écoutez le mot, puis choisissez la lettre de la voyelle longue que vous entendez."
         }
       ]
     },
@@ -465,11 +466,11 @@
     },
     {
       "forme": "ecrire",
-      "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
-      "audio": "سُوقٌ",
-      "fr": "indice : un marché (voyelle longue)",
-      "rep": "سُوقٌ",
-      "corrige": "سُوقٌ",
+      "consigne": "Dictée : écoutez la syllabe, puis écrivez-la en touchant les lettres dans l'ordre.",
+      "audio": "بُو",
+      "fr": "indice : une syllabe avec une voyelle longue",
+      "rep": "بُو",
+      "corrige": "بُو : ب avec une damma, puis و qui allonge le son u en ū.",
       "id": "A-002.q8",
       "comp": "A002.longues"
     }
@@ -588,6 +589,14 @@
     {
       "ar": "تِينٌ",
       "fr": "des figues"
+    },
+    {
+      "ar": "فِيلٌ",
+      "fr": "un éléphant"
+    },
+    {
+      "ar": "نُورٌ",
+      "fr": "une lumière"
     }
   ],
   "competence": "A002.longues",

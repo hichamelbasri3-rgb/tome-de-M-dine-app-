@@ -196,7 +196,47 @@ function parler(texte, bouton = null, onEchec = null, vitesse = null) {
 }
 // Écouter partout : tout texte arabe affiché se lit en le touchant (sauf dans les boutons, les champs
 // et les réponses à trouver, et sauf une phrase à trou). Marqué à chaque changement de l'écran.
+// G1b (arbitrage du 12 décembre 2026) : dans l'alphabet, un mot de découverte (lettre pas encore apprise) est montré avec aide :
+// souligné en pointillés, la lettre étudiée en couleur (couleur seule : les liaisons de l'écriture restent), son et sens sur demande.
+// Dans une question, ni couleur ni sens (la réponse ne doit pas se lire dans l'énoncé) : seulement le son et la consigne
+// « seule la lettre étudiée compte ». Jamais noté, jamais mis en carte (contrôlé par build_contenu.py).
+let decouv = null; // { mots: Map(mot → sens), cibles: Set(lettres de la séance) } de la séance de l'alphabet ouverte
+const enQuestion = () => !!vue.querySelector('[data-item]');
+function motDecouverte(w, k, couleur) {
+  const morceaux = [];
+  for (let i = 0; i < w.length;) {
+    let j = i + 1; while (j < w.length && /[\u064B-\u0652\u0670]/.test(w[j])) j++;
+    const g = w.slice(i, j); morceaux.push(couleur && decouv.cibles.has(g[0]) ? h('span', { class: 'lettre-cible' }, g) : g); i = j;
+  }
+  return h('span', { class: 'decouverte', 'data-mot': k, tabindex: 0, role: 'button', title: 'Mot de découverte : touchez pour l’entendre' }, ...morceaux);
+}
+function marquerDecouverte() {
+  if (!decouv) return;
+  const question = enQuestion();
+  for (const el of vue.querySelectorAll('.ar:not([data-decouv])')) {
+    el.dataset.decouv = '';
+    if (el.children.length || el.closest('button, label, select, .reponse, .tuiles')) continue;
+    const parts = el.textContent.split(/(\s+)/), cle = (w) => w.replace(/[؟،.!:«»]/g, '');
+    if (!parts.some((w) => decouv.mots.has(cle(w)))) continue;
+    const couleur = !question && !el.closest('.verif');
+    el.replaceChildren(...parts.map((w) => (decouv.mots.has(cle(w)) ? motDecouverte(w, cle(w), couleur) : w)));
+  }
+}
+function montrerDecouverte(el) {
+  const k = el.dataset.mot, apres = el.closest('.ar') || el, deja = apres.nextElementSibling?.classList.contains('sens-decouverte') ? apres.nextElementSibling : null;
+  parler(k, el);
+  const lettres = [...decouv.cibles].join(' ');
+  // mot à toucher d'un texte lu (album) : le sens vient dans la zone habituelle, avec la mention « découverte »
+  const lu = el.closest('.mot-lu'), zone = lu?.closest('.bloc')?.querySelector('.sens-mot');
+  if (zone && !enQuestion()) { montrerSens(lu); zone.append(h('span', { class: 'doux' }, ` · mot de découverte : repérez seulement la lettre en couleur (${lettres}).`)); return; }
+  if (deja) return deja.remove();
+  apres.after(h('span', { class: 'sens-decouverte', role: 'status' }, enQuestion() || el.closest('.verif')
+    ? `Mot de découverte : inutile de le lire en entier, seule la lettre étudiée compte (${lettres}).`
+    : [h('strong', {}, decouv.mots.get(k) || ''), ` · mot de découverte : repérez seulement la lettre en couleur (${lettres}).`]));
+}
+const noteDecouverte = () => (decouv ? h('p', { class: 'doux petit note-decouverte' }, 'Les mots soulignés en pointillés sont des mots de découverte : touchez-les pour les entendre et voir leur sens. Seule la lettre en couleur est à reconnaître ; ils ne sont ni notés ni mis en cartes.') : null);
 function rendreEcoutable() {
+  marquerDecouverte();
   // mot à toucher (sens) ou sans voyelles (les faire revenir) : utilisable au clavier, avec ou sans voix arabe
   for (const el of vue.querySelectorAll('.mot-lu:not([tabindex]), .sans-voyelles:not([tabindex])')) {
     if (el.closest('button, a, label, select, .reponse, .tuiles')) continue;
@@ -211,6 +251,8 @@ function rendreEcoutable() {
 }
 new MutationObserver(rendreEcoutable).observe(vue, { childList: true, subtree: true });
 vue.addEventListener('click', (e) => {
+  const dec = e.target.closest?.('.decouverte');
+  if (dec) return montrerDecouverte(dec); // le mot seul, pas toute la phrase
   const mot = e.target.closest?.('.mot-lu'), sv = e.target.closest?.('.sans-voyelles');
   if (mot) montrerSens(mot);
   else if (sv) sv.textContent = sv.textContent === sv.dataset.complet ? sv.dataset.sans : sv.dataset.complet;
@@ -218,7 +260,7 @@ vue.addEventListener('click', (e) => {
 });
 vue.addEventListener('keydown', (e) => {
   // Entrée ou Espace = toucher (sens, voyelles, voix : même chemin que le doigt)
-  if ((e.key === 'Enter' || e.key === ' ') && e.target.matches?.('.ecoutable, .mot-lu, .sans-voyelles')) { e.preventDefault(); e.target.click(); }
+  if ((e.key === 'Enter' || e.key === ' ') && e.target.matches?.('.ecoutable, .mot-lu, .sans-voyelles, .decouverte')) { e.preventDefault(); e.target.click(); }
 });
 const lireAuto = (texte) => { if (R().lectureAuto) setTimeout(() => parler(texte), 250); };
 const boutonSon = (texte, rond = false) => h('button', { class: rond ? 'son rond' : 'son', type: 'button', 'aria-label': 'Écouter', title: 'Écouter', onclick: (e) => parler(texte, e.currentTarget) }, icone('son'));
@@ -271,6 +313,8 @@ function arP(texte, classe = '') {
 let dicoExact = new Map(); // forme vocalisée exacte → mot
 function remplirDico(s) {
   dicoSeance = new Map(); dicoExact = new Map();
+  const x = index.seances.find((y) => y.id === s.id);
+  decouv = x?.decouverte ? { mots: new Map(Object.entries(x.decouverte)), cibles: new Set(x.cibles) } : null;
   for (const m of [...mots.values(), ...(s.mots || []), ...(s.glossaire || [])]) dicoExact.set(m.ar.replace(/[؟،.!:]/g, ''), m);
   for (const m of [...mots.values(), ...(s.mots || []), ...(s.glossaire || [])]) for (const k of [cleSens(m.ar), cleSens(m.ar).replace(/^ال/, '')]) dicoSeance.set(k, m);
   // mot d'une expression (« السَّلَامُ » de « السَّلَامُ عَلَيْكُمْ ») : le sens de l'expression entière, si le mot seul n'en a pas
@@ -378,7 +422,7 @@ async function ficheAlbum(x) {
   remplirDico(s);
   palier = R().voyelles === 'toujours' ? 0 : L.PALIERS[royaume(s)] ?? 0;
   afficher(h('a', { href: '#/album', class: 'lien-retour' }, icone('retour'), 'Album'), h('div', { class: 'surtitre' }, `Séance ${s.n}`),
-    h('h1', {}, s.titre_fr), blocAlbum(s.album), liensErreursSeance(s),
+    h('h1', {}, s.titre_fr), noteDecouverte(), blocAlbum(s.album), liensErreursSeance(s),
     h('div', { class: 'actions' }, h('a', { class: 'bouton large', href: `#/seance/${s.id}` }, 'Refaire la séance')));
 }
 // Erreurs personnelles d'une séance (mots ratés, compétences à reprendre) : lien direct vers « Mes erreurs » (V4, 5I).
@@ -1337,7 +1381,7 @@ async function lancerSeance(id) {
     const faq = s.questions ? h('section', { class: 'faq', hidden: true }, h('h2', {}, 'Questions fréquentes'),
       h('p', { class: 'doux petit' }, 'Touchez une question pour déplier la réponse.'),
       s.questions.map((x) => h('details', { class: 'question' }, h('summary', {}, h('span', {}, ...mixte(x.q))), h('p', {}, ...mixte(x.r))))) : null;
-    afficher(etapeHaut('Comprendre'), s.objectif ? null : titreSeance(),
+    afficher(etapeHaut('Comprendre'), s.objectif ? null : titreSeance(), noteDecouverte(),
       s.mots.length ? h('h2', {}, s.type === 'ecriture' ? 'Les lettres et les mots nouveaux' : 'Les mots nouveaux') : null,
       s.mots.length ? h('div', { class: 'grille-mots' }, s.mots.filter((m) => !m.singulier).map((m) => carteMot(mots.get(m.ar) || m))) : null,
       s.glossaire?.length ? h('details', { class: 'glossaire' }, h('summary', {}, `Autres mots du texte (${s.glossaire.length}) : à comprendre, pas à apprendre`),
@@ -1396,7 +1440,7 @@ async function lancerSeance(id) {
     };
     afficher(etapeHaut('Exemples corrigés'), h('h1', {}, 'Exemples corrigés'),
       h('p', { class: 'chapeau' }, 'Trois applications expliquées pour chaque notion. La correction est affichée ; masquez-la pour chercher d’abord.'),
-      h('p', { class: 'doux petit', 'data-p04': '' }, 'Étudier un exemple sert à apprendre : rien n’est noté ici. Les exercices et le quiz vérifient ce que vous savez faire seul.'),
+      h('p', { class: 'doux petit', 'data-p04': '' }, 'Étudier un exemple sert à apprendre : rien n’est noté ici. Les exercices et le quiz vérifient ce que vous savez faire seul.'), noteDecouverte(),
       ...s.exemples_corriges.flatMap((n) => [h('h2', {}, ...mixte(n.notion)), ...n.items.map(carte)]),
       ...pointArret('exemples', entrainer, 'entrainer', 'Passer aux exercices'));
   };
@@ -2614,6 +2658,7 @@ const ESPACES = { '': '', semaine: '', erreurs: '', parcours: 'parcours', seance
 function router() {
   const [, page, param] = location.hash.split('/');
   window.speechSynthesis?.cancel(); // changer d'écran coupe la lecture en cours
+  decouv = null; // remis par la séance ou la fiche d'album qui s'ouvre
   // Cinq espaces (V4, 5A) ; les anciennes adresses restent valables et allument l'espace qui les contient.
   const onglet = ESPACES[page] ?? '';
   const liens = [...document.querySelectorAll('.menu a')];

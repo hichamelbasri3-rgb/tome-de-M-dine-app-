@@ -16,7 +16,7 @@
   "expression": 39,
   "revision": 20
  },
- "version": "14c5aa0d1d",
+ "version": "ea52acb81b",
  "seances": [
   {
    "id": "A-001",
@@ -40,7 +40,16 @@
     "Approfondir": 0.0,
     "Album": 1.3,
     "Séance": 26.8
-   }
+   },
+   "decouverte": {
+    "بَرْدٌ": "le froid",
+    "دَارٌ": "une maison",
+    "دَرْسٌ": "une leçon",
+    "كَلْبٌ": "un chien",
+    "كِتَابٌ": "un livre",
+    "وَرْدٌ": "des roses"
+   },
+   "cibles": "ب"
   },
   {
    "id": "A-002",
@@ -64,7 +73,14 @@
     "Approfondir": 0.0,
     "Album": 1.4,
     "Séance": 21.5
-   }
+   },
+   "decouverte": {
+    "تِينٌ": "des figues",
+    "سُوقٌ": "un marché",
+    "فِيلٌ": "un éléphant",
+    "نُورٌ": "une lumière"
+   },
+   "cibles": "اوي"
   },
   {
    "id": "A-003",
@@ -108,7 +124,21 @@
     "Approfondir": 0.0,
     "Album": 1.3,
     "Séance": 23.2
-   }
+   },
+   "decouverte": {
+    "بِخَيْرٍ": "bien, en bonne santé",
+    "جَمَلٌ": "un chameau",
+    "حَالٌ": "un état",
+    "حَجَرٌ": "une pierre",
+    "حَقِيبَةٌ": "un sac",
+    "خَالٌ": "un oncle maternel",
+    "خَيْرٌ": "le bien",
+    "خُبْزٌ": "du pain",
+    "شُكْرًا": "merci",
+    "مَسْجِدٌ": "une mosquée",
+    "مِفْتَاحٌ": "une clé"
+   },
+   "cibles": "جحخ"
   },
   {
    "id": "A-005",

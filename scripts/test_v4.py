@@ -82,5 +82,50 @@ print('%s B-006 · P03 (mot non enseigné, contrôle complet sur copie) → %s' 
 ok = 'P13) : mot d\'album jamais montré : مِلْعَقَةٌ' in sortie
 echecs += not ok
 print('%s B-006 · P13 (album hors acquis, contrôle complet sur copie) → %s' % ('ok ' if ok else 'ÉCHEC', next((l.strip() for l in sortie.splitlines() if 'P13' in l), 'aucun refus')))
+
+
+def complet(sid, atteinte):
+    """Contrôle complet (build_contenu.main) sur une copie temporaire du contenu où la séance sid est altérée."""
+    with tempfile.TemporaryDirectory() as tmp:
+        dest = pathlib.Path(tmp) / 'fr'
+        shutil.copytree(B.CONTENU, dest)
+        s = json.loads((dest / 'seances' / (sid + '.json')).read_text(encoding='utf8'))
+        atteinte(s)
+        (dest / 'seances' / (sid + '.json')).write_text(json.dumps(s, ensure_ascii=False), encoding='utf8')
+        ancien, B.CONTENU, sortie = B.CONTENU, str(dest), io.StringIO()
+        try:
+            with contextlib.redirect_stdout(sortie):
+                try: B.main()
+                except SystemExit: pass
+        finally:
+            B.CONTENU = ancien
+        return sortie.getvalue()
+
+
+def quiz(s, iid):
+    return next(q for q in s['quiz'] if q['id'] == iid)
+
+
+def exo(s, iid):
+    return next(it for e in s['exercices'] for it in e['items'] if it.get('id') == iid)
+
+
+# G1b : trois niveaux de vocabulaire dans l'alphabet (mots de découverte montrés avec aide, jamais exigés)
+G1B = [
+    ('A-004', 'dictée d\'un mot de découverte', lambda s: quiz(s, 'A-004.q7').update(audio='جَمَلٌ', rep='جَمَلٌ'), 'A-004.q7 demande de déchiffrer un mot de découverte (rep) : جَمَلٌ'),
+    ('A-004', 'choix entre mots de découverte', lambda s: exo(s, 'A-004.e1.3').update(choix=['مِفْتَاحٌ', 'مَسْجِدٌ', 'خُبْزٌ']), 'A-004.e1.3 demande de déchiffrer un mot de découverte (choix)'),
+    ('A-004', 'mot de découverte sans traduction', lambda s: s.update(glossaire=[g for g in s['glossaire'] if g['ar'] != 'خُبْزٌ']), 'mot de découverte sans traduction (à mettre dans le glossaire) : خُبْزٌ'),
+    ('A-002', 'carte sur un mot de découverte', lambda s: exo(s, 'A-002.e2.3').update(mot='سُوقٌ'), 'A-002.e2.3 demande de déchiffrer un mot de découverte (mot) : سُوقٌ'),
+]
+for sid, ctrl, atteinte, attendu in G1B:
+    sortie = complet(sid, atteinte)
+    ok = attendu in sortie
+    echecs += not ok
+    print('%s %s · G1b (%s, contrôle complet sur copie) → %s' % ('ok ' if ok else 'ÉCHEC', sid, ctrl, next((l.strip() for l in sortie.splitlines() if 'G1b' in l), 'aucun refus')))
+# Admis : choix qui ne diffèrent que par la lettre ciblée (حَالٌ / خَالٌ), copie d'un modèle affiché, lettres nommées dans la consigne
+sortie = complet('A-004', lambda s: None)
+ok = 'G1b' not in sortie and 'problemes: aucun' in sortie
+echecs += not ok
+print('%s A-004 · G1b (choix ne différant que par la lettre ciblée admis) → %s' % ('ok ' if ok else 'ÉCHEC', 'aucun refus' if ok else sortie[-300:]))
 print('\n%d échec%s' % (echecs, 's' if echecs > 1 else ''))
 sys.exit(1 if echecs else 0)
