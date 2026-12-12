@@ -162,7 +162,7 @@
             "ح"
           ],
           "rep": 0,
-          "corrige": "هُوَ : h léger.",
+          "corrige": "هُوَ commence par ه, un h léger, un simple souffle. ح est un h serré, dit au fond de la gorge. Écoutez si le son est doux ou frotté.",
           "mot": "ه",
           "id": "A-014.e0.1",
           "comp": "A014.ecoute"
@@ -255,7 +255,7 @@
             "ـهـ"
           ],
           "rep": 0,
-          "corrige": "À la fin : ـه.",
+          "corrige": "À la fin, hā' attachée s'écrit ـه : une petite boucle au bout du trait. هـ est la forme du début, ـهـ celle du milieu.",
           "mot": "ه",
           "id": "A-014.e2.1",
           "comp": "A014.lettres"
@@ -298,7 +298,7 @@
             "ر"
           ],
           "fr": "shahrun : un mois",
-          "corrige": "شَهْرٌ",
+          "corrige": "شَهْرٌ : ش, ه, ر. Suivez les sons sh-h-r ; ه porte le soukoun : on souffle h sans voyelle.",
           "id": "A-014.e3.1",
           "comp": "A014.lettres"
         },
@@ -309,7 +309,7 @@
             "ه"
           ],
           "fr": "wajhun : un visage",
-          "corrige": "وَجْهٌ",
+          "corrige": "وَجْهٌ : و, ج, ه. Suivez les sons w-j-h ; le h final est léger, c'est donc ه et non ح.",
           "id": "A-014.e3.2",
           "comp": "A014.lettres"
         }
@@ -320,9 +320,9 @@
       "consigne": "Dictée : écoutez le mot et écrivez-le.",
       "items": [
         {
-          "audio": "قَهْوَةٌ",
-          "fr": "indice : du café",
-          "modele": "قَهْوَةٌ",
+          "audio": "هُنَا",
+          "fr": "indice : ici",
+          "modele": "هُنَا",
           "id": "A-014.e4.1",
           "comp": "A014.ecoute"
         },
@@ -359,7 +359,7 @@
         "خ"
       ],
       "rep": 0,
-      "corrige": "ه (hā').",
+      "corrige": "ه (hā') est le h léger. ح est un h serré, sans point ; خ a un point dessus (kh). Regardez la forme : ه est une boucle.",
       "mot": "ه",
       "id": "A-014.q1",
       "comp": "A014.lettres"
@@ -411,20 +411,20 @@
         "du café"
       ],
       "rep": 0,
-      "corrige": "مَاءٌ = de l'eau.",
+      "corrige": "مَاءٌ veut dire de l'eau : m, ā long, puis une hamza. Lisez chaque lettre : « un visage » commence par w, « du café » par q.",
       "id": "A-014.q5",
       "comp": "A014.lettres"
     },
     {
       "forme": "qcm",
-      "consigne": "Que veut dire قَهْوَةٌ ?",
+      "consigne": "Que veut dire هُوَ ?",
       "choix": [
-        "du café",
-        "du thé",
-        "du lait"
+        "il, lui",
+        "ici",
+        "moi"
       ],
       "rep": 0,
-      "corrige": "قَهْوَةٌ = du café.",
+      "corrige": "هُوَ = il, lui ; « ici » se dit هُنَا, « moi » أَنَا.",
       "id": "A-014.q6",
       "comp": "A014.lettres"
     },
@@ -434,7 +434,7 @@
       "audio": "شَهْرٌ",
       "fr": "indice : un mois",
       "rep": "شَهْرٌ",
-      "corrige": "شَهْرٌ",
+      "corrige": "شَهْرٌ s'écrit ش, ه, ر. Le h du milieu est léger : c'est ه. Les trois points de ش donnent le son sh.",
       "id": "A-014.q7",
       "comp": "A014.ecoute"
     },
@@ -444,7 +444,7 @@
       "audio": "وَجْهٌ",
       "fr": "indice : un visage",
       "rep": "وَجْهٌ",
-      "corrige": "وَجْهٌ",
+      "corrige": "وَجْهٌ s'écrit و, ج, ه. Le mot finit par un h léger, ه ; le tanwine -un est posé sur lui, ce n'est pas une lettre.",
       "id": "A-014.q8",
       "comp": "A014.ecoute"
     }
@@ -500,5 +500,337 @@
     "ه : souffle léger ; ح : souffle forcé du fond de la gorge.",
     "La hamza est un léger arrêt de la voix : seule ( ء ) ou sur un alif, un wāw, un yā' sans points ( أ إ ؤ ئ ).",
     "Hamza de liaison (اسْمٌ, ابْنٌ, l'article) : on ne la prononce qu'en début de phrase."
+  ],
+  "exemples_corriges": [
+    {
+      "notion": "ه : un souffle léger",
+      "comp": "A014.lettres",
+      "items": [
+        {
+          "id": "A-014.x1",
+          "sorte": "direct",
+          "consigne": "Quelle lettre commence هُنَا « ici » ?",
+          "ar": "هُنَا",
+          "fr": "ici",
+          "raisonnement": [
+            "La première lettre a deux petites boucles l'une sur l'autre, attachée à la suivante.",
+            "C'est ه (hāʾ) au début du mot : un souffle léger.",
+            "On lit hunā, avec un a long à la fin."
+          ]
+        },
+        {
+          "id": "A-014.x2",
+          "sorte": "variation",
+          "consigne": "Où est ه dans شَهْرٌ « un mois » ?",
+          "ar": "شَهْرٌ",
+          "fr": "un mois",
+          "raisonnement": [
+            "De droite à gauche : ش, ه, ر.",
+            "Au milieu, ه prend une autre forme, attachée des deux côtés.",
+            "On lit shahrun : ه porte un soukoun."
+          ]
+        },
+        {
+          "id": "A-014.x3",
+          "sorte": "contraste",
+          "consigne": "Comparez هُوَ « il » et حَالٌ « un état ».",
+          "ar": "هُوَ",
+          "fr": "il, lui",
+          "raisonnement": [
+            "هُوَ commence par ه : un souffle léger, comme un h que l'on entend.",
+            "حَالٌ commence par ح : un souffle forcé du fond de la gorge.",
+            "Piège fréquent : ne pas faire entendre ه. C'est une vraie consonne, même à la fin d'un mot (wajhun)."
+          ],
+          "contraste": {
+            "ar": "حَالٌ",
+            "fr": "un état"
+          }
+        }
+      ]
+    },
+    {
+      "notion": "La hamza : un arrêt de la voix",
+      "comp": "A014.signe",
+      "items": [
+        {
+          "id": "A-014.x4",
+          "sorte": "direct",
+          "consigne": "Comment se lit أَنَا « moi » ?",
+          "ar": "أَنَا",
+          "fr": "moi",
+          "raisonnement": [
+            "La première lettre est un alif qui porte une hamza ( أ ) et une fatha.",
+            "La hamza est un petit arrêt de la voix avant le a.",
+            "On lit ʾanā (ana dans une phrase)."
+          ]
+        },
+        {
+          "id": "A-014.x5",
+          "sorte": "variation",
+          "consigne": "Comment se lit la fin de مَاءٌ « de l'eau » ?",
+          "ar": "مَاءٌ",
+          "fr": "de l'eau",
+          "raisonnement": [
+            "Après le ā long vient une hamza seule, sur la ligne : ء.",
+            "Elle porte le tanwine -un : un arrêt, puis -un.",
+            "On lit donc māʾun : ā long, arrêt, -un."
+          ]
+        },
+        {
+          "id": "A-014.x6",
+          "sorte": "contraste",
+          "consigne": "Comparez أَخٌ « un frère » et ابْنٌ « un fils ».",
+          "ar": "أَخٌ",
+          "fr": "un frère",
+          "raisonnement": [
+            "أَخٌ : l'alif porte une hamza ; elle se prononce toujours : ʾakhun.",
+            "ابْنٌ : l'alif n'a pas de hamza ; c'est une hamza de liaison, dite seulement en début de phrase.",
+            "Piège fréquent : prononcer l'alif de liaison au milieu d'une phrase. La voix passe par-dessus."
+          ],
+          "contraste": {
+            "ar": "ابْنٌ",
+            "fr": "un fils"
+          }
+        }
+      ]
+    }
+  ],
+  "a_toi": {
+    "id": "A-014.t1",
+    "forme": "ecrire",
+    "consigne": "À vous : écrivez « eux deux » en touchant les lettres, de droite à gauche.",
+    "fr": "eux deux",
+    "rep": "هُمَا",
+    "comp": "A014.lettres",
+    "indice": "Trois lettres ; la première est un souffle léger.",
+    "rappel": "ه : souffle léger ; ح : souffle forcé du fond de la gorge.",
+    "correction": "هُمَا : ه, م, ا. ه au début, en deux petites boucles ; le ā final s'écrit avec ا.",
+    "inedite": {
+      "id": "A-014.t2",
+      "forme": "qcm",
+      "consigne": "Nouveau mot : dans جَاءَ « il est venu », comment la hamza est-elle écrite ?",
+      "ar": "جَاءَ",
+      "choix": [
+        "seule, sur la ligne",
+        "sur un alif",
+        "sur un wāw"
+      ],
+      "rep": 0,
+      "comp": "A014.signe",
+      "correction": "Après le ā long, la hamza est seule, sur la ligne : jāʾa."
+    }
+  },
+  "aides": [
+    {
+      "partie": 1,
+      "notion": "ه",
+      "simple": "ه est un souffle léger que l'on entend. Sa forme change beaucoup : deux petites boucles au début, une autre forme au milieu, une boucle à la fin.",
+      "exemple": {
+        "ar": "شَهْرٌ",
+        "fr": "un mois",
+        "explication": "ه au milieu, avec un soukoun : shah-run."
+      },
+      "compare": "ح (séance 4) : souffle forcé du fond de la gorge ; ه : souffle léger, comme pour embuer une vitre.",
+      "erreur": "Confusion fréquente : ne pas prononcer ه en fin de mot. Faites entendre le souffle : wajhun.",
+      "prerequis": {
+        "texte": "La lettre ح (séance 4).",
+        "seance": "A-004"
+      }
+    },
+    {
+      "partie": 2,
+      "notion": "La hamza",
+      "simple": "La hamza ( ء ) est un petit arrêt de la voix. Elle s'écrit seule ou sur un support : أ, إ, ؤ, ئ.",
+      "exemple": {
+        "ar": "مَاءٌ",
+        "fr": "de l'eau",
+        "explication": "Hamza seule après le ā long : māʾun."
+      },
+      "compare": "ع (séance 10) serre la gorge ; ء ne fait qu'arrêter la voix un instant.",
+      "erreur": "Confusion fréquente : prendre le support pour la lettre. Dans أ, on lit la hamza ; l'alif ne fait que la porter.",
+      "prerequis": {
+        "texte": "La lettre ع (séance 10).",
+        "seance": "A-010"
+      }
+    },
+    {
+      "partie": 3,
+      "notion": "La hamza de liaison",
+      "simple": "Au début de quelques mots (اسْمٌ, ابْنٌ) et de l'article, l'alif n'a pas de hamza. On ne le prononce qu'en début de phrase.",
+      "exemple": {
+        "ar": "ابْنٌ",
+        "fr": "un fils",
+        "explication": "Pas de hamza sur l'alif : ibnun en début de phrase."
+      },
+      "compare": "أَخٌ : hamza écrite, toujours prononcée. ابْنٌ : pas de hamza, prononcée seulement en début de phrase.",
+      "erreur": "Confusion fréquente : écrire une hamza sur l'alif de liaison. اسْمٌ s'écrit sans hamza.",
+      "prerequis": {
+        "texte": "L'article الْ (séance 11).",
+        "seance": "A-011"
+      }
+    }
+  ],
+  "album": {
+    "titre": "Ici, de l'eau",
+    "dessin": "the",
+    "ar": "هُنَا مَاءٌ\nهُنَا شَايٌ",
+    "fr": "ici, de l'eau\nici, du thé",
+    "regle": "ه : souffle léger\nء : arrêt de la voix, seule ou sur أ إ ؤ ئ\nاسْمٌ, ابْنٌ : hamza de liaison",
+    "schema": {
+      "titre": "ه et ء",
+      "branches": [
+        {
+          "titre": "Souffle léger",
+          "items": [
+            "ه",
+            "هُنَا"
+          ]
+        },
+        {
+          "titre": "Hamza seule",
+          "items": [
+            "ء",
+            "مَاءٌ"
+          ]
+        },
+        {
+          "titre": "Hamza sur un support",
+          "items": [
+            "أ",
+            "إ",
+            "ؤ",
+            "ئ"
+          ]
+        }
+      ],
+      "trous": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "forme": "qcm",
+        "consigne": "Question globale : qu'y a-t-il ici ?",
+        "choix": [
+          "deux boissons",
+          "deux livres",
+          "deux portes"
+        ],
+        "rep": 0,
+        "corrige": "مَاءٌ (de l'eau) et شَايٌ (du thé) : deux boissons."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Détail : que veut dire هُنَا ?",
+        "choix": [
+          "ici",
+          "moi",
+          "il"
+        ],
+        "rep": 0,
+        "corrige": "هُنَا = ici, hunā."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Réemploi : comment la hamza de مَاءٌ est-elle écrite ?",
+        "choix": [
+          "seule, sur la ligne",
+          "sur un alif",
+          "sur un yāʾ"
+        ],
+        "rep": 0,
+        "corrige": "Après le ā long, la hamza est seule : māʾun."
+      }
+    ]
+  },
+  "conseils": {
+    "A014.lettres": "ه : reconnaissez ses formes (deux boucles au début, une boucle à la fin) ; ne la confondez pas avec ح.",
+    "A014.ecoute": "ه est un souffle léger ; ح un souffle serré du fond de la gorge (approximation).",
+    "A014.signe": "Une hamza écrite se prononce toujours ; un alif sans hamza au début (اسْمٌ, ابْنٌ, الْ) ne se dit qu'en début de phrase."
+  },
+  "glossaire": [
+    {
+      "ar": "قَهْوَةٌ",
+      "fr": "du café"
+    },
+    {
+      "ar": "طَائِرَةٌ",
+      "fr": "un avion"
+    },
+    {
+      "ar": "هُوَ",
+      "fr": "il, lui"
+    },
+    {
+      "ar": "وَجْهٌ",
+      "fr": "un visage"
+    },
+    {
+      "ar": "أَخٌ",
+      "fr": "un frère"
+    },
+    {
+      "ar": "إِمَامٌ",
+      "fr": "un imam"
+    },
+    {
+      "ar": "مُؤَذِّنٌ",
+      "fr": "un muezzin"
+    },
+    {
+      "ar": "مَاءٌ",
+      "fr": "de l'eau"
+    },
+    {
+      "ar": "اسْمٌ",
+      "fr": "un nom"
+    },
+    {
+      "ar": "ابْنٌ",
+      "fr": "un fils"
+    },
+    {
+      "ar": "أُخْتٌ",
+      "fr": "une sœur"
+    },
+    {
+      "ar": "شَهْرٌ",
+      "fr": "un mois"
+    },
+    {
+      "ar": "هُنَا",
+      "fr": "ici"
+    },
+    {
+      "ar": "جَاءَ",
+      "fr": "il est venu"
+    },
+    {
+      "ar": "أَنَا",
+      "fr": "moi"
+    },
+    {
+      "ar": "حَالٌ",
+      "fr": "un état"
+    },
+    {
+      "ar": "هُمَا",
+      "fr": "eux deux"
+    },
+    {
+      "ar": "شَايٌ",
+      "fr": "du thé"
+    }
   ]
 }

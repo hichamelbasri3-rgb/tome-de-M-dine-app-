@@ -16,7 +16,7 @@
   "expression": 39,
   "revision": 20
  },
- "version": "818dfa555f",
+ "version": "fb5729673e",
  "seances": [
   {
    "id": "A-001",
@@ -392,17 +392,33 @@
    "type": "ecriture",
    "titre_fr": "Les lettres kāf et lām ; lettres lunaires et solaires",
    "titre_ar": "ك ل",
+   "album": {
+    "titre": "Le livre et la leçon",
+    "dessin": "maison"
+   },
    "duree": {
     "Rappel": 2.0,
     "Leçon": 5.2,
-    "Exemples corrigés": 0.0,
-    "Exercices": 5.8,
-    "Synthèse": 1.6,
+    "Exemples corrigés": 3.8,
+    "Exercices": 6.8,
+    "Synthèse": 3.1,
     "Quiz": 3.3,
     "Approfondir": 2.5,
-    "Album": 0.0,
-    "Séance": 17.9
-   }
+    "Album": 1.2,
+    "Séance": 24.2
+   },
+   "decouverte": {
+    "السَّمَكُ": "le poisson",
+    "الشَّمْسُ": "le soleil",
+    "النَّجْمُ": "l'étoile",
+    "النَّوْمُ": "le sommeil",
+    "الْجَمَلُ": "le chameau",
+    "الْقَمَرُ": "la lune",
+    "سَمَكٌ": "le poisson",
+    "قَلَمٌ": "un stylo",
+    "لَبَنٌ": "du lait"
+   },
+   "cibles": "كل"
   },
   {
    "id": "A-013",
@@ -412,17 +428,27 @@
    "type": "ecriture",
    "titre_fr": "Les lettres mīm et nūn ; l'alif final ا ou ى",
    "titre_ar": "م ن",
+   "album": {
+    "titre": "La nuit",
+    "dessin": "nuit"
+   },
    "duree": {
     "Rappel": 2.0,
     "Leçon": 4.0,
-    "Exemples corrigés": 0.0,
-    "Exercices": 6.2,
-    "Synthèse": 1.6,
+    "Exemples corrigés": 4.0,
+    "Exercices": 7.2,
+    "Synthèse": 3.1,
     "Quiz": 3.5,
     "Approfondir": 2.5,
-    "Album": 0.0,
-    "Séance": 17.3
-   }
+    "Album": 1.2,
+    "Séance": 23.8
+   },
+   "decouverte": {
+    "أَنَا": "moi",
+    "إِلَى": "vers",
+    "مَدِينَةٌ": "une ville"
+   },
+   "cibles": "منى"
   },
   {
    "id": "A-014",
@@ -432,17 +458,26 @@
    "type": "ecriture",
    "titre_fr": "La lettre hā' ; la hamza",
    "titre_ar": "ه ء",
+   "album": {
+    "titre": "Ici, de l'eau",
+    "dessin": "the"
+   },
    "duree": {
     "Rappel": 2.0,
     "Leçon": 4.4,
-    "Exemples corrigés": 0.0,
-    "Exercices": 7.1,
-    "Synthèse": 1.8,
+    "Exemples corrigés": 3.5,
+    "Exercices": 8.1,
+    "Synthèse": 3.3,
     "Quiz": 3.5,
     "Approfondir": 2.5,
-    "Album": 0.0,
-    "Séance": 18.8
-   }
+    "Album": 1.5,
+    "Séance": 24.8
+   },
+   "decouverte": {
+    "طَائِرَةٌ": "un avion",
+    "قَهْوَةٌ": "du café"
+   },
+   "cibles": "ءه"
   },
   {
    "id": "A-015",
@@ -452,17 +487,23 @@
    "type": "ecriture",
    "titre_fr": "wāw et yā' consonnes ; le tā' marbūṭa ; bilan de l'alphabet",
    "titre_ar": "و ي ة",
+   "album": {
+    "titre": "Une ville",
+    "dessin": "ville"
+   },
    "duree": {
     "Rappel": 2.0,
     "Leçon": 8.3,
-    "Exemples corrigés": 0.0,
-    "Exercices": 8.2,
-    "Synthèse": 1.8,
+    "Exemples corrigés": 4.0,
+    "Exercices": 9.2,
+    "Synthèse": 3.3,
     "Quiz": 4.5,
     "Approfondir": 2.5,
-    "Album": 0.0,
-    "Séance": 24.8
-   }
+    "Album": 1.4,
+    "Séance": 31.3
+   },
+   "decouverte": {},
+   "cibles": "ة"
   },
   {
    "id": "B-001",

@@ -231,7 +231,8 @@ def controler_profil(s, sid, problemes):
 # « Je n'ai pas compris » et un schéma d'album à reconstruire. Les autres séances les recevront après validation.
 PILOTES = ("A-001", "A-002", "A-004", "B-001", "B-006")
 # G3 à G5 (arbitrage du 12 décembre 2026) : séances passées au format V4 après les pilotes, mêmes exigences.
-GENERALISEES = ("A-003", "A-005", "A-006", "A-007", "A-008", "A-009", "A-010", "A-011")
+GENERALISEES = ("A-003", "A-005", "A-006", "A-007", "A-008", "A-009", "A-010", "A-011",
+                "A-012", "A-013", "A-014", "A-015")
 V4 = PILOTES + GENERALISEES
 # G1b : séances de l'alphabet soumises aux trois niveaux (acquis, en apprentissage, découverte)
 DECOUVERTE = ("A-001", "A-002", "A-004") + tuple(s for s in GENERALISEES if s.startswith("A-"))

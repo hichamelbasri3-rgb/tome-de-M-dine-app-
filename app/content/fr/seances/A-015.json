@@ -255,7 +255,7 @@
         {
           "ar": "بِنْتٌ",
           "rep": false,
-          "corrige": "Non : ت ouvert.",
+          "corrige": "Non : بِنْتٌ finit par ت, un t ouvert avec deux points. Le tā' marbūṭa ة est une boucle fermée. Regardez si la lettre est fermée.",
           "mot": "ت",
           "id": "A-015.e0.3",
           "comp": "A015.lettres"
@@ -300,7 +300,7 @@
             "ث"
           ],
           "rep": 0,
-          "corrige": "ط : t épais.",
+          "corrige": "ط est emphatique : un t épais, dit avec la langue relevée. ت et ث ne le sont pas. Les emphatiques sont ص, ض, ط, ظ.",
           "mot": "ط",
           "id": "A-015.e1.3",
           "comp": "A015.lettres"
@@ -369,7 +369,7 @@
               "h léger"
             ]
           ],
-          "corrige": "ص ṣ · ض ḍ · ط ṭ · ظ ẓ · ق q · ه h.",
+          "corrige": "ص, ض, ط, ظ ont un corps large : ce sont les sons épais. ق a deux points dessus ; ه est une boucle. Associez chaque forme à son son.",
           "id": "A-015.e2.2",
           "comp": "A015.lettres"
         }
@@ -386,7 +386,7 @@
             "ت"
           ],
           "rep": 0,
-          "corrige": "طَبِيبٌ : ط.",
+          "corrige": "طَبِيبٌ commence par ط, un t épais : la voyelle qui suit sonne plus grave. ت donne un t léger. Écoutez le timbre de la voyelle.",
           "mot": "ط",
           "id": "A-015.e3.1",
           "comp": "A015.ecoute"
@@ -398,7 +398,7 @@
             "خ"
           ],
           "rep": 0,
-          "corrige": "غُرْفَةٌ : غ.",
+          "corrige": "غُرْفَةٌ commence par غ, un r grasseyé au fond de la gorge, avec la voix. خ est un souffle rauque sans voix. Écoutez si la gorge vibre.",
           "mot": "غ",
           "id": "A-015.e3.2",
           "comp": "A015.ecoute"
@@ -411,7 +411,7 @@
             "خ"
           ],
           "rep": 0,
-          "corrige": "حَقِيبَةٌ : ح.",
+          "corrige": "حَقِيبَةٌ commence par ح, un h serré. ه est un h léger, خ un souffle rauque (kh). Écoutez le frottement dans la gorge.",
           "mot": "ح",
           "id": "A-015.e3.3",
           "comp": "A015.ecoute"
@@ -423,7 +423,7 @@
             "س"
           ],
           "rep": 0,
-          "corrige": "صَدِيقٌ : ص.",
+          "corrige": "صَدِيقٌ commence par ص, un s épais : la voyelle a sonne plus grave. س donne un s léger. Écoutez le timbre de la voyelle.",
           "mot": "ص",
           "id": "A-015.e3.4",
           "comp": "A015.ecoute"
@@ -441,7 +441,7 @@
             "م"
           ],
           "fr": "yawmun : un jour",
-          "corrige": "يَوْمٌ",
+          "corrige": "يَوْمٌ : ي, و, م. Suivez les sons y-aw-m ; و avec soukoun après une fatha donne la diphtongue aw.",
           "id": "A-015.e4.1",
           "comp": "A015.lettres"
         },
@@ -453,7 +453,7 @@
             "ة"
           ],
           "fr": "shajaratun : un arbre",
-          "corrige": "شَجَرَةٌ",
+          "corrige": "شَجَرَةٌ : ش, ج, ر, ة. Suivez les sons sh-j-r ; le mot finit par ة, une boucle fermée, et non par un ت ouvert.",
           "id": "A-015.e4.2",
           "comp": "A015.lettres"
         }
@@ -511,7 +511,7 @@
         "ح"
       ],
       "rep": 0,
-      "corrige": "ج (jīm).",
+      "corrige": "ج (jīm) se lit dj : un point au milieu du corps. خ a son point dessus (kh) ; ح n'a pas de point. Repérez la place du point.",
       "mot": "ج",
       "id": "A-015.q2",
       "comp": "A015.lettres"
@@ -525,7 +525,7 @@
         "ذ"
       ],
       "rep": 0,
-      "corrige": "ض (ḍād).",
+      "corrige": "ض (ḍād) est le d épais : corps large avec un point. د est un d léger, ذ un dh léger. Les sons épais ont un corps large.",
       "mot": "ض",
       "id": "A-015.q3",
       "comp": "A015.lettres"
@@ -538,7 +538,7 @@
         "ك"
       ],
       "rep": 0,
-      "corrige": "ق (qāf).",
+      "corrige": "ق (qāf) est le k profond : deux points dessus, la fin descend sous la ligne. ك est le k ordinaire, sans point.",
       "mot": "ق",
       "id": "A-015.q4",
       "comp": "A015.lettres"
@@ -552,7 +552,7 @@
         "ء"
       ],
       "rep": 0,
-      "corrige": "عَيْنٌ : ع.",
+      "corrige": "عَيْنٌ commence par ع, un son serré du fond de la gorge. ء n'est qu'un arrêt bref de la voix. Écoutez s'il y a un frottement.",
       "mot": "ع",
       "id": "A-015.q5",
       "comp": "A015.ecoute"
@@ -562,7 +562,7 @@
       "consigne": "Le mot finit-il par un tā' marbūṭa ?",
       "ar": "سَاعَةٌ",
       "rep": true,
-      "corrige": "Oui : ة.",
+      "corrige": "Oui : سَاعَةٌ finit par ة, une boucle fermée avec deux points. Avec le tanwine, on lit sāʿatun ; à la pause, sāʿah.",
       "mot": "ة",
       "id": "A-015.q6",
       "comp": "A015.signe"
@@ -601,7 +601,7 @@
         "in"
       ],
       "rep": 0,
-      "corrige": "ـٌ = un.",
+      "corrige": "ـٌ (deux dammas) se lit -un. ـً se lit -an, ـٍ se lit -in. Regardez la forme : deux petits و au-dessus de la lettre.",
       "id": "A-015.q9",
       "comp": "A015.signe"
     },
@@ -614,7 +614,7 @@
         "ا"
       ],
       "rep": 0,
-      "corrige": "و : ū.",
+      "corrige": "و allonge le son u (ū), après une damma. ي allonge i, ا allonge a. Associez chaque lettre longue à sa voyelle brève.",
       "mot": "و",
       "id": "A-015.q10",
       "comp": "A015.lettres"
@@ -625,7 +625,7 @@
       "audio": "يَوْمٌ",
       "fr": "indice : un jour",
       "rep": "يَوْمٌ",
-      "corrige": "يَوْمٌ",
+      "corrige": "يَوْمٌ s'écrit ي, و, م. On entend y, puis aw, puis m : le و du milieu porte un soukoun. Le tanwine -un n'est pas une lettre.",
       "id": "A-015.q11",
       "comp": "A015.ecoute"
     },
@@ -635,7 +635,7 @@
       "audio": "شَجَرَةٌ",
       "fr": "indice : un arbre",
       "rep": "شَجَرَةٌ",
-      "corrige": "شَجَرَةٌ",
+      "corrige": "شَجَرَةٌ s'écrit ش, ج, ر, ة. Le mot finit par ة (tā' marbūṭa), pas par ت : c'est la marque d'un nom féminin.",
       "id": "A-015.q12",
       "comp": "A015.ecoute"
     }
@@ -691,5 +691,303 @@
     "و et ي avec une voyelle sont des consonnes : وَلَدٌ (w), يَدٌ (y). Après une fatha, avec un soukoun : aw, ay (يَوْمٌ, بَيْتٌ).",
     "ة : la forme finale de ه avec deux points ; il se lit t, et h léger à la pause.",
     "Les lettres de même corps ne se distinguent que par leurs points : regardez-les toujours."
+  ],
+  "exemples_corriges": [
+    {
+      "notion": "و et ي : voyelles longues ou consonnes",
+      "comp": "A015.signe",
+      "items": [
+        {
+          "id": "A-015.x1",
+          "sorte": "direct",
+          "consigne": "Comment se lit يَوْمٌ « un jour » ?",
+          "ar": "يَوْمٌ",
+          "fr": "un jour",
+          "raisonnement": [
+            "ي porte une fatha : c'est une consonne, ya.",
+            "و porte un soukoun après une fatha : diphtongue aw.",
+            "On lit donc yawmun, en deux syllabes."
+          ]
+        },
+        {
+          "id": "A-015.x2",
+          "sorte": "variation",
+          "consigne": "Comment se lit وَلَدٌ « un garçon » ?",
+          "ar": "وَلَدٌ",
+          "fr": "un garçon",
+          "raisonnement": [
+            "و porte une fatha : consonne w, wa.",
+            "Puis لَ (la) et دٌ (dun).",
+            "On lit waladun, trois syllabes."
+          ]
+        },
+        {
+          "id": "A-015.x3",
+          "sorte": "contraste",
+          "consigne": "Comparez نُورٌ « une lumière » et يَوْمٌ.",
+          "ar": "نُورٌ",
+          "fr": "une lumière",
+          "raisonnement": [
+            "Dans نُورٌ, و n'a aucun signe et suit une damma : voyelle longue ū, nūrun.",
+            "Dans يَوْمٌ, و porte un soukoun après une fatha : diphtongue aw, yawmun.",
+            "Piège fréquent : lire toujours ū quand on voit و. Regardez le signe sur و et la voyelle d'avant."
+          ],
+          "contraste": {
+            "ar": "يَوْمٌ",
+            "fr": "un jour"
+          }
+        }
+      ]
+    },
+    {
+      "notion": "ة : le tāʾ noué",
+      "comp": "A015.lettres",
+      "items": [
+        {
+          "id": "A-015.x4",
+          "sorte": "direct",
+          "consigne": "Quelle lettre termine سَاعَةٌ « une heure » ?",
+          "ar": "سَاعَةٌ",
+          "fr": "une heure, une montre",
+          "raisonnement": [
+            "La dernière lettre a la forme d'un ه final, avec deux points dessus.",
+            "C'est ة, le tāʾ marbūṭa.",
+            "Il se lit t : sāʿatun ; à la pause, on entend un léger h."
+          ]
+        },
+        {
+          "id": "A-015.x5",
+          "sorte": "variation",
+          "consigne": "Où est le tāʾ marbūṭa dans مَدِينَةٌ « une ville » ?",
+          "ar": "مَدِينَةٌ",
+          "fr": "une ville",
+          "raisonnement": [
+            "De droite à gauche : م, د, ي, ن, ة.",
+            "ة est à la fin, attaché à ن, avec deux points dessus.",
+            "On lit madīnatun."
+          ]
+        },
+        {
+          "id": "A-015.x6",
+          "sorte": "contraste",
+          "consigne": "Comparez la fin de بِنْتٌ « une fille » et celle de مَدِينَةٌ.",
+          "ar": "بِنْتٌ",
+          "fr": "une fille",
+          "raisonnement": [
+            "بِنْتٌ finit par ت ouvert, le corps horizontal de ب ت ث.",
+            "مَدِينَةٌ finit par ة noué, le corps arrondi de ه avec deux points.",
+            "Piège fréquent : écrire ه au lieu de ة. Sans les deux points, ce n'est plus le même mot."
+          ],
+          "contraste": {
+            "ar": "مَدِينَةٌ",
+            "fr": "une ville"
+          }
+        }
+      ]
+    }
+  ],
+  "a_toi": {
+    "id": "A-015.t1",
+    "forme": "ecrire",
+    "consigne": "À vous : écrivez « une année » en touchant les lettres, de droite à gauche.",
+    "fr": "une année",
+    "rep": "سَنَةٌ",
+    "comp": "A015.lettres",
+    "indice": "Trois lettres ; la dernière est le t noué.",
+    "rappel": "ة : la forme finale de ه, avec deux points ; il se lit t.",
+    "correction": "سَنَةٌ : س, ن, ة. Le mot finit par ة, avec deux points : sanatun.",
+    "inedite": {
+      "id": "A-015.t2",
+      "forme": "qcm",
+      "consigne": "Nouveau mot : comment se lit زَوْجٌ « un époux » ?",
+      "ar": "زَوْجٌ",
+      "choix": [
+        "zawjun",
+        "zūjun",
+        "zajun"
+      ],
+      "rep": 0,
+      "comp": "A015.signe",
+      "correction": "و porte un soukoun après une fatha : diphtongue aw, zawjun."
+    }
+  },
+  "aides": [
+    {
+      "partie": 1,
+      "notion": "و et ي consonnes",
+      "simple": "Avec une voyelle sur elles, و et ي sont des consonnes : w et y. Avec un soukoun après une fatha, elles donnent aw et ay.",
+      "exemple": {
+        "ar": "يَوْمٌ",
+        "fr": "un jour",
+        "explication": "ي consonne au début, aw au milieu : yawmun."
+      },
+      "compare": "نُورٌ : و sans signe après une damma = ū. يَوْمٌ : و avec soukoun après une fatha = aw.",
+      "erreur": "Confusion fréquente : lire يَوْمٌ « yūmun ». Le soukoun sur و après une fatha donne aw.",
+      "prerequis": {
+        "texte": "Les voyelles longues (séance 2) et le soukoun (séance 3).",
+        "seance": "A-003"
+      }
+    },
+    {
+      "partie": 2,
+      "notion": "Le tāʾ marbūṭa",
+      "simple": "ة est un ه final avec deux points. Il se lit t, et un léger h à la pause.",
+      "exemple": {
+        "ar": "سَاعَةٌ",
+        "fr": "une heure",
+        "explication": "ة final : sāʿatun."
+      },
+      "compare": "ه : sans points ; ة : deux points ; ت : corps horizontal, deux points.",
+      "erreur": "Confusion fréquente : ة et ه. Comptez les points : deux pour ة, aucun pour ه.",
+      "prerequis": {
+        "texte": "La lettre ه (séance 14).",
+        "seance": "A-014"
+      }
+    },
+    {
+      "partie": 3,
+      "notion": "Bilan de l'alphabet",
+      "simple": "Regroupez les lettres qui ont le même corps : seuls les points les distinguent.",
+      "exemple": {
+        "ar": "ثَوْبٌ",
+        "fr": "un vêtement",
+        "explication": "Corps horizontal, trois points dessus : ث ; un point dessous : ب."
+      },
+      "compare": "ب ت ث, ج ح خ, د ذ, ر ز, س ش, ص ض, ط ظ, ع غ : huit familles, un même corps pour chacune.",
+      "erreur": "Confusion fréquente : regarder la forme sans compter les points. Comptez-les, et regardez s'ils sont dessus ou dessous.",
+      "prerequis": {
+        "texte": "Toutes les séances de l'alphabet (1 à 14).",
+        "seance": "A-014"
+      }
+    }
+  ],
+  "album": {
+    "titre": "Une ville",
+    "dessin": "ville",
+    "ar": "مَدِينَةٌ\nسَاعَةٌ\n\nيَوْمٌ جَدِيدٌ",
+    "fr": "une ville\nune horloge\n\nun jour nouveau",
+    "regle": "و, ي + voyelle : consonnes w, y\nو, ي + soukoun après fatha : aw, ay\nة : ه final avec deux points, se lit t",
+    "schema": {
+      "titre": "Fin de l'alphabet",
+      "branches": [
+        {
+          "titre": "Diphtongue aw",
+          "items": [
+            "يَوْمٌ",
+            "yawmun"
+          ]
+        },
+        {
+          "titre": "t noué",
+          "items": [
+            "ة",
+            "سَاعَةٌ"
+          ]
+        },
+        {
+          "titre": "Même corps",
+          "items": [
+            "ب ت ث",
+            "ج ح خ",
+            "ص ض"
+          ]
+        }
+      ],
+      "trous": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "forme": "qcm",
+        "consigne": "Question globale : que voit-on ?",
+        "choix": [
+          "une ville",
+          "une chambre",
+          "un marché"
+        ],
+        "rep": 0,
+        "corrige": "مَدِينَةٌ = une ville, avec son horloge."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Détail : par quelle lettre finit سَاعَةٌ ?",
+        "choix": [
+          "ة",
+          "ه",
+          "ت"
+        ],
+        "rep": 0,
+        "corrige": "ة : la forme finale de ه, avec deux points."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Réemploi : dans يَوْمٌ, la lettre ي est…",
+        "choix": [
+          "une consonne : y",
+          "une voyelle longue : ī"
+        ],
+        "rep": 0,
+        "corrige": "ي porte une fatha : c'est la consonne y."
+      }
+    ]
+  },
+  "conseils": {
+    "A015.lettres": "ة : la forme finale de ه, avec deux points ; ne la confondez ni avec ه (sans points) ni avec ت (corps horizontal).",
+    "A015.ecoute": "Pour les sons proches (ط / ت, غ / خ, ص / س, ح / ه), écoutez la voyelle voisine et le fond de la gorge (approximations).",
+    "A015.signe": "Sur و ou ي : une voyelle = consonne ; un soukoun après une fatha = aw, ay ; aucun signe après la voyelle de même son = voyelle longue."
+  },
+  "glossaire": [
+    {
+      "ar": "سَاعَةٌ",
+      "fr": "une montre, une horloge, une heure"
+    },
+    {
+      "ar": "مَدِينَةٌ",
+      "fr": "une ville"
+    },
+    {
+      "ar": "يَوْمٌ",
+      "fr": "un jour"
+    },
+    {
+      "ar": "جَدِيدٌ",
+      "fr": "neuf, nouveau"
+    },
+    {
+      "ar": "سَنَةٌ",
+      "fr": "une année"
+    },
+    {
+      "ar": "زَوْجٌ",
+      "fr": "un époux"
+    },
+    {
+      "ar": "نُورٌ",
+      "fr": "une lumière"
+    },
+    {
+      "ar": "بِنْتٌ",
+      "fr": "une fille"
+    },
+    {
+      "ar": "وَلَدٌ",
+      "fr": "un garçon"
+    },
+    {
+      "ar": "ثَوْبٌ",
+      "fr": "un vêtement"
+    }
   ]
 }

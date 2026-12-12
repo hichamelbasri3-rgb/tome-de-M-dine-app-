@@ -139,7 +139,7 @@
             "م"
           ],
           "rep": 0,
-          "corrige": "ن (nūn).",
+          "corrige": "ن (nūn) a un point dessus. م (mīm) n'a aucun point : c'est une petite boucle. Cherchez d'abord le point.",
           "mot": "ن",
           "id": "A-013.e0.1",
           "comp": "A013.lettres"
@@ -153,7 +153,7 @@
             "ل"
           ],
           "rep": 0,
-          "corrige": "قَلَمٌ finit par م.",
+          "corrige": "قَلَمٌ finit par م : la boucle de mīm, avec sa queue qui descend. Un ن final serait un corps arrondi avec un point.",
           "mot": "م",
           "id": "A-013.e0.2",
           "comp": "A013.lettres"
@@ -182,10 +182,10 @@
           "choix": [
             "نَعَمْ",
             "مِنْ",
-            "أَنَا"
+            "عَلَى"
           ],
           "rep": 0,
-          "corrige": "نَعَمْ = oui.",
+          "corrige": "نَعَمْ (oui) : n au début, m à la fin. مِنْ commence par m ; عَلَى par ʿ.",
           "mot": "ن",
           "id": "A-013.e1.1",
           "comp": "A013.ecoute"
@@ -198,7 +198,7 @@
             "مِنْ"
           ],
           "rep": 0,
-          "corrige": "مَتَى = quand ?",
+          "corrige": "On entend matā : m, t, puis un ā long. مَا n'a pas de t ; مِنْ finit par n. Comptez les sons entendus.",
           "mot": "ى",
           "id": "A-013.e1.2",
           "comp": "A013.ecoute"
@@ -246,7 +246,7 @@
             "م"
           ],
           "fr": "najmun : une étoile",
-          "corrige": "نَجْمٌ",
+          "corrige": "نَجْمٌ : ن, ج, م, de droite à gauche. Suivez les sons n-j-m ; le tanwine -un n'est pas une lettre à toucher.",
           "id": "A-013.e3.1",
           "comp": "A013.lettres"
         },
@@ -257,7 +257,7 @@
             "م"
           ],
           "fr": "naʿam : oui",
-          "corrige": "نَعَمْ",
+          "corrige": "نَعَمْ : ن, ع, م. Suivez les sons n-ʿ-m ; le ʿ du milieu est ع, le son serré du fond de la gorge.",
           "id": "A-013.e3.2",
           "comp": "A013.lettres"
         }
@@ -268,9 +268,9 @@
       "consigne": "Dictée : écoutez le mot et écrivez-le.",
       "items": [
         {
-          "audio": "مَدِينَةٌ",
-          "fr": "indice : une ville",
-          "modele": "مَدِينَةٌ",
+          "audio": "يَوْمٌ",
+          "fr": "indice : un jour",
+          "modele": "يَوْمٌ",
           "id": "A-013.e4.1",
           "comp": "A013.ecoute"
         },
@@ -307,7 +307,7 @@
         "ق"
       ],
       "rep": 0,
-      "corrige": "م (mīm).",
+      "corrige": "م (mīm) se lit m : une petite boucle sans point. ن porte un point dessus (n) ; ق en porte deux (q).",
       "mot": "م",
       "id": "A-013.q1",
       "comp": "A013.lettres"
@@ -335,7 +335,7 @@
         "oui"
       ],
       "rep": 0,
-      "corrige": "نَجْمٌ = une étoile.",
+      "corrige": "نَجْمٌ veut dire une étoile. Lisez les lettres n-j-m : « une ville » et « oui » s'écrivent avec d'autres lettres.",
       "id": "A-013.q3",
       "comp": "A013.lettres"
     },
@@ -344,7 +344,7 @@
       "consigne": "Le mot finit-il par un alif maqṣūra ?",
       "ar": "مَتَى",
       "rep": true,
-      "corrige": "Oui : matā.",
+      "corrige": "Oui : مَتَى finit par ى, l'alif maqṣūra, la forme de ي sans ses deux points, qui se lit ā. Regardez la fin : aucun point dessous.",
       "mot": "ى",
       "id": "A-013.q4",
       "comp": "A013.signe"
@@ -369,11 +369,11 @@
       "audio": "عَلَى",
       "choix": [
         "عَلَى",
-        "إِلَى",
-        "أَنَا"
+        "مَتَى",
+        "نَعَمْ"
       ],
       "rep": 0,
-      "corrige": "عَلَى (ʿalā) = sur.",
+      "corrige": "عَلَى (sur) commence par ʿ et finit par ā (ى). مَتَى commence par m ; نَعَمْ par n.",
       "mot": "ع",
       "id": "A-013.q6",
       "comp": "A013.ecoute"
@@ -384,7 +384,7 @@
       "audio": "نَجْمٌ",
       "fr": "indice : une étoile",
       "rep": "نَجْمٌ",
-      "corrige": "نَجْمٌ",
+      "corrige": "نَجْمٌ s'écrit ن, ج, م. Un son, une lettre : n, j, m ; la fin -un est le tanwine, posé sur م.",
       "id": "A-013.q7",
       "comp": "A013.ecoute"
     },
@@ -394,7 +394,7 @@
       "audio": "نَعَمْ",
       "fr": "indice : oui",
       "rep": "نَعَمْ",
-      "corrige": "نَعَمْ",
+      "corrige": "نَعَمْ s'écrit ن, ع, م. Le son serré du milieu est ع, pas un simple arrêt ء. Le soukoun sur م marque la fin sans voyelle.",
       "id": "A-013.q8",
       "comp": "A013.ecoute"
     }
@@ -447,5 +447,323 @@
   "retenir": [
     "م : petite boucle, queue qui descend. ن : corps arrondi, un point dessus.",
     "Le son ā final s'écrit ا (لَا, أَنَا) ou ى, sans points (عَلَى, إِلَى). Les deux se lisent ā."
+  ],
+  "exemples_corriges": [
+    {
+      "notion": "م et ن",
+      "comp": "A013.lettres",
+      "items": [
+        {
+          "id": "A-013.x1",
+          "sorte": "direct",
+          "consigne": "Quelle lettre termine قَلَمٌ « un stylo » ?",
+          "ar": "قَلَمٌ",
+          "fr": "un stylo",
+          "raisonnement": [
+            "La dernière lettre est une petite boucle avec une queue qui descend.",
+            "C'est م (mīm), le son m.",
+            "On lit qalamun : ق, ل, م."
+          ]
+        },
+        {
+          "id": "A-013.x2",
+          "sorte": "variation",
+          "consigne": "Où est ن dans جُبْنٌ « du fromage » ?",
+          "ar": "جُبْنٌ",
+          "fr": "du fromage",
+          "raisonnement": [
+            "De droite à gauche : ج, ب, ن.",
+            "ن est à la fin : un corps arrondi, plus profond que ب, avec un point dessus.",
+            "On lit donc jubnun, avec ن à la fin."
+          ]
+        },
+        {
+          "id": "A-013.x3",
+          "sorte": "contraste",
+          "consigne": "Comparez le début de نَعَمْ « oui » et celui de بَلَدٌ « un pays ».",
+          "ar": "نَعَمْ",
+          "fr": "oui",
+          "raisonnement": [
+            "Au début, ن et ب ont presque le même petit corps.",
+            "ن a un point dessus ; ب a un point dessous.",
+            "Piège fréquent : confondre ن et ب au début d'un mot. Regardez la place du point, pas la forme."
+          ],
+          "contraste": {
+            "ar": "بَلَدٌ",
+            "fr": "un pays"
+          }
+        }
+      ]
+    },
+    {
+      "notion": "Le son ā final : ا ou ى",
+      "comp": "A013.signe",
+      "items": [
+        {
+          "id": "A-013.x4",
+          "sorte": "direct",
+          "consigne": "Comment se lit la fin de عَلَى « sur » ?",
+          "ar": "عَلَى",
+          "fr": "sur",
+          "raisonnement": [
+            "La dernière lettre ressemble à ي, mais sans ses deux points : c'est ى.",
+            "Elle ne se lit pas y : elle allonge la fatha d'avant.",
+            "On lit ʿalā, avec un a long."
+          ]
+        },
+        {
+          "id": "A-013.x5",
+          "sorte": "variation",
+          "consigne": "Comment se lit la fin de مَتَى « quand ? » ?",
+          "ar": "مَتَى",
+          "fr": "quand ?",
+          "raisonnement": [
+            "مَتَى finit par ى sans points.",
+            "La fatha sur ت, allongée par ى, donne tā.",
+            "On lit matā, avec un a long."
+          ]
+        },
+        {
+          "id": "A-013.x6",
+          "sorte": "contraste",
+          "consigne": "Comparez la fin de مَتَى et celle de مَعِي « avec moi ».",
+          "ar": "مَتَى",
+          "fr": "quand ?",
+          "raisonnement": [
+            "مَتَى finit par ى, sans points : ā long, matā.",
+            "مَعِي finit par ي, avec deux points : ī long, maʿī.",
+            "Piège fréquent : lire ى comme ي. Sans points, c'est un ā ; avec deux points, un ī ou un y."
+          ],
+          "contraste": {
+            "ar": "مَعِي",
+            "fr": "avec moi"
+          }
+        }
+      ]
+    }
+  ],
+  "a_toi": {
+    "id": "A-013.t1",
+    "forme": "ecrire",
+    "consigne": "À vous : écrivez « du sel » en touchant les lettres, de droite à gauche.",
+    "fr": "du sel",
+    "rep": "مِلْحٌ",
+    "comp": "A013.lettres",
+    "indice": "Trois lettres ; la première est une petite boucle avec une queue.",
+    "rappel": "م : petite boucle et queue ; ن : corps arrondi, un point dessus.",
+    "correction": "مِلْحٌ : م, ل, ح. م au début, en petite boucle ; ح sans point à la fin.",
+    "inedite": {
+      "id": "A-013.t2",
+      "forme": "qcm",
+      "consigne": "Nouveau mot : comment se lit la fin de بَنَى « il a construit » ?",
+      "ar": "بَنَى",
+      "choix": [
+        "-nā",
+        "-nī",
+        "-n"
+      ],
+      "rep": 0,
+      "comp": "A013.signe",
+      "correction": "ى sans points allonge la fatha : banā."
+    }
+  },
+  "aides": [
+    {
+      "partie": 1,
+      "notion": "م et ن",
+      "simple": "م est une petite boucle ; à la fin, sa queue descend. ن a un corps arrondi avec un point dessus : au début, il ressemble à ب ; à la fin, il est plus profond.",
+      "exemple": {
+        "ar": "جُبْنٌ",
+        "fr": "du fromage",
+        "explication": "ن à la fin : corps profond, un point dessus."
+      },
+      "compare": "ب : un point dessous ; ن : un point dessus. Au début du mot, seul le point les distingue.",
+      "erreur": "Confusion fréquente : ن et ت au milieu, qui ont tous deux des points dessus. Comptez : un pour ن, deux pour ت.",
+      "prerequis": {
+        "texte": "ب ت ث : lire une lettre à ses points (séance 3).",
+        "seance": "A-003"
+      }
+    },
+    {
+      "partie": 2,
+      "notion": "Le ā final",
+      "simple": "À la fin d'un mot, le son ā s'écrit ا ou ى. ى ressemble à ي sans ses deux points. Les deux se lisent ā.",
+      "exemple": {
+        "ar": "عَلَى",
+        "fr": "sur",
+        "explication": "ى final, sans points : ʿalā."
+      },
+      "compare": "لَا finit par ا ; عَلَى finit par ى : même son ā.",
+      "erreur": "Confusion fréquente : ajouter les deux points à ى en écrivant. Sans points, c'est ā ; avec points, c'est ī.",
+      "prerequis": {
+        "texte": "Les voyelles longues ا و ي (séance 2).",
+        "seance": "A-002"
+      }
+    }
+  ],
+  "album": {
+    "titre": "La nuit",
+    "dessin": "nuit",
+    "ar": "النَّجْمُ\nالْقَمَرُ",
+    "fr": "l'étoile\nla lune",
+    "regle": "م : petite boucle, queue qui descend\nن : corps arrondi, un point dessus\nā final : ا ou ى",
+    "schema": {
+      "titre": "م, ن et le ā final",
+      "branches": [
+        {
+          "titre": "Petite boucle",
+          "items": [
+            "م",
+            "قَلَمٌ"
+          ]
+        },
+        {
+          "titre": "Un point dessus",
+          "items": [
+            "ن",
+            "النَّجْمُ"
+          ]
+        },
+        {
+          "titre": "ā final",
+          "items": [
+            "لَا",
+            "عَلَى"
+          ]
+        }
+      ],
+      "trous": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "forme": "qcm",
+        "consigne": "Question globale : quand voit-on ce qui est dessiné ?",
+        "choix": [
+          "la nuit",
+          "le matin",
+          "à midi"
+        ],
+        "rep": 0,
+        "corrige": "النَّجْمُ (l'étoile) et الْقَمَرُ (la lune) : on les voit la nuit."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Détail : que veut dire الْقَمَرُ ?",
+        "choix": [
+          "la lune",
+          "l'étoile",
+          "le soleil"
+        ],
+        "rep": 0,
+        "corrige": "الْقَمَرُ = la lune ; l'étoile se dit النَّجْمُ."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Réemploi : par quelle lettre finit النَّجْمُ ?",
+        "choix": [
+          "م",
+          "ن",
+          "ج"
+        ],
+        "rep": 0,
+        "corrige": "Une petite boucle avec une queue : م, an-najmu."
+      }
+    ]
+  },
+  "conseils": {
+    "A013.lettres": "م : petite boucle ; ن : corps arrondi avec un point dessus (ب a le sien dessous).",
+    "A013.ecoute": "m et n : pour m, les lèvres se ferment ; pour n, elles restent ouvertes.",
+    "A013.signe": "Un ى final sans points se lit ā, comme ا ; avec deux points (ي), c'est ī."
+  },
+  "glossaire": [
+    {
+      "ar": "إِلَى",
+      "fr": "vers"
+    },
+    {
+      "ar": "مَدِينَةٌ",
+      "fr": "une ville"
+    },
+    {
+      "ar": "يَوْمٌ",
+      "fr": "un jour"
+    },
+    {
+      "ar": "نَعَمْ",
+      "fr": "oui"
+    },
+    {
+      "ar": "نَجْمٌ",
+      "fr": "une étoile"
+    },
+    {
+      "ar": "قَلَمٌ",
+      "fr": "un stylo"
+    },
+    {
+      "ar": "عَلَى",
+      "fr": "sur"
+    },
+    {
+      "ar": "مَتَى",
+      "fr": "quand ?"
+    },
+    {
+      "ar": "مِنْ",
+      "fr": "de"
+    },
+    {
+      "ar": "مَا",
+      "fr": "quoi ?"
+    },
+    {
+      "ar": "لَا",
+      "fr": "non"
+    },
+    {
+      "ar": "أَنَا",
+      "fr": "moi"
+    },
+    {
+      "ar": "جُبْنٌ",
+      "fr": "du fromage"
+    },
+    {
+      "ar": "مِلْحٌ",
+      "fr": "du sel"
+    },
+    {
+      "ar": "مَعِي",
+      "fr": "avec moi"
+    },
+    {
+      "ar": "بَنَى",
+      "fr": "il a construit"
+    },
+    {
+      "ar": "بَلَدٌ",
+      "fr": "un pays"
+    },
+    {
+      "ar": "النَّجْمُ",
+      "fr": "l'étoile"
+    },
+    {
+      "ar": "الْقَمَرُ",
+      "fr": "la lune"
+    }
   ]
 }

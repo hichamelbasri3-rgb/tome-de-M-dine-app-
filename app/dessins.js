@@ -122,4 +122,25 @@ export const DESSINS = {
     <path d="M150 104l40 -40l6 6l-40 40z" fill="${P.emeraude}"/><path d="M150 104l-4 10l10 -4z" fill="${P.petrole}"/>
     <rect x="96" y="96" width="26" height="22" rx="4" fill="${P.petrole}"/><rect x="102" y="88" width="14" height="10" fill="${P.petrole}"/>
   `),
+  nuit: svg('Un ciel de nuit au-dessus des toits : un croissant de lune et des étoiles', `
+    <rect width="320" height="200" fill="${P.petrole}"/>
+    <path d="M232 34a30 30 0 1 0 22 52a24 24 0 1 1 -22 -52z" fill="${P.or}"/>
+    ${[[60, 40], [110, 26], [150, 60], [190, 30], [290, 100], [40, 90], [100, 80]].map(([x, y]) => `<path d="M${x} ${y - 7}L${x + 2} ${y - 2}L${x + 7} ${y}L${x + 2} ${y + 2}L${x} ${y + 7}L${x - 2} ${y + 2}L${x - 7} ${y}L${x - 2} ${y - 2}z" fill="${P.fond}"/>`).join('')}
+    <rect x="0" y="140" width="320" height="60" fill="${P.emeraude}"/>
+    <rect x="20" y="120" width="70" height="80" fill="${P.mur}"/><rect x="100" y="132" width="60" height="68" fill="${P.sable}"/>
+    <rect x="170" y="112" width="80" height="88" fill="${P.mur}"/><rect x="260" y="128" width="50" height="72" fill="${P.sable}"/>
+    ${arc(40, 140, 20, 34, P.or)}${arc(120, 150, 18, 30, P.or)}${arc(198, 132, 24, 40, P.or)}${arc(276, 146, 18, 30, P.or)}
+  `),
+  ville: svg('Une ville : des maisons à arcs et une tour avec une grande horloge', `
+    <rect width="320" height="200" fill="${P.fond}"/>
+    <rect y="170" width="320" height="30" fill="${P.sable}"/>
+    <rect x="136" y="40" width="48" height="130" fill="${P.mur}" stroke="${P.petrole}" stroke-width="2"/>
+    <path d="M130 42L160 14L190 42z" fill="${P.emeraude}"/>
+    <circle cx="160" cy="70" r="16" fill="${P.fond}" stroke="${P.petrole}" stroke-width="3"/>
+    <path d="M160 70V60M160 70h8" stroke="${P.petrole}" stroke-width="2.5" stroke-linecap="round"/>
+    ${arc(150, 120, 20, 50, P.petrole)}
+    <rect x="16" y="110" width="100" height="60" fill="${P.sable}"/><rect x="204" y="100" width="100" height="70" fill="${P.sable}"/>
+    ${arc(30, 128, 22, 42, P.emeraude)}${arc(72, 128, 22, 42, P.emeraude)}${arc(220, 120, 22, 50, P.emeraude)}${arc(264, 120, 22, 50, P.emeraude)}
+    <rect x="16" y="104" width="100" height="8" fill="${P.or}"/><rect x="204" y="94" width="100" height="8" fill="${P.or}"/>
+  `),
 };

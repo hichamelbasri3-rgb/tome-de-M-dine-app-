@@ -205,7 +205,7 @@
             "ر"
           ],
           "rep": 0,
-          "corrige": "ك est lunaire.",
+          "corrige": "ك est lunaire : devant elle, le lām de l'article se prononce (al-k…). س et ر sont solaires : elles prennent la chadda. Pour trouver, dites al- devant la lettre.",
           "mot": "ك",
           "id": "A-012.e1.2",
           "comp": "A012.signe"
@@ -229,7 +229,7 @@
             "ـلـ"
           ],
           "rep": 0,
-          "corrige": "Au début : لـ.",
+          "corrige": "Au début, lām s'écrit لـ : la haste monte et le trait part vers la gauche pour s'attacher. ـل est la forme de la fin, qui descend sous la ligne.",
           "mot": "ل",
           "id": "A-012.e1.4",
           "comp": "A012.signe"
@@ -247,7 +247,7 @@
             "ق"
           ],
           "rep": 0,
-          "corrige": "كِتَابٌ : k ordinaire.",
+          "corrige": "كِتَابٌ commence par ك, le k ordinaire, dit à l'avant de la bouche. ق se dit plus au fond. Écoutez où naît le son.",
           "mot": "ك",
           "id": "A-012.e2.1",
           "comp": "A012.ecoute"
@@ -259,7 +259,7 @@
             "ك"
           ],
           "rep": 0,
-          "corrige": "قَلَمٌ : q profond.",
+          "corrige": "قَلَمٌ commence par ق, un k dit très au fond de la bouche. ك se dit plus en avant. Comparez kalbun et qalamun.",
           "mot": "ق",
           "id": "A-012.e2.2",
           "comp": "A012.ecoute"
@@ -277,18 +277,18 @@
             "ب"
           ],
           "fr": "kalbun : un chien",
-          "corrige": "كَلْبٌ",
+          "corrige": "كَلْبٌ : ك, ل, ب, de droite à gauche. Suivez les sons k-l-b ; le soukoun sur ل montre qu'aucune voyelle ne suit.",
           "id": "A-012.e3.1",
           "comp": "A012.lettres"
         },
         {
           "mots": [
-            "ل",
             "ب",
-            "ن"
+            "ل",
+            "د"
           ],
-          "fr": "labanun : du lait",
-          "corrige": "لَبَنٌ",
+          "fr": "baladun : un pays",
+          "corrige": "بَلَدٌ : ب, ل, د. ل au milieu, attaché des deux côtés ; د ne s'attache pas.",
           "id": "A-012.e3.2",
           "comp": "A012.lettres"
         }
@@ -299,9 +299,9 @@
       "consigne": "Dictée : écoutez le mot et écrivez-le.",
       "items": [
         {
-          "audio": "الشَّمْسُ",
-          "fr": "indice : le soleil (lettre solaire)",
-          "modele": "الشَّمْسُ",
+          "audio": "الدَّرْسُ",
+          "fr": "indice : la leçon (lettre solaire)",
+          "modele": "الدَّرْسُ",
           "id": "A-012.e4.1",
           "comp": "A012.ecoute"
         },
@@ -324,7 +324,7 @@
         "ق"
       ],
       "rep": 0,
-      "corrige": "ك (kāf).",
+      "corrige": "ك (kāf) est le k ordinaire. ق (qāf), le k profond, porte deux points dessus. Regardez les points : ك n'en a pas.",
       "mot": "ك",
       "id": "A-012.q1",
       "comp": "A012.lettres"
@@ -351,14 +351,14 @@
     },
     {
       "forme": "qcm",
-      "consigne": "Comment se lit الزَّهْرَةُ ?",
+      "consigne": "Comment se lit الدَّرْسُ ?",
       "choix": [
-        "az-zahratu",
-        "al-zahratu",
-        "az-zahratun"
+        "ad-darsu",
+        "al-darsu",
+        "ad-darsun"
       ],
       "rep": 0,
-      "corrige": "ز est solaire, et l'article enlève le tanwine : az-zahratu.",
+      "corrige": "ad-darsu : د est solaire (chadda), le lām est muet ; après l'article, pas de tanwine.",
       "mot": "ز",
       "id": "A-012.q4",
       "comp": "A012.signe"
@@ -384,7 +384,7 @@
         "du lait"
       ],
       "rep": 0,
-      "corrige": "كَلْبٌ = un chien.",
+      "corrige": "كَلْبٌ veut dire un chien. Lisez chaque lettre, k-l-b : « un livre » commencerait par k-t, « du lait » par l.",
       "id": "A-012.q6",
       "comp": "A012.lettres"
     },
@@ -394,17 +394,17 @@
       "audio": "كَلْبٌ",
       "fr": "indice : un chien",
       "rep": "كَلْبٌ",
-      "corrige": "كَلْبٌ",
+      "corrige": "كَلْبٌ s'écrit ك, ل, ب. Touchez une lettre par son entendu : k, l, b ; la fin -un est le tanwine, pas une lettre.",
       "id": "A-012.q7",
       "comp": "A012.ecoute"
     },
     {
       "forme": "ecrire",
       "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
-      "audio": "لَبَنٌ",
-      "fr": "indice : du lait",
-      "rep": "لَبَنٌ",
-      "corrige": "لَبَنٌ",
+      "audio": "عَسَلٌ",
+      "fr": "indice : du miel",
+      "rep": "عَسَلٌ",
+      "corrige": "عَسَلٌ : ع, س, ل. ل finit le mot en descendant sous la ligne.",
       "id": "A-012.q8",
       "comp": "A012.ecoute"
     }
@@ -458,5 +458,322 @@
   "retenir": [
     "ك : petit signe à l'intérieur ; ل descend sous la ligne à la fin. ل suivi de ا s'écrit لَا.",
     "Lettre lunaire : le lām se prononce (الْقَمَرُ). Lettre solaire : le lām est muet, la lettre suivante porte une chadda (الشَّمْسُ)."
+  ],
+  "exemples_corriges": [
+    {
+      "notion": "ك et ل : deux grandes lettres montantes",
+      "comp": "A012.lettres",
+      "items": [
+        {
+          "id": "A-012.x1",
+          "sorte": "direct",
+          "consigne": "Quelle lettre commence كِتَابٌ « un livre » ?",
+          "ar": "كِتَابٌ",
+          "fr": "un livre",
+          "raisonnement": [
+            "La première lettre est grande et montante, avec un petit signe à l'intérieur.",
+            "C'est ك (kāf), un k ordinaire, plus en avant que ق.",
+            "On lit kitābun : ك, ت, ا, ب."
+          ]
+        },
+        {
+          "id": "A-012.x2",
+          "sorte": "variation",
+          "consigne": "Où est ل dans بَلَدٌ « un pays » ?",
+          "ar": "بَلَدٌ",
+          "fr": "un pays",
+          "raisonnement": [
+            "De droite à gauche : ب, ل, د.",
+            "ل est au milieu : une haute barre droite, attachée des deux côtés.",
+            "On lit baladun."
+          ]
+        },
+        {
+          "id": "A-012.x3",
+          "sorte": "contraste",
+          "consigne": "Comparez la fin de عَسَلٌ « du miel » et celle de دِيكٌ « un coq ».",
+          "ar": "عَسَلٌ",
+          "fr": "du miel",
+          "raisonnement": [
+            "عَسَلٌ finit par ل : la barre descend sous la ligne en une courbe.",
+            "دِيكٌ finit par ك : la grande lettre garde son petit signe intérieur.",
+            "Piège fréquent : confondre ل avec ا au début d'un mot. ل s'attache à la lettre suivante ; ا jamais."
+          ],
+          "contraste": {
+            "ar": "دِيكٌ",
+            "fr": "un coq"
+          }
+        }
+      ]
+    },
+    {
+      "notion": "Lettres lunaires et solaires",
+      "comp": "A012.signe",
+      "items": [
+        {
+          "id": "A-012.x4",
+          "sorte": "direct",
+          "consigne": "Comment se lit الْكِتَابُ « le livre » ?",
+          "ar": "الْكِتَابُ",
+          "fr": "le livre",
+          "raisonnement": [
+            "Après l'article vient ك, une lettre lunaire.",
+            "Le lām porte un soukoun et se prononce : al-.",
+            "On lit al-kitābu, sans chadda sur ك."
+          ]
+        },
+        {
+          "id": "A-012.x5",
+          "sorte": "variation",
+          "consigne": "Comment se lit الدَّرْسُ « la leçon » ?",
+          "ar": "الدَّرْسُ",
+          "fr": "la leçon",
+          "raisonnement": [
+            "Après l'article vient د, une lettre solaire.",
+            "Le lām n'a pas de soukoun et ne se prononce pas ; د porte une chadda.",
+            "On lit ad-darsu, le d doublé."
+          ]
+        },
+        {
+          "id": "A-012.x6",
+          "sorte": "contraste",
+          "consigne": "Comparez الْبَابُ « la porte » et الدَّرْسُ « la leçon ».",
+          "ar": "الْبَابُ",
+          "fr": "la porte",
+          "raisonnement": [
+            "الْبَابُ : soukoun sur le lām, pas de chadda après : al-bābu.",
+            "الدَّرْسُ : pas de soukoun, une chadda sur د : ad-darsu.",
+            "Piège fréquent : prononcer le lām partout. Regardez la lettre qui suit l'article : une chadda signale une lettre solaire."
+          ],
+          "contraste": {
+            "ar": "الدَّرْسُ",
+            "fr": "la leçon"
+          }
+        }
+      ]
+    }
+  ],
+  "a_toi": {
+    "id": "A-012.t1",
+    "forme": "qcm",
+    "consigne": "À vous : comment se lit الْعَسَلُ « le miel » ?",
+    "ar": "الْعَسَلُ",
+    "choix": [
+      "al-ʿasalu",
+      "aʿ-ʿasalu",
+      "a-ʿasalu"
+    ],
+    "rep": 0,
+    "comp": "A012.signe",
+    "indice": "Regardez la lettre juste après l'article : porte-t-elle une chadda ?",
+    "rappel": "Lettre lunaire : le lām se prononce (soukoun). Lettre solaire : le lām est muet, la lettre suivante porte une chadda.",
+    "correction": "ع est lunaire : pas de chadda après l'article, le lām porte un soukoun. On lit al-ʿasalu.",
+    "inedite": {
+      "id": "A-012.t2",
+      "forme": "ecrire",
+      "consigne": "Nouveau mot, sans modèle : écrivez « un coq » en touchant les lettres.",
+      "fr": "un coq",
+      "rep": "دِيكٌ",
+      "comp": "A012.lettres",
+      "correction": "دِيكٌ : د, ي, ك. د ne s'attache pas à ي ; ك garde son petit signe intérieur à la fin."
+    }
+  },
+  "aides": [
+    {
+      "partie": 1,
+      "notion": "ك et ل",
+      "simple": "ك et ل sont deux grandes lettres montantes. ك porte un petit signe à l'intérieur ; ل descend sous la ligne à la fin du mot.",
+      "exemple": {
+        "ar": "بَلَدٌ",
+        "fr": "un pays",
+        "explication": "ل au milieu : une haute barre attachée des deux côtés."
+      },
+      "compare": "ق (séance 11) est un k profond ; ك est un k ordinaire, plus en avant.",
+      "erreur": "Confusion fréquente : ل au début et ا. ل s'attache à la lettre suivante ; ا ne s'attache jamais.",
+      "prerequis": {
+        "texte": "ف et ق (séance 11).",
+        "seance": "A-011"
+      }
+    },
+    {
+      "partie": 2,
+      "notion": "Lunaires et solaires",
+      "simple": "Après l'article, regardez la lettre suivante. Sans chadda : le lām se prononce. Avec une chadda : le lām est muet.",
+      "exemple": {
+        "ar": "الدَّرْسُ",
+        "fr": "la leçon",
+        "explication": "Chadda sur د : ad-darsu, le lām est muet."
+      },
+      "compare": "الْبَابُ (al-bābu) : lām prononcé ; الدَّرْسُ (ad-darsu) : lām muet.",
+      "erreur": "Confusion fréquente : vouloir apprendre la liste par cœur avant de lire. La chadda écrite suffit à décider.",
+      "prerequis": {
+        "texte": "L'article الْ (séance 11) et la chadda (séance 5).",
+        "seance": "A-011"
+      }
+    }
+  ],
+  "album": {
+    "titre": "Le livre et la leçon",
+    "dessin": "maison",
+    "ar": "الْكِتَابُ\nالدَّرْسُ",
+    "fr": "le livre\nla leçon",
+    "regle": "ك : petit signe intérieur\nل : descend sous la ligne à la fin\nPas de chadda après الْ : lām prononcé\nChadda après الْ : lām muet",
+    "schema": {
+      "titre": "Le lām de l'article",
+      "branches": [
+        {
+          "titre": "Lunaire : lām prononcé",
+          "items": [
+            "الْكِتَابُ",
+            "al-kitābu"
+          ]
+        },
+        {
+          "titre": "Solaire : lām muet",
+          "items": [
+            "الدَّرْسُ",
+            "ad-darsu"
+          ]
+        },
+        {
+          "titre": "Lettres de la séance",
+          "items": [
+            "ك",
+            "ل"
+          ]
+        }
+      ],
+      "trous": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "forme": "qcm",
+        "consigne": "Question globale : de quoi parlent ces deux mots ?",
+        "choix": [
+          "de l'étude",
+          "d'un repas",
+          "d'un voyage"
+        ],
+        "rep": 0,
+        "corrige": "الْكِتَابُ (le livre) et الدَّرْسُ (la leçon) : on parle d'étude."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Détail : dans lequel de ces mots le lām est-il muet ?",
+        "choix": [
+          "الدَّرْسُ",
+          "الْكِتَابُ"
+        ],
+        "rep": 0,
+        "corrige": "الدَّرْسُ : chadda sur د, le lām ne se prononce pas."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Réemploi : comment se lit الْكِتَابُ ?",
+        "choix": [
+          "al-kitābu",
+          "ak-kitābu",
+          "a-kitābu"
+        ],
+        "rep": 0,
+        "corrige": "ك est lunaire : soukoun sur le lām, al-kitābu."
+      }
+    ]
+  },
+  "conseils": {
+    "A012.lettres": "ك : petit signe intérieur ; ل : haute barre qui descend sous la ligne à la fin.",
+    "A012.ecoute": "ك se dit plus en avant que ق, comme le k français (approximation).",
+    "A012.signe": "Regardez la lettre après الْ : une chadda = lām muet ; un soukoun sur le lām = lām prononcé."
+  },
+  "glossaire": [
+    {
+      "ar": "سَمَكٌ",
+      "fr": "du poisson"
+    },
+    {
+      "ar": "الْقَمَرُ",
+      "fr": "la lune"
+    },
+    {
+      "ar": "الْجَمَلُ",
+      "fr": "le chameau"
+    },
+    {
+      "ar": "الشَّمْسُ",
+      "fr": "le soleil"
+    },
+    {
+      "ar": "النَّوْمُ",
+      "fr": "le sommeil"
+    },
+    {
+      "ar": "النَّجْمُ",
+      "fr": "l'étoile"
+    },
+    {
+      "ar": "السَّمَكُ",
+      "fr": "le poisson"
+    },
+    {
+      "ar": "الزَّهْرَةُ",
+      "fr": "la fleur"
+    },
+    {
+      "ar": "لَبَنٌ",
+      "fr": "du lait"
+    },
+    {
+      "ar": "بَلَدٌ",
+      "fr": "un pays"
+    },
+    {
+      "ar": "عَسَلٌ",
+      "fr": "du miel"
+    },
+    {
+      "ar": "الْعَسَلُ",
+      "fr": "le miel"
+    },
+    {
+      "ar": "دِيكٌ",
+      "fr": "un coq"
+    },
+    {
+      "ar": "الدَّرْسُ",
+      "fr": "la leçon"
+    },
+    {
+      "ar": "الْكِتَابُ",
+      "fr": "le livre"
+    },
+    {
+      "ar": "الْبَابُ",
+      "fr": "la porte"
+    },
+    {
+      "ar": "كِتَابٌ",
+      "fr": "un livre"
+    },
+    {
+      "ar": "كَلْبٌ",
+      "fr": "un chien"
+    },
+    {
+      "ar": "قَلَمٌ",
+      "fr": "un stylo"
+    }
   ]
 }
