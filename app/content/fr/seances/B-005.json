@@ -122,6 +122,9 @@
       "fr": "Anas : Oui. Au revoir, mon frère."
     },
     {
+      "t": "pratique"
+    },
+    {
       "t": "verif",
       "id": "B-005.v1",
       "comp": "B005.salutations",
@@ -163,6 +166,9 @@
       "t": "exemple",
       "ar": "لَا، الدَّرْسُ سَهْلٌ.",
       "fr": "Anas : Non, la leçon est facile."
+    },
+    {
+      "t": "pratique"
     },
     {
       "t": "texte",
@@ -291,6 +297,37 @@
           "mot": "مَدِينَةٌ",
           "id": "B-005.e0.4",
           "comp": "B005.vocabulaire"
+        },
+        {
+          "id": "B-005.e0.5",
+          "consigne": "Complétez la réponse d'Anas.",
+          "replique": true,
+          "ar": "كَيْفَ حَالُكَ؟ ___، الْحَمْدُ لِلَّهِ.",
+          "indice": "Rachid demande des nouvelles ; Anas répond.",
+          "choix": [
+            "بِخَيْرٍ",
+            "إِلَى اللِّقَاءِ",
+            "نَعَمْ"
+          ],
+          "rep": 0,
+          "mot": "بِخَيْرٍ",
+          "comp": "B005.salutations",
+          "corrige": "بِخَيْرٍ، الْحَمْدُ لِلَّهِ : à كَيْفَ حَالُكَ؟ on répond « bien ». إِلَى اللِّقَاءِ sert à se quitter ; نَعَمْ répond par oui à une question fermée."
+        },
+        {
+          "id": "B-005.e0.6",
+          "consigne": "Complétez la réponse d'Anas.",
+          "replique": true,
+          "ar": "مِنْ أَيْنَ أَنْتَ؟ أَنَا ___ فَرَنْسَا.",
+          "indice": "Rachid demande d'où vient Anas.",
+          "choix": [
+            "مِنْ",
+            "فِي",
+            "عَاصِمَةُ"
+          ],
+          "rep": 0,
+          "comp": "B005.nationalites",
+          "corrige": "أَنَا مِنْ فَرَنْسَا : la question مِنْ أَيْنَ (d'où) appelle مِنْ (de) dans la réponse. فِي veut dire « dans » ; عَاصِمَةُ sert pour une capitale."
         }
       ]
     },
@@ -532,6 +569,37 @@
             "أَنَا مِنْ …",
             "أَنَا …ـِيٌّ"
           ]
+        },
+        {
+          "id": "B-005.e9.3",
+          "situation": "Cette fois, vous êtes d'Inde.",
+          "question": "مِنْ أَيْنَ أَنْتَ؟",
+          "fr": "Changement de situation : vous venez d'Inde. Répondez : votre pays, puis votre nationalité.",
+          "debuts": [
+            "أَنَا مِنَ …",
+            "أَنَا …ـِيٌّ"
+          ],
+          "modele": "أَنَا مِنَ الْهِنْدِ. أَنَا هِنْدِيٌّ.",
+          "comp": "B005.nationalites"
+        },
+        {
+          "id": "B-005.e9.4",
+          "situation": "On vous interroge sur le Japon.",
+          "question": "مَا عَاصِمَةُ الْيَابَانِ؟",
+          "fr": "Changement de situation : on vous demande la capitale du Japon. Répondez par une phrase complète.",
+          "debuts": [
+            "… عَاصِمَةُ …"
+          ],
+          "modele": "طُوكْيُو عَاصِمَةُ الْيَابَانِ.",
+          "comp": "B005.capitales"
+        },
+        {
+          "id": "B-005.e9.5",
+          "personnel": true,
+          "question": "مِنْ أَيْنَ أَنْتَ؟",
+          "fr": "Pour vous-même, sans aide : votre pays, puis votre nationalité. Le modèle n'apparaît qu'après votre réponse.",
+          "modele": "أَنَا مِنْ فَرَنْسَا. أَنَا فَرَنْسِيٌّ.",
+          "comp": "B005.nationalites"
         }
       ]
     },

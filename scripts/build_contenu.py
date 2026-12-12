@@ -62,7 +62,7 @@ ALPHABET = set("ابتثجحخدذرزسشصضطظعغفقكلمنهويءىة")
 # Album (demande du 6 décembre 2026) : une fiche par séance, en fin de leçon = un dessin sans être vivant (app/dessins.js),
 # un texte très court avec les mots et règles de la séance, sa traduction, la règle en une phrase.
 DESSINS = set(re.findall(r"^  '?([a-z0-9-]+)'?: ", open(os.path.join(RACINE, "app", "dessins.js"), encoding="utf-8").read(), re.M))
-BLOCS = ("texte", "titre", "exemple", "formes", "verif", "decomposition", "carte")  # verif : vérification ; carte : carte mentale
+BLOCS = ("texte", "titre", "exemple", "formes", "verif", "decomposition", "carte", "pratique")  # pratique : pratique du dialogue qui précède (G2)  # verif : vérification ; carte : carte mentale
 TYPES = ("ecriture", "grammaire", "lecture", "expression", "revision")
 # Totaux du programme « langue seule » (docs/programme_54_semaines.md), plus le module F « Vers le B2 » (6 décembre 2026)
 TOTAL = 300
@@ -230,7 +230,8 @@ def controler_profil(s, sid, problemes):
 # V4 (lots 5C, 5H, 5I) : les cinq leçons pilotes ont des exemples corrigés, « À vous de jouer », les aides
 # « Je n'ai pas compris » et un schéma d'album à reconstruire. Les autres séances les recevront après validation.
 PILOTES = ("A-001", "A-002", "A-004", "B-001", "B-006")
-DECOUVERTE = ("A-001", "A-002", "A-004")  # G1b : séances de l'alphabet soumises aux trois niveaux (étendu au fil de la généralisation)
+DECOUVERTE = ("A-001", "A-002", "A-004")
+DIALOGUES = ("B-005",)  # G2 : séances dont les dialogues suivent les dix activités demandées (étendu au fil de la généralisation)  # G1b : séances de l'alphabet soumises aux trois niveaux (étendu au fil de la généralisation)
 # Lettres d'un mot pour les niveaux de l'alphabet : hamza portée = sa lettre support + ء ; ى et ة restent des lettres à part.
 SUPPORTS = {"أ": "اء", "إ": "اء", "آ": "اء", "ؤ": "وء", "ئ": "يء"}
 
@@ -695,6 +696,33 @@ def main():
         for x in seances:
             if x["id"] == sid:
                 x["decouverte"], x["cibles"] = dict(sorted(trouves.items())), "".join(sorted(cibles))
+    # G2 (arbitrage du 12 décembre 2026) : un dialogue (au moins deux personnes) est suivi de sa pratique (écoute complète,
+    # phrase par phrase, répétition, jeu de rôle, inversion des rôles, enregistrement facultatif : bloc « pratique ») ;
+    # la séance fait compléter une réplique, changer de situation et répondre pour soi sans modèle visible.
+    for sid in DIALOGUES:
+        s = json.load(open(os.path.join(CONTENU, "seances", sid + ".json"), encoding="utf-8"))
+        qui, groupes = [], []
+        for b in s["contenu"] + [{"t": "titre"}]:
+            d = re.match(r"^([A-ZÀ-Ý][\w'-]+) : ", b.get("fr", "")) if b.get("t") == "exemple" else None
+            if d:
+                qui.append(d.group(1))
+                continue
+            if qui:
+                groupes.append((qui, b.get("t") == "pratique"))
+            if b.get("t") == "pratique" and not qui:
+                problemes.append("%s (G2) : bloc « pratique » sans dialogue juste avant" % sid)
+            qui = []
+        for q, pratique in groupes:
+            if len(set(q)) >= 2 and not pratique:
+                problemes.append("%s (G2) : dialogue (%s) sans pratique juste après" % (sid, " / ".join(dict.fromkeys(q))))
+        items = [it for e in s["exercices"] for it in e["items"]]
+        orales = [it for e in s["exercices"] if e["forme"] == "oral" for it in e["items"]]
+        if not any(it.get("replique") for it in items):
+            problemes.append("%s (G2) : aucune réplique de dialogue à compléter (« replique »)" % sid)
+        if not any(it.get("situation") for it in orales):
+            problemes.append("%s (G2) : aucun jeu de rôle dans une autre situation (« situation »)" % sid)
+        if not any(it.get("personnel") and it.get("question") and not it.get("debuts") for it in orales):
+            problemes.append("%s (G2) : aucune réponse personnelle sans modèle visible ni amorces (« personnel »)" % sid)
     # Un exercice qui note un mot (« mot ») doit viser une carte : une lettre, un mot ou une expression d'une séance
     for chemin in sorted(glob.glob(os.path.join(CONTENU, "seances", "*.json"))):
         s = json.load(open(chemin, encoding="utf-8"))

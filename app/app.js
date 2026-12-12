@@ -357,6 +357,59 @@ function blocPhrase(texteAr, texteFr, img, locuteur = null, cote = '', lecture =
       : R().arabeDabord ? [a, tr, f] : [f, a, tr]));
 }
 
+// Pratique d'un dialogue (G2, arbitrage du 12 décembre 2026) : écoute complète, phrase par phrase, répétition après le modèle,
+// jeu de rôle puis inversion des rôles ; traduction repliée ; enregistrement facultatif comparé au modèle. Rien n'est noté.
+// Sans voix arabe : « Écoute à vérifier », la réplique se lit en lettres latines.
+function blocPratique(lignes) {
+  const roles = [...new Set(lignes.map((l) => l.qui))];
+  const zone = h('div', { class: 'pratique-zone', 'aria-live': 'polite' });
+  const marquer = (l) => { lignes.forEach((x) => x.bulle?.classList.toggle('en-cours', x === l)); };
+  const traduction = (l) => h('details', { class: 'traduction' }, h('summary', {}, 'Traduction'), h('div', { class: 'fr doux' }, l.fr));
+  const sansSon = () => (voixArabe ? null : h('p', { class: 'doux petit', 'data-ecoute': 'a-verifier' }, h('span', { class: 'mention' }, 'Écoute à vérifier'), ' Pas de voix arabe sur cet appareil : lisez chaque réplique à voix haute en suivant les lettres latines.'));
+  const replique = (l) => h('div', { class: 'bloc pratique-ligne', 'data-qui': l.qui }, h('div', { class: 'locuteur' }, l.qui),
+    h('div', { class: 'phrase-ar' }, arP(l.ar), ' ', boutonSon(l.ar), boutonLent(l.ar)), voixArabe ? null : h('div', { class: 'translit' }, L.translitterer(l.ar)), traduction(l));
+  const comparer = () => h('details', { class: 'traduction' }, h('summary', {}, 'Comparer avec ma voix (facultatif)'),
+    h('p', { class: 'doux petit' }, 'Enregistrez-vous, réécoutez-vous, puis écoutez le modèle. Rien n’est gardé ni noté.'), enregistreur());
+  const tout = () => {
+    zone.replaceChildren(h('h3', {}, 'Écouter tout le dialogue'), sansSon(), ...lignes.map(replique));
+    if (!voixArabe) return;
+    speechSynthesis.cancel();
+    for (const l of lignes) { const u = new SpeechSynthesisUtterance(l.ar); u.voice = voixArabe; u.lang = voixArabe.lang; u.rate = R().vitesseVoix || 0.8; u.onstart = () => marquer(l); u.onend = () => marquer(null); speechSynthesis.speak(u); }
+  };
+  // Répéter : une réplique à la fois, écoutée puis redite ; la suivante à la demande.
+  const repeter = (i = 0) => {
+    const l = lignes[i]; marquer(l);
+    zone.replaceChildren(h('h3', {}, `Répéter après le modèle : réplique ${i + 1} sur ${lignes.length}`), sansSon(), replique(l),
+      h('p', {}, 'Écoutez, puis répétez à voix haute, au même rythme.'), comparer(),
+      h('div', { class: 'actions' }, i + 1 < lignes.length ? h('button', { class: 'principal', 'data-suite': '', onclick: () => repeter(i + 1) }, 'Réplique suivante') : h('button', { class: 'principal', onclick: () => fin('Répétition terminée.') }, 'Terminer')));
+    if (voixArabe) setTimeout(() => parler(l.ar), 250);
+  };
+  // Jeu de rôle : l'appli dit les répliques de l'autre ; pour les vôtres, le sens seul, puis le modèle à la demande.
+  const jouer = (role, i = 0) => {
+    if (i >= lignes.length) {
+      const autre = roles.find((r) => r !== role);
+      return fin(`Rôle de ${role} joué.`, autre ? h('button', { class: 'principal', 'data-role': autre, onclick: () => jouer(autre) }, `Inverser les rôles : jouer ${autre}`) : null);
+    }
+    const l = lignes[i], suite = h('div', { class: 'actions' }, h('button', { class: 'principal', 'data-suite': '', onclick: () => jouer(role, i + 1) }, 'Suite'));
+    marquer(l);
+    const tete = h('h3', {}, `Vous jouez ${role} : réplique ${i + 1} sur ${lignes.length}`);
+    if (l.qui !== role) {
+      zone.replaceChildren(tete, sansSon(), replique(l), suite);
+      if (voixArabe) setTimeout(() => parler(l.ar), 250);
+      return;
+    }
+    const modele = h('div', { hidden: true }, replique(l), comparer(), suite);
+    zone.replaceChildren(tete, h('div', { class: 'bloc a-vous', 'data-a-vous': '' }, h('div', { class: 'surtitre' }, 'À vous'), h('p', {}, 'Dites en arabe : « ', l.fr, ' »')),
+      h('div', { class: 'actions' }, h('button', { class: 'principal', 'data-modele': '', onclick: (e) => { e.currentTarget.parentNode.remove(); modele.hidden = false; if (voixArabe) parler(l.ar); } }, 'Voir la réplique modèle')), modele);
+  };
+  const fin = (texte, ...plus) => { marquer(null); zone.replaceChildren(h('p', {}, texte), h('div', { class: 'actions' }, ...plus.filter(Boolean))); };
+  return h('section', { class: 'bloc pratique', 'data-pratique': '' }, h('div', { class: 'surtitre' }, 'Pratiquer le dialogue'),
+    h('p', { class: 'doux petit' }, 'Facultatif, non noté. Écoutez tout, répétez réplique par réplique, puis jouez un rôle et inversez les rôles.'),
+    h('div', { class: 'choix-aides' }, h('button', { type: 'button', class: 'petit', 'data-mode': 'tout', onclick: tout }, 'Écouter tout le dialogue'),
+      h('button', { type: 'button', class: 'petit', 'data-mode': 'repeter', onclick: () => repeter() }, 'Répéter après le modèle'),
+      ...roles.map((r) => h('button', { type: 'button', class: 'petit', 'data-role': r, onclick: () => jouer(r) }, `Jouer le rôle de ${r}`))), zone);
+}
+
 // Fiche d'album (fin de leçon et onglet Album) : un dessin, un texte très court aux mots touchables, la règle à déplier.
 function dessinAlbum(id, classe = 'album-dessin') {
   const d = h('div', { class: classe, 'aria-hidden': classe === 'album-dessin' ? null : 'true' });
@@ -1333,9 +1386,10 @@ async function lancerSeance(id) {
     if (s.devinette) RENDUS[s.devinette.forme](s.devinette, comprendre, zone);
   };
   // 3. Comprendre : la leçon par petits morceaux ; chaque « verif » arrête la lecture jusqu'à la réponse
-  let premier = null, aRetenir = false; // premier locuteur d'un dialogue ; encadré après « En résumé » / « À retenir »
+  let premier = null, aRetenir = false, lignes = []; // premier locuteur d'un dialogue ; encadré après « En résumé » / « À retenir » ; répliques du dialogue en cours
   const rendre = (b) => {
-      if (b.t === 'titre') { aRetenir = /^(En résumé|À retenir)/.test(b.fr); return h('h2', { class: aRetenir ? 'titre-retenir' : '' }, ...mixte(b.fr)); }
+      if (b.t === 'pratique') return blocPratique([...lignes]);
+      if (b.t === 'titre') { lignes = []; aRetenir = /^(En résumé|À retenir)/.test(b.fr); return h('h2', { class: aRetenir ? 'titre-retenir' : '' }, ...mixte(b.fr)); }
       if (b.t === 'formes') return blocFormes(b);
       if (b.t === 'decomposition') return blocDecomposition(b);
       if (b.t === 'carte') return blocCarte(b);
@@ -1344,13 +1398,15 @@ async function lancerSeance(id) {
         const d = /^([A-ZÀ-Ý][\p{L}'-]+) : (.+)$/u.exec(b.fr);
         if (!d) return blocPhrase(b.ar, b.fr, b.img, null, '', lecture);
         premier ??= d[1];
-        return blocPhrase(b.ar, d[2], b.img, d[1], d[1] === premier ? 'gauche' : 'droite', lecture);
+        const bulle = blocPhrase(b.ar, d[2], b.img, d[1], d[1] === premier ? 'gauche' : 'droite', lecture);
+        lignes.push({ qui: d[1], ar: b.ar, fr: d[2], bulle });
+        return bulle;
       }
       return h('p', { class: aRetenir ? 'encadre' : '' }, ...mixte(b.fr));
   };
   // « Revoir la règle » pendant les exercices : la leçon sans ses vérifications, dans une fenêtre ; la fermer ramène à la question.
   const revoirRegle = () => {
-    premier = null; aRetenir = false;
+    premier = null; aRetenir = false; lignes = [];
     const d = h('dialog', { class: 'dialogue regle-dialogue', 'aria-label': 'La règle' },
       h('h2', {}, 'La règle'), h('div', { class: 'lecon' }, s.contenu.filter((b) => b.t !== 'verif').map(rendre)),
       ...(s.aides || []).map(blocPasCompris),

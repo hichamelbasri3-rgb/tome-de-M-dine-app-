@@ -36,8 +36,14 @@ def estimer(s):
     """Minutes par volet, plus « Approfondir » (parcours de 45 min) et « Album » (hors séance)."""
     v = {}
     v['Rappel'] = sum(item(x) for x in s.get('rappel', [])) + 120  # + cartes du jour (2 min ici)
-    lecon = [b for b in s.get('contenu', []) if b.get('t') != 'verif']
-    v['Leçon'] = lire(lecon) + sum(item(b) for b in s.get('contenu', []) if b.get('t') == 'verif') + lire(s.get('objectif', [])) + (item(s['devinette']) if s.get('devinette') else 0)
+    lecon = [b for b in s.get('contenu', []) if b.get('t') not in ('verif', 'pratique')]
+    # pratique d'un dialogue (G2) : chaque réplique écoutée, répétée, jouée dans les deux rôles (environ 30 s par réplique)
+    repliques, pratique = 0, 0
+    for b in s.get('contenu', []):
+        if b.get('t') == 'exemple' and re.match(r"^[A-ZÀ-Ý][\w'-]+ : ", b.get('fr', '')): repliques += 1
+        elif b.get('t') == 'pratique': pratique += 30 * repliques; repliques = 0
+        elif b.get('t') == 'titre': repliques = 0
+    v['Leçon'] = lire(lecon) + pratique + sum(item(b) for b in s.get('contenu', []) if b.get('t') == 'verif') + lire(s.get('objectif', [])) + (item(s['devinette']) if s.get('devinette') else 0)
     v['Exemples corrigés'] = sum(lire({k: it.get(k) for k in ('consigne', 'ar', 'fr', 'raisonnement', 'contraste')}) for n in s.get('exemples_corriges', []) for it in n['items'])
     exos = [item(it, g.get('forme')) for g in s.get('exercices', []) for it in g['items']]
     t = s.get('a_toi')
@@ -45,7 +51,7 @@ def estimer(s):
     alb = s.get('album') or {}
     v['Synthèse'] = 60 + lire(s.get('retenir', [])) + (90 if alb.get('schema') else 0)  # redire de mémoire 1 min ; schéma
     v['Quiz'] = sum(item(q) for q in s.get('quiz', [])) + 30
-    v['Approfondir'] = sum(item(x) for x in s.get('approfondir', []))
+    v['Approfondir'] = 6 * 25  # parcours de 45 min : jusqu'à 6 exercices facultatifs des séances précédentes du module
     v['Album'] = (lire({k: alb.get(k) for k in ('ar', 'fr', 'regle')}) + sum(item(q) for q in alb.get('questions', []))) if alb else 0
     m = {k: round(x / 60, 1) for k, x in v.items()}
     m['Séance'] = round(sum(m[k] for k in VOLETS), 1)
@@ -54,3 +60,4 @@ def estimer(s):
 
 assert round(lire('un deux trois') * 150 / 60) == 3 and round(lire('هَذَا قَلَمٌ') * 20 / 60) == 2  # contrôle de la formule
 assert estimer({'quiz': [{'forme': 'qcm'}] * 2})['Quiz'] == 1.0
+assert estimer({'contenu': [{'t': 'exemple', 'ar': '', 'fr': 'Anas : '}] * 2 + [{'t': 'pratique'}]})['Leçon'] == 1.0

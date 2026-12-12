@@ -1271,6 +1271,51 @@ CAS.G1correction = async () => {
   return obs;
 };
 
+// G2 (12 décembre 2026) : pratique des dialogues de B-005 (dix activités demandées par l'utilisateur).
+CAS.G2dialogue = async () => {
+  const s = seance('B-005'), obs = [];
+  const d1 = []; for (const b of s.contenu) { if (b.t === 'pratique') break; const m = /^([A-ZÀ-Ý][\p{L}'-]+) : (.+)$/u.exec(b.fr || ''); if (b.t === 'exemple' && m) d1.push({ qui: m[1], ar: b.ar, fr: m[2] }); }
+  const p = await ouvrir(neuf({ enCours: { id: 'B-005', etape: 'comprendre', date: auj } }), '#/seance/B-005');
+  await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
+  const pr = p.locator('[data-pratique]').first();
+  await pr.waitFor();
+  // 1-2-4 : écoute complète, phrase par phrase (une ligne et son bouton par réplique), traduction repliée ; sans voix : à vérifier
+  await pr.locator('[data-mode="tout"]').click();
+  verifier(await pr.locator('.pratique-ligne').count() === d1.length && await pr.locator('.pratique-ligne .son').count() >= d1.length, 'écoute complète : répliques ou boutons manquants');
+  verifier(!(await pr.locator('.pratique-ligne details.traduction[open]').count()), 'traduction ouverte d’office');
+  verifier(await pr.locator('[data-ecoute="a-verifier"]').count() === 1 && await pr.locator('.pratique-ligne .translit').count() === d1.length, 'sans voix : voie « Écoute à vérifier » absente');
+  obs.push(`écoute complète : ${d1.length} répliques, chacune écoutable seule, traduction repliée, sans voix « Écoute à vérifier »`);
+  // 3 : répéter après le modèle, réplique par réplique, avec enregistrement facultatif
+  await pr.locator('[data-mode="repeter"]').click();
+  for (let i = 1; i < d1.length; i++) {
+    verifier((await pr.locator('h3').innerText()).includes(`réplique ${i} sur ${d1.length}`), 'répétition : mauvais rang');
+    verifier(await pr.locator('details', { hasText: 'Comparer avec ma voix' }).count() === 1, 'répétition : enregistrement facultatif absent');
+    await pr.locator('[data-suite]').click();
+  }
+  verifier(await pr.getByRole('button', { name: 'Terminer' }).count() === 1, 'répétition : fin absente');
+  obs.push('répétition après le modèle : réplique par réplique, enregistrement facultatif comparé au modèle');
+  // 6-7 : jeu de rôle (Anas), réplique cachée jusqu'au modèle, puis inversion des rôles (Rachid)
+  const [r1, r2] = [...new Set(d1.map((l) => l.qui))];
+  await pr.locator(`.choix-aides [data-role="${r2}"]`).click();
+  for (const l of d1) {
+    if (l.qui === r2) {
+      verifier(await pr.locator('[data-a-vous]').count() === 1 && !(await pr.locator('.pratique-zone').innerText()).includes(l.ar), `jeu de rôle : la réplique de ${r2} est visible avant le modèle`);
+      verifier((await pr.locator('[data-a-vous]').innerText()).includes(l.fr), 'jeu de rôle : sens de la réplique absent');
+      await pr.locator('[data-modele]').click();
+      verifier((await pr.locator('.pratique-ligne .phrase-ar').innerText()).includes(l.ar), 'jeu de rôle : modèle absent');
+    } else verifier((await pr.locator('.pratique-ligne .phrase-ar').innerText()).includes(l.ar), `jeu de rôle : réplique de ${r1} absente`);
+    await pr.locator('[data-suite]').click();
+  }
+  await pr.locator(`.pratique-zone [data-role="${r1}"]`).click();
+  verifier(await pr.locator('[data-a-vous]').count() === 1, 'inversion des rôles : la première réplique n’est pas à dire');
+  obs.push(`jeu de rôle (${r2}) avec réplique cachée puis modèle, inversion des rôles (${r1})`);
+  // 5-8-9 : réplique à compléter, autre situation, réponse personnelle sans modèle visible (contenu contrôlé par build_contenu.py)
+  const items = s.exercices.flatMap((e) => e.items.map((it) => ({ forme: e.forme, ...it })));
+  verifier(items.some((it) => it.replique) && items.some((it) => it.forme === 'oral' && it.situation) && items.some((it) => it.forme === 'oral' && it.personnel && !it.debuts), 'exercices de dialogue manquants');
+  obs.push(`exercices : ${items.filter((it) => it.replique).length} répliques à compléter, ${items.filter((it) => it.situation).length} situations nouvelles, réponse personnelle sans modèle visible`);
+  return obs;
+};
+
 CAS.V4volets = async () => {
   const s = seance('B-006'), obs = [];
   const p = await ouvrir(neuf({ enCours: { id: 'B-006', etape: 'comprendre', date: auj } }), '#/seance/B-006');

@@ -778,3 +778,8 @@ details.traduction > summary, details.glossaire > summary { cursor: pointer; col
 .sens-decouverte { display: block; margin: .25rem 0 .5rem; padding: .4rem .6rem; border-radius: 10px; background: color-mix(in srgb, var(--lapis) 10%, transparent); font-size: .9rem; }
 .conseil { margin: .5rem 0 0; padding-top: .5rem; border-top: 1px solid color-mix(in srgb, currentColor 15%, transparent); }
 .conseil-titre { font-weight: 700; }
+
+/* G2 : pratique d'un dialogue */
+.pratique-zone h3 { font-size: 1rem; margin: .75rem 0 .25rem; }
+.bulle.en-cours { outline: 2px solid var(--lapis); outline-offset: 2px; }
+.a-vous { border-left: 4px solid var(--lapis); }

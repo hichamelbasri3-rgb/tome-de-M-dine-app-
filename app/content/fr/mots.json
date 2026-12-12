@@ -1523,6 +1523,24 @@
    ]
   },
   {
+   "ar": "أَنَا مِنَ الْهِنْدِ. أَنَا هِنْدِيٌّ.",
+   "fr": "Changement de situation : vous venez d'Inde. Répondez : votre pays, puis votre nationalité.",
+   "seance": "B-005",
+   "mots": [
+    "أَنَا"
+   ]
+  },
+  {
+   "ar": "أَنَا مِنْ فَرَنْسَا. أَنَا فَرَنْسِيٌّ.",
+   "fr": "Pour vous-même, sans aide : votre pays, puis votre nationalité. Le modèle n'apparaît qu'après votre réponse.",
+   "seance": "B-005",
+   "mots": [
+    "أَنَا",
+    "مِنْ",
+    "فَرَنْسِيٌّ"
+   ]
+  },
+  {
    "ar": "أَنَا مِنْ فَرَنْسَا. أَنَا فَرَنْسِيٌّ. بَارِيسُ عَاصِمَةُ فَرَنْسَا.",
    "fr": "Je suis de France. Je suis français. Paris est la capitale de la France.",
    "seance": "B-005",

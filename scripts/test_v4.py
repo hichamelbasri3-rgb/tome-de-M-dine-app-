@@ -125,6 +125,27 @@ for sid, ctrl, atteinte, attendu in G1B:
     ok = attendu in sortie
     echecs += not ok
     print('%s %s · G1b (%s, contrôle complet sur copie) → %s' % ('ok ' if ok else 'ÉCHEC', sid, ctrl, next((l.strip() for l in sortie.splitlines() if 'G1b' in l), 'aucun refus')))
+# G2 : dialogues de B-005 (pratique après chaque dialogue, réplique à compléter, autre situation, réponse personnelle)
+def sans_pratique(s):
+    i = next(k for k, b in enumerate(s['contenu']) if b.get('t') == 'pratique')
+    del s['contenu'][i]
+
+
+def oral(s, iid):
+    return next(it for e in s['exercices'] if e['forme'] == 'oral' for it in e['items'] if it['id'] == iid)
+
+
+G2 = [
+    ('dialogue sans pratique', sans_pratique, 'B-005 (G2) : dialogue (Rachid / Anas) sans pratique juste après'),
+    ('pas de réplique à compléter', lambda s: [it.pop('replique', None) for e in s['exercices'] for it in e['items']], 'aucune réplique de dialogue à compléter'),
+    ('pas d\'autre situation', lambda s: [it.pop('situation', None) for e in s['exercices'] for it in e['items']], 'aucun jeu de rôle dans une autre situation'),
+    ('réponse personnelle avec amorces', lambda s: oral(s, 'B-005.e9.5').update(debuts=['أَنَا مِنْ …']), 'aucune réponse personnelle sans modèle visible'),
+]
+for ctrl, atteinte, attendu in G2:
+    sortie = complet('B-005', atteinte)
+    ok = attendu in sortie
+    echecs += not ok
+    print('%s B-005 · G2 (%s, contrôle complet sur copie) → %s' % ('ok ' if ok else 'ÉCHEC', ctrl, next((l.strip() for l in sortie.splitlines() if 'G2' in l), 'aucun refus')))
 # Admis : choix qui ne diffèrent que par la lettre ciblée (حَالٌ / خَالٌ), copie d'un modèle affiché, lettres nommées dans la consigne
 sortie = complet('A-004', lambda s: None)
 ok = 'G1b' not in sortie and 'problemes: aucun' in sortie
