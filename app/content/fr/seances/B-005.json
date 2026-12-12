@@ -254,7 +254,7 @@
             "بَلَدٌ"
           ],
           "rep": 0,
-          "corrige": "بَارِيسُ عَاصِمَةُ فَرَنْسَا.",
+          "corrige": "Paris est la capitale : on dit عَاصِمَةُ, collé au pays. مَدِينَةٌ dirait seulement « une ville ».",
           "mot": "عَاصِمَةٌ",
           "id": "B-005.e0.1",
           "comp": "B005.capitales"
@@ -293,7 +293,7 @@
             "بَلَدٌ"
           ],
           "rep": 0,
-          "corrige": "دَلْهِي مَدِينَةٌ فِي الْهِنْدِ.",
+          "corrige": "Delhi est une ville d'Inde, pas sa capitale : مَدِينَةٌ فِي الْهِنْدِ. عَاصِمَةُ ne se dit que de la capitale.",
           "mot": "مَدِينَةٌ",
           "id": "B-005.e0.4",
           "comp": "B005.vocabulaire"
@@ -374,7 +374,7 @@
               1
             ]
           ],
-          "corrige": "بَلَدٌ (pays) : فَرَنْسَا, الْهِنْدُ, الْيَابَانُ, تُرْكِيَا. مَدِينَةٌ (ville) : بَارِيسُ, دَلْهِي, طُوكْيُو, أَنْقَرَةُ.",
+          "corrige": "Pays (بَلَدٌ) : فَرَنْسَا, الْهِنْدُ, الْيَابَانُ, تُرْكِيَا. Villes (مَدِينَةٌ) : بَارِيسُ, دَلْهِي, طُوكْيُو, أَنْقَرَةُ. Demandez-vous : peut-on dire « capitale de » devant ce nom ?",
           "consigne": "Rangez chaque nom : بَلَدٌ (un pays) ou مَدِينَةٌ (une ville) ?",
           "id": "B-005.e1.1",
           "comp": "B005.vocabulaire"
@@ -425,7 +425,7 @@
             "بِخَيْرٍ"
           ],
           "rep": 0,
-          "corrige": "صَعْبٌ (difficile) ≠ سَهْلٌ (facile).",
+          "corrige": "صَعْبٌ veut dire difficile ; son contraire est سَهْلٌ, facile. جَدِيدٌ veut dire nouveau.",
           "mot": "سَهْلٌ",
           "id": "B-005.e3.1",
           "comp": "B005.vocabulaire"
@@ -497,7 +497,7 @@
             "إِنْجِلْتِرَا"
           ],
           "fr": "Londres est la capitale de l'Angleterre.",
-          "corrige": "لَنْدَنُ عَاصِمَةُ إِنْجِلْتِرَا.",
+          "corrige": "لَنْدَنُ عَاصِمَةُ إِنْجِلْتِرَا. : la ville d'abord, puis عَاصِمَةُ, puis le pays.",
           "id": "B-005.e6.1",
           "comp": "B005.capitales"
         },
@@ -509,7 +509,7 @@
             "أَخِي"
           ],
           "fr": "Au revoir, mon frère.",
-          "corrige": "إِلَى اللِّقَاءِ يَا أَخِي.",
+          "corrige": "إِلَى اللِّقَاءِ يَا أَخِي. : l'expression إِلَى اللِّقَاءِ d'abord, puis يَا pour interpeller l'ami.",
           "id": "B-005.e6.2",
           "comp": "B005.salutations"
         }
@@ -760,7 +760,7 @@
       "consigne": "Écrivez le mot en arabe : touchez les lettres dans l'ordre.",
       "fr": "une ville",
       "rep": "مَدِينَةٌ",
-      "corrige": "مَدِينَةٌ (madīnatun).",
+      "corrige": "مَدِينَةٌ (madīnatun) s'écrit م, د, ي, ن, ة : ي long au milieu, ة à la fin.",
       "mot": "مَدِينَةٌ",
       "id": "B-005.q7",
       "comp": "B005.vocabulaire"
@@ -775,7 +775,7 @@
         "."
       ],
       "fr": "Tokyo est la capitale du Japon.",
-      "corrige": "طُوكْيُو عَاصِمَةُ الْيَابَانِ.",
+      "corrige": "طُوكْيُو عَاصِمَةُ الْيَابَانِ. : la ville, puis عَاصِمَةُ, puis le pays avec l'article.",
       "id": "B-005.q8",
       "comp": "B005.capitales"
     }
@@ -945,5 +945,305 @@
   "secondaires": [
     "B005.nationalites",
     "B005.capitales"
-  ]
+  ],
+  "exemples_corriges": [
+    {
+      "notion": "Saluer et demander des nouvelles",
+      "comp": "B005.salutations",
+      "items": [
+        {
+          "id": "B-005.x1",
+          "sorte": "direct",
+          "consigne": "Un ami arrive et vous salue. Que répondez-vous ?",
+          "ar": "السَّلَامُ عَلَيْكُمْ. — وَعَلَيْكُمُ السَّلَامُ.",
+          "fr": "Que la paix soit sur vous. — Et sur vous la paix.",
+          "raisonnement": [
+            "On salue avec السَّلَامُ عَلَيْكُمْ.",
+            "La réponse inverse l'ordre et ajoute وَ : وَعَلَيْكُمُ السَّلَامُ.",
+            "Devant l'article, la fin de عَلَيْكُمْ prend une voyelle u pour lier les mots."
+          ]
+        },
+        {
+          "id": "B-005.x2",
+          "sorte": "variation",
+          "consigne": "L'ami vous demande comment vous allez. Répondez.",
+          "ar": "كَيْفَ حَالُكَ؟ — بِخَيْرٍ، الْحَمْدُ لِلَّهِ.",
+          "fr": "Comment vas-tu ? — Bien, Dieu merci.",
+          "raisonnement": [
+            "كَيْفَ « comment » et حَالُكَ « ton état » : on demande des nouvelles.",
+            "On répond بِخَيْرٍ « bien », souvent suivi de الْحَمْدُ لِلَّهِ.",
+            "La réponse parle de la santé : elle n'a pas besoin de أَنَا."
+          ]
+        },
+        {
+          "id": "B-005.x3",
+          "sorte": "contraste",
+          "consigne": "On vous demande d'où vous êtes. La réponse بِخَيْرٍ convient-elle ?",
+          "ar": "مِنْ أَيْنَ أَنْتَ؟ — أَنَا مِنْ فَرَنْسَا.",
+          "fr": "D'où es-tu ? — Je suis de France.",
+          "raisonnement": [
+            "مِنْ أَيْنَ demande un lieu d'origine, pas des nouvelles.",
+            "On répond donc par un pays : أَنَا مِنْ فَرَنْسَا.",
+            "Piège fréquent : répondre بِخَيْرٍ à toute question de début de conversation. Écoutez le premier mot : كَيْفَ ou مِنْ أَيْنَ."
+          ],
+          "contraste": {
+            "ar": "كَيْفَ حَالُكَ؟ — بِخَيْرٍ.",
+            "fr": "Comment vas-tu ? — Bien. (on parle de la santé)"
+          }
+        }
+      ]
+    },
+    {
+      "notion": "Dire la capitale d'un pays",
+      "comp": "B005.capitales",
+      "items": [
+        {
+          "id": "B-005.x4",
+          "sorte": "direct",
+          "consigne": "Dites que Paris est la capitale de la France.",
+          "ar": "بَارِيسُ عَاصِمَةُ فَرَنْسَا.",
+          "fr": "Paris est la capitale de la France.",
+          "raisonnement": [
+            "On commence par la ville : بَارِيسُ.",
+            "Puis عَاصِمَةُ « capitale de », sans tanwine, collé au pays qui suit.",
+            "Pas de verbe « être », comme avec هَٰذَا."
+          ]
+        },
+        {
+          "id": "B-005.x5",
+          "sorte": "variation",
+          "consigne": "Même phrase pour Tokyo et le Japon.",
+          "ar": "طُوكْيُو عَاصِمَةُ الْيَابَانِ.",
+          "fr": "Tokyo est la capitale du Japon.",
+          "raisonnement": [
+            "La ville change : طُوكْيُو ; عَاصِمَةُ reste.",
+            "Le pays a l'article : الْيَابَانِ, avec la fin -i après عَاصِمَةُ.",
+            "Structure : ville + عَاصِمَةُ + pays."
+          ]
+        },
+        {
+          "id": "B-005.x6",
+          "sorte": "contraste",
+          "consigne": "Delhi n'est pas la capitale de l'Inde. Comment dire où elle se trouve ?",
+          "ar": "دَلْهِي مَدِينَةٌ فِي الْهِنْدِ.",
+          "fr": "Delhi est une ville en Inde.",
+          "raisonnement": [
+            "Ici, on ne dit pas « capitale » : on dit مَدِينَةٌ « une ville ».",
+            "مَدِينَةٌ garde son tanwine, puis فِي « en » et le pays.",
+            "Piège fréquent : mettre le tanwine à عَاصِمَةُ (عَاصِمَةٌ). Devant le pays, عَاصِمَةُ n'a qu'une damma."
+          ],
+          "contraste": {
+            "ar": "طُوكْيُو عَاصِمَةُ الْيَابَانِ.",
+            "fr": "Tokyo est la capitale du Japon. (عَاصِمَةُ, sans -un, collé au pays)"
+          }
+        }
+      ]
+    },
+    {
+      "notion": "Dire sa nationalité avec ـِيٌّ",
+      "comp": "B005.nationalites",
+      "items": [
+        {
+          "id": "B-005.x7",
+          "sorte": "direct",
+          "consigne": "Vous êtes d'Inde. Dites votre nationalité.",
+          "ar": "أَنَا مِنَ الْهِنْدِ. أَنَا هِنْدِيٌّ.",
+          "fr": "Je suis d'Inde. Je suis indien.",
+          "raisonnement": [
+            "Le pays est الْهِنْدُ.",
+            "On retire l'article et on ajoute ـِيٌّ : هِنْدِيٌّ « indien ».",
+            "On dit d'abord le pays avec مِنَ, puis la nationalité."
+          ]
+        },
+        {
+          "id": "B-005.x8",
+          "sorte": "variation",
+          "consigne": "Même chose pour la France.",
+          "ar": "أَنَا مِنْ فَرَنْسَا. أَنَا فَرَنْسِيٌّ.",
+          "fr": "Je suis de France. Je suis français.",
+          "raisonnement": [
+            "Le pays فَرَنْسَا finit par un ā long.",
+            "Ce ā long tombe avant ـِيٌّ : فَرَنْسِيٌّ.",
+            "La règle est la même : pays sans article ni voyelle longue finale, puis ـِيٌّ."
+          ]
+        },
+        {
+          "id": "B-005.x9",
+          "sorte": "contraste",
+          "consigne": "Comparez « je suis d'Inde » et « je suis indien ».",
+          "ar": "أَنَا هِنْدِيٌّ.",
+          "fr": "Je suis indien.",
+          "raisonnement": [
+            "Pour le pays : مِنَ + الْهِنْدِ, avec l'article.",
+            "Pour la nationalité : هِنْدِيٌّ, sans article et sans مِنْ.",
+            "Piège fréquent : garder l'article (الْهِنْدِيٌّ). L'article et le tanwine ne vont jamais ensemble."
+          ],
+          "contraste": {
+            "ar": "أَنَا مِنَ الْهِنْدِ.",
+            "fr": "Je suis d'Inde. (le pays : مِنَ et l'article)"
+          }
+        }
+      ]
+    }
+  ],
+  "a_toi": {
+    "id": "B-005.t1",
+    "forme": "libre",
+    "comp": "B005.salutations",
+    "mode": "lettres",
+    "consigne": "À vous : un ami vous demande كَيْفَ حَالُكَ؟. Répondez en arabe que vous allez bien, Dieu merci.",
+    "fr": "Bien, Dieu merci.",
+    "modele": "بِخَيْرٍ، الْحَمْدُ لِلَّهِ.",
+    "indice": "Le mot « bien » commence par بِـ ; l'expression qui suit commence par l'article.",
+    "rappel": "كَيْفَ حَالُكَ؟ demande des nouvelles ; on répond بِخَيْرٍ, puis الْحَمْدُ لِلَّهِ.",
+    "correction": "بِخَيْرٍ، الْحَمْدُ لِلَّهِ. : بِخَيْرٍ dit que vous allez bien ; الْحَمْدُ لِلَّهِ est l'expression habituelle qui suit.",
+    "inedite": {
+      "id": "B-005.t2",
+      "forme": "libre",
+      "comp": "B005.nationalites",
+      "mode": "lettres",
+      "consigne": "Un ami est d'Inde. Dites sa nationalité en arabe, en commençant par « il ».",
+      "fr": "Il est indien.",
+      "modele": "هُوَ هِنْدِيٌّ.",
+      "correction": "هُوَ هِنْدِيٌّ. : هُوَ parle de l'ami ; الْهِنْدُ perd son article et prend ـِيٌّ."
+    }
+  },
+  "aides": [
+    {
+      "partie": 1,
+      "notion": "Saluer et demander des nouvelles",
+      "simple": "On salue avec السَّلَامُ عَلَيْكُمْ. On demande كَيْفَ حَالُكَ؟ ; on répond بِخَيْرٍ.",
+      "exemple": {
+        "ar": "كَيْفَ حَالُكَ؟ — بِخَيْرٍ.",
+        "fr": "Comment vas-tu ? — Bien.",
+        "explication": "كَيْفَ demande « comment » ; بِخَيْرٍ répond « bien »."
+      },
+      "compare": "Comme « Bonjour. Ça va ? — Bien », mais la réponse au salut inverse ses mots : وَعَلَيْكُمُ السَّلَامُ.",
+      "erreur": "Confusion fréquente : répondre au salut par le même السَّلَامُ عَلَيْكُمْ. La réponse commence par وَعَلَيْكُمُ.",
+      "prerequis": {
+        "texte": "Saluer et se présenter.",
+        "seance": "B-004"
+      }
+    },
+    {
+      "partie": 2,
+      "notion": "Dire la capitale d'un pays",
+      "simple": "Ville + عَاصِمَةُ + pays. عَاصِمَةُ veut dire « capitale de » : il est collé au pays, sans -un.",
+      "exemple": {
+        "ar": "بَارِيسُ عَاصِمَةُ فَرَنْسَا.",
+        "fr": "Paris est la capitale de la France.",
+        "explication": "La ville, puis عَاصِمَةُ, puis le pays."
+      },
+      "compare": "En français, « de » relie capitale et pays. En arabe, il suffit de poser les deux noms côte à côte.",
+      "erreur": "Confusion fréquente : inverser ville et pays (فَرَنْسَا عَاصِمَةُ بَارِيسَ). La ville vient en premier.",
+      "prerequis": {
+        "texte": "La phrase sans verbe « être » (هَٰذَا + nom).",
+        "seance": "B-001"
+      }
+    },
+    {
+      "partie": 3,
+      "notion": "Dire sa nationalité",
+      "simple": "On prend le nom du pays, on enlève l'article et la voyelle longue finale, et on ajoute ـِيٌّ.",
+      "exemple": {
+        "ar": "الْهِنْدُ ← هِنْدِيٌّ",
+        "fr": "l'Inde → indien",
+        "explication": "L'article tombe ; ـِيٌّ s'ajoute."
+      },
+      "compare": "En français, la fin change aussi : Inde → indien, France → français. En arabe, la fin est toujours ـِيٌّ.",
+      "erreur": "Confusion fréquente : garder l'article (الْهِنْدِيٌّ). Avec ـِيٌّ, jamais d'article.",
+      "prerequis": {
+        "texte": "Le pays avec مِنْ : أَنَا مِنْ فَرَنْسَا.",
+        "seance": "B-004"
+      }
+    }
+  ],
+  "album": {
+    "titre": "Autour d'un thé",
+    "dessin": "the",
+    "ar": "كَيْفَ حَالُكَ؟\nبِخَيْرٍ، الْحَمْدُ لِلَّهِ.\n\nمِنْ أَيْنَ أَنْتَ؟\nأَنَا مِنَ الْهِنْدِ.\nأَنَا هِنْدِيٌّ.",
+    "fr": "Comment vas-tu ?\nBien, Dieu merci.\n\nD'où es-tu ?\nJe suis d'Inde.\nJe suis indien.",
+    "regle": "كَيْفَ حَالُكَ؟ → بِخَيْرٍ\nPays + ـِيٌّ = nationalité\nVille + عَاصِمَةُ + pays = capitale",
+    "questions": [
+      {
+        "forme": "qcm",
+        "consigne": "Question globale : que font les deux personnes ?",
+        "choix": [
+          "elles prennent des nouvelles et font connaissance",
+          "elles cherchent une ville",
+          "elles parlent d'une leçon difficile"
+        ],
+        "rep": 0,
+        "corrige": "Elles demandent كَيْفَ حَالُكَ؟ (des nouvelles), puis مِنْ أَيْنَ أَنْتَ؟ (le pays)."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Détail : quelle est la nationalité de la personne qui répond ?",
+        "choix": [
+          "indienne",
+          "française",
+          "saoudienne"
+        ],
+        "rep": 0,
+        "corrige": "Elle dit أَنَا مِنَ الْهِنْدِ. أَنَا هِنْدِيٌّ. : d'Inde, donc indienne."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Réutilisation, avec un autre pays : vous êtes de France. Comment dites-vous votre nationalité ?",
+        "choix": [
+          "أَنَا فَرَنْسِيٌّ.",
+          "أَنَا فَرَنْسَا.",
+          "أَنَا الْفَرَنْسِيٌّ."
+        ],
+        "rep": 0,
+        "corrige": "On enlève le ā final de فَرَنْسَا et l'on ajoute ـِيٌّ, sans article : فَرَنْسِيٌّ."
+      }
+    ],
+    "schema": {
+      "titre": "Faire connaissance",
+      "branches": [
+        {
+          "titre": "Saluer",
+          "items": [
+            "السَّلَامُ عَلَيْكُمْ",
+            "كَيْفَ حَالُكَ؟",
+            "بِخَيْرٍ"
+          ]
+        },
+        {
+          "titre": "Le pays",
+          "items": [
+            "أَنَا مِنْ…",
+            "pays + ـِيٌّ"
+          ]
+        },
+        {
+          "titre": "La capitale",
+          "items": [
+            "ville + عَاصِمَةُ + pays"
+          ]
+        }
+      ],
+      "trous": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    }
+  },
+  "conseils": {
+    "B005.salutations": "Écoutez le premier mot de la question : كَيْفَ (des nouvelles) ou مِنْ أَيْنَ (le pays).",
+    "B005.nationalites": "Nationalité : le pays sans article ni ā final, puis ـِيٌّ.",
+    "B005.capitales": "Capitale : la ville, puis عَاصِمَةُ (sans -un), puis le pays.",
+    "B005.vocabulaire": "Classez les noms : un pays (بَلَدٌ) ou une ville (مَدِينَةٌ) ?"
+  }
 }

@@ -226,7 +226,7 @@
         {
           "ar": "مُحَمَّدٌ مِنْ فَرَنْسَا.",
           "rep": true,
-          "corrige": "Vrai : أَنَا مِنْ فَرَنْسَا.",
+          "corrige": "Vrai : Muhammad dit lui-même أَنَا مِنْ فَرَنْسَا. Cherchez le nom, puis le pays qui suit مِنْ.",
           "id": "B-004.e2.1",
           "comp": "B004.detail"
         },
@@ -240,14 +240,14 @@
         {
           "ar": "مُحَمَّدٌ مِنَ الْهِنْدِ.",
           "rep": false,
-          "corrige": "Faux : مُحَمَّدٌ مِنْ فَرَنْسَا.",
+          "corrige": "Faux : c'est Hasan qui est d'Inde. Le texte dit مُحَمَّدٌ… مِنْ فَرَنْسَا. Vérifiez à quel nom le pays est attaché.",
           "id": "B-004.e2.3",
           "comp": "B004.detail"
         },
         {
           "ar": "مُحَمَّدٌ يَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ.",
           "rep": true,
-          "corrige": "Vrai : هُوَ يَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ.",
+          "corrige": "Vrai : le texte dit هُوَ يَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ, et هُوَ désigne Muhammad, dont on parle depuis le début.",
           "mot": "يَدْرُسُ",
           "id": "B-004.e2.4",
           "comp": "B004.detail"
@@ -255,7 +255,7 @@
         {
           "ar": "حَسَنٌ طَالِبٌ فِي الْكُلِّيَّةِ.",
           "rep": true,
-          "corrige": "Vrai : هُمْ أَيْضًا طُلَّابٌ فِي الْكُلِّيَّةِ.",
+          "corrige": "Vrai : la dernière phrase dit que les autres aussi (هُمْ أَيْضًا) sont étudiants à la faculté ; Hasan en fait partie.",
           "mot": "كُلِّيَّةٌ",
           "id": "B-004.e2.5",
           "comp": "B004.detail"
@@ -384,7 +384,7 @@
             "؟"
           ],
           "fr": "D'où es-tu ?",
-          "corrige": "مِنْ أَيْنَ أَنْتَ؟",
+          "corrige": "مِنْ أَيْنَ أَنْتَ؟ : مِنْ أَيْنَ « d'où » ouvre la question, أَنْتَ « tu » suit, puis ؟.",
           "id": "B-004.e6.1",
           "comp": "B004.presenter"
         },
@@ -395,7 +395,7 @@
             "جَدِيدٌ"
           ],
           "fr": "Je suis un nouvel étudiant.",
-          "corrige": "أَنَا طَالِبٌ جَدِيدٌ.",
+          "corrige": "أَنَا طَالِبٌ جَدِيدٌ. : « je » d'abord, puis le nom, puis l'adjectif qui le suit, comme dans le texte.",
           "id": "B-004.e6.2",
           "comp": "B004.presenter"
         }
@@ -477,7 +477,7 @@
         "Qui est-ce ?"
       ],
       "rep": 0,
-      "corrige": "مِنْ أَيْنَ = d'où ; أَنْتَ = tu.",
+      "corrige": "مِنْ أَيْنَ veut dire « d'où » et أَنْتَ « tu » : « d'où es-tu ? ». « Comment t'appelles-tu ? » serait مَا اسْمُكَ؟.",
       "mot": "مِنْ أَيْنَ",
       "id": "B-004.q2",
       "comp": "B004.vocab"
@@ -502,7 +502,7 @@
         "هُوَ"
       ],
       "rep": 0,
-      "corrige": "« je » = أَنَا.",
+      "corrige": "« Je suis du Japon » : on parle de soi, donc أَنَا. أَنْتَ = tu, هُوَ = il.",
       "mot": "أَنَا",
       "id": "B-004.q4",
       "comp": "B004.interlocuteurs"
@@ -516,7 +516,7 @@
         "un pays"
       ],
       "rep": 0,
-      "corrige": "كُلِّيَّةٌ = une faculté.",
+      "corrige": "كُلِّيَّةٌ veut dire une faculté : une partie de l'université. Dans le texte : كُلِّيَّةِ اللُّغَةِ الْعَرَبِيَّةِ.",
       "mot": "كُلِّيَّةٌ",
       "id": "B-004.q5",
       "comp": "B004.vocab"
@@ -540,7 +540,7 @@
       "consigne": "Écrivez le mot en arabe : touchez les lettres dans l'ordre.",
       "fr": "où ?",
       "rep": "أَيْنَ",
-      "corrige": "أَيْنَ (ayna).",
+      "corrige": "أَيْنَ (ayna) s'écrit أ, ي, ن : la hamza sur l'alif au début, ي avec soukoun pour le son ay.",
       "mot": "أَيْنَ",
       "id": "B-004.q7",
       "comp": "B004.vocab"
@@ -555,7 +555,7 @@
         "."
       ],
       "fr": "Je suis de France.",
-      "corrige": "أَنَا مِنْ فَرَنْسَا.",
+      "corrige": "أَنَا مِنْ فَرَنْسَا. : « je » d'abord, puis مِنْ « de », puis le pays.",
       "id": "B-004.q8",
       "comp": "B004.presenter"
     }
@@ -702,5 +702,246 @@
       "corrige": "نَعَمْ = oui ; لَا = non ; مَنْ = qui ?",
       "mot": "نَعَمْ"
     }
-  ]
+  ],
+  "exemples_corriges": [
+    {
+      "notion": "Retrouver un détail dans le texte",
+      "comp": "B004.detail",
+      "items": [
+        {
+          "id": "B-004.x1",
+          "sorte": "direct",
+          "consigne": "D'où vient Hasan ? Cherchez la réponse dans le texte.",
+          "ar": "حَسَنٌ مِنَ الْهِنْدِ.",
+          "fr": "Hasan est d'Inde.",
+          "raisonnement": [
+            "On cherche d'abord le nom حَسَنٌ dans le texte, sans tout traduire.",
+            "Juste après vient مِنَ « de », puis le nom du pays.",
+            "On lit الْهِنْدِ : Hasan est d'Inde."
+          ]
+        },
+        {
+          "id": "B-004.x2",
+          "sorte": "variation",
+          "consigne": "Même méthode : d'où vient Muhammad ?",
+          "ar": "مُحَمَّدٌ طَالِبٌ جَدِيدٌ مِنْ فَرَنْسَا.",
+          "fr": "Muhammad est un nouvel étudiant, de France.",
+          "raisonnement": [
+            "On repère le nom مُحَمَّدٌ au début de la phrase.",
+            "Deux mots le décrivent : طَالِبٌ جَدِيدٌ ; on les saute pour trouver مِنْ.",
+            "Après مِنْ : فَرَنْسَا. Muhammad est de France."
+          ]
+        },
+        {
+          "id": "B-004.x3",
+          "sorte": "contraste",
+          "consigne": "La phrase cite deux étudiants. Khalid vient-il de Chine ?",
+          "ar": "خَالِدٌ مِنْ تُرْكِيَا وَعَلِيٌّ مِنَ الصِّينِ.",
+          "fr": "Khalid est de Turquie et Ali de Chine.",
+          "raisonnement": [
+            "La phrase contient deux noms et deux pays.",
+            "Chaque pays suit son propre nom : خَالِدٌ مِنْ تُرْكِيَا, puis عَلِيٌّ مِنَ الصِّينِ.",
+            "Piège fréquent : prendre le dernier pays lu. Khalid est de Turquie ; c'est Ali qui est de Chine."
+          ],
+          "contraste": {
+            "ar": "عَلِيٌّ مِنَ الصِّينِ.",
+            "fr": "Ali est de Chine. (le pays suit le nom d'Ali)"
+          }
+        }
+      ]
+    },
+    {
+      "notion": "Qui parle, et de qui parle-t-on ?",
+      "comp": "B004.interlocuteurs",
+      "items": [
+        {
+          "id": "B-004.x4",
+          "sorte": "direct",
+          "consigne": "Muhammad dit : اسْمِي مُحَمَّدٌ. Que veut dire اسْمِي ?",
+          "ar": "اسْمِي مُحَمَّدٌ.",
+          "fr": "Je m'appelle Muhammad.",
+          "raisonnement": [
+            "اسْمِي se compose de اسْمٌ « nom » et de la fin ـِي « mon ».",
+            "Mot à mot : « mon nom (est) Muhammad ».",
+            "C'est celui qui parle qui dit son propre nom."
+          ]
+        },
+        {
+          "id": "B-004.x5",
+          "sorte": "variation",
+          "consigne": "Muhammad demande à Hasan : مَا اسْمُكَ؟. Qu'est-ce qui change ?",
+          "ar": "مَا اسْمُكَ؟",
+          "fr": "Comment t'appelles-tu ?",
+          "raisonnement": [
+            "On retrouve اسْمٌ « nom », mais avec la fin ـُكَ « ton ».",
+            "مَا demande quel est ce nom : « quel est ton nom ? ».",
+            "ـِي parle de moi ; ـُكَ parle de toi."
+          ]
+        },
+        {
+          "id": "B-004.x6",
+          "sorte": "contraste",
+          "consigne": "Le texte dit هُوَ يَدْرُسُ… Qui étudie ?",
+          "ar": "هُوَ يَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ.",
+          "fr": "Il étudie la langue arabe.",
+          "raisonnement": [
+            "هُوَ veut dire « il » : on parle de quelqu'un d'autre.",
+            "Le verbe commence par يَـ : يَدْرُسُ « il étudie ».",
+            "Piège fréquent : traduire par « j'étudie ». Pour soi, on dirait أَدْرُسُ, avec أَ au début."
+          ],
+          "contraste": {
+            "ar": "أَنَا أَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ.",
+            "fr": "J'étudie la langue arabe. (je : أَنَا, verbe en أَ)"
+          }
+        }
+      ]
+    }
+  ],
+  "a_toi": {
+    "id": "B-004.t1",
+    "forme": "libre",
+    "comp": "B004.detail",
+    "mode": "lettres",
+    "consigne": "À vous : relisez le texte. D'où vient Ali ? Répondez en arabe par une phrase.",
+    "fr": "Ali est de Chine.",
+    "modele": "عَلِيٌّ مِنَ الصِّينِ.",
+    "indice": "Cherchez le nom d'Ali dans la quatrième phrase du texte ; le pays vient juste après « de ».",
+    "rappel": "Nom de la personne + مِنْ + pays (مِنَ devant l'article).",
+    "correction": "عَلِيٌّ مِنَ الصِّينِ. : le texte place الصِّينِ juste après le nom d'Ali ; devant l'article, مِنْ devient مِنَ.",
+    "inedite": {
+      "id": "B-004.t2",
+      "forme": "libre",
+      "comp": "B004.interlocuteurs",
+      "mode": "lettres",
+      "consigne": "Présentez un camarade en arabe : il s'appelle Khalid et il est de Turquie. Commencez par « il ».",
+      "fr": "Il est Khalid. Il est de Turquie.",
+      "modele": "هُوَ خَالِدٌ. هُوَ مِنْ تُرْكِيَا.",
+      "correction": "هُوَ خَالِدٌ. هُوَ مِنْ تُرْكِيَا. : هُوَ parle d'un autre que vous ; مِنْ + le pays dit d'où il vient."
+    }
+  },
+  "aides": [
+    {
+      "partie": 1,
+      "notion": "Comprendre l'idée générale",
+      "simple": "Lisez tout une fois sans vous arrêter. Cherchez seulement : qui parle, et de quoi ?",
+      "exemple": {
+        "ar": "السَّلَامُ عَلَيْكُمْ — اسْمِي مُحَمَّدٌ.",
+        "fr": "Bonjour — je m'appelle Muhammad.",
+        "explication": "Un salut, puis un nom : on fait connaissance."
+      },
+      "compare": "Comme pour un dialogue en français : les premiers mots (salut, nom, pays) suffisent à deviner la situation.",
+      "erreur": "Confusion fréquente : vouloir traduire chaque mot avant de répondre. L'idée générale vient des mots connus.",
+      "prerequis": {
+        "texte": "Lire un nom avec l'article et le tanwine.",
+        "seance": "A-015"
+      }
+    },
+    {
+      "partie": 2,
+      "notion": "Trouver un détail précis",
+      "simple": "Repérez le nom de la personne dans le texte, puis lisez les mots qui le suivent.",
+      "exemple": {
+        "ar": "حَسَنٌ مِنَ الْهِنْدِ.",
+        "fr": "Hasan est d'Inde.",
+        "explication": "Le pays vient juste après le nom et مِنَ."
+      },
+      "compare": "On cherche comme dans un annuaire : d'abord le nom, ensuite l'information.",
+      "erreur": "Confusion fréquente : prendre le pays d'une autre personne dans la même phrase.",
+      "prerequis": {
+        "texte": "Idée générale du texte (partie 1 de cette séance)."
+      }
+    }
+  ],
+  "album": {
+    "titre": "Nouveaux étudiants",
+    "dessin": "ville",
+    "ar": "أَنَا طَالِبٌ جَدِيدٌ.\nاسْمِي مُحَمَّدٌ.\nأَنَا مِنْ فَرَنْسَا.\n\nمَا اسْمُكَ؟\nاسْمِي حَسَنٌ.\nأَنَا مِنَ الْهِنْدِ.",
+    "fr": "Je suis un nouvel étudiant.\nJe m'appelle Muhammad.\nJe suis de France.\n\nComment t'appelles-tu ?\nJe m'appelle Hasan.\nJe suis d'Inde.",
+    "regle": "اسْمِي… = « je m'appelle… »\nمَا اسْمُكَ؟ = « comment t'appelles-tu ? »\nأَنَا مِنْ + pays = « je suis de… »",
+    "questions": [
+      {
+        "forme": "qcm",
+        "consigne": "Question globale : que font les deux personnes ?",
+        "choix": [
+          "elles se présentent",
+          "elles se disent au revoir",
+          "elles parlent d'une leçon"
+        ],
+        "rep": 0,
+        "corrige": "Chacune dit son nom (اسْمِي…) et son pays (أَنَا مِنْ…) : elles se présentent."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Détail : d'où vient Hasan ?",
+        "choix": [
+          "d'Inde",
+          "de France",
+          "de Chine"
+        ],
+        "rep": 0,
+        "corrige": "Hasan dit اسْمِي حَسَنٌ, puis أَنَا مِنَ الْهِنْدِ. « je suis d'Inde »."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Réutilisation, avec un autre pays : vous êtes du Japon et l'on vous demande مِنْ أَيْنَ أَنْتَ؟. Que répondez-vous ?",
+        "choix": [
+          "أَنَا مِنَ الْيَابَانِ.",
+          "أَنْتَ مِنَ الْيَابَانِ.",
+          "اسْمِي الْيَابَانُ."
+        ],
+        "rep": 0,
+        "corrige": "Pour parler de soi : أَنَا + مِنْ + pays ; devant l'article, مِنْ devient مِنَ. أَنْتَ veut dire « tu »."
+      }
+    ],
+    "schema": {
+      "titre": "Se présenter",
+      "branches": [
+        {
+          "titre": "Le nom",
+          "items": [
+            "اسْمِي…",
+            "مَا اسْمُكَ؟"
+          ]
+        },
+        {
+          "titre": "Le pays",
+          "items": [
+            "أَنَا مِنْ…",
+            "مِنْ أَيْنَ أَنْتَ؟"
+          ]
+        },
+        {
+          "titre": "Saluer",
+          "items": [
+            "السَّلَامُ عَلَيْكُمْ",
+            "وَعَلَيْكُمُ السَّلَامُ"
+          ]
+        }
+      ],
+      "trous": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    }
+  },
+  "conseils": {
+    "B004.detail": "Repérez d'abord le nom de la personne dans le texte, puis lisez les mots qui le suivent.",
+    "B004.global": "Lisez tout une fois sans traduire ; cherchez qui parle et de quoi.",
+    "B004.interlocuteurs": "Regardez la fin du mot : ـِي = mon (moi), ـُكَ = ton (toi) ; هُوَ = il.",
+    "B004.vocab": "Relisez chaque mot dans sa phrase du texte avant de répondre.",
+    "B004.salut": "Au salut, on répond en inversant l'ordre : وَعَلَيْكُمُ السَّلَامُ.",
+    "B004.presenter": "Pour vous présenter : اسْمِي + votre nom, puis أَنَا مِنْ + votre pays.",
+    "B004.lecture": "Lisez d'abord lentement, en entier, puis relisez d'une traite.",
+    "B004.ecoute": "Écoutez le dernier mot : c'est souvent le pays ou le nom demandé."
+  }
 }

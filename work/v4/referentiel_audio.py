@@ -7,14 +7,16 @@ Rejouable. usage : python3 -I work/v4/referentiel_audio.py
 import json
 import os
 import subprocess
+import sys
 
 RACINE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 CONTENU = os.path.join(RACINE, "app", "content", "fr")
-PILOTES = ("A-001", "A-002", "A-004", "B-001", "B-006")
+sys.path.insert(0, os.path.join(RACINE, "scripts"))
+from build_contenu import V4  # noqa: E402  (pilotes et séances généralisées : une seule liste)
 # Contrastes des ordres V4 (5E) ; la hamza s'écrit sur alif pour porter une voyelle
 CONTRASTES = [("ع", "ء"), ("ك", "ق"), ("خ", "ح"), ("ح", "ه"), ("ذ", "ظ"), ("د", "ض"), ("ت", "ط"), ("س", "ص"), ("ذ", "ز"), ("ث", "س")]
 RANGS = {1: "noms des lettres", 2: "voyelles brèves", 3: "voyelles longues", 4: "soukoun en contexte", 5: "tanwīn et chadda",
-         6: "paires de sons proches, durée et gémination", 7: "mots des leçons pilotes (lent et naturel)", 8: "phrases (exemples corrigés, albums), par mot puis par phrase"}
+         6: "paires de sons proches, durée et gémination", 7: "mots des leçons au format V4 (lent et naturel)", 8: "phrases (exemples corrigés, albums), par mot puis par phrase"}
 
 
 def translit(textes):
@@ -52,7 +54,7 @@ def main():
     ajout(6, "C.duree", "بَ / بَا", "durée : brève et longue", "ordres V4, 5E")
     ajout(6, "C.chadda", "أَبَ / أَبَّ", "gémination : sans et avec chadda", "ordres V4, 5E")
     vus = set()
-    for sid in PILOTES:
+    for sid in sorted(V4, key=lambda x: (x[0], x)):
         s = json.load(open(os.path.join(CONTENU, "seances", sid + ".json"), encoding="utf-8"))
         for m in s.get("mots", []):
             if m["ar"] not in vus:

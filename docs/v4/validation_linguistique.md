@@ -9,7 +9,7 @@
 | Chaque mot arabe d'une séance existe dans le relevé des quatre tomes (`inventaire/banque_tout.json`) | toutes les séances, albums, exemples corrigés, « À vous de jouer », aides | aucun écart |
 | Voyelles complètes sur chaque lettre (sauf lettres de prolongation et lam solaire) | idem, plus `alphabet.json` (noms des lettres compris) | aucun écart |
 | Forme retenue quand le relevé hésite entre deux vocalisations (`banque_tout_a_revoir_tri.json`) | idem | aucun écart |
-| P03 : un pilote du module B n'emploie dans ses exemples, son « À vous de jouer » et ses aides que des mots déjà montrés | B-001, B-006 | aucun écart ; défaut provoqué refusé (`scripts/test_v4.py`) |
+| P03 : une séance V4 du module B n'emploie dans ses exemples, son « À vous de jouer » et ses aides que des mots déjà montrés | B-001 à B-006 | aucun écart ; défaut provoqué refusé (`scripts/test_v4.py`) |
 | Aucun verset, aucune sourate, aucun texte des livres recopié | toutes les séances | aucun écart (mots interdits refusés) |
 
 Ces contrôles **ne disent pas** si une phrase est naturelle, si l'accord est juste, si une voyelle finale convient à la fonction du mot, ni si une indication de prononciation est exacte.
@@ -27,6 +27,29 @@ Ces contrôles **ne disent pas** si une phrase est naturelle, si l'accord est ju
 | A-004 | 14 | idem, album (nouveau) |
 | B-001 | 25 | idem ; phrases de la progression de Médine (هَٰذَا قَلَمٌ, مَا هَٰذَا؟…) |
 | B-006 | 38 | idem ; phrases nominales avec article, contrastes phrase / groupe nominal |
+
+### 1 bis. Textes arabes nouveaux des séances généralisées (167 segments, G3 et G4)
+
+Mêmes règles que les pilotes ; les corrections expliquées et les mots de découverte remplacés sont aussi à relire.
+
+| Séance | Segments arabes nouveaux | Où |
+|---|---|---|
+| A-003 | 5 | exemples corrigés, « À vous de jouer », aides, album |
+| A-005 | 7 | exemples corrigés, « À vous de jouer », aides, album |
+| A-006 | 8 | exemples corrigés, « À vous de jouer », aides, album |
+| A-007 | 10 | exemples corrigés, « À vous de jouer », aides, album |
+| A-008 | 9 | exemples corrigés, « À vous de jouer », aides, album |
+| A-009 | 7 | exemples corrigés, « À vous de jouer », aides, album |
+| A-010 | 11 | exemples corrigés, « À vous de jouer », aides, album |
+| A-011 | 8 | exemples corrigés, « À vous de jouer », aides, album |
+| A-012 | 7 | exemples corrigés, « À vous de jouer », aides, album |
+| A-013 | 10 | exemples corrigés, « À vous de jouer », aides, album |
+| A-014 | 11 | exemples corrigés, « À vous de jouer », aides, album |
+| A-015 | 9 | exemples corrigés, « À vous de jouer », aides, album |
+| B-002 | 19 | exemples corrigés, « À vous de jouer », aides, album |
+| B-003 | 16 | exemples corrigés, « À vous de jouer », aides, album |
+| B-004 | 14 | exemples corrigés, « À vous de jouer », aides, album |
+| B-005 | 16 | exemples corrigés, « À vous de jouer », aides, album |
 
 Liste complète, notion par notion : `referentiel_exemples_corriges.md`. Points à regarder en priorité :
 - les **contrastes** de B-006 (الْكِتَابُ جَدِيدٌ. / الْكِتَابُ الْجَدِيدُ) : cas et définition des deux mots ;
@@ -48,7 +71,7 @@ Marquées « indication approchée, à relire » dans les séances :
 - ح et خ (A-004 : « ne pas prononcer ح comme un h français ») ;
 - ر roulé (A-006), ordre et description des emphatiques (A-009), غ comparé au r grasseyé (A-010) — déjà signalés dans `docs/suivi_cahier.md`.
 
-### 5. Référentiel audio (470 pistes, statut « provisoire »)
+### 5. Référentiel audio (696 pistes, statut « provisoire »)
 
 `referentiel_audio.md` : toutes les pistes sont aujourd'hui lues par la voix de synthèse de l'appareil, dont la qualité dépend du téléphone. Une piste ne passe à « validée » qu'après écoute par un arabophone sur au moins une voix iPhone et une voix Android. Les syllabes avec soukoun (أَجْ…) et le tanwīn isolé sont les plus exposés aux erreurs de synthèse.
 

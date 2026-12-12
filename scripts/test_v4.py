@@ -158,6 +158,18 @@ for sid, ctrl, atteinte, attendu in G3:
     ok = attendu in sortie
     echecs += not ok
     print('%s %s · G3 (%s, contrôle complet sur copie) → %s' % ('ok ' if ok else 'ÉCHEC', sid, ctrl, next((l.strip() for l in sortie.splitlines() if l.strip().startswith(sid)), 'aucun refus')))
+# G4 : B-002 à B-005 (grammaire, lecture, expression) ont les mêmes exigences V4, P03 et P13 compris
+G4 = [
+    ('B-003', 'sans schéma d\'album', lambda s: s['album'].pop('schema'), 'B-003 (V4) : fiche d\'album sans schéma à reconstruire (5I)'),
+    ('B-004', '« À vous de jouer » avec un mot jamais montré', lambda s: s['a_toi'].update(modele='عَلِيٌّ مِنْ مِصْرَ.'), 'B-004 (V4, P03) : mot jamais montré avant cette séance : مِصْرَ'),
+    ('B-002', 'mot d\'album jamais montré', lambda s: s['album'].update(ar=s['album']['ar'].replace('تَاجِرٌ', 'نَجَّارٌ')), 'B-002 (V4, P13) : mot d\'album jamais montré : نَجَّارٌ'),
+    ('B-005', 'compétence sans conseil', lambda s: s['conseils'].pop('B005.capitales'), 'B-005 (V4) : compétence sans conseil « pour une question semblable » : B005.capitales'),
+]
+for sid, ctrl, atteinte, attendu in G4:
+    sortie = complet(sid, atteinte)
+    ok = attendu in sortie
+    echecs += not ok
+    print('%s %s · G4 (%s, contrôle complet sur copie) → %s' % ('ok ' if ok else 'ÉCHEC', sid, ctrl, next((l.strip() for l in sortie.splitlines() if l.strip().startswith(sid)), 'aucun refus')))
 # Admis : choix qui ne diffèrent que par la lettre ciblée (حَالٌ / خَالٌ), copie d'un modèle affiché, lettres nommées dans la consigne
 sortie = complet('A-004', lambda s: None)
 ok = 'G1b' not in sortie and 'problemes: aucun' in sortie

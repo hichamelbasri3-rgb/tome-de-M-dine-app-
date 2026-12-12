@@ -143,4 +143,15 @@ export const DESSINS = {
     ${arc(30, 128, 22, 42, P.emeraude)}${arc(72, 128, 22, 42, P.emeraude)}${arc(220, 120, 22, 50, P.emeraude)}${arc(264, 120, 22, 50, P.emeraude)}
     <rect x="16" y="104" width="100" height="8" fill="${P.or}"/><rect x="204" y="94" width="100" height="8" fill="${P.or}"/>
   `),
+  classe: svg('Une salle de classe : un tableau avec des lignes d’écriture, un bureau avec des livres et une fenêtre en arc', `
+    <rect width="320" height="200" fill="${P.mur}"/>
+    <rect y="168" width="320" height="32" fill="${P.sable}"/>
+    <rect x="30" y="26" width="170" height="96" rx="4" fill="${P.petrole}" stroke="${P.boisFonce}" stroke-width="6"/>
+    ${[0, 1, 2].map((i) => `<path d="M${180 - i * 12} ${50 + i * 24}h${-110 + i * 18}" stroke="${P.fond}" stroke-width="3" stroke-linecap="round"/>`).join('')}
+    <rect x="40" y="122" width="150" height="6" fill="${P.boisFonce}"/><rect x="60" y="116" width="14" height="6" rx="2" fill="${P.fond}"/>
+    ${arc(240, 26, 50, 80, P.clair)}<path d="M265 32v74M240 66h50" stroke="${P.fond}" stroke-width="3"/>
+    <rect x="200" y="132" width="110" height="10" fill="${P.bois}"/><rect x="210" y="142" width="8" height="34" fill="${P.boisFonce}"/><rect x="292" y="142" width="8" height="34" fill="${P.boisFonce}"/>
+    <rect x="222" y="112" width="40" height="8" fill="${P.emeraude}"/><rect x="226" y="104" width="34" height="8" fill="${P.or}"/><rect x="224" y="120" width="42" height="12" fill="${P.brique}"/>
+    <path d="M276 132l18 -26l5 3l-18 26z" fill="${P.petrole}"/>
+  `),
 };

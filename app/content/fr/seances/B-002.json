@@ -189,7 +189,7 @@
         "مَا"
       ],
       "rep": 0,
-      "corrige": "Une personne : مَنْ هَٰذَا؟",
+      "corrige": "Un étudiant est une personne : on demande مَنْ هَٰذَا؟. مَا servirait pour un animal ou une chose.",
       "mot": "مَنْ",
       "comp": "B002.choix"
     },
@@ -480,7 +480,7 @@
             "؟"
           ],
           "fr": "Est-ce un coq ?",
-          "corrige": "أَهَٰذَا دِيكٌ؟",
+          "corrige": "أَهَٰذَا دِيكٌ؟ : أَ (déjà collé à هَٰذَا) ouvre la question, le nom suit, ؟ ferme la phrase.",
           "id": "B-002.e5.1",
           "comp": "B002.fermee"
         },
@@ -492,7 +492,7 @@
             "تَاجِرٌ"
           ],
           "fr": "Non, c'est un commerçant.",
-          "corrige": "لَا، هَٰذَا تَاجِرٌ.",
+          "corrige": "لَا، هَٰذَا تَاجِرٌ. : d'abord لَا, puis la virgule, puis la bonne désignation avec هَٰذَا.",
           "id": "B-002.e5.2",
           "comp": "B002.rectifier"
         },
@@ -504,7 +504,7 @@
             "وَلَدٌ"
           ],
           "fr": "Voici un homme, et voici un garçon.",
-          "corrige": "هَٰذَا رَجُلٌ وَهَٰذَا وَلَدٌ.",
+          "corrige": "هَٰذَا رَجُلٌ وَهَٰذَا وَلَدٌ. : deux phrases reliées par وَ, collé au second هَٰذَا.",
           "id": "B-002.e5.3",
           "comp": "B002.wa"
         }
@@ -564,7 +564,7 @@
           "ar": "أَهَٰذَا قِطٌّ؟",
           "fr": "Répondez « oui ».",
           "rep": "نَعَمْ",
-          "corrige": "نَعَمْ « oui » : ن, ع, م.",
+          "corrige": "La question أَهَٰذَا قِطٌّ؟ attend oui ou non ; oui se dit نَعَمْ : ن, ع, م, avec un soukoun final.",
           "id": "B-002.e8.2",
           "comp": "B002.fermee"
         }
@@ -682,7 +682,7 @@
       "consigne": "Écrivez le mot en arabe : touchez les lettres dans l'ordre.",
       "fr": "un chien",
       "rep": "كَلْبٌ",
-      "corrige": "كَلْبٌ (kalbun).",
+      "corrige": "كَلْبٌ (kalbun) s'écrit ك, ل, ب ; la fin -un est le tanwine, posé sur ب. Un son, une lettre.",
       "mot": "كَلْبٌ",
       "id": "B-002.q7",
       "comp": "B002.vocab"
@@ -699,7 +699,7 @@
         "."
       ],
       "fr": "Qui est-ce ? C'est un étudiant.",
-      "corrige": "مَنْ هَٰذَا؟ هَٰذَا طَالِبٌ.",
+      "corrige": "مَنْ هَٰذَا؟ هَٰذَا طَالِبٌ. : la question commence par مَنْ ; la réponse reprend هَٰذَا et nomme la personne.",
       "id": "B-002.q8",
       "comp": "B002.choix"
     }
@@ -813,5 +813,260 @@
       "rep": 0,
       "corrige": "Le signe doublé ـٌ se lit -un : bābun, « une porte »."
     }
-  ]
+  ],
+  "exemples_corriges": [
+    {
+      "notion": "Question fermée avec أَ, réponse نَعَمْ ou لَا",
+      "comp": "B002.fermee",
+      "items": [
+        {
+          "id": "B-002.x1",
+          "sorte": "direct",
+          "consigne": "Un stylo est devant vous. Demandez si c'est un stylo, puis répondez oui.",
+          "ar": "أَهَٰذَا قَلَمٌ؟ — نَعَمْ، هَٰذَا قَلَمٌ.",
+          "fr": "Est-ce un stylo ? — Oui, c'est un stylo.",
+          "raisonnement": [
+            "On part de la phrase connue : هَٰذَا قَلَمٌ.",
+            "On colle أَ devant هَٰذَا : la phrase devient une question, sans changer d'ordre.",
+            "La réponse commence par نَعَمْ, puis reprend la phrase entière."
+          ]
+        },
+        {
+          "id": "B-002.x2",
+          "sorte": "variation",
+          "consigne": "On demande si c'est une porte, mais c'est une maison. Répondez.",
+          "ar": "أَهَٰذَا بَابٌ؟ — لَا، هَٰذَا بَيْتٌ.",
+          "fr": "Est-ce une porte ? — Non, c'est une maison.",
+          "raisonnement": [
+            "La question garde la même forme : أَ + هَٰذَا + nom.",
+            "La désignation est fausse : on commence par لَا « non ».",
+            "Après la virgule, on donne le bon nom : هَٰذَا بَيْتٌ."
+          ]
+        },
+        {
+          "id": "B-002.x3",
+          "sorte": "contraste",
+          "consigne": "Comparez ces deux phrases : laquelle pose une question ?",
+          "ar": "أَهَٰذَا كَلْبٌ؟",
+          "fr": "Est-ce un chien ?",
+          "raisonnement": [
+            "Les deux phrases ont les mêmes mots : هَٰذَا et كَلْبٌ.",
+            "Seule la question porte أَ au début, et le point d'interrogation retourné ؟.",
+            "Piège fréquent : chercher un autre ordre des mots. L'ordre ne change pas ; seul أَ s'ajoute."
+          ],
+          "contraste": {
+            "ar": "هَٰذَا كَلْبٌ.",
+            "fr": "C'est un chien. (affirmation : pas de أَ)"
+          }
+        }
+      ]
+    },
+    {
+      "notion": "مَنْ pour une personne, مَا pour un animal ou une chose",
+      "comp": "B002.choix",
+      "items": [
+        {
+          "id": "B-002.x4",
+          "sorte": "direct",
+          "consigne": "On vous montre un enseignant. Demandez qui c'est, puis répondez.",
+          "ar": "مَنْ هَٰذَا؟ — هَٰذَا مُدَرِّسٌ.",
+          "fr": "Qui est-ce ? — C'est un enseignant.",
+          "raisonnement": [
+            "Un enseignant est une personne : on demande avec مَنْ « qui ? ».",
+            "La réponse reprend هَٰذَا et donne le nom de la personne.",
+            "مَنْ disparaît dans la réponse : il ne sert qu'à demander."
+          ]
+        },
+        {
+          "id": "B-002.x5",
+          "sorte": "variation",
+          "consigne": "Même question devant un commerçant.",
+          "ar": "مَنْ هَٰذَا؟ — هَٰذَا تَاجِرٌ.",
+          "fr": "Qui est-ce ? — C'est un commerçant.",
+          "raisonnement": [
+            "C'est encore une personne : la question reste مَنْ هَٰذَا؟.",
+            "Seul le nom de la réponse change : تَاجِرٌ « un commerçant ».",
+            "Même structure, un seul mot remplacé."
+          ]
+        },
+        {
+          "id": "B-002.x6",
+          "sorte": "contraste",
+          "consigne": "On vous montre un cheval. Faut-il مَنْ ou مَا ?",
+          "ar": "مَا هَٰذَا؟ — هَٰذَا حِصَانٌ.",
+          "fr": "Qu'est-ce que c'est ? — C'est un cheval.",
+          "raisonnement": [
+            "Un cheval est un animal, pas une personne.",
+            "Pour un animal comme pour une chose, on demande avec مَا.",
+            "Piège fréquent : employer مَنْ pour un animal, parce qu'il est vivant. مَنْ est réservé aux personnes."
+          ],
+          "contraste": {
+            "ar": "مَنْ هَٰذَا؟ — هَٰذَا رَجُلٌ.",
+            "fr": "Qui est-ce ? — C'est un homme. (une personne : مَنْ)"
+          }
+        }
+      ]
+    }
+  ],
+  "a_toi": {
+    "id": "B-002.t1",
+    "forme": "libre",
+    "comp": "B002.rectifier",
+    "mode": "lettres",
+    "consigne": "À vous : on vous montre un chameau et l'on vous demande أَهَٰذَا حِصَانٌ؟. Répondez en arabe, en corrigeant.",
+    "fr": "Non, c'est un chameau.",
+    "modele": "لَا، هَٰذَا جَمَلٌ.",
+    "indice": "Commencez par le mot « non », puis nommez l'animal : il commence par ج.",
+    "rappel": "Désignation fausse : لَا, une virgule, puis هَٰذَا + le bon nom.",
+    "correction": "لَا، هَٰذَا جَمَلٌ. : لَا refuse « cheval », puis هَٰذَا جَمَلٌ donne le bon nom. Ne répétez pas حِصَانٌ après لَا.",
+    "inedite": {
+      "id": "B-002.t2",
+      "forme": "libre",
+      "comp": "B002.fermee",
+      "mode": "lettres",
+      "consigne": "À votre tour de demander : un chat est devant vous. Demandez en arabe si c'est un chat.",
+      "fr": "Est-ce un chat ?",
+      "modele": "أَهَٰذَا قِطٌّ؟",
+      "correction": "أَهَٰذَا قِطٌّ؟ : أَ collé devant هَٰذَا, puis le nom, et le point d'interrogation retourné."
+    }
+  },
+  "aides": [
+    {
+      "partie": 1,
+      "notion": "أَ : poser une question fermée",
+      "simple": "Pour demander « est-ce que… ? », on colle أَ devant la phrase. Rien d'autre ne change.",
+      "exemple": {
+        "ar": "أَهَٰذَا بَيْتٌ؟",
+        "fr": "Est-ce une maison ?",
+        "explication": "هَٰذَا بَيْتٌ. devient une question avec أَ devant."
+      },
+      "compare": "En français, on ajoute « est-ce que » ou l'on change le ton. En arabe, une seule lettre suffit : أَ.",
+      "erreur": "Confusion fréquente : séparer أَ du mot. Il s'écrit collé : أَهَٰذَا.",
+      "prerequis": {
+        "texte": "هَٰذَا + nom : « c'est un… ».",
+        "seance": "B-001"
+      }
+    },
+    {
+      "partie": 2,
+      "notion": "نَعَمْ ou لَا, puis la bonne désignation",
+      "simple": "On répond نَعَمْ (oui) ou لَا (non). Si c'est non, on donne ensuite le bon nom avec هَٰذَا.",
+      "exemple": {
+        "ar": "أَهَٰذَا كَلْبٌ؟ — لَا، هَٰذَا قِطٌّ.",
+        "fr": "Est-ce un chien ? — Non, c'est un chat.",
+        "explication": "لَا refuse ; la suite corrige."
+      },
+      "compare": "نَعَمْ confirme la phrase de la question ; لَا la remplace par une autre.",
+      "erreur": "Confusion fréquente : dire لَا puis répéter le mot faux (لَا، هَٰذَا كَلْبٌ). Après لَا vient le bon nom.",
+      "prerequis": {
+        "texte": "أَ pour la question fermée (partie 1 de cette séance)."
+      }
+    },
+    {
+      "partie": 3,
+      "notion": "مَنْ ou مَا",
+      "simple": "مَنْ demande « qui ? » pour une personne. مَا demande « quoi ? » pour un animal ou une chose.",
+      "exemple": {
+        "ar": "مَنْ هَٰذَا؟ — هَٰذَا طَبِيبٌ.",
+        "fr": "Qui est-ce ? — C'est un médecin.",
+        "explication": "Un médecin est une personne : مَنْ."
+      },
+      "compare": "Comme en français « qui ? » et « qu'est-ce que ? », mais un animal se demande avec مَا.",
+      "erreur": "Confusion fréquente : مَنْ pour un animal. Demandez-vous : est-ce une personne ?",
+      "prerequis": {
+        "texte": "مَا هَٰذَا؟ « qu'est-ce que c'est ? ».",
+        "seance": "B-001"
+      }
+    }
+  ],
+  "album": {
+    "titre": "Qui est-ce ?",
+    "dessin": "classe",
+    "ar": "مَنْ هَٰذَا؟\nهَٰذَا مُدَرِّسٌ.\n\nأَهَٰذَا طَالِبٌ؟\nنَعَمْ، هَٰذَا طَالِبٌ.\n\nأَهَٰذَا طَبِيبٌ؟\nلَا، هَٰذَا تَاجِرٌ.",
+    "fr": "Qui est-ce ?\nC'est un enseignant.\n\nEst-ce un étudiant ?\nOui, c'est un étudiant.\n\nEst-ce un médecin ?\nNon, c'est un commerçant.",
+    "regle": "مَنْ هَٰذَا؟ = « Qui est-ce ? » (une personne)\nأَ + phrase = « est-ce… ? »\nOui : نَعَمْ ; non : لَا, puis la bonne réponse",
+    "questions": [
+      {
+        "forme": "qcm",
+        "consigne": "Question globale : de quoi parle ce texte ?",
+        "choix": [
+          "on demande qui sont des personnes",
+          "on compte des animaux",
+          "on décrit une maison"
+        ],
+        "rep": 0,
+        "corrige": "Chaque groupe pose une question sur une personne : مَنْ هَٰذَا؟ ou أَهَٰذَا…؟."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Détail : qui est la dernière personne ?",
+        "choix": [
+          "un commerçant",
+          "un médecin",
+          "un étudiant"
+        ],
+        "rep": 0,
+        "corrige": "On demande « un médecin ? », la réponse corrige : لَا، هَٰذَا تَاجِرٌ. « Non, c'est un commerçant. »"
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Réutilisation, avec une autre personne : on vous montre un homme et l'on demande مَنْ هَٰذَا؟. Que répondez-vous ?",
+        "choix": [
+          "هَٰذَا رَجُلٌ.",
+          "مَنْ رَجُلٌ.",
+          "نَعَمْ، رَجُلٌ."
+        ],
+        "rep": 0,
+        "corrige": "On répond avec هَٰذَا + le nom : هَٰذَا رَجُلٌ. مَنْ ne sert qu'à demander, et نَعَمْ répond à une question fermée."
+      }
+    ],
+    "schema": {
+      "titre": "Demander et répondre",
+      "branches": [
+        {
+          "titre": "Question fermée",
+          "items": [
+            "أَ + phrase",
+            "أَهَٰذَا طَالِبٌ؟"
+          ]
+        },
+        {
+          "titre": "Réponse",
+          "items": [
+            "نَعَمْ",
+            "لَا، هَٰذَا…"
+          ]
+        },
+        {
+          "titre": "Qui ou quoi ?",
+          "items": [
+            "مَنْ : une personne",
+            "مَا : un animal, une chose"
+          ]
+        }
+      ],
+      "trous": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    }
+  },
+  "conseils": {
+    "B002.fermee": "Pour une question fermée, collez أَ devant la phrase, sans changer l'ordre des mots.",
+    "B002.rectifier": "Après لَا, donnez le bon nom avec هَٰذَا ; ne répétez pas le mot refusé.",
+    "B002.choix": "Demandez-vous d'abord : est-ce une personne ? Oui : مَنْ ; non : مَا.",
+    "B002.wa": "وَ « et » s'écrit collé au mot suivant : وَهَٰذَا.",
+    "B002.vocab": "Dites chaque mot à voix haute avec son image avant de répondre.",
+    "B002.ecoute": "Écoutez d'abord le premier mot : مَنْ, مَا ou أَ annonce le type de question."
+  }
 }

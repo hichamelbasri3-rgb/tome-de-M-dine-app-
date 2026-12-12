@@ -87,7 +87,7 @@
         "هَٰذَا"
       ],
       "rep": 0,
-      "corrige": "Loin : ذَٰلِكَ مِفْتَاحٌ.",
+      "corrige": "La clé est sur la table du fond, donc loin de vous : ذَٰلِكَ مِفْتَاحٌ. هَٰذَا servirait si elle était dans votre main.",
       "mot": "ذَٰلِكَ",
       "comp": "B003.distance"
     },
@@ -384,7 +384,7 @@
             "؟"
           ],
           "fr": "Qui est-ce, là-bas ?",
-          "corrige": "مَنْ ذَٰلِكَ؟",
+          "corrige": "مَنْ ذَٰلِكَ؟ : مَنْ pour une personne, ذَٰلِكَ parce qu'elle est loin, puis ؟.",
           "id": "B-003.e5.1",
           "comp": "B003.questions"
         },
@@ -396,7 +396,7 @@
             "لَبَنٌ"
           ],
           "fr": "Ceci est du sucre, et cela du lait.",
-          "corrige": "هَٰذَا سُكَّرٌ وَذَٰلِكَ لَبَنٌ.",
+          "corrige": "هَٰذَا سُكَّرٌ وَذَٰلِكَ لَبَنٌ. : le proche d'abord avec هَٰذَا, puis وَ collé à ذَٰلِكَ pour le lointain.",
           "id": "B-003.e5.2",
           "comp": "B003.distance"
         }
@@ -539,7 +539,7 @@
         "مَنْ هَٰذَا؟"
       ],
       "rep": 0,
-      "corrige": "Personne → مَنْ ; éloigné → ذَٰلِكَ.",
+      "corrige": "On demande « qui » : une personne, donc مَنْ ; « là-bas » : loin, donc ذَٰلِكَ. Deux choix, deux mots.",
       "mot": "ذَٰلِكَ",
       "id": "B-003.q5",
       "comp": "B003.questions"
@@ -563,7 +563,7 @@
       "consigne": "Écrivez le mot en arabe : touchez les lettres dans l'ordre.",
       "fr": "du lait",
       "rep": "لَبَنٌ",
-      "corrige": "لَبَنٌ (labanun).",
+      "corrige": "لَبَنٌ (labanun) s'écrit ل, ب, ن ; la fin -un est le tanwine posé sur ن.",
       "mot": "لَبَنٌ",
       "id": "B-003.q7",
       "comp": "B003.vocab"
@@ -580,7 +580,7 @@
         "."
       ],
       "fr": "Qu'est-ce que c'est (là-bas) ? C'est une pierre.",
-      "corrige": "مَا ذَٰلِكَ؟ ذَٰلِكَ حَجَرٌ.",
+      "corrige": "مَا ذَٰلِكَ؟ ذَٰلِكَ حَجَرٌ. : la question commence par مَا ; la réponse garde ذَٰلِكَ et nomme la chose.",
       "id": "B-003.q8",
       "comp": "B003.questions"
     }
@@ -679,5 +679,244 @@
       "rep": 0,
       "corrige": "La désignation est fausse : لَا, puis la bonne réponse, هَٰذَا جَمَلٌ."
     }
-  ]
+  ],
+  "exemples_corriges": [
+    {
+      "notion": "هَٰذَا (proche) ou ذَٰلِكَ (éloigné)",
+      "comp": "B003.distance",
+      "items": [
+        {
+          "id": "B-003.x1",
+          "sorte": "direct",
+          "consigne": "Une mosquée est au loin. Comment dire « C'est une mosquée » ?",
+          "ar": "ذَٰلِكَ مَسْجِدٌ.",
+          "fr": "C'est une mosquée (là-bas).",
+          "raisonnement": [
+            "La mosquée est loin de vous : on prend ذَٰلِكَ « cela ».",
+            "On ajoute le nom avec sa fin -un : مَسْجِدٌ.",
+            "Comme avec هَٰذَا, pas de verbe « être »."
+          ]
+        },
+        {
+          "id": "B-003.x2",
+          "sorte": "variation",
+          "consigne": "Le soir, une étoile brille au-dessus de vous. Qu'est-ce qui change ?",
+          "ar": "ذَٰلِكَ نَجْمٌ.",
+          "fr": "C'est une étoile (là-bas).",
+          "raisonnement": [
+            "L'étoile est loin : ذَٰلِكَ reste.",
+            "Seul le nom change : مَسْجِدٌ devient نَجْمٌ.",
+            "Même structure : ذَٰلِكَ + nom indéfini."
+          ]
+        },
+        {
+          "id": "B-003.x3",
+          "sorte": "contraste",
+          "consigne": "La même clé, d'abord dans votre main, puis sur la table du fond.",
+          "ar": "ذَٰلِكَ مِفْتَاحٌ.",
+          "fr": "C'est une clé (là-bas).",
+          "raisonnement": [
+            "Le nom ne change pas : مِفْتَاحٌ dans les deux phrases.",
+            "Seule la distance change le premier mot : هَٰذَا près de soi, ذَٰلِكَ loin.",
+            "Piège fréquent : choisir d'après l'objet. On choisit d'après sa place par rapport à soi."
+          ],
+          "contraste": {
+            "ar": "هَٰذَا مِفْتَاحٌ.",
+            "fr": "C'est une clé. (dans ma main : هَٰذَا)"
+          }
+        }
+      ]
+    },
+    {
+      "notion": "Les questions مَا, مَنْ et أَ avec ذَٰلِكَ",
+      "comp": "B003.questions",
+      "items": [
+        {
+          "id": "B-003.x4",
+          "sorte": "direct",
+          "consigne": "Une maison est au loin. Demandez ce que c'est, puis répondez.",
+          "ar": "مَا ذَٰلِكَ؟ — ذَٰلِكَ بَيْتٌ.",
+          "fr": "Qu'est-ce que c'est, là-bas ? — C'est une maison.",
+          "raisonnement": [
+            "Une chose éloignée : مَا pour demander, ذَٰلِكَ pour montrer.",
+            "La réponse reprend ذَٰلِكَ, puis le nom.",
+            "La question est celle de la séance d'avant ; seul ذَٰلِكَ remplace هَٰذَا."
+          ]
+        },
+        {
+          "id": "B-003.x5",
+          "sorte": "variation",
+          "consigne": "Un médecin passe au loin. Demandez qui c'est.",
+          "ar": "مَنْ ذَٰلِكَ؟ — ذَٰلِكَ طَبِيبٌ.",
+          "fr": "Qui est-ce, là-bas ? — C'est un médecin.",
+          "raisonnement": [
+            "C'est une personne : on demande avec مَنْ.",
+            "Elle est loin : ذَٰلِكَ, dans la question comme dans la réponse.",
+            "Deux choix à faire : personne ou chose, proche ou loin."
+          ]
+        },
+        {
+          "id": "B-003.x6",
+          "sorte": "contraste",
+          "consigne": "On croit voir un chameau au loin, mais c'est un cheval.",
+          "ar": "أَذَٰلِكَ جَمَلٌ؟ — لَا، ذَٰلِكَ حِصَانٌ.",
+          "fr": "Est-ce un chameau, là-bas ? — Non, c'est un cheval.",
+          "raisonnement": [
+            "Question fermée : أَ se colle devant ذَٰلِكَ comme devant هَٰذَا.",
+            "La réponse لَا corrige avec le bon nom, toujours avec ذَٰلِكَ.",
+            "Piège fréquent : répondre avec هَٰذَا. La distance ne change pas entre la question et la réponse."
+          ],
+          "contraste": {
+            "ar": "مَا ذَٰلِكَ؟ — ذَٰلِكَ جَمَلٌ.",
+            "fr": "Qu'est-ce que c'est, là-bas ? — C'est un chameau. (question ouverte : مَا)"
+          }
+        }
+      ]
+    }
+  ],
+  "a_toi": {
+    "id": "B-003.t1",
+    "forme": "libre",
+    "comp": "B003.questions",
+    "mode": "lettres",
+    "consigne": "À vous : un médecin est loin de vous. Demandez en arabe qui c'est.",
+    "fr": "Qui est-ce, là-bas ?",
+    "modele": "مَنْ ذَٰلِكَ؟",
+    "indice": "Une personne : le mot pour « qui ? » ; loin : le mot qui commence par ذ.",
+    "rappel": "Personne → مَنْ ; éloigné → ذَٰلِكَ ; la question finit par ؟.",
+    "correction": "مَنْ ذَٰلِكَ؟ : مَنْ parce que c'est une personne, ذَٰلِكَ parce qu'elle est loin.",
+    "inedite": {
+      "id": "B-003.t2",
+      "forme": "libre",
+      "comp": "B003.distance",
+      "mode": "lettres",
+      "consigne": "Une étoile brille au loin. Dites en arabe ce que c'est.",
+      "fr": "C'est une étoile (là-bas).",
+      "modele": "ذَٰلِكَ نَجْمٌ.",
+      "correction": "ذَٰلِكَ نَجْمٌ. : l'étoile est loin, donc ذَٰلِكَ, puis le nom avec sa fin -un."
+    }
+  },
+  "aides": [
+    {
+      "partie": 1,
+      "notion": "ذَٰلِكَ : montrer ce qui est loin",
+      "simple": "ذَٰلِكَ veut dire « cela, là-bas ». Il s'emploie comme هَٰذَا, mais pour ce qui est loin de soi.",
+      "exemple": {
+        "ar": "ذَٰلِكَ حَجَرٌ.",
+        "fr": "C'est une pierre (là-bas).",
+        "explication": "La pierre est loin : ذَٰلِكَ, puis le nom."
+      },
+      "compare": "هَٰذَا حَجَرٌ : la pierre est près de moi. ذَٰلِكَ حَجَرٌ : elle est loin. Le reste ne change pas.",
+      "erreur": "Confusion fréquente : choisir d'après l'objet. C'est sa place par rapport à vous qui décide.",
+      "prerequis": {
+        "texte": "هَٰذَا + nom : « c'est un… ».",
+        "seance": "B-001"
+      }
+    },
+    {
+      "partie": 2,
+      "notion": "Les questions avec ذَٰلِكَ",
+      "simple": "On garde les questions connues : مَا (chose, animal), مَنْ (personne), أَ (oui ou non). ذَٰلِكَ remplace هَٰذَا.",
+      "exemple": {
+        "ar": "مَنْ ذَٰلِكَ؟ — ذَٰلِكَ إِمَامٌ.",
+        "fr": "Qui est-ce, là-bas ? — C'est un imam.",
+        "explication": "Une personne loin : مَنْ et ذَٰلِكَ."
+      },
+      "compare": "مَا هَٰذَا؟ devient مَا ذَٰلِكَ؟ : un seul mot change.",
+      "erreur": "Confusion fréquente : répondre avec هَٰذَا à une question posée avec ذَٰلِكَ.",
+      "prerequis": {
+        "texte": "مَنْ, مَا et أَ avec هَٰذَا.",
+        "seance": "B-002"
+      }
+    }
+  ],
+  "album": {
+    "titre": "Le soir",
+    "dessin": "nuit",
+    "ar": "مَا ذَٰلِكَ؟\nذَٰلِكَ نَجْمٌ.\n\nأَذَٰلِكَ مَسْجِدٌ؟\nنَعَمْ، ذَٰلِكَ مَسْجِدٌ.\n\nوَمَا هَٰذَا؟\nهَٰذَا لَبَنٌ.",
+    "fr": "Qu'est-ce que c'est, là-bas ?\nC'est une étoile.\n\nEst-ce une mosquée, là-bas ?\nOui, c'est une mosquée.\n\nEt qu'est-ce que c'est, ici ?\nC'est du lait.",
+    "regle": "Près de moi : هَٰذَا\nLoin de moi : ذَٰلِكَ\nLes questions ne changent pas : مَا, مَنْ, أَ",
+    "questions": [
+      {
+        "forme": "qcm",
+        "consigne": "Question globale : que fait la personne qui parle ?",
+        "choix": [
+          "elle demande ce que sont des choses proches et lointaines",
+          "elle salue un ami",
+          "elle compte des étoiles"
+        ],
+        "rep": 0,
+        "corrige": "Elle pose مَا ذَٰلِكَ؟ pour ce qui est loin, et مَا هَٰذَا؟ pour ce qui est près."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Détail : qu'est-ce qui est près de la personne ?",
+        "choix": [
+          "du lait",
+          "une étoile",
+          "une mosquée"
+        ],
+        "rep": 0,
+        "corrige": "Le lait est désigné avec هَٰذَا (près) ; l'étoile et la mosquée avec ذَٰلِكَ (loin)."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Réutilisation, avec un autre objet : une pierre est au loin. Que dites-vous ?",
+        "choix": [
+          "ذَٰلِكَ حَجَرٌ.",
+          "هَٰذَا حَجَرٌ.",
+          "مَا حَجَرٌ."
+        ],
+        "rep": 0,
+        "corrige": "La pierre est loin : ذَٰلِكَ + le nom. هَٰذَا servirait pour une pierre près de vous."
+      }
+    ],
+    "schema": {
+      "titre": "Près ou loin",
+      "branches": [
+        {
+          "titre": "Près",
+          "items": [
+            "هَٰذَا",
+            "هَٰذَا لَبَنٌ."
+          ]
+        },
+        {
+          "titre": "Loin",
+          "items": [
+            "ذَٰلِكَ",
+            "ذَٰلِكَ نَجْمٌ."
+          ]
+        },
+        {
+          "titre": "Questions",
+          "items": [
+            "مَا ذَٰلِكَ؟",
+            "مَنْ ذَٰلِكَ؟",
+            "أَذَٰلِكَ…؟"
+          ]
+        }
+      ],
+      "trous": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    }
+  },
+  "conseils": {
+    "B003.distance": "Regardez où est la chose par rapport à vous : près, هَٰذَا ; loin, ذَٰلِكَ.",
+    "B003.questions": "Gardez la question connue (مَا, مَنْ, أَ) et remplacez seulement هَٰذَا par ذَٰلِكَ.",
+    "B003.vocab": "Dites chaque mot avec son image ; reliez-le à un objet que vous voyez.",
+    "B003.ecoute": "Écoutez le premier mot : ذَٰلِكَ (dhālika) commence par le son dh."
+  }
 }

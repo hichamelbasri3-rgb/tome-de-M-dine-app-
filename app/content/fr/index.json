@@ -16,7 +16,7 @@
   "expression": 39,
   "revision": 20
  },
- "version": "fb5729673e",
+ "version": "d8039563bb",
  "seances": [
   {
    "id": "A-001",
@@ -537,16 +537,20 @@
    "type": "grammaire",
    "titre_fr": "Ceci : « est-ce un… ? », oui / non, et « qui est-ce ? »",
    "titre_ar": "أَهَٰذَا…؟ مَنْ هَٰذَا؟",
+   "album": {
+    "titre": "Qui est-ce ?",
+    "dessin": "classe"
+   },
    "duree": {
     "Rappel": 2.5,
     "Leçon": 4.7,
-    "Exemples corrigés": 0.0,
-    "Exercices": 11.5,
-    "Synthèse": 1.9,
+    "Exemples corrigés": 5.1,
+    "Exercices": 13.5,
+    "Synthèse": 3.4,
     "Quiz": 3.8,
     "Approfondir": 2.5,
-    "Album": 0.0,
-    "Séance": 24.4
+    "Album": 2.0,
+    "Séance": 33.0
    }
   },
   {
@@ -557,16 +561,20 @@
    "type": "grammaire",
    "titre_fr": "Cela : montrer une chose éloignée",
    "titre_ar": "ذَٰلِكَ",
+   "album": {
+    "titre": "Le soir",
+    "dessin": "nuit"
+   },
    "duree": {
     "Rappel": 2.5,
     "Leçon": 4.0,
-    "Exemples corrigés": 0.0,
-    "Exercices": 10.5,
-    "Synthèse": 1.7,
+    "Exemples corrigés": 4.6,
+    "Exercices": 12.5,
+    "Synthèse": 3.2,
     "Quiz": 3.8,
     "Approfondir": 2.5,
-    "Album": 0.0,
-    "Séance": 22.5
+    "Album": 1.9,
+    "Séance": 30.6
    }
   },
   {
@@ -577,16 +585,20 @@
    "type": "lecture",
    "titre_fr": "Lecture : le premier jour d'un étudiant",
    "titre_ar": "تَعَارُفٌ",
+   "album": {
+    "titre": "Nouveaux étudiants",
+    "dessin": "ville"
+   },
    "duree": {
     "Rappel": 2.8,
     "Leçon": 6.7,
-    "Exemples corrigés": 0.0,
-    "Exercices": 10.8,
-    "Synthèse": 1.9,
+    "Exemples corrigés": 5.3,
+    "Exercices": 12.8,
+    "Synthèse": 3.4,
     "Quiz": 3.7,
     "Approfondir": 2.5,
-    "Album": 0.0,
-    "Séance": 25.9
+    "Album": 2.1,
+    "Séance": 34.7
    }
   },
   {
@@ -597,16 +609,20 @@
    "type": "expression",
    "titre_fr": "Expression : faire connaissance",
    "titre_ar": "التَّعَارُفُ",
+   "album": {
+    "titre": "Autour d'un thé",
+    "dessin": "the"
+   },
    "duree": {
     "Rappel": 2.8,
     "Leçon": 12.3,
-    "Exemples corrigés": 0.0,
-    "Exercices": 20.8,
-    "Synthèse": 2.1,
+    "Exemples corrigés": 7.9,
+    "Exercices": 22.8,
+    "Synthèse": 3.6,
     "Quiz": 3.6,
     "Approfondir": 2.5,
-    "Album": 0.0,
-    "Séance": 41.6
+    "Album": 1.8,
+    "Séance": 53.0
    }
   },
   {

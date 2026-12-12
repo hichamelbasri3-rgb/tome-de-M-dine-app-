@@ -814,8 +814,10 @@ function revision(liste, fin, { libre = false, entete = (i, n) => barreHaut(i / 
 // ---------- Exercices : 7 formes ----------
 // Chaque rendu appelle fini(juste) une fois la réponse donnée et le corrigé lu.
 // Comment réussir une question semblable (arbitrage du 12 décembre 2026) : le conseil de la compétence de la question.
+// Item repris d'une autre séance (révision, approfondir) : le conseil vient de sa séance d'origine (G5).
 const conseilBloc = () => {
-  const c = itemCourant && !itemCourant._seance && seanceOuverte?.conseils?.[itemCourant.comp || seanceOuverte.competence];
+  const o = itemCourant?._seance ? { conseils: itemCourant._conseils, competence: itemCourant._central } : seanceOuverte;
+  const c = itemCourant && o?.conseils?.[itemCourant.comp || o.competence];
   return c ? h('p', { class: 'conseil petit', 'data-conseil': '' }, h('span', { class: 'conseil-titre' }, 'Pour une question semblable : '), ...mixte(c)) : null;
 };
 function retour(juste, corrige, fini) {
@@ -1291,7 +1293,7 @@ async function composerRevision(s) {
   const choisies = index.seances.filter((x) => x.type !== 'revision' && src.modules.includes(x.module) && (!src.types || src.types.includes(x.type)));
   const sources = (await Promise.all(choisies.map((x) => fetch(`content/fr/seances/${x.id}.json`).then((r) => r.json()))))
     .filter((x) => !src.lecons || (lecon(x) >= src.lecons[0] && lecon(x) <= src.lecons[1]));
-  const marque = (x, it, forme, consigne) => ({ forme, consigne, ...it, _type: x.type, _seance: x.id, _central: x.competence || null, _comps: x.competences, _titre: x.titre_fr, _n: x.n, ancien: undefined });
+  const marque = (x, it, forme, consigne) => ({ forme, consigne, ...it, _type: x.type, _seance: x.id, _central: x.competence || null, _comps: x.competences, _conseils: x.conseils, _titre: x.titre_fr, _n: x.n, ancien: undefined });
   const exos = sources.flatMap((x) => x.exercices.flatMap((e) => e.items.map((it) => marque(x, it, e.forme, e.consigne))));
   const quiz = sources.flatMap((x) => x.quiz.map((q) => marque(x, q, q.forme, q.consigne)));
   const rate = (it) => (it.mot && etat.erreurs[it.mot] ? 0 : 1);
@@ -1479,12 +1481,18 @@ async function lancerSeance(id) {
       h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: suivant }, libelle),
         niveau ? h('button', { type: 'button', class: 'large', 'data-arret': etape, onclick: arret }, 'M’arrêter ici pour aujourd’hui') : null)];
   };
+  // G5 : les pièges des exemples corrigés (contrastes) de chaque séance reprise, repliés ; pas avant un test (sans aide).
+  const pieges = (x) => {
+    const l = s.source.test ? [] : (x.exemples_corriges || []).flatMap((n) => n.items.filter((e) => e.sorte === 'contraste'));
+    return l.length ? h('details', { class: 'pieges', 'data-pieges': x.id }, h('summary', {}, `Pièges à éviter (${l.length})`),
+      h('ul', { class: 'liste-sobre' }, l.map((e) => h('li', { 'data-piege': e.id }, arP(e.ar), ' ', boutonSon(e.ar), h('p', { class: 'petit' }, ...mixte(e.raisonnement.at(-1))))))) : null;
+  };
   const syntheseRevision = () => {
     afficher(etapeHaut('Comprendre'), titreSeance(),
       h('p', {}, s.source.test ? `Ce test reprend ${pluriel(s.sources.length, 'séance')} : ${s.quiz.length} questions, sans aide. Le résultat est donné par type de cours ; rien n'est bloqué.`
         : `Cette révision reprend ${pluriel(s.sources.length, 'séance')} déjà ${s.sources.length > 1 ? 'construites' : 'construite'}${s.source.lecons ? ` dans les leçons ${s.source.lecons[0]} à ${s.source.lecons[1]}` : ''}. C'est une consolidation de ce qui existe, pas une couverture complète du programme. Relisez l'essentiel, puis entraînez-vous : les exercices de vos erreurs passent en premier.`),
       ...s.sources.map((x) => h('div', { class: 'bloc' }, h('div', { class: 'surtitre' }, `Séance ${x.n} · ${NOMS_TYPES[x.type]}`), h('strong', {}, x.titre_fr),
-        x.retenir ? h('ul', {}, x.retenir.map((r) => h('li', {}, ...mixte(r)))) : null,
+        x.retenir ? h('ul', {}, x.retenir.map((r) => h('li', {}, ...mixte(r)))) : null, pieges(x),
         h('p', { class: 'petit' }, h('a', { href: `#/seance/${x.id}` }, 'Refaire cette séance')))),
       h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: s.exercices.length ? entrainer : verifier }, s.exercices.length ? 'Passer aux exercices' : 'Commencer le test')));
   };
@@ -1526,7 +1534,7 @@ async function lancerSeance(id) {
     const avant = index.seances.filter((x) => x.module === s.module && x.type !== 'revision' && x.n < s.n).slice(-2);
     const sources = await Promise.all(avant.map((x) => fetch(`content/fr/seances/${x.id}.json`).then((r) => r.json())));
     const items = melanger(sources.flatMap((x) => x.exercices.flatMap((e) => e.items.filter((it) => !AUTO_EVALUES.includes(e.forme) && !it.audio)
-      .map((it) => ({ forme: e.forme, consigne: e.consigne, ...it, _type: x.type, _seance: x.id, _central: x.competence || null, _comps: x.competences, ancien: true }))))).slice(0, 6);
+      .map((it) => ({ forme: e.forme, consigne: e.consigne, ...it, _type: x.type, _seance: x.id, _central: x.competence || null, _comps: x.competences, _conseils: x.conseils, ancien: true }))))).slice(0, 6);
     if (!items.length) return retenir();
     afficher(etapeHaut("S'entraîner"), h('div', { class: 'carte-pause', 'data-approfondir': '' }, h('div', { class: 'pause-icone' }, icone('refaire')),
       h('h1', {}, 'Pour aller plus loin'), h('p', {}, `Facultatif : ${pluriel(items.length, 'exercice')} des séances précédentes (${avant.map((x) => x.n).join(' et ')}), pour garder en mémoire ce qui est déjà appris. Ils ne changent pas la validation de cette séance.`)),

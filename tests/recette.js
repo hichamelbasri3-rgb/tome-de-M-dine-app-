@@ -772,6 +772,34 @@ CAS.V17 = async () => {
   r.push('R-005 : diagnostic partiel tant que le tome 1 est incomplet (cas T14)');
   return r.join(' ; ');
 };
+// G5 : révisions au format V4. Comprendre montre les pièges des exemples corrigés (contrastes) des séances reprises ;
+// après une réponse, le conseil « pour une question semblable » vient de la séance d'origine de l'item.
+CAS.G5revision = async () => {
+  const ids = fs.readdirSync(path.join(__dirname, '..', 'app', 'content', 'fr', 'seances')).filter((f) => /^[AB]-/.test(f)).map((f) => f.slice(0, -5));
+  const sources = ids.map(seance).filter((s) => s.type === 'grammaire' && +(/-L(\d+)/.exec(s.fiche)?.[1]) <= 12);
+  const contrastes = sources.flatMap((s) => (s.exemples_corriges || []).flatMap((n) => n.items.filter((x) => x.sorte === 'contraste')));
+  let p = await ouvrir(neuf({ enCours: { id: 'R-001', etape: 'comprendre', date: auj } }), '#/seance/R-001');
+  await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
+  const pieges = await p.locator('[data-piege]').evaluateAll((l) => l.map((x) => x.getAttribute('data-piege')));
+  verifier(contrastes.length > 0 && JSON.stringify(pieges.sort()) === JSON.stringify(contrastes.map((x) => x.id).sort()), `R-001 : pièges ${pieges} au lieu de ${contrastes.map((x) => x.id)}`);
+  for (const d of await p.locator('[data-pieges] summary').all()) await d.click();
+  const tp = await texte(p);
+  verifier(contrastes.every((x) => tp.includes(x.raisonnement.at(-1).slice(0, 30))), 'R-001 : texte du piège absent');
+  await capture(p, 'G5-R001-pieges');
+  await p.context().close();
+  // une réponse fausse dans les exercices : le conseil affiché est celui de la séance d'origine
+  const pool = Object.fromEntries(sources.flatMap((s) => [...s.quiz, ...s.exercices.flatMap((g) => g.items.map((it) => ({ forme: g.forme, consigne: g.consigne, ...it })))].map((it) => [it.id, { ...it, _s: s }])));
+  p = await ouvrir(neuf({ enCours: { id: 'R-001', etape: 'entrainer', date: auj } }), '#/seance/R-001');
+  await p.getByRole('button', { name: /Reprendre/ }).click();
+  await p.locator('[data-item]').first().waitFor();
+  const id = await p.locator('[data-item]').first().getAttribute('data-item'), it = pool[id];
+  await repondre(p, it, false); await p.waitForTimeout(200);
+  const attendu = it._s.conseils[it.comp || it._s.competence];
+  const vu = (await p.locator('[data-conseil]').count()) ? await p.locator('[data-conseil]').first().innerText() : '';
+  verifier(attendu && vu.includes(attendu.slice(0, 25)), `${id} : conseil « ${vu} » au lieu de « ${attendu} »`);
+  await capture(p, 'G5-R001-conseil');
+  return `R-001 : ${pieges.length} pièges repris des exemples corrigés (${sources.map((s) => s.id).join(', ')}) ; ${id} raté → conseil de ${it._s.id} affiché`;
+};
 // Voix arabe simulée : « muette » (annoncée, ne parle jamais), « parlante » (démarre puis finit),
 // « panne » (annoncée, échoue aussitôt) ou « absente » (aucune voix arabe sur l'appareil).
 const voixSimulee = (mode) => `(() => {

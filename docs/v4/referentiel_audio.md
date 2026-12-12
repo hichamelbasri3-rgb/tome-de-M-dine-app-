@@ -19,10 +19,10 @@ Fichier produit par `python3 -I work/v4/referentiel_audio.py` : ne pas l'éditer
 | 4 | soukoun en contexte | 81 |
 | 5 | tanwīn et chadda | 108 |
 | 6 | paires de sons proches, durée et gémination | 12 |
-| 7 | mots des leçons pilotes (lent et naturel) | 30 |
-| 8 | phrases (exemples corrigés, albums), par mot puis par phrase | 48 |
+| 7 | mots des leçons au format V4 (lent et naturel) | 108 |
+| 8 | phrases (exemples corrigés, albums), par mot puis par phrase | 196 |
 
-Total : 470 pistes, toutes au statut « provisoire » (synthèse) ou « manquante » (sans voix arabe).
+Total : 696 pistes, toutes au statut « provisoire » (synthèse) ou « manquante » (sans voix arabe).
 
 ## Rang 1 : noms des lettres
 
@@ -446,40 +446,118 @@ Total : 470 pistes, toutes au statut « provisoire » (synthèse) ou « manquant
 | `C.duree` | بَ / بَا | ba / bā | durée : brève et longue | ordres V4, 5E | provisoire |
 | `C.chadda` | أَبَ / أَبَّ | aba / abba | gémination : sans et avec chadda | ordres V4, 5E | provisoire |
 
-## Rang 7 : mots des leçons pilotes (lent et naturel)
+## Rang 7 : mots des leçons au format V4 (lent et naturel)
 
 | Identifiant | Texte | Prononciation attendue | Contexte | Origine | Statut |
 |---|---|---|---|---|---|
 | `A-002.m.1` | ا |  | A-002 : mot de la leçon (alif : allonge le son a → ā) | relevé (mot imprimé) | provisoire |
 | `A-002.m.2` | و | w | A-002 : mot de la leçon (wāw : allonge le son u → ū (se lit aussi w)) | relevé (mot imprimé) | provisoire |
 | `A-002.m.3` | ي | y | A-002 : mot de la leçon (yā' : allonge le son i → ī (se lit aussi y)) | relevé (mot imprimé) | provisoire |
-| `A-004.m.4` | ج | j | A-004 : mot de la leçon (jīm : le son dj de « djinn » (un point à l'intérieur)) | relevé (mot imprimé) | provisoire |
-| `A-004.m.5` | ح | ḥ | A-004 : mot de la leçon (ḥā' : un h soufflé du fond de la gorge, comme pour embuer une vitre (pas de point)) | relevé (mot imprimé) | provisoire |
-| `A-004.m.6` | خ | kh | A-004 : mot de la leçon (khā' : son rauque et soufflé, l'air frotte au fond du palais ; ce n'est pas un r (un point dessus)) | relevé (mot imprimé) | provisoire |
-| `B-001.m.7` | هَٰذَا | hādhā | B-001 : mot de la leçon (ceci, ce (proche)) | relevé (mot imprimé) | provisoire |
-| `B-001.m.8` | مَا | mā | B-001 : mot de la leçon (que ?, qu'est-ce que ? (pour une chose)) | relevé (mot imprimé) | provisoire |
-| `B-001.m.9` | بَيْتٌ | baytun | B-001 : mot de la leçon (une maison) | relevé (mot imprimé) | provisoire |
-| `B-001.m.10` | مَسْجِدٌ | masjidun | B-001 : mot de la leçon (une mosquée) | relevé (mot imprimé) | provisoire |
-| `B-001.m.11` | بَابٌ | bābun | B-001 : mot de la leçon (une porte) | relevé (mot imprimé) | provisoire |
-| `B-001.m.12` | كِتَابٌ | kitābun | B-001 : mot de la leçon (un livre) | relevé (mot imprimé) | provisoire |
-| `B-001.m.13` | قَلَمٌ | qalamun | B-001 : mot de la leçon (un stylo, un crayon) | relevé (mot imprimé) | provisoire |
-| `B-001.m.14` | مِفْتَاحٌ | miftāḥun | B-001 : mot de la leçon (une clé) | relevé (mot imprimé) | provisoire |
-| `B-001.m.15` | مَكْتَبٌ | maktabun | B-001 : mot de la leçon (un bureau (le meuble, et aussi la pièce)) | relevé (mot imprimé) | provisoire |
-| `B-001.m.16` | سَرِيرٌ | sarīrun | B-001 : mot de la leçon (un lit) | relevé (mot imprimé) | provisoire |
-| `B-001.m.17` | كُرْسِيٌّ | kursiyyun | B-001 : mot de la leçon (une chaise) | relevé (mot imprimé) | provisoire |
-| `B-001.m.18` | قَمِيصٌ | qamīṣun | B-001 : mot de la leçon (une chemise) | relevé (mot imprimé) | provisoire |
-| `B-006.m.19` | جَدِيدٌ | jadīdun | B-006 : mot de la leçon (neuf, nouveau) | relevé (mot imprimé) | provisoire |
-| `B-006.m.20` | قَدِيمٌ | qadīmun | B-006 : mot de la leçon (ancien, vieux) | relevé (mot imprimé) | provisoire |
-| `B-006.m.21` | نَظِيفٌ | naẓīfun | B-006 : mot de la leçon (propre) | relevé (mot imprimé) | provisoire |
-| `B-006.m.22` | وَسِخٌ | wasikhun | B-006 : mot de la leçon (sale) | relevé (mot imprimé) | provisoire |
-| `B-006.m.23` | كَبِيرٌ | kabīrun | B-006 : mot de la leçon (grand) | relevé (mot imprimé) | provisoire |
-| `B-006.m.24` | صَغِيرٌ | ṣaghīrun | B-006 : mot de la leçon (petit) | relevé (mot imprimé) | provisoire |
-| `B-006.m.25` | مَفْتُوحٌ | maftūḥun | B-006 : mot de la leçon (ouvert) | relevé (mot imprimé) | provisoire |
-| `B-006.m.26` | مَكْسُورٌ | maksūrun | B-006 : mot de la leçon (cassé) | relevé (mot imprimé) | provisoire |
-| `B-006.m.27` | جَالِسٌ | jālisun | B-006 : mot de la leçon (assis) | relevé (mot imprimé) | provisoire |
-| `B-006.m.28` | وَاقِفٌ | wāqifun | B-006 : mot de la leçon (debout) | relevé (mot imprimé) | provisoire |
-| `B-006.m.29` | حَارٌّ | ḥārrun | B-006 : mot de la leçon (chaud) | relevé (mot imprimé) | provisoire |
-| `B-006.m.30` | بَارِدٌ | bāridun | B-006 : mot de la leçon (froid) | relevé (mot imprimé) | provisoire |
+| `A-003.m.4` | ب | b | A-003 : mot de la leçon (bā' : le son b (un point dessous)) | relevé (mot imprimé) | provisoire |
+| `A-003.m.5` | ت | t | A-003 : mot de la leçon (tā' : le son t (deux points dessus)) | relevé (mot imprimé) | provisoire |
+| `A-003.m.6` | ث | th | A-003 : mot de la leçon (thā' : la pointe de la langue posée légèrement entre les dents, l'air passe sans que la gorge vibre (trois points dessus)) | relevé (mot imprimé) | provisoire |
+| `A-003.m.7` | وَاحِدٌ | wāḥidun | A-003 : mot de la leçon (un (١)) | relevé (mot imprimé) | provisoire |
+| `A-003.m.8` | اثْنَانِ | ithnāni | A-003 : mot de la leçon (deux (٢)) | relevé (mot imprimé) | provisoire |
+| `A-003.m.9` | ثَلَاثَةٌ | thalāthatun | A-003 : mot de la leçon (trois (٣)) | relevé (mot imprimé) | provisoire |
+| `A-003.m.10` | أَرْبَعَةٌ | arbaʿatun | A-003 : mot de la leçon (quatre (٤)) | relevé (mot imprimé) | provisoire |
+| `A-003.m.11` | خَمْسَةٌ | khamsatun | A-003 : mot de la leçon (cinq (٥)) | relevé (mot imprimé) | provisoire |
+| `A-003.m.12` | سِتَّةٌ | sittatun | A-003 : mot de la leçon (six (٦)) | relevé (mot imprimé) | provisoire |
+| `A-004.m.13` | ج | j | A-004 : mot de la leçon (jīm : le son dj de « djinn » (un point à l'intérieur)) | relevé (mot imprimé) | provisoire |
+| `A-004.m.14` | ح | ḥ | A-004 : mot de la leçon (ḥā' : un h soufflé du fond de la gorge, comme pour embuer une vitre (pas de point)) | relevé (mot imprimé) | provisoire |
+| `A-004.m.15` | خ | kh | A-004 : mot de la leçon (khā' : son rauque et soufflé, l'air frotte au fond du palais ; ce n'est pas un r (un point dessus)) | relevé (mot imprimé) | provisoire |
+| `A-005.m.16` | د | d | A-005 : mot de la leçon (dāl : le son d (ne s'attache pas à la suivante)) | relevé (mot imprimé) | provisoire |
+| `A-005.m.17` | ذ | dh | A-005 : mot de la leçon (dhāl : la même position que ث, mais la gorge vibre (un point dessus)) | relevé (mot imprimé) | provisoire |
+| `A-006.m.18` | ر | r | A-006 : mot de la leçon (rā' : un r roulé du bout de la langue (ne s'attache pas à la suivante)) | relevé (mot imprimé) | provisoire |
+| `A-006.m.19` | ز | z | A-006 : mot de la leçon (zāy : le son z (un point dessus)) | relevé (mot imprimé) | provisoire |
+| `A-007.m.20` | س | s | A-007 : mot de la leçon (sīn : le son s) | relevé (mot imprimé) | provisoire |
+| `A-007.m.21` | ش | sh | A-007 : mot de la leçon (shīn : le son ch de « chat » (trois points dessus)) | relevé (mot imprimé) | provisoire |
+| `A-007.m.22` | سَبْعَةٌ | sabʿatun | A-007 : mot de la leçon (sept (٧)) | relevé (mot imprimé) | provisoire |
+| `A-007.m.23` | ثَمَانِيَةٌ | thamāniyatun | A-007 : mot de la leçon (huit (٨)) | relevé (mot imprimé) | provisoire |
+| `A-007.m.24` | تِسْعَةٌ | tisʿatun | A-007 : mot de la leçon (neuf (٩)) | relevé (mot imprimé) | provisoire |
+| `A-007.m.25` | عَشَرَةٌ | ʿasharatun | A-007 : mot de la leçon (dix (١٠)) | relevé (mot imprimé) | provisoire |
+| `A-008.m.26` | ص | ṣ | A-008 : mot de la leçon (ṣād : un s « épais », arrière de la langue relevé et reculé, son grave (pas de point)) | relevé (mot imprimé) | provisoire |
+| `A-008.m.27` | ض | ḍ | A-008 : mot de la leçon (ḍād : un d « épais » (un point dessus)) | relevé (mot imprimé) | provisoire |
+| `A-009.m.28` | ط | ṭ | A-009 : mot de la leçon (ṭā' : un t « épais », langue contre le palais (pas de point)) | relevé (mot imprimé) | provisoire |
+| `A-009.m.29` | ظ | ẓ | A-009 : mot de la leçon (ẓā' : un dh « épais », langue entre les dents (un point dessus)) | relevé (mot imprimé) | provisoire |
+| `A-010.m.30` | ع | ʿ | A-010 : mot de la leçon (ʿayn : son du fond de la gorge, gorge serrée (pas de point)) | relevé (mot imprimé) | provisoire |
+| `A-010.m.31` | غ | gh | A-010 : mot de la leçon (ghayn : un r grasseyé, comme le r parisien (un point dessus)) | relevé (mot imprimé) | provisoire |
+| `A-011.m.32` | ف | f | A-011 : mot de la leçon (fā' : le son f (un point dessus)) | relevé (mot imprimé) | provisoire |
+| `A-011.m.33` | ق | q | A-011 : mot de la leçon (qāf : un k prononcé tout au fond de la gorge (deux points dessus)) | relevé (mot imprimé) | provisoire |
+| `A-012.m.34` | ك | k | A-012 : mot de la leçon (kāf : le son k ordinaire) | relevé (mot imprimé) | provisoire |
+| `A-012.m.35` | ل | l | A-012 : mot de la leçon (lām : le son l) | relevé (mot imprimé) | provisoire |
+| `A-013.m.36` | م | m | A-013 : mot de la leçon (mīm : le son m) | relevé (mot imprimé) | provisoire |
+| `A-013.m.37` | ن | n | A-013 : mot de la leçon (nūn : le son n (un point dessus)) | relevé (mot imprimé) | provisoire |
+| `A-013.m.38` | ى |  | A-013 : mot de la leçon (alif maqṣūra : un ā en fin de mot, écrit comme un yā' sans points) | relevé (mot imprimé) | provisoire |
+| `A-014.m.39` | ه | h | A-014 : mot de la leçon (hā' : un h léger que l'on entend : un simple souffle expiré) | relevé (mot imprimé) | provisoire |
+| `A-014.m.40` | ء |  | A-014 : mot de la leçon (hamza : un petit coup de glotte, comme l'arrêt dans « oh ! oh ! ») | relevé (mot imprimé) | provisoire |
+| `A-015.m.41` | ة | h | A-015 : mot de la leçon (tā' marbūṭa : fin de mot, souvent féminine ; se lit t (h à la pause)) | relevé (mot imprimé) | provisoire |
+| `B-001.m.42` | هَٰذَا | hādhā | B-001 : mot de la leçon (ceci, ce (proche)) | relevé (mot imprimé) | provisoire |
+| `B-001.m.43` | مَا | mā | B-001 : mot de la leçon (que ?, qu'est-ce que ? (pour une chose)) | relevé (mot imprimé) | provisoire |
+| `B-001.m.44` | بَيْتٌ | baytun | B-001 : mot de la leçon (une maison) | relevé (mot imprimé) | provisoire |
+| `B-001.m.45` | مَسْجِدٌ | masjidun | B-001 : mot de la leçon (une mosquée) | relevé (mot imprimé) | provisoire |
+| `B-001.m.46` | بَابٌ | bābun | B-001 : mot de la leçon (une porte) | relevé (mot imprimé) | provisoire |
+| `B-001.m.47` | كِتَابٌ | kitābun | B-001 : mot de la leçon (un livre) | relevé (mot imprimé) | provisoire |
+| `B-001.m.48` | قَلَمٌ | qalamun | B-001 : mot de la leçon (un stylo, un crayon) | relevé (mot imprimé) | provisoire |
+| `B-001.m.49` | مِفْتَاحٌ | miftāḥun | B-001 : mot de la leçon (une clé) | relevé (mot imprimé) | provisoire |
+| `B-001.m.50` | مَكْتَبٌ | maktabun | B-001 : mot de la leçon (un bureau (le meuble, et aussi la pièce)) | relevé (mot imprimé) | provisoire |
+| `B-001.m.51` | سَرِيرٌ | sarīrun | B-001 : mot de la leçon (un lit) | relevé (mot imprimé) | provisoire |
+| `B-001.m.52` | كُرْسِيٌّ | kursiyyun | B-001 : mot de la leçon (une chaise) | relevé (mot imprimé) | provisoire |
+| `B-001.m.53` | قَمِيصٌ | qamīṣun | B-001 : mot de la leçon (une chemise) | relevé (mot imprimé) | provisoire |
+| `B-002.m.54` | نَعَمْ | naʿam | B-002 : mot de la leçon (oui) | relevé (mot imprimé) | provisoire |
+| `B-002.m.55` | لَا | lā | B-002 : mot de la leçon (non) | relevé (mot imprimé) | provisoire |
+| `B-002.m.56` | مَنْ | man | B-002 : mot de la leçon (qui ? (pour une personne)) | relevé (mot imprimé) | provisoire |
+| `B-002.m.57` | رَجُلٌ | rajulun | B-002 : mot de la leçon (un homme) | relevé (mot imprimé) | provisoire |
+| `B-002.m.58` | وَلَدٌ | waladun | B-002 : mot de la leçon (un garçon) | relevé (mot imprimé) | provisoire |
+| `B-002.m.59` | طَالِبٌ | ṭālibun | B-002 : mot de la leçon (un étudiant) | relevé (mot imprimé) | provisoire |
+| `B-002.m.60` | مُدَرِّسٌ | mudarrisun | B-002 : mot de la leçon (un enseignant) | relevé (mot imprimé) | provisoire |
+| `B-002.m.61` | طَبِيبٌ | ṭabībun | B-002 : mot de la leçon (un médecin) | relevé (mot imprimé) | provisoire |
+| `B-002.m.62` | كَلْبٌ | kalbun | B-002 : mot de la leçon (un chien) | relevé (mot imprimé) | provisoire |
+| `B-002.m.63` | قِطٌّ | qiṭṭun | B-002 : mot de la leçon (un chat) | relevé (mot imprimé) | provisoire |
+| `B-002.m.64` | حِصَانٌ | ḥiṣānun | B-002 : mot de la leçon (un cheval) | relevé (mot imprimé) | provisoire |
+| `B-002.m.65` | جَمَلٌ | jamalun | B-002 : mot de la leçon (un chameau) | relevé (mot imprimé) | provisoire |
+| `B-003.m.66` | ذَٰلِكَ | dhālika | B-003 : mot de la leçon (cela, ce… là-bas (éloigné)) | relevé (mot imprimé) | provisoire |
+| `B-003.m.67` | إِمَامٌ | imāmun | B-003 : mot de la leçon (un imam) | relevé (mot imprimé) | provisoire |
+| `B-003.m.68` | حَجَرٌ | ḥajarun | B-003 : mot de la leçon (une pierre) | relevé (mot imprimé) | provisoire |
+| `B-003.m.69` | سُكَّرٌ | sukkarun | B-003 : mot de la leçon (du sucre) | relevé (mot imprimé) | provisoire |
+| `B-003.m.70` | لَبَنٌ | labanun | B-003 : mot de la leçon (du lait) | relevé (mot imprimé) | provisoire |
+| `B-004.m.71` | السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ | as-salāmu ʿalaykum waraḥmatu llāhi wabarakātuhu | B-004 : mot de la leçon (que la paix soit sur vous, ainsi que la miséricorde d'Allah et Ses bénédictions (salutation)) | relevé (mot imprimé) | provisoire |
+| `B-004.m.72` | وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ | waʿalaykumu s-salāmu waraḥmatu llāhi wabarakātuhu | B-004 : mot de la leçon (et sur vous la paix, la miséricorde d'Allah et Ses bénédictions (réponse)) | relevé (mot imprimé) | provisoire |
+| `B-004.m.73` | أَنَا | anā | B-004 : mot de la leçon (je, moi) | relevé (mot imprimé) | provisoire |
+| `B-004.m.74` | أَنْتَ | anta | B-004 : mot de la leçon (tu, toi (masculin)) | relevé (mot imprimé) | provisoire |
+| `B-004.m.75` | هُوَ | huwa | B-004 : mot de la leçon (il, lui) | relevé (mot imprimé) | provisoire |
+| `B-004.m.76` | مِنْ | min | B-004 : mot de la leçon (de (origine) ; aussi « depuis », « parmi ») | relevé (mot imprimé) | provisoire |
+| `B-004.m.77` | أَيْنَ | ayna | B-004 : mot de la leçon (où ?) | relevé (mot imprimé) | provisoire |
+| `B-004.m.78` | مِنْ أَيْنَ | min ayna | B-004 : mot de la leçon (d'où ?) | relevé (mot imprimé) | provisoire |
+| `B-004.m.79` | اسْمٌ | ismun | B-004 : mot de la leçon (un nom) | relevé (mot imprimé) | provisoire |
+| `B-004.m.80` | مَرْحَبًا بِكَ | marḥaban bika | B-004 : mot de la leçon (bienvenue à toi) | relevé (mot imprimé) | provisoire |
+| `B-004.m.81` | كُلِّيَّةٌ | kulliyyatun | B-004 : mot de la leçon (une faculté) | relevé (mot imprimé) | provisoire |
+| `B-004.m.82` | يَدْرُسُ | yadrusu | B-004 : mot de la leçon (il étudie) | relevé (mot imprimé) | provisoire |
+| `B-004.m.83` | طُلَّابٌ | ṭullābun | B-004 : mot de la leçon (des étudiants) | relevé (mot imprimé) | provisoire |
+| `B-005.m.84` | كَيْفَ حَالُكَ؟ | kayfa ḥāluka? | B-005 : mot de la leçon (comment vas-tu ?) | relevé (mot imprimé) | provisoire |
+| `B-005.m.85` | بِخَيْرٍ | bikhayrin | B-005 : mot de la leçon (bien, en bonne santé) | relevé (mot imprimé) | provisoire |
+| `B-005.m.86` | الْحَمْدُ لِلَّهِ | al-ḥamdu lillāhi | B-005 : mot de la leçon (louange à Allah ; s'emploie aussi comme « Dieu merci » (بِخَيْرٍ، الْحَمْدُ لِلَّهِ : bien, Dieu merci)) | relevé (mot imprimé) | provisoire |
+| `B-005.m.87` | إِلَى اللِّقَاءِ | ilā l-liqāʾi | B-005 : mot de la leçon (au revoir) | relevé (mot imprimé) | provisoire |
+| `B-005.m.88` | مَدِينَةٌ | madīnatun | B-005 : mot de la leçon (une ville) | relevé (mot imprimé) | provisoire |
+| `B-005.m.89` | عَاصِمَةٌ | ʿāṣimatun | B-005 : mot de la leçon (une capitale) | relevé (mot imprimé) | provisoire |
+| `B-005.m.90` | بَلَدٌ | baladun | B-005 : mot de la leçon (un pays) | relevé (mot imprimé) | provisoire |
+| `B-005.m.91` | بِلَادٌ | bilādun | B-005 : mot de la leçon (des pays) | relevé (mot imprimé) | provisoire |
+| `B-005.m.92` | فِي | fī | B-005 : mot de la leçon (dans, à, en) | relevé (mot imprimé) | provisoire |
+| `B-005.m.93` | فَرَنْسِيٌّ | faransiyyun | B-005 : mot de la leçon (français (nationalité)) | relevé (mot imprimé) | provisoire |
+| `B-005.m.94` | لُغَةٌ | lughatun | B-005 : mot de la leçon (une langue) | relevé (mot imprimé) | provisoire |
+| `B-005.m.95` | صَعْبٌ | ṣaʿbun | B-005 : mot de la leçon (difficile) | relevé (mot imprimé) | provisoire |
+| `B-005.m.96` | سَهْلٌ | sahlun | B-005 : mot de la leçon (facile) | relevé (mot imprimé) | provisoire |
+| `B-006.m.97` | جَدِيدٌ | jadīdun | B-006 : mot de la leçon (neuf, nouveau) | relevé (mot imprimé) | provisoire |
+| `B-006.m.98` | قَدِيمٌ | qadīmun | B-006 : mot de la leçon (ancien, vieux) | relevé (mot imprimé) | provisoire |
+| `B-006.m.99` | نَظِيفٌ | naẓīfun | B-006 : mot de la leçon (propre) | relevé (mot imprimé) | provisoire |
+| `B-006.m.100` | وَسِخٌ | wasikhun | B-006 : mot de la leçon (sale) | relevé (mot imprimé) | provisoire |
+| `B-006.m.101` | كَبِيرٌ | kabīrun | B-006 : mot de la leçon (grand) | relevé (mot imprimé) | provisoire |
+| `B-006.m.102` | صَغِيرٌ | ṣaghīrun | B-006 : mot de la leçon (petit) | relevé (mot imprimé) | provisoire |
+| `B-006.m.103` | مَفْتُوحٌ | maftūḥun | B-006 : mot de la leçon (ouvert) | relevé (mot imprimé) | provisoire |
+| `B-006.m.104` | مَكْسُورٌ | maksūrun | B-006 : mot de la leçon (cassé) | relevé (mot imprimé) | provisoire |
+| `B-006.m.105` | جَالِسٌ | jālisun | B-006 : mot de la leçon (assis) | relevé (mot imprimé) | provisoire |
+| `B-006.m.106` | وَاقِفٌ | wāqifun | B-006 : mot de la leçon (debout) | relevé (mot imprimé) | provisoire |
+| `B-006.m.107` | حَارٌّ | ḥārrun | B-006 : mot de la leçon (chaud) | relevé (mot imprimé) | provisoire |
+| `B-006.m.108` | بَارِدٌ | bāridun | B-006 : mot de la leçon (froid) | relevé (mot imprimé) | provisoire |
 
 ## Rang 8 : phrases (exemples corrigés, albums), par mot puis par phrase
 
@@ -503,6 +581,15 @@ Total : 470 pistes, toutes au statut « provisoire » (synthèse) ou « manquant
 | `A-002.album.1` | بَابٌ | bābun | A-002 : fiche d'album, phrase 1 | texte original, mots du relevé | provisoire |
 | `A-002.album.2` | سُوقٌ | sūqun | A-002 : fiche d'album, phrase 2 | texte original, mots du relevé | provisoire |
 | `A-002.album.3` | تِينٌ | tīnun | A-002 : fiche d'album, phrase 3 | texte original, mots du relevé | provisoire |
+| `A-003.x1` | بَيْتٌ | baytun | A-003 : exemple corrigé (une maison) | phrase originale, mots du relevé | provisoire |
+| `A-003.x2` | ثَوْبٌ | thawbun | A-003 : exemple corrigé (un vêtement) | phrase originale, mots du relevé | provisoire |
+| `A-003.x3` | بَيْتٌ | baytun | A-003 : exemple corrigé (une maison) | phrase originale, mots du relevé | provisoire |
+| `A-003.x4` | بَيْتٌ | baytun | A-003 : exemple corrigé (une maison) | phrase originale, mots du relevé | provisoire |
+| `A-003.x5` | ثَوْبٌ | thawbun | A-003 : exemple corrigé (un vêtement) | phrase originale, mots du relevé | provisoire |
+| `A-003.x6` | بُيُوتٌ | buyūtun | A-003 : exemple corrigé (des maisons) | phrase originale, mots du relevé | provisoire |
+| `A-003.album.1` | بَيْتٌ | baytun | A-003 : fiche d'album, phrase 1 | texte original, mots du relevé | provisoire |
+| `A-003.album.2` | بُيُوتٌ | buyūtun | A-003 : fiche d'album, phrase 2 | texte original, mots du relevé | provisoire |
+| `A-003.album.3` | بَابٌ | bābun | A-003 : fiche d'album, phrase 3 | texte original, mots du relevé | provisoire |
 | `A-004.x1` | جَمَلٌ | jamalun | A-004 : exemple corrigé (un chameau) | phrase originale, mots du relevé | provisoire |
 | `A-004.x2` | مِفْتَاحٌ | miftāḥun | A-004 : exemple corrigé (une clé) | phrase originale, mots du relevé | provisoire |
 | `A-004.x3` | خُبْزٌ | khubzun | A-004 : exemple corrigé (du pain) | phrase originale, mots du relevé | provisoire |
@@ -512,6 +599,95 @@ Total : 470 pistes, toutes au statut « provisoire » (synthèse) ou « manquant
 | `A-004.album.1` | خُبْزٌ | khubzun | A-004 : fiche d'album, phrase 1 | texte original, mots du relevé | provisoire |
 | `A-004.album.2` | جَمَلٌ | jamalun | A-004 : fiche d'album, phrase 2 | texte original, mots du relevé | provisoire |
 | `A-004.album.3` | مِفْتَاحٌ | miftāḥun | A-004 : fiche d'album, phrase 3 | texte original, mots du relevé | provisoire |
+| `A-005.x1` | دَجَاجٌ | dajājun | A-005 : exemple corrigé (du poulet) | phrase originale, mots du relevé | provisoire |
+| `A-005.x2` | جَدِيدٌ | jadīdun | A-005 : exemple corrigé (neuf, nouveau) | phrase originale, mots du relevé | provisoire |
+| `A-005.x3` | جَدِيدٌ | jadīdun | A-005 : exemple corrigé (neuf, nouveau) | phrase originale, mots du relevé | provisoire |
+| `A-005.x4` | جَيِّدٌ | jayyidun | A-005 : exemple corrigé (bon) | phrase originale, mots du relevé | provisoire |
+| `A-005.x5` | حَادٌّ | ḥāddun | A-005 : exemple corrigé (tranchant, pointu) | phrase originale, mots du relevé | provisoire |
+| `A-005.x6` | جَدِيدٌ | jadīdun | A-005 : exemple corrigé (neuf, nouveau) | phrase originale, mots du relevé | provisoire |
+| `A-005.album.1` | ثَوْبٌ جَدِيدٌ | thawbun jadīdun | A-005 : fiche d'album, phrase 1 | texte original, mots du relevé | provisoire |
+| `A-005.album.2` | جَيِّدٌ جِدًّا | jayyidun jiddan | A-005 : fiche d'album, phrase 2 | texte original, mots du relevé | provisoire |
+| `A-006.x1` | جَارٌ | jārun | A-006 : exemple corrigé (un voisin) | phrase originale, mots du relevé | provisoire |
+| `A-006.x2` | خُبْزٌ | khubzun | A-006 : exemple corrigé (du pain) | phrase originale, mots du relevé | provisoire |
+| `A-006.x3` | جَارٌ | jārun | A-006 : exemple corrigé (un voisin) | phrase originale, mots du relevé | provisoire |
+| `A-006.x4` | خُبْزٌ | khubzun | A-006 : exemple corrigé (du pain) | phrase originale, mots du relevé | provisoire |
+| `A-006.x5` | زَوْجٌ | zawjun | A-006 : exemple corrigé (un époux) | phrase originale, mots du relevé | provisoire |
+| `A-006.x6` | ذَابَ | dhāba | A-006 : exemple corrigé (il a fondu) | phrase originale, mots du relevé | provisoire |
+| `A-006.album.1` | خُبْزٌ حَارٌّ | khubzun ḥārrun | A-006 : fiche d'album, phrase 1 | texte original, mots du relevé | provisoire |
+| `A-006.album.2` | سَرِيرٌ جَدِيدٌ | sarīrun jadīdun | A-006 : fiche d'album, phrase 2 | texte original, mots du relevé | provisoire |
+| `A-007.x1` | دَرْسٌ | darsun | A-007 : exemple corrigé (une leçon) | phrase originale, mots du relevé | provisoire |
+| `A-007.x2` | شَايٌ | shāyun | A-007 : exemple corrigé (du thé) | phrase originale, mots du relevé | provisoire |
+| `A-007.x3` | سَبَبٌ | sababun | A-007 : exemple corrigé (une cause) | phrase originale, mots du relevé | provisoire |
+| `A-007.x4` | جَرَسٌ | jarasun | A-007 : exemple corrigé (une cloche) | phrase originale, mots du relevé | provisoire |
+| `A-007.x5` | ثَوْبٌ | thawbun | A-007 : exemple corrigé (un vêtement) | phrase originale, mots du relevé | provisoire |
+| `A-007.x6` | سَبَبٌ | sababun | A-007 : exemple corrigé (une cause) | phrase originale, mots du relevé | provisoire |
+| `A-007.album.1` | شَايٌ حَارٌّ | shāyun ḥārrun | A-007 : fiche d'album, phrase 1 | texte original, mots du relevé | provisoire |
+| `A-007.album.2` | شَرَابٌ بَارِدٌ | sharābun bāridun | A-007 : fiche d'album, phrase 2 | texte original, mots du relevé | provisoire |
+| `A-008.x1` | صَوْتٌ | ṣawtun | A-008 : exemple corrigé (une voix, un son) | phrase originale, mots du relevé | provisoire |
+| `A-008.x2` | بَيْضٌ | bayḍun | A-008 : exemple corrigé (des œufs) | phrase originale, mots du relevé | provisoire |
+| `A-008.x3` | رَخِيصٌ | rakhīṣun | A-008 : exemple corrigé (bon marché) | phrase originale, mots du relevé | provisoire |
+| `A-008.x4` | صَبْرٌ | ṣabrun | A-008 : exemple corrigé (la patience) | phrase originale, mots du relevé | provisoire |
+| `A-008.x5` | بَيْضٌ | bayḍun | A-008 : exemple corrigé (des œufs) | phrase originale, mots du relevé | provisoire |
+| `A-008.x6` | صَارَ | ṣāra | A-008 : exemple corrigé (il est devenu) | phrase originale, mots du relevé | provisoire |
+| `A-008.album.1` | بَيْضٌ رَخِيصٌ | bayḍun rakhīṣun | A-008 : fiche d'album, phrase 1 | texte original, mots du relevé | provisoire |
+| `A-008.album.2` | ثَوْبٌ رَخِيصٌ | thawbun rakhīṣun | A-008 : fiche d'album, phrase 2 | texte original, mots du relevé | provisoire |
+| `A-009.x1` | طَبِيبٌ | ṭabībun | A-009 : exemple corrigé (un médecin) | phrase originale, mots du relevé | provisoire |
+| `A-009.x2` | وَسَطٌ | wasaṭun | A-009 : exemple corrigé (le milieu) | phrase originale, mots du relevé | provisoire |
+| `A-009.x3` | طَبِيبٌ | ṭabībun | A-009 : exemple corrigé (un médecin) | phrase originale, mots du relevé | provisoire |
+| `A-009.x4` | وَسَطٌ | wasaṭun | A-009 : exemple corrigé (le milieu) | phrase originale, mots du relevé | provisoire |
+| `A-009.x5` | ظَبْيٌ | ẓabyun | A-009 : exemple corrigé (une gazelle) | phrase originale, mots du relevé | provisoire |
+| `A-009.x6` | سَطَرَ | saṭara | A-009 : exemple corrigé (il a écrit en lignes) | phrase originale, mots du relevé | provisoire |
+| `A-009.album.1` | خِطَابٌ | khiṭābun | A-009 : fiche d'album, phrase 1 | texte original, mots du relevé | provisoire |
+| `A-009.album.2` | خُطُوطٌ | khuṭūṭun | A-009 : fiche d'album, phrase 2 | texte original, mots du relevé | provisoire |
+| `A-010.x1` | عَصِيرٌ | ʿaṣīrun | A-010 : exemple corrigé (du jus) | phrase originale, mots du relevé | provisoire |
+| `A-010.x2` | بَعِيدٌ | baʿīdun | A-010 : exemple corrigé (loin) | phrase originale, mots du relevé | provisoire |
+| `A-010.x3` | صَعْبٌ | ṣaʿbun | A-010 : exemple corrigé (difficile) | phrase originale, mots du relevé | provisoire |
+| `A-010.x4` | غَدًا | ghadan | A-010 : exemple corrigé (demain) | phrase originale, mots du relevé | provisoire |
+| `A-010.x5` | خُبْزٌ | khubzun | A-010 : exemple corrigé (du pain) | phrase originale, mots du relevé | provisoire |
+| `A-010.x6` | غَابَ | ghāba | A-010 : exemple corrigé (il s'est absenté) | phrase originale, mots du relevé | provisoire |
+| `A-010.album.1` | شَارِعٌ صَغِيرٌ | shāriʿun ṣaghīrun | A-010 : fiche d'album, phrase 1 | texte original, mots du relevé | provisoire |
+| `A-010.album.2` | عَصِيرٌ رَخِيصٌ | ʿaṣīrun rakhīṣun | A-010 : fiche d'album, phrase 2 | texte original, mots du relevé | provisoire |
+| `A-011.x1` | فَوْقَ | fawqa | A-011 : exemple corrigé (au-dessus de) | phrase originale, mots du relevé | provisoire |
+| `A-011.x2` | سَفَرٌ | safarun | A-011 : exemple corrigé (un voyage) | phrase originale, mots du relevé | provisoire |
+| `A-011.x3` | حَرْفٌ | ḥarfun | A-011 : exemple corrigé (une lettre de l'alphabet) | phrase originale, mots du relevé | provisoire |
+| `A-011.x4` | الْقِطَارُ | al-qiṭāru | A-011 : exemple corrigé (le train) | phrase originale, mots du relevé | provisoire |
+| `A-011.x5` | الْفَرَحُ | al-faraḥu | A-011 : exemple corrigé (la joie) | phrase originale, mots du relevé | provisoire |
+| `A-011.x6` | الْوَرَقُ | al-waraqu | A-011 : exemple corrigé (le papier) | phrase originale, mots du relevé | provisoire |
+| `A-011.album.1` | الْوَرَقُ | al-waraqu | A-011 : fiche d'album, phrase 1 | texte original, mots du relevé | provisoire |
+| `A-011.album.2` | الْحِبْرُ | al-ḥibru | A-011 : fiche d'album, phrase 2 | texte original, mots du relevé | provisoire |
+| `A-012.x1` | كِتَابٌ | kitābun | A-012 : exemple corrigé (un livre) | phrase originale, mots du relevé | provisoire |
+| `A-012.x2` | بَلَدٌ | baladun | A-012 : exemple corrigé (un pays) | phrase originale, mots du relevé | provisoire |
+| `A-012.x3` | عَسَلٌ | ʿasalun | A-012 : exemple corrigé (du miel) | phrase originale, mots du relevé | provisoire |
+| `A-012.x4` | الْكِتَابُ | al-kitābu | A-012 : exemple corrigé (le livre) | phrase originale, mots du relevé | provisoire |
+| `A-012.x5` | الدَّرْسُ | ad-darsu | A-012 : exemple corrigé (la leçon) | phrase originale, mots du relevé | provisoire |
+| `A-012.x6` | الْبَابُ | al-bābu | A-012 : exemple corrigé (la porte) | phrase originale, mots du relevé | provisoire |
+| `A-012.album.1` | الْكِتَابُ | al-kitābu | A-012 : fiche d'album, phrase 1 | texte original, mots du relevé | provisoire |
+| `A-012.album.2` | الدَّرْسُ | ad-darsu | A-012 : fiche d'album, phrase 2 | texte original, mots du relevé | provisoire |
+| `A-013.x1` | قَلَمٌ | qalamun | A-013 : exemple corrigé (un stylo) | phrase originale, mots du relevé | provisoire |
+| `A-013.x2` | جُبْنٌ | jubnun | A-013 : exemple corrigé (du fromage) | phrase originale, mots du relevé | provisoire |
+| `A-013.x3` | نَعَمْ | naʿam | A-013 : exemple corrigé (oui) | phrase originale, mots du relevé | provisoire |
+| `A-013.x4` | عَلَى | ʿalā | A-013 : exemple corrigé (sur) | phrase originale, mots du relevé | provisoire |
+| `A-013.x5` | مَتَى | matā | A-013 : exemple corrigé (quand ?) | phrase originale, mots du relevé | provisoire |
+| `A-013.x6` | مَتَى | matā | A-013 : exemple corrigé (quand ?) | phrase originale, mots du relevé | provisoire |
+| `A-013.album.1` | النَّجْمُ | an-najmu | A-013 : fiche d'album, phrase 1 | texte original, mots du relevé | provisoire |
+| `A-013.album.2` | الْقَمَرُ | al-qamaru | A-013 : fiche d'album, phrase 2 | texte original, mots du relevé | provisoire |
+| `A-014.x1` | هُنَا | hunā | A-014 : exemple corrigé (ici) | phrase originale, mots du relevé | provisoire |
+| `A-014.x2` | شَهْرٌ | shahrun | A-014 : exemple corrigé (un mois) | phrase originale, mots du relevé | provisoire |
+| `A-014.x3` | هُوَ | huwa | A-014 : exemple corrigé (il, lui) | phrase originale, mots du relevé | provisoire |
+| `A-014.x4` | أَنَا | anā | A-014 : exemple corrigé (moi) | phrase originale, mots du relevé | provisoire |
+| `A-014.x5` | مَاءٌ | māʾun | A-014 : exemple corrigé (de l'eau) | phrase originale, mots du relevé | provisoire |
+| `A-014.x6` | أَخٌ | akhun | A-014 : exemple corrigé (un frère) | phrase originale, mots du relevé | provisoire |
+| `A-014.album.1` | هُنَا مَاءٌ | hunā māʾun | A-014 : fiche d'album, phrase 1 | texte original, mots du relevé | provisoire |
+| `A-014.album.2` | هُنَا شَايٌ | hunā shāyun | A-014 : fiche d'album, phrase 2 | texte original, mots du relevé | provisoire |
+| `A-015.x1` | يَوْمٌ | yawmun | A-015 : exemple corrigé (un jour) | phrase originale, mots du relevé | provisoire |
+| `A-015.x2` | وَلَدٌ | waladun | A-015 : exemple corrigé (un garçon) | phrase originale, mots du relevé | provisoire |
+| `A-015.x3` | نُورٌ | nūrun | A-015 : exemple corrigé (une lumière) | phrase originale, mots du relevé | provisoire |
+| `A-015.x4` | سَاعَةٌ | sāʿatun | A-015 : exemple corrigé (une heure, une montre) | phrase originale, mots du relevé | provisoire |
+| `A-015.x5` | مَدِينَةٌ | madīnatun | A-015 : exemple corrigé (une ville) | phrase originale, mots du relevé | provisoire |
+| `A-015.x6` | بِنْتٌ | bintun | A-015 : exemple corrigé (une fille) | phrase originale, mots du relevé | provisoire |
+| `A-015.album.1` | مَدِينَةٌ | madīnatun | A-015 : fiche d'album, phrase 1 | texte original, mots du relevé | provisoire |
+| `A-015.album.2` | سَاعَةٌ | sāʿatun | A-015 : fiche d'album, phrase 2 | texte original, mots du relevé | provisoire |
+| `A-015.album.3` | يَوْمٌ جَدِيدٌ | yawmun jadīdun | A-015 : fiche d'album, phrase 3 | texte original, mots du relevé | provisoire |
 | `B-001.x1` | هَٰذَا قَلَمٌ. | hādhā qalamun. | B-001 : exemple corrigé (C'est un stylo.) | phrase originale, mots du relevé | provisoire |
 | `B-001.x2` | هَٰذَا كِتَابٌ. | hādhā kitābun. | B-001 : exemple corrigé (C'est un livre.) | phrase originale, mots du relevé | provisoire |
 | `B-001.x3` | هَٰذَا بَابٌ. | hādhā bābun. | B-001 : exemple corrigé (C'est une porte.) | phrase originale, mots du relevé | provisoire |
@@ -524,6 +700,56 @@ Total : 470 pistes, toutes au statut « provisoire » (synthèse) ou « manquant
 | `B-001.album.4` | هَٰذَا كُرْسِيٌّ. | hādhā kursiyyun. | B-001 : fiche d'album, phrase 4 | texte original, mots du relevé | provisoire |
 | `B-001.album.5` | مَا هَٰذَا؟ | mā hādhā? | B-001 : fiche d'album, phrase 5 | texte original, mots du relevé | provisoire |
 | `B-001.album.6` | هَٰذَا سَرِيرٌ. | hādhā sarīrun. | B-001 : fiche d'album, phrase 6 | texte original, mots du relevé | provisoire |
+| `B-002.x1` | أَهَٰذَا قَلَمٌ؟ — نَعَمْ، هَٰذَا قَلَمٌ. | ahādhā qalamun? — naʿam, hādhā qalamun. | B-002 : exemple corrigé (Est-ce un stylo ? — Oui, c'est un stylo.) | phrase originale, mots du relevé | provisoire |
+| `B-002.x2` | أَهَٰذَا بَابٌ؟ — لَا، هَٰذَا بَيْتٌ. | ahādhā bābun? — lā, hādhā baytun. | B-002 : exemple corrigé (Est-ce une porte ? — Non, c'est une maison.) | phrase originale, mots du relevé | provisoire |
+| `B-002.x3` | أَهَٰذَا كَلْبٌ؟ | ahādhā kalbun? | B-002 : exemple corrigé (Est-ce un chien ?) | phrase originale, mots du relevé | provisoire |
+| `B-002.x4` | مَنْ هَٰذَا؟ — هَٰذَا مُدَرِّسٌ. | man hādhā? — hādhā mudarrisun. | B-002 : exemple corrigé (Qui est-ce ? — C'est un enseignant.) | phrase originale, mots du relevé | provisoire |
+| `B-002.x5` | مَنْ هَٰذَا؟ — هَٰذَا تَاجِرٌ. | man hādhā? — hādhā tājirun. | B-002 : exemple corrigé (Qui est-ce ? — C'est un commerçant.) | phrase originale, mots du relevé | provisoire |
+| `B-002.x6` | مَا هَٰذَا؟ — هَٰذَا حِصَانٌ. | mā hādhā? — hādhā ḥiṣānun. | B-002 : exemple corrigé (Qu'est-ce que c'est ? — C'est un cheval.) | phrase originale, mots du relevé | provisoire |
+| `B-002.album.1` | مَنْ هَٰذَا؟ | man hādhā? | B-002 : fiche d'album, phrase 1 | texte original, mots du relevé | provisoire |
+| `B-002.album.2` | هَٰذَا مُدَرِّسٌ. | hādhā mudarrisun. | B-002 : fiche d'album, phrase 2 | texte original, mots du relevé | provisoire |
+| `B-002.album.3` | أَهَٰذَا طَالِبٌ؟ | ahādhā ṭālibun? | B-002 : fiche d'album, phrase 3 | texte original, mots du relevé | provisoire |
+| `B-002.album.4` | نَعَمْ، هَٰذَا طَالِبٌ. | naʿam, hādhā ṭālibun. | B-002 : fiche d'album, phrase 4 | texte original, mots du relevé | provisoire |
+| `B-002.album.5` | أَهَٰذَا طَبِيبٌ؟ | ahādhā ṭabībun? | B-002 : fiche d'album, phrase 5 | texte original, mots du relevé | provisoire |
+| `B-002.album.6` | لَا، هَٰذَا تَاجِرٌ. | lā, hādhā tājirun. | B-002 : fiche d'album, phrase 6 | texte original, mots du relevé | provisoire |
+| `B-003.x1` | ذَٰلِكَ مَسْجِدٌ. | dhālika masjidun. | B-003 : exemple corrigé (C'est une mosquée (là-bas).) | phrase originale, mots du relevé | provisoire |
+| `B-003.x2` | ذَٰلِكَ نَجْمٌ. | dhālika najmun. | B-003 : exemple corrigé (C'est une étoile (là-bas).) | phrase originale, mots du relevé | provisoire |
+| `B-003.x3` | ذَٰلِكَ مِفْتَاحٌ. | dhālika miftāḥun. | B-003 : exemple corrigé (C'est une clé (là-bas).) | phrase originale, mots du relevé | provisoire |
+| `B-003.x4` | مَا ذَٰلِكَ؟ — ذَٰلِكَ بَيْتٌ. | mā dhālika? — dhālika baytun. | B-003 : exemple corrigé (Qu'est-ce que c'est, là-bas ? — C'est une maison.) | phrase originale, mots du relevé | provisoire |
+| `B-003.x5` | مَنْ ذَٰلِكَ؟ — ذَٰلِكَ طَبِيبٌ. | man dhālika? — dhālika ṭabībun. | B-003 : exemple corrigé (Qui est-ce, là-bas ? — C'est un médecin.) | phrase originale, mots du relevé | provisoire |
+| `B-003.x6` | أَذَٰلِكَ جَمَلٌ؟ — لَا، ذَٰلِكَ حِصَانٌ. | adhālika jamalun? — lā, dhālika ḥiṣānun. | B-003 : exemple corrigé (Est-ce un chameau, là-bas ? — Non, c'est un cheval.) | phrase originale, mots du relevé | provisoire |
+| `B-003.album.1` | مَا ذَٰلِكَ؟ | mā dhālika? | B-003 : fiche d'album, phrase 1 | texte original, mots du relevé | provisoire |
+| `B-003.album.2` | ذَٰلِكَ نَجْمٌ. | dhālika najmun. | B-003 : fiche d'album, phrase 2 | texte original, mots du relevé | provisoire |
+| `B-003.album.3` | أَذَٰلِكَ مَسْجِدٌ؟ | adhālika masjidun? | B-003 : fiche d'album, phrase 3 | texte original, mots du relevé | provisoire |
+| `B-003.album.4` | نَعَمْ، ذَٰلِكَ مَسْجِدٌ. | naʿam, dhālika masjidun. | B-003 : fiche d'album, phrase 4 | texte original, mots du relevé | provisoire |
+| `B-003.album.5` | وَمَا هَٰذَا؟ | wamā hādhā? | B-003 : fiche d'album, phrase 5 | texte original, mots du relevé | provisoire |
+| `B-003.album.6` | هَٰذَا لَبَنٌ. | hādhā labanun. | B-003 : fiche d'album, phrase 6 | texte original, mots du relevé | provisoire |
+| `B-004.x1` | حَسَنٌ مِنَ الْهِنْدِ. | ḥasanun mina l-hindi. | B-004 : exemple corrigé (Hasan est d'Inde.) | phrase originale, mots du relevé | provisoire |
+| `B-004.x2` | مُحَمَّدٌ طَالِبٌ جَدِيدٌ مِنْ فَرَنْسَا. | muḥammadun ṭālibun jadīdun min faransā. | B-004 : exemple corrigé (Muhammad est un nouvel étudiant, de France.) | phrase originale, mots du relevé | provisoire |
+| `B-004.x3` | خَالِدٌ مِنْ تُرْكِيَا وَعَلِيٌّ مِنَ الصِّينِ. | khālidun min turkiyā waʿaliyyun mina ṣ-ṣīni. | B-004 : exemple corrigé (Khalid est de Turquie et Ali de Chine.) | phrase originale, mots du relevé | provisoire |
+| `B-004.x4` | اسْمِي مُحَمَّدٌ. | ismī muḥammadun. | B-004 : exemple corrigé (Je m'appelle Muhammad.) | phrase originale, mots du relevé | provisoire |
+| `B-004.x5` | مَا اسْمُكَ؟ | mā ismuka? | B-004 : exemple corrigé (Comment t'appelles-tu ?) | phrase originale, mots du relevé | provisoire |
+| `B-004.x6` | هُوَ يَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ. | huwa yadrusu l-lughata l-ʿarabiyyata. | B-004 : exemple corrigé (Il étudie la langue arabe.) | phrase originale, mots du relevé | provisoire |
+| `B-004.album.1` | أَنَا طَالِبٌ جَدِيدٌ. | anā ṭālibun jadīdun. | B-004 : fiche d'album, phrase 1 | texte original, mots du relevé | provisoire |
+| `B-004.album.2` | اسْمِي مُحَمَّدٌ. | ismī muḥammadun. | B-004 : fiche d'album, phrase 2 | texte original, mots du relevé | provisoire |
+| `B-004.album.3` | أَنَا مِنْ فَرَنْسَا. | anā min faransā. | B-004 : fiche d'album, phrase 3 | texte original, mots du relevé | provisoire |
+| `B-004.album.4` | مَا اسْمُكَ؟ | mā ismuka? | B-004 : fiche d'album, phrase 4 | texte original, mots du relevé | provisoire |
+| `B-004.album.5` | اسْمِي حَسَنٌ. | ismī ḥasanun. | B-004 : fiche d'album, phrase 5 | texte original, mots du relevé | provisoire |
+| `B-004.album.6` | أَنَا مِنَ الْهِنْدِ. | anā mina l-hindi. | B-004 : fiche d'album, phrase 6 | texte original, mots du relevé | provisoire |
+| `B-005.x1` | السَّلَامُ عَلَيْكُمْ. — وَعَلَيْكُمُ السَّلَامُ. | as-salāmu ʿalaykum. — waʿalaykumu s-salāmu. | B-005 : exemple corrigé (Que la paix soit sur vous. — Et sur vous la paix.) | phrase originale, mots du relevé | provisoire |
+| `B-005.x2` | كَيْفَ حَالُكَ؟ — بِخَيْرٍ، الْحَمْدُ لِلَّهِ. | kayfa ḥāluka? — bikhayrin, al-ḥamdu lillāhi. | B-005 : exemple corrigé (Comment vas-tu ? — Bien, Dieu merci.) | phrase originale, mots du relevé | provisoire |
+| `B-005.x3` | مِنْ أَيْنَ أَنْتَ؟ — أَنَا مِنْ فَرَنْسَا. | min ayna anta? — anā min faransā. | B-005 : exemple corrigé (D'où es-tu ? — Je suis de France.) | phrase originale, mots du relevé | provisoire |
+| `B-005.x4` | بَارِيسُ عَاصِمَةُ فَرَنْسَا. | bārīsu ʿāṣimatu faransā. | B-005 : exemple corrigé (Paris est la capitale de la France.) | phrase originale, mots du relevé | provisoire |
+| `B-005.x5` | طُوكْيُو عَاصِمَةُ الْيَابَانِ. | ṭūkyū ʿāṣimatu l-yābāni. | B-005 : exemple corrigé (Tokyo est la capitale du Japon.) | phrase originale, mots du relevé | provisoire |
+| `B-005.x6` | دَلْهِي مَدِينَةٌ فِي الْهِنْدِ. | dalhī madīnatun fī l-hindi. | B-005 : exemple corrigé (Delhi est une ville en Inde.) | phrase originale, mots du relevé | provisoire |
+| `B-005.x7` | أَنَا مِنَ الْهِنْدِ. أَنَا هِنْدِيٌّ. | anā mina l-hindi. anā hindiyyun. | B-005 : exemple corrigé (Je suis d'Inde. Je suis indien.) | phrase originale, mots du relevé | provisoire |
+| `B-005.x8` | أَنَا مِنْ فَرَنْسَا. أَنَا فَرَنْسِيٌّ. | anā min faransā. anā faransiyyun. | B-005 : exemple corrigé (Je suis de France. Je suis français.) | phrase originale, mots du relevé | provisoire |
+| `B-005.x9` | أَنَا هِنْدِيٌّ. | anā hindiyyun. | B-005 : exemple corrigé (Je suis indien.) | phrase originale, mots du relevé | provisoire |
+| `B-005.album.1` | كَيْفَ حَالُكَ؟ | kayfa ḥāluka? | B-005 : fiche d'album, phrase 1 | texte original, mots du relevé | provisoire |
+| `B-005.album.2` | بِخَيْرٍ، الْحَمْدُ لِلَّهِ. | bikhayrin, al-ḥamdu lillāhi. | B-005 : fiche d'album, phrase 2 | texte original, mots du relevé | provisoire |
+| `B-005.album.3` | مِنْ أَيْنَ أَنْتَ؟ | min ayna anta? | B-005 : fiche d'album, phrase 3 | texte original, mots du relevé | provisoire |
+| `B-005.album.4` | أَنَا مِنَ الْهِنْدِ. | anā mina l-hindi. | B-005 : fiche d'album, phrase 4 | texte original, mots du relevé | provisoire |
+| `B-005.album.5` | أَنَا هِنْدِيٌّ. | anā hindiyyun. | B-005 : fiche d'album, phrase 5 | texte original, mots du relevé | provisoire |
 | `B-006.x1` | الْكِتَابُ جَدِيدٌ. | al-kitābu jadīdun. | B-006 : exemple corrigé (Le livre est neuf.) | phrase originale, mots du relevé | provisoire |
 | `B-006.x2` | الْبَابُ مَفْتُوحٌ. | al-bābu maftūḥun. | B-006 : exemple corrigé (La porte est ouverte.) | phrase originale, mots du relevé | provisoire |
 | `B-006.x3` | الْكِتَابُ جَدِيدٌ. | al-kitābu jadīdun. | B-006 : exemple corrigé (Le livre est neuf. (phrase complète)) | phrase originale, mots du relevé | provisoire |
