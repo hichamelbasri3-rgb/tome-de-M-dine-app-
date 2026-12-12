@@ -205,6 +205,8 @@ const CAS = {
     await m.getByRole('button', { name: /M’enregistrer/ }).click(); await m.waitForTimeout(800);
     const tm = await texte(m);
     verifier(/Micro refusé|ne permet pas de s’enregistrer/.test(tm), 'refus du micro non expliqué : ' + tm.slice(0, 300));
+    // V4 5I : le schéma d'album vient avant « Voir l'essentiel » (non bloquant : cases vides admises).
+    if (await m.getByRole('button', { name: 'Vérifier mon schéma' }).count()) await m.getByRole('button', { name: 'Vérifier mon schéma' }).click();
     await m.getByRole('button', { name: "Voir l'essentiel" }).click();
     verifier(await m.getByRole('button', { name: 'Commencer le quiz' }).count(), 'séance bloquée après le refus du micro');
     await capture(m, 'T16-micro');

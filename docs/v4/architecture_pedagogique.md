@@ -154,7 +154,7 @@ Le Rappel, l'espacement, la production et la correction par relance s'appuient s
 1. Explique-moi plus simplement ;
 2. Montre-moi un autre exemple ;
 3. Compare avec une notion connue ;
-4. Explique mon erreur (la dernière erreur de l'élève sur cette notion, sinon l'erreur la plus fréquente) ;
+4. Explique mon erreur (l'erreur la plus fréquente prévue par la séance, avec le nombre d'erreurs de l'élève sur la compétence centrale ; sans IA, la réponse précise n'est pas analysée : journal J13) ;
 5. Revoir le prérequis (lien vers la séance).
 
 - Chaque aide ouverte est notée dans `etat.enCours` (volet, notion, aide).
