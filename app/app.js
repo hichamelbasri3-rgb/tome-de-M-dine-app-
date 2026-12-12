@@ -36,6 +36,7 @@ let etat, index, mots, regles, phrases, alphabet, familles, grammaire, horsLivre
 const motDe = (k) => mots.get(k) || horsLivreMots.get(k);
 let freinRetard = 0, enQuiz = false; // cartes en retard qui ont freiné les mots nouveaux ; étape « Vérifier » en cours
 let ecriture = false; // séance d'écriture : on y apprend à lire les sons, la translittération ne s'affiche pas avant la réponse
+let itemCourant = null; // question affichée (conseil « pour une question semblable »)
 let palier = 0, dicoSeance = new Map(), arreterMicro = null; // palier de voyelles de la séance ouverte ; sens des mots du texte ; enregistrement en cours
 const vue = document.getElementById('vue');
 
@@ -153,6 +154,7 @@ const ar = (texte, classe = '') => h('span', { class: `ar ${classe}`, lang: 'ar'
 const melanger = (t) => t.map((x) => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
 // Nouvel écran : les blocs apparaissent en cascade (animation CSS « entree », coupée si l'appareil demande moins d'animations).
 function afficher(...enfants) {
+  itemCourant = null; // la question en cours est reposée par suiteItems ou par la vérification de la leçon
   if (arreterMicro) { arreterMicro(); arreterMicro = null; } // un enregistrement en cours s'arrête en quittant l'écran
   vue.replaceChildren(...enfants.flat(2).filter((e) => e != null && e !== false));
   [...vue.children].forEach((e, i) => e.style.setProperty('--i', Math.min(i, 8)));
@@ -758,11 +760,16 @@ function revision(liste, fin, { libre = false, entete = (i, n) => barreHaut(i / 
 
 // ---------- Exercices : 7 formes ----------
 // Chaque rendu appelle fini(juste) une fois la réponse donnée et le corrigé lu.
+// Comment réussir une question semblable (arbitrage du 12 décembre 2026) : le conseil de la compétence de la question.
+const conseilBloc = () => {
+  const c = itemCourant && !itemCourant._seance && seanceOuverte?.conseils?.[itemCourant.comp || seanceOuverte.competence];
+  return c ? h('p', { class: 'conseil petit', 'data-conseil': '' }, h('span', { class: 'conseil-titre' }, 'Pour une question semblable : '), ...mixte(c)) : null;
+};
 function retour(juste, corrige, fini) {
   const bouton = h('button', { class: 'principal large', onclick: () => fini(juste) }, 'Continuer');
   const b = h('div', { class: `retour ${juste ? 'juste' : 'faux'}`, role: 'status' },
     icone(juste ? 'coche' : 'refaire', 'icone marque-retour'), h('strong', {}, juste ? 'Juste' : 'Pas tout à fait'),
-    corrige ? h('div', { class: 'corrige' }, ...mixte(corrige)) : null);
+    corrige ? h('div', { class: 'corrige' }, ...mixte(corrige)) : null, conseilBloc());
   setTimeout(() => bouton.focus(), 0);
   return [b, h('div', { class: 'actions' }, bouton)];
 }
@@ -913,7 +920,7 @@ function exLibre(item, fini, zone) {
   function fin(v, souligne, apresEssai) {
     const p = premier, garde = apresEssai && p.verdict !== 'juste';
     zone.append(modeleBloc(v.modele, v.verdict === 'a-comparer' ? 'Un modèle possible' : 'Corrigé modèle', v.verdict === 'a-comparer' ? null : souligne),
-      item.explication ? h('p', { class: 'explication' }, ...mixte(item.explication)) : null,
+      item.explication ? h('p', { class: 'explication' }, ...mixte(item.explication)) : null, conseilBloc(),
       garde && v.verdict === 'juste' ? h('p', { class: 'doux petit' }, 'Juste au second essai. Le premier essai reste celui qui compte pour le bilan ; ce point reviendra.') : null);
     if (garde) return zone.append(h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => fini(false, 'seul') }, 'Continuer')));
     zone.append(...[v.verdict === 'a-comparer' || v.verdict === 'faux' ? autoeval : null,
@@ -1126,6 +1133,7 @@ function suiteItems(items, entete, fin, { tentative = null, reprise = false, ree
     afficher(entete(i, items.length), item._reessai ? h('div', { class: 'badge-ancien' }, icone('refaire'), item._variante ? 'Nouvel essai : même point, autre question' : 'Nouvel essai') : item.ancien ? h('div', { class: 'badge-ancien' }, icone('refaire'), 'Notion déjà vue') : null,
       h('h2', { class: 'consigne' }, ...mixte(item.consigne)), enonce(item), aidesQuestion(item),
       regle ? h('p', { class: 'revoir-regle' }, h('button', { type: 'button', class: 'petit', onclick: () => { noterAide('regle'); regle(); } }, icone('regle'), 'Revoir la règle')) : null, zone);
+    itemCourant = item;
     RENDUS[item.forme](item, (juste, statut) => {
       // statut : 'auto' = jugé par l'élève ; 'non-juge' = écoute impossible ici (sans voix arabe) ; sinon jugé par l'application
       statut ??= AUTO_EVALUES.includes(item.forme) ? 'auto' : item.audio && (!voixArabe || item._voixEchouee) ? 'non-juge' : undefined;
@@ -1258,7 +1266,7 @@ async function lancerSeance(id) {
   if (s.type === 'revision') s = await composerRevision(s);
   if (jeton !== chargementSeance || location.hash !== `#/seance/${id}`) return; // autre chargement plus récent, ou autre page
   protegerSeance();
-  seanceOuverte = { id: s.id, n: s.n, titre_fr: s.titre_fr, competence: s.competence || null, competences: s.competences };
+  seanceOuverte = { id: s.id, n: s.n, titre_fr: s.titre_fr, competence: s.competence || null, competences: s.competences, conseils: s.conseils };
   palier = R().voyelles === 'toujours' ? 0 : L.PALIERS[royaume(s)] ?? 0;
   ecriture = s.type === 'ecriture';
   remplirDico(s);
@@ -1399,6 +1407,7 @@ async function lancerSeance(id) {
         const b = s.contenu[i++], zone = h('div', {});
         lecon.append(h('div', { class: 'verif' }, h('div', { class: 'surtitre' }, 'Vérification'),
           h('h3', { class: 'consigne' }, ...mixte(b.consigne)), enonce(b), zone));
+        itemCourant = b;
         RENDUS[b.forme](b, () => { zone.lastChild.remove(); partie++; noter('comprendre', { pos: partie }); avancer(true); }, zone);
       } else { if (s.album) lecon.append(blocAlbum(s.album)); suite.hidden = false; if (faq) faq.hidden = false; }
       if (defiler) lecon.children[debut]?.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -2107,7 +2116,7 @@ async function reprendreCompetence(comp) {
   const autres = tous.filter((it) => !c.items.includes(it.id));
   const items = melanger(autres.length ? autres : tous).slice(0, 3).map((it) => ({ ...it, ancien: undefined }));
   if (!items.length) return alert('Aucune autre question de cette compétence pour le moment.');
-  seanceOuverte = { id: s.id, n: s.n, titre_fr: s.titre_fr, competence: s.competence || null, competences: s.competences };
+  seanceOuverte = { id: s.id, n: s.n, titre_fr: s.titre_fr, competence: s.competence || null, competences: s.competences, conseils: s.conseils };
   remplirDico(s); ecriture = s.type === 'ecriture'; palier = R().voyelles === 'toujours' ? 0 : L.PALIERS[royaume(s)] ?? 0;
   suiteItems(items, (i, n) => barreHaut(i / n, `${i + 1} / ${n}`), (res) => {
     seanceOuverte = null; ecriture = false; palier = 0;

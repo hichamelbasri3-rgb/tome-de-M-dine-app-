@@ -198,7 +198,7 @@
             "ح"
           ],
           "rep": 0,
-          "corrige": "جَمَلٌ commence par ج.",
+          "corrige": "جَمَلٌ commence par ج : un point sous le corps. خ a son point au-dessus ; ح n'en a pas.",
           "mot": "ج",
           "id": "A-004.e0.4",
           "comp": "A004.lettres"
@@ -306,7 +306,7 @@
             "-un"
           ],
           "rep": 0,
-          "corrige": "ـٍ = in : bikhayrin.",
+          "corrige": "Les deux kasra ـٍ se lisent -in : bikhayrin. Une seule kasra se lirait -i ; deux damma se liraient -un.",
           "id": "A-004.e3.2",
           "comp": "A004.signe"
         },
@@ -330,22 +330,24 @@
         {
           "mots": [
             "ج",
-            "م",
-            "ل"
+            "و",
+            "ا",
+            "ب"
           ],
-          "fr": "jamalun : un chameau",
-          "corrige": "جَمَلٌ",
+          "fr": "jawābun : une réponse",
+          "corrige": "جَوَابٌ : ج, و, ا, ب. On entend j, puis w, puis le a long écrit avec ا, puis b.",
           "id": "A-004.e4.1",
           "comp": "A004.lettres"
         },
         {
           "mots": [
-            "خ",
+            "ي",
             "ب",
-            "ز"
+            "ح",
+            "ث"
           ],
-          "fr": "khubzun : du pain",
-          "corrige": "خُبْزٌ",
+          "fr": "yabḥathu : il cherche",
+          "corrige": "يَبْحَثُ : ي, ب, ح, ث. Le ḥ est la lettre sans point ; th s'écrit avec trois points (ث).",
           "id": "A-004.e4.2",
           "comp": "A004.lettres"
         }
@@ -457,7 +459,7 @@
       "audio": "حَبِيبٌ",
       "fr": "indice : cher, bien-aimé",
       "rep": "حَبِيبٌ",
-      "corrige": "حَبِيبٌ : ح, ب, ي, ب.",
+      "corrige": "حَبِيبٌ : ح, ب, ي, ب. Le premier son est ḥāʾ, lettre sans point ; le i long s'écrit avec ي.",
       "id": "A-004.q7",
       "comp": "A004.ecoute"
     },
@@ -467,7 +469,7 @@
       "audio": "خَابَ",
       "fr": "indice : il a échoué",
       "rep": "خَابَ",
-      "corrige": "خَابَ : خ, ا, ب.",
+      "corrige": "خَابَ : خ, ا, ب. Le premier son est khāʾ, point au-dessus ; le a long s'écrit avec ا.",
       "id": "A-004.q8",
       "comp": "A004.ecoute"
     }
@@ -800,5 +802,10 @@
       "ar": "خَيْرٌ",
       "fr": "le bien"
     }
-  ]
+  ],
+  "conseils": {
+    "A004.lettres": "ج ح خ ont le même corps : regardez le point (sous le corps, absent, au-dessus).",
+    "A004.ecoute": "Comparez les trois débuts de son : jīm proche de « dj », ḥāʾ souffle sans frottement, khāʾ frottement au fond de la bouche (approximations).",
+    "A004.signe": "Deux signes sur la dernière lettre = tanwine : deux fatha -an, deux kasra -in, deux damma -un."
+  }
 }

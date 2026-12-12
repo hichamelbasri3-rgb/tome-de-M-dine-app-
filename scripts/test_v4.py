@@ -40,6 +40,8 @@ CAS = [
     ('B-006', '5H (cinq aides)', lambda s: s['aides'][0].pop('erreur'), 'les cinq aides attendues'),
     ('B-006', '5H (prérequis)', lambda s: s['aides'][0]['prerequis'].update(seance='Z-999'), 'séance du prérequis introuvable'),
     ('A-001', '5I (schéma)', lambda s: s['album'].pop('schema'), 'sans schéma à reconstruire'),
+    ('A-004', 'conseil (question semblable)', lambda s: s['conseils'].pop('A004.signe'), 'compétence sans conseil « pour une question semblable » : A004.signe'),
+    ('B-006', 'correction (pourquoi)', lambda s: next(q for q in s['quiz'] if q['id'] == 'B-006.q1').update(corrige='جَدِيدٌ', explication='جَدِيدٌ'), 'correction sans explication (pourquoi) : B-006.q1'),
     ('B-001', '5I (trous)', lambda s: s['album']['schema'].update(trous=[[9, 0], [0, 0]]), 'schéma d\'album invalide'),
 ]
 
@@ -115,6 +117,7 @@ G1B = [
     ('A-004', 'dictée d\'un mot de découverte', lambda s: quiz(s, 'A-004.q7').update(audio='جَمَلٌ', rep='جَمَلٌ'), 'A-004.q7 demande de déchiffrer un mot de découverte (rep) : جَمَلٌ'),
     ('A-004', 'choix entre mots de découverte', lambda s: exo(s, 'A-004.e1.3').update(choix=['مِفْتَاحٌ', 'مَسْجِدٌ', 'خُبْزٌ']), 'A-004.e1.3 demande de déchiffrer un mot de découverte (choix)'),
     ('A-004', 'mot de découverte sans traduction', lambda s: s.update(glossaire=[g for g in s['glossaire'] if g['ar'] != 'خُبْزٌ']), 'mot de découverte sans traduction (à mettre dans le glossaire) : خُبْزٌ'),
+    ('A-004', 'lettres à ordonner d\'un mot de découverte', lambda s: exo(s, 'A-004.e4.1').update(mots=['ج', 'م', 'ل']), 'A-004.e4.1 demande de déchiffrer un mot de découverte (mots) : جمل'),
     ('A-002', 'carte sur un mot de découverte', lambda s: exo(s, 'A-002.e2.3').update(mot='سُوقٌ'), 'A-002.e2.3 demande de déchiffrer un mot de découverte (mot) : سُوقٌ'),
 ]
 for sid, ctrl, atteinte, attendu in G1B:

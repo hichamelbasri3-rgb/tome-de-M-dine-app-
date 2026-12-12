@@ -1250,6 +1250,27 @@ CAS.G1bdecouverte = async () => {
   return obs;
 };
 
+// Correction (arbitrage du 12 décembre 2026) : pourquoi, puis comment réussir une question semblable (conseil de la compétence).
+CAS.G1correction = async () => {
+  const obs = [];
+  for (const sid of ['A-004', 'B-006']) {
+    const s = seance(sid);
+    const p = await ouvrir(neuf({ enCours: { id: sid, etape: 'entrainer', date: auj } }), '#/seance/' + sid);
+    await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
+    const tous = s.exercices.flatMap((g) => g.items.map((it) => ({ forme: g.forme, consigne: g.consigne, ...it })));
+    const id = await p.locator('[data-item]').first().getAttribute('data-item');
+    const it = tous.find((x) => x.id === id);
+    await repondre(p, it, false); await p.waitForTimeout(200);
+    const conseil = s.conseils[it.comp || s.competence];
+    const txt = await p.locator('[data-conseil]').first().innerText();
+    verifier(txt.startsWith('Pour une question semblable') && txt.replace(/\s+/g, ' ').includes(conseil.replace(/\s+/g, ' ').slice(0, 30)), `${sid} : conseil absent ou faux : ${txt}`);
+    const corr = await p.locator('.retour .corrige').first().innerText();
+    verifier(corr.trim().length > 20, `${sid} : correction vide`);
+    obs.push(`${sid} ${id} raté : correction (« ${corr.slice(0, 50)}… ») puis « ${txt.slice(0, 70)}… »`);
+  }
+  return obs;
+};
+
 CAS.V4volets = async () => {
   const s = seance('B-006'), obs = [];
   const p = await ouvrir(neuf({ enCours: { id: 'B-006', etape: 'comprendre', date: auj } }), '#/seance/B-006');

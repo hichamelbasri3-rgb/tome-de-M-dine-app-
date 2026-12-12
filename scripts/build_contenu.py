@@ -246,6 +246,21 @@ def controler_v4(s, sid, problemes, ids_seances):
     """P01 (3 exemples par notion), P02 (raisonnement), P05/P06 (aides graduées, production autonome), 5H, 5I."""
     def p(msg): problemes.append("%s (V4) : %s" % (sid, msg))
     pilote = sid in PILOTES
+    # Correction (arbitrage du 12 décembre 2026) : chaque correction dit pourquoi (une phrase en français, pas seulement la réponse)
+    # et comment réussir une question semblable (un conseil par compétence, affiché sous la correction).
+    if pilote:
+        for c in s.get("competences", {}):
+            if not (s.get("conseils") or {}).get(c, "").strip():
+                p("compétence sans conseil « pour une question semblable » : %s" % c)
+        for c in set(s.get("conseils") or {}) - set(s.get("competences", {})):
+            p("conseil d'une compétence non déclarée : %s" % c)
+        evalues = [({"forme": e["forme"], **it}) for e in s.get("exercices", []) for it in e["items"]] + s.get("quiz", []) + [b for b in s.get("contenu", []) if b.get("t") == "verif"]
+        for it in evalues:
+            if it["forme"] in SANS_CORRIGE:
+                continue
+            txt = re.sub("[\u0600-\u06FF]+", " ", it.get("corrige") or it.get("explication") or "")
+            if len(re.findall("[A-Za-zÀ-ÿ]{2,}", txt)) < 3:
+                p("correction sans explication (pourquoi) : %s" % it.get("id"))
     ec = s.get("exemples_corriges")
     if pilote and not ec: p("leçon pilote sans exemples corrigés (P01)")
     vus = set()
@@ -661,7 +676,10 @@ def main():
             for champ in ("rep", "modele", "mot", "paires", "elements", "mots", "choix"):
                 if champ not in it or (champ == "rep" and not isinstance(it[champ], str)):
                     continue
-                durs = sorted({tk for x in chaines(it[champ]) for tk in tokens_arabes(x) if len(squelette(tk)) > 1 and niveau(tk) == "decouverte"})  # une lettre seule est l'objet même de l'alphabet
+                valeur = it[champ]
+                if champ == "mots" and all(len(squelette(m)) == 1 for m in valeur):  # lettres à remettre en ordre = le mot entier
+                    valeur = "".join(valeur)
+                durs = sorted({tk for x in chaines(valeur) for tk in tokens_arabes(x) if len(squelette(tk)) > 1 and niveau(tk) == "decouverte"})  # une lettre seule est l'objet même de l'alphabet
                 if not durs:
                     continue
                 if champ == "choix":  # choix qui ne diffèrent que par la lettre ciblée : on ne reconnaît qu'elle

@@ -464,7 +464,7 @@
             "نَظِيفٌ"
           ],
           "rep": 0,
-          "corrige": "كَبِيرٌ (grand) ≠ صَغِيرٌ (petit).",
+          "corrige": "كَبِيرٌ (grand) a pour contraire صَغِيرٌ (petit). جَدِيدٌ (neuf) et نَظِيفٌ (propre) parlent d'autre chose.",
           "mot": "صَغِيرٌ",
           "id": "B-006.e2.1",
           "comp": "B006.vocabulaire"
@@ -477,7 +477,7 @@
             "قَدِيمٌ"
           ],
           "rep": 1,
-          "corrige": "حَارٌّ (chaud) ≠ بَارِدٌ (froid).",
+          "corrige": "حَارٌّ (chaud) a pour contraire بَارِدٌ (froid). مَكْسُورٌ (cassé) et قَدِيمٌ (ancien) ne parlent pas de température.",
           "mot": "بَارِدٌ",
           "id": "B-006.e2.2",
           "comp": "B006.vocabulaire"
@@ -490,7 +490,7 @@
             "وَسِخٌ"
           ],
           "rep": 0,
-          "corrige": "جَالِسٌ (assis) ≠ وَاقِفٌ (debout).",
+          "corrige": "جَالِسٌ (assis) a pour contraire وَاقِفٌ (debout). مَفْتُوحٌ (ouvert) et وَسِخٌ (sale) parlent d'autre chose.",
           "mot": "وَاقِفٌ",
           "id": "B-006.e2.3",
           "comp": "B006.vocabulaire"
@@ -517,7 +517,7 @@
             "بَارِدٌ"
           ],
           "rep": 0,
-          "corrige": "قَدِيمٌ (ancien) ≠ جَدِيدٌ (neuf).",
+          "corrige": "قَدِيمٌ (ancien) a pour contraire جَدِيدٌ (neuf). كَبِيرٌ (grand) et بَارِدٌ (froid) parlent d'autre chose.",
           "mot": "جَدِيدٌ",
           "id": "B-006.e2.5",
           "comp": "B006.vocabulaire"
@@ -676,7 +676,7 @@
         {
           "fr": "froid",
           "rep": "بَارِدٌ",
-          "corrige": "بَارِدٌ (bāridun).",
+          "corrige": "بَارِدٌ (bāridun, froid) : ب, ا, ر, د. Le a long après ب s'écrit avec ا.",
           "mot": "بَارِدٌ",
           "id": "B-006.e7.1",
           "comp": "B006.vocabulaire"
@@ -684,7 +684,7 @@
         {
           "fr": "neuf, nouveau",
           "rep": "جَدِيدٌ",
-          "corrige": "جَدِيدٌ (jadīdun).",
+          "corrige": "جَدِيدٌ (jadīdun, neuf) : ج, د, ي, د. Le i long s'écrit avec ي.",
           "mot": "جَدِيدٌ",
           "id": "B-006.e7.2",
           "comp": "B006.vocabulaire"
@@ -715,7 +715,7 @@
             "بَارِدٌ"
           ],
           "fr": "Le pain est chaud et le lait est froid.",
-          "corrige": "الْخُبْزُ حَارٌّ وَاللَّبَنُ بَارِدٌ.",
+          "corrige": "الْخُبْزُ حَارٌّ وَاللَّبَنُ بَارِدٌ. Chaque phrase commence par ce dont on parle (avec الْـ), puis l'information (sans الْـ) ; وَ relie les deux phrases.",
           "id": "B-006.e8.2",
           "comp": "B006.wa"
         }
@@ -1170,5 +1170,12 @@
         "texte": "L'article الْـ (partie 1 de cette séance)."
       }
     }
-  ]
+  ],
+  "conseils": {
+    "B006.article.tanwine": "Avec الْـ, le nom perd son tanwine : كِتَابٌ devient الْكِتَابُ.",
+    "B006.phrase.nominale": "Commencez par ce dont on parle (avec الْـ), puis l'information (sans الْـ).",
+    "B006.vocabulaire": "Apprenez les adjectifs par paires de contraires : grand et petit, chaud et froid.",
+    "B006.wa": "وَ s'attache au mot qui le suit ; chaque phrase garde son ordre : ce dont on parle, puis l'information.",
+    "B006.ancien": "Revoyez هَٰذَا et la question مَا هَٰذَا؟ des séances 17 et 18."
+  }
 }

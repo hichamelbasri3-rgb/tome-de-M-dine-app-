@@ -245,7 +245,7 @@
           "ar": "بَابٌ",
           "fr": "une porte",
           "rep": "بَابٌ",
-          "corrige": "بَابٌ : ب, ا, ب.",
+          "corrige": "بَابٌ : ب, ا, ب. ب s'attache à ا ; ا ne s'attache jamais à la lettre qui suit, donc le second ب reste seul.",
           "id": "A-001.e3.1",
           "comp": "A001.liaison.apres_alif"
         },
@@ -253,7 +253,7 @@
           "ar": "دَرْسٌ",
           "fr": "une leçon",
           "rep": "دَرْسٌ",
-          "corrige": "دَرْسٌ : د, ر, س.",
+          "corrige": "دَرْسٌ : د, ر, س. د et ر ne s'attachent pas à la lettre suivante : les trois lettres restent séparées.",
           "id": "A-001.e3.2",
           "comp": "A001.non_liees"
         }
@@ -690,5 +690,11 @@
       "ar": "بَرْدٌ",
       "fr": "le froid"
     }
-  ]
+  ],
+  "conseils": {
+    "A001.sens": "Partez toujours de la droite : la première lettre d'un mot est celle de droite.",
+    "A001.formes": "Regardez de quel côté la lettre est attachée (à droite, à gauche, des deux côtés, pas du tout) : c'est ce qui donne sa forme.",
+    "A001.non_liees": "Repérez ا د ذ ر ز و : après elles, le mot se coupe et la lettre suivante prend sa forme de début.",
+    "A001.liaison.apres_alif": "Après ا (ou د ذ ر ز و), écrivez la lettre suivante comme au début d'un mot."
+  }
 }

@@ -224,7 +224,7 @@
             "بِي"
           ],
           "rep": 0,
-          "corrige": "Damma + و = ū : بُو.",
+          "corrige": "بُو se lit bū : la damma suivie de و donne un u long. بُ seul est un u bref ; بِي se lit bī.",
           "mot": "و",
           "id": "A-002.e1.1",
           "comp": "A002.longues"
@@ -250,7 +250,7 @@
             "بُو"
           ],
           "rep": 0,
-          "corrige": "Fatha + ا = ā : بَا.",
+          "corrige": "بَا se lit bā : la fatha suivie de ا donne un a long. بَ seul est un a bref ; بُو se lit bū.",
           "mot": "ا",
           "id": "A-002.e1.3",
           "comp": "A002.longues"
@@ -294,7 +294,7 @@
             "بِي"
           ],
           "rep": 0,
-          "corrige": "بَا = bā.",
+          "corrige": "On entend bā, un a long : il s'écrit avec ا après la fatha (بَا). bū s'écrirait بُو et bī s'écrirait بِي.",
           "mot": "ا",
           "id": "A-002.e2.1",
           "comp": "A002.ecoute"
@@ -307,7 +307,7 @@
             "بُو"
           ],
           "rep": 0,
-          "corrige": "بِي = bī.",
+          "corrige": "On entend bī, un i long : il s'écrit avec ي après la kasra (بِي). bā s'écrirait بَا et bū s'écrirait بُو.",
           "mot": "ي",
           "id": "A-002.e2.2",
           "comp": "A002.ecoute"
@@ -336,7 +336,7 @@
           "ar": "سُوقٌ",
           "indice": "voyelle longue ū ?",
           "rep": true,
-          "corrige": "Oui : سُو = sū.",
+          "corrige": "Oui : dans سُوقٌ, la damma suivie de و donne sū, un u long.",
           "mot": "و",
           "id": "A-002.e3.1",
           "comp": "A002.longues"
@@ -354,7 +354,7 @@
           "ar": "تِينٌ",
           "indice": "voyelle longue ī ?",
           "rep": true,
-          "corrige": "Oui : تِي = tī.",
+          "corrige": "Oui : dans تِينٌ, la kasra suivie de ي donne tī, un i long.",
           "mot": "ي",
           "id": "A-002.e3.3",
           "comp": "A002.longues"
@@ -384,7 +384,7 @@
         "ي"
       ],
       "rep": 0,
-      "corrige": "ا (alif) : ā.",
+      "corrige": "ا (alif) allonge le son a : بَ se lit ba, بَا se lit bā. و allonge u, ي allonge i.",
       "mot": "ا",
       "id": "A-002.q1",
       "comp": "A002.longues"
@@ -398,7 +398,7 @@
         "و"
       ],
       "rep": 0,
-      "corrige": "ي (yā') : ī.",
+      "corrige": "ي (yāʾ) allonge le son i : بِ se lit bi, بِي se lit bī. ا allonge a, و allonge u.",
       "mot": "ي",
       "id": "A-002.q2",
       "comp": "A002.longues"
@@ -412,7 +412,7 @@
         "ا"
       ],
       "rep": 0,
-      "corrige": "و (wāw) : ū.",
+      "corrige": "و (wāw) allonge le son u : بُ se lit bu, بُو se lit bū. ا allonge a, ي allonge i.",
       "mot": "و",
       "id": "A-002.q3",
       "comp": "A002.longues"
@@ -439,7 +439,7 @@
         "bā"
       ],
       "rep": 0,
-      "corrige": "Kasra + ي : ī long.",
+      "corrige": "بِي se lit bī : la kasra donne i, et ي après elle l'allonge. Sans ي, بِ se lirait bi.",
       "mot": "ي",
       "id": "A-002.q5",
       "comp": "A002.longues"
@@ -449,7 +449,7 @@
       "consigne": "Ce mot contient-il un ā long ?",
       "ar": "بَابٌ",
       "rep": true,
-      "corrige": "Oui : بَابٌ = bābun.",
+      "corrige": "Oui : بَابٌ se lit bābun ; la fatha du premier ب suivie de ا donne un a long.",
       "mot": "ا",
       "id": "A-002.q6",
       "comp": "A002.longues"
@@ -460,7 +460,7 @@
       "audio": "بَابٌ",
       "fr": "indice : une porte (voyelle longue)",
       "rep": "بَابٌ",
-      "corrige": "بَابٌ",
+      "corrige": "بَابٌ : ب, ا, ب. On entend bā, un a long : il s'écrit avec ا après le premier ب.",
       "id": "A-002.q7",
       "comp": "A002.longues"
     },
@@ -804,5 +804,11 @@
         "texte": "Les voyelles longues seules (partie 2 de cette séance)."
       }
     }
-  ]
+  ],
+  "conseils": {
+    "A002.longues": "Regardez la lettre qui suit la voyelle : ا, و ou ي juste après rendent le son long (ā, ū, ī).",
+    "A002.breves": "Regardez la place du petit signe : trait au-dessus = a, trait au-dessous = i, petit و au-dessus = u.",
+    "A002.ay": "و ou ي avec un soukoun après une fatha ne s'allongent pas : on lit aw ou ay.",
+    "A002.ecoute": "Écoutez la durée de la voyelle : un son long dure à peu près deux fois plus qu'un son bref."
+  }
 }
