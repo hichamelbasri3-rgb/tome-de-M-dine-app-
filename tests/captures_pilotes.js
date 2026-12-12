@@ -14,15 +14,17 @@ const reprendre = async (p) => { const b = p.getByRole('button', { name: /Repren
 const sansVoix = () => { Object.defineProperty(window, 'speechSynthesis', { value: undefined }); };
 
 const ECRANS = [];
-for (const id of ['A-001', 'A-002', 'A-004', 'B-001', 'B-006']) {
+// IDS=A-003,B-002 … : autres séances (généralisation G3-G4) ; ETIQUETTE : nom de la version « avant » dans le bilan
+const IDS = process.env.IDS ? process.env.IDS.split(',') : ['A-001', 'A-002', 'A-004', 'B-001', 'B-006'];
+for (const id of IDS) {
   ECRANS.push([`${id}-lecon`, reprise(id, 'comprendre'), `#/seance/${id}`, reprendre]);
   ECRANS.push([`${id}-exemples`, reprise(id, 'exemples'), `#/seance/${id}`, async (p) => (await reprendre(p)) && (await p.locator('[data-exemple]').count()) > 0]);
   ECRANS.push([`${id}-exercices`, reprise(id, 'entrainer'), `#/seance/${id}`, reprendre]);
   ECRANS.push([`${id}-synthese`, reprise(id, 'retenir'), `#/seance/${id}`, reprendre]);
   ECRANS.push([`${id}-album`, neuf(), `#/album/${id}`, async (p) => !(await p.getByText('Une fiche par séance').count())]); // sans fiche, l'appli montre la liste de l'Album
 }
-ECRANS.push(['A-004-lettre-sans-voix', neuf(), '#/alphabet/4', null, sansVoix]);
-ECRANS.push(['A-004-exercices-sans-voix', reprise('A-004', 'entrainer'), '#/seance/A-004', reprendre, sansVoix]);
+if (!process.env.IDS) ECRANS.push(['A-004-lettre-sans-voix', neuf(), '#/alphabet/4', null, sansVoix]);
+if (!process.env.IDS) ECRANS.push(['A-004-exercices-sans-voix', reprise('A-004', 'entrainer'), '#/seance/A-004', reprendre, sansVoix]);
 
 (async () => {
   fs.mkdirSync(dossier, { recursive: true });
@@ -46,6 +48,6 @@ ECRANS.push(['A-004-exercices-sans-voix', reprise('A-004', 'entrainer'), '#/sean
     bilan.push(`| ${ligne.join(' | ')} |`);
   }
   await nav.close();
-  const md = '| Écran | Avant (cd1f726) | Après (V4) |\n|---|---|---|\n' + bilan.join('\n');
+  const md = `| Écran | Avant (${process.env.ETIQUETTE || 'cd1f726'}) | Après (V4) |` + '\n|---|---|---|\n' + bilan.join('\n');
   fs.writeFileSync(path.join(dossier, 'bilan.md'), md + '\n'); console.log(md);
 })();

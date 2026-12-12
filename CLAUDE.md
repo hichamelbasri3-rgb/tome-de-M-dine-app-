@@ -259,7 +259,15 @@ Elles s'ajoutent au guide ci-dessus, pour B-007 et toutes les suivantes, et pour
 - Appli : cinq espaces (Accueil, Parcours, Vocabulaire, Album, Profil) ; séance en volets affichés Rappel, Leçon, Exemples corrigés (pilotes), Exercices, Synthèse, Quiz (clés internes inchangées, `exemples` ajoutée) ; aides « Je n'ai pas compris » (5 aides par notion), « Revoir la règle », « À vous de jouer » + phrase inédite (réussite avec indice = « aide ») ; schéma d'album à reconstruire avant la synthèse ; fiches de lettres (nom arabe, 6 pistes, 3 mots, contrastes, tracé en 5 temps).
 - Champs de séance V4 (pilotes) : `exemples_corriges` (3 par notion : direct, variation, contraste ; raisonnement), `a_toi` (indice, rappel, correction, `inedite`), `aides` (partie, notion, simple, exemple, compare, erreur, prerequis), `album.schema`. Écrits par `work/v4/pilotes.py` (rejouable).
 - Contrôles : `build_contenu.py` → `controler_v4`, P03 et P13 ; `python3 -I scripts/test_v4.py` (défauts provoqués) ; `node tests/affichage.js` (5J) ; `node tests/captures_pilotes.js` ; recette V4volets, V4album, V4d9, V4lettres.
-- À trancher par l'utilisateur : durée de B-001 (≈ 33 min) et B-006 (≈ 37 min) ; P13 pour les albums du module A ; généralisation (dont dialogues de B-005 : répéter, inverser les rôles, changer de situation).
+- ~~À trancher : durées, P13, généralisation~~ : tranché le 12 décembre 2026 (voir ci-dessous).
+
+## Arbitrage du 12 décembre 2026 et généralisation V4 (G1 à G6, branche `ccr-ceb0d18e-now3g9`)
+- **Durée** : tout le contenu V4 est gardé, séances de 35 à 40 min acceptées ; parcours 15 / 30 / 45 min et libre ; points d'arrêt après la Leçon et après les Exemples corrigés ; durées estimée et mesurée affichées séparément ; ne jamais couper une explication.
+- **Albums de l'alphabet** : trois niveaux de vocabulaire (acquis, en apprentissage, découverte) ; un mot de découverte = son, sens sur demande, lettre étudiée en couleur, jamais déchiffré, ni noté ni mis en carte ; préférer les mots entièrement lisibles. P13 adapté (contrôle G1b dans `build_contenu.py`, `docs/v4/decouverte_alphabet.md`).
+- **Généralisation, dans l'ordre** : pilotes (G1) → dialogues de B-005 (G2) → alphabet A-003, A-005 à A-015 (G3) → tome 1 B-002 à B-005 (G4) → révisions R (G5 : pièges des exemples corrigés, conseil de la séance d'origine) → audit (G6). Liste `GENERALISEES` dans `build_contenu.py` : mêmes exigences que les pilotes. Contenu écrit par `work/v4/g3_lot1.py` à `g3_lot3.py` et `g4_lot1.py` (outils `g3_outils.py`, aides `g3_aide.py`, `g4_aide.py`).
+- Exigences : 3 exemples corrigés par notion (direct, variation, contraste), « À vous de jouer » avec phrase inédite, une aide par partie, album avec schéma et 3 questions, un conseil « pour une question semblable » par compétence, chaque correction dit pourquoi.
+- Livrables : `docs/v4/tableau_seances.md` (tableau par séance), `journal_decisions.md` (J18 à J24), `rapport_tests.md`, `captures/generalisation/` (avant cb36545 / après), `referentiel_audio.md` (696 pistes, aucune validée). Générés par `work/v4/livrables.py` et `work/v4/referentiel_audio.py`.
+- **À trancher** : B-005 estimée à 53 min (deux jours avec les points d'arrêt, ou contenu à alléger). **Attendre la validation de l'utilisateur avant toute fusion dans `main` et toute publication.** B-007 et la suite : étape ultérieure.
 
 ## Prochaine étape suggérée
 1. ~~Faire trancher les décisions ouvertes~~ (fait).
@@ -268,4 +276,4 @@ Elles s'ajoutent au guide ci-dessus, pour B-007 et toutes les suivantes, et pour
 4. Construire l'unité pilote (fait : B-001, B-002), la faire valider par l'utilisateur, puis étendre.
 5. Faire essayer à l'utilisateur les séances corrigées et les nouveaux exercices, B-006 construite avec le guide ci-dessus (à essayer), puis B-007.
 6. Faire relire par un arabophone les points « à relire » du cahier, puis mener l'essai à dix personnes (`docs/protocole_essai_10.md`).
-7. V4 : faire valider les cinq pilotes (`docs/v4/rapport_tests.md`), puis seulement généraliser, fusionner dans `main` et mettre en ligne.
+7. ~~V4 : faire valider les cinq pilotes, puis généraliser~~ (généralisation G1 à G6 faite le 12 décembre 2026) : faire valider la branche par l'utilisateur, trancher la durée de B-005, puis seulement fusionner dans `main` et mettre en ligne.

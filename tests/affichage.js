@@ -11,6 +11,8 @@ const auj = (() => { const d = new Date(), p = (n) => String(n).padStart(2, '0')
 const etat = (mode) => ({ version: 1, profil: { pseudo: 'Essai', cree: auj }, reglages: { jours: [1, 2, 3, 4, 5], mode }, seances: { 'A-001': { date: auj, pct: 100 } }, cartes: {}, enAttente: [], introduits: {}, jours: [auj], erreurs: { 'A-001#1': 1 }, raisons: { 'A-001#1': { mod: 'reconnaissance', le: auj, src: 'revision' } }, dernierExport: auj, rappelExport: auj });
 
 const ECRANS = [['accueil', '#/'], ['parcours', '#/parcours'], ['lettre', '#/alphabet/2'], ['erreurs', '#/erreurs'], ['album', '#/album/B-006'], ['lecon', '#/seance/B-006']];
+// SEANCES=A-003,B-002… : ajoute la fiche d'album de ces séances (audit de la généralisation, G6)
+if (process.env.SEANCES) ECRANS.push(...process.env.SEANCES.split(',').map((id) => [`album-${id}`, `#/album/${id}`]));
 const FORMATS = [
   ['320', { width: 320, height: 568 }], ['360', { width: 360, height: 740 }], ['390', { width: 390, height: 844 }],
   ['430', { width: 430, height: 932 }], ['768', { width: 768, height: 1024 }], ['ordinateur', { width: 1280, height: 800 }],

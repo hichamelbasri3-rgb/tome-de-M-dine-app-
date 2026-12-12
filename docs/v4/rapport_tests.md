@@ -1,4 +1,4 @@
-# Rapport de tests V4 (lots 4 bis à 6)
+# Rapport de tests V4 (lots 4 bis à 6, généralisation G1 à G6)
 
 Date : 12 décembre 2026. Branche `ccr-ceb0d18e-now3g9` (rien n'est fusionné dans `main`, rien n'est mis en ligne).
 
@@ -23,6 +23,27 @@ Date : 12 décembre 2026. Branche `ccr-ceb0d18e-now3g9` (rien n'est fusionné da
 | Captures avant / après des pilotes | `node tests/captures_pilotes.js` | 27 écrans, `captures/pilotes/` |
 
 Preuves « avant / après » : `preuves/lot4bis_*` (V25 à V33 : défauts reproduits sur l'ancien code, puis corrigés), `preuves/lot5j_affichage_*` (5J), `preuves/lot5k_durees.md` (durées).
+
+## Généralisation G3 à G6 (arbitrage du 12 décembre 2026)
+
+Format V4 étendu, dans l'ordre demandé : pilotes → dialogues de B-005 (G2) → alphabet A-003 et A-005 à A-015 (G3) → tome 1 B-002 à B-005 (G4) → révisions R-001 à R-005 (G5) → audit (G6). Tableau par séance : `tableau_seances.md`.
+
+| Essai | Commande | Résultat |
+|---|---|---|
+| Contrôle du contenu (21 séances V4 aux exigences des pilotes) | `python3 -I scripts/build_contenu.py` | problemes: aucun (26 séances) |
+| Défauts provoqués, dont 4 cas G3 et 4 cas G4 | `python3 -I scripts/test_v4.py` | 0 échec, 37 cas conformes (36 défauts refusés, 1 cas admis à bon droit) ; les cas G3 et G4 échouent sur le contrôle d'avant (vérifié) (`preuves/g6_defauts_provoques.txt`) |
+| Refus par type de séance | `python3 -I scripts/test_profils.py` | 0 échec |
+| Tests unitaires | `node --test app/*.test.mjs` | 61 réussis, 0 échec (`preuves/g6_unitaires.txt`) |
+| Recette T01 à T20 | `node tests/recette.js` | 20 sur 20 (`preuves/g6_recette_T.txt`) |
+| Démonstrations nommées (V, L, V4, G1 à G5) | `node tests/recette.js <33 cas>` | 33 sur 33, dont `G5revision` (échoue sur l'ancienne logique) (`preuves/g6_recette_V.txt`) |
+| Affichage, albums des 16 séances généralisées | `SEANCES=… node tests/affichage.js` | 0 défaut sur 352 cas (2 thèmes × 8 formats × 22 écrans) (`preuves/g6_affichage.md`) |
+| Essai complet, ordinateur | `node tests/e2e.js` | réussi, aucune erreur console (`preuves/g6_e2e_ordinateur.txt`) |
+| Essai complet, iPhone SE simulé | `TELEPHONE="iPhone SE" node tests/e2e.js` | réussi, aucune erreur console (`preuves/g6_e2e_iphone_se.txt`) |
+| Captures comparatives téléphone (390 × 844) | `IDS=… ETIQUETTE=cb36545 node tests/captures_pilotes.js` | 80 écrans × avant / après, aucune erreur JS ; planches dans `captures/generalisation/` |
+
+Incident pendant G4 : un essai iPhone lancé pendant l'écriture du contenu a échoué à B-002 (le navigateur avait gardé l'ancienne B-002, le script lisait la nouvelle). Rejoué après le changement de `VERSION` : réussi. Défaut d'affichage trouvé en G5 et corrigé : le bloc « Pour une question semblable » serrait le titre « Pas tout à fait » (journal J24).
+
+Exception signalée : **B-005, 53 min estimées** (41,6 avant G4) ; à trancher : deux jours avec les points d'arrêt, ou contenu à alléger.
 
 ## Contrôles V25 à V34 (lot 4 bis)
 
@@ -103,4 +124,4 @@ Captures côte à côte : `captures/pilotes/` (27 écrans, téléphone 390 px, p
 1. Relecture par un arabophone (`validation_linguistique.md`).
 2. Essai sur vrais téléphones : iPhone (Safari, écran d'accueil), Android (appli installée), voix arabes, clavier virtuel, passage de minuit.
 3. Essai à dix personnes (`docs/protocole_essai_10.md`).
-4. Tes arbitrages : durée de B-001 et B-006, P13 pour les albums du module A, généralisation à B-005 et aux autres séances.
+4. Arbitrages : rendus le 12 décembre 2026 (durées, P13 adapté, généralisation) ; reste la durée de B-005 (53 min), puis la validation de la branche avant fusion dans `main` et publication.
