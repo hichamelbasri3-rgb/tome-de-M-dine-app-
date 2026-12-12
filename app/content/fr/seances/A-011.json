@@ -123,15 +123,14 @@
       "id": "A-011.v2",
       "comp": "A011.signe",
       "forme": "qcm",
-      "consigne": "Vérifiez : « une chemise » se dit قَمِيصٌ. Comment dit-on « la chemise » ?",
+      "consigne": "Vérifiez : « du pain » se dit خُبْزٌ. Comment dit-on « le pain » ?",
       "choix": [
-        "الْقَمِيصُ",
-        "الْقَمِيصٌ",
-        "قَمِيصُ"
+        "الْخُبْزُ",
+        "الْخُبْزٌ",
+        "خُبْزُ"
       ],
       "rep": 0,
-      "corrige": "On ajoute الْ et le tanwine disparaît : قَمِيصٌ → الْقَمِيصُ.",
-      "mot": "قَمِيصٌ"
+      "corrige": "الْخُبْزُ : l'article devant, une seule voyelle à la fin. الْخُبْزٌ garde à tort le tanwine ; خُبْزُ n'a pas l'article."
     }
   ],
   "exercices": [
@@ -147,7 +146,7 @@
             "ك"
           ],
           "rep": 0,
-          "corrige": "قَلَمٌ : q profond.",
+          "corrige": "قَلَمٌ commence par un k du fond de la gorge : ق, deux points dessus.",
           "mot": "ق",
           "id": "A-011.e0.1",
           "comp": "A011.ecoute"
@@ -159,7 +158,7 @@
             "ق"
           ],
           "rep": 0,
-          "corrige": "غُرْفَةٌ : f.",
+          "corrige": "غُرْفَةٌ contient un f, la lèvre contre les dents : ف, un point dessus.",
           "mot": "ف",
           "id": "A-011.e0.2",
           "comp": "A011.ecoute"
@@ -177,20 +176,20 @@
             "ف"
           ],
           "rep": 0,
-          "corrige": "ق (qāf).",
+          "corrige": "ق porte deux points ; ف n'en porte qu'un.",
           "mot": "ق",
           "id": "A-011.e1.1",
           "comp": "A011.lettres"
         },
         {
-          "consigne": "Comment dit-on « le stylo » ?",
+          "consigne": "Comment dit-on « le train » ?",
           "choix": [
-            "الْقَلَمُ",
-            "قَلَمٌ",
-            "الْقَلَمٌ"
+            "الْقِطَارُ",
+            "قِطَارٌ",
+            "الْقِطَارٌ"
           ],
           "rep": 0,
-          "corrige": "Article الْ + une seule voyelle : الْقَلَمُ.",
+          "corrige": "الْقِطَارُ : l'article devant, une seule voyelle à la fin. قِطَارٌ n'a pas l'article ; الْقِطَارٌ garde à tort le tanwine.",
           "mot": "ق",
           "id": "A-011.e1.2",
           "comp": "A011.signe"
@@ -209,14 +208,14 @@
           "comp": "A011.signe"
         },
         {
-          "consigne": "Que veut dire الْقَمَرُ ?",
+          "consigne": "Que veut dire الْوَرَقُ ?",
           "choix": [
-            "la lune",
-            "le stylo",
-            "l'aube"
+            "le papier",
+            "le train",
+            "la joie"
           ],
           "rep": 0,
-          "corrige": "الْقَمَرُ = la lune.",
+          "corrige": "الْوَرَقُ = le papier : وَرَقٌ (du papier) avec l'article.",
           "id": "A-011.e1.4",
           "comp": "A011.signe"
         }
@@ -227,16 +226,16 @@
       "consigne": "Le mot est-il bien écrit ?",
       "items": [
         {
-          "ar": "الْقَلَمُ",
+          "ar": "الْقِطَارُ",
           "rep": true,
-          "corrige": "Oui : article + une seule voyelle.",
+          "corrige": "الْقِطَارُ est bien écrit : l'article, puis une seule damma à la fin.",
           "id": "A-011.e2.1",
           "comp": "A011.signe"
         },
         {
-          "ar": "الْقَلَمٌ",
+          "ar": "الْقِطَارٌ",
           "rep": false,
-          "corrige": "Non : jamais de tanwine après l'article. On écrit الْقَلَمُ.",
+          "corrige": "الْقِطَارٌ est mal écrit : après l'article, le tanwine tombe. On écrit الْقِطَارُ.",
           "id": "A-011.e2.2",
           "comp": "A011.signe"
         }
@@ -248,23 +247,23 @@
       "items": [
         {
           "mots": [
-            "ق",
-            "ل",
-            "م"
+            "ف",
+            "و",
+            "ق"
           ],
-          "fr": "qalamun : un stylo",
-          "corrige": "قَلَمٌ",
+          "fr": "fawqa : au-dessus de",
+          "corrige": "فَوْقَ : ف, و, ق. Un point au début, deux points et une courbe profonde à la fin.",
           "id": "A-011.e3.1",
           "comp": "A011.lettres"
         },
         {
           "mots": [
+            "س",
             "ف",
-            "ي",
-            "ل"
+            "ر"
           ],
-          "fr": "fīlun : un éléphant",
-          "corrige": "فِيلٌ",
+          "fr": "safarun : un voyage",
+          "corrige": "سَفَرٌ : س, ف, ر. ف au milieu, un seul point dessus.",
           "id": "A-011.e3.2",
           "comp": "A011.lettres"
         }
@@ -275,9 +274,9 @@
       "consigne": "Dictée : écoutez le mot et écrivez-le.",
       "items": [
         {
-          "audio": "الْقَمَرُ",
-          "fr": "indice : la lune",
-          "modele": "الْقَمَرُ",
+          "audio": "الْبَابُ",
+          "fr": "indice : la porte",
+          "modele": "الْبَابُ",
           "id": "A-011.e4.1",
           "comp": "A011.ecoute"
         },
@@ -301,7 +300,7 @@
         "ف"
       ],
       "rep": 0,
-      "corrige": "ق (qāf).",
+      "corrige": "ق est le k profond ; ك est un k plus en avant ; ف est un f.",
       "mot": "ق",
       "id": "A-011.q1",
       "comp": "A011.lettres"
@@ -314,7 +313,7 @@
         "ق"
       ],
       "rep": 0,
-      "corrige": "ف (fā').",
+      "corrige": "ف a un seul point dessus ; ق en a deux.",
       "mot": "ف",
       "id": "A-011.q2",
       "comp": "A011.lettres"
@@ -335,14 +334,14 @@
     },
     {
       "forme": "qcm",
-      "consigne": "Comment dit-on « la chambre » ?",
+      "consigne": "Comment dit-on « le papier » ?",
       "choix": [
-        "الْغُرْفَةُ",
-        "الْغُرْفَةٌ",
-        "غُرْفَةٌ"
+        "الْوَرَقُ",
+        "الْوَرَقٌ",
+        "وَرَقٌ"
       ],
       "rep": 0,
-      "corrige": "Avec l'article, plus de tanwine : الْغُرْفَةُ. غُرْفَةٌ = « une chambre ».",
+      "corrige": "الْوَرَقُ : l'article devant, une seule voyelle à la fin. الْوَرَقٌ garde à tort le tanwine ; وَرَقٌ n'a pas l'article.",
       "id": "A-011.q4",
       "comp": "A011.signe"
     },
@@ -371,20 +370,20 @@
     {
       "forme": "ecrire",
       "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
-      "audio": "قَلَمٌ",
-      "fr": "indice : un stylo",
-      "rep": "قَلَمٌ",
-      "corrige": "قَلَمٌ",
+      "audio": "قِدْرٌ",
+      "fr": "indice : une marmite",
+      "rep": "قِدْرٌ",
+      "corrige": "قِدْرٌ : ق, د, ر. Deux points au début : le k du fond de la gorge.",
       "id": "A-011.q7",
       "comp": "A011.ecoute"
     },
     {
       "forme": "ecrire",
       "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
-      "audio": "فِيلٌ",
-      "fr": "indice : un éléphant",
-      "rep": "فِيلٌ",
-      "corrige": "فِيلٌ",
+      "audio": "فَرَحٌ",
+      "fr": "indice : la joie",
+      "rep": "فَرَحٌ",
+      "corrige": "فَرَحٌ : ف, ر, ح. Un point au début : f ; ح, sans point, à la fin.",
       "id": "A-011.q8",
       "comp": "A011.ecoute"
     }
@@ -438,5 +437,358 @@
   "retenir": [
     "ف : un point dessus, queue plate à la fin. ق : deux points dessus, courbe profonde sous la ligne à la fin.",
     "Avec l'article الْ, le nom perd son tanwine : قَلَمٌ → الْقَلَمُ."
+  ],
+  "exemples_corriges": [
+    {
+      "notion": "ف et ق : la fin du mot les distingue",
+      "comp": "A011.lettres",
+      "items": [
+        {
+          "id": "A-011.x1",
+          "sorte": "direct",
+          "consigne": "Quelle lettre termine فَوْقَ « au-dessus de » ?",
+          "ar": "فَوْقَ",
+          "fr": "au-dessus de",
+          "raisonnement": [
+            "La dernière lettre a une boucle et descend sous la ligne en une courbe profonde.",
+            "Elle porte deux points dessus : c'est ق (qāf), un k prononcé au fond de la gorge.",
+            "La première lettre, avec un seul point, est ف : on lit fawqa."
+          ]
+        },
+        {
+          "id": "A-011.x2",
+          "sorte": "variation",
+          "consigne": "Où est ف dans سَفَرٌ « un voyage » ?",
+          "ar": "سَفَرٌ",
+          "fr": "un voyage",
+          "raisonnement": [
+            "De droite à gauche : س, ف, ر.",
+            "ف est au milieu : une petite boucle, un seul point dessus.",
+            "On lit safarun."
+          ]
+        },
+        {
+          "id": "A-011.x3",
+          "sorte": "contraste",
+          "consigne": "Comparez la fin de حَرْفٌ « une lettre de l'alphabet » et celle de وَرَقٌ « du papier ».",
+          "ar": "حَرْفٌ",
+          "fr": "une lettre de l'alphabet",
+          "raisonnement": [
+            "حَرْفٌ finit par ف : un point, la queue reste plate sur la ligne.",
+            "وَرَقٌ finit par ق : deux points, la courbe descend sous la ligne.",
+            "Piège fréquent : ne compter que les points. À la fin d'un mot, regardez aussi la queue : plate pour ف, profonde pour ق."
+          ],
+          "contraste": {
+            "ar": "وَرَقٌ",
+            "fr": "du papier"
+          }
+        }
+      ]
+    },
+    {
+      "notion": "L'article الْ : le nom perd son tanwine",
+      "comp": "A011.signe",
+      "items": [
+        {
+          "id": "A-011.x4",
+          "sorte": "direct",
+          "consigne": "Comment dit-on « le train » ? (قِطَارٌ = un train)",
+          "ar": "الْقِطَارُ",
+          "fr": "le train",
+          "raisonnement": [
+            "On colle الْ devant le nom.",
+            "Le nom perd son tanwine : -un devient -u.",
+            "On lit al-qiṭāru."
+          ]
+        },
+        {
+          "id": "A-011.x5",
+          "sorte": "variation",
+          "consigne": "Comment dit-on « la joie » ? (فَرَحٌ = une joie)",
+          "ar": "الْفَرَحُ",
+          "fr": "la joie",
+          "raisonnement": [
+            "الْ se colle devant فَرَحٌ.",
+            "Le tanwine ـٌ tombe : il ne reste qu'une damma, -u.",
+            "On lit al-faraḥu."
+          ]
+        },
+        {
+          "id": "A-011.x6",
+          "sorte": "contraste",
+          "consigne": "Comparez وَرَقٌ « du papier » et الْوَرَقُ « le papier ».",
+          "ar": "الْوَرَقُ",
+          "fr": "le papier",
+          "raisonnement": [
+            "وَرَقٌ, sans article, finit par le tanwine : -un, waraqun.",
+            "الْوَرَقُ, avec l'article, finit par une seule voyelle : -u, al-waraqu.",
+            "Piège fréquent : garder le tanwine après الْ (الْوَرَقٌ). L'article et le tanwine ne vont jamais ensemble."
+          ],
+          "contraste": {
+            "ar": "وَرَقٌ",
+            "fr": "du papier"
+          }
+        }
+      ]
+    }
+  ],
+  "a_toi": {
+    "id": "A-011.t1",
+    "forme": "qcm",
+    "consigne": "À vous : « une marmite » se dit قِدْرٌ. Comment dit-on « la marmite » ?",
+    "choix": [
+      "الْقِدْرُ",
+      "الْقِدْرٌ",
+      "قِدْرُ"
+    ],
+    "rep": 0,
+    "comp": "A011.signe",
+    "indice": "Deux changements : on ajoute quelque chose devant, on enlève quelque chose à la fin.",
+    "rappel": "Avec l'article الْ, le nom perd son tanwine : -un devient -u.",
+    "correction": "الْقِدْرُ : l'article الْ devant, et une seule damma à la fin. الْقِدْرٌ garde à tort le tanwine ; قِدْرُ n'a pas l'article.",
+    "inedite": {
+      "id": "A-011.t2",
+      "forme": "ecrire",
+      "consigne": "Nouveau mot, sans modèle : écrivez « au-dessus de » en touchant les lettres.",
+      "fr": "au-dessus de",
+      "rep": "فَوْقَ",
+      "comp": "A011.lettres",
+      "correction": "فَوْقَ : ف (un point), و, ق (deux points, courbe profonde à la fin)."
+    }
+  },
+  "aides": [
+    {
+      "partie": 1,
+      "notion": "ف et ق",
+      "simple": "ف et ق ont une petite boucle. ف a un point dessus et une queue plate à la fin ; ق a deux points et une courbe profonde sous la ligne.",
+      "exemple": {
+        "ar": "فَوْقَ",
+        "fr": "au-dessus de",
+        "explication": "ف au début, un point ; ق à la fin, deux points et une courbe profonde."
+      },
+      "compare": "Au début et au milieu, seuls les points les distinguent ; à la fin, la queue aussi.",
+      "erreur": "Confusion fréquente : ق et ك, deux sons k. ق se dit au fond de la gorge ; ك (séance 12) plus en avant.",
+      "prerequis": {
+        "texte": "Lire une lettre à ses points (séance 3).",
+        "seance": "A-003"
+      }
+    },
+    {
+      "partie": 2,
+      "notion": "L'article",
+      "simple": "Pour dire « le » ou « la », on colle الْ devant le nom. Le nom perd alors son tanwine.",
+      "exemple": {
+        "ar": "الْقِطَارُ",
+        "fr": "le train",
+        "explication": "قِطَارٌ (un train) devient الْقِطَارُ : -un devient -u."
+      },
+      "compare": "Sans article : -un, -in, -an (séance 4). Avec l'article : une seule voyelle, -u, -i ou -a.",
+      "erreur": "Confusion fréquente : écrire الْ et le tanwine ensemble. C'est l'un ou l'autre.",
+      "prerequis": {
+        "texte": "Le tanwine (séance 4).",
+        "seance": "A-004"
+      }
+    }
+  ],
+  "album": {
+    "titre": "Pour écrire",
+    "dessin": "lettre",
+    "ar": "الْوَرَقُ\nالْحِبْرُ",
+    "fr": "le papier\nl'encre",
+    "regle": "ف : un point, queue plate à la fin\nق : deux points, courbe profonde à la fin\nالْ + nom : le tanwine tombe",
+    "schema": {
+      "titre": "ف, ق et l'article",
+      "branches": [
+        {
+          "titre": "Un point",
+          "items": [
+            "ف",
+            "سَفَرٌ"
+          ]
+        },
+        {
+          "titre": "Deux points",
+          "items": [
+            "ق",
+            "وَرَقٌ"
+          ]
+        },
+        {
+          "titre": "Article",
+          "items": [
+            "حِبْرٌ",
+            "الْحِبْرُ"
+          ]
+        }
+      ],
+      "trous": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "forme": "qcm",
+        "consigne": "Question globale : de quoi parlent ces deux mots ?",
+        "choix": [
+          "de ce qu'il faut pour écrire",
+          "d'un voyage",
+          "d'un repas"
+        ],
+        "rep": 0,
+        "corrige": "الْوَرَقُ (le papier) et الْحِبْرُ (l'encre) : ce qu'il faut pour écrire."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Détail : lequel de ces mots porte l'article ?",
+        "choix": [
+          "الْحِبْرُ",
+          "حِبْرٌ",
+          "وَرَقٌ"
+        ],
+        "rep": 0,
+        "corrige": "الْحِبْرُ commence par الْ et finit par une seule voyelle."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Réemploi : quelle lettre finit الْوَرَقُ ?",
+        "choix": [
+          "ق",
+          "ف",
+          "ع"
+        ],
+        "rep": 0,
+        "corrige": "Deux points et une courbe profonde : ق, al-waraqu."
+      }
+    ]
+  },
+  "conseils": {
+    "A011.lettres": "ف et ق : comptez les points (un : ف ; deux : ق) ; à la fin du mot, regardez la queue (plate ou profonde).",
+    "A011.ecoute": "ق se dit tout au fond de la gorge, plus loin que le k français (approximation).",
+    "A011.signe": "Avec الْ devant le nom, enlevez le tanwine : une seule voyelle à la fin."
+  },
+  "glossaire": [
+    {
+      "ar": "فِيلٌ",
+      "fr": "un éléphant"
+    },
+    {
+      "ar": "قَلَمٌ",
+      "fr": "un stylo"
+    },
+    {
+      "ar": "الْقَلَمُ",
+      "fr": "le stylo"
+    },
+    {
+      "ar": "الْقَمَرُ",
+      "fr": "la lune"
+    },
+    {
+      "ar": "الْفَجْرُ",
+      "fr": "l'aube"
+    },
+    {
+      "ar": "قَمِيصٌ",
+      "fr": "une chemise"
+    },
+    {
+      "ar": "غُرْفَةٌ",
+      "fr": "une chambre"
+    },
+    {
+      "ar": "الْغُرْفَةُ",
+      "fr": "la chambre"
+    },
+    {
+      "ar": "قِطَارٌ",
+      "fr": "un train"
+    },
+    {
+      "ar": "الْقِطَارُ",
+      "fr": "le train"
+    },
+    {
+      "ar": "وَرَقٌ",
+      "fr": "du papier"
+    },
+    {
+      "ar": "الْوَرَقُ",
+      "fr": "le papier"
+    },
+    {
+      "ar": "فَوْقَ",
+      "fr": "au-dessus de"
+    },
+    {
+      "ar": "سَفَرٌ",
+      "fr": "un voyage"
+    },
+    {
+      "ar": "حَرْفٌ",
+      "fr": "une lettre de l'alphabet"
+    },
+    {
+      "ar": "فَرَحٌ",
+      "fr": "la joie"
+    },
+    {
+      "ar": "الْفَرَحُ",
+      "fr": "la joie"
+    },
+    {
+      "ar": "قِدْرٌ",
+      "fr": "une marmite"
+    },
+    {
+      "ar": "الْقِدْرُ",
+      "fr": "la marmite"
+    },
+    {
+      "ar": "ضَيْفٌ",
+      "fr": "un invité"
+    },
+    {
+      "ar": "خُبْزٌ",
+      "fr": "du pain"
+    },
+    {
+      "ar": "الْخُبْزُ",
+      "fr": "le pain"
+    },
+    {
+      "ar": "الْبَابُ",
+      "fr": "la porte"
+    },
+    {
+      "ar": "فَقِيرٌ",
+      "fr": "pauvre"
+    },
+    {
+      "ar": "الْفَقِيرُ",
+      "fr": "le pauvre"
+    },
+    {
+      "ar": "سُوقٌ",
+      "fr": "un marché"
+    },
+    {
+      "ar": "حِبْرٌ",
+      "fr": "de l'encre"
+    },
+    {
+      "ar": "الْحِبْرُ",
+      "fr": "l'encre"
+    }
   ]
 }

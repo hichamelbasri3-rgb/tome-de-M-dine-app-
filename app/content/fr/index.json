@@ -16,7 +16,7 @@
   "expression": 39,
   "revision": 20
  },
- "version": "a31d9f6cea",
+ "version": "818dfa555f",
  "seances": [
   {
    "id": "A-001",
@@ -90,17 +90,26 @@
    "type": "ecriture",
    "titre_fr": "Les lettres bā', tā', thā' ; le soukoun ; les nombres de 1 à 6",
    "titre_ar": "ب ت ث",
+   "album": {
+    "titre": "Une maison, des maisons",
+    "dessin": "maison"
+   },
    "duree": {
     "Rappel": 2.0,
     "Leçon": 5.4,
-    "Exemples corrigés": 0.0,
-    "Exercices": 6.2,
-    "Synthèse": 1.5,
+    "Exemples corrigés": 4.0,
+    "Exercices": 7.2,
+    "Synthèse": 3.0,
     "Quiz": 3.4,
     "Approfondir": 2.5,
-    "Album": 0.0,
-    "Séance": 18.5
-   }
+    "Album": 1.2,
+    "Séance": 25.0
+   },
+   "decouverte": {
+    "كِتَابٌ": "un livre",
+    "مَكْتَبٌ": "un bureau"
+   },
+   "cibles": "بتث"
   },
   {
    "id": "A-004",
@@ -148,17 +157,32 @@
    "type": "ecriture",
    "titre_fr": "Les lettres dāl et dhāl ; la chadda",
    "titre_ar": "د ذ",
+   "album": {
+    "titre": "Un vêtement neuf",
+    "dessin": "habit"
+   },
    "duree": {
     "Rappel": 2.0,
     "Leçon": 3.7,
-    "Exemples corrigés": 0.0,
-    "Exercices": 7.0,
-    "Synthèse": 1.7,
+    "Exemples corrigés": 4.2,
+    "Exercices": 8.0,
+    "Synthèse": 3.2,
     "Quiz": 3.5,
     "Approfondir": 2.5,
-    "Album": 0.0,
-    "Séance": 17.9
-   }
+    "Album": 1.4,
+    "Séance": 24.6
+   },
+   "decouverte": {
+    "أُذُنٌ": "une oreille",
+    "دَرْسٌ": "une leçon",
+    "دَفْتَرٌ": "un cahier",
+    "سُكَّرٌ": "du sucre",
+    "مَدْرَسَةٌ": "une école",
+    "مُدَرِّسٌ": "un enseignant",
+    "هَٰذَا": "ceci",
+    "وَلَدٌ": "un garçon"
+   },
+   "cibles": "دذ"
   },
   {
    "id": "A-006",
@@ -168,17 +192,32 @@
    "type": "ecriture",
    "titre_fr": "Les lettres rā' et zāy",
    "titre_ar": "ر ز",
+   "album": {
+    "titre": "Du pain chaud",
+    "dessin": "piece"
+   },
    "duree": {
     "Rappel": 2.0,
     "Leçon": 3.4,
-    "Exemples corrigés": 0.0,
-    "Exercices": 5.6,
-    "Synthèse": 1.5,
+    "Exemples corrigés": 4.0,
+    "Exercices": 6.6,
+    "Synthèse": 3.0,
     "Quiz": 3.5,
     "Approfondir": 2.5,
-    "Album": 0.0,
-    "Séance": 16.0
-   }
+    "Album": 1.2,
+    "Séance": 22.5
+   },
+   "decouverte": {
+    "تِلْمِيذٌ": "un élève",
+    "رَجُلٌ": "un homme",
+    "زَمِيلٌ": "un camarade",
+    "زَهْرَةٌ": "une fleur",
+    "سَرِيرٌ": "un lit",
+    "كُرْسِيٌّ": "une chaise",
+    "مَنْزِلٌ": "une demeure",
+    "هَٰذَا": "ceci, ce (proche)"
+   },
+   "cibles": "رز"
   },
   {
    "id": "A-007",
@@ -188,17 +227,27 @@
    "type": "ecriture",
    "titre_fr": "Les lettres sīn et shīn ; les nombres de 7 à 10",
    "titre_ar": "س ش",
+   "album": {
+    "titre": "Le plateau de thé",
+    "dessin": "the"
+   },
    "duree": {
     "Rappel": 2.0,
     "Leçon": 4.3,
-    "Exemples corrigés": 0.0,
-    "Exercices": 6.4,
-    "Synthèse": 1.4,
+    "Exemples corrigés": 3.7,
+    "Exercices": 7.4,
+    "Synthèse": 2.9,
     "Quiz": 3.5,
     "Approfondir": 2.5,
-    "Album": 0.0,
-    "Séance": 17.6
-   }
+    "Album": 1.3,
+    "Séance": 23.8
+   },
+   "decouverte": {
+    "الشَّمْسُ": "le soleil",
+    "سَمَكٌ": "du poisson",
+    "شَجَرَةٌ": "un arbre"
+   },
+   "cibles": "سش"
   },
   {
    "id": "A-008",
@@ -208,17 +257,32 @@
    "type": "ecriture",
    "titre_fr": "Les lettres ṣād et ḍād",
    "titre_ar": "ص ض",
+   "album": {
+    "titre": "À l'étal",
+    "dessin": "etal"
+   },
    "duree": {
     "Rappel": 2.0,
     "Leçon": 3.4,
-    "Exemples corrigés": 0.0,
-    "Exercices": 6.8,
-    "Synthèse": 1.7,
+    "Exemples corrigés": 3.8,
+    "Exercices": 7.8,
+    "Synthèse": 3.2,
     "Quiz": 3.5,
     "Approfondir": 2.5,
-    "Album": 0.0,
-    "Séance": 17.4
-   }
+    "Album": 1.3,
+    "Séance": 23.7
+   },
+   "decouverte": {
+    "الْفَصْلُ": "la classe",
+    "الْفَضْلُ": "le mérite",
+    "بَيْضَةٌ": "un œuf",
+    "سُوقٌ": "un marché",
+    "صَدِيقٌ": "un ami",
+    "قَمِيصٌ": "une chemise",
+    "مَرِيضٌ": "malade",
+    "وَلَدٌ": "un garçon"
+   },
+   "cibles": "صض"
   },
   {
    "id": "A-009",
@@ -228,17 +292,31 @@
    "type": "ecriture",
    "titre_fr": "Les lettres ṭā' et ẓā'",
    "titre_ar": "ط ظ",
+   "album": {
+    "titre": "Une lettre",
+    "dessin": "lettre"
+   },
    "duree": {
     "Rappel": 2.0,
     "Leçon": 3.8,
-    "Exemples corrigés": 0.0,
-    "Exercices": 5.8,
-    "Synthèse": 1.7,
+    "Exemples corrigés": 3.8,
+    "Exercices": 6.8,
+    "Synthèse": 3.2,
     "Quiz": 3.5,
     "Approfondir": 2.5,
-    "Album": 0.0,
-    "Séance": 16.8
-   }
+    "Album": 1.3,
+    "Séance": 23.1
+   },
+   "decouverte": {
+    "الزَّهْرُ": "les fleurs",
+    "الظُّهْرُ": "midi",
+    "طَائِرَةٌ": "un avion",
+    "طَالِبٌ": "un étudiant",
+    "ظَرْفٌ": "une enveloppe",
+    "مَطْعَمٌ": "un restaurant",
+    "نَظِيفٌ": "propre"
+   },
+   "cibles": "طظ"
   },
   {
    "id": "A-010",
@@ -248,17 +326,30 @@
    "type": "ecriture",
    "titre_fr": "Les lettres ʿayn et ghayn",
    "titre_ar": "ع غ",
+   "album": {
+    "titre": "Une petite rue",
+    "dessin": "marche"
+   },
    "duree": {
     "Rappel": 2.0,
     "Leçon": 3.2,
-    "Exemples corrigés": 0.0,
-    "Exercices": 5.8,
-    "Synthèse": 1.6,
+    "Exemples corrigés": 3.7,
+    "Exercices": 6.8,
+    "Synthèse": 3.1,
     "Quiz": 3.5,
     "Approfondir": 2.5,
-    "Album": 0.0,
-    "Séance": 16.1
-   }
+    "Album": 1.3,
+    "Séance": 22.3
+   },
+   "decouverte": {
+    "خَالٌ": "un oncle maternel",
+    "سَاعَةٌ": "une montre, une heure",
+    "عَيْنٌ": "un œil",
+    "غَالٍ": "cher",
+    "غُرْفَةٌ": "une chambre",
+    "مَطْعَمٌ": "un restaurant"
+   },
+   "cibles": "عغ"
   },
   {
    "id": "A-011",
@@ -268,17 +359,30 @@
    "type": "ecriture",
    "titre_fr": "Les lettres fā' et qāf ; l'article « le, la »",
    "titre_ar": "ف ق",
+   "album": {
+    "titre": "Pour écrire",
+    "dessin": "lettre"
+   },
    "duree": {
     "Rappel": 2.0,
     "Leçon": 3.6,
-    "Exemples corrigés": 0.0,
-    "Exercices": 5.3,
-    "Synthèse": 1.5,
+    "Exemples corrigés": 3.6,
+    "Exercices": 6.3,
+    "Synthèse": 3.0,
     "Quiz": 3.5,
     "Approfondir": 2.5,
-    "Album": 0.0,
-    "Séance": 15.9
-   }
+    "Album": 1.2,
+    "Séance": 22.0
+   },
+   "decouverte": {
+    "الْقَلَمٌ": "le stylo",
+    "الْقَلَمُ": "le stylo",
+    "الْقَمَرُ": "la lune",
+    "غُرْفَةٌ": "la chambre",
+    "فِيلٌ": "un éléphant",
+    "قَلَمٌ": "le stylo"
+   },
+   "cibles": "فق"
   },
   {
    "id": "A-012",

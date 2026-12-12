@@ -150,7 +150,7 @@
         "dix (١٠)"
       ],
       "rep": 0,
-      "corrige": "تِسْعَةٌ = neuf (٩).",
+      "corrige": "تِسْعَةٌ = neuf (٩) ; sept se dit سَبْعَةٌ, dix se dit عَشَرَةٌ.",
       "mot": "تِسْعَةٌ"
     },
     {
@@ -170,7 +170,7 @@
             "ث"
           ],
           "rep": 0,
-          "corrige": "سَمَكٌ : s ordinaire.",
+          "corrige": "سَمَكٌ commence par un s ordinaire, la langue derrière les dents : س.",
           "mot": "س",
           "id": "A-007.e0.1",
           "comp": "A007.ecoute"
@@ -194,7 +194,7 @@
             "ث"
           ],
           "rep": 0,
-          "corrige": "دَرْسٌ finit par س.",
+          "corrige": "دَرْسٌ finit par un s ordinaire : س. Pour ث, la langue irait entre les dents.",
           "mot": "س",
           "id": "A-007.e0.3",
           "comp": "A007.ecoute"
@@ -227,7 +227,7 @@
             "ث"
           ],
           "rep": 0,
-          "corrige": "شَجَرَةٌ commence par ش.",
+          "corrige": "Trois dents et trois points au début : ش, son ch.",
           "mot": "ش",
           "id": "A-007.e1.2",
           "comp": "A007.lettres"
@@ -278,7 +278,7 @@
               "10"
             ]
           ],
-          "corrige": "خَمْسَةٌ 5 · سِتَّةٌ 6 · سَبْعَةٌ 7 · ثَمَانِيَةٌ 8 · تِسْعَةٌ 9 · عَشَرَةٌ 10.",
+          "corrige": "خَمْسَةٌ ٥, سِتَّةٌ ٦, سَبْعَةٌ ٧, ثَمَانِيَةٌ ٨, تِسْعَةٌ ٩, عَشَرَةٌ ١٠ : répétez-les dans l'ordre.",
           "id": "A-007.e2.1",
           "comp": "A007.nombres"
         }
@@ -296,7 +296,7 @@
             "3"
           ],
           "rep": 0,
-          "corrige": "عَشَرَةٌ = 10.",
+          "corrige": "عَشَرَةٌ (ʿasharatun) = 10 : ١ suivi du zéro arabe ٠.",
           "mot": "عَشَرَةٌ",
           "id": "A-007.e3.1",
           "comp": "A007.nombres"
@@ -309,7 +309,7 @@
             "9"
           ],
           "rep": 0,
-          "corrige": "ثَمَانِيَةٌ = 8 (attention : ثَلَاثَةٌ = 3).",
+          "corrige": "ثَمَانِيَةٌ (thamāniyatun) = 8 : le nom commence par th, comme ث.",
           "mot": "ثَمَانِيَةٌ",
           "id": "A-007.e3.2",
           "comp": "A007.nombres"
@@ -327,18 +327,18 @@
             "ي"
           ],
           "fr": "shāyun : du thé",
-          "corrige": "شَايٌ",
+          "corrige": "شَايٌ : ش, ا, ي. ش a trois points ; le a long s'écrit avec ا.",
           "id": "A-007.e4.1",
           "comp": "A007.lettres"
         },
         {
           "mots": [
             "س",
-            "م",
-            "ك"
+            "ب",
+            "ب"
           ],
-          "fr": "samakun : du poisson",
-          "corrige": "سَمَكٌ",
+          "fr": "sababun : une cause",
+          "corrige": "سَبَبٌ : س, ب, ب. س sans point au début, puis deux fois ب.",
           "id": "A-007.e4.2",
           "comp": "A007.lettres"
         }
@@ -356,9 +356,9 @@
           "comp": "A007.ecoute"
         },
         {
-          "audio": "شَجَرَةٌ",
-          "fr": "indice : un arbre",
-          "modele": "شَجَرَةٌ",
+          "audio": "شَرِبَ",
+          "fr": "indice : il a bu",
+          "modele": "شَرِبَ",
           "id": "A-007.e5.2",
           "comp": "A007.ecoute"
         }
@@ -375,7 +375,7 @@
         "س"
       ],
       "rep": 0,
-      "corrige": "ش (shīn).",
+      "corrige": "ش : trois dents et trois points. ث a trois points sans dents ; س a des dents sans points.",
       "mot": "ش",
       "id": "A-007.q1",
       "comp": "A007.lettres"
@@ -403,7 +403,7 @@
         "neuf"
       ],
       "rep": 0,
-      "corrige": "سَبْعَةٌ = sept.",
+      "corrige": "سَبْعَةٌ = sept ; six se dit سِتَّةٌ, neuf se dit تِسْعَةٌ.",
       "mot": "سَبْعَةٌ",
       "id": "A-007.q3",
       "comp": "A007.nombres"
@@ -417,7 +417,7 @@
         "ثَمَانِيَةٌ"
       ],
       "rep": 0,
-      "corrige": "عَشَرَةٌ = dix.",
+      "corrige": "عَشَرَةٌ = dix ; تِسْعَةٌ = neuf ; ثَمَانِيَةٌ = huit.",
       "mot": "عَشَرَةٌ",
       "id": "A-007.q4",
       "comp": "A007.nombres"
@@ -431,7 +431,7 @@
         "deux"
       ],
       "rep": 0,
-      "corrige": "ثَمَانِيَةٌ = huit.",
+      "corrige": "ثَمَانِيَةٌ = huit ; trois se dit ثَلَاثَةٌ, deux se dit اثْنَانِ.",
       "mot": "ثَمَانِيَةٌ",
       "id": "A-007.q5",
       "comp": "A007.nombres"
@@ -452,17 +452,17 @@
       "audio": "شَايٌ",
       "fr": "indice : du thé",
       "rep": "شَايٌ",
-      "corrige": "شَايٌ",
+      "corrige": "شَايٌ : ش, ا, ي. Trois points sur les dents au début : ch.",
       "id": "A-007.q7",
       "comp": "A007.ecoute"
     },
     {
       "forme": "ecrire",
       "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
-      "audio": "سَمَكٌ",
-      "fr": "indice : du poisson",
-      "rep": "سَمَكٌ",
-      "corrige": "سَمَكٌ",
+      "audio": "جَرَسٌ",
+      "fr": "indice : une cloche",
+      "rep": "جَرَسٌ",
+      "corrige": "جَرَسٌ : ج, ر, س. ر ne s'attache pas à س ; س, sans point, finit le mot.",
       "id": "A-007.q8",
       "comp": "A007.ecoute"
     }
@@ -516,5 +516,315 @@
   "retenir": [
     "س : trois dents, pas de point ; ش : même corps, trois points dessus.",
     "س est un s ordinaire ; ث se dit la langue entre les dents. Leurs formes n'ont rien de commun."
+  ],
+  "exemples_corriges": [
+    {
+      "notion": "س et ش : trois dents, avec ou sans points",
+      "comp": "A007.lettres",
+      "items": [
+        {
+          "id": "A-007.x1",
+          "sorte": "direct",
+          "consigne": "Quelle lettre termine دَرْسٌ « une leçon » ?",
+          "ar": "دَرْسٌ",
+          "fr": "une leçon",
+          "raisonnement": [
+            "La dernière lettre a trois petites dents, puis une courbe sous la ligne.",
+            "Elle n'a pas de point : c'est س (sīn), son s.",
+            "ر avant elle ne s'attache pas : س est écrit seul, en entier."
+          ]
+        },
+        {
+          "id": "A-007.x2",
+          "sorte": "variation",
+          "consigne": "Quelle lettre commence شَايٌ « du thé » ?",
+          "ar": "شَايٌ",
+          "fr": "du thé",
+          "raisonnement": [
+            "La première lettre a trois dents, avec trois points dessus.",
+            "C'est ش (shīn), son ch de « chat ».",
+            "Elle s'attache à ا ; ا ne s'attache pas à ي."
+          ]
+        },
+        {
+          "id": "A-007.x3",
+          "sorte": "contraste",
+          "consigne": "Comparez la première lettre de سَبَبٌ « une cause » et celle de شَرَابٌ « une boisson ».",
+          "ar": "سَبَبٌ",
+          "fr": "une cause",
+          "raisonnement": [
+            "سَبَبٌ commence par trois dents sans point : س, son s.",
+            "شَرَابٌ commence par les mêmes dents avec trois points dessus : ش, son ch.",
+            "Piège fréquent : confondre ش et ث, qui ont aussi trois points. ث n'a pas de dents : son corps est horizontal."
+          ],
+          "contraste": {
+            "ar": "شَرَابٌ",
+            "fr": "une boisson"
+          }
+        }
+      ]
+    },
+    {
+      "notion": "س et ث : deux sons, deux formes",
+      "comp": "A007.ecoute",
+      "items": [
+        {
+          "id": "A-007.x4",
+          "sorte": "direct",
+          "consigne": "Quel son entend-on à la fin de جَرَسٌ « une cloche » ?",
+          "ar": "جَرَسٌ",
+          "fr": "une cloche",
+          "raisonnement": [
+            "La dernière lettre est س : un s ordinaire, comme dans « sel ».",
+            "La langue reste derrière les dents.",
+            "On lit jarasun."
+          ]
+        },
+        {
+          "id": "A-007.x5",
+          "sorte": "variation",
+          "consigne": "Quel son entend-on au début de ثَوْبٌ « un vêtement » ?",
+          "ar": "ثَوْبٌ",
+          "fr": "un vêtement",
+          "raisonnement": [
+            "ث : la pointe de la langue entre les dents, sans que la gorge vibre.",
+            "Ce n'est pas un s : l'air passe sur la langue avancée.",
+            "On lit thawbun."
+          ]
+        },
+        {
+          "id": "A-007.x6",
+          "sorte": "contraste",
+          "consigne": "Comparez le s de سَبَبٌ et le th de ثَلَاثَةٌ « trois ».",
+          "ar": "سَبَبٌ",
+          "fr": "une cause",
+          "raisonnement": [
+            "سَبَبٌ commence par س : trois dents, son s, la langue derrière les dents.",
+            "ثَلَاثَةٌ commence par ث : corps horizontal et trois points, la langue entre les dents.",
+            "Piège fréquent : prononcer ث comme un s. Gardez la langue entre les dents (indication approchée, à relire par un arabophone)."
+          ],
+          "contraste": {
+            "ar": "ثَلَاثَةٌ",
+            "fr": "trois"
+          }
+        }
+      ]
+    }
+  ],
+  "a_toi": {
+    "id": "A-007.t1",
+    "forme": "ecrire",
+    "consigne": "À vous : écrivez « une boisson » en touchant les lettres, de droite à gauche.",
+    "fr": "une boisson",
+    "rep": "شَرَابٌ",
+    "comp": "A007.lettres",
+    "indice": "Quatre lettres ; la première a trois dents.",
+    "rappel": "س : trois dents, pas de point ; ش : trois dents et trois points dessus.",
+    "correction": "شَرَابٌ : ش, ر, ا, ب. ش a trois points ; ر ne s'attache pas à ا.",
+    "inedite": {
+      "id": "A-007.t2",
+      "forme": "qcm",
+      "consigne": "Nouveau mot : par quel son commence سَرِيرٌ « un lit » ?",
+      "ar": "سَرِيرٌ",
+      "choix": [
+        "s, comme dans « sel »",
+        "th, la langue entre les dents",
+        "ch, comme dans « chat »"
+      ],
+      "rep": 0,
+      "comp": "A007.lettres",
+      "correction": "سَرِيرٌ commence par س : trois dents sans point, son s."
+    }
+  },
+  "aides": [
+    {
+      "partie": 1,
+      "notion": "س et ش",
+      "simple": "س et ش ont trois petites dents. س n'a pas de point ; ش a trois points dessus.",
+      "exemple": {
+        "ar": "شَايٌ",
+        "fr": "du thé",
+        "explication": "Trois dents et trois points au début : ش, shāyun."
+      },
+      "compare": "Comme ب ت ث (séance 3) : un même corps, et les points font la différence.",
+      "erreur": "Confusion fréquente : ش et ث, qui ont toutes deux trois points. Cherchez les dents : ث n'en a pas.",
+      "prerequis": {
+        "texte": "ب ت ث : lire une lettre à ses points (séance 3).",
+        "seance": "A-003"
+      }
+    },
+    {
+      "partie": 2,
+      "notion": "س et ث",
+      "simple": "س est un s ordinaire. ث se dit la langue entre les dents. Leurs formes n'ont rien de commun.",
+      "exemple": {
+        "ar": "جَرَسٌ",
+        "fr": "une cloche",
+        "explication": "s à la fin, la langue derrière les dents : jarasun."
+      },
+      "compare": "س : le s de « sel » ; ث : la langue avance entre les dents.",
+      "erreur": "Confusion fréquente : lire ث comme un s. Regardez la forme : sans dents, c'est ث.",
+      "prerequis": {
+        "texte": "La lettre ث (séance 3).",
+        "seance": "A-003"
+      }
+    },
+    {
+      "partie": 3,
+      "notion": "Les nombres de 7 à 10",
+      "simple": "Sept à dix : سَبْعَةٌ ٧, ثَمَانِيَةٌ ٨, تِسْعَةٌ ٩, عَشَرَةٌ ١٠. Retenez-les d'abord à l'oreille.",
+      "exemple": {
+        "ar": "تِسْعَةٌ",
+        "fr": "neuf",
+        "explication": "ت au début, puis س : tis-ʿa-tun, ٩."
+      },
+      "compare": "١٠ s'écrit avec ١ suivi du zéro arabe ٠, un simple point.",
+      "erreur": "Confusion fréquente : سَبْعَةٌ (sept) et سِتَّةٌ (six), qui commencent tous deux par س.",
+      "prerequis": {
+        "texte": "Les nombres de 1 à 6 (séance 3).",
+        "seance": "A-003"
+      }
+    }
+  ],
+  "album": {
+    "titre": "Le plateau de thé",
+    "dessin": "the",
+    "ar": "شَايٌ حَارٌّ\nشَرَابٌ بَارِدٌ",
+    "fr": "du thé chaud\nune boisson fraîche",
+    "regle": "س : trois dents, pas de point\nش : trois dents, trois points dessus\nث : pas de dents, trois points",
+    "schema": {
+      "titre": "Trois dents ou pas",
+      "branches": [
+        {
+          "titre": "Trois dents, sans point",
+          "items": [
+            "س",
+            "دَرْسٌ"
+          ]
+        },
+        {
+          "titre": "Trois dents, trois points",
+          "items": [
+            "ش",
+            "شَايٌ"
+          ]
+        },
+        {
+          "titre": "Sans dents, trois points",
+          "items": [
+            "ث",
+            "ثَوْبٌ"
+          ]
+        }
+      ],
+      "trous": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "forme": "qcm",
+        "consigne": "Question globale : que trouve-t-on sur le plateau ?",
+        "choix": [
+          "deux boissons",
+          "du pain et du lait",
+          "un livre"
+        ],
+        "rep": 0,
+        "corrige": "شَايٌ (du thé) et شَرَابٌ (une boisson) : deux boissons."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Détail : comment est le thé ?",
+        "choix": [
+          "chaud",
+          "froid",
+          "neuf"
+        ],
+        "rep": 0,
+        "corrige": "حَارٌّ = chaud ; la boisson, elle, est بَارِدٌ (fraîche)."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Réemploi : par quelle lettre commence شَايٌ ?",
+        "choix": [
+          "ش",
+          "س",
+          "ث"
+        ],
+        "rep": 0,
+        "corrige": "Trois dents et trois points dessus : ش, shāyun."
+      }
+    ]
+  },
+  "conseils": {
+    "A007.lettres": "س et ش : trois dents ; regardez s'il y a trois points dessus (ش). ث a trois points mais pas de dents.",
+    "A007.ecoute": "s (س) se dit la langue derrière les dents ; th (ث) la langue entre les dents (approximation).",
+    "A007.nombres": "Répétez les nombres dans l'ordre à voix haute : un oubli ne change pas le résultat de lecture."
+  },
+  "glossaire": [
+    {
+      "ar": "سَمَكٌ",
+      "fr": "du poisson"
+    },
+    {
+      "ar": "شَجَرَةٌ",
+      "fr": "un arbre"
+    },
+    {
+      "ar": "الشَّمْسُ",
+      "fr": "le soleil"
+    },
+    {
+      "ar": "دَرْسٌ",
+      "fr": "une leçon"
+    },
+    {
+      "ar": "شَايٌ",
+      "fr": "du thé"
+    },
+    {
+      "ar": "شَرَابٌ",
+      "fr": "une boisson"
+    },
+    {
+      "ar": "حَارٌّ",
+      "fr": "chaud"
+    },
+    {
+      "ar": "بَارِدٌ",
+      "fr": "froid, frais"
+    },
+    {
+      "ar": "جَرَسٌ",
+      "fr": "une cloche"
+    },
+    {
+      "ar": "سَبَبٌ",
+      "fr": "une cause"
+    },
+    {
+      "ar": "شَرِبَ",
+      "fr": "il a bu"
+    },
+    {
+      "ar": "سَرِيرٌ",
+      "fr": "un lit"
+    },
+    {
+      "ar": "ثَوْبٌ",
+      "fr": "un vêtement"
+    }
   ]
 }

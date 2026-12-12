@@ -146,6 +146,18 @@ for ctrl, atteinte, attendu in G2:
     ok = attendu in sortie
     echecs += not ok
     print('%s B-005 · G2 (%s, contrôle complet sur copie) → %s' % ('ok ' if ok else 'ÉCHEC', ctrl, next((l.strip() for l in sortie.splitlines() if 'G2' in l), 'aucun refus')))
+# G3 : les séances généralisées ont les mêmes exigences que les pilotes (V4 et découverte)
+G3 = [
+    ('A-003', 'sans exemples corrigés', lambda s: s.pop('exemples_corriges'), 'A-003 (V4) : leçon pilote sans exemples corrigés (P01)'),
+    ('A-006', 'sans aides', lambda s: s.pop('aides'), 'A-006 (V4) : leçon pilote sans aides'),
+    ('A-007', 'correction sans pourquoi', lambda s: quiz(s, 'A-007.q4').update(corrige='عَشَرَةٌ'), 'A-007 (V4) : correction sans explication (pourquoi) : A-007.q4'),
+    ('A-005', 'dictée d\'un mot de découverte', lambda s: quiz(s, 'A-005.q8').update(audio='دَفْتَرٌ', rep='دَفْتَرٌ'), 'A-005.q8 demande de déchiffrer un mot de découverte (rep) : دَفْتَرٌ'),
+]
+for sid, ctrl, atteinte, attendu in G3:
+    sortie = complet(sid, atteinte)
+    ok = attendu in sortie
+    echecs += not ok
+    print('%s %s · G3 (%s, contrôle complet sur copie) → %s' % ('ok ' if ok else 'ÉCHEC', sid, ctrl, next((l.strip() for l in sortie.splitlines() if l.strip().startswith(sid)), 'aucun refus')))
 # Admis : choix qui ne diffèrent que par la lettre ciblée (حَالٌ / خَالٌ), copie d'un modèle affiché, lettres nommées dans la consigne
 sortie = complet('A-004', lambda s: None)
 ok = 'G1b' not in sortie and 'problemes: aucun' in sortie

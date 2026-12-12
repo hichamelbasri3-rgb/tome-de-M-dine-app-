@@ -130,7 +130,7 @@
             "ت"
           ],
           "rep": 0,
-          "corrige": "طَالِبٌ : t épais.",
+          "corrige": "طَالِبٌ commence par un t épais : ط. Le ā qui suit sonne grave.",
           "mot": "ط",
           "id": "A-009.e0.1",
           "comp": "A009.ecoute"
@@ -142,7 +142,7 @@
             "ط"
           ],
           "rep": 0,
-          "corrige": "بَيْتٌ : t léger.",
+          "corrige": "بَيْتٌ finit par un t léger : ت, la voyelle d'avant reste claire.",
           "mot": "ت",
           "id": "A-009.e0.2",
           "comp": "A009.ecoute"
@@ -167,14 +167,14 @@
       "consigne": "Écoutez, puis choisissez le mot entendu.",
       "items": [
         {
-          "audio": "الظُّهْرُ",
+          "audio": "سَطَرَ",
           "choix": [
-            "الظُّهْرُ",
-            "الزَّهْرُ"
+            "سَطَرَ",
+            "سَتَرَ"
           ],
           "rep": 0,
-          "corrige": "الظُّهْرُ = midi ; الزَّهْرُ = la fleur.",
-          "mot": "ظ",
+          "corrige": "سَطَرَ (il a écrit en lignes) : au milieu, un t épais, ط. سَتَرَ (il a couvert) a un t léger, ت.",
+          "mot": "ط",
           "id": "A-009.e1.1",
           "comp": "A009.ecoute"
         }
@@ -191,7 +191,7 @@
             "ط"
           ],
           "rep": 0,
-          "corrige": "ظ (ẓā').",
+          "corrige": "ظ porte un point au-dessus ; ط n'en a pas.",
           "mot": "ظ",
           "id": "A-009.e2.1",
           "comp": "A009.lettres"
@@ -205,7 +205,7 @@
             "ظ"
           ],
           "rep": 0,
-          "corrige": "طَبِيبٌ commence par ط.",
+          "corrige": "طَبِيبٌ commence par la haute barre sans point : ط.",
           "mot": "ط",
           "id": "A-009.e2.2",
           "comp": "A009.lettres"
@@ -260,18 +260,19 @@
             "ب"
           ],
           "fr": "ṭabībun : un médecin",
-          "corrige": "طَبِيبٌ",
+          "corrige": "طَبِيبٌ : ط, ب, ي, ب. Haute barre sans point au début ; le i long s'écrit avec ي.",
           "id": "A-009.e4.1",
           "comp": "A009.lettres"
         },
         {
           "mots": [
+            "ح",
             "ظ",
-            "ر",
-            "ف"
+            "و",
+            "ظ"
           ],
-          "fr": "ẓarfun : une enveloppe",
-          "corrige": "ظَرْفٌ",
+          "fr": "ḥuẓūẓun : des chances",
+          "corrige": "حُظُوظٌ : ح, ظ, و, ظ. ظ revient deux fois ; و allonge le u.",
           "id": "A-009.e4.2",
           "comp": "A009.lettres"
         }
@@ -282,16 +283,16 @@
       "consigne": "Dictée : écoutez le mot et écrivez-le.",
       "items": [
         {
-          "audio": "نَظِيفٌ",
-          "fr": "indice : propre",
-          "modele": "نَظِيفٌ",
+          "audio": "وَسَطٌ",
+          "fr": "indice : le milieu",
+          "modele": "وَسَطٌ",
           "id": "A-009.e5.1",
           "comp": "A009.ecoute"
         },
         {
-          "audio": "مَطْعَمٌ",
-          "fr": "indice : un restaurant",
-          "modele": "مَطْعَمٌ",
+          "audio": "خُطُوطٌ",
+          "fr": "indice : des lignes",
+          "modele": "خُطُوطٌ",
           "id": "A-009.e5.2",
           "comp": "A009.ecoute"
         }
@@ -308,7 +309,7 @@
         "ث"
       ],
       "rep": 0,
-      "corrige": "ط (ṭā').",
+      "corrige": "ط est le t épais ; ت est le t léger ; ث se dit la langue entre les dents.",
       "mot": "ط",
       "id": "A-009.q1",
       "comp": "A009.lettres"
@@ -336,21 +337,21 @@
         "ض"
       ],
       "rep": 0,
-      "corrige": "ظ (ẓā').",
+      "corrige": "ظ a une haute barre et un point ; ط a la barre sans point ; ض a un point sans barre.",
       "mot": "ظ",
       "id": "A-009.q3",
       "comp": "A009.lettres"
     },
     {
       "forme": "qcm",
-      "consigne": "Que veut dire طَائِرَةٌ ?",
+      "consigne": "Que veut dire وَسَطٌ ?",
       "choix": [
-        "un avion",
+        "le milieu",
         "un médecin",
-        "un restaurant"
+        "des lignes"
       ],
       "rep": 0,
-      "corrige": "طَائِرَةٌ = un avion.",
+      "corrige": "وَسَطٌ = le milieu ; « un médecin » se dit طَبِيبٌ, « des lignes » خُطُوطٌ.",
       "id": "A-009.q4",
       "comp": "A009.lettres"
     },
@@ -366,13 +367,14 @@
     },
     {
       "forme": "qcm",
-      "consigne": "Que veut dire الظُّهْرُ ?",
+      "consigne": "Que veut dire حَظٌّ ?",
       "choix": [
-        "midi",
-        "la fleur"
+        "la chance",
+        "la patience",
+        "le milieu"
       ],
       "rep": 0,
-      "corrige": "الظُّهْرُ (ظ) = midi ; الزَّهْرُ (ز) = la fleur.",
+      "corrige": "حَظٌّ = la chance ; « la patience » se dit صَبْرٌ (séance 8).",
       "mot": "ظ",
       "id": "A-009.q6",
       "comp": "A009.lettres"
@@ -383,17 +385,17 @@
       "audio": "طَبِيبٌ",
       "fr": "indice : un médecin",
       "rep": "طَبِيبٌ",
-      "corrige": "طَبِيبٌ",
+      "corrige": "طَبِيبٌ : ط, ب, ي, ب. Le t épais au début, puis deux fois ب.",
       "id": "A-009.q7",
       "comp": "A009.ecoute"
     },
     {
       "forme": "ecrire",
       "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
-      "audio": "ظَرْفٌ",
-      "fr": "indice : une enveloppe",
-      "rep": "ظَرْفٌ",
-      "corrige": "ظَرْفٌ",
+      "audio": "ظَبْيٌ",
+      "fr": "indice : une gazelle",
+      "rep": "ظَبْيٌ",
+      "corrige": "ظَبْيٌ : ظ, ب, ي. Le dh épais au début : haute barre avec un point.",
       "id": "A-009.q8",
       "comp": "A009.ecoute"
     }
@@ -446,5 +448,310 @@
     "ط : pas de point ; ظ : même corps, un point dessus.",
     "ت / ط : t léger, t épais. ذ / ظ : dh léger, dh épais, la langue entre les dents.",
     "ض est un d épais (langue derrière les dents) ; ظ est un dh épais (langue entre les dents)."
+  ],
+  "exemples_corriges": [
+    {
+      "notion": "ط et ظ : une haute barre droite",
+      "comp": "A009.lettres",
+      "items": [
+        {
+          "id": "A-009.x1",
+          "sorte": "direct",
+          "consigne": "Quelle lettre commence طَبِيبٌ « un médecin » ?",
+          "ar": "طَبِيبٌ",
+          "fr": "un médecin",
+          "raisonnement": [
+            "La première lettre a une boucle posée sur la ligne et une haute barre droite.",
+            "Elle n'a pas de point : c'est ط (ṭāʾ), un t épais.",
+            "On lit ṭabībun : le i long s'écrit avec ي."
+          ]
+        },
+        {
+          "id": "A-009.x2",
+          "sorte": "variation",
+          "consigne": "Où est ط dans وَسَطٌ « le milieu » ?",
+          "ar": "وَسَطٌ",
+          "fr": "le milieu",
+          "raisonnement": [
+            "De droite à gauche : و, س, ط.",
+            "ط est à la fin, attaché à س : la boucle et la haute barre.",
+            "On lit wasaṭun."
+          ]
+        },
+        {
+          "id": "A-009.x3",
+          "sorte": "contraste",
+          "consigne": "Comparez la première lettre de طَبِيبٌ et celle de ظَبْيٌ « une gazelle ».",
+          "ar": "طَبِيبٌ",
+          "fr": "un médecin",
+          "raisonnement": [
+            "طَبِيبٌ commence par la haute barre sans point : ط.",
+            "ظَبْيٌ commence par la même barre avec un point : ظ.",
+            "Piège fréquent : confondre ظ avec ض, qui a aussi un point. ض a une boucle sans barre ; ظ a une haute barre."
+          ],
+          "contraste": {
+            "ar": "ظَبْيٌ",
+            "fr": "une gazelle"
+          }
+        }
+      ]
+    },
+    {
+      "notion": "Léger ou épais : ت / ط, ذ / ظ",
+      "comp": "A009.ecoute",
+      "items": [
+        {
+          "id": "A-009.x4",
+          "sorte": "direct",
+          "consigne": "Quel t entend-on à la fin de وَسَطٌ ?",
+          "ar": "وَسَطٌ",
+          "fr": "le milieu",
+          "raisonnement": [
+            "La dernière lettre est ط : un t épais.",
+            "L'arrière de la langue se relève ; le a d'avant sonne plus grave.",
+            "On lit wasaṭun, avec un t plein."
+          ]
+        },
+        {
+          "id": "A-009.x5",
+          "sorte": "variation",
+          "consigne": "Quel son entend-on au début de ظَبْيٌ ?",
+          "ar": "ظَبْيٌ",
+          "fr": "une gazelle",
+          "raisonnement": [
+            "ظ : la langue entre les dents, comme pour ذ.",
+            "Mais l'arrière de la langue se relève : le son est épais.",
+            "On lit ẓabyun, avec un dh plein."
+          ]
+        },
+        {
+          "id": "A-009.x6",
+          "sorte": "contraste",
+          "consigne": "Comparez سَطَرَ « il a écrit en lignes » et سَتَرَ « il a couvert ».",
+          "ar": "سَطَرَ",
+          "fr": "il a écrit en lignes",
+          "raisonnement": [
+            "سَطَرَ : au milieu ط, t épais, voyelles graves.",
+            "سَتَرَ : au milieu ت, t léger, voyelles claires.",
+            "Piège fréquent : entendre un seul mot. Seul le t change, et le sens change avec lui (indication approchée, à relire par un arabophone)."
+          ],
+          "contraste": {
+            "ar": "سَتَرَ",
+            "fr": "il a couvert"
+          }
+        }
+      ]
+    }
+  ],
+  "a_toi": {
+    "id": "A-009.t1",
+    "forme": "ecrire",
+    "consigne": "À vous : écrivez « une lettre (un message écrit) » en touchant les lettres, de droite à gauche.",
+    "fr": "une lettre (un message écrit)",
+    "rep": "خِطَابٌ",
+    "comp": "A009.lettres",
+    "indice": "Quatre lettres ; la deuxième a une haute barre, sans point.",
+    "rappel": "ط : haute barre, pas de point ; ظ : même corps, un point dessus.",
+    "correction": "خِطَابٌ : خ, ط, ا, ب. ط n'a pas de point ; ا ne s'attache pas à ب.",
+    "inedite": {
+      "id": "A-009.t2",
+      "forme": "qcm",
+      "consigne": "Nouveau mot : quelle lettre porte la chadda dans حَظٌّ « la chance » ?",
+      "ar": "حَظٌّ",
+      "choix": [
+        "ظ",
+        "ح",
+        "ط"
+      ],
+      "rep": 0,
+      "comp": "A009.lettres",
+      "correction": "La haute barre avec un point, et la chadda : ظ. On lit ḥaẓẓun."
+    }
+  },
+  "aides": [
+    {
+      "partie": 1,
+      "notion": "ط et ظ",
+      "simple": "ط et ظ ont une boucle posée sur la ligne et une haute barre droite. ط n'a pas de point ; ظ a un point dessus.",
+      "exemple": {
+        "ar": "طَبِيبٌ",
+        "fr": "un médecin",
+        "explication": "Haute barre sans point au début : ط."
+      },
+      "compare": "ص et ض (séance 8) ont une boucle sans barre ; ط et ظ ont la boucle et une haute barre.",
+      "erreur": "Confusion fréquente : ض et ظ, qui ont toutes deux un point. Cherchez la haute barre : elle signale ظ.",
+      "prerequis": {
+        "texte": "ص et ض, les premières emphatiques (séance 8).",
+        "seance": "A-008"
+      }
+    },
+    {
+      "partie": 2,
+      "notion": "Léger ou épais",
+      "simple": "ت / ط : t léger, t épais. ذ / ظ : dh léger, dh épais, la langue entre les dents dans les deux cas.",
+      "exemple": {
+        "ar": "سَطَرَ",
+        "fr": "il a écrit en lignes",
+        "explication": "t épais au milieu : saṭara."
+      },
+      "compare": "ض est un d épais, la langue derrière les dents ; ظ est un dh épais, la langue entre les dents.",
+      "erreur": "Confusion fréquente : dire ط comme ت. Relevez l'arrière de la langue et laissez le a voisin sonner plus grave.",
+      "prerequis": {
+        "texte": "ت (séance 3), ذ (séance 5) et l'emphase (séance 8).",
+        "seance": "A-008"
+      }
+    }
+  ],
+  "album": {
+    "titre": "Une lettre",
+    "dessin": "lettre",
+    "ar": "خِطَابٌ\nخُطُوطٌ",
+    "fr": "une lettre\ndes lignes",
+    "regle": "ط : haute barre, pas de point\nظ : haute barre, un point dessus\nت / ط et ذ / ظ : léger / épais",
+    "schema": {
+      "titre": "ط et ظ",
+      "branches": [
+        {
+          "titre": "Sans point",
+          "items": [
+            "ط",
+            "خِطَابٌ"
+          ]
+        },
+        {
+          "titre": "Un point dessus",
+          "items": [
+            "ظ",
+            "ظَبْيٌ"
+          ]
+        },
+        {
+          "titre": "Léger / épais",
+          "items": [
+            "ت / ط",
+            "ذ / ظ"
+          ]
+        }
+      ],
+      "trous": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "forme": "qcm",
+        "consigne": "Question globale : de quoi parlent ces deux mots ?",
+        "choix": [
+          "d'une lettre écrite",
+          "d'un repas",
+          "d'un voyage"
+        ],
+        "rep": 0,
+        "corrige": "خِطَابٌ (une lettre) et خُطُوطٌ (des lignes) : on parle d'écrit."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Détail : que veut dire خُطُوطٌ ?",
+        "choix": [
+          "des lignes",
+          "une lettre",
+          "le milieu"
+        ],
+        "rep": 0,
+        "corrige": "خُطُوطٌ = des lignes, khuṭūṭun."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Réemploi : quelle lettre revient deux fois dans خُطُوطٌ ?",
+        "choix": [
+          "ط",
+          "خ",
+          "و"
+        ],
+        "rep": 0,
+        "corrige": "ط revient deux fois : la haute barre sans point."
+      }
+    ]
+  },
+  "conseils": {
+    "A009.lettres": "ط et ظ : cherchez la haute barre, puis le point (aucun : ط ; un dessus : ظ).",
+    "A009.ecoute": "t léger (ت) ou épais (ط), dh léger (ذ) ou épais (ظ) : écoutez si la voyelle voisine sonne grave (approximation)."
+  },
+  "glossaire": [
+    {
+      "ar": "طَبِيبٌ",
+      "fr": "un médecin"
+    },
+    {
+      "ar": "طَائِرَةٌ",
+      "fr": "un avion"
+    },
+    {
+      "ar": "مَطْعَمٌ",
+      "fr": "un restaurant"
+    },
+    {
+      "ar": "ظَرْفٌ",
+      "fr": "une enveloppe"
+    },
+    {
+      "ar": "نَظِيفٌ",
+      "fr": "propre"
+    },
+    {
+      "ar": "الظُّهْرُ",
+      "fr": "midi"
+    },
+    {
+      "ar": "الزَّهْرُ",
+      "fr": "les fleurs"
+    },
+    {
+      "ar": "طَالِبٌ",
+      "fr": "un étudiant"
+    },
+    {
+      "ar": "وَسَطٌ",
+      "fr": "le milieu"
+    },
+    {
+      "ar": "ظَبْيٌ",
+      "fr": "une gazelle"
+    },
+    {
+      "ar": "سَطَرَ",
+      "fr": "il a écrit en lignes"
+    },
+    {
+      "ar": "سَتَرَ",
+      "fr": "il a couvert"
+    },
+    {
+      "ar": "خِطَابٌ",
+      "fr": "une lettre (un message écrit)"
+    },
+    {
+      "ar": "خُطُوطٌ",
+      "fr": "des lignes"
+    },
+    {
+      "ar": "حَظٌّ",
+      "fr": "la chance"
+    },
+    {
+      "ar": "حُظُوظٌ",
+      "fr": "des chances"
+    }
   ]
 }

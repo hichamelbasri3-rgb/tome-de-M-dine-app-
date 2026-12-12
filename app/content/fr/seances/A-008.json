@@ -124,7 +124,7 @@
             "س"
           ],
           "rep": 0,
-          "corrige": "صَدِيقٌ : ṣ épais.",
+          "corrige": "صَدِيقٌ commence par un s épais : ص. Le a qui suit sonne plus grave qu'après س.",
           "mot": "ص",
           "id": "A-008.e0.1",
           "comp": "A008.ecoute"
@@ -136,7 +136,7 @@
             "ص"
           ],
           "rep": 0,
-          "corrige": "سُوقٌ : s léger.",
+          "corrige": "سُوقٌ commence par un s léger : س. La voyelle reste claire.",
           "mot": "س",
           "id": "A-008.e0.2",
           "comp": "A008.ecoute"
@@ -148,7 +148,7 @@
             "د"
           ],
           "rep": 0,
-          "corrige": "مَرِيضٌ : ḍ épais.",
+          "corrige": "مَرِيضٌ finit par un d épais : ض, l'arrière de la langue relevé.",
           "mot": "ض",
           "id": "A-008.e0.3",
           "comp": "A008.ecoute"
@@ -160,7 +160,7 @@
             "ض"
           ],
           "rep": 0,
-          "corrige": "وَلَدٌ : d léger.",
+          "corrige": "وَلَدٌ finit par un d léger : د, la voyelle d'avant reste claire.",
           "mot": "د",
           "id": "A-008.e0.4",
           "comp": "A008.ecoute"
@@ -178,7 +178,7 @@
             "الْفَضْلُ"
           ],
           "rep": 0,
-          "corrige": "الْفَصْلُ = la classe (ص).",
+          "corrige": "الْفَصْلُ (la classe) a un s épais, ص ; الْفَضْلُ (le mérite) a un d épais, ض.",
           "mot": "ص",
           "id": "A-008.e1.1",
           "comp": "A008.ecoute"
@@ -196,7 +196,7 @@
             "ص"
           ],
           "rep": 0,
-          "corrige": "ض (ḍād).",
+          "corrige": "ض porte un point au-dessus de la boucle ; ص n'en a pas.",
           "mot": "ض",
           "id": "A-008.e2.1",
           "comp": "A008.lettres"
@@ -210,7 +210,7 @@
             "س"
           ],
           "rep": 0,
-          "corrige": "قَمِيصٌ finit par ص.",
+          "corrige": "قَمِيصٌ finit par la boucle et la dent, sans point : ص.",
           "mot": "ص",
           "id": "A-008.e2.2",
           "comp": "A008.lettres"
@@ -236,24 +236,22 @@
         {
           "mots": [
             "ص",
-            "د",
-            "ي",
-            "ق"
+            "و",
+            "ت"
           ],
-          "fr": "ṣadīqun : un ami",
-          "corrige": "صَدِيقٌ",
+          "fr": "ṣawtun : une voix",
+          "corrige": "صَوْتٌ : ص, و, ت. Le s épais au début ; و ne s'attache pas à ت.",
           "id": "A-008.e3.1",
           "comp": "A008.lettres"
         },
         {
           "mots": [
-            "م",
+            "ض",
             "ر",
-            "ي",
-            "ض"
+            "س"
           ],
-          "fr": "marīḍun : malade",
-          "corrige": "مَرِيضٌ",
+          "fr": "ḍirsun : une molaire",
+          "corrige": "ضِرْسٌ : ض, ر, س. Le d épais au début, avec un point ; ر ne s'attache pas à س.",
           "id": "A-008.e3.2",
           "comp": "A008.lettres"
         }
@@ -264,16 +262,16 @@
       "consigne": "Dictée : écoutez le mot et écrivez-le.",
       "items": [
         {
-          "audio": "بَيْضَةٌ",
-          "fr": "indice : un œuf",
-          "modele": "بَيْضَةٌ",
+          "audio": "صَبْرٌ",
+          "fr": "indice : la patience",
+          "modele": "صَبْرٌ",
           "id": "A-008.e4.1",
           "comp": "A008.ecoute"
         },
         {
-          "audio": "قَمِيصٌ",
-          "fr": "indice : une chemise",
-          "modele": "قَمِيصٌ",
+          "audio": "رَخِيصٌ",
+          "fr": "indice : bon marché",
+          "modele": "رَخِيصٌ",
           "id": "A-008.e4.2",
           "comp": "A008.ecoute"
         }
@@ -285,8 +283,8 @@
       "items": [
         {
           "id": "A-008.e5.1",
-          "fr": "Lisez la paire : « la classe » — « le mérite ».",
-          "modele": "الْفَصْلُ — الْفَضْلُ",
+          "fr": "Lisez la paire : « il est devenu » — « il a marché ».",
+          "modele": "صَارَ — سَارَ",
           "comp": "A008.ecoute"
         }
       ]
@@ -302,7 +300,7 @@
         "ض"
       ],
       "rep": 0,
-      "corrige": "ص (ṣād).",
+      "corrige": "ص est le s épais ; س est le s léger ; ض est un d épais.",
       "mot": "ص",
       "id": "A-008.q1",
       "comp": "A008.lettres"
@@ -316,7 +314,7 @@
         "ذ"
       ],
       "rep": 0,
-      "corrige": "ض (ḍād).",
+      "corrige": "ض est le d épais ; د est le d léger ; ذ se dit la langue entre les dents.",
       "mot": "ض",
       "id": "A-008.q2",
       "comp": "A008.lettres"
@@ -347,26 +345,27 @@
     },
     {
       "forme": "qcm",
-      "consigne": "Que veut dire مَرِيضٌ ?",
+      "consigne": "Que veut dire رَخِيصٌ ?",
       "choix": [
+        "bon marché",
         "malade",
-        "un ami",
-        "une chemise"
+        "une voix"
       ],
       "rep": 0,
-      "corrige": "مَرِيضٌ = malade.",
+      "corrige": "رَخِيصٌ = bon marché ; « malade » se dit مَرِيضٌ, « une voix » صَوْتٌ.",
       "id": "A-008.q5",
       "comp": "A008.lettres"
     },
     {
       "forme": "qcm",
-      "consigne": "Que veut dire الْفَصْلُ ?",
+      "consigne": "Que veut dire صَبْرٌ ?",
       "choix": [
-        "la classe",
-        "le mérite"
+        "la patience",
+        "la poitrine",
+        "la chasse"
       ],
       "rep": 0,
-      "corrige": "الْفَصْلُ (ص) = la classe ; الْفَضْلُ (ض) = le mérite.",
+      "corrige": "صَبْرٌ = la patience ; « la poitrine » se dit صَدْرٌ, « la chasse » صَيْدٌ.",
       "mot": "ص",
       "id": "A-008.q6",
       "comp": "A008.lettres"
@@ -374,20 +373,20 @@
     {
       "forme": "ecrire",
       "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
-      "audio": "صَدِيقٌ",
-      "fr": "indice : un ami",
-      "rep": "صَدِيقٌ",
-      "corrige": "صَدِيقٌ",
+      "audio": "صَدْرٌ",
+      "fr": "indice : la poitrine",
+      "rep": "صَدْرٌ",
+      "corrige": "صَدْرٌ : ص, د, ر. Le s épais au début, puis د et ر, qui ne s'attachent pas.",
       "id": "A-008.q7",
       "comp": "A008.ecoute"
     },
     {
       "forme": "ecrire",
       "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
-      "audio": "مَرِيضٌ",
-      "fr": "indice : malade",
-      "rep": "مَرِيضٌ",
-      "corrige": "مَرِيضٌ",
+      "audio": "بَيْضٌ",
+      "fr": "indice : des œufs",
+      "rep": "بَيْضٌ",
+      "corrige": "بَيْضٌ : ب, ي, ض. Le d épais à la fin, avec un point au-dessus de la boucle.",
       "id": "A-008.q8",
       "comp": "A008.ecoute"
     }
@@ -440,5 +439,322 @@
     "ص : pas de point ; ض : même corps, un point dessus.",
     "Emphatique : l'arrière de la langue se relève et recule ; le son et les voyelles voisines deviennent plus graves.",
     "س / ص et د / ض changent le sens : الْفَصْلُ « la classe », الْفَضْلُ « le mérite »."
+  ],
+  "exemples_corriges": [
+    {
+      "notion": "ص et ض : une boucle, une dent, un point",
+      "comp": "A008.lettres",
+      "items": [
+        {
+          "id": "A-008.x1",
+          "sorte": "direct",
+          "consigne": "Quelle lettre commence صَوْتٌ « une voix » ?",
+          "ar": "صَوْتٌ",
+          "fr": "une voix, un son",
+          "raisonnement": [
+            "La première lettre a une boucle allongée, suivie d'une petite dent.",
+            "Elle n'a pas de point : c'est ص (ṣād), un s épais.",
+            "و ne s'attache pas à ت : le mot fait deux groupes, صَوْ · تٌ."
+          ]
+        },
+        {
+          "id": "A-008.x2",
+          "sorte": "variation",
+          "consigne": "Où est ض dans بَيْضٌ « des œufs » ?",
+          "ar": "بَيْضٌ",
+          "fr": "des œufs",
+          "raisonnement": [
+            "De droite à gauche : ب, ي, ض.",
+            "La dernière lettre a la boucle et la dent, avec un point dessus : ض (ḍād).",
+            "ي porte un soukoun : on lit bayḍun."
+          ]
+        },
+        {
+          "id": "A-008.x3",
+          "sorte": "contraste",
+          "consigne": "Comparez la dernière lettre de رَخِيصٌ « bon marché » et celle de بَيْضٌ.",
+          "ar": "رَخِيصٌ",
+          "fr": "bon marché",
+          "raisonnement": [
+            "رَخِيصٌ finit par la boucle sans point : ص, un s épais.",
+            "بَيْضٌ finit par la même boucle avec un point : ض, un d épais.",
+            "Piège fréquent : chercher le point sous la lettre. Pour ض, il est toujours au-dessus de la boucle."
+          ],
+          "contraste": {
+            "ar": "بَيْضٌ",
+            "fr": "des œufs"
+          }
+        }
+      ]
+    },
+    {
+      "notion": "Léger ou épais : س / ص, د / ض",
+      "comp": "A008.ecoute",
+      "items": [
+        {
+          "id": "A-008.x4",
+          "sorte": "direct",
+          "consigne": "Quel s entend-on au début de صَبْرٌ « la patience » ?",
+          "ar": "صَبْرٌ",
+          "fr": "la patience",
+          "raisonnement": [
+            "La première lettre est ص : un s épais.",
+            "L'arrière de la langue se relève et recule ; le a qui suit sonne plus sombre.",
+            "On lit ṣabrun, avec un s plein."
+          ]
+        },
+        {
+          "id": "A-008.x5",
+          "sorte": "variation",
+          "consigne": "Quel d entend-on à la fin de بَيْضٌ ?",
+          "ar": "بَيْضٌ",
+          "fr": "des œufs",
+          "raisonnement": [
+            "La dernière lettre est ض : un d épais.",
+            "La langue touche derrière les dents, l'arrière de la langue relevé.",
+            "On lit bayḍun, avec un d plein et grave."
+          ]
+        },
+        {
+          "id": "A-008.x6",
+          "sorte": "contraste",
+          "consigne": "Comparez صَارَ « il est devenu » et سَارَ « il a marché ».",
+          "ar": "صَارَ",
+          "fr": "il est devenu",
+          "raisonnement": [
+            "صَارَ commence par ص : s épais, le ā sonne grave.",
+            "سَارَ commence par س : s léger, le ā sonne clair.",
+            "Piège fréquent : croire la différence sans importance. Les deux mots n'ont pas le même sens (indication approchée, à relire par un arabophone)."
+          ],
+          "contraste": {
+            "ar": "سَارَ",
+            "fr": "il a marché"
+          }
+        }
+      ]
+    }
+  ],
+  "a_toi": {
+    "id": "A-008.t1",
+    "forme": "ecrire",
+    "consigne": "À vous : écrivez « des images » en touchant les lettres, de droite à gauche.",
+    "fr": "des images",
+    "rep": "صُوَرٌ",
+    "comp": "A008.lettres",
+    "indice": "Trois lettres ; la première est un s épais.",
+    "rappel": "ص : une boucle et une dent, sans point ; ض : le même corps, un point dessus.",
+    "correction": "صُوَرٌ : ص, و, ر. ص n'a pas de point ; و et ر ne s'attachent pas à la lettre suivante.",
+    "inedite": {
+      "id": "A-008.t2",
+      "forme": "qcm",
+      "consigne": "Nouveau mot : quelle lettre commence صَيْدٌ « la chasse » ?",
+      "ar": "صَيْدٌ",
+      "choix": [
+        "ص",
+        "ض",
+        "س"
+      ],
+      "rep": 0,
+      "comp": "A008.lettres",
+      "correction": "La boucle et la dent, sans point : ص. On lit ṣaydun."
+    }
+  },
+  "aides": [
+    {
+      "partie": 1,
+      "notion": "ص et ض",
+      "simple": "ص et ض ont le même corps : une boucle allongée, puis une petite dent. ص n'a pas de point ; ض a un point dessus.",
+      "exemple": {
+        "ar": "صَوْتٌ",
+        "fr": "une voix",
+        "explication": "Boucle sans point au début : ص."
+      },
+      "compare": "س a trois dents sans boucle ; ص a une boucle et une seule petite dent.",
+      "erreur": "Confusion fréquente : ص et س, qui se lisent tous deux s. Cherchez la boucle : elle signale ص.",
+      "prerequis": {
+        "texte": "س et ش (séance 7).",
+        "seance": "A-007"
+      }
+    },
+    {
+      "partie": 2,
+      "notion": "Léger ou épais",
+      "simple": "Une lettre emphatique se dit l'arrière de la langue relevé et reculé : le son devient plein et grave, et les voyelles voisines s'assombrissent.",
+      "exemple": {
+        "ar": "صَبْرٌ",
+        "fr": "la patience",
+        "explication": "s épais au début : ṣabrun."
+      },
+      "compare": "س / ص : s léger, s épais. د / ض : d léger, d épais.",
+      "erreur": "Confusion fréquente : dire ص comme س. Gardez l'arrière de la langue relevé pendant toute la syllabe.",
+      "prerequis": {
+        "texte": "د (séance 5) et س (séance 7).",
+        "seance": "A-007"
+      }
+    }
+  ],
+  "album": {
+    "titre": "À l'étal",
+    "dessin": "etal",
+    "ar": "بَيْضٌ رَخِيصٌ\nثَوْبٌ رَخِيصٌ",
+    "fr": "des œufs bon marché\nun vêtement bon marché",
+    "regle": "ص : boucle et dent, pas de point\nض : même corps, un point dessus\nص et ض : son épais, voyelles plus graves",
+    "schema": {
+      "titre": "ص et ض",
+      "branches": [
+        {
+          "titre": "Sans point",
+          "items": [
+            "ص",
+            "رَخِيصٌ"
+          ]
+        },
+        {
+          "titre": "Un point dessus",
+          "items": [
+            "ض",
+            "بَيْضٌ"
+          ]
+        },
+        {
+          "titre": "Léger / épais",
+          "items": [
+            "س / ص",
+            "د / ض"
+          ]
+        }
+      ],
+      "trous": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "forme": "qcm",
+        "consigne": "Question globale : où peut-on lire ces phrases ?",
+        "choix": [
+          "au marché",
+          "à l'école",
+          "dans une chambre"
+        ],
+        "rep": 0,
+        "corrige": "رَخِيصٌ = bon marché : on parle de prix, comme au marché."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Détail : que dit-on des œufs ?",
+        "choix": [
+          "ils sont bon marché",
+          "ils sont chers",
+          "ils sont neufs"
+        ],
+        "rep": 0,
+        "corrige": "بَيْضٌ رَخِيصٌ : des œufs bon marché."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Réemploi : quelle lettre finit بَيْضٌ ?",
+        "choix": [
+          "ض",
+          "ص",
+          "د"
+        ],
+        "rep": 0,
+        "corrige": "La boucle avec un point dessus : ض, un d épais."
+      }
+    ]
+  },
+  "conseils": {
+    "A008.lettres": "ص et ض : cherchez la boucle suivie d'une petite dent, puis le point (aucun : ص ; un dessus : ض).",
+    "A008.ecoute": "Écoutez la voyelle voisine : après ص ou ض, elle sonne plus sombre qu'après س ou د (approximation)."
+  },
+  "glossaire": [
+    {
+      "ar": "صَدِيقٌ",
+      "fr": "un ami"
+    },
+    {
+      "ar": "قَمِيصٌ",
+      "fr": "une chemise"
+    },
+    {
+      "ar": "مَرِيضٌ",
+      "fr": "malade"
+    },
+    {
+      "ar": "بَيْضَةٌ",
+      "fr": "un œuf"
+    },
+    {
+      "ar": "الْفَصْلُ",
+      "fr": "la classe"
+    },
+    {
+      "ar": "الْفَضْلُ",
+      "fr": "le mérite"
+    },
+    {
+      "ar": "سُوقٌ",
+      "fr": "un marché"
+    },
+    {
+      "ar": "وَلَدٌ",
+      "fr": "un garçon"
+    },
+    {
+      "ar": "صَوْتٌ",
+      "fr": "une voix, un son"
+    },
+    {
+      "ar": "بَيْضٌ",
+      "fr": "des œufs"
+    },
+    {
+      "ar": "رَخِيصٌ",
+      "fr": "bon marché"
+    },
+    {
+      "ar": "صَبْرٌ",
+      "fr": "la patience"
+    },
+    {
+      "ar": "صَارَ",
+      "fr": "il est devenu"
+    },
+    {
+      "ar": "سَارَ",
+      "fr": "il a marché"
+    },
+    {
+      "ar": "صُوَرٌ",
+      "fr": "des images"
+    },
+    {
+      "ar": "صَيْدٌ",
+      "fr": "la chasse"
+    },
+    {
+      "ar": "ضِرْسٌ",
+      "fr": "une molaire"
+    },
+    {
+      "ar": "صَدْرٌ",
+      "fr": "la poitrine"
+    },
+    {
+      "ar": "ثَوْبٌ",
+      "fr": "un vêtement"
+    }
   ]
 }

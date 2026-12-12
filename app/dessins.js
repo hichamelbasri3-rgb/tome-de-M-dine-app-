@@ -64,4 +64,62 @@ export const DESSINS = {
     <rect x="220" y="104" width="24" height="9" rx="4" fill="${P.or}"/>
     <path d="M270 80L273 89L282 92L273 95L270 104L267 95L258 92L267 89z" fill="${P.or}"/>
   `),
+  habit: svg('Une entrée : une porte en arc, une patère avec un vêtement neuf et une étiquette, un banc de bois', `
+    <rect width="320" height="200" fill="${P.mur}"/>
+    <rect y="162" width="320" height="38" fill="${P.sable}"/>
+    ${arc(26, 40, 74, 122, P.petrole)}
+    <rect x="34" y="96" width="58" height="66" fill="${P.boisFonce}"/><circle cx="82" cy="130" r="3" fill="${P.or}"/>
+    <rect x="140" y="44" width="120" height="8" rx="3" fill="${P.bois}"/>
+    <circle cx="170" cy="52" r="4" fill="${P.boisFonce}"/><circle cx="230" cy="52" r="4" fill="${P.boisFonce}"/>
+    <path d="M200 56l-10 6h20z" fill="none" stroke="${P.petrole}" stroke-width="2"/>
+    <path d="M200 50v6" stroke="${P.petrole}" stroke-width="2"/>
+    <path d="M178 66h44l14 26l-12 6l-6 -10v38h-36v-38l-6 10l-12 -6z" fill="${P.emeraude}"/>
+    <path d="M200 66v60" stroke="${P.clair}" stroke-width="2"/>
+    <path d="M190 66q10 10 20 0" stroke="${P.or}" stroke-width="3" fill="none"/>
+    <path d="M226 104l18 -6l4 12l-18 6z" fill="${P.fond}" stroke="${P.or}" stroke-width="2"/>
+    <rect x="134" y="140" width="10" height="22" fill="${P.boisFonce}"/><rect x="262" y="140" width="10" height="22" fill="${P.boisFonce}"/>
+    <rect x="128" y="132" width="150" height="10" rx="3" fill="${P.bois}"/>
+    <path d="M292 70L295 79L304 82L295 85L292 94L289 85L280 82L289 79z" fill="${P.or}"/>
+  `),
+  the: svg('Un plateau avec une théière fumante, deux verres de thé et une carafe de boisson fraîche', `
+    <rect width="320" height="200" fill="${P.mur}"/>
+    <rect y="150" width="320" height="50" fill="${P.sable}"/>
+    <ellipse cx="160" cy="150" rx="140" ry="14" fill="${P.or}"/><ellipse cx="160" cy="146" rx="132" ry="10" fill="${P.sable}"/>
+    <path d="M70 140q-4 -40 30 -44q34 4 30 44z" fill="${P.emeraude}"/>
+    <path d="M90 96h20l-4 -10h-12z" fill="${P.petrole}"/><circle cx="100" cy="84" r="4" fill="${P.or}"/>
+    <path d="M130 118q22 -4 26 -22" stroke="${P.emeraude}" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M70 110q-18 4 -12 22" stroke="${P.petrole}" stroke-width="4" fill="none"/>
+    <path d="M150 84q-4 -6 0 -12q4 -6 0 -12M160 82q-4 -6 0 -12q4 -6 0 -12" stroke="${P.brique}" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M176 112h16l-2 30h-12z" fill="${P.fond}" stroke="${P.petrole}" stroke-width="2"/><path d="M178 122h12l-1 19h-10z" fill="${P.brique}"/>
+    <path d="M202 112h16l-2 30h-12z" fill="${P.fond}" stroke="${P.petrole}" stroke-width="2"/><path d="M204 122h12l-1 19h-10z" fill="${P.brique}"/>
+    <path d="M238 142v-40q0 -14 12 -18v-14h14v14q12 4 12 18v40z" fill="${P.fond}" stroke="${P.petrole}" stroke-width="2"/>
+    <path d="M240 108h34v32h-34z" fill="${P.clair}"/>
+    <path d="M250 118h4M260 126h4M252 132h4" stroke="${P.fond}" stroke-width="3" stroke-linecap="round"/>
+  `),
+  etal: svg('Un étal de marché sous un auvent : un panier d’œufs, des vêtements pliés et une étiquette de prix', `
+    <rect width="320" height="200" fill="${P.fond}"/>
+    <rect y="160" width="320" height="40" fill="${P.sable}"/>
+    <rect x="36" y="56" width="6" height="104" fill="${P.boisFonce}"/><rect x="278" y="56" width="6" height="104" fill="${P.boisFonce}"/>
+    <path d="M24 60L296 60L284 30L36 30z" fill="${P.brique}"/>
+    ${[0, 1, 2, 3, 4, 5, 6].map((i) => `<path d="M${44 + i * 34} 30h17l-3 30h-17z" fill="${P.fond}"/>`).join('')}
+    <rect x="30" y="118" width="260" height="12" fill="${P.bois}"/><rect x="40" y="130" width="240" height="30" fill="${P.boisFonce}"/>
+    <path d="M62 118q0 -26 40 -26q40 0 40 26z" fill="${P.bois}"/>
+    ${[[78, 104], [92, 98], [106, 100], [120, 104], [86, 110], [100, 108], [114, 110]].map(([x, y]) => `<ellipse cx="${x}" cy="${y}" rx="7" ry="9" fill="#ffffff" stroke="${P.sable}"/>`).join('')}
+    <path d="M62 118h80" stroke="${P.boisFonce}" stroke-width="2"/>
+    <rect x="170" y="104" width="70" height="14" rx="2" fill="${P.emeraude}"/><rect x="174" y="90" width="62" height="14" rx="2" fill="${P.clair}"/>
+    <rect x="178" y="78" width="54" height="12" rx="2" fill="${P.or}"/>
+    <path d="M246 96l20 -8l6 14l-20 8z" fill="${P.fond}" stroke="${P.petrole}" stroke-width="1.5"/><circle cx="251" cy="99" r="2" fill="${P.petrole}"/>
+  `),
+  lettre: svg('Un bureau avec une enveloppe ouverte, une feuille à lignes, un stylo et un encrier', `
+    <rect width="320" height="200" fill="${P.mur}"/>
+    <rect y="150" width="320" height="50" fill="${P.bois}"/><rect y="150" width="320" height="6" fill="${P.boisFonce}"/>
+    ${arc(250, 20, 44, 70, P.clair)}<path d="M272 26v64M250 58h44" stroke="${P.fond}" stroke-width="3"/>
+    <path d="M40 176l14 -60h112l-14 60z" fill="${P.fond}" stroke="${P.petrole}" stroke-width="1.5"/>
+    ${[0, 1, 2, 3, 4, 5].map((i) => `<path d="M${60 - i * 2} ${130 + i * 8}h${86}" stroke="${P.clair}" stroke-width="2"/>`).join('')}
+    <rect x="176" y="128" width="84" height="50" fill="${P.or}"/><path d="M176 128l42 30l42 -30" fill="none" stroke="${P.boisFonce}" stroke-width="2"/>
+    <path d="M176 128l42 -24l42 24z" fill="#ffffff" stroke="${P.boisFonce}" stroke-width="1.5"/>
+    <path d="M190 112h56" stroke="${P.clair}" stroke-width="2"/>
+    <path d="M150 104l40 -40l6 6l-40 40z" fill="${P.emeraude}"/><path d="M150 104l-4 10l10 -4z" fill="${P.petrole}"/>
+    <rect x="96" y="96" width="26" height="22" rx="4" fill="${P.petrole}"/><rect x="102" y="88" width="14" height="10" fill="${P.petrole}"/>
+  `),
 };

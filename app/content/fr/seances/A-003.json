@@ -184,7 +184,7 @@
         "deux (٢)"
       ],
       "rep": 0,
-      "corrige": "ثَلَاثَةٌ = trois (٣).",
+      "corrige": "ثَلَاثَةٌ = trois (٣) ; deux se dit اثْنَانِ, six se dit سِتَّةٌ.",
       "mot": "ثَلَاثَةٌ"
     },
     {
@@ -296,7 +296,7 @@
             "ت"
           ],
           "fr": "baytun : une maison",
-          "corrige": "بَيْتٌ",
+          "corrige": "بَيْتٌ : ب (un point dessous), ي, puis ت (deux points dessus). On entend b, puis y collé au a, puis t.",
           "id": "A-003.e2.1",
           "comp": "A003.lettres"
         },
@@ -307,7 +307,7 @@
             "ب"
           ],
           "fr": "thawbun : un vêtement",
-          "corrige": "ثَوْبٌ",
+          "corrige": "ثَوْبٌ : ث (trois points dessus), و, puis ب (un point dessous). و porte le soukoun : thaw-bun.",
           "id": "A-003.e2.2",
           "comp": "A003.lettres"
         }
@@ -344,7 +344,7 @@
               "6"
             ]
           ],
-          "corrige": "وَاحِدٌ 1 · اثْنَانِ 2 · ثَلَاثَةٌ 3 · أَرْبَعَةٌ 4 · خَمْسَةٌ 5 · سِتَّةٌ 6.",
+          "corrige": "Chaque nom va avec son chiffre : وَاحِدٌ ١, اثْنَانِ ٢, ثَلَاثَةٌ ٣, أَرْبَعَةٌ ٤, خَمْسَةٌ ٥, سِتَّةٌ ٦.",
           "id": "A-003.e3.1",
           "comp": "A003.nombres"
         }
@@ -362,7 +362,7 @@
             "1"
           ],
           "rep": 0,
-          "corrige": "ثَلَاثَةٌ = 3.",
+          "corrige": "ثَلَاثَةٌ (thalāthatun) = 3 : le nom commence par th, comme la lettre ث.",
           "mot": "ثَلَاثَةٌ",
           "id": "A-003.e4.1",
           "comp": "A003.nombres"
@@ -375,7 +375,7 @@
             "4"
           ],
           "rep": 0,
-          "corrige": "سِتَّةٌ = 6.",
+          "corrige": "سِتَّةٌ (sittatun) = 6 : on entend s, puis un t appuyé.",
           "mot": "سِتَّةٌ",
           "id": "A-003.e4.2",
           "comp": "A003.nombres"
@@ -394,9 +394,9 @@
           "comp": "A003.ecoute"
         },
         {
-          "audio": "كِتَابٌ",
-          "fr": "indice : un livre",
-          "modele": "كِتَابٌ",
+          "audio": "بَابٌ",
+          "fr": "indice : une porte",
+          "modele": "بَابٌ",
           "id": "A-003.e5.2",
           "comp": "A003.ecoute"
         }
@@ -427,7 +427,7 @@
         "ب"
       ],
       "rep": 0,
-      "corrige": "ث (thā').",
+      "corrige": "ث : la langue entre les dents, sans vibration. ت se dit la langue derrière les dents ; ب avec les lèvres.",
       "mot": "ث",
       "id": "A-003.q2",
       "comp": "A003.lettres"
@@ -454,7 +454,7 @@
         "ثَلَاثَةٌ"
       ],
       "rep": 0,
-      "corrige": "أَرْبَعَةٌ = quatre.",
+      "corrige": "أَرْبَعَةٌ = quatre ; خَمْسَةٌ = cinq ; ثَلَاثَةٌ = trois.",
       "mot": "أَرْبَعَةٌ",
       "id": "A-003.q4",
       "comp": "A003.nombres"
@@ -468,7 +468,7 @@
         "un"
       ],
       "rep": 0,
-      "corrige": "اثْنَانِ = deux.",
+      "corrige": "اثْنَانِ = deux (٢) ; six se dit سِتَّةٌ et un وَاحِدٌ.",
       "mot": "اثْنَانِ",
       "id": "A-003.q5",
       "comp": "A003.nombres"
@@ -489,7 +489,7 @@
       "audio": "بَيْتٌ",
       "fr": "indice : une maison",
       "rep": "بَيْتٌ",
-      "corrige": "بَيْتٌ",
+      "corrige": "بَيْتٌ : ب, ي, ت. Un point dessous au début, deux points dessus à la fin.",
       "id": "A-003.q7",
       "comp": "A003.ecoute"
     },
@@ -499,7 +499,7 @@
       "audio": "ثَوْبٌ",
       "fr": "indice : un vêtement",
       "rep": "ثَوْبٌ",
-      "corrige": "ثَوْبٌ",
+      "corrige": "ثَوْبٌ : ث, و, ب. Trois points dessus au début (th), un point dessous à la fin (b).",
       "id": "A-003.q8",
       "comp": "A003.ecoute"
     }
@@ -558,5 +558,298 @@
   "secondaires": [
     "A003.ecoute",
     "A003.signe"
+  ],
+  "exemples_corriges": [
+    {
+      "notion": "ب ت ث : un corps, trois jeux de points",
+      "comp": "A003.lettres",
+      "items": [
+        {
+          "id": "A-003.x1",
+          "sorte": "direct",
+          "consigne": "Quelle lettre commence بَيْتٌ « une maison » ?",
+          "ar": "بَيْتٌ",
+          "fr": "une maison",
+          "raisonnement": [
+            "La première lettre, à droite, a le corps horizontal relevé aux deux bouts.",
+            "Elle a un seul point, dessous : c'est ب (bāʾ), son b.",
+            "Le même corps revient à la fin avec deux points dessus : ت. On lit baytun."
+          ]
+        },
+        {
+          "id": "A-003.x2",
+          "sorte": "variation",
+          "consigne": "Quelle lettre commence ثَوْبٌ « un vêtement » ?",
+          "ar": "ثَوْبٌ",
+          "fr": "un vêtement",
+          "raisonnement": [
+            "Le corps est le même, avec trois points au-dessus : c'est ث (thāʾ).",
+            "On pose la pointe de la langue entre les dents, sans que la gorge vibre.",
+            "Le mot finit par ب, écrit seul, car و avant lui ne s'attache pas."
+          ]
+        },
+        {
+          "id": "A-003.x3",
+          "sorte": "contraste",
+          "consigne": "Comparez la dernière lettre de بَيْتٌ et celle de بَابٌ « une porte ».",
+          "ar": "بَيْتٌ",
+          "fr": "une maison",
+          "raisonnement": [
+            "بَيْتٌ finit par deux points au-dessus du corps : ت, son t.",
+            "بَابٌ finit par un point au-dessous : ب, son b.",
+            "Piège fréquent : compter les points sans regarder leur place. Un dessous = ب ; deux dessus = ت ; trois dessus = ث."
+          ],
+          "contraste": {
+            "ar": "بَابٌ",
+            "fr": "une porte"
+          }
+        }
+      ]
+    },
+    {
+      "notion": "Le soukoun : une lettre sans voyelle",
+      "comp": "A003.signe",
+      "items": [
+        {
+          "id": "A-003.x4",
+          "sorte": "direct",
+          "consigne": "Comment se lit le début de بَيْتٌ ?",
+          "ar": "بَيْتٌ",
+          "fr": "une maison",
+          "raisonnement": [
+            "ب porte une fatha : ba.",
+            "ي porte le petit rond ( ـْ ) : aucune voyelle, il se colle à ba et donne bay.",
+            "Puis vient ت avec la fin -un, expliquée à la séance 4 : bay-tun."
+          ]
+        },
+        {
+          "id": "A-003.x5",
+          "sorte": "variation",
+          "consigne": "Comment se lit ثَوْبٌ ?",
+          "ar": "ثَوْبٌ",
+          "fr": "un vêtement",
+          "raisonnement": [
+            "ث porte une fatha : tha.",
+            "و porte le soukoun : il se colle à tha et donne thaw.",
+            "Puis ب avec la fin -un : thaw-bun, deux syllabes seulement."
+          ]
+        },
+        {
+          "id": "A-003.x6",
+          "sorte": "contraste",
+          "consigne": "Comparez بَيْتٌ et بُيُوتٌ « des maisons ».",
+          "ar": "بُيُوتٌ",
+          "fr": "des maisons",
+          "raisonnement": [
+            "Dans بَيْتٌ, ي porte un soukoun : une seule syllabe, bay.",
+            "Dans بُيُوتٌ, ي porte une damma : yu ; و, sans signe, allonge ce u : bu-yū-tun.",
+            "Piège fréquent : donner une voyelle à la lettre qui porte le petit rond (baya-). Le soukoun dit : rien après cette lettre."
+          ],
+          "contraste": {
+            "ar": "بَيْتٌ",
+            "fr": "une maison"
+          }
+        }
+      ]
+    }
+  ],
+  "a_toi": {
+    "id": "A-003.t1",
+    "forme": "ecrire",
+    "consigne": "À vous : écrivez « des maisons » en touchant les lettres, de droite à gauche.",
+    "fr": "des maisons",
+    "rep": "بُيُوتٌ",
+    "comp": "A003.lettres",
+    "indice": "C'est le pluriel de بَيْتٌ : même première lettre, même dernière lettre, et و avant la dernière.",
+    "rappel": "ب : un point dessous ; ت : deux points dessus ; ث : trois points dessus.",
+    "correction": "بُيُوتٌ : ب, ي, و, ت. و allonge le u (bu-yū-tun) ; le mot finit par ت, deux points dessus.",
+    "inedite": {
+      "id": "A-003.t2",
+      "forme": "qcm",
+      "consigne": "Nouvelle question : dans ثَوْبٌ, quelle lettre se prononce sans voyelle ?",
+      "ar": "ثَوْبٌ",
+      "choix": [
+        "و",
+        "ث",
+        "ب"
+      ],
+      "rep": 0,
+      "comp": "A003.signe",
+      "correction": "و porte le petit rond ( ـْ ) : il se colle à tha, thaw-bun."
+    }
+  },
+  "aides": [
+    {
+      "partie": 1,
+      "notion": "ب ت ث",
+      "simple": "Les trois lettres ont le même corps. Comptez les points et regardez leur place : un dessous pour ب, deux dessus pour ت, trois dessus pour ث.",
+      "exemple": {
+        "ar": "ثَوْبٌ",
+        "fr": "un vêtement",
+        "explication": "Trois points au-dessus de la première lettre : ث."
+      },
+      "compare": "En français, i et j se distinguent aussi par un détail. Ici le corps ne change pas : seuls les points changent.",
+      "erreur": "Confusion fréquente : ب et ت. Regardez d'abord si les points sont au-dessous ou au-dessus.",
+      "prerequis": {
+        "texte": "Les formes d'une lettre selon sa place (séance 1).",
+        "seance": "A-001"
+      }
+    },
+    {
+      "partie": 2,
+      "notion": "Le soukoun",
+      "simple": "Le petit rond ( ـْ ) sur une lettre veut dire : pas de voyelle. La lettre se colle à la syllabe d'avant.",
+      "exemple": {
+        "ar": "بَيْتٌ",
+        "fr": "une maison",
+        "explication": "ي porte le soukoun : bay, puis tun."
+      },
+      "compare": "Sans soukoun, chaque lettre a sa voyelle : بُيُوتٌ se lit bu-yū-tun. Avec soukoun, deux lettres font une seule syllabe : bay.",
+      "erreur": "Confusion fréquente : prendre le petit rond pour un o. Il n'ajoute aucun son.",
+      "prerequis": {
+        "texte": "Les voyelles brèves a, i, u (séance 2).",
+        "seance": "A-002"
+      }
+    },
+    {
+      "partie": 3,
+      "notion": "Les nombres de 1 à 6",
+      "simple": "Retenez d'abord le nom de chaque nombre à l'oreille, puis son chiffre. Un oubli ne change pas le résultat de lecture.",
+      "exemple": {
+        "ar": "ثَلَاثَةٌ",
+        "fr": "trois",
+        "explication": "ث au début : tha-lā-tha-tun, ٣."
+      },
+      "compare": "Les chiffres arabes ١ ٢ ٣ se lisent dans le même ordre que nos chiffres : ١٢ = douze.",
+      "erreur": "Confusion fréquente : ٥ ressemble à un petit rond, mais c'est cinq ; le zéro arabe est un point (٠).",
+      "prerequis": {
+        "texte": "Aucun : les nombres sont à part dans cette séance."
+      }
+    }
+  ],
+  "album": {
+    "titre": "Une maison, des maisons",
+    "dessin": "maison",
+    "ar": "بَيْتٌ\nبُيُوتٌ\n\nبَابٌ",
+    "fr": "une maison\ndes maisons\n\nune porte",
+    "regle": "ب : un point dessous\nت : deux points dessus\nث : trois points dessus\nـْ : pas de voyelle",
+    "schema": {
+      "titre": "Un corps, trois lettres",
+      "branches": [
+        {
+          "titre": "Un point dessous",
+          "items": [
+            "ب",
+            "بَابٌ"
+          ]
+        },
+        {
+          "titre": "Deux points dessus",
+          "items": [
+            "ت",
+            "بَيْتٌ"
+          ]
+        },
+        {
+          "titre": "Trois points dessus",
+          "items": [
+            "ث",
+            "ثَوْبٌ"
+          ]
+        },
+        {
+          "titre": "Soukoun",
+          "items": [
+            "ـْ pas de voyelle",
+            "bay-tun"
+          ]
+        }
+      ],
+      "trous": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "forme": "qcm",
+        "consigne": "Question globale : de quoi parlent ces trois mots ?",
+        "choix": [
+          "de la maison",
+          "des vêtements",
+          "des nombres"
+        ],
+        "rep": 0,
+        "corrige": "بَيْتٌ (une maison), بُيُوتٌ (des maisons), بَابٌ (une porte) : les trois mots parlent de la maison."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Détail : quelle lettre finit بَيْتٌ ?",
+        "choix": [
+          "ت",
+          "ب",
+          "ث"
+        ],
+        "rep": 0,
+        "corrige": "ت : deux points au-dessus du corps."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Réemploi : dans بَيْتٌ, quelle lettre porte le soukoun ?",
+        "choix": [
+          "ي",
+          "ب",
+          "ت"
+        ],
+        "rep": 0,
+        "corrige": "ي porte le petit rond : bay-tun, aucune voyelle après y."
+      }
+    ]
+  },
+  "conseils": {
+    "A003.lettres": "Même corps pour ب ت ث : comptez les points et regardez s'ils sont au-dessous ou au-dessus.",
+    "A003.ecoute": "Écoutez le premier son : b se fait avec les lèvres, t avec la langue derrière les dents, th avec la langue entre les dents (approximations).",
+    "A003.signe": "Un petit rond sur une lettre = aucune voyelle : collez cette lettre à la syllabe d'avant.",
+    "A003.nombres": "Répétez chaque nom de nombre avec son chiffre à voix haute : un oubli ne change pas le résultat de lecture."
+  },
+  "glossaire": [
+    {
+      "ar": "بَيْتٌ",
+      "fr": "une maison"
+    },
+    {
+      "ar": "بُيُوتٌ",
+      "fr": "des maisons"
+    },
+    {
+      "ar": "بَابٌ",
+      "fr": "une porte"
+    },
+    {
+      "ar": "ثَوْبٌ",
+      "fr": "un vêtement, une robe"
+    },
+    {
+      "ar": "كِتَابٌ",
+      "fr": "un livre"
+    },
+    {
+      "ar": "مَكْتَبٌ",
+      "fr": "un bureau"
+    }
   ]
 }

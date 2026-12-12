@@ -64,11 +64,13 @@ test('V12 : autoévaluation et aide ne prouvent pas une réussite autonome', () 
 });
 
 test('V11 : orthographe (dictées) et vocalisation', () => {
-  assert.notEqual(L.jugerLibre(item('A-007', 'A-007.e5.2'), 'شجره').verdict, 'juste'); // ة / ه
-  assert.equal(L.jugerLibre(item('A-007', 'A-007.e5.2'), 'شجرة').verdict, 'juste');
+  // Fixtures figées (G3 : ces deux items de séance ont reçu des mots entièrement lisibles) : mêmes données qu'avant.
+  const dictee = { id: 'A-007.e5.2', forme: 'libre', audio: 'شَجَرَةٌ', fr: 'indice : un arbre', modele: 'شَجَرَةٌ', comp: 'A007.ecoute' };
+  assert.notEqual(L.jugerLibre(dictee, 'شجره').verdict, 'juste'); // ة / ه
+  assert.equal(L.jugerLibre(dictee, 'شجرة').verdict, 'juste');
   assert.notEqual(L.jugerLibre(item('A-013', 'A-013.e4.2'), 'علي').verdict, 'juste'); // ى / ي
   assert.notEqual(L.jugerLibre(item('A-014', 'A-014.e4.2'), 'اخت').verdict, 'juste'); // أ / ا
-  const voc = item('A-005', 'A-005.e5.1');
+  const voc = { id: 'A-005.e5.1', forme: 'libre', audio: 'سُكَّرٌ', fr: 'indice : du sucre', modele: 'سُكَّرٌ', mode: 'vocalisation', comp: 'A005.signe' };
   const faux = L.jugerLibre(voc, 'سَكَّرٌ'), absent = L.jugerLibre(voc, 'سكر');
   assert.equal(faux.verdict, 'faux'); assert.equal(faux.r.signes.incorrects, 1);
   assert.equal(absent.verdict, 'faux'); assert.ok(absent.r.signes.absents >= 3);

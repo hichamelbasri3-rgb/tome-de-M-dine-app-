@@ -139,7 +139,7 @@
             "د"
           ],
           "rep": 0,
-          "corrige": "هَٰذَا : hādhā, avec ذ.",
+          "corrige": "هَٰذَا : on entend dh, la langue entre les dents et la gorge qui vibre : ذ.",
           "mot": "ذ",
           "id": "A-005.e0.1",
           "comp": "A005.ecoute"
@@ -151,7 +151,7 @@
             "ذ"
           ],
           "rep": 0,
-          "corrige": "وَلَدٌ : waladun, avec د.",
+          "corrige": "وَلَدٌ finit par un d ordinaire, la langue derrière les dents : د.",
           "mot": "د",
           "id": "A-005.e0.2",
           "comp": "A005.ecoute"
@@ -163,7 +163,7 @@
             "د"
           ],
           "rep": 0,
-          "corrige": "أُذُنٌ : udhunun, avec ذ.",
+          "corrige": "أُذُنٌ : au milieu, dh, la langue entre les dents : ذ.",
           "mot": "ذ",
           "id": "A-005.e0.3",
           "comp": "A005.ecoute"
@@ -175,7 +175,7 @@
             "ذ"
           ],
           "rep": 0,
-          "corrige": "دَفْتَرٌ : daftarun, avec د.",
+          "corrige": "دَفْتَرٌ commence par un d ordinaire : د, sans point.",
           "mot": "د",
           "id": "A-005.e0.4",
           "comp": "A005.ecoute"
@@ -193,7 +193,7 @@
             "د"
           ],
           "rep": 0,
-          "corrige": "ذ (dhāl).",
+          "corrige": "ذ porte un point au-dessus ; د n'a aucun point.",
           "mot": "ذ",
           "id": "A-005.e1.1",
           "comp": "A005.lettres"
@@ -264,24 +264,24 @@
       "items": [
         {
           "mots": [
-            "و",
-            "ل",
+            "ي",
+            "ج",
             "د"
           ],
-          "fr": "waladun : un garçon",
-          "corrige": "وَلَدٌ",
+          "fr": "yajidu : il trouve",
+          "corrige": "يَجِدُ : ي, ج, د. On entend y, puis j, puis d à la fin.",
           "id": "A-005.e3.1",
           "comp": "A005.lettres"
         },
         {
           "mots": [
+            "ح",
             "د",
-            "ف",
-            "ت",
-            "ر"
+            "و",
+            "د"
           ],
-          "fr": "daftarun : un cahier",
-          "corrige": "دَفْتَرٌ",
+          "fr": "ḥudūdun : des frontières",
+          "corrige": "حُدُودٌ : ح, د, و, د. د revient deux fois ; و allonge le u.",
           "id": "A-005.e3.2",
           "comp": "A005.lettres"
         }
@@ -292,16 +292,16 @@
       "consigne": "Dictée : écoutez le mot et écrivez-le.",
       "items": [
         {
-          "audio": "دَفْتَرٌ",
-          "fr": "indice : un cahier",
-          "modele": "دَفْتَرٌ",
+          "audio": "دَجَاجٌ",
+          "fr": "indice : du poulet",
+          "modele": "دَجَاجٌ",
           "id": "A-005.e4.1",
           "comp": "A005.ecoute"
         },
         {
-          "audio": "سُكَّرٌ",
-          "fr": "indice : du sucre (n'oubliez pas la chadda)",
-          "modele": "سُكَّرٌ",
+          "audio": "جَيِّدٌ",
+          "fr": "indice : bon (n'oubliez pas la chadda)",
+          "modele": "جَيِّدٌ",
           "id": "A-005.e4.2",
           "comp": "A005.ecoute"
         }
@@ -313,9 +313,9 @@
       "items": [
         {
           "id": "A-005.e5.1",
-          "audio": "سُكَّرٌ",
-          "fr": "indice : du sucre",
-          "modele": "سُكَّرٌ",
+          "audio": "حَادٌّ",
+          "fr": "indice : tranchant",
+          "modele": "حَادٌّ",
           "mode": "vocalisation",
           "comp": "A005.signe"
         }
@@ -395,7 +395,7 @@
         "ل"
       ],
       "rep": 0,
-      "corrige": "Par د (dāl).",
+      "corrige": "وَلَدٌ finit par le d ordinaire, sans point : د. ذ aurait un point dessus.",
       "mot": "د",
       "id": "A-005.q6",
       "comp": "A005.lettres"
@@ -403,20 +403,20 @@
     {
       "forme": "ecrire",
       "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
-      "audio": "وَلَدٌ",
-      "fr": "indice : un garçon",
-      "rep": "وَلَدٌ",
-      "corrige": "وَلَدٌ",
+      "audio": "وَاحِدٌ",
+      "fr": "indice : un",
+      "rep": "وَاحِدٌ",
+      "corrige": "وَاحِدٌ : و, ا, ح, د. Le a long s'écrit avec ا ; le mot finit par د.",
       "id": "A-005.q7",
       "comp": "A005.ecoute"
     },
     {
       "forme": "ecrire",
       "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
-      "audio": "دَفْتَرٌ",
-      "fr": "indice : un cahier",
-      "rep": "دَفْتَرٌ",
-      "corrige": "دَفْتَرٌ",
+      "audio": "جَيِّدٌ",
+      "fr": "indice : bon",
+      "rep": "جَيِّدٌ",
+      "corrige": "جَيِّدٌ : ج, ي, د. Les tuiles donnent les lettres ; la chadda sur ي double le y (jay-yi-dun).",
       "id": "A-005.q8",
       "comp": "A005.ecoute"
     }
@@ -472,5 +472,311 @@
     "د : pas de point ; ذ : un point dessus. Les deux ne s'attachent pas à la lettre suivante.",
     "ذ et ث : la langue entre les dents ; la gorge vibre pour ذ, elle reste immobile pour ث.",
     "La chadda ( ـّ ) double la consonne : سُكَّرٌ = suk-ka-run."
+  ],
+  "exemples_corriges": [
+    {
+      "notion": "د et ذ : un point fait la différence",
+      "comp": "A005.lettres",
+      "items": [
+        {
+          "id": "A-005.x1",
+          "sorte": "direct",
+          "consigne": "Quelle lettre commence دَجَاجٌ « du poulet » ?",
+          "ar": "دَجَاجٌ",
+          "fr": "du poulet",
+          "raisonnement": [
+            "La première lettre, à droite, est faite de deux traits qui se rejoignent, posée sur la ligne.",
+            "Elle n'a pas de point : c'est د (dāl), son d.",
+            "د ne s'attache pas à la lettre suivante : ج commence un nouveau groupe."
+          ]
+        },
+        {
+          "id": "A-005.x2",
+          "sorte": "variation",
+          "consigne": "Où est د dans جَدِيدٌ « neuf » ?",
+          "ar": "جَدِيدٌ",
+          "fr": "neuf, nouveau",
+          "raisonnement": [
+            "De droite à gauche : ج, د, ي, د.",
+            "د apparaît deux fois : juste après ج, puis à la fin.",
+            "Après le premier د, ي recommence un groupe, car د ne s'attache jamais à gauche."
+          ]
+        },
+        {
+          "id": "A-005.x3",
+          "sorte": "contraste",
+          "consigne": "Comparez د dans جَدِيدٌ et ذ dans هَٰذَا « ceci ».",
+          "ar": "جَدِيدٌ",
+          "fr": "neuf, nouveau",
+          "raisonnement": [
+            "د n'a pas de point : son d, la langue derrière les dents.",
+            "ذ a le même corps avec un point dessus : la langue entre les dents, la gorge vibre.",
+            "Piège fréquent : confondre ذ et ث à l'oreille. Même place de la langue ; la gorge vibre pour ذ, pas pour ث (approximation)."
+          ],
+          "contraste": {
+            "ar": "هَٰذَا",
+            "fr": "ceci"
+          }
+        }
+      ]
+    },
+    {
+      "notion": "La chadda : une consonne doublée",
+      "comp": "A005.signe",
+      "items": [
+        {
+          "id": "A-005.x4",
+          "sorte": "direct",
+          "consigne": "Comment se lit جَيِّدٌ « bon » ?",
+          "ar": "جَيِّدٌ",
+          "fr": "bon",
+          "raisonnement": [
+            "ج porte une fatha : ja.",
+            "ي porte une chadda ( ـّ ) et une kasra : y doublé, jay-yi.",
+            "Puis د avec la fin -un : jay-yi-dun."
+          ]
+        },
+        {
+          "id": "A-005.x5",
+          "sorte": "variation",
+          "consigne": "Comment se lit حَادٌّ « tranchant » ?",
+          "ar": "حَادٌّ",
+          "fr": "tranchant, pointu",
+          "raisonnement": [
+            "ح porte une fatha, et ا allonge le son : ḥā.",
+            "د porte une chadda : d doublé, ḥād-d.",
+            "La chadda et le tanwine ـٌ sont sur la même lettre : d appuyé, puis -un, ḥād-dun."
+          ]
+        },
+        {
+          "id": "A-005.x6",
+          "sorte": "contraste",
+          "consigne": "Comparez جَدِيدٌ « neuf » et جَيِّدٌ « bon ».",
+          "ar": "جَدِيدٌ",
+          "fr": "neuf, nouveau",
+          "raisonnement": [
+            "جَدِيدٌ n'a aucune chadda : ja-dī-dun.",
+            "جَيِّدٌ a une chadda sur ي : jay-yi-dun, le y est dit deux fois.",
+            "Piège fréquent : ne pas appuyer sur la consonne doublée. La chadda se voit et s'entend : marquez un arrêt sur la consonne."
+          ],
+          "contraste": {
+            "ar": "جَيِّدٌ",
+            "fr": "bon"
+          }
+        }
+      ]
+    }
+  ],
+  "a_toi": {
+    "id": "A-005.t1",
+    "forme": "ecrire",
+    "consigne": "À vous : écrivez « neuf, nouveau » en touchant les lettres, de droite à gauche.",
+    "fr": "neuf, nouveau",
+    "rep": "جَدِيدٌ",
+    "comp": "A005.lettres",
+    "indice": "Quatre lettres ; la lettre sans point qui ne s'attache pas revient deux fois.",
+    "rappel": "د : pas de point ; ذ : un point dessus. Ni l'une ni l'autre ne s'attache à la lettre suivante.",
+    "correction": "جَدِيدٌ : ج, د, ي, د. د n'a pas de point et ne s'attache pas à la lettre suivante.",
+    "inedite": {
+      "id": "A-005.t2",
+      "forme": "qcm",
+      "consigne": "Nouvelle question : dans جِدًّا « très », quelle lettre est doublée ?",
+      "ar": "جِدًّا",
+      "choix": [
+        "د",
+        "ج",
+        "ا"
+      ],
+      "rep": 0,
+      "comp": "A005.signe",
+      "correction": "La chadda est sur د : jid-dan, avec un d appuyé."
+    }
+  },
+  "aides": [
+    {
+      "partie": 1,
+      "notion": "د et ذ",
+      "simple": "د et ذ ont le même petit corps posé sur la ligne. د n'a pas de point ; ذ a un point dessus. Ni l'une ni l'autre ne s'attache à la lettre suivante.",
+      "exemple": {
+        "ar": "دَجَاجٌ",
+        "fr": "du poulet",
+        "explication": "د au début, sans point ; ج recommence un groupe."
+      },
+      "compare": "Comme ا, د et ذ ne s'attachent qu'à la lettre d'avant : après elles, le mot se coupe.",
+      "erreur": "Confusion fréquente : ذ et ث à l'oreille. Posez deux doigts sur la gorge : elle vibre pour ذ, pas pour ث.",
+      "prerequis": {
+        "texte": "Les lettres qui ne s'attachent pas à la suivante (séance 1).",
+        "seance": "A-001"
+      }
+    },
+    {
+      "partie": 2,
+      "notion": "La chadda",
+      "simple": "La chadda ( ـّ ) double la consonne : on la dit deux fois, en appuyant. La voyelle s'écrit en plus.",
+      "exemple": {
+        "ar": "جَيِّدٌ",
+        "fr": "bon",
+        "explication": "Chadda sur ي : jay-yi-dun."
+      },
+      "compare": "جَدِيدٌ (ja-dī-dun) n'a pas de chadda ; جَيِّدٌ (jay-yi-dun) en a une.",
+      "erreur": "Confusion fréquente : prendre la chadda pour une voyelle. Elle ne la remplace pas : regardez le signe écrit avec elle.",
+      "prerequis": {
+        "texte": "Le soukoun (séance 3) : la première moitié d'une consonne doublée est sans voyelle.",
+        "seance": "A-003"
+      }
+    }
+  ],
+  "album": {
+    "titre": "Un vêtement neuf",
+    "dessin": "habit",
+    "ar": "ثَوْبٌ جَدِيدٌ\nجَيِّدٌ جِدًّا",
+    "fr": "un vêtement neuf\ntrès bon",
+    "regle": "د : pas de point\nذ : un point dessus\nد et ذ ne s'attachent pas à la suivante\nـّ : la consonne est doublée",
+    "schema": {
+      "titre": "د, ذ et la chadda",
+      "branches": [
+        {
+          "titre": "Sans point",
+          "items": [
+            "د",
+            "جَدِيدٌ"
+          ]
+        },
+        {
+          "titre": "Un point dessus",
+          "items": [
+            "ذ",
+            "هَٰذَا"
+          ]
+        },
+        {
+          "titre": "Chadda",
+          "items": [
+            "ـّ consonne doublée",
+            "jay-yi-dun"
+          ]
+        }
+      ],
+      "trous": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "forme": "qcm",
+        "consigne": "Question globale : de quoi parle ce texte ?",
+        "choix": [
+          "d'un vêtement",
+          "d'une maison",
+          "d'une porte"
+        ],
+        "rep": 0,
+        "corrige": "ثَوْبٌ = un vêtement ; le texte dit qu'il est neuf et très bon."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Détail : comment est le vêtement ?",
+        "choix": [
+          "neuf",
+          "petit",
+          "vieux"
+        ],
+        "rep": 0,
+        "corrige": "جَدِيدٌ = neuf (ja-dī-dun)."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Réemploi : dans جَيِّدٌ, quelle lettre est doublée ?",
+        "choix": [
+          "ي",
+          "ج",
+          "د"
+        ],
+        "rep": 0,
+        "corrige": "La chadda est sur ي : jay-yi-dun."
+      }
+    ]
+  },
+  "conseils": {
+    "A005.lettres": "د et ذ : regardez le point (aucun ou un dessus) ; ni l'une ni l'autre ne s'attache à la lettre suivante.",
+    "A005.ecoute": "Pour d, la langue touche derrière les dents ; pour dh, elle avance entre les dents et la gorge vibre (approximation).",
+    "A005.signe": "Une chadda ( ـّ ) = consonne dite deux fois : la première moitié sans voyelle, la seconde avec la voyelle écrite."
+  },
+  "glossaire": [
+    {
+      "ar": "دَفْتَرٌ",
+      "fr": "un cahier"
+    },
+    {
+      "ar": "أُذُنٌ",
+      "fr": "une oreille"
+    },
+    {
+      "ar": "مَدْرَسَةٌ",
+      "fr": "une école"
+    },
+    {
+      "ar": "دَرْسٌ",
+      "fr": "une leçon"
+    },
+    {
+      "ar": "وَلَدٌ",
+      "fr": "un garçon"
+    },
+    {
+      "ar": "سُكَّرٌ",
+      "fr": "du sucre"
+    },
+    {
+      "ar": "مُدَرِّسٌ",
+      "fr": "un enseignant"
+    },
+    {
+      "ar": "هَٰذَا",
+      "fr": "ceci"
+    },
+    {
+      "ar": "ثَوْبٌ",
+      "fr": "un vêtement"
+    },
+    {
+      "ar": "جَدِيدٌ",
+      "fr": "neuf, nouveau"
+    },
+    {
+      "ar": "جَيِّدٌ",
+      "fr": "bon"
+    },
+    {
+      "ar": "جِدًّا",
+      "fr": "très"
+    },
+    {
+      "ar": "دَجَاجٌ",
+      "fr": "du poulet"
+    },
+    {
+      "ar": "حَادٌّ",
+      "fr": "tranchant, pointu"
+    },
+    {
+      "ar": "حُدُودٌ",
+      "fr": "des frontières"
+    },
+    {
+      "ar": "يَجِدُ",
+      "fr": "il trouve"
+    }
   ]
 }

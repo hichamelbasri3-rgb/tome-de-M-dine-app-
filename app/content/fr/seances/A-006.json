@@ -133,7 +133,7 @@
             "ج"
           ],
           "rep": 0,
-          "corrige": "زَمِيلٌ : zamīlun.",
+          "corrige": "زَمِيلٌ commence par z, la langue derrière les dents : ز.",
           "mot": "ز",
           "id": "A-006.e0.1",
           "comp": "A006.ecoute"
@@ -159,7 +159,7 @@
             "ذ"
           ],
           "rep": 0,
-          "corrige": "رَجُلٌ : rajulun, avec ج.",
+          "corrige": "رَجُلٌ a au milieu un son proche de « dj » : ج. On n'y entend ni z ni dh.",
           "mot": "ج",
           "id": "A-006.e0.3",
           "comp": "A006.ecoute"
@@ -178,7 +178,7 @@
             "ذ"
           ],
           "rep": 0,
-          "corrige": "ز (zāy).",
+          "corrige": "ز se lit z ; ر est un r roulé ; ذ se dit la langue entre les dents.",
           "mot": "ز",
           "id": "A-006.e1.1",
           "comp": "A006.lettres"
@@ -191,7 +191,7 @@
             "ذ"
           ],
           "rep": 0,
-          "corrige": "ر (rā').",
+          "corrige": "ر n'a aucun point ; ز et ذ ont un point dessus.",
           "mot": "ر",
           "id": "A-006.e1.2",
           "comp": "A006.lettres"
@@ -205,7 +205,7 @@
             "ذ"
           ],
           "rep": 0,
-          "corrige": "زَهْرَةٌ commence par ز.",
+          "corrige": "Le premier trait descend sous la ligne et porte un point : ز.",
           "mot": "ز",
           "id": "A-006.e1.3",
           "comp": "A006.lettres"
@@ -251,24 +251,24 @@
       "items": [
         {
           "mots": [
-            "ر",
             "ج",
-            "ل"
+            "ا",
+            "ر"
           ],
-          "fr": "rajulun : un homme",
-          "corrige": "رَجُلٌ",
+          "fr": "jārun : un voisin",
+          "corrige": "جَارٌ : ج, ا, ر. Le a long s'écrit avec ا ; ر, sans point, finit le mot.",
           "id": "A-006.e3.1",
           "comp": "A006.lettres"
         },
         {
           "mots": [
-            "م",
-            "ن",
-            "ز",
-            "ل"
+            "ب",
+            "ر",
+            "ي",
+            "د"
           ],
-          "fr": "manzilun : une demeure",
-          "corrige": "مَنْزِلٌ",
+          "fr": "barīdun : le courrier",
+          "corrige": "بَرِيدٌ : ب, ر, ي, د. ر ne s'attache pas à ي ; le i long s'écrit avec ي.",
           "id": "A-006.e3.2",
           "comp": "A006.lettres"
         }
@@ -279,9 +279,9 @@
       "consigne": "Dictée : écoutez le mot et écrivez-le.",
       "items": [
         {
-          "audio": "سَرِيرٌ",
-          "fr": "indice : un lit",
-          "modele": "سَرِيرٌ",
+          "audio": "جِدَارٌ",
+          "fr": "indice : un mur",
+          "modele": "جِدَارٌ",
           "id": "A-006.e4.1",
           "comp": "A006.ecoute"
         },
@@ -304,7 +304,7 @@
         "ر"
       ],
       "rep": 0,
-      "corrige": "ز (zāy).",
+      "corrige": "ز porte un point au-dessus ; ر n'en a pas.",
       "mot": "ز",
       "id": "A-006.q1",
       "comp": "A006.lettres"
@@ -318,7 +318,7 @@
         "ذ"
       ],
       "rep": 0,
-      "corrige": "خُبْزٌ (khubzun) : z, donc ز.",
+      "corrige": "خُبْزٌ finit par z, la langue derrière les dents : ز.",
       "mot": "ز",
       "id": "A-006.q2",
       "comp": "A006.ecoute"
@@ -348,14 +348,14 @@
     },
     {
       "forme": "qcm",
-      "consigne": "Que veut dire رَجُلٌ ?",
+      "consigne": "Que veut dire جَارٌ ?",
       "choix": [
-        "un homme",
-        "un pied",
-        "un garçon"
+        "un voisin",
+        "un mur",
+        "un époux"
       ],
       "rep": 0,
-      "corrige": "رَجُلٌ = un homme.",
+      "corrige": "جَارٌ = un voisin ; un mur se dit جِدَارٌ, un époux زَوْجٌ.",
       "id": "A-006.q5",
       "comp": "A006.lettres"
     },
@@ -376,20 +376,20 @@
     {
       "forme": "ecrire",
       "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
-      "audio": "رَجُلٌ",
-      "fr": "indice : un homme",
-      "rep": "رَجُلٌ",
-      "corrige": "رَجُلٌ",
+      "audio": "زَوْجٌ",
+      "fr": "indice : un époux",
+      "rep": "زَوْجٌ",
+      "corrige": "زَوْجٌ : ز, و, ج. z au début, puis w sans voyelle, puis j.",
       "id": "A-006.q7",
       "comp": "A006.ecoute"
     },
     {
       "forme": "ecrire",
       "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
-      "audio": "مَنْزِلٌ",
-      "fr": "indice : une demeure",
-      "rep": "مَنْزِلٌ",
-      "corrige": "مَنْزِلٌ",
+      "audio": "بَحْرٌ",
+      "fr": "indice : la mer",
+      "rep": "بَحْرٌ",
+      "corrige": "بَحْرٌ : ب, ح, ر. ح sans point au milieu, ر sans point à la fin.",
       "id": "A-006.q8",
       "comp": "A006.ecoute"
     }
@@ -441,5 +441,319 @@
   "retenir": [
     "ر : pas de point ; ز : un point dessus. Les deux descendent sous la ligne et ne s'attachent pas à la lettre suivante.",
     "ز (z) descend sous la ligne ; ذ (langue entre les dents) reste posé sur la ligne."
+  ],
+  "exemples_corriges": [
+    {
+      "notion": "ر et ز : un point fait la différence",
+      "comp": "A006.lettres",
+      "items": [
+        {
+          "id": "A-006.x1",
+          "sorte": "direct",
+          "consigne": "Quelle lettre termine جَارٌ « un voisin » ?",
+          "ar": "جَارٌ",
+          "fr": "un voisin",
+          "raisonnement": [
+            "La dernière lettre est un trait courbe qui descend sous la ligne.",
+            "Elle n'a pas de point : c'est ر (rāʾ), un r roulé.",
+            "Avant elle, ا ne s'attache pas : ر est écrit seul."
+          ]
+        },
+        {
+          "id": "A-006.x2",
+          "sorte": "variation",
+          "consigne": "Où est ز dans خُبْزٌ « du pain » ?",
+          "ar": "خُبْزٌ",
+          "fr": "du pain",
+          "raisonnement": [
+            "De droite à gauche : خ, ب, ز.",
+            "La dernière lettre descend sous la ligne et porte un point : ز (zāy), son z.",
+            "ب s'attache à ز ; ز, lui, ne s'attacherait pas à une lettre suivante."
+          ]
+        },
+        {
+          "id": "A-006.x3",
+          "sorte": "contraste",
+          "consigne": "Comparez ر dans جَارٌ et ز dans زَوْجٌ « un époux ».",
+          "ar": "جَارٌ",
+          "fr": "un voisin",
+          "raisonnement": [
+            "ر : un trait courbe sous la ligne, sans point.",
+            "ز : le même trait, avec un point dessus.",
+            "Piège fréquent : confondre ز avec ذ, qui a aussi un point dessus. ذ reste posé sur la ligne ; ز descend dessous."
+          ],
+          "contraste": {
+            "ar": "زَوْجٌ",
+            "fr": "un époux"
+          }
+        }
+      ]
+    },
+    {
+      "notion": "ز, ذ, ج : trois sons à ne pas confondre",
+      "comp": "A006.ecoute",
+      "items": [
+        {
+          "id": "A-006.x4",
+          "sorte": "direct",
+          "consigne": "Quel son entend-on à la fin de خُبْزٌ ?",
+          "ar": "خُبْزٌ",
+          "fr": "du pain",
+          "raisonnement": [
+            "La dernière lettre est ز : un z, comme dans « zéro ».",
+            "La langue reste derrière les dents : elle ne sort pas.",
+            "On lit khubzun."
+          ]
+        },
+        {
+          "id": "A-006.x5",
+          "sorte": "variation",
+          "consigne": "Quels sons entend-on au début et à la fin de زَوْجٌ ?",
+          "ar": "زَوْجٌ",
+          "fr": "un époux",
+          "raisonnement": [
+            "Au début, ز : z.",
+            "À la fin, ج : un son proche de « dj » (approximation).",
+            "On lit zawjun : z, puis w sans voyelle, puis j."
+          ]
+        },
+        {
+          "id": "A-006.x6",
+          "sorte": "contraste",
+          "consigne": "Comparez le début de زَوْجٌ et celui de ذَابَ « il a fondu ».",
+          "ar": "ذَابَ",
+          "fr": "il a fondu",
+          "raisonnement": [
+            "زَوْجٌ commence par ز : z, la langue derrière les dents.",
+            "ذَابَ commence par ذ : dh, la langue entre les dents, la gorge vibre.",
+            "Piège fréquent : dire z pour ذ. Regardez la lettre : ذ reste posé sur la ligne (indication approchée, à relire par un arabophone)."
+          ],
+          "contraste": {
+            "ar": "زَوْجٌ",
+            "fr": "un époux"
+          }
+        }
+      ]
+    }
+  ],
+  "a_toi": {
+    "id": "A-006.t1",
+    "forme": "ecrire",
+    "consigne": "À vous : écrivez « froid » en touchant les lettres, de droite à gauche.",
+    "fr": "froid",
+    "rep": "بَارِدٌ",
+    "comp": "A006.lettres",
+    "indice": "Le mot contient la lettre sans point qui descend sous la ligne.",
+    "rappel": "ر : pas de point ; ز : un point dessus. Les deux descendent sous la ligne et ne s'attachent pas à la suivante.",
+    "correction": "بَارِدٌ : ب, ا, ر, د. ر n'a pas de point ; il ne s'attache pas à د.",
+    "inedite": {
+      "id": "A-006.t2",
+      "forme": "qcm",
+      "consigne": "Nouveau mot : quelle lettre finit حِبْرٌ « de l'encre » ?",
+      "ar": "حِبْرٌ",
+      "choix": [
+        "ر",
+        "ز",
+        "ذ"
+      ],
+      "rep": 0,
+      "comp": "A006.lettres",
+      "correction": "Le trait courbe sous la ligne, sans point : ر. On lit ḥibrun."
+    }
+  },
+  "aides": [
+    {
+      "partie": 1,
+      "notion": "ر et ز",
+      "simple": "ر et ز ont le même trait courbe qui descend sous la ligne. ر n'a pas de point ; ز a un point dessus. Ni l'une ni l'autre ne s'attache à la suivante.",
+      "exemple": {
+        "ar": "بَرِيدٌ",
+        "fr": "le courrier",
+        "explication": "ر au milieu, sans point ; ي recommence un groupe."
+      },
+      "compare": "د et ذ (séance 5) restent posés sur la ligne ; ر et ز descendent dessous.",
+      "erreur": "Confusion fréquente : ز et ذ, qui ont toutes deux un point dessus. Regardez la ligne : ز descend, ذ reste posé.",
+      "prerequis": {
+        "texte": "د et ذ, et les lettres qui ne s'attachent pas (séance 5).",
+        "seance": "A-005"
+      }
+    },
+    {
+      "partie": 2,
+      "notion": "ز, ذ, ج à l'oreille",
+      "simple": "Trois sons proches pour une oreille française : ز se dit z, ذ se dit la langue entre les dents, ج se rapproche de « dj ».",
+      "exemple": {
+        "ar": "زَوْجٌ",
+        "fr": "un époux",
+        "explication": "z au début, dj à la fin : zawjun."
+      },
+      "compare": "ز se dit comme le z de « zéro » ; ذ comme ث, mais la gorge vibre.",
+      "erreur": "Confusion fréquente : dire z pour ذ. Pour ذ, la langue avance un peu entre les dents.",
+      "prerequis": {
+        "texte": "ث et ذ, la langue entre les dents (séances 3 et 5).",
+        "seance": "A-005"
+      }
+    }
+  ],
+  "album": {
+    "titre": "Du pain chaud",
+    "dessin": "piece",
+    "ar": "خُبْزٌ حَارٌّ\nسَرِيرٌ جَدِيدٌ",
+    "fr": "du pain chaud\nun lit neuf",
+    "regle": "ر : pas de point\nز : un point dessus\nLes deux descendent sous la ligne\nNi l'une ni l'autre ne s'attache à la suivante",
+    "schema": {
+      "titre": "ر et ز",
+      "branches": [
+        {
+          "titre": "Sans point",
+          "items": [
+            "ر",
+            "حَارٌّ"
+          ]
+        },
+        {
+          "titre": "Un point dessus",
+          "items": [
+            "ز",
+            "خُبْزٌ"
+          ]
+        },
+        {
+          "titre": "Ne s'attachent pas à la suivante",
+          "items": [
+            "ا د ذ",
+            "ر ز",
+            "و"
+          ]
+        }
+      ],
+      "trous": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "forme": "qcm",
+        "consigne": "Question globale : où se passe la scène ?",
+        "choix": [
+          "dans une pièce de la maison",
+          "au marché",
+          "à l'école"
+        ],
+        "rep": 0,
+        "corrige": "Le texte parle de pain chaud et d'un lit neuf : c'est une pièce de la maison."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Détail : comment est le pain ?",
+        "choix": [
+          "chaud",
+          "froid",
+          "neuf"
+        ],
+        "rep": 0,
+        "corrige": "حَارٌّ = chaud ; froid se dirait بَارِدٌ."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Réemploi : quelle lettre finit خُبْزٌ ?",
+        "choix": [
+          "ز",
+          "ر",
+          "ذ"
+        ],
+        "rep": 0,
+        "corrige": "Le trait sous la ligne avec un point dessus : ز, khubzun."
+      }
+    ]
+  },
+  "conseils": {
+    "A006.lettres": "ر et ز : même trait sous la ligne ; regardez s'il y a un point dessus (ز) ou non (ر).",
+    "A006.ecoute": "Distinguez z (ز, langue derrière les dents), dh (ذ, langue entre les dents) et dj (ج) : répétez les trois à voix haute (approximations)."
+  },
+  "glossaire": [
+    {
+      "ar": "زَهْرَةٌ",
+      "fr": "une fleur"
+    },
+    {
+      "ar": "مَنْزِلٌ",
+      "fr": "une demeure"
+    },
+    {
+      "ar": "زَمِيلٌ",
+      "fr": "un camarade"
+    },
+    {
+      "ar": "تِلْمِيذٌ",
+      "fr": "un élève"
+    },
+    {
+      "ar": "رَجُلٌ",
+      "fr": "un homme"
+    },
+    {
+      "ar": "سَرِيرٌ",
+      "fr": "un lit"
+    },
+    {
+      "ar": "كُرْسِيٌّ",
+      "fr": "une chaise"
+    },
+    {
+      "ar": "خُبْزٌ",
+      "fr": "du pain"
+    },
+    {
+      "ar": "حَارٌّ",
+      "fr": "chaud"
+    },
+    {
+      "ar": "بَارِدٌ",
+      "fr": "froid"
+    },
+    {
+      "ar": "جَارٌ",
+      "fr": "un voisin"
+    },
+    {
+      "ar": "بَرِيدٌ",
+      "fr": "le courrier"
+    },
+    {
+      "ar": "زَوْجٌ",
+      "fr": "un époux"
+    },
+    {
+      "ar": "جِدَارٌ",
+      "fr": "un mur"
+    },
+    {
+      "ar": "جَدِيدٌ",
+      "fr": "neuf, nouveau"
+    },
+    {
+      "ar": "بَحْرٌ",
+      "fr": "la mer"
+    },
+    {
+      "ar": "حِبْرٌ",
+      "fr": "de l'encre"
+    },
+    {
+      "ar": "ذَابَ",
+      "fr": "il a fondu"
+    }
   ]
 }

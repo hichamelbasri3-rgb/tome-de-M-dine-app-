@@ -230,8 +230,13 @@ def controler_profil(s, sid, problemes):
 # V4 (lots 5C, 5H, 5I) : les cinq leçons pilotes ont des exemples corrigés, « À vous de jouer », les aides
 # « Je n'ai pas compris » et un schéma d'album à reconstruire. Les autres séances les recevront après validation.
 PILOTES = ("A-001", "A-002", "A-004", "B-001", "B-006")
-DECOUVERTE = ("A-001", "A-002", "A-004")
-DIALOGUES = ("B-005",)  # G2 : séances dont les dialogues suivent les dix activités demandées (étendu au fil de la généralisation)  # G1b : séances de l'alphabet soumises aux trois niveaux (étendu au fil de la généralisation)
+# G3 à G5 (arbitrage du 12 décembre 2026) : séances passées au format V4 après les pilotes, mêmes exigences.
+GENERALISEES = ("A-003", "A-005", "A-006", "A-007", "A-008", "A-009", "A-010", "A-011")
+V4 = PILOTES + GENERALISEES
+# G1b : séances de l'alphabet soumises aux trois niveaux (acquis, en apprentissage, découverte)
+DECOUVERTE = ("A-001", "A-002", "A-004") + tuple(s for s in GENERALISEES if s.startswith("A-"))
+ARTICLE = "A-011"  # séance qui enseigne l'article الْ (G1b : il ne rend pas un mot illisible à partir de là)
+DIALOGUES = ("B-005",)  # G2 : séances dont les dialogues suivent les dix activités demandées (étendu au fil de la généralisation)
 # Lettres d'un mot pour les niveaux de l'alphabet : hamza portée = sa lettre support + ء ; ى et ة restent des lettres à part.
 SUPPORTS = {"أ": "اء", "إ": "اء", "آ": "اء", "ؤ": "وء", "ئ": "يء"}
 
@@ -246,7 +251,7 @@ CHAMPS_AIDE = ("simple", "exemple", "compare", "erreur", "prerequis")
 def controler_v4(s, sid, problemes, ids_seances):
     """P01 (3 exemples par notion), P02 (raisonnement), P05/P06 (aides graduées, production autonome), 5H, 5I."""
     def p(msg): problemes.append("%s (V4) : %s" % (sid, msg))
-    pilote = sid in PILOTES
+    pilote = sid in V4
     # Correction (arbitrage du 12 décembre 2026) : chaque correction dit pourquoi (une phrase en français, pas seulement la réponse)
     # et comment réussir une question semblable (un conseil par compétence, affiché sous la correction).
     if pilote:
@@ -622,11 +627,11 @@ def main():
         txt = chaines({k: s[k] for k in ("titre_ar", "mots", "glossaire", "contenu", "exercices", "quiz", "rappel", "album") if k in s})
         vus_par_n.append((s["n"], s["id"], {base(t) for x in txt for t in tokens_arabes(x)}))
         # P13 : ce que la séance montre hors de son album (l'album vient en fin de leçon et ne s'enseigne pas lui-même)
-        if s["id"] in PILOTES and s["id"].startswith("B-") and "album" in s:
+        if s["id"] in V4 and s["id"].startswith("B-") and "album" in s:
             sans_album = chaines({k: s[k] for k in ("titre_ar", "mots", "glossaire", "contenu", "exercices", "quiz", "rappel") if k in s})
             album_seul.append((s["n"], s["id"], {base(t) for x in sans_album for t in tokens_arabes(x)}, s["album"]))
     for n, sid, _ in vus_par_n:
-        if sid not in PILOTES or not sid.startswith("B-"):
+        if sid not in V4 or not sid.startswith("B-"):
             continue
         deja = set().union(*(v for m, _, v in vus_par_n if m <= n))
         s = json.load(open(os.path.join(CONTENU, "seances", sid + ".json"), encoding="utf-8"))
@@ -647,17 +652,22 @@ def main():
     #   seule la lettre ciblée est demandée (choix qui ne diffèrent que par elle, copie d'un modèle, lettres nommées).
     noms_lettres = {x["lettre"]: x["nom"] for x in json.load(open(os.path.join(CONTENU, "alphabet.json"), encoding="utf-8"))["lettres"]}
     seances_a = sorted((json.load(open(c, encoding="utf-8")) for c in glob.glob(os.path.join(CONTENU, "seances", "A-*.json"))), key=lambda s: s["n"])
-    appris, mots_avant = set(), set()
+    appris, mots_avant, article = set(), set(), False
     for s in seances_a:
         sid = s["id"]
+        # G3 : dès la séance qui l'enseigne, l'article الْ se lit comme un signe ; seul le nom qui le suit compte
+        article = article or sid == ARTICLE
+        def lettres_mot(t):
+            sq = squelette(t)
+            return lettres_de(sq[2:] if article and sq.startswith("ال") and len(sq) > 3 else sq)
         cibles = set().union(set(), *(lettres_de(m["ar"]) for m in s["mots"] if m.get("cat") == "lettre"),
                              *(lettres_de(b["formes"][0]) for b in s.get("contenu", []) if b.get("t") == "formes"))
         avant, ici = set(appris), appris | cibles
         mots_ici = {base(m["ar"]) for m in s["mots"]}
         def niveau(t):
-            if base(t) in mots_avant or lettres_de(t) <= avant:
+            if base(t) in mots_avant or lettres_mot(t) <= avant:
                 return "acquis"
-            return "apprentissage" if base(t) in mots_ici or lettres_de(t) <= ici else "decouverte"
+            return "apprentissage" if base(t) in mots_ici or lettres_mot(t) <= ici else "decouverte"
         appris, mots_avant = ici, mots_avant | mots_ici
         if sid not in DECOUVERTE:
             continue
@@ -674,6 +684,11 @@ def main():
         items += s.get("quiz", []) + s.get("rappel", []) + [b for b in s.get("contenu", []) if b.get("t") == "verif"]
         items += [x for x in (s.get("a_toi"), (s.get("a_toi") or {}).get("inedite")) if x]
         for it in items:
+            # le sens d'un mot de découverte se montre, il ne se demande pas
+            if re.search("veut dire|signifie", it.get("consigne", "")):
+                durs = sorted({tk for x in (it.get("consigne", ""), it.get("ar", "")) for tk in tokens_arabes(x) if len(squelette(tk)) > 1 and niveau(tk) == "decouverte"})
+                if durs:
+                    problemes.append("%s (G1b, découverte) : %s demande le sens d'un mot de découverte : %s" % (sid, it.get("id", "?"), " ".join(durs)))
             for champ in ("rep", "modele", "mot", "paires", "elements", "mots", "choix"):
                 if champ not in it or (champ == "rep" and not isinstance(it[champ], str)):
                     continue

@@ -126,7 +126,7 @@
             "ع"
           ],
           "rep": 0,
-          "corrige": "غُرْفَةٌ : gh, r grasseyé.",
+          "corrige": "غُرْفَةٌ commence par un raclement avec la voix : غ.",
           "mot": "غ",
           "id": "A-010.e0.1",
           "comp": "A010.ecoute"
@@ -164,13 +164,13 @@
       "consigne": "Écoutez, puis choisissez le mot entendu.",
       "items": [
         {
-          "audio": "غَالٍ",
+          "audio": "غَابَ",
           "choix": [
-            "غَالٍ",
-            "خَالٌ"
+            "غَابَ",
+            "خَابَ"
           ],
           "rep": 0,
-          "corrige": "غَالٍ = cher ; خَالٌ = un oncle maternel.",
+          "corrige": "غَابَ (il s'est absenté) commence par un raclement avec la voix : غ. خَابَ (il a échoué) commence par un souffle : خ.",
           "mot": "غ",
           "id": "A-010.e1.1",
           "comp": "A010.ecoute"
@@ -188,7 +188,7 @@
             "ع"
           ],
           "rep": 0,
-          "corrige": "غ (ghayn).",
+          "corrige": "غ porte un point au-dessus ; ع n'en a pas.",
           "mot": "غ",
           "id": "A-010.e2.1",
           "comp": "A010.lettres"
@@ -215,7 +215,7 @@
             "ء"
           ],
           "rep": 0,
-          "corrige": "عَيْنٌ commence par ع.",
+          "corrige": "عَيْنٌ commence par la forme ouverte, sans point : ع.",
           "mot": "ع",
           "id": "A-010.e2.3",
           "comp": "A010.lettres"
@@ -252,24 +252,23 @@
       "items": [
         {
           "mots": [
-            "س",
+            "ب",
             "ا",
-            "ع",
-            "ة"
+            "ع"
           ],
-          "fr": "sāʿatun : une montre",
-          "corrige": "سَاعَةٌ",
+          "fr": "bāʿa : il a vendu",
+          "corrige": "بَاعَ : ب, ا, ع. Le a long s'écrit avec ا ; ع, seul après ا, finit le mot.",
           "id": "A-010.e4.1",
           "comp": "A010.lettres"
         },
         {
           "mots": [
+            "ص",
             "ع",
-            "ي",
-            "ن"
+            "ب"
           ],
-          "fr": "ʿaynun : un œil",
-          "corrige": "عَيْنٌ",
+          "fr": "ṣaʿbun : difficile",
+          "corrige": "صَعْبٌ : ص, ع, ب. Au milieu, ع est fermé en boucle, sans point.",
           "id": "A-010.e4.2",
           "comp": "A010.lettres"
         }
@@ -280,9 +279,9 @@
       "consigne": "Dictée : écoutez le mot et écrivez-le.",
       "items": [
         {
-          "audio": "غُرْفَةٌ",
-          "fr": "indice : une chambre",
-          "modele": "غُرْفَةٌ",
+          "audio": "غَدًا",
+          "fr": "indice : demain",
+          "modele": "غَدًا",
           "id": "A-010.e5.1",
           "comp": "A010.ecoute"
         },
@@ -306,7 +305,7 @@
         "خ"
       ],
       "rep": 0,
-      "corrige": "غ (ghayn).",
+      "corrige": "غ s'approche du r grasseyé ; ر est un r roulé ; خ est un souffle raclé.",
       "mot": "غ",
       "id": "A-010.q1",
       "comp": "A010.lettres"
@@ -334,21 +333,21 @@
         "خ"
       ],
       "rep": 0,
-      "corrige": "ع (ʿayn).",
+      "corrige": "ع n'a aucun point ; غ et خ ont un point dessus.",
       "mot": "ع",
       "id": "A-010.q3",
       "comp": "A010.lettres"
     },
     {
       "forme": "qcm",
-      "consigne": "Que veut dire عَيْنٌ ?",
+      "consigne": "Que veut dire صَعْبٌ ?",
       "choix": [
-        "un œil",
-        "une heure",
-        "une chambre"
+        "difficile",
+        "loin",
+        "petit"
       ],
       "rep": 0,
-      "corrige": "عَيْنٌ = un œil.",
+      "corrige": "صَعْبٌ = difficile ; « loin » se dit بَعِيدٌ, « petit » صَغِيرٌ.",
       "id": "A-010.q4",
       "comp": "A010.lettres"
     },
@@ -371,27 +370,27 @@
         "propre"
       ],
       "rep": 0,
-      "corrige": "صَغِيرٌ = petit.",
+      "corrige": "صَغِيرٌ = petit ; « grand » et « propre » se disent autrement.",
       "id": "A-010.q6",
       "comp": "A010.lettres"
     },
     {
       "forme": "ecrire",
       "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
-      "audio": "سَاعَةٌ",
-      "fr": "indice : une montre",
-      "rep": "سَاعَةٌ",
-      "corrige": "سَاعَةٌ",
+      "audio": "عَصِيرٌ",
+      "fr": "indice : du jus",
+      "rep": "عَصِيرٌ",
+      "corrige": "عَصِيرٌ : ع, ص, ي, ر. ع au début, ouvert, sans point ; le i long s'écrit avec ي.",
       "id": "A-010.q7",
       "comp": "A010.ecoute"
     },
     {
       "forme": "ecrire",
       "consigne": "Dictée : écoutez le mot, puis écrivez-le en touchant les lettres dans l'ordre.",
-      "audio": "عَيْنٌ",
-      "fr": "indice : un œil",
-      "rep": "عَيْنٌ",
-      "corrige": "عَيْنٌ",
+      "audio": "بَعِيدٌ",
+      "fr": "indice : loin",
+      "rep": "بَعِيدٌ",
+      "corrige": "بَعِيدٌ : ب, ع, ي, د. ع au milieu, fermé en boucle ; le i long s'écrit avec ي.",
       "id": "A-010.q8",
       "comp": "A010.ecoute"
     }
@@ -443,5 +442,322 @@
   "retenir": [
     "ع : pas de point ; غ : même corps, un point dessus. Ouverts au début, fermés en boucle au milieu.",
     "خ : raclement soufflé. غ : le même geste, avec la voix (خَالٌ « un oncle maternel », غَالٍ « cher »)."
+  ],
+  "exemples_corriges": [
+    {
+      "notion": "ع et غ : ouverts au début, fermés au milieu",
+      "comp": "A010.lettres",
+      "items": [
+        {
+          "id": "A-010.x1",
+          "sorte": "direct",
+          "consigne": "Quelle lettre commence عَصِيرٌ « du jus » ?",
+          "ar": "عَصِيرٌ",
+          "fr": "du jus",
+          "raisonnement": [
+            "La première lettre est un petit crochet ouvert vers la gauche, posé sur la ligne.",
+            "Elle n'a pas de point : c'est ع (ʿayn).",
+            "Elle s'attache à ص : on lit ʿaṣīrun."
+          ]
+        },
+        {
+          "id": "A-010.x2",
+          "sorte": "variation",
+          "consigne": "Où est ع dans بَعِيدٌ « loin » ?",
+          "ar": "بَعِيدٌ",
+          "fr": "loin",
+          "raisonnement": [
+            "De droite à gauche : ب, ع, ي, د.",
+            "Au milieu, ع est fermé en petite boucle, attaché des deux côtés.",
+            "On lit baʿīdun."
+          ]
+        },
+        {
+          "id": "A-010.x3",
+          "sorte": "contraste",
+          "consigne": "Comparez ع dans صَعْبٌ « difficile » et غ dans صَغِيرٌ « petit ».",
+          "ar": "صَعْبٌ",
+          "fr": "difficile",
+          "raisonnement": [
+            "صَعْبٌ : au milieu, la boucle fermée sans point : ع.",
+            "صَغِيرٌ : la même boucle avec un point dessus : غ.",
+            "Piège fréquent : chercher la forme ouverte au milieu du mot. Au milieu, ع et غ sont fermés : seul le point les distingue."
+          ],
+          "contraste": {
+            "ar": "صَغِيرٌ",
+            "fr": "petit"
+          }
+        }
+      ]
+    },
+    {
+      "notion": "خ et غ : le même geste, sans voix ou avec la voix",
+      "comp": "A010.ecoute",
+      "items": [
+        {
+          "id": "A-010.x4",
+          "sorte": "direct",
+          "consigne": "Quel son entend-on au début de غَدًا « demain » ?",
+          "ar": "غَدًا",
+          "fr": "demain",
+          "raisonnement": [
+            "La première lettre est غ : un son raclé au fond de la gorge, avec la voix.",
+            "Le r grasseyé français en donne une idée approchée.",
+            "On lit ghadan : gh, puis -an à la fin."
+          ]
+        },
+        {
+          "id": "A-010.x5",
+          "sorte": "variation",
+          "consigne": "Quel son entend-on au début de خُبْزٌ « du pain » ?",
+          "ar": "خُبْزٌ",
+          "fr": "du pain",
+          "raisonnement": [
+            "خ : le même endroit de la gorge, mais sans voix : un souffle raclé.",
+            "La gorge ne vibre pas.",
+            "On lit khubzun, sans vibration au début."
+          ]
+        },
+        {
+          "id": "A-010.x6",
+          "sorte": "contraste",
+          "consigne": "Comparez غَابَ « il s'est absenté » et خَابَ « il a échoué ».",
+          "ar": "غَابَ",
+          "fr": "il s'est absenté",
+          "raisonnement": [
+            "غَابَ : raclement avec la voix, la gorge vibre.",
+            "خَابَ : raclement soufflé, la gorge ne vibre pas.",
+            "Piège fréquent : prononcer غ comme ر, du bout de la langue. غ se fait au fond de la gorge (indication approchée, à relire par un arabophone)."
+          ],
+          "contraste": {
+            "ar": "خَابَ",
+            "fr": "il a échoué"
+          }
+        }
+      ]
+    }
+  ],
+  "a_toi": {
+    "id": "A-010.t1",
+    "forme": "ecrire",
+    "consigne": "À vous : écrivez « petits » (au pluriel) en touchant les lettres, de droite à gauche.",
+    "fr": "petits (pluriel)",
+    "rep": "صِغَارٌ",
+    "comp": "A010.lettres",
+    "indice": "C'est le pluriel de صَغِيرٌ : la lettre à point du milieu reste, et ا remplace ي.",
+    "rappel": "ع : pas de point ; غ : un point dessus. Au milieu du mot, les deux sont fermés en boucle.",
+    "correction": "صِغَارٌ : ص, غ, ا, ر. غ porte un point ; ا ne s'attache pas à ر.",
+    "inedite": {
+      "id": "A-010.t2",
+      "forme": "qcm",
+      "consigne": "Nouveau mot : quelle lettre est au milieu de بَعْدَ « après » ?",
+      "ar": "بَعْدَ",
+      "choix": [
+        "ع",
+        "غ",
+        "ح"
+      ],
+      "rep": 0,
+      "comp": "A010.lettres",
+      "correction": "Une boucle fermée, sans point, au milieu : ع. On lit baʿda."
+    }
+  },
+  "aides": [
+    {
+      "partie": 1,
+      "notion": "ع et غ",
+      "simple": "ع et غ ont le même corps. ع n'a pas de point ; غ a un point dessus. Ouverts au début, ils sont fermés en boucle au milieu.",
+      "exemple": {
+        "ar": "بَعِيدٌ",
+        "fr": "loin",
+        "explication": "Boucle fermée sans point au milieu : ع."
+      },
+      "compare": "ح et خ (séance 4) gardent presque la même forme partout ; ع et غ changent beaucoup selon leur place.",
+      "erreur": "Confusion fréquente : ne pas reconnaître ع au milieu, fermé en boucle. Regardez la petite boucle.",
+      "prerequis": {
+        "texte": "Les formes d'une lettre selon sa place (séance 1).",
+        "seance": "A-001"
+      }
+    },
+    {
+      "partie": 2,
+      "notion": "خ et غ",
+      "simple": "خ et غ se font au même endroit, au fond de la gorge. خ est soufflé, sans voix ; غ est dit avec la voix.",
+      "exemple": {
+        "ar": "غَدًا",
+        "fr": "demain",
+        "explication": "Raclement avec la voix au début : ghadan."
+      },
+      "compare": "Posez deux doigts sur la gorge : elle vibre pour غ, pas pour خ.",
+      "erreur": "Confusion fréquente : dire غ comme un r roulé. Le bout de la langue ne bouge pas.",
+      "prerequis": {
+        "texte": "La lettre خ (séance 4).",
+        "seance": "A-004"
+      }
+    }
+  ],
+  "album": {
+    "titre": "Une petite rue",
+    "dessin": "marche",
+    "ar": "شَارِعٌ صَغِيرٌ\nعَصِيرٌ رَخِيصٌ",
+    "fr": "une petite rue\ndu jus bon marché",
+    "regle": "ع : pas de point\nغ : un point dessus\nAu milieu : fermés en boucle\nغ avec la voix, خ soufflé",
+    "schema": {
+      "titre": "ع et غ",
+      "branches": [
+        {
+          "titre": "Sans point",
+          "items": [
+            "ع",
+            "عَصِيرٌ"
+          ]
+        },
+        {
+          "titre": "Un point dessus",
+          "items": [
+            "غ",
+            "صَغِيرٌ"
+          ]
+        },
+        {
+          "titre": "Au fond de la gorge",
+          "items": [
+            "خ soufflé",
+            "غ avec la voix"
+          ]
+        }
+      ],
+      "trous": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "forme": "qcm",
+        "consigne": "Question globale : où se passe la scène ?",
+        "choix": [
+          "dans une petite rue",
+          "dans une chambre",
+          "à l'école"
+        ],
+        "rep": 0,
+        "corrige": "شَارِعٌ صَغِيرٌ = une petite rue ; on y vend du jus bon marché."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Détail : comment est le jus ?",
+        "choix": [
+          "bon marché",
+          "froid",
+          "cher"
+        ],
+        "rep": 0,
+        "corrige": "عَصِيرٌ رَخِيصٌ : du jus bon marché ; le texte ne dit rien de sa fraîcheur."
+      },
+      {
+        "forme": "qcm",
+        "consigne": "Réemploi : quelle lettre est au milieu de صَغِيرٌ ?",
+        "choix": [
+          "غ",
+          "ع",
+          "خ"
+        ],
+        "rep": 0,
+        "corrige": "Une boucle fermée avec un point : غ, ṣaghīrun."
+      }
+    ]
+  },
+  "conseils": {
+    "A010.lettres": "ع et غ : au milieu du mot, cherchez la petite boucle fermée, puis le point (aucun : ع ; un dessus : غ).",
+    "A010.ecoute": "خ et غ se font au même endroit de la gorge ; غ avec la voix, خ soufflé (approximation)."
+  },
+  "glossaire": [
+    {
+      "ar": "عَيْنٌ",
+      "fr": "un œil"
+    },
+    {
+      "ar": "سَاعَةٌ",
+      "fr": "une montre, une heure"
+    },
+    {
+      "ar": "غُرْفَةٌ",
+      "fr": "une chambre"
+    },
+    {
+      "ar": "صَغِيرٌ",
+      "fr": "petit"
+    },
+    {
+      "ar": "خَالٌ",
+      "fr": "un oncle maternel"
+    },
+    {
+      "ar": "غَالٍ",
+      "fr": "cher"
+    },
+    {
+      "ar": "مَطْعَمٌ",
+      "fr": "un restaurant"
+    },
+    {
+      "ar": "خُبْزٌ",
+      "fr": "du pain"
+    },
+    {
+      "ar": "عَصِيرٌ",
+      "fr": "du jus"
+    },
+    {
+      "ar": "بَعِيدٌ",
+      "fr": "loin"
+    },
+    {
+      "ar": "صَعْبٌ",
+      "fr": "difficile"
+    },
+    {
+      "ar": "غَدًا",
+      "fr": "demain"
+    },
+    {
+      "ar": "غَابَ",
+      "fr": "il s'est absenté"
+    },
+    {
+      "ar": "خَابَ",
+      "fr": "il a échoué"
+    },
+    {
+      "ar": "صِغَارٌ",
+      "fr": "petits (pluriel)"
+    },
+    {
+      "ar": "بَعْدَ",
+      "fr": "après"
+    },
+    {
+      "ar": "بَاعَ",
+      "fr": "il a vendu"
+    },
+    {
+      "ar": "شَارِعٌ",
+      "fr": "une rue"
+    },
+    {
+      "ar": "رَخِيصٌ",
+      "fr": "bon marché"
+    }
   ]
 }
