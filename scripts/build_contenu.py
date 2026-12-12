@@ -586,13 +586,17 @@ def main():
 
     # P03 (V4) : les exemples corrigés, « À vous de jouer » et les aides d'une leçon pilote de module B n'emploient
     # que des mots déjà montrés (dans cette séance ou une séance d'avant). Module A : les mots sont montrés comme des formes.
-    vus_par_n = []
+    vus_par_n, album_seul = [], []
     for chemin in glob.glob(os.path.join(CONTENU, "seances", "*.json")):
         s = json.load(open(chemin, encoding="utf-8"))
         if s.get("type") == "revision":
             continue
         txt = chaines({k: s[k] for k in ("titre_ar", "mots", "glossaire", "contenu", "exercices", "quiz", "rappel", "album") if k in s})
         vus_par_n.append((s["n"], s["id"], {base(t) for x in txt for t in tokens_arabes(x)}))
+        # P13 : ce que la séance montre hors de son album (l'album vient en fin de leçon et ne s'enseigne pas lui-même)
+        if s["id"] in PILOTES and s["id"].startswith("B-") and "album" in s:
+            sans_album = chaines({k: s[k] for k in ("titre_ar", "mots", "glossaire", "contenu", "exercices", "quiz", "rappel") if k in s})
+            album_seul.append((s["n"], s["id"], {base(t) for x in sans_album for t in tokens_arabes(x)}, s["album"]))
     for n, sid, _ in vus_par_n:
         if sid not in PILOTES or not sid.startswith("B-"):
             continue
@@ -603,6 +607,11 @@ def main():
                 # « وَ » ou « فَ » collé au mot (وَالْكِتَابُ) : c'est le mot qui doit avoir été montré
                 if base(t) not in deja and base(re.sub("^[وف][\u064B-\u0652]*", "", t)) not in deja:
                     problemes.append("%s (V4, P03) : mot jamais montré avant cette séance : %s" % (sid, t))
+    for n, sid, ici, album in album_seul:
+        deja = ici.union(*(v for m, _, v in vus_par_n if m < n))
+        for t in tokens_arabes(album["ar"]):
+            if base(t) not in deja and base(re.sub("^[وف][\u064B-\u0652]*", "", t)) not in deja:
+                problemes.append("%s (V4, P13) : mot d'album jamais montré : %s" % (sid, t))
     # Un exercice qui note un mot (« mot ») doit viser une carte : une lettre, un mot ou une expression d'une séance
     for chemin in sorted(glob.glob(os.path.join(CONTENU, "seances", "*.json"))):
         s = json.load(open(chemin, encoding="utf-8"))

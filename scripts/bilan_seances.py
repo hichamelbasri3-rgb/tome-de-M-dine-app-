@@ -5,10 +5,10 @@ import glob, json, collections
 AUTO = {'libre', 'oral', 'redaction', 'rapide'}
 # État des demandes du cahier, séance par séance (mis à jour à la main après chaque correction ; « à faire » = contenu à écrire puis à relire).
 ETAT = {
-    'A-001': ('fait', 'Lots 1 et 3 : règle, بَابٌ / كِتَابٌ / كَلْبٌ, vérification, dictées en copie guidée, 6 étapes. V2 lot 3 : 2 productions au quiz, objectif qui ne donne plus la réponse de la devinette.'),
-    'A-002': ('fait', 'Lot 1 : astuce retirée, trois associations, بَيْ = bay. V2 lot 3 : 6 étapes, 3 vérifications, compétences brèves / longues / ay-aw.'),
+    'A-001': ('fait', 'Lots 1 et 3 : règle, بَابٌ / كِتَابٌ / كَلْبٌ, vérification, dictées en copie guidée, 6 étapes. V2 lot 3 : 2 productions au quiz, objectif qui ne donne plus la réponse de la devinette. V4 pilote : 3 exemples corrigés par notion, « À vous de jouer », 2 aides, album nouveau avec schéma.'),
+    'A-002': ('fait', 'Lot 1 : astuce retirée, trois associations, بَيْ = bay. V2 lot 3 : 6 étapes, 3 vérifications, compétences brèves / longues / ay-aw. V4 pilote : exemples corrigés, 3 aides, schéma d’album.'),
     'A-003': ('fait', 'Écoute de بَيْتٌ avant l’explication ; 3 vérifications (lettre, soukoun, nombre) ; nombres en compétence à part.'),
-    'A-004': ('fait', 'Exemple جَ حَ خَ (seul le point change) ; 2 vérifications ; corrigés qui disent quel point a été confondu.'),
+    'A-004': ('fait', 'Exemple جَ حَ خَ (seul le point change) ; 2 vérifications ; corrigés qui disent quel point a été confondu. V4 pilote : exemples corrigés, 2 aides, album nouveau avec schéma ; fiches de lettres avec pistes.'),
     'A-005': ('fait', '2 vérifications (د ne s’attache pas ; chadda) ; écriture de سُكَّرٌ avec ses signes.'),
     'A-006': ('fait', 'Consigne du ر roulé (à relire) ; vérification à l’œil et à l’oreille séparées.'),
     'A-007': ('fait', '2 vérifications (ش à l’œil, س / ث à l’oreille) ; nombres en compétence à part.'),
@@ -20,12 +20,12 @@ ETAT = {
     'A-013': ('fait', '2 vérifications (م final, ى de عَلَى) ; dictée de عَلَى.'),
     'A-014': ('fait', '3 vérifications (ه / ح à l’oreille, hamza sur و, hamza de liaison) ; dictée de أَخٌ.'),
     'A-015': ('fait', 'Conclusion remplacée par un vrai bilan (le quiz dit l’acquis et le reste) ; 3 vérifications (aw, ة, و qui ne touche pas).'),
-    'B-001': ('fait', 'Lecture de la fin du mot (-un, muet à la pause) ; production (هَٰذَا مِفْتَاحٌ.). V2 lot 3 : démonstratif, question, réponse nominale distingués ; écriture guidée ; transfert.'),
+    'B-001': ('fait', 'Lecture de la fin du mot (-un, muet à la pause) ; production (هَٰذَا مِفْتَاحٌ.). V2 lot 3 : démonstratif, question, réponse nominale distingués ; écriture guidée ; transfert. V4 pilote : progression de Médine (stylo, livre, clé, question), rôle inversé, 3 aides, schéma.'),
     'B-002': ('fait', 'Objectif et devinette ; oui / non, puis rectifier ; 3 vérifications. V2 lot 3 : rappel, écriture, variantes مَنْ / مَا après une erreur (V14).'),
     'B-003': ('fait', 'Objectif et devinette ; même objet près puis loin ; 2 vérifications. V2 lot 3 : rappel, tri proche / éloigné en situations, réponse libre avec un autre objet.'),
     'B-004': ('fait', 'Lecture globale avant l’aide ; 2 vérifications. V2 lot 3 : rappel ; idée générale, détail, interlocuteurs, vocabulaire séparés.'),
     'B-005': ('fait', 'Lots 2 et 3 : variantes, critères, 6 étapes. V2 lot 3 : 3 vérifications, oral guidé avec amorces avant l’écrit.'),
-    'B-006': ('fait', 'Lots 1 à 3 : objectif sans réponse, contraste الْبَابُ مَفْتُوحٌ / الْبَابُ الْمَفْتُوحُ, quiz de 8 items, album « La chambre ».'),
+    'B-006': ('fait', 'Lots 1 à 3 : objectif sans réponse, contraste الْبَابُ مَفْتُوحٌ / الْبَابُ الْمَفْتُوحُ, quiz de 8 items, album « La chambre ». V4 pilote : contrastes phrase / groupe nominal, phrase inédite, 3 aides, schéma.'),
     'R-001': ('fait', 'Lot 5 : séances disponibles annoncées, « consolidation, pas une couverture complète ».'),
     'R-002': ('fait', 'Saut automatique ; ouverture directe et arrivée d’une source essayées (T15).'),
     'R-003': ('fait', 'Lot 5 : exercices et quiz répartis à parts égales entre lecture et écriture.'),

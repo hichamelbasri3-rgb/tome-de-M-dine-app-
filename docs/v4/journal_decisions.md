@@ -21,10 +21,14 @@ Règle : la V4 l'emporte en cas de contradiction ; les consignes antérieures re
 | J14 | 12 déc. 2026 | Tracé d'une lettre | V4 : animation du tracé | 5D : le temps « Observer » dévoile la lettre de droite à gauche ; ce n'est pas l'ordre réel des traits | Raccourci signalé dans le code ; un vrai ordre des traits demanderait des tracés dessinés à la main pour 29 lettres × 4 formes. |
 | J15 | 12 déc. 2026 | Lisibilité (5J) | D9 : barre « Réviser la sélection » transparente ; barre du bas en 6 colonnes pour 5 onglets (reste du lot 5A) | Fond plein sous la barre d'action ; barre du bas en 5 colonnes égales ; à 360 px et moins, libellés sans espacement et pastille plus compacte | Nouveaux essais : `tests/affichage.js` (6 largeurs, rotation, zoom 200 %, clair et sombre, 6 écrans) et `recette.js V4d9` ; tous deux échouaient avant la correction (`docs/v4/preuves/lot5j_affichage_avant.md`). Non mesurable ici : vrai clavier virtuel, Safari, lecteur d'écran. |
 | J16 | 12 déc. 2026 | Deux notions dans une même partie | L'appli n'affichait que la première aide d'une partie | 5H : une aide « Je n'ai pas compris » par notion importante, même si deux notions précèdent la même vérification (A-001) | Défaut trouvé par `tests/e2e.js` (« il faut un « Je n'ai pas compris » par partie ») ; corrigé dans l'appli, l'attente de l'essai est inchangée. |
+| J17 | 12 déc. 2026 | Contrôles de la grille P (lot 6) | P13 et P07 vérifiés à la main seulement | Nouveau contrôle P13 dans `build_contenu.py` (mots d'album déjà montrés, pilotes du module B) ; essai `recette.js V4lettres` (P07, P08, 29 fiches) ; `scripts/test_v4.py` : 17 défauts provoqués sur copies, tous refusés | Albums du module A : mots montrés avec aide, questions non notées ; écart à P13 au sens strict laissé à l'arbitrage de l'utilisateur. |
 
 ## Commits par lot
 
 | Lot | Commit | Contenu |
 |---|---|---|
 | Audit | (avec le lot 4 bis) | `docs/v4/audit_initial.md` |
-| 4 bis + 5A | voir `git log` | V25 à V33 corrigés, preuves avant / après ; cinq espaces et première activité |
+| 4 bis + 5A | c52ee95 | V25 à V33 corrigés, preuves avant / après ; cinq espaces et première activité |
+| 5B à 5I | 9341390, 6506b39 | volets, exemples corrigés, À vous de jouer, fiches des lettres, référentiel audio, aides, schéma d'album ; T16 et journal J10 à J14 |
+| 5J, 5K | 634b4ff | lisibilité (D9, barre du bas), une aide par notion, essais d'affichage, captures et durées des pilotes |
+| 6 | voir `git log` | défauts provoqués, contrôle P13, essai V4lettres, livrables (référentiel, matrice, couverture, rapport, validation linguistique) |

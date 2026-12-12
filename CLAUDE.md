@@ -253,6 +253,14 @@ Elles s'ajoutent au guide ci-dessus, pour B-007 et toutes les suivantes, et pour
 - Recette : `node tests/recette.js` (T01 à T20) ; démonstrations nommées : `node tests/recette.js L3 L4 L4routes L5album` ; `DETAIL=1` donne la pile d'erreur. Captures : `node tests/captures.js <dossier> [noms]`.
 - Non vérifiable ici : Safari, vrais téléphones, voix arabes, lecteur d'écran, vrai changement de jour, essai à dix personnes.
 
+## Ordres V4 (7 décembre 2026, travail du 7 au 12 décembre 2026)
+- Ordres de l'utilisateur (PDF privé, hors dépôt) : audit, lot 4 bis (V25-V34), lots 5A-5K, lot 6 (P01-P20). **Tout est sur la branche `ccr-ceb0d18e-now3g9`** : aucune fusion dans `main`, aucune mise en ligne, page d'essai dans Claude non mise à jour, **en attente de la validation des cinq pilotes** (A-001, A-002, A-004, B-001, B-006). B-007 et la suite restent hors périmètre.
+- Livrables : `docs/v4/` (audit, architecture pédagogique, journal des décisions J1-J17, référentiels exemples et audio, matrice des compétences, couverture, rapport de tests, validation linguistique, preuves, captures avant / après).
+- Appli : cinq espaces (Accueil, Parcours, Vocabulaire, Album, Profil) ; séance en volets affichés Rappel, Leçon, Exemples corrigés (pilotes), Exercices, Synthèse, Quiz (clés internes inchangées, `exemples` ajoutée) ; aides « Je n'ai pas compris » (5 aides par notion), « Revoir la règle », « À vous de jouer » + phrase inédite (réussite avec indice = « aide ») ; schéma d'album à reconstruire avant la synthèse ; fiches de lettres (nom arabe, 6 pistes, 3 mots, contrastes, tracé en 5 temps).
+- Champs de séance V4 (pilotes) : `exemples_corriges` (3 par notion : direct, variation, contraste ; raisonnement), `a_toi` (indice, rappel, correction, `inedite`), `aides` (partie, notion, simple, exemple, compare, erreur, prerequis), `album.schema`. Écrits par `work/v4/pilotes.py` (rejouable).
+- Contrôles : `build_contenu.py` → `controler_v4`, P03 et P13 ; `python3 -I scripts/test_v4.py` (défauts provoqués) ; `node tests/affichage.js` (5J) ; `node tests/captures_pilotes.js` ; recette V4volets, V4album, V4d9, V4lettres.
+- À trancher par l'utilisateur : durée de B-001 (≈ 33 min) et B-006 (≈ 37 min) ; P13 pour les albums du module A ; généralisation (dont dialogues de B-005 : répéter, inverser les rôles, changer de situation).
+
 ## Prochaine étape suggérée
 1. ~~Faire trancher les décisions ouvertes~~ (fait).
 2. Trier `banque_tout_a_revoir.json` (en cours, leçon par leçon).
@@ -260,3 +268,4 @@ Elles s'ajoutent au guide ci-dessus, pour B-007 et toutes les suivantes, et pour
 4. Construire l'unité pilote (fait : B-001, B-002), la faire valider par l'utilisateur, puis étendre.
 5. Faire essayer à l'utilisateur les séances corrigées et les nouveaux exercices, B-006 construite avec le guide ci-dessus (à essayer), puis B-007.
 6. Faire relire par un arabophone les points « à relire » du cahier, puis mener l'essai à dix personnes (`docs/protocole_essai_10.md`).
+7. V4 : faire valider les cinq pilotes (`docs/v4/rapport_tests.md`), puis seulement généraliser, fusionner dans `main` et mettre en ligne.

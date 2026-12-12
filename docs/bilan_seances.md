@@ -5,10 +5,10 @@ Légende : *vérif.* = questions jugées par l’application (hors réponses jug
 
 | Séance | Étapes | Quiz (vérif. / total) | Prod. | Éc. | Exercices (dont jugés par l’élève) | Vérifications du cours | Questions évaluées avec identifiant | Compétences (détaillées) | Questions fréquentes | Album |
 |---|---|---|---|---|---|---|---|---|---|---|
-| A-001 | 6 | 8 / 8 | 2 | 0 | 12 (2) | 1 | 20 / 20 | 4 (20 questions rattachées) | 5 |  |
+| A-001 | 6 | 8 / 8 | 2 | 0 | 12 (2) | 1 | 20 / 20 | 4 (20 questions rattachées) | 5 | oui |
 | A-002 | 6 | 8 / 8 | 2 | 2 | 13 (1) | 3 | 24 / 24 | 4 (24 questions rattachées) | 5 | oui |
 | A-003 | 6 | 8 / 8 | 2 | 2 | 14 (2) | 3 | 24 / 24 | 4 (24 questions rattachées) | 5 |  |
-| A-004 | 6 | 8 / 8 | 2 | 3 | 17 (2) | 2 | 26 / 26 | 3 (26 questions rattachées) | 5 |  |
+| A-004 | 6 | 8 / 8 | 2 | 3 | 17 (2) | 2 | 26 / 26 | 3 (26 questions rattachées) | 5 | oui |
 | A-005 | 6 | 8 / 8 | 2 | 3 | 15 (3) | 2 | 23 / 23 | 3 (23 questions rattachées) | 5 |  |
 | A-006 | 6 | 8 / 8 | 2 | 3 | 13 (2) | 2 | 22 / 22 | 2 (22 questions rattachées) | 5 |  |
 | A-007 | 6 | 8 / 8 | 2 | 3 | 13 (2) | 3 | 23 / 23 | 3 (23 questions rattachées) | 5 |  |
@@ -38,10 +38,10 @@ Le texte des demandes est dans le cahier (document privé, non versé au dépôt
 
 | Séance | État | Ce qui a été fait ou reste |
 |---|---|---|
-| A-001 | **fait** | Lots 1 et 3 : règle, بَابٌ / كِتَابٌ / كَلْبٌ, vérification, dictées en copie guidée, 6 étapes. V2 lot 3 : 2 productions au quiz, objectif qui ne donne plus la réponse de la devinette. |
-| A-002 | **fait** | Lot 1 : astuce retirée, trois associations, بَيْ = bay. V2 lot 3 : 6 étapes, 3 vérifications, compétences brèves / longues / ay-aw. |
+| A-001 | **fait** | Lots 1 et 3 : règle, بَابٌ / كِتَابٌ / كَلْبٌ, vérification, dictées en copie guidée, 6 étapes. V2 lot 3 : 2 productions au quiz, objectif qui ne donne plus la réponse de la devinette. V4 pilote : 3 exemples corrigés par notion, « À vous de jouer », 2 aides, album nouveau avec schéma. |
+| A-002 | **fait** | Lot 1 : astuce retirée, trois associations, بَيْ = bay. V2 lot 3 : 6 étapes, 3 vérifications, compétences brèves / longues / ay-aw. V4 pilote : exemples corrigés, 3 aides, schéma d’album. |
 | A-003 | **fait** | Écoute de بَيْتٌ avant l’explication ; 3 vérifications (lettre, soukoun, nombre) ; nombres en compétence à part. |
-| A-004 | **fait** | Exemple جَ حَ خَ (seul le point change) ; 2 vérifications ; corrigés qui disent quel point a été confondu. |
+| A-004 | **fait** | Exemple جَ حَ خَ (seul le point change) ; 2 vérifications ; corrigés qui disent quel point a été confondu. V4 pilote : exemples corrigés, 2 aides, album nouveau avec schéma ; fiches de lettres avec pistes. |
 | A-005 | **fait** | 2 vérifications (د ne s’attache pas ; chadda) ; écriture de سُكَّرٌ avec ses signes. |
 | A-006 | **fait** | Consigne du ر roulé (à relire) ; vérification à l’œil et à l’oreille séparées. |
 | A-007 | **fait** | 2 vérifications (ش à l’œil, س / ث à l’oreille) ; nombres en compétence à part. |
@@ -53,12 +53,12 @@ Le texte des demandes est dans le cahier (document privé, non versé au dépôt
 | A-013 | **fait** | 2 vérifications (م final, ى de عَلَى) ; dictée de عَلَى. |
 | A-014 | **fait** | 3 vérifications (ه / ح à l’oreille, hamza sur و, hamza de liaison) ; dictée de أَخٌ. |
 | A-015 | **fait** | Conclusion remplacée par un vrai bilan (le quiz dit l’acquis et le reste) ; 3 vérifications (aw, ة, و qui ne touche pas). |
-| B-001 | **fait** | Lecture de la fin du mot (-un, muet à la pause) ; production (هَٰذَا مِفْتَاحٌ.). V2 lot 3 : démonstratif, question, réponse nominale distingués ; écriture guidée ; transfert. |
+| B-001 | **fait** | Lecture de la fin du mot (-un, muet à la pause) ; production (هَٰذَا مِفْتَاحٌ.). V2 lot 3 : démonstratif, question, réponse nominale distingués ; écriture guidée ; transfert. V4 pilote : progression de Médine (stylo, livre, clé, question), rôle inversé, 3 aides, schéma. |
 | B-002 | **fait** | Objectif et devinette ; oui / non, puis rectifier ; 3 vérifications. V2 lot 3 : rappel, écriture, variantes مَنْ / مَا après une erreur (V14). |
 | B-003 | **fait** | Objectif et devinette ; même objet près puis loin ; 2 vérifications. V2 lot 3 : rappel, tri proche / éloigné en situations, réponse libre avec un autre objet. |
 | B-004 | **fait** | Lecture globale avant l’aide ; 2 vérifications. V2 lot 3 : rappel ; idée générale, détail, interlocuteurs, vocabulaire séparés. |
 | B-005 | **fait** | Lots 2 et 3 : variantes, critères, 6 étapes. V2 lot 3 : 3 vérifications, oral guidé avec amorces avant l’écrit. |
-| B-006 | **fait** | Lots 1 à 3 : objectif sans réponse, contraste الْبَابُ مَفْتُوحٌ / الْبَابُ الْمَفْتُوحُ, quiz de 8 items, album « La chambre ». |
+| B-006 | **fait** | Lots 1 à 3 : objectif sans réponse, contraste الْبَابُ مَفْتُوحٌ / الْبَابُ الْمَفْتُوحُ, quiz de 8 items, album « La chambre ». V4 pilote : contrastes phrase / groupe nominal, phrase inédite, 3 aides, schéma. |
 | R-001 | **fait** | Lot 5 : séances disponibles annoncées, « consolidation, pas une couverture complète ». |
 | R-002 | **fait** | Saut automatique ; ouverture directe et arrivée d’une source essayées (T15). |
 | R-003 | **fait** | Lot 5 : exercices et quiz répartis à parts égales entre lecture et écriture. |

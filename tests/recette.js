@@ -491,6 +491,27 @@ CAS.V4d9 = async () => {
   }
   return obs.join(' ; ');
 };
+// P07 / P08 (lot 6) : chaque fiche de lettre suit la progression sonore du livre audio (nom, brèves, longues,
+// soukoun, tanwīn, chadda), brèves et longues séparées ; trois mots repérés ; sans voix, « Écoute à vérifier ».
+CAS.V4lettres = async () => {
+  const ORDRE = ['Le nom', 'Voyelles brèves', 'Il allonge le son a', 'Voyelles longues', 'Soukoun dans une syllabe', 'Tanwīn', 'Chadda'];
+  const p = await ouvrir(neuf(), '#/alphabet/0');
+  const n = (await p.evaluate(async () => (await (await fetch('content/fr/alphabet.json')).json()).lettres.length));
+  const ko = [];
+  for (let k = 0; k < n; k++) {
+    await p.goto(URL + '#/alphabet/' + k); await p.waitForTimeout(250);
+    const titres = await p.locator('.piste strong').allInnerTexts();
+    const rangs = titres.map((t) => ORDRE.findIndex((o) => t.startsWith(o)));
+    const enOrdre = rangs.every((r, i) => r >= 0 && (i === 0 || r > rangs[i - 1]));
+    // P08 : une lettre ordinaire a ses brèves puis ses longues ; ا (allonge le son a) et ء (sur un support) ont leurs pistes propres.
+    const breveLongue = !titres.includes('Voyelles brèves') || titres.includes('Voyelles longues');
+    const mots = await p.locator('.mot-place').count(), sansVoix = /Écoute à vérifier/.test(await texte(p));
+    if (!(titres[0] === 'Le nom' && enOrdre && titres.length >= 2 && breveLongue && mots >= 2 && sansVoix)) ko.push(`lettre ${k + 1} : ${titres.join(' > ')} ; ${mots} mots ; sans voix signalé : ${sansVoix}`);
+  }
+  verifier(!ko.length, ko.join(' | '));
+  await capture(p, 'V4lettres');
+  return `${n} fiches : progression nom > brèves > longues > soukoun > tanwīn > chadda respectée (cas propres à ا et ء), au moins 2 mots repérés, « Écoute à vérifier » sans voix arabe`;
+};
 CAS.V19 = async () => {
   const obs = [];
   // 1. carte pas encore due, revue depuis Mes erreurs
