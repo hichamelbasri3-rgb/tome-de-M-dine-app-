@@ -1376,7 +1376,7 @@ async function lancerSeance(id) {
       ['compare', 'Compare avec une notion connue', () => montrer('compare', h('p', {}, ...mixte(a.compare)))],
       ['erreur', 'Explique mon erreur', () => montrer('erreur', ko ? h('p', { class: 'doux petit' }, `Ce point vous a déjà échappé ${ko} fois. L'erreur la plus fréquente :`) : h('p', { class: 'doux petit' }, 'L’erreur la plus fréquente sur ce point :'), h('p', {}, ...mixte(a.erreur)))],
       ['prerequis', 'Revoir le prérequis', prerequis]];
-    return h('details', { class: 'pas-compris', 'data-partie': a.partie }, h('summary', {}, `Je n’ai pas compris : ${a.notion}`),
+    return h('details', { class: 'pas-compris', 'data-partie': a.partie }, h('summary', {}, `Je n’ai pas compris : ${a.notion}`, ' ', h('span', { class: 'mention' }, 'aide facultative')),
       h('div', { class: 'choix-aides' }, choix.map(([k, t, f]) => h('button', { type: 'button', class: 'petit', 'data-aide': k, onclick: f }, t))), zone);
   };
   const comprendre = () => {
@@ -1386,7 +1386,7 @@ async function lancerSeance(id) {
     const lecon = h('div', { class: 'lecon' }, h('h2', {}, 'La leçon'));
     const suite = h('div', { hidden: true }, ...(s.exemples_corriges?.length ? pointArret('comprendre', exemples, 'exemples', 'Voir les exemples corrigés') : pointArret('comprendre', entrainer, 'entrainer', 'Passer aux exercices')));
     // Questions fréquentes : la réponse se déplie sous la question (flèche ⌄)
-    const faq = s.questions ? h('section', { class: 'faq', hidden: true }, h('h2', {}, 'Questions fréquentes'),
+    const faq = s.questions ? h('section', { class: 'faq', hidden: true }, h('h2', {}, 'Questions fréquentes ', h('span', { class: 'mention' }, 'facultatif')),
       h('p', { class: 'doux petit' }, 'Touchez une question pour déplier la réponse.'),
       s.questions.map((x) => h('details', { class: 'question' }, h('summary', {}, h('span', {}, ...mixte(x.q))), h('p', {}, ...mixte(x.r))))) : null;
     afficher(etapeHaut('Comprendre'), s.objectif ? null : titreSeance(), noteDecouverte(),
