@@ -243,7 +243,7 @@ Lancer automatiquement les contrôles sans navigateur à chaque push :
 ---
 
 ## MAD-006 — Généralisation : B-007 et la suite du module B
-- Priorité : P1 · Statut : **BLOQUÉ** (retour de l'audit MAD-001, décision du 13 décembre 2026) · Responsable actuel : Astra (cadrage) · Prochain intervenant : Claude Code
+- Priorité : P1 · Statut : **BLOQUÉ** (priorité à la pédagogie et à l’audio avant toute nouvelle leçon, MAD-009) · Responsable actuel : Astra (cadrage) · Prochain intervenant : Claude Code
 - Références : `PEDAGOGY.md` (guide, règles permanentes, format V4) ; `docs/programme_54_semaines.md`.
 
 ---
@@ -264,3 +264,16 @@ Appliquer F3 au-delà des pilotes : dans A-003, A-005 à A-010 et A-013 à A-015
 ### Observations
 Trouvé pendant les corrections MAD-001, hors de leur périmètre (pilotes). Aucune modification faite.
 
+
+---
+
+## MAD-009 — Audio et pédagogie avant extension
+- Priorité : P1 · Statut : **PRÊT** (diagnostic terminé, pilote à réaliser) · Responsable actuel : Claude Code · Prochain intervenant : Astra
+- Branche : `main` · Référence du diagnostic : `0510b99`. Coordonner avec F1 de MAD-001 et terminer les deux corrections déjà ouvertes.
+- [diagnostic et critères](docs/audits/MAD-009_audio_pedagogie.md) et [inventaire des 103 textes audio](docs/audits/MAD-009_ecoutes.md).
+
+### Objectif et critères
+1. Fiabiliser la lecture, les erreurs, les voix tardives et le retour du son, sans crédit fictif. Tester le bilan partiel sur A-004.
+2. Préparer A-004 avec le nom, les syllabes et le contraste dans la leçon. Distinguer une source audio disponible d'une entrée textuelle et d'une validation humaine. Relier le pilote à MAD-004. Ne pas déclarer une piste validée sans écoute.
+3. Vérifier la production autonome de B-001 et les consignes de A-001.q3/q5. Préparer les mesures de transfert et la reprise avec MAD-005. Conserver les tests historiques et documenter les limites.
+4. Ne pas généraliser, publier, payer ni transmettre de données à un prestataire sans décision du propriétaire. La réalisation du pilote reste à lancer par le propriétaire.

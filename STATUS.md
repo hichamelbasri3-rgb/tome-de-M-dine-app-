@@ -1,6 +1,6 @@
 # STATUS : état de MADINA
 
-- Dernière mise à jour : 13 décembre 2026 (Astra, contre-audit MAD-001 et MAD-002).
+- Dernière mise à jour : 13 décembre 2026 (Astra, diagnostic MAD-009).
 - Version : V4 généralisée (G1 à G6) et corrections MAD-001 ; service worker `mam-2026-12-13-mad001-1`.
 - Branche commune pour le développement et les audits : `main`.
 - Dernier commit fonctionnel : `3e5b655`.
@@ -9,7 +9,7 @@
 ## Situation actuelle
 - 26 séances construites (A-001 à A-015, B-001 à B-006, R-001 à R-005), au format V4 (révisions R adaptées).
 - Rien n'est publié ; page d'essai privée dans Claude mise à jour le 13 décembre 2026 sur `3e5b655` (version `1797174396-8e99`).
-- La généralisation (B-007 et la suite) attend le contre-audit MAD-001.
+- Priorité du propriétaire : pédagogie et audio avant toute nouvelle leçon.
 
 ## Dernière livraison
 - MAD-001 : F1 à F7 corrigés, chacun reproduit puis gardé par un test ([détail](docs/v4/rapport_tests.md), « MAD-001 »).
@@ -19,7 +19,7 @@
 ## Fonctionnalités opérationnelles
 - Séance en volets : Rappel, Leçon, Exemples corrigés, Exercices (« À vous de jouer »), Synthèse (schéma d'album), Quiz.
 - Aides par notion, conseils par compétence, corrections expliquées ; cartes à 4 notes, Mes erreurs, révisions R, épreuves, certificats.
-- Séance sur deux jours (B-005) ; écoute sans voix jamais créditée ; phrase inédite sans aide.
+- Séance sur deux jours (B-005) ; écoute indisponible à revoir (F1) ; phrase inédite sans aide.
 - Hors ligne, profil local, sauvegarde et restauration, rappels par agenda.
 
 ## Tâche active
@@ -48,8 +48,7 @@
 - Points du cahier « à arbitrer » (`DECISIONS.md`).
 
 ## Blocages
-- B-007 et la suite : attendre le contre-audit MAD-001 (décision du 13 décembre 2026).
-
+- B-007 et la suite : attendre le contre-audit et la décision pédagogique après MAD-009.
 ## Documents utiles
 `TASKS.md` (fiches MAD-001, MAD-002), `docs/v4/rapport_tests.md`, `docs/v4/tableau_seances.md`, `docs/audits/preuves_MAD-001/`.
 
@@ -57,4 +56,4 @@
 Claude Code.
 
 ## Prochaine action exacte
-Corriger les deux défauts du contre-audit, ajouter les régressions et transmettre les preuves à Astra.
+Corriger les deux défauts du contre-audit, ajouter les tests et transmettre les preuves à Astra. Lire MAD-009 pour les cas audio.

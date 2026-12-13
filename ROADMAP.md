@@ -10,17 +10,17 @@ Les étapes après l'audit sont **provisoires** : Astra les cadre (en fiches de 
 
 ## Maintenant
 1. MAD-001 et MAD-002 : corriger F1 et le calendrier après la coupure de B-005. [Contre-audit de 3e5b655](docs/audits/MAD-001_contre_audit.md)
-2. MAD-000 : audit de l'organisation du dépôt (Astra).
+2. MAD-009 : fiabiliser le son et tester le parcours débutant sur A-004 puis B-001. [diagnostic et critères](docs/audits/MAD-009_audio_pedagogie.md).
 3. MAD-008 : phrase inédite produite dans les séances A généralisées (à cadrer).
 
 ## Ensuite (provisoire, à cadrer par Astra)
-1. Valider les corrections après contre-audit avant de débloquer la suite.
+1. Valider les corrections après contre-audit et reprendre MAD-000 (organisation du dépôt).
 2. Relecture par un arabophone :
    - points « à relire » ;
    - 696 pistes audio ;
    - 167 segments nouveaux (MAD-004).
 3. Essai par le propriétaire des séances V4, puis essai à dix personnes (`docs/protocole_essai_10.md`, MAD-005).
-4. Reprendre la généralisation : B-007 puis la suite du module B, avec le guide de `PEDAGOGY.md` (MAD-006, bloqué par MAD-001).
+4. Reprendre la généralisation : B-007 puis la suite du module B, avec le guide de `PEDAGOGY.md` (MAD-006, après décision sur MAD-001 et MAD-009).
 5. Modules C, D, E, F et les révisions R qui en dépendent.
 6. Intégration continue gratuite, si le propriétaire l'accepte (MAD-003).
 7. Mise à jour de la page d'essai dans Claude, puis publication : seulement sur autorisation (MAD-007).
