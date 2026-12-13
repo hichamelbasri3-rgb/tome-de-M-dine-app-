@@ -805,8 +805,12 @@ CAS.G5revision = async () => {
 const voixSimulee = (mode) => `(() => {
   const voix = [{ name: 'Simulée', lang: 'ar-SA', localService: true, default: false, voiceURI: 'simulee' }];
   window.SpeechSynthesisUtterance = class { constructor(t) { this.text = t; } };
-  const speak = ${mode === 'parlante'} ? (u) => setTimeout(() => { u.onstart?.(); setTimeout(() => u.onend?.(), 50); }, 20)
-    : ${mode === 'panne'} ? (u) => setTimeout(() => u.onerror?.({ error: 'synthesis-failed' }), 20) : () => {};
+  window.__parles = []; // textes réellement « émis » (démarrés) par la voix simulée
+  const speak = ${mode === 'parlante'} ? (u) => setTimeout(() => { window.__parles.push(u.text); u.onstart?.(); setTimeout(() => u.onend?.(), 50); }, 20)
+    : ${mode === 'panne'} ? (u) => setTimeout(() => u.onerror?.({ error: 'synthesis-failed' }), 20)
+    : ${mode === 'interrompue'} ? (u) => setTimeout(() => { u.onstart?.(); setTimeout(() => u.onerror?.({ error: 'interrupted' }), 30); }, 20) // démarre puis coupée avant la fin
+    : ${mode === 'tardive'} ? (u) => setTimeout(() => { window.__parles.push(u.text); u.onstart?.(); setTimeout(() => u.onend?.(), 100); }, 3000) // part au bout de 3 s
+    : () => {};
   Object.defineProperty(window, 'speechSynthesis', { value: { getVoices: () => (${mode === 'absente'} ? [] : voix), speak, cancel() {}, pause() {}, resume() {}, speaking: false, addEventListener() {}, onvoiceschanged: null } });
 })()`;
 // MAD-001 F1 : une dictée écrite (libre + audio) sans voix utilisable n'est jamais jugée : clavier juste ou faux, ou papier.
@@ -823,6 +827,7 @@ CAS.F1dictee = async () => {
       await p.getByRole('button', { name: /Reprendre/ }).click();
       await p.locator(`[data-item="${cible}"]`).waitFor();
       if (mode !== 'parlante') await p.locator('[data-ecoute="a-verifier"]').waitFor({ timeout: 8000 });
+      else await p.locator(`[data-item="${cible}"][data-entendu]`).waitFor({ timeout: 4000 }); // témoin : répond une fois le son entendu jusqu'au bout (F1, contre-audit)
       if (rep === 'papier') { await p.getByRole('button', { name: 'Voir le corrigé' }).click(); await p.getByRole('button', { name: 'Juste', exact: true }).click(); }
       else await repondre(p, { ...item, forme: 'libre' }, rep === 'juste');
       const cont = p.getByRole('button', { name: 'Continuer' }); if (await cont.count()) await cont.last().click();
@@ -834,6 +839,66 @@ CAS.F1dictee = async () => {
     }
     obs.push(`${cible} : sans voix (absente, muette, panne ; clavier juste, faux, papier) non jugée, à vérifier, compétence intacte ; voix parlante : créditée`);
   }
+  return obs.join(' ; ');
+};
+// MAD-001 F1, contre-audit du 13 décembre 2026 : réponse donnée AVANT la détection d'une voix muette (600 ms, 2 s < 5 s),
+// et cas voisins (après le délai, voix interrompue, voix qui part trop tard, événement tardif après changement de question).
+// Chaque essai est isolé : un échec n'en masque pas un autre ; tous les échecs sont listés ensemble.
+CAS.F1avantDelai = async () => {
+  const obs = [], fautes = [];
+  const cas = [['A-004', 'A-004.e5.1'], ['A-004', 'A-004.e5.2'], ['B-006', 'B-006.e9.3']];
+  const essais = [['muette', 'juste', 600], ['muette', 'juste', 2000], ['muette', 'faux', 2000], ['muette', 'papier', 2000], ['muette', 'juste', 6000],
+    ['interrompue', 'juste', 600], ['tardive', 'juste', 600], ['parlante', 'juste', 600]];
+  for (const [sid, cible] of cas) {
+    const s = seance(sid), items = s.exercices.flatMap((g) => g.items), k = items.findIndex((x) => x.id === cible), item = items[k], apres = items[k + 1];
+    for (const [mode, rep, ms] of essais) {
+      const nom = `${cible} voix ${mode}, ${rep} à ${ms} ms`;
+      try {
+        const p = await ouvrir(neuf({ enCours: { id: sid, etape: 'entrainer', date: J1, tentative: `f1b${mode}${rep}${ms}`, reponses: avantItem(s, cible) } }), '#/seance/' + sid, { horloge: J1 + 'T10:00:00', init: voixSimulee(mode) });
+        await p.getByRole('button', { name: /Reprendre/ }).click();
+        await p.locator(`[data-item="${cible}"]`).waitFor();
+        await p.waitForTimeout(ms);
+        if (mode === 'parlante') await p.locator(`[data-item="${cible}"][data-entendu]`).waitFor({ timeout: 4000 });
+        let horsScore;
+        if (rep === 'papier') { await p.getByRole('button', { name: 'Voir le corrigé' }).click(); await p.getByRole('button', { name: 'Juste', exact: true }).waitFor();
+          horsScore = await p.locator('[data-ecoute-hors], [data-ecoute="a-verifier"]').count(); // vu AVANT de se juger
+          await p.getByRole('button', { name: 'Juste', exact: true }).click(); }
+        else { await repondre(p, { ...item, forme: 'libre' }, rep === 'juste'); horsScore = await p.locator('[data-ecoute-hors], [data-ecoute="a-verifier"]').count(); }
+        const cont = p.getByRole('button', { name: 'Continuer' }); if (await cont.count()) await cont.last().click();
+        if (apres) await p.locator(`[data-item="${apres.id}"]`).waitFor();
+        await p.waitForTimeout(mode === 'tardive' ? 3500 : 300); // laisse arriver un événement tardif
+        const e = await lireEtat(p), c = e.competences?.[item.comp], r = e.enCours?.reponses?.[cible], h = e.historique?.[cible];
+        const rApres = apres && e.enCours?.reponses?.[apres.id];
+        if (mode === 'parlante') {
+          if (!(c?.ok === 1 && !r?.statut && !e.ecoutes?.[cible] && h?.n === 1 && !horsScore)) fautes.push(`${nom} (témoin) : ${JSON.stringify({ c, r, h, ecoute: e.ecoutes?.[cible], horsScore })}`);
+        } else if (!(!c && r?.statut === 'non-juge' && h?.s === 'non-juge' && h?.n === 1 && e.ecoutes?.[cible] && !Object.keys(e.cartes || {}).length && horsScore)) {
+          fautes.push(`${nom} : ${JSON.stringify({ c, r, h, ecoute: e.ecoutes?.[cible], cartes: Object.keys(e.cartes || {}), horsScore })}`);
+        }
+        if (rApres) fautes.push(`${nom} : la question suivante ${apres.id} a reçu une réponse sans qu'on y réponde : ${JSON.stringify(rApres)}`);
+        await p.context().close();
+      } catch (err) { fautes.push(`${nom} : ${err.message.split('\n')[0]}`); }
+    }
+    obs.push(`${cible} : muette (600 ms, 2 s, 6 s ; juste, faux, papier), interrompue, tardive → non jugée, à reprendre, rien de crédité ; témoin parlant crédité une fois`);
+  }
+  // Cartes, sens « écoute » (reprise d'une écoute ratée depuis Mes erreurs) : réponse vue et notée à 600 ms, voix muette → carte inchangée.
+  for (const mode of ['muette', 'parlante']) {
+    const nom = `carte d'écoute كِتَابٌ, voix ${mode}`;
+    try {
+      const K = 'كِتَابٌ', carte = { box: 2, due: J1, ok: 1, ko: 0 };
+      const p = await ouvrir(neuf({ cartes: { [K]: carte }, introduits: { [K]: 'B-001' }, erreurs: { [K]: 1 }, raisons: { [K]: { ecoute: { le: J1, src: 'exercice', n: 1, seance: 'B-001' } } } }), '#/erreurs', { horloge: J1 + 'T10:00:00', init: voixSimulee(mode) });
+      await p.getByRole('button', { name: /Réviser la sélection/ }).click();
+      await p.locator('.grand-son').waitFor();
+      await p.waitForTimeout(600);
+      await p.getByRole('button', { name: 'Voir la réponse' }).click();
+      await p.locator('.note').first().click(); // « À revoir » : la pire note, qui renverrait la carte en boîte 1
+      await p.waitForTimeout(200);
+      const msg = await p.locator('[data-ecoute="a-verifier"]').count(), c = (await lireEtat(p)).cartes[K];
+      if (mode === 'muette' && !(msg === 1 && JSON.stringify(c) === JSON.stringify(carte))) fautes.push(`${nom} : ${JSON.stringify({ msg, c })}`);
+      if (mode === 'parlante' && !(msg === 0 && c.box === 1)) fautes.push(`${nom} (témoin) : la note n'a pas été prise : ${JSON.stringify({ msg, c })}`);
+      await p.context().close();
+    } catch (err) { fautes.push(`${nom} : ${err.message.split('\n')[0]}`); }
+  }
+  verifier(!fautes.length, `${fautes.length} échec(s) : ` + fautes.join(" ‖ "));
   return obs.join(' ; ');
 };
 // MAD-001 F2 : « À vous de jouer », phrase inédite (t2) : ni règle, ni indice, ni rappel avant la première réponse ;
@@ -931,6 +996,43 @@ CAS.F5dictee = async () => {
   }
   return 'A-004.e5.1, A-004.e5.2, B-006.e9.3 : sans « null », avec ou sans voix ; repères جَيْبٌ (début) et تَ + حْ + تَ (milieu)';
 };
+// MAD-002, contre-audit du 13 décembre 2026 : même profil avant, après « Terminer le jour 1 » et après la fin de B-005.
+// Le calendrier réserve 2, puis 1, puis 0 jour à la séance 20 ; le jour 1 fait n'est pas déplacé ; la date de fin n'est pas allongée.
+CAS.MAD002calendrier = async () => {
+  const faites = Object.fromEntries(['A-001', 'A-002', 'A-003', 'A-004', 'A-005', 'A-006', 'A-007', 'A-008', 'A-009', 'A-010', 'A-011', 'A-012', 'A-013', 'A-014', 'A-015', 'B-001', 'B-002', 'B-003', 'B-004'].map((x) => [x, { date: '2026-12-01' }]));
+  const base = neuf({ seances: faites, reglages: { jours: [0, 1, 2, 3, 4, 5, 6], minParJour: 30, parcours: 'standard' } });
+  const premier = seance('B-005').exercices[0].items[0].id, fautes = [];
+  const vue = async (etat, jour) => { // séances 20 de la semaine, celle du jour, date de fin
+    const p = await ouvrir(etat, '#/semaine', { horloge: jour + 'T10:00:00' });
+    const jours = await p.locator('.jour-semaine').evaluateAll((l) => l.map((b) => ({ auj: b.classList.contains('aujourdhui'), n: b.querySelector('.jour-seance').textContent.split(', ') })));
+    const k = jours.findIndex((j) => j.auj), fin = await p.locator('.grand-chiffre.date').innerText();
+    await p.context().close();
+    // aujourd'hui et les jours suivants de la semaine (les jours passés ne montrent que ce qui est fait)
+    return { n20: jours.slice(k).filter((j) => j.n.includes('20')).length, aujourdhui: jours[k].n.includes('20'), apres: jours.slice(k + 1).filter((j) => j.n.includes('20')).length, fin };
+  };
+  const avant = await vue(base, J1);
+  if (!(avant.n20 === 2 && avant.aujourdhui)) fautes.push('avant le début : ' + JSON.stringify(avant));
+  // Jour 1 joué jusqu'aux exemples, puis « Terminer le jour 1 »
+  const p = await ouvrir({ ...base, enCours: { id: 'B-005', etape: 'exemples', date: J1 } }, '#/seance/B-005', { horloge: J1 + 'T10:00:00' });
+  await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
+  await p.locator('[data-arret="exemples"]').click(); await p.waitForTimeout(400);
+  const e = await lireEtat(p); await p.context().close();
+  if (e.enCours?.etape !== 'entrainer') fautes.push('après le jour 1 : étape ' + JSON.stringify(e.enCours));
+  const apresJ1 = await vue(e, J1), lendemain = await vue(e, J2);
+  if (!(apresJ1.n20 === 1 && !apresJ1.aujourdhui)) fautes.push('après « Terminer le jour 1 », le jour même : ' + JSON.stringify(apresJ1));
+  if (!(lendemain.n20 === 1 && lendemain.aujourdhui)) fautes.push('le lendemain : ' + JSON.stringify(lendemain));
+  if (apresJ1.fin !== avant.fin) fautes.push(`date de fin allongée : ${avant.fin} → ${apresJ1.fin}`);
+  // Continuer le jour même : la reprise mène droit aux exercices
+  const q = await ouvrir(e, '#/seance/B-005', { horloge: J1 + 'T18:00:00' });
+  await q.getByRole('button', { name: /Reprendre/ }).click(); await q.locator('[data-item]').first().waitFor();
+  const repris = await q.locator('[data-item]').first().getAttribute('data-item'); await q.context().close();
+  if (repris !== premier) fautes.push('continuer le jour même : reprise à ' + repris);
+  // Après la fin
+  const fin = await vue({ ...e, enCours: null, seances: { ...faites, 'B-005': { date: J2 } } }, J2);
+  if (fin.apres !== 0) fautes.push('après la fin : ' + JSON.stringify(fin)); // aujourd'hui, la séance 20 apparaît comme faite
+  verifier(!fautes.length, `${fautes.length} échec(s) : ` + fautes.join(' ‖ '));
+  return `séance 20 : ${avant.n20} jours avant, ${apresJ1.n20} après le jour 1 (prévu le lendemain, pas le jour même), ${fin.apres} après la fin ; fin du parcours inchangée (${avant.fin}) ; continuer le jour même possible`;
+};
 // MAD-002 (décision du 13 décembre 2026) : B-005 se fait en deux jours, coupure après les exemples corrigés.
 // Jour 1 : rappel, leçon, exemples ; jour 2 : reprise aux exercices sans refaire la leçon. Le calendrier lui donne deux jours.
 CAS.MAD002 = async () => {
@@ -992,7 +1094,8 @@ CAS.V04 = async () => {
   verifier(await q.locator('[data-ecoutes]').count(), 'jour 2 : « Écoutes à vérifier » absent');
   await capture(q, 'V04-jour2-erreurs');
   await q.getByRole('button', { name: 'Reprendre les écoutes' }).click();
-  await jouerQuiz(q, [s.quiz[ie]], () => true);
+  // Répond une fois le son entendu jusqu'au bout : avant, la réponse resterait hors score (F1).
+  await jouerQuiz(q, [s.quiz[ie]], () => true, () => q.locator(`[data-item="${idE}"][data-entendu]`).waitFor({ timeout: 4000 }));
   await q.getByText('Écoutes reprises').waitFor();
   const fin = await texte(q), e2 = await lireEtat(q);
   verifier(/1 écoute réussie sur 1 jugée/.test(fin) && !e2.ecoutes?.[idE], 'jour 2 : ' + fin.slice(0, 200));
@@ -1222,6 +1325,7 @@ CAS.V27 = async () => {
   const items = copie.exercices.slice(0, 3).map((g) => ({ forme: g.forme, ...g.items[0] }));
   for (const [it, juste] of [[items[0], false], [items[1], false], [items[2], true]]) {
     await p.locator(`[data-item="${it.id}"]`).waitFor();
+    if (it.audio) await p.locator(`[data-item="${it.id}"][data-entendu]`).waitFor({ timeout: 4000 }); // écoute jugée seulement une fois entendue (F1)
     await repondre(p, it, juste);
     await p.getByRole('button', { name: 'Continuer' }).last().click(); await p.waitForTimeout(150);
   }

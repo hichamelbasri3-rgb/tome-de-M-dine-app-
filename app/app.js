@@ -182,7 +182,8 @@ function chercherVoix() {
 function guetterVoix(n = 0) { chercherVoix(); if (!voixArabe && n < 8 && window.speechSynthesis) setTimeout(() => guetterVoix(n + 1), 400 * (n + 1)); }
 let boutonParlant = null;
 // onEchec : la voix détectée ne parle pas (erreur, ou rien au bout de 5 s) ; l'écoute devient « à vérifier » (ordres V2).
-function parler(texte, bouton = null, onEchec = null, vitesse = null) {
+// onFin : appelé seulement quand cette lecture a démarré puis est allée à son terme : seule preuve qu'un son a été émis (F1).
+function parler(texte, bouton = null, onEchec = null, vitesse = null, onFin = null) {
   if (!voixArabe) return;
   speechSynthesis.cancel();
   boutonParlant?.classList.remove('parle');
@@ -190,7 +191,7 @@ function parler(texte, bouton = null, onEchec = null, vitesse = null) {
   u.voice = voixArabe; u.lang = voixArabe.lang; u.rate = vitesse || R().vitesseVoix || 0.8;
   let parti = false, veille = null;
   u.onstart = () => { parti = true; clearTimeout(veille); bouton?.classList.add('parle'); };
-  u.onend = () => { clearTimeout(veille); bouton?.classList.remove('parle'); };
+  u.onend = () => { clearTimeout(veille); bouton?.classList.remove('parle'); if (parti) onFin?.(); };
   u.onerror = (e) => { clearTimeout(veille); bouton?.classList.remove('parle'); if (!['interrupted', 'canceled'].includes(e?.error)) onEchec?.(); };
   if (bouton) boutonParlant = bouton;
   if (onEchec) veille = setTimeout(() => { if (!parti) onEchec(); }, 5000);
@@ -753,7 +754,7 @@ function revision(liste, fin, { libre = false, entete = (i, n) => barreHaut(i / 
       pluriel: () => h('div', {}, h('div', {}, ar(m.ar, 'geant')), h('p', { class: 'doux' }, m.fr)),
       masdar: () => h('div', {}, h('div', {}, ar(m.ar, 'geant')), h('p', { class: 'doux' }, m.fr)),
       'fr-ar-oral': () => h('div', { class: 'fr question-fr' }, m.fr),
-      ecoute: () => h('div', { class: 'centre' }, h('button', { class: 'son rond grand-son', type: 'button', 'aria-label': 'Écouter', onclick: (e) => parler(m.ar, e.currentTarget, voixMuette) }, icone('son'))),
+      ecoute: () => h('div', { class: 'centre' }, h('button', { class: 'son rond grand-son', type: 'button', 'aria-label': 'Écouter', onclick: (e) => parler(m.ar, e.currentTarget, voixMuette, null, carteEntendue) }, icone('son'))),
       phrase: () => h('div', {}, h('div', {}, ar(p.ar.split(/\s+/).map((t) => (t.replace(/[؟،.!]/g, '') === motAr ? t.replace(motAr, '……') : t)).join(' '), 'grand')),
         h('p', { class: 'doux' }, `« ${p.fr} »`)),
     }[sens]();
@@ -766,14 +767,15 @@ function revision(liste, fin, { libre = false, entete = (i, n) => barreHaut(i / 
         h('p', { class: 'doux petit' }, consignes[sens])),
       zone);
     // Voix qui ne répond pas (V25) : l'écoute est « à vérifier », sans note ; la carte garde boîte, échéance et compteurs.
-    function voixMuette() {
+    function voixMuette(pasFinie = false) {
       if (!zone.isConnected || zone.dataset.ecoute) return;
       zone.dataset.ecoute = 'a-verifier';
       zone.replaceChildren(h('div', { class: 'retour', role: 'status' }, h('strong', {}, 'Écoute à vérifier'),
-        h('p', {}, 'La voix de l’appareil n’a pas répondu : cette écoute ne compte ni comme réussie ni comme ratée. La carte garde sa boîte et sa date.')),
+        h('p', {}, `${pasFinie === true ? 'Le son n’a pas été entendu jusqu’au bout' : 'La voix de l’appareil n’a pas répondu'} : cette écoute ne compte ni comme réussie ni comme ratée. La carte garde sa boîte et sa date.`)),
       h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => suivante() }, 'Continuer')));
     }
-    if (sens === 'ecoute') setTimeout(() => parler(m.ar, document.querySelector('.grand-son'), voixMuette), 300);
+    let lue = false; function carteEntendue() { lue = true; }
+    if (sens === 'ecoute') setTimeout(() => parler(m.ar, document.querySelector('.grand-son'), voixMuette, null, carteEntendue), 300);
     else if (sens === 'ar-fr') lireAuto(m.ar);
     // Réponse à construire (écrit, phrase) : juste → Difficile / Bien / Facile ; faux → la carte repart en boîte 1.
     const verdict = (juste) => {
@@ -808,6 +810,7 @@ function revision(liste, fin, { libre = false, entete = (i, n) => barreHaut(i / 
       return d !== null ? delaiTexte(d) : c?.due ? `inchangée : ${delaiTexte(L.ecartJours(auj, c.due))}` : 'inchangée';
     }
     function noter(n) {
+      if (sens === 'ecoute' && !lue) return voixMuette(true); // F1 : pas de note d'écoute sans lecture allée au bout
       if (!gratuit) noterCarte(motAr, n, { mod: L.modaliteSens(sens), repasse });
       // échec : la même carte revient après deux autres (si possible), sous une autre forme ; puis demain (boîte 1)
       if (!n && !repasse) { deuxieme.add(motAr); rates.set(motAr, sens); file.splice(Math.min(i + 2, file.length), 0, motAr); }
@@ -853,11 +856,11 @@ function exChoix(item, fini, zone) {
   // Voix détectée qui échoue : on passe à la voie sans son, et la réponse est « à vérifier » (ni réussite ni échec auditif).
   const echec = () => { if (item._voixEchouee || !ecoute?.isConnected) return; item._voixEchouee = true; ecoute.replaceWith(sansVoix(item.audio, 'Choisissez ce qui se prononce ainsi.', true)); };
   const ecoute = images ? h('div', { class: 'centre' },
-    voixArabe ? h('button', { class: 'principal son-grand', onclick: (e) => parler(item.audio, e.currentTarget, echec) }, icone('son'), 'Écouter')
+    voixArabe ? h('button', { class: 'principal son-grand', onclick: (e) => parler(item.audio, e.currentTarget, echec, null, entendu(item, zone)) }, icone('son'), 'Écouter')
       : sansVoix(item.audio, 'Choisissez ce qui se prononce ainsi.')) : null;
   if (ecoute) zone.append(ecoute);
   zone.append(h('div', { class: `choix ${vignettes ? 'images' : ''}` }, boutons));
-  if (images && voixArabe) setTimeout(() => parler(item.audio, null, echec), 300);
+  if (images && voixArabe) setTimeout(() => parler(item.audio, null, echec, null, entendu(item, zone)), 300);
   function choisir(i) {
     const juste = i === item.rep;
     boutons.forEach((b, k) => { b.disabled = true; if (ordre[k] === item.rep) b.classList.add('juste'); else if (ordre[k] === i) b.classList.add('faux'); });
@@ -920,10 +923,13 @@ const modeleBloc = (t, titre = 'Corrigé modèle', contenu = null) => h('div', {
   contenu || ar(t, 'grand'), ' ', boutonSon(t), R().translit ? h('div', { class: 'translit' }, L.translitterer(t)) : null);
 // Sans voix arabe, on ne montre pas le mot arabe (ce serait la réponse) : on donne son son en lettres latines.
 const sansVoix = (texte, quoi, echec = false) => h('div', { class: 'centre', 'data-ecoute': 'a-verifier' }, h('p', { class: 'mention' }, 'Écoute à vérifier'), h('p', { class: 'doux petit' }, `${echec ? 'La voix arabe de l’appareil ne répond pas' : 'Pas de voix arabe sur cet appareil'} : voici le son en lettres latines. ${quoi} Cette réponse ne compte pas comme une écoute réussie.`), h('p', { class: 'translit translit-grand' }, L.translitterer(texte)));
+// Preuve de lecture d'une question (F1) : la lecture de CETTE question est allée au bout. Un événement tardif
+// (question déjà quittée) ne marque que l'ancienne question, déjà jugée : il ne crédite jamais la suivante.
+const entendu = (item, zone) => () => { item._lu = true; const z = typeof zone === 'function' ? zone() : zone; if (z?.isConnected) z.dataset.entendu = ''; };
 // item donné : si la voix échoue, la dictée passe sur la voie sans son et la réponse devient « à vérifier ».
 function boutonEcouter(texte, item = null) {
   if (!voixArabe) return null;
-  const bloc = h('div', { class: 'centre' }, h('button', { class: 'principal son-grand', onclick: (e) => parler(texte, e.currentTarget, item && echec) }, icone('son'), 'Écouter'));
+  const bloc = h('div', { class: 'centre' }, h('button', { class: 'principal son-grand', onclick: (e) => parler(texte, e.currentTarget, item && echec, null, item && entendu(item, () => bloc.closest('[data-item]'))) }, icone('son'), 'Écouter'));
   function echec() { if (item._voixEchouee || !bloc.isConnected) return; item._voixEchouee = true; bloc.replaceWith(sansVoix(texte, 'Écrivez-le en arabe.', true)); }
   return bloc;
 }
@@ -1191,6 +1197,10 @@ function suiteItems(items, entete, fin, { tentative = null, reprise = false, ree
       i++; return suivant();
     }
     const zone = h('div', { 'data-item': item.id || '', 'data-variante': item._variante ? '' : null }); // identifiant de la question (essais automatiques)
+    item._lu = false; // F1 : chaque affichage (nouvel essai compris) doit prouver sa propre lecture
+    // Réponse donnée avant la fin d'une lecture : dit tout de suite qu'elle sera hors score, l'écoute étant à reprendre.
+    if (item.audio) new MutationObserver((_, o) => { const r = zone.querySelector('.retour, .bloc.accent'); if (!r) return; o.disconnect();
+      if (!item._lu && !zone.querySelector('[data-ecoute="a-verifier"], [data-ecoute-hors]')) r.after(h('p', { class: 'doux petit', 'data-ecoute-hors': '' }, h('span', { class: 'mention' }, 'Écoute à reprendre'), ' Le son n’a pas été entendu jusqu’au bout : cette réponse ne compte ni comme réussite ni comme erreur. L’écoute vous sera proposée de nouveau.')); }).observe(zone, { childList: true, subtree: true });
     aideConsultee = false;
     // Phrase inédite (« À vous de jouer », t2) : essai seul, sans aide ; la règle revient après la première réponse,
     // sans changer son résultat (F2).
@@ -1203,7 +1213,8 @@ function suiteItems(items, entete, fin, { tentative = null, reprise = false, ree
     RENDUS[item.forme](item, (juste, statut) => {
       // statut : 'auto' = jugé par l'élève ; 'non-juge' = écoute impossible ici (sans voix arabe) ; sinon jugé par l'application
       // Écoute impossible (pas de voix, voix muette ou en panne) : prime sur tout autre statut, réponse au clavier ou sur papier (F1).
-      if (item.audio && (!voixArabe || item._voixEchouee)) statut = 'non-juge';
+      // F1 : sans preuve de lecture de cette question (voix absente, muette, en panne, pas encore partie, interrompue), jamais d'écoute créditée.
+      if (item.audio && (!voixArabe || item._voixEchouee || !item._lu)) statut = 'non-juge';
       statut ??= AUTO_EVALUES.includes(item.forme) ? 'auto' : undefined;
       if (statut === 'seul') statut = undefined; // réponse libre jugée par l'application (règles fiables) : vérifiée, pas autoévaluée
       if (aideConsultee && !statut) statut = 'aide'; // réussite accompagnée : jamais comptée comme autonome
@@ -1492,7 +1503,7 @@ async function lancerSeance(id) {
   // s'arrêter garde l'étape suivante pour la reprise, et la journée compte comme jour d'étude.
   const pointArret = (etape, suivant, cleSuivante, libelle) => {
     const niveau = L.arretApres(L.parcoursDe(R()), etape, !!s.exemples_corriges?.length, s.jours);
-    const arret = () => { noter(cleSuivante); if (!etat.jours.includes(L.aujourdhui())) etat.jours.push(L.aujourdhui()); sauver(); sortirDeSeance(); };
+    const arret = () => { noter(cleSuivante); if (niveau === 'jour' && etat.enCours) etat.enCours.finJour1 = L.aujourdhui(); if (!etat.jours.includes(L.aujourdhui())) etat.jours.push(L.aujourdhui()); sauver(); sortirDeSeance(); };
     // Séance en deux jours (MAD-002) : le jour 1 finit ici ; continuer reste possible.
     if (niveau === 'jour') return [h('div', { class: 'bloc', 'data-arret-jour': '1' }, h('strong', {}, 'Fin du jour 1'),
       h('p', {}, 'Cette séance se fait en deux jours. Demain, elle reprendra aux exercices, sans refaire la leçon ni les exemples.')),
@@ -1697,18 +1708,21 @@ function choixJours(valeur, changer) {
 }
 // Une séance déjà faite aujourd'hui : la suite du calendrier commence demain.
 function depuisAujourdhui() {
-  const auj = L.aujourdhui(), debut = Object.values(etat.seances).some((x) => x.date === auj) ? L.ajouterJours(auj, 1) : auj;
+  // séance finie aujourd'hui, ou jour 1 d'une séance en deux jours terminé aujourd'hui (MAD-002) : la suite est prévue demain
+  const auj = L.aujourdhui(), debut = Object.values(etat.seances).some((x) => x.date === auj) || etat.enCours?.finJour1 === auj ? L.ajouterJours(auj, 1) : auj;
   return debut > R().depart ? debut : R().depart;
 }
 // Séances pas encore faites, dans l'ordre du programme, réparties sur les jours d'étude choisis.
 // Les numéros du programme (1 à index.total) servent de repère : une séance pas encore construite est « à venir ».
+// MAD-002 : séance en deux jours dont le jour 1 (rappel, leçon, exemples) est fait : la reprise est aux exercices ou après.
+const jour1Fait = (x) => etat.enCours?.id === x.id && !['rappel', 'objectif', 'comprendre', 'exemples'].includes(etat.enCours.etape);
 function calendrier() {
   const parN = new Map(index.seances.map((x) => [x.n, x]));
   const restantes = [];
   for (let n = 1; n <= index.total; n++) {
     const x = parN.get(n);
     if (!x || x.vide || !etat.seances[x.id]) restantes.push(x && !x.vide ? x : { n, id: null, titre_fr: 'séance à venir (pas encore construite)', type: 'avenir' });
-    if (x?.jours === 2 && !etat.seances[x.id]) restantes.push({ ...x, titre_fr: `${x.titre_fr} (jour 2)` }); // MAD-002 : deux jours
+    if (x?.jours === 2 && !etat.seances[x.id] && !jour1Fait(x)) restantes.push({ ...x, titre_fr: `${x.titre_fr} (jour 2)` }); // MAD-002 : deux jours, un seul une fois le jour 1 fait
   }
   return { restantes, plan: L.planifier(restantes.length, R().jours, depuisAujourdhui(), R().minParJour) };
 }

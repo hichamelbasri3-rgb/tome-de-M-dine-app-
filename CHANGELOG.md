@@ -2,6 +2,11 @@
 
 Du plus récent au plus ancien. Détails et preuves dans `docs/`.
 
+## 13 décembre 2026 : MAD-009, étape 1 (F1 et calendrier de B-005)
+- **F1 (P0)** : une écoute n'est jugée que si sa lecture a démarré puis est allée au bout. Une réponse donnée avant (voix muette, interrompue, en retard, papier, faux) est hors score : mention « Écoute à reprendre », aucune compétence, carte ni difficulté touchée. Même règle pour les cartes « écoute ». 19 échecs reproduits sur l'ancienne version, 0 après.
+- **MAD-002** : après « Terminer le jour 1 », B-005 ne réserve plus qu'un créneau (le jour 2) et la date de fin ne recule plus. 2 échecs reproduits avant, 0 après.
+- Tests : nouveaux cas `F1avantDelai` et `MAD002calendrier` ; V04 et V27 attendent la fin du son avant de répondre.
+
 ## 13 décembre 2026
 - **Page d'essai privée dans Claude** mise à jour sur `3e5b655` (autorisation du propriétaire) ; décision : Claude Code pousse dans `main` sans validation préalable.
 - **MAD-001, corrections de l'audit d'Astra** (F1 à F7, par priorité). Chaque défaut est d'abord reproduit par un cas qui échoue, puis corrigé à sa cause :

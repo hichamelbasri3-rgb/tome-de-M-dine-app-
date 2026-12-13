@@ -1,7 +1,7 @@
 # STATUS : état de MADINA
 
-- Dernière mise à jour : 13 décembre 2026 (Astra, ordre de travail MAD-009).
-- Version : V4 généralisée (G1 à G6) et corrections MAD-001 ; service worker `mam-2026-12-13-mad001-1`.
+- Dernière mise à jour : 13 décembre 2026 (Claude Code, MAD-009 en cours ; reprise : `docs/audits/MAD-009_reprise.md`).
+- Version : V4 généralisée (G1 à G6), corrections MAD-001, MAD-009 étape 1 ; service worker `mam-2026-12-13-mad009-1`.
 - Branche commune pour le développement et les audits : `main`.
 - Dernier commit fonctionnel : `3e5b655`.
 - Dernier commit audité : `3e5b655` (MAD-001 et MAD-002, À CORRIGER).
@@ -12,8 +12,9 @@
 - Priorité du propriétaire : pédagogie et audio avant toute nouvelle leçon.
 
 ## Dernière livraison
-- MAD-001 : F2 à F7 validés sur les pilotes. F1 reste à corriger pour une réponse rapide avant détection de voix muette ([détail](docs/v4/rapport_tests.md), « MAD-001 »).
-- MAD-002 : B-005 en deux jours, coupure après les exemples corrigés (≈ 23 puis 30 min).
+- MAD-009 étape 1 : F1 corrigé (aucune écoute créditée sans lecture allée au bout) ; calendrier de B-005 corrigé (2, puis 1, puis 0 créneau). Preuves avant/après : `docs/audits/preuves_MAD-009/`.
+- MAD-001 : F2 à F7 validés sur les pilotes ; F1 à contre-auditer.
+- MAD-002 : B-005 en deux jours, coupure après les exemples corrigés (≈ 23 puis 30 min) ; calendrier à contre-auditer.
 - MAD-000 : organisation du dépôt (à auditer).
 
 ## Fonctionnalités opérationnelles
@@ -23,10 +24,10 @@
 - Hors ligne, profil local, sauvegarde et restauration, rappels par agenda.
 
 ## Tâches actives
-[Contre-audit de 3e5b655](docs/audits/MAD-001_contre_audit.md) — F1 et calendrier de B-005 à corriger. F2 à F7 validés sur les pilotes.
+MAD-009 (Claude Code) : étape 1 faite ; étapes 2 (sons A-004, lecteur commun) et 3 (pédagogie A-004, B-001, A-001) en cours. Suivi : `docs/audits/MAD-009_reprise.md`.
 
 ## Prochaines priorités
-1. MAD-001 et MAD-002 : corrections ciblées (Claude Code).
+1. MAD-001 et MAD-002 : corrections faites (MAD-009, étape 1), contre-audit à venir.
 2. MAD-009 : livrer le son et les activités sur A-004 puis B-001. Corriger aussi A-001.q3 et q5.
 3. Contre-audit par Astra avant extension. MAD-008 reste à cadrer.
 

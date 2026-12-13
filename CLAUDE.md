@@ -21,3 +21,12 @@ Travailler et pousser directement dans `main` (décision du 13 décembre 2026). 
 
 ## Historique
 Jusqu'au 13 décembre 2026, tout tenait dans ce fichier. Son contenu a été réparti sans perte par `work/mad000_organiser.py` ; l'ancienne version reste lisible : `git show 8d7ba8f:CLAUDE.md`.
+
+## Ultra-économie de jetons (consigne permanente du propriétaire, 13 décembre 2026)
+Toujours active, jamais retirée. Contrôlée par Astra.
+- Lire le strict nécessaire : recherche ciblée (grep, plages de lignes), jamais un gros fichier entier sans raison.
+- Sorties de tests dans des fichiers ; n'afficher que le bilan et les échecs.
+- Code minimal et complet : réutiliser l'existant, aucun ajout non demandé, aucun défaut toléré ; tests et contrôles de `ARCHITECTURE.md` toujours passés.
+- Contexte transféré sur GitHub dès qu'il s'alourdit : fiche de reprise de la tâche en cours (ex. `docs/audits/MAD-009_reprise.md`), commits et push fréquents dans `main`. Après une coupure, relire la fiche plutôt que l'historique.
+- Pas de sous-agent (chacun repart de zéro) ; messages courts au propriétaire.
+- Économiser ne dispense jamais d'une consigne : le travail est fait à la lettre et en entier.

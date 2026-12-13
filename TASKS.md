@@ -24,7 +24,7 @@ Protocole : `AGENTS.md`.
 ---
 
 ## MAD-001 — Audit indépendant des cinq pilotes V4 (et complément B-005)
-- Priorité : P0 · Statut : **À CORRIGER** · Responsable actuel : Claude Code · Prochain intervenant : Claude Code
+- Priorité : P0 · Statut : **À AUDITER** (F1, avec MAD-009) · Responsable actuel : Astra · Prochain intervenant : Astra
 - Dépendances : aucune · Branche : `main` · Commit de référence : `8d7ba8f` (audité), corrections dans le commit `MAD-001 : …` qui suit · Pull Request : aucune (fusion par avance rapide, autorisée le 13 décembre 2026)
 - Diff à auditer : `git diff cd1f726..8d7ba8f`. `cd1f726` est la version d'avant la V4 ; les captures « avant » en viennent.
 
@@ -137,8 +137,15 @@ Preuves : `docs/audits/preuves_MAD-001/`.
 - La règle « pas d'aide avant la réponse » de la phrase inédite (F2) vaut pour toutes les séances V4, pas seulement les pilotes.
 - Toujours non vérifiés : Safari, vrais téléphones, voix arabes réelles, lecteur d'écran.
 
+### F1 corrigé (MAD-009, étape 1, 13 décembre 2026)
+- Cause : une réponse donnée avant la fin du délai de 5 s était créditée alors que rien n'avait été entendu. Une écoute n'est maintenant jugée que si **cette** lecture a démarré puis est allée à son terme (`onFin`, marque `data-entendu`). Sinon : réponse hors score, mention « Écoute à reprendre », écoute gardée dans `etat.ecoutes`, aucune compétence, carte ni difficulté modifiée.
+- Événement tardif après changement de question : il ne marque que l'ancienne question, jamais la suivante.
+- Cartes en mode « écoute » : même règle (pas de note sans lecture complète).
+- Reproduction sur les trois dictées (A-004.e5.1, A-004.e5.2, B-006.e9.3) × 8 essais (voix muette réponse à 600 ms, 2 s, 6 s ; faux ; papier ; interrompue ; tardive ; témoin qui parle) + carte كِتَابٌ : **19 échecs sur l'ancienne version** (`docs/audits/preuves_MAD-009/F1_avant_correction.txt`), **0 après**. Le témoin qui parle est crédité une seule fois.
+- Deux anciens scénarios répondaient avant la fin du son (V04 jour 2, V27) : ils attendent maintenant la fin de la lecture, comme une vraie personne. Rien d'autre n'a changé dans les anciens scénarios.
+
 ### Prochaine action
-[Contre-audit de 3e5b655](docs/audits/MAD-001_contre_audit.md) — F2 à F7 validés sur le périmètre. Corriger F1 avant détection de voix muette et tester les trois dictées. B-007 reste bloquée.
+Contre-audit de F1 par Astra avec MAD-009. B-007 reste bloquée.
 
 ---
 
@@ -191,7 +198,7 @@ Astra audite l'organisation (C1 à C6).
 ---
 
 ## MAD-002 — Durée de B-005
-- Priorité : P1 · Statut : **À CORRIGER** · Responsable actuel : Claude Code · Prochain intervenant : Claude Code
+- Priorité : P1 · Statut : **À AUDITER** (avec MAD-009) · Responsable actuel : Astra · Prochain intervenant : Astra
 - Dépendances : MAD-001 · Branche : `main` · Commit de référence : commit `MAD-001 : …` du 13 décembre 2026 · Pull Request : aucune
 
 ### Objectif
@@ -210,8 +217,13 @@ Garder B-005 entière, sur deux jours, avec une coupure après les exemples corr
 ### Résultats des tests
 Recette MAD002 (parcours standard, libre, fractionné ; reprise le jour 2) : réussie. Voir MAD-001.
 
+### Calendrier corrigé (MAD-009, étape 1, 13 décembre 2026)
+- Cause : après « Terminer le jour 1 », le calendrier comptait encore deux créneaux pour B-005 et repoussait la date de fin d'un jour.
+- Correction : le jour 1 est fait dès que la reprise en cours a passé les exemples ; le calendrier ne réserve plus que le jour 2, à partir du lendemain (`finJour1`).
+- Test `MAD002calendrier` (même profil) : avant la séance 2 créneaux dont aujourd'hui ; après « Terminer le jour 1 » 1 créneau, pas aujourd'hui ; le lendemain 1 créneau, aujourd'hui ; date de fin inchangée ; suite le même jour reprise au premier exercice ; après la fin 0 créneau. **2 échecs sur l'ancienne version** (`docs/audits/preuves_MAD-009/MAD002_avant_correction.txt`), 0 après. `MAD002` (ancien scénario) inchangé et réussi.
+
 ### Prochaine action
-[Contre-audit de 3e5b655](docs/audits/MAD-001_contre_audit.md) — Corriger le calendrier après la coupure de B-005 et tester les créneaux restants (2, 1, 0).
+Contre-audit par Astra avec MAD-009.
 
 ---
 
