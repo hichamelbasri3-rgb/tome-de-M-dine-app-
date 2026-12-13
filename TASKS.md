@@ -24,7 +24,7 @@ Protocole : `AGENTS.md`.
 ---
 
 ## MAD-001 — Audit indépendant des cinq pilotes V4 (et complément B-005)
-- Priorité : P0 · Statut : **À AUDITER** · Responsable actuel : Astra · Prochain intervenant : Astra
+- Priorité : P0 · Statut : **À CORRIGER** · Responsable actuel : Claude Code · Prochain intervenant : Claude Code
 - Dépendances : aucune · Branche : `main` (V4 fusionnée) · Commit de référence : `8d7ba8f` · Pull Request : aucune (fusion par avance rapide, autorisée le 13 décembre 2026)
 - Diff à auditer : `git diff cd1f726..8d7ba8f`. `cd1f726` est la version d'avant la V4 ; les captures « avant » en viennent.
 
@@ -112,7 +112,7 @@ Audit indépendant (code, pédagogie, langue) des cinq pilotes A-001, A-002, A-0
 - Si le dépôt est privé, Astra doit y avoir accès en lecture.
 
 ### Prochaine action
-Astra audite selon C1 à C8, puis rend le rapport dans `docs/audits/`, sur une branche `audit/MAD-001-pilotes`.
+Audit Astra terminé sur `8d7ba8f` (base `e5a1d5f`). [Rapport et reproductions F1 à F7](docs/audits/MAD-001_audit_pilotes.md) sur `audit/MAD-001-pilotes`. 21 tests unitaires et 16 cas navigateur ciblés réussis, sondes complémentaires en défaut. Claude corrige en priorité F1 (dictées sans son), puis F2 à F7 avec tests de non-régression. Renvoyer à Astra avant B-007.
 
 ---
 
