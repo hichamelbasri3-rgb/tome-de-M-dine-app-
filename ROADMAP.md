@@ -9,12 +9,12 @@ Les étapes après l'audit sont **provisoires** : Astra les cadre (en fiches de 
 - Fusion dans `main` (13 décembre 2026).
 
 ## Maintenant
-1. MAD-001 : audit indépendant des cinq pilotes et de B-005 (Astra).
+1. MAD-001 : corriger F1 à F7 du [rapport](docs/audits/MAD-001_audit_pilotes.md) puis contre-audit indépendant.
 2. MAD-002 : durée de B-005 (propriétaire).
 3. MAD-000 : audit de l'organisation du dépôt (Astra).
 
 ## Ensuite (provisoire, à cadrer par Astra)
-1. Corriger les points de l'audit MAD-001, avec tests de non-régression.
+1. Valider les corrections après contre-audit avant de débloquer la suite.
 2. Relecture par un arabophone :
    - points « à relire » ;
    - 696 pistes audio ;
