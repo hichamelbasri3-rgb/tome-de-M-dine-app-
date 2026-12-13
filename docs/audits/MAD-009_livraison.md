@@ -3,7 +3,7 @@
 Trois commits distincts dans `main` :
 - étape 1 : `f671cd2` ;
 - étape 2 : `fe8a7a1` ;
-- étape 3 : commit « MAD-009 : étape 3 ».
+- étape 3 `289f6f9`.
 
 Preuves : `docs/audits/preuves_MAD-009/` (sorties de tests par étape, `etapeN_*.txt`, captures). Fiche de reprise : `MAD-009_reprise.md`.
 

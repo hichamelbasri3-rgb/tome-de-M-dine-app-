@@ -315,7 +315,7 @@ Déposer le compte rendu dans `docs/audits/MAD-009_livraison.md`. Pour chaque ob
 
 
 ### Livraison (Claude Code, 13 décembre 2026)
-- Étape 1 `f671cd2` ; étape 2 `fe8a7a1` ; étape 3 : commit « MAD-009 : étape 3 ». Compte rendu : [`docs/audits/MAD-009_livraison.md`](docs/audits/MAD-009_livraison.md).
+- Étape 1 `f671cd2` ; étape 2 `fe8a7a1` ; étape 3 `289f6f9`. Compte rendu : [`docs/audits/MAD-009_livraison.md`](docs/audits/MAD-009_livraison.md).
 - Comptes séparés : 29 cibles prévues ; 29 fichiers décodables ; 29 lus hors ligne (PWA, Chromium, sans voix) ; **0 approuvé par un humain** ; page d'essai Claude non testée (pas d'autorisation).
 - Tests : `F1avantDelai`, `MAD002calendrier`, `MAD009son`, `MAD009pedagogie`, `lecteur.test.mjs` ; toute la recette, l'affichage et les essais complets. Sorties : `docs/audits/preuves_MAD-009/`.
 - Rien n'est généralisé : sons et activités nouvelles seulement dans A-004, B-001 et A-001.
