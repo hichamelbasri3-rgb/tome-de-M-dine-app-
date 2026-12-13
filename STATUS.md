@@ -2,7 +2,7 @@
 
 - Dernière mise à jour : 13 décembre 2026 (Claude Code, MAD-000).
 - Version : V4 généralisée (G1 à G6) ; service worker `mam-2026-12-12-g4-1`.
-- Branche active : `ccr-ceb0d18e-now3g9` (travail) ; `main` contient la V4 depuis le 13 décembre 2026.
+- Branche active : `main` (tout le travail s'y fait depuis le 13 décembre 2026).
 - Dernier commit fonctionnel : `8d7ba8f` (G6 ; `main` avancé jusqu'à lui).
 - Dernier commit audité : aucun (premier audit indépendant : MAD-001).
 
@@ -12,7 +12,7 @@
 - La généralisation (B-007 et la suite) attend l'audit MAD-001.
 
 ## Dernière livraison
-- G1 à G6 (12 décembre 2026) ; fusion dans `main` (13 décembre 2026).
+- G1 à G6 (12 décembre 2026) ; fusion dans `main`, puis travail direct dans `main` (13 décembre 2026).
 - MAD-000 : organisation du dépôt (13 décembre 2026, à auditer).
 
 ## Fonctionnalités opérationnelles

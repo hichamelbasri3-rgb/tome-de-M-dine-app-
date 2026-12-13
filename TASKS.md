@@ -118,7 +118,7 @@ Astra audite selon C1 à C8, puis rend le rapport dans `docs/audits/`, sur une b
 
 ## MAD-000 — Organisation du projet selon le protocole inter-IA
 - Priorité : P0 · Statut : **À AUDITER** · Responsable actuel : Claude Code · Prochain intervenant : Astra
-- Dépendances : aucune · Branche : `ccr-ceb0d18e-now3g9` · Commit de référence : `8d7ba8f` (avant MAD-000) · Pull Request : aucune
+- Dépendances : aucune · Branche : `main` (écrit sur `ccr-ceb0d18e-now3g9`, versé dans `main` le 13 décembre 2026) · Commit de référence : `8d7ba8f` (avant MAD-000) · Pull Request : aucune
 
 ### Objectif
 Faire de GitHub la mémoire commune : fichiers de référence à la racine, protocole intégré, une seule place par information, sans changer l'application.
@@ -143,7 +143,7 @@ Protocole du propriétaire (13 décembre 2026, collé dans la conversation) ; an
 - C3 : `AGENTS.md` fait 120 lignes au plus, et `STATUS.md` 60 lignes au plus.
 - C4 : `STATUS.md` ne cite pas le commit qui le contient.
 - C5 : les liens vers les fichiers existent, et l'application et les contrôles sont inchangés.
-- C6 : commit `MAD-000 : …` poussé sur la branche, sans fusion dans `main`.
+- C6 : commits `MAD-000 : …` poussés, puis versés dans `main` sur décision du propriétaire (13 décembre 2026).
 
 ### Résultats des tests
 - `python3 -I work/mad000_organiser.py` : 243 lignes reprises, 17 remplacées avec leur raison, 0 défaut.
@@ -160,13 +160,13 @@ Protocole du propriétaire (13 décembre 2026, collé dans la conversation) ; an
 - `README.md` est vide et n'a pas été modifié (hors périmètre).
 
 ### Prochaine action
-Astra audite l'organisation (C1 à C6). Fusion dans `main` sur autorisation du propriétaire.
+Astra audite l'organisation (C1 à C6).
 
 ---
 
 ## MAD-002 — Durée de B-005
 - Priorité : P1 · Statut : **À VALIDER** · Responsable actuel : propriétaire · Prochain intervenant : propriétaire
-- Dépendances : MAD-001 (avis d'Astra sur la durée, critère C5) · Branche : à créer · Commit de référence : `8d7ba8f` · Pull Request : aucune
+- Dépendances : MAD-001 (avis d'Astra sur la durée, critère C5) · Branche : `main` · Commit de référence : `8d7ba8f` · Pull Request : aucune
 
 ### Objectif
 Trancher la durée de B-005, estimée à 53 minutes après G4 (41,6 minutes avant), au-delà des 35 à 40 minutes acceptées le 12 décembre 2026.
@@ -182,7 +182,7 @@ Le propriétaire décide, après l'avis d'Astra. Claude applique ensuite le choi
 
 ## MAD-003 — Intégration continue (GitHub Actions)
 - Priorité : P3 · Statut : **À CADRER** · Responsable actuel : Astra · Prochain intervenant : Astra, puis le propriétaire
-- Dépendances : aucune · Branche : `feat/MAD-003-ci` (à créer) · Commit de référence : — · Pull Request : —
+- Dépendances : aucune · Branche : `main` · Commit de référence : — · Pull Request : —
 
 ### Objectif
 Lancer automatiquement les contrôles sans navigateur à chaque push :

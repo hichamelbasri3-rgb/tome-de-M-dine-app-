@@ -4,13 +4,13 @@
 Adopté le 13 décembre 2026 (tâche MAD-000). Il ne remplace aucune règle : il dit où elles sont.
 
 ## Rôles
-- **Propriétaire** : vision, arbitrages, validation finale ; seul à autoriser une fusion dans `main` ou une publication.
+- **Propriétaire** : vision, arbitrages, validation finale ; seul à autoriser une publication (mise en ligne, page d'essai dans Claude).
 - **Astra** (ChatGPT) : stratégie, recherche, cahiers des charges, planification des tâches, audit indépendant (code, pédagogie, langue).
-- **Claude Code** : développement, tests, branches et commits, documentation technique, transmission à Astra.
+- **Claude Code** : développement, tests, commits dans `main`, documentation technique, transmission à Astra.
 - **GitHub est la mémoire commune** : ce qui n'est pas dans le dépôt n'est pas acquis.
 
 ## Ordre de lecture en début d'intervention
-1. Vérifier le dépôt, la branche et le dernier commit distant (`git fetch`, `git log -1 origin/<branche>`).
+1. Vérifier le dépôt, la branche et le dernier commit distant (`git fetch`, `git log -1 origin/main`).
 2. Lire ce fichier.
 3. Lire `STATUS.md`.
 4. Trouver la tâche dans `TASKS.md`.
@@ -71,11 +71,11 @@ L'économie de jetons ne réduit jamais la rigueur pédagogique, la qualité du 
 
 ## Règles Git
 - Commencer par vérifier le distant (`git fetch`) ; ne jamais écraser un travail : **jamais de force push**.
-- Une branche par évolution importante : `feat/MAD-012-…`, `fix/MAD-…`, `docs/MAD-…`, `audit/MAD-…`. Une branche imposée par l'environnement (par exemple `ccr-…`) peut tenir lieu de branche de tâche.
+- Depuis le 13 décembre 2026, tout le travail se fait **directement dans `main`** (décision du propriétaire). Une branche à part seulement pour un audit d'Astra (`audit/MAD-…`) ou un essai risqué, à la demande.
 - Messages de commit liés aux tâches : `MAD-012 : …`.
 - Pull request : modèle `.github/pull_request_template.md`.
 - Après une modification postérieure à un audit, refaire les contrôles et relire le diff.
-- **Fusion dans `main` et publication : seulement sur autorisation explicite du propriétaire.**
+- **Publication (mise en ligne, page d'essai dans Claude) : seulement sur autorisation explicite du propriétaire.**
 - GitHub Actions : rien n'est activé ; aucune dépense sans accord (tâche MAD-003).
 
 ## Transmission à Astra (une quinzaine de lignes)

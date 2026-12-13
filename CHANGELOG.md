@@ -8,6 +8,7 @@ Du plus récent au plus ancien. Détails et preuves dans `docs/`.
   - `AGENTS.md`, `VISION.md`, `ARCHITECTURE.md`, `ROADMAP.md`, `TASKS.md`, `STATUS.md`, `CHANGELOG.md`, `PEDAGOGY.md`, `DECISIONS.md` ;
   - `docs/audits/` et le modèle de pull request.
 
+  Le travail se fait désormais directement dans `main` (décision du propriétaire) ; MAD-000 y est versé.
   CLAUDE.md est allégé ; son contenu est réparti sans perte par `work/mad000_organiser.py`. Le code de l'appli n'a pas changé.
 
 ## 12 décembre 2026 : arbitrage et généralisation V4 (G1 à G6)

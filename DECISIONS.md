@@ -70,5 +70,6 @@ L'utilisateur a approuvé toutes les suggestions et demandé la correction des e
 
 ### Décisions du 13 décembre 2026
 - Fusion de la branche `ccr-ceb0d18e-now3g9` (V4, G1 à G6) dans `main` : **autorisée** par le propriétaire. Elle a été faite en avance rapide (`8d7ba8f`), sans force push. Rien n'est publié.
+- **Tout le travail se fait désormais directement dans `main`** (« Maintenant toute avancée que tu fais fais la directement dans main ») : plus de branche de travail ni de demande de fusion ; publication toujours soumise à autorisation.
 - Protocole permanent de collaboration inter-IA adopté (`AGENTS.md`). Rôles : propriétaire, Astra (ChatGPT), Claude Code.
 - Attendre le retour de l'audit indépendant (MAD-001) avant de poursuivre la généralisation V4 (B-007 et la suite).

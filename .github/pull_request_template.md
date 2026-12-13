@@ -19,4 +19,4 @@ MAD-xxx : titre (fiche dans `TASKS.md`)
 - [ ] `STATUS.md`
 - [ ] `CHANGELOG.md`
 
-Fusion dans `main` : seulement sur autorisation explicite du propriétaire.
+Travail courant : directement dans `main`. Une pull request ne sert qu'à un audit ou un essai à part. Publication : seulement sur autorisation explicite du propriétaire.
