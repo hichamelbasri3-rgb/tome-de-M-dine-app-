@@ -554,12 +554,19 @@
     "correction": "بَابٌ : ب au début, attaché à ا ; ا ne s'attache pas ; le dernier ب est donc seul.",
     "inedite": {
       "id": "A-001.t2",
-      "forme": "ecrire",
-      "consigne": "Nouveau mot, sans modèle : recomposez « le froid ». Il s'écrit avec bāʾ, rāʾ, puis dāl.",
-      "fr": "le froid",
-      "rep": "بَرْدٌ",
+      "forme": "ordre",
       "comp": "A001.liaison.apres_alif",
-      "correction": "بَرْدٌ : ب s'attache à ر ; ر ne s'attache pas à د ; د est seul. Deux groupes : بَرْ · دٌ."
+      "consigne": "Sans modèle : recomposez kitābun « un livre », vu dans les exemples, avec deux morceaux. Deux assemblages sont possibles ; un seul respecte la coupure.",
+      "fr": "un livre",
+      "mots": [
+        "كِتَا",
+        "بٌ"
+      ],
+      "pieges": [
+        "كِتَ",
+        "ابٌ"
+      ],
+      "correction": "كِتَا · بٌ : ت s'attache à ا ; ا ne s'attache pas à la lettre suivante. La coupure vient donc après ا, et ب commence un nouveau groupe. Dans كِتَ, ت a sa forme de fin : il ne pourrait plus s'attacher à ا."
     }
   },
   "aides": [

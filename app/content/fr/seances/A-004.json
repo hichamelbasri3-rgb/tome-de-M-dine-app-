@@ -362,14 +362,16 @@
           "fr": "indice : une poche",
           "modele": "جَيْبٌ",
           "id": "A-004.e5.1",
-          "comp": "A004.ecoute"
+          "comp": "A004.ecoute",
+          "explication": "جَيْبٌ : jīm au début (proche de « dj »), puis yāʾ avec soukoun (ay), puis bāʾ avec -un. Le son du début est ج : point sous le corps."
         },
         {
           "audio": "تَحْتَ",
           "fr": "indice : sous",
           "modele": "تَحْتَ",
           "id": "A-004.e5.2",
-          "comp": "A004.ecoute"
+          "comp": "A004.ecoute",
+          "explication": "تَحْتَ : تَ + حْ + تَ. Au milieu, ḥāʾ est un souffle sans frottement : ح, sans point, avec soukoun. Le mot commence et finit par تَ."
         }
       ]
     }
@@ -636,17 +638,17 @@
     "correction": "Le point est au-dessus du corps : خ (khāʾ). On lit khayrun.",
     "inedite": {
       "id": "A-004.t2",
-      "forme": "qcm",
-      "consigne": "Nouveau mot : comment se lit la fin de حَجَرٌ « une pierre » ?",
-      "ar": "حَجَرٌ",
-      "choix": [
-        "-un",
-        "-in",
-        "-an"
-      ],
-      "rep": 0,
+      "forme": "ecrire",
       "comp": "A004.signe",
-      "correction": "Damma doublée ـٌ : -un. On lit ḥajarun."
+      "mode": "vocalisation",
+      "consigne": "Sans modèle : écrivez ḥajarun « une pierre » avec ses voyelles. Les lettres sont ḥāʾ, jīm, rāʾ ; à vous de placer chaque signe.",
+      "fr": "ḥajarun",
+      "rep": "حَجَرٌ",
+      "pieges": [
+        "ٍ",
+        "ً"
+      ],
+      "correction": "حَجَرٌ : fatha sur ح (ḥa), fatha sur ج (ja), puis deux damma sur ر : -run. Deux damma = -un ; deux kasra = -in ; deux fatha = -an."
     }
   },
   "aides": [
@@ -805,7 +807,7 @@
   ],
   "conseils": {
     "A004.lettres": "ج ح خ ont le même corps : regardez le point (sous le corps, absent, au-dessus).",
-    "A004.ecoute": "Comparez les trois débuts de son : jīm proche de « dj », ḥāʾ souffle sans frottement, khāʾ frottement au fond de la bouche (approximations).",
+    "A004.ecoute": "Repérez où est le son : au début (جَيْبٌ : jīm, proche de « dj ») ou au milieu (تَ + حْ + تَ : ḥāʾ, souffle sans frottement). khāʾ frotte au fond de la bouche (approximations, à relire).",
     "A004.signe": "Deux signes sur la dernière lettre = tanwine : deux fatha -an, deux kasra -in, deux damma -un."
   }
 }

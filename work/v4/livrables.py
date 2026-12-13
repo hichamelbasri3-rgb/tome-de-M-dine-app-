@@ -157,7 +157,8 @@ def tableau():
         alb = s.get('album') or {}
         pistes = len(s.get('mots', [])) + sum(len(n['items']) for n in s.get('exemples_corriges', [])) + (len([l for l in alb.get('ar', '').split('\n') if l]) if alb else 0)
         exc = [txt.split('.')[0] for (k, _), (_, txt) in EXCEPTIONS.items() if k == sid]
-        if (duree.get(sid) or 0) > 40: exc.append('durée au-delà de 40 min : deux jours avec les points d’arrêt, ou contenu à alléger (à trancher)')
+        if s.get('jours') == 2: exc.append('en deux jours, coupure après les exemples corrigés (décision du 13 décembre 2026, MAD-002)')
+        elif (duree.get(sid) or 0) > 40: exc.append('durée au-delà de 40 min : deux jours avec les points d’arrêt, ou contenu à alléger (à trancher)')
         if sid not in V4: exc.append('pas au format V4')
         L.append(f'| {sid} | {s.get("type")} | {len(notions)} : {" ; ".join(notions)} | {", ".join(prer) or "—"} | {sum(len(n["items"]) for n in s.get("exemples_corriges", [])) or "—"} | {guides} | {autonomes} | {oraux} | {ecoutes} | {pistes} (aucune validée) | {"oui : schéma, " + str(len(alb.get("questions", []))) + " questions" if alb else "—"} | {str(len(s.get("retenir") or [])) + " points" if s.get("retenir") else "—"} | {duree.get(sid) or "—"} min | {" ; ".join(exc) or "—"} |')
     return L

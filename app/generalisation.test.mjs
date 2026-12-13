@@ -16,6 +16,8 @@ test('parcours : choix explicite gardé, sinon déduit des minutes par jour', ()
 
 test('points d’arrêt : après la Leçon et après les Exemples corrigés, selon le parcours', () => {
   // fractionné : deux arrêts conseillés (la séance se fait en trois temps)
+  assert.equal(L.arretApres('standard', 'exemples', true, 2), 'jour'); // MAD-002 : séance en deux jours
+  assert.equal(L.arretApres('libre', 'comprendre', true, 2), 'possible');
   assert.equal(L.arretApres('fractionne', 'comprendre', true), 'conseille');
   assert.equal(L.arretApres('fractionne', 'exemples', true), 'conseille');
   // standard et approfondi : un seul arrêt naturel, après les exemples s'il y en a, sinon après la leçon

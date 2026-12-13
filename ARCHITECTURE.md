@@ -207,4 +207,4 @@ Ce qui a été construit :
 - Album : `album.questions` = 3 questions (qcm ou vf), contrôlées.
 - Recette : `node tests/recette.js` (T01 à T20) ; démonstrations nommées : `node tests/recette.js L3 L4 L4routes L5album` ; `DETAIL=1` donne la pile d'erreur. Captures : `node tests/captures.js <dossier> [noms]`.
 - Non vérifiable ici : Safari, vrais téléphones, voix arabes, lecteur d'écran, vrai changement de jour, essai à dix personnes.
-- Contrôles : `build_contenu.py` → `controler_v4`, P03 et P13 ; `python3 -I scripts/test_v4.py` (défauts provoqués) ; `node tests/affichage.js` (5J) ; `node tests/captures_pilotes.js` ; recette V4volets, V4album, V4d9, V4lettres.
+- Contrôles : `build_contenu.py` → `controler_v4`, P03 et P13 (dans l'ordre des écrans depuis MAD-001 : leçon, exemples, exercices, « À vous de jouer », album, quiz) ; `python3 -I scripts/test_v4.py` (défauts provoqués) ; `node tests/affichage.js` (5J) ; `node tests/captures_pilotes.js` ; recette V4volets, V4album, V4d9, V4lettres.

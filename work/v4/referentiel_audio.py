@@ -68,6 +68,12 @@ def main():
     tr = translit([p["texte"].split(" / ")[0] for p in pistes])
     for p, t in zip(pistes, tr):
         p["prononciation"] = t if " / " not in p["texte"] else " / ".join(translit(p["texte"].split(" / ")))
+    # MAD-001 F7 : une lettre seule se dit par son nom ; ا n'a pas de son propre : sa fonction se montre dans بَا (bā),
+    # sans confondre le nom « alif » avec le son long.
+    noms = {f["lettre"]: f["nom"] for f in alpha}
+    for p in pistes:
+        if p["rang"] == 7 and p["texte"] in noms:
+            p["prononciation"] = "nom : %s" % noms[p["texte"]] + (" ; allonge le a : بَا = bā" if p["texte"] == "ا" else "")
     lignes = [
         "# Référentiel audio (ordres V4, lot 5E)",
         "",

@@ -30,7 +30,7 @@ async function repondre(p, item, forme, juste = true) {
     await p.locator('textarea').fill(item.modele);
     await p.getByRole('button', { name: 'Voir le corrigé' }).click();
   } else if (forme === 'ecrire') {
-    if (juste) for (const l of item.rep.replace(/[\u064B-\u065F\u0670\u0640؟،.!?\s]/g, '')) await p.locator('.tuiles button:not([disabled])').filter({ hasText: exact(l) }).first().click();
+    if (juste) for (const l of item.rep.replace(item.mode === 'vocalisation' ? /[\u0653-\u065F\u0670\u0640؟،.!?\s]/g : /[\u064B-\u065F\u0670\u0640؟،.!?\s]/g, '')) await p.locator(`.tuiles button:not([disabled])[data-v="${l}"]`).first().click();
     await p.getByRole('button', { name: juste ? 'Vérifier' : 'Je ne sais pas' }).click();
   } else if (forme === 'erreur') {
     const autre = item.mots.findIndex((m, i) => i !== item.faux && !/^[؟،.!:—-]$/.test(m));

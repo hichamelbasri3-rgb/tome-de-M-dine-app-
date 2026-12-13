@@ -700,15 +700,21 @@ const LETTRES_PIEGES = 'ابتثجحخدذرزسشصضطظعغفقكلمنهوي
 // Lettres à toucher (cartes « français → arabe », exercice « écrire ») : lettres du mot mêlées à 3 lettres pièges.
 // Lettres du mot sans voyelles, hamza gardée (أَيْنَ → أ ي ن) : on apprend la bonne orthographe.
 const lettresDe = (t) => [...t.replace(/[\u064B-\u065F\u0670\u0640؟،.!?\s]/g, '')];
-function clavierLettres(motAr) {
-  const lettres = lettresDe(motAr);
-  const pieges = melanger([...LETTRES_PIEGES].filter((x) => !lettres.includes(x))).slice(0, 3);
+// imposes : lettres pièges choisies (par exemple ي et ا contre و) ; signes : les voyelles se posent aussi, chacune après sa
+// lettre, et sont comparées (F3 : produire le signe, pas seulement le reconnaître).
+const SIGNES_TUILES = 'ًٌٍَُِّْ';
+function clavierLettres(motAr, { imposes = [], signes = false } = {}) {
+  const lettres = signes ? [...motAr.replace(/[\u0653-\u065F\u0670\u0640؟،.!?\s]/g, '')] : lettresDe(motAr);
+  const autres = (liste, n) => melanger([...liste].filter((x) => !lettres.includes(x) && !imposes.includes(x))).slice(0, n);
+  const nSignes = imposes.filter((x) => SIGNES_TUILES.includes(x)).length;
+  const pieges = [...imposes, ...autres(LETTRES_PIEGES, Math.max(0, 3 - (imposes.length - nSignes))), ...(signes ? autres(SIGNES_TUILES, Math.max(0, 2 - nSignes)) : [])];
+  const vu = (x) => (SIGNES_TUILES.includes(x) ? 'ـ' + x : x); // un signe seul se montre sur un trait d'attente
   const reponse = h('div', { class: 'reponse', role: 'group', 'aria-label': 'Votre réponse' });
   const tuiles = h('div', { class: 'tuiles' }, melanger([...lettres, ...pieges]).map((x) => {
-    const t = h('button', { type: 'button', class: 'ar', lang: 'ar', onclick: () => { t.disabled = true; reponse.append(h('button', { type: 'button', class: 'ar', lang: 'ar', onclick: (e) => { e.target.remove(); t.disabled = false; } }, x)); } }, x);
+    const t = h('button', { type: 'button', class: 'ar', lang: 'ar', 'data-v': x, onclick: () => { t.disabled = true; reponse.append(h('button', { type: 'button', class: 'ar', lang: 'ar', 'data-v': x, onclick: (e) => { e.currentTarget.remove(); t.disabled = false; } }, vu(x))); } }, vu(x));
     return t;
   }));
-  return { reponse, tuiles, juste: () => [...reponse.children].map((b) => b.textContent).join('') === lettres.join(''),
+  return { reponse, tuiles, juste: () => [...reponse.children].map((b) => b.dataset.v).join('') === lettres.join(''),
     bloquer: () => [...tuiles.children, ...reponse.children].forEach((b) => { b.disabled = true; }) };
 }
 // Mots de sens proche (« enseignant » / « professeur ») : la carte français → arabe donne la première lettre.
@@ -894,7 +900,7 @@ function exRelier(item, fini, zone) {
 function exOrdre(item, fini, zone) {
   const choisis = [];
   const reponse = h('div', { class: 'reponse', role: 'group', 'aria-label': 'Votre phrase' });
-  const tuiles = melanger(item.mots.map((m, i) => ({ m, i }))).map((x) =>
+  const tuiles = melanger([...item.mots, ...(item.pieges || [])].map((m, i) => ({ m, i }))).map((x) => // pieges : morceaux mal coupés (F3)
     h('button', { class: 'ar', lang: 'ar', onclick: (ev) => prendre(x, ev.currentTarget) }, x.m));
   const verifier = h('button', { class: 'principal large', disabled: true, onclick: valider }, 'Vérifier');
   zone.append(h('p', { class: 'fr' }, `« ${item.fr} »`), reponse, h('div', { class: 'tuiles' }, tuiles), h('div', { class: 'actions' }, verifier));
@@ -933,15 +939,17 @@ function exLibre(item, fini, zone) {
   zone.append(...[h('p', { class: 'fr' }, `« ${item.fr} »`),
     item.audio ? (boutonEcouter(item.audio, item) || sansVoix(item.audio, 'Écrivez-le en arabe.')) : null,
     h('label', { for: 'libre' }, 'Votre réponse au clavier arabe (ou sur papier)'), champ, signes, h('div', { class: 'actions' }, voir)].filter(Boolean));
-  if (item.audio && voixArabe) setTimeout(() => parler(item.audio), 300);
+  if (item.audio && voixArabe) setTimeout(() => zone.querySelector('.son-grand')?.click(), 300); // lecture automatique par le bouton : une voix muette ou en panne est détectée (F1)
   // Premier essai : il compte pour le bilan. Un essai à reprendre ouvre un second essai avant le modèle (V2, lot 2).
   let premier = null;
   const autoeval = h('p', { class: 'doux petit', 'data-autoeval': '' }, 'C’est vous qui jugez : votre choix comptera comme une réponse autoévaluée, pas comme une réussite vérifiée par l’application.');
+  // Le pourquoi du corrigé (explication de l'item, puis conseil de la compétence), au clavier comme sur papier.
+  const pourquoi = () => [item.explication ? h('p', { class: 'explication' }, ...mixte(item.explication)) : null, conseilBloc()].filter(Boolean);
   function montrer() {
     voir.remove(); champ.readOnly = true; signes?.remove();
     zone.querySelector('.retour')?.remove();
-    if (!champ.value.trim()) {
-      return zone.append(modeleBloc(item.modele), h('p', {}, 'Comparez avec votre réponse :'), autoeval,
+    if (!champ.value.trim()) { // sur papier : même explication qu'au clavier, avant le choix (F4)
+      return zone.append(modeleBloc(item.modele), ...pourquoi(), h('p', {}, 'Comparez avec votre réponse :'), autoeval,
         h('div', { class: 'actions' }, h('button', { onclick: () => fini(false, 'auto') }, 'À revoir'), h('button', { class: 'principal', onclick: () => fini(true, 'auto') }, 'Juste')));
     }
     // Retour en trois temps : ce qui est juste, la différence localisée, puis le modèle (cahier, page 8).
@@ -974,9 +982,8 @@ function exLibre(item, fini, zone) {
   // Modèle expliqué, puis la décision : premier résultat gardé ; autoévaluation signalée comme telle.
   function fin(v, souligne, apresEssai) {
     const p = premier, garde = apresEssai && p.verdict !== 'juste';
-    zone.append(modeleBloc(v.modele, v.verdict === 'a-comparer' ? 'Un modèle possible' : 'Corrigé modèle', v.verdict === 'a-comparer' ? null : souligne),
-      item.explication ? h('p', { class: 'explication' }, ...mixte(item.explication)) : null, conseilBloc(),
-      garde && v.verdict === 'juste' ? h('p', { class: 'doux petit' }, 'Juste au second essai. Le premier essai reste celui qui compte pour le bilan ; ce point reviendra.') : null);
+    zone.append(...[modeleBloc(v.modele, v.verdict === 'a-comparer' ? 'Un modèle possible' : 'Corrigé modèle', v.verdict === 'a-comparer' ? null : souligne),
+      ...pourquoi(), garde && v.verdict === 'juste' ? h('p', { class: 'doux petit' }, 'Juste au second essai. Le premier essai reste celui qui compte pour le bilan ; ce point reviendra.') : null].filter(Boolean)); // F5 : rien de vide n'est affiché
     if (garde) return zone.append(h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => fini(false, 'seul') }, 'Continuer')));
     zone.append(...[v.verdict === 'a-comparer' || v.verdict === 'faux' ? autoeval : null,
       v.verdict === 'juste' ? h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => fini(true, 'seul') }, 'Continuer'))
@@ -986,11 +993,11 @@ function exLibre(item, fini, zone) {
 }
 // Écrire un mot avec les lettres à toucher : dictée de mot (audio), nationalité, conjugaison, transformation.
 function exEcrire(item, fini, zone) {
-  const c = clavierLettres(item.rep);
+  const c = clavierLettres(item.rep, { imposes: item.pieges || [], signes: item.mode === 'vocalisation' });
   zone.append(...[item.audio ? (boutonEcouter(item.audio, item) || sansVoix(item.audio, 'Écrivez-le en arabe.')) : null,
     item.fr ? h('p', { class: 'fr' }, ...mixte(item.fr)) : null, c.reponse, c.tuiles,
     h('div', { class: 'actions' }, h('button', { onclick: () => fin(false) }, 'Je ne sais pas'), h('button', { class: 'principal', onclick: () => fin(c.juste()) }, 'Vérifier'))].filter(Boolean));
-  if (item.audio && voixArabe) setTimeout(() => parler(item.audio), 300);
+  if (item.audio && voixArabe) setTimeout(() => zone.querySelector('.son-grand')?.click(), 300); // lecture automatique par le bouton : une voix muette ou en panne est détectée (F1)
   function fin(juste) {
     c.bloquer(); zone.querySelectorAll('.actions button').forEach((b) => { b.disabled = true; });
     zone.append(...retour(juste, item.corrige, fini));
@@ -1185,13 +1192,19 @@ function suiteItems(items, entete, fin, { tentative = null, reprise = false, ree
     }
     const zone = h('div', { 'data-item': item.id || '', 'data-variante': item._variante ? '' : null }); // identifiant de la question (essais automatiques)
     aideConsultee = false;
+    // Phrase inédite (« À vous de jouer », t2) : essai seul, sans aide ; la règle revient après la première réponse,
+    // sans changer son résultat (F2).
+    const seul = item._aToi === 2;
+    const revoir = regle ? h('p', { class: 'revoir-regle', hidden: seul }, h('button', { type: 'button', class: 'petit', onclick: () => { if (!seul) noterAide('regle'); regle(); } }, icone('regle'), 'Revoir la règle')) : null;
+    if (seul && revoir) new MutationObserver((_, o) => { if (zone.querySelector('.retour, .bloc.accent')) { revoir.hidden = false; o.disconnect(); } }).observe(zone, { childList: true, subtree: true });
     afficher(entete(i, items.length), item._reessai ? h('div', { class: 'badge-ancien' }, icone('refaire'), item._variante ? 'Nouvel essai : même point, autre question' : 'Nouvel essai') : item.ancien ? h('div', { class: 'badge-ancien' }, icone('refaire'), 'Notion déjà vue') : null,
-      h('h2', { class: 'consigne' }, ...mixte(item.consigne)), enonce(item), aidesQuestion(item),
-      regle ? h('p', { class: 'revoir-regle' }, h('button', { type: 'button', class: 'petit', onclick: () => { noterAide('regle'); regle(); } }, icone('regle'), 'Revoir la règle')) : null, zone);
+      h('h2', { class: 'consigne' }, ...mixte(item.consigne)), enonce(item), seul ? null : aidesQuestion(item), revoir, zone);
     itemCourant = item;
     RENDUS[item.forme](item, (juste, statut) => {
       // statut : 'auto' = jugé par l'élève ; 'non-juge' = écoute impossible ici (sans voix arabe) ; sinon jugé par l'application
-      statut ??= AUTO_EVALUES.includes(item.forme) ? 'auto' : item.audio && (!voixArabe || item._voixEchouee) ? 'non-juge' : undefined;
+      // Écoute impossible (pas de voix, voix muette ou en panne) : prime sur tout autre statut, réponse au clavier ou sur papier (F1).
+      if (item.audio && (!voixArabe || item._voixEchouee)) statut = 'non-juge';
+      statut ??= AUTO_EVALUES.includes(item.forme) ? 'auto' : undefined;
       if (statut === 'seul') statut = undefined; // réponse libre jugée par l'application (règles fiables) : vérifiée, pas autoévaluée
       if (aideConsultee && !statut) statut = 'aide'; // réussite accompagnée : jamais comptée comme autonome
       // Nouvel essai : la variante prévue (autre question sur la même distinction) si la séance en a une, sinon la même question.
@@ -1359,7 +1372,10 @@ async function lancerSeance(id) {
   const compteur = (nom) => (i, n) => etapeHaut(nom, `${i + 1} / ${n}`, i / n);
   // Durée : estimation (index.json, scripts/duree.py) distinguée de la durée mesurée lors du dernier passage complet.
   const secondesMesurees = () => Object.values(etat.durees?.[s.id]?.durees || {}).reduce((a, b) => a + b, 0);
-  const ligneDuree = () => { const e = index.seances.find((x) => x.id === s.id)?.duree?.['Séance'];
+  const ligneDuree = () => { const x = index.seances.find((y) => y.id === s.id), e = x?.duree?.['Séance'];
+    if (e && x.jours === 2) { // MAD-002 : jour 1 = rappel, leçon, exemples ; jour 2 = exercices, synthèse, quiz
+      const d = x.duree, j1 = d['Rappel'] + d['Leçon'] + d['Exemples corrigés'], j2 = d['Exercices'] + d['Synthèse'] + d['Quiz'];
+      return h('p', { class: 'doux petit', 'data-duree': '' }, `Durée : en deux jours, environ ${Math.round(j1)} min puis ${Math.round(j2)} min (estimation)`); }
     return e ? h('p', { class: 'doux petit', 'data-duree': '' }, 'Durée : ', L.texteDuree(e, secondesMesurees())) : null; };
   const titreSeance = () => h('div', { class: 'titre-seance' }, h('div', { class: 'surtitre' }, `${NOMS_TYPES[s.type]} · séance ${s.n}`),
     h('div', {}, ar(s.titre_ar, 'titre-ar')), h('h1', {}, s.titre_fr), ligneDuree());
@@ -1475,8 +1491,13 @@ async function lancerSeance(id) {
   // Points d'arrêt (G1) : après la Leçon et après les Exemples corrigés. Le parcours choisi dit lequel est conseillé ;
   // s'arrêter garde l'étape suivante pour la reprise, et la journée compte comme jour d'étude.
   const pointArret = (etape, suivant, cleSuivante, libelle) => {
-    const niveau = L.arretApres(L.parcoursDe(R()), etape, !!s.exemples_corriges?.length);
+    const niveau = L.arretApres(L.parcoursDe(R()), etape, !!s.exemples_corriges?.length, s.jours);
     const arret = () => { noter(cleSuivante); if (!etat.jours.includes(L.aujourdhui())) etat.jours.push(L.aujourdhui()); sauver(); sortirDeSeance(); };
+    // Séance en deux jours (MAD-002) : le jour 1 finit ici ; continuer reste possible.
+    if (niveau === 'jour') return [h('div', { class: 'bloc', 'data-arret-jour': '1' }, h('strong', {}, 'Fin du jour 1'),
+      h('p', {}, 'Cette séance se fait en deux jours. Demain, elle reprendra aux exercices, sans refaire la leçon ni les exemples.')),
+      h('div', { class: 'actions' }, h('button', { class: 'principal large', 'data-arret': etape, onclick: arret }, 'Terminer le jour 1'),
+        h('button', { type: 'button', class: 'large', onclick: suivant }, `${libelle} quand même`))];
     return [niveau === 'conseille' ? h('p', { class: 'doux petit centre', 'data-arret-conseille': etape }, `Point d’arrêt conseillé pour votre parcours. Si vous vous arrêtez, la séance reprendra ${cleSuivante === 'exemples' ? 'aux exemples corrigés' : 'aux exercices'}.`) : null,
       h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: suivant }, libelle),
         niveau ? h('button', { type: 'button', class: 'large', 'data-arret': etape, onclick: arret }, 'M’arrêter ici pour aujourd’hui') : null)];
@@ -1687,10 +1708,11 @@ function calendrier() {
   for (let n = 1; n <= index.total; n++) {
     const x = parN.get(n);
     if (!x || x.vide || !etat.seances[x.id]) restantes.push(x && !x.vide ? x : { n, id: null, titre_fr: 'séance à venir (pas encore construite)', type: 'avenir' });
+    if (x?.jours === 2 && !etat.seances[x.id]) restantes.push({ ...x, titre_fr: `${x.titre_fr} (jour 2)` }); // MAD-002 : deux jours
   }
   return { restantes, plan: L.planifier(restantes.length, R().jours, depuisAujourdhui(), R().minParJour) };
 }
-const finPrevue = () => L.dateFin(index.total - Object.keys(etat.seances).length, R().minParJour, R().jours, depuisAujourdhui());
+const finPrevue = () => L.dateFin(calendrier().restantes.length, R().minParJour, R().jours, depuisAujourdhui());
 function serieDuJour() {
   const n = L.serie(etat.jours, L.aujourdhui(), R().jours);
   if (n > (etat.meilleureSerie || 0)) { etat.meilleureSerie = n; sauver(); }
@@ -1915,7 +1937,7 @@ function ecranBienvenue(etape = 1) {
   const minutes = select('minParJour', [[15, '15 min'], [30, '30 min'], [45, '45 min'], [60, '60 min']], R().minParJour);
   let joursChoisis = R().jours;
   const apercu = h('p', { class: 'doux petit', 'aria-live': 'polite' });
-  const majApercu = () => { apercu.textContent = `À ce rythme, fin prévue du parcours : ${fmtDate(L.dateFin(index.total, Number(minutes.value), joursChoisis, depart.value || L.aujourdhui()))}.`; };
+  const majApercu = () => { apercu.textContent = `À ce rythme, fin prévue du parcours : ${fmtDate(L.dateFin(index.total + index.seances.filter((x) => x.jours === 2).length, Number(minutes.value), joursChoisis, depart.value || L.aujourdhui()))}.`; };
   const jours = choixJours(joursChoisis, (j) => { joursChoisis = j; majApercu(); });
   const depart = h('input', { type: 'date', id: 'depart', value: R().depart, onchange: () => majApercu() });
   minutes.addEventListener('change', majApercu);

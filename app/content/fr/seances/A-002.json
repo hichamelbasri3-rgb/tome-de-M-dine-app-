@@ -744,17 +744,19 @@
     "correction": "بُو : damma sur ب (u), puis و sans signe : le u devient long, bū.",
     "inedite": {
       "id": "A-002.t2",
-      "forme": "qcm",
-      "consigne": "Nouveau mot : dans نُورٌ « la lumière », quel son est long ?",
-      "ar": "نُورٌ",
-      "choix": [
-        "ū",
-        "ī",
-        "ā"
-      ],
-      "rep": 0,
+      "forme": "ecrire",
       "comp": "A002.longues",
-      "correction": "نُو : damma puis و sans signe : ū long. On lit nūrun."
+      "mode": "vocalisation",
+      "consigne": "Sans modèle : écrivez nū, le début de nūrun « la lumière ». Touchez la lettre nūn ن, sa voyelle, puis la lettre qui allonge le son.",
+      "fr": "nū (long)",
+      "rep": "نُو",
+      "pieges": [
+        "ي",
+        "ا",
+        "َ",
+        "ِ"
+      ],
+      "correction": "نُو : damma sur ن (u), puis و sans signe : le u devient long, nū. Avec ي on lirait nī, avec ا nā."
     }
   },
   "aides": [

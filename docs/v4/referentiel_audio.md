@@ -450,46 +450,46 @@ Total : 696 pistes, toutes au statut « provisoire » (synthèse) ou « manquant
 
 | Identifiant | Texte | Prononciation attendue | Contexte | Origine | Statut |
 |---|---|---|---|---|---|
-| `A-002.m.1` | ا |  | A-002 : mot de la leçon (alif : allonge le son a → ā) | relevé (mot imprimé) | provisoire |
-| `A-002.m.2` | و | w | A-002 : mot de la leçon (wāw : allonge le son u → ū (se lit aussi w)) | relevé (mot imprimé) | provisoire |
-| `A-002.m.3` | ي | y | A-002 : mot de la leçon (yā' : allonge le son i → ī (se lit aussi y)) | relevé (mot imprimé) | provisoire |
-| `A-003.m.4` | ب | b | A-003 : mot de la leçon (bā' : le son b (un point dessous)) | relevé (mot imprimé) | provisoire |
-| `A-003.m.5` | ت | t | A-003 : mot de la leçon (tā' : le son t (deux points dessus)) | relevé (mot imprimé) | provisoire |
-| `A-003.m.6` | ث | th | A-003 : mot de la leçon (thā' : la pointe de la langue posée légèrement entre les dents, l'air passe sans que la gorge vibre (trois points dessus)) | relevé (mot imprimé) | provisoire |
+| `A-002.m.1` | ا | nom : alif ; allonge le a : بَا = bā | A-002 : mot de la leçon (alif : allonge le son a → ā) | relevé (mot imprimé) | provisoire |
+| `A-002.m.2` | و | nom : wāw | A-002 : mot de la leçon (wāw : allonge le son u → ū (se lit aussi w)) | relevé (mot imprimé) | provisoire |
+| `A-002.m.3` | ي | nom : yā' | A-002 : mot de la leçon (yā' : allonge le son i → ī (se lit aussi y)) | relevé (mot imprimé) | provisoire |
+| `A-003.m.4` | ب | nom : bā' | A-003 : mot de la leçon (bā' : le son b (un point dessous)) | relevé (mot imprimé) | provisoire |
+| `A-003.m.5` | ت | nom : tā' | A-003 : mot de la leçon (tā' : le son t (deux points dessus)) | relevé (mot imprimé) | provisoire |
+| `A-003.m.6` | ث | nom : thā' | A-003 : mot de la leçon (thā' : la pointe de la langue posée légèrement entre les dents, l'air passe sans que la gorge vibre (trois points dessus)) | relevé (mot imprimé) | provisoire |
 | `A-003.m.7` | وَاحِدٌ | wāḥidun | A-003 : mot de la leçon (un (١)) | relevé (mot imprimé) | provisoire |
 | `A-003.m.8` | اثْنَانِ | ithnāni | A-003 : mot de la leçon (deux (٢)) | relevé (mot imprimé) | provisoire |
 | `A-003.m.9` | ثَلَاثَةٌ | thalāthatun | A-003 : mot de la leçon (trois (٣)) | relevé (mot imprimé) | provisoire |
 | `A-003.m.10` | أَرْبَعَةٌ | arbaʿatun | A-003 : mot de la leçon (quatre (٤)) | relevé (mot imprimé) | provisoire |
 | `A-003.m.11` | خَمْسَةٌ | khamsatun | A-003 : mot de la leçon (cinq (٥)) | relevé (mot imprimé) | provisoire |
 | `A-003.m.12` | سِتَّةٌ | sittatun | A-003 : mot de la leçon (six (٦)) | relevé (mot imprimé) | provisoire |
-| `A-004.m.13` | ج | j | A-004 : mot de la leçon (jīm : le son dj de « djinn » (un point à l'intérieur)) | relevé (mot imprimé) | provisoire |
-| `A-004.m.14` | ح | ḥ | A-004 : mot de la leçon (ḥā' : un h soufflé du fond de la gorge, comme pour embuer une vitre (pas de point)) | relevé (mot imprimé) | provisoire |
-| `A-004.m.15` | خ | kh | A-004 : mot de la leçon (khā' : son rauque et soufflé, l'air frotte au fond du palais ; ce n'est pas un r (un point dessus)) | relevé (mot imprimé) | provisoire |
-| `A-005.m.16` | د | d | A-005 : mot de la leçon (dāl : le son d (ne s'attache pas à la suivante)) | relevé (mot imprimé) | provisoire |
-| `A-005.m.17` | ذ | dh | A-005 : mot de la leçon (dhāl : la même position que ث, mais la gorge vibre (un point dessus)) | relevé (mot imprimé) | provisoire |
-| `A-006.m.18` | ر | r | A-006 : mot de la leçon (rā' : un r roulé du bout de la langue (ne s'attache pas à la suivante)) | relevé (mot imprimé) | provisoire |
-| `A-006.m.19` | ز | z | A-006 : mot de la leçon (zāy : le son z (un point dessus)) | relevé (mot imprimé) | provisoire |
-| `A-007.m.20` | س | s | A-007 : mot de la leçon (sīn : le son s) | relevé (mot imprimé) | provisoire |
-| `A-007.m.21` | ش | sh | A-007 : mot de la leçon (shīn : le son ch de « chat » (trois points dessus)) | relevé (mot imprimé) | provisoire |
+| `A-004.m.13` | ج | nom : jīm | A-004 : mot de la leçon (jīm : le son dj de « djinn » (un point à l'intérieur)) | relevé (mot imprimé) | provisoire |
+| `A-004.m.14` | ح | nom : ḥā' | A-004 : mot de la leçon (ḥā' : un h soufflé du fond de la gorge, comme pour embuer une vitre (pas de point)) | relevé (mot imprimé) | provisoire |
+| `A-004.m.15` | خ | nom : khā' | A-004 : mot de la leçon (khā' : son rauque et soufflé, l'air frotte au fond du palais ; ce n'est pas un r (un point dessus)) | relevé (mot imprimé) | provisoire |
+| `A-005.m.16` | د | nom : dāl | A-005 : mot de la leçon (dāl : le son d (ne s'attache pas à la suivante)) | relevé (mot imprimé) | provisoire |
+| `A-005.m.17` | ذ | nom : dhāl | A-005 : mot de la leçon (dhāl : la même position que ث, mais la gorge vibre (un point dessus)) | relevé (mot imprimé) | provisoire |
+| `A-006.m.18` | ر | nom : rā' | A-006 : mot de la leçon (rā' : un r roulé du bout de la langue (ne s'attache pas à la suivante)) | relevé (mot imprimé) | provisoire |
+| `A-006.m.19` | ز | nom : zāy | A-006 : mot de la leçon (zāy : le son z (un point dessus)) | relevé (mot imprimé) | provisoire |
+| `A-007.m.20` | س | nom : sīn | A-007 : mot de la leçon (sīn : le son s) | relevé (mot imprimé) | provisoire |
+| `A-007.m.21` | ش | nom : shīn | A-007 : mot de la leçon (shīn : le son ch de « chat » (trois points dessus)) | relevé (mot imprimé) | provisoire |
 | `A-007.m.22` | سَبْعَةٌ | sabʿatun | A-007 : mot de la leçon (sept (٧)) | relevé (mot imprimé) | provisoire |
 | `A-007.m.23` | ثَمَانِيَةٌ | thamāniyatun | A-007 : mot de la leçon (huit (٨)) | relevé (mot imprimé) | provisoire |
 | `A-007.m.24` | تِسْعَةٌ | tisʿatun | A-007 : mot de la leçon (neuf (٩)) | relevé (mot imprimé) | provisoire |
 | `A-007.m.25` | عَشَرَةٌ | ʿasharatun | A-007 : mot de la leçon (dix (١٠)) | relevé (mot imprimé) | provisoire |
-| `A-008.m.26` | ص | ṣ | A-008 : mot de la leçon (ṣād : un s « épais », arrière de la langue relevé et reculé, son grave (pas de point)) | relevé (mot imprimé) | provisoire |
-| `A-008.m.27` | ض | ḍ | A-008 : mot de la leçon (ḍād : un d « épais » (un point dessus)) | relevé (mot imprimé) | provisoire |
-| `A-009.m.28` | ط | ṭ | A-009 : mot de la leçon (ṭā' : un t « épais », langue contre le palais (pas de point)) | relevé (mot imprimé) | provisoire |
-| `A-009.m.29` | ظ | ẓ | A-009 : mot de la leçon (ẓā' : un dh « épais », langue entre les dents (un point dessus)) | relevé (mot imprimé) | provisoire |
-| `A-010.m.30` | ع | ʿ | A-010 : mot de la leçon (ʿayn : son du fond de la gorge, gorge serrée (pas de point)) | relevé (mot imprimé) | provisoire |
-| `A-010.m.31` | غ | gh | A-010 : mot de la leçon (ghayn : un r grasseyé, comme le r parisien (un point dessus)) | relevé (mot imprimé) | provisoire |
-| `A-011.m.32` | ف | f | A-011 : mot de la leçon (fā' : le son f (un point dessus)) | relevé (mot imprimé) | provisoire |
-| `A-011.m.33` | ق | q | A-011 : mot de la leçon (qāf : un k prononcé tout au fond de la gorge (deux points dessus)) | relevé (mot imprimé) | provisoire |
-| `A-012.m.34` | ك | k | A-012 : mot de la leçon (kāf : le son k ordinaire) | relevé (mot imprimé) | provisoire |
-| `A-012.m.35` | ل | l | A-012 : mot de la leçon (lām : le son l) | relevé (mot imprimé) | provisoire |
-| `A-013.m.36` | م | m | A-013 : mot de la leçon (mīm : le son m) | relevé (mot imprimé) | provisoire |
-| `A-013.m.37` | ن | n | A-013 : mot de la leçon (nūn : le son n (un point dessus)) | relevé (mot imprimé) | provisoire |
+| `A-008.m.26` | ص | nom : ṣād | A-008 : mot de la leçon (ṣād : un s « épais », arrière de la langue relevé et reculé, son grave (pas de point)) | relevé (mot imprimé) | provisoire |
+| `A-008.m.27` | ض | nom : ḍād | A-008 : mot de la leçon (ḍād : un d « épais » (un point dessus)) | relevé (mot imprimé) | provisoire |
+| `A-009.m.28` | ط | nom : ṭā' | A-009 : mot de la leçon (ṭā' : un t « épais », langue contre le palais (pas de point)) | relevé (mot imprimé) | provisoire |
+| `A-009.m.29` | ظ | nom : ẓā' | A-009 : mot de la leçon (ẓā' : un dh « épais », langue entre les dents (un point dessus)) | relevé (mot imprimé) | provisoire |
+| `A-010.m.30` | ع | nom : ʿayn | A-010 : mot de la leçon (ʿayn : son du fond de la gorge, gorge serrée (pas de point)) | relevé (mot imprimé) | provisoire |
+| `A-010.m.31` | غ | nom : ghayn | A-010 : mot de la leçon (ghayn : un r grasseyé, comme le r parisien (un point dessus)) | relevé (mot imprimé) | provisoire |
+| `A-011.m.32` | ف | nom : fā' | A-011 : mot de la leçon (fā' : le son f (un point dessus)) | relevé (mot imprimé) | provisoire |
+| `A-011.m.33` | ق | nom : qāf | A-011 : mot de la leçon (qāf : un k prononcé tout au fond de la gorge (deux points dessus)) | relevé (mot imprimé) | provisoire |
+| `A-012.m.34` | ك | nom : kāf | A-012 : mot de la leçon (kāf : le son k ordinaire) | relevé (mot imprimé) | provisoire |
+| `A-012.m.35` | ل | nom : lām | A-012 : mot de la leçon (lām : le son l) | relevé (mot imprimé) | provisoire |
+| `A-013.m.36` | م | nom : mīm | A-013 : mot de la leçon (mīm : le son m) | relevé (mot imprimé) | provisoire |
+| `A-013.m.37` | ن | nom : nūn | A-013 : mot de la leçon (nūn : le son n (un point dessus)) | relevé (mot imprimé) | provisoire |
 | `A-013.m.38` | ى |  | A-013 : mot de la leçon (alif maqṣūra : un ā en fin de mot, écrit comme un yā' sans points) | relevé (mot imprimé) | provisoire |
-| `A-014.m.39` | ه | h | A-014 : mot de la leçon (hā' : un h léger que l'on entend : un simple souffle expiré) | relevé (mot imprimé) | provisoire |
-| `A-014.m.40` | ء |  | A-014 : mot de la leçon (hamza : un petit coup de glotte, comme l'arrêt dans « oh ! oh ! ») | relevé (mot imprimé) | provisoire |
+| `A-014.m.39` | ه | nom : hā' | A-014 : mot de la leçon (hā' : un h léger que l'on entend : un simple souffle expiré) | relevé (mot imprimé) | provisoire |
+| `A-014.m.40` | ء | nom : hamza | A-014 : mot de la leçon (hamza : un petit coup de glotte, comme l'arrêt dans « oh ! oh ! ») | relevé (mot imprimé) | provisoire |
 | `A-015.m.41` | ة | h | A-015 : mot de la leçon (tā' marbūṭa : fin de mot, souvent féminine ; se lit t (h à la pause)) | relevé (mot imprimé) | provisoire |
 | `B-001.m.42` | هَٰذَا | hādhā | B-001 : mot de la leçon (ceci, ce (proche)) | relevé (mot imprimé) | provisoire |
 | `B-001.m.43` | مَا | mā | B-001 : mot de la leçon (que ?, qu'est-ce que ? (pour une chose)) | relevé (mot imprimé) | provisoire |

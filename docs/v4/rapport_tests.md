@@ -66,17 +66,17 @@ Périmètre : les cinq pilotes (A-001, A-002, A-004, B-001, B-006), sauf mention
 |---|---|---|
 | P01 Trois exemples corrigés par notion principale | vérifié automatiquement | `build_contenu.py` (au moins 3, une application directe, une variation, un contraste) ; refus provoqués dans `test_v4.py` |
 | P02 Chaque correction explique le raisonnement | vérifié automatiquement (forme) ; validation linguistique nécessaire (fond) | au moins deux étapes de raisonnement par exemple, correction expliquée pour « À vous de jouer » ; refus provoqués |
-| P03 Les exemples respectent les prérequis | vérifié automatiquement (B-001, B-006) ; vérifié manuellement (module A) | contrôle complet : tout mot des exemples, d'« À vous de jouer » et des aides déjà montré ; refus provoqué sur copie. Module A : mots montrés comme formes à observer, jamais notés |
+| P03 Les exemples respectent les prérequis | vérifié automatiquement (B-001, B-006) ; vérifié manuellement (module A) | contrôle complet, dans l'ordre des écrans depuis MAD-001 : tout mot des exemples, d'« À vous de jouer » et des aides doit avoir été montré dans une séance précédente ou dans un écran antérieur de la même séance (leçon, puis exemples, exercices, « À vous de jouer », album, quiz) ; refus provoqués (copie, mot montré seulement au quiz). Module A : mots montrés comme formes à observer, jamais notés |
 | P04 Lire une correction ne confère aucune maîtrise | vérifié automatiquement | recette V4volets : étudier les exemples ne change ni compétences ni score |
 | P05 Les aides diminuent progressivement | vérifié automatiquement | correction visible (exemples) → indice et rappel à la demande (« À vous de jouer », réussite notée « avec aide ») → phrase inédite sans aide → quiz sans aide ; recette V4volets |
-| P06 Production autonome dans chaque leçon adaptée | vérifié automatiquement | « À vous de jouer » obligatoire pour un pilote (réponse écrite) ; refus provoqué |
+| P06 Production autonome dans chaque leçon adaptée | vérifié automatiquement | depuis MAD-001 : la phrase ou le mot inédit (`a_toi.inedite`) d'un pilote est toujours une production (réponse écrite, écriture au clavier de lettres et de signes, ou assemblage de morceaux), jamais un choix ; la reconnaissance reste en amont (première tâche guidée d'A-002 et A-004). Refus provoqués : inédite en QCM, morceaux qui ne forment pas un mot connu |
 | P07 Progression sonore de chaque lettre | vérifié automatiquement | recette V4lettres, 29 fiches : nom, brèves, longues, soukoun, tanwīn, chadda (cas propres à ا et ء) ; justesse des sons : validation linguistique nécessaire |
 | P08 Voyelles brèves et longues distinguées | vérifié automatiquement | V4lettres (pistes séparées) ; A-002 : compétence centrale « brève ou longue », 7 questions au quiz (`matrice_competences.md`) |
 | P09 Contrastes enseignés avant leur évaluation | vérifié manuellement | ordre des volets : l'exemple « contraste » (avec la forme comparée affichée, contrôlé) vient avant les exercices et le quiz ; fiches de lettres : rubrique « À ne pas confondre » |
 | P10 Un problème d'écoute ne pénalise jamais | vérifié automatiquement | V25, T16, captures `A-004-*-sans-voix` |
 | P11 Difficultés indépendantes persistantes | vérifié automatiquement | recette V27, tests unitaires V27/V28 |
 | P12 Chaque leçon a une synthèse adaptée | vérifié automatiquement | « L'essentiel » et schéma à reconstruire obligatoires pour un pilote ; recette V4album, T16 |
-| P13 L'Album respecte les acquis précédents | vérifié automatiquement (B-001, B-006) ; **à arbitrer** (module A) | nouveau contrôle : tout mot d'album déjà montré (refus provoqué). Module A : les albums montrent des mots dont certaines lettres viennent plus tard (A-001 : دَرْسٌ ; A-004 : مِفْتَاحٌ), avec sens et translittération, questions jamais notées ; conforme à « montré avec aide, jamais noté », pas à P13 au sens strict |
+| P13 L'Album respecte les acquis précédents | vérifié automatiquement (B-001, B-006) ; arbitré le 12 décembre 2026 (module A) | module B : tout mot d'album doit avoir été montré avant l'album (séance précédente ou écran antérieur), dans l'ordre des écrans depuis MAD-001 ; refus provoqué (mot montré seulement au quiz). Module A : P13 adapté (décision du 12 décembre) : un mot d'album peut contenir des lettres vues plus tard s'il est montré avec sens et translittération et jamais noté (A-001 : دَرْسٌ ; A-004 : مِفْتَاحٌ) ; contrôlé par G1b |
 | P14 Transfert dans une situation différente | vérifié automatiquement (forme) ; vérifié manuellement (fond) | la phrase inédite doit différer de la première (refus provoqué) ; situations relues : objet différent, rôle inversé (B-001), autre phrase (B-006) |
 | P15 Un débutant francophone comprend les réponses | essai sur appareil réel nécessaire | essai à dix personnes (`docs/protocole_essai_10.md`) ; non exécuté |
 | P16 Vocabulaire grammatical expliqué dès son introduction | vérifié manuellement | B-006 : مُبْتَدَأ et خَبَر expliqués à leur première apparition ; B-001 : « fin -un » expliquée |
@@ -112,6 +112,26 @@ Captures côte à côte : `captures/pilotes/` (27 écrans, téléphone 390 px, p
 | Ligne « · nom de la lettre » commençant par un point isolé | captures | ligne propre |
 | P13 non contrôlé | revue de la grille | nouveau contrôle dans `build_contenu.py` |
 
+## MAD-001 : corrections de l'audit d'Astra (13 décembre 2026)
+
+Rapport : `docs/audits/MAD-001_audit_pilotes.md`. Chaque défaut a d'abord été reproduit par un cas qui échoue sur l'ancienne logique, puis corrigé à sa cause. Les résultats attendus n'ont pas été changés. Preuves : `docs/audits/preuves_MAD-001/`.
+
+| Constat | Reproduction (échoue avant) | Correction | Garde |
+|---|---|---|---|
+| F1 (P0) dictée sans voix qui valide l'écoute | recette F1dictee : A-004.e5.1, e5.2, B-006.e9.3, voix absente, muette ou en panne, clavier juste, faux ou papier → compétence « écoute » créditée | un item audio sans voix arabe, ou dont la voix a échoué, est « non jugé » (`suiteItems`) ; la lecture automatique passe par le bouton, qui détecte la voix muette ou en panne | F1dictee (trois items, six cas sans voix chacun : absente juste, fausse ou papier, muette, en panne juste ou papier ; plus un témoin avec voix) |
+| F2 (P1) règle accessible pendant le transfert | recette F2transfert : « Revoir la règle » et les aides visibles avant la réponse de la phrase inédite | pour la phrase inédite (`_aToi === 2`) : aides et règle cachées jusqu'à la réponse ; la règle relue après la réponse n'est pas comptée comme aide | F2transfert (A-001, A-002, A-004, B-001, B-005, B-006) |
+| F3 (P1) transfert qui donne la réponse | recette F3production : lettres dans l'ordre (A-001), choix multiple (A-002, A-004) | A-001.t2 : assembler كِتَابٌ en deux morceaux, avec une fausse coupure ; A-002.t2 et A-004.t2 : écrire au clavier, lettres et signes, avec pièges (ي, ا, fatha, kasra ; tanwīn kasra, tanwīn fatha) ; le clavier compare chaque tuile (`data-v`), signes compris | F3production ; `test_v4.py` : inédite en QCM refusée (P06), morceaux qui ne forment pas un mot connu refusés |
+| F4 (P1) le « pourquoi » disparaît sur papier | recette F4papier | sur papier comme au clavier : modèle, explication et conseil affichés ; B-001.e2.1 à e2.3 : la correction dit quel mot change et pourquoi | F4papier |
+| F5 (P2) « null » et conseil hors sujet | recette F5dictee | texte vide jamais affiché ; conseil d'écoute de A-004 réécrit (début ou milieu du mot) ; explications de جَيْبٌ et تَحْتَ | F5dictee |
+| F6 (P2) P03 et P13 ignorent l'ordre des écrans | `test_v4.py` : mot montré seulement au quiz, admis dans un exemple ou l'album | `build_contenu.py` : un mot doit venir d'une séance précédente ou d'un écran antérieur (leçon, exemples, exercices, « À vous de jouer », album, quiz) | 3 cas F6 dans `test_v4.py` (2 refus, 1 admis) |
+| F7 (P3) documents | relecture | ce rapport (P03, P06, P13, arbitrages) ; `referentiel_audio.md` régénéré : une lettre seule donne son nom, et ا « allonge le a : بَا = bā » | régénération par `work/v4/referentiel_audio.py` |
+
+**MAD-002 (B-005 en deux jours)** : décision du propriétaire du 13 décembre 2026. Fin du jour 1 après les exemples corrigés (≈ 23 min : rappel, leçon, exemples) ; jour 2 : exercices, synthèse, quiz (≈ 30 min), sans refaire la leçon. Le calendrier compte deux jours. Recette MAD002.
+
+Contenu écrit par `work/v4/mad001_corrections.py` (rejouable).
+
+**Limite trouvée, non corrigée (hors périmètre)** : dans dix séances A généralisées (A-003, A-005 à A-010, A-013 à A-015), la phrase inédite reste un choix. Le contrôle P06 ne s'applique qu'aux pilotes. Tâche proposée : MAD-008.
+
 ## Limites
 
 - Les durées sont **estimées**, pas mesurées : la mesure par volet (`etat.durees`) est prête pour l'essai à dix personnes.
@@ -124,4 +144,4 @@ Captures côte à côte : `captures/pilotes/` (27 écrans, téléphone 390 px, p
 1. Relecture par un arabophone (`validation_linguistique.md`).
 2. Essai sur vrais téléphones : iPhone (Safari, écran d'accueil), Android (appli installée), voix arabes, clavier virtuel, passage de minuit.
 3. Essai à dix personnes (`docs/protocole_essai_10.md`).
-4. Arbitrages : rendus le 12 décembre 2026 (durées, P13 adapté, généralisation) ; reste la durée de B-005 (53 min), puis la validation de la branche avant fusion dans `main` et publication.
+4. Arbitrages : rendus le 12 décembre 2026 (durées, P13 adapté, généralisation) et le 13 décembre 2026 (B-005 en deux jours, coupure après les exemples corrigés : MAD-002). Reste l'autorisation de publication.

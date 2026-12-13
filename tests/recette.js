@@ -809,6 +809,160 @@ const voixSimulee = (mode) => `(() => {
     : ${mode === 'panne'} ? (u) => setTimeout(() => u.onerror?.({ error: 'synthesis-failed' }), 20) : () => {};
   Object.defineProperty(window, 'speechSynthesis', { value: { getVoices: () => (${mode === 'absente'} ? [] : voix), speak, cancel() {}, pause() {}, resume() {}, speaking: false, addEventListener() {}, onvoiceschanged: null } });
 })()`;
+// MAD-001 F1 : une dictée écrite (libre + audio) sans voix utilisable n'est jamais jugée : clavier juste ou faux, ou papier.
+// Témoin : avec une voix qui parle, la même dictée juste est créditée.
+const avantItem = (s, cible) => { const r = {}; for (const g of s.exercices) for (const it of g.items) { if (it.id === cible) return r; r[it.id] = { juste: true }; } return r; }; // cible absente : tous les exercices
+CAS.F1dictee = async () => {
+  const obs = [];
+  const cas = [['A-004', 'A-004.e5.1'], ['A-004', 'A-004.e5.2'], ['B-006', 'B-006.e9.3']];
+  const essais = [['absente', 'juste'], ['absente', 'faux'], ['absente', 'papier'], ['muette', 'juste'], ['panne', 'juste'], ['panne', 'papier'], ['parlante', 'juste']];
+  for (const [sid, cible] of cas) {
+    const s = seance(sid), item = s.exercices.flatMap((g) => g.items).find((x) => x.id === cible);
+    for (const [mode, rep] of essais) {
+      const p = await ouvrir(neuf({ enCours: { id: sid, etape: 'entrainer', date: J1, tentative: `f1${mode}${rep}`, reponses: avantItem(s, cible) } }), '#/seance/' + sid, { horloge: J1 + 'T10:00:00', init: voixSimulee(mode) });
+      await p.getByRole('button', { name: /Reprendre/ }).click();
+      await p.locator(`[data-item="${cible}"]`).waitFor();
+      if (mode !== 'parlante') await p.locator('[data-ecoute="a-verifier"]').waitFor({ timeout: 8000 });
+      if (rep === 'papier') { await p.getByRole('button', { name: 'Voir le corrigé' }).click(); await p.getByRole('button', { name: 'Juste', exact: true }).click(); }
+      else await repondre(p, { ...item, forme: 'libre' }, rep === 'juste');
+      const cont = p.getByRole('button', { name: 'Continuer' }); if (await cont.count()) await cont.last().click();
+      await p.waitForTimeout(250);
+      const e = await lireEtat(p), c = e.competences?.[item.comp], r = e.enCours?.reponses?.[cible], h = e.historique?.[cible];
+      if (mode === 'parlante') verifier(c?.ok === 1 && !r?.statut && !e.ecoutes?.[cible], `${cible} témoin voix parlante : ${JSON.stringify({ c, r, ecoute: e.ecoutes?.[cible] })}`);
+      else verifier(!c && r?.statut === 'non-juge' && h?.s === 'non-juge' && e.ecoutes?.[cible], `${cible} voix ${mode}, ${rep} : ${JSON.stringify({ c, r, h, ecoute: e.ecoutes?.[cible] })}`);
+      await p.context().close();
+    }
+    obs.push(`${cible} : sans voix (absente, muette, panne ; clavier juste, faux, papier) non jugée, à vérifier, compétence intacte ; voix parlante : créditée`);
+  }
+  return obs.join(' ; ');
+};
+// MAD-001 F2 : « À vous de jouer », phrase inédite (t2) : ni règle, ni indice, ni rappel avant la première réponse ;
+// la règle redevient accessible après la tentative, sans changer le résultat (réussite seule, pas « avec aide »).
+CAS.F2transfert = async () => {
+  const obs = [];
+  for (const sid of ['A-001', 'A-002', 'A-004', 'B-001', 'B-005', 'B-006']) {
+    const s = seance(sid), t2 = s.a_toi.inedite, avant = { ...avantItem(s, '__fin'), [s.a_toi.id]: { juste: true } };
+    const p = await ouvrir(neuf({ enCours: { id: sid, etape: 'entrainer', date: J1, tentative: 'f2', reponses: avant } }), '#/seance/' + sid, { horloge: J1 + 'T10:00:00' });
+    await p.getByRole('button', { name: /Reprendre/ }).click();
+    await p.locator(`[data-item="${t2.id}"]`).waitFor();
+    const regleAvant = await p.locator('.revoir-regle:visible').count(), aidesAvant = await p.locator('[data-aide]:visible').count();
+    verifier(!regleAvant && !aidesAvant, `${sid} t2 avant réponse : règle ${regleAvant}, aides ${aidesAvant}`);
+    await repondre(p, t2, true);
+    await p.waitForTimeout(150);
+    const regleApres = await p.locator('.revoir-regle:visible').count();
+    verifier(regleApres === 1, `${sid} t2 après réponse : règle ${regleApres}`);
+    await p.locator('.revoir-regle button').click(); await p.waitForTimeout(150);
+    await p.keyboard.press('Escape'); await p.waitForTimeout(100);
+    const cont = p.getByRole('button', { name: 'Continuer' }); if (await cont.count()) await cont.last().click();
+    await p.waitForTimeout(200);
+    const r = (await lireEtat(p)).enCours?.reponses?.[t2.id];
+    verifier(r?.juste === true && r.statut !== 'aide', `${sid} t2 : règle ouverte après la réponse a changé le résultat : ${JSON.stringify(r)}`);
+    obs.push(`${sid} : aucune aide avant, règle après, réussite seule`);
+    await p.context().close();
+  }
+  return obs.join(' ; ');
+};
+// MAD-001 F3 : l'essai seul (t2) des pilotes A fait produire : ni suite de lettres donnée, ni simple choix.
+// A-001 : morceaux à assembler, dont deux mal coupés ; A-002 : lettres et voyelle (ي, ا contre و) ; A-004 : signes (tanwine).
+const toucher = async (p, unites) => { for (const v of unites) await p.locator(`.tuiles button:not([disabled])[data-v="${v}"]`).first().click(); };
+CAS.F3production = async () => {
+  const obs = [], noms = ['bāʾ', 'alif', 'rāʾ', 'dāl', 'tāʾ', 'kāf'];
+  const essais = {
+    'A-001': (t) => [['juste', t.mots], ['mauvaise coupure', t.pieges]],
+    'A-002': () => [['juste', ['ن', 'ُ', 'و']], ['ي au lieu de و', ['ن', 'ُ', 'ي']], ['fatha au lieu de damma', ['ن', 'َ', 'و']]],
+    'A-004': () => [['juste', ['ح', 'َ', 'ج', 'َ', 'ر', 'ٌ']], ['-in au lieu de -un', ['ح', 'َ', 'ج', 'َ', 'ر', 'ٍ']]],
+  };
+  for (const sid of Object.keys(essais)) {
+    const s = seance(sid), t2 = s.a_toi.inedite;
+    verifier(['ordre', 'ecrire'].includes(t2.forme), `${sid} t2 : forme ${t2.forme}, pas une production`);
+    if (sid === 'A-001') verifier(noms.filter((n) => t2.consigne.includes(n)).length < 2 && t2.pieges?.length, `A-001 t2 : suite de lettres donnée ou sans piège : ${t2.consigne}`);
+    for (const [quoi, unites] of essais[sid](t2)) {
+      const avant = { ...avantItem(s, '__fin'), [s.a_toi.id]: { juste: true } };
+      const p = await ouvrir(neuf({ enCours: { id: sid, etape: 'entrainer', date: J1, tentative: 'f3' + quoi, reponses: avant } }), '#/seance/' + sid, { horloge: J1 + 'T10:00:00' });
+      await p.getByRole('button', { name: /Reprendre/ }).click();
+      await p.locator(`[data-item="${t2.id}"]`).waitFor();
+      if (t2.forme === 'ordre') for (const m of unites) await p.locator('.tuiles button:not([disabled])').filter({ hasText: exact(m) }).first().click();
+      else await toucher(p, unites);
+      await p.getByRole('button', { name: 'Vérifier' }).click();
+      await p.waitForTimeout(150);
+      const ok = await p.locator('.retour.juste').count(), corr = await texte(p);
+      verifier((quoi === 'juste') === (ok === 1), `${sid} t2, ${quoi} : jugé ${ok ? 'juste' : 'faux'}`);
+      verifier(corr.includes(t2.correction.slice(0, 12)), `${sid} t2 : correction expliquée absente`);
+      await p.context().close();
+    }
+    obs.push(`${sid} : ${essais[sid](t2).map(([q]) => q).join(', ')} jugés comme attendu, correction expliquée`);
+  }
+  return obs.join(' ; ');
+};
+// MAD-001 F4 : sur papier (champ vide), le corrigé garde son explication (le pourquoi) avant le choix Juste / À revoir.
+CAS.F4papier = async () => {
+  const obs = [];
+  for (const [sid, n] of [['B-001', 1], ['B-001', 2], ['B-005', 1], ['B-005', 2], ['B-006', 1], ['B-006', 2]]) {
+    const s = seance(sid), t = n === 1 ? s.a_toi : s.a_toi.inedite;
+    const avant = { ...avantItem(s, '__fin'), ...(n === 2 ? { [s.a_toi.id]: { juste: true } } : {}) };
+    const p = await ouvrir(neuf({ enCours: { id: sid, etape: 'entrainer', date: J1, tentative: 'f4', reponses: avant } }), '#/seance/' + sid, { horloge: J1 + 'T10:00:00' });
+    await p.getByRole('button', { name: /Reprendre/ }).click();
+    await p.locator(`[data-item="${t.id}"]`).waitFor();
+    await p.getByRole('button', { name: 'Voir le corrigé' }).click();
+    await p.getByRole('button', { name: 'Juste', exact: true }).waitFor();
+    const z = await p.locator(`[data-item="${t.id}"]`).innerText();
+    verifier(z.includes(t.correction.slice(0, 20)) && !/\bnull\b/.test(z), `${sid} ${t.id} sur papier : explication absente ou texte parasite : ${z.slice(0, 300).replace(/\n/g, ' | ')}`);
+    obs.push(`${t.id} : explication visible sur papier`);
+    await p.context().close();
+  }
+  // B-001.e2 : le corrigé d'écoute nomme le mot distinctif entendu
+  for (const it of seance('B-001').exercices.flatMap((g) => g.items).filter((x) => /^B-001\.e2\./.test(x.id))) verifier(/c'est le mot qui change/.test(it.corrige), `${it.id} : corrigé sans mot distinctif : ${it.corrige}`);
+  return obs.join(' ; ') + ' ; B-001.e2 : mot distinctif expliqué';
+};
+// MAD-001 F5 : aucun « null » autour du corrigé d'une dictée (avec ou sans voix) ; repère juste pour تَحْتَ et جَيْبٌ.
+CAS.F5dictee = async () => {
+  for (const [sid, cible] of [['A-004', 'A-004.e5.1'], ['A-004', 'A-004.e5.2'], ['B-006', 'B-006.e9.3']]) for (const mode of ['absente', 'parlante']) {
+    const s = seance(sid), item = s.exercices.flatMap((g) => g.items).find((x) => x.id === cible);
+    const p = await ouvrir(neuf({ enCours: { id: sid, etape: 'entrainer', date: J1, tentative: 'f5' + mode, reponses: avantItem(s, cible) } }), '#/seance/' + sid, { horloge: J1 + 'T10:00:00', init: voixSimulee(mode) });
+    await p.getByRole('button', { name: /Reprendre/ }).click();
+    await p.locator(`[data-item="${cible}"]`).waitFor();
+    await p.locator('textarea').fill(item.modele);
+    await p.getByRole('button', { name: 'Voir le corrigé' }).click(); await p.waitForTimeout(150);
+    const z = await p.locator(`[data-item="${cible}"]`).innerText();
+    verifier(!/\bnull\b/.test(z), `${cible}, voix ${mode} : « null » affiché : ${z.replace(/\n/g, ' | ').slice(0, 300)}`);
+    if (cible === 'A-004.e5.2') verifier(z.includes('تَ + حْ + تَ'), `${cible} : repère du ح au milieu absent`);
+    if (cible === 'A-004.e5.1') verifier(z.includes('جَيْبٌ : jīm'), `${cible} : repère de جَيْبٌ absent`);
+    await p.context().close();
+  }
+  return 'A-004.e5.1, A-004.e5.2, B-006.e9.3 : sans « null », avec ou sans voix ; repères جَيْبٌ (début) et تَ + حْ + تَ (milieu)';
+};
+// MAD-002 (décision du 13 décembre 2026) : B-005 se fait en deux jours, coupure après les exemples corrigés.
+// Jour 1 : rappel, leçon, exemples ; jour 2 : reprise aux exercices sans refaire la leçon. Le calendrier lui donne deux jours.
+CAS.MAD002 = async () => {
+  const s = seance('B-005'), premier = s.exercices[0].items[0].id;
+  for (const parcours of ['standard', 'libre', 'fractionne']) {
+    const p = await ouvrir(neuf({ reglages: { jours: [0, 1, 2, 3, 4, 5, 6], parcours }, enCours: { id: 'B-005', etape: 'exemples', date: J1 } }), '#/seance/B-005', { horloge: J1 + 'T10:00:00' });
+    await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
+    verifier(await p.locator('[data-arret-jour="1"]').count() === 1, `${parcours} : fin du jour 1 absente après les exemples`);
+    const t = await texte(p);
+    verifier(/jour 1/i.test(t) && /exercices/.test(t), `${parcours} : message du jour 1 : ${t.slice(-300)}`);
+    if (parcours !== 'standard') { await p.context().close(); continue; }
+    await p.locator('[data-arret="exemples"]').click(); await p.waitForTimeout(400);
+    const e = await lireEtat(p);
+    verifier(e.enCours.etape === 'entrainer' && e.jours.includes(J1), 'jour 1 : reprise ou jour d’étude perdus ' + JSON.stringify(e.enCours));
+    await p.context().close();
+    // Jour 2 : reprise directe aux exercices, sans la leçon
+    const q = await ouvrir(e, '#/seance/B-005', { horloge: J2 + 'T10:00:00' });
+    const d = await q.locator('[data-duree]').innerText();
+    verifier(/deux jours/.test(d), 'durée : ' + d);
+    await q.getByRole('button', { name: /Reprendre/ }).click();
+    await q.locator('[data-item]').first().waitFor();
+    verifier(await q.locator('[data-item]').first().getAttribute('data-item') === premier, 'jour 2 : ne reprend pas au premier exercice');
+    await q.context().close();
+  }
+  // Calendrier : B-005 occupe deux jours d'étude
+  const faites = Object.fromEntries(['A-001', 'A-002', 'A-003', 'A-004', 'A-005', 'A-006', 'A-007', 'A-008', 'A-009', 'A-010', 'A-011', 'A-012', 'A-013', 'A-014', 'A-015', 'B-001', 'B-002', 'B-003', 'B-004'].map((x) => [x, { date: J1 }]));
+  const p = await ouvrir(neuf({ seances: faites, reglages: { jours: [0, 1, 2, 3, 4, 5, 6], minParJour: 30 } }), '#/semaine', { horloge: J2 + 'T10:00:00' });
+  const jours = await p.locator('.jour-seance').allInnerTexts();
+  verifier(jours.filter((x) => x.split(', ').includes('20')).length === 2, 'calendrier : B-005 (séance 20) sur ' + JSON.stringify(jours));
+  await p.context().close();
+  return 'B-005 : fin du jour 1 après les exemples (standard, libre, fractionné) ; jour 2 : reprise au premier exercice, sans la leçon ; durée annoncée en deux jours ; calendrier : deux jours';
+};
 // V04 : voix annoncée mais muette → écoute « à vérifier », hors score ; le lendemain, avec une voix qui répond, elle revient dans Mes erreurs.
 CAS.V04 = async () => {
   const s = seance('B-006'), ie = s.quiz.findIndex((x) => x.forme === 'ecoute');
@@ -1445,6 +1599,8 @@ async function jouerQuiz(p, items, juste, avant = null) {
     await p.waitForTimeout(120);
   }
 }
+// Unités à toucher d'un exercice « écrire » : lettres seules, ou lettres et signes (mode vocalisation, F3).
+const uniteesEcrire = (item) => [...item.rep.replace(item.mode === 'vocalisation' ? /[\u0653-\u065F\u0670\u0640؟،.!?\s]/g : /[\u064B-\u065F\u0670\u0640؟،.!?\s]/g, '')];
 const exact = (t) => new RegExp('^' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '$');
 async function repondre(p, item, juste) {
   const f = item.forme;
@@ -1455,7 +1611,7 @@ async function repondre(p, item, juste) {
     await p.locator('.choix button:not([disabled])').filter(nom ? { has: p.locator(`svg[aria-label="${nom}"]`) } : { hasText: exact(c) }).first().click();
   } else if (f === 'vf') await p.getByRole('button', { name: (item.rep === juste) ? 'Vrai' : 'Faux', exact: true }).click();
   else if (f === 'ecrire') {
-    if (juste) for (const l of item.rep.replace(/[ً-ٰٟـ؟،.!?\s]/g, '')) await p.locator('.tuiles button:not([disabled])').filter({ hasText: exact(l) }).first().click();
+    if (juste) for (const l of uniteesEcrire(item)) await p.locator(`.tuiles button:not([disabled])[data-v="${l}"]`).first().click();
     await p.getByRole('button', { name: juste ? 'Vérifier' : 'Je ne sais pas' }).click();
   } else if (f === 'ordre') {
     for (const m of juste ? item.mots : [...item.mots].reverse()) await p.locator('.tuiles button:not([disabled])').filter({ hasText: exact(m) }).first().click();

@@ -47,7 +47,7 @@ Compétence centrale : `A004.lettres` ; secondaires : aucune.
 |---|---|---|---|---|
 | `A004.lettres` · Reconnaître les lettres de la séance à leur forme | Leçon (vérification) (1), Exemples corrigés (non noté) (3), Exercices (9), Exercices (À vous de jouer) (1), Quiz (3) | guidage, reconnaissance, reconstruction | 3 (0) | quiz sans aide ≥ 80 % sur cette compétence (centrale : condition de validation) |
 | `A004.ecoute` · Distinguer les lettres à l’oreille | Exercices (5), Quiz (3) | autonomie, reconnaissance, reconstruction | 3 (0) | quiz sans aide |
-| `A004.signe` · Le tanwine | Leçon (vérification) (1), Exemples corrigés (non noté) (3), Exercices (3), Exercices (phrase inédite) (1), Quiz (2) | reconnaissance | 2 (0) | quiz sans aide |
+| `A004.signe` · Le tanwine | Leçon (vérification) (1), Exemples corrigés (non noté) (3), Exercices (3), Exercices (phrase inédite) (1), Quiz (2) | reconnaissance, reconstruction | 2 (0) | quiz sans aide |
 
 ## A-005 · Les lettres dāl et dhāl ; la chadda
 

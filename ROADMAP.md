@@ -9,9 +9,9 @@ Les étapes après l'audit sont **provisoires** : Astra les cadre (en fiches de 
 - Fusion dans `main` (13 décembre 2026).
 
 ## Maintenant
-1. MAD-001 : corriger F1 à F7 du [rapport](docs/audits/MAD-001_audit_pilotes.md) puis contre-audit indépendant.
-2. MAD-002 : durée de B-005 (propriétaire).
-3. MAD-000 : audit de l'organisation du dépôt (Astra).
+1. MAD-001 : F1 à F7 du [rapport](docs/audits/MAD-001_audit_pilotes.md) corrigés ; contre-audit par Astra, avec MAD-002 (B-005 en deux jours, fait).
+2. MAD-000 : audit de l'organisation du dépôt (Astra).
+3. MAD-008 : phrase inédite produite dans les séances A généralisées (à cadrer).
 
 ## Ensuite (provisoire, à cadrer par Astra)
 1. Valider les corrections après contre-audit avant de débloquer la suite.
@@ -33,4 +33,4 @@ Les étapes après l'audit sont **provisoires** : Astra les cadre (en fiches de 
 4. Construire l'unité pilote (fait : B-001, B-002), la faire valider par l'utilisateur, puis étendre.
 5. Faire essayer à l'utilisateur les séances corrigées et les nouveaux exercices, B-006 construite avec le guide ci-dessus (à essayer), puis B-007.
 6. Faire relire par un arabophone les points « à relire » du cahier, puis mener l'essai à dix personnes (`docs/protocole_essai_10.md`).
-7. ~~V4 : faire valider les cinq pilotes, puis généraliser~~ (généralisation G1 à G6 faite le 12 décembre 2026) : faire valider la branche par l'utilisateur, trancher la durée de B-005, puis seulement fusionner dans `main` et mettre en ligne.
+7. ~~V4 : faire valider les cinq pilotes, puis généraliser~~ (généralisation G1 à G6 faite le 12 décembre 2026 ; fusion dans `main` et durée de B-005 tranchées le 13 décembre) : reste la mise en ligne, sur autorisation.

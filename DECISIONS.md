@@ -8,7 +8,6 @@ Statuts :
 Journal détaillé des écarts V4 (J1 à J25) : `docs/v4/journal_decisions.md`. Paramètres validés le 2 décembre 2026 : `docs/proposition_parametres.md`.
 
 ## En attente
-- **Durée de B-005** : estimée à 53 minutes après G4. Deux choix : deux jours, avec les points d'arrêt, ou un contenu allégé. Tâche MAD-002.
 - Points laissés « à arbitrer » (décisions antérieures gardées) : délais du cahier en essai seulement, onglets gardés, durées d'étapes non affichées, profil avant l'essai.
 
 ## Proposé
@@ -66,10 +65,12 @@ L'utilisateur a approuvé toutes les suggestions et demandé la correction des e
   - mots de découverte des albums de l'alphabet, et P13 ;
   - généralisation V4 et dialogues de B-005.
 
-  Seule reste la durée de B-005 (« En attente »).
+  La durée de B-005 a été tranchée le 13 décembre 2026 (ci-dessous).
 
 ### Décisions du 13 décembre 2026
 - Fusion de la branche `ccr-ceb0d18e-now3g9` (V4, G1 à G6) dans `main` : **autorisée** par le propriétaire. Elle a été faite en avance rapide (`8d7ba8f`), sans force push. Rien n'est publié.
 - **Tout le travail se fait désormais directement dans `main`** (« Maintenant toute avancée que tu fais fais la directement dans main ») : plus de branche de travail ni de demande de fusion ; publication toujours soumise à autorisation.
 - Protocole permanent de collaboration inter-IA adopté (`AGENTS.md`). Rôles : propriétaire, Astra (ChatGPT), Claude Code.
 - Attendre le retour de l'audit indépendant (MAD-001) avant de poursuivre la généralisation V4 (B-007 et la suite).
+- **B-005 en deux jours** (MAD-002) : la séance est gardée entière (≈ 53 min), coupée après les exemples corrigés. Jour 1 : rappel, leçon, exemples (≈ 23 min) ; jour 2 : exercices, synthèse, quiz (≈ 30 min), sans refaire la leçon.
+- Corriger MAD-001 selon le rapport d'Astra (F1 à F7, par priorité, avec reproduction et tests de non-régression), puis contre-audit par Astra. Ne pas commencer B-007.

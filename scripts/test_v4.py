@@ -170,6 +170,37 @@ for sid, ctrl, atteinte, attendu in G4:
     ok = attendu in sortie
     echecs += not ok
     print('%s %s · G4 (%s, contrôle complet sur copie) → %s' % ('ok ' if ok else 'ÉCHEC', sid, ctrl, next((l.strip() for l in sortie.splitlines() if l.strip().startswith(sid)), 'aucun refus')))
+# MAD-001 F6 : seul compte ce qui vient avant à l'écran (quiz et album viennent après les exemples ; le quiz après l'album).
+MOT = 'مُسْتَشْفًى'  # mot du relevé (T2), jamais montré jusqu'à B-006
+def ajoute(s, *ou):
+    if 'exemple' in ou: s['exemples_corriges'][0]['items'][0]['ar'] += ' ' + MOT
+    if 'quiz' in ou: s['quiz'][0]['corrige'] = s['quiz'][0].get('corrige', '') + ' ' + MOT
+    if 'album' in ou: s['album']['ar'] = s['album']['ar'].replace('\n', ' ' + MOT + '\n', 1)
+    if 'exercice' in ou: s['exercices'][0]['items'][0]['corrige'] = s['exercices'][0]['items'][0].get('corrige', '') + ' ' + MOT
+    if 'a_toi' in ou: s['a_toi']['correction'] += ' ' + MOT
+F6 = [
+    ('exemple et quiz', ('exemple', 'quiz'), 'B-006 (V4, P03) : mot jamais montré avant cette séance : ' + MOT),
+    ('album et quiz', ('album', 'quiz'), "B-006 (V4, P13) : mot d'album jamais montré : " + MOT),
+]
+for quoi, ou, attendu in F6:
+    sortie = complet('B-006', lambda s: ajoute(s, *ou))
+    ok = attendu in sortie
+    echecs += not ok
+    print('%s B-006 · F6 (%s : le quiz vient après, contrôle complet sur copie) → %s' % ('ok ' if ok else 'ÉCHEC', quoi, next((l.strip() for l in sortie.splitlines() if MOT in l), 'aucun refus')))
+sortie = complet('B-006', lambda s: ajoute(s, 'exercice', 'a_toi'))
+ok = MOT not in sortie
+echecs += not ok
+print('%s B-006 · F6 (mot vu en exercice puis dans « À vous de jouer » : admis, l\'exercice vient avant) → %s' % ('ok ' if ok else 'ÉCHEC', 'aucun refus' if ok else next(l.strip() for l in sortie.splitlines() if MOT in l)))
+# MAD-001 F3 : la phrase inédite d'un pilote fait produire ; des morceaux à assembler doivent former un mot du relevé.
+F3 = [
+    ('A-002', 'phrase inédite redevenue un choix', lambda s: s['a_toi'].update(inedite={**s['a_toi']['inedite'], 'forme': 'qcm', 'choix': ['ū', 'ī'], 'rep': 0}), 'A-002 (V4) : a_toi.inedite : production attendue'),
+    ('A-001', 'morceaux qui ne forment pas un mot', lambda s: s['a_toi']['inedite'].update(mots=['كِتَا', 'رٌ'], pieges=['كِتَ', 'ارٌ']), 'A-001 : mot à assembler inconnu du relevé'),
+]
+for sid, ctrl, atteinte, attendu in F3:
+    sortie = complet(sid, atteinte)
+    ok = attendu in sortie
+    echecs += not ok
+    print('%s %s · F3 (%s, contrôle complet sur copie) → %s' % ('ok ' if ok else 'ÉCHEC', sid, ctrl, next((l.strip() for l in sortie.splitlines() if l.strip().startswith(sid)), 'aucun refus')))
 # Admis : choix qui ne diffèrent que par la lettre ciblée (حَالٌ / خَالٌ), copie d'un modèle affiché, lettres nommées dans la consigne
 sortie = complet('A-004', lambda s: None)
 ok = 'G1b' not in sortie and 'problemes: aucun' in sortie

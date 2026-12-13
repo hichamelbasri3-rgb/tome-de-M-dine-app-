@@ -24,8 +24,8 @@ Protocole : `AGENTS.md`.
 ---
 
 ## MAD-001 — Audit indépendant des cinq pilotes V4 (et complément B-005)
-- Priorité : P0 · Statut : **À CORRIGER** · Responsable actuel : Claude Code · Prochain intervenant : Claude Code
-- Dépendances : aucune · Branche : `main` (V4 fusionnée) · Commit de référence : `8d7ba8f` · Pull Request : aucune (fusion par avance rapide, autorisée le 13 décembre 2026)
+- Priorité : P0 · Statut : **À AUDITER** (contre-audit des corrections F1 à F7) · Responsable actuel : Astra · Prochain intervenant : Astra
+- Dépendances : aucune · Branche : `main` · Commit de référence : `8d7ba8f` (audité), corrections dans le commit `MAD-001 : …` qui suit · Pull Request : aucune (fusion par avance rapide, autorisée le 13 décembre 2026)
 - Diff à auditer : `git diff cd1f726..8d7ba8f`. `cd1f726` est la version d'avant la V4 ; les captures « avant » en viennent.
 
 ### Objectif
@@ -111,8 +111,34 @@ Audit indépendant (code, pédagogie, langue) des cinq pilotes A-001, A-002, A-0
   - aucune piste audio validée par un arabophone.
 - Si le dépôt est privé, Astra doit y avoir accès en lecture.
 
+### Corrections F1 à F7 (Claude Code, 13 décembre 2026)
+Détail, reproductions et gardes : `docs/v4/rapport_tests.md` (« MAD-001 : corrections de l'audit d'Astra ») ; preuves : `docs/audits/preuves_MAD-001/`. Chaque défaut a été reproduit par un cas qui échouait avant la correction.
+- F1 (P0) : une écoute sans voix arabe, ou dont la voix échoue, est « non jugée » ; jamais créditée (recette F1dictee).
+- F2 (P1) : phrase inédite sans aide ni règle avant la réponse ; règle relue après, non comptée comme aide (F2transfert).
+- F3 (P1) : A-001.t2 = assembler كِتَابٌ (deux morceaux, fausse coupure) ; A-002.t2 et A-004.t2 = écrire au clavier, lettres et signes, avec pièges ; t1 reste guidée (F3production ; P06 contrôlé pour les pilotes).
+- F4 (P1) : explication et conseil sur papier ; corrigés de B-001.e2.1 à e2.3 réécrits (F4papier).
+- F5 (P2) : plus de « null » ; conseil d'écoute de A-004 réécrit ; جَيْبٌ et تَحْتَ expliqués (F5dictee).
+- F6 (P2) : P03 et P13 suivent l'ordre des écrans (3 cas dans `test_v4.py`).
+- F7 (P3) : `rapport_tests.md` (P03, P06, P13, arbitrages) ; générateur du référentiel audio corrigé, puis `referentiel_audio.md` régénéré (A-002.m.1 : « nom : alif ; allonge le a : بَا = bā »).
+- Contenu : `work/v4/mad001_corrections.py` (rejouable). Service worker : `mam-2026-12-13-mad001-1`.
+
+### Résultats des tests (après corrections)
+Preuves : `docs/audits/preuves_MAD-001/`.
+- Contenu : `build_contenu.py`, aucun problème (26 séances).
+- Défauts provoqués : `test_v4.py`, 42 cas conformes (40 refus, 2 cas admis), dont 5 nouveaux (F3, F6) ; `test_profils.py` : 0 échec.
+- Unitaires : 61 sur 61.
+- Recette : T01 à T20, 20 sur 20 ; 39 démonstrations nommées sur 39, dont 6 nouvelles (F1dictee, F2transfert, F3production, F4papier, F5dictee, MAD002), chacune en échec avant la correction.
+- Affichage : 0 défaut.
+- Essais complets ordinateur et iPhone SE simulé : sans erreur console. Le compteur « Mes erreurs » de ces essais varie d'un passage à l'autre (cartes tirées au hasard) : l'ancienne version, rejouée le même jour, varie aussi.
+- Non refait : captures des pilotes (`tests/captures_pilotes.js`).
+
+### Limites des corrections
+- Les dix séances A généralisées hors pilotes (A-003, A-005 à A-010, A-013 à A-015) gardent une phrase inédite à choix : P06 n'est contrôlé que pour les pilotes. Proposé : MAD-008.
+- La règle « pas d'aide avant la réponse » de la phrase inédite (F2) vaut pour toutes les séances V4, pas seulement les pilotes.
+- Toujours non vérifiés : Safari, vrais téléphones, voix arabes réelles, lecteur d'écran.
+
 ### Prochaine action
-Audit Astra terminé sur `8d7ba8f` (base `e5a1d5f`). [Rapport et reproductions F1 à F7](docs/audits/MAD-001_audit_pilotes.md) sur `main`. 21 tests unitaires et 16 cas navigateur ciblés réussis, sondes complémentaires en défaut. Claude corrige en priorité F1 (dictées sans son), puis F2 à F7 avec tests de non-régression. Renvoyer à Astra avant B-007.
+Astra fait le contre-audit des corrections F1 à F7 et de MAD-002 sur `main` (`git diff ba832e7..main`), puis conclut VALIDÉ ou À CORRIGER. B-007 reste bloquée jusque-là.
 
 ---
 
@@ -165,18 +191,27 @@ Astra audite l'organisation (C1 à C6).
 ---
 
 ## MAD-002 — Durée de B-005
-- Priorité : P1 · Statut : **À VALIDER** · Responsable actuel : propriétaire · Prochain intervenant : propriétaire
-- Dépendances : MAD-001 (avis d'Astra sur la durée, critère C5) · Branche : `main` · Commit de référence : `8d7ba8f` · Pull Request : aucune
+- Priorité : P1 · Statut : **À AUDITER** (avec le contre-audit MAD-001) · Responsable actuel : Astra · Prochain intervenant : Astra
+- Dépendances : MAD-001 · Branche : `main` · Commit de référence : commit `MAD-001 : …` du 13 décembre 2026 · Pull Request : aucune
 
 ### Objectif
-Trancher la durée de B-005, estimée à 53 minutes après G4 (41,6 minutes avant), au-delà des 35 à 40 minutes acceptées le 12 décembre 2026.
+B-005 est estimée à 53 minutes, au-delà des 35 à 40 minutes acceptées le 12 décembre 2026.
 
-### Choix
-1. La garder entière, sur deux jours, avec les points d'arrêt existants.
-2. Alléger le contenu, sans couper d'explication.
+### Décision du propriétaire (13 décembre 2026)
+Garder B-005 entière, sur deux jours, avec une coupure après les exemples corrigés.
+
+### Réalisation
+- `B-005.json` : `"jours": 2` ; `build_contenu.py` le recopie dans `index.json` et ne l'admet qu'avec des exemples corrigés.
+- Jour 1 : rappel, leçon, exemples corrigés (≈ 23 min). Écran « Fin du jour 1 », bouton principal « Terminer le jour 1 », suite possible quand même.
+- Jour 2 : exercices, synthèse, quiz (≈ 30 min), repris au premier exercice sans refaire la leçon.
+- Durée affichée : « en deux jours, environ 23 min puis 30 min (estimation) ». Le calendrier et la date de fin prévue comptent deux jours.
+- `logic.js` : `arretApres(…, jours)` rend `jour` après les exemples ; test unitaire.
+
+### Résultats des tests
+Recette MAD002 (parcours standard, libre, fractionné ; reprise le jour 2) : réussie. Voir MAD-001.
 
 ### Prochaine action
-Le propriétaire décide, après l'avis d'Astra. Claude applique ensuite le choix.
+Astra vérifie avec le contre-audit MAD-001.
 
 ---
 
@@ -216,3 +251,16 @@ Lancer automatiquement les contrôles sans navigateur à chaque push :
 ## MAD-007 — Page d'essai dans Claude et publication
 - Priorité : P2 · Statut : **BLOQUÉ** (autorisation explicite du propriétaire) · Responsable actuel : propriétaire
 - Artefact privé « Mon arabe de Médine (essai) », non mis à jour depuis la V4 (`ARCHITECTURE.md`).
+
+---
+
+## MAD-008 — Phrase inédite produite dans les séances A généralisées
+- Priorité : P2 · Statut : **À CADRER** · Responsable actuel : Astra · Prochain intervenant : Astra, puis Claude Code
+- Dépendances : contre-audit MAD-001 · Branche : `main` · Commit de référence : — · Pull Request : —
+
+### Objectif
+Appliquer F3 au-delà des pilotes : dans A-003, A-005 à A-010 et A-013 à A-015, la phrase inédite (`a_toi.inedite`) est encore un choix (QCM). En faire une production (écrire ou assembler), et étendre le contrôle P06 à `GENERALISEES`.
+
+### Observations
+Trouvé pendant les corrections MAD-001, hors de leur périmètre (pilotes). Aucune modification faite.
+

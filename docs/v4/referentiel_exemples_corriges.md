@@ -41,7 +41,7 @@ Compétence : `A001.liaison.apres_alif` (La lettre qui suit ا (et د ذ ر ز �
 **À vous de jouer** (production autonome, P06)
 
 - À vous : recomposez « une porte » avec bāʾ, alif, puis bāʾ, de droite à gauche, en touchant les lettres. → بَابٌ (indice : Regardez où le mot se coupe : une lettre ne s'attache pas à celle qui la suit. ; rappel : On écrit de droite à gauche. ا ne s'attache pas à la lettre suivante.)
-- Phrase inédite (transfert, P14) : Nouveau mot, sans modèle : recomposez « le froid ». Il s'écrit avec bāʾ, rāʾ, puis dāl. → بَرْدٌ
+- Phrase inédite (transfert, P14) : Sans modèle : recomposez kitābun « un livre », vu dans les exemples, avec deux morceaux. Deux assemblages sont possibles ; un seul respecte la coupure. → None
 
 ## A-002 · Les voyelles brèves et les voyelles longues
 
@@ -82,7 +82,7 @@ Pièges : Piège fréquent : lire toujours ī quand on voit ي. Regardez la voye
 **À vous de jouer** (production autonome, P06)
 
 - À vous : comment se lit بُو ? → 0 (indice : Regardez le signe sur ب, puis la lettre qui suit. ; rappel : و après la damma, sans soukoun, allonge le u.)
-- Phrase inédite (transfert, P14) : Nouveau mot : dans نُورٌ « la lumière », quel son est long ? → 0
+- Phrase inédite (transfert, P14) : Sans modèle : écrivez nū, le début de nūrun « la lumière ». Touchez la lettre nūn ن, sa voyelle, puis la lettre qui allonge le son. → نُو
 
 ## A-003 · Les lettres bā', tā', thā' ; le soukoun ; les nombres de 1 à 6
 
@@ -164,7 +164,7 @@ Pièges : Piège fréquent : prononcer l'alif final de شُكْرًا. Il porte 
 **À vous de jouer** (production autonome, P06)
 
 - À vous : quelle lettre commence خَيْرٌ « un bien » ? → 0 (indice : Regardez où est le point : dedans, dessus, ou nulle part ? ; rappel : ج : point dedans ; ح : pas de point ; خ : point dessus.)
-- Phrase inédite (transfert, P14) : Nouveau mot : comment se lit la fin de حَجَرٌ « une pierre » ? → 0
+- Phrase inédite (transfert, P14) : Sans modèle : écrivez ḥajarun « une pierre » avec ses voyelles. Les lettres sont ḥāʾ, jīm, rāʾ ; à vous de placer chaque signe. → حَجَرٌ
 
 ## A-005 · Les lettres dāl et dhāl ; la chadda
 

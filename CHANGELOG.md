@@ -3,6 +3,17 @@
 Du plus récent au plus ancien. Détails et preuves dans `docs/`.
 
 ## 13 décembre 2026
+- **MAD-001, corrections de l'audit d'Astra** (F1 à F7, par priorité). Chaque défaut est d'abord reproduit par un cas qui échoue, puis corrigé à sa cause :
+  - F1 (P0) : une écoute sans voix arabe, ou dont la voix échoue, n'est plus jamais créditée ;
+  - F2 : ni aide ni règle avant la réponse de la phrase inédite ;
+  - F3 : transferts produits (A-001 : assembler كِتَابٌ ; A-002, A-004 : écrire lettres et signes au clavier) ; P06 contrôlé ;
+  - F4 : explication et conseil sur papier ; corrigés de B-001.e2 expliqués ;
+  - F5 : plus de « null », conseil d'écoute de A-004 réécrit ;
+  - F6 : P03 et P13 suivent l'ordre des écrans ;
+  - F7 : `rapport_tests.md` et `referentiel_audio.md` corrigés.
+
+  Contenu : `work/v4/mad001_corrections.py`. Détail : `docs/v4/rapport_tests.md` ; preuves : `docs/audits/preuves_MAD-001/`. À contre-auditer.
+- **MAD-002** : B-005 en deux jours (décision du propriétaire), coupure après les exemples corrigés ; calendrier et durée affichée à jour.
 - **Fusion** de la branche `ccr-ceb0d18e-now3g9` dans `main`, autorisée par le propriétaire. Avance rapide de `cd1f726` à `8d7ba8f`, sans force push. Rien n'est publié.
 - **MAD-000** : organisation du dépôt selon le protocole inter-IA. Fichiers créés :
   - `AGENTS.md`, `VISION.md`, `ARCHITECTURE.md`, `ROADMAP.md`, `TASKS.md`, `STATUS.md`, `CHANGELOG.md`, `PEDAGOGY.md`, `DECISIONS.md` ;

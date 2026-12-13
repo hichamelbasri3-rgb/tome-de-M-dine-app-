@@ -759,8 +759,10 @@ export function parcoursDe(reglages = {}) {
   return m <= 15 ? 'fractionne' : m >= 45 ? 'approfondi' : 'standard';
 }
 // Point d'arrêt après un volet : 'conseille' (message et bouton), 'possible' (bouton discret) ou null.
-export function arretApres(parcours, etape, aExemples) {
+// jours : 2 pour une séance faite en deux jours (MAD-002) : après les exemples corrigés, fin du jour 1 ('jour').
+export function arretApres(parcours, etape, aExemples, jours = 1) {
   if (etape !== 'comprendre' && etape !== 'exemples') return null;
+  if (jours === 2 && etape === 'exemples') return 'jour';
   if (parcours === 'fractionne') return 'conseille';
   if (parcours === 'libre') return 'possible';
   const naturel = aExemples ? 'exemples' : 'comprendre';

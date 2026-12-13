@@ -50,6 +50,7 @@ Statuts :
 ## Format V4 (pilotes, puis généralisé le 12 décembre 2026)
 - Appli : cinq espaces (Accueil, Parcours, Vocabulaire, Album, Profil) ; séance en volets affichés Rappel, Leçon, Exemples corrigés (pilotes), Exercices, Synthèse, Quiz (clés internes inchangées, `exemples` ajoutée) ; aides « Je n'ai pas compris » (5 aides par notion), « Revoir la règle », « À vous de jouer » + phrase inédite (réussite avec indice = « aide ») ; schéma d'album à reconstruire avant la synthèse ; fiches de lettres (nom arabe, 6 pistes, 3 mots, contrastes, tracé en 5 temps).
 - Champs de séance V4 (pilotes) : `exemples_corriges` (3 par notion : direct, variation, contraste ; raisonnement), `a_toi` (indice, rappel, correction, `inedite`), `aides` (partie, notion, simple, exemple, compare, erreur, prerequis), `album.schema`. Écrits par `work/v4/pilotes.py` (rejouable).
+- Depuis MAD-001 : `a_toi.inedite` d'un pilote est une production (`libre`, `ecrire` avec `mode: vocalisation` et `pieges`, ou `ordre` avec `pieges` = fausses coupures), jamais un choix ; ni aide ni règle avant la réponse. `jours: 2` (B-005) coupe la séance après les exemples corrigés (corrections : `work/v4/mad001_corrections.py`).
 - Exigences : 3 exemples corrigés par notion (direct, variation, contraste), « À vous de jouer » avec phrase inédite, une aide par partie, album avec schéma et 3 questions, un conseil « pour une question semblable » par compétence, chaque correction dit pourquoi.
 
 ## Guide de construction (6 décembre 2026)

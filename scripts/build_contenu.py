@@ -85,6 +85,20 @@ def connu(token, connus):
     return len(s) > 3 and s.startswith("ال") and s[2:] in connus  # article devant un mot connu
 
 
+def morceaux(s):
+    """MAD-001 F3 : morceaux d'un mot à assembler (« mots » et « pieges » d'un exercice à remettre en ordre) dans une
+    séance d'écriture. La bonne et la mauvaise coupe ont les mêmes lettres : on juge la coupure, pas la lecture ;
+    ces morceaux ne sont pas des mots du relevé (le mot entier, lui, doit l'être)."""
+    r = set()
+    if s.get("type") != "ecriture":
+        return r
+    a = s.get("a_toi") or {}
+    for it in [a, a.get("inedite") or {}] + [it for e in s.get("exercices", []) for it in e["items"]]:
+        if it.get("pieges") and it.get("mots") and squelette("".join(it["mots"])) == squelette("".join(it["pieges"])):
+            r |= {t for m in it["mots"] + it["pieges"] for t in tokens_arabes(m)}
+    return r
+
+
 def lettres_sans_haraka(token):
     """Lettres qui ne portent aucun signe. Exceptions admises : alif de prolongation ou muet,
     و / ي de prolongation (après damma / kasra), lam de l'article devant une lettre solaire (chadda)."""
@@ -293,10 +307,13 @@ def controler_v4(s, sid, problemes, ids_seances):
         for cle in ("id", "forme", "consigne", "indice", "rappel", "correction", "inedite"):
             if not t.get(cle): p("« À vous de jouer » : %s manquant (indice, rappel, correction expliquée, phrase inédite)" % cle)
         for it, ou in ((t, "a_toi"), (t.get("inedite") or {}, "a_toi.inedite")):
-            if it.get("forme") not in ("libre", "ecrire", "qcm"): p("%s : forme libre, ecrire ou qcm" % ou)
+            if it.get("forme") not in ("libre", "ecrire", "ordre", "qcm"): p("%s : forme libre, ecrire, ordre ou qcm" % ou)
             elif it.get("comp") not in s.get("competences", {}): p("%s : compétence non déclarée" % ou)
             else: controler_item({**it, "corrige": it.get("correction")}, it["forme"], "%s %s" % (sid, ou), problemes)  # V4 : « correction » expliquée
             if not str(it.get("id", "")).startswith(sid + ".t"): p("%s : identifiant <séance>.t<n> attendu" % ou)
+        # MAD-001 F3 (P06) : dans les pilotes, la phrase inédite fait produire seul (pas un simple choix)
+        if sid in PILOTES and (t.get("inedite") or {}).get("forme") not in ("libre", "ecrire", "ordre"):
+            p("a_toi.inedite : production attendue (libre, ecrire ou ordre), pas un choix (P06)")
         cible = lambda x: tuple(x.get(k) for k in ("consigne", "ar", "fr", "modele", "rep", "choix"))
         if cible(t.get("inedite") or {})[1:] == cible(t)[1:] or (t.get("inedite") or {}).get("modele", (t.get("inedite") or {}).get("rep", 0)) in (t.get("modele"), t.get("rep")) and (t.get("modele") or t.get("rep")):
             p("« À vous de jouer » : la phrase inédite doit différer de la première (transfert, P14)")
@@ -561,11 +578,17 @@ def main():
                 problemes.append("%s : texte d'album trop long (30 mots au plus)" % sid)
             elif [len(g.split("\n")) for g in a["ar"].split("\n\n")] != [len(g.split("\n")) for g in a["fr"].split("\n\n")]:
                 problemes.append("%s : fiche d'album : la traduction doit suivre les mêmes lignes que l'arabe" % sid)
+        frag = morceaux(s)
+        for it in [x for x in ((s.get("a_toi") or {}), (s.get("a_toi") or {}).get("inedite") or {}) if x.get("pieges") and x.get("mots")]:
+            if not connu("".join(it["mots"]), connus_s):
+                problemes.append("%s : mot à assembler inconnu du relevé : %s" % (sid, "".join(it["mots"])))
         for texte in chaines({k: s[k] for k in ("titre_ar", "titre_fr", "mots", "glossaire", "contenu", "exercices", "quiz", "rappel", "objectif", "devinette", "retenir", "regles", "questions", "album", "exemples_corriges", "a_toi", "aides") if k in s}):
             # Décision du 5 décembre 2026 : aucune référence de verset dans les séances.
             if verset(texte):
                 problemes.append("%s : référence de verset interdite : %s" % (sid, texte[:60]))
             for t in tokens_arabes(texte):
+                if t in frag:
+                    continue
                 lettres = len(squelette(t))
                 if not connu(t, connus_s) and not (ecriture and lettres <= 2) and not (lettres == 1 and squelette(t) in ALPHABET):
                     problemes.append("%s : mot inconnu du relevé : %s" % (sid, t))
@@ -583,7 +606,11 @@ def main():
         construites.append((s["module"], s["type"], int((re.search(r"-L(\d+)", fiches_txt) or [0, 0])[1])))
         seances.append({**{k: s[k] for k in ("id", "n", "module", "semaine", "type", "titre_fr", "titre_ar")},
                         **({"album": {k: s["album"][k] for k in ("titre", "dessin")}} if "album" in s else {}),
+                        **({"jours": s["jours"]} if "jours" in s else {}),
                         "duree": duree.estimer(s)})
+        # MAD-002 : une séance en deux jours se coupe après ses exemples corrigés (jour 1 : rappel, leçon, exemples)
+        if "jours" in s and (s["jours"] != 2 or not s.get("exemples_corriges")):
+            problemes.append("%s : « jours » vaut 2, et seulement pour une séance qui a des exemples corrigés" % sid)
 
     # Épreuves indépendantes (ordres V2 : banque distincte des séances, ex. épreuve de l'alphabet EPR-A) :
     # questions toutes vérifiables, identifiants stables, compétences déclarées, mots du relevé entièrement voyellés.
@@ -618,34 +645,40 @@ def main():
                     problemes.append("%s : harakat incomplets dans %s" % (eid, tk))
         epreuves.append({"id": eid, "module": ep.get("module"), "titre_fr": ep.get("titre_fr"), "questions": len(ep.get("quiz", []))})
 
-    # P03 (V4) : les exemples corrigés, « À vous de jouer » et les aides d'une leçon pilote de module B n'emploient
-    # que des mots déjà montrés (dans cette séance ou une séance d'avant). Module A : les mots sont montrés comme des formes.
-    vus_par_n, album_seul = [], []
+    # P03 (V4) : les exemples corrigés, « À vous de jouer » et les aides d'une leçon de module B n'emploient que des mots
+    # déjà montrés ; P13 : l'album non plus. Module A : les mots sont montrés comme des formes (G1b).
+    # MAD-001 F6 : seul compte ce qui vient AVANT à l'écran. Ordre d'une séance : Rappel, Leçon (titre, objectif,
+    # devinette, contenu, mots, glossaire, aides de la leçon), Exemples corrigés, Exercices puis « À vous de jouer »,
+    # Synthèse (album), Quiz. Une séance d'avant compte en entier.
+    ECRANS = (("lecon", ("titre_ar", "objectif", "devinette", "rappel", "mots", "glossaire", "contenu")),
+              ("exemples", ("exemples_corriges",)), ("exercices", ("exercices",)), ("a_toi", ("a_toi",)),
+              ("album", ("album",)), ("quiz", ("quiz",)))
+    def mots_de(s, cles):
+        return {base(t) for x in chaines({k: s[k] for k in cles if k in s}) for t in tokens_arabes(x)}
+    par_seance = {}
     for chemin in glob.glob(os.path.join(CONTENU, "seances", "*.json")):
         s = json.load(open(chemin, encoding="utf-8"))
-        if s.get("type") == "revision":
-            continue
-        txt = chaines({k: s[k] for k in ("titre_ar", "mots", "glossaire", "contenu", "exercices", "quiz", "rappel", "album") if k in s})
-        vus_par_n.append((s["n"], s["id"], {base(t) for x in txt for t in tokens_arabes(x)}))
-        # P13 : ce que la séance montre hors de son album (l'album vient en fin de leçon et ne s'enseigne pas lui-même)
-        if s["id"] in V4 and s["id"].startswith("B-") and "album" in s:
-            sans_album = chaines({k: s[k] for k in ("titre_ar", "mots", "glossaire", "contenu", "exercices", "quiz", "rappel") if k in s})
-            album_seul.append((s["n"], s["id"], {base(t) for x in sans_album for t in tokens_arabes(x)}, s["album"]))
-    for n, sid, _ in vus_par_n:
+        if s.get("type") != "revision":
+            par_seance[s["id"]] = (s["n"], s, {e: mots_de(s, cles) for e, cles in ECRANS})
+    def montre(t, deja):
+        # « وَ » ou « فَ » collé au mot (وَالْكِتَابُ) : c'est le mot qui doit avoir été montré
+        return base(t) in deja or base(re.sub("^[وف][\u064B-\u0652]*", "", t)) in deja
+    for sid, (n, s, ecrans) in sorted(par_seance.items()):
         if sid not in V4 or not sid.startswith("B-"):
             continue
-        deja = set().union(*(v for m, _, v in vus_par_n if m <= n))
-        s = json.load(open(os.path.join(CONTENU, "seances", sid + ".json"), encoding="utf-8"))
-        for x in chaines({k: s[k] for k in ("exemples_corriges", "a_toi", "aides") if k in s}):
-            for t in tokens_arabes(x):
-                # « وَ » ou « فَ » collé au mot (وَالْكِتَابُ) : c'est le mot qui doit avoir été montré
-                if base(t) not in deja and base(re.sub("^[وف][\u064B-\u0652]*", "", t)) not in deja:
-                    problemes.append("%s (V4, P03) : mot jamais montré avant cette séance : %s" % (sid, t))
-    for n, sid, ici, album in album_seul:
-        deja = ici.union(*(v for m, _, v in vus_par_n if m < n))
-        for t in tokens_arabes(album["ar"]):
-            if base(t) not in deja and base(re.sub("^[وف][\u064B-\u0652]*", "", t)) not in deja:
-                problemes.append("%s (V4, P13) : mot d'album jamais montré : %s" % (sid, t))
+        avant = set().union(*(v for m, _, e in par_seance.values() if m < n for v in e.values()))
+        vus = set(avant)
+        controles = {"exemples": (("exemples_corriges", "aides"), "P03"), "a_toi": (("a_toi",), "P03"), "album": (("album",), "P13")}
+        for ecran, _ in ECRANS:
+            if ecran in controles:
+                cles, code = controles[ecran]
+                deja = vus | (ecrans["lecon"] if code == "P03" else set())
+                textes = [s["album"]["ar"]] if ecran == "album" and "album" in s else chaines({k: s[k] for k in cles if k in s})
+                for x in textes:
+                    for t in tokens_arabes(x):
+                        if not montre(t, deja):
+                            problemes.append("%s (V4, %s) : %s : %s" % (sid, code, "mot d'album jamais montré" if code == "P13" else "mot jamais montré avant cette séance", t))
+            vus |= ecrans[ecran]
     # G1b (arbitrage du 12 décembre 2026) : trois niveaux de vocabulaire dans l'alphabet (module A).
     #   acquis = lisible avec les lettres des séances d'avant (ou mot appris avant) ; en apprentissage = mot ou lettres
     #   de la séance ; découverte = contient une lettre pas encore apprise. Un mot de découverte se montre avec aide
@@ -676,7 +709,7 @@ def main():
         trouves = {}
         for x in chaines({k: s[k] for k in ("album", "exemples_corriges", "contenu", "exercices", "quiz", "rappel", "devinette", "a_toi", "aides") if k in s}):
             for tk in tokens_arabes(x):
-                if niveau(tk) == "decouverte" and len(lettres_de(tk)) > 2:  # syllabe ou lettre : du son, pas de sens
+                if niveau(tk) == "decouverte" and len(lettres_de(tk)) > 2 and tk not in morceaux(s):  # syllabe ou lettre : du son, pas de sens
                     fr = sens.get(base(tk)) or (mots.get(tk) or {}).get("fr")
                     if not fr:
                         problemes.append("%s (G1b, découverte) : mot de découverte sans traduction (à mettre dans le glossaire) : %s" % (sid, tk))
@@ -696,7 +729,7 @@ def main():
                 valeur = it[champ]
                 if champ == "mots" and all(len(squelette(m)) == 1 for m in valeur):  # lettres à remettre en ordre = le mot entier
                     valeur = "".join(valeur)
-                durs = sorted({tk for x in chaines(valeur) for tk in tokens_arabes(x) if len(squelette(tk)) > 1 and niveau(tk) == "decouverte"})  # une lettre seule est l'objet même de l'alphabet
+                durs = sorted({tk for x in chaines(valeur) for tk in tokens_arabes(x) if len(squelette(tk)) > 1 and niveau(tk) == "decouverte" and tk not in morceaux(s)})  # une lettre seule est l'objet même de l'alphabet
                 if not durs:
                     continue
                 if champ == "choix":  # choix qui ne diffèrent que par la lettre ciblée : on ne reconnaît qu'elle
@@ -705,7 +738,8 @@ def main():
                         continue
                 if champ in ("rep", "modele"):  # copie d'un modèle affiché, ou lettres nommées une à une dans la consigne
                     copie = squelette(it.get("ar", "")) == squelette(it[champ])
-                    nommees = all(noms_lettres.get(c, "\0") in re.sub("[ʾ’]", "'", it.get("consigne", "")) for c in squelette(it[champ]) if c in noms_lettres)
+                    # lettres nommées dans la consigne, sauf celles de la séance (on les étudie : MAD-001 F3)
+                    nommees = all(c in cibles or noms_lettres.get(c, "\0") in re.sub("[ʾ’]", "'", it.get("consigne", "")) for c in squelette(it[champ]) if c in noms_lettres)
                     if copie or nommees:
                         continue
                 problemes.append("%s (G1b, découverte) : %s demande de déchiffrer un mot de découverte (%s) : %s" % (sid, it.get("id", "?"), champ, " ".join(durs)))
