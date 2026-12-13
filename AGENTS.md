@@ -17,6 +17,12 @@ Adopté le 13 décembre 2026 (tâche MAD-000). Il ne remplace aucune règle : il
 5. Regarder les diffs utiles (`git diff <commit de référence>..HEAD -- <fichiers>`).
 6. Ne lire que les fichiers nécessaires : `ARCHITECTURE.md` dit lequel ouvrir.
 
+Économie de jetons :
+- ne pas relire un fichier déjà lu dans la séance, ni l'historique (`CHANGELOG.md`, `docs/`) sans besoin précis ;
+- ne pas redire le contexte au propriétaire : réponses courtes, le détail est dans le dépôt ;
+- en fin de tâche, mettre `STATUS.md` et la fiche de `TASKS.md` à jour : la séance suivante doit pouvoir repartir de là seulement ;
+- le propriétaire relance par une commande courte (fin de ce fichier).
+
 L'économie de jetons ne réduit jamais la rigueur pédagogique, la qualité du code, les contrôles ni la sécurité des données.
 
 ## Une information, une seule place

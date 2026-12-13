@@ -1,6 +1,7 @@
 # MAD-000 : répartit l'ancien CLAUDE.md (version de 8d7ba8f) dans les fichiers de référence,
 # sans perte : chaque ligne non vide de l'ancien fichier va dans un seul fichier (contrôle en fin de script).
-# Rejouable : python3 -I work/mad000_organiser.py (lit l'ancien CLAUDE.md dans git, réécrit les fichiers).
+# Ne plus rejouer : depuis le commit suivant 7d4ffb2, les fichiers de référence évoluent seuls (le script les écraserait).
+# Historique : python3 -I work/mad000_organiser.py (lit l'ancien CLAUDE.md dans git, réécrit les fichiers).
 import pathlib
 import subprocess
 import sys
