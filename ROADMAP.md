@@ -11,10 +11,10 @@ Les étapes après l'audit sont **provisoires** : Astra les cadre (en fiches de 
 ## Maintenant
 1. MAD-001 et MAD-002 : corriger F1 et le calendrier après la coupure de B-005. [Contre-audit de 3e5b655](docs/audits/MAD-001_contre_audit.md)
 2. MAD-009 : fiabiliser le son et tester le parcours débutant sur A-004 puis B-001. [diagnostic et critères](docs/audits/MAD-009_audio_pedagogie.md).
-3. MAD-008 : phrase inédite produite dans les séances A généralisées (à cadrer).
+3. Contre-audit de la livraison puis décision du propriétaire. MAD-008 reste hors de cet envoi.
 
 ## Ensuite (provisoire, à cadrer par Astra)
-1. Valider les corrections après contre-audit et reprendre MAD-000 (organisation du dépôt).
+1. Cadrer MAD-008 (production autonome dans dix séances A) et reprendre MAD-000 (organisation du dépôt).
 2. Relecture par un arabophone :
    - points « à relire » ;
    - 696 pistes audio ;

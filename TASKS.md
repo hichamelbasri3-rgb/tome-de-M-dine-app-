@@ -267,13 +267,36 @@ Trouvé pendant les corrections MAD-001, hors de leur périmètre (pilotes). Auc
 
 ---
 
-## MAD-009 — Audio et pédagogie avant extension
-- Priorité : P1 · Statut : **PRÊT** (diagnostic terminé, pilote à réaliser) · Responsable actuel : Claude Code · Prochain intervenant : Astra
-- Branche : `main` · Référence du diagnostic : `0510b99`. Coordonner avec F1 de MAD-001 et terminer les deux corrections déjà ouvertes.
-- [diagnostic et critères](docs/audits/MAD-009_audio_pedagogie.md) et [inventaire des 103 textes audio](docs/audits/MAD-009_ecoutes.md).
+## MAD-009 — Faire entendre et pratiquer l'arabe dans les leçons pilotes
 
-### Objectif et critères
-1. Fiabiliser la lecture, les erreurs, les voix tardives et le retour du son, sans crédit fictif. Tester le bilan partiel sur A-004.
-2. Préparer A-004 avec le nom, les syllabes et le contraste dans la leçon. Distinguer une source audio disponible d'une entrée textuelle et d'une validation humaine. Relier le pilote à MAD-004. Ne pas déclarer une piste validée sans écoute.
-3. Vérifier la production autonome de B-001 et les consignes de A-001.q3/q5. Préparer les mesures de transfert et la reprise avec MAD-005. Conserver les tests historiques et documenter les limites.
-4. Ne pas généraliser, publier, payer ni transmettre de données à un prestataire sans décision du propriétaire. La réalisation du pilote reste à lancer par le propriétaire.
+- P1 · **PRÊT** · Claude Code réalise, Astra contre-audite, le propriétaire décide de la suite.
+- Travail direct dans `main`. Base de cadrage `2185ace`. Au lancement par le propriétaire, exécuter les trois étapes ci-dessous dans l'ordre, avec des commits distincts. Inutile d'attendre un nouvel ordre entre les étapes.
+- Périmètre limité à la correction des défauts connus, au lecteur commun et aux pilotes A-004 et B-001 avec deux corrections de quiz A-001. Ne pas lancer MAD-008, B-007, la généralisation des sons ou une refonte générale.
+- Lire les [reproductions MAD-001 et MAD-002](docs/audits/MAD-001_contre_audit.md), puis le [diagnostic et les exemples pédagogiques](docs/audits/MAD-009_audio_pedagogie.md). Les [29 cibles A-004](docs/audits/MAD-009_cibles_A-004.csv) sont le périmètre sonore initial. Une référence vide signifie que la question fournit le texte. Les références remplies indiquent des correspondances de texte uniquement.
+
+### 1. Corriger les deux défauts en attente
+
+- MAD-001 F1. Reproduire sur les trois dictées avec voix muette et réponse à 600 ms puis 2 s, avant le délai de 5 s. Tester aussi après délai, sur papier, réponse fausse, interruption et événement tardif après changement de question. Si aucune lecture n'a abouti, pouvoir continuer hors score, avec écoute à reprendre et sans changement de compétence, carte ou difficulté. Témoin fonctionnel crédité une seule fois.
+- MAD-002. Tester B-005 sur le même profil avant, après « Terminer le jour 1 » et après la fin. Le calendrier doit réserver 2 puis 1 puis 0 créneaux restants. Vérifier la date de fin, la reprise directe et la possibilité de continuer le jour même.
+- Conserver les anciens scénarios et les compléter. Montrer les échecs avant correction et les résultats après.
+
+### 2. Livrer du son utilisable dans A-004
+
+- Objectif de livraison : 29 modèles sonores intégrés pour ج ح خ, soit 3 noms, 9 syllabes brèves, 9 longues et les 8 textes réels des exercices et du quiz. Employer des sources redistribuables ou une synthèse locale arabe de qualité, voix masculine claire de préférence. Documenter provenance, droits, fichier, durée et validation pour chaque cible. Une synthèse reste provisoire jusqu'à l'écoute par un arabophone (MAD-004). Ne pas compter les voix simulées des tests comme des modèles.
+- Priorité aux fichiers intégrés. Prévoir le téléchargement en cache de la PWA et vérifier la lecture sans réseau après installation, voix système désactivée. Si une piste manque, proposer la voix disponible puis une activité visuelle hors score auditif. Séparer les résultats PWA et aperçu Claude. Aucune dépense, API externe, transmission à un prestataire, publication ou mise à jour de la page privée sans accord.
+- Si les sources ou les droits manquent, livrer quand même le lecteur, le raccordement des 29 cibles, le processus d'import vérifiable et les activités de l'étape 3. Lister les fichiers manquants et le besoin précis. Garder la livraison sonore partielle ou bloquée tant que les modèles manquent.
+- Mutualiser lecture simple, lente, ×3, dictée et dialogue. Actualiser les commandes si une voix apparaît après ouverture, sans réinitialiser la réponse. Garder une commande de diagnostic visible en cas d'échec. Ne plus promettre une écoute indisponible. Tester absence, retard, panne, silence, réussite, interruption et piste illisible.
+- Dans la leçon, proposer nom, son vocalisé et mot séparément, comparaison ح / خ, répétition et autoécoute facultative. Une seule série visible à la fois. Ne pas envoyer une consonne nue au moteur pour faire entendre une syllabe. Après retour du son, permettre de reprendre les écoutes manquantes dès le jour même. Distinguer visuellement les acquis vérifiés et les écoutes en attente, sans abaisser le seuil ni donner de crédit indu.
+
+### 3. Vérifier l'apprentissage autonome
+
+- A-004. Trois exemples corrigés par notion, explication visible dès l'ouverture, essai guidé, puis nouvelle syllabe sans modèle. Comparer حَ / خَ puis حِ / خِ et حَالٌ / خَالٌ. Avant la réponse d'écoute, masquer toute indication qui trahit la solution. Après l'erreur, faire réentendre et expliquer la différence, puis changer d'exemple. Contrôler les signes si c'est la cible.
+- B-001. Montrer un objet, faire écouter et répéter, changer d'objet, inverser les rôles pour obtenir مَا هَٰذَا؟ puis demander une phrase sur un autre objet déjà appris. Expliquer le pourquoi, clavier et papier. Conserver une leçon courte et les exemples dans leur volet.
+- A-001.q3 et q5. Supprimer l'ordre dicté des lettres au quiz. Faire identifier la coupure de liaison avec des mots déjà observés et vérifier que le critère de correction mesure cette coupure.
+- Préparer pour MAD-005 un essai court à froid sur un exemple inédit, puis une reprise différée. Distinguer réussite seule, avec aide, autoévaluation et non jugé. Ne pas inventer de résultat humain.
+
+### Preuves et transmission
+
+Suivre `CLAUDE.md` et les commandes de `ARCHITECTURE.md`. Tester le contenu régénéré, les profils, les unitaires, la recette existante et les nouveaux scénarios, l'affichage mobile clair et sombre, le cache et le parcours complet. Fournir des captures des deux pilotes, des preuves de lecture et les cas non joués. Préserver les profils et sauvegardes. Actualiser le cache et la documentation.
+
+Déposer le compte rendu dans `docs/audits/MAD-009_livraison.md`. Pour chaque objectif, indiquer ce qui est livré, testé, manquant ou à vérifier sur appareil. Séparer les nombres de cibles prévues, fichiers décodables, lectures hors ligne et modèles approuvés par un humain. Mettre à jour les trois fiches et STATUS.md, pousser dans main puis transmettre à Astra les commits, le diff, les résultats et les limites. S'arrêter avant toute généralisation.

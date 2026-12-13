@@ -1,6 +1,6 @@
 # STATUS : état de MADINA
 
-- Dernière mise à jour : 13 décembre 2026 (Astra, diagnostic MAD-009).
+- Dernière mise à jour : 13 décembre 2026 (Astra, ordre de travail MAD-009).
 - Version : V4 généralisée (G1 à G6) et corrections MAD-001 ; service worker `mam-2026-12-13-mad001-1`.
 - Branche commune pour le développement et les audits : `main`.
 - Dernier commit fonctionnel : `3e5b655`.
@@ -12,7 +12,7 @@
 - Priorité du propriétaire : pédagogie et audio avant toute nouvelle leçon.
 
 ## Dernière livraison
-- MAD-001 : F1 à F7 corrigés, chacun reproduit puis gardé par un test ([détail](docs/v4/rapport_tests.md), « MAD-001 »).
+- MAD-001 : F2 à F7 validés sur les pilotes. F1 reste à corriger pour une réponse rapide avant détection de voix muette ([détail](docs/v4/rapport_tests.md), « MAD-001 »).
 - MAD-002 : B-005 en deux jours, coupure après les exemples corrigés (≈ 23 puis 30 min).
 - MAD-000 : organisation du dépôt (à auditer).
 
@@ -22,15 +22,15 @@
 - Séance sur deux jours (B-005) ; écoute indisponible à revoir (F1) ; phrase inédite sans aide.
 - Hors ligne, profil local, sauvegarde et restauration, rappels par agenda.
 
-## Tâche active
+## Tâches actives
 [Contre-audit de 3e5b655](docs/audits/MAD-001_contre_audit.md) — F1 et calendrier de B-005 à corriger. F2 à F7 validés sur les pilotes.
 
 ## Prochaines priorités
 1. MAD-001 et MAD-002 : corrections ciblées (Claude Code).
-2. MAD-000 : audit de l'organisation (Astra).
-3. MAD-008 : phrase inédite produite dans dix séances A généralisées (à cadrer).
+2. MAD-009 : livrer le son et les activités sur A-004 puis B-001. Corriger aussi A-001.q3 et q5.
+3. Contre-audit par Astra avant extension. MAD-008 reste à cadrer.
 
-## Tests de Claude Code (après corrections, preuves dans `docs/audits/preuves_MAD-001/`)
+## Tests de Claude Code (sur 3e5b655, preuves dans `docs/audits/preuves_MAD-001/`)
 - **Réussis** :
   - contenu : aucun problème, 26 séances ;
   - défauts provoqués V4 : 42 cas conformes ; profils : 0 échec ;
@@ -56,4 +56,4 @@
 Claude Code.
 
 ## Prochaine action exacte
-Corriger les deux défauts du contre-audit, ajouter les tests et transmettre les preuves à Astra. Lire MAD-009 pour les cas audio.
+Suivre les trois étapes de MAD-009 dans [TASKS.md](TASKS.md), en commençant par MAD-001 F1 et MAD-002. Transmettre les preuves à Astra.
