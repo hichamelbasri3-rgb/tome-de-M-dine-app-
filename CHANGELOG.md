@@ -1,0 +1,42 @@
+# CHANGELOG : historique de MADINA
+
+Du plus récent au plus ancien. Détails et preuves dans `docs/`.
+
+## 13 décembre 2026
+- **Fusion** de la branche `ccr-ceb0d18e-now3g9` dans `main`, autorisée par le propriétaire. Avance rapide de `cd1f726` à `8d7ba8f`, sans force push. Rien n'est publié.
+- **MAD-000** : organisation du dépôt selon le protocole inter-IA. Fichiers créés :
+  - `AGENTS.md`, `VISION.md`, `ARCHITECTURE.md`, `ROADMAP.md`, `TASKS.md`, `STATUS.md`, `CHANGELOG.md`, `PEDAGOGY.md`, `DECISIONS.md` ;
+  - `docs/audits/` et le modèle de pull request.
+
+  CLAUDE.md est allégé ; son contenu est réparti sans perte par `work/mad000_organiser.py`. Le code de l'appli n'a pas changé.
+
+## 12 décembre 2026 : arbitrage et généralisation V4 (G1 à G6)
+- Livrables : `docs/v4/tableau_seances.md` (tableau par séance), `journal_decisions.md` (J18 à J24), `rapport_tests.md`, `captures/generalisation/` (avant cb36545 / après), `referentiel_audio.md` (696 pistes, aucune validée). Générés par `work/v4/livrables.py` et `work/v4/referentiel_audio.py`.
+- Commits : G3 lot 3 `88f31c7`, G4 et G5 `8c94fcb`, G6 `8d7ba8f`.
+
+## 7 au 12 décembre 2026 : ordres V4
+- Ordres de l'utilisateur (PDF privé, hors dépôt) : audit, lot 4 bis (V25-V34), lots 5A-5K, lot 6 (P01-P20). **Tout est sur la branche `ccr-ceb0d18e-now3g9`** : aucune fusion dans `main`, aucune mise en ligne, page d'essai dans Claude non mise à jour, **en attente de la validation des cinq pilotes** (A-001, A-002, A-004, B-001, B-006). B-007 et la suite restent hors périmètre.
+- Livrables : `docs/v4/` (audit, architecture pédagogique, journal des décisions J1-J17, référentiels exemples et audio, matrice des compétences, couverture, rapport de tests, validation linguistique, preuves, captures avant / après).
+- Fusionné dans `main` le 13 décembre 2026.
+
+## 6 décembre 2026 : cahier de correction et de conception (lots 0 à 6)
+- Le cahier de l'utilisateur est **privé** : il n'est pas dans le dépôt (aucun extrait). Suivi : `docs/suivi_cahier.md` ; rapport final, limites, retour en arrière : `docs/rapport_cahier.md` ; bilan par séance : `python3 -I scripts/bilan_seances.py` → `docs/bilan_seances.md` (dict `ETAT` à tenir à jour) ; protocole de l'essai réel à dix personnes : `docs/protocole_essai_10.md` (aucun résultat).
+- Travail fait dans `main` à la demande de l'utilisateur (« Fais tout dans main »).
+- Les 26 séances ont reçu les demandes du cahier (scripts rejouables dans `work/cahier/` : `lot2_ids.py`, `lot3_contenu.py`, `lot5_album.py`, `lot7_tome1.py`, `lot7_alphabet.py`). Séances A : compétences `lettres` (centrale), `ecoute`, `signe` (propre à la séance), `nombres` (A-003, A-007).
+- **À relire par un arabophone** : prononciation de ر (A-006), emphatiques (A-009), غ (A-010) ; textes arabes nouveaux des vérifications, dictées et pilotes.
+
+## 6 décembre 2026 : essai par 100 débutants simulés
+- Compte rendu : `docs/test_100_debutants.md` (100 personnes inventées, parcours réellement joués dans Chromium ; mesuré et avis simulé séparés).
+- Corrigé le jour même, à la demande de l'utilisateur :
+  - révision « vide » (aucune séance source construite) : `build_contenu.py` la marque `vide` dans `index.json` ; l'appli la saute (`aFaire`) à l'Accueil, en fin de séance et dans le calendrier ;
+  - 8 erreurs de contenu (A-002, A-004, A-006, A-008, B-006) ;
+  - translittération : après un mot sans ponctuation, le a de l'article tombe (hali d-darsu, mina l-hindi, raḥmatu llāhi) ;
+  - affichage : mots non coupés dans Réglages, tuiles ≥ 48 px, château plus bas sur les écrans peu hauts (bouton « Commencer » visible), rappel de sauvegarde au plus un jour par semaine (`etat.rappelExport`) ;
+  - reprise d'une séance commencée (voir Lot 2).
+- Reste à trancher par l'utilisateur : séances du module B trop longues (estimé 33 à 50 min) : les raccourcir ou les couper en deux.
+- Restent proposés dans le rapport : alléger A-001 et A-003 (signes pas encore vus), expliquer le petit alif de هَٰذَا dès B-001, taille du français réglable.
+
+## 2 au 6 décembre 2026
+- Relevé des quatre tomes terminé (2 décembre 2026) ; application pilote construite (2 décembre 2026).
+- Bilan des trois professeurs (6 décembre 2026) : module F, voyelles retirées peu à peu, six nouvelles formes d'exercice (`DECISIONS.md`, `ARCHITECTURE.md`).
+- Ordres V2, lots 1 à 4 : `docs/v2/rapport_v2.md`.

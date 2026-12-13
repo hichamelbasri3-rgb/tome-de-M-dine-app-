@@ -1,0 +1,74 @@
+# DECISIONS : décisions du propriétaire
+
+Statuts :
+- **validé** : décidé par le propriétaire ; fait foi ;
+- **proposé** : suggéré, non décidé ;
+- **en attente** : à trancher par le propriétaire.
+
+Journal détaillé des écarts V4 (J1 à J25) : `docs/v4/journal_decisions.md`. Paramètres validés le 2 décembre 2026 : `docs/proposition_parametres.md`.
+
+## En attente
+- **Durée de B-005** : estimée à 53 minutes après G4. Deux choix : deux jours, avec les points d'arrêt, ou un contenu allégé. Tâche MAD-002.
+- Points laissés « à arbitrer » (décisions antérieures gardées) : délais du cahier en essai seulement, onglets gardés, durées d'étapes non affichées, profil avant l'essai.
+
+## Proposé
+- Suggestions de l'essai par 100 débutants, non tranchées : `CHANGELOG.md` (6 décembre 2026, « Restent proposés »).
+
+## Validé
+
+### Décisions de fond (2 au 5 décembre 2026)
+- Voyelles brèves toujours **écrites dans les fichiers**, avec **harakat complets sur chaque lettre** (à l'affichage, elles sont retirées peu à peu à partir du Tome 2 : voir « Décisions du 6 décembre 2026 ») (fatha devant l'alif de prolongation comprise ; seules les lettres de prolongation et le lam solaire de l'article en sont dispensés). Le contrôle `scripts/build_contenu.py` refuse tout mot incomplet. La forme imprimée du relevé est gardée dans le champ `releve` ; une fatha ajoutée devant un alif ne reçoit pas la marque ✎.
+- Police arabe : **Noto Naskh Arabic**, intégrée à l'application (`app/fonts/`, licence SIL OFL), pour tout texte arabe.
+- Translittération réglable.
+- Voix de synthèse (celle de l'appareil).
+- Langue de l'interface choisie dans l'application.
+- Motivation sobre : progression et série de jours, sans points ni classements.
+- Unité pilote : grammaire T1, leçon 1 « Ceci » (هذا), fiche `T1-GRAM-L1` dans `inventaire/echantillon.json`.
+- Nom de l'application : **« MADINA »** (مَدِينَة) en grand, avec « Mon arabe de Médine » dessous (choix de l'utilisateur, 6 décembre 2026 ; nom court sur l'écran d'accueil du téléphone : MADINA). Logo à venir : le tampon des certificats et l'icône gardent un dessin d'attente (arc et ع).
+- Page de crédits : tout mettre. Université islamique de Médine (doyennat de la recherche scientifique, 1422 H / 2002) ; introductions : Dr V. 'Abdur-Raheem (ف. عبد الرحيم, 1414 H), 'Ali ibn Muhammad Ibrahim Mujahid et Muhammad ibn 'Abd al-Majid Namankani, Nizar al-Mubayyid (1408 H) ; grammaire T3 : Dr V. 'Abdur-Raheem via Fatwa-Online ; mise en page des PDF : Abou Soulayman Muhammad 'Abd al-'Azim ibn Bikr al-Amriki ; expliquer que le « Tome 4 » se dit « troisième partie » / « niveau 4 ». Avertissement : « Application indépendante, non affiliée à l'Université islamique de Médine. Les textes et exercices sont originaux. »
+- Ordre d'affichage : arabe d'abord par défaut (puis translittération, puis traduction), inversable dans les réglages.
+- Langues : français seul pour l'interface et les traductions (d'autres langues possibles plus tard, sans tout refaire).
+- Rythme choisi par l'utilisateur ; l'application calcule le calendrier. Un jour manqué décale la suite, rien n'est perdu.
+- **Décision du 5 décembre 2026 : l'application n'enseigne que l'arabe** (grammaire, vocabulaire, lecture, expression, écriture, écoute). Les cours de religion (fiqh, hadith, prophètes, tawhid) n'y entrent pas, même en option. Si un cours de langue touche à la religion, on n'en garde que l'aspect linguistique (mots, tournures, règles).
+- Plan modulaire, **langue seule : 300 séances de 30 min**. Le programme d'origine en comptait 395 avec les cours de religion, retirés ; puis 270, avant l'ajout du module F le 6 décembre 2026 :
+
+  | Module | Séances |
+  |---|---|
+  | A | 15 |
+  | B | 55 |
+  | C | 80 |
+  | D | 60 |
+  | E | 40 |
+  | F | 30 (vers le B2, séances 271-300) |
+  | R | 20 |
+
+  Le détail, semaine par semaine, et la durée selon le rythme (60 semaines à 5 j × 30 min ; 54 sans le module F) sont dans `docs/programme_54_semaines.md`, réorganisé le 6 décembre 2026 (source : document Claude « Programme annuel d'arabe — 54 semaines ») ; ses séances de fiqh, hadith, prophètes et tawhid sont hors de l'application. Les fiches de ces cours restent dans `inventaire/` comme relevé, sans usage dans l'appli. La piste facultative « Écoute » (audio du Tome 2, 10 séances) reste possible.
+- Paramètres de l'application : `docs/proposition_parametres.md`, **validés par l'utilisateur le 2 décembre 2026**. Ils font foi.
+- Décisions ouvertes au 2 décembre 2026 : aucune ; les quatre ont été tranchées ce jour-là.
+
+### Décisions du 6 décembre 2026 (bilan des trois professeurs, `docs/bilan_pedagogique.md`)
+L'utilisateur a approuvé toutes les suggestions et demandé la correction des erreurs. Trois décisions :
+1. **Viser le B2.** Ajout du module F « Vers le B2 » : 30 séances (12 de grammaire, 10 de lecture, 8 d'expression), en prolongement après l'examen final du Tome 4 (le certificat du château E reste celui des quatre tomes ; F finit par un bilan), décrit dans `docs/programme_54_semaines.md`. Il s'appuie sur `app/content/fr/hors_livre.json` (97 mots courants absents des quatre tomes, vérifié par le contrôle, champs `ar`, `fr`, `cat`, `theme`, voyelles complètes). Pour aller au C1 : `docs/lectures_conseillees.md`, à lire hors de l'appli.
+2. **Voyelles retirées peu à peu, à l'affichage seulement.** Les fichiers restent entièrement voyellés. `L.PALIERS` = A 0, B 0, C 1, D 2, E 3, F 3 :
+   - palier 1 : sans soukoun, et sans la voyelle placée devant une lettre de prolongation ;
+   - palier 2 : seules les marques de la dernière lettre ;
+   - palier 3 : aucune marque.
+   Toucher un mot fait réapparaître ses voyelles (et le lit). Réglage « Voyelles » : `paliers` (par défaut) ou `toujours`.
+3. **Corriger les séances existantes et ajouter les nouveaux exercices avant B-006.** C'est fait : A-001 à B-005 sont corrigées, et B-004 et B-005 sont réécrites.
+- Longueur des séances du module B (essai par 100 débutants, estimée de 33 à 50 min) : tranchée le 12 décembre 2026 (ci-dessous).
+
+### Arbitrage du 12 décembre 2026 (généralisation V4, G1 à G6)
+- **Durée** : tout le contenu V4 est gardé, séances de 35 à 40 min acceptées ; parcours 15 / 30 / 45 min et libre ; points d'arrêt après la Leçon et après les Exemples corrigés ; durées estimée et mesurée affichées séparément ; ne jamais couper une explication.
+- **Albums de l'alphabet** : trois niveaux de vocabulaire (acquis, en apprentissage, découverte) ; un mot de découverte = son, sens sur demande, lettre étudiée en couleur, jamais déchiffré, ni noté ni mis en carte ; préférer les mots entièrement lisibles. P13 adapté (contrôle G1b dans `build_contenu.py`, `docs/v4/decouverte_alphabet.md`).
+- **Généralisation, dans l'ordre** : pilotes (G1) → dialogues de B-005 (G2) → alphabet A-003, A-005 à A-015 (G3) → tome 1 B-002 à B-005 (G4) → révisions R (G5 : pièges des exemples corrigés, conseil de la séance d'origine) → audit (G6). Liste `GENERALISEES` dans `build_contenu.py` : mêmes exigences que les pilotes. Contenu écrit par `work/v4/g3_lot1.py` à `g3_lot3.py` et `g4_lot1.py` (outils `g3_outils.py`, aides `g3_aide.py`, `g4_aide.py`).
+- Les trois arbitrages que le protocole du 13 décembre 2026 dit « en attente » sont donc **déjà tranchés** :
+  - durée de B-001 et B-006 : 35 à 40 min acceptées ;
+  - mots de découverte des albums de l'alphabet, et P13 ;
+  - généralisation V4 et dialogues de B-005.
+
+  Seule reste la durée de B-005 (« En attente »).
+
+### Décisions du 13 décembre 2026
+- Fusion de la branche `ccr-ceb0d18e-now3g9` (V4, G1 à G6) dans `main` : **autorisée** par le propriétaire. Elle a été faite en avance rapide (`8d7ba8f`), sans force push. Rien n'est publié.
+- Protocole permanent de collaboration inter-IA adopté (`AGENTS.md`). Rôles : propriétaire, Astra (ChatGPT), Claude Code.
+- Attendre le retour de l'audit indépendant (MAD-001) avant de poursuivre la généralisation V4 (B-007 et la suite).

@@ -1,0 +1,218 @@
+# TASKS : tâches de MADINA
+
+Protocole : `AGENTS.md`.
+- Priorités : P0 à P3.
+- Statuts : À CADRER, PRÊT, EN COURS, À AUDITER, À CORRIGER, À VALIDER, VALIDÉ, TERMINÉ, BLOQUÉ.
+- Une tâche finie est résumée dans `CHANGELOG.md`, puis retirée d'ici. Les lots antérieurs (V2, cahier, V4, G1 à G6) sont archivés dans `CHANGELOG.md`.
+
+## Fiche modèle
+```
+## MAD-xxx — Titre
+- Priorité : · Statut : · Responsable actuel : · Prochain intervenant :
+- Dépendances : · Branche : · Commit de référence : · Pull Request :
+### Objectif
+### Périmètre
+### Fichiers concernés
+### Références documentaires
+### Critères d'acceptation
+- C1 …
+### Résultats des tests
+### Observations et limites
+### Prochaine action
+```
+
+---
+
+## MAD-001 — Audit indépendant des cinq pilotes V4 (et complément B-005)
+- Priorité : P0 · Statut : **À AUDITER** · Responsable actuel : Astra · Prochain intervenant : Astra
+- Dépendances : aucune · Branche : `main` (V4 fusionnée) · Commit de référence : `8d7ba8f` · Pull Request : aucune (fusion par avance rapide, autorisée le 13 décembre 2026)
+- Diff à auditer : `git diff cd1f726..8d7ba8f`. `cd1f726` est la version d'avant la V4 ; les captures « avant » en viennent.
+
+### Objectif
+Audit indépendant (code, pédagogie, langue) des cinq pilotes A-001, A-002, A-004, B-001 et B-006, et vérification complémentaire de B-005 (dialogues G2, durée), avant toute suite de la généralisation.
+
+### Périmètre
+- Séances `app/content/fr/seances/{A-001,A-002,A-004,B-001,B-006,B-005}.json`, telles qu'affichées par l'application.
+- Fonctions V4 utilisées par ces séances :
+  - volets ;
+  - exemples corrigés ;
+  - « À vous de jouer » ;
+  - aides ;
+  - Album et schéma ;
+  - conseils ;
+  - points d'arrêt et durées.
+- Contrôles automatiques qui les gardent (`controler_v4`, P03, P13, G1b).
+- Hors périmètre : B-007 et la suite ; publication.
+
+### Fichiers concernés
+- Contenu : les six séances ci-dessus.
+- Scripts qui les écrivent :
+  - `work/v4/pilotes.py` ;
+  - `work/v4/g1b_decouverte.py`, `g1c_corrections.py`, `g2_dialogues.py` ;
+  - `work/v4/g4_lot1.py`, pour la partie B-005.
+- Code : `app/app.js`, `app/logic.js`, `app/style.css`, `app/dessins.js`.
+- Contrôles et tests :
+  - `scripts/build_contenu.py`, `scripts/test_v4.py` ;
+  - `tests/recette.js`, `tests/affichage.js`, `tests/captures_pilotes.js`.
+
+### Références documentaires
+| Sujet | Document |
+|---|---|
+| Modifications du lot 4 bis (V25 à V34) | `docs/v4/rapport_tests.md` (« Contrôles V25 à V34 ») ; `docs/v4/preuves/lot4bis_*` |
+| Défauts de départ D1 à D9 | `docs/v4/audit_initial.md` |
+| Fonctions V4 et volets | `docs/v4/architecture_pedagogique.md` ; `PEDAGOGY.md` (« Format V4 ») |
+| Exemples corrigés | `docs/v4/referentiel_exemples_corriges.md` |
+| Prononciation, audio | `docs/v4/referentiel_audio.md` (696 pistes) ; `docs/v4/validation_linguistique.md` |
+| Exercices et compétences | `docs/v4/matrice_competences.md` ; `docs/v4/couverture_lecons.md` |
+| Albums, trois niveaux de vocabulaire | `docs/v4/decouverte_alphabet.md` ; `DECISIONS.md` (12 décembre 2026) |
+| Durées estimées et mesurées | `docs/v4/tableau_seances.md` ; `docs/v4/preuves/lot5k_durees.md` ; `app/content/fr/index.json` (`duree`) |
+| Captures | `docs/v4/captures/pilotes/` (pilotes, avec `bilan.md`) ; `docs/v4/captures/generalisation/` (avant `cb36545` et après) |
+| Résultats de tests | `docs/v4/rapport_tests.md` ; `docs/v4/preuves/g6_*` (état final) et `lot6_*` |
+| Grille P01 à P20 | `docs/v4/rapport_tests.md` (« Grille pédagogique P01 à P20 ») |
+| V01 à V24 (ordres V2) | `docs/v2/rapport_v2.md` |
+| V25 à V34 | `docs/v4/rapport_tests.md` |
+| Écarts et décisions | `docs/v4/journal_decisions.md` (J1 à J25) ; `DECISIONS.md` |
+| Lacunes et validations humaines restantes | `docs/v4/rapport_tests.md` (« Limites », « Validations humaines restantes ») ; `STATUS.md` |
+
+### Critères d'acceptation (de l'audit)
+- C1 : chaque pilote est vérifié sur P01 à P20, avec un verdict par critère (conforme, non conforme, non vérifiable) et sa preuve.
+- C2 : les corrections V25 à V34 du lot 4 bis sont rejouées ou relues, avec un verdict pour chacune.
+- C3 : l'arabe des six séances (exemples corrigés, albums, dialogues, pistes audio) est relu : voyelles, sens et naturel ; chaque erreur est notée avec sa place exacte.
+- C4 : chaque correction dit pourquoi la réponse est juste. Aucune réponse ne se lit dans l'énoncé, la consigne ou l'indice.
+- C5 : les durées estimées sont jugées réalistes ou non, séance par séance, B-005 compris (53 minutes).
+- C6 : les captures (pilotes et B-005) sont examinées : lisibilité sur téléphone, thème sombre, voie sans voix arabe.
+- C7 : les constats sont classés de P0 à P3, chacun reproductible (fichier, champ ou écran, étapes).
+- C8 : le rapport est déposé dans `docs/audits/MAD-001_audit_pilotes.md`. Il conclut par À CORRIGER, VALIDÉ ou À VALIDER, et propose les tâches suivantes à cadrer (`ROADMAP.md`).
+
+### Résultats des tests (côté Claude, sur `8d7ba8f`)
+- Contenu : `build_contenu.py`, aucun problème (26 séances).
+- Contrôles V4 :
+  - `test_v4.py` : 37 cas conformes, dont 36 défauts provoqués refusés ;
+  - `test_profils.py` : 0 échec.
+- Unitaires : 61 sur 61.
+- Recette : T01 à T20, 20 sur 20 ; 33 démonstrations nommées réussies.
+- Affichage : 352 cas, 0 défaut.
+- Essais complets ordinateur et iPhone SE simulé : sans erreur.
+
+### Observations et limites
+- Les trois arbitrages que le protocole dit « en attente » ont été tranchés le 12 décembre 2026 (`DECISIONS.md`) :
+  - durée de B-001 et B-006 ;
+  - mots de découverte des albums de l'alphabet, et P13 ;
+  - généralisation V4 et dialogues de B-005.
+
+  Seule la durée de B-005 reste ouverte (MAD-002).
+- Le dépôt ne contient aucun identifiant « A01 à A10 ». L'audit initial numérote ses défauts D1 à D9 (`docs/v4/audit_initial.md`). Si A01 à A10 désigne une grille des ordres V4 (PDF privé, hors dépôt), le propriétaire doit la fournir.
+- Ordres V3 : pas de dossier propre ; leurs écarts avec la V4 sont notés dans `docs/v4/audit_initial.md` et `journal_decisions.md`.
+- Non vérifié par Claude :
+  - Safari et vrais téléphones ;
+  - voix arabes ;
+  - lecteur d'écran ;
+  - vrai changement de jour ;
+  - aucune piste audio validée par un arabophone.
+- Si le dépôt est privé, Astra doit y avoir accès en lecture.
+
+### Prochaine action
+Astra audite selon C1 à C8, puis rend le rapport dans `docs/audits/`, sur une branche `audit/MAD-001-pilotes`.
+
+---
+
+## MAD-000 — Organisation du projet selon le protocole inter-IA
+- Priorité : P0 · Statut : **À AUDITER** · Responsable actuel : Claude Code · Prochain intervenant : Astra
+- Dépendances : aucune · Branche : `ccr-ceb0d18e-now3g9` · Commit de référence : `8d7ba8f` (avant MAD-000) · Pull Request : aucune
+
+### Objectif
+Faire de GitHub la mémoire commune : fichiers de référence à la racine, protocole intégré, une seule place par information, sans changer l'application.
+
+### Périmètre
+- Fichiers créés à la racine :
+  - `AGENTS.md`, `VISION.md`, `ARCHITECTURE.md`, `ROADMAP.md`, `TASKS.md` ;
+  - `STATUS.md`, `CHANGELOG.md`, `PEDAGOGY.md`, `DECISIONS.md`.
+- `CLAUDE.md` allégé.
+- Créés aussi : `.github/pull_request_template.md`, `docs/audits/README.md`, `work/mad000_organiser.py`.
+- Aucun document existant déplacé : les scripts écrivent dans `docs/` et `docs/v4/`, et les références restent valables.
+
+### Fichiers concernés
+Les fichiers ci-dessus. `app/`, `scripts/` et `tests/` n'ont pas changé.
+
+### Références documentaires
+Protocole du propriétaire (13 décembre 2026, collé dans la conversation) ; ancienne version : `git show 8d7ba8f:CLAUDE.md`.
+
+### Critères d'acceptation
+- C1 : rien n'est perdu. Chaque ligne non vide de l'ancien `CLAUDE.md` est reprise dans un seul fichier, ou remplacée pour une raison écrite (`REMPLACEES` dans `work/mad000_organiser.py`, contrôle à l'exécution).
+- C2 : `CLAUDE.md` commence par l'instruction de lire `AGENTS.md` à chaque intervention.
+- C3 : `AGENTS.md` fait 120 lignes au plus, et `STATUS.md` 60 lignes au plus.
+- C4 : `STATUS.md` ne cite pas le commit qui le contient.
+- C5 : les liens vers les fichiers existent, et l'application et les contrôles sont inchangés.
+- C6 : commit `MAD-000 : …` poussé sur la branche, sans fusion dans `main`.
+
+### Résultats des tests
+- `python3 -I work/mad000_organiser.py` : 243 lignes reprises, 17 remplacées avec leur raison, 0 défaut.
+- Tailles :
+  - `AGENTS.md` : 96 lignes ;
+  - `STATUS.md` : 60 lignes ;
+  - `VISION.md` : 56 lignes, sous la cible d'environ 100, sans remplissage.
+- Chemins cités : tous existent, sauf `docs/audits/MAD-001_audit_pilotes.md`, à venir.
+- Après MAD-000 : `build_contenu.py`, aucun problème, sans fichier généré modifié ; unitaires 61 sur 61.
+
+### Observations et limites
+- `ARCHITECTURE.md` est long (environ 210 lignes) : il garde tel quel le détail technique de l'ancien `CLAUDE.md`.
+- `handoff-madina.md` et `handoff-mon-arabe-de-medine.md` (racine, 6 décembre 2026) sont gardés tels quels, comme archives : ils ne font plus foi. Leur déplacement vers `docs/archive/` est à décider.
+- `README.md` est vide et n'a pas été modifié (hors périmètre).
+
+### Prochaine action
+Astra audite l'organisation (C1 à C6). Fusion dans `main` sur autorisation du propriétaire.
+
+---
+
+## MAD-002 — Durée de B-005
+- Priorité : P1 · Statut : **À VALIDER** · Responsable actuel : propriétaire · Prochain intervenant : propriétaire
+- Dépendances : MAD-001 (avis d'Astra sur la durée, critère C5) · Branche : à créer · Commit de référence : `8d7ba8f` · Pull Request : aucune
+
+### Objectif
+Trancher la durée de B-005, estimée à 53 minutes après G4 (41,6 minutes avant), au-delà des 35 à 40 minutes acceptées le 12 décembre 2026.
+
+### Choix
+1. La garder entière, sur deux jours, avec les points d'arrêt existants.
+2. Alléger le contenu, sans couper d'explication.
+
+### Prochaine action
+Le propriétaire décide, après l'avis d'Astra. Claude applique ensuite le choix.
+
+---
+
+## MAD-003 — Intégration continue (GitHub Actions)
+- Priorité : P3 · Statut : **À CADRER** · Responsable actuel : Astra · Prochain intervenant : Astra, puis le propriétaire
+- Dépendances : aucune · Branche : `feat/MAD-003-ci` (à créer) · Commit de référence : — · Pull Request : —
+
+### Objectif
+Lancer automatiquement les contrôles sans navigateur à chaque push :
+- `build_contenu.py`, `test_v4.py`, `test_profils.py` ;
+- `node --test app/*.test.mjs`.
+
+### Observations
+- Rien n'est activé aujourd'hui (pas de dossier `.github/workflows`).
+- Avant d'activer : vérifier le quota gratuit du compte GitHub et l'accord du propriétaire. Aucune dépense sans accord.
+
+---
+
+## MAD-004 — Relecture par un arabophone
+- Priorité : P1 · Statut : **BLOQUÉ** (il faut un relecteur) · Responsable actuel : propriétaire · Prochain intervenant : relecteur
+- Références : `docs/v4/validation_linguistique.md` (167 segments nouveaux) ; `docs/v4/referentiel_audio.md` (696 pistes, aucune validée) ; points « à relire » (ر A-006, emphatiques A-009, غ A-010).
+
+---
+
+## MAD-005 — Essai à dix personnes
+- Priorité : P2 · Statut : **BLOQUÉ** (après MAD-001 et MAD-004) · Responsable actuel : propriétaire
+- Référence : `docs/protocole_essai_10.md` (aucun résultat à ce jour).
+
+---
+
+## MAD-006 — Généralisation : B-007 et la suite du module B
+- Priorité : P1 · Statut : **BLOQUÉ** (retour de l'audit MAD-001, décision du 13 décembre 2026) · Responsable actuel : Astra (cadrage) · Prochain intervenant : Claude Code
+- Références : `PEDAGOGY.md` (guide, règles permanentes, format V4) ; `docs/programme_54_semaines.md`.
+
+---
+
+## MAD-007 — Page d'essai dans Claude et publication
+- Priorité : P2 · Statut : **BLOQUÉ** (autorisation explicite du propriétaire) · Responsable actuel : propriétaire
+- Artefact privé « Mon arabe de Médine (essai) », non mis à jour depuis la V4 (`ARCHITECTURE.md`).
