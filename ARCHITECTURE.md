@@ -26,6 +26,8 @@
 | `app/index.html` | Page unique, charge les scripts |
 | `app/app.js` | Écrans, navigation (table `ESPACES`), séances, révisions R (`composerRevision`), état et sauvegarde |
 | `app/logic.js` | Calculs sans écran : cartes (`reviser`), calendrier (`planifier`), série, translittération, comparaison des réponses, migrations, agenda `.ics` ; testé par `app/*.test.mjs` |
+| `app/lecteur.js` | Lecteur commun (MAD-009) : fichier intégré d'abord, sinon voix de l'appareil ; simple, lent, ×3, dictée, dialogue ; raisons d'échec ; tests `app/lecteur.test.mjs` |
+| `app/sons/`, `app/content/fr/sons.json` | Modèles sonores intégrés (A-004, provisoires), produits et vérifiés par `scripts/sons.py` ; provenance : `docs/audits/MAD-009_sons_A-004.md` |
 | `app/sw.js` | Service worker : hors ligne, cache `VERSION` (à changer à chaque mise à jour), cache `madina-rappel` |
 | `app/style.css` | Charte MADINA, thèmes clair et sombre, taille de l'arabe |
 | `app/chateaux.js`, `app/dessins.js`, `app/icones.js` | Dessins SVG originaux ; `icones.js` est généré par `scripts/build_icones.py` |
@@ -59,6 +61,7 @@
 | L'apparence | `app/style.css` (+ `node tests/affichage.js`) |
 | Un dessin d'album | `app/dessins.js` (sans être vivant) |
 | Le hors-ligne | `app/sw.js` |
+| Un modèle sonore (synthèse, import d'un enregistrement, validation humaine) | `scripts/sons.py` (`fabriquer`, `importer`, `valider`, `verifier`), puis la liste des fichiers dans `app/sw.js` |
 | Le relevé des livres | `inventaire/` (+ `scripts/check_fiches.py`, `build_bank.py`) |
 
 ## Commandes
@@ -73,6 +76,7 @@
 | Affichage | `node tests/affichage.js` (`SEANCES=` pour les albums) | 0 défaut |
 | Essai complet | `node tests/e2e.js` ; `TELEPHONE="iPhone SE" node tests/e2e.js` | FIN sans erreur |
 | Captures | `node tests/captures.js <dossier> [noms]` ; `IDS=… ETIQUETTE=… node tests/captures_pilotes.js` | images |
+| Modèles sonores | `python3 -I scripts/sons.py test` ; `python3 -I scripts/sons.py verifier` | 0 échec ; `problemes: aucun` (prévus, décodables, approuvés comptés à part) |
 | Bilan par séance | `python3 -I scripts/bilan_seances.py` | `docs/bilan_seances.md` |
 
 ## Limites connues

@@ -18,8 +18,10 @@ const ids15 = Array.from({ length: 15 }, (_, i) => `A-${String(i + 1).padStart(3
 let nav, imageDe = null;
 // Contexte neuf avec un état posé dans le stockage local avant le premier chargement (une seule fois).
 // options.horloge : date simulée (« 2026-12-08T10:00:00 ») ; le temps s'écoule normalement à partir de là.
-async function ouvrir(etat, hash = '#/', { horloge, init, avant, ...options } = {}) {
+async function ouvrir(etat, hash = '#/', { horloge, init, avant, sons = false, ...options } = {}) {
   const ctx = await nav.newContext({ viewport: { width: 390, height: 844 }, locale: 'fr-FR', acceptDownloads: true, ...options });
+  // Sans « sons » : catalogue vide, les anciens scénarios gardent la voix de l'appareil seule (MAD-009).
+  if (!sons) await ctx.route('**/content/fr/sons.json', (r) => r.fulfill({ json: { sons: {} } }));
   if (init) await ctx.addInitScript(init);
   if (avant) await avant(ctx); // ex. réponses réseau simulées (copie fictive d'une séance)
   if (horloge) await ctx.addInitScript(`(() => { const D = Date, debut = D.now(), fixe = new D('${horloge}').getTime();
@@ -806,12 +808,15 @@ const voixSimulee = (mode) => `(() => {
   const voix = [{ name: 'Simulée', lang: 'ar-SA', localService: true, default: false, voiceURI: 'simulee' }];
   window.SpeechSynthesisUtterance = class { constructor(t) { this.text = t; } };
   window.__parles = []; // textes réellement « émis » (démarrés) par la voix simulée
-  const speak = ${mode === 'parlante'} ? (u) => setTimeout(() => { window.__parles.push(u.text); u.onstart?.(); setTimeout(() => u.onend?.(), 50); }, 20)
+  const speak = ${mode === 'parlante' || mode === 'retard'} ? (u) => setTimeout(() => { window.__parles.push(u.text); u.onstart?.(); setTimeout(() => u.onend?.(), 50); }, 20)
     : ${mode === 'panne'} ? (u) => setTimeout(() => u.onerror?.({ error: 'synthesis-failed' }), 20)
     : ${mode === 'interrompue'} ? (u) => setTimeout(() => { u.onstart?.(); setTimeout(() => u.onerror?.({ error: 'interrupted' }), 30); }, 20) // démarre puis coupée avant la fin
     : ${mode === 'tardive'} ? (u) => setTimeout(() => { window.__parles.push(u.text); u.onstart?.(); setTimeout(() => u.onend?.(), 100); }, 3000) // part au bout de 3 s
     : () => {};
-  Object.defineProperty(window, 'speechSynthesis', { value: { getVoices: () => (${mode === 'absente'} ? [] : voix), speak, cancel() {}, pause() {}, resume() {}, speaking: false, addEventListener() {}, onvoiceschanged: null } });
+  Object.defineProperty(window, 'speechSynthesis', { value: { getVoices: () => (${mode === 'absente'} || (${mode === 'retard'} && !window.__voixArrivee) ? [] : voix), speak, cancel() {}, pause() {}, resume() {}, speaking: false,
+    addEventListener(t, f) { if (t === 'voiceschanged') window.__surVoix = f; }, onvoiceschanged: null } });
+  // « retard » : aucune voix à l'ouverture ; elle arrive quand le test appelle window.__arriveeVoix() (comme sur iPhone).
+  window.__arriveeVoix = () => { window.__voixArrivee = true; window.__surVoix?.(); };
 })()`;
 // MAD-001 F1 : une dictée écrite (libre + audio) sans voix utilisable n'est jamais jugée : clavier juste ou faux, ou papier.
 // Témoin : avec une voix qui parle, la même dictée juste est créditée.
@@ -839,6 +844,75 @@ CAS.F1dictee = async () => {
     }
     obs.push(`${cible} : sans voix (absente, muette, panne ; clavier juste, faux, papier) non jugée, à vérifier, compétence intacte ; voix parlante : créditée`);
   }
+  return obs.join(' ; ');
+};
+// MAD-009 : lecteur commun et sons intégrés. Dictée A-004.e5.1 (fichier جَيْبٌ) : réussite, retard, piste trop lente,
+// illisible, absente (voix de secours), silence ; hors ligne ; voix arrivée après l'ouverture ; diagnostic ; séries de la leçon.
+CAS.MAD009son = async () => {
+  const sid = 'A-004', cible = 'A-004.e5.1', s = seance(sid), item = s.exercices.flatMap((g) => g.items).find((x) => x.id === cible);
+  const mp3 = '**/sons/A-004.e5.1.mp3', obs = [], fautes = [];
+  const essais = [
+    ['fichier', 'absente', null, true],
+    ['retard 2 s', 'absente', (c) => c.route(mp3, async (r) => { await new Promise((f) => setTimeout(f, 2000)); r.continue(); }), true],
+    ['trop lent (7 s)', 'absente', (c) => c.route(mp3, async (r) => { await new Promise((f) => setTimeout(f, 7000)); r.continue().catch(() => {}); }), false],
+    ['illisible', 'absente', (c) => c.route(mp3, (r) => r.fulfill({ status: 200, contentType: 'audio/mpeg', body: 'pas un mp3' })), false],
+    ['fichier absent, voix de secours', 'parlante', (c) => c.route(mp3, (r) => r.fulfill({ status: 404, body: '' })), true],
+    ['fichier absent, voix muette', 'muette', (c) => c.route(mp3, (r) => r.fulfill({ status: 404, body: '' })), false],
+  ];
+  for (const [nom, mode, avant, credite] of essais) {
+    const p = await ouvrir(neuf({ enCours: { id: sid, etape: 'entrainer', date: J1, tentative: 'son' + nom, reponses: avantItem(s, cible) } }), '#/seance/' + sid, { horloge: J1 + 'T10:00:00', init: voixSimulee(mode), avant, sons: true });
+    await p.getByRole('button', { name: /Reprendre/ }).click();
+    await p.locator(`[data-item="${cible}"]`).waitFor();
+    if (credite) await p.locator(`[data-item="${cible}"][data-entendu]`).waitFor({ timeout: 6000 });
+    else { await p.locator('[data-ecoute="a-verifier"]').waitFor({ timeout: 9000 }); if (!(await p.locator('[data-tester-son]').count())) fautes.push(`${nom} : pas de « Tester le son »`); }
+    await repondre(p, { ...item, forme: 'libre' }, true);
+    const cont = p.getByRole('button', { name: 'Continuer' }); if (await cont.count()) await cont.last().click();
+    await p.waitForTimeout(250);
+    const e = await lireEtat(p), c = e.competences?.[item.comp], r = e.enCours?.reponses?.[cible];
+    const ok = credite ? c?.ok === 1 && !r?.statut && !e.ecoutes?.[cible] : !c && r?.statut === 'non-juge' && e.ecoutes?.[cible];
+    if (!ok) fautes.push(`${nom} : ${JSON.stringify({ c, r })}`);
+    obs.push(`${nom} → ${credite ? 'entendue, jugée' : 'à reprendre, hors score'}`);
+    await p.context().close();
+  }
+  // Hors ligne, voix de l'appareil absente : le fichier en cache se lit.
+  const p = await ouvrir(neuf({ enCours: { id: sid, etape: 'entrainer', date: J1, tentative: 'horsligne', reponses: avantItem(s, cible) } }), '#/seance/' + sid, { horloge: J1 + 'T10:00:00', init: voixSimulee('absente'), sons: true });
+  await p.evaluate(() => navigator.serviceWorker.ready);
+  await p.waitForFunction(async () => (await caches.keys()).length && !!(await caches.match('sons/A-004.e5.1.mp3')), null, { timeout: 30000 });
+  await p.context().setOffline(true); await p.reload(); await p.waitForTimeout(600);
+  await p.getByRole('button', { name: /Reprendre/ }).click();
+  await p.locator(`[data-item="${cible}"][data-entendu]`).waitFor({ timeout: 6000 }).then(() => obs.push('hors ligne sans voix : fichier en cache lu jusqu’au bout'), () => fautes.push('hors ligne : fichier non lu'));
+  await capture(p, 'MAD009-hors-ligne');
+  await p.context().close();
+  // Voix arrivée après l'ouverture (B-006.e9.3, sans fichier) : la commande apparaît, la réponse commencée reste.
+  const s6 = seance('B-006'), c6 = 'B-006.e9.3';
+  const q = await ouvrir(neuf({ enCours: { id: 'B-006', etape: 'entrainer', date: J1, tentative: 'retard', reponses: avantItem(s6, c6) } }), '#/seance/B-006', { horloge: J1 + 'T10:00:00', init: voixSimulee('retard'), sons: true });
+  await q.getByRole('button', { name: /Reprendre/ }).click();
+  await q.locator(`[data-item="${c6}"] [data-attente-son]`).waitFor();
+  await q.locator('#libre').fill('بَيْتٌ');
+  await q.evaluate(() => window.__arriveeVoix());
+  await q.locator(`[data-item="${c6}"] .son-grand`).waitFor({ timeout: 3000 }).catch(() => fautes.push('voix arrivée : pas de bouton Écouter'));
+  if ((await q.locator('#libre').inputValue()) !== 'بَيْتٌ') fautes.push('voix arrivée : réponse effacée');
+  else obs.push('voix arrivée après l’ouverture : bouton ajouté, réponse gardée');
+  await q.context().close();
+  // Diagnostic visible dans Réglages.
+  const g = await ouvrir(neuf(), '#/reglages', { init: voixSimulee('absente'), sons: true });
+  await g.locator('[data-tester-son]').first().click();
+  const diag = await g.locator('[data-diagnostic]').first().getAttribute('data-diagnostic', { timeout: 8000 }).catch(() => '');
+  if (!/son intégré : lu jusqu’au bout/.test(diag) || !/absente/.test(diag)) fautes.push('diagnostic : ' + diag); else obs.push(`diagnostic : « ${diag} »`);
+  await g.context().close();
+  // Leçon A-004 : séries Nom / Son / Mot (une visible), comparaison ح/خ, jamais de consonne nue à écouter.
+  const l = await ouvrir(neuf({ enCours: { id: sid, etape: 'comprendre', date: J1, tentative: 'lecon' } }), '#/seance/' + sid, { horloge: J1 + 'T10:00:00', init: voixSimulee('absente'), sons: true });
+  await l.getByRole('button', { name: /Reprendre/ }).click();
+  await l.locator('[data-serie]').first().waitFor();
+  const series = await l.locator('[data-serie]').count(), paires = await l.locator('[data-contraste] [data-paire]').count();
+  await l.locator('[data-serie="Son"]').first().click();
+  const sons = await l.locator('.series-sons').first().locator('.ar').count();
+  const nues = await l.evaluate(() => [...document.querySelectorAll('.ecoutable')].map((e) => e.textContent.trim()).filter((t) => /^[\sـ]*[ء-ي][\sـ]*$/.test(t)));
+  await capture(l, 'MAD009-lecon-series');
+  if (series !== 9 || paires !== 1 || sons !== 6 || nues.length) fautes.push(`leçon : ${JSON.stringify({ series, paires, sons, nues })}`);
+  else obs.push('leçon : 3 lettres × 3 séries (une visible), 6 syllabes dans « Son », paires ح/خ une à la fois, aucune consonne nue écoutable');
+  await l.context().close();
+  verifier(!fautes.length, fautes.join(' ‖ '));
   return obs.join(' ; ');
 };
 // MAD-001 F1, contre-audit du 13 décembre 2026 : réponse donnée AVANT la détection d'une voix muette (600 ms, 2 s < 5 s),
@@ -1083,13 +1157,14 @@ CAS.V04 = async () => {
   // Autoévaluées : oral, rédaction, lecture rapide. Une réponse libre donnée exactement est jugée par l'application (lot 2).
   const auto = s.quiz.filter((x) => ['oral', 'redaction', 'rapide'].includes(x.forme)).length;
   verifier(vu && verifie === prevu - auto - 1, `voix muette : message ${vu}, décision ${dec}`);
+  verifier(await p.locator('[data-ecoutes-attente]').count(), 'bilan : écoutes en attente non séparées des réponses vérifiées');
   await capture(p, 'V04-bilan');
   const e1 = await lireEtat(p);
   const idE = s.quiz[ie].id;
   verifier(e1.ecoutes?.[idE]?.date === J1 && !(e1.competences?.[s.quiz[ie].comp || s.competence]?.ko), 'écoute non notée à reprendre, ou comptée comme erreur : ' + JSON.stringify(e1.ecoutes));
   delete e1.enCours;
   const memeJour = await ouvrir(e1, '#/erreurs', { horloge: J1 + 'T18:00:00', init: voixSimulee('parlante') });
-  verifier(!(await memeJour.locator('[data-ecoutes]').count()), 'écoute proposée le jour même');
+  verifier(await memeJour.locator('[data-ecoutes]').count(), 'même jour, son revenu : écoute non proposée (MAD-009 : reprise le jour même)');
   const q = await ouvrir(e1, '#/erreurs', { horloge: J2 + 'T10:00:00', init: voixSimulee('parlante') });
   verifier(await q.locator('[data-ecoutes]').count(), 'jour 2 : « Écoutes à vérifier » absent');
   await capture(q, 'V04-jour2-erreurs');
@@ -1099,7 +1174,7 @@ CAS.V04 = async () => {
   await q.getByText('Écoutes reprises').waitFor();
   const fin = await texte(q), e2 = await lireEtat(q);
   verifier(/1 écoute réussie sur 1 jugée/.test(fin) && !e2.ecoutes?.[idE], 'jour 2 : ' + fin.slice(0, 200));
-  return `voix muette (jour 1) : « La voix arabe de l’appareil ne répond pas », écoute « à vérifier », bilan ${dec} (seule l’écoute est hors du compte ; ${auto} réponse autoévaluée), aucune erreur notée ; même jour : pas proposée ; jour 2 avec une voix qui répond : « Écoutes à vérifier » → reprise jugée, 1/1, sortie de la liste`;
+  return `voix muette (jour 1) : « La voix arabe de l’appareil ne répond pas », écoute « à vérifier », bilan ${dec} (seule l’écoute est hors du compte ; ${auto} réponse autoévaluée), aucune erreur notée ; même jour avec une voix qui répond : proposée (MAD-009) ; jour 2 avec une voix qui répond : « Écoutes à vérifier » → reprise jugée, 1/1, sortie de la liste`;
 };
 // V09 : 2e question ratée, page rechargée : elle ne revient pas, et le bilan garde la première réponse (7/8).
 CAS.V09 = async () => {
@@ -1567,7 +1642,7 @@ CAS.G2dialogue = async () => {
   await pr.waitFor();
   // 1-2-4 : écoute complète, phrase par phrase (une ligne et son bouton par réplique), traduction repliée ; sans voix : à vérifier
   await pr.locator('[data-mode="tout"]').click();
-  verifier(await pr.locator('.pratique-ligne').count() === d1.length && await pr.locator('.pratique-ligne .son').count() >= d1.length, 'écoute complète : répliques ou boutons manquants');
+  verifier(await pr.locator('.pratique-ligne').count() === d1.length && await pr.locator('.pratique-ligne .son, .pratique-ligne [data-attente-son]').count() >= d1.length, 'écoute complète : répliques ou boutons manquants'); // sans son : place du bouton gardée, remplie si une voix arrive (MAD-009)
   verifier(!(await pr.locator('.pratique-ligne details.traduction[open]').count()), 'traduction ouverte d’office');
   verifier(await pr.locator('[data-ecoute="a-verifier"]').count() === 1 && await pr.locator('.pratique-ligne .translit').count() === d1.length, 'sans voix : voie « Écoute à vérifier » absente');
   obs.push(`écoute complète : ${d1.length} répliques, chacune écoutable seule, traduction repliée, sans voix « Écoute à vérifier »`);

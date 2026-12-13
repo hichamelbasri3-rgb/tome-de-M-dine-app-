@@ -39,7 +39,8 @@
         "جـ",
         "ـجـ",
         "ـج"
-      ]
+      ],
+      "mot": "جَيْبٌ"
     },
     {
       "t": "formes",
@@ -50,7 +51,8 @@
         "حـ",
         "ـحـ",
         "ـح"
-      ]
+      ],
+      "mot": "حَالٌ"
     },
     {
       "t": "formes",
@@ -61,12 +63,32 @@
         "خـ",
         "ـخـ",
         "ـخ"
-      ]
+      ],
+      "mot": "خَالٌ"
     },
     {
       "t": "exemple",
       "ar": "جَ حَ خَ",
       "fr": "ja, ḥa, kha : la même voyelle a ; seul le point change (dedans, aucun, dessus)."
+    },
+    {
+      "t": "contraste",
+      "titre": "Entendre ح et خ",
+      "fr": "Écoutez chaque paire, normalement puis lentement, et répétez. Même voyelle, même longueur : seule la consonne change. ح : l'air passe, la gorge serrée, sans aucun frottement. خ : l'air frotte au fond de la bouche (raclé, sans vibration).",
+      "paires": [
+        [
+          "حَ",
+          "خَ"
+        ],
+        [
+          "حِ",
+          "خِ"
+        ],
+        [
+          "حَالٌ",
+          "خَالٌ"
+        ]
+      ]
     },
     {
       "t": "verif",

@@ -2,6 +2,14 @@
 
 Du plus récent au plus ancien. Détails et preuves dans `docs/`.
 
+## 13 décembre 2026 : MAD-009, étape 2 (sons de A-004, lecteur commun)
+- **29 modèles sonores** pour A-004 (3 noms, 9 syllabes brèves, 9 longues, 8 mots d'exercices et de quiz) : synthèse locale ClArTTS, statut **provisoire** jusqu'à l'écoute d'un arabophone (MAD-004). Provenance et droits : `docs/audits/MAD-009_sons_A-004.md`. Mis en cache hors ligne.
+- **Lecteur commun** (`app/lecteur.js`) : fichier intégré d'abord, sinon voix de l'appareil. Simple, lent (×0,75), ×3, dictée et dialogue passent par lui. Jamais de consonne nue envoyée au moteur.
+- Plus de bouton « Écouter » sans son disponible ; si une voix arrive après l'ouverture, les commandes apparaissent sans effacer la réponse. « Tester le son » (Réglages, Mes erreurs, échec de lecture) dit en clair ce qui marche. « Essayer la voix » annonce un échec.
+- Écoutes à reprendre proposées le jour même dès que le son répond ; bilan : « Écoutes en attente » séparées des réponses vérifiées (seuil inchangé).
+- Leçon A-004 : séries Nom / Son / Mot (une visible à la fois, ×3, auto-écoute facultative) ; comparaison ح/خ paire par paire (bloc `contraste`).
+- Tests : `MAD009son` (réussite, retard, piste trop lente, illisible, voix de secours, silence, hors ligne, voix tardive, diagnostic, séries) ; 12 unitaires du lecteur.
+
 ## 13 décembre 2026 : MAD-009, étape 1 (F1 et calendrier de B-005)
 - **F1 (P0)** : une écoute n'est jugée que si sa lecture a démarré puis est allée au bout. Une réponse donnée avant (voix muette, interrompue, en retard, papier, faux) est hors score : mention « Écoute à reprendre », aucune compétence, carte ni difficulté touchée. Même règle pour les cartes « écoute ». 19 échecs reproduits sur l'ancienne version, 0 après.
 - **MAD-002** : après « Terminer le jour 1 », B-005 ne réserve plus qu'un créneau (le jour 2) et la date de fin ne recule plus. 2 échecs reproduits avant, 0 après.

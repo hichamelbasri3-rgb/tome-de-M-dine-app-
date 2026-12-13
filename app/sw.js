@@ -1,10 +1,12 @@
 // Fonctionnement hors ligne : tout est mis en cache à l'installation, puis servi depuis le cache.
 // Changer VERSION à chaque mise à jour du code ou du contenu pour que l'appareil la récupère.
-const VERSION = 'mam-2026-12-13-mad009-1';
+const VERSION = 'mam-2026-12-13-mad009-2';
 const FICHIERS = [
   './', 'index.html', 'style.css', 'app.js', 'logic.js', 'chateaux.js', 'dessins.js', 'manifest.webmanifest', 'icon.svg', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'fonts/NotoNaskhArabic.ttf', 'icones.js',
   'fonts/inter-latin-wght-normal.woff2', 'fonts/inter-latin-ext-wght-normal.woff2', 'fonts/manrope-latin-wght-normal.woff2', 'fonts/manrope-latin-ext-wght-normal.woff2',
-  'content/fr/index.json', 'content/fr/mots.json', 'content/fr/alphabet.json', 'content/fr/grammaire.json',
+  'content/fr/index.json', 'content/fr/mots.json', 'content/fr/alphabet.json', 'content/fr/grammaire.json', 'lecteur.js', 'content/fr/sons.json',
+  // Modèles sonores intégrés (MAD-009) : lus hors ligne.
+  'sons/A-004.e1.1.mp3', 'sons/A-004.e1.2.mp3', 'sons/A-004.e1.3.mp3', 'sons/A-004.e5.1.mp3', 'sons/A-004.e5.2.mp3', 'sons/A-004.q3.mp3', 'sons/A-004.q7.mp3', 'sons/A-004.q8.mp3', 'sons/L05.a.mp3', 'sons/L05.aa.mp3', 'sons/L05.i.mp3', 'sons/L05.ii.mp3', 'sons/L05.nom.mp3', 'sons/L05.u.mp3', 'sons/L05.uu.mp3', 'sons/L06.a.mp3', 'sons/L06.aa.mp3', 'sons/L06.i.mp3', 'sons/L06.ii.mp3', 'sons/L06.nom.mp3', 'sons/L06.u.mp3', 'sons/L06.uu.mp3', 'sons/L07.a.mp3', 'sons/L07.aa.mp3', 'sons/L07.i.mp3', 'sons/L07.ii.mp3', 'sons/L07.nom.mp3', 'sons/L07.u.mp3', 'sons/L07.uu.mp3',
 ];
 async function installer() {
   const cache = await caches.open(VERSION);

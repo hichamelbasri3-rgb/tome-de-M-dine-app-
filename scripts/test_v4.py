@@ -42,6 +42,7 @@ CAS = [
     ('A-001', '5I (schéma)', lambda s: s['album'].pop('schema'), 'sans schéma à reconstruire'),
     ('A-004', 'conseil (question semblable)', lambda s: s['conseils'].pop('A004.signe'), 'compétence sans conseil « pour une question semblable » : A004.signe'),
     ('B-006', 'correction (pourquoi)', lambda s: next(q for q in s['quiz'] if q['id'] == 'B-006.q1').update(corrige='جَدِيدٌ', explication='جَدِيدٌ'), 'correction sans explication (pourquoi) : B-006.q1'),
+    ('A-004', 'MAD-009 (comparaison à un seul son)', lambda s: s['contenu'].append({'t': 'contraste', 'titre': 'x', 'fr': 'x', 'paires': [['حَ']]}), 'comparaison n°'),
     ('B-001', '5I (trous)', lambda s: s['album']['schema'].update(trous=[[9, 0], [0, 0]]), 'schéma d\'album invalide'),
 ]
 

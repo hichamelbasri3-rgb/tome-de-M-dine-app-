@@ -180,7 +180,6 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .son.rond { width: 56px; height: 56px; margin: 12px auto 0; background: var(--lapis-doux); }
 .son.parle, .son-grand.parle { animation: battre 1s var(--doux-ease) infinite; }
 .son-grand .icone { width: 22px; height: 22px; }
-body.sans-voix .son { display: none; }
 .ecoutable { cursor: pointer; border-radius: 8px; transition: background-color .25s, color .25s; }
 .ecoutable:hover { background: var(--lapis-doux); }
 .ecoutable.parle { color: var(--lapis); background: var(--lapis-doux); }
@@ -784,3 +783,8 @@ details.traduction > summary, details.glossaire > summary { cursor: pointer; col
 .pratique-zone h3 { font-size: 1rem; margin: .75rem 0 .25rem; }
 .bulle.en-cours { outline: 2px solid var(--lapis); outline-offset: 2px; }
 .a-vous { border-left: 4px solid var(--lapis); }
+/* MAD-009 : séries de sons, paires à comparer, écoutes en attente du bilan */
+.series-sons { margin-top: .75rem; display: grid; gap: .5rem; }
+.contraste-sons .formes, .series-sons .formes { margin: .5rem 0; }
+.ecoutes-attente { border-left: 4px solid var(--creux); }
+.diagnostic-son { margin-top: .5rem; }

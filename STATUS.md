@@ -1,7 +1,7 @@
 # STATUS : état de MADINA
 
 - Dernière mise à jour : 13 décembre 2026 (Claude Code, MAD-009 en cours ; reprise : `docs/audits/MAD-009_reprise.md`).
-- Version : V4 généralisée (G1 à G6), corrections MAD-001, MAD-009 étape 1 ; service worker `mam-2026-12-13-mad009-1`.
+- Version : V4 généralisée (G1 à G6), corrections MAD-001, MAD-009 étapes 1 et 2 ; service worker `mam-2026-12-13-mad009-2`.
 - Branche commune pour le développement et les audits : `main`.
 - Dernier commit fonctionnel : `3e5b655`.
 - Dernier commit audité : `3e5b655` (MAD-001 et MAD-002, À CORRIGER).
@@ -13,6 +13,7 @@
 
 ## Dernière livraison
 - MAD-009 étape 1 : F1 corrigé (aucune écoute créditée sans lecture allée au bout) ; calendrier de B-005 corrigé (2, puis 1, puis 0 créneau). Preuves avant/après : `docs/audits/preuves_MAD-009/`.
+- MAD-009 étape 2 : 29 modèles sonores A-004 (synthèse locale, **provisoires**, 0 approuvé par un humain), lus hors ligne ; lecteur commun ; « Tester le son » ; séries Nom / Son / Mot et comparaison ح/خ dans la leçon.
 - MAD-001 : F2 à F7 validés sur les pilotes ; F1 à contre-auditer.
 - MAD-002 : B-005 en deux jours, coupure après les exemples corrigés (≈ 23 puis 30 min) ; calendrier à contre-auditer.
 - MAD-000 : organisation du dépôt (à auditer).
@@ -24,7 +25,7 @@
 - Hors ligne, profil local, sauvegarde et restauration, rappels par agenda.
 
 ## Tâches actives
-MAD-009 (Claude Code) : étape 1 faite ; étapes 2 (sons A-004, lecteur commun) et 3 (pédagogie A-004, B-001, A-001) en cours. Suivi : `docs/audits/MAD-009_reprise.md`.
+MAD-009 (Claude Code) : étapes 1 et 2 faites (29 sons A-004 provisoires, lecteur commun) ; étape 3 (pédagogie A-004, B-001, A-001) en cours. Suivi : `docs/audits/MAD-009_reprise.md`.
 
 ## Prochaines priorités
 1. MAD-001 et MAD-002 : corrections faites (MAD-009, étape 1), contre-audit à venir.

@@ -62,7 +62,7 @@ ALPHABET = set("ابتثجحخدذرزسشصضطظعغفقكلمنهويءىة")
 # Album (demande du 6 décembre 2026) : une fiche par séance, en fin de leçon = un dessin sans être vivant (app/dessins.js),
 # un texte très court avec les mots et règles de la séance, sa traduction, la règle en une phrase.
 DESSINS = set(re.findall(r"^  '?([a-z0-9-]+)'?: ", open(os.path.join(RACINE, "app", "dessins.js"), encoding="utf-8").read(), re.M))
-BLOCS = ("texte", "titre", "exemple", "formes", "verif", "decomposition", "carte", "pratique")  # pratique : pratique du dialogue qui précède (G2)  # verif : vérification ; carte : carte mentale
+BLOCS = ("texte", "titre", "exemple", "formes", "verif", "decomposition", "carte", "pratique", "contraste")  # contraste : paires de sons à comparer (MAD-009)  # pratique : pratique du dialogue qui précède (G2)  # verif : vérification ; carte : carte mentale
 TYPES = ("ecriture", "grammaire", "lecture", "expression", "revision")
 # Totaux du programme « langue seule » (docs/programme_54_semaines.md), plus le module F « Vers le B2 » (6 décembre 2026)
 TOTAL = 300
@@ -267,6 +267,11 @@ def controler_v4(s, sid, problemes, ids_seances):
     """P01 (3 exemples par notion), P02 (raisonnement), P05/P06 (aides graduées, production autonome), 5H, 5I."""
     def p(msg): problemes.append("%s (V4) : %s" % (sid, msg))
     pilote = sid in V4
+    # Comparaison de sons (MAD-009) : titre, explication, paires de deux textes.
+    for i, b in enumerate(s.get("contenu", [])):
+        if b.get("t") == "contraste" and not (b.get("titre") and b.get("fr") and b.get("paires")
+                                            and all(len(x) == 2 and all(isinstance(t, str) and t for t in x) for x in b["paires"])):
+            p("comparaison n°%d invalide (titre, fr, paires de deux textes)" % (i + 1))
     # Correction (arbitrage du 12 décembre 2026) : chaque correction dit pourquoi (une phrase en français, pas seulement la réponse)
     # et comment réussir une question semblable (un conseil par compétence, affiché sous la correction).
     if pilote:
