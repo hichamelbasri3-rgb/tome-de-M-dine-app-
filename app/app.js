@@ -548,8 +548,8 @@ function blocContraste(b, lire = false) {
   const paire = (i) => {
     zone.replaceChildren(h('div', { class: 'formes', dir: 'rtl', 'data-paire': i }, b.paires[i].map((t) => h('div', {}, ar(t, 'grand'), h('div', { class: 'translit', dir: 'ltr' }, L.translitterer(t)),
       h('div', { class: 'boutons-piste', dir: 'ltr' }, boutonSon(t), boutonLent(t), boutonTrois(t))))),
-      b.paires.length > 1 ? h('p', { class: 'doux petit' }, `Paire ${i + 1} sur ${b.paires.length}`) : null,
-      i + 1 < b.paires.length ? h('button', { type: 'button', 'data-paire-suivante': '', onclick: () => paire(i + 1) }, 'Paire suivante') : null);
+      b.paires.length > 1 ? h('p', { class: 'doux petit' }, `Paire ${i + 1} sur ${b.paires.length}`) : '',
+      i + 1 < b.paires.length ? h('button', { type: 'button', 'data-paire-suivante': '', onclick: () => paire(i + 1) }, 'Paire suivante') : '');
     if (lire && b.paires[i].every(sonDispo)) setTimeout(() => lecteur.suite(b.paires[i]), 300);
   };
   paire(0);

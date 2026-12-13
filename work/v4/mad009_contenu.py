@@ -54,18 +54,18 @@ ECOUTE_GUIDEE = {"forme": "ecoute", "consigne": "Écoute guidée : ح se souffle
                  "items": [
                      {"id": "A-004.e6.1", "audio": "خَ", "choix": ["خَ", "حَ"], "rep": 0, "comp": "A004.ecoute", "mot": "خ",
                       "corrige": "خَ : on entend le frottement au début, puis a.", "compare": comparer("خَ", "حَ"),
-                      "variante": {"audio": "خَا", "choix": ["خَا", "حَا"], "rep": 0, "corrige": "خَا : frottement, puis a long."}},
+                      "variante": {"audio": "خَا", "choix": ["خَا", "حَا"], "rep": 0, "corrige": "خَا : frottement, puis a long.", "compare": comparer("خَا", "حَا")}},
                      {"id": "A-004.e6.2", "audio": "حِ", "choix": ["خِ", "حِ"], "rep": 1, "comp": "A004.ecoute", "mot": "ح",
                       "corrige": "حِ : souffle lisse, sans frottement, puis i.", "compare": comparer("حِ", "خِ"),
-                      "variante": {"audio": "حِي", "choix": ["خِي", "حِي"], "rep": 1, "corrige": "حِي : souffle lisse, puis i long."}}]}
+                      "variante": {"audio": "حِي", "choix": ["خِي", "حِي"], "rep": 1, "corrige": "حِي : souffle lisse, puis i long.", "compare": comparer("حِي", "خِي")}}]}
 ECOUTE_SEULE = {"forme": "ecoute", "consigne": "Sans modèle : écoutez une syllabe nouvelle, puis choisissez la lettre du début.",
                 "items": [
                     {"id": "A-004.e7.1", "audio": "خُ", "choix": ["ح", "خ", "ج"], "rep": 1, "comp": "A004.ecoute", "mot": "خ",
                      "corrige": "خُ : frottement au fond de la bouche, puis u : c'est خ, point au-dessus.", "compare": comparer("خُ", "حُ"),
-                     "variante": {"audio": "خُو", "choix": ["ح", "خ", "ج"], "rep": 1, "corrige": "خُو : frottement, puis u long : خ."}},
+                     "variante": {"audio": "خُو", "choix": ["ح", "خ", "ج"], "rep": 1, "corrige": "خُو : frottement, puis u long : خ.", "compare": comparer("خُو", "حُو")}},
                     {"id": "A-004.e7.2", "audio": "حُ", "choix": ["ح", "خ", "ج"], "rep": 0, "comp": "A004.ecoute", "mot": "ح",
                      "corrige": "حُ : souffle lisse, sans frottement ni « dj » : c'est ح, sans point.", "compare": comparer("حُ", "خُ"),
-                     "variante": {"audio": "حُو", "choix": ["ح", "خ", "ج"], "rep": 0, "corrige": "حُو : souffle lisse, puis u long : ح."}}]}
+                     "variante": {"audio": "حُو", "choix": ["ح", "خ", "ج"], "rep": 0, "corrige": "حُو : souffle lisse, puis u long : ح.", "compare": comparer("حُو", "خُو")}}]}
 DICTEE_SYLLABE = {"forme": "ecrire", "consigne": "Dictée de syllabe : écoutez, puis écrivez la lettre et sa voyelle.",
                   "items": [{"id": "A-004.e8.1", "audio": "خِ", "rep": "خِ", "mode": "vocalisation", "pieges": ["ح", "ج", "َ", "ُ"], "comp": "A004.ecoute",
                              "fr": "une syllabe (lettre + voyelle)",
@@ -95,10 +95,14 @@ def a004():
     ex[k:k] = [ECOUTE_GUIDEE, ECOUTE_SEULE]  # guidée, puis sans modèle, avant les mots entendus
     ex.append(DICTEE_SYLLABE)
     s["exercices"] = ex
+    # Cohérence pour le débutant : la fiche de ح disait « gorge ouverte », la fiche de lettre et l'explication ح/خ « gorge serrée ».
+    for bl in s["contenu"]:
+        if bl.get("t") == "formes" and bl["formes"][0] == "ح":
+            bl["fr"] = "h soufflé du fond de la gorge, qui se serre un peu, sans raclement ; pas de point"
     e11, e12 = item(s, "A-004.e1.1"), item(s, "A-004.e1.2")
     e11["compare"], e12["compare"] = comparer("خَالٌ", "حَالٌ"), comparer("حَالٌ", "خَالٌ")
-    e11["variante"] = {"audio": "خَا", "choix": ["خَا", "حَا"], "rep": 0, "corrige": "خَا : frottement au début : خ."}
-    e12["variante"] = {"audio": "حَا", "choix": ["حَا", "خَا"], "rep": 0, "corrige": "حَا : souffle lisse au début : ح."}
+    e11["variante"] = {"audio": "خَا", "choix": ["خَا", "حَا"], "rep": 0, "corrige": "خَا : frottement au début : خ.", "compare": comparer("خَا", "حَا")}
+    e12["variante"] = {"audio": "حَا", "choix": ["حَا", "خَا"], "rep": 0, "corrige": "حَا : souffle lisse au début : ح.", "compare": comparer("حَا", "خَا")}
     # Dictées : des tuiles qui ne trahissent pas la réponse (les trois lettres au même corps sont toujours proposées).
     item(s, "A-004.q7")["pieges"] = ["خ", "ج"]
     item(s, "A-004.q8")["pieges"] = ["ح", "ج"]
@@ -139,10 +143,19 @@ A001_Q5 = {"forme": "qcm", "id": "A-001.q5", "comp": "A001.non_liees",
            "choix": ["3", "2", "1"], "rep": 0,
            "corrige": "3 groupes : د ne s'attache pas à ر, et ر ne s'attache pas à س. Après د et après ر, il y a toujours une coupure."}
 
+# q7 (forme du dernier ب de بَابٌ) faisait doublon avec le nouveau q3 : il devient la 2e production exigée au quiz d'écriture,
+# un transfert sur un mot de la séance non travaillé (بَرْدٌ, glossaire) où la mauvaise coupe se voit (ب seule au lieu de liée).
+# Avec دَرْسٌ, دَارٌ ou وَرْدٌ, les deux coupes s'affichent pareil : la coupure n'y serait pas jugée.
+A001_Q7 = {"forme": "ordre", "id": "A-001.q7", "comp": "A001.non_liees",
+           "consigne": "Mot nouveau, mêmes règles : recomposez bardun « le froid » avec deux morceaux. Un seul assemblage respecte les liaisons.",
+           "fr": "le froid", "mots": ["بَرْ", "دٌ"], "pieges": ["بَ", "رْدٌ"],
+           "corrige": "بَرْ · دٌ : ب s'attache à ر ; ر ne s'attache jamais à la lettre suivante, donc la coupure vient après ر et د reste seule. Dans بَ · رْدٌ, ب serait seule alors qu'elle s'attache à ر."}
+
 
 def a001():
     s = charger("A-001")
-    s["quiz"] = [A001_Q3 if q["id"] == "A-001.q3" else A001_Q5 if q["id"] == "A-001.q5" else q for q in s["quiz"]]
+    neuf = {"A-001.q3": A001_Q3, "A-001.q5": A001_Q5, "A-001.q7": A001_Q7}
+    s["quiz"] = [neuf.get(q["id"], q) for q in s["quiz"]]
     ecrire("A-001", s)
 
 

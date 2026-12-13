@@ -19,7 +19,7 @@ let nav, imageDe = null;
 // Contexte neuf avec un état posé dans le stockage local avant le premier chargement (une seule fois).
 // options.horloge : date simulée (« 2026-12-08T10:00:00 ») ; le temps s'écoule normalement à partir de là.
 async function ouvrir(etat, hash = '#/', { horloge, init, avant, sons = false, ...options } = {}) {
-  const ctx = await nav.newContext({ viewport: { width: 390, height: 844 }, locale: 'fr-FR', acceptDownloads: true, ...options });
+  const ctx = await nav.newContext({ viewport: { width: 390, height: 844 }, locale: 'fr-FR', acceptDownloads: true, ...(process.env.SOMBRE ? { colorScheme: 'dark' } : {}), ...options }); // SOMBRE=1 : captures en thème sombre
   // Sans « sons » : catalogue vide, les anciens scénarios gardent la voix de l'appareil seule (MAD-009).
   if (!sons) await ctx.route('**/content/fr/sons.json', (r) => r.fulfill({ json: { sons: {} } }));
   if (init) await ctx.addInitScript(init);
@@ -50,9 +50,10 @@ const CAS = {
     verifier(!/puis ب à la fin/.test(t), 'ancienne phrase fausse encore présente');
     await capture(p, 'T01');
     const q = seance('A-001').quiz;
-    const bab = q.find((x) => x.ar === 'بَابٌ'), kalb = q.find((x) => x.ar === 'كَلْبٌ');
-    verifier(bab && /^seule/.test(bab.choix[bab.rep]) && kalb && /^de fin/.test(kalb.choix[kalb.rep]), 'quiz : بَابٌ isolé, كَلْبٌ lié');
-    return 'cours : « il est seul » pour بَابٌ, forme de fin pour كَلْبٌ ; quiz : 2 questions sur ces deux mots';
+    // MAD-009 : بَابٌ se juge par l'assemblage (dernier ب en morceau seul), كَلْبٌ par la forme de fin.
+    const bab = q.find((x) => x.forme === 'ordre' && x.mots?.join('') === 'بَابٌ'), kalb = q.find((x) => x.ar === 'كَلْبٌ');
+    verifier(bab && bab.mots.at(-1) === 'بٌ' && bab.pieges?.length && kalb && /^de fin/.test(kalb.choix[kalb.rep]), 'quiz : بَابٌ isolé, كَلْبٌ lié');
+    return 'cours : « il est seul » pour بَابٌ, forme de fin pour كَلْبٌ ; quiz : بَابٌ recomposé (بٌ seul), forme de fin de كَلْبٌ';
   },
   async T02() {
     const p = await ouvrir(neuf());
@@ -881,6 +882,11 @@ CAS.MAD009son = async () => {
   await p.context().setOffline(true); await p.reload(); await p.waitForTimeout(600);
   await p.getByRole('button', { name: /Reprendre/ }).click();
   await p.locator(`[data-item="${cible}"][data-entendu]`).waitFor({ timeout: 6000 }).then(() => obs.push('hors ligne sans voix : fichier en cache lu jusqu’au bout'), () => fautes.push('hors ligne : fichier non lu'));
+  // Les 29 fichiers, hors ligne : chacun lu jusqu'au bout (événement « ended »).
+  const [lus, tous] = await p.evaluate(async () => { const cat = await (await fetch('content/fr/sons.json')).json(); let ok = 0;
+    for (const x of Object.values(cat.sons)) ok += await new Promise((f) => { const a = new Audio(x.fichier); a.onended = () => f(1); a.onerror = () => f(0); setTimeout(() => f(0), 8000); a.play().catch(() => f(0)); });
+    return [ok, Object.keys(cat.sons).length]; });
+  if (lus !== tous || !tous) fautes.push(`hors ligne : ${lus} fichiers lus sur ${tous}`); else obs.push(`hors ligne : ${lus} fichiers sur ${tous} lus jusqu’au bout`);
   await capture(p, 'MAD009-hors-ligne');
   await p.context().close();
   // Voix arrivée après l'ouverture (B-006.e9.3, sans fichier) : la commande apparaît, la réponse commencée reste.
@@ -908,10 +914,99 @@ CAS.MAD009son = async () => {
   await l.locator('[data-serie="Son"]').first().click();
   const sons = await l.locator('.series-sons').first().locator('.ar').count();
   const nues = await l.evaluate(() => [...document.querySelectorAll('.ecoutable')].map((e) => e.textContent.trim()).filter((t) => /^[\sـ]*[ء-ي][\sـ]*$/.test(t)));
+  await l.locator('.series-sons').first().scrollIntoViewIfNeeded(); await l.waitForTimeout(1500); // fin des animations d'apparition
   await capture(l, 'MAD009-lecon-series');
+  if (CAPT) await l.locator('.fiche-lettre').nth(1).screenshot({ path: path.join(CAPT, 'MAD009-lecon-series-ha.png') });
   if (series !== 9 || paires !== 1 || sons !== 6 || nues.length) fautes.push(`leçon : ${JSON.stringify({ series, paires, sons, nues })}`);
   else obs.push('leçon : 3 lettres × 3 séries (une visible), 6 syllabes dans « Son », paires ح/خ une à la fois, aucune consonne nue écoutable');
   await l.context().close();
+  verifier(!fautes.length, fautes.join(' ‖ '));
+  return obs.join(' ; ');
+};
+// MAD-009 étape 3 : parcours pédagogique des pilotes (A-004 avec ses sons, voix de l'appareil absente ; B-001 ; A-001 q3, q5, q7).
+CAS.MAD009pedagogie = async () => {
+  const obs = [], fautes = [], o = { horloge: J1 + 'T10:00:00', init: voixSimulee('absente'), sons: true };
+  const a4 = seance('A-004'), it = (s, id) => s.exercices.flatMap((g) => g.items.map((x) => ({ forme: g.forme, ...x }))).find((x) => x.id === id);
+  // Leçon : paires ح/خ une à la fois.
+  let p = await ouvrir(neuf({ enCours: { id: 'A-004', etape: 'comprendre', date: J1, tentative: 'p1' } }), '#/seance/A-004', o);
+  await p.getByRole('button', { name: /Reprendre/ }).click();
+  const c = p.locator('[data-contraste]').first(); await c.waitFor();
+  const vues = [];
+  for (let k = 0; k < 3; k++) { vues.push((await c.locator('[data-paire] .ar').allInnerTexts()).join('/')); if (k < 2) await c.locator('[data-paire-suivante]').click(); }
+  if (vues.join(' ; ') !== 'حَ/خَ ; حِ/خِ ; حَالٌ/خَالٌ' || /null|undefined/.test(await c.innerText())) fautes.push('paires : ' + vues.join(' ; ') + ' | ' + (await c.innerText()).slice(-60)); else obs.push('leçon : حَ/خَ, puis حِ/خِ, puis حَالٌ/خَالٌ, une paire visible');
+  await p.context().close();
+  // Exemples corrigés : 3 par notion, correction visible à l'ouverture.
+  p = await ouvrir(neuf({ enCours: { id: 'A-004', etape: 'exemples', date: J1, tentative: 'p2' } }), '#/seance/A-004', o);
+  await p.getByRole('button', { name: /Reprendre/ }).click(); await p.locator('[data-exemple="A-004.x9"]').waitFor();
+  const nEx = await p.locator('[data-exemple]').count(), cache = await p.locator('[data-exemple] .raisonnement[hidden]').count();
+  if (nEx !== 9 || cache) fautes.push(`exemples : ${nEx}, cachés ${cache}`); else obs.push('exemples : 3 notions × 3, corrections visibles');
+  await capture(p, 'MAD009-A004-exemples');
+  await p.context().close();
+  // Exercices : écoute guidée ratée → réécoute des deux sons + explication, puis autre exemple (variante) ; sans modèle ; dictée de syllabe.
+  p = await ouvrir(neuf({ enCours: { id: 'A-004', etape: 'entrainer', date: J1, tentative: 'p3', reponses: avantItem(a4, 'A-004.e6.1') } }), '#/seance/A-004', o);
+  await p.getByRole('button', { name: /Reprendre/ }).click();
+  const jouer = async (x, juste) => { await p.locator(`[data-item="${x.id}"]:not([data-variante])${x._v ? '' : ''}`).first().waitFor();
+    await p.locator(`[data-item="${x.id}"][data-entendu]`).last().waitFor({ timeout: 6000 }); await repondre(p, x, juste); };
+  const e61 = it(a4, 'A-004.e6.1');
+  await jouer(e61, false);
+  const cmp = p.locator('[data-item="A-004.e6.1"] [data-contraste]');
+  if (!(await cmp.count()) || !/Réécoutez les deux/.test(await cmp.innerText()) || !/frotte/.test(await cmp.innerText()) || /null|undefined/.test(await cmp.innerText())) fautes.push('réécoute comparée après erreur absente ou abîmée : ' + (await cmp.innerText().catch(() => '')).slice(-60));
+  await capture(p, 'MAD009-A004-reecoute');
+  await p.getByRole('button', { name: 'Continuer' }).last().click();
+  for (const id of ['A-004.e6.2', 'A-004.e7.1']) {
+    const x = it(a4, id);
+    if (id === 'A-004.e7.1') { await p.locator(`[data-item="${id}"]`).waitFor(); if (await p.locator(`[data-item="${id}"] .translit`).count()) fautes.push('sans modèle : translittération visible avant la réponse'); }
+    await jouer(x, true); await p.getByRole('button', { name: 'Continuer' }).last().click(); await p.waitForTimeout(150);
+  }
+  await p.locator('[data-variante]').waitFor({ timeout: 5000 }).catch(() => fautes.push('pas d’autre exemple après l’erreur'));
+  const autre = await p.locator('[data-variante] .choix').innerText().catch(() => '');
+  if (!/خَا/.test(autre)) fautes.push('variante : ' + autre); else obs.push('erreur ح/خ : les deux sons réécoutés, différence expliquée, puis autre exemple (خَا) ; sans modèle : aucune translittération avant la réponse');
+  await p.context().close();
+  p = await ouvrir(neuf({ enCours: { id: 'A-004', etape: 'entrainer', date: J1, tentative: 'p4', reponses: avantItem(a4, 'A-004.e8.1') } }), '#/seance/A-004', o);
+  await p.getByRole('button', { name: /Reprendre/ }).click();
+  const e81 = it(a4, 'A-004.e8.1');
+  await p.locator('[data-item="A-004.e8.1"][data-entendu]').waitFor({ timeout: 6000 });
+  const tuiles = (await p.locator('.tuiles button').allInnerTexts()).join(' ');
+  if (!['ح', 'ج', 'خ', 'ـِ'].every((t) => tuiles.includes(t))) fautes.push('dictée de syllabe, tuiles : ' + tuiles);
+  await repondre(p, e81, true);
+  const c81 = p.getByRole('button', { name: 'Continuer' }); if (await c81.count()) await c81.last().click(); await p.waitForTimeout(250);
+  const e = await lireEtat(p);
+  const r81 = e.enCours?.reponses?.['A-004.e8.1'];
+  if (!r81 || r81.statut || !r81.juste) fautes.push('dictée de syllabe : ' + JSON.stringify({ r81, etape: e.enCours?.etape }));
+  else obs.push('dictée de syllabe : signes jugés (ح, ج, خ et voyelles proposés), entendue puis créditée');
+  await p.context().close();
+  // B-001 : objet, écouter-répéter, autre objet, rôles inversés (مَا هَٰذَا؟), phrase sur un autre objet ; clavier ou papier.
+  const b1 = seance('B-001');
+  p = await ouvrir(neuf({ enCours: { id: 'B-001', etape: 'entrainer', date: J1, tentative: 'p5' } }), '#/seance/B-001', { horloge: J1 + 'T10:00:00' });
+  await p.getByRole('button', { name: /Reprendre/ }).click();
+  const vus = [];
+  for (const id of ['B-001.e10.1', 'B-001.e10.2', 'B-001.e11.1', 'B-001.e11.2']) {
+    const x = it(b1, id); await p.locator(`[data-item="${id}"]`).waitFor();
+    vus.push(`${id}:${await p.locator(`[data-item="${id}"]`).locator('xpath=..').locator('.vignette').count()}`);
+    await capture(p, 'MAD009-' + id);
+    if (id === 'B-001.e11.1') { // papier : champ vide, corrigé, puis on se juge
+      await p.getByRole('button', { name: 'Voir le corrigé' }).click();
+      const t = await texte(p); if (!/ne met pas de verbe/.test(t)) fautes.push('B-001.e11.1 : explication absente');
+      const b = p.getByRole('button', { name: /^(Juste|Réussi|Ma réponse est juste aussi)$/ }); if (await b.count()) await b.first().click();
+    } else await repondre(p, x, true);
+    const cont = p.getByRole('button', { name: 'Continuer' }); if (await cont.count()) await cont.last().click(); await p.waitForTimeout(150);
+  }
+  if (vus.some((v) => v.endsWith(':0'))) fautes.push('B-001 : objet non montré ' + vus.join(' ')); else obs.push('B-001 : 🖊️ répéter, 📖 répondre, 🔑 demander مَا هَٰذَا؟ (papier, explication), 🪑 autre phrase');
+  await p.context().close();
+  // A-001 : q3 et q7 jugent la coupure (bonne ou mauvaise), q5 compte les groupes ; plus d'ordre des lettres dicté.
+  const a1 = seance('A-001');
+  for (const q of a1.quiz.filter((x) => ['A-001.q3', 'A-001.q5', 'A-001.q7'].includes(x.id))) if (/puis|dans l'ordre/.test(q.consigne)) fautes.push(`${q.id} dicte l'ordre`);
+  for (const juste of [true, false]) {
+    p = await ouvrir(neuf({ enCours: { id: 'A-001', etape: 'verifier', date: J1, tentative: 'q' + juste } }), '#/seance/A-001', { horloge: J1 + 'T10:00:00' });
+    await p.getByRole('button', { name: /Reprendre/ }).click();
+    await jouerQuiz(p, a1.quiz, (x) => (['A-001.q3', 'A-001.q7'].includes(x.id) ? juste : true));
+    await p.getByText('Bilan de la séance').waitFor();
+    const d = await p.locator('[data-decision]').first().getAttribute('data-decision');
+    if (!d.startsWith(juste ? '8/8' : '6/8')) fautes.push(`A-001 coupure ${juste ? 'juste' : 'fausse'} : ${d}`);
+    if (juste) await capture(p, 'MAD009-A001-bilan');
+    await p.context().close();
+  }
+  obs.push('A-001 : bonne coupure (بَا · بٌ, بَرْ · دٌ) 8/8 ; mauvais assemblage 6/8');
   verifier(!fautes.length, fautes.join(' ‖ '));
   return obs.join(' ; ');
 };

@@ -66,8 +66,8 @@ test('V16 : aucune réponse visible par mégarde, dans les 21 leçons', () => {
 
 test('V16 : contre-exemples sur A-001, A-002, A-005 et B-006 (le contrôle les refuse)', () => {
   const casse = (id, f) => { const s = structuredClone(seance(id)); f(s); return reponsesVisibles(s); };
-  // A-001 : la réponse écrite dans la consigne d'une production
-  assert.equal(casse('A-001', (s) => { s.quiz.find((q) => q.id === 'A-001.q3').consigne += ' Réponse : بَابٌ'; }).length, 1);
+  // A-001 : la réponse écrite dans la consigne d'une production (MAD-009 : q3 est devenu un assemblage, on prend la production écrite e3.1)
+  assert.equal(casse('A-001', (s) => { s.exercices.flatMap((g) => g.items).find((q) => q.id === 'A-001.e3.1').consigne = 'Réponse : بَابٌ'; }).length, 1);
   // A-002 : la syllabe demandée donnée en clair dans la vérification
   assert.equal(casse('A-002', (s) => { s.contenu.find((b) => b.id === 'A-002.v1').fr = 'bi'; }).length, 1);
   // A-002 : la devinette répondue par l'objectif

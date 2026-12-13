@@ -342,6 +342,56 @@
   ],
   "exercices": [
     {
+      "forme": "oral",
+      "consigne": "Un objet, une phrase : écoutez le modèle, répétez-le à voix haute, puis comparez.",
+      "items": [
+        {
+          "id": "B-001.e10.1",
+          "img": "🖊️",
+          "fr": "On vous montre un stylo. Écoutez, puis répétez : « C'est un stylo. »",
+          "modele": "هَٰذَا قَلَمٌ.",
+          "comp": "B001.reponse",
+          "corrige": "هَٰذَا montre l'objet proche ; قَلَمٌ le nomme ; la fin -un veut dire « un »."
+        },
+        {
+          "id": "B-001.e10.2",
+          "img": "📖",
+          "question": "مَا هَٰذَا؟",
+          "fr": "Autre objet : on vous montre un livre. Répondez à voix haute (ou sur papier).",
+          "debuts": [
+            "هَٰذَا …"
+          ],
+          "modele": "هَٰذَا كِتَابٌ.",
+          "comp": "B001.reponse",
+          "corrige": "Même phrase, autre objet : seul le nom change. هَٰذَا كِتَابٌ."
+        }
+      ]
+    },
+    {
+      "forme": "libre",
+      "consigne": "Inversez les rôles : au clavier arabe ou sur papier, puis comparez avec le modèle.",
+      "items": [
+        {
+          "id": "B-001.e11.1",
+          "img": "🔑",
+          "fr": "C'est vous qui tenez la clé et qui demandez : « Qu'est-ce que c'est ? »",
+          "modele": "مَا هَٰذَا؟",
+          "mode": "lettres",
+          "comp": "B001.question",
+          "explication": "مَا demande « quoi ? », هَٰذَا désigne l'objet proche, et le point d'interrogation arabe ؟ est retourné. On ne met pas de verbe « être »."
+        },
+        {
+          "id": "B-001.e11.2",
+          "img": "🪑",
+          "fr": "On vous répond pour un autre objet connu : « C'est une chaise. » Écrivez cette réponse.",
+          "modele": "هَٰذَا كُرْسِيٌّ.",
+          "mode": "lettres",
+          "comp": "B001.reponse",
+          "explication": "La réponse reprend هَٰذَا puis le nom de l'objet, avec sa fin : كُرْسِيٌّ (chadda sur ي, puis -un)."
+        }
+      ]
+    },
+    {
       "forme": "qcm",
       "consigne": "Regardez l'image et choisissez la bonne réponse à la question.",
       "items": [

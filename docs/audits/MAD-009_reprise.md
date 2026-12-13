@@ -5,7 +5,8 @@ Fiche courte à relire après une coupure de contexte, à la place de l'historiq
 ## Où on en est
 - **Étape 1 (F1 et MAD-002) :** faite, commit `f671cd2`. Preuves avant/après dans `docs/audits/preuves_MAD-009/`.
 - **Étape 2 (sons A-004, lecteur commun) :** faite (commit « MAD-009 : étape 2 »). Tests : `MAD009son`, `lecteur.test.mjs`. Script de contenu : `work/v4/mad009_contenu.py 2`.
-- **Étape 3 (pédagogie A-004, B-001, A-001) :** pas commencée.
+- **Étape 3 (pédagogie A-004, B-001, A-001) :** faite (commit « MAD-009 : étape 3 »). Livraison : `MAD-009_livraison.md`. Transmission à Astra envoyée.
+- **Suite :** attendre le contre-audit d'Astra et la décision du propriétaire. Ne rien généraliser.
 
 ## Suite, dans l'ordre
 1. **Étape 3 : par un script rejouable `work/v4/mad009_contenu.py`.**

@@ -2,6 +2,12 @@
 
 Du plus récent au plus ancien. Détails et preuves dans `docs/`.
 
+## 13 décembre 2026 : MAD-009, étape 3 (apprentissage autonome dans les pilotes)
+- **A-004** : 3e notion d'exemples « Entendre ح et خ » (حَ/خَ, حِ/خِ, حَالٌ/خَالٌ) ; écoute guidée puis syllabe nouvelle sans modèle ; dictée de syllabe (signes jugés) ; après une erreur, réécoute des deux sons, différence expliquée, puis autre exemple ; tuiles des dictées q7/q8 qui ne trahissent plus la réponse.
+- **B-001** : suite d'objets (répéter, répondre, demander مَا هَٰذَا؟, autre objet), clavier ou papier, correction qui dit pourquoi.
+- **A-001** : q3 et q7 jugent la coupure de liaison (بَا · بٌ, بَرْ · دٌ), q5 compte les groupes de دَرْسٌ ; plus d'ordre des lettres dicté.
+- Protocole d'essai MAD-005 (test à froid, reprise différée, quatre catégories). Compte rendu : `docs/audits/MAD-009_livraison.md`.
+
 ## 13 décembre 2026 : MAD-009, étape 2 (sons de A-004, lecteur commun)
 - **29 modèles sonores** pour A-004 (3 noms, 9 syllabes brèves, 9 longues, 8 mots d'exercices et de quiz) : synthèse locale ClArTTS, statut **provisoire** jusqu'à l'écoute d'un arabophone (MAD-004). Provenance et droits : `docs/audits/MAD-009_sons_A-004.md`. Mis en cache hors ligne.
 - **Lecteur commun** (`app/lecteur.js`) : fichier intégré d'abord, sinon voix de l'appareil. Simple, lent (×0,75), ×3, dictée et dialogue passent par lui. Jamais de consonne nue envoyée au moteur.

@@ -1,7 +1,7 @@
 # STATUS : état de MADINA
 
 - Dernière mise à jour : 13 décembre 2026 (Claude Code, MAD-009 en cours ; reprise : `docs/audits/MAD-009_reprise.md`).
-- Version : V4 généralisée (G1 à G6), corrections MAD-001, MAD-009 étapes 1 et 2 ; service worker `mam-2026-12-13-mad009-2`.
+- Version : V4 généralisée (G1 à G6), corrections MAD-001, MAD-009 (étapes 1 à 3) ; service worker `mam-2026-12-13-mad009-3`.
 - Branche commune pour le développement et les audits : `main`.
 - Dernier commit fonctionnel : `3e5b655`.
 - Dernier commit audité : `3e5b655` (MAD-001 et MAD-002, À CORRIGER).
@@ -14,6 +14,7 @@
 ## Dernière livraison
 - MAD-009 étape 1 : F1 corrigé (aucune écoute créditée sans lecture allée au bout) ; calendrier de B-005 corrigé (2, puis 1, puis 0 créneau). Preuves avant/après : `docs/audits/preuves_MAD-009/`.
 - MAD-009 étape 2 : 29 modèles sonores A-004 (synthèse locale, **provisoires**, 0 approuvé par un humain), lus hors ligne ; lecteur commun ; « Tester le son » ; séries Nom / Son / Mot et comparaison ح/خ dans la leçon.
+- MAD-009 étape 3 : A-004 (ح/خ entendus et comparés, écoute guidée puis sans modèle, dictée de syllabe, réécoute après erreur), B-001 (suite d'objets), A-001 (coupure de liaison jugée), protocole MAD-005.
 - MAD-001 : F2 à F7 validés sur les pilotes ; F1 à contre-auditer.
 - MAD-002 : B-005 en deux jours, coupure après les exemples corrigés (≈ 23 puis 30 min) ; calendrier à contre-auditer.
 - MAD-000 : organisation du dépôt (à auditer).
@@ -25,22 +26,22 @@
 - Hors ligne, profil local, sauvegarde et restauration, rappels par agenda.
 
 ## Tâches actives
-MAD-009 (Claude Code) : étapes 1 et 2 faites (29 sons A-004 provisoires, lecteur commun) ; étape 3 (pédagogie A-004, B-001, A-001) en cours. Suivi : `docs/audits/MAD-009_reprise.md`.
+MAD-009 **À AUDITER** par Astra : étapes 1 à 3 livrées ([compte rendu](docs/audits/MAD-009_livraison.md)). Rien n'est généralisé. Suivi : `docs/audits/MAD-009_reprise.md`.
 
 ## Prochaines priorités
-1. MAD-001 et MAD-002 : corrections faites (MAD-009, étape 1), contre-audit à venir.
-2. MAD-009 : livrer le son et les activités sur A-004 puis B-001. Corriger aussi A-001.q3 et q5.
-3. Contre-audit par Astra avant extension. MAD-008 reste à cadrer.
+1. Contre-audit d'Astra : MAD-009 (avec F1 de MAD-001 et le calendrier de MAD-002).
+2. Écoute des 29 modèles sonores par un arabophone (MAD-004), puis essai MAD-005 avec de vrais débutants.
+3. Décision du propriétaire avant toute généralisation. MAD-008 reste à cadrer.
 
-## Tests de Claude Code (sur 3e5b655, preuves dans `docs/audits/preuves_MAD-001/`)
+## Tests de Claude Code (MAD-009, preuves dans `docs/audits/preuves_MAD-009/`)
 - **Réussis** :
-  - contenu : aucun problème, 26 séances ;
-  - défauts provoqués V4 : 42 cas conformes ; profils : 0 échec ;
-  - unitaires : 61 sur 61 ; recette T01-T20 : 20 sur 20 ; 39 démonstrations nommées (6 nouvelles) ;
-  - affichage : 0 défaut ;
-  - essais complets ordinateur et iPhone SE simulé (Chromium) sans erreur.
-- **Échecs** : aucun.
-- **Non exécutés** : Safari, vrais téléphones, voix arabes, lecteur d'écran, vrai changement de jour ; captures des pilotes non refaites.
+  - contenu : aucun problème, 26 séances ; défauts provoqués V4 et profils : 0 échec ; sons : 29 prévus, 29 décodables, 0 approuvé par un humain ;
+  - unitaires : 73 sur 73 (dont 12 du lecteur) ; recette T01-T20 : 20 sur 20 ; 43 cas nommés réussis (dont `F1avantDelai`, `MAD002calendrier`, `MAD009son`, `MAD009pedagogie`) ;
+  - hors ligne sans voix : 29 fichiers sur 29 lus jusqu'au bout ;
+  - affichage : 0 défaut (et albums A-004, B-001) ; essais complets ordinateur et iPhone SE simulé (Chromium) sans erreur ;
+  - captures avant/après des deux pilotes, et des nouveaux écrans en clair et en sombre.
+- **Échecs** : aucun (anciens scénarios adaptés au comportement demandé : V04, V27, G2dialogue, T01, V16 ; détail dans le compte rendu).
+- **Non exécutés** : Safari, vrais téléphones, voix arabes réelles, lecteur d'écran ; page d'essai Claude (mise à jour non autorisée).
 - **Validations humaines restantes** :
   - essai des séances par le propriétaire ;
   - relecture par un arabophone (696 pistes audio, 167 segments nouveaux, prononciations « à relire ») ;

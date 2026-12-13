@@ -93,7 +93,7 @@ def morceaux(s):
     if s.get("type") != "ecriture":
         return r
     a = s.get("a_toi") or {}
-    for it in [a, a.get("inedite") or {}] + [it for e in s.get("exercices", []) for it in e["items"]]:
+    for it in [a, a.get("inedite") or {}] + [it for e in s.get("exercices", []) for it in e["items"]] + s.get("quiz", []):
         if it.get("pieges") and it.get("mots") and squelette("".join(it["mots"])) == squelette("".join(it["pieges"])):
             r |= {t for m in it["mots"] + it["pieges"] for t in tokens_arabes(m)}
     return r

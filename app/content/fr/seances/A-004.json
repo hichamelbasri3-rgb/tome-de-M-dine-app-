@@ -45,7 +45,7 @@
     {
       "t": "formes",
       "nom": "ḥā'",
-      "fr": "h soufflé, gorge ouverte, sans raclement ; pas de point",
+      "fr": "h soufflé du fond de la gorge, qui se serre un peu, sans raclement ; pas de point",
       "formes": [
         "ح",
         "حـ",
@@ -229,6 +229,178 @@
     },
     {
       "forme": "ecoute",
+      "consigne": "Écoute guidée : ح se souffle sans frottement, خ frotte au fond de la bouche. Écoutez la syllabe, puis choisissez.",
+      "items": [
+        {
+          "id": "A-004.e6.1",
+          "audio": "خَ",
+          "choix": [
+            "خَ",
+            "حَ"
+          ],
+          "rep": 0,
+          "comp": "A004.ecoute",
+          "mot": "خ",
+          "corrige": "خَ : on entend le frottement au début, puis a.",
+          "compare": {
+            "paires": [
+              [
+                "خَ",
+                "حَ"
+              ]
+            ],
+            "fr": "ح : l'air passe, la gorge serrée, sans aucun frottement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
+          },
+          "variante": {
+            "audio": "خَا",
+            "choix": [
+              "خَا",
+              "حَا"
+            ],
+            "rep": 0,
+            "corrige": "خَا : frottement, puis a long.",
+            "compare": {
+              "paires": [
+                [
+                  "خَا",
+                  "حَا"
+                ]
+              ],
+              "fr": "ح : l'air passe, la gorge serrée, sans aucun frottement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
+            }
+          }
+        },
+        {
+          "id": "A-004.e6.2",
+          "audio": "حِ",
+          "choix": [
+            "خِ",
+            "حِ"
+          ],
+          "rep": 1,
+          "comp": "A004.ecoute",
+          "mot": "ح",
+          "corrige": "حِ : souffle lisse, sans frottement, puis i.",
+          "compare": {
+            "paires": [
+              [
+                "حِ",
+                "خِ"
+              ]
+            ],
+            "fr": "ح : l'air passe, la gorge serrée, sans aucun frottement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
+          },
+          "variante": {
+            "audio": "حِي",
+            "choix": [
+              "خِي",
+              "حِي"
+            ],
+            "rep": 1,
+            "corrige": "حِي : souffle lisse, puis i long.",
+            "compare": {
+              "paires": [
+                [
+                  "حِي",
+                  "خِي"
+                ]
+              ],
+              "fr": "ح : l'air passe, la gorge serrée, sans aucun frottement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "forme": "ecoute",
+      "consigne": "Sans modèle : écoutez une syllabe nouvelle, puis choisissez la lettre du début.",
+      "items": [
+        {
+          "id": "A-004.e7.1",
+          "audio": "خُ",
+          "choix": [
+            "ح",
+            "خ",
+            "ج"
+          ],
+          "rep": 1,
+          "comp": "A004.ecoute",
+          "mot": "خ",
+          "corrige": "خُ : frottement au fond de la bouche, puis u : c'est خ, point au-dessus.",
+          "compare": {
+            "paires": [
+              [
+                "خُ",
+                "حُ"
+              ]
+            ],
+            "fr": "ح : l'air passe, la gorge serrée, sans aucun frottement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
+          },
+          "variante": {
+            "audio": "خُو",
+            "choix": [
+              "ح",
+              "خ",
+              "ج"
+            ],
+            "rep": 1,
+            "corrige": "خُو : frottement, puis u long : خ.",
+            "compare": {
+              "paires": [
+                [
+                  "خُو",
+                  "حُو"
+                ]
+              ],
+              "fr": "ح : l'air passe, la gorge serrée, sans aucun frottement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
+            }
+          }
+        },
+        {
+          "id": "A-004.e7.2",
+          "audio": "حُ",
+          "choix": [
+            "ح",
+            "خ",
+            "ج"
+          ],
+          "rep": 0,
+          "comp": "A004.ecoute",
+          "mot": "ح",
+          "corrige": "حُ : souffle lisse, sans frottement ni « dj » : c'est ح, sans point.",
+          "compare": {
+            "paires": [
+              [
+                "حُ",
+                "خُ"
+              ]
+            ],
+            "fr": "ح : l'air passe, la gorge serrée, sans aucun frottement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
+          },
+          "variante": {
+            "audio": "حُو",
+            "choix": [
+              "ح",
+              "خ",
+              "ج"
+            ],
+            "rep": 0,
+            "corrige": "حُو : souffle lisse, puis u long : ح.",
+            "compare": {
+              "paires": [
+                [
+                  "حُو",
+                  "خُو"
+                ]
+              ],
+              "fr": "ح : l'air passe, la gorge serrée, sans aucun frottement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "forme": "ecoute",
       "consigne": "Écoutez, puis choisissez le mot entendu.",
       "items": [
         {
@@ -241,7 +413,34 @@
           "corrige": "خَالٌ (khālun) = un oncle maternel ; حَالٌ (ḥālun) = un état.",
           "mot": "خ",
           "id": "A-004.e1.1",
-          "comp": "A004.ecoute"
+          "comp": "A004.ecoute",
+          "compare": {
+            "paires": [
+              [
+                "خَالٌ",
+                "حَالٌ"
+              ]
+            ],
+            "fr": "ح : l'air passe, la gorge serrée, sans aucun frottement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
+          },
+          "variante": {
+            "audio": "خَا",
+            "choix": [
+              "خَا",
+              "حَا"
+            ],
+            "rep": 0,
+            "corrige": "خَا : frottement au début : خ.",
+            "compare": {
+              "paires": [
+                [
+                  "خَا",
+                  "حَا"
+                ]
+              ],
+              "fr": "ح : l'air passe, la gorge serrée, sans aucun frottement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
+            }
+          }
         },
         {
           "audio": "حَالٌ",
@@ -253,7 +452,34 @@
           "corrige": "حَالٌ : h soufflé, sans raclement.",
           "mot": "ح",
           "id": "A-004.e1.2",
-          "comp": "A004.ecoute"
+          "comp": "A004.ecoute",
+          "compare": {
+            "paires": [
+              [
+                "حَالٌ",
+                "خَالٌ"
+              ]
+            ],
+            "fr": "ح : l'air passe, la gorge serrée, sans aucun frottement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
+          },
+          "variante": {
+            "audio": "حَا",
+            "choix": [
+              "حَا",
+              "خَا"
+            ],
+            "rep": 0,
+            "corrige": "حَا : souffle lisse au début : ح.",
+            "compare": {
+              "paires": [
+                [
+                  "حَا",
+                  "خَا"
+                ]
+              ],
+              "fr": "ح : l'air passe, la gorge serrée, sans aucun frottement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
+            }
+          }
         },
         {
           "audio": "مِفْتَاحٌ",
@@ -396,6 +622,27 @@
           "explication": "تَحْتَ : تَ + حْ + تَ. Au milieu, ḥāʾ est un souffle sans frottement : ح, sans point, avec soukoun. Le mot commence et finit par تَ."
         }
       ]
+    },
+    {
+      "forme": "ecrire",
+      "consigne": "Dictée de syllabe : écoutez, puis écrivez la lettre et sa voyelle.",
+      "items": [
+        {
+          "id": "A-004.e8.1",
+          "audio": "خِ",
+          "rep": "خِ",
+          "mode": "vocalisation",
+          "pieges": [
+            "ح",
+            "ج",
+            "َ",
+            "ُ"
+          ],
+          "comp": "A004.ecoute",
+          "fr": "une syllabe (lettre + voyelle)",
+          "corrige": "خِ : le frottement donne خ (point au-dessus) ; la voyelle i est une kasra, sous la lettre."
+        }
+      ]
     }
   ],
   "quiz": [
@@ -485,7 +732,11 @@
       "rep": "حَبِيبٌ",
       "corrige": "حَبِيبٌ : ح, ب, ي, ب. Le premier son est ḥāʾ, lettre sans point ; le i long s'écrit avec ي.",
       "id": "A-004.q7",
-      "comp": "A004.ecoute"
+      "comp": "A004.ecoute",
+      "pieges": [
+        "خ",
+        "ج"
+      ]
     },
     {
       "forme": "ecrire",
@@ -495,7 +746,11 @@
       "rep": "خَابَ",
       "corrige": "خَابَ : خ, ا, ب. Le premier son est khāʾ, point au-dessus ; le a long s'écrit avec ا.",
       "id": "A-004.q8",
-      "comp": "A004.ecoute"
+      "comp": "A004.ecoute",
+      "pieges": [
+        "ح",
+        "ج"
+      ]
     }
   ],
   "questions": [
@@ -638,6 +893,60 @@
           "contraste": {
             "ar": "خُبْزٌ",
             "fr": "du pain"
+          }
+        }
+      ]
+    },
+    {
+      "notion": "Entendre ح et خ",
+      "comp": "A004.ecoute",
+      "items": [
+        {
+          "id": "A-004.x7",
+          "sorte": "direct",
+          "consigne": "Écoutez حَ puis خَ : qu'est-ce qui change ?",
+          "ar": "حَ",
+          "fr": "ḥa",
+          "raisonnement": [
+            "Les deux syllabes ont la même voyelle a, brève.",
+            "حَ : souffle serré dans la gorge, sans frottement.",
+            "خَ : l'air frotte au fond de la bouche. À l'écrit, seul le point au-dessus les distingue."
+          ],
+          "contraste": {
+            "ar": "خَ",
+            "fr": "kha"
+          }
+        },
+        {
+          "id": "A-004.x8",
+          "sorte": "variation",
+          "consigne": "Même comparaison avec la voyelle i : حِ puis خِ.",
+          "ar": "حِ",
+          "fr": "ḥi",
+          "raisonnement": [
+            "La voyelle change (i), la consonne garde son caractère.",
+            "حِ reste un souffle lisse ; خِ garde son frottement, même devant i.",
+            "Écoutez le début de la syllabe, pas la voyelle : c'est là que tout se joue."
+          ],
+          "contraste": {
+            "ar": "خِ",
+            "fr": "khi"
+          }
+        },
+        {
+          "id": "A-004.x9",
+          "sorte": "contraste",
+          "consigne": "Deux mots qui ne diffèrent que par ce son : حَالٌ et خَالٌ.",
+          "ar": "حَالٌ",
+          "fr": "un état",
+          "raisonnement": [
+            "حَالٌ et خَالٌ ont les mêmes lettres, sauf la première.",
+            "Le souffle lisse donne ḥālun « un état » ; le frottement donne khālun « un oncle maternel ».",
+            "Se tromper de son change le mot : c'est pourquoi on s'entraîne d'abord sur des syllabes."
+          ],
+          "contraste": {
+            "ar": "خَالٌ",
+            "fr": "un oncle maternel"
           }
         }
       ]

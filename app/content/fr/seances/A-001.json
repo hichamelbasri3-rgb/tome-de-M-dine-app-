@@ -307,13 +307,20 @@
       "comp": "A001.formes"
     },
     {
-      "forme": "ecrire",
+      "forme": "ordre",
       "id": "A-001.q3",
       "comp": "A001.liaison.apres_alif",
-      "consigne": "Écrivez le mot « une porte » en touchant ces lettres dans l'ordre : bā', puis alif, puis bā'.",
-      "fr": "une porte (bābun)",
-      "rep": "بَابٌ",
-      "corrige": "بَابٌ : ب au début, lié à ا ; ا ne s'attache pas à la suite, donc le dernier ب est seul."
+      "consigne": "Recomposez bābun « une porte », vu dans la leçon, avec deux morceaux. Deux assemblages sont possibles ; un seul respecte la liaison.",
+      "fr": "une porte",
+      "mots": [
+        "بَا",
+        "بٌ"
+      ],
+      "pieges": [
+        "بَ",
+        "ابٌ"
+      ],
+      "corrige": "بَا · بٌ : ب s'attache à ا, mais ا ne s'attache jamais à la lettre suivante. La coupure vient après ا ; le dernier ب commence un nouveau groupe. Dans بَ · ابٌ, ب serait seule alors qu'elle s'attache à ا."
     },
     {
       "forme": "qcm",
@@ -329,13 +336,18 @@
       "comp": "A001.non_liees"
     },
     {
-      "forme": "ecrire",
+      "forme": "qcm",
       "id": "A-001.q5",
       "comp": "A001.non_liees",
-      "consigne": "Écrivez le mot « une leçon » en touchant ces lettres dans l'ordre : dāl, puis rā', puis sīn.",
-      "fr": "une leçon (darsun)",
-      "rep": "دَرْسٌ",
-      "corrige": "دَرْسٌ : د et ر ne s'attachent pas à la lettre suivante ; les trois lettres restent séparées."
+      "consigne": "Dans دَرْسٌ « une leçon », combien de groupes de lettres attachées voyez-vous ?",
+      "ar": "دَرْسٌ",
+      "choix": [
+        "3",
+        "2",
+        "1"
+      ],
+      "rep": 0,
+      "corrige": "3 groupes : د ne s'attache pas à ر, et ر ne s'attache pas à س. Après د et après ر, il y a toujours une coupure."
     },
     {
       "forme": "qcm",
@@ -352,19 +364,20 @@
       "comp": "A001.non_liees"
     },
     {
-      "forme": "qcm",
-      "consigne": "Dans بَابٌ, quelle est la forme du dernier ب ?",
-      "ar": "بَابٌ",
-      "choix": [
-        "seule : il ne touche aucune lettre",
-        "de fin : il touche la lettre d'avant",
-        "de milieu : il touche les deux côtés"
-      ],
-      "rep": 0,
-      "corrige": "ا ne s'attache pas à la lettre suivante : le dernier ب de بَابٌ est seul.",
-      "mot": "ب",
+      "forme": "ordre",
       "id": "A-001.q7",
-      "comp": "A001.liaison.apres_alif"
+      "comp": "A001.non_liees",
+      "consigne": "Mot nouveau, mêmes règles : recomposez bardun « le froid » avec deux morceaux. Un seul assemblage respecte les liaisons.",
+      "fr": "le froid",
+      "mots": [
+        "بَرْ",
+        "دٌ"
+      ],
+      "pieges": [
+        "بَ",
+        "رْدٌ"
+      ],
+      "corrige": "بَرْ · دٌ : ب s'attache à ر ; ر ne s'attache jamais à la lettre suivante, donc la coupure vient après ر et د reste seule. Dans بَ · رْدٌ, ب serait seule alors qu'elle s'attache à ر."
     },
     {
       "forme": "qcm",
