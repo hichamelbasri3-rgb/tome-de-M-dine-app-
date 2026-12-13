@@ -1,6 +1,6 @@
 # Audits indépendants
 
-Un rapport par audit : `MAD-xxx_<sujet>.md`, déposé par l'auditeur (Astra) sur une branche `audit/MAD-xxx-…`.
+Un rapport par audit : `MAD-xxx_<sujet>.md`, déposé par l'auditeur (Astra) directement dans `main`.
 
 Contenu attendu :
 - tâche auditée, commit audité ;

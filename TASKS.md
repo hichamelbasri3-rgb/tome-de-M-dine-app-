@@ -112,7 +112,7 @@ Audit indépendant (code, pédagogie, langue) des cinq pilotes A-001, A-002, A-0
 - Si le dépôt est privé, Astra doit y avoir accès en lecture.
 
 ### Prochaine action
-Audit Astra terminé sur `8d7ba8f` (base `e5a1d5f`). [Rapport et reproductions F1 à F7](docs/audits/MAD-001_audit_pilotes.md) sur `audit/MAD-001-pilotes`. 21 tests unitaires et 16 cas navigateur ciblés réussis, sondes complémentaires en défaut. Claude corrige en priorité F1 (dictées sans son), puis F2 à F7 avec tests de non-régression. Renvoyer à Astra avant B-007.
+Audit Astra terminé sur `8d7ba8f` (base `e5a1d5f`). [Rapport et reproductions F1 à F7](docs/audits/MAD-001_audit_pilotes.md) sur `main`. 21 tests unitaires et 16 cas navigateur ciblés réussis, sondes complémentaires en défaut. Claude corrige en priorité F1 (dictées sans son), puis F2 à F7 avec tests de non-régression. Renvoyer à Astra avant B-007.
 
 ---
 

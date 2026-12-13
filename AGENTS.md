@@ -71,7 +71,7 @@ L'économie de jetons ne réduit jamais la rigueur pédagogique, la qualité du 
 
 ## Règles Git
 - Commencer par vérifier le distant (`git fetch`) ; ne jamais écraser un travail : **jamais de force push**.
-- Depuis le 13 décembre 2026, tout le travail se fait **directement dans `main`** (décision du propriétaire). Une branche à part seulement pour un audit d'Astra (`audit/MAD-…`) ou un essai risqué, à la demande.
+- Depuis le 13 décembre 2026, tout le travail se fait **directement dans `main`** (décision du propriétaire). Claude Code et Astra travaillent sur `main`, y compris pour les audits et contre-audits.
 - Messages de commit liés aux tâches : `MAD-012 : …`.
 - Pull request : modèle `.github/pull_request_template.md`.
 - Après une modification postérieure à un audit, refaire les contrôles et relire le diff.

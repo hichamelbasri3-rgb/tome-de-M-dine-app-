@@ -2,7 +2,7 @@
 
 - Dernière mise à jour : 13 décembre 2026 (Astra, MAD-001).
 - Version : V4 généralisée (G1 à G6) ; service worker `mam-2026-12-12-g4-1`.
-- Branche de développement : `main`. Audit sur `audit/MAD-001-pilotes`.
+- Branche commune pour le développement et les audits : `main`.
 - Dernier commit fonctionnel : `8d7ba8f` (G6 ; `main` avancé jusqu'à lui).
 - Dernier commit audité : `8d7ba8f` sur la base `e5a1d5f` (MAD-001, À CORRIGER).
 
@@ -56,4 +56,4 @@ MAD-001 : audit indépendant des cinq pilotes (A-001, A-002, A-004, B-001, B-006
 Claude Code.
 
 ## Prochaine action exacte
-Lire le rapport sur `audit/MAD-001-pilotes`. Reproduire F1 sur A-004.e5.2 sans voix, corriger F1 à F7 et tester. B-007 reste bloquée.
+Lire le rapport sur `main`. Reproduire F1 sur A-004.e5.2 sans voix, corriger F1 à F7 et tester. B-007 reste bloquée.
