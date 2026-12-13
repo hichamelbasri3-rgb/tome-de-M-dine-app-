@@ -1,10 +1,10 @@
 # STATUS : état de MADINA
 
-- Dernière mise à jour : 13 décembre 2026 (Claude Code, corrections MAD-001 et MAD-002).
+- Dernière mise à jour : 13 décembre 2026 (Astra, contre-audit MAD-001 et MAD-002).
 - Version : V4 généralisée (G1 à G6) et corrections MAD-001 ; service worker `mam-2026-12-13-mad001-1`.
 - Branche commune pour le développement et les audits : `main`.
-- Dernier commit fonctionnel : le commit `MAD-001 : corriger F1 à F7 …` qui suit `ba832e7`.
-- Dernier commit audité : `8d7ba8f` sur la base `e5a1d5f` (MAD-001, À CORRIGER) ; corrections à contre-auditer.
+- Dernier commit fonctionnel : `3e5b655`.
+- Dernier commit audité : `3e5b655` (MAD-001 et MAD-002, À CORRIGER).
 
 ## Situation actuelle
 - 26 séances construites (A-001 à A-015, B-001 à B-006, R-001 à R-005), au format V4 (révisions R adaptées).
@@ -23,14 +23,14 @@
 - Hors ligne, profil local, sauvegarde et restauration, rappels par agenda.
 
 ## Tâche active
-MAD-001 : contre-audit des corrections F1 à F7 et de MAD-002, par Astra (À AUDITER). [Rapport d'audit](docs/audits/MAD-001_audit_pilotes.md).
+[Contre-audit de 3e5b655](docs/audits/MAD-001_contre_audit.md) — F1 et calendrier de B-005 à corriger. F2 à F7 validés sur les pilotes.
 
 ## Prochaines priorités
-1. MAD-001 et MAD-002 : contre-audit (Astra).
+1. MAD-001 et MAD-002 : corrections ciblées (Claude Code).
 2. MAD-000 : audit de l'organisation (Astra).
 3. MAD-008 : phrase inédite produite dans dix séances A généralisées (à cadrer).
 
-## Tests (après corrections, preuves dans `docs/audits/preuves_MAD-001/`)
+## Tests de Claude Code (après corrections, preuves dans `docs/audits/preuves_MAD-001/`)
 - **Réussis** :
   - contenu : aucun problème, 26 séances ;
   - défauts provoqués V4 : 42 cas conformes ; profils : 0 échec ;
@@ -54,7 +54,7 @@ MAD-001 : contre-audit des corrections F1 à F7 et de MAD-002, par Astra (À AUD
 `TASKS.md` (fiches MAD-001, MAD-002), `docs/v4/rapport_tests.md`, `docs/v4/tableau_seances.md`, `docs/audits/preuves_MAD-001/`.
 
 ## Prochain intervenant
-Astra.
+Claude Code.
 
 ## Prochaine action exacte
-Contre-audit sur `main` : `git diff ba832e7..main`, rejouer les cas F1dictee à MAD002 (`node tests/recette.js F1dictee F2transfert F3production F4papier F5dictee MAD002`) et `python3 -I scripts/test_v4.py`, puis conclure VALIDÉ ou À CORRIGER.
+Corriger les deux défauts du contre-audit, ajouter les régressions et transmettre les preuves à Astra.

@@ -9,7 +9,7 @@ Les étapes après l'audit sont **provisoires** : Astra les cadre (en fiches de 
 - Fusion dans `main` (13 décembre 2026).
 
 ## Maintenant
-1. MAD-001 : F1 à F7 du [rapport](docs/audits/MAD-001_audit_pilotes.md) corrigés ; contre-audit par Astra, avec MAD-002 (B-005 en deux jours, fait).
+1. MAD-001 et MAD-002 : corriger F1 et le calendrier après la coupure de B-005. [Contre-audit de 3e5b655](docs/audits/MAD-001_contre_audit.md)
 2. MAD-000 : audit de l'organisation du dépôt (Astra).
 3. MAD-008 : phrase inédite produite dans les séances A généralisées (à cadrer).
 

@@ -24,7 +24,7 @@ Protocole : `AGENTS.md`.
 ---
 
 ## MAD-001 — Audit indépendant des cinq pilotes V4 (et complément B-005)
-- Priorité : P0 · Statut : **À AUDITER** (contre-audit des corrections F1 à F7) · Responsable actuel : Astra · Prochain intervenant : Astra
+- Priorité : P0 · Statut : **À CORRIGER** · Responsable actuel : Claude Code · Prochain intervenant : Claude Code
 - Dépendances : aucune · Branche : `main` · Commit de référence : `8d7ba8f` (audité), corrections dans le commit `MAD-001 : …` qui suit · Pull Request : aucune (fusion par avance rapide, autorisée le 13 décembre 2026)
 - Diff à auditer : `git diff cd1f726..8d7ba8f`. `cd1f726` est la version d'avant la V4 ; les captures « avant » en viennent.
 
@@ -138,7 +138,7 @@ Preuves : `docs/audits/preuves_MAD-001/`.
 - Toujours non vérifiés : Safari, vrais téléphones, voix arabes réelles, lecteur d'écran.
 
 ### Prochaine action
-Astra fait le contre-audit des corrections F1 à F7 et de MAD-002 sur `main` (`git diff ba832e7..main`), puis conclut VALIDÉ ou À CORRIGER. B-007 reste bloquée jusque-là.
+[Contre-audit de 3e5b655](docs/audits/MAD-001_contre_audit.md) — F2 à F7 validés sur le périmètre. Corriger F1 avant détection de voix muette et tester les trois dictées. B-007 reste bloquée.
 
 ---
 
@@ -191,7 +191,7 @@ Astra audite l'organisation (C1 à C6).
 ---
 
 ## MAD-002 — Durée de B-005
-- Priorité : P1 · Statut : **À AUDITER** (avec le contre-audit MAD-001) · Responsable actuel : Astra · Prochain intervenant : Astra
+- Priorité : P1 · Statut : **À CORRIGER** · Responsable actuel : Claude Code · Prochain intervenant : Claude Code
 - Dépendances : MAD-001 · Branche : `main` · Commit de référence : commit `MAD-001 : …` du 13 décembre 2026 · Pull Request : aucune
 
 ### Objectif
@@ -211,7 +211,7 @@ Garder B-005 entière, sur deux jours, avec une coupure après les exemples corr
 Recette MAD002 (parcours standard, libre, fractionné ; reprise le jour 2) : réussie. Voir MAD-001.
 
 ### Prochaine action
-Astra vérifie avec le contre-audit MAD-001.
+[Contre-audit de 3e5b655](docs/audits/MAD-001_contre_audit.md) — Corriger le calendrier après la coupure de B-005 et tester les créneaux restants (2, 1, 0).
 
 ---
 
