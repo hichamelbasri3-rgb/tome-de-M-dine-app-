@@ -1,15 +1,15 @@
 # STATUS : état de MADINA
 
-- Dernière mise à jour : 13 décembre 2026 (Claude Code, MAD-000).
+- Dernière mise à jour : 13 décembre 2026 (Astra, MAD-001).
 - Version : V4 généralisée (G1 à G6) ; service worker `mam-2026-12-12-g4-1`.
-- Branche active : `main` (tout le travail s'y fait depuis le 13 décembre 2026).
+- Branche de développement : `main`. Audit sur `audit/MAD-001-pilotes`.
 - Dernier commit fonctionnel : `8d7ba8f` (G6 ; `main` avancé jusqu'à lui).
-- Dernier commit audité : aucun (premier audit indépendant : MAD-001).
+- Dernier commit audité : `8d7ba8f` sur la base `e5a1d5f` (MAD-001, À CORRIGER).
 
 ## Situation actuelle
 - 26 séances construites (A-001 à A-015, B-001 à B-006, R-001 à R-005), au format V4 (révisions R adaptées).
 - Rien n'est publié ; page d'essai dans Claude non mise à jour.
-- La généralisation (B-007 et la suite) attend l'audit MAD-001.
+- La généralisation (B-007 et la suite) attend le contre-audit MAD-001.
 
 ## Dernière livraison
 - G1 à G6 (12 décembre 2026) ; fusion dans `main`, puis travail direct dans `main` (13 décembre 2026).
@@ -21,10 +21,10 @@
 - Hors ligne, profil local, sauvegarde et restauration, rappels par agenda.
 
 ## Tâche active
-MAD-001 : audit indépendant des cinq pilotes (A-001, A-002, A-004, B-001, B-006) et de B-005, par Astra (À AUDITER).
+MAD-001 : audit indépendant des cinq pilotes (A-001, A-002, A-004, B-001, B-006) et de B-005, par Astra (À CORRIGER). [Rapport](docs/audits/MAD-001_audit_pilotes.md).
 
 ## Prochaines priorités
-1. MAD-001 : audit (Astra).
+1. MAD-001 : corrections F1 à F7 (Claude Code), puis contre-audit (Astra).
 2. MAD-002 : durée de B-005 (propriétaire).
 3. MAD-000 : audit de l'organisation (Astra).
 
@@ -53,7 +53,7 @@ MAD-001 : audit indépendant des cinq pilotes (A-001, A-002, A-004, B-001, B-006
 `TASKS.md` (fiche MAD-001), `docs/v4/rapport_tests.md`, `docs/v4/tableau_seances.md`, `docs/v4/journal_decisions.md`.
 
 ## Prochain intervenant
-Astra.
+Claude Code.
 
 ## Prochaine action exacte
-Astra audite MAD-001, selon sa fiche dans `TASKS.md`, et dépose le rapport dans `docs/audits/MAD-001_audit_pilotes.md`.
+Lire le rapport sur `audit/MAD-001-pilotes`. Reproduire F1 sur A-004.e5.2 sans voix, corriger F1 à F7 et tester. B-007 reste bloquée.
