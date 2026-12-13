@@ -3,6 +3,7 @@
 Du plus récent au plus ancien. Détails et preuves dans `docs/`.
 
 ## 13 décembre 2026
+- **Page d'essai privée dans Claude** mise à jour sur `3e5b655` (autorisation du propriétaire) ; décision : Claude Code pousse dans `main` sans validation préalable.
 - **MAD-001, corrections de l'audit d'Astra** (F1 à F7, par priorité). Chaque défaut est d'abord reproduit par un cas qui échoue, puis corrigé à sa cause :
   - F1 (P0) : une écoute sans voix arabe, ou dont la voix échoue, n'est plus jamais créditée ;
   - F2 : ni aide ni règle avant la réponse de la phrase inédite ;

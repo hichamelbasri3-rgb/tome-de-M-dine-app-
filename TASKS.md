@@ -249,8 +249,8 @@ Lancer automatiquement les contrôles sans navigateur à chaque push :
 ---
 
 ## MAD-007 — Page d'essai dans Claude et publication
-- Priorité : P2 · Statut : **BLOQUÉ** (autorisation explicite du propriétaire) · Responsable actuel : propriétaire
-- Artefact privé « Mon arabe de Médine (essai) », non mis à jour depuis la V4 (`ARCHITECTURE.md`).
+- Priorité : P2 · Statut : **BLOQUÉ** pour toute mise en ligne (autorisation explicite du propriétaire) · Responsable actuel : propriétaire
+- Artefact privé « Mon arabe de Médine (essai) » mis à jour le 13 décembre 2026, avec l'accord du propriétaire, sur `3e5b655` (version `1797174396-8e99`) ; vérifié dans Chromium avant envoi (écran d'accueil, aucune erreur hors service worker). Fabrication : `ARCHITECTURE.md`.
 
 ---
 

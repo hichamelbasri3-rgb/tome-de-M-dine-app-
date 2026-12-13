@@ -8,7 +8,7 @@
 
 ## Situation actuelle
 - 26 séances construites (A-001 à A-015, B-001 à B-006, R-001 à R-005), au format V4 (révisions R adaptées).
-- Rien n'est publié ; page d'essai dans Claude non mise à jour.
+- Rien n'est publié ; page d'essai privée dans Claude mise à jour le 13 décembre 2026 sur `3e5b655` (version `1797174396-8e99`).
 - La généralisation (B-007 et la suite) attend le contre-audit MAD-001.
 
 ## Dernière livraison

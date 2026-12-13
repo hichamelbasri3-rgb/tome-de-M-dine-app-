@@ -128,7 +128,7 @@
   - `{"t": "carte", "centre"?, "fr", "branches": [{"titre", "items": [1 à 5]}]}` = carte mentale (2 à 10 branches), en fin de leçon pour la synthèse.
   - Pilotes : B-001 (3 schémas + carte mentale), A-015 (carte des familles de lettres).
 - Alphabet : `app/content/fr/alphabet.json` = fiches des 29 lettres (nom, son, point d'articulation, tracé, attention, mot d'exemple pris dans le relevé) + familles de formes ; contrôlé par `build_contenu.py`. Écran Lexique → « L'alphabet » (`#/alphabet`, `#/alphabet/<n>`) : grille, carte mentale des familles, fiche par lettre (4 formes, 3 voyelles, mot, tracé au doigt). Dans les séances d'écriture, chaque tableau `formes` affiche aussi la fiche et le bouton « M'exercer à la tracer ».
-- Page d'essai dans Claude (artefact privé « Mon arabe de Médine (essai) », titre à garder tel quel pour le retrouver, slug b0c5b985-80cd-42c1-a1a5-270a21788029) : copie de `app/` sans service worker ni icônes, polices chargées depuis Google Fonts.
+- Page d'essai dans Claude (artefact privé « Mon arabe de Médine (essai) », titre à garder tel quel pour le retrouver, slug b0c5b985-80cd-42c1-a1a5-270a21788029) : copie de `app/` sans service worker, manifeste ni icônes ; les `@font-face` de `style.css` sont retirés (la page n'accepte que les polices de Google Fonts), et `index.html` charge Inter, Manrope et Noto Naskh Arabic depuis Google Fonts et porte une balise `claude:search`. Dernière mise à jour : 13 décembre 2026, sur `3e5b655`.
 - Formats utiles :
   - un exercice peut porter un `indice` (affiché sous l'image) et sa propre `consigne` (remplace celle du groupe) ;
   - `fiche` peut être une liste ;
