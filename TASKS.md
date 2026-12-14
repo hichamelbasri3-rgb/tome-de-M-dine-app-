@@ -281,7 +281,7 @@ Trouvé pendant les corrections MAD-001, hors de leur périmètre (pilotes). Auc
 
 ## MAD-009 — Faire entendre et pratiquer l'arabe dans les leçons pilotes
 
-- P1 · **À CORRIGER** (A, D et E validés, B et C partiels) · Responsable actuel : Claude Code · Prochain intervenant : Astra.
+- P1 · **À AUDITER** (A, D et E validés ; B et C corrigés avec MAD-010, commit `5bd85c7`) · Responsable actuel : Astra · Prochain intervenant : Astra.
 - Travail direct dans `main`. Base de cadrage `2185ace`. Au lancement par le propriétaire, exécuter les trois étapes ci-dessous dans l'ordre, avec des commits distincts. Inutile d'attendre un nouvel ordre entre les étapes.
 - Périmètre limité à la correction des défauts connus, au lecteur commun et aux pilotes A-004 et B-001 avec deux corrections de quiz A-001. Ne pas lancer MAD-008, B-007, la généralisation des sons ou une refonte générale.
 - Lire les [reproductions MAD-001 et MAD-002](docs/audits/MAD-001_contre_audit.md), puis le [diagnostic et les exemples pédagogiques](docs/audits/MAD-009_audio_pedagogie.md). Les [29 cibles A-004](docs/audits/MAD-009_cibles_A-004.csv) sont le périmètre sonore initial. Une référence vide signifie que la question fournit le texte. Les références remplies indiquent des correspondances de texte uniquement.

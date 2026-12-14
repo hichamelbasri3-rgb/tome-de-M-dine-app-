@@ -1,6 +1,6 @@
 # active-memory handoff: MADINA — Mon arabe de Médine
 
-**Handoff #1** · 2026-12-06 · Lineage: #1 (2026-12-06): relevé des 4 Tomes de Médine terminé, application web MADINA construite (séances A-001 à B-006, R-001 à R-005), Album illustré (3 fiches d'essai), essai par 100 débutants simulés (compte rendu), corrections 1 à 4 du compte rendu et du contrôle, publiées (commit `fe4308e`).
+**Handoff #2** · 2026-12-14 · Lineage: #1 (2026-12-06): relevé des 4 Tomes, appli MADINA construite (26 séances), Album d'essai, essai par 100 débutants simulés, corrections 1 à 4 publiées (`fe4308e`) ; #2 (2026-12-14): MAD-009 corrections A à E (`9de4849`), MAD-010 sans parole ni micro (`dcc118c`), corrections des points 1 à 4 du contre-audit d'Astra (`5bd85c7`), tout dans `main`, à auditer par Astra.
 
 ## 0. Instructions for Claude (read first)
 
@@ -14,202 +14,124 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 6. Your first reply: at most 5 lines covering the goal, the current state, and the next step (section 11). Mention any files from section 13 that were not attached. Ask the questions in section 12 if there are any. End with "Ready to continue with <next step>?" Then wait for the user's go.
 
 ## 1. Mission
-- **Goal:** une application web installable (PWA), nommée **MADINA**, pour apprendre l'arabe à partir des quatre « Tomes de Médine » : leçons, exercices et corrigés, quiz, répétition espacée (cartes de révision).
-- **Done looks like:** les 300 séances de 30 min du programme construites, essayées et validées par l'utilisateur, utilisables hors ligne sur Android et iPhone ; publication possible ensuite.
-- **Why it matters / context:** usage personnel d'abord ; publication possible plus tard. Style neutre et classique.
+- **Goal:** MADINA, application web installable (PWA) hors ligne pour apprendre l'arabe à partir des notions et du vocabulaire des quatre « Tomes de Médine » : leçons, exercices corrigés, quiz, répétition espacée.
+- **Done looks like:** les 300 séances de 30 min construites, auditées par Astra et validées par le propriétaire, utilisables hors ligne sur Android et iPhone. La priorité actuelle va à la pédagogie et à l'audio avant toute nouvelle leçon.
+- **Why it matters / context:** usage personnel d'abord ; publication possible plus tard, et seulement sur autorisation explicite.
 
 ## 2. About the user (as relevant to this work)
-- Francophone, ne code pas. Apprend l'arabe avec cette application.
-- Préfère avancer bien plutôt que vite : « sans rien oublier ni omettre ».
-- Envoie souvent des captures d'écran (téléphone, parfois thème sombre) pour montrer ce qui ne va pas.
-- Le code est dans le dépôt GitHub `hichamelbasri3-rgb/tome-de-M-dine-app-` ; le travail se faisait avec Claude Code dans un conteneur en ligne.
+- Francophone, propriétaire du projet, ne code pas. Il apprend l'arabe avec l'appli.
+- Il pilote deux IA : **Claude Code** (développement, tests, commits) et **Astra** (ChatGPT : cadrage des tâches, audits et contre-audits).
+- Il relance par des commandes courtes : « MADINA — Synchronise main, lis AGENTS.md puis STATUS.md… », « Reprends ».
+- Dépôt : `hichamelbasri3-rgb/tome-de-M-dine-app-`. Le travail se fait avec Claude Code dans un conteneur en ligne. Le dépôt est la mémoire commune.
+- Il veut que le travail soit fait à la lettre et en entier, « sans rien oublier ni omettre ».
 
 ## 3. Style & communication
-- **Language:** réponses en français, simple, sans jargon informatique.
-- **Tone:** clair, posé, professionnel.
-- **Reply length:** courte ; un court « point d'étape » à chaque étape importante d'un long travail.
-- **Formatting:** listes et petits tableaux ; **aucun émoji** (ni dans les réponses ni dans l'application) ; pas de métaphores.
+- **Language:** réponses en français, simples, sans jargon informatique.
+- **Tone:** clair, posé, professionnel ; honnête sur les erreurs.
+- **Reply length:** courte ; le détail est dans le dépôt. Un court point d'étape pendant les longs travaux.
+- **Formatting:** listes et petits tableaux ; **aucun émoji**, ni dans les réponses ni dans l'appli ; pas de métaphores.
 - **Working style:**
-  - Proposer, puis laisser l'utilisateur trancher les décisions.
-  - Faire relire le travail par un contrôle avant de conclure.
-  - Tester avant d'annoncer « fait ».
-  - Dire clairement ce qui n'a pas pu être vérifié, par exemple Safari ou un vrai iPhone.
-- **Avoid:**
-  - le jargon ;
-  - les images et métaphores dans les leçons (« barque », « angle », « coupe ») ;
-  - ce qui « fait IA » ;
-  - les réponses longues.
+  - Proposer, puis laisser le propriétaire trancher.
+  - Tester avant d'annoncer « fait ». Dire ce qui n'a pas pu être vérifié (Safari, vrai téléphone, lecteur d'écran, vraie voix).
+  - Finir chaque réponse de travail par une ou deux lignes : ce qui n'a pas été vérifié et le risque à connaître (mode ponytail).
+- **Skills (demande du 14 décembre 2026) :**
+  - « utilise seulement ceux qui sont pertinents et utilise les bien » ;
+  - toujours actifs : **ponytail** (le moins de code possible, mais complet) et **unslop** (textes sans tics de machine, principes appliqués au français) ;
+  - selon la tâche : `education-agent-skills` (séances), `dualkit` (arabe et français, écriture de droite à gauche), `vectorlab-ux-skills` (relecture d'écran), `superpowers` (vérification, recherche de panne) ;
+  - ne pas utiliser les autres.
+- **Avoid:** le jargon, les réponses longues, ce qui « fait IA », les émojis, les invitations à parler dans l'appli.
 
 ## 4. Hard rules (word for word)
-1. « Tout le contenu de l'application doit être **original**. Des livres, on ne reprend que les notions et les mots. »
-2. « Ne jamais recopier : Coran, hadith, du'a, poésie ; phrases d'exemple ou textes de lecture des livres. »
-3. « **Aucune référence de verset dans l'application** » (décision du 5 décembre 2026). Il ne faut ni sourate ni numéro. Le contrôle refuse les mots « verset », « sourate », آية et سورة.
-4. « Les PDF sources ne vont jamais dans un dépôt public. »
-5. « L'application n'enseigne que l'arabe » : grammaire, vocabulaire, lecture, expression, écriture, écoute. Les cours de fiqh, hadith, prophètes et tawhid n'y entrent pas, même en option. D'un cours de langue qui touche à la religion, on ne garde que les mots, tournures et règles.
-6. « On n'invente jamais un mot : une entrée = un mot imprimé dans le livre. » Seule exception : les mots courants de `app/content/fr/hors_livre.json`, admis dans le module F seulement et marqués « hors livre ».
-7. Voyelles brèves toujours écrites dans les fichiers, « harakat complets sur chaque lettre » :
-   - la fatha devant l'alif de prolongation est comprise ;
-   - seules les lettres de prolongation et le lam solaire de l'article en sont dispensés.
-8. « Pas d'API, pas d'IA dans l'application. » La progression est enregistrée localement, sur l'appareil.
-9. « Motivation sobre : progression et série de jours, sans points ni classements. »
-10. « Rédaction : explications classiques » : pas d'images ni de métaphores. Décrire les lettres par leur corps, leurs points et leur place sur la ligne.
-11. « Plus aucun émoji dans l'interface » : icônes Tabler (MIT) et dessins originaux.
-12. Album : « 1 seule illustration (sans créature vivante) ».
-13. Ne jamais divulguer l'adresse e-mail ni les données personnelles de l'utilisateur à un service extérieur.
-14. Après toute modification de séance :
-    - lancer `python3 -I scripts/build_contenu.py` (résultat attendu : `problemes: aucun`) ;
-    - changer `VERSION` dans `app/sw.js`.
-15. Modifier un JSON contenant de l'arabe avec un petit script Python, pas par édition texte. Lancer Python avec `-I`.
+1. « Au début de chaque intervention, lire d'abord `AGENTS.md` (protocole permanent de collaboration), puis suivre son ordre de lecture : `STATUS.md`, la tâche dans `TASKS.md`, les diffs utiles, les seuls fichiers nécessaires. » (`CLAUDE.md`)
+2. « Travailler et pousser directement dans `main` (décision du 13 décembre 2026). » « jamais de force push ».
+3. « Ne rien publier (page d'essai dans Claude comprise) sans autorisation explicite du propriétaire. »
+4. « Aucune nouvelle leçon, généralisation, dépense ou publication. » (consigne des dernières tâches)
+5. Avant de passer une tâche « À AUDITER » :
+   - contrôles et tests de `ARCHITECTURE.md` tous verts, ou échecs écrits tels quels ;
+   - changer `VERSION` dans `app/sw.js` après toute modification de séance ou de code ;
+   - mettre à jour la fiche `TASKS.md`, `STATUS.md` (60 lignes au plus), `CHANGELOG.md`, et `ETAT` dans `scripts/bilan_seances.py` pour une séance ;
+   - commit `MAD-xxx : …`, push sur `main`, puis message de transmission à Astra (format de `AGENTS.md`).
+6. Reproduire chaque anomalie avant correction, ajouter un test de non-régression, vérifier la version finale.
+7. « Ultra-économie de jetons » (`CLAUDE.md`) :
+   - lire le strict nécessaire (recherche ciblée) ;
+   - sorties de tests dans des fichiers, n'afficher que le bilan ;
+   - fiche de reprise tenue à jour (`docs/audits/MAD-009_reprise.md`) ;
+   - pas de sous-agent ;
+   - messages courts au propriétaire.
+8. « Tout le contenu de l'application doit être **original**. Des livres, on ne reprend que les notions et les mots. » Ne jamais recopier Coran, hadith, du'a, poésie, ni les phrases d'exemple des livres.
+9. « **Aucune référence de verset dans l'application**. » « Les PDF sources ne vont jamais dans un dépôt public. »
+10. MAD-010 (décision du 14 décembre 2026) : l'élève écoute l'arabe et répond en silence. Ni micro, ni enregistrement, ni invitation à parler ; écoute et modèles audio gardés.
+11. Modifier un JSON contenant de l'arabe par un petit script Python lancé avec `-I`, de préférence rejouable dans `work/`.
+12. Ne jamais divulguer l'adresse e-mail ni les données personnelles du propriétaire à un service extérieur.
 
 ## 5. Corrections log
 | # | Claude did | The user wanted |
 |---|---|---|
-| 1 | Questions dont la réponse se lisait dans l'énoncé ; exercice d'écoute affichant le mot arabe (سُوقٌ) quand il n'y a pas de voix | « des questions réellement pertinentes ». La réponse ne doit jamais se lire dans l'énoncé, la consigne ou l'indice ; les distracteurs sont plausibles et de même forme. Sans voix arabe, montrer le son en lettres latines, jamais le mot arabe |
-| 2 | Leçons longues, avec digressions | « être pédagogue, structurer et concis » : 3 parties au plus ; chacune = une règle en 1-2 phrases courtes, 2-3 exemples, une vérification ; environ 600 signes pour toute la leçon |
-| 3 | Fiche d'Album en bloc serré (question et réponse collées) | « une meilleure structure, sauter des lignes ». Une phrase par ligne ; une ligne vide entre deux groupes (question / réponse) ; traduction découpée pareil ; règle en points courts |
-| 4 | Explications par images et métaphores (« barque »…) | Explications classiques (corps de la lettre, points, place sur la ligne) |
-| 5 | Émojis dans l'interface | Aucun émoji ; icônes dessinées |
-| 6 | Translittération fausse de وَ devant l'article (« wālkursiyyu ») | « wa-l-kursiyyu », « wa-l-labanu », « wa-sh-shamsu » (corrigé) |
-| 7 | Cours de religion prévus dans le programme | Retirés : langue seule (5 décembre 2026) |
-| 8 | Références de versets prévues dans l'appli | Aucune référence de verset dans l'application |
-| 9 | Passage de relais livré seulement comme fichier dans le dossier | « Envoie-moi le handoff en document téléchargeable » : l'envoyer comme pièce jointe téléchargeable |
+| 1-9 | (relais n° 1) questions trop faciles, leçons longues, Album serré, métaphores, émojis, translittération de وَ, cours de religion, versets, relais non téléchargeable | toujours valables : voir `DECISIONS.md` et `PEDAGOGY.md` |
+| 10 | MAD-010 livré en annonçant `VERSION` `mam-2026-12-14-mad010-1`, sans l'avoir changée dans `app/sw.js` : les installations existantes gardaient le micro (relevé par Astra) | changer réellement `VERSION` à chaque livraison et le prouver par le test `MAJ` |
+| 11 | Point d'étape écrit avec des émojis | aucun émoji dans les réponses |
+| 12 | Proposé d'abord un relais local | « Fais le handoff dans github » : relais commité et poussé dans `main` |
+| 13 | Script de travail `work/v4/mad010_silence.py` glissé par erreur dans le commit MAD-009 (retiré avant le push) | un commit par tâche, contenu vérifié avant le push |
 
 ## 6. Decisions
 | Decision | Why |
 |---|---|
-| Nom « MADINA » (مَدِينَة) en grand, « Mon arabe de Médine » dessous ; nom court MADINA | choix de l'utilisateur, 6 décembre 2026 |
-| Police arabe Noto Naskh Arabic, intégrée (SIL OFL) ; Manrope (titres), Inter (interface) | charte MADINA |
-| Plan : 300 séances de 30 min (A 15, B 55, C 80, D 60, E 40, F 30, R 20) | langue seule + module F « Vers le B2 » |
-| Structure d'une séance en 6 étapes : Rappel 5 min, Objectif 1, Comprendre 8, S'entraîner 10, Retenir 2, Vérifier 4 (quiz 80 %) | validée le 5 décembre 2026 |
-| 5 questions fréquentes par séance, en fin d'étape Comprendre | demande du 5 décembre 2026 |
-| Révision à 4 boutons : À revoir / Difficile / Bien / Facile ; boîtes 1, 3, 7, 14, 30, 90 j ; aucun mot ne sort des révisions | confirmé le 5 décembre 2026 |
-| Toutes les séances sont libres d'accès | demande du 5 décembre 2026 |
-| Voix = voix de synthèse du téléphone ; tout texte arabe se lit en le touchant | comme Anki |
-| Voyelles retirées peu à peu à l'affichage seulement : paliers A 0, B 0, C 1, D 2, E 3, F 3 | décision du 6 décembre 2026 |
-| 12 mots à apprendre au plus par séance ; les autres vont dans `glossaire` | décision du 6 décembre 2026 |
-| Album : une fiche par séance (dessin MADINA original sans être vivant, texte ≤ 30 mots aux mots touchables, traduction et règle repliées), onglet « Album » | demande du 6 décembre 2026 ; l'utilisateur a choisi « Dessins MADINA » et « 3 fiches d'essai » (A-002, B-001, B-006) |
-| Rappels par l'agenda du téléphone (.ics ou Google Agenda) | un iPhone n'envoie pas de notification à heure fixe sans serveur |
-| Certificat par château (A à E), PDF A4, mention « sans valeur de diplôme » | lot 1 |
-| Ordre d'affichage : arabe, puis translittération, puis traduction (inversable) | paramètres validés le 2 décembre 2026 |
-| Corrections 1 à 4 du compte rendu des 100 débutants : révision vide sautée, 8 erreurs de contenu et translittération, affichage, reprise d'une séance commencée | « Oui fais les corrections » (6 décembre 2026) |
-| Une séance quittée se reprend au début de l'étape atteinte (`etat.enCours`) ; « Reprendre à l'étape … » ou « Recommencer depuis le début » | correction n° 4 approuvée |
-| Rappel de sauvegarde au plus un jour par semaine (`etat.rappelExport`) | correction n° 3 approuvée |
+| Travail direct dans `main` ; Astra audite, Claude Code corrige | décision du 13 décembre 2026 (`AGENTS.md`) |
+| Parcours sans parole ni micro (MAD-010) ; exercices de forme `oral` : écouter ou lire le modèle, « Masquer le modèle et écrire de mémoire », écrire, comparer, s'autoévaluer sans crédit | décision du 14 décembre 2026 et contre-audit |
+| Une écoute ne compte que si le son est allé au bout avant la réponse ; décision figée au premier envoi (F1) | MAD-001, validé |
+| B-005 en deux jours (≈ 23 puis 30 min) | MAD-002, validé |
+| 29 modèles sonores A-004 (synthèse ClArTTS, un locuteur homme), « provisoires » jusqu'à l'écoute d'un arabophone | MAD-009 et MAD-004 |
+| Fichiers du service worker téléchargés à neuf à l'installation (`cache: 'reload'`) | sinon le cache du navigateur redonne l'ancien code |
+| Les autres décisions (charte, plan de 300 séances, révision à 4 boutons, paliers de voyelles…) | `DECISIONS.md`, inchangées |
 
 ## 7. Changed / rejected
-- Programme de 395 séances avec religion → 270 (langue seule) → 300 (avec le module F, 6 décembre 2026).
-- Design « encre et lapis » (5 décembre 2026) → charte MADINA (6 décembre 2026).
-- Nom « Mon arabe de Médine » seul → « MADINA » + sous-titre.
-- Fiche d'Album en bloc → ligne par ligne, groupes séparés.
-- Translittération toujours visible dans les séances d'écriture → cachée avant la réponse.
-- Séance quittée = tout perdu → reprise au début de l'étape atteinte.
-- Accueil qui propose toujours la première séance non faite → saute les révisions « vides » (sources pas encore construites).
-- Translittération « hali ad-darsu » → « hali d-darsu » (le a de l'article tombe après un mot).
-- ❌ Points, classements (choix : motivation sobre).
-- ❌ Cours de religion, même en option.
-- ❌ Références de versets dans l'application.
-- ❌ Images ou photos d'êtres vivants dans l'Album.
-- ❌ Publication sur GitHub Pages par un détour (bloquée : ne pas la contourner).
+- `mam-2026-12-14-mad010-1` (annoncé, jamais appliqué) → `mam-2026-12-14-mad010-2`.
+- « Je l'ai écouté : je l'écris de mémoire » → « Masquer le modèle et écrire de mémoire » ; consignes « écoutez » → « écoutez ou lisez » (A-008, B-001, B-004, B-005).
+- Enregistreur, « M'enregistrer », « Comparer avec ma voix », autoévaluation de prononciation → supprimés (MAD-010).
+- Retenir « à dire » → « Se rappeler de mémoire » ; cartes `fr-ar-oral` retrouvées de mémoire (clé historique `prononciation` gardée pour les anciens profils).
+- ❌ Ajouter des skills : aucun nouveau n'a été jugé utile ; le propriétaire pourrait plutôt désinstaller les modules sans rapport.
+- ❌ Publication ou mise à jour de la page d'essai sans accord explicite.
 
 ## 8. Data & facts (exact)
-- **Relevé** (`inventaire/`) :
-  - 172 fichiers, 359 fiches, plus `echantillon.json` (4 fiches) ;
-  - `banque_tout.json` : 11 568 mots voyellés uniques (T1 1 990 · T2 5 242 · T3 3 446 · T4 890) ;
-  - `banque_tout_a_revoir.json` : 690 groupes « même mot, voyelles différentes » et 212 cas « catégories différentes ».
-- **Séances construites (26)** :
-  - A-001 à A-015 : alphabet, leçons d'écriture T1 L1-L16 ;
-  - B-001 à B-006 ;
-  - R-001 à R-005 (séances 71-75, révisions du tome 1 et test de fin de château).
-- **B-006** (séance 21) :
-  - grammaire T1 L3, 1re partie : l'article الْـ, مُبْتَدَأ / خَبَر, 12 adjectifs ;
-  - titre_ar الْقَمِيصُ جَدِيدٌ.
-- **Album, 3 fiches d'essai** :
-  - A-002 « Au marché » (dessin `marche`) : بَابٌ / سُوقٌ / تِينٌ ;
-  - B-001 « Dans la maison » (dessin `maison`) : مَا هَٰذَا؟ / هَٰذَا مِفْتَاحٌ. (puis كُرْسِيٌّ, سَرِيرٌ) ;
-  - B-006 « Le repas » (dessin `piece`) : السَّرِيرُ جَدِيدٌ / وَالْكُرْسِيُّ صَغِيرٌ. // الْمَكْتَبُ كَبِيرٌ. // الْخُبْزُ حَارٌّ / وَاللَّبَنُ بَارِدٌ.
-- **Couleurs de la charte** :
-  - ivoire `#f8f7f2` (fond) ;
-  - vert pétrole `#102d32` (texte, boutons) ;
-  - émeraude `#246b61` (action, progression) ;
-  - or mat `#c5a36a` (distinction, certificats) ;
-  - vert `#1f7a55` (juste) ;
-  - brique `#b3402e` (faux) ;
-  - sombre : fond `#0b1f23`, cartes `#102d32`.
-- **Forme** : cartes 16 px de rayon, boutons 12 px, zones à toucher ≥ 44 px.
-- **Cartes** : plafond de 60 par jour, 10 mots nouveaux par jour, Rappel de 20 cartes au plus par tranche de 30 min.
-- **Rythme** : 60 semaines à 5 jours × 30 min (54 semaines sans le module F).
-- **Dernier état publié** :
-  - commit `fe4308e` (« Corrections du contrôle : translittération… »), sur les branches `ccr-0441fc62-gwkyx3` et `main` ;
-  - version du service worker `mam-2026-12-06-13` ;
-  - tests unitaires : 14/14 ; contrôle `build_contenu.py` : « problemes: aucun » ;
-  - essais complets des 26 séances réussis sur ordinateur, iPhone SE et Pixel 7 (imités dans Chromium), reprise de séance comprise ;
-  - page d'essai : version `1796578906-b5b0`.
-- **Essai par 100 débutants simulés** (`docs/test_100_debutants.md`) :
-  - 100 personnes inventées, 21 appareils, du 7 décembre 2026 au 4 janvier 2027 (dates imitées) ;
-  - 763 séances ouvertes, 737 finies ;
-  - durées estimées : grammaire 33 min, lecture B-004 41 min, expression B-005 50 min, écriture 18 min (prévu : 30 min) ;
-  - 51 personnes sans voix arabe sur l'appareil : première plainte (avis simulé).
-- **Page d'essai** (artefact privé Claude « Mon arabe de Médine (essai) ») : https://claude.ai/artifact/Nq4RkwGKUMgqK3HTuJiuiQ
+| Élément | Valeur |
+|---|---|
+| Séances | 26 : A-001 à A-015, B-001 à B-006, R-001 à R-005 |
+| `VERSION` du service worker | `mam-2026-12-14-mad010-2` |
+| Commits de la session | `9de4849` (MAD-009 A à E), `dcc118c` (MAD-010), `e115ae8` (contre-audit d'Astra), `5bd85c7` (corrections 1 à 4) |
+| Sons | 29 MP3 A-004 décodables, 0 approuvé par un humain |
+| Tests (version `5bd85c7`) | unitaires 76/76 ; recette T01-T20 20/20 ; 53/53 cas nommés ; contenu « problemes: aucun » ; essais complets ordinateur et iPhone SE simulé : 26 séances, 0 appel au micro, 0 erreur console |
+| MAD-010 | 37 textes changés dans 13 séances, puis 7 consignes « écoutez ou lisez » |
+| Page d'essai privée | https://claude.ai/artifact/Nq4RkwGKUMgqK3HTuJiuiQ, mise à jour le 13 décembre 2026 sur `3e5b655` (version `1797174396-8e99`) : sans MAD-009 ni MAD-010 |
 
 ## 9. People, terms & names
-- **Crédits à afficher** :
-  - Université islamique de Médine (doyennat de la recherche scientifique, 1422 H / 2002) ;
-  - introductions : Dr V. 'Abdur-Raheem (ف. عبد الرحيم, 1414 H), 'Ali ibn Muhammad Ibrahim Mujahid et Muhammad ibn 'Abd al-Majid Namankani, Nizar al-Mubayyid (1408 H) ;
-  - grammaire T3 : Dr V. 'Abdur-Raheem via Fatwa-Online ;
-  - mise en page des PDF : Abou Soulayman Muhammad 'Abd al-'Azim ibn Bikr al-Amriki ;
-  - avertissement : « Application indépendante, non affiliée à l'Université islamique de Médine. Les textes et exercices sont originaux. »
-- **Termes** :
-  - « relevé » = inventaire des mots et notions des livres ;
-  - « fiche » = une leçon du livre dans `inventaire/` ;
-  - « séance » = 30 min de l'application ;
-  - « château » = un niveau : A sable, B bois, C pierre, D or, E lumière ;
-  - « de moi » = voyelle, sens ou réponse non imprimés dans le livre ;
-  - « Tome 4 » = « troisième partie » / « niveau 4 ».
-- **Fichiers clés** :
-  - `CLAUDE.md` (toutes les règles) ;
-  - `app/` : `index.html`, `app.js`, `logic.js`, `style.css`, `sw.js`, `dessins.js`, `chateaux.js`, `icones.js` ;
-  - `app/content/fr/seances/<id>.json` ;
-  - `scripts/build_contenu.py` (contrôle) ;
-  - `tests/e2e.js` ;
-  - `docs/programme_54_semaines.md`, `docs/proposition_parametres.md`, `docs/bilan_pedagogique.md`.
-- **Format d'un album** :
-  - `"album": {"titre", "dessin", "ar", "fr", "regle"}` ;
-  - dans `ar` et `fr` : `\n` = une ligne, `\n\n` = un groupe, avec le même nombre de lignes dans les deux ;
-  - dans `regle` : un point par ligne.
+- **People :** le propriétaire ; Astra (ChatGPT, auditeur) ; Claude Code.
+- **Terms :** « séance » = 30 min de l'appli ; « château » = niveau (A sable, B bois, C pierre, D or, E lumière) ; F1 = règle d'écoute jugée ; « transmission à Astra » = message au format de `AGENTS.md`.
+- **Fichiers de pilotage :** `AGENTS.md`, `CLAUDE.md`, `STATUS.md`, `TASKS.md`, `DECISIONS.md`, `PEDAGOGY.md`, `ARCHITECTURE.md`, `CHANGELOG.md`, `ROADMAP.md`, `VISION.md`.
+- **Comptes rendus :** `docs/audits/MAD-009_corrections.md`, `MAD-010_livraison.md`, `MAD-009_010_corrections.md` ; fiche de reprise `docs/audits/MAD-009_reprise.md`.
+- **Tests :** `tests/recette.js` (dont `MAJ`, `ORAL_memoire`, `DIALOGUE_changement`, `B_avis`, `MAD010silence`), `tests/e2e.js`, liste complète `docs/audits/preuves_MAD-009/contre_audit2/liste_cas.txt`. Serveur local : `(cd app && python3 -m http.server 8765)`.
 
 ## 10. Work state
 | Item | Status | Version / location | Notes |
 |---|---|---|---|
-| Relevé des 4 tomes | final | `inventaire/` | tri de `banque_tout_a_revoir.json` en cours, leçon par leçon |
-| Séances A-001 à B-006, R-001 à R-005 | construites, en attente de l'essai par l'utilisateur | `app/content/fr/seances/` | B-006 : comparer ses phrases courtes aux pages 11-17 du PDF |
-| Album (3 fiches d'essai) | en attente de l'avis de l'utilisateur sur la mise en page ligne par ligne | `app/dessins.js`, champ `album` | si validé : 18 autres fiches (A-001 à B-005, hors R et hors les 3 faites) |
-| B-007 | pas commencée | — | T1 L3, 2e partie : lettres solaires et lunaires, adjectifs ثَقِيلٌ, خَفِيفٌ, جَمِيلٌ, طَوِيلٌ, قَصِيرٌ, قَرِيبٌ, بَعِيدٌ |
-| Essai par 100 grands débutants simulés | fait | `docs/test_100_debutants.md` | corrections 1 à 4 faites et publiées ; restent : séances du module B trop longues (choix de l'utilisateur), alléger A-001 et A-003, petit alif de هَٰذَا dès B-001, taille du français réglable |
-| Reprise d'une séance commencée | fait | `app/app.js` (`etat.enCours`) | — |
-| Lot 2 | à faire | — | semaines finies repliées ; item raté repris en fin d'étape ; jour qui change à 3 h ; quiz de 8 questions dont 2 de production ; police WOFF2 réduite |
-| Logo | à venir | — | dessin d'attente : arc or et ع ivoire sur fond pétrole |
+| MAD-001, MAD-002 | VALIDÉ | `TASKS.md` | ne pas y toucher |
+| MAD-009, MAD-010 | À AUDITER | `5bd85c7` | contre-audit d'Astra attendu |
+| MAD-000 | À AUDITER | `TASKS.md` | organisation du dépôt |
+| MAD-004 | BLOQUÉ | — | il faut un relecteur arabophone pour les 29 sons |
+| MAD-005, MAD-006 (B-007), MAD-007 | BLOQUÉ | — | essai à dix ; généralisation ; publication |
+| MAD-003, MAD-008 | À CADRER | — | par Astra |
 
 ## 11. Next steps
-1. **Next action:** demander à l'utilisateur s'il faut **raccourcir** les séances trop longues du module B (B-001, B-004, B-005, B-006 ; recommandé, le programme garde 300 séances) ou les **couper en deux**, puis le faire.
-2. Lui demander s'il veut aussi alléger A-001 et A-003 (signes pas encore vus) et expliquer le petit alif de هَٰذَا dès B-001.
-3. Recueillir l'avis de l'utilisateur sur la mise en page ligne par ligne des fiches d'Album ; si elle convient, faire les 18 autres fiches sur ce modèle.
-4. Construire B-007 en suivant le guide :
-   - leçon concise ;
-   - questions pertinentes ;
-   - au moins un `tri`, un `erreur` et un `ecrire` ;
-   - au quiz, 2 questions de production ;
-   - une fiche d'album.
+1. **Next action:** attendre le contre-audit d'Astra sur `5bd85c7`, puis, sur la commande du propriétaire, corriger les points qu'il soulève (reproduire, corriger, tester, transmettre).
+2. Si le propriétaire l'autorise : mettre à jour la page d'essai privée avec la version de `main`.
+3. Ne lancer ni B-007, ni généralisation, ni MAD-005 avant les validations prévues.
 
 ## 12. Open questions ⚠️
-- Séances du module B trop longues (33 à 50 min estimées) : les raccourcir (recommandé) ou les couper en deux ?
-- Alléger A-001 et A-003, et expliquer le petit alif de هَٰذَا dès B-001 : oui ou non ?
-- La mise en page ligne par ligne des fiches d'Album convient-elle ? (oui → 18 fiches à faire / non → quoi changer)
-- Les phrases courtes de B-006 ressemblent-elles trop à celles du livre (pages 11-17 du PDF) ? Seul l'utilisateur peut comparer avec son PDF.
+- Mettre à jour la page d'essai privée avec `5bd85c7` ? (oui / non ; question posée le 14 décembre 2026, sans réponse)
+- Questions du relais n° 1 (séances du module B trop longues, A-001 et A-003, 18 fiches d'Album, B-006 comparée au PDF) : leur suite est à vérifier dans `DECISIONS.md` et `TASKS.md` ; ce relais ne le sait pas.
 
 ## 13. Re-attach checklist
-- [ ] `CLAUDE.md` du dépôt : toutes les règles détaillées du projet (formats de séance, contrôle, charte).
-- [ ] `docs/test_100_debutants.md` : le compte rendu de l'essai par 100 débutants (constats, bugs, recommandations).
-- [ ] Captures d'écran récentes du téléphone, s'il y a un point à corriger.
-- Note : ChatGPT n'a pas accès au dépôt ni aux outils de test ; les fichiers de séance (`app/content/fr/seances/*.json`) sont à joindre si on lui demande d'en écrire ou d'en corriger.
+- Avec Claude Code sur le dépôt : rien à joindre, tout est dans `main`. Lire `AGENTS.md`, `STATUS.md`, puis `docs/audits/MAD-009_010_corrections.md`.
+- [ ] Hors du dépôt (autre IA) : joindre `AGENTS.md`, `STATUS.md`, `TASKS.md` et le compte rendu `docs/audits/MAD-009_010_corrections.md`.
 
 ---
-<sub>Audit: 13/13 sections · 15 rules · 9 corrections · 38 data points · secrets removed: none found · generated by active-memory</sub>
+<sub>Audit: 13/13 sections · 12 rules · 13 corrections · 9 data points · secrets removed: none found · generated by active-memory</sub>
