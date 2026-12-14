@@ -19,6 +19,10 @@ Travailler et pousser directement dans `main` (décision du 13 décembre 2026). 
 3. Mettre à jour la fiche de la tâche, `STATUS.md`, `CHANGELOG.md` (et `ETAT` dans `scripts/bilan_seances.py` pour une séance).
 4. Commit `MAD-xxx : …`, push sur `main`, puis message de transmission à Astra.
 
+## Passage de relais (décision du propriétaire, 14 décembre 2026)
+- Un seul relais à jour, dans `handoff/handoff-madina.md` (format active-memory).
+- À chaque nouveau relais : supprimer l'ancien fichier, écrire le nouveau à sa place, commit et push dans `main`. Les anciennes versions restent dans l'historique Git.
+
 ## Historique
 Jusqu'au 13 décembre 2026, tout tenait dans ce fichier. Son contenu a été réparti sans perte par `work/mad000_organiser.py` ; l'ancienne version reste lisible : `git show 8d7ba8f:CLAUDE.md`.
 

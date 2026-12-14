@@ -189,7 +189,7 @@ Protocole du propriétaire (13 décembre 2026, collé dans la conversation) ; an
 
 ### Observations et limites
 - `ARCHITECTURE.md` est long (environ 210 lignes) : il garde tel quel le détail technique de l'ancien `CLAUDE.md`.
-- `handoff-madina.md` et `handoff-mon-arabe-de-medine.md` (racine, 6 décembre 2026) sont gardés tels quels, comme archives : ils ne font plus foi. Leur déplacement vers `docs/archive/` est à décider.
+- Passages de relais : un seul fichier à jour, `handoff/handoff-madina.md`, remplacé à chaque relais (décision du propriétaire, 14 décembre 2026). Les anciens fichiers de la racine (`handoff-madina.md` n° 1, `handoff-mon-arabe-de-medine.md`) sont retirés ; ils restent dans l'historique Git (`ba70870`).
 - `README.md` est vide et n'a pas été modifié (hors périmètre).
 
 ### Prochaine action
