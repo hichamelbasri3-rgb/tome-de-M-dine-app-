@@ -239,6 +239,10 @@ def test():
             fautes.append(f'{faux} accepté sans signe')
         except ValueError:
             pass
+    for t, j in (('ب بـ ـبـ ـب', 'بَاءٌ'), ('ا ن', 'أَلِفٌ، نُونٌ'), ('ة', 'تَاءٌ مَرْبُوطَةٌ'), ('إ', 'هَمْزَةٌ'),
+                 ('الْـكِتَابُ', 'الْكِتَابُ'), ('بَيْتٌ', 'بَيْتٌ'), ('ـ', '')):
+        if jouable(t) != j:
+            fautes.append(f'jouable({t}) = {jouable(t)} au lieu de {j}')
     print('\n'.join(fautes) or f'convertisseur : {len(attendu)} cas justes, signes manquants refusés')
     return not fautes
 
@@ -261,12 +265,30 @@ def cle(t):
     return re.sub(r'\s+', ' ', re.sub(r'[؟?.!،,:;«»"“”✎٠-٩]', '', unicodedata.normalize('NFC', str(t)))).strip()
 
 
+FORMES = {'ة': 'تَاءٌ مَرْبُوطَةٌ', 'ى': 'أَلِفٌ مَقْصُورَةٌ'}
+SIEGES = {'أ': 'ء', 'إ': 'ء', 'ؤ': 'ء', 'ئ': 'ء', 'آ': 'ا'}
+_NOMS = {}
+
+
+def jouable(t):
+    """Texte réellement lu (même règle que aJouer dans app.js) : une lettre ou une liste de lettres se lit par les noms
+    (une lettre répétée sous ses formes : une fois), '' si une lettre n'a pas de nom ; un mot coupé par la tatouil se lit entier."""
+    if not _NOMS:
+        _NOMS.update({f['lettre']: f['nom_ar'] for f in json.loads((CONTENU / 'alphabet.json').read_text(encoding='utf-8'))['lettres']})
+    l = [x.replace('ـ', '') for x in re.split(r'[\s/،,]+', t) if x]
+    if not l or not all(re.fullmatch(r'[ء-ي]', x) for x in l):
+        return t.replace('ـ', '')
+    n = [FORMES.get(x) or _NOMS.get(SIEGES.get(x, x), '') for x in l]
+    n = [x for i, x in enumerate(n) if not i or x != n[i - 1]]
+    return '' if '' in n else '، '.join(n)
+
+
 def exclusion(t):
     """Raison pour laquelle un texte arabe n'a pas de fichier, ou None s'il doit en avoir un."""
     if re.search(r'[_…]', t):
         return 'phrase à trou (jamais lue : la réponse s\'entendrait)'
-    if 'ـ' in t or re.fullmatch(r'[\s/،,ء-ي]+', t) and all(len(w) == 1 for w in re.split(r'[\s/،,]+', t.strip()) if w):
-        return 'lettre nue ou forme de lettre (le haut-parleur joue le nom de la lettre)'
+    if not t:
+        return 'rien à lire (trait de liaison ـ seul, ou lettre sans nom dans l\'alphabet)'
     if re.match(r'^\s*[\u0621-\u064A][\u064B-\u0650\u0651]*\u0652', t):
         return 'morceau de mot qui commence par un soukoun (le mot entier s\'écoute)'
     if re.search(r'[+=()0-9]', t):
@@ -294,10 +316,13 @@ def inventaire():
     cibles, exclus, ancien = {}, {}, {cle(s['ar']): i for i, s in lire_catalogue()['sons'].items()}
 
     def ajouter(t, usage, ou, mode, ident=None):
-        t = unicodedata.normalize('NFC', t.replace('✎', '').strip())
-        k = cle(t)
-        if not k or not AR.search(k):
+        brut = unicodedata.normalize('NFC', t.replace('✎', '').strip())
+        if not AR.search(cle(brut)):
             return
+        t = jouable(brut)
+        if t != brut and re.fullmatch(r'[\s/،,ء-يـ]+', brut):
+            usage = 'nom'  # lettre(s) affichée(s) : on entend leur(s) nom(s)
+        k = cle(t) or cle(brut)
         r = exclusion(t)
         if not r:
             try:
@@ -305,7 +330,7 @@ def inventaire():
             except ValueError as e:  # rien d'inventé : un texte sans toutes ses voyelles n'est pas lu
                 r = f'voyelles incomplètes, non lu ({e})'
         if r:
-            x = exclus.setdefault(k, {'ar': t, 'raison': r, 'ou': set(), 'mode': mode})
+            x = exclus.setdefault(k, {'ar': t or brut, 'raison': r, 'ou': set(), 'mode': mode})
             x['ou'].add(ou)
             if mode == 'bouton':
                 x['mode'] = 'bouton'
@@ -605,9 +630,29 @@ def valider(idents, par):
 RAPPORT = RACINE / 'docs' / 'audits' / 'MAD-011_couverture.md'
 
 
+def couverture():
+    """Contrôle rapide pour la livraison (build_contenu.py) : chaque cible de l'inventaire a son fichier au catalogue,
+    au même texte, présent et à la bonne empreinte ; aucun son sans cible. Le décodage complet est fait par « verifier »."""
+    cat, fautes = lire_catalogue()['sons'], []
+    voulues = cibles()
+    for c in voulues:
+        s = cat.get(c['id_cible'])
+        if not s:
+            fautes.append(f"cible sans fichier son : {c['texte_arabe']} ({c['ou']}) : lancer scripts/sons.py fabriquer")
+        elif cle(s['ar']) != cle(c['texte_arabe']):
+            fautes.append(f"{c['id_cible']} : le son dit {s['ar']}, la cible est {c['texte_arabe']}")
+        elif not (RACINE / 'app' / s['fichier']).exists():
+            fautes.append(f"{c['id_cible']} : fichier {s['fichier']} absent")
+        elif sha(RACINE / 'app' / s['fichier']) != s['sha256']:
+            fautes.append(f"{c['id_cible']} : fichier {s['fichier']} modifié (empreinte)")
+    ids = {c['id_cible'] for c in voulues}
+    fautes += [f'{i} : son sans cible au catalogue' for i in cat if i not in ids]
+    return fautes
+
+
 def verifier(rapport=False):
     """C1 : chaque cible de l'inventaire a un fichier présent, décodable, non muet, au bon texte et à la bonne empreinte ;
-    aucun fichier sans cible ; aucune cible à haut-parleur exclue faute de voyelles. Rapport par catégorie et par séance."""
+    aucun fichier sans cible ; aucune cible à haut-parleur exclue (sauf phrase à trou, jamais lue). Rapport par catégorie et par séance."""
     cat, fautes, ok = lire_catalogue(), [], set()
     voulues = cibles()
     for c in voulues:
@@ -648,7 +693,7 @@ def verifier(rapport=False):
     connus = {pathlib.Path(x['fichier']).name for x in cat['sons'].values()}
     fautes += [f'{f.name} : fichier hors catalogue' for f in DOSSIER.iterdir() if f.name not in connus]
     _, exclus = inventaire()
-    fautes += [f"{x['ar']} : texte à haut-parleur non lu ({x['raison']})" for x in exclus.values() if x['mode'] == 'bouton' and x['raison'].startswith('voyelles')]
+    fautes += [f"{x['ar']} : texte à haut-parleur non lu ({x['raison']})" for x in exclus.values() if x['mode'] == 'bouton' and not x['raison'].startswith('phrase à trou')]
     n = len(voulues)
     valides = sum(1 for c in voulues if cat['sons'].get(c['id_cible'], {}).get('statut') == 'valide')
     print(f'cibles prévues : {n} | fichiers décodables et non muets : {len(ok)} | approuvés par un humain : {valides} | exclusions justifiées : {len(exclus)}')
@@ -669,7 +714,7 @@ def ecrire_rapport(voulues, ok, exclus, cat):
               f'- Avec un fichier présent, décodable, non muet, au bon texte : {len(ok)} sur {len(voulues)}.',
               f'- Statut : générés {sum(1 for x in cat["sons"].values() if x["source"] == "synthese")}, valides techniquement {len(ok)}, '
               f'écoutés par un humain 0, approuvés {sum(1 for x in cat["sons"].values() if x.get("statut") == "valide")} (MAD-004).',
-              f'- Exclusions justifiées : {len(exclus)} (aucune n\'est un texte à haut-parleur faute de voyelles).', '',
+              f'- Exclusions justifiées : {len(exclus)} (à haut-parleur : seulement des phrases à trou, jamais lues).', '',
               '## Par catégorie', '', '| Catégorie | Cibles | Avec fichier |', '|---|---|---|']
     for u in sorted({c['usage'] for c in voulues}):
         lignes.append(f'| {u} | {par_usage[(u, True)] + par_usage[(u, False)]} | {par_usage[(u, True)]} |')

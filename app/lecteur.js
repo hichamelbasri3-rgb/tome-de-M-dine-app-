@@ -1,14 +1,14 @@
-// Lecteur commun (MAD-009) : une seule façon de faire entendre l'arabe, partout (simple, lent, ×3, dictée, dialogue).
-// Source : le fichier intégré (app/sons, modèle sonore) d'abord, sinon la voix arabe de l'appareil.
+// Lecteur commun (MAD-009, MAD-011) : une seule façon de faire entendre l'arabe, partout (simple, lent, ×3, dictée, dialogue).
+// Source unique : le fichier intégré (app/sons, une seule voix préproduite, en cache hors ligne). Jamais la voix de l'appareil,
+// même en secours (MAD-011) : un texte sans fichier est indisponible, et une panne est dite telle quelle.
 // Chaque lecture a son propre état : en-cours, finie (preuve qu'un son a été émis jusqu'au bout), interrompue, echec.
 // Une lecture remplacée par une autre est interrompue ; ses événements tardifs sont ignorés (F1).
 
-// Clé d'un texte : signes gardés (حَ ≠ حِ), ponctuation et espaces multiples retirés.
-export const cle = (t) => String(t || '').normalize('NFC').replace(/[؟?.!،,:;«»"“”]/g, '').replace(/\s+/g, ' ').trim();
+// Clé d'un texte : signes gardés (حَ ≠ حِ), ponctuation, marque ✎, chiffres arabes et espaces multiples retirés (même clé que scripts/sons.py).
+export const cle = (t) => String(t || '').normalize('NFC').replace(/[؟?.!،,:;«»"“”✎٠-٩]/g, '').replace(/\s+/g, ' ').trim();
 
-// creerAudio(url) → élément audio ; synthese = window.speechSynthesis ; Utterance = SpeechSynthesisUtterance ;
-// voix() → voix arabe choisie (ou null) ; vitesseVoix() → débit de la voix de l'appareil (0,8 par défaut).
-export function creerLecteur({ creerAudio, synthese = null, Utterance = null, voix = () => null, vitesseVoix = () => 0.8, delai = 5000, pause = 600 } = {}) {
+// creerAudio(url) → élément audio ; vitesse() → facteur de lecture choisi dans les réglages (1 par défaut).
+export function creerLecteur({ creerAudio, vitesse = () => 1, delai = 5000, pause = 600 } = {}) {
   const fichiers = new Map(); // clé → { fichier, statut, source }
   let courante = null;
   // Départs en attente (pause entre deux répliques, lecture automatique d'un écran) : annulés par tout arrêt ou nouveau son (contre-audit MAD-009, C).
@@ -16,18 +16,17 @@ export function creerLecteur({ creerAudio, synthese = null, Utterance = null, vo
   const plusTard = (f, ms) => { const t = setTimeout(() => { differes.delete(t); f(); }, ms); differes.add(t); };
 
   const fichierDe = (t) => fichiers.get(cle(t)) || null;
-  const disponible = (t) => !!fichierDe(t) || !!voix();
+  const disponible = (t) => !!fichierDe(t);
   const charger = (catalogue) => { fichiers.clear(); for (const s of Object.values(catalogue?.sons || {})) if (s?.ar && s.fichier) fichiers.set(cle(s.ar), s); };
 
   function arreter() {
     differes.forEach(clearTimeout); differes.clear();
     const c = courante; courante = null;
     if (c && ['attente', 'en-cours'].includes(c.etat)) { c.etat = 'interrompue'; c.couper(); c.o.onInterrompu?.(); }
-    try { synthese?.cancel(); } catch { /* */ }
   }
 
-  // o : { vitesse (1 = normal, 0,75 = lent), repetitions, voixSeule, onDebut, onFin, onEchec(raison), onInterrompu }
-  // raisons d'échec : 'absent' (ni fichier ni voix), 'muet' (rien n'a démarré à temps), 'erreur' (moteur), 'illisible' (fichier)
+  // o : { vitesse (1 = normal, 0,75 = lent), repetitions, onDebut, onFin, onEchec(raison), onInterrompu }
+  // raisons d'échec : 'absent' (pas de fichier pour ce texte), 'illisible' (fichier manquant, bloqué ou illisible, ou rien à temps)
   function jouer(texte, o = {}) {
     arreter();
     const l = { texte, o, etat: 'attente', source: null, couper: () => {}, tour: 0 };
@@ -39,37 +38,23 @@ export function creerLecteur({ creerAudio, synthese = null, Utterance = null, vo
     const fini = () => { if (!vivante() || l.etat !== 'en-cours') return; // une fin sans début ne prouve rien
       if (++l.tour < (o.repetitions || 1)) { const t = setTimeout(() => vivante() && lancer(), pause); l.couper = () => clearTimeout(t); return; }
       finir('finie'); };
-    const f = o.voixSeule ? null : fichierDe(texte);
+    const f = fichierDe(texte);
 
-    function parVoix(raisonFichier) {
-      if (!voix() || !synthese || !Utterance) return finir('echec', raisonFichier || 'absent');
-      l.source = 'voix';
-      const u = new Utterance(texte), v = voix();
-      u.voice = v; u.lang = v.lang; u.rate = (vitesseVoix() || 0.8) * (o.vitesse || 1);
-      let parti = false;
-      const veille = setTimeout(() => { if (!parti) finir('echec', 'muet'); }, delai);
-      l.couper = () => { clearTimeout(veille); try { synthese.cancel(); } catch { /* */ } };
-      u.onstart = () => { if (courante !== l) return; parti = true; clearTimeout(veille); debut(); };
-      u.onend = () => { if (courante !== l || !parti) return; parti = false; fini(); };
-      u.onerror = (e) => { if (courante !== l) return; clearTimeout(veille); if (!['interrupted', 'canceled'].includes(e?.error)) finir('echec', 'erreur'); };
-      try { synthese.speak(u); } catch { finir('echec', 'erreur'); }
-    }
-    function parFichier() {
+    function lancer() {
+      if (!f) return finir('echec', 'absent');
       l.source = 'fichier';
       const a = creerAudio(f.fichier);
-      a.preservesPitch = true; a.playbackRate = o.vitesse || 1;
-      let parti = false;
-      // Fichier illisible, absent ou bloqué : avant toute lecture, on passe à la voix ; pendant la lecture, c'est un échec.
+      a.preservesPitch = true; a.playbackRate = (vitesse() || 1) * (o.vitesse || 1); // lent : même timbre, même hauteur
+      // Fichier illisible, absent, bloqué ou muet au-delà du délai : échec dit tel quel (aucun repli sur une autre voix).
       const echoue = () => { if (courante !== l) return; clearTimeout(veille); a.onerror = a.onplaying = a.onended = null; try { a.pause(); } catch { /* */ }
-        if (parti) finir('echec', 'illisible'); else parVoix('illisible'); };
+        finir('echec', 'illisible'); };
       const veille = setTimeout(echoue, delai);
       l.couper = () => { clearTimeout(veille); try { a.pause(); } catch { /* */ } };
-      a.onplaying = () => { if (courante !== l) return; parti = true; clearTimeout(veille); debut(); };
-      a.onended = () => { if (courante !== l || !parti) return; parti = false; fini(); };
+      a.onplaying = () => { if (courante !== l) return; clearTimeout(veille); debut(); };
+      a.onended = () => { if (courante !== l) return; fini(); };
       a.onerror = echoue;
       try { const p = a.play(); p?.catch?.((e) => { if (e?.name !== 'AbortError') echoue(); }); } catch { echoue(); }
     }
-    const lancer = () => (f && l.source !== 'voix' ? parFichier() : parVoix());
     lancer();
     return l;
   }

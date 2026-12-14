@@ -179,6 +179,10 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .son .icone { width: 22px; height: 22px; }
 .son.rond { width: 56px; height: 56px; margin: 12px auto 0; background: var(--lapis-doux); }
 .son.parle, .son-grand.parle { animation: battre 1s var(--doux-ease) infinite; }
+/* MAD-011 : son indisponible ou illisible, dit tel quel (jamais un bouton qui fait semblant) ; toucher = réessayer */
+.son.indisponible { border-radius: 22px; padding: 6px 10px; gap: 4px; color: var(--encre-2); box-shadow: inset 0 0 0 1px var(--trait-fort); }
+.son.indisponible .icone, .son.en-panne .icone { opacity: .55; }
+.son.en-panne { box-shadow: inset 0 0 0 2px var(--trait-fort); }
 .son-grand .icone { width: 22px; height: 22px; }
 .ecoutable { cursor: pointer; border-radius: 8px; transition: background-color .25s, color .25s; }
 .ecoutable:hover { background: var(--lapis-doux); }

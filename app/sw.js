@@ -1,12 +1,10 @@
 // Fonctionnement hors ligne : tout est mis en cache à l'installation, puis servi depuis le cache.
 // Changer VERSION à chaque mise à jour du code ou du contenu pour que l'appareil la récupère.
-const VERSION = 'mam-2026-12-14-mad010-2';
+const VERSION = 'mam-2026-12-14-mad011-1';
 const FICHIERS = [
   './', 'index.html', 'style.css', 'app.js', 'logic.js', 'chateaux.js', 'dessins.js', 'manifest.webmanifest', 'icon.svg', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'fonts/NotoNaskhArabic.ttf', 'icones.js',
   'fonts/inter-latin-wght-normal.woff2', 'fonts/inter-latin-ext-wght-normal.woff2', 'fonts/manrope-latin-wght-normal.woff2', 'fonts/manrope-latin-ext-wght-normal.woff2',
   'content/fr/index.json', 'content/fr/mots.json', 'content/fr/alphabet.json', 'content/fr/grammaire.json', 'lecteur.js', 'content/fr/sons.json',
-  // Modèles sonores intégrés (MAD-009) : lus hors ligne.
-  'sons/A-004.e1.1.mp3', 'sons/A-004.e1.2.mp3', 'sons/A-004.e1.3.mp3', 'sons/A-004.e5.1.mp3', 'sons/A-004.e5.2.mp3', 'sons/A-004.q3.mp3', 'sons/A-004.q7.mp3', 'sons/A-004.q8.mp3', 'sons/L05.a.mp3', 'sons/L05.aa.mp3', 'sons/L05.i.mp3', 'sons/L05.ii.mp3', 'sons/L05.nom.mp3', 'sons/L05.u.mp3', 'sons/L05.uu.mp3', 'sons/L06.a.mp3', 'sons/L06.aa.mp3', 'sons/L06.i.mp3', 'sons/L06.ii.mp3', 'sons/L06.nom.mp3', 'sons/L06.u.mp3', 'sons/L06.uu.mp3', 'sons/L07.a.mp3', 'sons/L07.aa.mp3', 'sons/L07.i.mp3', 'sons/L07.ii.mp3', 'sons/L07.nom.mp3', 'sons/L07.u.mp3', 'sons/L07.uu.mp3',
 ];
 // Téléchargés à neuf (cache: 'reload') : sinon le cache HTTP du navigateur peut redonner l'ancienne version des fichiers.
 const neufs = (l) => l.map((f) => new Request(f, { cache: 'reload' }));
@@ -15,6 +13,9 @@ async function installer() {
   await cache.addAll(neufs(FICHIERS));
   const index = await (await cache.match('content/fr/index.json')).json();
   await cache.addAll(neufs([...index.seances.map((s) => `content/fr/seances/${s.id}.json`), ...(index.epreuves || []).map((x) => `content/fr/epreuves/${x.id}.json`)]));
+  // Sons intégrés (MAD-011) : la liste vient du catalogue de cette version (jamais écrite à la main) ; tous ou rien.
+  const sons = await (await cache.match('content/fr/sons.json')).json();
+  await cache.addAll(neufs([...new Set(Object.values(sons.sons).map((x) => x.fichier))]));
 }
 // Installation : si un seul fichier manque, l'installation échoue et l'ancienne version reste en service, intacte.
 // La nouvelle version attend ensuite que l'application la demande (message « appliquer »), hors d'une séance :
@@ -27,8 +28,19 @@ self.addEventListener('activate', (e) => e.waitUntil(
   caches.keys().then((cles) => Promise.all(cles.filter(DE_MADINA).map((k) => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET') return;
-  e.respondWith(caches.match(e.request, { ignoreSearch: true }).then((r) => r || fetch(e.request)));
+  const plage = e.request.headers.get('range');
+  e.respondWith(caches.match(e.request, { ignoreSearch: true }).then((r) => (r && plage ? partiel(r, plage) : r || fetch(e.request))));
 });
+// Sons (MAD-011) : Safari demande un fichier audio par morceaux (en-tête Range) et refuse une réponse entière venue du cache ;
+// on sert le morceau demandé (206), ou 416 si la plage est hors du fichier.
+async function partiel(r, plage) {
+  const b = await r.blob(), m = /^bytes=(\d*)-(\d*)$/.exec(plage.trim());
+  if (!m || (!m[1] && !m[2])) return r;
+  const debut = m[1] ? Number(m[1]) : Math.max(0, b.size - Number(m[2])), fin = m[1] && m[2] ? Math.min(Number(m[2]), b.size - 1) : b.size - 1;
+  if (debut > fin || debut >= b.size) return new Response(null, { status: 416, headers: { 'Content-Range': `bytes */${b.size}` } });
+  return new Response(b.slice(debut, fin + 1), { status: 206, headers: { 'Content-Type': r.headers.get('Content-Type') || 'audio/mpeg',
+    'Content-Range': `bytes ${debut}-${fin}/${b.size}`, 'Content-Length': String(fin - debut + 1), 'Accept-Ranges': 'bytes' } });
+}
 
 // Rappel après une absence (Android, application installée) : le téléphone réveille ce fichier de temps en temps
 // (synchronisation périodique, au moment qu'il choisit) ; s'il y a assez de jours sans étude, une notification part.
