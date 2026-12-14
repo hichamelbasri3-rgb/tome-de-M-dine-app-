@@ -24,7 +24,7 @@ Protocole : `AGENTS.md`.
 ---
 
 ## MAD-001 — Audit indépendant des cinq pilotes V4 (et complément B-005)
-- Priorité : P0 · Statut : **À AUDITER** (F1, avec MAD-009) · Responsable actuel : Astra · Prochain intervenant : Astra
+- Priorité : P0 · Statut : **À CORRIGER** (F1, point A de MAD-009) · Responsable actuel : Claude Code · Prochain intervenant : Astra
 - Dépendances : aucune · Branche : `main` · Commit de référence : `8d7ba8f` (audité), corrections dans le commit `MAD-001 : …` qui suit · Pull Request : aucune (fusion par avance rapide, autorisée le 13 décembre 2026)
 - Diff à auditer : `git diff cd1f726..8d7ba8f`. `cd1f726` est la version d'avant la V4 ; les captures « avant » en viennent.
 
@@ -145,7 +145,7 @@ Preuves : `docs/audits/preuves_MAD-001/`.
 - Deux anciens scénarios répondaient avant la fin du son (V04 jour 2, V27) : ils attendent maintenant la fin de la lecture, comme une vraie personne. Rien d'autre n'a changé dans les anciens scénarios.
 
 ### Prochaine action
-Contre-audit de F1 par Astra avec MAD-009. B-007 reste bloquée.
+[Contre-audit MAD-009](docs/audits/MAD-009_contre_audit.md) — Figer le statut au premier envoi de la réponse. B-007 reste bloquée.
 
 ---
 
@@ -198,7 +198,7 @@ Astra audite l'organisation (C1 à C6).
 ---
 
 ## MAD-002 — Durée de B-005
-- Priorité : P1 · Statut : **À AUDITER** (avec MAD-009) · Responsable actuel : Astra · Prochain intervenant : Astra
+- Priorité : P1 · Statut : **VALIDÉ** (contre-audit du 14 décembre) · Responsable actuel : propriétaire · Prochain intervenant : propriétaire
 - Dépendances : MAD-001 · Branche : `main` · Commit de référence : commit `MAD-001 : …` du 13 décembre 2026 · Pull Request : aucune
 
 ### Objectif
@@ -223,7 +223,7 @@ Recette MAD002 (parcours standard, libre, fractionné ; reprise le jour 2) : ré
 - Test `MAD002calendrier` (même profil) : avant la séance 2 créneaux dont aujourd'hui ; après « Terminer le jour 1 » 1 créneau, pas aujourd'hui ; le lendemain 1 créneau, aujourd'hui ; date de fin inchangée ; suite le même jour reprise au premier exercice ; après la fin 0 créneau. **2 échecs sur l'ancienne version** (`docs/audits/preuves_MAD-009/MAD002_avant_correction.txt`), 0 après. `MAD002` (ancien scénario) inchangé et réussi.
 
 ### Prochaine action
-Contre-audit par Astra avec MAD-009.
+[Contre-audit MAD-009](docs/audits/MAD-009_contre_audit.md) — Calendrier 2/1/0 et reprise vérifiés. Décision finale du propriétaire.
 
 ---
 
@@ -281,7 +281,7 @@ Trouvé pendant les corrections MAD-001, hors de leur périmètre (pilotes). Auc
 
 ## MAD-009 — Faire entendre et pratiquer l'arabe dans les leçons pilotes
 
-- P1 · **À AUDITER** · Responsable actuel : Astra (contre-audit indépendant) · puis le propriétaire décide de la suite.
+- P1 · **À CORRIGER** · Responsable actuel : Claude Code · Prochain intervenant : Astra.
 - Travail direct dans `main`. Base de cadrage `2185ace`. Au lancement par le propriétaire, exécuter les trois étapes ci-dessous dans l'ordre, avec des commits distincts. Inutile d'attendre un nouvel ordre entre les étapes.
 - Périmètre limité à la correction des défauts connus, au lecteur commun et aux pilotes A-004 et B-001 avec deux corrections de quiz A-001. Ne pas lancer MAD-008, B-007, la généralisation des sons ou une refonte générale.
 - Lire les [reproductions MAD-001 et MAD-002](docs/audits/MAD-001_contre_audit.md), puis le [diagnostic et les exemples pédagogiques](docs/audits/MAD-009_audio_pedagogie.md). Les [29 cibles A-004](docs/audits/MAD-009_cibles_A-004.csv) sont le périmètre sonore initial. Une référence vide signifie que la question fournit le texte. Les références remplies indiquent des correspondances de texte uniquement.
@@ -321,4 +321,4 @@ Déposer le compte rendu dans `docs/audits/MAD-009_livraison.md`. Pour chaque ob
 - Rien n'est généralisé : sons et activités nouvelles seulement dans A-004, B-001 et A-001.
 
 ### Prochaine action
-Contre-audit par Astra ; écoute des 29 modèles par un arabophone (MAD-004) ; essai MAD-005 selon `docs/audits/MAD-005_protocole_pilotes.md`.
+[Contre-audit MAD-009](docs/audits/MAD-009_contre_audit.md) — Corriger A à E, à commencer par le statut au premier envoi (F1). Conserver le calendrier validé et les 29 fichiers provisoires. MAD-004 peut commencer en parallèle. Reporter MAD-005 jusqu’à correction du protocole et validation humaine des pistes concernées.

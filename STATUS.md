@@ -1,10 +1,10 @@
 # STATUS : état de MADINA
 
-- Dernière mise à jour : 13 décembre 2026 (Claude Code, MAD-009 en cours ; reprise : `docs/audits/MAD-009_reprise.md`).
+- Dernière mise à jour : 14 décembre 2026 (Astra, contre-audit MAD-009).
 - Version : V4 généralisée (G1 à G6), corrections MAD-001, MAD-009 (étapes 1 à 3) ; service worker `mam-2026-12-13-mad009-3`.
 - Branche commune pour le développement et les audits : `main`.
-- Dernier commit fonctionnel : `3e5b655`.
-- Dernier commit audité : `3e5b655` (MAD-001 et MAD-002, À CORRIGER).
+- Dernier commit fonctionnel : `289f6f9`.
+- Dernier commit audité : `62c4637` (MAD-002 VALIDÉ, MAD-001 F1 et MAD-009 À CORRIGER).
 
 ## Situation actuelle
 - 26 séances construites (A-001 à A-015, B-001 à B-006, R-001 à R-005), au format V4 (révisions R adaptées).
@@ -12,11 +12,11 @@
 - Priorité du propriétaire : pédagogie et audio avant toute nouvelle leçon.
 
 ## Dernière livraison
-- MAD-009 étape 1 : F1 corrigé (aucune écoute créditée sans lecture allée au bout) ; calendrier de B-005 corrigé (2, puis 1, puis 0 créneau). Preuves avant/après : `docs/audits/preuves_MAD-009/`.
+- MAD-009 étape 1 : calendrier 2/1/0 vérifié. F1 reste à corriger si le son finit pendant le corrigé.
 - MAD-009 étape 2 : 29 modèles sonores A-004 (synthèse locale, **provisoires**, 0 approuvé par un humain), lus hors ligne ; lecteur commun ; « Tester le son » ; séries Nom / Son / Mot et comparaison ح/خ dans la leçon.
 - MAD-009 étape 3 : A-004 (ح/خ entendus et comparés, écoute guidée puis sans modèle, dictée de syllabe, réécoute après erreur), B-001 (suite d'objets), A-001 (coupure de liaison jugée), protocole MAD-005.
-- MAD-001 : F2 à F7 validés sur les pilotes ; F1 à contre-auditer.
-- MAD-002 : B-005 en deux jours, coupure après les exemples corrigés (≈ 23 puis 30 min) ; calendrier à contre-auditer.
+- MAD-001 : F2 à F7 validés sur les pilotes ; F1 à corriger.
+- MAD-002 : B-005 en deux jours, coupure après les exemples corrigés (≈ 23 puis 30 min) ; calendrier validé.
 - MAD-000 : organisation du dépôt (à auditer).
 
 ## Fonctionnalités opérationnelles
@@ -26,10 +26,10 @@
 - Hors ligne, profil local, sauvegarde et restauration, rappels par agenda.
 
 ## Tâches actives
-MAD-009 **À AUDITER** par Astra : étapes 1 à 3 livrées ([compte rendu](docs/audits/MAD-009_livraison.md)). Rien n'est généralisé. Suivi : `docs/audits/MAD-009_reprise.md`.
+[Contre-audit MAD-009](docs/audits/MAD-009_contre_audit.md) — A à E à corriger dans main. 73/73 unitaires, 10/10 scénarios ciblés et 29/29 MP3 hors ligne. Les sondes complémentaires montrent des défauts.
 
 ## Prochaines priorités
-1. Contre-audit d'Astra : MAD-009 (avec F1 de MAD-001 et le calendrier de MAD-002).
+1. Claude Code corrige MAD-009, en priorité F1. MAD-002 est validé.
 2. Écoute des 29 modèles sonores par un arabophone (MAD-004), puis essai MAD-005 avec de vrais débutants.
 3. Décision du propriétaire avant toute généralisation. MAD-008 reste à cadrer.
 
@@ -52,11 +52,8 @@ MAD-009 **À AUDITER** par Astra : étapes 1 à 3 livrées ([compte rendu](docs/
 
 ## Blocages
 - B-007 et la suite : attendre le contre-audit et la décision pédagogique après MAD-009.
-## Documents utiles
-`TASKS.md` (fiches MAD-001, MAD-002), `docs/v4/rapport_tests.md`, `docs/v4/tableau_seances.md`, `docs/audits/preuves_MAD-001/`.
-
 ## Prochain intervenant
 Claude Code.
 
 ## Prochaine action exacte
-Suivre les trois étapes de MAD-009 dans [TASKS.md](TASKS.md), en commençant par MAD-001 F1 et MAD-002. Transmettre les preuves à Astra.
+Lire le contre-audit MAD-009, reproduire A à C, corriger A à E et transmettre le diff à Astra. Ne pas généraliser.

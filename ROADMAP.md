@@ -9,9 +9,9 @@ Les étapes après l'audit sont **provisoires** : Astra les cadre (en fiches de 
 - Fusion dans `main` (13 décembre 2026).
 
 ## Maintenant
-1. MAD-001 et MAD-002 : corriger F1 et le calendrier après la coupure de B-005. [Contre-audit de 3e5b655](docs/audits/MAD-001_contre_audit.md)
-2. MAD-009 : fiabiliser le son et tester le parcours débutant sur A-004 puis B-001. [diagnostic et critères](docs/audits/MAD-009_audio_pedagogie.md).
-3. Contre-audit de la livraison puis décision du propriétaire. MAD-008 reste hors de cet envoi.
+1. MAD-002 validé. MAD-001 F1 et MAD-009 à corriger selon le [Contre-audit MAD-009](docs/audits/MAD-009_contre_audit.md).
+2. MAD-004 : écoute humaine des 29 MP3 provisoires possible en parallèle.
+3. Contre-audit des corrections, puis essai débutant avec protocole rectifié et modèles approuvés. MAD-008 et B-007 attendent la décision du propriétaire.
 
 ## Ensuite (provisoire, à cadrer par Astra)
 1. Cadrer MAD-008 (production autonome dans dix séances A) et reprendre MAD-000 (organisation du dépôt).
