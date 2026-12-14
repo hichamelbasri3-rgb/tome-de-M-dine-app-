@@ -381,6 +381,8 @@ def inventaire():
             ajouter(o, usage, ou, 'bouton' if BOUTONS.search(chemin) else 'toucher')
     for p in sorted((CONTENU / 'seances').glob('*.json')) + sorted((CONTENU / 'epreuves').glob('*.json')):
         parcourir(json.loads(p.read_text(encoding='utf-8')), 'S', p.stem)
+    for n, f in enumerate(alpha['lettres'], 1):  # tout l'arabe des fiches (mots de position, exemples propres à la fiche)
+        parcourir(f, 'alphabet.lettres[]', f'alphabet/{n}')
     for nom in ('mots', 'hors_livre', 'grammaire'):
         parcourir(json.loads((CONTENU / f'{nom}.json').read_text(encoding='utf-8')), nom, f'lexique/{nom}')
     # 3. Mots de découverte de l'alphabet (touchés pour être entendus)
@@ -685,6 +687,9 @@ def verifier(rapport=False):
             db, dl = duree_voyelle(RACINE / 'app' / cat['sons'][bref]['fichier']), duree_voyelle(RACINE / 'app' / cat['sons'][c['id_cible']]['fichier'])
             if dl / max(db, 1e-3) < RAPPORT_MIN:
                 fautes.append(f"{c['id_cible']} : voyelle longue {dl:.2f} s pour {db:.2f} s en brève ({dl / max(db, 1e-3):.1f} < {RAPPORT_MIN})")
+            # à l'oreille, la syllabe brève entière (consonne comprise) ne doit pas durer plus que la longue
+            if cat['sons'][bref]['duree'] >= cat['sons'][c['id_cible']]['duree']:
+                fautes.append(f"{bref} : syllabe brève ({cat['sons'][bref]['duree']} s) pas plus courte que la longue ({cat['sons'][c['id_cible']]['duree']} s) : la refaire (fabriquer --refaire {bref})")
         except (ValueError, subprocess.CalledProcessError) as e:
             fautes.append(f"{c['id_cible']} : mesure de la voyelle impossible ({e})")
     # aucun fichier sans cible, ni de fichier hors catalogue (rien de faux servi, rien d'inutile en cache)
@@ -747,7 +752,7 @@ if __name__ == '__main__':
     if not a or a[0] == 'test':
         sys.exit(0 if test() else 1)
     if a[0] == 'fabriquer':
-        fabriquer(a[a.index('--modele') + 1])
+        fabriquer(a[a.index('--modele') + 1], refaire=a[a.index('--refaire') + 1].split(',') if '--refaire' in a else ())
     elif a[0] == 'importer':
         importer(a[1], a[a.index('--source') + 1], a[a.index('--licence') + 1], a[a.index('--auteur') + 1])
     elif a[0] == 'valider':
