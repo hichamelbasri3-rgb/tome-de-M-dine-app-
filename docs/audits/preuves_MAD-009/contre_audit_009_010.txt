@@ -1,0 +1,197 @@
+Astra, 14 décembre 2026. Extraits des essais indépendants sur dcc118c. Les profils et les voix système sont simulés.
+
+1. Mise à jour depuis 9de4849. oldMic = présence de getUserMedia dans app.js. newMemo = présence du nouveau bouton.
+9de4849 {
+  cache: [ 'mam-2026-12-14-mad009-4' ],
+  controlled: true,
+  waiting: false,
+  oldMic: true,
+  newMemo: false
+}
+après update et reload vers dcc118c {
+  cache: [ 'mam-2026-12-14-mad009-4' ],
+  controlled: true,
+  waiting: false,
+  oldMic: true,
+  newMemo: false
+}
+hors ligne {
+  cache: [ 'mam-2026-12-14-mad009-4' ],
+  controlled: true,
+  waiting: false,
+  oldMic: true,
+  newMemo: false
+}
+Fiche ح hors ligne (nombre de blocs .enregistreur, présence de M’enregistrer) 2 true
+neuf { cache: [ 'mam-2026-12-14-mad009-4' ], oldMic: false, newMemo: true }
+
+1 bis. Même essai, VERSION modifiée uniquement dans une copie locale de dcc118c.
+9de4849 {
+  cache: [ 'mam-2026-12-14-mad009-4' ],
+  controlled: true,
+  waiting: false,
+  oldMic: true,
+  newMemo: false
+}
+après update et reload vers dcc118c {
+  cache: [ 'mam-2026-12-14-test-astra' ],
+  controlled: true,
+  waiting: false,
+  oldMic: false,
+  newMemo: true
+}
+hors ligne {
+  cache: [ 'mam-2026-12-14-test-astra' ],
+  controlled: true,
+  waiting: false,
+  oldMic: false,
+  newMemo: true
+}
+Fiche ح hors ligne (nombre de blocs .enregistreur, présence de M’enregistrer) 0 false
+neuf {
+  cache: [ 'mam-2026-12-14-test-astra' ],
+  oldMic: false,
+  newMemo: true
+}
+
+2. Trois modèles sans voix, avant et après masquage.
+B-001 On vous montre un stylo. Écoutez, puis écrivez de mémoire : « C'est un stylo. »
+
+MODÈLE À ÉCOUTER
+هَٰذَا قَلَمٌ.
+Je l’ai écouté : je l’écris de mémoire
+
+PAS DE SON Ce modèle ne peut pas être entendu sur cet appareil : lisez-le des yeux (lettres latines : hādhā qalamun.), puis écrivez votre réponse.
+après On vous montre un stylo. Écoutez, puis écrivez de mémoire : « C'est un stylo. »
+
+PAS DE SON Ce modèle ne peut pas être entendu sur cet appareil : lisez-le des yeux (lettres latines : hādhā qalamun.), puis écrivez votre réponse.
+
+Votre réponse au clavier arabe (ou sur papier)
+Voir la réponse modèle
+A-008 Écoutez la paire « il est devenu » — « il a marché », puis écrivez-la de mémoire.
+
+MODÈLE À ÉCOUTER
+صَارَ — سَارَ
+Je l’ai écouté : je l’écris de mémoire
+
+PAS DE SON Ce modèle ne peut pas être entendu sur cet appareil : lisez-le des yeux (lettres latines : ṣāra — sāra), puis écrivez votre réponse.
+après Écoutez la paire « il est devenu » — « il a marché », puis écrivez-la de mémoire.
+
+PAS DE SON Ce modèle ne peut pas être entendu sur cet appareil : lisez-le des yeux (lettres latines : ṣāra — sāra), puis écrivez votre réponse.
+
+Votre réponse au clavier arabe (ou sur papier)
+Voir la réponse modèle
+B-004 Écoutez la réplique de Hasan, puis écrivez-la de mémoire.
+
+MODÈLE À ÉCOUTER
+اسْمِي حَسَنٌ. أَنَا مِنَ الْهِنْدِ.
+Je l’ai écouté : je l’écris de mémoire
+
+PAS DE SON Ce modèle ne peut pas être entendu sur cet appareil : lisez-le des yeux (lettres latines : ismī ḥasanun. anā mina l-hindi.), puis écrivez votre réponse.
+après Écoutez la réplique de Hasan, puis écrivez-la de mémoire.
+
+PAS DE SON Ce modèle ne peut pas être entendu sur cet appareil : lisez-le des yeux (lettres latines : ismī ḥasanun. anā mina l-hindi.), puis écrivez votre réponse.
+
+Votre réponse au clavier arabe (ou sur papier)
+Voir la réponse modèle
+
+3. B-005 avec voix simulée. AVANT = répliques lancées au moment du changement de mode.
+dialogue Écouter tout le dialogue
+null
+RACHID
+السَّلَامُ عَلَيْكُمْ يَا أَخِي. كَيْفَ حَالُكَ؟ 
+lent
+Traduction
+ANAS
+وَعَلَيْكُمُ السَ
+AVANT [ 'السَّلَامُ عَلَيْكُمْ يَا أَخِي. كَيْفَ حَالُكَ؟' ]
+écriture Vous jouez Rachid : réplique 1 sur 6
+À VOUS
+
+Écrivez en arabe : « Que la paix soit sur toi, mon frère. Comment vas-tu ? »
+
+Voir la réplique modèle
+pendant écriture [
+  'السَّلَامُ عَلَيْكُمْ يَا أَخِي. كَيْفَ حَالُكَ؟',
+  'وَعَلَيْكُمُ السَّلَامُ. بِخَيْرٍ، الْحَمْدُ لِلَّهِ.',
+  'مِنْ أَيْنَ أَنْتَ؟',
+  'أَنَا مِنْ فَرَنْسَا. أَنَا فَرَنْسِيٌّ.'
+]
+
+4. Apparition tardive de la voix, puis reprise.
+attente 1 écoute n’a pas pu être jugée (aucun son ne répondait). Elle ne compte ni comme réussite ni comme erreur.
+
+Reprendre les écoutes
+
+1 écoute en attente : pas encore de son pour ce texte sur cet appareil. Touchez « Tester le son », ou installez une voix arabe (Réglages → Voix).
+
+Tester le son
+reprise 1 / 1
+Dictée : écoutez la phrase et écrivez-la.
+
+« La mosquée est propre. »
+
+Écouter
+Votre [ 'الْمَسْجِدُ نَظِيفٌ.' ]
+attente 2 écoutes n’ont pas pu être jugées (aucun son ne répondait). Elles ne comptent ni comme réussite ni comme erreur.
+
+Reprendre les écoutes
+
+1 écoute en attente : pas encore de son pour ce texte sur cet appareil. Touchez « Tester le son », ou installez une voix arabe (Réglages → Voix).
+
+Tester le son
+reprise 1 / 2
+Dictée : écoutez la phrase et écrivez-la.
+
+« La mosquée est propre. »
+
+Écouter
+Votre [ 'الْمَسْجِدُ نَظِيفٌ.' ]
+
+F1. Ancienne reproduction, corrigé laissé ouvert 3,7 s.
+A-004.e5.1 {
+  msg: 1,
+  end: 1,
+  rep: { juste: true, statut: 'non-juge' },
+  comp: undefined,
+  attente: {
+    seance: 'A-004',
+    date: '2026-12-14',
+    audio: 'جَيْبٌ',
+    raison: 'interrompue'
+  }
+}
+A-004.e5.2 {
+  msg: 1,
+  end: 1,
+  rep: { juste: false, statut: 'non-juge' },
+  comp: undefined,
+  attente: {
+    seance: 'A-004',
+    date: '2026-12-14',
+    audio: 'تَحْتَ',
+    raison: 'interrompue'
+  }
+}
+B-006.e9.3 {
+  msg: 1,
+  end: 1,
+  rep: { juste: true, statut: 'non-juge' },
+  comp: undefined,
+  attente: {
+    seance: 'B-006',
+    date: '2026-12-14',
+    audio: 'الْمَسْجِدُ نَظِيفٌ.',
+    raison: 'interrompue'
+  }
+}
+
+Parcours accéléré (quick), nombre de bilans, micro et console
+26
+SONDE MAD-010 : appels au micro 0 | invitations à parler vues aucune
+ERREURS CONSOLE: aucune
+
+Parcours accéléré (mobile), nombre de bilans, micro et console
+26
+SONDE MAD-010 : appels au micro 0 | invitations à parler vues aucune
+ERREURS CONSOLE: aucune

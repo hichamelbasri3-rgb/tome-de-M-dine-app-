@@ -1,10 +1,10 @@
 # STATUS : état de MADINA
 
-- Dernière mise à jour : 14 décembre 2026 (Claude Code, MAD-010 : sans parole ni micro).
-- Version : V4 généralisée (G1 à G6), corrections MAD-001, MAD-009 (étapes 1 à 3 et contre-audit A à E), MAD-010 ; service worker `mam-2026-12-14-mad010-1`.
+- Dernière mise à jour : 14 décembre 2026 (Astra, contre-audit MAD-009 et MAD-010).
+- Version : V4 généralisée (G1 à G6), corrections MAD-001, MAD-009 (étapes 1 à 3 et contre-audit A à E), MAD-010 ; service worker vérifié `mam-2026-12-14-mad009-4` (inchangé depuis MAD-009).
 - Branche commune pour le développement et les audits : `main`.
-- Dernier commit fonctionnel : `MAD-010 : sans parole ni micro` (14 décembre 2026), après `9de4849` (MAD-009 A à E).
-- Dernier commit audité : `62c4637` (MAD-002 VALIDÉ, MAD-001 F1 et MAD-009 À CORRIGER).
+- Dernier commit fonctionnel : `dcc118c` (MAD-010), après `9de4849` (MAD-009 A à E).
+- Dernier commit audité : `dcc118c` (MAD-001 et MAD-002 validés sur le périmètre audité, MAD-009 et MAD-010 À CORRIGER).
 
 ## Situation actuelle
 - 26 séances construites (A-001 à A-015, B-001 à B-006, R-001 à R-005), au format V4 (révisions R adaptées).
@@ -12,11 +12,11 @@
 - Priorité du propriétaire : pédagogie et audio avant toute nouvelle leçon.
 
 ## Dernière livraison
-- MAD-010 : l'élève écoute et répond en silence. Plus de micro ni d'invitation à parler (37 textes dans 13 séances, contrôle permanent) ; exercices `oral` : écouter, cacher le modèle, écrire, comparer ; dialogue en jeu de rôle écrit ; Retenir « de mémoire ». Compte rendu : `docs/audits/MAD-010_livraison.md`.
-- MAD-009, contre-audit A à E : écoute jugée au premier envoi (F1) ; B-001 sans son et reprises filtrées ; séquences coupées net ; protocole MAD-005 en deux listes ; ClArTTS : un locuteur homme. Compte rendu : `docs/audits/MAD-009_corrections.md`.
+- MAD-010 sur installation neuve : l'élève écoute et répond en silence. Plus de micro ni d'invitation à parler (37 textes dans 13 séances, contrôle permanent) ; exercices `oral` : écouter, cacher le modèle, écrire, comparer ; dialogue en jeu de rôle écrit ; Retenir « de mémoire ». Compte rendu : `docs/audits/MAD-010_livraison.md`.
+- MAD-009, contre-audit A à E : écoute jugée au premier envoi (F1) ; B-001 sans son et reprises filtrées ; arrêt au changement d’écran ; protocole MAD-005 en deux listes ; ClArTTS : un locuteur homme. Compte rendu : `docs/audits/MAD-009_corrections.md`.
 - MAD-009 étape 2 : 29 modèles sonores A-004 (synthèse locale, **provisoires**, 0 approuvé par un humain), lus hors ligne ; lecteur commun ; « Tester le son » ; séries Nom / Son / Mot et comparaison ح/خ dans la leçon.
 - MAD-009 étape 3 : A-004 (ح/خ entendus et comparés, écoute guidée puis sans modèle, dictée de syllabe, réécoute après erreur), B-001 (suite d'objets), A-001 (coupure de liaison jugée), protocole MAD-005.
-- MAD-001 : F2 à F7 validés sur les pilotes ; F1 corrigé (point A), à auditer.
+- MAD-001 : F2 à F7 validés sur les pilotes ; F1 validé (point A).
 - MAD-002 : B-005 en deux jours, coupure après les exemples corrigés (≈ 23 puis 30 min) ; calendrier validé.
 - MAD-000 : organisation du dépôt (à auditer).
 
@@ -27,10 +27,10 @@
 - Hors ligne, profil local, sauvegarde et restauration, rappels par agenda.
 
 ## Tâches actives
-MAD-009 (corrections A à E) et MAD-010 (sans parole ni micro) : À AUDITER, deux commits distincts.
+[Contre-audit MAD-009 et MAD-010](docs/audits/MAD-009_010_contre_audit.md) — À CORRIGER. La mise à jour depuis 9de4849 conserve les anciens écrans avec micro.
 
 ## Prochaines priorités
-1. Astra contre-audite MAD-009 (A à E) et MAD-010. MAD-002 est validé.
+1. Claude Code corrige les quatre points du rapport, en priorité la mise à jour du cache.
 2. Écoute des 29 modèles sonores par un arabophone (MAD-004), puis essai MAD-005 avec de vrais débutants.
 3. Décision du propriétaire avant toute généralisation. MAD-008 reste à cadrer.
 
@@ -54,7 +54,7 @@ MAD-009 (corrections A à E) et MAD-010 (sans parole ni micro) : À AUDITER, deu
 ## Blocages
 - B-007 et la suite : attendre le contre-audit et la décision pédagogique après MAD-009.
 ## Prochain intervenant
-Astra (contre-audit MAD-009 A à E et MAD-010).
+Claude Code.
 
 ## Prochaine action exacte
-Astra contre-audite les deux diffs (`9de4849` et MAD-010). Ne pas généraliser.
+Reproduire et corriger les points 1 à 4, puis transmettre les preuves et le diff à Astra. Aucune généralisation ni publication.

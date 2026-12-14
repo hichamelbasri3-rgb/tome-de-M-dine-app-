@@ -24,7 +24,7 @@ Protocole : `AGENTS.md`.
 ---
 
 ## MAD-001 — Audit indépendant des cinq pilotes V4 (et complément B-005)
-- Priorité : P0 · Statut : **À AUDITER** (F1 corrigé avec le point A de MAD-009, 14 décembre 2026) · Responsable actuel : Astra · Prochain intervenant : Astra
+- Priorité : P0 · Statut : **VALIDÉ** (F1 et pilotes, contre-audit du 14 décembre 2026) · Responsable actuel : propriétaire · Prochain intervenant : propriétaire
 - Dépendances : aucune · Branche : `main` · Commit de référence : `8d7ba8f` (audité), corrections dans le commit `MAD-001 : …` qui suit · Pull Request : aucune (fusion par avance rapide, autorisée le 13 décembre 2026)
 - Diff à auditer : `git diff cd1f726..8d7ba8f`. `cd1f726` est la version d'avant la V4 ; les captures « avant » en viennent.
 
@@ -145,7 +145,7 @@ Preuves : `docs/audits/preuves_MAD-001/`.
 - Deux anciens scénarios répondaient avant la fin du son (V04 jour 2, V27) : ils attendent maintenant la fin de la lecture, comme une vraie personne. Rien d'autre n'a changé dans les anciens scénarios.
 
 ### Prochaine action
-[Contre-audit MAD-009](docs/audits/MAD-009_contre_audit.md) — Figer le statut au premier envoi de la réponse. B-007 reste bloquée.
+[Contre-audit MAD-009 et MAD-010](docs/audits/MAD-009_010_contre_audit.md) — F1 validé sur dcc118c. Conserver les tests. B-007 reste bloquée.
 
 ---
 
@@ -281,7 +281,7 @@ Trouvé pendant les corrections MAD-001, hors de leur périmètre (pilotes). Auc
 
 ## MAD-009 — Faire entendre et pratiquer l'arabe dans les leçons pilotes
 
-- P1 · **À AUDITER** (corrections A à E du contre-audit faites le 14 décembre 2026) · Responsable actuel : Astra · Prochain intervenant : Astra.
+- P1 · **À CORRIGER** (A, D et E validés, B et C partiels) · Responsable actuel : Claude Code · Prochain intervenant : Astra.
 - Travail direct dans `main`. Base de cadrage `2185ace`. Au lancement par le propriétaire, exécuter les trois étapes ci-dessous dans l'ordre, avec des commits distincts. Inutile d'attendre un nouvel ordre entre les étapes.
 - Périmètre limité à la correction des défauts connus, au lecteur commun et aux pilotes A-004 et B-001 avec deux corrections de quiz A-001. Ne pas lancer MAD-008, B-007, la généralisation des sons ou une refonte générale.
 - Lire les [reproductions MAD-001 et MAD-002](docs/audits/MAD-001_contre_audit.md), puis le [diagnostic et les exemples pédagogiques](docs/audits/MAD-009_audio_pedagogie.md). Les [29 cibles A-004](docs/audits/MAD-009_cibles_A-004.csv) sont le périmètre sonore initial. Une référence vide signifie que la question fournit le texte. Les références remplies indiquent des correspondances de texte uniquement.
@@ -326,13 +326,13 @@ Déposer le compte rendu dans `docs/audits/MAD-009_livraison.md`. Pour chaque ob
 - Tests ajoutés : `F1corrigeTardif`, `C_sequence`, `B_modele`, `B_reprise`, 3 unitaires du lecteur. MAD-002 non touché.
 
 ### Prochaine action
-Astra contre-audite les corrections A à E (et MAD-010, livré dans le commit suivant). Historique : [contre-audit MAD-009](docs/audits/MAD-009_contre_audit.md) — Corriger A à E, à commencer par le statut au premier envoi (F1). Conserver le calendrier validé et les 29 fichiers provisoires. MAD-004 peut commencer en parallèle. Enchaîner avec MAD-010 dans un commit distinct. Reporter MAD-005 jusqu’à correction du protocole, prise en compte de MAD-010 et validation humaine des pistes concernées.
+[Contre-audit MAD-009 et MAD-010](docs/audits/MAD-009_010_contre_audit.md) — Claude Code corrige les points 2 à 4 avec MAD-010. Conserver F1, MAD-002 et les 29 fichiers. MAD-004 peut continuer en parallèle. Attendre le contre-audit des corrections et la validation humaine des pistes concernées pour MAD-005.
 
 ---
 
 ## MAD-010 — Apprendre sans parler ni utiliser le micro
-- Priorité : P1 · Statut : **À AUDITER** · Responsable actuel : Astra · Prochain intervenant : Astra
-- Livraison : [compte rendu MAD-010](docs/audits/MAD-010_livraison.md), commit `MAD-010 : …` après `9de4849`.
+- Priorité : P1 · Statut : **À CORRIGER** (P0 pour la mise à jour du cache) · Responsable actuel : Claude Code · Prochain intervenant : Astra
+- Livraison : [compte rendu MAD-010](docs/audits/MAD-010_livraison.md), commit `dcc118c` après `9de4849`.
 - Branche : `main` · Base de cadrage : `d43976e` · Après MAD-009 A à E, sans attendre une relance.
 ### Objectif
 Appliquer la décision du 14 décembre dans `DECISIONS.md` et `PEDAGOGY.md`. L'élève écoute l'arabe et répond en silence. Le périmètre couvre les 26 séances existantes et les écrans communs, sans créer de leçon ni étendre le catalogue audio.
@@ -343,3 +343,6 @@ Appliquer la décision du 14 décembre dans `DECISIONS.md` et `PEDAGOGY.md`. L'�
 - C4. Vérifier `app/app.js` (dont `exOral` et `enregistreur`), `app/logic.js`, les sources et générateurs, les contrôles de profils et `ARCHITECTURE.md`. Adapter les exigences historiques de type `oral` en maintenant le contrôle pédagogique équivalent. Garder la compatibilité des anciens identifiants si nécessaire.
 ### Preuves et transmission
 Ajouter des tests avant/après, dont une sonde qui échoue au moindre appel au micro, même si la permission est déjà accordée. Vérifier les 26 séances, les dialogues, un ancien profil avec carte longue et difficulté de prononciation, le parcours sans voix système et la lecture hors ligne des 29 MP3. Documenter les adaptations de tests, rejouer les contrôles MAD-009 sur la version finale et préserver MAD-002. Actualiser le cache, le rapport et le suivi. Pousser dans main puis transmettre les deux diffs à Astra. Aucune publication ni dépense.
+
+### Prochaine action
+[Contre-audit MAD-009 et MAD-010](docs/audits/MAD-009_010_contre_audit.md) — Corriger le point 1 en priorité, puis traiter 2 et 3 avec MAD-009 sans double travail. Tester la mise à jour depuis 9de4849 sur la version finale, sans effacer le profil. Fournir les preuves avant et après pour les quatre points et transmettre le diff à Astra.
