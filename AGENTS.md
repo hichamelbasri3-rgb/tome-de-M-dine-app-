@@ -15,12 +15,15 @@ Adopté le 13 décembre 2026 (tâche MAD-000). Il ne remplace aucune règle : il
 3. Lire `STATUS.md`.
 4. Trouver la tâche dans `TASKS.md`.
 5. Regarder les diffs utiles (`git diff <commit de référence>..HEAD -- <fichiers>`).
-6. Ne lire que les fichiers nécessaires : `ARCHITECTURE.md` dit lequel ouvrir.
+6. Lire `contexte/INDEX.md`, puis **seulement** les fiches des catégories de la tâche (plusieurs si besoin).
+7. Ne lire que les autres fichiers nécessaires : la fiche, ou `ARCHITECTURE.md`, dit lequel ouvrir.
+
+**Fiches de contexte (consigne permanente du propriétaire, 14 décembre 2026)** : à **chaque étape** d'une tâche, mettre à jour les fiches de `contexte/` des catégories touchées, dans le même commit que le changement. Une fiche ne recopie pas les grands fichiers : elle dit ce qui est propre au sujet et y renvoie. Une fiche fausse ou en retard est un défaut à corriger aussitôt.
 
 Économie de jetons :
 - ne pas relire un fichier déjà lu dans la séance, ni l'historique (`CHANGELOG.md`, `docs/`) sans besoin précis ;
 - ne pas redire le contexte au propriétaire : réponses courtes, le détail est dans le dépôt ;
-- en fin de tâche, mettre `STATUS.md` et la fiche de `TASKS.md` à jour : la séance suivante doit pouvoir repartir de là seulement ;
+- en fin de tâche, mettre `STATUS.md`, la fiche de `TASKS.md` et les fiches de `contexte/` touchées à jour : la séance suivante doit pouvoir repartir de là seulement ;
 - le propriétaire relance par une commande courte (fin de ce fichier).
 
 L'économie de jetons ne réduit jamais la rigueur pédagogique, la qualité du code, les contrôles ni la sécurité des données.
@@ -37,6 +40,7 @@ L'économie de jetons ne réduit jamais la rigueur pédagogique, la qualité du 
 | `ARCHITECTURE.md` | Code, données, formats, commandes, quel fichier modifier |
 | `CHANGELOG.md` | Historique des livraisons |
 | `CLAUDE.md` | Consignes propres à Claude Code |
+| `contexte/` | Une fiche courte par catégorie (audio, séances, alphabet, révision, hors ligne, tests, collaboration) ; index `contexte/INDEX.md` |
 | `docs/` | Rapports détaillés (`docs/v2`, `docs/v4`), audits (`docs/audits`) |
 
 ## Le propriétaire

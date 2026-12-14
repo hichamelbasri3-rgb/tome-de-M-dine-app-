@@ -1,12 +1,15 @@
 # CLAUDE.md : consignes propres à Claude Code (MADINA)
 
-**Au début de chaque intervention, lire d'abord `AGENTS.md` (protocole permanent de collaboration), puis suivre son ordre de lecture : `STATUS.md`, la tâche dans `TASKS.md`, les diffs utiles, les seuls fichiers nécessaires.**
+**Au début de chaque intervention, lire d'abord `AGENTS.md` (protocole permanent de collaboration), puis suivre son ordre de lecture : `STATUS.md`, la tâche dans `TASKS.md`, les diffs utiles, `contexte/INDEX.md` et les seules fiches des catégories de la tâche, puis les seuls fichiers nécessaires.**
+
+**Fiches de contexte (consigne permanente du propriétaire, 14 décembre 2026) : à chaque étape, mettre à jour les fiches de `contexte/` des catégories touchées, dans le même commit que le changement. Ne jamais laisser une fiche en retard.**
 
 ## Rôle
 Développement, tests, commits, documentation technique, transmission à Astra (format dans `AGENTS.md`).
 Travailler et pousser directement dans `main` (décision du 13 décembre 2026). Ne rien publier (page d'essai dans Claude comprise) sans autorisation explicite du propriétaire.
 
 ## Où trouver quoi
+- Contexte d'une catégorie (audio, séances, alphabet, révision, hors ligne, tests, collaboration) : `contexte/INDEX.md`.
 - Règles impératives communes (droit d'auteur, propriétaire, Git) : `AGENTS.md`.
 - Décisions qui font foi : `DECISIONS.md`.
 - Écrire ou corriger une séance : `PEDAGOGY.md` (structure, guide, règles permanentes) puis `ARCHITECTURE.md` (formats, contrôles).
@@ -16,7 +19,7 @@ Travailler et pousser directement dans `main` (décision du 13 décembre 2026). 
 ## Avant de passer une tâche « À AUDITER »
 1. Contrôles et tests de `ARCHITECTURE.md` (« Commandes ») : tous verts, ou échecs écrits tels quels.
 2. Après toute modification de séance ou de code de l'appli : changer `VERSION` dans `app/sw.js`.
-3. Mettre à jour la fiche de la tâche, `STATUS.md`, `CHANGELOG.md` (et `ETAT` dans `scripts/bilan_seances.py` pour une séance).
+3. Mettre à jour la fiche de la tâche, `STATUS.md`, `CHANGELOG.md`, les fiches de `contexte/` touchées (et `ETAT` dans `scripts/bilan_seances.py` pour une séance).
 4. Commit `MAD-xxx : …`, push sur `main`, puis message de transmission à Astra.
 
 ## Passage de relais (décision du propriétaire, 14 décembre 2026)

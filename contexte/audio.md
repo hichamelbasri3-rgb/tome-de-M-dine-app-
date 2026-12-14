@@ -1,0 +1,30 @@
+# Contexte : audio (sons, voix, écoute)
+
+## Règles
+- Fichiers intégrés seulement (`app/sons/`, catalogue `app/content/fr/sons.json`) ; **jamais** `speechSynthesis` ni la voix du téléphone (MAD-011, `DECISIONS.md`).
+- Une seule voix : Piper `ar_JO-clartts-medium` (homme, arabe classique), sha256 `51b34b7b88800a6c76ec6e7ea9a6f968b7c8a76803ca7cf4410b0fc801bc8a09`. Changer de voix ou de moteur : accord du propriétaire.
+- Synthèse locale ; rien envoyé à un service. Modèle hors dépôt (à retélécharger pour `fabriquer`).
+- Tous les sons sont **provisoires** jusqu'à l'écoute d'un arabophone (MAD-004, `sons.py valider`).
+- F1 : une écoute ne compte que si le son est allé au bout avant la réponse ; son absent ou illisible : « son indisponible », jamais crédité.
+- Lettre seule ou liste de lettres : on entend le(s) nom(s) ; mot coupé par la tatouil : le mot entier ; jamais de consonne nue (`aJouer` dans `app/app.js` = `jouable` dans `scripts/sons.py` : les garder identiques).
+- Aucun micro, aucune invitation à parler (MAD-010).
+
+## Fichiers
+- `app/lecteur.js` (lecteur, `cle()`), `app/app.js` (`parler`, `aJouer`, `sonDispo`, `chargerSons`, `testerSon`), `app/style.css` (`.son`, 44 px).
+- `scripts/sons.py` : convertisseur arabe → phonèmes (`test`, 43 cas), `inventaire`, `fabriquer --modele <onnx> [--refaire id,…]`, `importer`, `valider`, `verifier --rapport`.
+- `scripts/test_sons.py` (pannes provoquées) ; `build_contenu.py` appelle `sons.couverture()`.
+- `docs/audits/MAD-011_inventaire.csv`, `MAD-011_couverture.md` (générés), `MAD-011_livraison.md`, `MAD-011_echantillon/`.
+- `docs/v4/referentiel_audio.md` (généré par `work/v4/referentiel_audio.py`).
+
+## Ajouter ou changer un texte arabe écoutable
+1. Modifier le contenu (script Python `-I`, voir `seances.md`).
+2. `python3 -I scripts/sons.py inventaire` puis `fabriquer --modele <onnx>` ; un texte sans toutes ses voyelles est refusé : corriger le contenu, ne rien inventer.
+3. `verifier --rapport` ; `build_contenu.py` ; puis `VERSION` dans `app/sw.js`.
+
+## Pièges connus
+- Syllabe isolée : voyelle fixée (brève 0,15 s, longue 0,34 s) ; une synthèse peut étirer la consonne : `verifier` l'attrape (brève plus longue que la longue), refaire avec `--refaire`.
+- L'inventaire doit parcourir **tout** le contenu (fiches de l'alphabet comprises) : la sonde « sons indisponibles » de `tests/e2e.js` révèle un oubli.
+
+## État (14 décembre 2026)
+- 1 474 cibles, 1 474 fichiers (17 Mo), 61 exclusions justifiées ; 0 écouté ni approuvé par un humain.
+- Avis du propriétaire sur le timbre : en attente. MAD-011 À AUDITER.

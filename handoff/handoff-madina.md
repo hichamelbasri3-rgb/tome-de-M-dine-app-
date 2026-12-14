@@ -65,6 +65,8 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 12. Ne jamais divulguer l'adresse e-mail ni les données personnelles du propriétaire à un service extérieur.
 13. « Créer un dossier handoff dans github que tu updatera. Chaque fois que tu le fais en supprimant l'ancien et en refaisant le nouveau » : un seul relais, `handoff/handoff-madina.md`, remplacé à chaque fois, puis commit et push dans `main` (règle aussi dans `CLAUDE.md`).
 
+15. Fiches de contexte (consigne du propriétaire, 14 décembre 2026) : lire `contexte/INDEX.md` puis les seules fiches utiles ; à chaque étape, mettre à jour les fiches des catégories touchées, dans le même commit. La consigne « au-delà de 70 % de la fenêtre de contexte » a été perdue lors d'un résumé : la faire reformuler par le propriétaire.
+
 14. MAD-011 : une seule voix masculine neutre de fichiers intégrés préproduits, sans recours à la voix système, haut-parleur adjacent pour chaque cible pédagogique écoutable. Voir `DECISIONS.md`, `TASKS.md`.
 
 ## 5. Corrections log
