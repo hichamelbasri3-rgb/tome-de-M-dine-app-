@@ -1,6 +1,6 @@
 // Fonctionnement hors ligne : tout est mis en cache à l'installation, puis servi depuis le cache.
 // Changer VERSION à chaque mise à jour du code ou du contenu pour que l'appareil la récupère.
-const VERSION = 'mam-2026-12-14-mad009-4';
+const VERSION = 'mam-2026-12-14-mad010-2';
 const FICHIERS = [
   './', 'index.html', 'style.css', 'app.js', 'logic.js', 'chateaux.js', 'dessins.js', 'manifest.webmanifest', 'icon.svg', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'fonts/NotoNaskhArabic.ttf', 'icones.js',
   'fonts/inter-latin-wght-normal.woff2', 'fonts/inter-latin-ext-wght-normal.woff2', 'fonts/manrope-latin-wght-normal.woff2', 'fonts/manrope-latin-ext-wght-normal.woff2',
@@ -8,11 +8,13 @@ const FICHIERS = [
   // Modèles sonores intégrés (MAD-009) : lus hors ligne.
   'sons/A-004.e1.1.mp3', 'sons/A-004.e1.2.mp3', 'sons/A-004.e1.3.mp3', 'sons/A-004.e5.1.mp3', 'sons/A-004.e5.2.mp3', 'sons/A-004.q3.mp3', 'sons/A-004.q7.mp3', 'sons/A-004.q8.mp3', 'sons/L05.a.mp3', 'sons/L05.aa.mp3', 'sons/L05.i.mp3', 'sons/L05.ii.mp3', 'sons/L05.nom.mp3', 'sons/L05.u.mp3', 'sons/L05.uu.mp3', 'sons/L06.a.mp3', 'sons/L06.aa.mp3', 'sons/L06.i.mp3', 'sons/L06.ii.mp3', 'sons/L06.nom.mp3', 'sons/L06.u.mp3', 'sons/L06.uu.mp3', 'sons/L07.a.mp3', 'sons/L07.aa.mp3', 'sons/L07.i.mp3', 'sons/L07.ii.mp3', 'sons/L07.nom.mp3', 'sons/L07.u.mp3', 'sons/L07.uu.mp3',
 ];
+// Téléchargés à neuf (cache: 'reload') : sinon le cache HTTP du navigateur peut redonner l'ancienne version des fichiers.
+const neufs = (l) => l.map((f) => new Request(f, { cache: 'reload' }));
 async function installer() {
   const cache = await caches.open(VERSION);
-  await cache.addAll(FICHIERS);
+  await cache.addAll(neufs(FICHIERS));
   const index = await (await cache.match('content/fr/index.json')).json();
-  await cache.addAll([...index.seances.map((s) => `content/fr/seances/${s.id}.json`), ...(index.epreuves || []).map((x) => `content/fr/epreuves/${x.id}.json`)]);
+  await cache.addAll(neufs([...index.seances.map((s) => `content/fr/seances/${s.id}.json`), ...(index.epreuves || []).map((x) => `content/fr/epreuves/${x.id}.json`)]));
 }
 // Installation : si un seul fichier manque, l'installation échoue et l'ancienne version reste en service, intacte.
 // La nouvelle version attend ensuite que l'application la demande (message « appliquer »), hors d'une séance :

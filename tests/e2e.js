@@ -45,7 +45,7 @@ async function repondre(p, item, forme, juste = true) {
   } else if (forme === 'oral') {
     // MAD-010 : plus aucun enregistrement ; s'il restait un bouton, on le touche pour que la sonde micro le signale.
     if (await p.getByRole('button', { name: 'M’enregistrer' }).count()) { oralEssaye = true; await p.getByRole('button', { name: 'M’enregistrer' }).first().click(); await p.waitForTimeout(400); }
-    if (await p.getByRole('button', { name: /Je l’ai écouté/ }).count()) await p.getByRole('button', { name: /Je l’ai écouté/ }).click();
+    if (await p.getByRole('button', { name: /Masquer le modèle/ }).count()) await p.getByRole('button', { name: /Masquer le modèle/ }).click();
     await p.locator('textarea').last().fill(juste ? item.modele : 'لا').catch(() => {});
     await p.getByRole('button', { name: 'Voir la réponse modèle' }).click();
     await p.getByRole('button', { name: juste ? 'Réussi' : 'À revoir' }).click();
@@ -105,8 +105,8 @@ async function repondreAuHasard(p) {
   } else if (await p.locator('.tuiles').count()) {
     while (await p.locator('.tuiles button:not([disabled])').count()) await p.locator('.tuiles button:not([disabled])').first().click();
     await p.getByRole('button', { name: 'Vérifier' }).click();
-  } else if (await p.getByRole('button', { name: /Je l’ai écouté|Voir la réponse modèle/ }).count()) { // réponse écrite à un modèle entendu (révision R, MAD-010)
-    if (await p.getByRole('button', { name: /Je l’ai écouté/ }).count()) await p.getByRole('button', { name: /Je l’ai écouté/ }).click();
+  } else if (await p.getByRole('button', { name: /Masquer le modèle|Voir la réponse modèle/ }).count()) { // réponse écrite à un modèle entendu (révision R, MAD-010)
+    if (await p.getByRole('button', { name: /Masquer le modèle/ }).count()) await p.getByRole('button', { name: /Masquer le modèle/ }).click();
     await p.getByRole('button', { name: 'Voir la réponse modèle' }).first().click(); await p.getByRole('button', { name: 'Réussi' }).click(); return;
   } else if (await p.getByRole('button', { name: 'Vérifier mon texte' }).count()) { // écrit guidé (révision R)
     await p.locator('textarea').fill('أَنَا'); await p.getByRole('button', { name: 'Vérifier mon texte' }).click();

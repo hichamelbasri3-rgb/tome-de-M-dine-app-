@@ -1151,7 +1151,7 @@ CAS.B_modele = async () => {
     for (const id of ['B-001.e10.1', 'B-001.e10.2']) {
       const z = p.locator(`[data-item="${id}"]`), x = b1.exercices.flatMap((g) => g.items).find((y) => y.id === id); await z.waitFor(); await p.waitForTimeout(700);
       const note = await z.locator('[data-sans-modele]').count(), sons = await z.locator('button.son').count();
-      const ecoute = z.getByRole('button', { name: /Je l’ai écouté/ }); if (await ecoute.count()) await ecoute.click();
+      const ecoute = z.getByRole('button', { name: /Masquer le modèle/ }); if (await ecoute.count()) await ecoute.click();
       await z.getByRole('button', { name: 'Voir la réponse modèle' }).click();
       const t = await z.innerText(), corrige = t.includes(x.corrige.slice(0, 25));
       if (mode === 'absente' && !(note && !sons && corrige && /Comparez votre réponse écrite/.test(t))) fautes.push(`${id} sans son : ${JSON.stringify({ note, sons, corrige })}`);
@@ -1229,7 +1229,7 @@ CAS.MAD010silence = async () => {
     await p.getByRole('button', { name: /Reprendre/ }).click(); const z = p.locator(`[data-item="${it.id}"]`); await z.waitFor(); await p.waitForTimeout(400);
     await sonde(p, it.id + ' (ouverture)');
     if (!it.question) { verifier(await z.innerText().then((t) => t.includes(it.modele)), it.id + ' : modèle à écouter absent');
-      await z.getByRole('button', { name: /Je l’ai écouté/ }).click(); verifier(!(await z.innerText()).includes(it.modele), it.id + ' : modèle encore visible pendant l’écriture'); }
+      await z.getByRole('button', { name: /Masquer le modèle/ }).click(); verifier(!(await z.innerText()).includes(it.modele), it.id + ' : modèle encore visible pendant l’écriture'); }
     await z.locator('textarea').fill(it.modele); await z.getByRole('button', { name: 'Voir la réponse modèle' }).click(); await sonde(p, it.id + ' (corrigé)');
     await z.getByRole('button', { name: 'Réussi' }).click(); await p.waitForTimeout(200);
     const e = await lireEtat(p), r = e.enCours?.reponses?.[it.id];
@@ -2091,7 +2091,7 @@ async function repondre(p, item, juste) {
   } else if (f === 'relier') {
     for (const [a, b] of item.paires) { await p.locator('.colonnes button').filter({ hasText: exact(a) }).first().click(); await p.locator('.colonnes button').filter({ hasText: exact(b) }).first().click(); }
   } else if (f === 'oral') { // MAD-010 : écouter (le modèle se cache), écrire, puis voir le modèle
-    const ecoute = p.getByRole('button', { name: /Je l’ai écouté/ }); if (await ecoute.count()) await ecoute.click();
+    const ecoute = p.getByRole('button', { name: /Masquer le modèle/ }); if (await ecoute.count()) await ecoute.click();
     await p.locator('#libre').fill(juste ? item.modele : 'لا');
     await p.getByRole('button', { name: 'Voir la réponse modèle' }).click();
     await p.getByRole('button', { name: juste ? 'Réussi' : 'À revoir' }).click();
@@ -2121,6 +2121,142 @@ async function expression(complete) {
   return '« السَّلَامُ عَلَيْكُمْ » seul : « Vous avez salué votre voisin. Ajoutez une question sur son état. »';
 }
 
+// Contre-audit MAD-009/010, point 1 : mise à jour d'une installation existante. Même origine : un petit serveur dont on change
+// les fichiers servis (ancienne version tirée de Git, puis version de travail). Cache HTTP d'une heure, comme un hébergeur.
+const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.mp3': 'audio/mpeg', '.ttf': 'font/ttf', '.woff2': 'font/woff2', '.webmanifest': 'application/manifest+json' };
+const serveur = (racine) => new Promise((ok) => { const s = require('http').createServer((q, r) => {
+  const f = path.join(racine.dir, decodeURIComponent(q.url.split('?')[0]).replace(/\/$/, '/index.html'));
+  fs.readFile(f, (err, b) => { if (err) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'Content-Type': TYPES[path.extname(f)] || 'application/octet-stream', 'Cache-Control': 'max-age=3600' }); r.end(b); });
+}); s.listen(0, () => ok(s)); });
+CAS.MAJ = async () => {
+  const depuis = process.env.MAJ_DEPUIS || '9de4849', tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'madina-maj-'));
+  require('child_process').execSync(`git archive ${depuis} app | tar -x -C ${tmp}`, { cwd: path.join(__dirname, '..') });
+  const racine = { dir: path.join(tmp, 'app') }, srv = await serveur(racine), O = `http://localhost:${srv.address().port}/`;
+  const ctx = await nav.newContext({ viewport: { width: 390, height: 844 }, locale: 'fr-FR', permissions: ['microphone'] });
+  await ctx.addInitScript(SONDE_MICRO);
+  await ctx.addInitScript((e) => { if (!sessionStorage.getItem('pose')) { localStorage.setItem('mam_v1', JSON.stringify(e)); sessionStorage.setItem('pose', '1'); } }, fixture());
+  const p = await ctx.newPage(), fiche = () => p.locator('.enregistreur, button:has-text("M’enregistrer")').count();
+  const version = () => p.evaluate(() => caches.keys().then((k) => k.filter((x) => x.startsWith('mam-'))));
+  try {
+    await p.goto(O + '#/alphabet/5'); await p.evaluate(() => navigator.serviceWorker.ready); await p.reload(); await p.waitForTimeout(800);
+    const v0 = await version(), avant = await lireEtat(p);
+    verifier(await fiche() > 0 && await p.evaluate(() => !!navigator.serviceWorker.controller), `installation ${depuis} : fiche sans enregistreur ou hors service worker`);
+    // Mise à jour publiée pendant une séance : téléchargée, mais appliquée seulement à la sortie de la séance
+    await p.evaluate(() => { location.hash = '#/seance/B-006'; window.__marque = 1; }); await p.waitForTimeout(500);
+    racine.dir = path.join(__dirname, '..', 'app');
+    const attente = await p.evaluate(async () => { const reg = await navigator.serviceWorker.getRegistration(); await reg.update().catch(() => {});
+      for (let i = 0; i < 100 && !reg.waiting; i++) await new Promise((f) => setTimeout(f, 100)); return !!reg.waiting; });
+    verifier(attente, `aucune nouvelle version trouvée depuis ${depuis} (${v0.join(', ')}) : VERSION inchangée dans sw.js ?`);
+    verifier(await p.evaluate(() => window.__marque === 1), 'page rechargée pendant la séance (versions mêlées)');
+    await Promise.all([p.waitForEvent('load', { timeout: 10000 }), p.evaluate(() => { location.hash = '#/alphabet/5'; })]); await p.waitForTimeout(800);
+    const v1 = await version(), apres = await lireEtat(p);
+    const code = await p.evaluate(async () => (await (await caches.match('app.js')).text()).includes('getUserMedia'));
+    verifier(v1.length === 1 && !v0.includes(v1[0]), `caches après mise à jour : ${v1.join(', ')} (avant : ${v0.join(', ')})`);
+    verifier(!code && !(await fiche()), 'ancien code servi après la mise à jour (enregistreur ou getUserMedia)');
+    // Référence : même profil, même parcours (séance puis fiche), sur une installation neuve de la version finale (l'ancien format y est rangé de la même façon)
+    const ctx2 = await nav.newContext({ locale: 'fr-FR' }); await ctx2.addInitScript((e) => { if (!sessionStorage.getItem('pose')) { localStorage.setItem('mam_v1', JSON.stringify(e)); sessionStorage.setItem('pose', '1'); } }, fixture());
+    const q = await ctx2.newPage(); await q.goto(O + '#/seance/B-006'); await q.waitForTimeout(500); await q.evaluate(() => { location.hash = '#/alphabet/5'; }); await q.waitForTimeout(500); const ref = await lireEtat(q); await ctx2.close();
+    verifier(Object.keys(avant.cartes).length && JSON.stringify(apres.cartes) === JSON.stringify(ref.cartes) && JSON.stringify(apres.seances) === JSON.stringify(ref.seances), 'profil, cartes ou échéances différents d’une installation neuve : ' + JSON.stringify([...Object.keys(ref.cartes).filter((k) => JSON.stringify(apres.cartes[k]) !== JSON.stringify(ref.cartes[k])).slice(0, 2).map((k) => [k, ref.cartes[k], apres.cartes[k]]), ...Object.keys(ref.seances).filter((k) => JSON.stringify(apres.seances[k]) !== JSON.stringify(ref.seances[k])).slice(0, 2).map((k) => [k, ref.seances[k], apres.seances[k]])]).slice(0, 700));
+    await ctx.setOffline(true); await p.reload(); await p.waitForTimeout(800);
+    const hors = await p.evaluate(async () => { const s = (await (await fetch('content/fr/sons.json')).json()).sons; let n = 0;
+      for (const x of Object.values(s)) { const r = await fetch(x.fichier); if (r.ok && (await r.blob()).size > 1000) n++; } return [n, Object.keys(s).length]; });
+    verifier(!(await fiche()) && hors[0] === hors[1] && hors[1] === 29, `hors ligne : fiche ${await fiche()} bloc(s) d'enregistrement, sons ${hors.join('/')}`);
+    verifier(await p.evaluate(() => window.__micro) === 0, 'appel au micro');
+    return `${depuis} (${v0[0]}) → ${v1[0]} : téléchargée pendant la séance sans rechargement, appliquée à la sortie ; fiche ح sans enregistrement, en ligne et hors ligne ; profil, cartes et échéances identiques à une installation neuve ; ${hors[0]}/29 sons hors ligne ; 0 appel au micro`;
+  } finally { await ctx.close(); srv.close(); fs.rmSync(tmp, { recursive: true, force: true }); }
+};
+// Point 2 : « écrire de mémoire » sans voix, avec voix, voix tardive, translittération coupée : ni modèle ni lettres latines pendant l'écriture.
+CAS.ORAL_memoire = async () => {
+  const obs = [], fautes = [];
+  const items = [['A-008', 'A-008.e5.1'], ['B-001', 'B-001.e10.1'], ['B-004', 'B-004.e8.1'], ['B-001', 'B-001.e10.2']];
+  for (const [mode, translit] of [['absente', true], ['parlante', true], ['retard', true], ['absente', false]]) {
+    for (const [sid, id] of items) {
+      const s = seance(sid), it = s.exercices.flatMap((g) => g.items).find((x) => x.id === id), ou = `${id} (${mode}${translit ? '' : ', sans translittération'})`;
+      const p = await ouvrir(neuf({ reglages: { jours: [1, 2, 3, 4, 5], translit }, enCours: { id: sid, etape: 'entrainer', date: J1, tentative: 'm' + id, reponses: avantItem(s, id) } }), '#/seance/' + sid, { horloge: J1 + 'T10:00:00', sons: true, init: voixSimulee(mode) });
+      await p.getByRole('button', { name: /Reprendre/ }).click(); const z = p.locator(`[data-item="${id}"]`); await z.waitFor(); await p.waitForTimeout(500);
+      if (mode === 'retard') { await p.evaluate(() => window.__arriveeVoix()); await p.waitForTimeout(300); }
+      const tr = await logique(p, `return L.translitterer(${JSON.stringify(it.modele)})`), t0 = await texte(p);
+      if (/Je l’ai écouté/.test(t0)) fautes.push(ou + ' : « Je l’ai écouté » proposé');
+      if (await z.locator('[data-sans-modele]').count() && /(?<!\p{L})écoutez(?! ou lisez)/iu.test(t0)) fautes.push(ou + ' : « Pas de son » et consigne d’écoute seule');
+      if (!it.question) await z.getByRole('button', { name: 'Masquer le modèle et écrire de mémoire' }).click();
+      const t1 = await z.innerText();
+      if (t1.includes(it.modele) || t1.includes(tr)) fautes.push(`${ou} : modèle ou « ${tr} » visible pendant l’écriture`);
+      if (it.question && !t1.includes(it.question)) fautes.push(ou + ' : question masquée');
+      await z.locator('textarea').fill(it.modele); await z.getByRole('button', { name: 'Voir la réponse modèle' }).click();
+      const t2 = await z.innerText(); if (!t2.includes(it.modele) || !t2.includes((it.corrige || '').slice(0, 20))) fautes.push(ou + ' : modèle ou corrigé absent après l’essai');
+      await z.getByRole('button', { name: 'Réussi' }).click(); await p.waitForTimeout(200);
+      const e = await lireEtat(p), r = e.enCours?.reponses?.[id]; if (!(r?.statut === 'auto' && !e.competences?.[it.comp])) fautes.push(`${ou} : ${JSON.stringify(r)}`);
+      await p.context().close();
+    }
+    obs.push(`${mode}${translit ? '' : ' sans translittération'} : 4 items`);
+  }
+  verifier(!fautes.length, `${fautes.length} écart(s) : ` + fautes.join(' ‖ '));
+  return obs.join(' ; ') + ' ; « Masquer le modèle et écrire de mémoire », rien du modèle pendant l’écriture, modèle et corrigé après, autoévalué sans crédit';
+};
+// Point 3 : dialogue B-005 : tout changement de mode, de rôle ou de réplique coupe la lecture en cours et les départs différés.
+CAS.DIALOGUE_changement = async () => {
+  const obs = [], fautes = [];
+  const ouvrirDialogue = async (mode) => { const p = await ouvrir(neuf({ enCours: { id: 'B-005', etape: 'comprendre', date: J1, tentative: 'd' + mode } }), '#/seance/B-005', { horloge: J1 + 'T10:00:00', sons: true, init: voixSimulee(mode) });
+    await p.getByRole('button', { name: /Reprendre/ }).click(); const pr = p.locator('[data-pratique]').first(); await pr.waitFor(); return [p, pr]; };
+  const dits = (p) => p.evaluate(() => window.__parles.length);
+  // 1. Lecture intégrale sans interruption : toutes les répliques, dans l'ordre ; pas de « null »
+  let [p, pr] = await ouvrirDialogue('parlante');
+  await pr.locator('[data-mode="tout"]').click(); const n = await pr.locator('.pratique-ligne').count();
+  await p.waitForFunction((k) => window.__parles.length >= k, n, { timeout: 8000 }).catch(() => {});
+  const lignes = await p.evaluate(() => window.__parles.slice()), roles = await pr.locator('.choix-aides [data-role]').evaluateAll((l) => l.map((b) => b.dataset.role));
+  if (lignes.length !== n) fautes.push(`lecture intégrale : ${lignes.length} répliques sur ${n}`);
+  if (/\bnull\b/.test(await pr.innerText())) fautes.push('« null » affiché dans le dialogue');
+  // 2. Changement pendant la pause entre deux répliques : vers chaque rôle et vers « réplique par réplique »
+  const premier = (await pr.locator('.pratique-ligne').first().getAttribute('data-qui'));
+  for (const vers of [...roles.map((r) => `[data-role="${r}"]`), '[data-mode="repeter"]']) {
+    await pr.locator('[data-mode="tout"]').click(); await p.waitForFunction(() => window.__parles.length >= 1);
+    await p.evaluate(() => { window.__parles.length = 0; }); await p.waitForFunction(() => window.__parles.length >= 1); // 1re réplique dite : pause de 300 ms
+    await pr.locator('.choix-aides ' + vers).click(); const k = await dits(p); await p.waitForTimeout(1300);
+    const apres = (await p.evaluate(() => window.__parles.slice())).slice(k), silencieux = vers.includes(`"${premier}"`);
+    const attendu = silencieux ? [] : [lignes[0]];
+    if (JSON.stringify(apres) !== JSON.stringify(attendu)) fautes.push(`tout → ${vers} : lu ${JSON.stringify(apres)} au lieu de ${JSON.stringify(attendu)}`);
+    if (/\bnull\b/.test(await pr.innerText())) fautes.push(`« null » affiché (${vers})`);
+  }
+  // 3. Réplique suivante pendant le départ différé : seule la nouvelle réplique est lue
+  await pr.locator('[data-mode="repeter"]').click(); await p.evaluate(() => { window.__parles.length = 0; });
+  await pr.locator('[data-suite]').click(); await p.waitForTimeout(800);
+  const rep = await p.evaluate(() => window.__parles.slice()); if (JSON.stringify(rep) !== JSON.stringify([lignes[1]])) fautes.push(`réplique suivante rapide : lu ${JSON.stringify(rep)}`);
+  // 4. Rôle silencieux puis changement de rôle pendant le départ différé de l'autre
+  await pr.locator(`.choix-aides [data-role="${roles.find((r) => r !== premier)}"]`).click(); await p.evaluate(() => { window.__parles.length = 0; });
+  await pr.locator(`.choix-aides [data-role="${premier}"]`).click(); await p.waitForTimeout(800);
+  const role = await p.evaluate(() => window.__parles.slice()); if (role.length) fautes.push(`changement de rôle rapide : lu ${JSON.stringify(role)} pendant l’écriture`);
+  obs.push(`avec voix : lecture intégrale ${lignes.length}/${n} ; changement vers ${roles.join(', ')} et réplique par réplique pendant la pause ; réplique suivante et rôle changés pendant le départ différé`);
+  await p.context().close();
+  // 5. Sans voix : avis affiché, rien de lu, pas de « null »
+  [p, pr] = await ouvrirDialogue('absente');
+  for (const sel of ['[data-mode="tout"]', '[data-mode="repeter"]', ...roles.map((r) => `.choix-aides [data-role="${r}"]`)]) {
+    await pr.locator(sel).first().click(); await p.waitForTimeout(150); const t = await pr.innerText();
+    if (/\bnull\b/.test(t) || (sel.includes('mode') && !/Pas de voix arabe/.test(t))) fautes.push(`sans voix ${sel} : ${t.slice(0, 80)}`);
+  }
+  obs.push('sans voix : avis dans les trois modes, aucun « null »'); await p.context().close();
+  verifier(!fautes.length, `${fautes.length} écart(s) : ` + fautes.join(' ‖ '));
+  return obs.join(' ; ');
+};
+// Point 4 : Mes erreurs : à l'arrivée d'une voix, l'avis « en attente » se recalcule et la reprise contient les bonnes écoutes.
+CAS.B_avis = async () => {
+  const e9 = 'الْمَسْجِدُ نَظِيفٌ.', obs = [];
+  const cas = [['B-006 seule', { 'B-006.e9.3': { seance: 'B-006', date: J1, audio: e9, raison: 'interrompue' } }, ['B-006.e9.3']],
+    ['B-006 et A-004', { 'B-006.e9.3': { seance: 'B-006', date: J1, audio: e9, raison: 'interrompue' }, 'A-004.e5.1': { seance: 'A-004', date: J1, audio: 'جَيْبٌ', raison: 'absent' } }, ['A-004.e5.1', 'B-006.e9.3']]];
+  for (const [nom, ecoutes, attendus] of cas) {
+    const p = await ouvrir(neuf({ ecoutes }), '#/erreurs', { horloge: J1 + 'T10:00:00', sons: true, init: voixSimulee('retard') });
+    verifier(await p.locator('[data-ecoutes-sans-son="1"]').count(), `${nom} : avis absent avant la voix`);
+    await p.evaluate(() => window.__arriveeVoix()); await p.waitForTimeout(300);
+    const avis = await p.locator('[data-ecoutes-sans-son]').count(), t = await texte(p);
+    verifier(!avis && !/en attente : pas encore de son/.test(t), `${nom} : avis « en attente » resté après l’arrivée de la voix`);
+    verifier(/interrompue|entendu jusqu’au bout/.test(t), `${nom} : motif historique perdu`);
+    await p.getByRole('button', { name: 'Reprendre les écoutes' }).click();
+    const z = p.locator('[data-item]').first(); await z.waitFor(); const id = await z.getAttribute('data-item');
+    verifier(new RegExp(`1 \\/ ${attendus.length}`).test(await texte(p)) && attendus.includes(id), `${nom} : reprise ouverte sur ${id}, attendu 1 / ${attendus.length}`);
+    obs.push(`${nom} : avis retiré à l’arrivée de la voix, motif gardé, reprise de ${attendus.length} écoute(s)`);
+    await p.context().close();
+  }
+  return obs.join(' ; ');
+};
 (async () => {
   nav = await chromium.launch();
   const voulus = process.argv.slice(2);

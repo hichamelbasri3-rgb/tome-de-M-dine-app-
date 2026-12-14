@@ -21,7 +21,7 @@ Preuves avant/après : `docs/audits/preuves_MAD-009/mad010/`. MAD-002 (calendrie
 
 ## C4 : sources et contrôles
 - Formes et identifiants gardés pour la compatibilité : forme `oral`, sens `fr-ar-oral`, clé `prononciation`. L'exigence de profil « oral retiré (expression) » (`scripts/test_profils.py`) reste valable : l'item `oral` est désormais une production écrite.
-- `ARCHITECTURE.md` (format `oral`, cartes, « Sans parole ni micro », recette), `PEDAGOGY.md`, `ETAT` de R-004 dans `scripts/bilan_seances.py` mis à jour. Cache `mam-2026-12-14-mad010-1`.
+- `ARCHITECTURE.md` (format `oral`, cartes, « Sans parole ni micro », recette), `PEDAGOGY.md`, `ETAT` de R-004 dans `scripts/bilan_seances.py` mis à jour. Cache annoncé `mam-2026-12-14-mad010-1` mais **non changé** dans `app/sw.js` (contre-audit, point 1) ; corrigé en `mam-2026-12-14-mad010-2` : [corrections](MAD-009_010_corrections.md).
 
 ## Tests adaptés (et pourquoi)
 - `T16` : Retenir ne doit plus proposer d'enregistrement.

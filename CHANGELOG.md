@@ -2,11 +2,18 @@
 
 Du plus récent au plus ancien. Détails et preuves dans `docs/`.
 
+## 14 décembre 2026 : contre-audit MAD-009 et MAD-010, points 1 à 4
+- **1 (P0)** : la version du cache n'avait pas changé avec MAD-010, si bien qu'une installation existante gardait l'ancien code avec le micro. Nouvelle version `mam-2026-12-14-mad010-2`. Les fichiers sont désormais téléchargés à neuf à chaque mise à jour, sinon le cache du navigateur pouvait redonner l'ancien `app.js`. Nouveau test `MAJ` : installation de 9de4849 puis mise à jour sur la même adresse.
+- **2** : exercices `oral` : « Masquer le modèle et écrire de mémoire » remplace « Je l'ai écouté ». Le modèle et ses lettres latines disparaissent ensemble avant l'écriture. Consignes « écoutez ou lisez » dans A-008, B-001, B-004 et B-005.
+- **3** : dialogue B-005 : tout changement de mode, de rôle ou de réplique coupe la lecture et les départs en attente. Le mot « null » n'est plus affiché.
+- **4** : Mes erreurs : l'avis « en attente » est recalculé dès qu'une voix arrive.
+- Tests : `MAJ`, `ORAL_memoire`, `DIALOGUE_changement`, `B_avis`. Compte rendu : `docs/audits/MAD-009_010_corrections.md`.
+
 ## 14 décembre 2026 : MAD-010, apprendre sans parler ni utiliser le micro
 - Plus aucune invitation à parler ni accès au micro : 37 textes reformulés dans 13 séances ; enregistreur, « Comparer » et autoévaluation de prononciation supprimés ; `build_contenu.py` refuse désormais toute invitation à parler.
 - Écoute gardée (modèles, lent, ×3, séries, contraste ح / خ, dictée, dialogues). Exercices `oral` : écouter, cacher le modèle, écrire au clavier ou sur papier, comparer au modèle et au corrigé. Dialogue B-005 : réplique par réplique à l'écoute, jeu de rôle écrit.
 - Retenir « Se rappeler de mémoire » ; cartes longues retrouvées de mémoire, anciens profils lus sans perte (raison `prononciation` affichée comme expression à retrouver).
-- Tests : `MAD010silence`, sonde micro dans l'essai complet ; T16, G2dialogue, B_modele adaptés. Compte rendu : `docs/audits/MAD-010_livraison.md`. Cache `mam-2026-12-14-mad010-1`.
+- Tests : `MAD010silence`, sonde micro dans l'essai complet ; T16, G2dialogue, B_modele adaptés. Compte rendu : `docs/audits/MAD-010_livraison.md`. Cache annoncé `mam-2026-12-14-mad010-1`, en fait non changé (corrigé le jour même, voir ci-dessus).
 
 ## 14 décembre 2026 : MAD-009, corrections du contre-audit (A à E)
 - **A (P0, F1)** : une écoute est jugée recevable ou non **au premier envoi** de la réponse (sur papier : à l'ouverture du modèle ; carte d'écoute : à « Voir la réponse »). Un son qui finit pendant la lecture du corrigé ne change plus le score.

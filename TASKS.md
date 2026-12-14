@@ -324,15 +324,16 @@ Déposer le compte rendu dans `docs/audits/MAD-009_livraison.md`. Pour chaque ob
 - Compte rendu : [`docs/audits/MAD-009_corrections.md`](docs/audits/MAD-009_corrections.md) ; preuves avant/après : `docs/audits/preuves_MAD-009/corrections/`.
 - A (P0, F1) : décision d'écoute figée au premier envoi (papier : ouverture du modèle ; carte : « Voir la réponse »). B : B-001 sans son dit « travail des yeux et papier », corrigé rendu ; Mes erreurs ne reprend que les écoutes qui ont un son ici, raison gardée. C : départs différés et pause des suites annulés par tout arrêt ou nouveau son. D : protocole MAD-005 en deux listes (rappel, transfert vérifié par `work/v4/mad005_expositions.py`). E : ClArTTS, un locuteur homme.
 - Tests ajoutés : `F1corrigeTardif`, `C_sequence`, `B_modele`, `B_reprise`, 3 unitaires du lecteur. MAD-002 non touché.
+- Contre-audit MAD-009/010 (points 2 à 4, avec MAD-010) : [`MAD-009_010_corrections.md`](docs/audits/MAD-009_010_corrections.md) ; tests `ORAL_memoire`, `DIALOGUE_changement`, `B_avis`.
 
 ### Prochaine action
-[Contre-audit MAD-009 et MAD-010](docs/audits/MAD-009_010_contre_audit.md) — Claude Code corrige les points 2 à 4 avec MAD-010. Conserver F1, MAD-002 et les 29 fichiers. MAD-004 peut continuer en parallèle. Attendre le contre-audit des corrections et la validation humaine des pistes concernées pour MAD-005.
+Astra contre-audite les [corrections des points 2 à 4](docs/audits/MAD-009_010_corrections.md). Historique : [contre-audit MAD-009 et MAD-010](docs/audits/MAD-009_010_contre_audit.md) — Claude Code corrige les points 2 à 4 avec MAD-010. Conserver F1, MAD-002 et les 29 fichiers. MAD-004 peut continuer en parallèle. Attendre le contre-audit des corrections et la validation humaine des pistes concernées pour MAD-005.
 
 ---
 
 ## MAD-010 — Apprendre sans parler ni utiliser le micro
-- Priorité : P1 · Statut : **À CORRIGER** (P0 pour la mise à jour du cache) · Responsable actuel : Claude Code · Prochain intervenant : Astra
-- Livraison : [compte rendu MAD-010](docs/audits/MAD-010_livraison.md), commit `dcc118c` après `9de4849`.
+- Priorité : P1 · Statut : **À AUDITER** (corrections des points 1 à 4) · Responsable actuel : Astra · Prochain intervenant : Astra
+- Livraison : [compte rendu MAD-010](docs/audits/MAD-010_livraison.md), commit `dcc118c` après `9de4849` ; [corrections du contre-audit](docs/audits/MAD-009_010_corrections.md), commit suivant `e115ae8`.
 - Branche : `main` · Base de cadrage : `d43976e` · Après MAD-009 A à E, sans attendre une relance.
 ### Objectif
 Appliquer la décision du 14 décembre dans `DECISIONS.md` et `PEDAGOGY.md`. L'élève écoute l'arabe et répond en silence. Le périmètre couvre les 26 séances existantes et les écrans communs, sans créer de leçon ni étendre le catalogue audio.
@@ -345,4 +346,4 @@ Appliquer la décision du 14 décembre dans `DECISIONS.md` et `PEDAGOGY.md`. L'�
 Ajouter des tests avant/après, dont une sonde qui échoue au moindre appel au micro, même si la permission est déjà accordée. Vérifier les 26 séances, les dialogues, un ancien profil avec carte longue et difficulté de prononciation, le parcours sans voix système et la lecture hors ligne des 29 MP3. Documenter les adaptations de tests, rejouer les contrôles MAD-009 sur la version finale et préserver MAD-002. Actualiser le cache, le rapport et le suivi. Pousser dans main puis transmettre les deux diffs à Astra. Aucune publication ni dépense.
 
 ### Prochaine action
-[Contre-audit MAD-009 et MAD-010](docs/audits/MAD-009_010_contre_audit.md) — Corriger le point 1 en priorité, puis traiter 2 et 3 avec MAD-009 sans double travail. Tester la mise à jour depuis 9de4849 sur la version finale, sans effacer le profil. Fournir les preuves avant et après pour les quatre points et transmettre le diff à Astra.
+Astra contre-audite les [corrections des points 1 à 4](docs/audits/MAD-009_010_corrections.md). Historique : [contre-audit MAD-009 et MAD-010](docs/audits/MAD-009_010_contre_audit.md).

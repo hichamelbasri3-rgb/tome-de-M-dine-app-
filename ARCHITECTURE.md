@@ -47,7 +47,7 @@
   - Toute nouvelle rubrique y passe.
 
 ## Hors ligne
-- `app/sw.js` met en cache les fichiers de l'appli sous `VERSION`.
+- `app/sw.js` met en cache les fichiers de l'appli sous `VERSION`, téléchargés à neuf (`cache: 'reload'`, sans le cache HTTP du navigateur). Sans nouvelle `VERSION`, une installation existante garde l'ancien code : le cas `MAJ` le vérifie (`MAJ_DEPUIS=<commit>`, 9de4849 par défaut).
 - Une mise à jour est refusée si un fichier manque.
 - Les anciens caches `mam-*` sont effacés.
 
@@ -72,7 +72,7 @@
 | Refus par type de séance | `python3 -I scripts/test_profils.py` | 0 échec |
 | Unitaires | `node --test app/*.test.mjs` | 0 échec |
 | Serveur local | `(cd app && python3 -m http.server 8765)` | pour les essais suivants |
-| Recette | `node tests/recette.js` (T01-T20) ; `node tests/recette.js <cas>` (V…, L…, V4…, G5revision, F1…, MAD…, liste de MAD-010 : `docs/audits/preuves_MAD-009/mad010/liste_cas.txt`) | tout réussi |
+| Recette | `node tests/recette.js` (T01-T20) ; `node tests/recette.js <cas>` (V…, L…, V4…, G5revision, F1…, MAD…, liste complète : `docs/audits/preuves_MAD-009/contre_audit2/liste_cas.txt`) | tout réussi |
 | Affichage | `node tests/affichage.js` (`SEANCES=` pour les albums) | 0 défaut |
 | Essai complet | `node tests/e2e.js` ; `TELEPHONE="iPhone SE" node tests/e2e.js` | FIN sans erreur ; sonde MAD-010 : 0 appel au micro, aucune invitation à parler |
 | Captures | `node tests/captures.js <dossier> [noms]` ; `IDS=… ETIQUETTE=… node tests/captures_pilotes.js` | images |
@@ -181,7 +181,7 @@ Ce qui a été construit :
   - `ecrire` (`rep`) : écrire un mot avec des lettres à toucher (dictée si `audio`) ;
   - `erreur` (`mots`, `faux`, `choix`, `rep`) : toucher le mot faux, puis choisir sa correction ;
   - `tri` (`colonnes`, `elements: [[texte, n° de colonne]]`) : ranger en colonnes ;
-  - `oral` (`modele`, `question`?) : nom historique (MAD-010, sans parole) : écouter le modèle (normal, lent, ×3) puis l'écrire de mémoire, ou écouter la question puis écrire sa réponse (clavier ou papier), et comparer au modèle expliqué ;
+  - `oral` (`modele`, `question`?) : nom historique (MAD-010, sans parole) : écouter (ou lire, sans son) le modèle, le masquer avec sa transcription (« Masquer le modèle et écrire de mémoire ») puis l'écrire de mémoire, ou écouter la question puis écrire sa réponse (clavier ou papier), et comparer au modèle expliqué ;
   - `redaction` (`fr`, `modele`, `attendus`, `debuts`?, `phrases`?, `grille`?) : rédaction guidée, avec des contrôles automatiques simples ;
   - `rapide` (`ar`) : lecture d'une traite, chronométrée (mots par minute).
   `libre`, `oral`, `redaction` et `rapide` sont jugés par l'élève (`AUTO_EVALUES`), donc absents des tests et des révisions R.
