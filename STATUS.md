@@ -1,6 +1,6 @@
 # STATUS : état de MADINA
 
-- Dernière mise à jour : 14 décembre 2026 (Astra, contre-audit MAD-009).
+- Dernière mise à jour : 14 décembre 2026 (Astra, contre-audit MAD-009 et cadrage MAD-010).
 - Version : V4 généralisée (G1 à G6), corrections MAD-001, MAD-009 (étapes 1 à 3) ; service worker `mam-2026-12-13-mad009-3`.
 - Branche commune pour le développement et les audits : `main`.
 - Dernier commit fonctionnel : `289f6f9`.
@@ -29,7 +29,7 @@
 [Contre-audit MAD-009](docs/audits/MAD-009_contre_audit.md) — A à E à corriger dans main. 73/73 unitaires, 10/10 scénarios ciblés et 29/29 MP3 hors ligne. Les sondes complémentaires montrent des défauts.
 
 ## Prochaines priorités
-1. Claude Code corrige MAD-009, en priorité F1. MAD-002 est validé.
+1. Claude Code corrige MAD-009, en priorité F1, puis réalise MAD-010 (parcours sans prise de parole ni micro, écoute conservée). MAD-002 est validé.
 2. Écoute des 29 modèles sonores par un arabophone (MAD-004), puis essai MAD-005 avec de vrais débutants.
 3. Décision du propriétaire avant toute généralisation. MAD-008 reste à cadrer.
 
@@ -56,4 +56,4 @@
 Claude Code.
 
 ## Prochaine action exacte
-Lire le contre-audit MAD-009, reproduire A à C, corriger A à E et transmettre le diff à Astra. Ne pas généraliser.
+Lire le contre-audit MAD-009, reproduire A à C, corriger A à E, puis réaliser MAD-010 dans un commit distinct et transmettre les deux diffs à Astra. Ne pas généraliser.

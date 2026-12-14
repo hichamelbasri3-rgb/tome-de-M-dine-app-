@@ -15,6 +15,9 @@ Journal détaillé des écarts V4 (J1 à J25) : `docs/v4/journal_decisions.md`. 
 
 ## Validé
 
+### 14 décembre 2026 — MAD-010
+- L'élève peut suivre tout le parcours en silence. Retirer les demandes de prononcer, répéter ou lire à voix haute, y compris les invitations facultatives et l'enregistrement au micro. L'application conserve les modèles de prononciation, la réécoute et les exercices d'écoute. Cette décision remplace les anciennes consignes de production orale.
+
 ### Décisions de fond (2 au 5 décembre 2026)
 - Voyelles brèves toujours **écrites dans les fichiers**, avec **harakat complets sur chaque lettre** (à l'affichage, elles sont retirées peu à peu à partir du Tome 2 : voir « Décisions du 6 décembre 2026 ») (fatha devant l'alif de prolongation comprise ; seules les lettres de prolongation et le lam solaire de l'article en sont dispensés). Le contrôle `scripts/build_contenu.py` refuse tout mot incomplet. La forme imprimée du relevé est gardée dans le champ `releve` ; une fatha ajoutée devant un alif ne reçoit pas la marque ✎.
 - Police arabe : **Noto Naskh Arabic**, intégrée à l'application (`app/fonts/`, licence SIL OFL), pour tout texte arabe.

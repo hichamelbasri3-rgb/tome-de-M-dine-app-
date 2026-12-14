@@ -298,12 +298,12 @@ Trouvé pendant les corrections MAD-001, hors de leur périmètre (pilotes). Auc
 - Priorité aux fichiers intégrés. Prévoir le téléchargement en cache de la PWA et vérifier la lecture sans réseau après installation, voix système désactivée. Si une piste manque, proposer la voix disponible puis une activité visuelle hors score auditif. Séparer les résultats PWA et aperçu Claude. Aucune dépense, API externe, transmission à un prestataire, publication ou mise à jour de la page privée sans accord.
 - Si les sources ou les droits manquent, livrer quand même le lecteur, le raccordement des 29 cibles, le processus d'import vérifiable et les activités de l'étape 3. Lister les fichiers manquants et le besoin précis. Garder la livraison sonore partielle ou bloquée tant que les modèles manquent.
 - Mutualiser lecture simple, lente, ×3, dictée et dialogue. Actualiser les commandes si une voix apparaît après ouverture, sans réinitialiser la réponse. Garder une commande de diagnostic visible en cas d'échec. Ne plus promettre une écoute indisponible. Tester absence, retard, panne, silence, réussite, interruption et piste illisible.
-- Dans la leçon, proposer nom, son vocalisé et mot séparément, comparaison ح / خ, répétition et autoécoute facultative. Une seule série visible à la fois. Ne pas envoyer une consonne nue au moteur pour faire entendre une syllabe. Après retour du son, permettre de reprendre les écoutes manquantes dès le jour même. Distinguer visuellement les acquis vérifiés et les écoutes en attente, sans abaisser le seuil ni donner de crédit indu.
+- Dans la leçon, proposer nom, son vocalisé et mot séparément, comparaison ح / خ et réécoute du modèle sans micro (MAD-010). Une seule série visible à la fois. Ne pas envoyer une consonne nue au moteur pour faire entendre une syllabe. Après retour du son, permettre de reprendre les écoutes manquantes dès le jour même. Distinguer visuellement les acquis vérifiés et les écoutes en attente, sans abaisser le seuil ni donner de crédit indu.
 
 ### 3. Vérifier l'apprentissage autonome
 
 - A-004. Trois exemples corrigés par notion, explication visible dès l'ouverture, essai guidé, puis nouvelle syllabe sans modèle. Comparer حَ / خَ puis حِ / خِ et حَالٌ / خَالٌ. Avant la réponse d'écoute, masquer toute indication qui trahit la solution. Après l'erreur, faire réentendre et expliquer la différence, puis changer d'exemple. Contrôler les signes si c'est la cible.
-- B-001. Montrer un objet, faire écouter et répéter, changer d'objet, inverser les rôles pour obtenir مَا هَٰذَا؟ puis demander une phrase sur un autre objet déjà appris. Expliquer le pourquoi, clavier et papier. Conserver une leçon courte et les exemples dans leur volet.
+- B-001. Montrer un objet, faire écouter puis reconstruire la réponse, changer d'objet, inverser les rôles pour obtenir par écrit مَا هَٰذَا؟ puis demander une phrase sur un autre objet déjà appris. Expliquer le pourquoi, clavier et papier. Conserver une leçon courte et les exemples dans leur volet.
 - A-001.q3 et q5. Supprimer l'ordre dicté des lettres au quiz. Faire identifier la coupure de liaison avec des mots déjà observés et vérifier que le critère de correction mesure cette coupure.
 - Préparer pour MAD-005 un essai court à froid sur un exemple inédit, puis une reprise différée. Distinguer réussite seule, avec aide, autoévaluation et non jugé. Ne pas inventer de résultat humain.
 
@@ -321,4 +321,19 @@ Déposer le compte rendu dans `docs/audits/MAD-009_livraison.md`. Pour chaque ob
 - Rien n'est généralisé : sons et activités nouvelles seulement dans A-004, B-001 et A-001.
 
 ### Prochaine action
-[Contre-audit MAD-009](docs/audits/MAD-009_contre_audit.md) — Corriger A à E, à commencer par le statut au premier envoi (F1). Conserver le calendrier validé et les 29 fichiers provisoires. MAD-004 peut commencer en parallèle. Reporter MAD-005 jusqu’à correction du protocole et validation humaine des pistes concernées.
+[Contre-audit MAD-009](docs/audits/MAD-009_contre_audit.md) — Corriger A à E, à commencer par le statut au premier envoi (F1). Conserver le calendrier validé et les 29 fichiers provisoires. MAD-004 peut commencer en parallèle. Enchaîner avec MAD-010 dans un commit distinct. Reporter MAD-005 jusqu’à correction du protocole, prise en compte de MAD-010 et validation humaine des pistes concernées.
+
+---
+
+## MAD-010 — Apprendre sans parler ni utiliser le micro
+- Priorité : P1 · Statut : **PRÊT** · Responsable actuel : Claude Code · Prochain intervenant : Astra
+- Branche : `main` · Base de cadrage : `d43976e` · Après MAD-009 A à E, sans attendre une relance.
+### Objectif
+Appliquer la décision du 14 décembre dans `DECISIONS.md` et `PEDAGOGY.md`. L'élève écoute l'arabe et répond en silence. Le périmètre couvre les 26 séances existantes et les écrans communs, sans créer de leçon ni étendre le catalogue audio.
+### Critères d'acceptation
+- C1. Retirer toute invitation à parler, même facultative, les boutons d'enregistrement et de comparaison avec sa voix, les demandes d'accès au micro et les autoévaluations de prononciation. Vérifier aussi les consignes des contenus, variantes, aides, corrections, réglages et messages de secours.
+- C2. Garder les modèles audio, les vitesses, la répétition ×3 par le lecteur, les contrastes ح / خ, la dictée et les dialogues. A-004 et fiches alphabet, écouter puis identifier ou assembler. B-001 et B-005, écouter puis écrire ou ordonner la réplique, inverser les rôles et changer d'objet. Conserver le corrigé expliqué et le travail autonome avant de dévoiler la réponse. Sans son, appliquer F1 et le point B de MAD-009.
+- C3. Adapter aussi Retenir, les cartes longues (`fr-ar-oral`), Mes erreurs, reprises et protocole MAD-005. Pour le rappel, permettre de réfléchir en silence ou d'écrire. Pour une production, garder une réponse construite sur écran ou papier. Aucun crédit de prononciation ni point automatique pour une étape supprimée. Préserver les profils, les sauvegardes, les échéances et la répétition espacée.
+- C4. Vérifier `app/app.js` (dont `exOral` et `enregistreur`), `app/logic.js`, les sources et générateurs, les contrôles de profils et `ARCHITECTURE.md`. Adapter les exigences historiques de type `oral` en maintenant le contrôle pédagogique équivalent. Garder la compatibilité des anciens identifiants si nécessaire.
+### Preuves et transmission
+Ajouter des tests avant/après, dont une sonde qui échoue au moindre appel au micro, même si la permission est déjà accordée. Vérifier les 26 séances, les dialogues, un ancien profil avec carte longue et difficulté de prononciation, le parcours sans voix système et la lecture hors ligne des 29 MP3. Documenter les adaptations de tests, rejouer les contrôles MAD-009 sur la version finale et préserver MAD-002. Actualiser le cache, le rapport et le suivi. Pousser dans main puis transmettre les deux diffs à Astra. Aucune publication ni dépense.

@@ -31,13 +31,17 @@ Statuts :
 | Références scientifiques | architecture pédagogique §5.1 (vérifiées dans OpenAlex) ; choix à tester §5.2 | à tester |
 | Provenance et originalité | `AGENTS.md` (droit d'auteur) ; champ `releve`, marque ✎, « de moi » (`ARCHITECTURE.md`) | validé |
 
+## Travail sans prise de parole
+
+Décision du 14 décembre 2026, à mettre en œuvre dans MAD-010. Le modèle sonore vient de l'application. L'élève peut écouter plusieurs fois, distinguer deux sons, reconstruire une réponse ou écrire. Toute production demandée reste réalisable en silence. Aucun micro ni évaluation de la prononciation de l'élève. Les anciennes mentions techniques de `oral` décrivent le format historique.
+
 ## Structure d'une séance
 - **Structure d'une séance (validée par l'utilisateur le 5 décembre 2026)**, 6 étapes, 30 min :
   1. Rappel (5 min) : cartes du jour, puis `rappel` = 2-3 questions sur la séance d'avant (de mémoire) ;
   2. Objectif (1 min) : `objectif` = 1 à 4 « vous saurez… », puis `devinette` = une question avant la leçon (l'erreur ne compte pas) ;
   3. Comprendre (8 min) : leçon en petits morceaux ; un bloc `{"t": "verif", "forme", "consigne", ...}` arrête la lecture jusqu'à la réponse (une vérification après chaque partie) ;
   4. S'entraîner (10 min) : exercices du plus facile au plus difficile (reconnaître → construire → produire seul) ; environ 1 item sur 5 reprend une notion ancienne, marqué `"ancien": true` (badge « Notion déjà vue ») ;
-  5. Retenir (2 min) : redire de mémoire à voix haute, puis `retenir` = 1 à 3 points « L'essentiel » ;
+  5. Retenir (2 min) : retrouver de mémoire en silence ou noter sur papier, puis `retenir` = 1 à 3 points « L'essentiel » ;
   6. Vérifier (4 min) : mini-quiz (80 %) puis bilan (« Vous savez maintenant », cartes ajoutées).
   - `regles` = cartes de règles `{"q", "r"}` (1 à 3), ajoutées aux cartes au bilan sans plafond (clé `<séance>#<n>`, liste dans `mots.json` → `regles`).
   - Les erreurs renvoient le mot en boîte 1 : il revient en priorité dans le Rappel suivant (tri des cartes dues : boîte la plus basse, puis la plus en retard). Une révision juste fait baisser le compteur d'erreurs ; à 0, le point sort de la liste.
@@ -58,8 +62,8 @@ Guide pour construire les séances suivantes (B-006 et après) :
 - de 10 à 12 mots à apprendre, les autres dans `glossaire` ; pluriels et racines renseignés quand le relevé les donne ;
 - nommer la fonction des mots dès T1 L3 : مُبْتَدَأ (sujet de la phrase nominale), خَبَر (attribut)… ;
 - au moins un `tri`, un `erreur` et un `ecrire` par séance de grammaire ;
-- en lecture : `rapide` sur le texte de la séance, questions, dictée (`libre` avec `audio`), `oral` ;
-- en expression : `oral` en jeu de rôle et `redaction` ;
+- en lecture : `rapide` sur le texte de la séance, questions, dictée (`libre` avec `audio`), relecture silencieuse guidée ;
+- en expression : jeu de rôle écrit et `redaction` ;
 - au quiz, au moins 2 questions de production (`ecrire`, `ordre`) ;
 - les voyelles s'écrivent toujours en entier dans les fichiers : l'appli les retire selon le palier.
 - **leçon concise et structurée** (demande du 6 décembre 2026) : 3 parties au plus ; chacune = une règle en 1 ou 2 phrases courtes, 2 ou 3 exemples, une vérification ; environ 600 signes de texte pour toute la leçon ; pas de digression (ce qui sera vu plus tard est seulement annoncé) ;
@@ -76,12 +80,12 @@ Elles s'ajoutent au guide ci-dessus, pour B-007 et toutes les suivantes, et pour
 - **S'entraîner** : exemple résolu → réponse guidée → essai seul → transfert à un autre contexte.
   - Écriture : sens du tracé, copie, modèle caché, reconstruction (les tuiles mesurent le choix et l'ordre des lettres, pas la main).
   - Grammaire : deux formulations proches dont le sens diffère, une manipulation ciblée, puis une phrase personnelle (`tri`, `erreur`, `ecrire` exigés).
-  - Lecture : première lecture sans traduction, idée principale, indice dans le texte, aide à la demande, relecture à voix haute (`rapide`, dictée `libre` + `audio`, `oral` exigés).
-  - Expression : écouter, préparer, dire ou écrire, comparer à plusieurs formulations, changer un élément et recommencer (`oral` en jeu de rôle, `redaction` exigés).
-- **Retenir** : redire de mémoire une règle ou une phrase avant d'ouvrir la synthèse.
+  - Lecture : première lecture sans traduction, idée principale, indice dans le texte, aide à la demande, relecture silencieuse avec vérification de compréhension (`rapide` et dictée `libre` + `audio` conservés).
+  - Expression : écouter, préparer, assembler ou écrire, comparer à plusieurs formulations, changer un élément et recommencer (jeu de rôle écrit et `redaction` exigés).
+- **Retenir** : retrouver mentalement ou noter de mémoire une règle ou une phrase avant d'ouvrir la synthèse.
 - **Vérifier** : 8 questions, dont 2 de production ; la compétence centrale y est mesurée.
 - **Correction** : chaque question déclare sa compétence (`comp`, sinon la centrale) et, pour une réponse écrite, son `mode` (`lettres`, `orthographe` : hamza, ة / ه, ى / ي ; `vocalisation` : signes exigés), ses `variantes` admises et ses `criteres` (expression ouverte : « À comparer », jamais une erreur automatique). Le corrigé dit ce qui est juste, montre la différence (par exemple quel point a été confondu), puis l'item revient sur une variante. Ne pas inventer d'obligation (formule d'adresse facultative, par exemple).
-- **Son** : une écoute a toujours sa voie sans son (« Écoute à vérifier », hors score) ; la translittération ne remplace pas une écoute. Écoute et reconnaissance à l'œil = compétences séparées. Les indications de prononciation des sons proches sont des approximations, marquées « à relire » par un arabophone ; l'enregistrement de l'élève n'est jamais noté.
+- **Son** : une écoute a toujours sa voie sans son (« Écoute à vérifier », hors score) ; la translittération ne remplace pas une écoute. Écoute et reconnaissance à l'œil = compétences séparées. Les indications de prononciation des sons proches sont des approximations, marquées « à relire » par un arabophone ; seuls les modèles de l'application sont à écouter.
 - **Ton** : vouvoiement ; observation exacte plutôt qu'encouragement automatique (« Regardez la position du point ») ; jamais de conclusion « vous maîtrisez » sans bilan réel.
 - **Album** (si la séance en a une) : 3 questions (globale, détail, réutilisation), écoute complète puis par phrase, traductions repliées.
 - **Mots** : avant d'écrire, lister les mots déjà appris, ceux de la séance (12 au plus) et ceux seulement expliqués en contexte (`glossaire`) ; tout exemple vient du relevé (sinon choisir un mot déjà attesté et le noter).
