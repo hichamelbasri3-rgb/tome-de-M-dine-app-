@@ -24,7 +24,7 @@ Protocole : `AGENTS.md`.
 ---
 
 ## MAD-001 — Audit indépendant des cinq pilotes V4 (et complément B-005)
-- Priorité : P0 · Statut : **À CORRIGER** (F1, point A de MAD-009) · Responsable actuel : Claude Code · Prochain intervenant : Astra
+- Priorité : P0 · Statut : **À AUDITER** (F1 corrigé avec le point A de MAD-009, 14 décembre 2026) · Responsable actuel : Astra · Prochain intervenant : Astra
 - Dépendances : aucune · Branche : `main` · Commit de référence : `8d7ba8f` (audité), corrections dans le commit `MAD-001 : …` qui suit · Pull Request : aucune (fusion par avance rapide, autorisée le 13 décembre 2026)
 - Diff à auditer : `git diff cd1f726..8d7ba8f`. `cd1f726` est la version d'avant la V4 ; les captures « avant » en viennent.
 
@@ -281,7 +281,7 @@ Trouvé pendant les corrections MAD-001, hors de leur périmètre (pilotes). Auc
 
 ## MAD-009 — Faire entendre et pratiquer l'arabe dans les leçons pilotes
 
-- P1 · **À CORRIGER** · Responsable actuel : Claude Code · Prochain intervenant : Astra.
+- P1 · **À AUDITER** (corrections A à E du contre-audit faites le 14 décembre 2026) · Responsable actuel : Astra · Prochain intervenant : Astra.
 - Travail direct dans `main`. Base de cadrage `2185ace`. Au lancement par le propriétaire, exécuter les trois étapes ci-dessous dans l'ordre, avec des commits distincts. Inutile d'attendre un nouvel ordre entre les étapes.
 - Périmètre limité à la correction des défauts connus, au lecteur commun et aux pilotes A-004 et B-001 avec deux corrections de quiz A-001. Ne pas lancer MAD-008, B-007, la généralisation des sons ou une refonte générale.
 - Lire les [reproductions MAD-001 et MAD-002](docs/audits/MAD-001_contre_audit.md), puis le [diagnostic et les exemples pédagogiques](docs/audits/MAD-009_audio_pedagogie.md). Les [29 cibles A-004](docs/audits/MAD-009_cibles_A-004.csv) sont le périmètre sonore initial. Une référence vide signifie que la question fournit le texte. Les références remplies indiquent des correspondances de texte uniquement.
@@ -320,8 +320,13 @@ Déposer le compte rendu dans `docs/audits/MAD-009_livraison.md`. Pour chaque ob
 - Tests : `F1avantDelai`, `MAD002calendrier`, `MAD009son`, `MAD009pedagogie`, `lecteur.test.mjs` ; toute la recette, l'affichage et les essais complets. Sorties : `docs/audits/preuves_MAD-009/`.
 - Rien n'est généralisé : sons et activités nouvelles seulement dans A-004, B-001 et A-001.
 
+### Corrections du contre-audit (Claude Code, 14 décembre 2026)
+- Compte rendu : [`docs/audits/MAD-009_corrections.md`](docs/audits/MAD-009_corrections.md) ; preuves avant/après : `docs/audits/preuves_MAD-009/corrections/`.
+- A (P0, F1) : décision d'écoute figée au premier envoi (papier : ouverture du modèle ; carte : « Voir la réponse »). B : B-001 sans son dit « travail des yeux et papier », corrigé rendu ; Mes erreurs ne reprend que les écoutes qui ont un son ici, raison gardée. C : départs différés et pause des suites annulés par tout arrêt ou nouveau son. D : protocole MAD-005 en deux listes (rappel, transfert vérifié par `work/v4/mad005_expositions.py`). E : ClArTTS, un locuteur homme.
+- Tests ajoutés : `F1corrigeTardif`, `C_sequence`, `B_modele`, `B_reprise`, 3 unitaires du lecteur. MAD-002 non touché.
+
 ### Prochaine action
-[Contre-audit MAD-009](docs/audits/MAD-009_contre_audit.md) — Corriger A à E, à commencer par le statut au premier envoi (F1). Conserver le calendrier validé et les 29 fichiers provisoires. MAD-004 peut commencer en parallèle. Enchaîner avec MAD-010 dans un commit distinct. Reporter MAD-005 jusqu’à correction du protocole, prise en compte de MAD-010 et validation humaine des pistes concernées.
+Astra contre-audite les corrections A à E (et MAD-010, livré dans le commit suivant). Historique : [contre-audit MAD-009](docs/audits/MAD-009_contre_audit.md) — Corriger A à E, à commencer par le statut au premier envoi (F1). Conserver le calendrier validé et les 29 fichiers provisoires. MAD-004 peut commencer en parallèle. Enchaîner avec MAD-010 dans un commit distinct. Reporter MAD-005 jusqu’à correction du protocole, prise en compte de MAD-010 et validation humaine des pistes concernées.
 
 ---
 

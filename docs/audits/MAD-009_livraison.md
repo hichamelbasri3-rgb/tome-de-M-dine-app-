@@ -1,5 +1,7 @@
 # MAD-009 : compte rendu de livraison (Claude Code, 13 décembre 2026)
 
+> **14 décembre 2026 :** corrections du contre-audit (A à E) dans [`MAD-009_corrections.md`](MAD-009_corrections.md).
+
 Trois commits distincts dans `main` :
 - étape 1 : `f671cd2` ;
 - étape 2 : `fe8a7a1` ;

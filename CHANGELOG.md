@@ -2,6 +2,14 @@
 
 Du plus récent au plus ancien. Détails et preuves dans `docs/`.
 
+## 14 décembre 2026 : MAD-009, corrections du contre-audit (A à E)
+- **A (P0, F1)** : une écoute est jugée recevable ou non **au premier envoi** de la réponse (sur papier : à l'ouverture du modèle ; carte d'écoute : à « Voir la réponse »). Un son qui finit pendant la lecture du corrigé ne change plus le score.
+- **B** : B-001 sans son pour le modèle : « Pas de son », lettres latines, travail sur papier, corrigé expliqué affiché. Mes erreurs ne reprend que les écoutes dont le texte a un son sur l'appareil ; les autres restent en attente, avec leur raison (pas de son, panne, lecture inachevée).
+- **C** : un arrêt, un changement d'écran ou un nouveau son annule aussi les lectures en attente (pause d'un dialogue, lecture automatique, paire de contraste).
+- **D** : protocole MAD-005 corrigé : liste de rappel et liste de transfert vérifiées par script ; observateur et application notés à part.
+- **E** : provenance de la voix de synthèse : ClArTTS, un seul locuteur, un homme.
+- Compte rendu : `docs/audits/MAD-009_corrections.md`. Cache `mam-2026-12-14-mad009-4`.
+
 ## 13 décembre 2026 : MAD-009, étape 3 (apprentissage autonome dans les pilotes)
 - **A-004** : 3e notion d'exemples « Entendre ح et خ » (حَ/خَ, حِ/خِ, حَالٌ/خَالٌ) ; écoute guidée puis syllabe nouvelle sans modèle ; dictée de syllabe (signes jugés) ; après une erreur, réécoute des deux sons, différence expliquée, puis autre exemple ; tuiles des dictées q7/q8 qui ne trahissent plus la réponse.
 - **B-001** : suite d'objets (répéter, répondre, demander مَا هَٰذَا؟, autre objet), clavier ou papier, correction qui dit pourquoi.

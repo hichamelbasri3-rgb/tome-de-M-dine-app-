@@ -11,12 +11,16 @@ export const cle = (t) => String(t || '').normalize('NFC').replace(/[؟?.!،,:;�
 export function creerLecteur({ creerAudio, synthese = null, Utterance = null, voix = () => null, vitesseVoix = () => 0.8, delai = 5000, pause = 600 } = {}) {
   const fichiers = new Map(); // clé → { fichier, statut, source }
   let courante = null;
+  // Départs en attente (pause entre deux répliques, lecture automatique d'un écran) : annulés par tout arrêt ou nouveau son (contre-audit MAD-009, C).
+  const differes = new Set();
+  const plusTard = (f, ms) => { const t = setTimeout(() => { differes.delete(t); f(); }, ms); differes.add(t); };
 
   const fichierDe = (t) => fichiers.get(cle(t)) || null;
   const disponible = (t) => !!fichierDe(t) || !!voix();
   const charger = (catalogue) => { fichiers.clear(); for (const s of Object.values(catalogue?.sons || {})) if (s?.ar && s.fichier) fichiers.set(cle(s.ar), s); };
 
   function arreter() {
+    differes.forEach(clearTimeout); differes.clear();
     const c = courante; courante = null;
     if (c && ['attente', 'en-cours'].includes(c.etat)) { c.etat = 'interrompue'; c.couper(); c.o.onInterrompu?.(); }
     try { synthese?.cancel(); } catch { /* */ }
@@ -76,11 +80,11 @@ export function creerLecteur({ creerAudio, synthese = null, Utterance = null, vo
     const un = () => {
       if (i >= textes.length) return o.onFin?.();
       const k = i;
-      l = jouer(textes[k], { vitesse: o.vitesse, onDebut: () => o.onLigne?.(k), onFin: () => { i++; setTimeout(un, 300); }, onEchec: (r) => o.onEchec?.(r, k), onInterrompu: o.onInterrompu });
+      l = jouer(textes[k], { vitesse: o.vitesse, onDebut: () => o.onLigne?.(k), onFin: () => { i++; plusTard(un, 300); }, onEchec: (r) => o.onEchec?.(r, k), onInterrompu: o.onInterrompu });
     };
     un();
     return { arreter: () => { i = textes.length; arreter(); } };
   }
 
-  return { charger, jouer, suite, arreter, disponible, fichierDe, nombre: () => fichiers.size, courante: () => courante };
+  return { charger, jouer, suite, arreter, plusTard, disponible, fichierDe, nombre: () => fichiers.size, courante: () => courante };
 }

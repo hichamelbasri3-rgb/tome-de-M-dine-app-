@@ -3,7 +3,7 @@
 Généré à partir de `app/content/fr/sons.json` (`python3 -I scripts/sons.py verifier` pour le recontrôler).
 
 ## Provenance et droits (tous les fichiers)
-- **Source** : synthèse vocale locale, moteur Piper 1.9.1, voix `ar_JO-clartts-medium` (corpus ClArTTS, arabe classique, une locutrice), téléchargée une fois depuis Hugging Face avec l'accord du propriétaire (13 décembre 2026). Somme sha256 de la voix : `51b34b7b88800a6c76ec6e7ea9a6f968b7c8a76803ca7cf4410b0fc801bc8a09`.
+- **Source** : synthèse vocale locale, moteur Piper 1.9.1, voix `ar_JO-clartts-medium` (corpus ClArTTS, arabe classique, un seul locuteur, un homme : environ 12 h extraites d'un livre audio LibriVox, selon le résumé de l'article ClArTTS, arXiv 2303.00069 ; vérifié le 14 décembre 2026, site www.clartts.com injoignable depuis l'environnement de Claude Code), téléchargée une fois depuis Hugging Face avec l'accord du propriétaire (13 décembre 2026). Somme sha256 de la voix : `51b34b7b88800a6c76ec6e7ea9a6f968b7c8a76803ca7cf4410b0fc801bc8a09`.
 - **Droits** : licence CC BY 4.0 selon la fiche du modèle. Attribution due : corpus ClArTTS et voix Piper. Aucun texte envoyé à un service ; aucune dépense.
 - **Texte** : uniquement les cibles de `docs/audits/MAD-009_cibles_A-004.csv` (noms de lettres, syllabes, mots déjà présents dans A-004). Aucun texte de livre.
 - **Traitement** : phonèmes écrits par `scripts/sons.py` (le phonétiseur par défaut perdait le tanwīn et allongeait les brèves) ; voyelle des syllabes calibrée (brève ≈ 0,15 s, longue ≈ 0,34 s, rapport ≥ 1,8) ; volume normalisé à −16 LUFS ; MP3 mono 96 kbit/s.

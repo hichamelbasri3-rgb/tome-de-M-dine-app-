@@ -78,3 +78,22 @@ test('disponible : fichier ou voix', () => {
   assert.equal(lecteur({}, 'absente').disponible('كِتَابٌ'), false);
   assert.equal(lecteur({}, 'parle').disponible('كِتَابٌ'), true);
 });
+// Contre-audit MAD-009, C : un arrêt ou une nouvelle lecture annule aussi ce qui attendait de partir (pause d'une suite, départ différé).
+const voixImmediate = (dits) => ({ synthese: { cancel() {}, speak(u) { dits.push(u.text); u.onstart?.(); u.onend?.(); } }, Utterance: class { constructor(t) { this.text = t; } }, voix: () => ({ lang: 'ar-SA' }) });
+test('suite arrêtée pendant la pause : la réplique suivante ne part pas', async () => {
+  const dits = [], l = creerLecteur({ creerAudio: () => ({}), ...voixImmediate(dits) });
+  l.suite(['premier', 'second']); await attendre(100); l.arreter(); await attendre(500);
+  assert.deepEqual(dits, ['premier']);
+});
+test('nouveau son pendant la pause : l’ancienne suite ne reprend pas', async () => {
+  const dits = [], l = creerLecteur({ creerAudio: () => ({}), ...voixImmediate(dits) });
+  l.suite(['premier', 'second']); await attendre(100); l.jouer('nouveau'); await attendre(500);
+  assert.deepEqual(dits, ['premier', 'nouveau']);
+});
+test('suite laissée à elle-même : intacte ; départ différé annulé par un arrêt', async () => {
+  const dits = [], l = creerLecteur({ creerAudio: () => ({}), ...voixImmediate(dits) });
+  await new Promise((ok) => l.suite(['un', 'deux', 'trois'], { onFin: ok }));
+  assert.deepEqual(dits, ['un', 'deux', 'trois']);
+  l.plusTard(() => l.jouer('tardif'), 50); l.arreter(); await attendre(120);
+  assert.deepEqual(dits, ['un', 'deux', 'trois']);
+});
