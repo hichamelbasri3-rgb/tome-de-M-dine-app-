@@ -1,0 +1,16 @@
+ok    copie intacte : couverture complète
+cibles prévues : 3 | fichiers décodables et non muets : 3 | approuvés par un humain : 0 | exclusions justifiées : 61
+problemes: aucun
+ok    copie intacte : verifier vert sur L01.nom, L02.a, L02.aa
+ok    piste supprimée : refusée
+cibles prévues : 2 | fichiers décodables et non muets : 1 | approuvés par un humain : 0 | exclusions justifiées : 61
+L02.a : illisible : /tmp/tmp0oxgj7zl/app/sons/L02.a.mp3 : ['Error opening input files: Invalid argument']
+ok    fichier corrompu (empreinte mise à jour) : refusé par verifier
+cibles prévues : 2 | fichiers décodables et non muets : 1 | approuvés par un humain : 0 | exclusions justifiées : 61
+L02.a : muet (-91.0 dB)
+ok    fichier muet : refusé par verifier
+ok    fichier modifié sans mise à jour du catalogue : refusé
+ok    son au mauvais texte (erreur de correspondance) : refusé
+ok    son sans cible : refusé
+ok    nouvelle séance avec un arabe écoutable sans son : refusée
+0 échec

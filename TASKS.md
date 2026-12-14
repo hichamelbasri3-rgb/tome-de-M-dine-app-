@@ -244,7 +244,7 @@ Lancer automatiquement les contrôles sans navigateur à chaque push :
 
 ## MAD-004 — Relecture par un arabophone
 - Priorité : P1 · Statut : **BLOQUÉ** (il faut un relecteur) · Responsable actuel : propriétaire · Prochain intervenant : relecteur
-- Références : `docs/v4/validation_linguistique.md` (167 segments nouveaux) ; `docs/v4/referentiel_audio.md` (696 cibles historiques, à actualiser par MAD-011, aucun MP3 approuvé) ; points « à relire » (ر A-006, emphatiques A-009, غ A-010).
+- Références : `docs/v4/validation_linguistique.md` (167 segments nouveaux) ; `docs/v4/referentiel_audio.md` (699 pistes historiques, régénéré par MAD-011 : 698 lues par un fichier intégré, aucun approuvé ; inventaire complet `docs/audits/MAD-011_inventaire.csv`) ; points « à relire » (ر A-006, emphatiques A-009, غ A-010).
 
 ---
 
@@ -352,7 +352,7 @@ Astra contre-audite les [corrections des points 1 à 4](docs/audits/MAD-009_010_
 
 ## MAD-011 — Audio intégré complet, voix masculine neutre et commandes d'écoute
 
-- Priorité : P0 (bloque l'usage autonome et toute nouvelle séance) · Statut : **PRÊT** · Responsable actuel : Claude Code · Prochain intervenant : Claude Code.
+- Priorité : P0 (bloque l'usage autonome et toute nouvelle séance) · Statut : **À AUDITER** · Responsable actuel : Astra · Prochain intervenant : Astra (contre-audit).
 - Branche : `main` · Commit de référence : `de52398` (code fonctionnel `5bd85c7`) · Pull Request : aucune.
 - Dépendances : conserver les acquis MAD-001/MAD-002/F1 et les corrections MAD-009/MAD-010 ; leur contre-audit indépendant reste ouvert. MAD-004 (validation humaine) reste distinct de la réalisation technique. Le propriétaire autorise ici l'extension audio aux contenus existants, pas de nouvelles leçons, de dépense ou de publication.
 - Diagnostic reproductible : [MAD-011_diagnostic_audio.md](docs/audits/MAD-011_diagnostic_audio.md).
@@ -386,6 +386,14 @@ L'élève doit entendre immédiatement la prononciation exacte du texte arabe en
 
 Pas encore exécutés pour MAD-011 : cadrage Astra uniquement. Baseline du diagnostic : 29 MP3 sur le pilote (21 noms/syllabes + 8 textes), 3/29 noms de lettres, 0/79 mots distincts des fiches alphabet, 2/75 entrées non-lettres de `mots.json` couvertes par correspondance exacte du lecteur, 0/83 phrases, 0/97 mots hors livre, 0 approbation humaine. Le bilan de Claude pour MAD-009/010 ne couvre que les 29 fichiers existants.
 
+**Livraison Claude Code (14 décembre 2026)** : [MAD-011_livraison.md](docs/audits/MAD-011_livraison.md), preuves `docs/audits/preuves_MAD-011/`.
+- C1 : 1 474 cibles inventoriées (`MAD-011_inventaire.csv`), 1 474 fichiers présents, décodables, non muets, au bon texte ; 61 exclusions justifiées (aucun haut-parleur, sauf phrases à trou jamais lues) ; rapport par catégorie, par séance 26/26 et par écran (`MAD-011_couverture.md`) ; `build_contenu.py` refuse toute cible sans son ; `scripts/test_sons.py` (piste supprimée, corrompue, muette, modifiée, mauvais texte, son sans cible, séance sans son) : 0 échec.
+- C2 : une voix (Piper ClArTTS, homme) ; licences et corrections phonétiques documentées ; brève 0,15 s / longue 0,34 s contrôlées sur 81 paires ; échantillon envoyé, avis du propriétaire en attente ; générés 1 474, valides 1 474, écoutés 0, approuvés 0.
+- C3 : `speechSynthesis` absent puis piégé : jamais appelé (unitaires, `MAD011`, essais complets) ; pistes absente, illisible, lente, interrompue, tardive : jamais créditées (F1) ; 0 appel au micro ; anciens tests adaptés avec justification.
+- C4 : `MAD011` : 53 écrans, 1 145 haut-parleurs, 831 vrais clics au bon fichier, 0 indisponible, lent et ×3 ; captures avant/après 390 px clair et 320 px sombre.
+- C5 : 1 474 / 1 474 sons lus hors ligne après installation, morceau servi en 206 ; `MAJ` depuis 9de4849 et 5bd85c7 sans perte. Safari, iPhone et Android réels : restent à valider.
+- C6 : contenu, défauts V4, profils, unitaires 76/76, T01-T20 20/20, cas nommés 53/53 et `MAD011`, affichage 0 défaut, essais complets ordinateur et iPhone SE simulé (26 séances, 0 voix de l'appareil, 0 son indisponible, 0 micro).
+
 ### Prochaine action
 
-Claude exécute MAD-011 par lots dans cet ordre, preuves et commits distincts (inventaire/voix ; alphabet et A ; B/R et écrans communs ; contrôles/cache). Ne pas s'arrêter à un nouveau pilote ou à la simple présence des boutons. Si une validation de timbre, un blocage de droits, de qualité ou un vrai appareil est indispensable, l'indiquer précisément ; poursuivre le travail indépendant possible. Tenir à jour une fiche de reprise `docs/audits/MAD-011_reprise.md` si nécessaire pour éviter la perte de contexte. À la fin, déposer `docs/audits/MAD-011_livraison.md` et les preuves, actualiser la fiche, STATUS, CHANGELOG, ARCHITECTURE, la vraie VERSION du service worker et le relais unique ; pousser dans main, passer **À AUDITER** et transmettre à Astra. Ne lancer ni B-007, ni MAD-008, ni publication/mise à jour de la page d'essai, ni dépense. L'approbation humaine MAD-004 et la validation du propriétaire restent requises.
+Astra contre-audite MAD-011 (C1 à C6) sur `main`. Le propriétaire donne son avis sur le timbre (`docs/audits/MAD-011_echantillon/`). MAD-004 (écoute par un arabophone) reste requis avant toute validation des sons. Ne lancer ni B-007, ni MAD-008, ni publication.
