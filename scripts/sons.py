@@ -20,10 +20,10 @@ import re
 import subprocess
 import sys
 import tempfile
+import unicodedata
 import wave
 
 RACINE = pathlib.Path(__file__).resolve().parent.parent
-CIBLES = RACINE / 'docs' / 'audits' / 'MAD-009_cibles_A-004.csv'
 DOSSIER = RACINE / 'app' / 'sons'
 CATALOGUE = RACINE / 'app' / 'content' / 'fr' / 'sons.json'
 VOIX = {
@@ -37,70 +37,123 @@ VOIX = {
 # ---------- Arabe vocalisé → phonèmes (alphabet de la voix : celui d'espeak-ng « ar ») ----------
 # Écrit pour MADINA : espeak-ng supprime le tanwīn et allonge une syllabe brève isolée (حَ → ħaːʔ), ce qui
 # trahirait la leçon. Ici, chaque signe écrit est prononcé ; un signe inconnu arrête tout (rien d'inventé).
+# MAD-011 : tā’ marbūṭa, article (lettres solaires et lunaires), hamzat al-waṣl (prononcée en tête, liée ailleurs),
+# alif maqṣūra, alif madda, alif de prolongation sans fatha écrite (écriture des livres), alif muet après wāw final.
 CONS = {'ب': 'b', 'ت': 't', 'ث': 'θ', 'ج': 'dʒ', 'ح': 'ħ', 'خ': 'χ', 'د': 'd', 'ذ': 'ð', 'ر': 'r', 'ز': 'z', 'س': 's',
         'ش': 'ʃ', 'ص': 'sˤ', 'ض': 'dˤ', 'ط': 'tˤ', 'ظ': 'ðˤ', 'ع': 'ʕ', 'غ': 'ɣ', 'ف': 'f', 'ق': 'q', 'ك': 'k', 'ل': 'l',
-        'م': 'm', 'ن': 'n', 'ه': 'h', 'و': 'w', 'ي': 'j', 'ء': 'ʔ', 'أ': 'ʔ', 'إ': 'ʔ', 'ؤ': 'ʔ', 'ئ': 'ʔ'}
+        'م': 'm', 'ن': 'n', 'ه': 'h', 'و': 'w', 'ي': 'j', 'ء': 'ʔ', 'أ': 'ʔ', 'إ': 'ʔ', 'ؤ': 'ʔ', 'ئ': 'ʔ', 'ة': 't'}
 VOY = {'َ': 'a', 'ُ': 'u', 'ِ': 'i'}
 TANWIN = {'ً': 'an', 'ٌ': 'un', 'ٍ': 'in'}
-SUKUN, CHADDA, ALIF, ALIF_SUSCRIT = 'ْ', 'ّ', 'ا', 'ٰ'
-PONCT = '؟?.!،,:'
+SUKUN, CHADDA, ALIF, ALIF_SUSCRIT, WASLA, MADDA, MAQSURA = 'ْ', 'ّ', 'ا', 'ٰ', 'ٱ', 'آ', 'ى'
+SIGNES = set(VOY) | set(TANWIN) | {SUKUN, CHADDA, ALIF_SUSCRIT}
+PONCT = '؟?.!'
+PAUSE = '،,:—←→≠/'  # pause intérieure (ponctuation, flèches et signes des schémas) : le mot suivant repart comme en tête (hamzat al-waṣl prononcée)
 
 
-def syllabes_de(mot):
-    """Un mot vocalisé → liste de syllabes [(attaque, noyau, coda)] ; noyau 'a', 'aː', 'ai'…"""
-    unites = []  # (consonne, voyelle) ; voyelle '' = soukoun
-    i, n = 0, len(mot)
-    while i < n:
-        c = mot[i]
-        i += 1
-        if c == ALIF and unites and unites[-1][1] in ('a', 'an'):  # alif de prolongation (ou support du tanwīn -an)
-            if unites[-1][1] == 'a':
-                unites[-1] = (unites[-1][0], 'aː')
-            continue
-        if c == 'ى' and unites and unites[-1][1] == 'a':
-            unites[-1] = (unites[-1][0], 'aː')
-            continue
-        if c not in CONS:
+def grappes(mot):
+    """Lettre + ses signes : [(lettre, [signes])] ; un caractère inconnu arrête tout."""
+    g = []
+    for c in mot:
+        if c in SIGNES:
+            if not g:
+                raise ValueError(f'signe sans lettre dans {mot!r}')
+            g[-1][1].append(c)
+        elif c in CONS or c in (ALIF, WASLA, MADDA, MAQSURA):
+            g.append((c, []))
+        else:
             raise ValueError(f'lettre non traitée : {c!r} dans {mot!r}')
-        cons, voy, double = CONS[c], None, False
-        while i < n and mot[i] in VOY or i < n and mot[i] in TANWIN or i < n and mot[i] in (SUKUN, CHADDA, ALIF_SUSCRIT):
-            s = mot[i]
-            i += 1
-            if s == CHADDA:
-                double = True
-            elif s == SUKUN:
+    return g
+
+
+def unites_de(mot, tete=True):
+    """Mot vocalisé → [(consonne, voyelle)] ; voyelle '' = soukoun, 'aː' longue, 'ai' diphtongue, 'an' tanwīn.
+    tete : le mot commence l'énoncé (ou suit une pause) ; sinon l'alif de liaison (waṣl) se tait."""
+    g, u, article = grappes(mot), [], False
+    sans = lambda s: not any(x in s for x in (*VOY, *TANWIN, SUKUN, ALIF_SUSCRIT))
+    # alif sans signe suivi du lām de l'article (lām sans voyelle) : waṣl, pas une ā longue (وَالْبَيْتُ, بِالشَّمْسِ)
+    lam_article = lambda k: k < len(g) and g[k][0] == 'ل' and not any(x in g[k][1] for x in (*VOY, *TANWIN)) and k + 1 < len(g)
+    k = 0
+    while k < len(g):
+        c, s = g[k]
+        k += 1
+        if c == MADDA:  # آ = hamza + ā longue
+            u.append(('ʔ', 'aː'))
+            continue
+        # alif sans signe après une voyelle, devant une consonne à soukoun : waṣl au milieu du mot (الِاجْتِمَاعِيُّ)
+        if c in (ALIF, WASLA) and u and sans(s) and u[-1][1] in ('a', 'i', 'u') and k < len(g) and SUKUN in g[k][1]:
+            continue
+        if c in (ALIF, WASLA) and (not u or sans(s) and lam_article(k) and u[-1][1] in ('a', 'i', 'u')):
+            article = lam_article(k)
+            if not u and tete:  # en tête : hamza d'appui
+                v = next((VOY[x] for x in s if x in VOY), None)
+                u.append(('ʔ', v or ('a' if article else 'i')))
+            continue  # ailleurs : muet, la consonne suivante se lie à ce qui précède
+        if c in (ALIF, MAQSURA):
+            if not u:
+                raise ValueError(f'alif inattendu dans {mot!r}')
+            p, v = u[-1]
+            if v == 'an':  # support du tanwīn -an (كِتَابًا, هُدًى)
+                continue
+            if v in ('a', None):  # alif de prolongation (fatha écrite ou sous-entendue)
+                u[-1] = (p, 'aː')
+                continue
+            if v == 'uː' and c == ALIF and k == len(g):  # alif muet après wāw final (كَتَبُوا)
+                continue
+            raise ValueError(f'alif inattendu après {p}{v} dans {mot!r}')
+        cons, voy, double = CONS[c], None, CHADDA in s
+        for x in s:
+            if x == SUKUN:
                 voy = ''
-            elif s == ALIF_SUSCRIT:
+            elif x == ALIF_SUSCRIT:
                 voy = 'aː'
-            else:
-                voy = VOY.get(s) or TANWIN[s]
+            elif x in VOY:
+                voy = VOY[x]
+            elif x in TANWIN:
+                voy = TANWIN[x]
+        if c == 'ة' and voy is None and k == len(g):  # tā’ marbūṭa sans signe, en fin : h à la pause
+            cons, voy = 'h', ''
+        if c == 'ل' and article and voy is None:  # lām de l'article : muette devant une lettre doublée (solaire)
+            article = False
+            if CHADDA in g[k][1]:
+                continue
+            voy = ''
+        article = False
         # و / ي sans voyelle propre : voyelle longue après damma / kasra, diphtongue après fatha
-        if voy in (None, '') and c in 'وي' and unites and unites[-1][1] in ('u', 'i', 'a'):
-            v = unites[-1][1]
+        if voy in (None, '') and c in 'وي' and u and u[-1][1] in ('u', 'i', 'a'):
+            v = u[-1][1]
             if (c, v) in (('و', 'u'), ('ي', 'i')):
-                unites[-1] = (unites[-1][0], v + 'ː')
+                u[-1] = (u[-1][0], v + 'ː')
                 continue
-            if v == 'a':
-                unites[-1] = (unites[-1][0], 'a' + ('u' if c == 'و' else 'i'))
+            if v == 'a' and not (k < len(g) and g[k][0] in (ALIF, MAQSURA)):
+                u[-1] = (u[-1][0], 'a' + ('u' if c == 'و' else 'i'))
                 continue
-        if voy is None:
+        if voy is None and not (k < len(g) and g[k][0] in (ALIF, MAQSURA) and sans(g[k][1])):
             raise ValueError(f'consonne sans signe : {c!r} dans {mot!r} (écrire la voyelle ou le soukoun)')
         if double:
-            unites.append((cons, ''))
-        unites.append((cons, voy))
-    # syllabes : chaque voyelle ouvre une syllabe ; une consonne sans voyelle ferme la précédente
-    syl = []
-    for cons, voy in unites:
+            u.append((cons, ''))
+        u.append((cons, voy))
+    return u
+
+
+def syllabes_de(mot, tete=True):
+    """Un mot vocalisé → (consonnes liées au mot précédent, [(attaque, noyau, coda)])."""
+    orphelines, syl = '', []
+    for cons, voy in unites_de(mot, tete):
+        if voy is None:
+            raise ValueError(f'voyelle manquante dans {mot!r}')
         if voy == '':
-            if not syl:
+            if syl:
+                syl[-1][2] += cons
+            elif tete:
                 raise ValueError(f'mot qui commence par deux consonnes : {mot!r}')
-            syl[-1][2] += cons
-        else:
-            fin = voy[-1] == 'n' and voy in ('an', 'un', 'in')
-            syl.append([cons, voy[0] if fin else voy, ''])
-            if fin:
-                syl[-1][2] = 'n'
-    return syl
+            else:
+                orphelines += cons  # waṣl : la consonne ferme la syllabe du mot précédent
+            continue
+        fin = voy in ('an', 'un', 'in')
+        syl.append([cons, voy[0] if fin else voy, 'n' if fin else ''])
+    if not syl:
+        raise ValueError(f'mot sans voyelle : {mot!r}')
+    return orphelines, syl
 
 
 def accent(syl):
@@ -113,15 +166,55 @@ def accent(syl):
     return len(syl) - 3
 
 
+def allah(m, tete):
+    """Nom de Dieu (lām emphatique, ā longue souvent non écrite) : (consonnes liées, reste) ou None."""
+    nu = re.sub('[ً-ْٰ]', '', m)
+    fin = {'ُ': 'u', 'ِ': 'i', 'َ': 'a'}.get(next((x for x in reversed(m) if x in VOY), ''), '')
+    if nu == 'الله':
+        return ('', 'ʔallˤˈaːh' + fin) if tete else ('l', 'lˤˈaːh' + fin)
+    if nu == 'لله':
+        return '', 'lillˤˈaːh' + fin
+    return None
+
+
 def phonemes(texte):
     """Texte arabe vocalisé (un ou plusieurs mots) → chaîne de phonèmes pour la voix."""
-    mots = [m.strip(PONCT) for m in texte.split()]
-    sortie = []
-    for m in filter(None, mots):
-        syl = syllabes_de(m)
-        k = accent(syl)
-        sortie.append(''.join(a + ('ˈ' if j == k else '') + v + c for j, (a, v, c) in enumerate(syl)))
-    return ' '.join(sortie) + ('?' if re.search(r'[؟?]\s*$', texte) else '.')
+    texte = re.sub('[٠-٩]', '', unicodedata.normalize('NFC', texte))  # chiffre à côté du nom du nombre : le mot suffit
+    question = bool(re.search(r'[؟?]\s*$', texte))
+    texte = re.sub(r'[.!؟?](?=\s*\S)', ' , ', texte)  # fin de phrase à l'intérieur d'un texte : pause
+    for p in PAUSE:
+        texte = texte.replace(p, ' , ')
+    sortie, tete, avant = [], True, ''
+    for brut in texte.split():
+        m = brut.strip(PONCT)
+        if m == ',':
+            if sortie and sortie[-1] != ',':
+                sortie.append(',')
+            tete = True
+            continue
+        if not m:
+            continue
+        a = allah(m, tete)
+        if a:
+            orph, corps = a
+        else:
+            orph, syl = syllabes_de(m, tete)
+            k = accent(syl)
+            corps = ''.join(x + ('ˈ' if j == k else '') + v + c for j, (x, v, c) in enumerate(syl))
+        if orph:  # waṣl : liée au mot précédent (voyelle longue abrégée ; voyelle d'appui après une consonne)
+            prec = sortie.pop()
+            if prec.endswith('ː'):
+                prec = prec[:-1]
+            elif prec[-1] not in 'aiu':
+                prec += 'a' if avant == 'مِنْ' else 'i'
+            corps = prec + orph + corps
+        sortie.append(corps)
+        tete, avant = False, m
+    while sortie and sortie[-1] == ',':
+        sortie.pop()
+    if not sortie:
+        raise ValueError(f'rien à prononcer : {texte!r}')
+    return ' '.join(sortie).replace(' ,', ',') + ('?' if question else '.')
 
 
 def test():
@@ -131,9 +224,16 @@ def test():
         'خَالٌ': 'χˈaːlun.', 'حَالٌ': 'ħˈaːlun.', 'جَيْبٌ': 'dʒˈaibun.', 'تَحْتَ': 'tˈaħta.',
         'مِفْتَاحٌ': 'miftˈaːħun.', 'بِخَيْرٍ': 'biχˈairin.', 'حَبِيبٌ': 'ħabˈiːbun.', 'خَابَ': 'χˈaːba.',
         'مَا هَٰذَا؟': 'mˈaː hˈaːðaː?', 'كِتَابٌ': 'kitˈaːbun.', 'قَلَمٌ': 'qˈalamun.', 'مُحَمَّدٌ': 'muħˈammadun.',
+        # MAD-011 : article, waṣl, tā’ marbūṭa, alif sans fatha écrite, nom de Dieu, pauses, chiffres
+        'الْبَيْتُ': 'ʔalbˈaitu.', 'الشَّمْسُ': 'ʔaʃʃˈamsu.', 'فِي الْبَيْتِ': 'fˈilbˈaiti.', 'وَالْقَلَمُ': 'walqˈalamu.',
+        'بِالْقَلَمِ': 'bilqˈalami.', 'مَدْرَسَةٌ': 'madrˈasatun.', 'مَدِينَة': 'madˈiːnah.', 'بابٌ': 'bˈaːbun.', 'إِلى': 'ʔˈilaː.',
+        'هُدًى': 'hˈudan.', 'كَتَبُوا': 'kˈatabuː.', 'آمِنٌ': 'ʔˈaːminun.', 'اسْمٌ': 'ʔˈismun.', 'مَا اسْمُكَ؟': 'mˈasmˈuka?',
+        'مِنْ الْبَيْتِ': 'mˈinalbˈaiti.', 'الْحَمْدُ لِلَّهِ': 'ʔalħˈamdu lillˤˈaːhi.', 'السَّلَامُ عَلَيْكُمْ': 'ʔassalˈaːmu ʕalˈaikum.',
+        'التَّوَاصُلِ الِاجْتِمَاعِيِّ': 'ʔattawˈaːsˤuli lidʒtimaːʕˈijji.', 'كَيْفَ حَالُكَ — بِخَيْرٍ': 'kˈaifa ħˈaːluka, biχˈairin.',
+        'قَلَمٌ ← الْقَلَمُ': 'qˈalamun, ʔalqˈalamu.', 'وَاحِدٌ ١': 'wˈaːħidun.', 'هَٰذَا حَجَرٌ.ذَٰلِكَ حَجَرٌ.': 'hˈaːðaː ħˈadʒarun, ðˈaːlika ħˈadʒarun.',
     }
     fautes = [f'{t} → {phonemes(t)} au lieu de {a}' for t, a in attendu.items() if phonemes(t) != a]
-    for faux in ('حلم', 'ال', 'حَلxٌ'):
+    for faux in ('حلم', 'ال', 'حَلxٌ', 'هذا', 'ذلِكَ', 'رْدٌ'):
         try:
             phonemes(faux)
             fautes.append(f'{faux} accepté sans signe')
@@ -141,6 +241,128 @@ def test():
             pass
     print('\n'.join(fautes) or f'convertisseur : {len(attendu)} cas justes, signes manquants refusés')
     return not fautes
+
+
+# ---------- Inventaire (MAD-011) : tout l'arabe que l'application fait entendre, tiré du contenu actuel ----------
+CONTENU = RACINE / 'app' / 'content' / 'fr'
+INVENTAIRE = RACINE / 'docs' / 'audits' / 'MAD-011_inventaire.csv'
+AR = re.compile(r'[ء-ي]')
+LATIN = re.compile(r'[A-Za-zÀ-ÿ]')
+FRAGMENT = re.compile(r'([؀-ۿ][؀-ۿ\sً-ْٰ،؟]*)')  # même découpage que mixte() dans app.js
+# Champs où l'application pose un haut-parleur ou lance la lecture (app.js : boutonSon, parler, suite, dictées) :
+# le reste de l'arabe affiché s'écoute en le touchant (rendreEcoutable).
+BOUTONS = re.compile(r'(contenu\[\]\.(ar|audio|mot|paires\[\]\[\])|exemples_corriges\[\]\.items\[\]\.(ar|contraste\.ar)'
+                     r'|aides\[\]\.exemple\.ar|\.(audio|modele|question)$|(exercices\[\]\.items|quiz|rappel|a_toi|inedite|devinette|album\.questions)(\[\])?\.ar$'
+                     r'|compare\.paires\[\]\[\]|^S\.mots\[\]\.ar|^mots\.(mots|hors_livre)\[\]\.ar|^alphabet\.lettres\[\]\.(mots\[\]\.ar|exemple\.ar))')
+
+
+def cle(t):
+    """Même clé que le lecteur (app/lecteur.js) : NFC, ponctuation retirée, espaces réduits ; les signes restent."""
+    return re.sub(r'\s+', ' ', re.sub(r'[؟?.!،,:;«»"“”✎٠-٩]', '', unicodedata.normalize('NFC', str(t)))).strip()
+
+
+def exclusion(t):
+    """Raison pour laquelle un texte arabe n'a pas de fichier, ou None s'il doit en avoir un."""
+    if re.search(r'[_…]', t):
+        return 'phrase à trou (jamais lue : la réponse s\'entendrait)'
+    if 'ـ' in t or re.fullmatch(r'[\s/،,ء-ي]+', t) and all(len(w) == 1 for w in re.split(r'[\s/،,]+', t.strip()) if w):
+        return 'lettre nue ou forme de lettre (le haut-parleur joue le nom de la lettre)'
+    if re.match(r'^\s*[\u0621-\u064A][\u064B-\u0650\u0651]*\u0652', t):
+        return 'morceau de mot qui commence par un soukoun (le mot entier s\'écoute)'
+    if re.search(r'[+=()0-9]', t):
+        return 'schéma avec symboles (chaque mot a son propre son)'
+    return None
+
+
+def pistes_lettre(f):
+    """Pistes d'une fiche de lettre (mêmes que pistesLettre et seriesSons dans app.js) : [(suffixe d'id, texte, usage)]."""
+    l, B = f['lettre'], ['َ', 'ُ', 'ِ']
+    p = [('nom', f['nom_ar'], 'nom')]
+    if l == 'ا':
+        return p + [(None, x, 'longue') for x in ('بَا', 'تَا', 'سَا')]
+    if l == 'ء':
+        return p + [(s, x, 'breve') for s, x in zip(('a', 'u', 'i'), ('أَ', 'أُ', 'إِ'))] + [(None, x, 'soukoun') for x in ('بَأْ', 'سَأْ')]
+    return (p + [(s, l + v, 'breve') for s, v in zip(('a', 'u', 'i'), B)]
+            + [(s, l + v, 'longue') for s, v in zip(('aa', 'uu', 'ii'), ('َا', 'ُو', 'ِي'))]
+            + [(s, x, 'soukoun') for s, x in zip(('as', 'us', 'is'), (f'أَ{l}ْ', f'أُ{l}ْ', f'إِ{l}ْ'))]
+            + [(s, x, 'tanwin') for s, x in zip(('un', 'an', 'in'), (f'{l}ٌ', f'{l}ًا', f'{l}ٍ'))]
+            + [(s, x, 'chadda') for s, x in zip(('ac', 'uc', 'ic'), (f'أَ{l}َّ', f'أُ{l}ُّ', f'إِ{l}ِّ'))])
+
+
+def inventaire():
+    """Cibles écoutables : [{id, ar, cle, usage, mode, ou: {écrans}}] dédupliquées par clé du lecteur, plus les exclusions."""
+    cibles, exclus, ancien = {}, {}, {cle(s['ar']): i for i, s in lire_catalogue()['sons'].items()}
+
+    def ajouter(t, usage, ou, mode, ident=None):
+        t = unicodedata.normalize('NFC', t.replace('✎', '').strip())
+        k = cle(t)
+        if not k or not AR.search(k):
+            return
+        r = exclusion(t)
+        if not r:
+            try:
+                phonemes(t)
+            except ValueError as e:  # rien d'inventé : un texte sans toutes ses voyelles n'est pas lu
+                r = f'voyelles incomplètes, non lu ({e})'
+        if r:
+            x = exclus.setdefault(k, {'ar': t, 'raison': r, 'ou': set(), 'mode': mode})
+            x['ou'].add(ou)
+            if mode == 'bouton':
+                x['mode'] = 'bouton'
+            return
+        if k not in cibles:
+            ident = ident or ancien.get(k) or 'T' + hashlib.sha1(k.encode()).hexdigest()[:10]
+            cibles[k] = {'id': ident, 'ar': t, 'cle': k, 'usage': usage, 'mode': mode, 'ou': set()}
+        c = cibles[k]
+        c['ou'].add(ou)
+        if mode == 'bouton':
+            c['mode'] = 'bouton'
+
+    # 1. Alphabet : nom, syllabes (brèves, longues, soukoun, tanwīn, chadda), contrastes, mots des fiches
+    alpha = json.loads((CONTENU / 'alphabet.json').read_text(encoding='utf-8'))
+    # ا et ء en dernier : leurs pistes (بَا, أَ…) prennent l'identifiant de la syllabe de la lettre concernée
+    for n, f in sorted(enumerate(alpha['lettres'], 1), key=lambda x: x[1]['lettre'] in 'اء'):
+        for suffixe, t, usage in pistes_lettre(f):
+            ajouter(t, usage, f'alphabet/{n}', 'bouton', suffixe and f'L{n:02d}.{suffixe}')
+    for n, f in enumerate(alpha['lettres'], 1):  # contrastes après toutes les pistes : سَ garde l'identifiant de س
+        for x in f.get('confusions', {}).get('son', []):
+            for y in (f['lettre'], x):
+                ajouter(f"{'أ' if y == 'ء' else y}َ", 'breve', f'alphabet/{n} (contraste)', 'bouton')
+    # 2. Tout l'arabe du contenu : séances, épreuves, lexique
+    def parcourir(o, chemin, ou):
+        if isinstance(o, dict):
+            for k2, v in o.items():
+                parcourir(v, f'{chemin}.{k2}', ou)
+            if chemin.endswith('contenu[]') and o.get('t') == 'decomposition' and o.get('sens'):
+                ajouter(''.join(p['ar'] for p in o['parties']), 'mot', ou + ' (mot à mot)', 'bouton')
+            if chemin.endswith('.album') and isinstance(o.get('ar'), str):
+                ajouter(o['ar'].replace('\n', ' '), 'texte', ou + ' (album, texte entier)', 'bouton')
+                for ligne in o['ar'].split('\n'):
+                    ajouter(ligne, 'phrase', ou + ' (album)', 'bouton')
+                    for w in ligne.split():
+                        ajouter(w, 'mot', ou + ' (album, mot touché)', 'toucher')
+        elif isinstance(o, list):
+            for v in o:
+                parcourir(v, chemin + '[]', ou)
+        elif isinstance(o, str) and AR.search(o):
+            if chemin.endswith('.album.ar'):
+                return
+            if LATIN.search(o):  # texte mêlé : chaque passage arabe s'affiche seul et se touche
+                for frag in FRAGMENT.findall(o):
+                    if AR.search(frag):
+                        ajouter(frag, 'fragment', ou, 'toucher')
+                return
+            usage = 'mot' if ' ' not in o.strip() else 'phrase'
+            ajouter(o, usage, ou, 'bouton' if BOUTONS.search(chemin) else 'toucher')
+    for p in sorted((CONTENU / 'seances').glob('*.json')) + sorted((CONTENU / 'epreuves').glob('*.json')):
+        parcourir(json.loads(p.read_text(encoding='utf-8')), 'S', p.stem)
+    for nom in ('mots', 'hors_livre', 'grammaire'):
+        parcourir(json.loads((CONTENU / f'{nom}.json').read_text(encoding='utf-8')), nom, f'lexique/{nom}')
+    # 3. Mots de découverte de l'alphabet (touchés pour être entendus)
+    for s in json.loads((CONTENU / 'index.json').read_text(encoding='utf-8'))['seances']:
+        for w in s.get('decouverte', {}):
+            ajouter(w, 'mot', f"{s['id']} (mot de découverte)", 'bouton')
+    return cibles, exclus
 
 
 # ---------- Fichiers ----------
@@ -161,11 +383,16 @@ def mesure(fichier):
     return round(int(d[1]) * 3600 + int(d[2]) * 60 + float(d[3]), 2), float(v[1])
 
 
+# MAD-011 : la voix sort à 22,05 kHz ; 48 kb/s mono suffisent à la parole et gardent le catalogue léger hors ligne
+# (les 29 fichiers de MAD-009, en 44,1 kHz et 96 kb/s, sont gardés tels quels).
+ENCODAGE = {'hz': '22050', 'debit': '48k'}
+
+
 def vers_mp3(source, cible):
     """Normalise (mono, 44,1 kHz, volume EBU R128 −16 LUFS, 0,15 s de silence avant et après) puis encode en MP3."""
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(source), '-af',
-                    'adelay=150:all=1,apad=pad_dur=0.15,loudnorm=I=-16:TP=-1.5:LRA=11', '-ac', '1', '-ar', '44100',
-                    '-codec:a', 'libmp3lame', '-b:a', '96k', str(cible)], check=True)
+                    'adelay=150:all=1,apad=pad_dur=0.15,loudnorm=I=-16:TP=-1.5:LRA=11', '-ac', '1', '-ar', ENCODAGE['hz'],
+                    '-codec:a', 'libmp3lame', '-b:a', ENCODAGE['debit'], str(cible)], check=True)
 
 
 # ---------- Durée des voyelles (syllabes isolées) ----------
@@ -240,15 +467,26 @@ def duree_voyelle(fichier):
     return (b - a) / 22050
 
 
-def cibles():
-    with open(CIBLES, encoding='utf-8') as f:
-        return list(csv.DictReader(f))
+def cibles(ecrire=False):
+    """Cibles à produire, tirées de l'inventaire du contenu actuel (MAD-011) ; ecrire : met à jour le CSV d'inventaire."""
+    inv, exclus = inventaire()
+    l = [{'id_cible': c['id'], 'texte_arabe': c['ar'], 'usage': c['usage'], 'mode': c['mode'], 'ou': ' | '.join(sorted(c['ou']))}
+         for c in sorted(inv.values(), key=lambda c: c['id'])]
+    if ecrire:
+        with open(INVENTAIRE, 'w', encoding='utf-8', newline='') as f:
+            w = csv.writer(f)
+            w.writerow(['id_cible', 'texte_arabe', 'usage', 'mode', 'ecrans', 'exclusion'])
+            for c in l:
+                w.writerow([c['id_cible'], c['texte_arabe'], c['usage'], c['mode'], c['ou'], ''])
+            for k, x in sorted(exclus.items()):
+                w.writerow(['', x['ar'], '', 'exclu', ' | '.join(sorted(x['ou'])), x['raison']])
+    return l
 
 
 def lire_catalogue():
     if CATALOGUE.exists():
         return json.loads(CATALOGUE.read_text(encoding='utf-8'))
-    return {'_': 'Modèles sonores (MAD-009). Généré par scripts/sons.py : ne pas modifier à la main.', 'voix': VOIX, 'sons': {}}
+    return {'_': 'Modèles sonores (MAD-009, MAD-011). Généré par scripts/sons.py : ne pas modifier à la main.', 'voix': VOIX, 'sons': {}}
 
 
 def ecrire_catalogue(cat):
@@ -256,59 +494,87 @@ def ecrire_catalogue(cat):
     CATALOGUE.write_text(json.dumps(cat, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
 
 
-def fabriquer(modele, longueur=1.15):
+def fabriquer(modele, longueur=1.15, refaire=()):
+    """Synthèse locale des cibles sans fichier à jour ; garde les enregistrements humains et les fichiers déjà justes."""
     if sha(modele) != VOIX['onnx_sha256']:
         raise SystemExit(f'{modele} : empreinte différente de la voix documentée')
     from piper_tts import PiperVoice, SynthesisConfig
     voix = PiperVoice.load(str(modele))
     conf = SynthesisConfig(length_scale=longueur)
+    sr = voix.config.sample_rate
     cat = lire_catalogue()
     DOSSIER.mkdir(parents=True, exist_ok=True)
-    for c in cibles():
+    voulues = cibles(ecrire=True)
+    try:
+        produire(voix, conf, sr, cat, voulues, longueur, refaire)
+    finally:
+        ecrire_catalogue(cat)
+    # Fichiers devenus sans cible (texte changé ou retiré du contenu) : retirés, pour ne rien servir de faux.
+    gardes = {c['id_cible'] for c in voulues}
+    for ident in [i for i, x in cat['sons'].items() if i not in gardes and x['source'] == 'synthese']:
+        (RACINE / 'app' / cat['sons'].pop(ident)['fichier']).unlink(missing_ok=True)
+        print(f'{ident} retiré (plus de cible)')
+    ecrire_catalogue(cat)
+
+
+def produire(voix, conf, sr, cat, voulues, longueur, refaire):
+    import numpy as np
+    from piper_tts import SynthesisConfig
+    for c in voulues:
         ident, ar = c['id_cible'], c['texte_arabe']
         ancien = cat['sons'].get(ident)
         if ancien and ancien['source'] != 'synthese':
-            print(f'{ident} : enregistrement humain gardé')
-            continue
+            continue  # enregistrement humain gardé
+        if ancien and ancien['ar'] == ar and ident not in refaire and (DOSSIER / f'{ident}.mp3').exists():
+            continue  # déjà produit pour ce texte exact
         ph = phonemes(ar)
         # Syllabe longue : la voix rend mal une longue isolée (voyelle courte puis souffle) ; elle est synthétisée
         # comme la brève correspondante, puis sa voyelle est allongée : même consonne, seule la durée change.
         ids = voix.phonemes_to_ids(list(ph.replace('ː', '') if c['usage'] == 'longue' else ph))
-        import numpy as np
         traitement, essais = None, 1
         if c['usage'] in DUREE_VOYELLE:  # syllabe isolée : durée de la voyelle fixée (voir DUREE_VOYELLE)
-            but = DUREE_VOYELLE[c['usage']]
-            for essais in range(1, 9):  # la synthèse varie d'un essai à l'autre : on garde le premier dont la voyelle mesurée est juste
-                audio = np.asarray(voix.phoneme_ids_to_audio(ids, conf), dtype='float32')
+            but, retenu = DUREE_VOYELLE[c['usage']], None
+            # La synthèse varie d'un essai à l'autre : on garde le premier dont la voyelle mesurée est juste. Après une consonne
+            # sourde (ث, ف…), la voyelle sort parfois trop courte pour être repérée : on ralentit alors la synthèse (MAD-011).
+            for essais in range(1, 25):
+                lent = (longueur, 1.6, 2.2)[(essais - 1) // 8]
+                audio = np.asarray(voix.phoneme_ids_to_audio(ids, SynthesisConfig(length_scale=lent)), dtype='float32')
                 for _ in range(3):  # la voyelle repérée après étirement peut différer un peu : on corrige jusqu'à 3 fois
                     try:
-                        audio = ajuster_voyelle(audio, voix.config.sample_rate, but)
+                        audio = ajuster_voyelle(audio, sr, but)
                     except ValueError:
                         break
-                    a, b = voyelle(audio, voix.config.sample_rate)
-                    if abs((b - a) / voix.config.sample_rate - but) <= 0.15 * but:
+                    a, b = voyelle(audio, sr)
+                    if abs((b - a) / sr - but) <= 0.15 * but:
                         break
-                if abs((b - a) / voix.config.sample_rate - but) <= 0.2 * but:
+                a, b = voyelle(audio, sr)
+                if abs((b - a) / sr - but) <= 0.2 * but:
+                    retenu = audio
                     break
+            if retenu is not None:
+                audio = retenu
+                traitement = (('synthétisée comme la brève, puis ' if c['usage'] == 'longue' else '')
+                              + f"voyelle portée à {but} s (Rubber Band, hauteur et timbre inchangés) ; essai retenu : {essais}"
+                              + (f' (synthèse ralentie ×{lent})' if lent != longueur else ''))
+            elif c['usage'] == 'breve':  # brève : la voix la dit déjà courte ; on garde sa durée naturelle (rapport longue/brève contrôlé)
+                audio = np.asarray(voix.phoneme_ids_to_audio(ids, conf), dtype='float32')
+                traitement = 'durée naturelle de la voix (voyelle trop courte pour être mesurée et ajustée)'
             else:
-                raise SystemExit(f'{ident} : voyelle hors de la durée voulue après 8 essais')
-            traitement = (('synthétisée comme la brève, puis ' if c['usage'] == 'longue' else '')
-                          + f"voyelle portée à {but} s (Rubber Band, hauteur et timbre inchangés) ; essai retenu : {essais}")
+                raise SystemExit(f'{ident} : voyelle hors de la durée voulue après 24 essais')
         else:
-            audio = voix.phoneme_ids_to_audio(ids, conf)
+            audio = np.asarray(voix.phoneme_ids_to_audio(ids, conf), dtype='float32')
         brut = (np.clip(audio / max(1e-6, float(np.abs(audio).max())), -1, 1) * 32767 * 0.9).astype('<i2').tobytes()
         with tempfile.TemporaryDirectory() as t:
             w = pathlib.Path(t) / 'a.wav'
             with wave.open(str(w), 'wb') as f:
-                f.setnchannels(1); f.setsampwidth(2); f.setframerate(voix.config.sample_rate); f.writeframes(brut)
+                f.setnchannels(1); f.setsampwidth(2); f.setframerate(sr); f.writeframes(brut)
             vers_mp3(w, DOSSIER / f'{ident}.mp3')
         duree, vol = mesure(DOSSIER / f'{ident}.mp3')
         cat['sons'][ident] = {'ar': ar, 'usage': c['usage'], 'fichier': f'sons/{ident}.mp3', 'duree': duree, 'volume_db': vol,
                               'sha256': sha(DOSSIER / f'{ident}.mp3'), 'source': 'synthese', 'phonemes': ph,
-                              'reglages': {'length_scale': longueur}, **({'traitement': traitement} if traitement else {}), 'statut': 'provisoire',
-                              'validation': 'à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)'}
-        print(f'{ident:12} {ar:10} {ph:18} {duree:5.2f} s {vol:6.1f} dB')
-    ecrire_catalogue(cat)
+                              'reglages': {'length_scale': longueur, 'encodage': ENCODAGE}, **({'traitement': traitement} if traitement else {}),
+                              'statut': 'provisoire', 'validation': 'à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)'}
+        print(f'{ident:14} {duree:5.2f} s {vol:6.1f} dB  {ph}')
 
 
 def importer(dossier, source, licence, auteur):
@@ -336,45 +602,99 @@ def valider(idents, par):
     ecrire_catalogue(cat)
 
 
-def verifier():
-    cat, fautes = lire_catalogue(), []
+RAPPORT = RACINE / 'docs' / 'audits' / 'MAD-011_couverture.md'
+
+
+def verifier(rapport=False):
+    """C1 : chaque cible de l'inventaire a un fichier présent, décodable, non muet, au bon texte et à la bonne empreinte ;
+    aucun fichier sans cible ; aucune cible à haut-parleur exclue faute de voyelles. Rapport par catégorie et par séance."""
+    cat, fautes, ok = lire_catalogue(), [], set()
     voulues = cibles()
     for c in voulues:
         s = cat['sons'].get(c['id_cible'])
         if not s:
-            fautes.append(f"{c['id_cible']} : fichier manquant")
+            fautes.append(f"{c['id_cible']} ({c['texte_arabe']}) : fichier manquant")
             continue
         p = RACINE / 'app' / s['fichier']
         try:
-            if s['ar'] != c['texte_arabe']:
+            if cle(s['ar']) != cle(c['texte_arabe']):
                 raise ValueError(f"texte {s['ar']} au lieu de {c['texte_arabe']}")
             if sha(p) != s['sha256']:
                 raise ValueError('empreinte différente du catalogue')
             duree, vol = mesure(p)
-            if not 0.4 <= duree <= 6:
+            if not 0.4 <= duree <= 30:
                 raise ValueError(f'durée {duree} s')
             if vol < -40:
                 raise ValueError(f'muet ({vol} dB)')
+            ok.add(c['id_cible'])
         except (ValueError, FileNotFoundError) as e:
             fautes.append(f"{c['id_cible']} : {e}")
     # brève / longue : chaque longue dure nettement plus que la brève de même consonne et même timbre
     for c in voulues:
-        if c['usage'] != 'longue' or c['id_cible'] not in cat['sons']:
+        if c['usage'] != 'longue' or c['id_cible'] not in cat['sons'] or not re.fullmatch(r'L\d\d\.(aa|uu|ii)', c['id_cible']):
             continue
         bref = c['id_cible'][:-1]
         if bref not in cat['sons']:
             continue
         try:
             db, dl = duree_voyelle(RACINE / 'app' / cat['sons'][bref]['fichier']), duree_voyelle(RACINE / 'app' / cat['sons'][c['id_cible']]['fichier'])
-            if dl / db < RAPPORT_MIN:
-                fautes.append(f"{c['id_cible']} : voyelle longue {dl:.2f} s pour {db:.2f} s en brève ({dl / db:.1f} < {RAPPORT_MIN})")
+            if dl / max(db, 1e-3) < RAPPORT_MIN:
+                fautes.append(f"{c['id_cible']} : voyelle longue {dl:.2f} s pour {db:.2f} s en brève ({dl / max(db, 1e-3):.1f} < {RAPPORT_MIN})")
         except (ValueError, subprocess.CalledProcessError) as e:
             fautes.append(f"{c['id_cible']} : mesure de la voyelle impossible ({e})")
-    n, ok = len(voulues), len(voulues) - len(fautes)
+    # aucun fichier sans cible, ni de fichier hors catalogue (rien de faux servi, rien d'inutile en cache)
+    ids = {c['id_cible'] for c in voulues}
+    fautes += [f'{i} : fichier sans cible dans le catalogue' for i in cat['sons'] if i not in ids]
+    connus = {pathlib.Path(x['fichier']).name for x in cat['sons'].values()}
+    fautes += [f'{f.name} : fichier hors catalogue' for f in DOSSIER.iterdir() if f.name not in connus]
+    _, exclus = inventaire()
+    fautes += [f"{x['ar']} : texte à haut-parleur non lu ({x['raison']})" for x in exclus.values() if x['mode'] == 'bouton' and x['raison'].startswith('voyelles')]
+    n = len(voulues)
     valides = sum(1 for c in voulues if cat['sons'].get(c['id_cible'], {}).get('statut') == 'valide')
-    print(f'cibles prévues : {n} | fichiers décodables et non muets : {ok} | approuvés par un humain : {valides}')
+    print(f'cibles prévues : {n} | fichiers décodables et non muets : {len(ok)} | approuvés par un humain : {valides} | exclusions justifiées : {len(exclus)}')
     print('\n'.join(fautes) or 'problemes: aucun')
+    if rapport:
+        ecrire_rapport(voulues, ok, exclus, cat)
     return not fautes
+
+
+def ecrire_rapport(voulues, ok, exclus, cat):
+    """Rapport de couverture (C1) : par catégorie, par séance (26), par écran ; exclusions et leurs raisons."""
+    import collections
+    index = json.loads((CONTENU / 'index.json').read_text(encoding='utf-8'))
+    par_usage = collections.Counter((c['usage'], c['id_cible'] in ok) for c in voulues)
+    lignes = ['# MAD-011 — Couverture audio (généré par `python3 -I scripts/sons.py verifier --rapport`)', '',
+              f'- Cibles écoutables : {len(voulues)} (haut-parleur ou lecture lancée : {sum(c["mode"] == "bouton" for c in voulues)} ; '
+              f'arabe à toucher : {sum(c["mode"] == "toucher" for c in voulues)}).',
+              f'- Avec un fichier présent, décodable, non muet, au bon texte : {len(ok)} sur {len(voulues)}.',
+              f'- Statut : générés {sum(1 for x in cat["sons"].values() if x["source"] == "synthese")}, valides techniquement {len(ok)}, '
+              f'écoutés par un humain 0, approuvés {sum(1 for x in cat["sons"].values() if x.get("statut") == "valide")} (MAD-004).',
+              f'- Exclusions justifiées : {len(exclus)} (aucune n\'est un texte à haut-parleur faute de voyelles).', '',
+              '## Par catégorie', '', '| Catégorie | Cibles | Avec fichier |', '|---|---|---|']
+    for u in sorted({c['usage'] for c in voulues}):
+        lignes.append(f'| {u} | {par_usage[(u, True)] + par_usage[(u, False)]} | {par_usage[(u, True)]} |')
+    lignes += ['', '## Par séance', '', '| Séance | Cibles | Avec fichier | Remarque |', '|---|---|---|---|']
+    for s in index['seances'] + index.get('epreuves', []):
+        mien = [c for c in voulues if any(o == s['id'] or o.startswith(s['id'] + ' ') for o in c['ou'].split(' | '))]
+        rq = ''
+        if s['id'].startswith('R-'):
+            src = s.get('source', {})
+            rq = f"révision composée des séances {', '.join(src.get('modules', []))} déjà construites : leurs cibles (ci-dessus) sont reprises"
+        lignes.append(f"| {s['id']} | {len(mien)} | {sum(c['id_cible'] in ok for c in mien)} | {rq} |")
+    alpha = [c for c in voulues if 'alphabet/' in c['ou']]
+    lex = [c for c in voulues if 'lexique/' in c['ou']]
+    lignes += ['', '## Écrans communs', '', '| Écran | Cibles | Avec fichier |', '|---|---|---|',
+               f"| Alphabet (29 fiches : nom, syllabes, contrastes, mots) | {len(alpha)} | {sum(c['id_cible'] in ok for c in alpha)} |",
+               f"| Lexique, cartes, Mes erreurs (mots, hors livre, phrases, tableaux) | {len(lex)} | {sum(c['id_cible'] in ok for c in lex)} |",
+               '', '## Noms des 29 lettres', '', ' · '.join(f"{c['texte_arabe']} {'oui' if c['id_cible'] in ok else 'NON'}" for c in voulues if c['usage'] == 'nom'),
+               '', '## Exclusions (aucun fichier, par choix)', '', '| Raison | Nombre | Exemples |', '|---|---|---|']
+    par_raison = collections.defaultdict(list)
+    for x in exclus.values():
+        par_raison[re.sub(r' \(.*', '', x['raison'])].append(x['ar'].replace('\n', ' '))
+    for r, l in sorted(par_raison.items()):
+        lignes.append(f"| {r} | {len(l)} | {' ; '.join(l[:6])} |")
+    lignes += ['', 'Liste complète, texte par texte, avec les écrans : `docs/audits/MAD-011_inventaire.csv`.']
+    RAPPORT.write_text('\n'.join(lignes) + '\n', encoding='utf-8')
 
 
 if __name__ == '__main__':
@@ -387,7 +707,9 @@ if __name__ == '__main__':
         importer(a[1], a[a.index('--source') + 1], a[a.index('--licence') + 1], a[a.index('--auteur') + 1])
     elif a[0] == 'valider':
         valider([x for x in a[1:a.index('--par')]], a[a.index('--par') + 1])
+    elif a[0] == 'inventaire':
+        print(f'{len(cibles(ecrire=True))} cibles : {INVENTAIRE.relative_to(RACINE)}')
     elif a[0] == 'verifier':
-        sys.exit(0 if verifier() else 1)
+        sys.exit(0 if verifier('--rapport' in a) else 1)
     else:
         sys.exit(__doc__)
