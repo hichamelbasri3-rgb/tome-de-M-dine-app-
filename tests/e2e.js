@@ -72,6 +72,13 @@ const sorte = { 'ar-fr': 0, 'fr-ar': 0, phrase: 0 };
 async function reviserCartes(p) {
   for (;;) {
     if (!(await p.locator('.carte-revision').count())) return;
+    // MAD-011 : carte d'écoute (sons intégrés) : comme un élève, on attend la fin du son avant de répondre (F1).
+    if (await p.locator('.grand-son').count()) {
+      await p.locator('.grand-son.parle').waitFor({ timeout: 6000 }).catch(() => {});
+      await p.locator('.grand-son.parle').waitFor({ state: 'detached', timeout: 15000 }).catch(() => {});
+      if (await p.locator('[data-ecoute="a-verifier"]').count()) throw new Error('carte d’écoute : son intégré non lu jusqu’au bout');
+      sorte.ecoute = (sorte.ecoute || 0) + 1;
+    }
     if (await p.getByRole('button', { name: 'Voir la réponse' }).count()) { sorte['ar-fr']++; await p.getByRole('button', { name: 'Voir la réponse' }).click(); }
     else if (await p.getByRole('button', { name: 'Je ne sais pas' }).count()) { sorte['fr-ar']++; await p.getByRole('button', { name: 'Je ne sais pas' }).click(); }
     else if (await p.locator('.choix button').count()) { sorte.phrase++; await p.locator('.choix button').first().click(); }
@@ -225,6 +232,20 @@ const SONDE_SILENCE = `(() => {
     if (l.length < 10 && !l.includes(x)) localStorage.setItem('__parole', JSON.stringify([...l, x])); };
   let t; addEventListener('DOMContentLoaded', () => new MutationObserver(() => { clearTimeout(t); t = setTimeout(voir, 120); }).observe(document.body, { childList: true, subtree: true, characterData: true }));
 })()`;
+// Sonde MAD-011 : la voix de l'appareil est un piège (tout appel compté) ; tout contrôle « son indisponible » affiché est relevé
+// avec son texte (une cible écoutable sans fichier) ; les haut-parleurs vus sont comptés.
+const SONDE_SON = `(() => {
+  const plus = (k) => localStorage.setItem(k, +(localStorage.getItem(k) || 0) + 1);
+  const piege = () => { plus('__voix'); throw new Error('voix de l’appareil appelée'); };
+  window.SpeechSynthesisUtterance = class { constructor() { piege(); } };
+  Object.defineProperty(window, 'speechSynthesis', { value: { getVoices: () => { plus('__voix'); return []; }, speak: piege, cancel() {}, addEventListener() {} } });
+  const vus = new Set();
+  const voir = () => { for (const b of document.querySelectorAll('button.son:not(.indisponible), .son-grand')) if (!b.dataset.__vu) { b.dataset.__vu = 1; plus('__hautparleurs'); }
+    const l = JSON.parse(localStorage.getItem('__indispo') || '[]');
+    for (const e of document.querySelectorAll('[data-son-indisponible]')) { const t = e.closest('[data-attente-son]')?.dataset.attenteSon || '?'; if (!l.includes(t)) l.push(t); }
+    localStorage.setItem('__indispo', JSON.stringify(l)); };
+  let t; addEventListener('DOMContentLoaded', () => new MutationObserver(() => { clearTimeout(t); t = setTimeout(voir, 120); }).observe(document.body, { childList: true, subtree: true }));
+})()`;
 let imageDe = null, page = null, L = null, oralEssaye = false, lectureVue = false;
 (async () => {
   ({ imageDe } = await import(require('path').join(__dirname, '..', 'app', 'icones.js')));
@@ -236,6 +257,7 @@ let imageDe = null, page = null, L = null, oralEssaye = false, lectureVue = fals
   p.on('console', (m) => { if (m.type() === 'error') erreurs.push(m.text()); });
   p.on('pageerror', (e) => erreurs.push(String(e)));
   await p.addInitScript(SONDE_SILENCE);
+  await p.addInitScript(SONDE_SON);
   // premier lancement : présentation, puis profil (un pseudo vide est refusé)
   await p.goto(URL); await p.getByRole('button', { name: 'Créer mon profil' }).waitFor();
   await p.screenshot({ path: SH + 'bienvenue.png' });
@@ -363,6 +385,9 @@ let imageDe = null, page = null, L = null, oralEssaye = false, lectureVue = fals
   const sonde = await p.evaluate(() => ({ micro: +(localStorage.getItem('__micro') || 0), parole: JSON.parse(localStorage.getItem('__parole') || '[]') }));
   console.log('SONDE MAD-010 : appels au micro', sonde.micro, '| invitations à parler vues', sonde.parole.length ? sonde.parole : 'aucune');
   if (sonde.micro || sonde.parole.length) erreurs.push('MAD-010 : ' + JSON.stringify(sonde));
+  const son = await p.evaluate(() => ({ voix: +(localStorage.getItem('__voix') || 0), hautparleurs: +(localStorage.getItem('__hautparleurs') || 0), indisponibles: JSON.parse(localStorage.getItem('__indispo') || '[]') }));
+  console.log('SONDE MAD-011 : appels à la voix de l’appareil', son.voix, '| haut-parleurs vus', son.hautparleurs, '| sons indisponibles', son.indisponibles.length ? son.indisponibles : 'aucun');
+  if (son.voix || son.indisponibles.length) erreurs.push('MAD-011 : ' + JSON.stringify(son));
   console.log('ERREURS CONSOLE:', erreurs.length ? erreurs : 'aucune');
   await b.close();
   if (erreurs.length) process.exit(1);

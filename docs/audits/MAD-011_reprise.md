@@ -14,4 +14,8 @@
 ## État
 - Lot 1 (inventaire, convertisseur, échantillon) : fait.
 - Production : 1 363 fichiers en une passe (alphabet, A, B, R, Lexique), `verifier` vert.
-- Lot 3 : lecteur exclusif (`app/lecteur.js`, `app/app.js`) en cours ; puis cache, tests, documents.
+- Lot 3 : lecteur exclusif fait (commit 85c32f6) ; lettres et listes de lettres lues par leur nom (`aJouer` / `jouable`) : 1 440 fichiers.
+- Lot 4 en cours : cache (sw.js, 206) fait ; `scripts/test_sons.py` 0 échec ; ARCHITECTURE et PEDAGOGY à jour ; référentiel audio régénéré.
+- Reste : cas nommés de la recette (liste_cas.txt), `MAD011`, `MAJ` depuis 9de4849 et 5bd85c7, e2e bureau et iPhone SE, affichage ;
+  puis `MAD-011_livraison.md`, TASKS, STATUS, CHANGELOG, VERSION, relais, transmission.
+- Captures avant/après : `node work/mad011_captures.js <url> docs/audits/preuves_MAD-011/captures <avant|apres>` (avant = 5bd85c7 servi à part).

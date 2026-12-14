@@ -26,9 +26,9 @@
 | `app/index.html` | Page unique, charge les scripts |
 | `app/app.js` | Écrans, navigation (table `ESPACES`), séances, révisions R (`composerRevision`), état et sauvegarde |
 | `app/logic.js` | Calculs sans écran : cartes (`reviser`), calendrier (`planifier`), série, translittération, comparaison des réponses, migrations, agenda `.ics` ; testé par `app/*.test.mjs` |
-| `app/lecteur.js` | Lecteur commun (MAD-009, état avant MAD-011) : fichier intégré d'abord, sinon voix de l'appareil ; simple, lent, ×3, dictée, dialogue ; raisons d'échec ; tests `app/lecteur.test.mjs` |
-| `app/sons/`, `app/content/fr/sons.json` | Modèles sonores intégrés (A-004, provisoires, état avant MAD-011), produits et vérifiés par `scripts/sons.py` ; provenance : `docs/audits/MAD-009_sons_A-004.md` |
-| `app/sw.js` | Service worker : hors ligne, cache `VERSION` (à changer à chaque mise à jour), cache `madina-rappel` |
+| `app/lecteur.js` | Lecteur commun (MAD-011) : **fichiers intégrés seulement**, jamais la voix de l'appareil ; clé texte → fichier `cle()` (même règle que `scripts/sons.py`) ; simple, lent, ×3, dictée, dialogue ; raisons d'échec `absent`, `illisible` ; tests `app/lecteur.test.mjs` (voix piégée, jamais appelée) |
+| `app/sons/`, `app/content/fr/sons.json` | Sons intégrés (MAD-011) : un fichier par cible écoutable (alphabet, séances A, B, R, épreuve, Lexique), une seule voix d'homme (Piper ClArTTS), tous **provisoires** jusqu'à l'écoute humaine (MAD-004) ; produits et vérifiés par `scripts/sons.py` ; inventaire `docs/audits/MAD-011_inventaire.csv`, couverture `docs/audits/MAD-011_couverture.md` |
+| `app/sw.js` | Service worker : hors ligne, cache `VERSION` (à changer à chaque mise à jour), cache `madina-rappel` ; met en cache tous les fichiers de `sons.json` ; sert les requêtes par morceaux (206, Safari) |
 | `app/style.css` | Charte MADINA, thèmes clair et sombre, taille de l'arabe |
 | `app/chateaux.js`, `app/dessins.js`, `app/icones.js` | Dessins SVG originaux ; `icones.js` est généré par `scripts/build_icones.py` |
 
@@ -48,7 +48,7 @@
 
 ## Hors ligne
 - `app/sw.js` met en cache les fichiers de l'appli sous `VERSION`, téléchargés à neuf (`cache: 'reload'`, sans le cache HTTP du navigateur). Sans nouvelle `VERSION`, une installation existante garde l'ancien code : le cas `MAJ` le vérifie (`MAJ_DEPUIS=<commit>`, 9de4849 par défaut).
-- Une mise à jour est refusée si un fichier manque.
+- Une mise à jour est refusée si un fichier manque (sons compris : la liste vient de `sons.json`, rien à recopier dans `sw.js`).
 - Les anciens caches `mam-*` sont effacés.
 
 ## Quel fichier modifier pour…
@@ -61,7 +61,7 @@
 | L'apparence | `app/style.css` (+ `node tests/affichage.js`) |
 | Un dessin d'album | `app/dessins.js` (sans être vivant) |
 | Le hors-ligne | `app/sw.js` |
-| Un modèle sonore (synthèse, import d'un enregistrement, validation humaine) | `scripts/sons.py` (`fabriquer`, `importer`, `valider`, `verifier`), puis la liste des fichiers dans `app/sw.js` |
+| Un son (nouveau texte arabe, synthèse, import d'un enregistrement, validation humaine) | `scripts/sons.py inventaire` puis `fabriquer --modele <onnx>` (ou `importer`, `valider`), `verifier --rapport` ; `build_contenu.py` refuse toute cible sans son |
 | Le relevé des livres | `inventaire/` (+ `scripts/check_fiches.py`, `build_bank.py`) |
 
 ## Commandes
@@ -74,13 +74,13 @@
 | Serveur local | `(cd app && python3 -m http.server 8765)` | pour les essais suivants |
 | Recette | `node tests/recette.js` (T01-T20) ; `node tests/recette.js <cas>` (V…, L…, V4…, G5revision, F1…, MAD…, liste complète : `docs/audits/preuves_MAD-009/contre_audit2/liste_cas.txt`) | tout réussi |
 | Affichage | `node tests/affichage.js` (`SEANCES=` pour les albums) | 0 défaut |
-| Essai complet | `node tests/e2e.js` ; `TELEPHONE="iPhone SE" node tests/e2e.js` | FIN sans erreur ; sonde MAD-010 : 0 appel au micro, aucune invitation à parler |
+| Essai complet | `node tests/e2e.js` ; `TELEPHONE="iPhone SE" node tests/e2e.js` | FIN sans erreur ; sonde MAD-010 : 0 appel au micro, aucune invitation à parler ; sonde MAD-011 : 0 appel à la voix de l'appareil, 0 « son indisponible » |
 | Captures | `node tests/captures.js <dossier> [noms]` ; `IDS=… ETIQUETTE=… node tests/captures_pilotes.js` | images |
-| Modèles sonores | `python3 -I scripts/sons.py test` ; `python3 -I scripts/sons.py verifier` | 0 échec ; `problemes: aucun` (prévus, décodables, approuvés comptés à part) |
+| Sons intégrés | `python3 -I scripts/sons.py test` ; `python3 -I scripts/sons.py verifier --rapport` ; `python3 -I scripts/test_sons.py` (pannes provoquées : piste supprimée, fichier corrompu, muet, texte faux, son sans cible, séance sans son) | cas justes ; `problemes: aucun` (prévus, décodables, approuvés comptés à part) ; 0 échec |
 | Bilan par séance | `python3 -I scripts/bilan_seances.py` | `docs/bilan_seances.md` |
 
 ## Limites connues
-- Non vérifiable dans l'environnement de Claude Code : Safari, vrais téléphones, voix arabes, lecteur d'écran, vrai changement de jour, essai à dix personnes.
+- Non vérifiable dans l'environnement de Claude Code : Safari, vrais téléphones, écoute humaine des sons, lecteur d'écran, vrai changement de jour, essai à dix personnes.
 - Pas d'intégration continue (GitHub Actions) : tâche MAD-003.
 
 ## Le relevé (`inventaire/`), état au 2 décembre 2026
@@ -169,8 +169,8 @@
   - **Téléphone (Android et iPhone)** : geste retour pendant une séance retenu par une fenêtre propre à l'appli (`dialogue()`, aussi pour ✕) ; `navigator.storage.persist()` ; icône iPhone 180 px ; barre du bas cachée quand le clavier est ouvert ; zones à toucher ≥ 44 px ; conseil « Sur l'écran d'accueil » sur iPhone (fermable).
   - Lot 2 (ensuite) : ~~reprendre une séance commencée~~ (fait le 6 décembre 2026 : `etat.enCours = {id, etape, date}`, noté à l'entrée de chaque étape ; à la réouverture, « Reprendre à l'étape … » ou « Recommencer depuis le début » ; l'Accueil dit « Reprendre la séance » ; effacé au bilan) ; semaines finies repliées à l'Accueil ; ~~message de retour après absence~~ (fait le 6 décembre 2026) ; item raté repris en fin d'étape ; jour qui change à 3 h ; quiz de 8 questions dont 2 de production pour les nouvelles séances ; police WOFF2 réduite.
   - Lot 3, tranché le 5 décembre 2026 : **frein** des mots nouveaux si retard (`plafondNouveaux` : moitié au-delà d'un Rappel de retard, aucun au-delà de deux) ; mots acquis revus tous les 90 jours (voir plus haut) ; **translittération au quiz** = réglage `translitQuiz` (Réglages → Affichage), affichée par défaut ; mention **« à consolider »** sous 80 % (bilan, Cartes, Progrès) ; icônes dessinées à la place des émojis (fait). Agenda `.ics` : fait le 6 décembre 2026 (voir « Rappels »).
-  - **Voix** (fonctionnement historique, à remplacer par MAD-011 selon DECISIONS.md : voix du téléphone) : `speechSynthesis`, voix arabe choisie dans Réglages → Voix, vitesse (Lente 0,6 / Posée 0,8 / Normale 1), bouton « Essayer » ; sans voix arabe, aide d'installation pour iPhone et Android.
-- **Écouter partout** (6 décembre 2026, comme Anki ; source historique avant MAD-011) : tout texte arabe affiché se lit en le touchant (classe `ecoutable`, posée par `rendreEcoutable()` ; pas dans les boutons, champs, réponses à trouver ni phrases à trou) ; réglage `lectureAuto` (Réglages → Voix, coché par défaut) : une carte est lue dès qu'elle apparaît (arabe → français) et quand la réponse s'affiche.
+  - **Son** (MAD-011) : fichiers intégrés seulement (`app/sons/`), aucune voix de l'appareil ; Réglages → Son : vitesse (Lente, Normale, Rapide), lecture automatique, diagnostic « Tester le son » ; une lettre seule ou une liste de lettres se lit par les noms, un mot coupé par la tatouil se lit entier (`aJouer` dans `app.js`, `jouable` dans `sons.py`) ; son absent ou illisible : « son indisponible », aucune écoute créditée (F1).
+- **Écouter partout** (6 décembre 2026, comme Anki ; sons intégrés depuis MAD-011) : tout texte arabe affiché se lit en le touchant (classe `ecoutable`, posée par `rendreEcoutable()` ; pas dans les boutons, champs, réponses à trouver ni phrases à trou) ; réglage `lectureAuto` (Réglages → Son, coché par défaut) : une carte est lue dès qu'elle apparaît (arabe → français) et quand la réponse s'affiche.
 - **Rappels** (Réglages → Rappels) : sans serveur, un iPhone ne laisse pas une appli web envoyer seule une notification à heure fixe ; le rappel passe donc par l'agenda du téléphone : fichier `.ics` (`agendaIcs()` dans `logic.js` : rendez-vous répété sur les jours d'étude, heure `rappelHeure`, alarme `rappelAvance`, texte `rappelTitre`) ou lien Google Agenda (`lienGoogleAgenda()`). Après une absence de `absenceJours` jours : message « Bon retour » à l'Accueil (tous les téléphones) et, si `absenceNotif`, notification envoyée par `sw.js` (synchronisation périodique : Android, appli installée, moment choisi par le téléphone ; le dernier jour d'étude est laissé au service worker dans le cache `madina-rappel`).
 - **Certificats** (`#/certificat/<château>`, liste dans Progrès) : un par château ; A = ses séances toutes faites ; B à E = test de fin de château réussi à 80 % (date de première réussite `reussiLe` et meilleur score `meilleur` gardés dans `etat.tests`). Prénom et nom saisis par l'utilisateur (`etat.profil.prenom`, `nom`), A4 paysage dessiné sur une toile (`dessinerCertificat()`), téléchargé en PDF (`pdfDepuisJpeg()`, écrit sans bibliothèque) ou en image ; tampon de l'appli (`dessinerTampon()`, à remplacer par le logo) ; mention « sans valeur de diplôme, application indépendante, non affiliée à l'Université islamique de Médine ».
 - Règles : seules les révisions de cartes font monter un mot ; une erreur d'exercice le renvoie en boîte 1. Mots « essentiels » (mis en cartes) = vus dans au moins 2 leçons de langue, ou mots grammaticaux.
@@ -210,5 +210,5 @@ Ce qui a été construit :
 - Réglages → Cartes → « Délais de révision » : validés (par défaut) ou « essai du cahier ». Bouton « M'arrêter ici pour aujourd'hui » après Comprendre (rythme 15 min).
 - Album : `album.questions` = 3 questions (qcm ou vf), contrôlées.
 - Recette : `node tests/recette.js` (T01 à T20) ; démonstrations nommées : `node tests/recette.js L3 L4 L4routes L5album` ; `DETAIL=1` donne la pile d'erreur. Captures : `node tests/captures.js <dossier> [noms]`.
-- Non vérifiable ici : Safari, vrais téléphones, voix arabes, lecteur d'écran, vrai changement de jour, essai à dix personnes.
+- Non vérifiable ici : Safari, vrais téléphones, écoute humaine des sons, lecteur d'écran, vrai changement de jour, essai à dix personnes.
 - Contrôles : `build_contenu.py` → `controler_v4`, P03 et P13 (dans l'ordre des écrans depuis MAD-001 : leçon, exemples, exercices, « À vous de jouer », album, quiz) ; `python3 -I scripts/test_v4.py` (défauts provoqués) ; `node tests/affichage.js` (5J) ; `node tests/captures_pilotes.js` ; recette V4volets, V4album, V4d9, V4lettres.

@@ -1,7 +1,8 @@
 """V4, lot 5E : référentiel des pistes audio à enregistrer, écrit dans docs/v4/referentiel_audio.md.
 Chaque piste : identifiant stable, texte, contexte, prononciation attendue (translittération de l'application),
-origine, statut (validée, provisoire, manquante). Aujourd'hui l'application parle avec la voix de l'appareil :
-toute piste est donc « provisoire » (synthèse vocale), aucune n'est « validée » par une écoute humaine.
+origine, statut. Depuis MAD-011, l'application ne lit que des fichiers intégrés (app/sons/, catalogue sons.json) :
+le statut d'une piste est celui de son fichier au catalogue (« provisoire » tant qu'aucune écoute humaine, MAD-004),
+ou « sans fichier » si son texte n'est pas une cible de l'application (l'inventaire complet est MAD-011_inventaire.csv).
 Rejouable. usage : python3 -I work/v4/referentiel_audio.py
 """
 import json
@@ -13,6 +14,7 @@ RACINE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file_
 CONTENU = os.path.join(RACINE, "app", "content", "fr")
 sys.path.insert(0, os.path.join(RACINE, "scripts"))
 from build_contenu import V4  # noqa: E402  (pilotes et séances généralisées : une seule liste)
+import sons  # noqa: E402  (même clé texte -> fichier que le lecteur)
 # Contrastes des ordres V4 (5E) ; la hamza s'écrit sur alif pour porter une voyelle
 CONTRASTES = [("ع", "ء"), ("ك", "ق"), ("خ", "ح"), ("ح", "ه"), ("ذ", "ظ"), ("د", "ض"), ("ت", "ط"), ("س", "ص"), ("ذ", "ز"), ("ث", "س")]
 RANGS = {1: "noms des lettres", 2: "voyelles brèves", 3: "voyelles longues", 4: "soukoun en contexte", 5: "tanwīn et chadda",
@@ -80,10 +82,10 @@ def main():
         "Fichier produit par `python3 -I work/v4/referentiel_audio.py` : ne pas l'éditer à la main.",
         "",
         "## État",
-        "- L'application lit l'arabe avec **la voix de synthèse de l'appareil** (choix de l'utilisateur, comme Anki) : aucun enregistrement humain n'existe encore.",
-        "- Statut de chaque piste : **provisoire** (synthèse vocale) quand une voix arabe est installée, **manquante** sinon. Aucune n'est **validée** : la validation demande l'écoute d'un arabophone.",
-        "- Sans son : chaque écoute a une activité visuelle (translittération signalée « approchée », mot écrit) et la règle V25 s'applique : l'écoute est « à vérifier », hors score, la carte ne bouge pas.",
-        "- Voix à enregistrer : une voix d'homme claire est préférée (ordres V4), débit naturel puis lent ; les syllabes et lettres isolées demandent une vérification humaine avant usage.",
+        "- Depuis MAD-011, l'application lit l'arabe **uniquement avec des fichiers intégrés** (une seule voix d'homme, Piper ClArTTS, synthèse produite à l'avance) : la voix de l'appareil n'est plus jamais utilisée.",
+        "- Inventaire complet des cibles écoutables de l'application : `docs/audits/MAD-011_inventaire.csv` ; couverture : `docs/audits/MAD-011_couverture.md`. Ce référentiel garde l'ordre d'enregistrement V4 et donne, pour chaque piste, le fichier qui la lit.",
+        "- Statut d'une piste : celui de son fichier au catalogue `app/content/fr/sons.json` (**provisoire** : généré et valide techniquement, pas encore écouté par un arabophone) ; **sans fichier** : le texte n'est pas affiché tel quel dans l'application (forme d'entraînement prévue par les ordres V4, non retenue dans les écrans). Aucune piste n'est **validée** : la validation demande l'écoute d'un arabophone (MAD-004).",
+        "- Son absent ou illisible : l'écran le dit (« son indisponible »), aucune écoute n'est créditée et la voix de l'appareil ne prend pas le relais.",
         "- Variantes à prévoir aux rangs 7 et 8 : forme à la pause (sans désinence) et forme liée (avec désinence) ; écoute mot par mot puis phrase entière.",
         "",
         "## Ordre d'enregistrement",
@@ -93,11 +95,18 @@ def main():
     ]
     for r, t in RANGS.items():
         lignes.append("| %d | %s | %d |" % (r, t, sum(p["rang"] == r for p in pistes)))
-    lignes += ["", "Total : %d pistes, toutes au statut « provisoire » (synthèse) ou « manquante » (sans voix arabe)." % len(pistes), ""]
+    cat = json.load(open(os.path.join(CONTENU, "sons.json"), encoding="utf-8"))["sons"]
+    par_cle = {sons.cle(v["ar"]): (k, v["statut"]) for k, v in cat.items()}
+    for p in pistes:
+        f = [par_cle.get(sons.cle(sons.jouable(x))) for x in p["texte"].split(" / ")]
+        p["statut"] = ("sans fichier" if None in f else
+                       "%s (%s)" % (" + ".join("`%s`" % k for k, _ in f), ", ".join(sorted({st for _, st in f}))))
+    n = sum(p["statut"] != "sans fichier" for p in pistes)
+    lignes += ["", "Total : %d pistes ; %d lues par un fichier intégré (statut provisoire), %d sans fichier." % (len(pistes), n, len(pistes) - n), ""]
     for r, t in RANGS.items():
-        lignes += ["## Rang %d : %s" % (r, t), "", "| Identifiant | Texte | Prononciation attendue | Contexte | Origine | Statut |", "|---|---|---|---|---|---|"]
+        lignes += ["## Rang %d : %s" % (r, t), "", "| Identifiant | Texte | Prononciation attendue | Contexte | Origine | Fichier (statut) |", "|---|---|---|---|---|---|"]
         for p in (x for x in pistes if x["rang"] == r):
-            lignes.append("| `%s` | %s | %s | %s | %s | provisoire |" % (p["id"], p["texte"], p["prononciation"], p["contexte"], p["origine"]))
+            lignes.append("| `%s` | %s | %s | %s | %s | %s |" % (p["id"], p["texte"], p["prononciation"], p["contexte"], p["origine"], p["statut"]))
         lignes.append("")
     with open(os.path.join(RACINE, "docs", "v4", "referentiel_audio.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(lignes))

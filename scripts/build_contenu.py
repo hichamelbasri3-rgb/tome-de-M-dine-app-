@@ -864,6 +864,9 @@ def main():
         problemes.append("aucune séance trouvée dans %s" % CONTENU)
     if len({x["n"] for x in seances}) != len(seances):
         problemes.append("numéros de séance en double")
+    # MAD-011 (C1) : tout l'arabe écoutable a son fichier son (une séance avec une cible sans son est refusée).
+    import sons  # noqa: E402
+    problemes += ["sons : " + x for x in sons.couverture()]
     print("seances:", len(seances), "| mots:", len(mots), "| essentiels:", sum(m["essentiel"] for m in mots.values()))
     problemes = list(dict.fromkeys(problemes))  # sans doublons, dans l'ordre
     print("problemes:", "\n  " + "\n  ".join(problemes) if problemes else "aucun")

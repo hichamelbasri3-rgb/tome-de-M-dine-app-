@@ -2,6 +2,16 @@
 
 Du plus récent au plus ancien. Détails et preuves dans `docs/`.
 
+## 14 décembre 2026 : MAD-011, audio intégré complet (une voix d'homme, aucune voix de l'appareil)
+- Inventaire machine-lisible de tout l'arabe écoutable (`docs/audits/MAD-011_inventaire.csv`) : 1 474 cibles (alphabet, 26 séances, épreuve, Lexique, cartes, Mes erreurs) ; 61 exclusions justifiées (phrases à trou jamais lues, morceaux de mot, signes sans voyelles affichés seulement au toucher).
+- 1 474 fichiers MP3 (17 Mo), une seule voix (Piper ClArTTS, homme, arabe classique), synthèse locale ; syllabes isolées : voyelle brève 0,15 s, longue 0,34 s ; tous **provisoires** jusqu'à l'écoute d'un arabophone (MAD-004). Échantillon : `docs/audits/MAD-011_echantillon/`.
+- Lecteur exclusif : plus aucun appel à `speechSynthesis` ; son absent ou illisible : « son indisponible », réessai, aucune écoute créditée (F1). Lettre seule ou liste de lettres : on entend leur nom ; mot coupé par la tatouil : le mot entier.
+- Haut-parleur à côté de chaque cible (zone de 44 px) ; Réglages → Son : vitesse, lecture automatique, « Tester le son ».
+- Contrôle de livraison : `build_contenu.py` refuse toute cible sans son (texte, fichier, empreinte) ; `scripts/test_sons.py` provoque les pannes ; `sons.py verifier --rapport` (décodage, silence, brève/longue).
+- Hors ligne : le service worker met en cache tout le catalogue (liste lue dans `sons.json`) et sert les requêtes par morceaux (206, Safari).
+- Contenu : رِيالٌ → رِيَالٌ (fiche ا, voyelle manquante). Référentiel audio régénéré (698 pistes sur 699 lues par un fichier).
+- Compte rendu : `docs/audits/MAD-011_livraison.md`. Cache `mam-2026-12-14-mad011-2`.
+
 ## 14 décembre 2026 : Astra, MAD-011 (cadrage audio)
 - Diagnostic de `main` (`de52398`) : le lecteur dépend encore de la voix système faute de fichier ; les boutons sont masqués sans son. Seulement 29 MP3 du pilote A-004, 3/29 noms de lettres, 0/79 mots distincts des fiches alphabet. Page d'essai toujours sur `3e5b655` d'après le relais.
 - Décision du propriétaire : fichiers audio intégrés, une voix masculine neutre, jamais la voix du téléphone ; boutons adjacents et couverture de toutes les séances existantes. MAD-011 PRÊT/P0 (voir `TASKS.md` et `docs/audits/MAD-011_diagnostic_audio.md`). Documentation seulement : aucune correction du code, nouvelle leçon, dépense ou publication. Tests des corrections MAD-009/010 restent à contre-auditer.
