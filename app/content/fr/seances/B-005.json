@@ -85,7 +85,7 @@
   "contenu": [
     {
       "t": "texte",
-      "fr": "Séance d'expression : on apprend des phrases toutes faites pour parler avec quelqu'un. Lisez le dialogue à voix haute, en jouant les deux rôles."
+      "fr": "Séance d'expression : on apprend des phrases toutes faites pour parler avec quelqu'un. Écoutez le dialogue en suivant le texte, puis jouez les deux rôles par écrit."
     },
     {
       "t": "titre",
@@ -547,7 +547,7 @@
     },
     {
       "forme": "oral",
-      "consigne": "Échange oral guidé : écoutez la question, préparez votre réponse avec les amorces, dites-la en vous enregistrant, puis comparez avec le modèle. Sans micro : écrivez votre réponse sur papier, puis comparez.",
+      "consigne": "Échange guidé : écoutez la question, préparez votre réponse avec les amorces, écrivez-la (au clavier ou sur papier), puis comparez avec le modèle.",
       "items": [
         {
           "question": "كَيْفَ حَالُكَ؟",
@@ -605,7 +605,7 @@
     },
     {
       "forme": "libre",
-      "consigne": "À vous : écrivez (ou dites à voix haute), puis comparez avec le corrigé modèle.",
+      "consigne": "À vous : écrivez, puis comparez avec le corrigé modèle.",
       "items": [
         {
           "fr": "Saluez votre voisin et demandez-lui comment il va.",
@@ -666,7 +666,7 @@
             "J'ai écrit 4 phrases.",
             "Chaque phrase commence comme le modèle (اسْمِي, أَنَا مِنْ…).",
             "J'ai mis l'article الْـ devant اللُّغَةَ الْعَرَبِيَّةَ.",
-            "J'ai relu à voix haute."
+            "J'ai relu mon texte."
           ],
           "modele": "اسْمِي مُحَمَّدٌ. أَنَا مِنْ فَرَنْسَا. أَنَا فَرَنْسِيٌّ. أَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ.",
           "id": "B-005.e10.1",
@@ -1000,7 +1000,7 @@
         {
           "id": "B-005.x4",
           "sorte": "direct",
-          "consigne": "Dites que Paris est la capitale de la France.",
+          "consigne": "Écrivez que Paris est la capitale de la France.",
           "ar": "بَارِيسُ عَاصِمَةُ فَرَنْسَا.",
           "fr": "Paris est la capitale de la France.",
           "raisonnement": [
@@ -1046,7 +1046,7 @@
         {
           "id": "B-005.x7",
           "sorte": "direct",
-          "consigne": "Vous êtes d'Inde. Dites votre nationalité.",
+          "consigne": "Vous êtes d'Inde. Écrivez votre nationalité.",
           "ar": "أَنَا مِنَ الْهِنْدِ. أَنَا هِنْدِيٌّ.",
           "fr": "Je suis d'Inde. Je suis indien.",
           "raisonnement": [
@@ -1102,7 +1102,7 @@
       "forme": "libre",
       "comp": "B005.nationalites",
       "mode": "lettres",
-      "consigne": "Un ami est d'Inde. Dites sa nationalité en arabe, en commençant par « il ».",
+      "consigne": "Un ami est d'Inde. Écrivez sa nationalité en arabe, en commençant par « il ».",
       "fr": "Il est indien.",
       "modele": "هُوَ هِنْدِيٌّ.",
       "correction": "هُوَ هِنْدِيٌّ. : هُوَ parle de l'ami ; الْهِنْدُ perd son article et prend ـِيٌّ."
@@ -1189,7 +1189,7 @@
       },
       {
         "forme": "qcm",
-        "consigne": "Réutilisation, avec un autre pays : vous êtes de France. Comment dites-vous votre nationalité ?",
+        "consigne": "Réutilisation, avec un autre pays : vous êtes de France. Comment écrivez-vous votre nationalité ?",
         "choix": [
           "أَنَا فَرَنْسِيٌّ.",
           "أَنَا فَرَنْسَا.",

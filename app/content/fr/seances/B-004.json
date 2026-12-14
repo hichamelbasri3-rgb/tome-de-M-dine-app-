@@ -416,17 +416,17 @@
     },
     {
       "forme": "oral",
-      "consigne": "À voix haute : écoutez le modèle, enregistrez-vous, puis comparez.",
+      "consigne": "Écoutez le modèle, puis écrivez (de mémoire ou en réponse) et comparez.",
       "items": [
         {
-          "fr": "Lisez la réplique de Hasan.",
+          "fr": "Écoutez la réplique de Hasan, puis écrivez-la de mémoire.",
           "modele": "اسْمِي حَسَنٌ. أَنَا مِنَ الْهِنْدِ.",
           "id": "B-004.e8.1",
           "comp": "B004.lecture"
         },
         {
           "question": "مِنْ أَيْنَ أَنْتَ؟",
-          "fr": "Jeu de rôle : on vous demande d'où vous êtes. Répondez : vous êtes de France.",
+          "fr": "Jeu de rôle : on vous demande d'où vous êtes. Répondez par écrit : vous êtes de France.",
           "modele": "أَنَا مِنْ فَرَنْسَا.",
           "id": "B-004.e8.2",
           "comp": "B004.presenter"
@@ -456,7 +456,7 @@
   "quiz": [
     {
       "forme": "qcm",
-      "consigne": "Vous entrez dans la classe : que dites-vous en premier ?",
+      "consigne": "Vous entrez dans la classe : quelle phrase vient en premier ?",
       "choix": [
         "السَّلَامُ عَلَيْكُمْ",
         "وَعَلَيْكُمُ السَّلَامُ",
@@ -668,7 +668,7 @@
     "B004.salut": "Saluer et répondre au salut",
     "B004.presenter": "Se présenter : nom et origine",
     "B004.ecoute": "Comprendre à l'oreille, écrire sous la dictée",
-    "B004.lecture": "Lire à voix haute, d'une traite"
+    "B004.lecture": "Lire d'une traite"
   },
   "secondaires": [
     "B004.global",

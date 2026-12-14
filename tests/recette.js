@@ -202,18 +202,17 @@ const CAS = {
     await jouerQuiz(p, s.quiz, () => true, async (i) => { if (i === q) { const t = await texte(p); verifier(/Écoute à vérifier/i.test(t), 'écoute sans voix non signalée'); await capture(p, 'T16'); } });
     const t = await texte(p);
     verifier(/écoute à vérifier/i.test(t) && /Bilan de la séance/i.test(t), 'bilan sans mention de l’écoute non jugée : ' + t.slice(0, 300));
-    // Micro refusé à l'étape Retenir : message clair, la séance continue.
+    // MAD-010 : l'étape Retenir se fait en silence (plus de micro) ; la séance continue.
     const m = await ouvrir(neuf({ enCours: { id: 'B-006', etape: 'retenir', date: auj } }), '#/seance/B-006', { permissions: [] });
-    await m.getByRole('button', { name: /Reprendre/ }).click();
-    await m.getByRole('button', { name: /M’enregistrer/ }).click(); await m.waitForTimeout(800);
+    await m.getByRole('button', { name: /Reprendre/ }).click(); await m.waitForTimeout(300);
     const tm = await texte(m);
-    verifier(/Micro refusé|ne permet pas de s’enregistrer/.test(tm), 'refus du micro non expliqué : ' + tm.slice(0, 300));
+    verifier(!(await m.getByRole('button', { name: /M’enregistrer/ }).count()) && /de mémoire/.test(tm), 'Retenir : enregistrement encore proposé : ' + tm.slice(0, 300));
     // V4 5I : le schéma d'album vient avant « Voir l'essentiel » (non bloquant : cases vides admises).
     if (await m.getByRole('button', { name: 'Vérifier mon schéma' }).count()) await m.getByRole('button', { name: 'Vérifier mon schéma' }).click();
     await m.getByRole('button', { name: "Voir l'essentiel" }).click();
     verifier(await m.getByRole('button', { name: 'Commencer le quiz' }).count(), 'séance bloquée après le refus du micro');
     await capture(m, 'T16-micro');
-    return 'sans voix arabe : « Écoute à vérifier », séance finie, écoute hors score au bilan ; micro refusé : « ' + (tm.match(/Micro refusé[^.]*\./) || ['message'])[0] + ' », la séance continue';
+    return 'sans voix arabe : « Écoute à vérifier », séance finie, écoute hors score au bilan ; Retenir sans micro (MAD-010), la séance continue';
   },
   async T17() {
     const p = await ouvrir(neuf({ seances: { 'A-001': { date: auj, pct: 100 } } }), '#/reglages');
@@ -759,7 +758,7 @@ CAS.V17 = async () => {
   const lect = v3.filter((x) => x.id.startsWith('B-')).length, ecr = v3.filter((x) => x.id.startsWith('A-')).length;
   verifier(lect === 6 && ecr === 6, `R-003 : ${lect} lecture / ${ecr} écriture`);
   r.push(`R-003 : ${lect} exercices de lecture, ${ecr} d'écriture`);
-  // R-004 : prise de parole et écrit présentés « hors score » ; ratés exprès, quiz juste → séance validée à 100 %
+  // R-004 : réponse écrite à un modèle entendu (forme « oral », MAD-010) et écrit présentés « hors score » ; ratés exprès, quiz juste → séance validée à 100 %
   p = await ouvrir(neuf({ enCours: { id: 'R-004', etape: 'entrainer', date: auj } }), '#/seance/R-004');
   await p.getByRole('button', { name: /Reprendre/ }).click();
   const v4 = await jouer(p, (it) => !['oral', 'redaction'].includes(it.forme));
@@ -1152,7 +1151,8 @@ CAS.B_modele = async () => {
     for (const id of ['B-001.e10.1', 'B-001.e10.2']) {
       const z = p.locator(`[data-item="${id}"]`), x = b1.exercices.flatMap((g) => g.items).find((y) => y.id === id); await z.waitFor(); await p.waitForTimeout(700);
       const note = await z.locator('[data-sans-modele]').count(), sons = await z.locator('button.son').count();
-      await z.getByRole('button', { name: /J’ai fini|Voir la réponse modèle/ }).click();
+      const ecoute = z.getByRole('button', { name: /Je l’ai écouté/ }); if (await ecoute.count()) await ecoute.click();
+      await z.getByRole('button', { name: 'Voir la réponse modèle' }).click();
       const t = await z.innerText(), corrige = t.includes(x.corrige.slice(0, 25));
       if (mode === 'absente' && !(note && !sons && corrige && /Comparez votre réponse écrite/.test(t))) fautes.push(`${id} sans son : ${JSON.stringify({ note, sons, corrige })}`);
       if (mode === 'parlante') {
@@ -1189,6 +1189,71 @@ CAS.B_reprise = async () => {
   await p.evaluate(() => window.__arriveeVoix()); await p.getByRole('button', { name: 'Reprendre les écoutes' }).waitFor({ timeout: 3000 });
   obs.push('voix tardive : bouton posé à son arrivée'); await p.context().close();
   return obs.join(' ; ');
+};
+// MAD-010 : parcours silencieux. Sonde : un appel au micro (permission déjà accordée) ou une invitation à parler affichée fait échouer.
+const SONDE_MICRO = `(() => { window.__micro = 0; const ok = () => { window.__micro++; return Promise.resolve(new MediaStream()); };
+  if (navigator.mediaDevices) navigator.mediaDevices.getUserMedia = ok; else Object.defineProperty(navigator, 'mediaDevices', { value: { getUserMedia: ok } });
+  window.MediaRecorder = class { constructor() { window.__micro++; } start() {} stop() {} };
+  const q = navigator.permissions?.query?.bind(navigator.permissions); if (q) navigator.permissions.query = (d) => (d?.name === 'microphone' ? Promise.resolve({ state: 'granted' }) : q(d)); })();`;
+const PAROLE = /voix haute|répétez|répéter après|redites|redire|enregistrez|M’enregistrer|Comparer avec ma voix|\b[Dd]ites\b(?!\s*«)|\bmicro\b/;
+CAS.MAD010silence = async () => {
+  const obs = [], fautes = [];
+  const sonde = async (p, ou) => { // touche tout reste d'enregistrement, ouvre les volets repliés, puis lit l'écran et le compteur
+    for (const b of await p.getByRole('button', { name: /M’enregistrer/ }).all()) await b.click().catch(() => {});
+    await p.locator('main details').evaluateAll((l) => l.forEach((x) => { x.open = true; })); await p.waitForTimeout(150);
+    const t = await texte(p), m = t.match(PAROLE), n = await p.evaluate(() => window.__micro);
+    if (m || n) fautes.push(`${ou} : ${n} appel(s) au micro${m ? ' ; « …' + t.slice(Math.max(0, m.index - 30), m.index + 30).replace(/\s+/g, ' ') + '… »' : ''}`);
+  };
+  const opt = (mode = 'parlante') => ({ permissions: ['microphone'], init: SONDE_MICRO + voixSimulee(mode), sons: true, horloge: J1 + 'T10:00:00' });
+  // 1. Leçons : séries et contraste (A-004), dialogue (B-005) dans tous ses modes
+  let p = await ouvrir(neuf({ enCours: { id: 'A-004', etape: 'comprendre', date: J1, tentative: 's1' } }), '#/seance/A-004', opt());
+  await p.getByRole('button', { name: /Reprendre/ }).click(); await p.locator('[data-serie]').first().waitFor();
+  for (const b of await p.locator('[data-serie]').all()) { await b.click(); await sonde(p, 'A-004 série ' + await b.innerText()); }
+  await p.context().close();
+  p = await ouvrir(neuf({ enCours: { id: 'B-005', etape: 'comprendre', date: J1, tentative: 's2' } }), '#/seance/B-005', opt());
+  await p.getByRole('button', { name: /Reprendre/ }).click(); const pr = p.locator('[data-pratique]').first(); await pr.waitFor();
+  await sonde(p, 'B-005 dialogue');
+  await pr.locator('[data-mode="repeter"]').click(); await sonde(p, 'B-005 réplique par réplique');
+  for (const r of await pr.locator('.choix-aides [data-role]').all()) { await r.click(); await sonde(p, 'B-005 jeu de rôle');
+    while (await pr.locator('[data-suite]').count()) { if (await pr.locator('[data-modele]').count()) { await pr.locator('[data-a-vous] textarea').fill('أَنَا'); await pr.locator('[data-modele]').click(); } await sonde(p, 'B-005 jeu de rôle'); await pr.locator('[data-suite]').click(); } }
+  obs.push('leçons : séries Nom / Son / Mot, contraste, dialogue (tout, réplique par réplique, deux rôles écrits)');
+  await p.context().close();
+  // 2. Fiche de lettre (pistes à écouter)
+  p = await ouvrir(neuf(), '#/alphabet/5', opt()); await sonde(p, 'fiche de lettre'); await p.context().close();
+  // 3. Les dix exercices de forme historique « oral » : écouter, écrire (modèle caché s'il était sous les yeux), comparer, se juger
+  const oraux = [];
+  for (const sid of ['A-008', 'B-001', 'B-004', 'B-005']) for (const g of seance(sid).exercices) if (g.forme === 'oral') for (const it of g.items) oraux.push([sid, it]);
+  for (const [sid, it] of oraux) {
+    const s = seance(sid);
+    p = await ouvrir(neuf({ enCours: { id: sid, etape: 'entrainer', date: J1, tentative: 'o' + it.id, reponses: avantItem(s, it.id) } }), '#/seance/' + sid, opt());
+    await p.getByRole('button', { name: /Reprendre/ }).click(); const z = p.locator(`[data-item="${it.id}"]`); await z.waitFor(); await p.waitForTimeout(400);
+    await sonde(p, it.id + ' (ouverture)');
+    if (!it.question) { verifier(await z.innerText().then((t) => t.includes(it.modele)), it.id + ' : modèle à écouter absent');
+      await z.getByRole('button', { name: /Je l’ai écouté/ }).click(); verifier(!(await z.innerText()).includes(it.modele), it.id + ' : modèle encore visible pendant l’écriture'); }
+    await z.locator('textarea').fill(it.modele); await z.getByRole('button', { name: 'Voir la réponse modèle' }).click(); await sonde(p, it.id + ' (corrigé)');
+    await z.getByRole('button', { name: 'Réussi' }).click(); await p.waitForTimeout(200);
+    const e = await lireEtat(p), r = e.enCours?.reponses?.[it.id];
+    if (!(r?.statut === 'auto' && !e.competences?.[it.comp])) fautes.push(`${it.id} : ${JSON.stringify({ r, c: e.competences?.[it.comp] })}`);
+    await p.context().close();
+  }
+  obs.push(`${oraux.length} exercices « oral » : écouter puis écrire (clavier ou papier), comparer ; autoévalués, aucun crédit de compétence`);
+  // 4. Retenir
+  p = await ouvrir(neuf({ enCours: { id: 'B-001', etape: 'retenir', date: J1 } }), '#/seance/B-001', opt());
+  await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300); await sonde(p, 'Retenir'); await p.context().close();
+  // 5. Ancien profil : carte longue (« à dire ») avec difficulté de prononciation ; la carte se révise en silence et garde la répétition espacée
+  const K = 'السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ', carte = { box: 3, due: J1, ok: 2, ko: 1 };
+  p = await ouvrir({ ...fixture(), cartes: { [K]: carte }, introduits: { [K]: 'B-005' }, erreurs: { [K]: 1 }, raisons: { [K]: { prononciation: { le: J1, src: 'revision', n: 1, auto: true } } } }, '#/erreurs', opt());
+  await sonde(p, 'Mes erreurs (ancien profil)');
+  await p.getByRole('button', { name: /Réviser la sélection/ }).click(); await p.waitForTimeout(300); await sonde(p, 'carte longue');
+  await p.getByRole('button', { name: 'Voir la réponse' }).click(); await sonde(p, 'carte longue (réponse)');
+  await p.locator('.note').nth(2).click(); await p.waitForTimeout(200);
+  const e = await lireEtat(p), c = e.cartes[K];
+  if (!(c && c.box !== carte.box && c.due > J1 && !e.raisons?.[K]?.prononciation)) fautes.push('carte longue : ' + JSON.stringify({ c, r: e.raisons?.[K] }));
+  obs.push('ancien profil : carte longue révisée en silence, boîte et échéance avancées, ancienne difficulté levée');
+  for (const h of ['#/progres', '#/cartes', '#/reglages']) { await p.goto(URL + h); await p.waitForTimeout(300); await sonde(p, h); }
+  await p.context().close();
+  verifier(!fautes.length, `${fautes.length} écart(s) : ` + fautes.join(' ‖ '));
+  return obs.join(' ; ') + ' ; 0 appel au micro, permission accordée ; aucune invitation à parler affichée';
 };
 // MAD-001 F2 : « À vous de jouer », phrase inédite (t2) : ni règle, ni indice, ni rappel avant la première réponse ;
 // la règle redevient accessible après la tentative, sans changer le résultat (réussite seule, pas « avec aide »).
@@ -1773,7 +1838,7 @@ CAS.G1parcours = async () => {
   await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(500);
   verifier(await p.locator('[data-approfondir]').count() === 1 && /Facultatif/.test(await texte(p)), 'approfondi : exercices facultatifs absents');
   await p.locator('[data-passer="approfondir"]').click(); await p.waitForTimeout(300);
-  verifier((await texte(p)).includes('Redire de mémoire'), 'passer les exercices facultatifs ne mène pas à la synthèse');
+  verifier((await texte(p)).includes('Se rappeler de mémoire'), 'passer les exercices facultatifs ne mène pas à la synthèse');
   obs.push('approfondi : exercices facultatifs proposés, que l’on peut passer');
   // Durée : estimation affichée au début ; durée mesurée distinguée après un passage complet
   p = await ouvrir(neuf({ durees: { 'B-006': { le: auj, durees: { comprendre: 900, entrainer: 900 }, aides: 0 } } }), '#/seance/B-006');
@@ -1861,30 +1926,30 @@ CAS.G2dialogue = async () => {
   verifier(!(await pr.locator('.pratique-ligne details.traduction[open]').count()), 'traduction ouverte d’office');
   verifier(await pr.locator('[data-ecoute="a-verifier"]').count() === 1 && await pr.locator('.pratique-ligne .translit').count() === d1.length, 'sans voix : voie « Écoute à vérifier » absente');
   obs.push(`écoute complète : ${d1.length} répliques, chacune écoutable seule, traduction repliée, sans voix « Écoute à vérifier »`);
-  // 3 : répéter après le modèle, réplique par réplique, avec enregistrement facultatif
+  // 3 : réplique par réplique, à écouter ; plus d'enregistrement (MAD-010)
   await pr.locator('[data-mode="repeter"]').click();
   for (let i = 1; i < d1.length; i++) {
     verifier((await pr.locator('h3').innerText()).includes(`réplique ${i} sur ${d1.length}`), 'répétition : mauvais rang');
-    verifier(await pr.locator('details', { hasText: 'Comparer avec ma voix' }).count() === 1, 'répétition : enregistrement facultatif absent');
+    verifier(!(await pr.locator('details', { hasText: 'Comparer avec ma voix' }).count()) && !/répétez/i.test(await pr.innerText()), 'réplique par réplique : enregistrement ou répétition encore demandés');
     await pr.locator('[data-suite]').click();
   }
   verifier(await pr.getByRole('button', { name: 'Terminer' }).count() === 1, 'répétition : fin absente');
-  obs.push('répétition après le modèle : réplique par réplique, enregistrement facultatif comparé au modèle');
+  obs.push('réplique par réplique : écoute seule, sans enregistrement ni répétition');
   // 6-7 : jeu de rôle (Anas), réplique cachée jusqu'au modèle, puis inversion des rôles (Rachid)
   const [r1, r2] = [...new Set(d1.map((l) => l.qui))];
   await pr.locator(`.choix-aides [data-role="${r2}"]`).click();
   for (const l of d1) {
     if (l.qui === r2) {
       verifier(await pr.locator('[data-a-vous]').count() === 1 && !(await pr.locator('.pratique-zone').innerText()).includes(l.ar), `jeu de rôle : la réplique de ${r2} est visible avant le modèle`);
-      verifier((await pr.locator('[data-a-vous]').innerText()).includes(l.fr), 'jeu de rôle : sens de la réplique absent');
+      verifier((await pr.locator('[data-a-vous]').innerText()).includes(l.fr) && await pr.locator('[data-a-vous] textarea').count() === 1, 'jeu de rôle : sens de la réplique ou zone d’écriture absents');
       await pr.locator('[data-modele]').click();
       verifier((await pr.locator('.pratique-ligne .phrase-ar').innerText()).includes(l.ar), 'jeu de rôle : modèle absent');
     } else verifier((await pr.locator('.pratique-ligne .phrase-ar').innerText()).includes(l.ar), `jeu de rôle : réplique de ${r1} absente`);
     await pr.locator('[data-suite]').click();
   }
   await pr.locator(`.pratique-zone [data-role="${r1}"]`).click();
-  verifier(await pr.locator('[data-a-vous]').count() === 1, 'inversion des rôles : la première réplique n’est pas à dire');
-  obs.push(`jeu de rôle (${r2}) avec réplique cachée puis modèle, inversion des rôles (${r1})`);
+  verifier(await pr.locator('[data-a-vous]').count() === 1, 'inversion des rôles : la première réplique n’est pas à écrire');
+  obs.push(`jeu de rôle (${r2}) : réplique écrite, cachée puis modèle ; inversion des rôles (${r1})`);
   // 5-8-9 : réplique à compléter, autre situation, réponse personnelle sans modèle visible (contenu contrôlé par build_contenu.py)
   const items = s.exercices.flatMap((e) => e.items.map((it) => ({ forme: e.forme, ...it })));
   verifier(items.some((it) => it.replique) && items.some((it) => it.forme === 'oral' && it.situation) && items.some((it) => it.forme === 'oral' && it.personnel && !it.debuts), 'exercices de dialogue manquants');
@@ -2025,8 +2090,10 @@ async function repondre(p, item, juste) {
     for (const [x, c] of item.elements) { await p.locator('.tuiles button').filter({ hasText: exact(x) }).first().click(); await p.locator('.tri-titre').nth(juste ? c : (c + 1) % item.colonnes.length).click(); }
   } else if (f === 'relier') {
     for (const [a, b] of item.paires) { await p.locator('.colonnes button').filter({ hasText: exact(a) }).first().click(); await p.locator('.colonnes button').filter({ hasText: exact(b) }).first().click(); }
-  } else if (f === 'oral') {
-    await p.getByRole('button', { name: /J’ai fini|Voir la réponse modèle/ }).click();
+  } else if (f === 'oral') { // MAD-010 : écouter (le modèle se cache), écrire, puis voir le modèle
+    const ecoute = p.getByRole('button', { name: /Je l’ai écouté/ }); if (await ecoute.count()) await ecoute.click();
+    await p.locator('#libre').fill(juste ? item.modele : 'لا');
+    await p.getByRole('button', { name: 'Voir la réponse modèle' }).click();
     await p.getByRole('button', { name: juste ? 'Réussi' : 'À revoir' }).click();
   } else if (f === 'redaction') {
     await p.locator('textarea').fill(item.modele);

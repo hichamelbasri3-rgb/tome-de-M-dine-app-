@@ -918,7 +918,7 @@
     "modele": "لَا، هَٰذَا جَمَلٌ.",
     "indice": "Commencez par le mot « non », puis nommez l'animal : il commence par ج.",
     "rappel": "Désignation fausse : لَا, une virgule, puis هَٰذَا + le bon nom.",
-    "correction": "لَا، هَٰذَا جَمَلٌ. : لَا refuse « cheval », puis هَٰذَا جَمَلٌ donne le bon nom. Ne répétez pas حِصَانٌ après لَا.",
+    "correction": "لَا، هَٰذَا جَمَلٌ. : لَا refuse « cheval », puis هَٰذَا جَمَلٌ donne le bon nom. Ne reprenez pas حِصَانٌ après لَا.",
     "inedite": {
       "id": "B-002.t2",
       "forme": "libre",
@@ -957,7 +957,7 @@
         "explication": "لَا refuse ; la suite corrige."
       },
       "compare": "نَعَمْ confirme la phrase de la question ; لَا la remplace par une autre.",
-      "erreur": "Confusion fréquente : dire لَا puis répéter le mot faux (لَا، هَٰذَا كَلْبٌ). Après لَا vient le bon nom.",
+      "erreur": "Confusion fréquente : écrire لَا puis reprendre le mot faux (لَا، هَٰذَا كَلْبٌ). Après لَا vient le bon nom.",
       "prerequis": {
         "texte": "أَ pour la question fermée (partie 1 de cette séance)."
       }
@@ -1063,10 +1063,10 @@
   },
   "conseils": {
     "B002.fermee": "Pour une question fermée, collez أَ devant la phrase, sans changer l'ordre des mots.",
-    "B002.rectifier": "Après لَا, donnez le bon nom avec هَٰذَا ; ne répétez pas le mot refusé.",
+    "B002.rectifier": "Après لَا, donnez le bon nom avec هَٰذَا ; ne reprenez pas le mot refusé.",
     "B002.choix": "Demandez-vous d'abord : est-ce une personne ? Oui : مَنْ ; non : مَا.",
     "B002.wa": "وَ « et » s'écrit collé au mot suivant : وَهَٰذَا.",
-    "B002.vocab": "Dites chaque mot à voix haute avec son image avant de répondre.",
+    "B002.vocab": "Réécoutez chaque mot en regardant son image avant de répondre.",
     "B002.ecoute": "Écoutez d'abord le premier mot : مَنْ, مَا ou أَ annonce le type de question."
   }
 }

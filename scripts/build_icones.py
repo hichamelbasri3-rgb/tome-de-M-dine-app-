@@ -11,13 +11,13 @@ RACINE = pathlib.Path(__file__).resolve().parent.parent
 UI = {
     'son': 'volume', 'fermer': 'x', 'coche': 'check', 'fleche': 'arrow-right', 'retour': 'arrow-left',
     'bas': 'chevron-down', 'droite': 'chevron-right', 'gauche': 'chevron-left', 'lecture': 'player-play',
-    'refaire': 'repeat', 'cible': 'target', 'synthese': 'hierarchy-3', 'parole': 'message-circle', 'regle': 'ruler-2',
+    'refaire': 'repeat', 'cible': 'target', 'synthese': 'hierarchy-3', 'regle': 'ruler-2',
     'lien': 'link', 'attention': 'alert-triangle', 'trace': 'writing', 'articulation': 'dental',
     'cartes': 'cards', 'livre': 'book', 'calendrier': 'calendar-week', 'reglages': 'adjustments-horizontal',
     'accueil': 'home-2', 'lexique': 'vocabulary', 'progres': 'chart-line', 'alphabet': 'alphabet-arabic',
     'question': 'help-circle', 'main': 'hand-stop', 'ampoule': 'bulb', 'telecharger': 'download', 'envoyer': 'upload',
     'melanger': 'arrows-shuffle', 'cadenas': 'lock', 'etincelle': 'sparkles', 'horloge': 'clock', 'oreille': 'ear',
-    'micro': 'microphone', 'stop': 'player-stop', 'imprimer': 'printer', 'tableau': 'table', 'famille': 'binary-tree', 'album': 'library-photo',
+    'imprimer': 'printer', 'tableau': 'table', 'famille': 'binary-tree', 'album': 'library-photo',
 }
 # Images des mots (contenu) : émoji du contenu → (icône, nom français pour les lecteurs d'écran)
 IMAGES = {

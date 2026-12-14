@@ -39,7 +39,7 @@ const motDe = (k) => mots.get(k) || horsLivreMots.get(k);
 let freinRetard = 0, enQuiz = false; // cartes en retard qui ont freiné les mots nouveaux ; étape « Vérifier » en cours
 let ecriture = false; // séance d'écriture : on y apprend à lire les sons, la translittération ne s'affiche pas avant la réponse
 let itemCourant = null; // question affichée (conseil « pour une question semblable »)
-let palier = 0, dicoSeance = new Map(), arreterMicro = null; // palier de voyelles de la séance ouverte ; sens des mots du texte ; enregistrement en cours
+let palier = 0, dicoSeance = new Map(); // palier de voyelles de la séance ouverte ; sens des mots du texte
 const vue = document.getElementById('vue');
 
 // ---------- Données enregistrées sur l'appareil ----------
@@ -158,7 +158,6 @@ const melanger = (t) => t.map((x) => [Math.random(), x]).sort((a, b) => a[0] - b
 function afficher(...enfants) {
   itemCourant = null; // la question en cours est reposée par suiteItems ou par la vérification de la leçon
   lecteur.arreter(); // nouvel écran (question suivante comprise) : son en cours et départs en attente coupés (contre-audit MAD-009, C)
-  if (arreterMicro) { arreterMicro(); arreterMicro = null; } // un enregistrement en cours s'arrête en quittant l'écran
   vue.replaceChildren(...enfants.flat(2).filter((e) => e != null && e !== false));
   [...vue.children].forEach((e, i) => e.style.setProperty('--i', Math.min(i, 8)));
   vue.classList.remove('entree'); void vue.offsetWidth; vue.classList.add('entree');
@@ -381,29 +380,27 @@ function blocPhrase(texteAr, texteFr, img, locuteur = null, cote = '', lecture =
       : R().arabeDabord ? [a, tr, f] : [f, a, tr]));
 }
 
-// Pratique d'un dialogue (G2, arbitrage du 12 décembre 2026) : écoute complète, phrase par phrase, répétition après le modèle,
-// jeu de rôle puis inversion des rôles ; traduction repliée ; enregistrement facultatif comparé au modèle. Rien n'est noté.
+// Pratique d'un dialogue (G2, arbitrage du 12 décembre 2026 ; MAD-010) : écoute complète, réplique par réplique,
+// jeu de rôle écrit puis inversion des rôles ; traduction repliée. L'élève ne parle pas. Rien n'est noté.
 // Sans voix arabe : « Écoute à vérifier », la réplique se lit en lettres latines.
 function blocPratique(lignes) {
   const roles = [...new Set(lignes.map((l) => l.qui))];
   const zone = h('div', { class: 'pratique-zone', 'aria-live': 'polite' });
   const marquer = (l) => { lignes.forEach((x) => x.bulle?.classList.toggle('en-cours', x === l)); };
   const traduction = (l) => h('details', { class: 'traduction' }, h('summary', {}, 'Traduction'), h('div', { class: 'fr doux' }, l.fr));
-  const sansSon = () => (lignes.every((l) => sonDispo(l.ar)) ? null : h('p', { class: 'doux petit', 'data-ecoute': 'a-verifier' }, h('span', { class: 'mention' }, 'Écoute à vérifier'), ' Pas de voix arabe sur cet appareil : lisez chaque réplique à voix haute en suivant les lettres latines.'));
+  const sansSon = () => (lignes.every((l) => sonDispo(l.ar)) ? null : h('p', { class: 'doux petit', 'data-ecoute': 'a-verifier' }, h('span', { class: 'mention' }, 'Écoute à vérifier'), ' Pas de voix arabe sur cet appareil : suivez chaque réplique des yeux, avec les lettres latines.'));
   const replique = (l) => h('div', { class: 'bloc pratique-ligne', 'data-qui': l.qui }, h('div', { class: 'locuteur' }, l.qui),
     h('div', { class: 'phrase-ar' }, arP(l.ar), ' ', boutonSon(l.ar), boutonLent(l.ar)), sonDispo(l.ar) ? null : h('div', { class: 'translit' }, L.translitterer(l.ar)), traduction(l));
-  const comparer = () => h('details', { class: 'traduction' }, h('summary', {}, 'Comparer avec ma voix (facultatif)'),
-    h('p', { class: 'doux petit' }, 'Enregistrez-vous, réécoutez-vous, puis écoutez le modèle. Rien n’est gardé ni noté.'), enregistreur());
   const tout = () => {
     zone.replaceChildren(h('h3', {}, 'Écouter tout le dialogue'), sansSon(), ...lignes.map(replique));
     const audibles = lignes.filter((l) => sonDispo(l.ar));
     if (audibles.length) lecteur.suite(audibles.map((l) => l.ar), { onLigne: (k) => marquer(audibles[k]), onFin: () => marquer(null), onEchec: () => marquer(null) });
   };
-  // Répéter : une réplique à la fois, écoutée puis redite ; la suivante à la demande.
+  // Réplique par réplique : une réplique à la fois, à réécouter (normal ou lent) ; la suivante à la demande.
   const repeter = (i = 0) => {
     const l = lignes[i]; marquer(l);
-    zone.replaceChildren(h('h3', {}, `Répéter après le modèle : réplique ${i + 1} sur ${lignes.length}`), sansSon(), replique(l),
-      h('p', {}, 'Écoutez, puis répétez à voix haute, au même rythme.'), comparer(),
+    zone.replaceChildren(h('h3', {}, `Réplique par réplique : réplique ${i + 1} sur ${lignes.length}`), sansSon(), replique(l),
+      h('p', {}, 'Écoutez la réplique, normalement ou lentement, autant de fois que vous voulez.'),
       h('div', { class: 'actions' }, i + 1 < lignes.length ? h('button', { class: 'principal', 'data-suite': '', onclick: () => repeter(i + 1) }, 'Réplique suivante') : h('button', { class: 'principal', onclick: () => fin('Répétition terminée.') }, 'Terminer')));
     lecteur.plusTard(() => parler(l.ar), 250);
   };
@@ -421,15 +418,16 @@ function blocPratique(lignes) {
       lecteur.plusTard(() => parler(l.ar), 250);
       return;
     }
-    const modele = h('div', { hidden: true }, replique(l), comparer(), suite);
-    zone.replaceChildren(tete, h('div', { class: 'bloc a-vous', 'data-a-vous': '' }, h('div', { class: 'surtitre' }, 'À vous'), h('p', {}, 'Dites en arabe : « ', l.fr, ' »')),
+    const modele = h('div', { hidden: true }, replique(l), suite);
+    zone.replaceChildren(tete, h('div', { class: 'bloc a-vous', 'data-a-vous': '' }, h('div', { class: 'surtitre' }, 'À vous'), h('p', {}, 'Écrivez en arabe : « ', l.fr, ' »'),
+      h('textarea', { rows: 2, lang: 'ar', dir: 'rtl', 'aria-label': 'Votre réplique au clavier arabe (ou sur papier)' })),
       h('div', { class: 'actions' }, h('button', { class: 'principal', 'data-modele': '', onclick: (e) => { e.currentTarget.parentNode.remove(); modele.hidden = false; parler(l.ar); } }, 'Voir la réplique modèle')), modele);
   };
   const fin = (texte, ...plus) => { marquer(null); zone.replaceChildren(h('p', {}, texte), h('div', { class: 'actions' }, ...plus.filter(Boolean))); };
   return h('section', { class: 'bloc pratique', 'data-pratique': '' }, h('div', { class: 'surtitre' }, 'Pratiquer le dialogue'),
-    h('p', { class: 'doux petit' }, 'Facultatif, non noté. Écoutez tout, répétez réplique par réplique, puis jouez un rôle et inversez les rôles.'),
+    h('p', { class: 'doux petit' }, 'Facultatif, non noté. Écoutez tout, puis réplique par réplique ; jouez ensuite un rôle en écrivant vos répliques, et inversez les rôles.'),
     h('div', { class: 'choix-aides' }, h('button', { type: 'button', class: 'petit', 'data-mode': 'tout', onclick: tout }, 'Écouter tout le dialogue'),
-      h('button', { type: 'button', class: 'petit', 'data-mode': 'repeter', onclick: () => repeter() }, 'Répéter après le modèle'),
+      h('button', { type: 'button', class: 'petit', 'data-mode': 'repeter', onclick: () => repeter() }, 'Réplique par réplique'),
       ...roles.map((r) => h('button', { type: 'button', class: 'petit', 'data-role': r, onclick: () => jouer(r) }, `Jouer le rôle de ${r}`))), zone);
 }
 
@@ -527,7 +525,7 @@ function blocFormes(b) {
     f && f.lettre !== 'ء' ? h('button', { class: 'large', onclick: (e) => { trace.hidden = !trace.hidden; if (!trace.firstChild) trace.append(zoneTrace(b.formes, { nom: f.nom, nomAr: f.nom_ar })); e.currentTarget.replaceChildren(icone('trace'), trace.hidden ? 'M’exercer à la tracer' : 'Fermer le tracé'); } }, icone('trace'), 'M’exercer à la tracer') : null,
     trace);
 }
-// Séries Nom / Son / Mot (MAD-009) : une seule visible à la fois, seulement si chaque modèle sonore existe ; ×3 et auto-écoute facultative.
+// Séries Nom / Son / Mot (MAD-009) : une seule visible à la fois, seulement si chaque modèle sonore existe ; ×3 ; écoute seule (MAD-010).
 function seriesSons(f, mot) {
   const l = f.lettre, series = [['Nom', [f.nom_ar]], ['Son', ['َ', 'ُ', 'ِ', 'َا', 'ُو', 'ِي'].map((v) => l + v)], ['Mot', mot ? [mot] : []]]
     .filter(([, xs]) => xs.length && xs.every((x) => lecteur.fichierDe(x)));
@@ -539,10 +537,9 @@ function seriesSons(f, mot) {
     panneau.replaceChildren(h('div', { class: 'formes trois', dir: 'rtl' }, series[n][1].map((x) => h('div', {}, ar(x), h('div', { class: 'boutons-piste', dir: 'ltr' }, boutonSon(x), boutonLent(x), boutonTrois(x))))));
   }
   montrer(0);
-  return h('div', { class: 'series-sons' }, h('strong', {}, 'Écouter et répéter'),
-    h('p', { class: 'doux petit' }, 'Le nom de la lettre, puis son son avec chaque voyelle (brève, puis longue), puis un mot. Écoutez normalement, lentement ou trois fois, puis répétez à voix haute.'),
-    h('div', { class: 'segments', role: 'group', 'aria-label': 'Série à écouter' }, onglets), panneau,
-    h('details', { class: 'traduction' }, h('summary', {}, 'Comparer avec ma voix (facultatif)'), h('p', { class: 'doux petit' }, 'Enregistrez-vous, réécoutez-vous, puis écoutez le modèle. Rien n’est gardé ni noté.'), enregistreur()));
+  return h('div', { class: 'series-sons' }, h('strong', {}, 'Écouter'),
+    h('p', { class: 'doux petit' }, 'Le nom de la lettre, puis son son avec chaque voyelle (brève, puis longue), puis un mot. Écoutez normalement, lentement ou trois fois.'),
+    h('div', { class: 'segments', role: 'group', 'aria-label': 'Série à écouter' }, onglets), panneau);
 }
 // Deux sons à distinguer (MAD-009) : une paire à la fois (ex. حَ/خَ, puis حِ/خِ, puis حَالٌ/خَالٌ). Sert aussi après une erreur d'écoute.
 function blocContraste(b, lire = false) {
@@ -789,17 +786,17 @@ function revision(liste, fin, { libre = false, entete = (i, n) => barreHaut(i / 
     // Juste après un échec : une autre forme que celle ratée ; à distance : la plus ancienne difficulté que la carte peut reprendre ici.
     if (repasse) sens = L.sensVariante(rates.get(motAr), dispo) || sens;
     else if (raison && !libre) sens = L.sensReprise(L.modaliteAReprendre(raison, dispo), dispo) || sens;
-    if (sens === 'fr-ar' && dispo.long) sens = 'fr-ar-oral'; // expression longue : on la dit au lieu de l'écrire
+    if (sens === 'fr-ar' && dispo.long) sens = 'fr-ar-oral'; // expression longue : retrouvée de mémoire, en silence, au lieu d'être écrite lettre à lettre (nom historique)
     const zone = h('div', {});
     const consignes = {
       regle: 'Répondez de mémoire, puis vérifiez.',
       'ar-fr': m.cat === 'lettre' ? 'Quelle est cette lettre ? Quel son fait-elle ?' : 'Que veut dire ce mot ?',
       'fr-ar': m.cat === 'lettre' ? 'Écrivez la lettre qui fait ce son.' : 'Écrivez-le en arabe : touchez les lettres dans l’ordre.',
-      'fr-ar-oral': 'Dites-le en arabe, à voix haute, puis vérifiez.',
+      'fr-ar-oral': 'Retrouvez-le en arabe de mémoire (dans votre tête ou sur papier), puis vérifiez.',
       ecoute: m.cat === 'lettre' ? 'Écoutez : quelle est cette lettre ?' : 'Écoutez : que veut dire ce mot ?',
       phrase: 'Quel mot manque dans la phrase ?',
-      pluriel: 'Quel est le pluriel de ce mot ? Dites-le, puis vérifiez.',
-      masdar: 'Quel est le nom d’action (masdar) de ce verbe ? Dites-le, puis vérifiez.',
+      pluriel: 'Quel est le pluriel de ce mot ? Retrouvez-le de mémoire, puis vérifiez.',
+      masdar: 'Quel est le nom d’action (masdar) de ce verbe ? Retrouvez-le de mémoire, puis vérifiez.',
     };
     const p = sens === 'phrase' ? melanger(phrasesDe(motAr))[0] : null;
     const question = {
@@ -1100,52 +1097,27 @@ function exTri(item, fini, zone) {
     if (--restant === 0) zone.append(...retour(erreurs === 0, item.corrige + (erreurs ? ` (${erreurs} erreur${erreurs > 1 ? 's' : ''} en chemin)` : ''), fini));
   }
 }
-// S'enregistrer et se réécouter (micro du téléphone, hors ligne) : rien n'est gardé, l'enregistrement disparaît avec l'écran.
-function enregistreur() {
-  if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) return h('p', { class: 'aide' }, 'Cet appareil ne permet pas de s’enregistrer ici : dites-le à voix haute, puis écoutez le modèle.');
-  const audio = h('audio', { controls: true, hidden: true }), msg = h('p', { class: 'aide', role: 'status' });
-  let rec = null, attente = false;
-  const bouton = h('button', { type: 'button', class: 'son-grand', onclick: async () => {
-    if (rec) return rec.stop();
-    if (attente) return; // demande d'autorisation en cours : un seul micro
-    attente = true;
-    let flux;
-    try { flux = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch { msg.textContent = 'Micro refusé : autorisez-le pour cette application dans les réglages du téléphone, ou dites-le simplement à voix haute.'; return; } finally { attente = false; }
-    if (!bouton.isConnected) return flux.getTracks().forEach((t) => t.stop()); // écran quitté pendant la demande
-    const morceaux = [];
-    rec = new MediaRecorder(flux);
-    rec.ondataavailable = (e) => morceaux.push(e.data);
-    rec.onstop = () => {
-      flux.getTracks().forEach((t) => t.stop());
-      const type = rec.mimeType || 'audio/mp4';
-      rec = null; arreterMicro = null;
-      if (!bouton.isConnected) return;
-      if (audio.src) URL.revokeObjectURL(audio.src);
-      audio.src = URL.createObjectURL(new Blob(morceaux, { type })); audio.hidden = false;
-      arreterMicro = () => URL.revokeObjectURL(audio.src); // libéré en quittant l'écran
-      bouton.classList.remove('enregistre'); bouton.replaceChildren(icone('micro'), 'Recommencer');
-      msg.textContent = 'Réécoutez-vous, puis comparez avec la voix du téléphone.';
-    };
-    if (audio.src) URL.revokeObjectURL(audio.src);
-    rec.start(); arreterMicro = () => rec?.state === 'recording' && rec.stop();
-    bouton.classList.add('enregistre'); bouton.replaceChildren(icone('stop'), 'Arrêter'); msg.textContent = 'Enregistrement en cours…';
-  } }, icone('micro'), 'M’enregistrer');
-  return h('div', { class: 'bloc enregistreur' }, h('div', { class: 'surtitre' }, 'Votre voix'), bouton, audio, msg);
-}
-// Oral : lecture à voix haute (le texte est sous les yeux) ou jeu de rôle (une question entendue, on répond).
+// Forme historique « oral » (MAD-010, sans prise de parole) : on écoute le modèle (puis on le cache) ou la question,
+// on écrit sa réponse au clavier ou sur papier, puis on compare au modèle expliqué ; l'élève se juge (aucune prononciation évaluée).
 function exOral(item, fini, zone) {
-  const fin = h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => { fin.remove(); juger(); } }, item.question ? 'Voir la réponse modèle' : 'J’ai fini'));
-  zone.append(...[item.question ? h('div', { class: 'bloc centre' }, h('div', { class: 'surtitre' }, 'On vous demande'), arP(item.question, 'grand'), ' ', boutonSon(item.question)) : null,
-    item.fr ? h('p', { class: 'fr' }, ...mixte(item.fr)) : null, item.question ? null : modeleBloc(item.modele, 'À lire à voix haute', arP(item.modele, 'grand')),
+  const texteSon = item.question || item.modele;
+  const champ = h('textarea', { id: 'libre', rows: 2, lang: 'ar', dir: 'rtl' });
+  const ecrire = h('div', { hidden: !item.question }, h('label', { for: 'libre' }, 'Votre réponse au clavier arabe (ou sur papier)'), champ,
+    h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: (e) => { e.currentTarget.parentNode.remove(); champ.readOnly = true; juger(); } }, 'Voir la réponse modèle')));
+  const pistes = (t) => h('span', { class: 'boutons-piste' }, boutonSon(t), boutonLent(t), boutonTrois(t));
+  const modele = item.question ? null : h('div', { class: 'bloc centre' }, h('div', { class: 'surtitre' }, 'Modèle à écouter'), arP(item.modele, 'grand'), ' ', pistes(item.modele),
+    h('div', { class: 'actions' }, h('button', { class: 'principal', onclick: () => { modele.remove(); ecrire.hidden = false; champ.focus(); } }, 'Je l’ai écouté : je l’écris de mémoire')));
+  zone.append(...[item.question ? h('div', { class: 'bloc centre' }, h('div', { class: 'surtitre' }, 'On vous demande'), arP(item.question, 'grand'), ' ', pistes(item.question)) : null,
+    item.fr ? h('p', { class: 'fr' }, ...mixte(item.fr)) : null, modele,
     item.debuts ? h('div', { class: 'bloc' }, h('div', { class: 'surtitre' }, 'Pour préparer votre réponse'), h('ul', { class: 'liste-sobre debuts' }, item.debuts.map((d) => h('li', {}, ar(d))))) : null,
     // Pas de son pour le modèle (ni fichier ni voix) : travail des yeux et sur papier, dit tel quel ; disparaît si une voix arrive (contre-audit MAD-009, B).
-    sonDispo(item.question || item.modele) ? null : enAttente(item.question || item.modele, h('p', { class: 'doux petit', 'data-sans-modele': '' }, h('span', { class: 'mention' }, 'Pas de son'),
-      ' Ce modèle ne peut pas être entendu sur cet appareil : lisez-le des yeux (lettres latines : ', h('span', { class: 'translit' }, L.translitterer(item.question || item.modele)), '), écrivez votre réponse sur papier, puis comparez avec le modèle.'), () => h('span')),
-    enregistreur(), item.question ? h('p', { class: 'doux petit' }, 'Sans micro : écrivez votre réponse sur papier, puis comparez avec le modèle.') : null, fin].filter(Boolean));
+    sonDispo(texteSon) ? null : enAttente(texteSon, h('p', { class: 'doux petit', 'data-sans-modele': '' }, h('span', { class: 'mention' }, 'Pas de son'),
+      ' Ce modèle ne peut pas être entendu sur cet appareil : lisez-le des yeux (lettres latines : ', h('span', { class: 'translit' }, L.translitterer(texteSon)), '), puis écrivez votre réponse.'), () => h('span')),
+    ecrire].filter(Boolean));
   if (item.question && sonDispo(item.question)) lecteur.plusTard(() => parler(item.question), 300);
   function juger() {
-    zone.append(...[item.question ? modeleBloc(item.modele, 'Réponse modèle') : null, item.corrige ? h('p', { class: 'explication' }, ...mixte(item.corrige)) : null,
-      h('p', {}, sonDispo(item.modele) ? 'Écoutez le modèle, réécoutez-vous, puis jugez :' : 'Comparez votre réponse écrite avec le modèle, puis jugez :'),
+    zone.append(...[modeleBloc(item.modele, 'Réponse modèle'), item.corrige ? h('p', { class: 'explication' }, ...mixte(item.corrige)) : null,
+      h('p', {}, 'Comparez votre réponse écrite avec le modèle, puis jugez :'),
       h('div', { class: 'actions' }, h('button', { onclick: () => fini(false) }, 'À revoir'), h('button', { class: 'principal', onclick: () => fini(true) }, 'Réussi'))].filter(Boolean));
   }
 }
@@ -1391,8 +1363,8 @@ async function composerRevision(s) {
   const quizSans = (l) => l.filter((it) => !AUTO_EVALUES.includes(it.forme)); // le test ne garde que des réponses vérifiables
   return {
     ...s, sources, cles,
-    // Hors test : types de cours à parts égales (une seule séance de lecture n'est pas noyée sous l'écriture), puis une prise
-    // de parole guidée et un écrit jugés par l'élève, présentés comme tels et hors score.
+    // Hors test : types de cours à parts égales (une seule séance de lecture n'est pas noyée sous l'écriture), puis une réponse
+    // écrite à un modèle entendu (forme « oral », sans parole depuis MAD-010) et un écrit, jugés par l'élève, hors score.
     exercices: src.test ? [] : [...equilibrer(tri(exos.filter((it) => !AUTO_EVALUES.includes(it.forme))), 12),
       ...['oral', 'redaction'].map((f) => melanger(exos.filter((it) => it.forme === f))[0]).filter(Boolean)]
       .map((it) => (AUTO_EVALUES.includes(it.forme) ? { ...it, consigne: `${it.consigne} (Vous jugez vous-même : hors score.)` } : it))
@@ -1639,7 +1611,7 @@ async function lancerSeance(id) {
     h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => suiteItems(items, compteur('Pour aller plus loin'), retenir, {}) }, 'Faire ces exercices'),
       h('button', { type: 'button', class: 'large', 'data-passer': 'approfondir', onclick: retenir }, 'Passer à la synthèse')));
   };
-  // 5. Retenir : redire de mémoire, puis comparer avec l'essentiel
+  // 5. Retenir : se rappeler de mémoire (en silence ou par écrit), puis comparer avec l'essentiel
   const retenir = () => {
     noter(s.retenir ? 'retenir' : 'verifier'); // sans « Retenir », cet écran est le seuil du quiz
     if (!s.retenir) {
@@ -1655,10 +1627,10 @@ async function lancerSeance(id) {
     const voir = h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => { voir.remove(); essentiel.hidden = false; } }, "Voir l'essentiel"));
     const schema = s.album?.schema ? blocSchema(s.album.schema, () => { voir.hidden = false; }) : null; // reconstruire les liens de mémoire avant la synthèse complète
     if (schema) voir.hidden = true;
-    afficher(etapeHaut('Retenir'), h('div', { class: 'carte-pause' }, h('div', { class: 'pause-icone' }, icone('parole')),
-      h('h1', {}, 'Redire de mémoire'),
-      h('p', {}, "Sans regarder, redites à voix haute ce que vous avez appris, avec vos mots. Puis comparez avec l'essentiel.")),
-    enregistreur(), schema, voir, essentiel);
+    afficher(etapeHaut('Retenir'), h('div', { class: 'carte-pause' }, h('div', { class: 'pause-icone' }, icone('ampoule')),
+      h('h1', {}, 'Se rappeler de mémoire'),
+      h('p', {}, "Sans regarder, rappelez-vous ce que vous avez appris, avec vos mots : dans votre tête ou par écrit. Puis comparez avec l'essentiel.")),
+    schema, voir, essentiel);
   };
   // 6. Vérifier : mini-quiz sans aide, puis bilan
   const verifier = () => { noter('verifier'); enQuiz = true; suiteItems(s.quiz, compteur('Vérifier'), (res) => { enQuiz = false; bilan(res); }, { tentative: tentative() }); };
@@ -2218,14 +2190,12 @@ function pistesLettre(f) {
     : l === 'ء' ? [['Le nom', [f.nom_ar]], ['Voyelles brèves (sur un support)', ['أَ', 'أُ', 'إِ']], ['Soukoun dans une syllabe', ['بَأْ', 'سَأْ']]]
     : [['Le nom', [f.nom_ar]], ['Voyelles brèves', B.map((v) => l + v)], ['Voyelles longues', [`${l}َا`, `${l}ُو`, `${l}ِي`]],
       ['Soukoun dans une syllabe', [`أَ${l}ْ`, `أُ${l}ْ`, `إِ${l}ْ`]], ['Tanwīn', [`${l}ٌ`, `${l}ًا`, `${l}ٍ`]], ['Chadda', [`أَ${l}َّ`, `أُ${l}ُّ`, `إِ${l}ِّ`]]];
-  return h('div', { class: 'bloc pistes-lettre' }, h('h2', {}, 'Écouter et répéter'),
-    h('p', { class: 'doux petit' }, pistes.some(([, xs]) => xs.some(sonDispo)) ? 'Dans l’ordre : le nom, les voyelles brèves, les longues, le soukoun, puis le tanwīn et la chadda. Écoutez normalement, lentement, ou trois fois de suite, puis répétez.'
+  return h('div', { class: 'bloc pistes-lettre' }, h('h2', {}, 'Écouter'),
+    h('p', { class: 'doux petit' }, pistes.some(([, xs]) => xs.some(sonDispo)) ? 'Dans l’ordre : le nom, les voyelles brèves, les longues, le soukoun, puis le tanwīn et la chadda. Écoutez normalement, lentement, ou trois fois de suite.'
       : 'Écoute à vérifier : cet appareil n’a pas de voix arabe. La translittération indique le son de façon approchée ; elle ne remplace pas l’écoute.'),
     pistes.map(([titre, xs], n) => h('div', { class: 'piste', 'data-piste': n }, h('strong', {}, titre),
       h('div', { class: 'formes trois', dir: 'rtl' }, xs.map((x) => h('div', {}, ar(x), h('div', { class: 'translit', dir: 'ltr' }, L.translitterer(x)),
-        h('div', { class: 'boutons-piste', dir: 'ltr' }, boutonSon(x), boutonLent(x), boutonTrois(x))))))),
-    h('details', { class: 'traduction' }, h('summary', {}, 'Comparer avec ma voix (facultatif)'),
-      h('p', { class: 'doux petit' }, 'Enregistrez-vous, puis réécoutez et comparez avec le modèle. Rien n’est gardé ni noté.'), enregistreur()));
+        h('div', { class: 'boutons-piste', dir: 'ltr' }, boutonSon(x), boutonLent(x), boutonTrois(x))))))));
 }
 // Mot avec la lettre étudiée mise en évidence (la lettre et ses signes).
 function motSouligne(m) {
@@ -2320,8 +2290,8 @@ async function reprendreEcoutes(liste) {
 }
 // Lot 4 : pour chaque difficulté, une raison compréhensible, une activité de reprise et sa prochaine échéance.
 const RAISONS = { reconnaissance: 'sens non retrouvé en lisant le mot', ecriture: 'lettres ou ordre des lettres à revoir en l’écrivant',
-  ecoute: 'mot non reconnu à l’écoute', prononciation: 'mot à redire à voix haute (vous l’avez jugé vous-même)', reemploi: 'mot non retrouvé dans une phrase ou une forme liée' };
-const REPRISES = { 'ar-fr': 'carte arabe → français', 'fr-ar': 'carte à écrire (lettres à toucher)', 'fr-ar-oral': 'carte à dire à voix haute',
+  ecoute: 'mot non reconnu à l’écoute', prononciation: 'expression à retrouver de mémoire (vous l’avez jugée vous-même)', reemploi: 'mot non retrouvé dans une phrase ou une forme liée' };
+const REPRISES = { 'ar-fr': 'carte arabe → français', 'fr-ar': 'carte à écrire (lettres à toucher)', 'fr-ar-oral': 'carte à retrouver de mémoire',
   ecoute: 'carte à écouter', phrase: 'phrase à compléter', pluriel: 'pluriel à retrouver', masdar: 'masdar à retrouver', regle: 'carte de règle' };
 const echeance = (d) => { const j = L.ecartJours(L.aujourdhui(), d); return j <= 0 ? 'aujourd’hui' : j === 1 ? 'demain' : `le ${fmtDate(d)}`; };
 function detailDifficulte(k) {

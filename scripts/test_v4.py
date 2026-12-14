@@ -43,6 +43,8 @@ CAS = [
     ('A-004', 'conseil (question semblable)', lambda s: s['conseils'].pop('A004.signe'), 'compétence sans conseil « pour une question semblable » : A004.signe'),
     ('B-006', 'correction (pourquoi)', lambda s: next(q for q in s['quiz'] if q['id'] == 'B-006.q1').update(corrige='جَدِيدٌ', explication='جَدِيدٌ'), 'correction sans explication (pourquoi) : B-006.q1'),
     ('A-004', 'MAD-009 (comparaison à un seul son)', lambda s: s['contenu'].append({'t': 'contraste', 'titre': 'x', 'fr': 'x', 'paires': [['حَ']]}), 'comparaison n°'),
+    ('B-005', 'MAD-010 (parole)', lambda s: s['exercices'][8].update(consigne='Dites-la en vous enregistrant.'), 'invitation à parler interdite (MAD-010)'),
+    ('A-003', 'MAD-010 (répétez)', lambda s: s['conseils'].update({'A003.nombres': 'Répétez à voix haute.'}), 'invitation à parler interdite (MAD-010)'),
     ('B-001', '5I (trous)', lambda s: s['album']['schema'].update(trous=[[9, 0], [0, 0]]), 'schéma d\'album invalide'),
 ]
 

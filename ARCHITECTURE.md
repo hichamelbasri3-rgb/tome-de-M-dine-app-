@@ -72,9 +72,9 @@
 | Refus par type de séance | `python3 -I scripts/test_profils.py` | 0 échec |
 | Unitaires | `node --test app/*.test.mjs` | 0 échec |
 | Serveur local | `(cd app && python3 -m http.server 8765)` | pour les essais suivants |
-| Recette | `node tests/recette.js` (T01-T20) ; `node tests/recette.js <cas>` (V…, L…, V4…, G5revision) | tout réussi |
+| Recette | `node tests/recette.js` (T01-T20) ; `node tests/recette.js <cas>` (V…, L…, V4…, G5revision, F1…, MAD…, liste de MAD-010 : `docs/audits/preuves_MAD-009/mad010/liste_cas.txt`) | tout réussi |
 | Affichage | `node tests/affichage.js` (`SEANCES=` pour les albums) | 0 défaut |
-| Essai complet | `node tests/e2e.js` ; `TELEPHONE="iPhone SE" node tests/e2e.js` | FIN sans erreur |
+| Essai complet | `node tests/e2e.js` ; `TELEPHONE="iPhone SE" node tests/e2e.js` | FIN sans erreur ; sonde MAD-010 : 0 appel au micro, aucune invitation à parler |
 | Captures | `node tests/captures.js <dossier> [noms]` ; `IDS=… ETIQUETTE=… node tests/captures_pilotes.js` | images |
 | Modèles sonores | `python3 -I scripts/sons.py test` ; `python3 -I scripts/sons.py verifier` | 0 échec ; `problemes: aucun` (prévus, décodables, approuvés comptés à part) |
 | Bilan par séance | `python3 -I scripts/bilan_seances.py` | `docs/bilan_seances.md` |
@@ -157,7 +157,7 @@
 - Cartes : « À réviser aujourd'hui » + mots par séance ; « Entraînement » (séance faite) = révision libre qui ne change pas le calendrier des cartes.
 - Plan commun des 5 experts (5 décembre 2026 : apprentissage, design, comportement visuel, habitudes, critique interne), lot 1 construit :
   - Révision à **4 notes** (`logic.js` → `reviser(carte, note)`) : À revoir = boîte 1 ; Difficile = même boîte (délai de cette boîte, carte marquée `diff`) ; Bien = +1 ; Facile = +2 (+1 depuis la boîte 1). Le délai s'affiche sous chaque bouton. Boîtes et délais validés inchangés (1, 3, 7, 14, 30, 90 j). Les **4 boutons** sont confirmés par l'utilisateur (5 décembre 2026). **Aucun mot ne sort des révisions** (comme Anki) : la boîte 6 (`ACQUIS`) revient tous les 90 jours.
-  - **Sortes de cartes** : boîtes 1-2 arabe → français ; dès la boîte 3, tirage entre arabe → français, français → arabe écrit (lettres à toucher, comparées sans voyelles ; expression de plus de 12 lettres = à dire à voix haute) et écoute → sens (si voix arabe) ; dès la boîte 4, phrase à trou (nos phrases d'exemple : `mots.json` → `phrases`, extraites par `build_contenu.py`).
+  - **Sortes de cartes** : boîtes 1-2 arabe → français ; dès la boîte 3, tirage entre arabe → français, français → arabe écrit (lettres à toucher, comparées sans voyelles ; expression de plus de 12 lettres = à retrouver de mémoire, en silence, carte `fr-ar-oral`, nom historique) et écoute → sens (si voix arabe) ; dès la boîte 4, phrase à trou (nos phrases d'exemple : `mots.json` → `phrases`, extraites par `build_contenu.py`).
   - Rappel d'une séance : au plus 20 cartes par tranche de 30 min (au moins 10) ; le reste se fait dans l'onglet Cartes. Plafond du jour (60) et mots nouveaux (10) inchangés.
   - **Jours d'étude** choisis (réglage `jours`, L M M J V S D, aussi à la création du profil avec la date de fin en direct) ; anciennes sauvegardes complétées par `completer()`. `planifier()` répartit les séances (15 min = une séance sur 2 jours ; 60 min = 2 par jour) d'après les numéros du programme (séance non construite = « à venir »).
   - **Série** = jours d'étude d'affilée ; les jours de repos ne la cassent pas ; un jour choisi manqué est pardonné par une étude un jour de repos de la même semaine ; meilleure série gardée (`etat.meilleureSerie`).
@@ -181,7 +181,7 @@ Ce qui a été construit :
   - `ecrire` (`rep`) : écrire un mot avec des lettres à toucher (dictée si `audio`) ;
   - `erreur` (`mots`, `faux`, `choix`, `rep`) : toucher le mot faux, puis choisir sa correction ;
   - `tri` (`colonnes`, `elements: [[texte, n° de colonne]]`) : ranger en colonnes ;
-  - `oral` (`modele`, `question`?) : lire à voix haute ou répondre dans un jeu de rôle, puis s'enregistrer et se réécouter ;
+  - `oral` (`modele`, `question`?) : nom historique (MAD-010, sans parole) : écouter le modèle (normal, lent, ×3) puis l'écrire de mémoire, ou écouter la question puis écrire sa réponse (clavier ou papier), et comparer au modèle expliqué ;
   - `redaction` (`fr`, `modele`, `attendus`, `debuts`?, `phrases`?, `grille`?) : rédaction guidée, avec des contrôles automatiques simples ;
   - `rapide` (`ar`) : lecture d'une traite, chronométrée (mots par minute).
   `libre`, `oral`, `redaction` et `rapide` sont jugés par l'élève (`AUTO_EVALUES`), donc absents des tests et des révisions R.
@@ -202,7 +202,7 @@ Ce qui a été construit :
   - chaque mot vient du relevé, sauf les formes régulières non imprimées, marquées ✎ ;
   - écrans `#/grammaire` et `#/grammaire/<id>`, depuis le Lexique.
 - **Familles de mots** : `#/famille/<racine>`, en touchant la racine d'un mot.
-- **S'enregistrer** (micro du téléphone, rien n'est gardé) : exercices `oral` et étape Retenir.
+- **Sans parole ni micro** (MAD-010, décision du 14 décembre 2026) : aucune demande d'accès au micro ; `build_contenu.py` refuse toute invitation à dire, répéter, lire à voix haute ou s'enregistrer dans une séance (`PAROLE`) ; la modalité `prononciation` n'est plus qu'un nom historique (rappel de mémoire autoévalué d'une expression longue) pour les profils existants.
 - **Feuille d'écriture** à imprimer (PDF A4), depuis chaque tableau de formes.
 
 ## Identifiants, compétences, contrôles (cahier, V4)

@@ -331,7 +331,8 @@ Astra contre-audite les corrections A à E (et MAD-010, livré dans le commit su
 ---
 
 ## MAD-010 — Apprendre sans parler ni utiliser le micro
-- Priorité : P1 · Statut : **PRÊT** · Responsable actuel : Claude Code · Prochain intervenant : Astra
+- Priorité : P1 · Statut : **À AUDITER** · Responsable actuel : Astra · Prochain intervenant : Astra
+- Livraison : [compte rendu MAD-010](docs/audits/MAD-010_livraison.md), commit `MAD-010 : …` après `9de4849`.
 - Branche : `main` · Base de cadrage : `d43976e` · Après MAD-009 A à E, sans attendre une relance.
 ### Objectif
 Appliquer la décision du 14 décembre dans `DECISIONS.md` et `PEDAGOGY.md`. L'élève écoute l'arabe et répond en silence. Le périmètre couvre les 26 séances existantes et les écrans communs, sans créer de leçon ni étendre le catalogue audio.

@@ -29,7 +29,7 @@ ETAT = {
     'R-001': ('fait', 'Lot 5 : séances disponibles annoncées, « consolidation, pas une couverture complète ». G5 : pièges des exemples corrigés repliés, conseil de la séance d’origine.'),
     'R-002': ('fait', 'Saut automatique ; ouverture directe et arrivée d’une source essayées (T15). G5 : mêmes ajouts dès qu’une source existe.'),
     'R-003': ('fait', 'Lot 5 : exercices et quiz répartis à parts égales entre lecture et écriture. G5 : pièges des exemples corrigés repliés, conseil de la séance d’origine.'),
-    'R-004': ('fait', 'Lot 5 : une prise de parole guidée et un écrit, jugés par l’élève, annoncés hors score. G5 : pièges des exemples corrigés repliés, conseil de la séance d’origine.'),
+    'R-004': ('fait', 'Lot 5 : une réponse écrite à un modèle entendu (sans parole depuis MAD-010) et un écrit, jugés par l’élève, annoncés hors score. G5 : pièges des exemples corrigés repliés, conseil de la séance d’origine.'),
     'R-005': ('fait', 'Lot 1 : diagnostic partiel tant que le tome est incomplet, aucun certificat complet (T14). Banque indépendante : à faire. G5 : conseil de la séance d’origine après chaque réponse ; pas de pièges avant le test (sans aide).'),
 }
 

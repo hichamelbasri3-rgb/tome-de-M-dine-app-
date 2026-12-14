@@ -1,7 +1,7 @@
 # MAD-005 : protocole d'essai des pilotes A-004 et B-001 (préparé dans MAD-009, corrigé après le contre-audit, point D)
 
 Ce document est une préparation. **Aucun résultat humain n'est inventé ni rempli ici.** Les résultats ne se notent qu'après un vrai essai.
-L'essai n'a lieu qu'après : correction de ce protocole (fait), MAD-010 (parcours sans prise de parole ni micro) et écoute des pistes concernées par un arabophone (MAD-004).
+L'essai n'a lieu qu'après : correction de ce protocole (fait), MAD-010 (parcours sans prise de parole ni micro, livré le 14 décembre, à auditer) et écoute des pistes concernées par un arabophone (MAD-004).
 
 ## Qui, quoi
 - **Personnes :** des débutants complets en arabe (ils ne lisent pas l'alphabet), sur leur propre téléphone.

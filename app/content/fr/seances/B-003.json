@@ -790,7 +790,7 @@
       "forme": "libre",
       "comp": "B003.distance",
       "mode": "lettres",
-      "consigne": "Une étoile brille au loin. Dites en arabe ce que c'est.",
+      "consigne": "Une étoile brille au loin. Écrivez en arabe ce que c'est.",
       "fr": "C'est une étoile (là-bas).",
       "modele": "ذَٰلِكَ نَجْمٌ.",
       "correction": "ذَٰلِكَ نَجْمٌ. : l'étoile est loin, donc ذَٰلِكَ, puis le nom avec sa fin -un."
@@ -861,7 +861,7 @@
       },
       {
         "forme": "qcm",
-        "consigne": "Réutilisation, avec un autre objet : une pierre est au loin. Que dites-vous ?",
+        "consigne": "Réutilisation, avec un autre objet : une pierre est au loin. Que répondez-vous ?",
         "choix": [
           "ذَٰلِكَ حَجَرٌ.",
           "هَٰذَا حَجَرٌ.",
@@ -916,7 +916,7 @@
   "conseils": {
     "B003.distance": "Regardez où est la chose par rapport à vous : près, هَٰذَا ; loin, ذَٰلِكَ.",
     "B003.questions": "Gardez la question connue (مَا, مَنْ, أَ) et remplacez seulement هَٰذَا par ذَٰلِكَ.",
-    "B003.vocab": "Dites chaque mot avec son image ; reliez-le à un objet que vous voyez.",
+    "B003.vocab": "Réécoutez chaque mot en regardant son image ; reliez-le à un objet que vous voyez.",
     "B003.ecoute": "Écoutez le premier mot : ذَٰلِكَ (dhālika) commence par le son dh."
   }
 }

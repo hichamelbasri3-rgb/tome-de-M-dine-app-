@@ -8,8 +8,9 @@ const J1 = '2026-12-07', J2 = '2026-12-08';
 
 test('V27 : cinq compétences suivies séparément', () => {
   assert.deepEqual(L.MODALITES, ['reconnaissance', 'ecoute', 'ecriture', 'prononciation', 'reemploi']);
-  assert.equal(L.modaliteSens('fr-ar-oral'), 'prononciation'); // dire le mot à voix haute
-  assert.equal(L.modaliteItem({ forme: 'oral' }), 'prononciation');
+  assert.equal(L.modaliteSens('fr-ar-oral'), 'prononciation'); // nom historique : expression longue retrouvée de mémoire, en silence (MAD-010)
+  assert.equal(L.modaliteItem({ forme: 'oral' }), 'ecriture'); // MAD-010 : réponse écrite, aucune prononciation
+  assert.equal(L.modaliteItem({ forme: 'rapide' }), 'reconnaissance');
   assert.equal(L.sensReprise('prononciation', {}), 'fr-ar-oral');
   assert.equal(L.sensReprise('reemploi', {}), null); // sans phrase ni forme liée : pas d'activité de carte qui l'évalue
 });

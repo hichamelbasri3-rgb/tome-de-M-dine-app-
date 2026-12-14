@@ -43,13 +43,11 @@ async function repondre(p, item, forme, juste = true) {
       await p.locator('.tri-titre').nth(c).click();
     }
   } else if (forme === 'oral') {
-    if (!oralEssaye && (await p.getByRole('button', { name: 'M’enregistrer' }).count())) { // micro factice : enregistrer, arrêter, réécouter
-      oralEssaye = true;
-      await p.getByRole('button', { name: 'M’enregistrer' }).click(); await p.getByRole('button', { name: 'Arrêter' }).waitFor(); await p.waitForTimeout(400);
-      await p.getByRole('button', { name: 'Arrêter' }).click(); await p.locator('.enregistreur audio:not([hidden])').waitFor();
-      console.log('enregistrement de la voix : ok');
-    }
-    await p.getByRole('button', { name: /J’ai fini|Voir la réponse modèle/ }).click();
+    // MAD-010 : plus aucun enregistrement ; s'il restait un bouton, on le touche pour que la sonde micro le signale.
+    if (await p.getByRole('button', { name: 'M’enregistrer' }).count()) { oralEssaye = true; await p.getByRole('button', { name: 'M’enregistrer' }).first().click(); await p.waitForTimeout(400); }
+    if (await p.getByRole('button', { name: /Je l’ai écouté/ }).count()) await p.getByRole('button', { name: /Je l’ai écouté/ }).click();
+    await p.locator('textarea').last().fill(juste ? item.modele : 'لا').catch(() => {});
+    await p.getByRole('button', { name: 'Voir la réponse modèle' }).click();
     await p.getByRole('button', { name: juste ? 'Réussi' : 'À revoir' }).click();
     return;
   } else if (forme === 'redaction') {
@@ -107,8 +105,9 @@ async function repondreAuHasard(p) {
   } else if (await p.locator('.tuiles').count()) {
     while (await p.locator('.tuiles button:not([disabled])').count()) await p.locator('.tuiles button:not([disabled])').first().click();
     await p.getByRole('button', { name: 'Vérifier' }).click();
-  } else if (await p.getByRole('button', { name: /J’ai fini|Voir la réponse modèle/ }).count()) { // prise de parole (révision R)
-    await p.getByRole('button', { name: /J’ai fini|Voir la réponse modèle/ }).first().click(); await p.getByRole('button', { name: 'Réussi' }).click(); return;
+  } else if (await p.getByRole('button', { name: /Je l’ai écouté|Voir la réponse modèle/ }).count()) { // réponse écrite à un modèle entendu (révision R, MAD-010)
+    if (await p.getByRole('button', { name: /Je l’ai écouté/ }).count()) await p.getByRole('button', { name: /Je l’ai écouté/ }).click();
+    await p.getByRole('button', { name: 'Voir la réponse modèle' }).first().click(); await p.getByRole('button', { name: 'Réussi' }).click(); return;
   } else if (await p.getByRole('button', { name: 'Vérifier mon texte' }).count()) { // écrit guidé (révision R)
     await p.locator('textarea').fill('أَنَا'); await p.getByRole('button', { name: 'Vérifier mon texte' }).click();
     await p.getByRole('button', { name: 'À reprendre' }).click(); return;
@@ -214,16 +213,29 @@ async function faireSeance(p, id, fauteQuiz = -1) {
   await p.screenshot({ path: SH + id + '-bilan.png', fullPage: true });
   return await p.locator('main').innerText();
 }
+// Sonde MAD-010 : compte tout appel au micro (getUserMedia, MediaRecorder) et relève toute invitation à parler affichée, sur chaque écran.
+const SONDE_SILENCE = `(() => {
+  const plus = () => localStorage.setItem('__micro', +(localStorage.getItem('__micro') || 0) + 1);
+  const g = navigator.mediaDevices?.getUserMedia?.bind(navigator.mediaDevices);
+  if (g) navigator.mediaDevices.getUserMedia = (...a) => { plus(); return g(...a); };
+  if (window.MediaRecorder) { const M = window.MediaRecorder; window.MediaRecorder = class extends M { constructor(...a) { plus(); super(...a); } }; }
+  const RE = ${'/voix haute|répétez|répéter après|redites|redire|enregistrez|M’enregistrer|Comparer avec ma voix|\\b[Dd]ites\\b(?!\\s*«)|\\bmicro\\b/'};
+  const voir = () => { const t = document.querySelector('main')?.innerText || '', m = t.match(RE); if (!m) return;
+    const l = JSON.parse(localStorage.getItem('__parole') || '[]'), x = t.slice(Math.max(0, m.index - 40), m.index + 40).replace(/\\s+/g, ' ');
+    if (l.length < 10 && !l.includes(x)) localStorage.setItem('__parole', JSON.stringify([...l, x])); };
+  let t; addEventListener('DOMContentLoaded', () => new MutationObserver(() => { clearTimeout(t); t = setTimeout(voir, 120); }).observe(document.body, { childList: true, subtree: true, characterData: true }));
+})()`;
 let imageDe = null, page = null, L = null, oralEssaye = false, lectureVue = false;
 (async () => {
   ({ imageDe } = await import(require('path').join(__dirname, '..', 'app', 'icones.js')));
   L = await import(require('path').join(__dirname, '..', 'app', 'logic.js'));
-  // micro factice (accepté sans fenêtre) pour essayer l'enregistrement de la voix
+  // micro factice accepté sans fenêtre : la permission est déjà accordée, et la sonde MAD-010 doit pourtant rester à 0
   const b = await chromium.launch({ args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream'] });
   // TELEPHONE="iPhone SE" (ou un autre nom de playwright.devices) : même essai avec écran, doigt et navigateur de téléphone
   const p = page = await b.newPage(process.env.TELEPHONE ? require('playwright').devices[process.env.TELEPHONE] : { viewport: { width: 390, height: 844 } });
   p.on('console', (m) => { if (m.type() === 'error') erreurs.push(m.text()); });
   p.on('pageerror', (e) => erreurs.push(String(e)));
+  await p.addInitScript(SONDE_SILENCE);
   // premier lancement : présentation, puis profil (un pseudo vide est refusé)
   await p.goto(URL); await p.getByRole('button', { name: 'Créer mon profil' }).waitFor();
   await p.screenshot({ path: SH + 'bienvenue.png' });
@@ -348,6 +360,10 @@ let imageDe = null, page = null, L = null, oralEssaye = false, lectureVue = fals
   const sw = await p.evaluate(async () => { const r = await navigator.serviceWorker.ready; return !!r.active; });
   await p.context().setOffline(true); await p.reload(); await p.waitForTimeout(300);
   console.log('SW actif:', sw, '| hors ligne, titre:', await p.locator('main h1').first().innerText());
+  const sonde = await p.evaluate(() => ({ micro: +(localStorage.getItem('__micro') || 0), parole: JSON.parse(localStorage.getItem('__parole') || '[]') }));
+  console.log('SONDE MAD-010 : appels au micro', sonde.micro, '| invitations à parler vues', sonde.parole.length ? sonde.parole : 'aucune');
+  if (sonde.micro || sonde.parole.length) erreurs.push('MAD-010 : ' + JSON.stringify(sonde));
   console.log('ERREURS CONSOLE:', erreurs.length ? erreurs : 'aucune');
   await b.close();
+  if (erreurs.length) process.exit(1);
 })().catch(async (e) => { console.error('ECHEC', e); await page?.screenshot({ path: SH + 'ECHEC.png', fullPage: true }).catch(() => {}); console.log('ERREURS CONSOLE:', erreurs); process.exit(1); });

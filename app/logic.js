@@ -80,11 +80,13 @@ export const modaliteSens = (sens) => MOD_SENS[sens];
 export function modaliteItem(item) {
   if (item.audio || item.forme === 'ecoute') return 'ecoute';
   if (['ecrire', 'libre'].includes(item.forme)) return 'ecriture';
-  if (['oral', 'rapide'].includes(item.forme)) return 'prononciation';
+  if (item.forme === 'oral') return 'ecriture'; // MAD-010 : réponse écrite à un modèle entendu, plus aucune prononciation
+  if (item.forme === 'rapide') return 'reconnaissance'; // lecture silencieuse d'une traite
   if (['completer', 'erreur', 'tri', 'ordre', 'redaction'].includes(item.forme)) return 'reemploi';
   return 'reconnaissance';
 }
-// La prononciation n'est jamais jugée par l'appli : l'élève s'évalue (enregistrement non noté).
+// « prononciation » : nom historique, gardé pour les profils existants. Depuis MAD-010, c'est le rappel de mémoire, en silence,
+// d'une expression longue (carte « fr-ar-oral ») ; jamais jugé par l'appli : l'élève s'évalue.
 export const AUTO_EVALUEE = new Set(['prononciation']);
 // dispo : { voix, phrase, pluriel, masdar, long, regle } ; long = expression à dire plutôt qu'à écrire.
 const ecrit = (d) => (d.long ? 'fr-ar-oral' : 'fr-ar');

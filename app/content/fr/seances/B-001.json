@@ -343,12 +343,12 @@
   "exercices": [
     {
       "forme": "oral",
-      "consigne": "Un objet, une phrase : écoutez le modèle, répétez-le à voix haute, puis comparez.",
+      "consigne": "Un objet, une phrase : écoutez le modèle, puis écrivez-le de mémoire et comparez.",
       "items": [
         {
           "id": "B-001.e10.1",
           "img": "🖊️",
-          "fr": "On vous montre un stylo. Écoutez, puis répétez : « C'est un stylo. »",
+          "fr": "On vous montre un stylo. Écoutez, puis écrivez de mémoire : « C'est un stylo. »",
           "modele": "هَٰذَا قَلَمٌ.",
           "comp": "B001.reponse",
           "corrige": "هَٰذَا montre l'objet proche ; قَلَمٌ le nomme ; la fin -un veut dire « un »."
@@ -357,7 +357,7 @@
           "id": "B-001.e10.2",
           "img": "📖",
           "question": "مَا هَٰذَا؟",
-          "fr": "Autre objet : on vous montre un livre. Répondez à voix haute (ou sur papier).",
+          "fr": "Autre objet : on vous montre un livre. Écrivez votre réponse (au clavier ou sur papier).",
           "debuts": [
             "هَٰذَا …"
           ],
@@ -1067,7 +1067,7 @@
         {
           "id": "B-001.x4",
           "sorte": "direct",
-          "consigne": "Une clé apparaît. Posez la question, puis répondez.",
+          "consigne": "Une clé apparaît. Écrivez la question, puis la réponse.",
           "ar": "مَا هَٰذَا؟ — هَٰذَا مِفْتَاحٌ.",
           "fr": "Qu'est-ce que c'est ? — C'est une clé.",
           "raisonnement": [
@@ -1183,11 +1183,11 @@
     }
   ],
   "conseils": {
-    "B001.reponse": "Pour répondre, dites هَٰذَا puis le nom terminé par -un, sans verbe « être ».",
+    "B001.reponse": "Pour répondre, écrivez هَٰذَا puis le nom terminé par -un, sans verbe « être ».",
     "B001.question": "La question commence par مَا et se termine par ؟.",
     "B001.demonstratif": "هَٰذَا montre une chose proche ; rien ne s'écrit entre هَٰذَا et le nom.",
     "B001.tanwine": "Un nom sans الْـ se termine par deux damma, lues -un : كِتَابٌ = kitābun.",
-    "B001.vocab": "Associez chaque mot à son image, puis dites-le à voix haute avant de répondre.",
+    "B001.vocab": "Associez chaque mot à son image, puis réécoutez-le avant de répondre.",
     "B001.ecoute": "Écoutez d'abord le début du mot : la première syllabe suffit souvent à le reconnaître.",
     "B001.ancien": "Relisez les signes vus dans l'alphabet : voyelles, soukoun, chadda, tanwine."
   }

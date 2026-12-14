@@ -33,7 +33,7 @@ Statuts :
 
 ## Travail sans prise de parole
 
-Décision du 14 décembre 2026, à mettre en œuvre dans MAD-010. Le modèle sonore vient de l'application. L'élève peut écouter plusieurs fois, distinguer deux sons, reconstruire une réponse ou écrire. Toute production demandée reste réalisable en silence. Aucun micro ni évaluation de la prononciation de l'élève. Les anciennes mentions techniques de `oral` décrivent le format historique.
+Décision du 14 décembre 2026, mise en œuvre dans MAD-010 (26 séances et écrans communs ; contrôle `PAROLE` dans `build_contenu.py`). Le modèle sonore vient de l'application. L'élève peut écouter plusieurs fois, distinguer deux sons, reconstruire une réponse ou écrire. Toute production demandée reste réalisable en silence. Aucun micro ni évaluation de la prononciation de l'élève. Les anciennes mentions techniques de `oral` décrivent le format historique.
 
 ## Structure d'une séance
 - **Structure d'une séance (validée par l'utilisateur le 5 décembre 2026)**, 6 étapes, 30 min :

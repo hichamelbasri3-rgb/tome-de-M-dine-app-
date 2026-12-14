@@ -53,7 +53,7 @@ FORMES = {
     "ecrire": ("rep",),  # écrire un mot avec les lettres à toucher (dictée de mot, nationalité, conjugaison…)
     "erreur": ("mots", "faux", "choix", "rep"),  # toucher le mot faux, puis choisir la correction
     "tri": ("colonnes", "elements"),  # ranger en colonnes (thèmes, masculin / féminin, lettres solaires…)
-    "oral": ("modele",),  # écouter, s'enregistrer, comparer (lecture à voix haute, jeu de rôle avec « question »)
+    "oral": ("modele",),  # nom historique (MAD-010) : écouter le modèle ou la question, écrire en silence, comparer
     "redaction": ("fr", "modele", "attendus"),  # rédaction guidée : débuts de phrases, contrôles simples, grille, modèle
     "rapide": ("ar",),  # lecture chronométrée d'un texte déjà lu
 }
@@ -134,6 +134,11 @@ def tokens_arabes(texte):
         t = t.strip(PONCT)
         if LETTRE.search(t):
             yield t
+
+
+# MAD-010 (décision du 14 décembre 2026) : l'élève ne parle pas ; aucune invitation à dire, répéter, lire à voix haute ou s'enregistrer.
+# « dites « lunaires » » (= appelées) reste admis.
+PAROLE = re.compile(r"voix haute|répétez|répéter après|redites|redire|enregistrez|enregistrer|\bmicro\b|prononcez|\b[Dd]ites\b(?!\s*«)|\bdites-(?:le|la|les)\b")
 
 
 def verset(texte):
@@ -267,6 +272,10 @@ def controler_v4(s, sid, problemes, ids_seances):
     """P01 (3 exemples par notion), P02 (raisonnement), P05/P06 (aides graduées, production autonome), 5H, 5I."""
     def p(msg): problemes.append("%s (V4) : %s" % (sid, msg))
     pilote = sid in V4
+    for t in chaines(s):  # MAD-010 : parcours silencieux, toutes séances
+        m = PAROLE.search(t)
+        if m:
+            p("invitation à parler interdite (MAD-010) : « %s »" % t[max(0, m.start() - 30):m.end() + 30])
     # Comparaison de sons (MAD-009) : titre, explication, paires de deux textes.
     for i, b in enumerate(s.get("contenu", [])):
         if b.get("t") == "contraste" and not (b.get("titre") and b.get("fr") and b.get("paires")
@@ -752,7 +761,7 @@ def main():
             if x["id"] == sid:
                 x["decouverte"], x["cibles"] = dict(sorted(trouves.items())), "".join(sorted(cibles))
     # G2 (arbitrage du 12 décembre 2026) : un dialogue (au moins deux personnes) est suivi de sa pratique (écoute complète,
-    # phrase par phrase, répétition, jeu de rôle, inversion des rôles, enregistrement facultatif : bloc « pratique ») ;
+    # phrase par phrase, jeu de rôle écrit, inversion des rôles, sans prise de parole depuis MAD-010 : bloc « pratique ») ;
     # la séance fait compléter une réplique, changer de situation et répondre pour soi sans modèle visible.
     for sid in DIALOGUES:
         s = json.load(open(os.path.join(CONTENU, "seances", sid + ".json"), encoding="utf-8"))
