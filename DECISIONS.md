@@ -15,6 +15,10 @@ Journal détaillé des écarts V4 (J1 à J25) : `docs/v4/journal_decisions.md`. 
 
 ## Validé
 
+### 14 décembre 2026 — MAD-011 : audio intégré
+- Décision du propriétaire : toutes les lettres (nom ou syllabe), tous les mots et les autres éléments pédagogiques destinés à l'écoute doivent avoir un petit bouton haut-parleur adjacent et lire un fichier audio préparé à l'avance par Claude. Une seule voix masculine, neutre, claire, en arabe standard ; même voix sur tous les appareils, sans synthèse vocale du téléphone, même en secours. Hors ligne après installation. Le parcours sans micro ni parole (MAD-010) reste la règle.
+- Priorité absolue aux lettres et au vocabulaire des premières séances, puis couverture de toutes les 26 séances déjà construites et écrans communs écoutables. Pas de nouvelle séance avant audit de l'audio. Les MP3 peuvent être produits avec le moteur local déjà autorisé ; le timbre doit être vérifié et les prononciations restent provisoires jusqu'à validation humaine (MAD-004). Aucune autorisation de dépense, service externe, publication ou mise à jour de la page d'essai n'est donnée ici.
+
 ### 14 décembre 2026 — MAD-010
 - L'élève peut suivre tout le parcours en silence. Retirer les demandes de prononcer, répéter ou lire à voix haute, y compris les invitations facultatives et l'enregistrement au micro. L'application conserve les modèles de prononciation, la réécoute et les exercices d'écoute. Cette décision remplace les anciennes consignes de production orale.
 
@@ -22,7 +26,7 @@ Journal détaillé des écarts V4 (J1 à J25) : `docs/v4/journal_decisions.md`. 
 - Voyelles brèves toujours **écrites dans les fichiers**, avec **harakat complets sur chaque lettre** (à l'affichage, elles sont retirées peu à peu à partir du Tome 2 : voir « Décisions du 6 décembre 2026 ») (fatha devant l'alif de prolongation comprise ; seules les lettres de prolongation et le lam solaire de l'article en sont dispensés). Le contrôle `scripts/build_contenu.py` refuse tout mot incomplet. La forme imprimée du relevé est gardée dans le champ `releve` ; une fatha ajoutée devant un alif ne reçoit pas la marque ✎.
 - Police arabe : **Noto Naskh Arabic**, intégrée à l'application (`app/fonts/`, licence SIL OFL), pour tout texte arabe.
 - Translittération réglable.
-- Voix de synthèse (celle de l'appareil).
+- ~~Voix de synthèse (celle de l'appareil).~~ Décision historique remplacée par MAD-011 le 14 décembre 2026 : fichiers préproduits exclusivement.
 - Langue de l'interface choisie dans l'application.
 - Motivation sobre : progression et série de jours, sans points ni classements.
 - Unité pilote : grammaire T1, leçon 1 « Ceci » (هذا), fiche `T1-GRAM-L1` dans `inventaire/echantillon.json`.

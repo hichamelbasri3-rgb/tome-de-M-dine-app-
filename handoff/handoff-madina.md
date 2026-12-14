@@ -1,6 +1,6 @@
 # active-memory handoff: MADINA — Mon arabe de Médine
 
-**Handoff #2** · 2026-12-14 · Lineage: #1 (2026-12-06): relevé des 4 Tomes, appli MADINA construite (26 séances), Album d'essai, essai par 100 débutants simulés, corrections 1 à 4 publiées (`fe4308e`) ; #2 (2026-12-14): MAD-009 corrections A à E (`9de4849`), MAD-010 sans parole ni micro (`dcc118c`), corrections des points 1 à 4 du contre-audit d'Astra (`5bd85c7`), tout dans `main`, à auditer par Astra.
+**Handoff #3** · 2026-12-14 · Lineage: #1 (2026-12-06): relevé des 4 Tomes, appli MADINA construite (26 séances), Album d'essai, essai par 100 débutants simulés, corrections 1 à 4 publiées (`fe4308e`) ; #2 (2026-12-14): MAD-009 corrections A à E (`9de4849`), MAD-010 sans parole ni micro (`dcc118c`), corrections des points 1 à 4 du contre-audit d'Astra (`5bd85c7`), tout dans `main`, à auditer par Astra ; #3 (2026-12-14) : diagnostic Astra sur `de52398`, décision propriétaire audio intégré exclusif, MAD-011 P0 PRÊT.
 
 ## 0. Instructions for Claude (read first)
 
@@ -11,7 +11,7 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 3. Use the values in section 8 exactly. Never round, re-estimate, or "correct" them.
 4. Do not suggest anything listed in section 7 (Changed / rejected) again unless the user brings it up.
 5. Code word: None active. If the user types /amcodeword, start every reply with the phrase they choose (default "Yes Boss!")
-6. Your first reply: at most 5 lines covering the goal, the current state, and the next step (section 11). Mention any files from section 13 that were not attached. Ask the questions in section 12 if there are any. End with "Ready to continue with <next step>?" Then wait for the user's go.
+6. First reply: at most 5 lines in French covering the goal, current state and next step. If the owner explicitly launches MAD-011, that is the go-ahead: start without asking for confirmation again. Ask only for a necessary decision (for example timbre or publication) when it becomes relevant; continue independent work.
 
 ## 1. Mission
 - **Goal:** MADINA, application web installable (PWA) hors ligne pour apprendre l'arabe à partir des notions et du vocabulaire des quatre « Tomes de Médine » : leçons, exercices corrigés, quiz, répétition espacée.
@@ -45,7 +45,7 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 1. « Au début de chaque intervention, lire d'abord `AGENTS.md` (protocole permanent de collaboration), puis suivre son ordre de lecture : `STATUS.md`, la tâche dans `TASKS.md`, les diffs utiles, les seuls fichiers nécessaires. » (`CLAUDE.md`)
 2. « Travailler et pousser directement dans `main` (décision du 13 décembre 2026). » « jamais de force push ».
 3. « Ne rien publier (page d'essai dans Claude comprise) sans autorisation explicite du propriétaire. »
-4. « Aucune nouvelle leçon, généralisation, dépense ou publication. » (consigne des dernières tâches)
+4. Aucune nouvelle leçon, dépense ou publication. Le propriétaire autorise explicitement l'extension audio MAD-011 aux 26 séances existantes, pas la généralisation des leçons.
 5. Avant de passer une tâche « À AUDITER » :
    - contrôles et tests de `ARCHITECTURE.md` tous verts, ou échecs écrits tels quels ;
    - changer `VERSION` dans `app/sw.js` après toute modification de séance ou de code ;
@@ -55,7 +55,7 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 7. « Ultra-économie de jetons » (`CLAUDE.md`) :
    - lire le strict nécessaire (recherche ciblée) ;
    - sorties de tests dans des fichiers, n'afficher que le bilan ;
-   - fiche de reprise tenue à jour (`docs/audits/MAD-009_reprise.md`) ;
+   - fiche de reprise tenue à jour (pour MAD-011 : `docs/audits/MAD-011_reprise.md`, si nécessaire) ;
    - pas de sous-agent ;
    - messages courts au propriétaire.
 8. « Tout le contenu de l'application doit être **original**. Des livres, on ne reprend que les notions et les mots. » Ne jamais recopier Coran, hadith, du'a, poésie, ni les phrases d'exemple des livres.
@@ -65,6 +65,8 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 12. Ne jamais divulguer l'adresse e-mail ni les données personnelles du propriétaire à un service extérieur.
 13. « Créer un dossier handoff dans github que tu updatera. Chaque fois que tu le fais en supprimant l'ancien et en refaisant le nouveau » : un seul relais, `handoff/handoff-madina.md`, remplacé à chaque fois, puis commit et push dans `main` (règle aussi dans `CLAUDE.md`).
 
+14. MAD-011 : une seule voix masculine neutre de fichiers intégrés préproduits, sans recours à la voix système, haut-parleur adjacent pour chaque cible pédagogique écoutable. Voir `DECISIONS.md`, `TASKS.md`.
+
 ## 5. Corrections log
 | # | Claude did | The user wanted |
 |---|---|---|
@@ -72,6 +74,7 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 | 10 | MAD-010 livré en annonçant `VERSION` `mam-2026-12-14-mad010-1`, sans l'avoir changée dans `app/sw.js` : les installations existantes gardaient le micro (relevé par Astra) | changer réellement `VERSION` à chaque livraison et le prouver par le test `MAJ` |
 | 11 | Point d'étape écrit avec des émojis | aucun émoji dans les réponses |
 | 12 | Relais laissé à la racine, à côté d'anciens relais | « Fais le handoff dans github », puis un dossier `handoff/` avec un seul relais, l'ancien supprimé à chaque fois |
+| 14 | Les sons ne sont présents que pour le pilote A-004 ; les boutons se masquent sans voix système | MAD-011 : couvrir réellement toutes les lettres et mots, puis les 26 séances et écrans existants ; fichiers intégrés exclusivement |
 | 13 | Script de travail `work/v4/mad010_silence.py` glissé par erreur dans le commit MAD-009 (retiré avant le push) | un commit par tâche, contenu vérifié avant le push |
 
 ## 6. Decisions
@@ -82,6 +85,7 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 | Une écoute ne compte que si le son est allé au bout avant la réponse ; décision figée au premier envoi (F1) | MAD-001, validé |
 | B-005 en deux jours (≈ 23 puis 30 min) | MAD-002, validé |
 | 29 modèles sonores A-004 (synthèse ClArTTS, un locuteur homme), « provisoires » jusqu'à l'écoute d'un arabophone | MAD-009 et MAD-004 |
+| Audio intégré exclusif, masculin neutre, aucun repli sur la voix système ; contrôle de couverture avant chaque livraison | propriétaire, MAD-011 |
 | Fichiers du service worker téléchargés à neuf à l'installation (`cache: 'reload'`) | sinon le cache du navigateur redonne l'ancien code |
 | Les autres décisions (charte, plan de 300 séances, révision à 4 boutons, paliers de voyelles…) | `DECISIONS.md`, inchangées |
 
@@ -91,6 +95,7 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 - Enregistreur, « M'enregistrer », « Comparer avec ma voix », autoévaluation de prononciation → supprimés (MAD-010).
 - Retenir « à dire » → « Se rappeler de mémoire » ; cartes `fr-ar-oral` retrouvées de mémoire (clé historique `prononciation` gardée pour les anciens profils).
 - ❌ Ajouter des skills : aucun nouveau n'a été jugé utile ; le propriétaire pourrait plutôt désinstaller les modules sans rapport.
+- ❌ Recours à la voix de synthèse du téléphone (ancienne décision remplacée par MAD-011).
 - ❌ Publication ou mise à jour de la page d'essai sans accord explicite.
 
 ## 8. Data & facts (exact)
@@ -99,7 +104,7 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 | Séances | 26 : A-001 à A-015, B-001 à B-006, R-001 à R-005 |
 | `VERSION` du service worker | `mam-2026-12-14-mad010-2` |
 | Commits de la session | `9de4849` (MAD-009 A à E), `dcc118c` (MAD-010), `e115ae8` (contre-audit d'Astra), `5bd85c7` (corrections 1 à 4) |
-| Sons | 29 MP3 A-004 décodables, 0 approuvé par un humain |
+| Sons | 29 MP3 A-004, 3/29 noms de lettres et 0/79 mots distincts des fiches alphabet ont un fichier ; 0 approuvé par un humain |
 | Tests (version `5bd85c7`) | unitaires 76/76 ; recette T01-T20 20/20 ; 53/53 cas nommés ; contenu « problemes: aucun » ; essais complets ordinateur et iPhone SE simulé : 26 séances, 0 appel au micro, 0 erreur console |
 | MAD-010 | 37 textes changés dans 13 séances, puis 7 consignes « écoutez ou lisez » |
 | Page d'essai privée | https://claude.ai/artifact/Nq4RkwGKUMgqK3HTuJiuiQ, mise à jour le 13 décembre 2026 sur `3e5b655` (version `1797174396-8e99`) : sans MAD-009 ni MAD-010 |
@@ -109,31 +114,33 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 - **Terms :** « séance » = 30 min de l'appli ; « château » = niveau (A sable, B bois, C pierre, D or, E lumière) ; F1 = règle d'écoute jugée ; « transmission à Astra » = message au format de `AGENTS.md`.
 - **Fichiers de pilotage :** `AGENTS.md`, `CLAUDE.md`, `STATUS.md`, `TASKS.md`, `DECISIONS.md`, `PEDAGOGY.md`, `ARCHITECTURE.md`, `CHANGELOG.md`, `ROADMAP.md`, `VISION.md`.
 - **Relais :** `handoff/handoff-madina.md` (seul fichier du dossier).
+- **Diagnostic et cadrage MAD-011 :** `docs/audits/MAD-011_diagnostic_audio.md`, critères dans `TASKS.md` et décision dans `DECISIONS.md`.
 - **Comptes rendus :** `docs/audits/MAD-009_corrections.md`, `MAD-010_livraison.md`, `MAD-009_010_corrections.md` ; fiche de reprise `docs/audits/MAD-009_reprise.md`.
 - **Tests :** `tests/recette.js` (dont `MAJ`, `ORAL_memoire`, `DIALOGUE_changement`, `B_avis`, `MAD010silence`), `tests/e2e.js`, liste complète `docs/audits/preuves_MAD-009/contre_audit2/liste_cas.txt`. Serveur local : `(cd app && python3 -m http.server 8765)`.
 
 ## 10. Work state
 | Item | Status | Version / location | Notes |
 |---|---|---|---|
+| MAD-011 | PRÊT (P0) | `TASKS.md` | Claude lance la production audio complète et le lecteur intégré exclusif |
 | MAD-001, MAD-002 | VALIDÉ | `TASKS.md` | ne pas y toucher |
 | MAD-009, MAD-010 | À AUDITER | `5bd85c7` | contre-audit d'Astra attendu |
 | MAD-000 | À AUDITER | `TASKS.md` | organisation du dépôt |
-| MAD-004 | BLOQUÉ | — | il faut un relecteur arabophone pour les 29 sons |
+| MAD-004 | BLOQUÉ | — | il faut un relecteur arabophone pour les 29 sons puis les nouveaux de MAD-011 |
 | MAD-005, MAD-006 (B-007), MAD-007 | BLOQUÉ | — | essai à dix ; généralisation ; publication |
 | MAD-003, MAD-008 | À CADRER | — | par Astra |
 
 ## 11. Next steps
-1. **Next action:** attendre le contre-audit d'Astra sur `5bd85c7`, puis, sur la commande du propriétaire, corriger les points qu'il soulève (reproduire, corriger, tester, transmettre).
-2. Si le propriétaire l'autorise : mettre à jour la page d'essai privée avec la version de `main`.
-3. Ne lancer ni B-007, ni généralisation, ni MAD-005 avant les validations prévues.
+1. **Next action (Claude Code) :** synchroniser `main`, lire `AGENTS.md`, `STATUS.md`, MAD-011 dans `TASKS.md` et son diagnostic, puis exécuter la tâche P0 sur commande du propriétaire. Inventaire/échantillon de voix, couverture alphabet et A, puis B/R et écrans, contrôle et livraison. Ne pas s'arrêter au pilote ; si validation du timbre nécessaire, demander l'avis du propriétaire et avancer sur les travaux indépendants.
+2. Transmettre à Astra, après preuves et mise à jour du suivi et du relais unique. Le contre-audit des quatre corrections MAD-009/010 reste ouvert, sans bloquer le cadrage de MAD-011. Préserver F1, MAD-001/002 et MAD-010.
+3. Ne lancer aucune nouvelle séance (dont B-007), ni MAD-008, ni essai MAD-005 avant les validations prévues ; aucune publication ni actualisation de la page privée sans accord.
 
 ## 12. Open questions ⚠️
-- Mettre à jour la page d'essai privée avec `5bd85c7` ? (oui / non ; question posée le 14 décembre 2026, sans réponse)
+- Autorisation de mettre à jour la page d'essai privée après une livraison audio ? Non donnée ; attendre une décision explicite. Le timbre/les prononciations de la voix restent à vérifier.
 - Questions du relais n° 1 (séances du module B trop longues, A-001 et A-003, 18 fiches d'Album, B-006 comparée au PDF) : leur suite est à vérifier dans `DECISIONS.md` et `TASKS.md` ; ce relais ne le sait pas.
 
 ## 13. Re-attach checklist
-- Avec Claude Code sur le dépôt : rien à joindre, tout est dans `main`. Lire `AGENTS.md`, `STATUS.md`, puis `docs/audits/MAD-009_010_corrections.md`.
-- [ ] Hors du dépôt (autre IA) : joindre `AGENTS.md`, `STATUS.md`, `TASKS.md` et le compte rendu `docs/audits/MAD-009_010_corrections.md`.
+- Avec Claude Code sur le dépôt : rien à joindre, tout est dans `main`. Lire `AGENTS.md`, `STATUS.md`, puis MAD-011 dans `TASKS.md` et `docs/audits/MAD-011_diagnostic_audio.md`.
+- [ ] Hors du dépôt (autre IA) : joindre `AGENTS.md`, `STATUS.md`, `TASKS.md` et le diagnostic `docs/audits/MAD-011_diagnostic_audio.md`.
 
 ---
-<sub>Audit: 13/13 sections · 13 rules · 13 corrections · 9 data points · secrets removed: none found · generated by active-memory</sub>
+<sub>Relais n° 3 · remplace le n° 2, conservé dans l'historique Git · 13 sections</sub>

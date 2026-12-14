@@ -9,15 +9,16 @@ Les étapes après l'audit sont **provisoires** : Astra les cadre (en fiches de 
 - Fusion dans `main` (13 décembre 2026).
 
 ## Maintenant
-1. MAD-001 et MAD-002 validés sur le périmètre audité. Corriger les quatre points du [Contre-audit MAD-009 et MAD-010](docs/audits/MAD-009_010_contre_audit.md) avant les essais débutants.
-2. MAD-004 : écoute humaine des 29 MP3 provisoires possible en parallèle.
-3. Contre-audit des corrections, puis essai débutant avec protocole rectifié et modèles approuvés. MAD-008 et B-007 attendent la décision du propriétaire.
+1. MAD-011 (P0, PRÊT) : couverture audio intégrée masculine neutre, priorité alphabet/mots débutants puis les 26 séances et écrans communs ; aucun recours à la voix système. Critères et étapes dans `TASKS.md`.
+2. Corrections MAD-009/MAD-010 livrées sur `5bd85c7` ; contre-audit des quatre points encore ouvert. Préserver MAD-001/MAD-002 validés et F1.
+3. MAD-004 : écoute humaine des 29 MP3 provisoires possible en parallèle, puis des sons supplémentaires de MAD-011.
+4. Audit indépendant de MAD-011, validation du propriétaire, essai débutant avec protocole rectifié et modèles approuvés. MAD-008 et B-007 attendent.
 
 ## Ensuite (provisoire, à cadrer par Astra)
 1. Cadrer MAD-008 (production autonome dans dix séances A) et reprendre MAD-000 (organisation du dépôt).
 2. Relecture par un arabophone :
    - points « à relire » ;
-   - 696 pistes audio ;
+   - référentiel audio actualisé par MAD-011 (696 cibles historiques) ;
    - 167 segments nouveaux (MAD-004).
 3. Essai par le propriétaire des séances V4, puis essai à dix personnes (`docs/protocole_essai_10.md`, MAD-005).
 4. Reprendre la généralisation : B-007 puis la suite du module B, avec le guide de `PEDAGOGY.md` (MAD-006, après décision sur MAD-001 et MAD-009).

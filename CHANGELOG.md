@@ -2,6 +2,10 @@
 
 Du plus récent au plus ancien. Détails et preuves dans `docs/`.
 
+## 14 décembre 2026 : Astra, MAD-011 (cadrage audio)
+- Diagnostic de `main` (`de52398`) : le lecteur dépend encore de la voix système faute de fichier ; les boutons sont masqués sans son. Seulement 29 MP3 du pilote A-004, 3/29 noms de lettres, 0/79 mots distincts des fiches alphabet. Page d'essai toujours sur `3e5b655` d'après le relais.
+- Décision du propriétaire : fichiers audio intégrés, une voix masculine neutre, jamais la voix du téléphone ; boutons adjacents et couverture de toutes les séances existantes. MAD-011 PRÊT/P0 (voir `TASKS.md` et `docs/audits/MAD-011_diagnostic_audio.md`). Documentation seulement : aucune correction du code, nouvelle leçon, dépense ou publication. Tests des corrections MAD-009/010 restent à contre-auditer.
+
 ## 14 décembre 2026 : contre-audit MAD-009 et MAD-010, points 1 à 4
 - **1 (P0)** : la version du cache n'avait pas changé avec MAD-010, si bien qu'une installation existante gardait l'ancien code avec le micro. Nouvelle version `mam-2026-12-14-mad010-2`. Les fichiers sont désormais téléchargés à neuf à chaque mise à jour, sinon le cache du navigateur pouvait redonner l'ancien `app.js`. Nouveau test `MAJ` : installation de 9de4849 puis mise à jour sur la même adresse.
 - **2** : exercices `oral` : « Masquer le modèle et écrire de mémoire » remplace « Je l'ai écouté ». Le modèle et ses lettres latines disparaissent ensemble avant l'écriture. Consignes « écoutez ou lisez » dans A-008, B-001, B-004 et B-005.

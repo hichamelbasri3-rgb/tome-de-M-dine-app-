@@ -244,7 +244,7 @@ Lancer automatiquement les contrôles sans navigateur à chaque push :
 
 ## MAD-004 — Relecture par un arabophone
 - Priorité : P1 · Statut : **BLOQUÉ** (il faut un relecteur) · Responsable actuel : propriétaire · Prochain intervenant : relecteur
-- Références : `docs/v4/validation_linguistique.md` (167 segments nouveaux) ; `docs/v4/referentiel_audio.md` (696 pistes, aucune validée) ; points « à relire » (ر A-006, emphatiques A-009, غ A-010).
+- Références : `docs/v4/validation_linguistique.md` (167 segments nouveaux) ; `docs/v4/referentiel_audio.md` (696 cibles historiques, à actualiser par MAD-011, aucun MP3 approuvé) ; points « à relire » (ر A-006, emphatiques A-009, غ A-010).
 
 ---
 
@@ -255,7 +255,7 @@ Lancer automatiquement les contrôles sans navigateur à chaque push :
 ---
 
 ## MAD-006 — Généralisation : B-007 et la suite du module B
-- Priorité : P1 · Statut : **BLOQUÉ** (priorité à la pédagogie et à l’audio avant toute nouvelle leçon, MAD-009) · Responsable actuel : Astra (cadrage) · Prochain intervenant : Claude Code
+- Priorité : P1 · Statut : **BLOQUÉ** (priorité à la pédagogie et à l’audio avant toute nouvelle leçon, MAD-009 et MAD-011) · Responsable actuel : Astra (cadrage) · Prochain intervenant : Claude Code
 - Références : `PEDAGOGY.md` (guide, règles permanentes, format V4) ; `docs/programme_54_semaines.md`.
 
 ---
@@ -283,7 +283,7 @@ Trouvé pendant les corrections MAD-001, hors de leur périmètre (pilotes). Auc
 
 - P1 · **À AUDITER** (A, D et E validés ; B et C corrigés avec MAD-010, commit `5bd85c7`) · Responsable actuel : Astra · Prochain intervenant : Astra.
 - Travail direct dans `main`. Base de cadrage `2185ace`. Au lancement par le propriétaire, exécuter les trois étapes ci-dessous dans l'ordre, avec des commits distincts. Inutile d'attendre un nouvel ordre entre les étapes.
-- Périmètre limité à la correction des défauts connus, au lecteur commun et aux pilotes A-004 et B-001 avec deux corrections de quiz A-001. Ne pas lancer MAD-008, B-007, la généralisation des sons ou une refonte générale.
+- Périmètre historique limité à la correction des défauts connus, au lecteur commun et aux pilotes A-004 et B-001 avec deux corrections de quiz A-001. L'extension audio demandée le 14 décembre relève désormais de MAD-011 ; ne pas la confondre avec la validation de MAD-009. Ne pas lancer MAD-008, B-007 ou une refonte générale.
 - Lire les [reproductions MAD-001 et MAD-002](docs/audits/MAD-001_contre_audit.md), puis le [diagnostic et les exemples pédagogiques](docs/audits/MAD-009_audio_pedagogie.md). Les [29 cibles A-004](docs/audits/MAD-009_cibles_A-004.csv) sont le périmètre sonore initial. Une référence vide signifie que la question fournit le texte. Les références remplies indiquent des correspondances de texte uniquement.
 
 ### 1. Corriger les deux défauts en attente
@@ -347,3 +347,45 @@ Ajouter des tests avant/après, dont une sonde qui échoue au moindre appel au m
 
 ### Prochaine action
 Astra contre-audite les [corrections des points 1 à 4](docs/audits/MAD-009_010_corrections.md). Historique : [contre-audit MAD-009 et MAD-010](docs/audits/MAD-009_010_contre_audit.md).
+
+---
+
+## MAD-011 — Audio intégré complet, voix masculine neutre et commandes d'écoute
+
+- Priorité : P0 (bloque l'usage autonome et toute nouvelle séance) · Statut : **PRÊT** · Responsable actuel : Claude Code · Prochain intervenant : Claude Code.
+- Branche : `main` · Commit de référence : `de52398` (code fonctionnel `5bd85c7`) · Pull Request : aucune.
+- Dépendances : conserver les acquis MAD-001/MAD-002/F1 et les corrections MAD-009/MAD-010 ; leur contre-audit indépendant reste ouvert. MAD-004 (validation humaine) reste distinct de la réalisation technique. Le propriétaire autorise ici l'extension audio aux contenus existants, pas de nouvelles leçons, de dépense ou de publication.
+- Diagnostic reproductible : [MAD-011_diagnostic_audio.md](docs/audits/MAD-011_diagnostic_audio.md).
+
+### Objectif
+
+L'élève doit entendre immédiatement la prononciation exacte du texte arabe en cliquant sur un petit haut-parleur placé à côté de la lettre (nom ou syllabe appropriée), du mot ou du texte à écouter. Une voix masculine unique, claire, neutre, en arabe standard (fuṣḥā), sans accent dialectal marqué, enregistrée au préalable sous forme de fichiers audio intégrés. Même résultat sur Android, iPhone, ordinateur et hors ligne après installation. Aucun appel à la synthèse vocale de l'appareil (même en secours), aucune demande de parler ou d'utiliser le micro. Aucun son n'est généré sur le téléphone au moment du clic.
+
+### Périmètre et ordre de réalisation
+
+1. **Inventaire et voix.** Partir de `docs/v4/referentiel_audio.md` (696 cibles historiques, pas un nombre final de fichiers), le rapprocher des 26 séances actuelles, des 29 fiches alphabet, du Lexique, cartes, révisions et épreuves. Construire un inventaire machine-lisible de toutes les cibles réellement destinées à l'écoute, y compris les variantes vocalisées pertinentes, avec identifiants stables, texte exact, usages et références aux écrans. Dédupliquer les prononciations strictement identiques, jamais les harakāt, les durées, les désinences ou les variantes de sens. Calculer le manque par séance, catégorie et écran. Examiner la voix Piper ClArTTS déjà utilisée et autorisée ; fournir au propriétaire un échantillon téléchargeable/écoutable (noms de lettres dont alif/bāʾ, syllabes brèves/longues, sons proches, mots et une phrase). Vérifier acoustiquement et linguistiquement l'échantillon ; demander son avis sur le timbre avant une production massive si nécessaire, sans bloquer l'inventaire et l'intégration technique. Ne pas changer de moteur ou transmettre des données à un prestataire sans accord ; aucune dépense. Une validation automatique ne vaut pas approbation linguistique humaine.
+2. **Priorité immédiate aux débutants.** Générer avec cette même voix les noms des 28 lettres et de la hamza, leurs syllabes (brèves/longues, soukoun en contexte, tanwīn, chadda selon le cas), les contrastes utiles, tous les mots d'exemple et de position des fiches, puis tout ce qui est écoutable dans A-001 à A-015. Traiter les formes nues en faisant écouter le nom de la lettre ou une syllabe explicitement vocalisée (pas de consonne nue synthétisée) ; distinguer nom, phonème et mot. Respecter les cas particuliers de ا et ء. Débit naturel intelligible, possibilité de lent (sans changer le timbre) et ×3. Contrôler particulièrement les emphatiques et les contrastes ح/خ, س/ص, د/ض, etc.
+3. **Vocabulaire et suite de l'existant.** Compléter les leçons B-001 à B-006 et les révisions R-001 à R-005, le Lexique (mots principaux, formes lexicales et mots hors livre présentés comme écoutables), exemples corrigés, phrases, albums, dialogues, cartes, quiz/dictées, reprises dans Mes erreurs et épreuves existantes. Ne laisser aucune cible prévue sans fichier ; expliquer et tester toute exclusion pédagogique (ex. solution cachée avant une réponse). Les mots visibles uniquement comme distracteurs ne doivent pas fournir d'indice auditif qui révèle la réponse ; ne pas retirer un audio pédagogique existant sans justification.
+4. **Lecteur et interface.** Réutiliser `lecteur.js` et les composants communs. Un pictogramme haut-parleur cohérent, petit visuellement avec une zone tactile d'au moins 44 px, accessible en mode clair/sombre et au clavier, placé contre chaque cible écoutable, notamment avant tout apprentissage de mot/lettre. Sur les cartes de lettre, résoudre le texte affiché vers le nom arabe ou la syllabe attendue ; ne pas appeler le lecteur avec une lettre nue. Le clic doit jouer le bon fichier, sans lancer une synthèse système. Retour visuel pendant lecture, arrêt lors du changement de cible/écran, relance possible ; ne pas ajouter de lecture automatique imposée. L'icône ne disparaît plus silencieusement : en cas de panne exceptionnelle, afficher un contrôle indisponible avec explication/réessai et, si exercice d'écoute, activité visuelle hors score (F1). Ne jamais afficher de bouton factice qui prétend fonctionner. Adapter les réglages, diagnostic et textes « pas de voix » à la source intégrée ; garder compatibilité des anciens profils et réglages utiles (vitesse, lecture automatique facultative).
+5. **Production et distribution.** Généraliser `scripts/sons.py`, qui pointe actuellement sur le CSV A-004. Produire des MP3 mono réellement décodables, non muets, volume régulier, sans coupure de phonème ni bruit de fond gênant. Associer fichier et texte vocalisé, durée, taille, hash, source, licence/attribution, réglages et statut provisoire/validé. Réutiliser les 29 MP3 s'ils sont corrects ; si remplacement, documenter la raison et contrôler leurs tests. Noter les variantes contextuelles nécessaires. Générer automatiquement la liste des fichiers à mettre en cache depuis le catalogue (ou générer de façon déterministe une liste contrôlée) ; ne plus gérer à la main une liste de milliers de chemins dans `sw.js`. Vérifier tailles, quota et téléchargement complet ; cache versionné, mise à jour atomique préservant les anciennes installations et sauvegardes. Aucun chargement de modèle IA en temps réel côté appareil. Préparer l'aperçu privé avec les assets audio et vérifier les chemins/format ; ne pas mettre l'aperçu en ligne sans accord explicite (MAD-007).
+
+### Fichiers concernés et preuves
+
+`app/app.js`, `app/lecteur.js`, `app/style.css`, `app/content/fr/sons.json`, `app/sons/`, `scripts/sons.py`, contrôle de couverture (dans le pipeline de contenu et/ou script dédié), `app/sw.js`, `tests/recette.js`, tests unitaires et E2E, ressources de contenu si strictement nécessaire, `ARCHITECTURE.md`, `PEDAGOGY.md` si nécessaire, référentiel audio régénéré. Ne pas modifier les réponses, la notation ni les objectifs pour contourner un défaut audio. Ne pas créer de leçon.
+
+### Critères d'acceptation (tous obligatoires)
+
+- **C1 Couverture réelle.** 100 % des cibles écoutables de l'inventaire actuel reliées à un fichier présent et décodable ; liste des éventuelles exclusions justifiées, sans exclusions artificielles. Rapport par catégorie (29 noms de lettres, phonèmes, mots d'alphabet, vocabulaire, phrases, exercices) et par séance (26/26). Toute future séance avec une cible non couverte doit faire échouer le contrôle de livraison. Tester une piste supprimée, un fichier corrompu et une erreur de correspondance. Ne pas compter les voix simulées, la seule présence d'un bouton ou un fichier silencieux comme audio disponible.
+- **C2 Voix uniforme.** Une seule voix masculine standard et neutre, même timbre sur tous les appareils ; documenter le modèle, licence, provenance et les corrections phonétiques. Vérifier les différences brève/longue et les mots proches ; solliciter l'avis du propriétaire sur l'échantillon. Tous les MP3 restent provisoires tant qu'un arabophone ne les a pas approuvés dans MAD-004. Séparer « générés », « valides techniquement », « écoutés humainement » et « approuvés ».
+- **C3 Zéro dépendance système.** Avec `speechSynthesis` absent, puis avec une fausse voix dont `speak()` échoue au moindre appel, toutes les cibles couvertes fonctionnent (lecture via le fichier identifié, pas de repli). Tester aussi une piste manquante/illisible, lente, interrompue ; diagnostic clair, aucun crédit auditif si lecture incomplète. Aucun appel au micro. Adapter les anciens tests qui vérifiaient l'ancienne politique de repli, justifier chaque adaptation et garder les cas de panne/interruption/F1.
+- **C4 Interface et pédagogie.** Contrôler de vrais clics sur noms et syllabes dès A-001/A-002, les 29 fiches, les mots et exemples (ex. بَيْتٌ, كِتَابٌ), les cartes, dictées, dialogues et reprises. Pour chaque famille d'écran, vérifier l'icône visible, le bon texte associé au fichier, la lecture jusqu'à la fin, le mode lent/×3 là où pertinent, sans chevauchement ni fuite de solution. Contrôler écran 320 px et téléphones simulés en clair/sombre, clavier et accessibilité ; captures avant/après.
+- **C5 Hors ligne et mise à jour.** Tester la lecture intégrale du catalogue réel après installation et coupure réseau, sans voix système ; test `MAJ` depuis une version antérieure, cache HTTP compris ; aucune perte de profil ni brouillage des versions. Tester un vrai appareil Android/iPhone et Safari si possible, sinon le mentionner explicitement comme restant à valider. Distinguer preuves PWA et aperçu Claude ; ne pas confondre dépôt mis à jour avec aperçu publié.
+- **C6 Non-régression.** Contrôles de contenu, défauts provoqués V4, profils, unitaires, recette T01-T20 et cas nommés, affichage, E2E des 26 séances ; conserver notamment MAD-001/F1, MAD-002, MAD-009/MAD-010, `MAJ`, `ORAL_memoire`, `DIALOGUE_changement`, reprise d'écoutes, sauvegarde et calendrier. Pas de réussite annoncée sans preuve. Les tests dont le comportement attendu évolue au titre de C3 sont adaptés sans affaiblir les garanties.
+
+### Résultats des tests
+
+Pas encore exécutés pour MAD-011 : cadrage Astra uniquement. Baseline du diagnostic : 29 MP3 sur le pilote (21 noms/syllabes + 8 textes), 3/29 noms de lettres, 0/79 mots distincts des fiches alphabet, 2/75 entrées non-lettres de `mots.json` couvertes par correspondance exacte du lecteur, 0/83 phrases, 0/97 mots hors livre, 0 approbation humaine. Le bilan de Claude pour MAD-009/010 ne couvre que les 29 fichiers existants.
+
+### Prochaine action
+
+Claude exécute MAD-011 par lots dans cet ordre, preuves et commits distincts (inventaire/voix ; alphabet et A ; B/R et écrans communs ; contrôles/cache). Ne pas s'arrêter à un nouveau pilote ou à la simple présence des boutons. Si une validation de timbre, un blocage de droits, de qualité ou un vrai appareil est indispensable, l'indiquer précisément ; poursuivre le travail indépendant possible. Tenir à jour une fiche de reprise `docs/audits/MAD-011_reprise.md` si nécessaire pour éviter la perte de contexte. À la fin, déposer `docs/audits/MAD-011_livraison.md` et les preuves, actualiser la fiche, STATUS, CHANGELOG, ARCHITECTURE, la vraie VERSION du service worker et le relais unique ; pousser dans main, passer **À AUDITER** et transmettre à Astra. Ne lancer ni B-007, ni MAD-008, ni publication/mise à jour de la page d'essai, ni dépense. L'approbation humaine MAD-004 et la validation du propriétaire restent requises.

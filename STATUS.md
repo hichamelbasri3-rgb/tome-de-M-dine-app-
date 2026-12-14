@@ -1,15 +1,15 @@
 # STATUS : état de MADINA
 
-- Dernière mise à jour : 14 décembre 2026 (Astra, contre-audit MAD-009 et MAD-010).
+- Dernière mise à jour : 14 décembre 2026 (Astra, diagnostic audio et cadrage MAD-011).
 - Version : V4 généralisée (G1 à G6), corrections MAD-001, MAD-009 (étapes 1 à 3 et contre-audit A à E), MAD-010 ; service worker `mam-2026-12-14-mad010-2` (corrigé : `mad009-4` restait en place après MAD-010).
 - Branche commune pour le développement et les audits : `main`.
-- Dernier commit fonctionnel : `dcc118c` (MAD-010), après `9de4849` (MAD-009 A à E).
-- Dernier commit audité : `dcc118c` (MAD-001 et MAD-002 validés sur le périmètre audité, MAD-009 et MAD-010 À CORRIGER).
+- Dernier commit fonctionnel : `5bd85c7` (4 corrections du contre-audit MAD-009/010).
+- Dernier commit audité pour MAD-009/010 : `dcc118c` ; corrections `5bd85c7` À AUDITER. MAD-001/MAD-002 validés sur leur périmètre.
 
 ## Situation actuelle
 - 26 séances construites (A-001 à A-015, B-001 à B-006, R-001 à R-005), au format V4 (révisions R adaptées).
 - Rien n'est publié ; page d'essai privée dans Claude mise à jour le 13 décembre 2026 sur `3e5b655` (version `1797174396-8e99`).
-- Priorité du propriétaire : pédagogie et audio avant toute nouvelle leçon.
+- Priorité P0 (MAD-011) : audio intégré masculin neutre exclusivement, alphabet et vocabulaire d'abord ; 29 MP3 actuels, 3/29 noms de lettres, 0/79 mots distincts de l'alphabet. Pas de nouvelle leçon.
 
 ## Dernière livraison
 - Contre-audit MAD-009/010, points 1 à 4 : nouvelle version du cache, fichiers téléchargés à neuf à la mise à jour (essai depuis 9de4849) ; « Masquer le modèle et écrire de mémoire » sans transcription pendant l'écriture ; dialogue coupé net à chaque changement, sans « null » ; avis « en attente » recalculé à l'arrivée d'une voix. Compte rendu : `docs/audits/MAD-009_010_corrections.md`.
@@ -27,12 +27,13 @@
 - Hors ligne, profil local, sauvegarde et restauration, rappels par agenda.
 
 ## Tâches actives
-Corrections du [contre-audit MAD-009 et MAD-010](docs/audits/MAD-009_010_contre_audit.md), points 1 à 4 : À AUDITER.
+- **MAD-011 — PRÊT (P0)** : Claude Code ; [diagnostic](docs/audits/MAD-011_diagnostic_audio.md), critères dans `TASKS.md`.
+- MAD-009/010 : corrections des quatre points À AUDITER par Astra ; ne pas les déclarer validées au titre de MAD-011.
 
 ## Prochaines priorités
-1. Astra contre-audite les corrections des points 1 à 4 (`docs/audits/MAD-009_010_corrections.md`).
-2. Écoute des 29 modèles sonores par un arabophone (MAD-004), puis essai MAD-005 avec de vrais débutants.
-3. Décision du propriétaire avant toute généralisation. MAD-008 reste à cadrer.
+1. Claude exécute MAD-011 : échantillon et inventaire puis production/couverture audio, contrôles et remise à Astra.
+2. Astra contre-audite MAD-009/010 et MAD-011 ; MAD-004 (relecture humaine), puis MAD-005 (essai réel).
+3. Pas de nouvelle leçon (MAD-006), ni publication ou mise à jour de l'aperçu sans accord ; MAD-008 reste à cadrer.
 
 ## Tests de Claude Code (MAD-009, MAD-010 et contre-audit 1 à 4, preuves dans `docs/audits/preuves_MAD-009/`, dont `…/contre_audit2/`)
 - **Réussis** :
@@ -45,16 +46,13 @@ Corrections du [contre-audit MAD-009 et MAD-010](docs/audits/MAD-009_010_contre_
 - **Non exécutés** : Safari, vrais téléphones, voix arabes réelles, lecteur d'écran ; page d'essai Claude (mise à jour non autorisée).
 - **Validations humaines restantes** :
   - essai des séances par le propriétaire ;
-  - relecture par un arabophone (696 pistes audio, 167 segments nouveaux, prononciations « à relire ») ;
+  - relecture par un arabophone (référentiel historique de 696 cibles à actualiser par MAD-011, 167 segments nouveaux, prononciations « à relire ») ;
   - essai à dix personnes.
 
 ## Décisions en attente
 - Points du cahier « à arbitrer » (`DECISIONS.md`).
 
 ## Blocages
-- B-007 et la suite : attendre le contre-audit et la décision pédagogique après MAD-009.
-## Prochain intervenant
-Astra.
-
-## Prochaine action exacte
-Astra contre-audite le diff des corrections 1 à 4. Aucune généralisation ni publication.
+- B-007 et suite : attendre l'audit et la validation de MAD-011 ; MAD-004 et MAD-005 restent distincts.
+## Prochain intervenant et action exacte
+Claude Code : lancer MAD-011 dans `main` selon `TASKS.md`, puis remettre à Astra. Pas de publication, dépense ou nouvelle leçon.
