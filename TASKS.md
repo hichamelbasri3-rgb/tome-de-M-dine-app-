@@ -263,6 +263,7 @@ Lancer automatiquement les contrôles sans navigateur à chaque push :
 ## MAD-007 — Page d'essai dans Claude et publication
 - Priorité : P2 · Statut : **BLOQUÉ** pour toute mise en ligne (autorisation explicite du propriétaire) · Responsable actuel : propriétaire
 - Artefact privé « Mon arabe de Médine (essai) » mis à jour le 13 décembre 2026, avec l'accord du propriétaire, sur `3e5b655` (version `1797174396-8e99`) ; vérifié dans Chromium avant envoi (écran d'accueil, aucune erreur hors service worker). Fabrication : `ARCHITECTURE.md`.
+- 14 décembre 2026, à la demande du propriétaire (« Envoi le lien de l'appli pour que je test ») : mise à jour sur `22b6d9c` (version `1797285303-62f8`), avec MAD-009, MAD-010 et MAD-011. La page refuse plus de 512 fichiers : les 1 474 sons y sont regroupés (`sons/paquet.mp3` + index), lus par `essai-sons.js` ; le code de l'appli n'est pas modifié. Fabrication rejouable : `python3 -I work/page_essai/construire.py DOSSIER` (contrôle des empreintes des 1 474 extraits). Vérifié dans Chromium avant envoi : 3 sons sur 3 lus depuis le paquet, aucune erreur hors service worker. Non vérifié : vrai téléphone.
 
 ---
 

@@ -8,7 +8,7 @@
 
 ## Situation actuelle
 - 26 séances construites (A-001 à A-015, B-001 à B-006, R-001 à R-005), au format V4 (révisions R adaptées).
-- Rien n'est publié ; page d'essai privée dans Claude mise à jour le 13 décembre 2026 sur `3e5b655` (version `1797174396-8e99`).
+- Rien n'est publié ; page d'essai privée dans Claude mise à jour le 14 décembre 2026 sur `22b6d9c` (version `1797285303-62f8`), avec les 1 474 sons (accord du propriétaire : « Envoi le lien de l'appli pour que je test »).
 - Audio : 1 474 sons intégrés (une voix d'homme, ClArTTS), toutes les cibles écoutables couvertes ; aucune voix de l'appareil ; tous provisoires jusqu'à MAD-004. Pas de nouvelle leçon.
 
 ## Dernière livraison
@@ -38,7 +38,7 @@
 ## Tests de Claude Code (MAD-011, état livré ; détail dans `docs/audits/MAD-011_livraison.md`)
 - **Réussis** : contenu « problemes: aucun » (couverture des sons comprise) ; défauts V4, profils, pannes de sons provoquées : 0 échec ; sons : 1 474 prévus, 1 474 valides, 0 approuvé ; unitaires 76/76 ; recette T01-T20 20/20 ; 53 cas nommés sur 53 (liste `preuves_MAD-009/contre_audit2/liste_cas.txt`) ; `MAD011` (vrais clics sur 53 écrans, voix piégée jamais appelée, 1 474/1 474 sons hors ligne) ; `MAJ` depuis 9de4849 et 5bd85c7 ; essais complets ordinateur et iPhone SE simulé (26 séances, 0 voix de l'appareil, 0 son indisponible, 0 micro, 0 erreur console) ; affichage 0 défaut.
 - **Échecs** : aucun sur l'état livré ; tests adaptés avec justification (voir le compte rendu).
-- **Non exécutés** : Safari, vrais téléphones, lecteur d'écran ; écoute humaine des sons ; page d'essai Claude (mise à jour non autorisée).
+- **Non exécutés** : Safari, vrais téléphones, lecteur d'écran ; écoute humaine des sons ; page d'essai Claude sur un vrai téléphone (à faire par le propriétaire).
 - **Validations humaines restantes** : timbre (propriétaire), sons et prononciations (arabophone, MAD-004), essai à dix personnes.
 
 ## Décisions en attente

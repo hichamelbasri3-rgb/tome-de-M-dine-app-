@@ -27,4 +27,5 @@
 
 ## État (14 décembre 2026)
 - 1 474 cibles, 1 474 fichiers (17 Mo), 61 exclusions justifiées ; 0 écouté ni approuvé par un humain.
+- Page d'essai Claude : sons regroupés dans un seul fichier (limite de 512 fichiers), lus par `work/page_essai/essai-sons.js` ; hors ligne absent dans cette page (pas de service worker).
 - Avis du propriétaire sur le timbre : en attente. MAD-011 À AUDITER.

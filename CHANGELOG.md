@@ -2,6 +2,9 @@
 
 Du plus récent au plus ancien. Détails et preuves dans `docs/`.
 
+## 14 décembre 2026 : page d'essai privée mise à jour (MAD-007)
+- Sur `22b6d9c` (version `1797285303-62f8`), avec les 1 474 sons : la page refuse plus de 512 fichiers, les sons y sont regroupés (`sons/paquet.mp3`) et lus par `essai-sons.js`, sans changer le code de l'appli. Fabrication : `work/page_essai/construire.py`. La page reste privée.
+
 ## 14 décembre 2026 : MAD-011, audio intégré complet (une voix d'homme, aucune voix de l'appareil)
 - Inventaire machine-lisible de tout l'arabe écoutable (`docs/audits/MAD-011_inventaire.csv`) : 1 474 cibles (alphabet, 26 séances, épreuve, Lexique, cartes, Mes erreurs) ; 61 exclusions justifiées (phrases à trou jamais lues, morceaux de mot, signes sans voyelles affichés seulement au toucher).
 - 1 474 fichiers MP3 (17 Mo), une seule voix (Piper ClArTTS, homme, arabe classique), synthèse locale ; syllabes isolées : voyelle brève 0,15 s, longue 0,34 s ; tous **provisoires** jusqu'à l'écoute d'un arabophone (MAD-004). Échantillon : `docs/audits/MAD-011_echantillon/`.

@@ -116,7 +116,7 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 | Tests (MAD-011, état livré) | voir `docs/audits/MAD-011_livraison.md` § 4 |
 | Tests (version `5bd85c7`) | unitaires 76/76 ; recette T01-T20 20/20 ; 53/53 cas nommés ; contenu « problemes: aucun » ; essais complets ordinateur et iPhone SE simulé : 26 séances, 0 appel au micro, 0 erreur console |
 | MAD-010 | 37 textes changés dans 13 séances, puis 7 consignes « écoutez ou lisez » |
-| Page d'essai privée | https://claude.ai/artifact/Nq4RkwGKUMgqK3HTuJiuiQ, mise à jour le 13 décembre 2026 sur `3e5b655` (version `1797174396-8e99`) : sans MAD-009 ni MAD-010 |
+| Page d'essai privée | https://claude.ai/artifact/Nq4RkwGKUMgqK3HTuJiuiQ, mise à jour le 14 décembre 2026 sur `22b6d9c` (version `1797285303-62f8`), avec les 1 474 sons regroupés (`work/page_essai/construire.py`) ; privée |
 
 ## 9. People, terms & names
 - **People :** le propriétaire ; Astra (ChatGPT, auditeur) ; Claude Code.
@@ -146,7 +146,7 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 4. Ne lancer aucune nouvelle séance (dont B-007), ni MAD-008, ni essai MAD-005 avant les validations prévues ; aucune publication ni actualisation de la page privée sans accord.
 
 ## 12. Open questions ⚠️
-- Autorisation de mettre à jour la page d'essai privée après une livraison audio ? Non donnée ; attendre une décision explicite. Timbre : avis du propriétaire sur l'échantillon non reçu. Prononciations : à écouter par un arabophone (MAD-004).
+- Page d'essai privée : mise à jour faite le 14 décembre 2026 à la demande du propriétaire ; retour de son test sur téléphone attendu. Toute nouvelle mise à jour : nouvel accord. Timbre : avis du propriétaire sur l'échantillon non reçu. Prononciations : à écouter par un arabophone (MAD-004).
 - Questions du relais n° 1 (séances du module B trop longues, A-001 et A-003, 18 fiches d'Album, B-006 comparée au PDF) : leur suite est à vérifier dans `DECISIONS.md` et `TASKS.md` ; ce relais ne le sait pas.
 
 ## 13. Re-attach checklist
