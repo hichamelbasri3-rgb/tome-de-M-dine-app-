@@ -27,7 +27,7 @@
 
 ## Voix définitive (MAD-012, en cours de choix)
 - Voix Piper actuelle **rejetée par le propriétaire** ; elle reste dans l'appli tant qu'aucune autre n'est choisie, validée (MAD-004) et commandée.
-- Candidates VoxCPM2 : `docs/audits/MAD-012_livraison.md`, `docs/audits/MAD-012_voix/`, script `work/mad012/voix.py` (modèle et environnement hors dépôt, environ 7 Go de mémoire, sans carte graphique : 20 à 30 s par mot).
+- Candidates VoxCPM2 A, B, C (hommes) et D (femme, demandée le 15 décembre 2026) : `docs/audits/MAD-012_livraison.md`, `docs/audits/MAD-012_voix/`, script `work/mad012/voix.py` (modèle et environnement hors dépôt, environ 7 Go de mémoire, sans carte graphique : 20 à 30 s par mot).
 - Pièges : textes très courts (syllabe seule) instables ; mode « consigne » (clonage contrôlable + consigne) invente des suites ; Whisper hallucine sur un morceau presque silencieux ; mesure de hauteur peu fiable sous une seconde.
 
 ## État (15 décembre 2026)

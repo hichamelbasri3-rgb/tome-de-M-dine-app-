@@ -3,8 +3,8 @@
 15 décembre 2026, Claude Code. Étude et prototypes seulement : **aucun son de MADINA modifié, appli inchangée, VoiceStudio non modifié, rien publié, aucune dépense, rien envoyé à un prestataire.** Aucune prononciation n'est déclarée validée : seules des mesures automatiques ont été faites.
 
 ## 1. À écouter d'abord
-- Démonstrations (les 4 phrases de référence, une par voix) : [`MAD-012_voix/demo_voix_A.wav`](MAD-012_voix/demo_voix_A.wav), [`demo_voix_B.wav`](MAD-012_voix/demo_voix_B.wav), [`demo_voix_C.wav`](MAD-012_voix/demo_voix_C.wav).
-- Comparaison complète, page locale non publiée : ouvrir `docs/audits/MAD-012_voix/comparer.html` dans un navigateur, depuis une copie locale du dépôt. Pour chaque texte et chaque voix : génération isolée, morceau découpé de la série, mesures et transcription Whisper. Les 246 lecteurs audio se chargent (contrôle Chromium).
+- Démonstrations (les 4 phrases de référence, une par voix) : [`MAD-012_voix/demo_voix_A.wav`](MAD-012_voix/demo_voix_A.wav), [`demo_voix_B.wav`](MAD-012_voix/demo_voix_B.wav), [`demo_voix_C.wav`](MAD-012_voix/demo_voix_C.wav), [`demo_voix_D.wav`](MAD-012_voix/demo_voix_D.wav) (voix féminine ajoutée le 15 décembre 2026 à la demande du propriétaire).
+- Comparaison complète, page locale non publiée : ouvrir `docs/audits/MAD-012_voix/comparer.html` dans un navigateur, depuis une copie locale du dépôt. Pour chaque texte et chaque voix : génération isolée, morceau découpé de la série, mesures et transcription Whisper. Les 332 lecteurs audio se chargent (contrôle Chromium).
 - Fichiers : `MAD-012_voix/{A,B,C}/reference.wav`, `isole/` (41 tests), `serie/` (9 groupes), `decoupe/` (morceaux des séries) ; WAV 48 kHz, 24 bits, mono, sans aucun traitement.
 
 ## 2. Étude technique (phase 1)
@@ -15,7 +15,7 @@
 - **Guide officiel VoxCPM** (usage guide) : étapes conseillées 4 à 30, davantage = plus de détail et de naturel ; textes très courts instables (entraînement sur ≥ 1 s environ) ; le point crée une vraie pause, la virgule une pause courte.
 
 ## 3. Méthode (phases 2 et 3)
-1. **Référence** de chaque voix par Voice Design : `(description)` + les 4 phrases, seed fixe (A 1101, B 2202, C 3303). Descriptions recopiées telles quelles de la commande.
+1. **Référence** de chaque voix par Voice Design : `(description)` + les 4 phrases, seed fixe (A 1101, B 2202, C 3303, D 4404). Descriptions recopiées telles quelles de la commande.
 2. **Tests** : chaque élément de la commande (41 au total) généré **seul**, en clonage « fidèle » de la référence de sa voix (audio de référence + sa transcription exacte, mode Hi-Fi de VoxCPM2), même seed.
 3. **Séries** : chaque groupe d'un seul tenant, éléments séparés par des points, puis **découpé** aux silences les plus longs (`analyser`). Aucune voyelle n'est étirée ni retouchée.
 4. Réglages finaux : 30 étapes, cfg 2,0, `retry_badcase` activé (3 essais, défaut de voxcpm), `normalize` et `denoise` coupés. Tout est consigné dans `parametres.json`.
@@ -30,29 +30,32 @@
 ## 4. Comparaison objective (phase 4)
 Whisper large-v3 local transcrit les mots et phrases (pas les syllabes seules : ce ne sont pas des mots). Un élément est « reconnu » si ses lettres transcrites sont les attendues ; un tanwin entendu (« ون » ou « ن » final) est accepté. **Indicateur seulement** : Whisper peut se tromper dans les deux sens (exemple : il invente « اشتركوا في القناة » sur un morceau presque silencieux).
 
-| Mesure | Voix A | Voix B | Voix C |
-|---|---|---|---|
-| Référence (4 phrases) transcrite | exacte | exacte | exacte |
-| 4 phrases isolées | 4/4 | 4/4 | 4/4 |
-| Mots et noms de lettres reconnus, isolés (22) | 14 | 13 | **17** |
-| Mêmes, découpés de la série (22) | **19** | 11 | 17 |
-| Séries découpables (9) | 8 | 6 | 8 |
-| Générations aberrantes | الشَّمْسُ isolé : 5,8 s de syllabes inventées | série emphatiques : 15,8 s ; بَ 1,6 s ; بُ 2,3 s | aucune repérée |
-| Stabilité du timbre (empreinte spectrale, isolés / référence) : moyenne ; éléments < 0,7 | **0,93 ; 0** | 0,76 ; 10 | 0,88 ; 2 |
-| Volume des isolés (RMS médian) ; crête max | −9,5 dBFS ; −0,0 dBFS | −12,5 ; −0,0 | **−27,4 ; −10,4** (très faible) |
-| Écrêtage (échantillons ≥ 0,999) | 0 | 0 | 0 |
-| Silences intérieurs > 0,5 s (isolés) | 0 | 0 | 0 |
-| Brève / longue isolées, durée sonore (بَ/بَا, بِ/بِي, بُ/بُو) | 0,24/0,34 ; 0,34/0,40 ; 0,26/0,32 | 1,56/0,32 ; 0,30/0,40 ; 2,28/0,42 | 0,28/0,40 ; 0,32/0,48 ; 0,24/0,46 |
-| Hauteur médiane (F0) référence | 146 Hz | 172 Hz | 157 Hz |
+| Mesure | Voix A | Voix B | Voix C | Voix D (féminine) |
+|---|---|---|---|---|
+| Référence (4 phrases) transcrite | exacte | exacte | exacte | exacte |
+| 4 phrases isolées | 4/4 | 4/4 | 4/4 | 4/4 |
+| Mots et noms de lettres reconnus, isolés (22) | 14 | 13 | **17** | 16 |
+| Mêmes, découpés de la série (22) | **19** | 11 | 17 | 18 |
+| Séries découpables (9) | 8 | 6 | 8 | 8 |
+| Générations aberrantes | الشَّمْسُ isolé : 5,8 s de syllabes inventées | série emphatiques : 15,8 s ; بَ 1,6 s ; بُ 2,3 s | aucune repérée | aucune repérée |
+| Stabilité du timbre (empreinte spectrale, isolés / référence) : moyenne ; éléments < 0,7 | **0,93 ; 0** | 0,76 ; 10 | 0,88 ; 2 | 0,79 ; 7 |
+| Volume des isolés (RMS médian) ; crête max | −9,5 dBFS ; −0,0 dBFS | −12,5 ; −0,0 | **−27,4 ; −10,4** (très faible) | −11,2 ; −0,0 |
+| Écrêtage (échantillons ≥ 0,999) | 0 | 0 | 0 | 0 |
+| Silences intérieurs > 0,5 s (isolés) | 0 | 0 | 0 | 0 |
+| Brève / longue isolées, durée sonore (بَ/بَا, بِ/بِي, بُ/بُو) | 0,24/0,34 ; 0,34/0,40 ; 0,26/0,32 | 1,56/0,32 ; 0,30/0,40 ; 2,28/0,42 | 0,28/0,40 ; 0,32/0,48 ; 0,24/0,46 | 0,34/0,34 ; 0,46/0,40 ; 0,30/0,36 |
+| Hauteur médiane (F0) référence | 146 Hz | 172 Hz | 157 Hz | 232 Hz |
+| F0 des 4 phrases isolées | 144 à 149 Hz | 111 à 188 Hz | 107 à 161 Hz (1 non mesurée) | 239 à 264 Hz |
+| Durée de la référence (même texte : plus long = plus lent) | 19,2 s | 14,1 s | 15,5 s | 17,0 s |
 
 Lecture :
 - **A** a le timbre le plus régulier et donne les meilleurs morceaux découpés. Ses isolés sont moins sûrs (alif, tā', thā'). L'écart entre brève et longue est faible (rapport 1,2 à 1,4), à vérifier à l'oreille.
 - **B** est instable : timbre qui varie, séries qui dérapent, syllabes isolées anormalement longues. **À écarter.**
+- **D** (ajoutée à la demande du propriétaire : femme, littéraire, lente et claire) : référence et phrases exactes, hauteur stable sur les phrases (239 à 264 Hz), bonnes découpes (18/22). Mais **elle ne distingue presque pas brève et longue** (بَ/بَا identiques, بِ plus long que بِي), son timbre varie sur 7 éléments courts, et elle est moins lente que A malgré la consigne.
 - **C** est la mieux reconnue en isolé, et marque le plus nettement les voyelles longues (rapport 1,4 à 1,9). Mais son enregistrement est très faible (environ 18 dB sous A), et sa hauteur varie beaucoup sur les éléments courts. Cela peut venir d'une voix grave ou « craquée », ou d'erreurs de la mesure : à écouter.
-- La mesure de hauteur (pyin) n'est pas fiable sur des éléments de moins d'une seconde. La durée sonore inclut la consonne : ce n'est pas une mesure de la voyelle seule.
+- La mesure de hauteur (pyin) n'est pas fiable sur des éléments de moins d'une seconde (elle tombe à son plancher de 60 Hz, même pour la voix féminine) : seules la référence et les phrases comptent. La durée sonore inclut la consonne : ce n'est pas une mesure de la voyelle seule.
 
 ## 5. Recommandation (provisoire, à confirmer à l'oreille)
-1. **Écouter A et C en priorité** ; B est écartée par les mesures.
+1. **Écouter A, C et D** ; B est écartée par les mesures. Pour D, écouter surtout les voyelles (بَ/بَا, بِ/بِي, بُ/بُو).
 2. Si le timbre plaît autant : **A pour la stabilité** (1 474 fichiers d'une même voix), à condition qu'un arabophone confirme les voyelles longues. Sinon **C pour la netteté des mots et des voyelles longues**, avec un simple gain de volume en production (changement de niveau, pas de traitement du timbre).
 3. Méthode de production conseillée, quelle que soit la voix :
    - phrases et mots : génération isolée en clonage fidèle de la référence ;

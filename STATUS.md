@@ -27,7 +27,7 @@
 - Hors ligne, profil local, sauvegarde et restauration, rappels par agenda.
 
 ## Tâches actives
-- **MAD-012 — À AUDITER** : voix Piper rejetée par le propriétaire ; trois voix VoxCPM2 à écouter ([livraison](docs/audits/MAD-012_livraison.md)) ; B écartée par les mesures, A et C à départager à l'oreille.
+- **MAD-012 — À AUDITER** : voix Piper rejetée par le propriétaire ; trois voix VoxCPM2 à écouter ([livraison](docs/audits/MAD-012_livraison.md)) ; B écartée par les mesures ; A, C et D (féminine) à départager à l'oreille.
 - **MAD-011 — À AUDITER** : Astra ; [livraison](docs/audits/MAD-011_livraison.md), inventaire et couverture dans `docs/audits/`.
 - MAD-009/010 : corrections des quatre points À AUDITER par Astra.
 

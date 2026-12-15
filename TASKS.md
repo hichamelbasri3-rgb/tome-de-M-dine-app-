@@ -413,9 +413,10 @@ Astra contre-audite MAD-011 (C1 à C6) sur `main`. Le propriétaire donne son av
 - Script reproductible : `work/mad012/voix.py` (`generer`, `analyser`).
 
 ### Résultat (mesures automatiques, à confirmer à l'oreille)
+- Voix D (féminine, ajoutée à la demande du propriétaire, seed 4404) : phrases exactes, 18/22 en découpe, mais brève et longue presque indistinctes.
 - B écartée (timbre instable, dérapages). A : timbre le plus stable, meilleures découpes (19/22 mots reconnus par Whisper). C : meilleurs isolés (17/22), voyelles longues les plus nettes, mais enregistrement très faible et hauteur variable.
 - Syllabes seules fragiles (modèle instable sous une seconde) : méthode à trouver avant toute production.
 
 ### Suite
-- Propriétaire : écouter A et C (puis B si besoin), choisir. Puis MAD-004 : écoute par un arabophone. La production des 1 474 fichiers attend ces deux validations et un nouvel ordre.
+- Propriétaire : écouter A, C et D (B si besoin), choisir. Puis MAD-004 : écoute par un arabophone. La production des 1 474 fichiers attend ces deux validations et un nouvel ordre.
 

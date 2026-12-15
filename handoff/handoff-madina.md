@@ -131,7 +131,7 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 ## 10. Work state
 | Item | Status | Version / location | Notes |
 |---|---|---|---|
-| MAD-012 | À AUDITER | `main` | trois voix VoxCPM2 (`docs/audits/MAD-012_livraison.md`) ; propriétaire : écouter A et C, choisir ; B écartée |
+| MAD-012 | À AUDITER | `main` | trois voix VoxCPM2 (`docs/audits/MAD-012_livraison.md`) ; propriétaire : écouter A, C et D (féminine), choisir ; B écartée |
 | MAD-011 | À AUDITER | `main` | Astra contre-audite ; voix Piper rejetée par le propriétaire (MAD-012) |
 | MAD-001, MAD-002 | VALIDÉ | `TASKS.md` | ne pas y toucher |
 | MAD-009, MAD-010 | À AUDITER | `5bd85c7` | contre-audit d'Astra attendu |
