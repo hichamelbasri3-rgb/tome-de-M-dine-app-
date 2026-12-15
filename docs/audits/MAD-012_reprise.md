@@ -19,7 +19,10 @@ Fiche de travail à relire après une coupure, plutôt que l'historique. Ordre d
 - Mots isolés : بَاءٌ et ثَاءٌ inintelligibles ; مُدَرِّسٌ suivi de 4 s de phrase inventée ; autres mots corrects.
 - Séries de syllabes trop rapides : découpage impossible (voyelles, proches, emphatiques).
 
-## En cours
+## Fait (15 décembre 2026)
+- Mode `fidele` retenu ; passage complet A, B, C ; livraison `docs/audits/MAD-012_livraison.md`, `docs/audits/MAD-012_voix/`. Choix du propriétaire attendu.
+
+## Avant (historique)
 - Expérience voix A, 30 étapes, groupes lettres, voyelles, emphatiques, chadda : mode `fidele` contre mode `consigne` (clonage contrôlable + consigne de diction) ; séries séparées par des points. Sorties : `…/mad012/exp_fidele`, `…/mad012/exp_consigne`.
 - Ensuite : passage complet des 3 voix avec le mode retenu, `analyser --whisper`, livraison (`docs/audits/MAD-012_…`), carte `TASKS.md`, fiches `contexte/audio.md`, transmission à Astra.
 

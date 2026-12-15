@@ -1,0 +1,283 @@
+{
+ "fichiers": {
+  "A/reference": {
+   "texte": "(A native Arabic male language teacher in his early thirties, speaking impeccable Modern Standard Arabic with neutral Fusha pronunciation. Clear, warm, balanced mid-low voice. Calm, patient, precise and educational delivery. Carefully articulated consonants, natural vowel lengths, distinct grammatical endings. Slightly slower than conversational speech. Clean, dry, professional studio recording.)مَرْحَبًا بِكُمْ فِي دَرْسٍ جَدِيدٍ مِنْ دُرُوسِ اللُّغَةِ الْعَرَبِيَّةِ. الْيَوْمَ سَنَتَعَلَّمُ بَعْضَ الْحُرُوفِ وَالْكَلِمَاتِ الْجَدِيدَةِ. هَذَا كِتَابٌ، وَهَذَا قَلَمٌ، وَهَذِهِ مَدْرَسَةٌ. الْكِتَابُ عَلَى الْمَكْتَبِ، وَالْقَلَمُ فِي الْحَقِيبَةِ.",
+   "seed": 1101,
+   "duree_s": 19.2,
+   "calcul_s": 152.7
+  },
+  "A/isole/lettres_01": {
+   "texte": "(a language teacher pronouncing for a beginner, calm natural pace, clear careful articulation, every vowel and ending fully pronounced)أَلِفٌ",
+   "seed": 1101,
+   "duree_s": 1.28,
+   "calcul_s": 18.7
+  },
+  "A/isole/lettres_02": {
+   "texte": "(a language teacher pronouncing for a beginner, calm natural pace, clear careful articulation, every vowel and ending fully pronounced)بَاءٌ",
+   "seed": 1101,
+   "duree_s": 3.04,
+   "calcul_s": 29.1
+  },
+  "A/isole/lettres_03": {
+   "texte": "(a language teacher pronouncing for a beginner, calm natural pace, clear careful articulation, every vowel and ending fully pronounced)تَاءٌ",
+   "seed": 1101,
+   "duree_s": 1.6,
+   "calcul_s": 18.9
+  },
+  "A/isole/lettres_04": {
+   "texte": "(a language teacher pronouncing for a beginner, calm natural pace, clear careful articulation, every vowel and ending fully pronounced)ثَاءٌ",
+   "seed": 1101,
+   "duree_s": 1.6,
+   "calcul_s": 18.5
+  },
+  "A/isole/lettres_05": {
+   "texte": "(a language teacher pronouncing for a beginner, calm natural pace, clear careful articulation, every vowel and ending fully pronounced)جِيمٌ",
+   "seed": 1101,
+   "duree_s": 1.44,
+   "calcul_s": 16.8
+  },
+  "A/isole/lettres_06": {
+   "texte": "(a language teacher pronouncing for a beginner, calm natural pace, clear careful articulation, every vowel and ending fully pronounced)حَاءٌ",
+   "seed": 1101,
+   "duree_s": 5.76,
+   "calcul_s": 49.1
+  },
+  "A/isole/lettres_07": {
+   "texte": "(a language teacher pronouncing for a beginner, calm natural pace, clear careful articulation, every vowel and ending fully pronounced)خَاءٌ",
+   "seed": 1101,
+   "duree_s": 3.04,
+   "calcul_s": 27.8
+  },
+  "A/isole/voyelles_01": {
+   "texte": "(a language teacher pronouncing for a beginner, calm natural pace, clear careful articulation, every vowel and ending fully pronounced)بَ",
+   "seed": 1101,
+   "duree_s": 3.84,
+   "calcul_s": 34.4
+  },
+  "A/isole/voyelles_02": {
+   "texte": "(a language teacher pronouncing for a beginner, calm natural pace, clear careful articulation, every vowel and ending fully pronounced)بَا",
+   "seed": 1101,
+   "duree_s": 3.36,
+   "calcul_s": 28.6
+  },
+  "A/isole/voyelles_03": {
+   "texte": "(a language teacher pronouncing for a beginner, calm natural pace, clear careful articulation, every vowel and ending fully pronounced)بِ",
+   "seed": 1101,
+   "duree_s": 7.84,
+   "calcul_s": 66.5
+  },
+  "A/isole/voyelles_04": {
+   "texte": "(a language teacher pronouncing for a beginner, calm natural pace, clear careful articulation, every vowel and ending fully pronounced)بِي",
+   "seed": 1101,
+   "duree_s": 2.72,
+   "calcul_s": 25.9
+  },
+  "A/isole/voyelles_05": {
+   "texte": "(a language teacher pronouncing for a beginner, calm natural pace, clear careful articulation, every vowel and ending fully pronounced)بُ",
+   "seed": 1101,
+   "duree_s": 2.24,
+   "calcul_s": 22.1
+  },
+  "A/isole/voyelles_06": {
+   "texte": "(a language teacher pronouncing for a beginner, calm natural pace, clear careful articulation, every vowel and ending fully pronounced)بُو",
+   "seed": 1101,
+   "duree_s": 2.24,
+   "calcul_s": 23.2
+  },
+  "A/isole/emphatiques_01": {
+   "texte": "(a language teacher pronouncing for a beginner, calm natural pace, clear careful articulation, every vowel and ending fully pronounced)سَ",
+   "seed": 1101,
+   "duree_s": 5.28,
+   "calcul_s": 47.7
+  },
+  "A/isole/emphatiques_02": {
+   "texte": "(a language teacher pronouncing for a beginner, calm natural pace, clear careful articulation, every vowel and ending fully pronounced)صَ",
+   "seed": 1101,
+   "duree_s": 1.6,
+   "calcul_s": 20.4
+  },
+  "A/isole/emphatiques_03": {
+   "texte": "(a language teacher pronouncing for a beginner, calm natural pace, clear careful articulation, every vowel and ending fully pronounced)تَ",
+   "seed": 1101,
+   "duree_s": 2.4,
+   "calcul_s": 26.8
+  },
+  "A/isole/emphatiques_04": {
+   "texte": "(a language teacher pronouncing for a beginner, calm natural pace, clear careful articulation, every vowel and ending fully pronounced)طَ",
+   "seed": 1101,
+   "duree_s": 2.4,
+   "calcul_s": 25.4
+  },
+  "A/isole/emphatiques_05": {
+   "texte": "(a language teacher pronouncing for a beginner, calm natural pace, clear careful articulation, every vowel and ending fully pronounced)دَ",
+   "seed": 1101,
+   "duree_s": 4.48,
+   "calcul_s": 43.1
+  },
+  "A/isole/emphatiques_06": {
+   "texte": "(a language teacher pronouncing for a beginner, calm natural pace, clear careful articulation, every vowel and ending fully pronounced)ضَ",
+   "seed": 1101,
+   "duree_s": 1.92,
+   "calcul_s": 22.4
+  },
+  "A/isole/emphatiques_07": {
+   "texte": "(a language teacher pronouncing for a beginner, calm natural pace, clear careful articulation, every vowel and ending fully pronounced)ذَ",
+   "seed": 1101,
+   "duree_s": 4.16,
+   "calcul_s": 42.9
+  },
+  "A/isole/emphatiques_08": {
+   "texte": "(a language teacher pronouncing for a beginner, calm natural pace, clear careful articulation, every vowel and ending fully pronounced)ظَ",
+   "seed": 1101,
+   "duree_s": 4.96,
+   "calcul_s": 47.0
+  },
+  "A/isole/chadda_01": {
+   "texte": "(a language teacher pronouncing for a beginner, calm natural pace, clear careful articulation, every vowel and ending fully pronounced)مُعَلِّمٌ",
+   "seed": 1101,
+   "duree_s": 2.56,
+   "calcul_s": 24.3
+  },
+  "A/isole/chadda_02": {
+   "texte": "(a language teacher pronouncing for a beginner, calm natural pace, clear careful articulation, every vowel and ending fully pronounced)مُدَرِّسٌ",
+   "seed": 1101,
+   "duree_s": 1.28,
+   "calcul_s": 14.7
+  },
+  "A/serie/lettres": {
+   "texte": "(a language teacher pronouncing for a beginner, calm natural pace, clear careful articulation, every vowel and ending fully pronounced)أَلِفٌ. بَاءٌ. تَاءٌ. ثَاءٌ. جِيمٌ. حَاءٌ. خَاءٌ.",
+   "seed": 1101,
+   "duree_s": 10.24,
+   "calcul_s": 92.0
+  },
+  "A/serie/voyelles": {
+   "texte": "(a language teacher pronouncing for a beginner, calm natural pace, clear careful articulation, every vowel and ending fully pronounced)بَ. بَا. بِ. بِي. بُ. بُو.",
+   "seed": 1101,
+   "duree_s": 9.28,
+   "calcul_s": 87.4
+  },
+  "A/serie/emphatiques": {
+   "texte": "(a language teacher pronouncing for a beginner, calm natural pace, clear careful articulation, every vowel and ending fully pronounced)سَ. صَ. تَ. طَ. دَ. ضَ. ذَ. ظَ.",
+   "seed": 1101,
+   "duree_s": 2.4,
+   "calcul_s": 27.8
+  },
+  "A/serie/chadda": {
+   "texte": "(a language teacher pronouncing for a beginner, calm natural pace, clear careful articulation, every vowel and ending fully pronounced)مُعَلِّمٌ. مُدَرِّسٌ.",
+   "seed": 1101,
+   "duree_s": 2.72,
+   "calcul_s": 28.9
+  }
+ },
+ "modele": "openbmb/VoxCPM2",
+ "revision": "7936080b41163874f38610f46f438e2c0757f9fd",
+ "voxcpm": "2.0.3",
+ "torch": "2.15.0+cpu",
+ "appareil": "cpu",
+ "cfg_value": 2.0,
+ "inference_timesteps": 30,
+ "retry_badcase": "oui, 3 essais au plus (défaut de voxcpm)",
+ "normalize": false,
+ "denoise": false,
+ "mode": "consigne",
+ "diction": "a language teacher pronouncing for a beginner, calm natural pace, clear careful articulation, every vowel and ending fully pronounced",
+ "frequence": 48000,
+ "format": "WAV PCM 24 bits mono",
+ "chargement_s": 15.0,
+ "voix": {
+  "A": {
+   "nom": "Professeur neutre",
+   "seed": 1101,
+   "description": "A native Arabic male language teacher in his early thirties, speaking impeccable Modern Standard Arabic with neutral Fusha pronunciation. Clear, warm, balanced mid-low voice. Calm, patient, precise and educational delivery. Carefully articulated consonants, natural vowel lengths, distinct grammatical endings. Slightly slower than conversational speech. Clean, dry, professional studio recording."
+  }
+ },
+ "reference": "مَرْحَبًا بِكُمْ فِي دَرْسٍ جَدِيدٍ مِنْ دُرُوسِ اللُّغَةِ الْعَرَبِيَّةِ. الْيَوْمَ سَنَتَعَلَّمُ بَعْضَ الْحُرُوفِ وَالْكَلِمَاتِ الْجَدِيدَةِ. هَذَا كِتَابٌ، وَهَذَا قَلَمٌ، وَهَذِهِ مَدْرَسَةٌ. الْكِتَابُ عَلَى الْمَكْتَبِ، وَالْقَلَمُ فِي الْحَقِيبَةِ.",
+ "tests": [
+  [
+   "lettres",
+   [
+    "أَلِفٌ",
+    "بَاءٌ",
+    "تَاءٌ",
+    "ثَاءٌ",
+    "جِيمٌ",
+    "حَاءٌ",
+    "خَاءٌ"
+   ]
+  ],
+  [
+   "voyelles",
+   [
+    "بَ",
+    "بَا",
+    "بِ",
+    "بِي",
+    "بُ",
+    "بُو"
+   ]
+  ],
+  [
+   "proches",
+   [
+    "حَ",
+    "خَ",
+    "هَ",
+    "عَ",
+    "غَ"
+   ]
+  ],
+  [
+   "emphatiques",
+   [
+    "سَ",
+    "صَ",
+    "تَ",
+    "طَ",
+    "دَ",
+    "ضَ",
+    "ذَ",
+    "ظَ"
+   ]
+  ],
+  [
+   "contrastes",
+   [
+    "قَلْبٌ",
+    "كَلْبٌ",
+    "حَالٌ",
+    "خَالٌ"
+   ]
+  ],
+  [
+   "tanwin",
+   [
+    "كِتَابٌ",
+    "كِتَابًا",
+    "كِتَابٍ"
+   ]
+  ],
+  [
+   "chadda",
+   [
+    "مُعَلِّمٌ",
+    "مُدَرِّسٌ"
+   ]
+  ],
+  [
+   "solaires",
+   [
+    "الشَّمْسُ",
+    "الْقَمَرُ"
+   ]
+  ],
+  [
+   "phrases",
+   [
+    "هَذَا كِتَابٌ جَدِيدٌ.",
+    "هَذِهِ مَدْرَسَةٌ كَبِيرَةٌ.",
+    "أَيْنَ الْكِتَابُ؟",
+    "الْكِتَابُ عَلَى الْمَكْتَبِ."
+   ]
+  ]
+ ]
+}

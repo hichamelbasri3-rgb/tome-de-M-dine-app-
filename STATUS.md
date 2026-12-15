@@ -1,10 +1,10 @@
 # STATUS : état de MADINA
 
-- Dernière mise à jour : 14 décembre 2026 (Claude Code, MAD-011 livré, À AUDITER).
+- Dernière mise à jour : 15 décembre 2026 (Claude Code, MAD-012 livré : trois voix candidates VoxCPM2, À AUDITER).
 - Version : V4 généralisée (G1 à G6), MAD-001, MAD-009, MAD-010, MAD-011 ; service worker `mam-2026-12-14-mad011-2`.
 - Branche commune pour le développement et les audits : `main`.
 - Dernier commit fonctionnel : voir `git log` (MAD-011, après `3f99b05`).
-- MAD-009/010 : corrections `5bd85c7` À AUDITER. MAD-011 À AUDITER. MAD-001/MAD-002 validés sur leur périmètre.
+- MAD-009/010 : corrections `5bd85c7` À AUDITER. MAD-011 À AUDITER. MAD-012 À AUDITER (choix de voix par le propriétaire). MAD-001/MAD-002 validés sur leur périmètre.
 
 ## Situation actuelle
 - 26 séances construites (A-001 à A-015, B-001 à B-006, R-001 à R-005), au format V4 (révisions R adaptées).
@@ -27,12 +27,13 @@
 - Hors ligne, profil local, sauvegarde et restauration, rappels par agenda.
 
 ## Tâches actives
+- **MAD-012 — À AUDITER** : voix Piper rejetée par le propriétaire ; trois voix VoxCPM2 à écouter ([livraison](docs/audits/MAD-012_livraison.md)) ; B écartée par les mesures, A et C à départager à l'oreille.
 - **MAD-011 — À AUDITER** : Astra ; [livraison](docs/audits/MAD-011_livraison.md), inventaire et couverture dans `docs/audits/`.
 - MAD-009/010 : corrections des quatre points À AUDITER par Astra.
 
 ## Prochaines priorités
 1. Astra contre-audite MAD-011 (et MAD-009/010).
-2. Le propriétaire donne son avis sur le timbre (`docs/audits/MAD-011_echantillon/`) ; MAD-004 (écoute par un arabophone), puis MAD-005 (essai réel).
+2. Le propriétaire écoute les voix de MAD-012 (`docs/audits/MAD-012_voix/`) et choisit ; MAD-004 (écoute par un arabophone), puis MAD-005 (essai réel).
 3. Pas de nouvelle leçon (MAD-006), ni publication ou mise à jour de l'aperçu sans accord ; MAD-008 reste à cadrer.
 
 ## Tests de Claude Code (MAD-011, état livré ; détail dans `docs/audits/MAD-011_livraison.md`)
@@ -47,4 +48,4 @@
 ## Blocages
 - B-007 et suite : attendre l'audit et la validation de MAD-011 ; MAD-004 et MAD-005 restent distincts.
 ## Prochain intervenant et action exacte
-Astra : contre-audit de MAD-011 à partir de `docs/audits/MAD-011_livraison.md`. Pas de publication, dépense ou nouvelle leçon.
+Propriétaire : écouter et choisir une voix MAD-012. Astra : audit de MAD-012 (`docs/audits/MAD-012_livraison.md`) et contre-audit de MAD-011. Pas de publication, dépense ou nouvelle leçon.

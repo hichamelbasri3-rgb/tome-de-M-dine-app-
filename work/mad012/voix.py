@@ -265,7 +265,9 @@ def page(sortie, p, res):
             cel = ''
             for v in voix:
                 m = res['fichiers'].get(f'{v}/isole/{cle}', {})
-                cel += (f'<td><audio controls preload="none" src="{v}/isole/{cle}.wav"></audio>'
+                dec = (f'<small>découpé de la série :</small><audio controls preload="none" src="{v}/decoupe/{cle}.wav"></audio>'
+                       if f'{v}/decoupe/{cle}' in res['fichiers'] else '<small>découpage impossible</small>')
+                cel += (f'<td><small>isolé :</small><audio controls preload="none" src="{v}/isole/{cle}.wav"></audio>{dec}'
                         f'<small>{m.get("duree_s", "?")} s · F0 {m.get("f0_mediane_hz", "?")} Hz · timbre {m.get("similarite_timbre_ref", "?")}</small>'
                         + (f'<small lang="ar" dir="rtl">Whisper : {html.escape(m["asr"]["transcrit"])} (écart {m["asr"]["ecart_lettres"]})</small>' if 'asr' in m else '')
                         + '</td>')

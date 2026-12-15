@@ -1,0 +1,283 @@
+{
+ "fichiers": {
+  "A/reference": {
+   "texte": "(A native Arabic male language teacher in his early thirties, speaking impeccable Modern Standard Arabic with neutral Fusha pronunciation. Clear, warm, balanced mid-low voice. Calm, patient, precise and educational delivery. Carefully articulated consonants, natural vowel lengths, distinct grammatical endings. Slightly slower than conversational speech. Clean, dry, professional studio recording.)مَرْحَبًا بِكُمْ فِي دَرْسٍ جَدِيدٍ مِنْ دُرُوسِ اللُّغَةِ الْعَرَبِيَّةِ. الْيَوْمَ سَنَتَعَلَّمُ بَعْضَ الْحُرُوفِ وَالْكَلِمَاتِ الْجَدِيدَةِ. هَذَا كِتَابٌ، وَهَذَا قَلَمٌ، وَهَذِهِ مَدْرَسَةٌ. الْكِتَابُ عَلَى الْمَكْتَبِ، وَالْقَلَمُ فِي الْحَقِيبَةِ.",
+   "seed": 1101,
+   "duree_s": 19.2,
+   "calcul_s": 147.9
+  },
+  "A/isole/lettres_01": {
+   "texte": "أَلِفٌ",
+   "seed": 1101,
+   "duree_s": 1.28,
+   "calcul_s": 21.4
+  },
+  "A/isole/lettres_02": {
+   "texte": "بَاءٌ",
+   "seed": 1101,
+   "duree_s": 1.12,
+   "calcul_s": 21.6
+  },
+  "A/isole/lettres_03": {
+   "texte": "تَاءٌ",
+   "seed": 1101,
+   "duree_s": 0.96,
+   "calcul_s": 20.5
+  },
+  "A/isole/lettres_04": {
+   "texte": "ثَاءٌ",
+   "seed": 1101,
+   "duree_s": 0.96,
+   "calcul_s": 20.5
+  },
+  "A/isole/lettres_05": {
+   "texte": "جِيمٌ",
+   "seed": 1101,
+   "duree_s": 0.96,
+   "calcul_s": 23.6
+  },
+  "A/isole/lettres_06": {
+   "texte": "حَاءٌ",
+   "seed": 1101,
+   "duree_s": 1.28,
+   "calcul_s": 24.0
+  },
+  "A/isole/lettres_07": {
+   "texte": "خَاءٌ",
+   "seed": 1101,
+   "duree_s": 1.12,
+   "calcul_s": 21.7
+  },
+  "A/isole/voyelles_01": {
+   "texte": "بَ",
+   "seed": 1101,
+   "duree_s": 0.8,
+   "calcul_s": 20.2
+  },
+  "A/isole/voyelles_02": {
+   "texte": "بَا",
+   "seed": 1101,
+   "duree_s": 0.8,
+   "calcul_s": 18.2
+  },
+  "A/isole/voyelles_03": {
+   "texte": "بِ",
+   "seed": 1101,
+   "duree_s": 0.96,
+   "calcul_s": 19.3
+  },
+  "A/isole/voyelles_04": {
+   "texte": "بِي",
+   "seed": 1101,
+   "duree_s": 0.96,
+   "calcul_s": 22.1
+  },
+  "A/isole/voyelles_05": {
+   "texte": "بُ",
+   "seed": 1101,
+   "duree_s": 0.8,
+   "calcul_s": 20.0
+  },
+  "A/isole/voyelles_06": {
+   "texte": "بُو",
+   "seed": 1101,
+   "duree_s": 0.8,
+   "calcul_s": 20.5
+  },
+  "A/isole/emphatiques_01": {
+   "texte": "سَ",
+   "seed": 1101,
+   "duree_s": 0.96,
+   "calcul_s": 21.1
+  },
+  "A/isole/emphatiques_02": {
+   "texte": "صَ",
+   "seed": 1101,
+   "duree_s": 0.8,
+   "calcul_s": 18.6
+  },
+  "A/isole/emphatiques_03": {
+   "texte": "تَ",
+   "seed": 1101,
+   "duree_s": 1.28,
+   "calcul_s": 23.7
+  },
+  "A/isole/emphatiques_04": {
+   "texte": "طَ",
+   "seed": 1101,
+   "duree_s": 1.28,
+   "calcul_s": 22.2
+  },
+  "A/isole/emphatiques_05": {
+   "texte": "دَ",
+   "seed": 1101,
+   "duree_s": 0.8,
+   "calcul_s": 20.1
+  },
+  "A/isole/emphatiques_06": {
+   "texte": "ضَ",
+   "seed": 1101,
+   "duree_s": 0.8,
+   "calcul_s": 20.2
+  },
+  "A/isole/emphatiques_07": {
+   "texte": "ذَ",
+   "seed": 1101,
+   "duree_s": 0.96,
+   "calcul_s": 21.5
+  },
+  "A/isole/emphatiques_08": {
+   "texte": "ظَ",
+   "seed": 1101,
+   "duree_s": 0.8,
+   "calcul_s": 22.5
+  },
+  "A/isole/chadda_01": {
+   "texte": "مُعَلِّمٌ",
+   "seed": 1101,
+   "duree_s": 1.44,
+   "calcul_s": 27.5
+  },
+  "A/isole/chadda_02": {
+   "texte": "مُدَرِّسٌ",
+   "seed": 1101,
+   "duree_s": 1.28,
+   "calcul_s": 22.9
+  },
+  "A/serie/lettres": {
+   "texte": "أَلِفٌ. بَاءٌ. تَاءٌ. ثَاءٌ. جِيمٌ. حَاءٌ. خَاءٌ.",
+   "seed": 1101,
+   "duree_s": 8.8,
+   "calcul_s": 80.2
+  },
+  "A/serie/voyelles": {
+   "texte": "بَ. بَا. بِ. بِي. بُ. بُو.",
+   "seed": 1101,
+   "duree_s": 7.04,
+   "calcul_s": 72.0
+  },
+  "A/serie/emphatiques": {
+   "texte": "سَ. صَ. تَ. طَ. دَ. ضَ. ذَ. ظَ.",
+   "seed": 1101,
+   "duree_s": 3.52,
+   "calcul_s": 46.1
+  },
+  "A/serie/chadda": {
+   "texte": "مُعَلِّمٌ. مُدَرِّسٌ.",
+   "seed": 1101,
+   "duree_s": 2.56,
+   "calcul_s": 38.9
+  }
+ },
+ "modele": "openbmb/VoxCPM2",
+ "revision": "7936080b41163874f38610f46f438e2c0757f9fd",
+ "voxcpm": "2.0.3",
+ "torch": "2.15.0+cpu",
+ "appareil": "cpu",
+ "cfg_value": 2.0,
+ "inference_timesteps": 30,
+ "retry_badcase": "oui, 3 essais au plus (défaut de voxcpm)",
+ "normalize": false,
+ "denoise": false,
+ "mode": "fidele",
+ "diction": null,
+ "frequence": 48000,
+ "format": "WAV PCM 24 bits mono",
+ "chargement_s": 15.4,
+ "voix": {
+  "A": {
+   "nom": "Professeur neutre",
+   "seed": 1101,
+   "description": "A native Arabic male language teacher in his early thirties, speaking impeccable Modern Standard Arabic with neutral Fusha pronunciation. Clear, warm, balanced mid-low voice. Calm, patient, precise and educational delivery. Carefully articulated consonants, natural vowel lengths, distinct grammatical endings. Slightly slower than conversational speech. Clean, dry, professional studio recording."
+  }
+ },
+ "reference": "مَرْحَبًا بِكُمْ فِي دَرْسٍ جَدِيدٍ مِنْ دُرُوسِ اللُّغَةِ الْعَرَبِيَّةِ. الْيَوْمَ سَنَتَعَلَّمُ بَعْضَ الْحُرُوفِ وَالْكَلِمَاتِ الْجَدِيدَةِ. هَذَا كِتَابٌ، وَهَذَا قَلَمٌ، وَهَذِهِ مَدْرَسَةٌ. الْكِتَابُ عَلَى الْمَكْتَبِ، وَالْقَلَمُ فِي الْحَقِيبَةِ.",
+ "tests": [
+  [
+   "lettres",
+   [
+    "أَلِفٌ",
+    "بَاءٌ",
+    "تَاءٌ",
+    "ثَاءٌ",
+    "جِيمٌ",
+    "حَاءٌ",
+    "خَاءٌ"
+   ]
+  ],
+  [
+   "voyelles",
+   [
+    "بَ",
+    "بَا",
+    "بِ",
+    "بِي",
+    "بُ",
+    "بُو"
+   ]
+  ],
+  [
+   "proches",
+   [
+    "حَ",
+    "خَ",
+    "هَ",
+    "عَ",
+    "غَ"
+   ]
+  ],
+  [
+   "emphatiques",
+   [
+    "سَ",
+    "صَ",
+    "تَ",
+    "طَ",
+    "دَ",
+    "ضَ",
+    "ذَ",
+    "ظَ"
+   ]
+  ],
+  [
+   "contrastes",
+   [
+    "قَلْبٌ",
+    "كَلْبٌ",
+    "حَالٌ",
+    "خَالٌ"
+   ]
+  ],
+  [
+   "tanwin",
+   [
+    "كِتَابٌ",
+    "كِتَابًا",
+    "كِتَابٍ"
+   ]
+  ],
+  [
+   "chadda",
+   [
+    "مُعَلِّمٌ",
+    "مُدَرِّسٌ"
+   ]
+  ],
+  [
+   "solaires",
+   [
+    "الشَّمْسُ",
+    "الْقَمَرُ"
+   ]
+  ],
+  [
+   "phrases",
+   [
+    "هَذَا كِتَابٌ جَدِيدٌ.",
+    "هَذِهِ مَدْرَسَةٌ كَبِيرَةٌ.",
+    "أَيْنَ الْكِتَابُ؟",
+    "الْكِتَابُ عَلَى الْمَكْتَبِ."
+   ]
+  ]
+ ]
+}

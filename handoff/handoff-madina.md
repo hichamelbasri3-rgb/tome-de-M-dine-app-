@@ -131,7 +131,8 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 ## 10. Work state
 | Item | Status | Version / location | Notes |
 |---|---|---|---|
-| MAD-011 | À AUDITER | `main` | Astra contre-audite ; timbre à faire valider par le propriétaire |
+| MAD-012 | À AUDITER | `main` | trois voix VoxCPM2 (`docs/audits/MAD-012_livraison.md`) ; propriétaire : écouter A et C, choisir ; B écartée |
+| MAD-011 | À AUDITER | `main` | Astra contre-audite ; voix Piper rejetée par le propriétaire (MAD-012) |
 | MAD-001, MAD-002 | VALIDÉ | `TASKS.md` | ne pas y toucher |
 | MAD-009, MAD-010 | À AUDITER | `5bd85c7` | contre-audit d'Astra attendu |
 | MAD-000 | À AUDITER | `TASKS.md` | organisation du dépôt |
@@ -142,11 +143,11 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 ## 11. Next steps
 1. **Next action (Astra) :** contre-audit de MAD-011 à partir de `docs/audits/MAD-011_livraison.md` (critères C1 à C6 de `TASKS.md`) ; contre-audit MAD-009/010 toujours ouvert.
 2. **Claude Code :** attendre le contre-audit ; corriger ce qu'Astra relève (reproduire, test de non-régression, passe complète, `VERSION`, relais, transmission). Ne pas changer la voix sans accord.
-3. Propriétaire : avis sur le timbre (`docs/audits/MAD-011_echantillon/echantillon.mp3`) ; essai sur son téléphone (Safari, iPhone, Android non testés).
+3. Propriétaire : écouter les voix MAD-012 (`docs/audits/MAD-012_voix/demo_voix_*.wav`, `comparer.html`) et choisir ; essai sur son téléphone (Safari, iPhone, Android non testés).
 4. Ne lancer aucune nouvelle séance (dont B-007), ni MAD-008, ni essai MAD-005 avant les validations prévues ; aucune publication ni actualisation de la page privée sans accord.
 
 ## 12. Open questions ⚠️
-- Page d'essai privée : mise à jour faite le 14 décembre 2026 à la demande du propriétaire ; retour de son test sur téléphone attendu. Toute nouvelle mise à jour : nouvel accord. Timbre : avis du propriétaire sur l'échantillon non reçu. Prononciations : à écouter par un arabophone (MAD-004).
+- Page d'essai privée : mise à jour faite le 14 décembre 2026 à la demande du propriétaire ; retour de son test sur téléphone attendu. Toute nouvelle mise à jour : nouvel accord. Timbre Piper rejeté ; choix entre les voix MAD-012 attendu. Prononciations : à écouter par un arabophone (MAD-004).
 - Questions du relais n° 1 (séances du module B trop longues, A-001 et A-003, 18 fiches d'Album, B-006 comparée au PDF) : leur suite est à vérifier dans `DECISIONS.md` et `TASKS.md` ; ce relais ne le sait pas.
 
 ## 13. Re-attach checklist

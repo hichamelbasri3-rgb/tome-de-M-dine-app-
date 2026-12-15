@@ -1,0 +1,467 @@
+{
+ "fichiers": {
+  "A/reference": {
+   "texte": "(A native Arabic male language teacher in his early thirties, speaking impeccable Modern Standard Arabic with neutral Fusha pronunciation. Clear, warm, balanced mid-low voice. Calm, patient, precise and educational delivery. Carefully articulated consonants, natural vowel lengths, distinct grammatical endings. Slightly slower than conversational speech. Clean, dry, professional studio recording.)مَرْحَبًا بِكُمْ فِي دَرْسٍ جَدِيدٍ مِنْ دُرُوسِ اللُّغَةِ الْعَرَبِيَّةِ. الْيَوْمَ سَنَتَعَلَّمُ بَعْضَ الْحُرُوفِ وَالْكَلِمَاتِ الْجَدِيدَةِ. هَذَا كِتَابٌ، وَهَذَا قَلَمٌ، وَهَذِهِ مَدْرَسَةٌ. الْكِتَابُ عَلَى الْمَكْتَبِ، وَالْقَلَمُ فِي الْحَقِيبَةِ.",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 15.04,
+   "calcul_s": 53.4
+  },
+  "A/isole/lettres_01": {
+   "texte": "أَلِفٌ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 0.64,
+   "calcul_s": 13.5
+  },
+  "A/isole/lettres_02": {
+   "texte": "بَاءٌ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 0.8,
+   "calcul_s": 11.2
+  },
+  "A/isole/lettres_03": {
+   "texte": "تَاءٌ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 0.64,
+   "calcul_s": 11.9
+  },
+  "A/isole/lettres_04": {
+   "texte": "ثَاءٌ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 0.64,
+   "calcul_s": 11.5
+  },
+  "A/isole/lettres_05": {
+   "texte": "جِيمٌ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 0.64,
+   "calcul_s": 12.2
+  },
+  "A/isole/lettres_06": {
+   "texte": "حَاءٌ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 0.64,
+   "calcul_s": 13.6
+  },
+  "A/isole/lettres_07": {
+   "texte": "خَاءٌ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 0.64,
+   "calcul_s": 17.0
+  },
+  "A/isole/voyelles_01": {
+   "texte": "بَ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 4.32,
+   "calcul_s": 29.9
+  },
+  "A/isole/voyelles_02": {
+   "texte": "بَا",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 5.28,
+   "calcul_s": 29.8
+  },
+  "A/isole/voyelles_03": {
+   "texte": "بِ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 1.6,
+   "calcul_s": 14.6
+  },
+  "A/isole/voyelles_04": {
+   "texte": "بِي",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 4.32,
+   "calcul_s": 23.5
+  },
+  "A/isole/voyelles_05": {
+   "texte": "بُ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 4.0,
+   "calcul_s": 24.7
+  },
+  "A/isole/voyelles_06": {
+   "texte": "بُو",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 0.64,
+   "calcul_s": 12.1
+  },
+  "A/isole/proches_01": {
+   "texte": "حَ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 0.64,
+   "calcul_s": 12.4
+  },
+  "A/isole/proches_02": {
+   "texte": "خَ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 4.32,
+   "calcul_s": 23.6
+  },
+  "A/isole/proches_03": {
+   "texte": "هَ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 3.36,
+   "calcul_s": 19.5
+  },
+  "A/isole/proches_04": {
+   "texte": "عَ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 0.64,
+   "calcul_s": 11.6
+  },
+  "A/isole/proches_05": {
+   "texte": "غَ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 3.84,
+   "calcul_s": 24.9
+  },
+  "A/isole/emphatiques_01": {
+   "texte": "سَ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 0.64,
+   "calcul_s": 13.0
+  },
+  "A/isole/emphatiques_02": {
+   "texte": "صَ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 0.64,
+   "calcul_s": 12.4
+  },
+  "A/isole/emphatiques_03": {
+   "texte": "تَ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 0.8,
+   "calcul_s": 14.5
+  },
+  "A/isole/emphatiques_04": {
+   "texte": "طَ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 4.32,
+   "calcul_s": 25.4
+  },
+  "A/isole/emphatiques_05": {
+   "texte": "دَ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 5.44,
+   "calcul_s": 30.6
+  },
+  "A/isole/emphatiques_06": {
+   "texte": "ضَ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 0.64,
+   "calcul_s": 13.1
+  },
+  "A/isole/emphatiques_07": {
+   "texte": "ذَ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 0.64,
+   "calcul_s": 13.1
+  },
+  "A/isole/emphatiques_08": {
+   "texte": "ظَ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 0.64,
+   "calcul_s": 12.3
+  },
+  "A/isole/contrastes_01": {
+   "texte": "قَلْبٌ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 0.64,
+   "calcul_s": 15.3
+  },
+  "A/isole/contrastes_02": {
+   "texte": "كَلْبٌ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 0.8,
+   "calcul_s": 14.5
+  },
+  "A/isole/contrastes_03": {
+   "texte": "حَالٌ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 0.64,
+   "calcul_s": 13.7
+  },
+  "A/isole/contrastes_04": {
+   "texte": "خَالٌ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 0.64,
+   "calcul_s": 13.2
+  },
+  "A/isole/tanwin_01": {
+   "texte": "كِتَابٌ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 1.12,
+   "calcul_s": 15.7
+  },
+  "A/isole/tanwin_02": {
+   "texte": "كِتَابًا",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 0.8,
+   "calcul_s": 14.9
+  },
+  "A/isole/tanwin_03": {
+   "texte": "كِتَابٍ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 0.96,
+   "calcul_s": 14.6
+  },
+  "A/isole/chadda_01": {
+   "texte": "مُعَلِّمٌ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 1.12,
+   "calcul_s": 14.5
+  },
+  "A/isole/chadda_02": {
+   "texte": "مُدَرِّسٌ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 4.32,
+   "calcul_s": 24.5
+  },
+  "A/isole/solaires_01": {
+   "texte": "الشَّمْسُ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 0.64,
+   "calcul_s": 12.7
+  },
+  "A/isole/solaires_02": {
+   "texte": "الْقَمَرُ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 0.96,
+   "calcul_s": 14.8
+  },
+  "A/isole/phrases_01": {
+   "texte": "هَذَا كِتَابٌ جَدِيدٌ.",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 1.44,
+   "calcul_s": 16.2
+  },
+  "A/isole/phrases_02": {
+   "texte": "هَذِهِ مَدْرَسَةٌ كَبِيرَةٌ.",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 2.24,
+   "calcul_s": 19.5
+  },
+  "A/isole/phrases_03": {
+   "texte": "أَيْنَ الْكِتَابُ؟",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 0.8,
+   "calcul_s": 12.9
+  },
+  "A/isole/phrases_04": {
+   "texte": "الْكِتَابُ عَلَى الْمَكْتَبِ.",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 1.6,
+   "calcul_s": 15.0
+  },
+  "A/serie/lettres": {
+   "texte": "أَلِفٌ، بَاءٌ، تَاءٌ، ثَاءٌ، جِيمٌ، حَاءٌ، خَاءٌ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 5.6,
+   "calcul_s": 30.8
+  },
+  "A/serie/voyelles": {
+   "texte": "بَ، بَا، بِ، بِي، بُ، بُو",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 2.08,
+   "calcul_s": 18.7
+  },
+  "A/serie/proches": {
+   "texte": "حَ، خَ، هَ، عَ، غَ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 1.28,
+   "calcul_s": 14.5
+  },
+  "A/serie/emphatiques": {
+   "texte": "سَ، صَ، تَ، طَ، دَ، ضَ، ذَ، ظَ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 2.08,
+   "calcul_s": 18.8
+  },
+  "A/serie/contrastes": {
+   "texte": "قَلْبٌ، كَلْبٌ، حَالٌ، خَالٌ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 2.72,
+   "calcul_s": 21.5
+  },
+  "A/serie/tanwin": {
+   "texte": "كِتَابٌ، كِتَابًا، كِتَابٍ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 1.92,
+   "calcul_s": 17.6
+  },
+  "A/serie/chadda": {
+   "texte": "مُعَلِّمٌ، مُدَرِّسٌ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 2.24,
+   "calcul_s": 18.2
+  },
+  "A/serie/solaires": {
+   "texte": "الشَّمْسُ، الْقَمَرُ",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 1.44,
+   "calcul_s": 14.7
+  },
+  "A/serie/phrases": {
+   "texte": "هَذَا كِتَابٌ جَدِيدٌ. هَذِهِ مَدْرَسَةٌ كَبِيرَةٌ. أَيْنَ الْكِتَابُ؟ الْكِتَابُ عَلَى الْمَكْتَبِ.",
+   "seed": 1101,
+   "mode": "",
+   "duree_s": 6.72,
+   "calcul_s": 33.1
+  }
+ },
+ "modele": "openbmb/VoxCPM2",
+ "revision": "7936080b41163874f38610f46f438e2c0757f9fd",
+ "voxcpm": "2.0.3",
+ "torch": "2.15.0+cpu",
+ "appareil": "cpu",
+ "cfg_value": 2.0,
+ "inference_timesteps": 10,
+ "frequence": 48000,
+ "format": "WAV PCM 24 bits mono",
+ "chargement_s": 13.9,
+ "voix": {
+  "A": {
+   "nom": "Professeur neutre",
+   "seed": 1101,
+   "description": "A native Arabic male language teacher in his early thirties, speaking impeccable Modern Standard Arabic with neutral Fusha pronunciation. Clear, warm, balanced mid-low voice. Calm, patient, precise and educational delivery. Carefully articulated consonants, natural vowel lengths, distinct grammatical endings. Slightly slower than conversational speech. Clean, dry, professional studio recording."
+  }
+ },
+ "reference": "مَرْحَبًا بِكُمْ فِي دَرْسٍ جَدِيدٍ مِنْ دُرُوسِ اللُّغَةِ الْعَرَبِيَّةِ. الْيَوْمَ سَنَتَعَلَّمُ بَعْضَ الْحُرُوفِ وَالْكَلِمَاتِ الْجَدِيدَةِ. هَذَا كِتَابٌ، وَهَذَا قَلَمٌ، وَهَذِهِ مَدْرَسَةٌ. الْكِتَابُ عَلَى الْمَكْتَبِ، وَالْقَلَمُ فِي الْحَقِيبَةِ.",
+ "tests": [
+  [
+   "lettres",
+   [
+    "أَلِفٌ",
+    "بَاءٌ",
+    "تَاءٌ",
+    "ثَاءٌ",
+    "جِيمٌ",
+    "حَاءٌ",
+    "خَاءٌ"
+   ]
+  ],
+  [
+   "voyelles",
+   [
+    "بَ",
+    "بَا",
+    "بِ",
+    "بِي",
+    "بُ",
+    "بُو"
+   ]
+  ],
+  [
+   "proches",
+   [
+    "حَ",
+    "خَ",
+    "هَ",
+    "عَ",
+    "غَ"
+   ]
+  ],
+  [
+   "emphatiques",
+   [
+    "سَ",
+    "صَ",
+    "تَ",
+    "طَ",
+    "دَ",
+    "ضَ",
+    "ذَ",
+    "ظَ"
+   ]
+  ],
+  [
+   "contrastes",
+   [
+    "قَلْبٌ",
+    "كَلْبٌ",
+    "حَالٌ",
+    "خَالٌ"
+   ]
+  ],
+  [
+   "tanwin",
+   [
+    "كِتَابٌ",
+    "كِتَابًا",
+    "كِتَابٍ"
+   ]
+  ],
+  [
+   "chadda",
+   [
+    "مُعَلِّمٌ",
+    "مُدَرِّسٌ"
+   ]
+  ],
+  [
+   "solaires",
+   [
+    "الشَّمْسُ",
+    "الْقَمَرُ"
+   ]
+  ],
+  [
+   "phrases",
+   [
+    "هَذَا كِتَابٌ جَدِيدٌ.",
+    "هَذِهِ مَدْرَسَةٌ كَبِيرَةٌ.",
+    "أَيْنَ الْكِتَابُ؟",
+    "الْكِتَابُ عَلَى الْمَكْتَبِ."
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,3483 @@
+{
+ "fichiers": {
+  "A/reference": {
+   "duree_s": 19.2,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -10.5,
+   "silence_debut_s": 0.0,
+   "silence_fin_s": 0.1,
+   "plus_long_silence_interieur_s": 0.68,
+   "parole_s": 13.58,
+   "asr": {
+    "attendu": "مَرْحَبًا بِكُمْ فِي دَرْسٍ جَدِيدٍ مِنْ دُرُوسِ اللُّغَةِ الْعَرَبِيَّةِ. الْيَوْمَ سَنَتَعَلَّمُ بَعْضَ الْحُرُوفِ وَالْكَلِمَاتِ الْجَدِيدَةِ. هَذَا كِتَابٌ، وَهَذَا قَلَمٌ، وَهَذِهِ مَدْرَسَةٌ. الْكِتَابُ عَلَى الْمَكْتَبِ، وَالْقَلَمُ فِي الْحَقِيبَةِ.",
+    "transcrit": "مرحبا بكم في درس جديد من دروس اللغة العربية اليوم سنتعلم بعض الحروف والكلمات الجديدة هذا كتاب وهذا قلم وهذه مدرسة الكتاب على المكتب والقلم في الحقيبة",
+    "ecart_lettres": 0.0
+   }
+  },
+  "A/serie/lettres": {
+   "duree_s": 8.8,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -9.8,
+   "silence_debut_s": 0.4,
+   "silence_fin_s": 0.04,
+   "plus_long_silence_interieur_s": 0.7,
+   "parole_s": 4.64,
+   "decoupage": "réussi"
+  },
+  "A/isole/lettres_01": {
+   "duree_s": 1.28,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -10.0,
+   "silence_debut_s": 0.58,
+   "silence_fin_s": 0.1,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.6,
+   "f0_mediane_hz": 175.7,
+   "similarite_timbre_ref": 0.973,
+   "asr": {
+    "attendu": "أَلِفٌ",
+    "transcrit": "الفنة",
+    "ecart_lettres": 0.667
+   }
+  },
+  "A/decoupe/lettres_01": {
+   "duree_s": 1.12,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -11.7,
+   "silence_debut_s": 0.4,
+   "silence_fin_s": 0.34,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.38,
+   "asr": {
+    "attendu": "أَلِفٌ",
+    "transcrit": "ألف",
+    "ecart_lettres": 0.0
+   }
+  },
+  "A/isole/lettres_02": {
+   "duree_s": 1.12,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -9.0,
+   "silence_debut_s": 0.44,
+   "silence_fin_s": 0.02,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.66,
+   "f0_mediane_hz": 154.7,
+   "similarite_timbre_ref": 0.981,
+   "asr": {
+    "attendu": "بَاءٌ",
+    "transcrit": "باء",
+    "ecart_lettres": 0.0
+   }
+  },
+  "A/decoupe/lettres_02": {
+   "duree_s": 1.34,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -10.0,
+   "silence_debut_s": 0.36,
+   "silence_fin_s": 0.32,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.66,
+   "asr": {
+    "attendu": "بَاءٌ",
+    "transcrit": "باء",
+    "ecart_lettres": 0.0
+   }
+  },
+  "A/isole/lettres_03": {
+   "duree_s": 0.96,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -8.0,
+   "silence_debut_s": 0.52,
+   "silence_fin_s": 0.08,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.36,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.956,
+   "asr": {
+    "attendu": "تَاءٌ",
+    "transcrit": "تعالوا",
+    "ecart_lettres": 1.333
+   }
+  },
+  "A/decoupe/lettres_03": {
+   "duree_s": 1.27,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -9.1,
+   "silence_debut_s": 0.34,
+   "silence_fin_s": 0.28,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.64,
+   "asr": {
+    "attendu": "تَاءٌ",
+    "transcrit": "تاؤون",
+    "ecart_lettres": 1.0
+   }
+  },
+  "A/isole/lettres_04": {
+   "duree_s": 0.96,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -9.5,
+   "silence_debut_s": 0.44,
+   "silence_fin_s": 0.06,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.46,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.954,
+   "asr": {
+    "attendu": "ثَاءٌ",
+    "transcrit": "سا",
+    "ecart_lettres": 0.667
+   }
+  },
+  "A/decoupe/lettres_04": {
+   "duree_s": 1.43,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -9.7,
+   "silence_debut_s": 0.3,
+   "silence_fin_s": 0.24,
+   "plus_long_silence_interieur_s": 0.08,
+   "parole_s": 0.8,
+   "asr": {
+    "attendu": "ثَاءٌ",
+    "transcrit": "ثاء",
+    "ecart_lettres": 0.0
+   }
+  },
+  "A/isole/lettres_05": {
+   "duree_s": 0.96,
+   "crete_dbfs": -0.0,
+   "ecretage": 0,
+   "rms_dbfs": -10.5,
+   "silence_debut_s": 0.42,
+   "silence_fin_s": 0.1,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.44,
+   "f0_mediane_hz": 157.4,
+   "similarite_timbre_ref": 0.908,
+   "asr": {
+    "attendu": "جِيمٌ",
+    "transcrit": "جايم",
+    "ecart_lettres": 0.333
+   }
+  },
+  "A/decoupe/lettres_05": {
+   "duree_s": 1.33,
+   "crete_dbfs": -0.30000001192092896,
+   "ecretage": 0,
+   "rms_dbfs": -10.5,
+   "silence_debut_s": 0.36,
+   "silence_fin_s": 0.26,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.7,
+   "asr": {
+    "attendu": "جِيمٌ",
+    "transcrit": "جيمون",
+    "ecart_lettres": 0.667
+   }
+  },
+  "A/isole/lettres_06": {
+   "duree_s": 1.28,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -8.0,
+   "silence_debut_s": 0.68,
+   "silence_fin_s": 0.1,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.5,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.759,
+   "asr": {
+    "attendu": "حَاءٌ",
+    "transcrit": "حا",
+    "ecart_lettres": 0.333
+   }
+  },
+  "A/decoupe/lettres_06": {
+   "duree_s": 1.26,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -9.6,
+   "silence_debut_s": 0.28,
+   "silence_fin_s": 0.16,
+   "plus_long_silence_interieur_s": 0.08,
+   "parole_s": 0.74,
+   "asr": {
+    "attendu": "حَاءٌ",
+    "transcrit": "حاء",
+    "ecart_lettres": 0.0
+   }
+  },
+  "A/isole/lettres_07": {
+   "duree_s": 1.12,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -10.0,
+   "silence_debut_s": 0.46,
+   "silence_fin_s": 0.04,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.62,
+   "f0_mediane_hz": 149.9,
+   "similarite_timbre_ref": 0.954,
+   "asr": {
+    "attendu": "خَاءٌ",
+    "transcrit": "خاؤن",
+    "ecart_lettres": 0.667
+   }
+  },
+  "A/decoupe/lettres_07": {
+   "duree_s": 1.05,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -9.4,
+   "silence_debut_s": 0.26,
+   "silence_fin_s": 0.02,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.76,
+   "asr": {
+    "attendu": "خَاءٌ",
+    "transcrit": "خاؤن",
+    "ecart_lettres": 0.667
+   }
+  },
+  "A/serie/voyelles": {
+   "duree_s": 7.04,
+   "crete_dbfs": -0.0,
+   "ecretage": 0,
+   "rms_dbfs": -9.1,
+   "silence_debut_s": 0.44,
+   "silence_fin_s": 0.04,
+   "plus_long_silence_interieur_s": 0.96,
+   "parole_s": 2.58,
+   "decoupage": "réussi"
+  },
+  "A/isole/voyelles_01": {
+   "duree_s": 0.8,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -9.2,
+   "silence_debut_s": 0.44,
+   "silence_fin_s": 0.12,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.24,
+   "f0_mediane_hz": 162.0,
+   "similarite_timbre_ref": 0.937
+  },
+  "A/decoupe/voyelles_01": {
+   "duree_s": 1.22,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -8.8,
+   "silence_debut_s": 0.44,
+   "silence_fin_s": 0.48,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.3
+  },
+  "A/isole/voyelles_02": {
+   "duree_s": 0.8,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -8.7,
+   "silence_debut_s": 0.44,
+   "silence_fin_s": 0.02,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.34,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.943
+  },
+  "A/decoupe/voyelles_02": {
+   "duree_s": 1.25,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -8.5,
+   "silence_debut_s": 0.48,
+   "silence_fin_s": 0.34,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.42
+  },
+  "A/isole/voyelles_03": {
+   "duree_s": 0.96,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -11.0,
+   "silence_debut_s": 0.42,
+   "silence_fin_s": 0.16,
+   "plus_long_silence_interieur_s": 0.04,
+   "parole_s": 0.34,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.955
+  },
+  "A/decoupe/voyelles_03": {
+   "duree_s": 1.14,
+   "crete_dbfs": -0.30000001192092896,
+   "ecretage": 0,
+   "rms_dbfs": -9.6,
+   "silence_debut_s": 0.36,
+   "silence_fin_s": 0.34,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.44
+  },
+  "A/isole/voyelles_04": {
+   "duree_s": 0.96,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -9.9,
+   "silence_debut_s": 0.42,
+   "silence_fin_s": 0.14,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.4,
+   "f0_mediane_hz": 154.7,
+   "similarite_timbre_ref": 0.938
+  },
+  "A/decoupe/voyelles_04": {
+   "duree_s": 1.23,
+   "crete_dbfs": -0.30000001192092896,
+   "ecretage": 0,
+   "rms_dbfs": -10.4,
+   "silence_debut_s": 0.34,
+   "silence_fin_s": 0.38,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.5
+  },
+  "A/isole/voyelles_05": {
+   "duree_s": 0.8,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -9.4,
+   "silence_debut_s": 0.42,
+   "silence_fin_s": 0.12,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.26,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.943
+  },
+  "A/decoupe/voyelles_05": {
+   "duree_s": 1.3,
+   "crete_dbfs": -0.0,
+   "ecretage": 0,
+   "rms_dbfs": -9.2,
+   "silence_debut_s": 0.42,
+   "silence_fin_s": 0.4,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.48
+  },
+  "A/isole/voyelles_06": {
+   "duree_s": 0.8,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -10.5,
+   "silence_debut_s": 0.42,
+   "silence_fin_s": 0.06,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.32,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.891
+  },
+  "A/decoupe/voyelles_06": {
+   "duree_s": 0.9,
+   "crete_dbfs": -0.0,
+   "ecretage": 0,
+   "rms_dbfs": -8.6,
+   "silence_debut_s": 0.4,
+   "silence_fin_s": 0.04,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.46
+  },
+  "A/serie/proches": {
+   "duree_s": 3.2,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -9.4,
+   "silence_debut_s": 0.52,
+   "silence_fin_s": 0.04,
+   "plus_long_silence_interieur_s": 0.66,
+   "parole_s": 1.34,
+   "decoupage": "échec (silences insuffisants)"
+  },
+  "A/isole/proches_01": {
+   "duree_s": 1.28,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -10.5,
+   "silence_debut_s": 0.52,
+   "silence_fin_s": 0.04,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.72,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.862
+  },
+  "A/isole/proches_02": {
+   "duree_s": 0.96,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -8.3,
+   "silence_debut_s": 0.6,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.36,
+   "f0_mediane_hz": 230.5,
+   "similarite_timbre_ref": 0.8
+  },
+  "A/isole/proches_03": {
+   "duree_s": 1.12,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -8.9,
+   "silence_debut_s": 0.62,
+   "silence_fin_s": 0.14,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.36,
+   "f0_mediane_hz": 180.8,
+   "similarite_timbre_ref": 0.804
+  },
+  "A/isole/proches_04": {
+   "duree_s": 0.96,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -9.4,
+   "silence_debut_s": 0.56,
+   "silence_fin_s": 0.08,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.32,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.824
+  },
+  "A/isole/proches_05": {
+   "duree_s": 0.8,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -10.4,
+   "silence_debut_s": 0.44,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 0.34,
+   "f0_mediane_hz": 127.9,
+   "similarite_timbre_ref": 0.947
+  },
+  "A/serie/emphatiques": {
+   "duree_s": 3.52,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -9.1,
+   "silence_debut_s": 0.4,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.2,
+   "parole_s": 2.62,
+   "decoupage": "réussi"
+  },
+  "A/isole/emphatiques_01": {
+   "duree_s": 0.96,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -9.9,
+   "silence_debut_s": 0.32,
+   "silence_fin_s": 0.12,
+   "plus_long_silence_interieur_s": 0.1,
+   "parole_s": 0.4,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.86
+  },
+  "A/decoupe/emphatiques_01": {
+   "duree_s": 0.72,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -11.7,
+   "silence_debut_s": 0.4,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.32
+  },
+  "A/isole/emphatiques_02": {
+   "duree_s": 0.8,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -10.9,
+   "silence_debut_s": 0.42,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.38,
+   "f0_mediane_hz": 153.8,
+   "similarite_timbre_ref": 0.906
+  },
+  "A/decoupe/emphatiques_02": {
+   "duree_s": 0.23,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -7.9,
+   "silence_debut_s": 0.0,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.22
+  },
+  "A/isole/emphatiques_03": {
+   "duree_s": 1.28,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -9.1,
+   "silence_debut_s": 0.54,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.08,
+   "parole_s": 0.66,
+   "f0_mediane_hz": 131.6,
+   "similarite_timbre_ref": 0.943
+  },
+  "A/decoupe/emphatiques_03": {
+   "duree_s": 0.41,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -8.1,
+   "silence_debut_s": 0.0,
+   "silence_fin_s": 0.08,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.32
+  },
+  "A/isole/emphatiques_04": {
+   "duree_s": 1.28,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -9.8,
+   "silence_debut_s": 0.36,
+   "silence_fin_s": 0.1,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.82,
+   "f0_mediane_hz": 146.9,
+   "similarite_timbre_ref": 0.994
+  },
+  "A/decoupe/emphatiques_04": {
+   "duree_s": 0.56,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -8.7,
+   "silence_debut_s": 0.1,
+   "silence_fin_s": 0.02,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.44
+  },
+  "A/isole/emphatiques_05": {
+   "duree_s": 0.8,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -9.3,
+   "silence_debut_s": 0.42,
+   "silence_fin_s": 0.14,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.24,
+   "f0_mediane_hz": 230.5,
+   "similarite_timbre_ref": 0.938
+  },
+  "A/decoupe/emphatiques_05": {
+   "duree_s": 0.52,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -9.9,
+   "silence_debut_s": 0.04,
+   "silence_fin_s": 0.04,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.44
+  },
+  "A/isole/emphatiques_06": {
+   "duree_s": 0.8,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -9.2,
+   "silence_debut_s": 0.42,
+   "silence_fin_s": 0.12,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.26,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.951
+  },
+  "A/decoupe/emphatiques_06": {
+   "duree_s": 0.08,
+   "crete_dbfs": -26.299999237060547,
+   "ecretage": 0,
+   "rms_dbfs": -45.8,
+   "silence_debut_s": 0.0,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.08
+  },
+  "A/isole/emphatiques_07": {
+   "duree_s": 0.96,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -9.8,
+   "silence_debut_s": 0.44,
+   "silence_fin_s": 0.14,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.38,
+   "f0_mediane_hz": 148.6,
+   "similarite_timbre_ref": 0.906
+  },
+  "A/decoupe/emphatiques_07": {
+   "duree_s": 0.47,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -8.5,
+   "silence_debut_s": 0.02,
+   "silence_fin_s": 0.04,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.4
+  },
+  "A/isole/emphatiques_08": {
+   "duree_s": 0.8,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -10.3,
+   "silence_debut_s": 0.42,
+   "silence_fin_s": 0.02,
+   "plus_long_silence_interieur_s": 0.04,
+   "parole_s": 0.32,
+   "f0_mediane_hz": 162.0,
+   "similarite_timbre_ref": 0.934
+  },
+  "A/decoupe/emphatiques_08": {
+   "duree_s": 0.53,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -9.6,
+   "silence_debut_s": 0.06,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.46
+  },
+  "A/serie/contrastes": {
+   "duree_s": 4.0,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -9.5,
+   "silence_debut_s": 0.36,
+   "silence_fin_s": 0.08,
+   "plus_long_silence_interieur_s": 0.78,
+   "parole_s": 1.88,
+   "decoupage": "réussi"
+  },
+  "A/isole/contrastes_01": {
+   "duree_s": 1.12,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -10.3,
+   "silence_debut_s": 0.52,
+   "silence_fin_s": 0.12,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.48,
+   "f0_mediane_hz": 120.7,
+   "similarite_timbre_ref": 0.956,
+   "asr": {
+    "attendu": "قَلْبٌ",
+    "transcrit": "قلب",
+    "ecart_lettres": 0.0
+   }
+  },
+  "A/decoupe/contrastes_01": {
+   "duree_s": 1.19,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -10.4,
+   "silence_debut_s": 0.36,
+   "silence_fin_s": 0.38,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.44,
+   "asr": {
+    "attendu": "قَلْبٌ",
+    "transcrit": "قلب",
+    "ecart_lettres": 0.0
+   }
+  },
+  "A/isole/contrastes_02": {
+   "duree_s": 1.12,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -9.2,
+   "silence_debut_s": 0.52,
+   "silence_fin_s": 0.12,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.48,
+   "f0_mediane_hz": 220.3,
+   "similarite_timbre_ref": 0.981,
+   "asr": {
+    "attendu": "كَلْبٌ",
+    "transcrit": "كلب",
+    "ecart_lettres": 0.0
+   }
+  },
+  "A/decoupe/contrastes_02": {
+   "duree_s": 1.16,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -9.9,
+   "silence_debut_s": 0.4,
+   "silence_fin_s": 0.28,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.48,
+   "asr": {
+    "attendu": "كَلْبٌ",
+    "transcrit": "كلب",
+    "ecart_lettres": 0.0
+   }
+  },
+  "A/isole/contrastes_03": {
+   "duree_s": 1.44,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -9.5,
+   "silence_debut_s": 0.72,
+   "silence_fin_s": 0.14,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.58,
+   "f0_mediane_hz": 159.3,
+   "similarite_timbre_ref": 0.928,
+   "asr": {
+    "attendu": "حَالٌ",
+    "transcrit": "حال",
+    "ecart_lettres": 0.0
+   }
+  },
+  "A/decoupe/contrastes_03": {
+   "duree_s": 0.95,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -9.6,
+   "silence_debut_s": 0.28,
+   "silence_fin_s": 0.16,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.5,
+   "asr": {
+    "attendu": "حَالٌ",
+    "transcrit": "حال",
+    "ecart_lettres": 0.0
+   }
+  },
+  "A/isole/contrastes_04": {
+   "duree_s": 1.12,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -10.5,
+   "silence_debut_s": 0.46,
+   "silence_fin_s": 0.1,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.56,
+   "f0_mediane_hz": 116.6,
+   "similarite_timbre_ref": 0.946,
+   "asr": {
+    "attendu": "خَالٌ",
+    "transcrit": "خالون",
+    "ecart_lettres": 0.667
+   }
+  },
+  "A/decoupe/contrastes_04": {
+   "duree_s": 0.7,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -8.3,
+   "silence_debut_s": 0.18,
+   "silence_fin_s": 0.08,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.44,
+   "asr": {
+    "attendu": "خَالٌ",
+    "transcrit": "خال",
+    "ecart_lettres": 0.0
+   }
+  },
+  "A/serie/tanwin": {
+   "duree_s": 4.0,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -8.8,
+   "silence_debut_s": 0.72,
+   "silence_fin_s": 0.08,
+   "plus_long_silence_interieur_s": 0.76,
+   "parole_s": 1.7,
+   "decoupage": "réussi"
+  },
+  "A/isole/tanwin_01": {
+   "duree_s": 1.44,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -8.4,
+   "silence_debut_s": 0.76,
+   "silence_fin_s": 0.12,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.56,
+   "f0_mediane_hz": 150.8,
+   "similarite_timbre_ref": 0.96,
+   "asr": {
+    "attendu": "كِتَابٌ",
+    "transcrit": "كتاب",
+    "ecart_lettres": 0.0
+   }
+  },
+  "A/decoupe/tanwin_01": {
+   "duree_s": 1.6,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -8.5,
+   "silence_debut_s": 0.72,
+   "silence_fin_s": 0.38,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.5,
+   "asr": {
+    "attendu": "كِتَابٌ",
+    "transcrit": "كتاب",
+    "ecart_lettres": 0.0
+   }
+  },
+  "A/isole/tanwin_02": {
+   "duree_s": 1.44,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -8.5,
+   "silence_debut_s": 0.76,
+   "silence_fin_s": 0.12,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.56,
+   "f0_mediane_hz": 146.0,
+   "similarite_timbre_ref": 0.955,
+   "asr": {
+    "attendu": "كِتَابًا",
+    "transcrit": "كتابة",
+    "ecart_lettres": 0.2
+   }
+  },
+  "A/decoupe/tanwin_02": {
+   "duree_s": 1.36,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -8.4,
+   "silence_debut_s": 0.38,
+   "silence_fin_s": 0.36,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 0.6,
+   "asr": {
+    "attendu": "كِتَابًا",
+    "transcrit": "كتاب",
+    "ecart_lettres": 0.2
+   }
+  },
+  "A/isole/tanwin_03": {
+   "duree_s": 1.12,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -8.8,
+   "silence_debut_s": 0.44,
+   "silence_fin_s": 0.08,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 0.58,
+   "f0_mediane_hz": 165.4,
+   "similarite_timbre_ref": 0.979,
+   "asr": {
+    "attendu": "كِتَابٍ",
+    "transcrit": "كتاب",
+    "ecart_lettres": 0.0
+   }
+  },
+  "A/decoupe/tanwin_03": {
+   "duree_s": 1.04,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -9.3,
+   "silence_debut_s": 0.36,
+   "silence_fin_s": 0.08,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.6,
+   "asr": {
+    "attendu": "كِتَابٍ",
+    "transcrit": "كتاب",
+    "ecart_lettres": 0.0
+   }
+  },
+  "A/serie/chadda": {
+   "duree_s": 2.56,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -10.3,
+   "silence_debut_s": 0.42,
+   "silence_fin_s": 0.04,
+   "plus_long_silence_interieur_s": 0.86,
+   "parole_s": 1.24,
+   "decoupage": "réussi"
+  },
+  "A/isole/chadda_01": {
+   "duree_s": 1.44,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -9.0,
+   "silence_debut_s": 0.74,
+   "silence_fin_s": 0.04,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.66,
+   "f0_mediane_hz": 181.9,
+   "similarite_timbre_ref": 0.967,
+   "asr": {
+    "attendu": "مُعَلِّمٌ",
+    "transcrit": "معلم",
+    "ecart_lettres": 0.0
+   }
+  },
+  "A/decoupe/chadda_01": {
+   "duree_s": 1.43,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -9.9,
+   "silence_debut_s": 0.42,
+   "silence_fin_s": 0.42,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.58,
+   "asr": {
+    "attendu": "مُعَلِّمٌ",
+    "transcrit": "معلم",
+    "ecart_lettres": 0.0
+   }
+  },
+  "A/isole/chadda_02": {
+   "duree_s": 1.28,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -11.2,
+   "silence_debut_s": 0.44,
+   "silence_fin_s": 0.08,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.76,
+   "f0_mediane_hz": 139.5,
+   "similarite_timbre_ref": 0.921,
+   "asr": {
+    "attendu": "مُدَرِّسٌ",
+    "transcrit": "مدرس",
+    "ecart_lettres": 0.0
+   }
+  },
+  "A/decoupe/chadda_02": {
+   "duree_s": 1.13,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -10.6,
+   "silence_debut_s": 0.44,
+   "silence_fin_s": 0.02,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.66,
+   "asr": {
+    "attendu": "مُدَرِّسٌ",
+    "transcrit": "مدرس",
+    "ecart_lettres": 0.0
+   }
+  },
+  "A/serie/solaires": {
+   "duree_s": 2.56,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -10.5,
+   "silence_debut_s": 0.58,
+   "silence_fin_s": 0.08,
+   "plus_long_silence_interieur_s": 0.6,
+   "parole_s": 1.26,
+   "decoupage": "réussi"
+  },
+  "A/isole/solaires_01": {
+   "duree_s": 5.76,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -9.9,
+   "silence_debut_s": 0.44,
+   "silence_fin_s": 0.18,
+   "plus_long_silence_interieur_s": 0.3,
+   "parole_s": 4.16,
+   "f0_mediane_hz": 139.4,
+   "similarite_timbre_ref": 0.99,
+   "asr": {
+    "attendu": "الشَّمْسُ",
+    "transcrit": "شنسو مكجان عالسن ربكالن زلايا غصب ديسات",
+    "ecart_lettres": 6.0
+   }
+  },
+  "A/decoupe/solaires_01": {
+   "duree_s": 1.58,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -11.8,
+   "silence_debut_s": 0.58,
+   "silence_fin_s": 0.3,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.7,
+   "asr": {
+    "attendu": "الشَّمْسُ",
+    "transcrit": "الشمس",
+    "ecart_lettres": 0.0
+   }
+  },
+  "A/isole/solaires_02": {
+   "duree_s": 1.12,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -9.7,
+   "silence_debut_s": 0.4,
+   "silence_fin_s": 0.04,
+   "plus_long_silence_interieur_s": 0.04,
+   "parole_s": 0.64,
+   "f0_mediane_hz": 165.8,
+   "similarite_timbre_ref": 0.971,
+   "asr": {
+    "attendu": "الْقَمَرُ",
+    "transcrit": "القمر",
+    "ecart_lettres": 0.0
+   }
+  },
+  "A/decoupe/solaires_02": {
+   "duree_s": 0.98,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -9.3,
+   "silence_debut_s": 0.3,
+   "silence_fin_s": 0.08,
+   "plus_long_silence_interieur_s": 0.04,
+   "parole_s": 0.56,
+   "asr": {
+    "attendu": "الْقَمَرُ",
+    "transcrit": "القمر",
+    "ecart_lettres": 0.0
+   }
+  },
+  "A/serie/phrases": {
+   "duree_s": 7.68,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -9.2,
+   "silence_debut_s": 0.5,
+   "silence_fin_s": 0.08,
+   "plus_long_silence_interieur_s": 0.68,
+   "parole_s": 5.08,
+   "decoupage": "réussi"
+  },
+  "A/isole/phrases_01": {
+   "duree_s": 2.08,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -10.2,
+   "silence_debut_s": 0.7,
+   "silence_fin_s": 0.06,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 1.3,
+   "f0_mediane_hz": 146.0,
+   "similarite_timbre_ref": 0.962,
+   "asr": {
+    "attendu": "هَذَا كِتَابٌ جَدِيدٌ.",
+    "transcrit": "هذا كتاب جديد",
+    "ecart_lettres": 0.0
+   }
+  },
+  "A/decoupe/phrases_01": {
+   "duree_s": 2.18,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -9.2,
+   "silence_debut_s": 0.5,
+   "silence_fin_s": 0.32,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 1.36,
+   "asr": {
+    "attendu": "هَذَا كِتَابٌ جَدِيدٌ.",
+    "transcrit": "هذا كتاب جديد",
+    "ecart_lettres": 0.0
+   }
+  },
+  "A/isole/phrases_02": {
+   "duree_s": 2.24,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -9.2,
+   "silence_debut_s": 0.72,
+   "silence_fin_s": 0.06,
+   "plus_long_silence_interieur_s": 0.04,
+   "parole_s": 1.42,
+   "f0_mediane_hz": 148.6,
+   "similarite_timbre_ref": 0.991,
+   "asr": {
+    "attendu": "هَذِهِ مَدْرَسَةٌ كَبِيرَةٌ.",
+    "transcrit": "هذه مدرسة كبيرة",
+    "ecart_lettres": 0.0
+   }
+  },
+  "A/decoupe/phrases_02": {
+   "duree_s": 2.28,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -9.4,
+   "silence_debut_s": 0.32,
+   "silence_fin_s": 0.34,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 1.62,
+   "asr": {
+    "attendu": "هَذِهِ مَدْرَسَةٌ كَبِيرَةٌ.",
+    "transcrit": "هذه مدرسة كبيرة",
+    "ecart_lettres": 0.0
+   }
+  },
+  "A/isole/phrases_03": {
+   "duree_s": 1.44,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -9.5,
+   "silence_debut_s": 0.58,
+   "silence_fin_s": 0.06,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 0.76,
+   "f0_mediane_hz": 144.4,
+   "similarite_timbre_ref": 0.987,
+   "asr": {
+    "attendu": "أَيْنَ الْكِتَابُ؟",
+    "transcrit": "أين الكتاب؟",
+    "ecart_lettres": 0.0
+   }
+  },
+  "A/decoupe/phrases_03": {
+   "duree_s": 1.52,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -8.8,
+   "silence_debut_s": 0.34,
+   "silence_fin_s": 0.34,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.84,
+   "asr": {
+    "attendu": "أَيْنَ الْكِتَابُ؟",
+    "transcrit": "أين الكتاب؟",
+    "ecart_lettres": 0.0
+   }
+  },
+  "A/isole/phrases_04": {
+   "duree_s": 2.08,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -9.8,
+   "silence_debut_s": 0.58,
+   "silence_fin_s": 0.14,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 1.34,
+   "f0_mediane_hz": 144.8,
+   "similarite_timbre_ref": 0.988,
+   "asr": {
+    "attendu": "الْكِتَابُ عَلَى الْمَكْتَبِ.",
+    "transcrit": "الكتاب على المكتب",
+    "ecart_lettres": 0.0
+   }
+  },
+  "A/decoupe/phrases_04": {
+   "duree_s": 1.7,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -9.2,
+   "silence_debut_s": 0.34,
+   "silence_fin_s": 0.08,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 1.26,
+   "asr": {
+    "attendu": "الْكِتَابُ عَلَى الْمَكْتَبِ.",
+    "transcrit": "الكتاب على المكتب",
+    "ecart_lettres": 0.0
+   }
+  },
+  "B/reference": {
+   "duree_s": 14.08,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -15.0,
+   "silence_debut_s": 0.0,
+   "silence_fin_s": 0.02,
+   "plus_long_silence_interieur_s": 0.32,
+   "parole_s": 12.98,
+   "asr": {
+    "attendu": "مَرْحَبًا بِكُمْ فِي دَرْسٍ جَدِيدٍ مِنْ دُرُوسِ اللُّغَةِ الْعَرَبِيَّةِ. الْيَوْمَ سَنَتَعَلَّمُ بَعْضَ الْحُرُوفِ وَالْكَلِمَاتِ الْجَدِيدَةِ. هَذَا كِتَابٌ، وَهَذَا قَلَمٌ، وَهَذِهِ مَدْرَسَةٌ. الْكِتَابُ عَلَى الْمَكْتَبِ، وَالْقَلَمُ فِي الْحَقِيبَةِ.",
+    "transcrit": "مرحبا بكم في درس جديد من دروس اللغة العربية اليوم سنتعلم بعض الحروف والكلمات الجديدة هذا كتاب وهذا قلم وهذه مدرسة الكتاب على المكتب والقلم في الحقيبة",
+    "ecart_lettres": 0.0
+   }
+  },
+  "B/serie/lettres": {
+   "duree_s": 4.0,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -11.7,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.04,
+   "plus_long_silence_interieur_s": 0.06,
+   "parole_s": 3.64,
+   "decoupage": "réussi"
+  },
+  "B/isole/lettres_01": {
+   "duree_s": 0.8,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -14.2,
+   "silence_debut_s": 0.26,
+   "silence_fin_s": 0.16,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.38,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.494,
+   "asr": {
+    "attendu": "أَلِفٌ",
+    "transcrit": "أليف",
+    "ecart_lettres": 0.333
+   }
+  },
+  "B/decoupe/lettres_01": {
+   "duree_s": 0.51,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -14.3,
+   "silence_debut_s": 0.18,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.32,
+   "asr": {
+    "attendu": "أَلِفٌ",
+    "transcrit": "أليم",
+    "ecart_lettres": 0.667
+   }
+  },
+  "B/isole/lettres_02": {
+   "duree_s": 0.8,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -9.7,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.18,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.42,
+   "f0_mediane_hz": 112.0,
+   "similarite_timbre_ref": 0.858,
+   "asr": {
+    "attendu": "بَاءٌ",
+    "transcrit": "با",
+    "ecart_lettres": 0.333
+   }
+  },
+  "B/decoupe/lettres_02": {
+   "duree_s": 0.8,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -13.5,
+   "silence_debut_s": 0.0,
+   "silence_fin_s": 0.02,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.78,
+   "asr": {
+    "attendu": "بَاءٌ",
+    "transcrit": "ونبأ",
+    "ecart_lettres": 1.0
+   }
+  },
+  "B/isole/lettres_03": {
+   "duree_s": 0.8,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -11.4,
+   "silence_debut_s": 0.26,
+   "silence_fin_s": 0.1,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.44,
+   "f0_mediane_hz": 95.2,
+   "similarite_timbre_ref": 0.898,
+   "asr": {
+    "attendu": "تَاءٌ",
+    "transcrit": "تاو",
+    "ecart_lettres": 0.333
+   }
+  },
+  "B/decoupe/lettres_03": {
+   "duree_s": 0.55,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -10.7,
+   "silence_debut_s": 0.02,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.52,
+   "asr": {
+    "attendu": "تَاءٌ",
+    "transcrit": "داون",
+    "ecart_lettres": 1.0
+   }
+  },
+  "B/isole/lettres_04": {
+   "duree_s": 0.96,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -12.0,
+   "silence_debut_s": 0.28,
+   "silence_fin_s": 0.1,
+   "plus_long_silence_interieur_s": 0.06,
+   "parole_s": 0.52,
+   "f0_mediane_hz": 97.8,
+   "similarite_timbre_ref": 0.886,
+   "asr": {
+    "attendu": "ثَاءٌ",
+    "transcrit": "ثاؤن",
+    "ecart_lettres": 0.667
+   }
+  },
+  "B/decoupe/lettres_04": {
+   "duree_s": 1.49,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -11.3,
+   "silence_debut_s": 0.0,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 1.46,
+   "asr": {
+    "attendu": "ثَاءٌ",
+    "transcrit": "ثاء جي منحاء",
+    "ecart_lettres": 2.333
+   }
+  },
+  "B/isole/lettres_05": {
+   "duree_s": 0.96,
+   "crete_dbfs": -1.0,
+   "ecretage": 0,
+   "rms_dbfs": -13.0,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.08,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.68,
+   "f0_mediane_hz": 113.9,
+   "similarite_timbre_ref": 0.389,
+   "asr": {
+    "attendu": "جِيمٌ",
+    "transcrit": "جيم",
+    "ecart_lettres": 0.0
+   }
+  },
+  "B/decoupe/lettres_05": {
+   "duree_s": 0.08,
+   "crete_dbfs": -29.100000381469727,
+   "ecretage": 0,
+   "rms_dbfs": -37.9,
+   "silence_debut_s": 0.0,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.08,
+   "asr": {
+    "attendu": "جِيمٌ",
+    "transcrit": "ترجمة نانسي قنقر",
+    "ecart_lettres": 4.0
+   }
+  },
+  "B/isole/lettres_06": {
+   "duree_s": 0.8,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -11.0,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.12,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.48,
+   "f0_mediane_hz": 110.7,
+   "similarite_timbre_ref": 0.834,
+   "asr": {
+    "attendu": "حَاءٌ",
+    "transcrit": "حاو",
+    "ecart_lettres": 0.333
+   }
+  },
+  "B/decoupe/lettres_06": {
+   "duree_s": 0.32,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -7.7,
+   "silence_debut_s": 0.04,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.28,
+   "asr": {
+    "attendu": "حَاءٌ",
+    "transcrit": "خاو",
+    "ecart_lettres": 0.667
+   }
+  },
+  "B/isole/lettres_07": {
+   "duree_s": 0.8,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -10.1,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.18,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.42,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.766,
+   "asr": {
+    "attendu": "خَاءٌ",
+    "transcrit": "حا",
+    "ecart_lettres": 0.667
+   }
+  },
+  "B/decoupe/lettres_07": {
+   "duree_s": 0.25,
+   "crete_dbfs": -7.0,
+   "ecretage": 0,
+   "rms_dbfs": -20.7,
+   "silence_debut_s": 0.0,
+   "silence_fin_s": 0.02,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.22,
+   "asr": {
+    "attendu": "خَاءٌ",
+    "transcrit": "اشتركوا في القناة",
+    "ecart_lettres": 4.667
+   }
+  },
+  "B/serie/voyelles": {
+   "duree_s": 2.24,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -12.5,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.16,
+   "parole_s": 1.74,
+   "decoupage": "échec (silences insuffisants)"
+  },
+  "B/isole/voyelles_01": {
+   "duree_s": 1.92,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -11.9,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.1,
+   "plus_long_silence_interieur_s": 0.06,
+   "parole_s": 1.56,
+   "f0_mediane_hz": 147.7,
+   "similarite_timbre_ref": 0.938
+  },
+  "B/isole/voyelles_02": {
+   "duree_s": 0.64,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -10.1,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.12,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.32,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.905
+  },
+  "B/isole/voyelles_03": {
+   "duree_s": 0.64,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -15.1,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.14,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.3,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.285
+  },
+  "B/isole/voyelles_04": {
+   "duree_s": 0.64,
+   "crete_dbfs": -0.30000001192092896,
+   "ecretage": 0,
+   "rms_dbfs": -14.2,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.04,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.4,
+   "f0_mediane_hz": 194.4,
+   "similarite_timbre_ref": 0.361
+  },
+  "B/isole/voyelles_05": {
+   "duree_s": 2.72,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -14.1,
+   "silence_debut_s": 0.22,
+   "silence_fin_s": 0.16,
+   "plus_long_silence_interieur_s": 0.04,
+   "parole_s": 2.28,
+   "f0_mediane_hz": 156.1,
+   "similarite_timbre_ref": 0.973
+  },
+  "B/isole/voyelles_06": {
+   "duree_s": 0.8,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -12.7,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.18,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.42,
+   "f0_mediane_hz": 127.5,
+   "similarite_timbre_ref": 0.722
+  },
+  "B/serie/proches": {
+   "duree_s": 1.92,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -10.3,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.06,
+   "plus_long_silence_interieur_s": 0.04,
+   "parole_s": 1.54,
+   "decoupage": "échec (silences insuffisants)"
+  },
+  "B/isole/proches_01": {
+   "duree_s": 0.64,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -10.3,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.18,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.26,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.47
+  },
+  "B/isole/proches_02": {
+   "duree_s": 0.64,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -13.9,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.22,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.22,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.706
+  },
+  "B/isole/proches_03": {
+   "duree_s": 0.64,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -10.7,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.16,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.28,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.769
+  },
+  "B/isole/proches_04": {
+   "duree_s": 0.64,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -10.0,
+   "silence_debut_s": 0.18,
+   "silence_fin_s": 0.12,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 0.32,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.699
+  },
+  "B/isole/proches_05": {
+   "duree_s": 0.8,
+   "crete_dbfs": -0.30000001192092896,
+   "ecretage": 0,
+   "rms_dbfs": -10.7,
+   "silence_debut_s": 0.24,
+   "silence_fin_s": 0.08,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.48,
+   "f0_mediane_hz": 113.6,
+   "similarite_timbre_ref": 0.778
+  },
+  "B/serie/emphatiques": {
+   "duree_s": 15.84,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -7.0,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.02,
+   "plus_long_silence_interieur_s": 0.22,
+   "parole_s": 15.32,
+   "decoupage": "échec (silences insuffisants)"
+  },
+  "B/isole/emphatiques_01": {
+   "duree_s": 0.8,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -12.9,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.16,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.44,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.324
+  },
+  "B/isole/emphatiques_02": {
+   "duree_s": 0.8,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -12.4,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.18,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.42,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.238
+  },
+  "B/isole/emphatiques_03": {
+   "duree_s": 0.64,
+   "crete_dbfs": -4.300000190734863,
+   "ecretage": 0,
+   "rms_dbfs": -23.8,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.18,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.26,
+   "f0_mediane_hz": 148.6,
+   "similarite_timbre_ref": 0.785
+  },
+  "B/isole/emphatiques_04": {
+   "duree_s": 0.64,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -9.1,
+   "silence_debut_s": 0.22,
+   "silence_fin_s": 0.22,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.2,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.772
+  },
+  "B/isole/emphatiques_05": {
+   "duree_s": 0.8,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -14.7,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.1,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.5,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.76
+  },
+  "B/isole/emphatiques_06": {
+   "duree_s": 0.64,
+   "crete_dbfs": -0.0,
+   "ecretage": 0,
+   "rms_dbfs": -10.5,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.14,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.3,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.851
+  },
+  "B/isole/emphatiques_07": {
+   "duree_s": 0.8,
+   "crete_dbfs": -1.7999999523162842,
+   "ecretage": 0,
+   "rms_dbfs": -16.9,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.14,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.46,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.524
+  },
+  "B/isole/emphatiques_08": {
+   "duree_s": 0.64,
+   "crete_dbfs": -0.0,
+   "ecretage": 0,
+   "rms_dbfs": -10.3,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.14,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.3,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.907
+  },
+  "B/serie/contrastes": {
+   "duree_s": 3.36,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -11.8,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.06,
+   "plus_long_silence_interieur_s": 0.26,
+   "parole_s": 2.38,
+   "decoupage": "réussi"
+  },
+  "B/isole/contrastes_01": {
+   "duree_s": 0.96,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -14.2,
+   "silence_debut_s": 0.26,
+   "silence_fin_s": 0.12,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.58,
+   "f0_mediane_hz": 104.8,
+   "similarite_timbre_ref": 0.904,
+   "asr": {
+    "attendu": "قَلْبٌ",
+    "transcrit": "قلب",
+    "ecart_lettres": 0.0
+   }
+  },
+  "B/decoupe/contrastes_01": {
+   "duree_s": 0.82,
+   "crete_dbfs": -0.30000001192092896,
+   "ecretage": 0,
+   "rms_dbfs": -14.5,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.14,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.48,
+   "asr": {
+    "attendu": "قَلْبٌ",
+    "transcrit": "قلب",
+    "ecart_lettres": 0.0
+   }
+  },
+  "B/isole/contrastes_02": {
+   "duree_s": 0.8,
+   "crete_dbfs": -0.30000001192092896,
+   "ecretage": 0,
+   "rms_dbfs": -15.8,
+   "silence_debut_s": 0.26,
+   "silence_fin_s": 0.02,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.52,
+   "f0_mediane_hz": 102.4,
+   "similarite_timbre_ref": 0.902,
+   "asr": {
+    "attendu": "كَلْبٌ",
+    "transcrit": "كلبون",
+    "ecart_lettres": 0.667
+   }
+  },
+  "B/decoupe/contrastes_02": {
+   "duree_s": 0.77,
+   "crete_dbfs": -0.30000001192092896,
+   "ecretage": 0,
+   "rms_dbfs": -15.7,
+   "silence_debut_s": 0.12,
+   "silence_fin_s": 0.02,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.62,
+   "asr": {
+    "attendu": "كَلْبٌ",
+    "transcrit": "كلب",
+    "ecart_lettres": 0.0
+   }
+  },
+  "B/isole/contrastes_03": {
+   "duree_s": 0.8,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -12.5,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.14,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.46,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.737,
+   "asr": {
+    "attendu": "حَالٌ",
+    "transcrit": "حلص",
+    "ecart_lettres": 0.667
+   }
+  },
+  "B/decoupe/contrastes_03": {
+   "duree_s": 0.94,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -10.5,
+   "silence_debut_s": 0.1,
+   "silence_fin_s": 0.14,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.7,
+   "asr": {
+    "attendu": "حَالٌ",
+    "transcrit": "حال",
+    "ecart_lettres": 0.0
+   }
+  },
+  "B/isole/contrastes_04": {
+   "duree_s": 0.8,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -11.9,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.2,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.4,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.83,
+   "asr": {
+    "attendu": "خَالٌ",
+    "transcrit": "خالف",
+    "ecart_lettres": 0.333
+   }
+  },
+  "B/decoupe/contrastes_04": {
+   "duree_s": 0.83,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -10.3,
+   "silence_debut_s": 0.1,
+   "silence_fin_s": 0.06,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.66,
+   "asr": {
+    "attendu": "خَالٌ",
+    "transcrit": "خال",
+    "ecart_lettres": 0.0
+   }
+  },
+  "B/serie/tanwin": {
+   "duree_s": 3.04,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -12.9,
+   "silence_debut_s": 0.22,
+   "silence_fin_s": 0.06,
+   "plus_long_silence_interieur_s": 0.38,
+   "parole_s": 2.28,
+   "decoupage": "réussi"
+  },
+  "B/isole/tanwin_01": {
+   "duree_s": 1.12,
+   "crete_dbfs": -0.30000001192092896,
+   "ecretage": 0,
+   "rms_dbfs": -11.8,
+   "silence_debut_s": 0.26,
+   "silence_fin_s": 0.16,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.7,
+   "f0_mediane_hz": 199.5,
+   "similarite_timbre_ref": 0.906,
+   "asr": {
+    "attendu": "كِتَابٌ",
+    "transcrit": "كتاب",
+    "ecart_lettres": 0.0
+   }
+  },
+  "B/decoupe/tanwin_01": {
+   "duree_s": 0.98,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -13.2,
+   "silence_debut_s": 0.22,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 0.74,
+   "asr": {
+    "attendu": "كِتَابٌ",
+    "transcrit": "كتاب",
+    "ecart_lettres": 0.0
+   }
+  },
+  "B/isole/tanwin_02": {
+   "duree_s": 1.12,
+   "crete_dbfs": -0.30000001192092896,
+   "ecretage": 0,
+   "rms_dbfs": -12.5,
+   "silence_debut_s": 0.26,
+   "silence_fin_s": 0.14,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.72,
+   "f0_mediane_hz": 199.5,
+   "similarite_timbre_ref": 0.884,
+   "asr": {
+    "attendu": "كِتَابًا",
+    "transcrit": "كتابا",
+    "ecart_lettres": 0.0
+   }
+  },
+  "B/decoupe/tanwin_02": {
+   "duree_s": 0.96,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -13.2,
+   "silence_debut_s": 0.06,
+   "silence_fin_s": 0.16,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.74,
+   "asr": {
+    "attendu": "كِتَابًا",
+    "transcrit": "كتابا",
+    "ecart_lettres": 0.0
+   }
+  },
+  "B/isole/tanwin_03": {
+   "duree_s": 0.96,
+   "crete_dbfs": -0.30000001192092896,
+   "ecretage": 0,
+   "rms_dbfs": -11.9,
+   "silence_debut_s": 0.26,
+   "silence_fin_s": 0.12,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.58,
+   "f0_mediane_hz": 222.6,
+   "similarite_timbre_ref": 0.919,
+   "asr": {
+    "attendu": "كِتَابٍ",
+    "transcrit": "كتاب",
+    "ecart_lettres": 0.0
+   }
+  },
+  "B/decoupe/tanwin_03": {
+   "duree_s": 1.1,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -12.4,
+   "silence_debut_s": 0.22,
+   "silence_fin_s": 0.06,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 0.8,
+   "asr": {
+    "attendu": "كِتَابٍ",
+    "transcrit": "كتاب",
+    "ecart_lettres": 0.0
+   }
+  },
+  "B/serie/chadda": {
+   "duree_s": 2.24,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -13.4,
+   "silence_debut_s": 0.18,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.28,
+   "parole_s": 1.78,
+   "decoupage": "réussi"
+  },
+  "B/isole/chadda_01": {
+   "duree_s": 1.12,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -12.9,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.1,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.82,
+   "f0_mediane_hz": 129.4,
+   "similarite_timbre_ref": 0.88,
+   "asr": {
+    "attendu": "مُعَلِّمٌ",
+    "transcrit": "معلمه",
+    "ecart_lettres": 0.25
+   }
+  },
+  "B/decoupe/chadda_01": {
+   "duree_s": 1.17,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -13.0,
+   "silence_debut_s": 0.18,
+   "silence_fin_s": 0.12,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.86,
+   "asr": {
+    "attendu": "مُعَلِّمٌ",
+    "transcrit": "معلم",
+    "ecart_lettres": 0.0
+   }
+  },
+  "B/isole/chadda_02": {
+   "duree_s": 1.12,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -14.0,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.12,
+   "parole_s": 0.8,
+   "f0_mediane_hz": 150.8,
+   "similarite_timbre_ref": 0.886,
+   "asr": {
+    "attendu": "مُدَرِّسٌ",
+    "transcrit": "مدرس",
+    "ecart_lettres": 0.0
+   }
+  },
+  "B/decoupe/chadda_02": {
+   "duree_s": 1.07,
+   "crete_dbfs": -0.20000000298023224,
+   "ecretage": 0,
+   "rms_dbfs": -13.9,
+   "silence_debut_s": 0.14,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.92,
+   "asr": {
+    "attendu": "مُدَرِّسٌ",
+    "transcrit": "مدرس",
+    "ecart_lettres": 0.0
+   }
+  },
+  "B/serie/solaires": {
+   "duree_s": 1.28,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -14.3,
+   "silence_debut_s": 0.22,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 1.04,
+   "decoupage": "réussi"
+  },
+  "B/isole/solaires_01": {
+   "duree_s": 0.96,
+   "crete_dbfs": -0.30000001192092896,
+   "ecretage": 0,
+   "rms_dbfs": -16.4,
+   "silence_debut_s": 0.22,
+   "silence_fin_s": 0.06,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.68,
+   "f0_mediane_hz": 154.7,
+   "similarite_timbre_ref": 0.628,
+   "asr": {
+    "attendu": "الشَّمْسُ",
+    "transcrit": "الشمس",
+    "ecart_lettres": 0.0
+   }
+  },
+  "B/decoupe/solaires_01": {
+   "duree_s": 0.92,
+   "crete_dbfs": -0.4000000059604645,
+   "ecretage": 0,
+   "rms_dbfs": -16.5,
+   "silence_debut_s": 0.22,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.7,
+   "asr": {
+    "attendu": "الشَّمْسُ",
+    "transcrit": "الشمس لو",
+    "ecart_lettres": 0.4
+   }
+  },
+  "B/isole/solaires_02": {
+   "duree_s": 0.8,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -13.3,
+   "silence_debut_s": 0.22,
+   "silence_fin_s": 0.02,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.56,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.917,
+   "asr": {
+    "attendu": "الْقَمَرُ",
+    "transcrit": "القمر",
+    "ecart_lettres": 0.0
+   }
+  },
+  "B/decoupe/solaires_02": {
+   "duree_s": 0.36,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -11.8,
+   "silence_debut_s": 0.02,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.34,
+   "asr": {
+    "attendu": "الْقَمَرُ",
+    "transcrit": "قمر",
+    "ecart_lettres": 0.4
+   }
+  },
+  "B/serie/phrases": {
+   "duree_s": 6.08,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -13.3,
+   "silence_debut_s": 0.22,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.28,
+   "parole_s": 5.48,
+   "decoupage": "réussi"
+  },
+  "B/isole/phrases_01": {
+   "duree_s": 1.92,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -13.1,
+   "silence_debut_s": 0.22,
+   "silence_fin_s": 0.2,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 1.48,
+   "f0_mediane_hz": 110.7,
+   "similarite_timbre_ref": 0.856,
+   "asr": {
+    "attendu": "هَذَا كِتَابٌ جَدِيدٌ.",
+    "transcrit": "هذا كتاب جديد",
+    "ecart_lettres": 0.0
+   }
+  },
+  "B/decoupe/phrases_01": {
+   "duree_s": 1.73,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -13.5,
+   "silence_debut_s": 0.22,
+   "silence_fin_s": 0.12,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 1.36,
+   "asr": {
+    "attendu": "هَذَا كِتَابٌ جَدِيدٌ.",
+    "transcrit": "هذا كتاب جديد",
+    "ecart_lettres": 0.0
+   }
+  },
+  "B/isole/phrases_02": {
+   "duree_s": 1.92,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -13.4,
+   "silence_debut_s": 0.22,
+   "silence_fin_s": 0.06,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 1.64,
+   "f0_mediane_hz": 155.2,
+   "similarite_timbre_ref": 0.966,
+   "asr": {
+    "attendu": "هَذِهِ مَدْرَسَةٌ كَبِيرَةٌ.",
+    "transcrit": "هذه مدرسة كبيرة",
+    "ecart_lettres": 0.0
+   }
+  },
+  "B/decoupe/phrases_02": {
+   "duree_s": 1.94,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -13.4,
+   "silence_debut_s": 0.14,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 1.8,
+   "asr": {
+    "attendu": "هَذِهِ مَدْرَسَةٌ كَبِيرَةٌ.",
+    "transcrit": "هذه مدرسة كبيرة",
+    "ecart_lettres": 0.0
+   }
+  },
+  "B/isole/phrases_03": {
+   "duree_s": 1.12,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -13.3,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.92,
+   "f0_mediane_hz": 188.3,
+   "similarite_timbre_ref": 0.945,
+   "asr": {
+    "attendu": "أَيْنَ الْكِتَابُ؟",
+    "transcrit": "أين الكتاب",
+    "ecart_lettres": 0.0
+   }
+  },
+  "B/decoupe/phrases_03": {
+   "duree_s": 2.21,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -12.8,
+   "silence_debut_s": 0.04,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 2.14,
+   "asr": {
+    "attendu": "أَيْنَ الْكِتَابُ؟",
+    "transcrit": "أين الكتاب؟ الكتاب على المكتب",
+    "ecart_lettres": 1.667
+   }
+  },
+  "B/isole/phrases_04": {
+   "duree_s": 1.76,
+   "crete_dbfs": -0.10000000149011612,
+   "ecretage": 0,
+   "rms_dbfs": -12.4,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.06,
+   "plus_long_silence_interieur_s": 0.06,
+   "parole_s": 1.44,
+   "f0_mediane_hz": 166.8,
+   "similarite_timbre_ref": 0.955,
+   "asr": {
+    "attendu": "الْكِتَابُ عَلَى الْمَكْتَبِ.",
+    "transcrit": "الكتاب على المكتب",
+    "ecart_lettres": 0.0
+   }
+  },
+  "B/decoupe/phrases_04": {
+   "duree_s": 0.2,
+   "crete_dbfs": -1.2000000476837158,
+   "ecretage": 0,
+   "rms_dbfs": -18.7,
+   "silence_debut_s": 0.0,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.2,
+   "asr": {
+    "attendu": "الْكِتَابُ عَلَى الْمَكْتَبِ.",
+    "transcrit": "ترجمة نانسي قنقر",
+    "ecart_lettres": 1.0
+   }
+  },
+  "C/reference": {
+   "duree_s": 15.52,
+   "crete_dbfs": -8.800000190734863,
+   "ecretage": 0,
+   "rms_dbfs": -25.6,
+   "silence_debut_s": 0.0,
+   "silence_fin_s": 0.18,
+   "plus_long_silence_interieur_s": 0.36,
+   "parole_s": 13.34,
+   "asr": {
+    "attendu": "مَرْحَبًا بِكُمْ فِي دَرْسٍ جَدِيدٍ مِنْ دُرُوسِ اللُّغَةِ الْعَرَبِيَّةِ. الْيَوْمَ سَنَتَعَلَّمُ بَعْضَ الْحُرُوفِ وَالْكَلِمَاتِ الْجَدِيدَةِ. هَذَا كِتَابٌ، وَهَذَا قَلَمٌ، وَهَذِهِ مَدْرَسَةٌ. الْكِتَابُ عَلَى الْمَكْتَبِ، وَالْقَلَمُ فِي الْحَقِيبَةِ.",
+    "transcrit": "مرحباً بكم في درسٍ جديدٍ من دروس اللغة العربية اليوم سنتعلم بعض الحروف والكلمات الجديدة هذا كتابٌ وهذا قلمٌ وهذه مدرسة الكتاب على المكتب والقلم في الحقيبة",
+    "ecart_lettres": 0.0
+   }
+  },
+  "C/serie/lettres": {
+   "duree_s": 5.76,
+   "crete_dbfs": -16.5,
+   "ecretage": 0,
+   "rms_dbfs": -29.8,
+   "silence_debut_s": 0.1,
+   "silence_fin_s": 0.16,
+   "plus_long_silence_interieur_s": 0.48,
+   "parole_s": 3.44,
+   "decoupage": "réussi"
+  },
+  "C/isole/lettres_01": {
+   "duree_s": 0.64,
+   "crete_dbfs": -13.199999809265137,
+   "ecretage": 0,
+   "rms_dbfs": -22.2,
+   "silence_debut_s": 0.1,
+   "silence_fin_s": 0.26,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.28,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.934,
+   "asr": {
+    "attendu": "أَلِفٌ",
+    "transcrit": "أليف",
+    "ecart_lettres": 0.333
+   }
+  },
+  "C/decoupe/lettres_01": {
+   "duree_s": 0.72,
+   "crete_dbfs": -16.5,
+   "ecretage": 0,
+   "rms_dbfs": -28.6,
+   "silence_debut_s": 0.1,
+   "silence_fin_s": 0.16,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.46,
+   "asr": {
+    "attendu": "أَلِفٌ",
+    "transcrit": "أليفون",
+    "ecart_lettres": 1.0
+   }
+  },
+  "C/isole/lettres_02": {
+   "duree_s": 0.8,
+   "crete_dbfs": -12.399999618530273,
+   "ecretage": 0,
+   "rms_dbfs": -24.7,
+   "silence_debut_s": 0.06,
+   "silence_fin_s": 0.18,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.56,
+   "f0_mediane_hz": 247.7,
+   "similarite_timbre_ref": 0.973,
+   "asr": {
+    "attendu": "بَاءٌ",
+    "transcrit": "باء",
+    "ecart_lettres": 0.0
+   }
+  },
+  "C/decoupe/lettres_02": {
+   "duree_s": 0.87,
+   "crete_dbfs": -18.600000381469727,
+   "ecretage": 0,
+   "rms_dbfs": -30.5,
+   "silence_debut_s": 0.1,
+   "silence_fin_s": 0.22,
+   "plus_long_silence_interieur_s": 0.04,
+   "parole_s": 0.48,
+   "asr": {
+    "attendu": "بَاءٌ",
+    "transcrit": "باء",
+    "ecart_lettres": 0.0
+   }
+  },
+  "C/isole/lettres_03": {
+   "duree_s": 0.64,
+   "crete_dbfs": -15.100000381469727,
+   "ecretage": 0,
+   "rms_dbfs": -29.0,
+   "silence_debut_s": 0.06,
+   "silence_fin_s": 0.04,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 0.52,
+   "f0_mediane_hz": 83.9,
+   "similarite_timbre_ref": 0.974,
+   "asr": {
+    "attendu": "تَاءٌ",
+    "transcrit": "تاون",
+    "ecart_lettres": 0.667
+   }
+  },
+  "C/decoupe/lettres_03": {
+   "duree_s": 0.84,
+   "crete_dbfs": -17.299999237060547,
+   "ecretage": 0,
+   "rms_dbfs": -30.4,
+   "silence_debut_s": 0.24,
+   "silence_fin_s": 0.14,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.46,
+   "asr": {
+    "attendu": "تَاءٌ",
+    "transcrit": "تاون",
+    "ecart_lettres": 0.667
+   }
+  },
+  "C/isole/lettres_04": {
+   "duree_s": 1.44,
+   "crete_dbfs": -15.600000381469727,
+   "ecretage": 0,
+   "rms_dbfs": -30.7,
+   "silence_debut_s": 0.72,
+   "silence_fin_s": 0.06,
+   "plus_long_silence_interieur_s": 0.06,
+   "parole_s": 0.6,
+   "f0_mediane_hz": 244.2,
+   "similarite_timbre_ref": 0.956,
+   "asr": {
+    "attendu": "ثَاءٌ",
+    "transcrit": "ثاء",
+    "ecart_lettres": 0.0
+   }
+  },
+  "C/decoupe/lettres_04": {
+   "duree_s": 0.78,
+   "crete_dbfs": -18.200000762939453,
+   "ecretage": 0,
+   "rms_dbfs": -31.1,
+   "silence_debut_s": 0.08,
+   "silence_fin_s": 0.06,
+   "plus_long_silence_interieur_s": 0.06,
+   "parole_s": 0.56,
+   "asr": {
+    "attendu": "ثَاءٌ",
+    "transcrit": "ثاؤن",
+    "ecart_lettres": 0.667
+   }
+  },
+  "C/isole/lettres_05": {
+   "duree_s": 0.8,
+   "crete_dbfs": -16.899999618530273,
+   "ecretage": 0,
+   "rms_dbfs": -27.4,
+   "silence_debut_s": 0.08,
+   "silence_fin_s": 0.12,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.6,
+   "f0_mediane_hz": 88.1,
+   "similarite_timbre_ref": 0.801,
+   "asr": {
+    "attendu": "جِيمٌ",
+    "transcrit": "جيم",
+    "ecart_lettres": 0.0
+   }
+  },
+  "C/decoupe/lettres_05": {
+   "duree_s": 0.78,
+   "crete_dbfs": -17.200000762939453,
+   "ecretage": 0,
+   "rms_dbfs": -27.4,
+   "silence_debut_s": 0.14,
+   "silence_fin_s": 0.12,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.52,
+   "asr": {
+    "attendu": "جِيمٌ",
+    "transcrit": "جيمون",
+    "ecart_lettres": 0.667
+   }
+  },
+  "C/isole/lettres_06": {
+   "duree_s": 1.6,
+   "crete_dbfs": -18.600000381469727,
+   "ecretage": 0,
+   "rms_dbfs": -29.0,
+   "silence_debut_s": 1.12,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.48,
+   "f0_mediane_hz": 60.0,
+   "similarite_timbre_ref": 0.764,
+   "asr": {
+    "attendu": "حَاءٌ",
+    "transcrit": "ها",
+    "ecart_lettres": 0.667
+   }
+  },
+  "C/decoupe/lettres_06": {
+   "duree_s": 0.85,
+   "crete_dbfs": -18.5,
+   "ecretage": 0,
+   "rms_dbfs": -31.8,
+   "silence_debut_s": 0.1,
+   "silence_fin_s": 0.16,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 0.56,
+   "asr": {
+    "attendu": "حَاءٌ",
+    "transcrit": "هاون",
+    "ecart_lettres": 1.0
+   }
+  },
+  "C/isole/lettres_07": {
+   "duree_s": 0.96,
+   "crete_dbfs": -15.899999618530273,
+   "ecretage": 0,
+   "rms_dbfs": -27.7,
+   "silence_debut_s": 0.28,
+   "silence_fin_s": 0.18,
+   "plus_long_silence_interieur_s": 0.1,
+   "parole_s": 0.4,
+   "f0_mediane_hz": 213.8,
+   "similarite_timbre_ref": 0.79,
+   "asr": {
+    "attendu": "خَاءٌ",
+    "transcrit": "خ",
+    "ecart_lettres": 0.667
+   }
+  },
+  "C/decoupe/lettres_07": {
+   "duree_s": 0.92,
+   "crete_dbfs": -17.899999618530273,
+   "ecretage": 0,
+   "rms_dbfs": -31.8,
+   "silence_debut_s": 0.02,
+   "silence_fin_s": 0.16,
+   "plus_long_silence_interieur_s": 0.06,
+   "parole_s": 0.58,
+   "asr": {
+    "attendu": "خَاءٌ",
+    "transcrit": "خاؤن",
+    "ecart_lettres": 0.667
+   }
+  },
+  "C/serie/voyelles": {
+   "duree_s": 7.04,
+   "crete_dbfs": -11.5,
+   "ecretage": 0,
+   "rms_dbfs": -23.8,
+   "silence_debut_s": 0.9,
+   "silence_fin_s": 0.1,
+   "plus_long_silence_interieur_s": 1.12,
+   "parole_s": 1.98,
+   "decoupage": "échec (silences insuffisants)"
+  },
+  "C/isole/voyelles_01": {
+   "duree_s": 1.12,
+   "crete_dbfs": -10.399999618530273,
+   "ecretage": 0,
+   "rms_dbfs": -21.1,
+   "silence_debut_s": 0.72,
+   "silence_fin_s": 0.12,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.28,
+   "f0_mediane_hz": 67.0,
+   "similarite_timbre_ref": 0.811
+  },
+  "C/isole/voyelles_02": {
+   "duree_s": 0.64,
+   "crete_dbfs": -17.0,
+   "ecretage": 0,
+   "rms_dbfs": -28.3,
+   "silence_debut_s": 0.06,
+   "silence_fin_s": 0.18,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.4,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.944
+  },
+  "C/isole/voyelles_03": {
+   "duree_s": 0.64,
+   "crete_dbfs": -18.799999237060547,
+   "ecretage": 0,
+   "rms_dbfs": -28.0,
+   "silence_debut_s": 0.22,
+   "silence_fin_s": 0.1,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.32,
+   "f0_mediane_hz": 271.0,
+   "similarite_timbre_ref": 0.813
+  },
+  "C/isole/voyelles_04": {
+   "duree_s": 0.64,
+   "crete_dbfs": -14.800000190734863,
+   "ecretage": 0,
+   "rms_dbfs": -26.1,
+   "silence_debut_s": 0.06,
+   "silence_fin_s": 0.1,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.48,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.816
+  },
+  "C/isole/voyelles_05": {
+   "duree_s": 0.8,
+   "crete_dbfs": -16.700000762939453,
+   "ecretage": 0,
+   "rms_dbfs": -24.8,
+   "silence_debut_s": 0.46,
+   "silence_fin_s": 0.1,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.24,
+   "f0_mediane_hz": 260.2,
+   "similarite_timbre_ref": 0.845
+  },
+  "C/isole/voyelles_06": {
+   "duree_s": 0.64,
+   "crete_dbfs": -15.199999809265137,
+   "ecretage": 0,
+   "rms_dbfs": -26.3,
+   "silence_debut_s": 0.06,
+   "silence_fin_s": 0.12,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.46,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.859
+  },
+  "C/serie/proches": {
+   "duree_s": 3.36,
+   "crete_dbfs": -16.299999237060547,
+   "ecretage": 0,
+   "rms_dbfs": -30.9,
+   "silence_debut_s": 0.26,
+   "silence_fin_s": 0.06,
+   "plus_long_silence_interieur_s": 0.4,
+   "parole_s": 1.96,
+   "decoupage": "réussi"
+  },
+  "C/isole/proches_01": {
+   "duree_s": 1.76,
+   "crete_dbfs": -14.699999809265137,
+   "ecretage": 0,
+   "rms_dbfs": -29.9,
+   "silence_debut_s": 1.24,
+   "silence_fin_s": 0.08,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.44,
+   "f0_mediane_hz": 61.4,
+   "similarite_timbre_ref": 0.653
+  },
+  "C/decoupe/proches_01": {
+   "duree_s": 0.74,
+   "crete_dbfs": -19.399999618530273,
+   "ecretage": 0,
+   "rms_dbfs": -33.3,
+   "silence_debut_s": 0.24,
+   "silence_fin_s": 0.2,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.3
+  },
+  "C/isole/proches_02": {
+   "duree_s": 1.6,
+   "crete_dbfs": -14.100000381469727,
+   "ecretage": 0,
+   "rms_dbfs": -30.7,
+   "silence_debut_s": 1.1,
+   "silence_fin_s": 0.06,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.44,
+   "f0_mediane_hz": 63.9,
+   "similarite_timbre_ref": 0.757
+  },
+  "C/decoupe/proches_02": {
+   "duree_s": 0.71,
+   "crete_dbfs": -16.299999237060547,
+   "ecretage": 0,
+   "rms_dbfs": -31.0,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.18,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.32
+  },
+  "C/isole/proches_03": {
+   "duree_s": 0.64,
+   "crete_dbfs": -20.0,
+   "ecretage": 0,
+   "rms_dbfs": -30.3,
+   "silence_debut_s": 0.34,
+   "silence_fin_s": 0.02,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.28,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.903
+  },
+  "C/decoupe/proches_03": {
+   "duree_s": 0.61,
+   "crete_dbfs": -16.5,
+   "ecretage": 0,
+   "rms_dbfs": -29.7,
+   "silence_debut_s": 0.12,
+   "silence_fin_s": 0.04,
+   "plus_long_silence_interieur_s": 0.06,
+   "parole_s": 0.38
+  },
+  "C/isole/proches_04": {
+   "duree_s": 0.64,
+   "crete_dbfs": -12.300000190734863,
+   "ecretage": 0,
+   "rms_dbfs": -24.8,
+   "silence_debut_s": 0.12,
+   "silence_fin_s": 0.32,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.2,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.872
+  },
+  "C/decoupe/proches_04": {
+   "duree_s": 0.68,
+   "crete_dbfs": -17.299999237060547,
+   "ecretage": 0,
+   "rms_dbfs": -30.8,
+   "silence_debut_s": 0.06,
+   "silence_fin_s": 0.06,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 0.52
+  },
+  "C/isole/proches_05": {
+   "duree_s": 1.6,
+   "crete_dbfs": -15.600000381469727,
+   "ecretage": 0,
+   "rms_dbfs": -29.3,
+   "silence_debut_s": 1.1,
+   "silence_fin_s": 0.24,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.26,
+   "f0_mediane_hz": 60.0,
+   "similarite_timbre_ref": 0.641
+  },
+  "C/decoupe/proches_05": {
+   "duree_s": 0.62,
+   "crete_dbfs": -16.799999237060547,
+   "ecretage": 0,
+   "rms_dbfs": -31.7,
+   "silence_debut_s": 0.02,
+   "silence_fin_s": 0.06,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 0.52
+  },
+  "C/serie/emphatiques": {
+   "duree_s": 8.16,
+   "crete_dbfs": -13.100000381469727,
+   "ecretage": 0,
+   "rms_dbfs": -26.9,
+   "silence_debut_s": 1.12,
+   "silence_fin_s": 0.2,
+   "plus_long_silence_interieur_s": 1.24,
+   "parole_s": 2.56,
+   "decoupage": "réussi"
+  },
+  "C/isole/emphatiques_01": {
+   "duree_s": 1.6,
+   "crete_dbfs": -16.0,
+   "ecretage": 0,
+   "rms_dbfs": -28.1,
+   "silence_debut_s": 1.1,
+   "silence_fin_s": 0.04,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.46,
+   "f0_mediane_hz": 61.4,
+   "similarite_timbre_ref": 0.741
+  },
+  "C/decoupe/emphatiques_01": {
+   "duree_s": 1.75,
+   "crete_dbfs": -13.100000381469727,
+   "ecretage": 0,
+   "rms_dbfs": -28.1,
+   "silence_debut_s": 1.12,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.62
+  },
+  "C/isole/emphatiques_02": {
+   "duree_s": 0.64,
+   "crete_dbfs": -18.600000381469727,
+   "ecretage": 0,
+   "rms_dbfs": -33.7,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.1,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.34,
+   "f0_mediane_hz": 63.9,
+   "similarite_timbre_ref": 0.739
+  },
+  "C/decoupe/emphatiques_02": {
+   "duree_s": 0.91,
+   "crete_dbfs": -17.600000381469727,
+   "ecretage": 0,
+   "rms_dbfs": -28.6,
+   "silence_debut_s": 0.04,
+   "silence_fin_s": 0.22,
+   "plus_long_silence_interieur_s": 0.36,
+   "parole_s": 0.28
+  },
+  "C/isole/emphatiques_03": {
+   "duree_s": 0.8,
+   "crete_dbfs": -16.200000762939453,
+   "ecretage": 0,
+   "rms_dbfs": -27.8,
+   "silence_debut_s": 0.38,
+   "silence_fin_s": 0.18,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.24,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.882
+  },
+  "C/decoupe/emphatiques_03": {
+   "duree_s": 0.83,
+   "crete_dbfs": -16.399999618530273,
+   "ecretage": 0,
+   "rms_dbfs": -27.7,
+   "silence_debut_s": 0.62,
+   "silence_fin_s": 0.02,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.18
+  },
+  "C/isole/emphatiques_04": {
+   "duree_s": 0.64,
+   "crete_dbfs": -17.899999618530273,
+   "ecretage": 0,
+   "rms_dbfs": -31.7,
+   "silence_debut_s": 0.06,
+   "silence_fin_s": 0.34,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 0.22,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.814
+  },
+  "C/decoupe/emphatiques_04": {
+   "duree_s": 0.17,
+   "crete_dbfs": -45.29999923706055,
+   "ecretage": 0,
+   "rms_dbfs": -63.9,
+   "silence_debut_s": 0.0,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.16
+  },
+  "C/isole/emphatiques_05": {
+   "duree_s": 0.64,
+   "crete_dbfs": -18.0,
+   "ecretage": 0,
+   "rms_dbfs": -28.0,
+   "silence_debut_s": 0.04,
+   "silence_fin_s": 0.3,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.3,
+   "f0_mediane_hz": 115.6,
+   "similarite_timbre_ref": 0.942
+  },
+  "C/decoupe/emphatiques_05": {
+   "duree_s": 1.05,
+   "crete_dbfs": -15.5,
+   "ecretage": 0,
+   "rms_dbfs": -25.9,
+   "silence_debut_s": 0.12,
+   "silence_fin_s": 0.44,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.48
+  },
+  "C/isole/emphatiques_06": {
+   "duree_s": 0.64,
+   "crete_dbfs": -12.199999809265137,
+   "ecretage": 0,
+   "rms_dbfs": -24.1,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.1,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.34,
+   "f0_mediane_hz": 63.6,
+   "similarite_timbre_ref": 0.888
+  },
+  "C/decoupe/emphatiques_06": {
+   "duree_s": 1.26,
+   "crete_dbfs": -14.899999618530273,
+   "ecretage": 0,
+   "rms_dbfs": -27.4,
+   "silence_debut_s": 0.18,
+   "silence_fin_s": 0.44,
+   "plus_long_silence_interieur_s": 0.26,
+   "parole_s": 0.38
+  },
+  "C/isole/emphatiques_07": {
+   "duree_s": 1.44,
+   "crete_dbfs": -17.0,
+   "ecretage": 0,
+   "rms_dbfs": -27.6,
+   "silence_debut_s": 0.9,
+   "silence_fin_s": 0.2,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.34,
+   "f0_mediane_hz": 63.9,
+   "similarite_timbre_ref": 0.888
+  },
+  "C/decoupe/emphatiques_07": {
+   "duree_s": 1.24,
+   "crete_dbfs": -16.600000381469727,
+   "ecretage": 0,
+   "rms_dbfs": -27.1,
+   "silence_debut_s": 0.46,
+   "silence_fin_s": 0.42,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.36
+  },
+  "C/isole/emphatiques_08": {
+   "duree_s": 0.96,
+   "crete_dbfs": -17.399999618530273,
+   "ecretage": 0,
+   "rms_dbfs": -30.6,
+   "silence_debut_s": 0.42,
+   "silence_fin_s": 0.12,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.42,
+   "f0_mediane_hz": 106.6,
+   "similarite_timbre_ref": 0.952
+  },
+  "C/decoupe/emphatiques_08": {
+   "duree_s": 0.95,
+   "crete_dbfs": -13.600000381469727,
+   "ecretage": 0,
+   "rms_dbfs": -25.6,
+   "silence_debut_s": 0.42,
+   "silence_fin_s": 0.18,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.34
+  },
+  "C/serie/contrastes": {
+   "duree_s": 2.72,
+   "crete_dbfs": -12.800000190734863,
+   "ecretage": 0,
+   "rms_dbfs": -26.7,
+   "silence_debut_s": 0.1,
+   "silence_fin_s": 0.12,
+   "plus_long_silence_interieur_s": 0.24,
+   "parole_s": 1.9,
+   "decoupage": "réussi"
+  },
+  "C/isole/contrastes_01": {
+   "duree_s": 0.64,
+   "crete_dbfs": -11.800000190734863,
+   "ecretage": 0,
+   "rms_dbfs": -22.4,
+   "silence_debut_s": 0.1,
+   "silence_fin_s": 0.12,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.42,
+   "f0_mediane_hz": 112.6,
+   "similarite_timbre_ref": 0.942,
+   "asr": {
+    "attendu": "قَلْبٌ",
+    "transcrit": "قلب",
+    "ecart_lettres": 0.0
+   }
+  },
+  "C/decoupe/contrastes_01": {
+   "duree_s": 0.65,
+   "crete_dbfs": -12.800000190734863,
+   "ecretage": 0,
+   "rms_dbfs": -23.7,
+   "silence_debut_s": 0.1,
+   "silence_fin_s": 0.1,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.44,
+   "asr": {
+    "attendu": "قَلْبٌ",
+    "transcrit": "قلب",
+    "ecart_lettres": 0.0
+   }
+  },
+  "C/isole/contrastes_02": {
+   "duree_s": 1.6,
+   "crete_dbfs": -16.200000762939453,
+   "ecretage": 0,
+   "rms_dbfs": -27.1,
+   "silence_debut_s": 1.1,
+   "silence_fin_s": 0.06,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.44,
+   "f0_mediane_hz": 82.9,
+   "similarite_timbre_ref": 0.871,
+   "asr": {
+    "attendu": "كَلْبٌ",
+    "transcrit": "كلبا",
+    "ecart_lettres": 0.333
+   }
+  },
+  "C/decoupe/contrastes_02": {
+   "duree_s": 0.68,
+   "crete_dbfs": -13.899999618530273,
+   "ecretage": 0,
+   "rms_dbfs": -25.7,
+   "silence_debut_s": 0.12,
+   "silence_fin_s": 0.08,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.48,
+   "asr": {
+    "attendu": "كَلْبٌ",
+    "transcrit": "كلب",
+    "ecart_lettres": 0.0
+   }
+  },
+  "C/isole/contrastes_03": {
+   "duree_s": 1.92,
+   "crete_dbfs": -18.399999618530273,
+   "ecretage": 0,
+   "rms_dbfs": -30.0,
+   "silence_debut_s": 1.38,
+   "silence_fin_s": 0.08,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.46,
+   "f0_mediane_hz": 65.6,
+   "similarite_timbre_ref": 0.907,
+   "asr": {
+    "attendu": "حَالٌ",
+    "transcrit": "حال",
+    "ecart_lettres": 0.0
+   }
+  },
+  "C/decoupe/contrastes_03": {
+   "duree_s": 0.68,
+   "crete_dbfs": -19.299999237060547,
+   "ecretage": 0,
+   "rms_dbfs": -30.8,
+   "silence_debut_s": 0.06,
+   "silence_fin_s": 0.08,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.54,
+   "asr": {
+    "attendu": "حَالٌ",
+    "transcrit": "حال",
+    "ecart_lettres": 0.0
+   }
+  },
+  "C/isole/contrastes_04": {
+   "duree_s": 0.8,
+   "crete_dbfs": -18.299999237060547,
+   "ecretage": 0,
+   "rms_dbfs": -28.7,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.14,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.46,
+   "f0_mediane_hz": 110.7,
+   "similarite_timbre_ref": 0.928,
+   "asr": {
+    "attendu": "خَالٌ",
+    "transcrit": "خال",
+    "ecart_lettres": 0.0
+   }
+  },
+  "C/decoupe/contrastes_04": {
+   "duree_s": 0.71,
+   "crete_dbfs": -19.0,
+   "ecretage": 0,
+   "rms_dbfs": -30.8,
+   "silence_debut_s": 0.1,
+   "silence_fin_s": 0.1,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.5,
+   "asr": {
+    "attendu": "خَالٌ",
+    "transcrit": "خالون",
+    "ecart_lettres": 0.667
+   }
+  },
+  "C/serie/tanwin": {
+   "duree_s": 5.6,
+   "crete_dbfs": -16.5,
+   "ecretage": 0,
+   "rms_dbfs": -31.2,
+   "silence_debut_s": 1.1,
+   "silence_fin_s": 0.06,
+   "plus_long_silence_interieur_s": 1.04,
+   "parole_s": 2.08,
+   "decoupage": "réussi"
+  },
+  "C/isole/tanwin_01": {
+   "duree_s": 2.24,
+   "crete_dbfs": -12.100000381469727,
+   "ecretage": 0,
+   "rms_dbfs": -23.8,
+   "silence_debut_s": 1.26,
+   "silence_fin_s": 0.18,
+   "plus_long_silence_interieur_s": 0.04,
+   "parole_s": 0.74,
+   "f0_mediane_hz": 78.7,
+   "similarite_timbre_ref": 0.959,
+   "asr": {
+    "attendu": "كِتَابٌ",
+    "transcrit": "كتاب",
+    "ecart_lettres": 0.0
+   }
+  },
+  "C/decoupe/tanwin_01": {
+   "duree_s": 2.38,
+   "crete_dbfs": -16.5,
+   "ecretage": 0,
+   "rms_dbfs": -29.3,
+   "silence_debut_s": 1.1,
+   "silence_fin_s": 0.5,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 0.76,
+   "asr": {
+    "attendu": "كِتَابٌ",
+    "transcrit": "كتاب",
+    "ecart_lettres": 0.0
+   }
+  },
+  "C/isole/tanwin_02": {
+   "duree_s": 0.8,
+   "crete_dbfs": -13.899999618530273,
+   "ecretage": 0,
+   "rms_dbfs": -27.2,
+   "silence_debut_s": 0.2,
+   "silence_fin_s": 0.12,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 0.46,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.966,
+   "asr": {
+    "attendu": "كِتَابًا",
+    "transcrit": "كتابة",
+    "ecart_lettres": 0.2
+   }
+  },
+  "C/decoupe/tanwin_02": {
+   "duree_s": 1.84,
+   "crete_dbfs": -17.299999237060547,
+   "ecretage": 0,
+   "rms_dbfs": -31.4,
+   "silence_debut_s": 0.52,
+   "silence_fin_s": 0.66,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 0.64,
+   "asr": {
+    "attendu": "كِتَابًا",
+    "transcrit": "كتابا",
+    "ecart_lettres": 0.0
+   }
+  },
+  "C/isole/tanwin_03": {
+   "duree_s": 1.28,
+   "crete_dbfs": -12.800000190734863,
+   "ecretage": 0,
+   "rms_dbfs": -24.0,
+   "silence_debut_s": 0.52,
+   "silence_fin_s": 0.12,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 0.62,
+   "f0_mediane_hz": 145.2,
+   "similarite_timbre_ref": 0.955,
+   "asr": {
+    "attendu": "كِتَابٍ",
+    "transcrit": "كتاب",
+    "ecart_lettres": 0.0
+   }
+  },
+  "C/decoupe/tanwin_03": {
+   "duree_s": 1.38,
+   "crete_dbfs": -21.200000762939453,
+   "ecretage": 0,
+   "rms_dbfs": -34.9,
+   "silence_debut_s": 0.38,
+   "silence_fin_s": 0.06,
+   "plus_long_silence_interieur_s": 0.26,
+   "parole_s": 0.68,
+   "asr": {
+    "attendu": "كِتَابٍ",
+    "transcrit": "كتابا",
+    "ecart_lettres": 0.25
+   }
+  },
+  "C/serie/chadda": {
+   "duree_s": 1.44,
+   "crete_dbfs": -11.399999618530273,
+   "ecretage": 0,
+   "rms_dbfs": -26.7,
+   "silence_debut_s": 0.06,
+   "silence_fin_s": 0.08,
+   "plus_long_silence_interieur_s": 0.22,
+   "parole_s": 1.08,
+   "decoupage": "réussi"
+  },
+  "C/isole/chadda_01": {
+   "duree_s": 0.8,
+   "crete_dbfs": -12.5,
+   "ecretage": 0,
+   "rms_dbfs": -22.6,
+   "silence_debut_s": 0.34,
+   "silence_fin_s": 0.02,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.44,
+   "f0_mediane_hz": 245.6,
+   "similarite_timbre_ref": 0.987,
+   "asr": {
+    "attendu": "مُعَلِّمٌ",
+    "transcrit": "معلم",
+    "ecart_lettres": 0.0
+   }
+  },
+  "C/decoupe/chadda_01": {
+   "duree_s": 0.66,
+   "crete_dbfs": -16.100000381469727,
+   "ecretage": 0,
+   "rms_dbfs": -27.2,
+   "silence_debut_s": 0.06,
+   "silence_fin_s": 0.1,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.5,
+   "asr": {
+    "attendu": "مُعَلِّمٌ",
+    "transcrit": "معلم",
+    "ecart_lettres": 0.0
+   }
+  },
+  "C/isole/chadda_02": {
+   "duree_s": 1.76,
+   "crete_dbfs": -11.600000381469727,
+   "ecretage": 0,
+   "rms_dbfs": -23.4,
+   "silence_debut_s": 0.9,
+   "silence_fin_s": 0.14,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.72,
+   "f0_mediane_hz": 60.7,
+   "similarite_timbre_ref": 0.902,
+   "asr": {
+    "attendu": "مُدَرِّسٌ",
+    "transcrit": "مدرس",
+    "ecart_lettres": 0.0
+   }
+  },
+  "C/decoupe/chadda_02": {
+   "duree_s": 0.78,
+   "crete_dbfs": -11.399999618530273,
+   "ecretage": 0,
+   "rms_dbfs": -26.3,
+   "silence_debut_s": 0.12,
+   "silence_fin_s": 0.08,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.58,
+   "asr": {
+    "attendu": "مُدَرِّسٌ",
+    "transcrit": "مدرس",
+    "ecart_lettres": 0.0
+   }
+  },
+  "C/serie/solaires": {
+   "duree_s": 2.24,
+   "crete_dbfs": -15.899999618530273,
+   "ecretage": 0,
+   "rms_dbfs": -29.9,
+   "silence_debut_s": 0.12,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.9,
+   "parole_s": 1.18,
+   "decoupage": "réussi"
+  },
+  "C/isole/solaires_01": {
+   "duree_s": 0.8,
+   "crete_dbfs": -15.399999618530273,
+   "ecretage": 0,
+   "rms_dbfs": -30.3,
+   "silence_debut_s": 0.12,
+   "silence_fin_s": 0.04,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.64,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.778,
+   "asr": {
+    "attendu": "الشَّمْسُ",
+    "transcrit": "الشمس",
+    "ecart_lettres": 0.0
+   }
+  },
+  "C/decoupe/solaires_01": {
+   "duree_s": 1.2,
+   "crete_dbfs": -15.899999618530273,
+   "ecretage": 0,
+   "rms_dbfs": -30.1,
+   "silence_debut_s": 0.12,
+   "silence_fin_s": 0.44,
+   "plus_long_silence_interieur_s": 0.0,
+   "parole_s": 0.64,
+   "asr": {
+    "attendu": "الشَّمْسُ",
+    "transcrit": "الشمس",
+    "ecart_lettres": 0.0
+   }
+  },
+  "C/isole/solaires_02": {
+   "duree_s": 0.8,
+   "crete_dbfs": -14.0,
+   "ecretage": 0,
+   "rms_dbfs": -26.0,
+   "silence_debut_s": 0.12,
+   "silence_fin_s": 0.06,
+   "plus_long_silence_interieur_s": 0.04,
+   "parole_s": 0.58,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.954,
+   "asr": {
+    "attendu": "الْقَمَرُ",
+    "transcrit": "القمر",
+    "ecart_lettres": 0.0
+   }
+  },
+  "C/decoupe/solaires_02": {
+   "duree_s": 1.04,
+   "crete_dbfs": -16.299999237060547,
+   "ecretage": 0,
+   "rms_dbfs": -29.7,
+   "silence_debut_s": 0.46,
+   "silence_fin_s": 0.0,
+   "plus_long_silence_interieur_s": 0.04,
+   "parole_s": 0.54,
+   "asr": {
+    "attendu": "الْقَمَرُ",
+    "transcrit": "القمر",
+    "ecart_lettres": 0.0
+   }
+  },
+  "C/serie/phrases": {
+   "duree_s": 6.4,
+   "crete_dbfs": -9.899999618530273,
+   "ecretage": 0,
+   "rms_dbfs": -23.4,
+   "silence_debut_s": 0.06,
+   "silence_fin_s": 0.16,
+   "plus_long_silence_interieur_s": 0.26,
+   "parole_s": 5.34,
+   "decoupage": "réussi"
+  },
+  "C/isole/phrases_01": {
+   "duree_s": 1.6,
+   "crete_dbfs": -12.300000190734863,
+   "ecretage": 0,
+   "rms_dbfs": -25.3,
+   "silence_debut_s": 0.06,
+   "silence_fin_s": 0.06,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 1.44,
+   "f0_mediane_hz": 106.6,
+   "similarite_timbre_ref": 0.972,
+   "asr": {
+    "attendu": "هَذَا كِتَابٌ جَدِيدٌ.",
+    "transcrit": "هذا كتاب جديد",
+    "ecart_lettres": 0.0
+   }
+  },
+  "C/decoupe/phrases_01": {
+   "duree_s": 1.54,
+   "crete_dbfs": -13.300000190734863,
+   "ecretage": 0,
+   "rms_dbfs": -24.0,
+   "silence_debut_s": 0.06,
+   "silence_fin_s": 0.12,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 1.32,
+   "asr": {
+    "attendu": "هَذَا كِتَابٌ جَدِيدٌ.",
+    "transcrit": "هذا كتاب جديد",
+    "ecart_lettres": 0.0
+   }
+  },
+  "C/isole/phrases_02": {
+   "duree_s": 1.76,
+   "crete_dbfs": -11.600000381469727,
+   "ecretage": 0,
+   "rms_dbfs": -23.5,
+   "silence_debut_s": 0.06,
+   "silence_fin_s": 0.1,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 1.58,
+   "f0_mediane_hz": 160.7,
+   "similarite_timbre_ref": 0.995,
+   "asr": {
+    "attendu": "هَذِهِ مَدْرَسَةٌ كَبِيرَةٌ.",
+    "transcrit": "هذه مدرسةٌ كبيرة",
+    "ecart_lettres": 0.0
+   }
+  },
+  "C/decoupe/phrases_02": {
+   "duree_s": 1.85,
+   "crete_dbfs": -10.0,
+   "ecretage": 0,
+   "rms_dbfs": -23.1,
+   "silence_debut_s": 0.12,
+   "silence_fin_s": 0.12,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 1.58,
+   "asr": {
+    "attendu": "هَذِهِ مَدْرَسَةٌ كَبِيرَةٌ.",
+    "transcrit": "هذه مدرسةٌ كبيرة",
+    "ecart_lettres": 0.0
+   }
+  },
+  "C/isole/phrases_03": {
+   "duree_s": 1.12,
+   "crete_dbfs": -13.5,
+   "ecretage": 0,
+   "rms_dbfs": -24.7,
+   "silence_debut_s": 0.12,
+   "silence_fin_s": 0.04,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 0.94,
+   "f0_mediane_hz": 136.3,
+   "similarite_timbre_ref": 0.982,
+   "asr": {
+    "attendu": "أَيْنَ الْكِتَابُ؟",
+    "transcrit": "أين الكتاب؟",
+    "ecart_lettres": 0.0
+   }
+  },
+  "C/decoupe/phrases_03": {
+   "duree_s": 1.25,
+   "crete_dbfs": -12.100000381469727,
+   "ecretage": 0,
+   "rms_dbfs": -22.7,
+   "silence_debut_s": 0.14,
+   "silence_fin_s": 0.12,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 0.94,
+   "asr": {
+    "attendu": "أَيْنَ الْكِتَابُ؟",
+    "transcrit": "أين الكتاب؟",
+    "ecart_lettres": 0.0
+   }
+  },
+  "C/isole/phrases_04": {
+   "duree_s": 1.6,
+   "crete_dbfs": -13.5,
+   "ecretage": 0,
+   "rms_dbfs": -26.3,
+   "silence_debut_s": 0.12,
+   "silence_fin_s": 0.06,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 1.4,
+   "f0_mediane_hz": null,
+   "similarite_timbre_ref": 0.988,
+   "asr": {
+    "attendu": "الْكِتَابُ عَلَى الْمَكْتَبِ.",
+    "transcrit": "الكتاب على المكتب",
+    "ecart_lettres": 0.0
+   }
+  },
+  "C/decoupe/phrases_04": {
+   "duree_s": 1.76,
+   "crete_dbfs": -9.899999618530273,
+   "ecretage": 0,
+   "rms_dbfs": -23.6,
+   "silence_debut_s": 0.12,
+   "silence_fin_s": 0.16,
+   "plus_long_silence_interieur_s": 0.02,
+   "parole_s": 1.46,
+   "asr": {
+    "attendu": "الْكِتَابُ عَلَى الْمَكْتَبِ.",
+    "transcrit": "الكتاب على المكتب",
+    "ecart_lettres": 0.0
+   }
+  }
+ },
+ "voix": {
+  "A": {
+   "reference": {
+    "duree_s": 19.2,
+    "crete_dbfs": -0.10000000149011612,
+    "ecretage": 0,
+    "rms_dbfs": -10.5,
+    "silence_debut_s": 0.0,
+    "silence_fin_s": 0.1,
+    "plus_long_silence_interieur_s": 0.68,
+    "parole_s": 13.58,
+    "f0_mediane_hz": 146.0
+   },
+   "f0_isoles_mediane_hz": 152.3,
+   "f0_isoles_ecart_type_hz": 27.3,
+   "similarite_timbre_min": 0.759,
+   "similarite_timbre_moyenne": 0.933,
+   "ecretages": 0,
+   "silences_interieurs_sup_0_5s": [],
+   "asr_ecart_moyen_mots_phrases": 0.494,
+   "asr_ecart_moyen_decoupe": 0.115,
+   "asr_ecart_reference": 0.0,
+   "calcul_moyen_s": 32.1
+  },
+  "B": {
+   "reference": {
+    "duree_s": 14.08,
+    "crete_dbfs": -0.10000000149011612,
+    "ecretage": 0,
+    "rms_dbfs": -15.0,
+    "silence_debut_s": 0.0,
+    "silence_fin_s": 0.02,
+    "plus_long_silence_interieur_s": 0.32,
+    "parole_s": 12.98,
+    "f0_mediane_hz": 171.7
+   },
+   "f0_isoles_mediane_hz": 147.7,
+   "f0_isoles_ecart_type_hz": 36.8,
+   "similarite_timbre_min": 0.238,
+   "similarite_timbre_moyenne": 0.756,
+   "ecretages": 0,
+   "silences_interieurs_sup_0_5s": [],
+   "asr_ecart_moyen_mots_phrases": 0.208,
+   "asr_ecart_moyen_decoupe": 0.809,
+   "asr_ecart_reference": 0.0,
+   "calcul_moyen_s": 26.3
+  },
+  "C": {
+   "reference": {
+    "duree_s": 15.52,
+    "crete_dbfs": -8.800000190734863,
+    "ecretage": 0,
+    "rms_dbfs": -25.6,
+    "silence_debut_s": 0.0,
+    "silence_fin_s": 0.18,
+    "plus_long_silence_interieur_s": 0.36,
+    "parole_s": 13.34,
+    "f0_mediane_hz": 157.4
+   },
+   "f0_isoles_mediane_hz": 88.1,
+   "f0_isoles_ecart_type_hz": 70.3,
+   "similarite_timbre_min": 0.641,
+   "similarite_timbre_moyenne": 0.879,
+   "ecretages": 0,
+   "silences_interieurs_sup_0_5s": [],
+   "asr_ecart_moyen_mots_phrases": 0.13,
+   "asr_ecart_moyen_decoupe": 0.254,
+   "asr_ecart_reference": 0.0,
+   "calcul_moyen_s": 29.9
+  }
+ }
+}

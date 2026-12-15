@@ -398,3 +398,24 @@ Pas encore exécutés pour MAD-011 : cadrage Astra uniquement. Baseline du diagn
 ### Prochaine action
 
 Astra contre-audite MAD-011 (C1 à C6) sur `main`. Le propriétaire donne son avis sur le timbre (`docs/audits/MAD-011_echantillon/`). MAD-004 (écoute par un arabophone) reste requis avant toute validation des sons. Ne lancer ni B-007, ni MAD-008, ni publication.
+
+---
+
+## MAD-012 — Recherche et conception de la voix arabe définitive (VoxCPM2, VoiceStudio)
+
+- Priorité : P1 · Statut : **À AUDITER** (étude et prototypes livrés ; sélection par le propriétaire attendue) · Responsable actuel : propriétaire (écoute), Astra (audit) · Prochain intervenant : propriétaire, puis Astra.
+- Branche : `main` · Pull Request : aucune · Ordre du propriétaire du 15 décembre 2026 (phases 1 à 5) ; la voix Piper ClArTTS actuelle est rejetée par le propriétaire.
+- Contraintes : aucun son de MADINA modifié, appli inchangée, VoiceStudio non modifié, 1 474 fichiers non générés, rien publié, aucune dépense, aucun envoi à un prestataire ; aucune prononciation déclarée validée par un test automatique.
+
+### Livré
+- Compte rendu : [MAD-012_livraison.md](docs/audits/MAD-012_livraison.md) (étude, méthode, comparaison, recommandation, limites, commandes pour refaire).
+- Voix A, B, C (Voice Design VoxCPM2, `openbmb/VoxCPM2` révision `7936080b…`, seeds 1101, 2202, 3303, 30 étapes, cfg 2,0) : démonstrations `docs/audits/MAD-012_voix/demo_voix_{A,B,C}.wav`, 41 tests isolés, 9 séries et leurs découpes par voix, WAV 48 kHz 24 bits ; page locale `docs/audits/MAD-012_voix/comparer.html` ; `parametres.json`, `mesures.json`.
+- Script reproductible : `work/mad012/voix.py` (`generer`, `analyser`).
+
+### Résultat (mesures automatiques, à confirmer à l'oreille)
+- B écartée (timbre instable, dérapages). A : timbre le plus stable, meilleures découpes (19/22 mots reconnus par Whisper). C : meilleurs isolés (17/22), voyelles longues les plus nettes, mais enregistrement très faible et hauteur variable.
+- Syllabes seules fragiles (modèle instable sous une seconde) : méthode à trouver avant toute production.
+
+### Suite
+- Propriétaire : écouter A et C (puis B si besoin), choisir. Puis MAD-004 : écoute par un arabophone. La production des 1 474 fichiers attend ces deux validations et un nouvel ordre.
+
