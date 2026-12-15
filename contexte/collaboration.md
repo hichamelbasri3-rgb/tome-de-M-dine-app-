@@ -5,7 +5,7 @@
 - Travail et push directement dans `main` ; jamais de force push ; commits `MAD-xxx : …`.
 - Rien publier (page d'essai Claude comprise), aucune dépense, aucun envoi de données à un prestataire sans accord.
 - Ne jamais divulguer l'e-mail ni les données personnelles du propriétaire.
-- Ultra-économie de jetons (`CLAUDE.md`) ; pas de sous-agent.
+- Ultra-économie de jetons (`CLAUDE.md`) ; utiliser ruflo (15 décembre 2026, remplace « pas de sous-agent »).
 - **Fiches de contexte** (14 décembre 2026) : lire `contexte/INDEX.md` puis les seules fiches utiles ; les mettre à jour à chaque étape.
 - Consigne « au-delà de 70 % de la fenêtre de contexte » : perdue lors d'un résumé automatique de la conversation, **à faire reformuler par le propriétaire** puis inscrire ici.
 

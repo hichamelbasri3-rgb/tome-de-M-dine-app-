@@ -35,5 +35,5 @@ Toujours active, jamais retirée. Contrôlée par Astra.
 - Sorties de tests dans des fichiers ; n'afficher que le bilan et les échecs.
 - Code minimal et complet : réutiliser l'existant, aucun ajout non demandé, aucun défaut toléré ; tests et contrôles de `ARCHITECTURE.md` toujours passés.
 - Contexte transféré sur GitHub dès qu'il s'alourdit : fiche de reprise de la tâche en cours (ex. `docs/audits/MAD-009_reprise.md`), commits et push fréquents dans `main`. Après une coupure, relire la fiche plutôt que l'historique.
-- Pas de sous-agent (chacun repart de zéro) ; messages courts au propriétaire.
+- Utiliser ruflo (décision du propriétaire, 15 décembre 2026 : « Dorénavant tu vas utiliser ruflo ») : installé dans le dépôt par `npx ruflo@3.88.0 init` (`.claude/`, `.claude-flow/`, `.mcp.json`, extensions ruflo-mods, ruflo-swarm, ruflo-console, ruflo-protector) ; ses agents et essaims remplacent l'ancienne règle « pas de sous-agent ». Ils restent soumis à l'économie de jetons et à toutes les règles de ce fichier et de `AGENTS.md` ; messages courts au propriétaire.
 - Économiser ne dispense jamais d'une consigne : le travail est fait à la lettre et en entier.

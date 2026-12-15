@@ -56,7 +56,7 @@ You are continuing work from a previous chat. That chat is gone; this file is th
    - lire le strict nécessaire (recherche ciblée) ;
    - sorties de tests dans des fichiers, n'afficher que le bilan ;
    - fiche de reprise tenue à jour (pour MAD-011 : `docs/audits/MAD-011_reprise.md`, si nécessaire) ;
-   - pas de sous-agent ;
+   - utiliser ruflo (décision du 15 décembre 2026 ; remplace « pas de sous-agent ») ;
    - messages courts au propriétaire.
 8. « Tout le contenu de l'application doit être **original**. Des livres, on ne reprend que les notions et les mots. » Ne jamais recopier Coran, hadith, du'a, poésie, ni les phrases d'exemple des livres.
 9. « **Aucune référence de verset dans l'application**. » « Les PDF sources ne vont jamais dans un dépôt public. »

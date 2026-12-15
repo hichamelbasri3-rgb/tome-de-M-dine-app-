@@ -33,6 +33,12 @@ VOIX = {
         'Modern Standard Arabic, precise consonant articulation, carefully pronounced short vowels, long vowels and '
         'grammatical endings. Gentle, confident delivery with a natural teaching rhythm and clean professional '
         'recording quality.')},
+    # Ajoutée à la demande du propriétaire (15 décembre 2026) : voix féminine, littéraire, native, plutôt lente et claire.
+    'D': {'nom': 'Professeure lente et claire', 'seed': 4404, 'description': (
+        'A native Arabic female language teacher in her early thirties, speaking perfect Modern Standard Arabic with '
+        'neutral Fusha pronunciation and no dialectal accent. Clear, warm, gentle mid-range voice. Slow, calm, patient '
+        'and very clear delivery for beginners, carefully articulated consonants, natural short and long vowels, '
+        'distinct grammatical endings. Clean, dry, professional studio recording.')},
 }
 
 REFERENCE = ('مَرْحَبًا بِكُمْ فِي دَرْسٍ جَدِيدٍ مِنْ دُرُوسِ اللُّغَةِ الْعَرَبِيَّةِ. '
@@ -76,7 +82,7 @@ def generer(modele, sortie, voix, etapes, mode='fidele', groupes=None):
     p.update({'modele': 'openbmb/VoxCPM2', 'revision': MODELE_REVISION, 'voxcpm': importlib.metadata.version('voxcpm'),
               'torch': torch.__version__, 'appareil': 'cpu', 'cfg_value': CFG, 'inference_timesteps': etapes, 'retry_badcase': 'oui, 3 essais au plus (défaut de voxcpm)', 'normalize': False, 'denoise': False,
               'mode': mode, 'diction': DICTION if mode == 'consigne' else None, 'frequence': sr, 'format': 'WAV PCM 24 bits mono', 'chargement_s': round(time.time() - t0, 1),
-              'voix': {k: VOIX[k] for k in voix}, 'reference': REFERENCE, 'tests': TESTS})
+              'voix': {**p.get('voix', {}), **{k: VOIX[k] for k in voix}}, 'reference': REFERENCE, 'tests': TESTS})
 
     def un(cle, texte, seed, **kw):
         if os.path.exists(os.path.join(sortie, cle + '.wav')):
