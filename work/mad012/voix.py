@@ -197,6 +197,8 @@ def analyser(sortie, whisper=None):
             cles = [(f'{v}/reference', p['reference'])] + [(f'{v}/isole/{nom_fichier(g, i)}', t) for g, el in p['tests']
                     if g not in ('voyelles', 'proches', 'emphatiques') for i, t in enumerate(el)
                     if os.path.exists(os.path.join(sortie, v, 'isole', nom_fichier(g, i) + '.wav'))]
+            cles += [(f'{v}/decoupe/{nom_fichier(g, i)}', t) for g, el in p['tests'] if g not in ('voyelles', 'proches', 'emphatiques')
+                     for i, t in enumerate(el) if os.path.exists(os.path.join(sortie, v, 'decoupe', nom_fichier(g, i) + '.wav'))]
             for k, x in transcrire(sortie, whisper, cles).items():
                 res['fichiers'].setdefault(k, {})['asr'] = x
         f0s = np.array([x for x in f0s if not np.isnan(x)])
@@ -208,6 +210,8 @@ def analyser(sortie, whisper=None):
                           'silences_interieurs_sup_0_5s': [k for k in res['fichiers'] if k.startswith(v + '/isole') and res['fichiers'][k]['plus_long_silence_interieur_s'] > 0.5],
                           'asr_ecart_moyen_mots_phrases': round(float(np.mean([f['asr']['ecart_lettres'] for k, f in res['fichiers'].items()
                                                                      if k.startswith(v + '/isole') and 'asr' in f])), 3) if whisper else None,
+                          'asr_ecart_moyen_decoupe': round(float(np.mean([f['asr']['ecart_lettres'] for k, f in res['fichiers'].items()
+                                                                     if k.startswith(v + '/decoupe') and 'asr' in f])), 3) if whisper else None,
                           'asr_ecart_reference': res['fichiers'].get(f'{v}/reference', {}).get('asr', {}).get('ecart_lettres'),
                           'calcul_moyen_s': round(float(np.mean([f['calcul_s'] for k, f in p['fichiers'].items() if k.startswith(v + '/')])), 1)}
     json.dump(res, open(os.path.join(sortie, 'mesures.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1, default=float)
