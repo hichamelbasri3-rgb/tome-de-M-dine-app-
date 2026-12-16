@@ -2,7 +2,7 @@
 
 Ne touche ni aux sons de MADINA (app/sons) ni à VoiceStudio. Rien n'est envoyé à un service : modèle local.
 
-  python3 work/mad012/voix.py generer  --modele DOSSIER_VOXCPM2 --sortie DOSSIER [--voix A,B,C] [--etapes 30] [--mode fidele|consigne] [--groupes lettres,…] [--candidats SEED,SEED,…]
+  python3 work/mad012/voix.py generer  --modele DOSSIER_VOXCPM2 --sortie DOSSIER [--voix A,B,C] [--etapes 30] [--mode fidele|consigne] [--groupes lettres,…] [--candidats SEED,SEED,…] [--textes FICHIER.json]
   python3 work/mad012/voix.py choisir  --sortie DOSSIER --whisper DOSSIER_FASTER_WHISPER_LARGE_V3
   python3 work/mad012/voix.py studio   --sortie DOSSIER
   python3 work/mad012/voix.py compter  --sortie DOSSIER
@@ -86,7 +86,10 @@ def ecrire(chemin, wav, sr):
     sf.write(chemin, wav, sr, subtype='PCM_24')  # 24 bits : aucune compression, aucun traitement
 
 
-def generer(modele, sortie, voix, etapes, mode='fidele', groupes=None, candidats=None):
+def generer(modele, sortie, voix, etapes, mode='fidele', groupes=None, candidats=None, textes=None):
+    global TESTS
+    if textes:  # essai sur d'autres textes : JSON [[groupe, [textes…]], …] à la place des tests de la commande
+        TESTS = [(g, e) for g, e in json.load(open(textes, encoding='utf-8'))]
     import importlib.metadata, numpy as np, torch
     from voxcpm import VoxCPM
     os.makedirs(sortie, exist_ok=True)
@@ -399,7 +402,7 @@ if __name__ == '__main__':
     if a and a[0] == 'generer':
         generer(arg('--modele'), arg('--sortie'), arg('--voix', 'A,B,C').split(','), int(arg('--etapes', '30')),
                 arg('--mode', 'fidele'), arg('--groupes') and arg('--groupes').split(','),
-                arg('--candidats') and [int(x) for x in arg('--candidats').split(',')])
+                arg('--candidats') and [int(x) for x in arg('--candidats').split(',')], arg('--textes'))
     elif a and a[0] == 'choisir':
         choisir(arg('--sortie'), arg('--whisper'))
     elif a and a[0] == 'compter':
