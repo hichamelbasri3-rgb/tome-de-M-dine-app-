@@ -1,0 +1,414 @@
+{
+ "fichiers": {
+  "F/reference": {
+   "texte": "(A professional native Arabic female broadcast presenter in her early thirties, the standard voice of a formal Modern Standard Arabic news and documentary channel. Perfect neutral Fusha with no dialectal accent. Clear, smooth, warm and confident mid-range voice. Very steady, even and consistent delivery with constant pitch and volume, measured unhurried pace, every consonant, short vowel, long vowel and grammatical ending pronounced precisely. Close-microphone recording in a professional sound-treated studio, no reverb, no background noise.)مَرْحَبًا بِكُمْ فِي دَرْسٍ جَدِيدٍ مِنْ دُرُوسِ اللُّغَةِ الْعَرَبِيَّةِ. الْيَوْمَ سَنَتَعَلَّمُ بَعْضَ الْحُرُوفِ وَالْكَلِمَاتِ الْجَدِيدَةِ. هَذَا كِتَابٌ، وَهَذَا قَلَمٌ، وَهَذِهِ مَدْرَسَةٌ. الْكِتَابُ عَلَى الْمَكْتَبِ، وَالْقَلَمُ فِي الْحَقِيبَةِ.",
+   "seed": 6606,
+   "duree_s": 17.44,
+   "calcul_s": 143.3
+  },
+  "F/isole/alphabet_01": {
+   "texte": "أَلِفٌ",
+   "seed": 6606,
+   "duree_s": 0.64,
+   "calcul_s": 16.0
+  },
+  "F/isole/alphabet_02": {
+   "texte": "بَاءٌ",
+   "seed": 6606,
+   "duree_s": 0.8,
+   "calcul_s": 17.4
+  },
+  "F/isole/alphabet_03": {
+   "texte": "تَاءٌ",
+   "seed": 6606,
+   "duree_s": 0.8,
+   "calcul_s": 18.7
+  },
+  "F/isole/alphabet_04": {
+   "texte": "ثَاءٌ",
+   "seed": 6607,
+   "duree_s": 1.12,
+   "calcul_s": 22.1
+  },
+  "F/isole/alphabet_05": {
+   "texte": "جِيمٌ",
+   "seed": 6606,
+   "duree_s": 0.8,
+   "calcul_s": 21.0
+  },
+  "F/isole/alphabet_06": {
+   "texte": "حَاءٌ",
+   "seed": 6606,
+   "duree_s": 0.8,
+   "calcul_s": 20.7
+  },
+  "F/isole/alphabet_07": {
+   "texte": "خَاءٌ",
+   "seed": 6606,
+   "duree_s": 0.8,
+   "calcul_s": 20.8
+  },
+  "F/isole/alphabet_08": {
+   "texte": "دَالٌ",
+   "seed": 6606,
+   "duree_s": 0.8,
+   "calcul_s": 19.6
+  },
+  "F/isole/alphabet_09": {
+   "texte": "ذَالٌ",
+   "seed": 6606,
+   "duree_s": 0.64,
+   "calcul_s": 19.4
+  },
+  "F/isole/alphabet_10": {
+   "texte": "رَاءٌ",
+   "seed": 6606,
+   "duree_s": 0.8,
+   "calcul_s": 22.2
+  },
+  "F/isole/alphabet_11": {
+   "texte": "زَايٌ",
+   "seed": 6607,
+   "duree_s": 0.96,
+   "calcul_s": 19.8
+  },
+  "F/isole/alphabet_12": {
+   "texte": "سِينٌ",
+   "seed": 6606,
+   "duree_s": 0.96,
+   "calcul_s": 23.2
+  },
+  "F/isole/alphabet_13": {
+   "texte": "شِينٌ",
+   "seed": 6606,
+   "duree_s": 0.96,
+   "calcul_s": 20.6
+  },
+  "F/isole/alphabet_14": {
+   "texte": "صَادٌ",
+   "seed": 6606,
+   "duree_s": 0.96,
+   "calcul_s": 19.8
+  },
+  "F/isole/alphabet_15": {
+   "texte": "ضَادٌ",
+   "seed": 6606,
+   "duree_s": 0.96,
+   "calcul_s": 20.6
+  },
+  "F/isole/alphabet_16": {
+   "texte": "طَاءٌ",
+   "seed": 6606,
+   "duree_s": 0.8,
+   "calcul_s": 22.3
+  },
+  "F/isole/alphabet_17": {
+   "texte": "ظَاءٌ",
+   "seed": 6606,
+   "duree_s": 0.96,
+   "calcul_s": 22.2
+  },
+  "F/isole/alphabet_18": {
+   "texte": "عَيْنٌ",
+   "seed": 6606,
+   "duree_s": 0.8,
+   "calcul_s": 19.6
+  },
+  "F/isole/alphabet_19": {
+   "texte": "غَيْنٌ",
+   "seed": 6606,
+   "duree_s": 0.96,
+   "calcul_s": 20.8
+  },
+  "F/isole/alphabet_20": {
+   "texte": "فَاءٌ",
+   "seed": 6606,
+   "duree_s": 0.8,
+   "calcul_s": 20.5
+  },
+  "F/isole/alphabet_21": {
+   "texte": "قَافٌ",
+   "seed": 6606,
+   "duree_s": 0.64,
+   "calcul_s": 20.0
+  },
+  "F/isole/alphabet_22": {
+   "texte": "كَافٌ",
+   "seed": 6606,
+   "duree_s": 0.64,
+   "calcul_s": 19.4
+  },
+  "F/isole/alphabet_23": {
+   "texte": "لَامٌ",
+   "seed": 6606,
+   "duree_s": 0.64,
+   "calcul_s": 19.3
+  },
+  "F/isole/alphabet_24": {
+   "texte": "مِيمٌ",
+   "seed": 6606,
+   "duree_s": 0.8,
+   "calcul_s": 21.1
+  },
+  "F/isole/alphabet_25": {
+   "texte": "نُونٌ",
+   "seed": 6606,
+   "duree_s": 0.8,
+   "calcul_s": 21.5
+  },
+  "F/isole/alphabet_26": {
+   "texte": "هَاءٌ",
+   "seed": 6606,
+   "duree_s": 0.96,
+   "calcul_s": 24.7
+  },
+  "F/isole/alphabet_27": {
+   "texte": "وَاوٌ",
+   "seed": 6606,
+   "duree_s": 0.8,
+   "calcul_s": 19.9
+  },
+  "F/isole/alphabet_28": {
+   "texte": "يَاءٌ",
+   "seed": 6606,
+   "duree_s": 0.8,
+   "calcul_s": 25.1
+  },
+  "F/isole/alphabet_29": {
+   "texte": "هَمْزَةٌ",
+   "seed": 6606,
+   "duree_s": 0.8,
+   "calcul_s": 21.1
+  },
+  "F/isole/mots_01": {
+   "texte": "بَيْتٌ",
+   "seed": 6606,
+   "duree_s": 0.64,
+   "calcul_s": 16.1
+  },
+  "F/isole/mots_02": {
+   "texte": "حَقِيبَةٌ",
+   "seed": 6606,
+   "duree_s": 1.12,
+   "calcul_s": 21.0
+  },
+  "F/isole/mots_03": {
+   "texte": "دَفْتَرٌ",
+   "seed": 6606,
+   "duree_s": 0.8,
+   "calcul_s": 22.0
+  },
+  "F/isole/mots_04": {
+   "texte": "مُدَرِّسٌ",
+   "seed": 6606,
+   "duree_s": 1.12,
+   "calcul_s": 21.5
+  },
+  "F/isole/mots_05": {
+   "texte": "مَسْجِدٌ",
+   "seed": 6606,
+   "duree_s": 0.96,
+   "calcul_s": 19.0
+  },
+  "F/isole/mots_06": {
+   "texte": "رَجُلٌ",
+   "seed": 6606,
+   "duree_s": 0.96,
+   "calcul_s": 19.2
+  },
+  "F/isole/mots_07": {
+   "texte": "خَرَجَ",
+   "seed": 6606,
+   "duree_s": 1.12,
+   "calcul_s": 19.5
+  },
+  "F/isole/mots_08": {
+   "texte": "ذَهَبَ",
+   "seed": 6606,
+   "duree_s": 0.64,
+   "calcul_s": 16.8
+  },
+  "F/isole/mots_09": {
+   "texte": "صَغِيرٌ",
+   "seed": 6606,
+   "duree_s": 1.12,
+   "calcul_s": 22.1
+  },
+  "F/isole/mots_10": {
+   "texte": "ضَعِيفٌ",
+   "seed": 6606,
+   "duree_s": 0.96,
+   "calcul_s": 21.3
+  },
+  "F/isole/mots_11": {
+   "texte": "طَوِيلٌ",
+   "seed": 6606,
+   "duree_s": 0.96,
+   "calcul_s": 20.7
+  },
+  "F/isole/mots_12": {
+   "texte": "الطَّبِيبُ",
+   "seed": 6606,
+   "duree_s": 1.12,
+   "calcul_s": 21.5
+  },
+  "F/isole/mots_13": {
+   "texte": "غُرْفَةٌ",
+   "seed": 6606,
+   "duree_s": 0.64,
+   "calcul_s": 16.2
+  },
+  "F/isole/mots_14": {
+   "texte": "قَلَمٌ",
+   "seed": 6606,
+   "duree_s": 0.8,
+   "calcul_s": 19.8
+  },
+  "F/isole/mots_15": {
+   "texte": "مَكْتَبٌ",
+   "seed": 6606,
+   "duree_s": 0.64,
+   "calcul_s": 17.5
+  },
+  "F/isole/mots_16": {
+   "texte": "لُغَةٌ",
+   "seed": 6606,
+   "duree_s": 0.96,
+   "calcul_s": 20.1
+  },
+  "F/isole/mots_17": {
+   "texte": "مَرِيضٌ",
+   "seed": 6606,
+   "duree_s": 0.8,
+   "calcul_s": 19.6
+  },
+  "F/isole/mots_18": {
+   "texte": "صَدِيقٌ",
+   "seed": 6606,
+   "duree_s": 1.28,
+   "calcul_s": 24.5
+  },
+  "F/isole/mots_19": {
+   "texte": "أَيْنَ",
+   "seed": 6606,
+   "duree_s": 0.64,
+   "calcul_s": 18.5
+  },
+  "F/isole/mots_20": {
+   "texte": "الشَّمْسُ",
+   "seed": 6606,
+   "duree_s": 0.8,
+   "calcul_s": 18.2
+  },
+  "F/isole/mots_21": {
+   "texte": "عِنْدَ",
+   "seed": 6606,
+   "duree_s": 0.64,
+   "calcul_s": 17.1
+  },
+  "F/isole/mots_22": {
+   "texte": "سَأَلَ",
+   "seed": 6606,
+   "duree_s": 0.64,
+   "calcul_s": 18.6
+  },
+  "F/serie/alphabet": {
+   "texte": "أَلِفٌ. بَاءٌ. تَاءٌ. ثَاءٌ. جِيمٌ. حَاءٌ. خَاءٌ. دَالٌ. ذَالٌ. رَاءٌ. زَايٌ. سِينٌ. شِينٌ. صَادٌ. ضَادٌ. طَاءٌ. ظَاءٌ. عَيْنٌ. غَيْنٌ. فَاءٌ. قَافٌ. كَافٌ. لَامٌ. مِيمٌ. نُونٌ. هَاءٌ. وَاوٌ. يَاءٌ. هَمْزَةٌ.",
+   "seed": 6606,
+   "duree_s": 25.12,
+   "calcul_s": 224.8
+  },
+  "F/serie/mots": {
+   "texte": "بَيْتٌ. حَقِيبَةٌ. دَفْتَرٌ. مُدَرِّسٌ. مَسْجِدٌ. رَجُلٌ. خَرَجَ. ذَهَبَ. صَغِيرٌ. ضَعِيفٌ. طَوِيلٌ. الطَّبِيبُ. غُرْفَةٌ. قَلَمٌ. مَكْتَبٌ. لُغَةٌ. مَرِيضٌ. صَدِيقٌ. أَيْنَ. الشَّمْسُ. عِنْدَ. سَأَلَ.",
+   "seed": 6606,
+   "duree_s": 19.84,
+   "calcul_s": 186.3
+  }
+ },
+ "voix": {
+  "F": {
+   "nom": "Présentatrice studio",
+   "seed": 6606,
+   "description": "A professional native Arabic female broadcast presenter in her early thirties, the standard voice of a formal Modern Standard Arabic news and documentary channel. Perfect neutral Fusha with no dialectal accent. Clear, smooth, warm and confident mid-range voice. Very steady, even and consistent delivery with constant pitch and volume, measured unhurried pace, every consonant, short vowel, long vowel and grammatical ending pronounced precisely. Close-microphone recording in a professional sound-treated studio, no reverb, no background noise."
+  }
+ },
+ "modele": "openbmb/VoxCPM2",
+ "revision": "7936080b41163874f38610f46f438e2c0757f9fd",
+ "voxcpm": "2.0.3",
+ "torch": "2.15.0+cpu",
+ "appareil": "cpu",
+ "cfg_value": 2.0,
+ "inference_timesteps": 30,
+ "retry_badcase": "oui, 3 essais au plus (défaut de voxcpm)",
+ "normalize": false,
+ "denoise": false,
+ "mode": "fidele",
+ "diction": null,
+ "frequence": 48000,
+ "format": "WAV PCM 24 bits mono",
+ "chargement_s": 15.9,
+ "reference": "مَرْحَبًا بِكُمْ فِي دَرْسٍ جَدِيدٍ مِنْ دُرُوسِ اللُّغَةِ الْعَرَبِيَّةِ. الْيَوْمَ سَنَتَعَلَّمُ بَعْضَ الْحُرُوفِ وَالْكَلِمَاتِ الْجَدِيدَةِ. هَذَا كِتَابٌ، وَهَذَا قَلَمٌ، وَهَذِهِ مَدْرَسَةٌ. الْكِتَابُ عَلَى الْمَكْتَبِ، وَالْقَلَمُ فِي الْحَقِيبَةِ.",
+ "tests": [
+  [
+   "alphabet",
+   [
+    "أَلِفٌ",
+    "بَاءٌ",
+    "تَاءٌ",
+    "ثَاءٌ",
+    "جِيمٌ",
+    "حَاءٌ",
+    "خَاءٌ",
+    "دَالٌ",
+    "ذَالٌ",
+    "رَاءٌ",
+    "زَايٌ",
+    "سِينٌ",
+    "شِينٌ",
+    "صَادٌ",
+    "ضَادٌ",
+    "طَاءٌ",
+    "ظَاءٌ",
+    "عَيْنٌ",
+    "غَيْنٌ",
+    "فَاءٌ",
+    "قَافٌ",
+    "كَافٌ",
+    "لَامٌ",
+    "مِيمٌ",
+    "نُونٌ",
+    "هَاءٌ",
+    "وَاوٌ",
+    "يَاءٌ",
+    "هَمْزَةٌ"
+   ]
+  ],
+  [
+   "mots",
+   [
+    "بَيْتٌ",
+    "حَقِيبَةٌ",
+    "دَفْتَرٌ",
+    "مُدَرِّسٌ",
+    "مَسْجِدٌ",
+    "رَجُلٌ",
+    "خَرَجَ",
+    "ذَهَبَ",
+    "صَغِيرٌ",
+    "ضَعِيفٌ",
+    "طَوِيلٌ",
+    "الطَّبِيبُ",
+    "غُرْفَةٌ",
+    "قَلَمٌ",
+    "مَكْتَبٌ",
+    "لُغَةٌ",
+    "مَرِيضٌ",
+    "صَدِيقٌ",
+    "أَيْنَ",
+    "الشَّمْسُ",
+    "عِنْدَ",
+    "سَأَلَ"
+   ]
+  ]
+ ]
+}

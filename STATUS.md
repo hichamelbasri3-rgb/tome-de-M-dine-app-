@@ -27,7 +27,7 @@
 - Hors ligne, profil local, sauvegarde et restauration, rappels par agenda.
 
 ## Tâches actives
-- **MAD-012 — À AUDITER** : voix Piper rejetée par le propriétaire ; six voix VoxCPM2 ([livraison](docs/audits/MAD-012_livraison.md)) ; B écartée ; E (homme) et F (femme), voix « studio » demandées le 16 décembre, à écouter d'abord, puis A, C, D ; versions studio à niveau commun.
+- **MAD-012 — À AUDITER** : voix Piper rejetée par le propriétaire ; six voix VoxCPM2 ([livraison](docs/audits/MAD-012_livraison.md)) ; B écartée ; E (homme) et F (femme), voix « studio » demandées le 16 décembre ; F jugée bien par le propriétaire, essai F sur l'alphabet et 22 mots de l'appli livré (`MAD-012_voix/essai_F/`), décision attendue.
 - **MAD-011 — À AUDITER** : Astra ; [livraison](docs/audits/MAD-011_livraison.md), inventaire et couverture dans `docs/audits/`.
 - MAD-009/010 : corrections des quatre points À AUDITER par Astra.
 
@@ -48,4 +48,4 @@
 ## Blocages
 - B-007 et suite : attendre l'audit et la validation de MAD-011 ; MAD-004 et MAD-005 restent distincts.
 ## Prochain intervenant et action exacte
-Propriétaire : écouter (E et F studio d'abord) et choisir une voix MAD-012. Astra : audit de MAD-012 (`docs/audits/MAD-012_livraison.md`) et contre-audit de MAD-011. Pas de publication, dépense ou nouvelle leçon.
+Propriétaire : écouter l'essai F (alphabet, mots) et décider si l'on poursuit avec F. Astra : audit de MAD-012 (`docs/audits/MAD-012_livraison.md`) et contre-audit de MAD-011. Pas de publication, dépense ou nouvelle leçon.

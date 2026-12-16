@@ -6,6 +6,7 @@ Du plus récent au plus ancien. Détails et preuves dans `docs/`.
 - Demande du propriétaire : voix plus professionnelle, son studio, plus standardisée. Voix E (présentateur) et F (présentatrice), référence choisie parmi 4 seeds (Whisper exact, hauteur la plus régulière), 41 tests et 9 séries chacune.
 - Traitement studio en copie (`docs/audits/MAD-012_voix/studio/`) : niveau commun, coupe-bas, compression douce, crête −1 dBFS, aucun étirement (vérifié). Découpage des séries rendu insensible à un clic initial ; comptage des mots reconnus scripté.
 - E : la plus uniforme ; F : hauteur la plus régulière ; toutes deux dosent mal brève et longue d'après les mesures. Choix à l'oreille attendu.
+- Le propriétaire trouve F bien : essai F sur les 29 noms de lettres et 22 mots de l'appli (`docs/audits/MAD-012_voix/essai_F/`, MP3 d'écoute) ; 2 lettres reprises avec la seed 6607 ; options `--textes` et `--seed` ; le traitement studio couvre aussi les séries.
 
 ## 15 décembre 2026 : MAD-012, trois voix candidates VoxCPM2 (étude, aucun son de l'appli changé)
 - VoxCPM2 (`openbmb/VoxCPM2`, révision épinglée par VoiceStudio) lancé en local sur processeur (pas de carte graphique), 30 étapes ; voix A, B, C par Voice Design, chacune clonée de sa propre référence pour 41 tests isolés et 9 séries découpées.

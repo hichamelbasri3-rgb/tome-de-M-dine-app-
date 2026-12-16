@@ -131,7 +131,7 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 ## 10. Work state
 | Item | Status | Version / location | Notes |
 |---|---|---|---|
-| MAD-012 | À AUDITER | `main` | six voix VoxCPM2 (`docs/audits/MAD-012_livraison.md`) ; E (homme) et F (femme) « studio » du 16 décembre à écouter d'abord, puis A, C, D ; versions studio dans `MAD-012_voix/studio/` ; B écartée ; propriétaire choisit |
+| MAD-012 | À AUDITER | `main` | six voix VoxCPM2 (`docs/audits/MAD-012_livraison.md`) ; E (homme) et F (femme) « studio » du 16 décembre ; F jugée bien ; essai F alphabet + 22 mots dans `MAD-012_voix/essai_F/` ; propriétaire décide s'il poursuit avec F |
 | MAD-011 | À AUDITER | `main` | Astra contre-audite ; voix Piper rejetée par le propriétaire (MAD-012) |
 | MAD-001, MAD-002 | VALIDÉ | `TASKS.md` | ne pas y toucher |
 | MAD-009, MAD-010 | À AUDITER | `5bd85c7` | contre-audit d'Astra attendu |

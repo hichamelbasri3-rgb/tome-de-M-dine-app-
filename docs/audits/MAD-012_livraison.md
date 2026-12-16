@@ -91,6 +91,30 @@ Lecture E et F :
 - Le traitement studio rend le niveau identique d'un fichier à l'autre et d'une voix à l'autre. Il ne change ni la prononciation, ni le timbre, ni les durées.
 - Correction du découpage (16 décembre) : un clic de moins de 50 ms au début des séries de E décalait tous les morceaux d'un rang. Ces clics sont désormais ignorés, au début du fichier seulement, et les résultats de A à D sont inchangés.
 
+### 4 ter. Essai de la voix F sur l'alphabet et des mots de l'appli (16 décembre 2026)
+- Le propriétaire trouve **F** « bien » et demande l'alphabet et des mots du cours avant de décider.
+- **Textes, pris dans l'appli** (`app/content/fr/alphabet.json`, `essai_F/textes.json`) :
+  - les 29 noms de lettres (`nom_ar`, de أَلِفٌ à هَمْزَةٌ) ;
+  - 22 mots des fiches, choisis pour les sons difficiles (emphatiques, ع/غ, ح/خ, chadda, solaires, hamza).
+- **Mêmes réglages que F** (seed 6606, référence `F/reference.wav`, 30 étapes, clonage fidèle) : récitation d'un trait (série) et chaque élément seul ; traitement studio.
+- **À écouter** :
+  - `essai_F/F_alphabet_recite.mp3` (25,6 s) et `F_alphabet_un_par_un.mp3` (prises isolées mises bout à bout, 0,5 s entre elles) ;
+  - `F_mots_recites.mp3` et `F_mots_un_par_un.mp3`.
+  - Ce sont des MP3 d'écoute ; les originaux WAV 48 kHz 24 bits sont dans `essai_F/F/` et `essai_F/studio/F/`.
+- **Résultats**
+  - Les deux récitations d'un trait sont complètes et dans l'ordre (contrôle Whisper par morceaux).
+  - Deux lettres seules étaient ratées et ont été **reprises avec la seed 6607**, notée dans `parametres.json` ; les prises ratées sont gardées dans `essai_F/ratees/` :
+    - ثَاءٌ (1,9 s avec des syllabes en trop) ;
+    - زَايٌ (7,4 s de texte inventé).
+  - Mots seuls : 20/22 reconnus. Lettres seules : la plupart reconnues, souvent avec un tanwin entendu (« ون »).
+  - **Doutes à écouter** :
+    - lettres : عَيْنٌ (Whisper « أين », ع non entendu), كَافٌ (« أس »), حَاءٌ (« تاب »), خَاءٌ (« خ »), ظَاءٌ (« ضاء »), ثَاءٌ reprise (« ساقن ») ;
+    - mots : قَلَمٌ (« ألم »), عِنْدَ (« أنجل »), خَرَجَ (« آخر وجه »).
+  - Whisper se trompe souvent sur un mot très court : ces doutes ne sont pas des fautes établies.
+- **Limites**
+  - Les lettres isolées sont courtes (0,6 à 1 s de fichier) : débit vif pour un débutant.
+  - Le découpage automatique d'une longue série ne fonctionne pas : les pauses entre les noms sont trop courtes. Pour l'appli, il faudrait donc générer chaque élément seul et refaire les prises ratées.
+
 ## 5. Recommandation (provisoire, à confirmer à l'oreille)
 0. **Mise à jour du 16 décembre** : pour la demande « professionnelle, studio, standardisée », écouter d'abord **E studio** (homme, la plus uniforme) et **F studio** (femme, hauteur la plus régulière), puis **A studio** pour comparer. Pour E et F, écouter surtout les voyelles (بَ/بَا, بِ/بِي, بُ/بُو) : leurs mesures montrent des brèves trop longues. Le traitement studio s'applique à la voix choisie, quelle qu'elle soit.
 1. **Écouter A, C et D** ; B est écartée par les mesures. Pour D, écouter surtout les voyelles (بَ/بَا, بِ/بِي, بُ/بُو).

@@ -420,5 +420,6 @@ Astra contre-audite MAD-011 (C1 à C6) sur `main`. Le propriétaire donne son av
 - Syllabes seules fragiles (modèle instable sous une seconde) : méthode à trouver avant toute production.
 
 ### Suite
-- Propriétaire : écouter E studio et F studio, puis A, C, D (versions studio), choisir. Puis MAD-004 : écoute par un arabophone. La production des 1 474 fichiers attend ces deux validations et un nouvel ordre.
+- 16 décembre 2026 : le propriétaire trouve F bien ; essai F sur les 29 noms de lettres et 22 mots de l'appli (`docs/audits/MAD-012_voix/essai_F/`, compte rendu section 4 ter) : récitations complètes, 2 lettres reprises (seed 6607), doutes à écouter (ع, ك, ح, خ, ظ, ق).
+- Propriétaire : écouter l'essai F (alphabet et mots) et décider si l'on poursuit avec F. Puis MAD-004 : écoute par un arabophone. La production des 1 474 fichiers attend ces deux validations et un nouvel ordre.
 

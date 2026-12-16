@@ -33,4 +33,4 @@
 ## État (15 décembre 2026)
 - 1 474 cibles, 1 474 fichiers (17 Mo), 61 exclusions justifiées ; 0 écouté ni approuvé par un humain.
 - Page d'essai Claude : sons regroupés dans un seul fichier (limite de 512 fichiers), lus par `work/page_essai/essai-sons.js` ; hors ligne absent dans cette page (pas de service worker).
-- Timbre Piper rejeté ; choix entre les voix MAD-012 attendu (E et F studio à écouter d'abord). MAD-011 À AUDITER.
+- Timbre Piper rejeté ; F jugée bien par le propriétaire (16 décembre 2026), essai F sur l'alphabet et 22 mots livré (`MAD-012_voix/essai_F/`) ; décision attendue. Prises ratées repérées par la durée, refaites avec une seed notée (`--seed`). MAD-011 À AUDITER.
