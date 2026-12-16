@@ -178,11 +178,12 @@ def decouper(wav, sr, n):
     trame = int(0.01 * sr); k = len(wav) // trame
     db = 20 * np.log10(np.sqrt(np.mean(wav[:k * trame].reshape(k, trame) ** 2, axis=1)) + 1e-12)
     actif = db > db.max() - 35
-    i = 0  # un clic de moins de 50 ms n'est pas de la parole (sinon le découpage est décalé d'un rang : voix E)
+    i = 0  # clics de moins de 50 ms avant la première parole : ignorés (sinon découpage décalé d'un rang, voix E)
     while i < k:
         j = i
         while j < k and actif[j] == actif[i]: j += 1
-        if actif[i] and j - i < 5: actif[i:j] = False
+        if actif[i] and j - i >= 5: break
+        actif[i:j] = False
         i = j
     trous, i = [], 0
     while i < k:
