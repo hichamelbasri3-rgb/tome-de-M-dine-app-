@@ -43,7 +43,7 @@ VOIX = {
         'distinct grammatical endings. Clean, dry, professional studio recording.')},
     # Ajoutées à la demande du propriétaire (16 décembre 2026) : voix plus professionnelles, son de studio, très uniformes.
     # La seed est celle de la référence retenue parmi les candidates (commande `generer --candidats`, voir MAD-012_livraison.md).
-    'E': {'nom': 'Présentateur studio', 'seed': 5505, 'description': (
+    'E': {'nom': 'Présentateur studio', 'seed': 5525, 'description': (
         'A professional native Arabic male broadcast presenter in his late thirties, the standard voice of a formal '
         'Modern Standard Arabic news and documentary channel. Perfect neutral Fusha with no dialectal accent. Deep, '
         'smooth, warm and authoritative voice. Very steady, even and consistent delivery with constant pitch and volume, '
