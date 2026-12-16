@@ -5,13 +5,14 @@ Ne touche ni aux sons de MADINA (app/sons) ni à VoiceStudio. Rien n'est envoyé
   python3 work/mad012/voix.py generer  --modele DOSSIER_VOXCPM2 --sortie DOSSIER [--voix A,B,C] [--etapes 30] [--mode fidele|consigne] [--groupes lettres,…] [--candidats SEED,SEED,…]
   python3 work/mad012/voix.py choisir  --sortie DOSSIER --whisper DOSSIER_FASTER_WHISPER_LARGE_V3
   python3 work/mad012/voix.py studio   --sortie DOSSIER
+  python3 work/mad012/voix.py compter  --sortie DOSSIER
   python3 work/mad012/voix.py analyser --sortie DOSSIER [--whisper DOSSIER_FASTER_WHISPER_LARGE_V3]
 
 generer : pour chaque voix, 1) référence par Voice Design (description + seed), 2) chaque test isolé, en clonage
 « ultime » de sa propre référence (même timbre), 3) chaque groupe en série, puis découpé aux silences.
 Tous les paramètres sont écrits dans DOSSIER/parametres.json ; WAV 48 kHz, 24 bits, sans traitement.
 """
-import json, os, sys, time
+import json, os, re, sys, time
 
 MODELE_REVISION = '7936080b41163874f38610f46f438e2c0757f9fd'  # openbmb/VoxCPM2, révision épinglée par VoiceStudio
 CFG = 2.0
@@ -177,6 +178,12 @@ def decouper(wav, sr, n):
     trame = int(0.01 * sr); k = len(wav) // trame
     db = 20 * np.log10(np.sqrt(np.mean(wav[:k * trame].reshape(k, trame) ** 2, axis=1)) + 1e-12)
     actif = db > db.max() - 35
+    i = 0  # un clic de moins de 50 ms n'est pas de la parole (sinon le découpage est décalé d'un rang : voix E)
+    while i < k:
+        j = i
+        while j < k and actif[j] == actif[i]: j += 1
+        if actif[i] and j - i < 5: actif[i:j] = False
+        i = j
     trous, i = [], 0
     while i < k:
         if not actif[i]:
@@ -303,6 +310,24 @@ def studio(sortie, cible=-20.0):
     print(json.dumps(resume, indent=1))
 
 
+def reconnu(attendu, transcrit):
+    """Lettres transcrites = lettres attendues ; un tanwin entendu (« ون » ou « ن » final) est accepté."""
+    a, b = squelette(attendu), squelette(transcrit)
+    return b == a or re.sub('(ون|ن)$', '', b) == a
+
+
+def compter(sortie):
+    """Ajoute à mesures.json, par voix, le nombre de mots et phrases reconnus (22), isolés et découpés de la série."""
+    chemin = os.path.join(sortie, 'mesures.json')
+    res = json.load(open(chemin, encoding='utf-8'))
+    f = res['fichiers']
+    for v in res['voix']:
+        for t in ('isole', 'decoupe'):
+            res['voix'][v][f'reconnus_{t}'] = sum(reconnu(f[k]['asr']['attendu'], f[k]['asr']['transcrit']) for k in f if k.startswith(f'{v}/{t}/') and 'asr' in f[k])
+        print(v, res['voix'][v]['reconnus_isole'], res['voix'][v]['reconnus_decoupe'])
+    json.dump(res, open(chemin, 'w', encoding='utf-8'), ensure_ascii=False, indent=1, default=float)
+
+
 def squelette(t):
     """Lettres seules (sans voyelles, ponctuation ni variantes d'alif) : Whisper n'écrit pas les harakat."""
     import re, unicodedata
@@ -376,6 +401,8 @@ if __name__ == '__main__':
                 arg('--candidats') and [int(x) for x in arg('--candidats').split(',')])
     elif a and a[0] == 'choisir':
         choisir(arg('--sortie'), arg('--whisper'))
+    elif a and a[0] == 'compter':
+        compter(arg('--sortie'))
     elif a and a[0] == 'studio':
         studio(arg('--sortie'))
     elif a and a[0] == 'analyser':
