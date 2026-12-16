@@ -1,6 +1,6 @@
 # STATUS : état de MADINA
 
-- Dernière mise à jour : 15 décembre 2026 (Claude Code, MAD-012 livré : trois voix candidates VoxCPM2, À AUDITER).
+- Dernière mise à jour : 16 décembre 2026 (Claude Code, MAD-012 complété : voix studio E et F, traitement studio, À AUDITER).
 - Version : V4 généralisée (G1 à G6), MAD-001, MAD-009, MAD-010, MAD-011 ; service worker `mam-2026-12-14-mad011-2`.
 - Branche commune pour le développement et les audits : `main`.
 - Dernier commit fonctionnel : voir `git log` (MAD-011, après `3f99b05`).
@@ -27,7 +27,7 @@
 - Hors ligne, profil local, sauvegarde et restauration, rappels par agenda.
 
 ## Tâches actives
-- **MAD-012 — À AUDITER** : voix Piper rejetée par le propriétaire ; trois voix VoxCPM2 à écouter ([livraison](docs/audits/MAD-012_livraison.md)) ; B écartée par les mesures ; A, C et D (féminine) à départager à l'oreille.
+- **MAD-012 — À AUDITER** : voix Piper rejetée par le propriétaire ; six voix VoxCPM2 ([livraison](docs/audits/MAD-012_livraison.md)) ; B écartée ; E (homme) et F (femme), voix « studio » demandées le 16 décembre, à écouter d'abord, puis A, C, D ; versions studio à niveau commun.
 - **MAD-011 — À AUDITER** : Astra ; [livraison](docs/audits/MAD-011_livraison.md), inventaire et couverture dans `docs/audits/`.
 - MAD-009/010 : corrections des quatre points À AUDITER par Astra.
 
@@ -48,4 +48,4 @@
 ## Blocages
 - B-007 et suite : attendre l'audit et la validation de MAD-011 ; MAD-004 et MAD-005 restent distincts.
 ## Prochain intervenant et action exacte
-Propriétaire : écouter et choisir une voix MAD-012. Astra : audit de MAD-012 (`docs/audits/MAD-012_livraison.md`) et contre-audit de MAD-011. Pas de publication, dépense ou nouvelle leçon.
+Propriétaire : écouter (E et F studio d'abord) et choisir une voix MAD-012. Astra : audit de MAD-012 (`docs/audits/MAD-012_livraison.md`) et contre-audit de MAD-011. Pas de publication, dépense ou nouvelle leçon.

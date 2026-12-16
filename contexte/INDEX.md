@@ -20,4 +20,4 @@ Une fiche dit ce qui est propre au sujet (règles, fichiers, commandes, pièges,
 ## Fiches
 - [audio.md](audio.md) · [seances.md](seances.md) · [alphabet.md](alphabet.md) · [revision.md](revision.md) · [hors-ligne.md](hors-ligne.md) · [tests.md](tests.md) · [collaboration.md](collaboration.md)
 
-Dernière mise à jour : 15 décembre 2026 (fiche audio : voix MAD-012).
+Dernière mise à jour : 16 décembre 2026 (fiche audio : voix studio E et F, MAD-012).

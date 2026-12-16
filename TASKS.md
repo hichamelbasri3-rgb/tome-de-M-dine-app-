@@ -410,13 +410,15 @@ Astra contre-audite MAD-011 (C1 à C6) sur `main`. Le propriétaire donne son av
 ### Livré
 - Compte rendu : [MAD-012_livraison.md](docs/audits/MAD-012_livraison.md) (étude, méthode, comparaison, recommandation, limites, commandes pour refaire).
 - Voix A, B, C (Voice Design VoxCPM2, `openbmb/VoxCPM2` révision `7936080b…`, seeds 1101, 2202, 3303, 30 étapes, cfg 2,0) : démonstrations `docs/audits/MAD-012_voix/demo_voix_{A,B,C}.wav`, 41 tests isolés, 9 séries et leurs découpes par voix, WAV 48 kHz 24 bits ; page locale `docs/audits/MAD-012_voix/comparer.html` ; `parametres.json`, `mesures.json`.
-- Script reproductible : `work/mad012/voix.py` (`generer`, `analyser`).
+- Script reproductible : `work/mad012/voix.py` (`generer`, `analyser`, `choisir`, `studio`, `compter`).
+- 16 décembre 2026 (demande du propriétaire : voix plus professionnelle, son studio, plus standardisée) : voix E (présentateur, seed 5525) et F (présentatrice, seed 6606), référence choisie parmi 4 seeds chacune ; traitement studio (copie `studio/` : niveau commun, coupe-bas, compression douce, sans étirement vérifié) pour A, C, D, E, F ; démonstrations `demo_voix_{E,F}.wav` et `demo_voix_{A,C,D,E,F}_studio.wav` ; page à 6 voix (697 lecteurs).
 
 ### Résultat (mesures automatiques, à confirmer à l'oreille)
+- Voix E : la plus uniforme (timbre 0,95, 19/22 isolés reconnus), mais brèves trop longues (بُ plus long que بُو), séries moins bien découpées (6/9), غَ isolé raté. Voix F : hauteur la plus régulière (phrases 202 à 204 Hz), timbre 0,94, mais بِ/بِي et بُ/بُو mal distingués, ضَ isolé raté. Studio : écart de niveau entre fichiers ramené de 0,8 à 2,9 dB à 0 à 0,4 dB.
 - Voix D (féminine, ajoutée à la demande du propriétaire, seed 4404) : phrases exactes, 18/22 en découpe, mais brève et longue presque indistinctes.
 - B écartée (timbre instable, dérapages). A : timbre le plus stable, meilleures découpes (19/22 mots reconnus par Whisper). C : meilleurs isolés (17/22), voyelles longues les plus nettes, mais enregistrement très faible et hauteur variable.
 - Syllabes seules fragiles (modèle instable sous une seconde) : méthode à trouver avant toute production.
 
 ### Suite
-- Propriétaire : écouter A, C et D (B si besoin), choisir. Puis MAD-004 : écoute par un arabophone. La production des 1 474 fichiers attend ces deux validations et un nouvel ordre.
+- Propriétaire : écouter E studio et F studio, puis A, C, D (versions studio), choisir. Puis MAD-004 : écoute par un arabophone. La production des 1 474 fichiers attend ces deux validations et un nouvel ordre.
 
