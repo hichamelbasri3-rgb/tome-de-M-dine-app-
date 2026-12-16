@@ -2,7 +2,9 @@
 
 Ne touche ni aux sons de MADINA (app/sons) ni à VoiceStudio. Rien n'est envoyé à un service : modèle local.
 
-  python3 work/mad012/voix.py generer  --modele DOSSIER_VOXCPM2 --sortie DOSSIER [--voix A,B,C] [--etapes 30] [--mode fidele|consigne] [--groupes lettres,…]
+  python3 work/mad012/voix.py generer  --modele DOSSIER_VOXCPM2 --sortie DOSSIER [--voix A,B,C] [--etapes 30] [--mode fidele|consigne] [--groupes lettres,…] [--candidats SEED,SEED,…]
+  python3 work/mad012/voix.py choisir  --sortie DOSSIER --whisper DOSSIER_FASTER_WHISPER_LARGE_V3
+  python3 work/mad012/voix.py studio   --sortie DOSSIER
   python3 work/mad012/voix.py analyser --sortie DOSSIER [--whisper DOSSIER_FASTER_WHISPER_LARGE_V3]
 
 generer : pour chaque voix, 1) référence par Voice Design (description + seed), 2) chaque test isolé, en clonage
@@ -39,6 +41,20 @@ VOIX = {
         'neutral Fusha pronunciation and no dialectal accent. Clear, warm, gentle mid-range voice. Slow, calm, patient '
         'and very clear delivery for beginners, carefully articulated consonants, natural short and long vowels, '
         'distinct grammatical endings. Clean, dry, professional studio recording.')},
+    # Ajoutées à la demande du propriétaire (16 décembre 2026) : voix plus professionnelles, son de studio, très uniformes.
+    # La seed est celle de la référence retenue parmi les candidates (commande `generer --candidats`, voir MAD-012_livraison.md).
+    'E': {'nom': 'Présentateur studio', 'seed': 5505, 'description': (
+        'A professional native Arabic male broadcast presenter in his late thirties, the standard voice of a formal '
+        'Modern Standard Arabic news and documentary channel. Perfect neutral Fusha with no dialectal accent. Deep, '
+        'smooth, warm and authoritative voice. Very steady, even and consistent delivery with constant pitch and volume, '
+        'measured unhurried pace, every consonant, short vowel, long vowel and grammatical ending pronounced precisely. '
+        'Close-microphone recording in a professional sound-treated studio, no reverb, no background noise.')},
+    'F': {'nom': 'Présentatrice studio', 'seed': 6606, 'description': (
+        'A professional native Arabic female broadcast presenter in her early thirties, the standard voice of a formal '
+        'Modern Standard Arabic news and documentary channel. Perfect neutral Fusha with no dialectal accent. Clear, '
+        'smooth, warm and confident mid-range voice. Very steady, even and consistent delivery with constant pitch and '
+        'volume, measured unhurried pace, every consonant, short vowel, long vowel and grammatical ending pronounced '
+        'precisely. Close-microphone recording in a professional sound-treated studio, no reverb, no background noise.')},
 }
 
 REFERENCE = ('مَرْحَبًا بِكُمْ فِي دَرْسٍ جَدِيدٍ مِنْ دُرُوسِ اللُّغَةِ الْعَرَبِيَّةِ. '
@@ -69,7 +85,7 @@ def ecrire(chemin, wav, sr):
     sf.write(chemin, wav, sr, subtype='PCM_24')  # 24 bits : aucune compression, aucun traitement
 
 
-def generer(modele, sortie, voix, etapes, mode='fidele', groupes=None):
+def generer(modele, sortie, voix, etapes, mode='fidele', groupes=None, candidats=None):
     import importlib.metadata, numpy as np, torch
     from voxcpm import VoxCPM
     os.makedirs(sortie, exist_ok=True)
@@ -102,6 +118,10 @@ def generer(modele, sortie, voix, etapes, mode='fidele', groupes=None):
 
     for v in voix:
         s, desc = VOIX[v]['seed'], VOIX[v]['description']
+        if candidats:  # références candidates seules (une par seed), comparées par `choisir` avant de fixer la seed de VOIX
+            for c in candidats:
+                un(f'{v}/candidats/{c}', f'({desc}){REFERENCE}', c)
+            continue
         # 1) Référence : Voice Design (description entre parenthèses, sans audio de référence).
         un(f'{v}/reference', f'({desc}){REFERENCE}', s)
         ref = os.path.join(sortie, v, 'reference.wav')
@@ -225,6 +245,64 @@ def analyser(sortie, whisper=None):
     print(json.dumps(res['voix'], ensure_ascii=False, indent=1, default=float))
 
 
+def choisir(sortie, whisper):
+    """Compare les références candidates (generer --candidats) : exactitude Whisper, puis régularité de la hauteur
+    (écart type de F0 en demi-tons, plus faible = plus uniforme). Écrit DOSSIER/candidats.json ; l'écoute tranche."""
+    import glob, numpy as np, soundfile as sf, librosa
+    p = json.load(open(os.path.join(sortie, 'parametres.json'), encoding='utf-8'))
+    cles = [(os.path.relpath(f, sortie)[:-4], p['reference']) for f in sorted(glob.glob(os.path.join(sortie, '*', 'candidats', '*.wav')))]
+    asr = transcrire(sortie, whisper, cles)
+    res = {}
+    for cle, _ in cles:
+        wav, sr = sf.read(os.path.join(sortie, cle + '.wav'), dtype='float32')
+        f0, voise, _ = librosa.pyin(librosa.resample(wav, orig_sr=sr, target_sr=16000), fmin=60, fmax=400, sr=16000)
+        f0 = f0[voise]
+        res[cle] = dict(mesurer(wav, sr), asr=asr[cle], f0_mediane_hz=round(float(np.median(f0)), 1),
+                        f0_ecart_demi_tons=round(float(np.std(12 * np.log2(f0 / np.median(f0)))), 2))
+    choix = {}
+    for v in sorted({c.split('/')[0] for c in res}):
+        c = [k for k in res if k.startswith(v + '/')]
+        meilleur = min(res[k]['asr']['ecart_lettres'] for k in c)
+        choix[v] = min((k for k in c if res[k]['asr']['ecart_lettres'] <= meilleur + 0.01), key=lambda k: res[k]['f0_ecart_demi_tons'])
+    json.dump({'candidats': res, 'choix': choix}, open(os.path.join(sortie, 'candidats.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1, default=float)
+    for k, m in res.items():
+        print(k, m['asr']['ecart_lettres'], m['f0_mediane_hz'], m['f0_ecart_demi_tons'], m['parole_s'], m['rms_dbfs'])
+    print('choix :', choix)
+
+
+def studio(sortie, cible=-20.0):
+    """Copie « studio » dans DOSSIER/studio/ (originaux intacts) : silences de début et de fin égalisés, coupe-bas 70 Hz,
+    compression douce 2:1, niveau de parole commun (RMS actif = cible dBFS), crête limitée à -1 dBFS. Aucun étirement :
+    la durée de parole est vérifiée inchangée (une voyelle longue n'est jamais fabriquée)."""
+    import glob, subprocess, tempfile, numpy as np, soundfile as sf
+    p = json.load(open(os.path.join(sortie, 'parametres.json'), encoding='utf-8'))
+    ff = lambda a, b, filtre: subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', a, '-af', filtre, '-c:a', 'pcm_s24le', b], check=True)
+    bilan = {}
+    for v in sorted(p['voix']):
+        for f in [os.path.join(sortie, v, 'reference.wav')] + sorted(glob.glob(os.path.join(sortie, v, 'isole', '*.wav')) + glob.glob(os.path.join(sortie, v, 'decoupe', '*.wav'))):
+            rel = os.path.relpath(f, sortie)
+            wav, sr = sf.read(f, dtype='float32')
+            m = mesurer(wav, sr)
+            a, b = int(max(0, m['silence_debut_s'] - 0.1) * sr), len(wav) - int(max(0, m['silence_fin_s'] - 0.1) * sr)
+            w, fondu, bord = wav[a:b].copy(), np.linspace(0, 1, int(0.01 * sr), dtype=np.float32), np.zeros(int(0.25 * sr), np.float32)
+            w[:len(fondu)] *= fondu; w[-len(fondu):] *= fondu[::-1]
+            dest = os.path.join(sortie, 'studio', rel)
+            os.makedirs(os.path.dirname(dest), exist_ok=True)
+            with tempfile.TemporaryDirectory() as t:
+                ecrire(os.path.join(t, '1.wav'), np.concatenate([bord, w, bord]), sr)
+                ff(os.path.join(t, '1.wav'), os.path.join(t, '2.wav'), 'highpass=f=70,acompressor=threshold=0.125:ratio=2:attack=10:release=150')
+                gain = cible - mesurer(sf.read(os.path.join(t, '2.wav'), dtype='float32')[0], sr)['rms_dbfs']
+                ff(os.path.join(t, '2.wav'), dest, f'volume={gain:.2f}dB,alimiter=limit=0.891:attack=5:release=50:level=disabled:latency=1')
+            ms = mesurer(sf.read(dest, dtype='float32')[0], sr)
+            # aucun étirement (durée = morceau gardé + 2 bords, à l'échantillon près) et aucune saturation
+            assert ms['crete_dbfs'] <= -0.9 and abs(ms['duree_s'] - (len(w) + 2 * len(bord)) / sr) <= 0.002, (rel, m, ms)
+            bilan[rel] = {'brut': m, 'studio': ms}
+    ecart = lambda v, cote: round(float(np.std([x[cote]['rms_dbfs'] for k, x in bilan.items() if k.startswith(v + '/isole')])), 2)
+    resume = {v: {'niveau_ecart_type_db_brut': ecart(v, 'brut'), 'niveau_ecart_type_db_studio': ecart(v, 'studio')} for v in sorted(p['voix'])}
+    json.dump({'cible_rms_dbfs': cible, 'resume': resume, 'fichiers': bilan}, open(os.path.join(sortie, 'studio', 'mesures_studio.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1, default=float)
+    print(json.dumps(resume, indent=1))
+
+
 def squelette(t):
     """Lettres seules (sans voyelles, ponctuation ni variantes d'alif) : Whisper n'écrit pas les harakat."""
     import re, unicodedata
@@ -262,7 +340,9 @@ def page(sortie, p, res):
     """Page locale de comparaison (non publiée) : ouvrir DOSSIER/comparer.html dans un navigateur."""
     import html
     voix = sorted(p['voix'])
-    lignes = ['<tr><th>Référence</th>' + ''.join(f'<td><audio controls preload="none" src="{v}/reference.wav"></audio></td>' for v in voix) + '</tr>']
+    st = lambda rel: (f'<small>studio :</small><audio controls preload="none" src="studio/{rel}"></audio>'
+                      if os.path.exists(os.path.join(sortie, 'studio', rel)) else '')
+    lignes = ['<tr><th>Référence</th>' + ''.join(f'<td><audio controls preload="none" src="{v}/reference.wav"></audio>{st(v + "/reference.wav")}</td>' for v in voix) + '</tr>']
     for g, elements in p['tests']:
         lignes.append(f'<tr class="g"><th colspan="{len(voix) + 1}">{g} : série <span>' + ''.join(
             f' {v} <audio controls preload="none" src="{v}/serie/{g}.wav"></audio>' for v in voix) + '</span></th></tr>')
@@ -273,7 +353,7 @@ def page(sortie, p, res):
                 m = res['fichiers'].get(f'{v}/isole/{cle}', {})
                 dec = (f'<small>découpé de la série :</small><audio controls preload="none" src="{v}/decoupe/{cle}.wav"></audio>'
                        if f'{v}/decoupe/{cle}' in res['fichiers'] else '<small>découpage impossible</small>')
-                cel += (f'<td><small>isolé :</small><audio controls preload="none" src="{v}/isole/{cle}.wav"></audio>{dec}'
+                cel += (f'<td><small>isolé :</small><audio controls preload="none" src="{v}/isole/{cle}.wav"></audio>{st(f"{v}/isole/{cle}.wav")}{dec}'
                         f'<small>{m.get("duree_s", "?")} s · F0 {m.get("f0_mediane_hz", "?")} Hz · timbre {m.get("similarite_timbre_ref", "?")}</small>'
                         + (f'<small lang="ar" dir="rtl">Whisper : {html.escape(m["asr"]["transcrit"])} (écart {m["asr"]["ecart_lettres"]})</small>' if 'asr' in m else '')
                         + '</td>')
@@ -282,7 +362,7 @@ def page(sortie, p, res):
     open(os.path.join(sortie, 'comparer.html'), 'w', encoding='utf-8').write(f'''<!doctype html><html lang="fr"><meta charset="utf-8">
 <title>MAD-012 : comparer les voix</title><style>body{{font:15px system-ui;margin:1rem}}table{{border-collapse:collapse}}td,th{{border:1px solid #ccc;padding:.3rem;vertical-align:top}}
 th[lang=ar]{{font-size:1.6rem;font-family:"Noto Naskh Arabic",serif}}small{{display:block;color:#555}}audio{{width:14rem}}tr.g th{{background:#eef;text-align:left}}</style>
-<h1>MAD-012 : trois voix candidates (VoxCPM2, local)</h1>
+<h1>MAD-012 : voix candidates (VoxCPM2, local)</h1>
 <p>Page locale, non publiée. Aucune prononciation n'est validée par ces mesures : écoute humaine obligatoire.</p>
 <table><tr><th>Texte</th>{tete}</tr>{"".join(lignes)}</table></html>''')
 
@@ -292,7 +372,12 @@ if __name__ == '__main__':
     arg = lambda n, d=None: a[a.index(n) + 1] if n in a else d
     if a and a[0] == 'generer':
         generer(arg('--modele'), arg('--sortie'), arg('--voix', 'A,B,C').split(','), int(arg('--etapes', '30')),
-                arg('--mode', 'fidele'), arg('--groupes') and arg('--groupes').split(','))
+                arg('--mode', 'fidele'), arg('--groupes') and arg('--groupes').split(','),
+                arg('--candidats') and [int(x) for x in arg('--candidats').split(',')])
+    elif a and a[0] == 'choisir':
+        choisir(arg('--sortie'), arg('--whisper'))
+    elif a and a[0] == 'studio':
+        studio(arg('--sortie'))
     elif a and a[0] == 'analyser':
         analyser(arg('--sortie'), arg('--whisper'))
     else:

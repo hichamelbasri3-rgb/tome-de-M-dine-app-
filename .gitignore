@@ -18,3 +18,11 @@ __pycache__/
 .claude-flow/sessions/
 .swarm/
 .claude/settings.json.bak-*
+
+# ruflo : état d’exécution local (non versionné)
+.claude-flow/harness-active-policy.json
+.claude-flow/mods/session.json
+.claude-flow/policy/
+.claude-flow/protector-mod/
+.claude/.proven-config-version
+.claude/proven-config.json

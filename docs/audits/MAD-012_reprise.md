@@ -22,6 +22,11 @@ Fiche de travail à relire après une coupure, plutôt que l'historique. Ordre d
 ## Fait (15 décembre 2026)
 - Mode `fidele` retenu ; passage complet A, B, C ; livraison `docs/audits/MAD-012_livraison.md`, `docs/audits/MAD-012_voix/`. Choix du propriétaire attendu.
 
+## En cours (16 décembre 2026) : voix « studio » E (homme) et F (femme)
+- Demande du propriétaire : « voix plus professionnelle, son plus en mode studio, beaucoup plus standardisée, toujours arabe parfait ».
+- Étapes : 1) `generer --voix E|F --candidats …` (4 références par voix, seeds E 5505-5535, F 6606-6636) ; 2) `choisir --whisper` (exactitude Whisper puis F0 la plus régulière) et fixer la seed dans `VOIX` ; copier la candidate retenue en `X/reference.wav` ; 3) `generer --voix E,F` ; 4) `studio` (copie `studio/` : bords égalisés, coupe-bas 70 Hz, compression 2:1, RMS actif -20 dBFS, crête -1 dBFS, aucun étirement vérifié) ; 5) `analyser --whisper` ; livraison, fiches, transmission.
+- Essai `studio` sur A-D : écart type du niveau des mots isolés 0,8-2,9 dB devenu 0 dB.
+
 ## Avant (historique)
 - Expérience voix A, 30 étapes, groupes lettres, voyelles, emphatiques, chadda : mode `fidele` contre mode `consigne` (clonage contrôlable + consigne de diction) ; séries séparées par des points. Sorties : `…/mad012/exp_fidele`, `…/mad012/exp_consigne`.
 - Ensuite : passage complet des 3 voix avec le mode retenu, `analyser --whisper`, livraison (`docs/audits/MAD-012_…`), carte `TASKS.md`, fiches `contexte/audio.md`, transmission à Astra.
