@@ -32,12 +32,14 @@ REFERENCE_F = RACINE / 'docs' / 'audits' / 'MAD-012_voix' / 'F' / 'reference.wav
 # MAD-013 : la production clone une « liste » récitée par F (elle-même clonée de REFERENCE_F) : timbre plus régulier sur
 # les syllabes et les mots seuls que le paragraphe d'origine (essai du 17 décembre 2026, MAD-013_livraison.md).
 REFERENCE_PROD = RACINE / 'docs' / 'audits' / 'MAD-013_reference.wav'
-TEXTE_PROD = None  # texte exact de REFERENCE_PROD, fixé après l'essai
+# Liste choisie parmi 4 (2 textes × seeds 6606 / 6607) : la plus posée, riche en ع et ق, transcrite en entier ; une référence
+# coupée avant la fin fait « finir la liste » au début de chaque son (écarté).
+TEXTE_PROD = 'عَ. عُ. عِ. عَا. عُو. عِي. أَعْ. قَ. قُ. قِ. قَا. قُو. قِي. أَقْ. عَمَلٌ. صَبَاحٌ. طَعَامٌ. ضَيْفٌ.'
 VOIX = {
     'nom': 'F, présentatrice (VoxCPM2, Voice Design, MAD-012)',
     'modele': 'openbmb/VoxCPM2, révision 7936080b41163874f38610f46f438e2c0757f9fd',
     'licence': 'Apache-2.0 (modèle VoxCPM2) ; voix entièrement synthétique, aucune personne réelle',
-    'reference': 'docs/audits/MAD-012_voix/F/reference.wav (seed 6606)',
+    'reference': 'docs/audits/MAD-012_voix/F/reference.wav (seed 6606) ; production clonée de docs/audits/MAD-013_reference.wav (liste récitée par F, seed 6606)',
     'reglages': '30 étapes, cfg 2,0, clonage fidèle (référence + sa transcription), traitement studio, MP3 44,1 kHz 96 kb/s',
 }
 
