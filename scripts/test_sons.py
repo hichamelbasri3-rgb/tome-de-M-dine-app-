@@ -81,9 +81,12 @@ with tempfile.TemporaryDirectory() as t:
     cas('son sans cible : refusé', any('Tfaux000000' in x for x in sons.couverture()))
     remettre()
     s = json.loads((sons.CONTENU / 'seances' / 'B-006.json').read_text(encoding='utf-8'))
-    s['id'] = 'B-099'; s['contenu'].append({'t': 'phrase', 'ar': 'هَٰذَا بَابٌ جَدِيدٌ جِدًّا.', 'fr': 'Ceci est une porte toute neuve.'})
+    s['id'] = 'B-099'; s['contenu'] += [{'t': 'phrase', 'ar': 'مِظَلَّةٌ', 'fr': 'un parapluie'},
+                                        {'t': 'phrase', 'ar': 'هَٰذَا بَابٌ جَدِيدٌ جِدًّا.', 'fr': 'Ceci est une porte toute neuve.'}]
     (sons.CONTENU / 'seances' / 'B-099.json').write_text(json.dumps(s, ensure_ascii=False), encoding='utf-8')
-    cas('nouvelle séance avec un arabe écoutable sans son : refusée', any('هَٰذَا بَابٌ جَدِيدٌ جِدًّا' in x for x in sons.couverture()))
+    fautes = sons.couverture()
+    cas('nouvelle séance avec un mot écoutable sans son : refusée', any('مِظَلَّةٌ' in x for x in fautes))
+    cas('phrase de plus d\'un mot : aucun son exigé (MAD-013)', not any('جَدِيدٌ جِدًّا' in x for x in fautes))
 
 print(f'{len(echecs)} échec' + ('s' if len(echecs) > 1 else ''))
 sys.exit(1 if echecs else 0)

@@ -276,7 +276,7 @@ def jouable(t):
     if not _NOMS:
         _NOMS.update({f['lettre']: f['nom_ar'] for f in json.loads((CONTENU / 'alphabet.json').read_text(encoding='utf-8'))['lettres']})
     l = [x.replace('ـ', '') for x in re.split(r'[\s/،,]+', t) if x]
-    if not l or not all(re.fullmatch(r'[ء-ي]', x) for x in l):
+    if not l or not all(re.fullmatch(r'[ءأ-ي]', x) for x in l):  # آ seul se lit « ʾā » (hamza longue), pas « alif »
         return t.replace('ـ', '')
     n = [FORMES.get(x) or _NOMS.get(SIEGES.get(x, x), '') for x in l]
     n = [x for i, x in enumerate(n) if not i or x != n[i - 1]]
@@ -293,6 +293,8 @@ def exclusion(t):
         return 'morceau de mot qui commence par un soukoun (le mot entier s\'écoute)'
     if re.search(r'[+=()0-9]', t):
         return 'schéma avec symboles (chaque mot a son propre son)'
+    if ' ' in cle(t):
+        return 'phrase : plus d\'un mot, pas de son (décision du propriétaire du 17 décembre 2026)'
     return None
 
 
@@ -300,13 +302,16 @@ def pistes_lettre(f):
     """Pistes d'une fiche de lettre (mêmes que pistesLettre et seriesSons dans app.js) : [(suffixe d'id, texte, usage)]."""
     l, B = f['lettre'], ['َ', 'ُ', 'ِ']
     p = [('nom', f['nom_ar'], 'nom')]
+    # MAD-013 (décision du 17 décembre 2026) : les 7 positions (3 brèves, 3 longues, soukoun), puis tanwīn et chadda ;
+    # ا et ء : cas adaptés (l'alif ne porte pas de voyelle ; la hamza longue s'écrit آ أُو إِي).
     if l == 'ا':
         return p + [(None, x, 'longue') for x in ('بَا', 'تَا', 'سَا')]
     if l == 'ء':
-        return p + [(s, x, 'breve') for s, x in zip(('a', 'u', 'i'), ('أَ', 'أُ', 'إِ'))] + [(None, x, 'soukoun') for x in ('بَأْ', 'سَأْ')]
+        return (p + [(s, x, 'breve') for s, x in zip(('a', 'u', 'i'), ('أَ', 'أُ', 'إِ'))]
+                + [(s, x, 'longue') for s, x in zip(('aa', 'uu', 'ii'), ('آ', 'أُو', 'إِي'))] + [('as', 'بَأْ', 'soukoun')])
     return (p + [(s, l + v, 'breve') for s, v in zip(('a', 'u', 'i'), B)]
             + [(s, l + v, 'longue') for s, v in zip(('aa', 'uu', 'ii'), ('َا', 'ُو', 'ِي'))]
-            + [(s, x, 'soukoun') for s, x in zip(('as', 'us', 'is'), (f'أَ{l}ْ', f'أُ{l}ْ', f'إِ{l}ْ'))]
+            + [('as', f'أَ{l}ْ', 'soukoun')]
             + [(s, x, 'tanwin') for s, x in zip(('un', 'an', 'in'), (f'{l}ٌ', f'{l}ًا', f'{l}ٍ'))]
             + [(s, x, 'chadda') for s, x in zip(('ac', 'uc', 'ic'), (f'أَ{l}َّ', f'أُ{l}ُّ', f'إِ{l}ِّ'))])
 
@@ -698,7 +703,7 @@ def verifier(rapport=False):
     connus = {pathlib.Path(x['fichier']).name for x in cat['sons'].values()}
     fautes += [f'{f.name} : fichier hors catalogue' for f in DOSSIER.iterdir() if f.name not in connus]
     _, exclus = inventaire()
-    fautes += [f"{x['ar']} : texte à haut-parleur non lu ({x['raison']})" for x in exclus.values() if x['mode'] == 'bouton' and not x['raison'].startswith('phrase à trou')]
+    fautes += [f"{x['ar']} : texte à haut-parleur non lu ({x['raison']})" for x in exclus.values() if x['mode'] == 'bouton' and not x['raison'].startswith('phrase')]
     n = len(voulues)
     valides = sum(1 for c in voulues if cat['sons'].get(c['id_cible'], {}).get('statut') == 'valide')
     print(f'cibles prévues : {n} | fichiers décodables et non muets : {len(ok)} | approuvés par un humain : {valides} | exclusions justifiées : {len(exclus)}')
