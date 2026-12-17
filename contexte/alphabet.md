@@ -2,7 +2,8 @@
 
 ## Règles
 - 29 fiches (28 lettres et la hamza) dans `app/content/fr/alphabet.json` : `lettre`, `nom`, `nom_ar`, formes, `mots` (`place`, `ar`, `fr`, `i` = indice de la lettre étudiée dans `ar`, à recalculer si le mot change), `confusions`.
-- Progression d'écoute : nom > brèves > longues > soukoun > tanwīn > chadda ; cas propres à ا (بَا, تَا, سَا) et ء (أَ, أُ, إِ ; بَأْ, سَأْ) : `pistes_lettre` dans `scripts/sons.py` = pistes de `app/app.js`.
+- Bloc « Écouter » (MAD-013) : le nom, puis **les 7 positions** (rangée َ ُ ِ, rangée des longues, soukoun أَ…ْ), puis un bloc à part « Tanwīn et chadda » ; ا : بَا تَا سَا (l'alif allonge le son a) ; ء : أَ أُ إِ ; آ أُو إِي ; بَأْ. `pistes_lettre` (`scripts/sons.py`) = `pistesLettre` (`app/logic.js`), vérifié par `app/lettres.test.mjs`.
+- Chaque case se touche pour écouter (`caseSon` dans `app.js`, 44 px, clavier, nom accessible) ; plus de lent ni de ×3 sur la fiche ; la série « Son » des séances reprend les 7 positions.
 - Mots de découverte (lettre pas encore apprise) : son et sens sur demande, jamais notés (G1b, `DECISIONS.md`).
 - Formes nues : on entend le nom de la lettre ; ة et ى ont leur nom propre (`FORMES` dans `app.js` et `sons.py`).
 - Prononciations des sons proches : « à relire » par un arabophone.
@@ -11,7 +12,7 @@
 - `PEDAGOGY.md` (ligne « Alphabet, prononciation… »), `docs/v4/decouverte_alphabet.md`, `ARCHITECTURE.md` (« Écrans, charte et moteur »).
 
 ## Tests
-- `node tests/recette.js V4lettres` ; `MAD011` (29 fiches cliquées) ; captures : `work/mad011_captures.js`.
+- `node tests/recette.js V4lettres` ; `MAD011` (29 fiches cliquées) ; `MAD013` (ordre exact des cases, ا, ء, accessibilité) ; captures : `work/mad011_captures.js`.
 
-## État (14 décembre 2026)
-- 521 cibles sonores sur les 29 fiches, toutes avec fichier ; ids `L01.nom` … `L29.*`.
+## État (17 décembre 2026, MAD-013)
+- Fiches à 7 positions dans l'appli ; ids `L01.nom` … `L29.*` ; 4 sons de la fiche ء à produire (`L29.aa`, `L29.uu`, `L29.ii`, `L29.as`) : ils s'affichent « indisponible » d'ici là.

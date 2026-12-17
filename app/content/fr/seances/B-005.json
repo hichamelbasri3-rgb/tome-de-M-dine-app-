@@ -85,7 +85,7 @@
   "contenu": [
     {
       "t": "texte",
-      "fr": "Séance d'expression : on apprend des phrases toutes faites pour parler avec quelqu'un. Écoutez le dialogue en suivant le texte, puis jouez les deux rôles par écrit."
+      "fr": "Séance d'expression : on apprend des phrases toutes faites pour parler avec quelqu'un. Lisez le dialogue, puis jouez les deux rôles par écrit."
     },
     {
       "t": "titre",
@@ -516,11 +516,10 @@
       ]
     },
     {
-      "forme": "ecoute",
-      "consigne": "Écoutez, puis choisissez le drapeau qui correspond.",
+      "forme": "qcm",
+      "consigne": "Lisez la phrase, puis choisissez le drapeau qui correspond.",
       "items": [
         {
-          "audio": "أَنَا سُعُودِيٌّ.",
           "choix": [
             "🇸🇦",
             "🇫🇷",
@@ -529,10 +528,10 @@
           "rep": 0,
           "corrige": "أَنَا سُعُودِيٌّ. = Je suis saoudien.",
           "id": "B-005.e7.1",
-          "comp": "B005.nationalites"
+          "comp": "B005.nationalites",
+          "ar": "أَنَا سُعُودِيٌّ."
         },
         {
-          "audio": "أَنَا أَمْرِيكِيٌّ.",
           "choix": [
             "🇺🇸",
             "🇸🇦",
@@ -541,13 +540,14 @@
           "rep": 0,
           "corrige": "أَنَا أَمْرِيكِيٌّ. = Je suis américain.",
           "id": "B-005.e7.2",
-          "comp": "B005.nationalites"
+          "comp": "B005.nationalites",
+          "ar": "أَنَا أَمْرِيكِيٌّ."
         }
       ]
     },
     {
       "forme": "oral",
-      "consigne": "Échange guidé : écoutez ou lisez la question, préparez votre réponse avec les amorces, écrivez-la (au clavier ou sur papier), puis comparez avec le modèle.",
+      "consigne": "Échange guidé : lisez la question, préparez votre réponse avec les amorces, écrivez-la (au clavier ou sur papier), puis comparez avec le modèle.",
       "items": [
         {
           "question": "كَيْفَ حَالُكَ؟",
@@ -984,7 +984,7 @@
           "raisonnement": [
             "مِنْ أَيْنَ demande un lieu d'origine, pas des nouvelles.",
             "On répond donc par un pays : أَنَا مِنْ فَرَنْسَا.",
-            "Piège fréquent : répondre بِخَيْرٍ à toute question de début de conversation. Écoutez le premier mot : كَيْفَ ou مِنْ أَيْنَ."
+            "Piège fréquent : répondre بِخَيْرٍ à toute question de début de conversation. Regardez le premier mot : كَيْفَ ou مِنْ أَيْنَ."
           ],
           "contraste": {
             "ar": "كَيْفَ حَالُكَ؟ — بِخَيْرٍ.",
@@ -1241,7 +1241,7 @@
     }
   },
   "conseils": {
-    "B005.salutations": "Écoutez le premier mot de la question : كَيْفَ (des nouvelles) ou مِنْ أَيْنَ (le pays).",
+    "B005.salutations": "Regardez le premier mot de la question : كَيْفَ (des nouvelles) ou مِنْ أَيْنَ (le pays).",
     "B005.nationalites": "Nationalité : le pays sans article ni ā final, puis ـِيٌّ.",
     "B005.capitales": "Capitale : la ville, puis عَاصِمَةُ (sans -un), puis le pays.",
     "B005.vocabulaire": "Classez les noms : un pays (بَلَدٌ) ou une ville (مَدِينَةٌ) ?"

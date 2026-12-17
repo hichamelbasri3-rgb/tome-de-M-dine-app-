@@ -739,9 +739,7 @@
           "comp": "B006.wa"
         },
         {
-          "consigne": "Dictée : écoutez la phrase et écrivez-la.",
           "fr": "La mosquée est propre.",
-          "audio": "الْمَسْجِدُ نَظِيفٌ.",
           "modele": "الْمَسْجِدُ نَظِيفٌ.",
           "id": "B-006.e9.3",
           "comp": "B006.phrase.nominale"
@@ -829,9 +827,8 @@
       "comp": "B006.article.tanwine"
     },
     {
-      "forme": "ecoute",
-      "consigne": "Écoutez la phrase : comment est le lait ?",
-      "audio": "اللَّبَنُ حَارٌّ.",
+      "forme": "qcm",
+      "consigne": "Choisissez la phrase qui veut dire « Le lait est chaud. »",
       "choix": [
         "اللَّبَنُ حَارٌّ.",
         "اللَّبَنُ بَارِدٌ."

@@ -194,15 +194,18 @@ const CAS = {
     return 'R-002 ouverte directement : « pas encore construites » ; sautée à l’accueil ; avec une source de la leçon 13, elle la reprend';
   },
   async T16() {
-    const s = seance('B-006'), q = s.quiz.findIndex((x) => x.forme === 'ecoute');
-    const p = await ouvrir(neuf({ enCours: { id: 'B-006', etape: 'verifier', date: auj } }), '#/seance/B-006', { permissions: [] });
+    // MAD-013 : le quiz de B-006 n'a plus d'écoute (son de phrase devenu lecture) ; l'écoute d'un mot au quiz est jouée sur A-013.
+    const s = seance('A-013'), q = s.quiz.findIndex((x) => x.forme === 'ecoute');
+    const p = await ouvrir(neuf({ enCours: { id: 'A-013', etape: 'verifier', date: auj } }), '#/seance/A-013', { permissions: [] });
     await p.addInitScript(() => { Object.defineProperty(window, 'speechSynthesis', { value: undefined }); });
     await p.evaluate(() => { try { delete window.speechSynthesis; } catch { /* */ } });
     await p.reload(); await p.waitForTimeout(500);
     await p.getByRole('button', { name: /Reprendre/ }).click();
     await jouerQuiz(p, s.quiz, () => true, async (i) => { if (i === q) { const t = await texte(p); verifier(/Écoute à vérifier/i.test(t), 'écoute sans voix non signalée'); await capture(p, 'T16'); } });
+    await p.getByText('Bilan de la séance').first().waitFor({ timeout: 5000 }).catch(() => {}); // A-013 finit par deux dictées « écrire » : le bilan vient un peu après
     const t = await texte(p);
-    verifier(/écoute à vérifier/i.test(t) && /Bilan de la séance/i.test(t), 'bilan sans mention de l’écoute non jugée : ' + t.slice(0, 300));
+    verifier(/écoutes? à vérifier/i.test(t) && /Bilan de la séance/i.test(t), // A-013 : 3 écoutes (q6 et ses deux dictées de mots)
+      'bilan sans mention de l’écoute non jugée : ' + t.slice(0, 300));
     // MAD-010 : l'étape Retenir se fait en silence (plus de micro) ; la séance continue.
     const m = await ouvrir(neuf({ enCours: { id: 'B-006', etape: 'retenir', date: auj } }), '#/seance/B-006', { permissions: [] });
     await m.getByRole('button', { name: /Reprendre/ }).click(); await m.waitForTimeout(300);
@@ -497,19 +500,20 @@ CAS.V4d9 = async () => {
 // P07 / P08 (lot 6) : chaque fiche de lettre suit la progression sonore du livre audio (nom, brèves, longues,
 // soukoun, tanwīn, chadda), brèves et longues séparées ; trois mots repérés ; sans voix, « Écoute à vérifier ».
 CAS.V4lettres = async () => {
-  const ORDRE = ['Le nom', 'Voyelles brèves', 'Il allonge le son a', 'Voyelles longues', 'Soukoun dans une syllabe', 'Tanwīn', 'Chadda'];
+  // MAD-013 : pistes repérées par leur clé (data-piste) ; le nom, les 7 positions (brèves, longues, soukoun), puis tanwīn et chadda.
+  const ORDRE = ['nom', 'breves', 'longues', 'soukoun', 'tanwin', 'chadda'];
   const p = await ouvrir(neuf(), '#/alphabet/0');
   const n = (await p.evaluate(async () => (await (await fetch('content/fr/alphabet.json')).json()).lettres.length));
   const ko = [];
   for (let k = 0; k < n; k++) {
     await p.goto(URL + '#/alphabet/' + k); await p.waitForTimeout(250);
-    const titres = await p.locator('.piste strong').allInnerTexts();
-    const rangs = titres.map((t) => ORDRE.findIndex((o) => t.startsWith(o)));
+    const titres = await p.locator('.piste').evaluateAll((l) => l.map((e) => e.dataset.piste));
+    const rangs = titres.map((t) => ORDRE.indexOf(t));
     const enOrdre = rangs.every((r, i) => r >= 0 && (i === 0 || r > rangs[i - 1]));
     // P08 : une lettre ordinaire a ses brèves puis ses longues ; ا (allonge le son a) et ء (sur un support) ont leurs pistes propres.
-    const breveLongue = !titres.includes('Voyelles brèves') || titres.includes('Voyelles longues');
+    const breveLongue = !titres.includes('breves') || titres.includes('longues');
     const mots = await p.locator('.mot-place').count(), sansVoix = /Écoute à vérifier/.test(await texte(p));
-    if (!(titres[0] === 'Le nom' && enOrdre && titres.length >= 2 && breveLongue && mots >= 2 && sansVoix)) ko.push(`lettre ${k + 1} : ${titres.join(' > ')} ; ${mots} mots ; sans voix signalé : ${sansVoix}`);
+    if (!(titres[0] === 'nom' && enOrdre && titres.length >= 2 && breveLongue && mots >= 2 && sansVoix)) ko.push(`lettre ${k + 1} : ${titres.join(' > ')} ; ${mots} mots ; sans voix signalé : ${sansVoix}`);
   }
   verifier(!ko.length, ko.join(' | '));
   await capture(p, 'V4lettres');
@@ -837,7 +841,7 @@ const voixSimulee = (mode) => `(() => {
 const avantItem = (s, cible) => { const r = {}; for (const g of s.exercices) for (const it of g.items) { if (it.id === cible) return r; r[it.id] = { juste: true }; } return r; }; // cible absente : tous les exercices
 CAS.F1dictee = async () => {
   const obs = [];
-  const cas = [['A-004', 'A-004.e5.1'], ['A-004', 'A-004.e5.2'], ['B-006', 'B-006.e9.3']];
+  const cas = [['A-004', 'A-004.e5.1'], ['A-004', 'A-004.e5.2'], ['A-015', 'A-015.e5.1']];
   const essais = [['absente', 'juste'], ['absente', 'faux'], ['absente', 'papier'], ['muette', 'juste'], ['panne', 'juste'], ['panne', 'papier'], ['parlante', 'juste']];
   for (const [sid, cible] of cas) {
     const s = seance(sid), item = s.exercices.flatMap((g) => g.items).find((x) => x.id === cible);
@@ -906,9 +910,9 @@ CAS.MAD009son = async () => {
   if (lus !== tous || tous !== 29) fautes.push(`hors ligne : ${lus} fichiers lus sur ${tous}`); else obs.push(`hors ligne : ${lus} fichiers sur ${tous} lus jusqu’au bout`);
   await capture(p, 'MAD009-hors-ligne');
   await p.context().close();
-  // Sons revenus après l'ouverture (B-006.e9.3 ; catalogue non chargé à l'ouverture, repris au retour du réseau) : la commande apparaît, la réponse commencée reste.
-  const s6 = seance('B-006'), c6 = 'B-006.e9.3';
-  const q = await ouvrir(neuf({ enCours: { id: 'B-006', etape: 'entrainer', date: J1, tentative: 'retard', reponses: avantItem(s6, c6) } }), '#/seance/B-006', { horloge: J1 + 'T10:00:00', init: voixSimulee('retard'), sons: true });
+  // Sons revenus après l'ouverture (A-015.e5.1 ; catalogue non chargé à l'ouverture, repris au retour du réseau) : la commande apparaît, la réponse commencée reste.
+  const s6 = seance('A-015'), c6 = 'A-015.e5.1';
+  const q = await ouvrir(neuf({ enCours: { id: 'A-015', etape: 'entrainer', date: J1, tentative: 'retard', reponses: avantItem(s6, c6) } }), '#/seance/A-015', { horloge: J1 + 'T10:00:00', init: voixSimulee('retard'), sons: true });
   await q.getByRole('button', { name: /Reprendre/ }).click();
   await q.locator(`[data-item="${c6}"] [data-attente-son]`).waitFor();
   await q.locator('#libre').fill('بَيْتٌ');
@@ -937,8 +941,9 @@ CAS.MAD009son = async () => {
   await l.locator('.series-sons').first().scrollIntoViewIfNeeded(); await l.waitForTimeout(1500); // fin des animations d'apparition
   await capture(l, 'MAD009-lecon-series');
   if (CAPT) await l.locator('.fiche-lettre').nth(1).screenshot({ path: path.join(CAPT, 'MAD009-lecon-series-ha.png') });
-  if (series !== 9 || paires !== 1 || sons !== 6 || ditNue !== 'حَاءٌ') fautes.push(`leçon : ${JSON.stringify({ series, paires, sons, nues: nues.length, ditNue })}`);
-  else obs.push(`leçon : 3 lettres × 3 séries (une visible), 6 syllabes dans « Son », paires ح/خ une à la fois ; ${nues.length} lettres nues à toucher, ح touchée → son nom ${ditNue}, jamais une consonne nue`);
+  // MAD-013 : la série « Son » a les 7 positions (3 brèves, 3 longues, soukoun أَ…ْ), comme la fiche de la lettre.
+  if (series !== 9 || paires !== 1 || sons !== 7 || ditNue !== 'حَاءٌ') fautes.push(`leçon : ${JSON.stringify({ series, paires, sons, nues: nues.length, ditNue })}`);
+  else obs.push(`leçon : 3 lettres × 3 séries (une visible), 7 positions dans « Son », paires ح/خ une à la fois ; ${nues.length} lettres nues à toucher, ح touchée → son nom ${ditNue}, jamais une consonne nue`);
   await l.context().close();
   verifier(!fautes.length, fautes.join(' ‖ '));
   return obs.join(' ; ');
@@ -1035,7 +1040,7 @@ CAS.MAD009pedagogie = async () => {
 // Chaque essai est isolé : un échec n'en masque pas un autre ; tous les échecs sont listés ensemble.
 CAS.F1avantDelai = async () => {
   const obs = [], fautes = [];
-  const cas = [['A-004', 'A-004.e5.1'], ['A-004', 'A-004.e5.2'], ['B-006', 'B-006.e9.3']];
+  const cas = [['A-004', 'A-004.e5.1'], ['A-004', 'A-004.e5.2'], ['A-015', 'A-015.e5.1']];
   const essais = [['muette', 'juste', 600], ['muette', 'juste', 2000], ['muette', 'faux', 2000], ['muette', 'papier', 2000], ['muette', 'juste', 6000],
     ['interrompue', 'juste', 600], ['tardive', 'juste', 600], ['parlante', 'juste', 600]];
   for (const [sid, cible] of cas) {
@@ -1098,14 +1103,14 @@ CAS.F1corrigeTardif = async () => {
   const lent = async (ctx) => ctx.route('**/sons/*.mp3', async (r) => { await new Promise((ok) => setTimeout(ok, 2050)); await r.continue(); });
   const cas = [['A-004', 'A-004.e5.1', 'libre', 'juste'], ['A-004', 'A-004.e5.2', 'libre', 'faux'], ['A-004', 'A-004.e5.1', 'libre', 'papier'],
     ['A-004', 'A-004.e6.1', 'ecoute', 'juste'], ['A-004', 'A-004.e6.2', 'ecoute', 'faux'], ['A-004', 'A-004.e8.1', 'ecrire', 'juste'], ['A-004', 'A-004.e8.1', 'ecrire', 'faux'],
-    ['B-006', 'B-006.e9.3', 'libre', 'juste'], ['B-006', 'B-006.e9.3', 'libre', 'papier']];
+    ['A-015', 'A-015.e5.1', 'libre', 'juste'], ['A-015', 'A-015.e5.1', 'libre', 'papier']];
   for (const [sid, cible, forme, rep] of cas) for (const attente of [300, 3700]) for (const temoin of [false, true]) {
-    if (temoin && (attente === 300 || sid === 'B-006')) continue; // témoin : une fois par question à son de fichier
+    if (temoin && attente === 300) continue; // témoin : une fois par question (MAD-013 : toutes à son de fichier)
     const nom = `${cible} ${forme} ${rep}, corrigé ${attente} ms${temoin ? ' (témoin : son fini avant la réponse)' : ''}`;
     try {
       const s = seance(sid), item = s.exercices.flatMap((g) => g.items.map((x) => ({ forme: g.forme, ...x }))).find((x) => x.id === cible);
       const p = await ouvrir(neuf({ enCours: { id: sid, etape: 'entrainer', date: J1, tentative: `f1c${cible}${rep}${attente}${temoin}`, reponses: avantItem(s, cible) } }), '#/seance/' + sid,
-        { horloge: J1 + 'T10:00:00', sons: true, serviceWorkers: 'block', init: voixSimulee(sid === 'B-006' ? 'tardive' : 'absente'), avant: sid === 'B-006' ? null : lent });
+        { horloge: J1 + 'T10:00:00', sons: true, serviceWorkers: 'block', init: voixSimulee('absente'), avant: lent });
       await p.getByRole('button', { name: /Reprendre/ }).click();
       const z = p.locator(`[data-item="${cible}"]`); await z.waitFor();
       if (temoin) await p.locator(`[data-item="${cible}"][data-entendu]`).waitFor({ timeout: 8000 }); else await p.waitForTimeout(600);
@@ -1139,7 +1144,7 @@ CAS.F1corrigeTardif = async () => {
     await p.context().close();
   } catch (err) { fautes.push(`carte d'écoute, voix tardive : ${err.message.split('\n')[0]}`); }
   verifier(!fautes.length, `${fautes.length} échec(s) : ` + fautes.join(' ‖ '));
-  return `carte d'écoute notée après une fin tardive : inchangée ; ${cas.length} réponses (clavier, choix, tuiles, papier ; juste et faux ; A-004 fichier retardé de 2 050 ms, B-006 voix tardive), corrigé 300 ms et 3,7 s : hors score figé à l'envoi, non jugé, à reprendre, rien de crédité ; témoins (son fini avant) crédités une fois` + (obs.length ? ' ; ' + obs.join(' ; ') : '');
+  return `carte d'écoute notée après une fin tardive : inchangée ; ${cas.length} réponses (clavier, choix, tuiles, papier ; juste et faux ; A-004 et A-015 fichier retardé de 2 050 ms), corrigé 300 ms et 3,7 s : hors score figé à l'envoi, non jugé, à reprendre, rien de crédité ; témoins (son fini avant) crédités une fois` + (obs.length ? ' ; ' + obs.join(' ; ') : '');
 };
 // Contre-audit MAD-009, C : la paire réécoutée après une erreur (A-004.e6.2, حِ puis خِ) ne repart pas après un changement d'écran,
 // ni pendant le délai de départ, ni pendant la pause entre les deux sons ; laissée à elle-même, elle est lue en entier.
@@ -1175,40 +1180,37 @@ CAS.B_modele = async () => {
       const ecoute = z.getByRole('button', { name: /Masquer le modèle/ }); if (await ecoute.count()) await ecoute.click();
       await z.getByRole('button', { name: 'Voir la réponse modèle' }).click();
       const t = await z.innerText(), corrige = t.includes(x.corrige.slice(0, 25));
-      if (mode === 'absente' && !(note && !sons && corrige && /Comparez votre réponse écrite/.test(t))) fautes.push(`${id} sans son : ${JSON.stringify({ note, sons, corrige })}`);
-      if (mode === 'parlante') {
-        await z.locator('.bloc.accent button.son').last().click(); await p.waitForTimeout(300);
-        const dits = await p.evaluate(() => window.__parles);
-        if (note || !sons || !corrige || !dits.includes(x.modele) || (x.question && !dits.includes(x.question))) fautes.push(`${id} avec voix : ${JSON.stringify({ note, sons, corrige, dits })}`);
-      }
+      // MAD-013 : modèle et question sont des phrases, lues des yeux sans aucun son, avec ou sans voix (ni bouton, ni « Pas de son »).
+      const dits = await p.evaluate(() => window.__parles || []);
+      if (note || sons || dits.length || !corrige || !/Comparez votre réponse écrite/.test(t)) fautes.push(`${id} (${mode}) : ${JSON.stringify({ note, sons, dits, corrige })}`);
       await z.getByRole('button', { name: 'Réussi' }).click();
     }
-    obs.push(mode === 'absente' ? 'sans son : « Pas de son », lettres latines, papier, corrigé expliqué' : 'avec voix : question et réponse lues, corrigé expliqué');
+    obs.push(`${mode === 'absente' ? 'sans son' : 'avec voix'} : phrases sans bouton son ni lecture, corrigé expliqué`);
     await p.context().close();
   }
   verifier(!fautes.length, fautes.join(' ‖ '));
   return 'B-001.e10.1 et e10.2 : ' + obs.join(' ; ');
 };
 CAS.B_reprise = async () => {
-  const e9 = 'الْمَسْجِدُ نَظِيفٌ.', obs = [];
+  const e9 = 'مَدِينَةٌ', obs = []; // MAD-013 : dictée d'un mot de A-015 (B-006.e9.3 n'a plus de son)
   // MAD-011 : B-006 a désormais son fichier ; « sans son ici » = catalogue réduit aux sons de A-004 (comme avant MAD-011).
   const seulA004 = (c) => c.route('**/content/fr/sons.json', async (r) => { const res = await r.fetch(), j = await res.json();
     j.sons = Object.fromEntries(Object.entries(j.sons).filter(([k]) => k.startsWith('A-004.'))); await r.fulfill({ response: res, json: j }); });
   const prep = (ecoutes, mode = 'absente', complet = false) => ouvrir(neuf({ ecoutes }), '#/erreurs', { horloge: J1 + 'T10:00:00', sons: true, init: voixSimulee(mode), avant: complet ? null : seulA004 });
   // 1. une seule entrée sans son ici (ancien format, sans texte), catalogue A-004 chargé : pas de bouton, attente dite
-  let p = await prep({ 'B-006.e9.3': { seance: 'B-006', date: J1 } });
-  verifier(!(await p.getByRole('button', { name: 'Reprendre les écoutes' }).count()) && await p.locator('[data-ecoutes-sans-son="1"]').count(), 'B-006 seule : bouton proposé sans son');
-  obs.push('B-006 seule (ancien format) : pas de bouton, « en attente »'); await p.context().close();
-  // 2. liste mixte : seule A-004.e5.1 (fichier) est reprise ; B-006 reste en attente
-  p = await prep({ 'B-006.e9.3': { seance: 'B-006', date: J1, audio: e9, raison: 'interrompue' }, 'A-004.e5.1': { seance: 'A-004', date: J1, audio: 'جَيْبٌ', raison: 'absent' } });
+  let p = await prep({ 'A-015.e5.1': { seance: 'A-015', date: J1 } });
+  verifier(!(await p.getByRole('button', { name: 'Reprendre les écoutes' }).count()) && await p.locator('[data-ecoutes-sans-son="1"]').count(), 'A-015 seule : bouton proposé sans son');
+  obs.push('A-015 seule (ancien format) : pas de bouton, « en attente »'); await p.context().close();
+  // 2. liste mixte : seule A-004.e5.1 (fichier) est reprise ; A-015 reste en attente
+  p = await prep({ 'A-015.e5.1': { seance: 'A-015', date: J1, audio: e9, raison: 'interrompue' }, 'A-004.e5.1': { seance: 'A-004', date: J1, audio: 'جَيْبٌ', raison: 'absent' } });
   const tx = await texte(p);
   verifier(/n’ont pas été entendu jusqu’au bout|pas été entendu jusqu’au bout/.test(tx) && /aucun son ne répondait/.test(tx), 'raisons non distinguées : ' + tx.slice(0, 300));
   await p.getByRole('button', { name: 'Reprendre les écoutes' }).click();
   await p.locator('[data-item="A-004.e5.1"]').waitFor();
   verifier(/1 \/ 1/.test(await texte(p)), 'la reprise ne contient pas une seule écoute');
-  obs.push('liste mixte : A-004.e5.1 reprise seule (1 / 1), B-006 en attente ; raisons « interrompue » et « absent » distinguées'); await p.context().close();
+  obs.push('liste mixte : A-004.e5.1 reprise seule (1 / 1), A-015 en attente ; raisons « interrompue » et « absent » distinguées'); await p.context().close();
   // 3. sons arrivés après l'ouverture (catalogue complet, chargé au retour de la connexion) : le bouton apparaît
-  p = await prep({ 'B-006.e9.3': { seance: 'B-006', date: J1, audio: e9, raison: 'absent' } }, 'retard', true);
+  p = await prep({ 'A-015.e5.1': { seance: 'A-015', date: J1, audio: e9, raison: 'absent' } }, 'retard', true);
   verifier(!(await p.getByRole('button', { name: 'Reprendre les écoutes' }).count()), 'bouton avant la voix');
   await p.evaluate(() => window.__arriveeVoix()); await p.getByRole('button', { name: 'Reprendre les écoutes' }).waitFor({ timeout: 3000 });
   obs.push('voix tardive : bouton posé à son arrivée'); await p.context().close();
@@ -1359,7 +1361,7 @@ CAS.F4papier = async () => {
 };
 // MAD-001 F5 : aucun « null » autour du corrigé d'une dictée (avec ou sans voix) ; repère juste pour تَحْتَ et جَيْبٌ.
 CAS.F5dictee = async () => {
-  for (const [sid, cible] of [['A-004', 'A-004.e5.1'], ['A-004', 'A-004.e5.2'], ['B-006', 'B-006.e9.3']]) for (const mode of ['absente', 'parlante']) {
+  for (const [sid, cible] of [['A-004', 'A-004.e5.1'], ['A-004', 'A-004.e5.2'], ['A-015', 'A-015.e5.1']]) for (const mode of ['absente', 'parlante']) {
     const s = seance(sid), item = s.exercices.flatMap((g) => g.items).find((x) => x.id === cible);
     const p = await ouvrir(neuf({ enCours: { id: sid, etape: 'entrainer', date: J1, tentative: 'f5' + mode, reponses: avantItem(s, cible) } }), '#/seance/' + sid, { horloge: J1 + 'T10:00:00', init: voixSimulee(mode) });
     await p.getByRole('button', { name: /Reprendre/ }).click();
@@ -1372,7 +1374,7 @@ CAS.F5dictee = async () => {
     if (cible === 'A-004.e5.1') verifier(z.includes('جَيْبٌ : jīm'), `${cible} : repère de جَيْبٌ absent`);
     await p.context().close();
   }
-  return 'A-004.e5.1, A-004.e5.2, B-006.e9.3 : sans « null », avec ou sans voix ; repères جَيْبٌ (début) et تَ + حْ + تَ (milieu)';
+  return 'A-004.e5.1, A-004.e5.2, A-015.e5.1 : sans « null », avec ou sans voix ; repères جَيْبٌ (début) et تَ + حْ + تَ (milieu)';
 };
 // MAD-002, contre-audit du 13 décembre 2026 : même profil avant, après « Terminer le jour 1 » et après la fin de B-005.
 // Le calendrier réserve 2, puis 1, puis 0 jour à la séance 20 ; le jour 1 fait n'est pas déplacé ; la date de fin n'est pas allongée.
@@ -1445,9 +1447,10 @@ CAS.MAD002 = async () => {
 };
 // V04 : voix annoncée mais muette → écoute « à vérifier », hors score ; le lendemain, avec une voix qui répond, elle revient dans Mes erreurs.
 CAS.V04 = async () => {
-  const s = seance('B-006'), ie = s.quiz.findIndex((x) => x.forme === 'ecoute');
+  // MAD-013 : le quiz de B-006 n'a plus d'écoute (phrase devenue lecture) ; A-013 : une écoute et deux dictées de mots, toutes hors score sans son.
+  const s = seance('A-013'), ie = s.quiz.findIndex((x) => x.forme === 'ecoute'), sonores = s.quiz.filter((x) => x.audio), nA = sonores.length;
   const J1 = '2026-12-07', J2 = '2026-12-08';
-  const p = await ouvrir(neuf({ enCours: { id: 'B-006', etape: 'verifier', date: J1, tentative: 'v04' } }), '#/seance/B-006', { horloge: J1 + 'T10:00:00', init: voixSimulee('muette') });
+  const p = await ouvrir(neuf({ enCours: { id: 'A-013', etape: 'verifier', date: J1, tentative: 'v04' } }), '#/seance/A-013', { horloge: J1 + 'T10:00:00', init: voixSimulee('muette') });
   await p.getByRole('button', { name: /Reprendre/ }).click();
   let vu = false;
   await jouerQuiz(p, s.quiz, () => true, async (i) => {
@@ -1460,7 +1463,7 @@ CAS.V04 = async () => {
   const [, verifie, prevu] = dec.split('/').map(Number);
   // Autoévaluées : oral, rédaction, lecture rapide. Une réponse libre donnée exactement est jugée par l'application (lot 2).
   const auto = s.quiz.filter((x) => ['oral', 'redaction', 'rapide'].includes(x.forme)).length;
-  verifier(vu && verifie === prevu - auto - 1, `voix muette : message ${vu}, décision ${dec}`);
+  verifier(vu && verifie === prevu - auto - nA, `voix muette : message ${vu}, décision ${dec}`);
   verifier(await p.locator('[data-ecoutes-attente]').count(), 'bilan : écoutes en attente non séparées des réponses vérifiées');
   await capture(p, 'V04-bilan');
   const e1 = await lireEtat(p);
@@ -1474,11 +1477,11 @@ CAS.V04 = async () => {
   await capture(q, 'V04-jour2-erreurs');
   await q.getByRole('button', { name: 'Reprendre les écoutes' }).click();
   // Répond une fois le son entendu jusqu'au bout : avant, la réponse resterait hors score (F1).
-  await jouerQuiz(q, [s.quiz[ie]], () => true, () => q.locator(`[data-item="${idE}"][data-entendu]`).waitFor({ timeout: 4000 }));
+  await jouerQuiz(q, sonores, () => true, (i) => q.locator(`[data-item="${sonores[i].id}"][data-entendu]`).waitFor({ timeout: 4000 }));
   await q.getByText('Écoutes reprises').waitFor();
   const fin = await texte(q), e2 = await lireEtat(q);
-  verifier(/1 écoute réussie sur 1 jugée/.test(fin) && !e2.ecoutes?.[idE], 'jour 2 : ' + fin.slice(0, 200));
-  return `voix muette (jour 1) : « Le son n’a pas pu être lu » (son intégré muet, MAD-011), écoute « à vérifier », bilan ${dec} (seule l’écoute est hors du compte ; ${auto} réponse autoévaluée), aucune erreur notée ; même jour avec une voix qui répond : proposée (MAD-009) ; jour 2 avec une voix qui répond : « Écoutes à vérifier » → reprise jugée, 1/1, sortie de la liste`;
+  verifier(new RegExp(`${nA} écoutes réussies sur ${nA} jugées`).test(fin) && !e2.ecoutes?.[idE], 'jour 2 : ' + fin.slice(0, 200));
+  return `voix muette (jour 1) : « Le son n’a pas pu être lu » (son intégré muet, MAD-011), écoute « à vérifier », bilan ${dec} (${nA} écoutes hors du compte ; ${auto} réponse autoévaluée), aucune erreur notée ; même jour avec une voix qui répond : proposée (MAD-009) ; jour 2 avec une voix qui répond : « Écoutes à vérifier » → reprise jugée, ${nA}/${nA}, sortie de la liste`;
 };
 // V09 : 2e question ratée, page rechargée : elle ne revient pas, et le bilan garde la première réponse (7/8).
 CAS.V09 = async () => {
@@ -1944,12 +1947,13 @@ CAS.G2dialogue = async () => {
   await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
   const pr = p.locator('[data-pratique]').first();
   await pr.waitFor();
-  // 1-2-4 : écoute complète, phrase par phrase (une ligne et son bouton par réplique), traduction repliée ; sans voix : à vérifier
+  // 1-2-4 (MAD-013) : toutes les répliques de B-005 sont des phrases : lecture complète, une ligne par réplique, sans bouton son
+  // ni « Écoute à vérifier » (rien à entendre), lettres latines selon le réglage (activées par défaut), traduction repliée.
   await pr.locator('[data-mode="tout"]').click();
-  verifier(await pr.locator('.pratique-ligne').count() === d1.length && await pr.locator('.pratique-ligne .son, .pratique-ligne [data-attente-son]').count() >= d1.length, 'écoute complète : répliques ou boutons manquants'); // sans son : place du bouton gardée, remplie si une voix arrive (MAD-009)
+  verifier(await pr.locator('.pratique-ligne').count() === d1.length && !(await pr.locator('.pratique-ligne .son, .pratique-ligne [data-attente-son]').count()) && /Lire tout le dialogue/.test(await pr.innerText()), 'lecture complète : répliques manquantes ou bouton son présent');
   verifier(!(await pr.locator('.pratique-ligne details.traduction[open]').count()), 'traduction ouverte d’office');
-  verifier(await pr.locator('[data-ecoute="a-verifier"]').count() === 1 && await pr.locator('.pratique-ligne .translit').count() === d1.length, 'sans voix : voie « Écoute à vérifier » absente');
-  obs.push(`écoute complète : ${d1.length} répliques, chacune écoutable seule, traduction repliée, sans voix « Écoute à vérifier »`);
+  verifier(!(await pr.locator('[data-ecoute="a-verifier"]').count()) && await pr.locator('.pratique-ligne .translit').count() === d1.length, 'phrases : « Écoute à vérifier » affiché ou lettres latines absentes');
+  obs.push(`lecture complète : ${d1.length} répliques lues des yeux (phrases sans son), lettres latines, traduction repliée`);
   // 3 : réplique par réplique, à écouter ; plus d'enregistrement (MAD-010)
   await pr.locator('[data-mode="repeter"]').click();
   for (let i = 1; i < d1.length; i++) {
@@ -1958,7 +1962,7 @@ CAS.G2dialogue = async () => {
     await pr.locator('[data-suite]').click();
   }
   verifier(await pr.getByRole('button', { name: 'Terminer' }).count() === 1, 'répétition : fin absente');
-  obs.push('réplique par réplique : écoute seule, sans enregistrement ni répétition');
+  obs.push('réplique par réplique : lecture seule, sans enregistrement ni répétition');
   // 6-7 : jeu de rôle (Anas), réplique cachée jusqu'au modèle, puis inversion des rôles (Rachid)
   const [r1, r2] = [...new Set(d1.map((l) => l.qui))];
   await pr.locator(`.choix-aides [data-role="${r2}"]`).click();
@@ -2224,53 +2228,32 @@ CAS.ORAL_memoire = async () => {
 };
 // Point 3 : dialogue B-005 : tout changement de mode, de rôle ou de réplique coupe la lecture en cours et les départs différés.
 CAS.DIALOGUE_changement = async () => {
+  // MAD-013 : les répliques de B-005 sont toutes des phrases, donc sans son : aucun mode, rôle ou réplique ne lit quoi que ce soit,
+  // avec ou sans voix, et aucun avis « Son indisponible » ni « null ». La coupure d'une lecture en cours reste testée dans lecteur.test.mjs.
   const obs = [], fautes = [];
-  const ouvrirDialogue = async (mode) => { const p = await ouvrir(neuf({ enCours: { id: 'B-005', etape: 'comprendre', date: J1, tentative: 'd' + mode } }), '#/seance/B-005', { horloge: J1 + 'T10:00:00', sons: mode !== 'absente', init: voixSimulee(mode) }); // sans voix = catalogue vide (MAD-011)
-    await p.getByRole('button', { name: /Reprendre/ }).click(); const pr = p.locator('[data-pratique]').first(); await pr.waitFor(); return [p, pr]; };
-  const dits = (p) => p.evaluate(() => window.__parles.length);
-  // 1. Lecture intégrale sans interruption : toutes les répliques, dans l'ordre ; pas de « null »
-  let [p, pr] = await ouvrirDialogue('parlante');
-  await pr.locator('[data-mode="tout"]').click(); const n = await pr.locator('.pratique-ligne').count();
-  await p.waitForFunction((k) => window.__parles.length >= k, n, { timeout: 8000 }).catch(() => {});
-  const lignes = await p.evaluate(() => window.__parles.slice()), roles = await pr.locator('.choix-aides [data-role]').evaluateAll((l) => l.map((b) => b.dataset.role));
-  if (lignes.length !== n) fautes.push(`lecture intégrale : ${lignes.length} répliques sur ${n}`);
-  if (/\bnull\b/.test(await pr.innerText())) fautes.push('« null » affiché dans le dialogue');
-  // 2. Changement pendant la pause entre deux répliques : vers chaque rôle et vers « réplique par réplique »
-  const premier = (await pr.locator('.pratique-ligne').first().getAttribute('data-qui'));
-  for (const vers of [...roles.map((r) => `[data-role="${r}"]`), '[data-mode="repeter"]']) {
-    await pr.locator('[data-mode="tout"]').click(); await p.waitForFunction(() => window.__parles.length >= 1);
-    await p.evaluate(() => { window.__parles.length = 0; }); await p.waitForFunction(() => window.__parles.length >= 1); // 1re réplique dite : pause de 300 ms
-    await pr.locator('.choix-aides ' + vers).click(); const k = await dits(p); await p.waitForTimeout(1300);
-    const apres = (await p.evaluate(() => window.__parles.slice())).slice(k), silencieux = vers.includes(`"${premier}"`);
-    const attendu = silencieux ? [] : [lignes[0]];
-    if (JSON.stringify(apres) !== JSON.stringify(attendu)) fautes.push(`tout → ${vers} : lu ${JSON.stringify(apres)} au lieu de ${JSON.stringify(attendu)}`);
-    if (/\bnull\b/.test(await pr.innerText())) fautes.push(`« null » affiché (${vers})`);
+  for (const mode of ['parlante', 'absente']) {
+    const p = await ouvrir(neuf({ enCours: { id: 'B-005', etape: 'comprendre', date: J1, tentative: 'd' + mode } }), '#/seance/B-005', { horloge: J1 + 'T10:00:00', sons: mode !== 'absente', init: voixSimulee(mode) });
+    await p.getByRole('button', { name: /Reprendre/ }).click(); const pr = p.locator('[data-pratique]').first(); await pr.waitFor();
+    const roles = await pr.locator('.choix-aides [data-role]').evaluateAll((l) => l.map((b) => b.dataset.role));
+    let audio = 0; p.on('request', (q) => { if (/\/sons\/.+\.mp3/.test(q.url())) audio++; });
+    for (const sel of ['[data-mode="tout"]', '[data-mode="repeter"]', '[data-suite]', ...roles.map((r) => `.choix-aides [data-role="${r}"]`), '[data-suite]', '[data-modele]']) {
+      const b = pr.locator(sel).first(); if (!(await b.count())) continue;
+      await b.click(); await p.waitForTimeout(400); const tx = await pr.innerText();
+      if (/\bnull\b/.test(tx) || /Son indisponible/.test(tx)) fautes.push(`${mode} ${sel} : ${tx.slice(0, 80)}`);
+    }
+    const dits = await p.evaluate(() => (window.__parles || []).length);
+    if (dits || audio || await pr.locator('.pratique-ligne .son').count()) fautes.push(`${mode} : ${dits} voix, ${audio} fichiers, boutons son présents`);
+    obs.push(`${mode === 'absente' ? 'sans voix' : 'avec voix'} : modes, rôles et répliques parcourus, rien lu, aucun avis ni « null »`);
+    await p.context().close();
   }
-  // 3. Réplique suivante pendant le départ différé : seule la nouvelle réplique est lue
-  await pr.locator('[data-mode="repeter"]').click(); await p.evaluate(() => { window.__parles.length = 0; });
-  await pr.locator('[data-suite]').click(); await p.waitForTimeout(800);
-  const rep = await p.evaluate(() => window.__parles.slice()); if (JSON.stringify(rep) !== JSON.stringify([lignes[1]])) fautes.push(`réplique suivante rapide : lu ${JSON.stringify(rep)}`);
-  // 4. Rôle silencieux puis changement de rôle pendant le départ différé de l'autre
-  await pr.locator(`.choix-aides [data-role="${roles.find((r) => r !== premier)}"]`).click(); await p.evaluate(() => { window.__parles.length = 0; });
-  await pr.locator(`.choix-aides [data-role="${premier}"]`).click(); await p.waitForTimeout(800);
-  const role = await p.evaluate(() => window.__parles.slice()); if (role.length) fautes.push(`changement de rôle rapide : lu ${JSON.stringify(role)} pendant l’écriture`);
-  obs.push(`avec voix : lecture intégrale ${lignes.length}/${n} ; changement vers ${roles.join(', ')} et réplique par réplique pendant la pause ; réplique suivante et rôle changés pendant le départ différé`);
-  await p.context().close();
-  // 5. Sans voix : avis affiché, rien de lu, pas de « null »
-  [p, pr] = await ouvrirDialogue('absente');
-  for (const sel of ['[data-mode="tout"]', '[data-mode="repeter"]', ...roles.map((r) => `.choix-aides [data-role="${r}"]`)]) {
-    await pr.locator(sel).first().click(); await p.waitForTimeout(150); const t = await pr.innerText();
-    if (/\bnull\b/.test(t) || (sel.includes('mode') && !/Son indisponible/.test(t))) fautes.push(`sans voix ${sel} : ${t.slice(0, 80)}`);
-  }
-  obs.push('sans voix : avis dans les trois modes, aucun « null »'); await p.context().close();
   verifier(!fautes.length, `${fautes.length} écart(s) : ` + fautes.join(' ‖ '));
   return obs.join(' ; ');
 };
 // Point 4 : Mes erreurs : à l'arrivée d'une voix, l'avis « en attente » se recalcule et la reprise contient les bonnes écoutes.
 CAS.B_avis = async () => {
-  const e9 = 'الْمَسْجِدُ نَظِيفٌ.', obs = [];
-  const cas = [['B-006 seule', { 'B-006.e9.3': { seance: 'B-006', date: J1, audio: e9, raison: 'interrompue' } }, ['B-006.e9.3']],
-    ['B-006 et A-004', { 'B-006.e9.3': { seance: 'B-006', date: J1, audio: e9, raison: 'interrompue' }, 'A-004.e5.1': { seance: 'A-004', date: J1, audio: 'جَيْبٌ', raison: 'absent' } }, ['A-004.e5.1', 'B-006.e9.3']]];
+  const e9 = 'مَدِينَةٌ', obs = []; // MAD-013 : dictée d'un mot de A-015 (B-006.e9.3 n'a plus de son)
+  const cas = [['A-015 seule', { 'A-015.e5.1': { seance: 'A-015', date: J1, audio: e9, raison: 'interrompue' } }, ['A-015.e5.1']],
+    ['A-015 et A-004', { 'A-015.e5.1': { seance: 'A-015', date: J1, audio: e9, raison: 'interrompue' }, 'A-004.e5.1': { seance: 'A-004', date: J1, audio: 'جَيْبٌ', raison: 'absent' } }, ['A-004.e5.1', 'A-015.e5.1']]];
   for (const [nom, ecoutes, attendus] of cas) {
     const p = await ouvrir(neuf({ ecoutes }), '#/erreurs', { horloge: J1 + 'T10:00:00', sons: true, init: voixSimulee('retard') });
     // MAD-011 : avant l'arrivée du catalogue (mode « retard »), aucun son n'est lisible : toutes les écoutes sont en attente
@@ -2297,7 +2280,7 @@ CAS.MAD011 = async () => {
   const obs = [], fautes = [], alpha = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'app', 'content', 'fr', 'alphabet.json'), 'utf8')).lettres;
   const nomDe = (t) => {  // lettre(s) affichée(s) -> nom(s) ; mot coupé par la tatouil -> mot entier
     const l = t.split(/[\s/،,]+/).filter(Boolean).map((x) => x.replace(/ـ/g, ''));
-    if (!l.every((x) => /^[ء-ي]$/.test(x))) return t.replace(/ـ/g, '');
+    if (!l.every((x) => /^[ءأ-ي]$/.test(x))) return t.replace(/ـ/g, ''); // MAD-013 : آ seul n'est pas le nom de l'alif (même règle que aJouer)
     const nom = (c) => ({ 'ة': 'تَاءٌ مَرْبُوطَةٌ', 'ى': 'أَلِفٌ مَقْصُورَةٌ' }[c] || alpha.find((f) => f.lettre === ({ 'أ': 'ء', 'إ': 'ء', 'ؤ': 'ء', 'ئ': 'ء', 'آ': 'ا' }[c] || c))?.nom_ar || '?');
     return l.map(nom).filter((x, i, a) => x !== a[i - 1]).join('، ');
   };
@@ -2310,9 +2293,10 @@ CAS.MAD011 = async () => {
   const sansVoix = `Object.defineProperty(window, 'speechSynthesis', { value: undefined }); delete window.SpeechSynthesisUtterance;`;
   for (const [mode, init] of [['speechSynthesis absent', sansVoix], ['voix piégée', voixSimulee('absente')]]) {
     let n = 0;
-    for (const [hash, sel, quoi] of [['#/alphabet/0', '.nom-lettre button.son', 'nom de ا'], ['#/alphabet/1', '.nom-lettre button.son', 'nom de ب'],
-      ['#/alphabet/1', '.pistes-lettre [data-piste="1"] button.son:not(.lent)', 'بَ'], ['#/alphabet/1', '.pistes-lettre [data-piste="2"] button.son:not(.lent)', 'بَا (longue)'],
-      ['#/alphabet/1', '.pistes-lettre [data-piste="2"] button.lent', 'بَا lent'], ['#/alphabet/1', '.mot-place button.son', 'mot de ب'],
+    // MAD-013 : plus de ligne « nom » à part ni de lent/×3 sur la fiche : chaque case de « Écouter » se touche (le nom d'abord).
+    for (const [hash, sel, quoi] of [['#/alphabet/0', '.pistes-lettre [data-piste="nom"] .case-son', 'nom de ا'], ['#/alphabet/1', '.pistes-lettre [data-piste="nom"] .case-son', 'nom de ب'],
+      ['#/alphabet/1', '.pistes-lettre [data-piste="breves"] .case-son', 'بَ'], ['#/alphabet/1', '.pistes-lettre [data-piste="longues"] .case-son', 'بَا (longue)'],
+      ['#/alphabet/1', '.pistes-lettre [data-piste="soukoun"] .case-son', 'أَبْ (soukoun)'], ['#/alphabet/1', '.mot-place button.son', 'mot de ب'],
       ['#/lexique', 'button.son[data-son="بَيْتٌ"]', 'بَيْتٌ'], ['#/lexique', 'button.son[data-son="كِتَابٌ"]', 'كِتَابٌ']]) {
       const p = await ouvrir(neuf(), hash, { init, sons: true }); await p.waitForTimeout(300);
       await ecouter(p, sel, `${mode}, ${quoi}`); n++;
@@ -2336,7 +2320,7 @@ CAS.MAD011 = async () => {
     if (sid) { await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(400); }
     const indispo = await p.locator('[data-son-indisponible]').count();
     if (indispo) fautes.push(`${hash} : ${indispo} son(s) indisponible(s)`);
-    const textes = await p.locator('button[data-son]:not(.lent):not([aria-label="Écouter trois fois"])').evaluateAll((l) => l.filter((b) => b.offsetParent).map((b) => b.dataset.son));
+    const textes = await p.locator('button[data-son]:not(.lent)').evaluateAll((l) => l.filter((b) => b.offsetParent).map((b) => b.dataset.son));
     vus += textes.length;
     for (const t of [...new Set(textes)].slice(0, 40)) { // 40 au plus par écran : le reste est couvert par le contrôle de livraison
       await p.evaluate(() => { window.__parles.length = 0; });
@@ -2349,15 +2333,19 @@ CAS.MAD011 = async () => {
     await p.context().close();
   }
   obs.push(`${ecrans.length} écrans (29 fiches, Lexique, 2 albums, 20 leçons) : ${vus} haut-parleurs visibles, ${clics} clics, chacun a joué le fichier de son texte, 0 indisponible`);
-  // ×3 et lent sur une syllabe (lecteur simulé) : trois lectures ; débit 0,75 au même timbre.
+  // Case de fiche (une lecture, débit normal) et lent d'une paire de sons proches (débit 0,75 au même timbre). MAD-013 : ×3 retiré.
   {
-    const p = await ouvrir(neuf(), '#/alphabet/1', { init: voixSimulee('parlante') + `;(() => { const A = window.Audio; window.Audio = class extends A { play() { (window.__debits ||= []).push(this.playbackRate); return super.play(); } }; })()` });
-    await p.locator('.pistes-lettre [data-piste="1"] button[aria-label="Écouter trois fois"]').first().click(); await p.waitForTimeout(1500);
-    const trois = await p.evaluate(() => window.__parles.length);
-    await p.locator('.pistes-lettre [data-piste="1"] button.lent').first().click(); await p.waitForTimeout(300);
-    const debit = await p.evaluate(() => window.__debits.at(-1));
-    if (trois !== 3 || debit !== 0.75) fautes.push(`×3 : ${trois} lectures ; lent : débit ${debit}`); else obs.push('×3 : 3 lectures ; lent : débit 0,75');
+    const debits = `;(() => { const A = window.Audio; window.Audio = class extends A { play() { (window.__debits ||= []).push(this.playbackRate); return super.play(); } }; })()`;
+    const p = await ouvrir(neuf(), '#/alphabet/1', { init: voixSimulee('parlante') + debits });
+    await p.locator('.pistes-lettre [data-piste="breves"] .case-son').first().click(); await p.waitForTimeout(1500);
+    const une = await p.evaluate(() => [window.__parles.length, window.__debits.at(-1)]);
     await p.context().close();
+    const q = await ouvrir(neuf({ enCours: { id: 'A-004', etape: 'comprendre', date: J1, tentative: 'l' } }), '#/seance/A-004', { horloge: J1 + 'T10:00:00', init: voixSimulee('parlante') + debits });
+    await q.getByRole('button', { name: /Reprendre/ }).click(); await q.locator('[data-contraste] button.lent').first().waitFor();
+    await q.locator('[data-contraste] button.lent').first().click(); await q.waitForTimeout(300);
+    const debit = await q.evaluate(() => window.__debits.at(-1));
+    if (une[0] !== 1 || une[1] !== 1 || debit !== 0.75) fautes.push(`case : ${une[0]} lecture(s), débit ${une[1]} ; lent : débit ${debit}`); else obs.push('case : 1 lecture au débit normal ; lent (paire ح/خ) : débit 0,75');
+    await q.context().close();
   }
   // 3. Hors ligne après installation : catalogue entier en cache, lu jusqu'au bout ; morceau demandé (Range) servi en 206.
   {
@@ -2376,12 +2364,70 @@ CAS.MAD011 = async () => {
     if (r.lus !== r.tous || r.tous !== NSONS) fautes.push(`hors ligne : ${r.lus} lus sur ${r.tous} (catalogue ${NSONS}) ; ${r.echecs.join(' ; ')}`);
     else obs.push(`hors ligne, voix piégée : ${r.lus} fichiers sur ${r.tous} lus jusqu’au bout`);
     if (r.plage[0] !== 206 || r.plage[2] !== 100 || !/^bytes 0-99\//.test(r.plage[1] || '')) fautes.push('Range : ' + JSON.stringify(r.plage)); else obs.push('morceau (Range) servi en 206 depuis le cache');
-    await ecouter(p, '.nom-lettre button.son', 'hors ligne, nom de ب');
+    await ecouter(p, '.pistes-lettre [data-piste="nom"] .case-son', 'hors ligne, nom de ب');
     if (await p.evaluate(() => window.__voixAppelee)) fautes.push('hors ligne : voix de l’appareil appelée');
     await capture(p, 'MAD011-hors-ligne');
     await p.context().close();
   }
   verifier(!fautes.length, fautes.slice(0, 12).join(' ‖ '));
+  return obs.join(' ; ');
+};
+// MAD-013 : fiche de lettre à 7 positions (mêmes textes et même ordre que pistes_lettre de scripts/sons.py), accessible ;
+// une phrase (plus d'un mot) n'a aucune commande de son, n'est pas « écoutable » et n'est jamais lue d'office ; les mots seuls gardent tout.
+CAS.MAD013 = async () => {
+  const obs = [], fautes = [];
+  const attendu = { 1: ['بَاءٌ', 'بَ', 'بُ', 'بِ', 'بَا', 'بُو', 'بِي', 'أَبْ', 'بٌ', 'بًا', 'بٍ', 'أَبَّ', 'أُبُّ', 'إِبِّ'], 0: ['أَلِفٌ', 'بَا', 'تَا', 'سَا'], 28: ['هَمْزَةٌ', 'أَ', 'أُ', 'إِ', 'آ', 'أُو', 'إِي', 'بَأْ'] };
+  const alpha = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'app', 'content', 'fr', 'alphabet.json'), 'utf8')).lettres;
+  for (const [k, liste] of Object.entries(attendu)) {
+    liste[0] = alpha[k].nom_ar;
+    const p = await ouvrir(neuf(), `#/alphabet/${k}`, { init: voixSimulee('parlante') });
+    const vus = await p.locator('.pistes-lettre .case-son .ar').allInnerTexts();
+    if (JSON.stringify(vus) !== JSON.stringify(liste)) fautes.push(`fiche ${k} : ${vus.join(' ')}`);
+    if (k === '1') {
+      const rangs = await p.locator('.pistes-lettre [data-piste]').evaluateAll((l) => l.map((e) => `${e.dataset.piste}:${e.querySelectorAll('.case-son').length}`));
+      const apart = await p.locator('[data-bloc="tanwin-chadda"] [data-piste]').count();
+      if (rangs.join(' ') !== 'nom:1 breves:3 longues:3 soukoun:1 tanwin:3 chadda:3' || apart !== 2) fautes.push(`rangées : ${rangs.join(' ')} ; à part : ${apart}`);
+      const petites = await p.locator('.case-son').evaluateAll((l) => l.filter((e) => { const r = e.getBoundingClientRect(); return r.width < 44 || r.height < 44; }).length);
+      const sansNom = await p.locator('button.case-son:not([aria-label])').count();
+      await p.locator('.pistes-lettre [data-piste="soukoun"] .case-son').focus(); await p.keyboard.press('Enter'); await p.waitForTimeout(400);
+      const dit = await p.evaluate(() => window.__parles.at(-1));
+      if (petites || sansNom || dit !== 'أَبْ') fautes.push(`accessibilité : ${petites} case(s) < 44 px, ${sansNom} sans nom, clavier → ${dit}`);
+      else obs.push('ب : nom, 7 positions (3 brèves, 3 longues, soukoun) puis tanwīn et chadda à part ; cases ≥ 44 px, nommées, Entrée → أَبْ');
+    }
+    if (k === '0' && !/ne porte pas de voyelle/.test(await texte(p))) fautes.push('ا : note sur l’alif absente');
+    await p.context().close();
+  }
+  obs.push('ا (3 longues) et ء (7 positions adaptées) : textes exacts');
+  // Phrases : album, dialogue, exercice devenu lecture. Aucune commande, rien d'écoutable, rien lu d'office.
+  const sansSonDePhrase = async (p, ou) => {
+    const r = await p.evaluate(() => ({
+      boutons: [...document.querySelectorAll('[data-son], [data-attente-son]')].map((e) => e.dataset.son || e.dataset.attenteSon).filter((t) => /\S\s+\S/.test(t.trim())),
+      ecoutables: [...document.querySelectorAll('.ecoutable')].map((e) => (e.dataset.complet || e.textContent).trim()).filter((t) => /\S\s+\S/.test(t)),
+      lus: window.__parles.filter((t) => /\S\s+\S/.test(t) && !/،/.test(t)), voix: window.__voixAppelee }));
+    if (r.boutons.length || r.ecoutables.length || r.lus.length || r.voix) fautes.push(`${ou} : ${JSON.stringify(r).slice(0, 200)}`);
+  };
+  let p = await ouvrir(neuf(), '#/album/B-004', { init: voixSimulee('parlante') }); await p.waitForTimeout(500);
+  await sansSonDePhrase(p, 'album B-004');
+  if (/Écoutez tout le texte/.test(await texte(p))) fautes.push('album : aide « Écoutez tout le texte »');
+  const mot = p.locator('.fiche-album .album-texte .ecoutable').first(); await mot.click(); await p.waitForTimeout(400);
+  if (!(await p.evaluate(() => window.__parles.length))) fautes.push('album : un mot touché n’est pas lu');
+  await p.context().close();
+  const b1 = seance('B-001');
+  p = await ouvrir(neuf({ enCours: { id: 'B-001', etape: 'entrainer', date: J1, tentative: 'p', reponses: avantItem(b1, 'B-001.e2.1') } }), '#/seance/B-001', { horloge: J1 + 'T10:00:00', init: voixSimulee('parlante') });
+  await p.getByRole('button', { name: /Reprendre/ }).click(); await p.locator('[data-item="B-001.e2.1"]').waitFor(); await p.waitForTimeout(800);
+  const z = p.locator('main'), zt = await z.innerText();
+  if (!zt.includes('هَٰذَا سَرِيرٌ') || !/Lisez la phrase/.test(zt) || await z.locator('.son-grand, [data-ecoute]').count() || await z.locator('.choix.images button').count() !== 3) fautes.push('B-001.e2.1 : ' + zt.slice(0, 160));
+  await sansSonDePhrase(p, 'B-001.e2.1');
+  await p.context().close();
+  const b5 = seance('B-005');
+  p = await ouvrir(neuf({ enCours: { id: 'B-005', etape: 'comprendre', date: J1, tentative: 'p' } }), '#/seance/B-005', { horloge: J1 + 'T10:00:00', init: voixSimulee('parlante') });
+  await p.getByRole('button', { name: /Reprendre/ }).click(); const pr = p.locator('[data-pratique]').first(); await pr.waitFor();
+  await pr.locator('[data-mode="tout"]').click(); await p.waitForTimeout(800);
+  if (await pr.locator('[data-ecoute="a-verifier"]').count() || !/Lire tout le dialogue/.test(await pr.innerText())) fautes.push('dialogue B-005 : ' + (await pr.innerText()).slice(0, 120));
+  await sansSonDePhrase(p, 'leçon B-005');
+  await p.context().close();
+  obs.push(`phrases (album B-004, exercice B-001.e2.1 devenu lecture, dialogue de ${b5.id}) : 0 commande de son, 0 écoutable, 0 lecture ; un mot touché reste lu`);
+  verifier(!fautes.length, fautes.join(' ‖ '));
   return obs.join(' ; ');
 };
 (async () => {

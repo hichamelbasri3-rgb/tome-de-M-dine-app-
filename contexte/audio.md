@@ -8,9 +8,10 @@
 - F1 : une écoute ne compte que si le son est allé au bout avant la réponse ; son absent ou illisible : « son indisponible », jamais crédité.
 - Lettre seule ou liste de lettres : on entend le(s) nom(s) ; mot coupé par la tatouil : le mot entier ; jamais de consonne nue (`aJouer` dans `app/app.js` = `jouable` dans `scripts/sons.py` : les garder identiques).
 - Aucun micro, aucune invitation à parler (MAD-010).
+- **Plus aucun son pour un texte de plus d'un mot** (MAD-013, décision du 17 décembre 2026) : `phrase()` dans `app/app.js` (= `exclusion()` de `sons.py`) : ni bouton, ni lent, ni « indisponible », ni toucher, ni lecture auto ; les mots seuls gardent tout (F1). `build_contenu.py` refuse un `audio` de plus d'un mot. ×3 retiré ; lent gardé (sons proches, modèles d'un mot).
 
 ## Fichiers
-- `app/lecteur.js` (lecteur, `cle()`), `app/app.js` (`parler`, `aJouer`, `sonDispo`, `chargerSons`, `testerSon`), `app/style.css` (`.son`, 44 px).
+- `app/lecteur.js` (lecteur, `cle()`), `app/app.js` (`parler`, `aJouer`, `phrase`, `sonDispo`, `caseSon`, `chargerSons`, `testerSon`), `app/style.css` (`.son`, 44 px).
 - `scripts/sons.py` : convertisseur arabe → phonèmes (`test`, 43 cas), `inventaire`, `fabriquer --modele <onnx> [--refaire id,…]`, `importer`, `valider`, `verifier --rapport`.
 - `scripts/test_sons.py` (pannes provoquées) ; `build_contenu.py` appelle `sons.couverture()`.
 - `docs/audits/MAD-011_inventaire.csv`, `MAD-011_couverture.md` (générés), `MAD-011_livraison.md`, `MAD-011_echantillon/`.

@@ -775,3 +775,14 @@ export function texteDuree(estimee, secondesMesurees) {
   const e = estimee < 1 ? 'moins d’une minute (estimation)' : `environ ${Math.round(estimee)} min (estimation)`;
   return secondesMesurees ? `${e} · ${Math.round(secondesMesurees / 60)} min mesurées` : e;
 }
+// Pistes d'une fiche de lettre (MAD-013, décision du 17 décembre 2026) : mêmes textes, même ordre que pistes_lettre()
+// de scripts/sons.py (après le nom). positions : les 7 positions (brèves a, ou, i ; longues ; soukoun) ; plus : tanwīn et chadda.
+// ا et ء : cas adaptés (l'alif ne porte pas de voyelle ; la hamza longue s'écrit آ أُو إِي). Chaque piste : [clé, titre, textes].
+export function pistesLettre(l) {
+  if (l === 'ا') return { positions: [['longues', 'Il allonge le son a', ['بَا', 'تَا', 'سَا']]], plus: [] };
+  if (l === 'ء') return { positions: [['breves', 'Brèves, sur un support (a, ou, i)', ['أَ', 'أُ', 'إِ']], ['longues', 'Longues (ā, ū, ī)', ['آ', 'أُو', 'إِي']], ['soukoun', 'Soukoun', ['بَأْ']]], plus: [] };
+  return {
+    positions: [['breves', 'Brèves (a, ou, i)', ['َ', 'ُ', 'ِ'].map((v) => l + v)], ['longues', 'Longues (ā, ū, ī)', [`${l}َا`, `${l}ُو`, `${l}ِي`]], ['soukoun', 'Soukoun', [`أَ${l}ْ`]]],
+    plus: [['tanwin', 'Tanwīn', [`${l}ٌ`, `${l}ًا`, `${l}ٍ`]], ['chadda', 'Chadda', [`أَ${l}َّ`, `أُ${l}ُّ`, `إِ${l}ِّ`]]],
+  };
+}

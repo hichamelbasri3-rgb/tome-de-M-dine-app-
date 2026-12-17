@@ -343,12 +343,12 @@
   "exercices": [
     {
       "forme": "oral",
-      "consigne": "Un objet, une phrase : écoutez ou lisez le modèle, masquez-le, puis écrivez-le de mémoire et comparez.",
+      "consigne": "Un objet, une phrase : lisez le modèle, masquez-le, puis écrivez-le de mémoire et comparez.",
       "items": [
         {
           "id": "B-001.e10.1",
           "img": "🖊️",
-          "fr": "On vous montre un stylo. Écoutez ou lisez, masquez, puis écrivez de mémoire : « C'est un stylo. »",
+          "fr": "On vous montre un stylo. Lisez, masquez, puis écrivez de mémoire : « C'est un stylo. »",
           "modele": "هَٰذَا قَلَمٌ.",
           "comp": "B001.reponse",
           "corrige": "هَٰذَا montre l'objet proche ; قَلَمٌ le nomme ; la fin -un veut dire « un »."
@@ -523,47 +523,47 @@
       ]
     },
     {
-      "forme": "ecoute",
-      "consigne": "Écoutez la phrase, puis choisissez l'image qui correspond.",
+      "forme": "qcm",
+      "consigne": "Lisez la phrase, puis choisissez l'image qui correspond.",
       "items": [
         {
-          "audio": "هَٰذَا سَرِيرٌ.",
           "choix": [
             "🛏️",
             "🪑",
             "🚪"
           ],
           "rep": 0,
-          "corrige": "On entend هَٰذَا, puis sarīrun : c'est le mot qui change d'une phrase à l'autre. سَرِيرٌ = un lit. هَٰذَا سَرِيرٌ. = C'est un lit.",
+          "corrige": "On lit هَٰذَا, puis sarīrun : c'est le mot qui change d'une phrase à l'autre. سَرِيرٌ = un lit. هَٰذَا سَرِيرٌ. = C'est un lit.",
           "mot": "سَرِيرٌ",
           "id": "B-001.e2.1",
-          "comp": "B001.ecoute"
+          "comp": "B001.ecoute",
+          "ar": "هَٰذَا سَرِيرٌ."
         },
         {
-          "audio": "هَٰذَا قَلَمٌ.",
           "choix": [
             "🖊️",
             "📖",
             "🔑"
           ],
           "rep": 0,
-          "corrige": "On entend هَٰذَا, puis qalamun : c'est le mot qui change d'une phrase à l'autre. قَلَمٌ = un stylo. هَٰذَا قَلَمٌ. = C'est un stylo.",
+          "corrige": "On lit هَٰذَا, puis qalamun : c'est le mot qui change d'une phrase à l'autre. قَلَمٌ = un stylo. هَٰذَا قَلَمٌ. = C'est un stylo.",
           "mot": "قَلَمٌ",
           "id": "B-001.e2.2",
-          "comp": "B001.ecoute"
+          "comp": "B001.ecoute",
+          "ar": "هَٰذَا قَلَمٌ."
         },
         {
-          "audio": "هَٰذَا مَسْجِدٌ.",
           "choix": [
             "🕌",
             "🏠",
             "⭐"
           ],
           "rep": 0,
-          "corrige": "On entend هَٰذَا, puis masjidun : c'est le mot qui change d'une phrase à l'autre. مَسْجِدٌ = une mosquée. هَٰذَا مَسْجِدٌ. = C'est une mosquée.",
+          "corrige": "On lit هَٰذَا, puis masjidun : c'est le mot qui change d'une phrase à l'autre. مَسْجِدٌ = une mosquée. هَٰذَا مَسْجِدٌ. = C'est une mosquée.",
           "mot": "مَسْجِدٌ",
           "id": "B-001.e2.3",
-          "comp": "B001.ecoute"
+          "comp": "B001.ecoute",
+          "ar": "هَٰذَا مَسْجِدٌ."
         }
       ]
     },
@@ -1002,7 +1002,7 @@
     "B001.demonstratif": "Montrer une chose proche avec هَٰذَا, sans verbe « être »",
     "B001.tanwine": "Lire et écrire la terminaison -un",
     "B001.vocab": "Les noms d'objets de la séance",
-    "B001.ecoute": "Comprendre à l'oreille",
+    "B001.ecoute": "Comprendre une phrase lue",
     "B001.ancien": "Notions déjà vues (signes de l'alphabet)"
   },
   "secondaires": [
@@ -1188,7 +1188,7 @@
     "B001.demonstratif": "هَٰذَا montre une chose proche ; rien ne s'écrit entre هَٰذَا et le nom.",
     "B001.tanwine": "Un nom sans الْـ se termine par deux damma, lues -un : كِتَابٌ = kitābun.",
     "B001.vocab": "Associez chaque mot à son image, puis réécoutez-le avant de répondre.",
-    "B001.ecoute": "Écoutez d'abord le début du mot : la première syllabe suffit souvent à le reconnaître.",
+    "B001.ecoute": "Lisez d'abord le mot qui suit هَٰذَا : c'est lui qui change d'une phrase à l'autre.",
     "B001.ancien": "Relisez les signes vus dans l'alphabet : voyelles, soukoun, chadda, tanwine."
   }
 }
