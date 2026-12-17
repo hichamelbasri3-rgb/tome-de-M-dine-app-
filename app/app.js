@@ -2779,7 +2779,7 @@ function ecranCredits() {
     h('h2', {}, 'Signes utilisés'),
     h('p', {}, h('span', { class: 'de-moi' }, '✎'), " signale des voyelles, un sens ou une réponse qui ne sont pas imprimés dans le livre et ont été ajoutés par nous."),
     h('h2', {}, 'Polices, icônes, sons'),
-    h('p', { class: 'doux petit' }, 'Polices : Noto Naskh Arabic, Manrope et Inter (licence SIL OFL 1.1). Icônes : Tabler Icons (licence MIT) ; animaux, pierre, chaise, drapeaux et châteaux : dessins originaux. Voix : sons intégrés, synthèse préparée à l’avance avec la voix Piper ClArTTS (jeu de données ClArTTS, licence CC BY 4.0 ; modèle sous licence MIT), un seul lecteur homme ; provisoires tant qu’un arabophone ne les a pas validés.'));
+    h('p', { class: 'doux petit' }, 'Polices : Noto Naskh Arabic, Manrope et Inter (licence SIL OFL 1.1). Icônes : Tabler Icons (licence MIT) ; animaux, pierre, chaise, drapeaux et châteaux : dessins originaux. Voix : sons intégrés, synthèse préparée à l’avance avec le modèle VoxCPM2 (licence Apache 2.0), une seule lectrice ; aucune phrase n’est lue, seulement les lettres et les mots ; provisoires tant qu’un arabophone ne les a pas validés.'));
 }
 
 // ---------- Navigation ----------

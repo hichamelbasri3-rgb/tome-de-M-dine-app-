@@ -2,7 +2,7 @@
 
 ## Règles
 - Fichiers intégrés seulement (`app/sons/`, catalogue `app/content/fr/sons.json`) ; **jamais** `speechSynthesis` ni la voix du téléphone (MAD-011, `DECISIONS.md`).
-- Une seule voix : Piper `ar_JO-clartts-medium` (homme, arabe classique), sha256 `51b34b7b88800a6c76ec6e7ea9a6f968b7c8a76803ca7cf4410b0fc801bc8a09`. Changer de voix ou de moteur : accord du propriétaire.
+- Une seule voix : **F** (VoxCPM2, présentatrice, licence Apache 2.0), clonée sur `docs/audits/MAD-013_reference.wav` (liste « ʿayn » de F, seed 6606 ; `REFERENCE_PROD`, `TEXTE_PROD` dans `sons.py`). Piper retiré (MAD-013). Changer de voix ou de moteur : accord du propriétaire.
 - Synthèse locale ; rien envoyé à un service. Modèle hors dépôt (à retélécharger pour `fabriquer`).
 - Tous les sons sont **provisoires** jusqu'à l'écoute d'un arabophone (MAD-004, `sons.py valider`).
 - F1 : une écoute ne compte que si le son est allé au bout avant la réponse ; son absent ou illisible : « son indisponible », jamais crédité.
@@ -12,18 +12,23 @@
 
 ## Fichiers
 - `app/lecteur.js` (lecteur, `cle()`), `app/app.js` (`parler`, `aJouer`, `phrase`, `sonDispo`, `caseSon`, `chargerSons`, `testerSon`), `app/style.css` (`.son`, 44 px).
-- `scripts/sons.py` : convertisseur arabe → phonèmes (`test`, 43 cas), `inventaire`, `fabriquer --modele <onnx> [--refaire id,…]`, `importer`, `valider`, `verifier --rapport`.
+- `scripts/sons.py` : convertisseur arabe → phonèmes (`test`, 43 cas), `inventaire`, `produire --modele <VoxCPM2> --whisper <faster-whisper> [--lot lettres|mots] [--refaire id,…] [--originaux <dossier>]`, `ecoute` (page `docs/audits/MAD-013_ecoute.html`, douteux d'abord), `importer`, `valider`, `verifier --rapport`.
+- `scripts/voix.py` : `studio_wav` (−18 dBFS, coupe-bas, compression, aucun étirement), `mesurer`, `timbre`, `reconnu` ; environnement hors dépôt (venv torch, voxcpm 2.0.3, faster-whisper, modèles VoxCPM2 et Whisper large-v3).
+- Fiche de lettre (`pistes_lettre` = `logic.pistesLettre`) : nom ; َ ُ ِ ; ا و ي longues ; soukoun أَXْ ; puis bloc tanwīn et chadda. Cas adaptés : ا = بَا تَا سَا ; ء = أَ أُ إِ / آ أُو إِي / بَأْ.
 - `scripts/test_sons.py` (pannes provoquées) ; `build_contenu.py` appelle `sons.couverture()`.
 - `docs/audits/MAD-011_inventaire.csv`, `MAD-011_couverture.md` (générés), `MAD-011_livraison.md`, `MAD-011_echantillon/`.
 - `docs/v4/referentiel_audio.md` (généré par `work/v4/referentiel_audio.py`).
 
 ## Ajouter ou changer un texte arabe écoutable
 1. Modifier le contenu (script Python `-I`, voir `seances.md`).
-2. `python3 -I scripts/sons.py inventaire` puis `fabriquer --modele <onnx>` ; un texte sans toutes ses voyelles est refusé : corriger le contenu, ne rien inventer.
+2. `python3 -I scripts/sons.py inventaire` puis `venv/bin/python scripts/sons.py produire …` (sans `-I` : le script ajoute lui-même `scripts/`) ; un texte sans toutes ses voyelles est refusé : corriger le contenu, ne rien inventer.
 3. `verifier --rapport` ; `build_contenu.py` ; puis `VERSION` dans `app/sw.js`.
 
 ## Pièges connus
-- Syllabe isolée : voyelle fixée (brève 0,15 s, longue 0,34 s) ; une synthèse peut étirer la consonne : `verifier` l'attrape (brève plus longue que la longue), refaire avec `--refaire`.
+- `produire` : prises successives (seeds 6606 et suivantes, 5 au plus ; 10 pour une paire brève/longue) jusqu'à une prise sans défaut (durée, silence intérieur, niveau, timbre ≥ 0,8, Whisper pour les mots de 3 lettres et plus) ; sinon la meilleure, marquée `douteux`. La longue doit durer au moins 1,25 × la brève ; jamais d'étirement artificiel. Ponctuation finale essayée (rien, « . », « ، ») : aucun effet constant, non retenue.
+- `verifier` attrape une brève pas plus courte que sa longue : refaire avec `--refaire`.
+- ع en début de mot reste faible (Whisper entend « أين ») : écoute humaine obligatoire (MAD-004).
+- Une référence coupée avant la fin fait « finir la liste » au modèle en tête de chaque son : références seed 6607 rejetées.
 - L'inventaire doit parcourir **tout** le contenu (fiches de l'alphabet comprises) : la sonde « sons indisponibles » de `tests/e2e.js` révèle un oubli.
 
 ## Voix définitive (MAD-012, en cours de choix)

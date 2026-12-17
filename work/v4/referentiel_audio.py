@@ -82,7 +82,7 @@ def main():
         "Fichier produit par `python3 -I work/v4/referentiel_audio.py` : ne pas l'éditer à la main.",
         "",
         "## État",
-        "- Depuis MAD-011, l'application lit l'arabe **uniquement avec des fichiers intégrés** (une seule voix d'homme, Piper ClArTTS, synthèse produite à l'avance) : la voix de l'appareil n'est plus jamais utilisée.",
+        "- Depuis MAD-011, l'application lit l'arabe **uniquement avec des fichiers intégrés** (depuis MAD-013 : une seule voix, F, VoxCPM2, synthèse produite à l'avance ; lettres et mots seulement, aucune phrase) : la voix de l'appareil n'est plus jamais utilisée.",
         "- Inventaire complet des cibles écoutables de l'application : `docs/audits/MAD-011_inventaire.csv` ; couverture : `docs/audits/MAD-011_couverture.md`. Ce référentiel garde l'ordre d'enregistrement V4 et donne, pour chaque piste, le fichier qui la lit.",
         "- Statut d'une piste : celui de son fichier au catalogue `app/content/fr/sons.json` (**provisoire** : généré et valide techniquement, pas encore écouté par un arabophone) ; **sans fichier** : le texte n'est pas affiché tel quel dans l'application (forme d'entraînement prévue par les ordres V4, non retenue dans les écrans). Aucune piste n'est **validée** : la validation demande l'écoute d'un arabophone (MAD-004).",
         "- Son absent ou illisible : l'écran le dit (« son indisponible »), aucune écoute n'est créditée et la voix de l'appareil ne prend pas le relais.",
