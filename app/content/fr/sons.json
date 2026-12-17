@@ -759,19 +759,19 @@
    "ar": "ثِي",
    "usage": "longue",
    "fichier": "sons/L04.ii.mp3",
-   "duree": 0.83,
-   "volume_db": -18.8,
-   "sha256": "a590576447acaae749bc04cdb59ea80b0af379fb38e548600f1073f4870326d4",
+   "duree": 1.2,
+   "volume_db": -21.7,
+   "sha256": "2f22da930e12f3a37fa10ff70bb792ee94c9ab43a5ff0f53cad7df7a3cdc2799",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6608,
+   "essais": 10,
    "phonemes": "θˈiː.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
-   "traitement": "synthétisée comme la brève, puis voyelle portée à 0.34 s (Rubber Band, hauteur et timbre inchangés) ; essai retenu : 1",
+   "parole_s": 0.58,
+   "timbre": 0.93,
+   "douteux": [
+    "pas plus longue que la brève (0.58 s contre 0.56 s)"
+   ],
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -779,18 +779,16 @@
    "ar": "ثٍ",
    "usage": "tanwin",
    "fichier": "sons/L04.in.mp3",
-   "duree": 0.68,
-   "volume_db": -19.7,
-   "sha256": "d2f2fb507148cc93329ab52fae38654ac3e66e4234767921d5481447d055f4d2",
+   "duree": 1.12,
+   "volume_db": -21.7,
+   "sha256": "f914fea3c50a05788277cb3420b7a1a56c0e0c838510a58773c2461a71ff4e66",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "θˈin.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.52,
+   "timbre": 0.923,
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
