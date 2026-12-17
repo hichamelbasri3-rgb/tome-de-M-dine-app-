@@ -29,6 +29,10 @@ DOSSIER = RACINE / 'app' / 'sons'
 CATALOGUE = RACINE / 'app' / 'content' / 'fr' / 'sons.json'
 # Voix F (MAD-012, choisie par le propriétaire le 17 décembre 2026) : VoxCPM2 local, clonage « fidèle » de sa référence.
 REFERENCE_F = RACINE / 'docs' / 'audits' / 'MAD-012_voix' / 'F' / 'reference.wav'
+# MAD-013 : la production clone une « liste » récitée par F (elle-même clonée de REFERENCE_F) : timbre plus régulier sur
+# les syllabes et les mots seuls que le paragraphe d'origine (essai du 17 décembre 2026, MAD-013_livraison.md).
+REFERENCE_PROD = RACINE / 'docs' / 'audits' / 'MAD-013_reference.wav'
+TEXTE_PROD = None  # texte exact de REFERENCE_PROD, fixé après l'essai
 VOIX = {
     'nom': 'F, présentatrice (VoxCPM2, Voice Design, MAD-012)',
     'modele': 'openbmb/VoxCPM2, révision 7936080b41163874f38610f46f438e2c0757f9fd',
@@ -552,7 +556,7 @@ def produire(modele, whisper, lot=None, refaire=(), originaux=None):
         torch.manual_seed(seed); np.random.seed(seed)
         w = np.asarray(m.generate(text=texte, cfg_value=voix.CFG, inference_timesteps=30, max_len=min(4096, max(256, len(texte) * 6)),
                                   retry_badcase=True, retry_badcase_max_times=3, normalize=False, denoise=False,
-                                  prompt_wav_path=str(REFERENCE_F), prompt_text=voix.REFERENCE, reference_wav_path=str(REFERENCE_F)),
+                                  prompt_wav_path=str(REFERENCE_PROD), prompt_text=TEXTE_PROD, reference_wav_path=str(REFERENCE_PROD)),
                        dtype=np.float32).squeeze()
         mes = voix.mesurer(w, sr)
         _, mf = voix.timbre(w, sr)
