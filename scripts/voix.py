@@ -2,11 +2,11 @@
 
 Ne touche ni aux sons de MADINA (app/sons) ni à VoiceStudio. Rien n'est envoyé à un service : modèle local.
 
-  python3 work/mad012/voix.py generer  --modele DOSSIER_VOXCPM2 --sortie DOSSIER [--voix A,B,C] [--etapes 30] [--mode fidele|consigne] [--groupes lettres,…] [--candidats SEED,SEED,…] [--textes FICHIER.json] [--seed N]
-  python3 work/mad012/voix.py choisir  --sortie DOSSIER --whisper DOSSIER_FASTER_WHISPER_LARGE_V3
-  python3 work/mad012/voix.py studio   --sortie DOSSIER
-  python3 work/mad012/voix.py compter  --sortie DOSSIER
-  python3 work/mad012/voix.py analyser --sortie DOSSIER [--whisper DOSSIER_FASTER_WHISPER_LARGE_V3]
+  python3 scripts/voix.py generer  --modele DOSSIER_VOXCPM2 --sortie DOSSIER [--voix A,B,C] [--etapes 30] [--mode fidele|consigne] [--groupes lettres,…] [--candidats SEED,SEED,…] [--textes FICHIER.json] [--seed N]
+  python3 scripts/voix.py choisir  --sortie DOSSIER --whisper DOSSIER_FASTER_WHISPER_LARGE_V3
+  python3 scripts/voix.py studio   --sortie DOSSIER
+  python3 scripts/voix.py compter  --sortie DOSSIER
+  python3 scripts/voix.py analyser --sortie DOSSIER [--whisper DOSSIER_FASTER_WHISPER_LARGE_V3]
 
 generer : pour chaque voix, 1) référence par Voice Design (description + seed), 2) chaque test isolé, en clonage
 « ultime » de sa propre référence (même timbre), 3) chaque groupe en série, puis découpé aux silences.
@@ -281,32 +281,41 @@ def choisir(sortie, whisper):
     print('choix :', choix)
 
 
-def studio(sortie, cible=-20.0):
-    """Copie « studio » dans DOSSIER/studio/ (originaux intacts) : silences de début et de fin égalisés, coupe-bas 70 Hz,
+def studio_wav(wav, sr, cible=-20.0):
+    """Traitement « studio » d'un son : silences de début et de fin égalisés (0,1 s de marge + 0,25 s), coupe-bas 70 Hz,
     compression douce 2:1, niveau de parole commun (RMS actif = cible dBFS), crête limitée à -1 dBFS. Aucun étirement :
-    la durée de parole est vérifiée inchangée (une voyelle longue n'est jamais fabriquée)."""
-    import glob, subprocess, tempfile, numpy as np, soundfile as sf
-    p = json.load(open(os.path.join(sortie, 'parametres.json'), encoding='utf-8'))
+    la durée est vérifiée égale, à l'échantillon près, au morceau gardé plus ses bords (une voyelle n'est jamais allongée)."""
+    import subprocess, tempfile, numpy as np, soundfile as sf
     ff = lambda a, b, filtre: subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', a, '-af', filtre, '-c:a', 'pcm_s24le', b], check=True)
+    m = mesurer(wav, sr)
+    a, b = int(max(0, m['silence_debut_s'] - 0.1) * sr), len(wav) - int(max(0, m['silence_fin_s'] - 0.1) * sr)
+    w, fondu, bord = wav[a:b].copy(), np.linspace(0, 1, int(0.01 * sr), dtype=np.float32), np.zeros(int(0.25 * sr), np.float32)
+    w[:len(fondu)] *= fondu; w[-len(fondu):] *= fondu[::-1]
+    with tempfile.TemporaryDirectory() as t:
+        ecrire(os.path.join(t, '1.wav'), np.concatenate([bord, w, bord]), sr)
+        ff(os.path.join(t, '1.wav'), os.path.join(t, '2.wav'), 'highpass=f=70,acompressor=threshold=0.125:ratio=2:attack=10:release=150')
+        gain = cible - mesurer(sf.read(os.path.join(t, '2.wav'), dtype='float32')[0], sr)['rms_dbfs']
+        ff(os.path.join(t, '2.wav'), os.path.join(t, '3.wav'), f'volume={gain:.2f}dB,alimiter=limit=0.891:attack=5:release=50:level=disabled:latency=1')
+        sortie = sf.read(os.path.join(t, '3.wav'), dtype='float32')[0]
+    ms = mesurer(sortie, sr)
+    # aucun étirement (durée = morceau gardé + 2 bords, à l'échantillon près) et aucune saturation
+    assert ms['crete_dbfs'] <= -0.9 and abs(ms['duree_s'] - (len(w) + 2 * len(bord)) / sr) <= 0.002, (m, ms)
+    return sortie, m, ms
+
+
+def studio(sortie, cible=-20.0):
+    """Copie « studio » (studio_wav) de chaque son d'un dossier de MAD-012 dans DOSSIER/studio/ ; originaux intacts."""
+    import glob, numpy as np, soundfile as sf
+    p = json.load(open(os.path.join(sortie, 'parametres.json'), encoding='utf-8'))
     bilan = {}
     for v in sorted(p['voix']):
         for f in [os.path.join(sortie, v, 'reference.wav')] + sorted(glob.glob(os.path.join(sortie, v, 'isole', '*.wav')) + glob.glob(os.path.join(sortie, v, 'decoupe', '*.wav')) + glob.glob(os.path.join(sortie, v, 'serie', '*.wav'))):
             rel = os.path.relpath(f, sortie)
             wav, sr = sf.read(f, dtype='float32')
-            m = mesurer(wav, sr)
-            a, b = int(max(0, m['silence_debut_s'] - 0.1) * sr), len(wav) - int(max(0, m['silence_fin_s'] - 0.1) * sr)
-            w, fondu, bord = wav[a:b].copy(), np.linspace(0, 1, int(0.01 * sr), dtype=np.float32), np.zeros(int(0.25 * sr), np.float32)
-            w[:len(fondu)] *= fondu; w[-len(fondu):] *= fondu[::-1]
+            w, m, ms = studio_wav(wav, sr, cible)
             dest = os.path.join(sortie, 'studio', rel)
             os.makedirs(os.path.dirname(dest), exist_ok=True)
-            with tempfile.TemporaryDirectory() as t:
-                ecrire(os.path.join(t, '1.wav'), np.concatenate([bord, w, bord]), sr)
-                ff(os.path.join(t, '1.wav'), os.path.join(t, '2.wav'), 'highpass=f=70,acompressor=threshold=0.125:ratio=2:attack=10:release=150')
-                gain = cible - mesurer(sf.read(os.path.join(t, '2.wav'), dtype='float32')[0], sr)['rms_dbfs']
-                ff(os.path.join(t, '2.wav'), dest, f'volume={gain:.2f}dB,alimiter=limit=0.891:attack=5:release=50:level=disabled:latency=1')
-            ms = mesurer(sf.read(dest, dtype='float32')[0], sr)
-            # aucun étirement (durée = morceau gardé + 2 bords, à l'échantillon près) et aucune saturation
-            assert ms['crete_dbfs'] <= -0.9 and abs(ms['duree_s'] - (len(w) + 2 * len(bord)) / sr) <= 0.002, (rel, m, ms)
+            ecrire(dest, w, sr)
             bilan[rel] = {'brut': m, 'studio': ms}
     ecart = lambda v, cote: round(float(np.std([x[cote]['rms_dbfs'] for k, x in bilan.items() if k.startswith(v + '/isole')])), 2)
     resume = {v: {'niveau_ecart_type_db_brut': ecart(v, 'brut'), 'niveau_ecart_type_db_studio': ecart(v, 'studio')} for v in sorted(p['voix'])}

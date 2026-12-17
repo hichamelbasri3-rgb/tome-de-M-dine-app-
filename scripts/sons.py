@@ -4,13 +4,15 @@ Un modèle sonore = un fichier MP3 dans app/sons/, décrit dans app/content/fr/s
 droits, durée, empreinte, statut). Une synthèse reste « provisoire » tant qu'un arabophone ne l'a pas validée (MAD-004).
 
   python3 -I scripts/sons.py test                          contrôles du convertisseur arabe → phonèmes
-  python3 -I scripts/sons.py fabriquer --modele <.onnx>    synthèse locale (Piper, voix ClArTTS) des cibles du CSV
+  venv/bin/python -I scripts/sons.py produire --modele <VoxCPM2> --whisper <faster-whisper-large-v3> [--lot lettres|mots] [--refaire id,…]
+                                                           voix F (MAD-013) : synthèse locale, contrôles, reprises, studio, MP3
+  python3 -I scripts/sons.py ecoute                        page d'écoute (douteux d'abord) pour l'arabophone (MAD-004)
   python3 -I scripts/sons.py importer <dossier> --source … --licence … --auteur …
                                                            enregistrements humains nommés <id>.<ext> (remplacent la synthèse)
   python3 -I scripts/sons.py valider <id> [<id>…] --par <nom>   écoute faite par un arabophone : statut « valide »
   python3 -I scripts/sons.py verifier                      chaque cible : fichier présent, décodable, non vide, non muet, empreinte juste
 
-Rien n'est envoyé à un service extérieur : la synthèse tourne sur la machine (voix téléchargée une fois, avec accord).
+Rien n'est envoyé à un service extérieur : la synthèse tourne sur la machine (modèle téléchargé une fois, avec accord).
 """
 import csv
 import hashlib
@@ -21,20 +23,23 @@ import subprocess
 import sys
 import tempfile
 import unicodedata
-import wave
 
 RACINE = pathlib.Path(__file__).resolve().parent.parent
 DOSSIER = RACINE / 'app' / 'sons'
 CATALOGUE = RACINE / 'app' / 'content' / 'fr' / 'sons.json'
+# Voix F (MAD-012, choisie par le propriétaire le 17 décembre 2026) : VoxCPM2 local, clonage « fidèle » de sa référence.
+REFERENCE_F = RACINE / 'docs' / 'audits' / 'MAD-012_voix' / 'F' / 'reference.wav'
 VOIX = {
-    'nom': 'ClArTTS (Piper, ar_JO-clartts-medium)',
-    'url': 'https://huggingface.co/rhasspy/piper-voices/tree/main/ar/ar_JO/clartts/medium',
-    'licence': 'CC BY 4.0 (jeu de données ClArTTS, selon la fiche du modèle) ; modèle dans le dépôt piper-voices (MIT)',
-    'attribution': 'Voix de synthèse entraînée sur ClArTTS, livre audio en arabe classique lu par un homme (www.clartts.com).',
-    'onnx_sha256': '51b34b7b88800a6c76ec6e7ea9a6f968b7c8a76803ca7cf4410b0fc801bc8a09',
+    'nom': 'F, présentatrice (VoxCPM2, Voice Design, MAD-012)',
+    'modele': 'openbmb/VoxCPM2, révision 7936080b41163874f38610f46f438e2c0757f9fd',
+    'licence': 'Apache-2.0 (modèle VoxCPM2) ; voix entièrement synthétique, aucune personne réelle',
+    'reference': 'docs/audits/MAD-012_voix/F/reference.wav (seed 6606)',
+    'reglages': '30 étapes, cfg 2,0, clonage fidèle (référence + sa transcription), traitement studio, MP3 44,1 kHz 96 kb/s',
 }
 
-# ---------- Arabe vocalisé → phonèmes (alphabet de la voix : celui d'espeak-ng « ar ») ----------
+# ---------- Arabe vocalisé → phonèmes (alphabet d'espeak-ng « ar ») ----------
+# MAD-013 : la voix F lit le texte vocalisé ; ce convertisseur sert de contrôle (chaque lettre a sa voyelle, son soukoun
+# ou sa chadda : un texte incomplet est refusé, rien n'est deviné) et donne la prononciation attendue au catalogue.
 # Écrit pour MADINA : espeak-ng supprime le tanwīn et allonge une syllabe brève isolée (حَ → ħaːʔ), ce qui
 # trahirait la leçon. Ici, chaque signe écrit est prononcé ; un signe inconnu arrête tout (rien d'inventé).
 # MAD-011 : tā’ marbūṭa, article (lettres solaires et lunaires), hamzat al-waṣl (prononcée en tête, liée ailleurs),
@@ -415,23 +420,21 @@ def mesure(fichier):
     return round(int(d[1]) * 3600 + int(d[2]) * 60 + float(d[3]), 2), float(v[1])
 
 
-# MAD-011 : la voix sort à 22,05 kHz ; 48 kb/s mono suffisent à la parole et gardent le catalogue léger hors ligne
-# (les 29 fichiers de MAD-009, en 44,1 kHz et 96 kb/s, sont gardés tels quels).
-ENCODAGE = {'hz': '22050', 'debit': '48k'}
+# MAD-013 : voix F en 44,1 kHz, 96 kb/s mono (son « studio » ; environ 12 ko par son, hors ligne compris).
+ENCODAGE = {'hz': '44100', 'debit': '96k'}
 
 
 def vers_mp3(source, cible):
-    """Normalise (mono, 44,1 kHz, volume EBU R128 −16 LUFS, 0,15 s de silence avant et après) puis encode en MP3."""
+    """(Enregistrements humains, `importer`.) Normalise (mono, 44,1 kHz, volume EBU R128 −16 LUFS, 0,15 s de silence avant et après) puis encode en MP3."""
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(source), '-af',
                     'adelay=150:all=1,apad=pad_dur=0.15,loudnorm=I=-16:TP=-1.5:LRA=11', '-ac', '1', '-ar', ENCODAGE['hz'],
                     '-codec:a', 'libmp3lame', '-b:a', ENCODAGE['debit'], str(cible)], check=True)
 
 
-# ---------- Durée des voyelles (syllabes isolées) ----------
-# Mesuré le 13 décembre 2026 : sur une syllabe isolée, la voix ne distingue pas brève et longue (حِي plus court que حِ).
-# On repère donc la voyelle (plus longue suite de trames voisées) et on fixe sa durée sans changer sa hauteur.
-DUREE_VOYELLE = {'breve': 0.15, 'longue': 0.34}
-RAPPORT_MIN = 1.8  # longue / brève, contrôlé par « verifier »
+# ---------- Durée des voyelles (contrôle brève / longue de « verifier ») ----------
+# MAD-013 : aucune voyelle n'est retouchée (consigne du propriétaire : jamais étirer artificiellement) ; une prise dont la
+# longue n'est pas nettement plus longue que la brève est refaite avec une autre seed.
+RAPPORT_MIN = 1.2  # voyelle longue / voyelle brève (mesurées par voisement), contrôlé par « verifier »
 
 
 def voisement(x, sr):
@@ -463,31 +466,6 @@ def voyelle(x, sr):
                 meilleur = (debut, k)
             debut = None
     return meilleur[0] * pas, meilleur[1] * pas
-
-
-def etirer(x, sr, facteur):
-    """Durée × facteur sans changer la hauteur ni le timbre (Rubber Band, intégré à ffmpeg ; atempo abîmait la voyelle)."""
-    import numpy as np
-    r = subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(sr), '-ac', '1', '-i', '-', '-af',
-                        f'rubberband=tempo={1 / facteur:.4f}:formant=preserved:window=long:transients=smooth', '-f', 'f32le', '-'],
-                       input=x.astype('<f4').tobytes(), capture_output=True, check=True)
-    return np.frombuffer(r.stdout, dtype='<f4')
-
-
-def ajuster_voyelle(x, sr, cible):
-    """Remplace la voyelle par sa version à la durée cible ; fondus de 8 ms aux raccords."""
-    import numpy as np
-    a, b = voyelle(x, sr)
-    if b - a < sr * 0.04:
-        raise ValueError('voyelle introuvable')
-    v = etirer(x[a:b], sr, cible / ((b - a) / sr))
-    f = int(sr * 0.008)
-    rampe = np.linspace(0, 1, f)
-    v = v.copy(); v[:f] *= rampe; v[-f:] *= rampe[::-1]
-    avant, apres = x[:a].copy(), x[b:].copy()
-    if len(avant) >= f: avant[-f:] *= rampe[::-1]
-    if len(apres) >= f: apres[:f] *= rampe
-    return np.concatenate([avant, v, apres])
 
 
 def duree_voyelle(fichier):
@@ -526,87 +504,134 @@ def ecrire_catalogue(cat):
     CATALOGUE.write_text(json.dumps(cat, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
 
 
-def fabriquer(modele, longueur=1.15, refaire=()):
-    """Synthèse locale des cibles sans fichier à jour ; garde les enregistrements humains et les fichiers déjà justes."""
-    if sha(modele) != VOIX['onnx_sha256']:
-        raise SystemExit(f'{modele} : empreinte différente de la voix documentée')
-    from piper_tts import PiperVoice, SynthesisConfig
-    voix = PiperVoice.load(str(modele))
-    conf = SynthesisConfig(length_scale=longueur)
-    sr = voix.config.sample_rate
+# ---------- Production avec la voix F (MAD-013) ----------
+SEEDS = tuple(range(6606, 6611))  # 5 prises au plus par son ; 10 pour une paire brève / longue à départager
+NIVEAU = -18.0  # dBFS, RMS des passages parlés (studio)
+LETTRES = ('nom', 'breve', 'longue', 'soukoun', 'tanwin', 'chadda')
+PLAFOND = {'breve': 0.8, 'longue': 1.1, 'soukoun': 1.0, 'tanwin': 1.1, 'chadda': 1.2, 'nom': 1.5}
+
+
+def defauts(m, usage, texte, sim, asr):
+    """Défauts mesurés d'une prise (vide = acceptée) : durée de parole hors bornes (syllabes inventées, son coupé),
+    silence intérieur, son trop faible, timbre loin de la voix F, mot mal reconnu par Whisper (indicateur, jamais une validation)."""
+    import voix
+    n = len(AR.findall(texte))
+    bas, haut = (0.12, PLAFOND[usage]) if usage in PLAFOND else (0.08 * n, 0.9 + 0.22 * n)
+    d = []
+    if not bas <= m['parole_s'] <= haut:
+        d.append(f"durée de parole {m['parole_s']} s hors de [{bas:.2f} ; {haut:.2f}]")
+    if m['plus_long_silence_interieur_s'] > 0.3:
+        d.append(f"silence intérieur de {m['plus_long_silence_interieur_s']} s")
+    if m['rms_dbfs'] < -40:
+        d.append('son trop faible')
+    if sim < 0.8:
+        d.append(f'timbre éloigné de la voix F ({sim:.2f})')
+    if asr is not None and not voix.reconnu(texte, asr):
+        d.append(f'Whisper entend « {asr} »')
+    return d
+
+
+def produire(modele, whisper, lot=None, refaire=(), originaux=None):
+    """Voix F pour chaque cible (lot « lettres » ou « mots ») : prises successives (seeds 6606…) jusqu'à une prise sans défaut,
+    sinon la meilleure, marquée « douteux » ; traitement studio ; MP3 ; catalogue écrit après chaque son (reprise possible)."""
+    import os, numpy as np, soundfile as sf, torch, librosa
+    import voix
+    from voxcpm import VoxCPM
+    from faster_whisper import WhisperModel
+    torch.set_num_threads(os.cpu_count())
+    m = VoxCPM.from_pretrained(modele, load_denoiser=False, optimize=False)
+    asr_modele = WhisperModel(whisper, device='cpu', compute_type='int8')
+    sr = m.tts_model.sample_rate
+    ref, _ = sf.read(REFERENCE_F, dtype='float32')
+    _, mf_ref = voix.timbre(ref, sr)
     cat = lire_catalogue()
-    DOSSIER.mkdir(parents=True, exist_ok=True)
-    voulues = cibles(ecrire=True)
-    try:
-        produire(voix, conf, sr, cat, voulues, longueur, refaire)
-    finally:
+    cat['voix'] = VOIX
+    voulues = [c for c in cibles(ecrire=True) if lot is None or (c['usage'] in LETTRES) == (lot == 'lettres')]
+
+    def prise(texte, usage, seed):
+        torch.manual_seed(seed); np.random.seed(seed)
+        w = np.asarray(m.generate(text=texte, cfg_value=voix.CFG, inference_timesteps=30, max_len=min(4096, max(256, len(texte) * 6)),
+                                  retry_badcase=True, retry_badcase_max_times=3, normalize=False, denoise=False,
+                                  prompt_wav_path=str(REFERENCE_F), prompt_text=voix.REFERENCE, reference_wav_path=str(REFERENCE_F)),
+                       dtype=np.float32).squeeze()
+        mes = voix.mesurer(w, sr)
+        _, mf = voix.timbre(w, sr)
+        sim = float(np.dot(mf, mf_ref) / (np.linalg.norm(mf) * np.linalg.norm(mf_ref)))
+        asr = None
+        if usage not in LETTRES[1:] and len(AR.findall(texte)) >= 3:  # Whisper ne juge pas une syllabe
+            segs, _ = asr_modele.transcribe(librosa.resample(w, orig_sr=sr, target_sr=16000), language='ar', beam_size=5,
+                                            temperature=0, vad_filter=False, condition_on_previous_text=False)
+            asr = ''.join(x.text for x in segs).strip()
+        return {'seed': seed, 'wav': w, 'mesures': mes, 'timbre': round(sim, 3), 'whisper': asr, 'defauts': defauts(mes, usage, texte, sim, asr)}
+
+    def garder(c, p, essais):
+        ident = c['id_cible']
+        if originaux:
+            voix.ecrire(os.path.join(originaux, f"{ident}.s{p['seed']}.wav"), p['wav'], sr)
+        w, _, _ = voix.studio_wav(p['wav'], sr, NIVEAU)
+        with tempfile.TemporaryDirectory() as t:
+            voix.ecrire(os.path.join(t, 'a.wav'), w, sr)
+            subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', os.path.join(t, 'a.wav'), '-ac', '1', '-ar', ENCODAGE['hz'],
+                            '-codec:a', 'libmp3lame', '-b:a', ENCODAGE['debit'], str(DOSSIER / f'{ident}.mp3')], check=True)
+        duree, vol = mesure(DOSSIER / f'{ident}.mp3')
+        cat['sons'][ident] = {'ar': c['texte_arabe'], 'usage': c['usage'], 'fichier': f'sons/{ident}.mp3', 'duree': duree, 'volume_db': vol,
+                              'sha256': sha(DOSSIER / f'{ident}.mp3'), 'source': 'synthese', 'voix': 'F', 'seed': p['seed'], 'essais': essais,
+                              'phonemes': phonemes(c['texte_arabe']), 'parole_s': p['mesures']['parole_s'], 'timbre': p['timbre'],
+                              **({'whisper': p['whisper']} if p['whisper'] is not None else {}), **({'douteux': p['defauts']} if p['defauts'] else {}),
+                              'statut': 'provisoire', 'validation': 'à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)'}
         ecrire_catalogue(cat)
-    # Fichiers devenus sans cible (texte changé ou retiré du contenu) : retirés, pour ne rien servir de faux.
-    gardes = {c['id_cible'] for c in voulues}
-    for ident in [i for i, x in cat['sons'].items() if i not in gardes and x['source'] == 'synthese']:
-        (RACINE / 'app' / cat['sons'].pop(ident)['fichier']).unlink(missing_ok=True)
-        print(f'{ident} retiré (plus de cible)')
-    ecrire_catalogue(cat)
+        print(f"{ident:14} {c['texte_arabe']:14} seed {p['seed']} ({essais} essai{'s' if essais > 1 else ''}) {duree:.2f} s"
+              + (f"  DOUTEUX : {' ; '.join(p['defauts'])}" if p['defauts'] else ''), flush=True)
 
-
-def produire(voix, conf, sr, cat, voulues, longueur, refaire):
-    import numpy as np
-    from piper_tts import SynthesisConfig
+    faites = {}
     for c in voulues:
-        ident, ar = c['id_cible'], c['texte_arabe']
+        ident, texte = c['id_cible'], c['texte_arabe']
         ancien = cat['sons'].get(ident)
         if ancien and ancien['source'] != 'synthese':
             continue  # enregistrement humain gardé
-        if ancien and ancien['ar'] == ar and ident not in refaire and (DOSSIER / f'{ident}.mp3').exists():
-            continue  # déjà produit pour ce texte exact
-        ph = phonemes(ar)
-        # Syllabe longue : la voix rend mal une longue isolée (voyelle courte puis souffle) ; elle est synthétisée
-        # comme la brève correspondante, puis sa voyelle est allongée : même consonne, seule la durée change.
-        ids = voix.phonemes_to_ids(list(ph.replace('ː', '') if c['usage'] == 'longue' else ph))
-        traitement, essais = None, 1
-        if c['usage'] in DUREE_VOYELLE:  # syllabe isolée : durée de la voyelle fixée (voir DUREE_VOYELLE)
-            but, retenu = DUREE_VOYELLE[c['usage']], None
-            # La synthèse varie d'un essai à l'autre : on garde le premier dont la voyelle mesurée est juste. Après une consonne
-            # sourde (ث, ف…), la voyelle sort parfois trop courte pour être repérée : on ralentit alors la synthèse (MAD-011).
-            for essais in range(1, 25):
-                lent = (longueur, 1.6, 2.2)[(essais - 1) // 8]
-                audio = np.asarray(voix.phoneme_ids_to_audio(ids, SynthesisConfig(length_scale=lent)), dtype='float32')
-                for _ in range(3):  # la voyelle repérée après étirement peut différer un peu : on corrige jusqu'à 3 fois
-                    try:
-                        audio = ajuster_voyelle(audio, sr, but)
-                    except ValueError:
-                        break
-                    a, b = voyelle(audio, sr)
-                    if abs((b - a) / sr - but) <= 0.15 * but:
-                        break
-                a, b = voyelle(audio, sr)
-                if abs((b - a) / sr - but) <= 0.2 * but:
-                    retenu = audio
-                    break
-            if retenu is not None:
-                audio = retenu
-                traitement = (('synthétisée comme la brève, puis ' if c['usage'] == 'longue' else '')
-                              + f"voyelle portée à {but} s (Rubber Band, hauteur et timbre inchangés) ; essai retenu : {essais}"
-                              + (f' (synthèse ralentie ×{lent})' if lent != longueur else ''))
-            elif c['usage'] == 'breve':  # brève : la voix la dit déjà courte ; on garde sa durée naturelle (rapport longue/brève contrôlé)
-                audio = np.asarray(voix.phoneme_ids_to_audio(ids, conf), dtype='float32')
-                traitement = 'durée naturelle de la voix (voyelle trop courte pour être mesurée et ajustée)'
-            else:
-                raise SystemExit(f'{ident} : voyelle hors de la durée voulue après 24 essais')
-        else:
-            audio = np.asarray(voix.phoneme_ids_to_audio(ids, conf), dtype='float32')
-        brut = (np.clip(audio / max(1e-6, float(np.abs(audio).max())), -1, 1) * 32767 * 0.9).astype('<i2').tobytes()
-        with tempfile.TemporaryDirectory() as t:
-            w = pathlib.Path(t) / 'a.wav'
-            with wave.open(str(w), 'wb') as f:
-                f.setnchannels(1); f.setsampwidth(2); f.setframerate(sr); f.writeframes(brut)
-            vers_mp3(w, DOSSIER / f'{ident}.mp3')
-        duree, vol = mesure(DOSSIER / f'{ident}.mp3')
-        cat['sons'][ident] = {'ar': ar, 'usage': c['usage'], 'fichier': f'sons/{ident}.mp3', 'duree': duree, 'volume_db': vol,
-                              'sha256': sha(DOSSIER / f'{ident}.mp3'), 'source': 'synthese', 'phonemes': ph,
-                              'reglages': {'length_scale': longueur, 'encodage': ENCODAGE}, **({'traitement': traitement} if traitement else {}),
-                              'statut': 'provisoire', 'validation': 'à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)'}
-        print(f'{ident:14} {duree:5.2f} s {vol:6.1f} dB  {ph}')
+        if ancien and ancien.get('voix') == 'F' and ancien['ar'] == texte and ident not in refaire:
+            faites[ident] = ancien['parole_s']
+            continue
+        try:
+            phonemes(texte)  # toutes les voyelles écrites, sinon refus : corriger le contenu, ne rien deviner
+        except ValueError as e:
+            print(f'{ident} REFUSÉ : {e}', flush=True)
+            continue
+        # longue : nettement plus longue que la brève de même consonne et même voyelle (L02.aa ↔ L02.a)
+        bref = faites.get(ident[:-1]) if re.fullmatch(r'L\d\d\.(aa|uu|ii)', ident) else None
+        meilleure, essais = None, 0
+        for seed in (SEEDS + tuple(range(6611, 6616)) if bref else SEEDS):
+            essais += 1
+            p = prise(texte, c['usage'], seed)
+            if bref and p['mesures']['parole_s'] < 1.25 * bref:
+                p['defauts'].append(f"pas plus longue que la brève ({p['mesures']['parole_s']} s contre {bref} s)")
+            if meilleure is None or (len(p['defauts']), -p['timbre']) < (len(meilleure['defauts']), -meilleure['timbre']):
+                meilleure = p
+            if not p['defauts']:
+                break
+        garder(c, meilleure, essais)
+        faites[ident] = meilleure['mesures']['parole_s']
+
+
+def ecoute():
+    """Page d'écoute pour l'arabophone (MAD-004) : sons douteux d'abord, puis tous les autres, par catégorie."""
+    import html
+    cat = lire_catalogue()['sons']
+    lignes = []
+    for titre, filtre in (('Douteux (contrôles automatiques)', lambda x: x.get('douteux')), ('Tous les autres', lambda x: not x.get('douteux'))):
+        l = sorted(((i, x) for i, x in cat.items() if filtre(x)), key=lambda t: (LETTRES.index(t[1]['usage']) if t[1]['usage'] in LETTRES else 9, t[0]))
+        lignes.append(f'<h2>{titre} : {len(l)}</h2><table><tr><th>Texte</th><th>Écouter</th><th>Catégorie</th><th>Remarques</th></tr>')
+        lignes += [f'<tr><td lang="ar" dir="rtl">{html.escape(x["ar"])}</td><td><audio controls preload="none" src="../../app/{x["fichier"]}"></audio></td>'
+                   f'<td>{x["usage"]}</td><td>{html.escape(" ; ".join(x.get("douteux", [])))}</td></tr>' for i, x in l]
+        lignes.append('</table>')
+    sortie = RACINE / 'docs' / 'audits' / 'MAD-013_ecoute.html'
+    sortie.write_text('<!doctype html><html lang="fr"><meta charset="utf-8"><title>MADINA : sons à écouter (MAD-004)</title>'
+                      '<style>body{font:15px system-ui;margin:1rem}td,th{border:1px solid #ccc;padding:.3rem}table{border-collapse:collapse}'
+                      'td[lang=ar]{font-size:1.6rem;font-family:"Noto Naskh Arabic",serif}</style>'
+                      '<h1>Sons de MADINA à écouter (voix F)</h1><p>Page locale (ouvrir depuis une copie du dépôt). '
+                      'Pour chaque son : la prononciation, les voyelles (brèves, longues, tanwīn, chadda, soukoun) et l\'emphase.</p>'
+                      + ''.join(lignes) + '</html>\n', encoding='utf-8')
+    print(f'{sortie.relative_to(RACINE)} : {sum(1 for x in cat.values() if x.get("douteux"))} douteux sur {len(cat)}')
 
 
 def importer(dossier, source, licence, auteur):
@@ -645,7 +670,7 @@ def couverture():
     for c in voulues:
         s = cat.get(c['id_cible'])
         if not s:
-            fautes.append(f"cible sans fichier son : {c['texte_arabe']} ({c['ou']}) : lancer scripts/sons.py fabriquer")
+            fautes.append(f"cible sans fichier son : {c['texte_arabe']} ({c['ou']}) : lancer scripts/sons.py produire")
         elif cle(s['ar']) != cle(c['texte_arabe']):
             fautes.append(f"{c['id_cible']} : le son dit {s['ar']}, la cible est {c['texte_arabe']}")
         elif not (RACINE / 'app' / s['fichier']).exists():
@@ -694,7 +719,7 @@ def verifier(rapport=False):
                 fautes.append(f"{c['id_cible']} : voyelle longue {dl:.2f} s pour {db:.2f} s en brève ({dl / max(db, 1e-3):.1f} < {RAPPORT_MIN})")
             # à l'oreille, la syllabe brève entière (consonne comprise) ne doit pas durer plus que la longue
             if cat['sons'][bref]['duree'] >= cat['sons'][c['id_cible']]['duree']:
-                fautes.append(f"{bref} : syllabe brève ({cat['sons'][bref]['duree']} s) pas plus courte que la longue ({cat['sons'][c['id_cible']]['duree']} s) : la refaire (fabriquer --refaire {bref})")
+                fautes.append(f"{bref} : syllabe brève ({cat['sons'][bref]['duree']} s) pas plus courte que la longue ({cat['sons'][c['id_cible']]['duree']} s) : la refaire (produire --refaire {bref})")
         except (ValueError, subprocess.CalledProcessError) as e:
             fautes.append(f"{c['id_cible']} : mesure de la voyelle impossible ({e})")
     # aucun fichier sans cible, ni de fichier hors catalogue (rien de faux servi, rien d'inutile en cache)
@@ -756,8 +781,12 @@ if __name__ == '__main__':
     a = sys.argv[1:]
     if not a or a[0] == 'test':
         sys.exit(0 if test() else 1)
-    if a[0] == 'fabriquer':
-        fabriquer(a[a.index('--modele') + 1], refaire=a[a.index('--refaire') + 1].split(',') if '--refaire' in a else ())
+    arg = lambda n: a[a.index(n) + 1] if n in a else None
+    if a[0] == 'produire':
+        sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))  # voix.py, à côté
+        produire(arg('--modele'), arg('--whisper'), arg('--lot'), (arg('--refaire') or '').split(','), arg('--originaux'))
+    elif a[0] == 'ecoute':
+        ecoute()
     elif a[0] == 'importer':
         importer(a[1], a[a.index('--source') + 1], a[a.index('--licence') + 1], a[a.index('--auteur') + 1])
     elif a[0] == 'valider':

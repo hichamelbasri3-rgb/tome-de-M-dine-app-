@@ -10,7 +10,7 @@
 
 ## 2. Étude technique (phase 1)
 - **VoiceStudio** (lu à `a9855fc`, non modifié, licence AGPL-3.0 ; aucun code copié) : VoxCPM2 y est un moteur optionnel (`voxcpm>=2.0.3`, modèle `openbmb/VoxCPM2` épinglé à la révision `7936080b41163874f38610f46f438e2c0757f9fd`). Voice Design = description entre parenthèses en tête du texte ; cfg 2,0 ; 10 étapes par défaut (1 à 64) ; `retry_badcase` coupé pour la vitesse ; seed transmise à chaque demande ; sortie 48 kHz sans chaîne de mastering (normalisation de volume seulement).
-- **Exécution ici** : pas l'application VoiceStudio (bureau, Electron), mais **le même moteur, le même modèle à la même révision et la même traduction des réglages**, appelés directement par `work/mad012/voix.py`. Le moteur demandé n'a pas été remplacé.
+- **Exécution ici** : pas l'application VoiceStudio (bureau, Electron), mais **le même moteur, le même modèle à la même révision et la même traduction des réglages**, appelés directement par `scripts/voix.py`. Le moteur demandé n'a pas été remplacé.
 - **Matériel** : 4 processeurs Xeon (instructions AMX bf16), 15 Go de mémoire, **aucune carte graphique**. VoxCPM2 tourne sur processeur en bfloat16 (sa précision native), environ 7 Go de mémoire. Vitesse à 30 étapes : référence de 14 à 19 s calculée en 104 à 148 s ; élément isolé 14 à 71 s (souvent 20 à 30 s) ; série 22 à 140 s. Les 153 générations : 75 minutes de calcul.
 - **Dépendances** : torch 2.15.0+cpu, voxcpm 2.0.3, soundfile, librosa (mesures), faster-whisper (contrôle). Modèle 4,6 Go (Apache-2.0), empreinte vérifiée contre Hugging Face. Tout est hors dépôt.
 - **Guide officiel VoxCPM** (usage guide) : étapes conseillées 4 à 30, davantage = plus de détail et de naturel ; textes très courts instables (entraînement sur ≥ 1 s environ) ; le point crée une vraie pause, la virgule une pause courte.
@@ -57,7 +57,7 @@ Lecture (A à D) :
 
 ### 4 bis. Voix studio E et F (16 décembre 2026)
 **Méthode.**
-- Deux descriptions nouvelles (présentateur et présentatrice d'une chaîne d'information en arabe littéral, voix posée et constante, prise de son rapprochée en studio traité) : `VOIX['E']`, `VOIX['F']` de `work/mad012/voix.py`.
+- Deux descriptions nouvelles (présentateur et présentatrice d'une chaîne d'information en arabe littéral, voix posée et constante, prise de son rapprochée en studio traité) : `VOIX['E']`, `VOIX['F']` de `scripts/voix.py`.
 - **Référence choisie parmi 4** par voix (`generer --candidats`, puis `choisir`) : transcription Whisper exacte d'abord, puis hauteur la plus régulière (écart type de F0 en demi-tons). Résultat dans `candidats.json` :
   - E : seeds 5505, 5515, 5525, 5535 toutes exactes, F0 2,0 à 3,9 demi-tons → **5525** (2,0) ;
   - F : 6616 fausse (écart 0,57) ; 6606, 6626, 6636 exactes, 2,4 à 4,4 demi-tons → **6606** (2,4).
@@ -141,8 +141,8 @@ python3 -m venv venv
 venv/bin/pip install --index-url https://download.pytorch.org/whl/cpu torch torchaudio   # carte NVIDIA : build CUDA à la place
 venv/bin/pip install "voxcpm==2.0.3" soundfile faster-whisper
 # modèle : openbmb/VoxCPM2, révision 7936080b41163874f38610f46f438e2c0757f9fd, dans un dossier MODELE
-venv/bin/python -I work/mad012/voix.py generer --modele MODELE --sortie SORTIE --voix A,B,C --etapes 30
-venv/bin/python -I work/mad012/voix.py analyser --sortie SORTIE --whisper DOSSIER_FASTER_WHISPER_LARGE_V3
+venv/bin/python -I scripts/voix.py generer --modele MODELE --sortie SORTIE --voix A,B,C --etapes 30
+venv/bin/python -I scripts/voix.py analyser --sortie SORTIE --whisper DOSSIER_FASTER_WHISPER_LARGE_V3
 ```
 Voix studio : `generer --voix E --candidats 5505,5515,5525,5535`, puis `choisir --sortie SORTIE --whisper …`, seed retenue dans `VOIX`, candidate copiée en `E/reference.wav`, puis `generer --voix E,F`, `analyser`, `compter`, `studio`.
 `generer` reprend où il s'est arrêté (fichiers déjà faits sautés). Options d'expérience : `--mode consigne`, `--groupes lettres,chadda`.

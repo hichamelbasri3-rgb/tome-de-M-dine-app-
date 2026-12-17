@@ -27,7 +27,7 @@
 
 ## Voix définitive (MAD-012, en cours de choix)
 - Voix Piper actuelle **rejetée par le propriétaire** ; elle reste dans l'appli tant qu'aucune autre n'est choisie, validée (MAD-004) et commandée.
-- Candidates VoxCPM2 A, B, C (hommes), D (femme, demandée le 15 décembre 2026), E et F (présentateur et présentatrice « studio », demandées le 16 décembre 2026) ; traitement studio en copie (`studio` : niveau commun −20 dBFS RMS, coupe-bas 70 Hz, compression 2:1, crête −1 dBFS, aucun étirement) : `docs/audits/MAD-012_livraison.md`, `docs/audits/MAD-012_voix/`, script `work/mad012/voix.py` (modèle et environnement hors dépôt, environ 7 Go de mémoire, sans carte graphique : 20 à 30 s par mot).
+- Candidates VoxCPM2 A, B, C (hommes), D (femme, demandée le 15 décembre 2026), E et F (présentateur et présentatrice « studio », demandées le 16 décembre 2026) ; traitement studio en copie (`studio` : niveau commun −20 dBFS RMS, coupe-bas 70 Hz, compression 2:1, crête −1 dBFS, aucun étirement) : `docs/audits/MAD-012_livraison.md`, `docs/audits/MAD-012_voix/`, script `scripts/voix.py` (modèle et environnement hors dépôt, environ 7 Go de mémoire, sans carte graphique : 20 à 30 s par mot).
 - Pièges : textes très courts (syllabe seule) instables ; mode « consigne » (clonage contrôlable + consigne) invente des suites ; Whisper hallucine sur un morceau presque silencieux ; mesure de hauteur peu fiable sous une seconde ; un clic au début d'une série décale le découpage (corrigé) ; E et F dosent mal brève et longue d'après les mesures.
 
 ## État (15 décembre 2026)

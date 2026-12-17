@@ -11,7 +11,7 @@ Du plus récent au plus ancien. Détails et preuves dans `docs/`.
 ## 15 décembre 2026 : MAD-012, trois voix candidates VoxCPM2 (étude, aucun son de l'appli changé)
 - VoxCPM2 (`openbmb/VoxCPM2`, révision épinglée par VoiceStudio) lancé en local sur processeur (pas de carte graphique), 30 étapes ; voix A, B, C par Voice Design, chacune clonée de sa propre référence pour 41 tests isolés et 9 séries découpées.
 - Essais mesurés : 10 étapes et mode « consigne » écartés ; Whisper local comme indicateur. B écartée ; A (timbre stable) et C (mots et voyelles longues plus nets, son faible) à départager à l'oreille.
-- Livraison : `docs/audits/MAD-012_livraison.md`, `docs/audits/MAD-012_voix/` (WAV 48 kHz, page locale `comparer.html`), `work/mad012/voix.py`.
+- Livraison : `docs/audits/MAD-012_livraison.md`, `docs/audits/MAD-012_voix/` (WAV 48 kHz, page locale `comparer.html`), `scripts/voix.py`.
 
 ## 14 décembre 2026 : page d'essai privée mise à jour (MAD-007)
 - Sur `22b6d9c` (version `1797285303-62f8`), avec les 1 474 sons : la page refuse plus de 512 fichiers, les sons y sont regroupés (`sons/paquet.mp3`) et lus par `essai-sons.js`, sans changer le code de l'appli. Fabrication : `work/page_essai/construire.py`. La page reste privée.

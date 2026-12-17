@@ -32,4 +32,4 @@ Fiche de travail à relire après une coupure, plutôt que l'historique. Ordre d
 - Ensuite : passage complet des 3 voix avec le mode retenu, `analyser --whisper`, livraison (`docs/audits/MAD-012_…`), carte `TASKS.md`, fiches `contexte/audio.md`, transmission à Astra.
 
 ## Script
-`work/mad012/voix.py` (`generer`, `analyser`) ; toutes les valeurs dans `parametres.json` et `mesures.json` de chaque dossier de sortie.
+`scripts/voix.py` (`generer`, `analyser`) ; toutes les valeurs dans `parametres.json` et `mesures.json` de chaque dossier de sortie.
