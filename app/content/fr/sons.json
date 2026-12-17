@@ -2052,18 +2052,16 @@
    "ar": "ذٌ",
    "usage": "tanwin",
    "fichier": "sons/L09.un.mp3",
-   "duree": 1.02,
-   "volume_db": -20.1,
-   "sha256": "98c16ed049319608cd9a9a95ddbd4b1c4ea0226d008d3e77485603dbc7cf3e9e",
+   "duree": 1.01,
+   "volume_db": -23.3,
+   "sha256": "ecaa0329f6dea6e1bef76c4f2f06a1d6d5108c04b7ec2033008e3dc5f270603e",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "ðˈun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.34,
+   "timbre": 0.926,
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
