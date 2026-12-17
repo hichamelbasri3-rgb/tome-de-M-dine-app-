@@ -401,6 +401,33 @@ Astra contre-audite MAD-011 (C1 à C6) sur `main`. Le propriétaire donne son av
 
 ---
 
+## MAD-013 — Voix F pour toutes les lettres et tous les mots, fiches à 7 positions, appli simplifiée
+- Priorité : P1 · Statut : **EN COURS** · Responsable actuel : Claude Code (agents ruflo) · Prochain intervenant : Astra (audit)
+- Dépendances : MAD-012 (voix F) · Branche : `main` · Commit de référence : `612d678` · Pull Request : aucune
+### Objectif
+Ordre du propriétaire du 17 décembre 2026 (`DECISIONS.md`) :
+- la voix F remplace Piper pour les lettres et les mots, avec un débit posé et des harakat justes ;
+- les phrases n'ont plus de son ;
+- chaque fiche de lettre a les 7 positions ;
+- l'appli est plus simple, et son code et ses fichiers sont rangés.
+### Périmètre
+1. Pistes des lettres : 7 positions (َ ُ ِ, longues, أَ…ْ), puis tanwīn et chadda ; ا et ء adaptés (`pistes_lettre` = `pistesLettre`).
+2. Plus de son pour un texte de plus d'un mot : aucune commande affichée, pas d'« indisponible » ; les exercices dont la consigne était un son de phrase sont adaptés.
+3. Production par une seule commande (`scripts/sons.py produire`) :
+   - VoxCPM2 local, voix F (référence `docs/audits/MAD-012_voix/F/reference.wav`) ;
+   - contrôles automatiques (durée, silences, timbre, Whisper pour les mots, brève plus courte que la longue) ;
+   - jusqu'à 5 seeds par son, traitement studio, MP3 ;
+   - liste d'écoute des sons douteux.
+4. Lots : lettres, puis mots ; chacun intégré, contrôlé et poussé.
+5. Navigation simplifiée, fiches de lettres claires, code et fichiers inutiles retirés ; tests mis à jour.
+### Critères d'acceptation
+- C1 Tous les contrôles de `ARCHITECTURE.md` verts (recette, affichage, e2e : 0 son indisponible, 0 micro).
+- C2 Chaque lettre et chaque mot écoutable a un son F ; aucun son de phrase ; aucun son Piper restant.
+- C3 Aucune voyelle étirée artificiellement ; chaque son garde sa seed et ses mesures ; les douteux sont listés pour MAD-004.
+- C4 Fiches de contexte, `STATUS.md`, `CHANGELOG.md` et relais à jour.
+### Prochaine action
+Essai de débit posé (référence « liste »), puis production des lettres.
+
 ## MAD-012 — Recherche et conception de la voix arabe définitive (VoxCPM2, VoiceStudio)
 
 - Priorité : P1 · Statut : **À AUDITER** (étude et prototypes livrés ; sélection par le propriétaire attendue) · Responsable actuel : propriétaire (écoute), Astra (audit) · Prochain intervenant : propriétaire, puis Astra.

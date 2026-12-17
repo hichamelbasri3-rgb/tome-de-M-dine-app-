@@ -88,3 +88,12 @@ L'utilisateur a approuvé toutes les suggestions et demandé la correction des e
 - **15 décembre 2026 : utiliser ruflo (décision du propriétaire, 15 décembre 2026 : « Dorénavant tu vas utiliser ruflo ») : installé dans le dépôt par `npx ruflo@3.88.0 init` (`.claude/`, `.claude-flow/`, `.mcp.json`, extensions ruflo-mods, ruflo-swarm, ruflo-console, ruflo-protector) ; ses agents et essaims remplacent l'ancienne règle « pas de sous-agent ».**
 - **15 décembre 2026 : voix Piper ClArTTS rejetée par le propriétaire** ; recherche d'une voix VoxCPM2 (MAD-012) ; une voix féminine (D) est aussi demandée à l'essai.
 - **16 décembre 2026 : le propriétaire demande une voix plus professionnelle, un son « studio » et une voix beaucoup plus standardisée, en arabe parfait** ; essais E (homme) et F (femme) et traitement studio (niveau commun, sans étirement) dans MAD-012 ; choix toujours attendu.
+- **17 décembre 2026 : voix F (VoxCPM2, présentatrice studio, seed 6606) retenue par le propriétaire** (« c'est parfait »). Elle remplace la voix Piper pour **toutes les lettres et tous les mots** de l'appli. Les réponses du propriétaire aux 10 questions de cadrage :
+  - **Phrases et textes (plus d'un mot) : plus aucun son.** Ils restent écrits, sans bouton son.
+  - **Fiche de lettre : toujours les 7 positions**, dans l'ordre َ ُ ِ : 3 brèves (بَ بُ بِ), 3 longues (بَا بُو بِي), soukoun (أَبْ). Viennent ensuite le tanwīn et la chadda, en bloc à part.
+  - Cas adaptés pour ا (prolongations بَا تَا سَا) et ء (أَ أُ إِ ; آ أُو إِي ; بَأْ).
+  - **Débit plus posé**, sans jamais étirer artificiellement une voyelle.
+  - Contrôles automatiques avec reprises (5 seeds au plus), puis une liste d'écoute des sons douteux pour un arabophone (MAD-004).
+  - Production par lots poussés au fil : lettres, puis mots.
+  - **Carte blanche** sur l'organisation : navigation plus simple, fiches de lettres claires, code et fichiers rangés.
+  - Pas de validation intermédiaire du propriétaire. Travail réparti entre agents (ruflo), tout dans `main`.
