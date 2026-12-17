@@ -254,6 +254,10 @@ def test():
                  ('الْـكِتَابُ', 'الْكِتَابُ'), ('بَيْتٌ', 'بَيْتٌ'), ('ـ', '')):
         if jouable(t) != j:
             fautes.append(f'jouable({t}) = {jouable(t)} au lieu de {j}')
+    q = lambda d, s, *f: {'mesures': {'parole_s': d}, 'seed': s, 'defauts': list(f)}
+    b1, b2, l1, l2 = q(0.5, 1), q(0.3, 2), q(0.55, 3), q(0.9, 4, 'timbre')
+    if meilleure_paire([b1, b2], [l1, l2]) != (b2, l1) or meilleure_paire([b1], [l1, l2]) is not None:
+        fautes.append('meilleure_paire : mauvais choix')
     print('\n'.join(fautes) or f'convertisseur : {len(attendu)} cas justes, signes manquants refusés')
     return not fautes
 
@@ -537,6 +541,14 @@ def defauts(m, usage, texte, sim, asr):
     return d
 
 
+def meilleure_paire(breves, longues, rapport=1.25):
+    """(brève, longue) sans défaut propre, au plus grand rapport de durée de parole, s'il atteint `rapport` ; sinon None.
+    On choisit entre des prises naturelles : aucune voyelle n'est étirée."""
+    paires = [(l['mesures']['parole_s'] / b['mesures']['parole_s'], b, l) for b in breves for l in longues if not b['defauts'] and not l['defauts']]
+    r = max(paires, key=lambda t: t[0], default=None)
+    return r[1:] if r and r[0] >= rapport else None
+
+
 def produire(modele, whisper, lot=None, refaire=(), originaux=None):
     """Voix F pour chaque cible (lot « lettres » ou « mots ») : prises successives (seeds 6606…) jusqu'à une prise sans défaut,
     sinon la meilleure, marquée « douteux » ; traitement studio ; MP3 ; catalogue écrit après chaque son (reprise possible)."""
@@ -589,7 +601,7 @@ def produire(modele, whisper, lot=None, refaire=(), originaux=None):
         print(f"{ident:14} {c['texte_arabe']:14} seed {p['seed']} ({essais} essai{'s' if essais > 1 else ''}) {duree:.2f} s"
               + (f"  DOUTEUX : {' ; '.join(p['defauts'])}" if p['defauts'] else ''), flush=True)
 
-    faites = {}
+    faites, breves = {}, {}  # durée de parole gardée ; prises des brèves (pour la règle de paire)
     for c in voulues:
         ident, texte = c['id_cible'], c['texte_arabe']
         ancien = cat['sons'].get(ident)
@@ -604,19 +616,32 @@ def produire(modele, whisper, lot=None, refaire=(), originaux=None):
             print(f'{ident} REFUSÉ : {e}', flush=True)
             continue
         # longue : nettement plus longue que la brève de même consonne et même voyelle (L02.aa ↔ L02.a)
-        bref = faites.get(ident[:-1]) if re.fullmatch(r'L\d\d\.(aa|uu|ii)', ident) else None
-        meilleure, essais = None, 0
-        for seed in (SEEDS + tuple(range(6611, 6616)) if bref else SEEDS):
-            essais += 1
-            p = prise(texte, c['usage'], seed)
-            if bref and p['mesures']['parole_s'] < 1.25 * bref:
-                p['defauts'].append(f"pas plus longue que la brève ({p['mesures']['parole_s']} s contre {bref} s)")
-            if meilleure is None or (len(p['defauts']), -p['timbre']) < (len(meilleure['defauts']), -meilleure['timbre']):
-                meilleure = p
-            if not p['defauts']:
+        bref_id = ident[:-1] if re.fullmatch(r'L\d\d\.(aa|uu|ii)', ident) else None
+
+        def manque(p):  # défauts propres + règle de paire
+            b = faites.get(bref_id)
+            return p['defauts'] + ([f"pas plus longue que la brève ({p['mesures']['parole_s']} s contre {b} s)"]
+                                   if b and p['mesures']['parole_s'] < 1.25 * b else [])
+        essayees = []
+        for seed in (SEEDS + tuple(range(6611, 6616)) if bref_id in faites else SEEDS):
+            essayees.append(prise(texte, c['usage'], seed))
+            if not manque(essayees[-1]):
                 break
-        garder(c, meilleure, essais)
+        else:
+            if bref_id in faites:  # aucune longue assez longue : d'autres prises de la brève, puis la meilleure paire
+                cb = next(x for x in voulues if x['id_cible'] == bref_id)
+                pb = breves.get(bref_id, [])
+                pb += [prise(cb['texte_arabe'], cb['usage'], s) for s in SEEDS if s not in {q['seed'] for q in pb}]
+                paire = meilleure_paire(pb, essayees)
+                if paire:
+                    garder(cb, paire[0], len(pb))
+                    faites[bref_id] = paire[0]['mesures']['parole_s']
+        meilleure = min(essayees, key=lambda p: (len(manque(p)), -p['timbre']))
+        meilleure['defauts'] = manque(meilleure)
+        garder(c, meilleure, len(essayees))
         faites[ident] = meilleure['mesures']['parole_s']
+        if re.fullmatch(r'L\d\d\.[aui]', ident):
+            breves[ident] = essayees
 
 
 def ecoute():
