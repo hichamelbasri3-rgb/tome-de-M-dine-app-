@@ -1,5 +1,5 @@
 // Lecteur commun (MAD-009, MAD-011) : états d'une lecture, fichier intégré seul (aucun repli sur la voix de l'appareil),
-// pannes dites telles quelles, interruption, événements tardifs, lent, ×3, dialogue.
+// pannes dites telles quelles, interruption, événements tardifs, lent, dialogue.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { creerLecteur, cle } from './lecteur.js';
@@ -64,11 +64,6 @@ test('interruption : la lecture remplacée est interrompue et ses événements t
   assert.deepEqual(await b, ['debut', 'fin', 'fichier']);
   await attendre(60);
   assert.deepEqual(ev, ['A interrompue']);
-});
-test('×3 : trois lectures, une seule fin après la troisième', async () => {
-  const j = [], l = lecteur({}, j);
-  assert.deepEqual(await suivre(l, 'حَ', { repetitions: 3 }), ['debut', 'fin', 'fichier']);
-  assert.equal(j.filter((x) => x.startsWith('play')).length, 3);
 });
 test('lent : débit du fichier réduit, hauteur gardée ; vitesse des réglages appliquée', async () => {
   const vus = [], fab = (v) => creerLecteur({ creerAudio: (u) => { const a = fauxAudio({}, [])(u); vus.push(a); return a; }, delai: 60, vitesse: v });

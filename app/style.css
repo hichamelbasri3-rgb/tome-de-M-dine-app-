@@ -211,7 +211,6 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .grand-chiffre { font: 700 59px/1 var(--serif); letter-spacing: -.03em; margin: 8px 0 4px; }
 .grand-chiffre span { font: 500 17px/1 var(--sans); letter-spacing: 0; margin-inline-start: 10px; color: var(--encre-2); }
 .grand-chiffre.date { font-size: 38px; }
-.titre-section { margin-top: 44px; }
 .barre { height: 4px; background: var(--trait); border-radius: 999px; overflow: hidden; margin-top: 8px; }
 .barre > span { display: block; height: 100%; background: var(--lapis); border-radius: 999px; transition: width .8s var(--doux-ease); }
 
@@ -336,7 +335,6 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .formes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 10px; text-align: center; }
 .formes > div { background: var(--creux); border-radius: 12px; padding: 6px 2px; }
 .formes .ar { color: var(--couleur-ar); }
-.formes.trois { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .carte-pause { text-align: center; margin-top: 44px; }
 .carte-pause h1 { margin-top: 18px; }
 .pause-icone { width: 84px; height: 84px; margin: 0 auto; border-radius: 50%; display: grid; place-items: center; background: var(--lapis); color: var(--sur-lapis); animation: surgir .6s var(--rebond) both; }
@@ -442,7 +440,6 @@ input[type="checkbox"]:checked::after { transform: translateX(20px); }
 @media (max-width: 360px) { .segments button { padding: 6px 3px; font-size: 13px; } }
 .segments button[aria-pressed="true"] { background: var(--encre); color: var(--sur-encre); }
 .apercu-ar .ar { transition: font-size .3s var(--doux-ease); }
-.aide-voix ul { margin: 6px 0; }
 .son-grand { gap: 8px; }
 
 /* ---------- Lexique, progrès ---------- */
@@ -709,7 +706,7 @@ details.traduction > summary, details.glossaire > summary { cursor: pointer; col
 .album-texte .album-groupe + .album-groupe { padding-top: 14px; border-top: 1px solid var(--trait); }
 .album-ligne { font-size: calc(26px * var(--ar, 1)); line-height: 1.9; }
 .album-ligne.question { color: var(--lapis); }
-.album-outils { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
+.album-outils { margin: 0 0 6px; }
 .album-trad { display: flex; flex-direction: column; gap: 16px; margin-top: 10px; }
 .album-trad .album-groupe > div { padding-left: 12px; border-left: 2px solid var(--trait); }
 .album-regle { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; }
@@ -757,7 +754,18 @@ details.traduction > summary, details.glossaire > summary { cursor: pointer; col
 .schema-branche select.juste { outline: 2px solid var(--vert); }
 .schema-branche select.faux { outline: 2px solid var(--brique); }
 /* V4 (5D) : fiches de lettres */
-.nom-lettre { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 6px 0 12px; }
+/* MAD-013 : une case par syllabe (fiche de lettre, série « Son ») ; toute la case se touche pour écouter */
+.cases { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 6px 0 4px; }
+.case-son { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 44px; padding: 8px 4px;
+  border-radius: var(--rayon-petit); box-shadow: inset 0 0 0 1px var(--trait-fort); background: var(--surface); color: var(--encre); }
+.case-son .ar { font-size: calc(1.7rem * var(--ar, 1)); line-height: 1.5; }
+.case-son .translit { font-size: .85rem; }
+.case-son > .icone { width: 18px; height: 18px; color: var(--lapis); }
+.case-son.parle { animation: battre 1s var(--doux-ease) infinite; box-shadow: inset 0 0 0 2px var(--lapis); }
+.case-son.en-panne { box-shadow: inset 0 0 0 2px var(--trait-fort); }
+.case-son .son.indisponible { min-height: 44px; padding: 6px; } /* dans une case : l'icône seule (le nom accessible dit « indisponible ») */
+.case-son .son.indisponible .petit { display: none; }
+.pistes-lettre h3 { margin: 16px 0 4px; }
 .lettre-cible { color: var(--lapis); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
 .mot-place { gap: 10px; flex-wrap: wrap; padding: 6px 0; border-bottom: 1px solid var(--trait); }
 .mot-place .ar { font-size: calc(1.6rem * var(--ar, 1)); }
@@ -785,6 +793,6 @@ details.traduction > summary, details.glossaire > summary { cursor: pointer; col
 .a-vous { border-left: 4px solid var(--lapis); }
 /* MAD-009 : séries de sons, paires à comparer, écoutes en attente du bilan */
 .series-sons { margin-top: .75rem; display: grid; gap: .5rem; }
-.contraste-sons .formes, .series-sons .formes { margin: .5rem 0; }
+.contraste-sons .formes { margin: .5rem 0; }
 .ecoutes-attente { border-left: 4px solid var(--creux); }
 .diagnostic-son { margin-top: .5rem; }

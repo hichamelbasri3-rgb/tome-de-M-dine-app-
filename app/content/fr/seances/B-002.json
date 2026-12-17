@@ -386,11 +386,10 @@
       ]
     },
     {
-      "forme": "ecoute",
-      "consigne": "Écoutez, puis choisissez l'image qui correspond.",
+      "forme": "qcm",
+      "consigne": "Lisez la phrase, puis choisissez l'image qui correspond.",
       "items": [
         {
-          "audio": "هَٰذَا وَلَدٌ.",
           "choix": [
             "👦",
             "👨",
@@ -400,10 +399,10 @@
           "corrige": "هَٰذَا وَلَدٌ. = C'est un garçon.",
           "mot": "وَلَدٌ",
           "id": "B-002.e3.1",
-          "comp": "B002.ecoute"
+          "comp": "B002.ecoute",
+          "ar": "هَٰذَا وَلَدٌ."
         },
         {
-          "audio": "هَٰذَا حِمَارٌ.",
           "choix": [
             "🫏",
             "🐎",
@@ -412,10 +411,10 @@
           "rep": 0,
           "corrige": "هَٰذَا حِمَارٌ. = C'est un âne.",
           "id": "B-002.e3.2",
-          "comp": "B002.ecoute"
+          "comp": "B002.ecoute",
+          "ar": "هَٰذَا حِمَارٌ."
         },
         {
-          "audio": "مَنْ هَٰذَا؟ هَٰذَا طَبِيبٌ.",
           "choix": [
             "🧑‍⚕️",
             "🧑‍🏫",
@@ -425,7 +424,8 @@
           "corrige": "هَٰذَا طَبِيبٌ. = C'est un médecin.",
           "mot": "طَبِيبٌ",
           "id": "B-002.e3.3",
-          "comp": "B002.ecoute"
+          "comp": "B002.ecoute",
+          "ar": "مَنْ هَٰذَا؟ هَٰذَا طَبِيبٌ."
         }
       ]
     },
@@ -781,7 +781,7 @@
     "B002.choix": "Choisir مَنْ (personne) ou مَا (animal, chose)",
     "B002.wa": "Relier avec وَ « et »",
     "B002.vocab": "Les noms de personnes et d'animaux de la séance",
-    "B002.ecoute": "Comprendre à l'oreille"
+    "B002.ecoute": "Comprendre une phrase lue"
   },
   "secondaires": [
     "B002.rectifier",
@@ -1067,6 +1067,6 @@
     "B002.choix": "Demandez-vous d'abord : est-ce une personne ? Oui : مَنْ ; non : مَا.",
     "B002.wa": "وَ « et » s'écrit collé au mot suivant : وَهَٰذَا.",
     "B002.vocab": "Réécoutez chaque mot en regardant son image avant de répondre.",
-    "B002.ecoute": "Écoutez d'abord le premier mot : مَنْ, مَا ou أَ annonce le type de question."
+    "B002.ecoute": "Lisez d'abord le premier mot : مَنْ, مَا ou أَ annonce le type de question."
   }
 }

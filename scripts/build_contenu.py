@@ -171,7 +171,9 @@ PROFILS = {
                  "note": "Rappel facultatif : en module A, le rappel est fait par les cartes des lettres du jour (étape Rappel) ; "
                          "la première séance n'a rien à revoir. Contrôle de remplacement : copie ou dictée (libre) exigée."},
     "grammaire": {"exiges": {"tri", "erreur", "ecrire"}, "rappel": True, "b": True},
-    "lecture": {"exiges": {"rapide", "libre", "oral"}, "rappel": True, "b": True, "dictee": True},
+    # MAD-013 : plus de dictée de phrase exigée (une phrase n'a plus de son, décision du 17 décembre 2026) ;
+    # la production écrite reste exigée (libre), et un son de phrase est refusé partout (« audio » d'un seul mot).
+    "lecture": {"exiges": {"rapide", "libre", "oral"}, "rappel": True, "b": True},
     "expression": {"exiges": {"oral", "redaction"}, "rappel": True, "b": True},
 }
 EXCEPTIONS = {
@@ -238,8 +240,9 @@ def controler_profil(s, sid, problemes):
     formes = {f for f, _, ou in items_evalues(s) if ou == "exercice"}
     manque = prof["exiges"] - formes
     if manque: p("exercices attendus pour ce type : %s" % ", ".join(sorted(manque)))
-    if prof.get("dictee") and not any(f == "libre" and it.get("audio") for f, it, ou in items_evalues(s) if ou == "exercice"):
-        p("dictée attendue (libre avec audio)")
+    for forme, it, ou in items_evalues(s):
+        if len((it.get("audio") or "").split()) > 1:
+            p("%s %s : son d'une phrase (plus d'un mot) : aucun son pour une phrase (MAD-013) ; écrire la phrase à lire, ou dicter un mot" % (ou, it.get("id")))
     if prof["b"]:
         ex = [(f, it) for f, it, ou in items_evalues(s) if ou == "exercice"]
         if not any(degre(it, f) == "sans_choix" for f, it in ex): p("au moins une réponse personnelle sans liste (libre ou rédaction sans amorces)")

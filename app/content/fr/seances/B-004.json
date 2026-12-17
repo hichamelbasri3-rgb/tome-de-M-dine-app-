@@ -403,11 +403,10 @@
     },
     {
       "forme": "libre",
-      "consigne": "Dictée : écoutez, puis écrivez la phrase au clavier arabe (ou sur papier).",
+      "consigne": "Traduction : écrivez la phrase en arabe au clavier (ou sur papier), puis comparez.",
       "items": [
         {
-          "fr": "Écrivez ce que vous entendez.",
-          "audio": "أَنَا طَالِبٌ جَدِيدٌ.",
+          "fr": "Je suis un nouvel étudiant.",
           "modele": "أَنَا طَالِبٌ جَدِيدٌ.",
           "id": "B-004.e7.1",
           "comp": "B004.ecoute"
@@ -416,10 +415,10 @@
     },
     {
       "forme": "oral",
-      "consigne": "Écoutez ou lisez le modèle, puis écrivez (de mémoire, modèle masqué, ou en réponse) et comparez.",
+      "consigne": "Lisez le modèle, puis écrivez (de mémoire, modèle masqué, ou en réponse) et comparez.",
       "items": [
         {
-          "fr": "Écoutez ou lisez la réplique de Hasan, puis masquez-la et écrivez-la de mémoire.",
+          "fr": "Lisez la réplique de Hasan, puis masquez-la et écrivez-la de mémoire.",
           "modele": "اسْمِي حَسَنٌ. أَنَا مِنَ الْهِنْدِ.",
           "id": "B-004.e8.1",
           "comp": "B004.lecture"
@@ -522,9 +521,8 @@
       "comp": "B004.vocab"
     },
     {
-      "forme": "ecoute",
-      "consigne": "Écoutez, puis choisissez le drapeau qui correspond.",
-      "audio": "أَنَا مِنَ الصِّينِ.",
+      "forme": "qcm",
+      "consigne": "Lisez la phrase, puis choisissez le drapeau qui correspond.",
       "choix": [
         "🇨🇳",
         "🇯🇵",
@@ -533,7 +531,8 @@
       "rep": 0,
       "corrige": "أَنَا مِنَ الصِّينِ. = Je suis de Chine.",
       "id": "B-004.q6",
-      "comp": "B004.ecoute"
+      "comp": "B004.ecoute",
+      "ar": "أَنَا مِنَ الصِّينِ."
     },
     {
       "forme": "ecrire",
@@ -575,7 +574,7 @@
     },
     {
       "q": "Faut-il comprendre chaque mot du texte ?",
-      "r": "Non. Lisez d'abord pour saisir l'idée générale, écoutez, puis relisez : le sens des mots se précise à chaque lecture."
+      "r": "Non. Lisez d'abord pour saisir l'idée générale, puis relisez : le sens des mots se précise à chaque lecture."
     },
     {
       "q": "أَنْتَ s'emploie-t-il pour une femme ?",
@@ -667,7 +666,7 @@
     "B004.vocab": "Les mots de la séance",
     "B004.salut": "Saluer et répondre au salut",
     "B004.presenter": "Se présenter : nom et origine",
-    "B004.ecoute": "Comprendre à l'oreille, écrire sous la dictée",
+    "B004.ecoute": "Comprendre une phrase lue, l'écrire en arabe",
     "B004.lecture": "Lire d'une traite"
   },
   "secondaires": [
@@ -942,6 +941,6 @@
     "B004.salut": "Au salut, on répond en inversant l'ordre : وَعَلَيْكُمُ السَّلَامُ.",
     "B004.presenter": "Pour vous présenter : اسْمِي + votre nom, puis أَنَا مِنْ + votre pays.",
     "B004.lecture": "Lisez d'abord lentement, en entier, puis relisez d'une traite.",
-    "B004.ecoute": "Écoutez le dernier mot : c'est souvent le pays ou le nom demandé."
+    "B004.ecoute": "Lisez le dernier mot : c'est souvent le pays ou le nom demandé."
   }
 }

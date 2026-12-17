@@ -46,7 +46,8 @@ CAS = [
     ('B-001', 'production sans liste retirée', lambda s: sans_forme(s, 'libre'), 'réponse personnelle sans liste'),
     ('B-001', 'compétence centrale absente du quiz', lambda s: [q.update(comp='B001.vocab') for q in s['quiz'] if q['comp'] == 'B001.reponse'], 'compétence centrale doit être mesurée'),
     ('B-001', 'une seule production au quiz', lambda s: s['quiz'][-1].update(forme='qcm'), '2 questions de production'),
-    ('B-004', 'dictée retirée (lecture)', lambda s: [g['items'][0].pop('audio') for g in s['exercices'] if g['forme'] == 'libre' and g['items'][0].get('audio')], 'dictée attendue'),
+    # MAD-013 : la dictée de phrase n'est plus exigée (plus de son pour une phrase) ; c'est le son d'une phrase qui est refusé.
+    ('B-004', 'son de phrase remis (dictée)', lambda s: [g['items'][0].update(audio=g['items'][0]['modele']) for g in s['exercices'] if g['forme'] == 'libre'][:1], "son d'une phrase"),
     ('B-004', 'lecture rapide retirée (lecture)', lambda s: sans_forme(s, 'rapide'), 'rapide'),
     ('B-005', 'rédaction retirée (expression)', lambda s: sans_forme(s, 'redaction'), 'redaction'),
     ('B-005', 'oral retiré (expression)', lambda s: sans_forme(s, 'oral'), 'oral'),
