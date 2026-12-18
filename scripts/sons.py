@@ -254,9 +254,9 @@ def test():
                  ('الْـكِتَابُ', 'الْكِتَابُ'), ('بَيْتٌ', 'بَيْتٌ'), ('ـ', '')):
         if jouable(t) != j:
             fautes.append(f'jouable({t}) = {jouable(t)} au lieu de {j}')
-    q = lambda d, s, *f: {'mesures': {'parole_s': d}, 'seed': s, 'defauts': list(f)}
-    b1, b2, l1, l2 = q(0.5, 1), q(0.3, 2), q(0.55, 3), q(0.9, 4, 'timbre')
-    if meilleure_paire([b1, b2], [l1, l2]) != (b2, l1) or meilleure_paire([b1], [l1, l2]) is not None:
+    q = lambda v, d, *f: {'voyelle': v, 'duree': d, 'defauts': list(f)}
+    b1, b2, l1, l2, l3 = q(0.3, 1.0), q(0.2, 1.0), q(0.4, 1.2), q(0.9, 1.3, 'timbre'), q(0.6, 0.9)
+    if meilleure_paire([b1, b2], [l1, l2, l3]) != (b2, l1) or meilleure_paire([b1], [l2, l3]) is not None:
         fautes.append('meilleure_paire : mauvais choix')
     print('\n'.join(fautes) or f'convertisseur : {len(attendu)} cas justes, signes manquants refusés')
     return not fautes
@@ -541,12 +541,17 @@ def defauts(m, usage, texte, sim, asr):
     return d
 
 
-def meilleure_paire(breves, longues, rapport=1.25):
-    """(brève, longue) sans défaut propre, au plus grand rapport de durée de parole, s'il atteint `rapport` ; sinon None.
+def trop_courte(l, b, rapport=RAPPORT_MIN + 0.05):
+    """Mêmes mesures que « verifier » (voyelle voisée, durée du son fini), avec une marge : la longue l ne se distingue pas de la brève b."""
+    return l['voyelle'] < rapport * b['voyelle'] or l['duree'] <= b['duree']
+
+
+def meilleure_paire(breves, longues):
+    """(brève, longue) sans défaut propre ni longue trop courte, au plus grand rapport de voyelle ; sinon None.
     On choisit entre des prises naturelles : aucune voyelle n'est étirée."""
-    paires = [(l['mesures']['parole_s'] / b['mesures']['parole_s'], b, l) for b in breves for l in longues if not b['defauts'] and not l['defauts']]
+    paires = [(l['voyelle'] / b['voyelle'], b, l) for b in breves for l in longues if not b['defauts'] and not l['defauts'] and not trop_courte(l, b)]
     r = max(paires, key=lambda t: t[0], default=None)
-    return r[1:] if r and r[0] >= rapport else None
+    return r[1:] if r else None
 
 
 def produire(modele, whisper, lot=None, refaire=(), originaux=None):
@@ -580,7 +585,10 @@ def produire(modele, whisper, lot=None, refaire=(), originaux=None):
             segs, _ = asr_modele.transcribe(librosa.resample(w, orig_sr=sr, target_sr=16000), language='ar', beam_size=5,
                                             temperature=0, vad_filter=False, condition_on_previous_text=False)
             asr = ''.join(x.text for x in segs).strip()
-        return {'seed': seed, 'wav': w, 'mesures': mes, 'timbre': round(sim, 3), 'whisper': asr, 'defauts': defauts(mes, usage, texte, sim, asr)}
+        fini, _, _ = voix.studio_wav(w, sr, NIVEAU)
+        a, b = voyelle(fini, sr)
+        return {'seed': seed, 'wav': w, 'mesures': mes, 'timbre': round(sim, 3), 'whisper': asr, 'defauts': defauts(mes, usage, texte, sim, asr),
+                'voyelle': (b - a) / sr, 'duree': len(fini) / sr}
 
     def garder(c, p, essais):
         ident = c['id_cible']
@@ -601,14 +609,15 @@ def produire(modele, whisper, lot=None, refaire=(), originaux=None):
         print(f"{ident:14} {c['texte_arabe']:14} seed {p['seed']} ({essais} essai{'s' if essais > 1 else ''}) {duree:.2f} s"
               + (f"  DOUTEUX : {' ; '.join(p['defauts'])}" if p['defauts'] else ''), flush=True)
 
-    faites, breves = {}, {}  # durée de parole gardée ; prises des brèves (pour la règle de paire)
+    faites, breves = {}, {}  # prise (ou mesures) gardée ; prises des brèves (pour la règle de paire)
     for c in voulues:
         ident, texte = c['id_cible'], c['texte_arabe']
         ancien = cat['sons'].get(ident)
         if ancien and ancien['source'] != 'synthese':
             continue  # enregistrement humain gardé
         if ancien and ancien.get('voix') == 'F' and ancien['ar'] == texte and ident not in refaire:
-            faites[ident] = ancien['parole_s']
+            if re.fullmatch(r'L\d\d\.[aui]', ident):  # brève déjà faite : mesurée comme dans « verifier »
+                faites[ident] = {'voyelle': duree_voyelle(RACINE / 'app' / ancien['fichier']), 'duree': ancien['duree']}
             continue
         try:
             phonemes(texte)  # toutes les voyelles écrites, sinon refus : corriger le contenu, ne rien deviner
@@ -620,8 +629,8 @@ def produire(modele, whisper, lot=None, refaire=(), originaux=None):
 
         def manque(p):  # défauts propres + règle de paire
             b = faites.get(bref_id)
-            return p['defauts'] + ([f"pas plus longue que la brève ({p['mesures']['parole_s']} s contre {b} s)"]
-                                   if b and p['mesures']['parole_s'] < 1.25 * b else [])
+            return p['defauts'] + ([f"pas plus longue que la brève (voyelle {p['voyelle']:.2f} s contre {b['voyelle']:.2f} s ; "
+                                    f"son {p['duree']:.2f} s contre {b['duree']:.2f} s)"] if b and trop_courte(p, b) else [])
         essayees = []
         for seed in (SEEDS + tuple(range(6611, 6616)) if bref_id in faites else SEEDS):
             essayees.append(prise(texte, c['usage'], seed))
@@ -635,11 +644,11 @@ def produire(modele, whisper, lot=None, refaire=(), originaux=None):
                 paire = meilleure_paire(pb, essayees)
                 if paire:
                     garder(cb, paire[0], len(pb))
-                    faites[bref_id] = paire[0]['mesures']['parole_s']
+                    faites[bref_id] = paire[0]
         meilleure = min(essayees, key=lambda p: (len(manque(p)), -p['timbre']))
         meilleure['defauts'] = manque(meilleure)
         garder(c, meilleure, len(essayees))
-        faites[ident] = meilleure['mesures']['parole_s']
+        faites[ident] = meilleure
         if re.fullmatch(r'L\d\d\.[aui]', ident):
             breves[ident] = essayees
 
