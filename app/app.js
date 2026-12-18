@@ -2175,12 +2175,12 @@ function ecranAlphabet(param) {
     blocCarte({ centre: 'الْحُرُوفُ', fr: 'Les lettres, par familles de formes', branches: familles.map((f) => ({ titre: f.nom, items: [f.lettres, f.note] })) }));
 }
 // Écoute d'une lettre (MAD-013) : exactement les pistes de pistes_lettre (scripts/sons.py), dans le même ordre : le nom,
-// les 7 positions (une rangée de brèves a, ou, i ; une de longues ; le soukoun), puis, à part, le tanwīn et la chadda.
+// les 7 positions (une rangée de brèves a, ou, i ; une de longues ; le soukoun) ; tanwīn et chadda retirés (18 décembre 2026).
 // ا et ء : cas adaptés. Chaque case se touche pour écouter ; sans son, la translittération reste, avec « à vérifier ».
 function pistesLettre(f) {
-  const { positions, plus } = L.pistesLettre(f.lettre);
+  const { positions } = L.pistesLettre(f.lettre);
   const rangee = ([k, titre, xs]) => h('div', { class: 'piste', 'data-piste': k }, h('strong', {}, titre), h('div', { class: 'cases', dir: 'rtl' }, xs.map(caseSon)));
-  const toutes = [f.nom_ar, ...[...positions, ...plus].flatMap(([, , xs]) => xs)];
+  const toutes = [f.nom_ar, ...positions.flatMap(([, , xs]) => xs)];
   return h('div', { class: 'pistes-lettre' },
     h('div', { class: 'bloc' }, h('h2', {}, 'Écouter'),
       h('p', { class: 'doux petit' }, toutes.some(sonDispo) ? 'Touchez une case pour l’entendre.' : 'Écoute à vérifier : son indisponible. La translittération indique le son de façon approchée ; elle ne remplace pas l’écoute.'),
@@ -2188,8 +2188,7 @@ function pistesLettre(f) {
       h('h3', {}, f.lettre === 'ا' ? 'Le son a allongé' : 'Les 7 positions'),
       f.lettre === 'ا' ? h('p', { class: 'doux petit' }, 'L’alif ne porte pas de voyelle : il allonge le son a de la lettre qui le précède.')
         : f.lettre === 'ء' ? h('p', { class: 'doux petit' }, 'La hamza se pose sur un support (أ, إ) ; longue avec a, elle s’écrit آ.') : null,
-      positions.map(rangee)),
-    plus.length ? h('div', { class: 'bloc', 'data-bloc': 'tanwin-chadda' }, h('h2', {}, 'Tanwīn et chadda'), plus.map(rangee)) : null);
+      positions.map(rangee)));
 }
 // Mot avec la lettre étudiée mise en évidence (la lettre et ses signes).
 function motSouligne(m) {

@@ -314,7 +314,7 @@ def pistes_lettre(f):
     """Pistes d'une fiche de lettre (mêmes que pistesLettre et seriesSons dans app.js) : [(suffixe d'id, texte, usage)]."""
     l, B = f['lettre'], ['َ', 'ُ', 'ِ']
     p = [('nom', f['nom_ar'], 'nom')]
-    # MAD-013 (décision du 17 décembre 2026) : les 7 positions (3 brèves, 3 longues, soukoun), puis tanwīn et chadda ;
+    # MAD-013 : les 7 positions seulement (3 brèves, 3 longues, soukoun) ; tanwīn et chadda retirés (propriétaire, 18 décembre 2026) ;
     # ا et ء : cas adaptés (l'alif ne porte pas de voyelle ; la hamza longue s'écrit آ أُو إِي).
     if l == 'ا':
         return p + [(None, x, 'longue') for x in ('بَا', 'تَا', 'سَا')]
@@ -323,9 +323,7 @@ def pistes_lettre(f):
                 + [(s, x, 'longue') for s, x in zip(('aa', 'uu', 'ii'), ('آ', 'أُو', 'إِي'))] + [('as', 'بَأْ', 'soukoun')])
     return (p + [(s, l + v, 'breve') for s, v in zip(('a', 'u', 'i'), B)]
             + [(s, l + v, 'longue') for s, v in zip(('aa', 'uu', 'ii'), ('َا', 'ُو', 'ِي'))]
-            + [('as', f'أَ{l}ْ', 'soukoun')]
-            + [(s, x, 'tanwin') for s, x in zip(('un', 'an', 'in'), (f'{l}ٌ', f'{l}ًا', f'{l}ٍ'))]
-            + [(s, x, 'chadda') for s, x in zip(('ac', 'uc', 'ic'), (f'أَ{l}َّ', f'أُ{l}ُّ', f'إِ{l}ِّ'))])
+            + [('as', f'أَ{l}ْ', 'soukoun')])
 
 
 def inventaire():
@@ -623,7 +621,7 @@ def produire(modele, whisper, lot=None, refaire=(), originaux=None):
         essayees = []
         for seed in SEEDS:
             essayees.append(prise(texte, c['usage'], seed))
-            if not essayees[-1]['defauts']:
+            if not [d for d in essayees[-1]['defauts'] if not d.startswith(('Whisper', 'timbre'))]:
                 break
         meilleure = next((p for p in essayees if not p['defauts']), min(essayees, key=lambda p: (len(p['defauts']), -p['timbre'])))
         meilleure['defauts'] = manque(meilleure)

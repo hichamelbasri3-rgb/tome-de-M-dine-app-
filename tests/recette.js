@@ -500,8 +500,8 @@ CAS.V4d9 = async () => {
 // P07 / P08 (lot 6) : chaque fiche de lettre suit la progression sonore du livre audio (nom, brèves, longues,
 // soukoun, tanwīn, chadda), brèves et longues séparées ; trois mots repérés ; sans voix, « Écoute à vérifier ».
 CAS.V4lettres = async () => {
-  // MAD-013 : pistes repérées par leur clé (data-piste) ; le nom, les 7 positions (brèves, longues, soukoun), puis tanwīn et chadda.
-  const ORDRE = ['nom', 'breves', 'longues', 'soukoun', 'tanwin', 'chadda'];
+  // MAD-013 : pistes repérées par leur clé (data-piste) ; le nom, puis les 7 positions (brèves, longues, soukoun), rien d'autre.
+  const ORDRE = ['nom', 'breves', 'longues', 'soukoun'];
   const p = await ouvrir(neuf(), '#/alphabet/0');
   const n = (await p.evaluate(async () => (await (await fetch('content/fr/alphabet.json')).json()).lettres.length));
   const ko = [];
@@ -517,7 +517,7 @@ CAS.V4lettres = async () => {
   }
   verifier(!ko.length, ko.join(' | '));
   await capture(p, 'V4lettres');
-  return `${n} fiches : progression nom > brèves > longues > soukoun > tanwīn > chadda respectée (cas propres à ا et ء), au moins 2 mots repérés, « Écoute à vérifier » sans voix arabe`;
+  return `${n} fiches : progression nom > brèves > longues > soukoun respectée (cas propres à ا et ء), au moins 2 mots repérés, « Écoute à vérifier » sans voix arabe`;
 };
 CAS.V19 = async () => {
   const obs = [];

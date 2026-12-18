@@ -783,6 +783,6 @@ export function pistesLettre(l) {
   if (l === 'ء') return { positions: [['breves', 'Brèves, sur un support (a, ou, i)', ['أَ', 'أُ', 'إِ']], ['longues', 'Longues (ā, ū, ī)', ['آ', 'أُو', 'إِي']], ['soukoun', 'Soukoun', ['بَأْ']]], plus: [] };
   return {
     positions: [['breves', 'Brèves (a, ou, i)', ['َ', 'ُ', 'ِ'].map((v) => l + v)], ['longues', 'Longues (ā, ū, ī)', [`${l}َا`, `${l}ُو`, `${l}ِي`]], ['soukoun', 'Soukoun', [`أَ${l}ْ`]]],
-    plus: [['tanwin', 'Tanwīn', [`${l}ٌ`, `${l}ًا`, `${l}ٍ`]], ['chadda', 'Chadda', [`أَ${l}َّ`, `أُ${l}ُّ`, `إِ${l}ِّ`]]],
+    plus: [],
   };
 }

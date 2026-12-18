@@ -9,10 +9,10 @@ const racine = new URL('..', import.meta.url).pathname;
 const lettres = JSON.parse(readFileSync(new URL('content/fr/alphabet.json', import.meta.url), 'utf8')).lettres;
 const textes = (p) => [...p.positions, ...p.plus].flatMap(([, , xs]) => xs);
 
-test('les 7 positions : 3 brèves (a, ou, i), 3 longues, soukoun, puis tanwīn et chadda à part', () => {
+test('les 7 positions seulement : 3 brèves (a, ou, i), 3 longues, soukoun ; ni tanwīn ni chadda', () => {
   const p = pistesLettre('ب');
   assert.deepEqual(p.positions.map(([k, , xs]) => [k, xs]), [['breves', ['بَ', 'بُ', 'بِ']], ['longues', ['بَا', 'بُو', 'بِي']], ['soukoun', ['أَبْ']]]);
-  assert.deepEqual(p.plus.map(([k, , xs]) => [k, xs]), [['tanwin', ['بٌ', 'بًا', 'بٍ']], ['chadda', ['أَبَّ', 'أُبُّ', 'إِبِّ']]]);
+  assert.deepEqual(p.plus, []);
   for (const f of lettres.filter((x) => !'اء'.includes(x.lettre))) assert.equal(pistesLettre(f.lettre).positions.flatMap(([, , xs]) => xs).length, 7, f.lettre);
   assert.deepEqual(textes(pistesLettre('ء')), ['أَ', 'أُ', 'إِ', 'آ', 'أُو', 'إِي', 'بَأْ']);
   assert.deepEqual(textes(pistesLettre('ا')), ['بَا', 'تَا', 'سَا']);
