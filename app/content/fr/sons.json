@@ -8138,18 +8138,17 @@
    "ar": "كَبِيرٌ",
    "usage": "mot",
    "fichier": "sons/T1fabde614f.mp3",
-   "duree": 1.38,
-   "volume_db": -19.9,
-   "sha256": "b58d9275239e58728148cde7868703d102c3ff4cd7c4a2e3cce28bbfdc50dfb9",
+   "duree": 1.3,
+   "volume_db": -21.1,
+   "sha256": "67ad22ff1b1aed3ee9169b3e709f80cccd86137b89b87ec422dd187df703f31b",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6609,
+   "essais": 4,
    "phonemes": "kabˈiːrun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.7,
+   "timbre": 0.909,
+   "whisper": "كبير",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8157,18 +8156,17 @@
    "ar": "صَدِيقٌ",
    "usage": "mot",
    "fichier": "sons/T204b61c6d1.mp3",
-   "duree": 1.33,
-   "volume_db": -20.3,
-   "sha256": "bae943972023dd3af83b5ad76e36ddcf956ba51bc1c24b9d4340a446e2947841",
+   "duree": 1.28,
+   "volume_db": -20.7,
+   "sha256": "af0928dc3c28ae10f499487fe01a14e2eed7428adf34664da8777ad1ab7ac65f",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6607,
+   "essais": 2,
    "phonemes": "sˤadˈiːqun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.72,
+   "timbre": 0.918,
+   "whisper": "صديق",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8176,18 +8174,17 @@
    "ar": "فَرَنْسَا",
    "usage": "mot",
    "fichier": "sons/T204b89360a.mp3",
-   "duree": 1.22,
-   "volume_db": -21.2,
-   "sha256": "f9b941b1a1db0ae41ab6967f4926f76d08d6dc8dea3285bc75c6dd1288a76947",
+   "duree": 1.59,
+   "volume_db": -20.5,
+   "sha256": "56197cb29019be0aa018225ab84d30b3caa4ff000eae2180f3d5225d8a04a5b5",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "farˈansaː.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.98,
+   "timbre": 0.938,
+   "whisper": "فرنسا",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8195,18 +8192,17 @@
    "ar": "بِلَادٌ",
    "usage": "mot",
    "fichier": "sons/T207e8abe90.mp3",
-   "duree": 1.17,
-   "volume_db": -19.9,
-   "sha256": "6a104424c08aa87e0dace1a77bb096fc1717009b996c9901047c90c1b4a52a7c",
+   "duree": 1.25,
+   "volume_db": -21.6,
+   "sha256": "485f874b4f332f12ffb001b51941484dfe191199c1b9ea88660beeebda67ad22",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "bilˈaːdun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.62,
+   "timbre": 0.931,
+   "whisper": "بلاد",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8214,18 +8210,17 @@
    "ar": "لَنْدَنُ",
    "usage": "mot",
    "fichier": "sons/T20f18edb98.mp3",
-   "duree": 1.38,
-   "volume_db": -20.1,
-   "sha256": "7f472d48d985810e6c3cbd75b9800ce784e01f5f5170a82f69a732d10ff43a79",
+   "duree": 1.2,
+   "volume_db": -21.8,
+   "sha256": "8a8c2c98938d2401ea62f28ec8af1e629fe1d78e84772a8b28837e6a4231d7dd",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "lˈandanu.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.56,
+   "timbre": 0.978,
+   "whisper": "لندن",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8233,18 +8228,17 @@
    "ar": "الْخَبَرُ",
    "usage": "fragment",
    "fichier": "sons/T214ed25ee7.mp3",
-   "duree": 1.2,
-   "volume_db": -23.7,
-   "sha256": "827379ed8334252721d04313502b1fa6d15ebca87c9018d0ba447e56e267ce39",
+   "duree": 1.43,
+   "volume_db": -21.2,
+   "sha256": "35ed557843e00d352522b358b873a10fb19caa153bcaa01b0908824e1689165e",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "ʔalχˈabaru.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.76,
+   "timbre": 0.967,
+   "whisper": "الخبر",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8252,18 +8246,20 @@
    "ar": "حِبْرٌ",
    "usage": "fragment",
    "fichier": "sons/T215f41343c.mp3",
-   "duree": 1.09,
-   "volume_db": -23.9,
-   "sha256": "0d86d015e5ce751bc7ee0bea593cf2c2990e52d74bc5a6e43859b0f40fc785e4",
+   "duree": 1.43,
+   "volume_db": -21.1,
+   "sha256": "1c244d8132c5a48c8b8725c1327427f2f0d0ed5dec723184dca87b4505985e44",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 5,
    "phonemes": "ħˈibrun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.76,
+   "timbre": 0.979,
+   "whisper": "أحبرون",
+   "douteux": [
+    "Whisper entend « أحبرون »"
+   ],
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8272,17 +8268,16 @@
    "usage": "mot",
    "fichier": "sons/T227a8a7bc5.mp3",
    "duree": 1.28,
-   "volume_db": -21.7,
-   "sha256": "df2004ba4dc2d04f9887701c39bb63086f593cca1382a4cc913a2113f93d7753",
+   "volume_db": -21.6,
+   "sha256": "e9ab8074aa9d02a9334a62049546430de618ea5e8da8a79446130eb2a0cc0b39",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6610,
+   "essais": 5,
    "phonemes": "ʃˈaːʃatun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.6,
+   "timbre": 0.915,
+   "whisper": "شاشة",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8290,18 +8285,20 @@
    "ar": "وَجْهٌ",
    "usage": "mot",
    "fichier": "sons/T22e84e03bd.mp3",
-   "duree": 1.2,
-   "volume_db": -21.2,
-   "sha256": "ab7113f542796546c90ab7ef6eb8a703a6b27d3818eb1a5da9a43ca5acd2e7d2",
+   "duree": 1.17,
+   "volume_db": -22.5,
+   "sha256": "f15bd9b53e8342ebeb261e2dc1d45186ac384ad8efc7e58dc7a47ae0faafd38e",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6608,
+   "essais": 5,
    "phonemes": "wˈadʒhun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.48,
+   "timbre": 0.958,
+   "whisper": "ودهو",
+   "douteux": [
+    "Whisper entend « ودهو »"
+   ],
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8309,18 +8306,17 @@
    "ar": "أَبِيكَ",
    "usage": "mot",
    "fichier": "sons/T22fc3ea59a.mp3",
-   "duree": 1.09,
-   "volume_db": -19.5,
-   "sha256": "95c23662ca7f98abd0af09d0731c3ceedc896f138f5e543453b633506ee218ef",
+   "duree": 1.22,
+   "volume_db": -21.9,
+   "sha256": "d0c69389ed35da5bb1cc069c302135c3c9fade4565667ba72aad85b4419f05bb",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "ʔabˈiːka.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.54,
+   "timbre": 0.942,
+   "whisper": "أبيك",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8328,18 +8324,17 @@
    "ar": "زَوْجٌ",
    "usage": "fragment",
    "fichier": "sons/T22fd8ed2bd.mp3",
-   "duree": 1.17,
-   "volume_db": -20.5,
-   "sha256": "3a327f82547ee0e1e9268895fcd4164dcf118c09db7b051f273658b06529512f",
+   "duree": 1.41,
+   "volume_db": -21.0,
+   "sha256": "0c87083d7c65c7daa73f2e98f83d0df704b88e070a8de09b2f1dec0931853794",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "zˈaudʒun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.72,
+   "timbre": 0.926,
+   "whisper": "زوجون",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8347,18 +8342,16 @@
    "ar": "مَنْ",
    "usage": "mot",
    "fichier": "sons/T2348694c3c.mp3",
-   "duree": 0.7,
-   "volume_db": -24.4,
-   "sha256": "17aa8316fec48a5f8de22e311f1dde785f5bf2172e490e6351b66361e460501b",
+   "duree": 1.12,
+   "volume_db": -21.4,
+   "sha256": "f3550721a2d2faff7af2e0a88352ff81b997191790635c55e97df9dfd4ffe75b",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "mˈan.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.58,
+   "timbre": 0.962,
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8366,18 +8359,17 @@
    "ar": "مُدَرَّسٌ",
    "usage": "mot",
    "fichier": "sons/T23496bbc4e.mp3",
-   "duree": 1.17,
-   "volume_db": -21.8,
-   "sha256": "00a3b701bc9869975994f8b30b6064b582ff2f0545c5612394fdf46900493c69",
+   "duree": 1.43,
+   "volume_db": -20.8,
+   "sha256": "1cb1f69722afcfa1b2b718b439cea9dfb4538c4653cc9b77f4a4359c192b97e7",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "mudˈarrasun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.8,
+   "timbre": 0.954,
+   "whisper": "مدرس",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8385,18 +8377,17 @@
    "ar": "صَغِيرٌ",
    "usage": "mot",
    "fichier": "sons/T2353820d7b.mp3",
-   "duree": 1.12,
-   "volume_db": -20.2,
-   "sha256": "f88bff3566e7e75e437c0725dde8f5a4c1db07ac6063c10e5ea9d03b4bfa0a76",
+   "duree": 1.43,
+   "volume_db": -21.0,
+   "sha256": "6969ce775b80ecebcfdf174d7fff7ef8d3ef60d13ff9b64a19729d6f1687f600",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "sˤaɣˈiːrun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.78,
+   "timbre": 0.955,
+   "whisper": "صغير",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8404,18 +8395,16 @@
    "ar": "مِنَ",
    "usage": "fragment",
    "fichier": "sons/T2413f35f7b.mp3",
-   "duree": 1.41,
-   "volume_db": -17.4,
-   "sha256": "d78596fcf2e8815f265a6868a3407b762c13db93ddd3cbfbb9aec6a73977f11a",
+   "duree": 1.12,
+   "volume_db": -21.4,
+   "sha256": "1e72407cb4cec31ceb048f94f8298d971ae45b1df10ad828123ce3286f808dd0",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "mˈina.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.58,
+   "timbre": 0.949,
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8423,18 +8412,17 @@
    "ar": "قَلَمُ",
    "usage": "mot",
    "fichier": "sons/T2415cafef1.mp3",
-   "duree": 1.17,
-   "volume_db": -20.5,
-   "sha256": "4dc612ff25a30e7fcbb9272f09a1d4b6c8a4bd3069baa7190246b8727829e5ee",
+   "duree": 1.3,
+   "volume_db": -21.1,
+   "sha256": "29353d730534cd6d26e8c9eb0d02f99ce65411c7448aaf1c036a2639112374e4",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6609,
+   "essais": 4,
    "phonemes": "qˈalamu.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.7,
+   "timbre": 0.981,
+   "whisper": "قلم",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8442,18 +8430,17 @@
    "ar": "طَوِيلٌ",
    "usage": "mot",
    "fichier": "sons/T24732acf23.mp3",
-   "duree": 1.2,
-   "volume_db": -17.7,
-   "sha256": "98b1e012ed89dc39c8925d72672dc3d7b85b12220a3227286670e5f25155d95f",
+   "duree": 1.12,
+   "volume_db": -21.7,
+   "sha256": "ae779e3dfb37246774b2d89377274eebde8c7eff48ffd2b2e41d3c03514ffd90",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6607,
+   "essais": 2,
    "phonemes": "tˤawˈiːlun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.52,
+   "timbre": 0.951,
+   "whisper": "طويل",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8461,18 +8448,17 @@
    "ar": "بَرْلَمَانٌ",
    "usage": "mot",
    "fichier": "sons/T252b6062a0.mp3",
-   "duree": 1.38,
-   "volume_db": -21.8,
-   "sha256": "9d9f5a53b246ab9cf5b63841f14f4fcf8b4c5632b0cfcb64d901f91adb8f259f",
+   "duree": 1.59,
+   "volume_db": -20.3,
+   "sha256": "306d3af5d706086178dfbf670aa930d499bb9ddc70cfb3751e4995ec591ab753",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "barlamˈaːnun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 1.04,
+   "timbre": 0.984,
+   "whisper": "برلمان",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8480,18 +8466,17 @@
    "ar": "تَنْمِيَةٌ",
    "usage": "mot",
    "fichier": "sons/T25a03649c8.mp3",
-   "duree": 1.3,
-   "volume_db": -19.9,
-   "sha256": "e104fa0f70fa2944de68f768fccc1ed1567e432c15c8eca17bd78e29dcb67ee0",
+   "duree": 1.22,
+   "volume_db": -21.9,
+   "sha256": "e94e28952a376d259e38d462bfa8cfa40d62c5c84c3f91d227bdee971c9779d7",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "tanmˈijatun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.54,
+   "timbre": 0.977,
+   "whisper": "تنمية",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8499,18 +8484,17 @@
    "ar": "اخْتِبَارٌ",
    "usage": "mot",
    "fichier": "sons/T25e379f507.mp3",
-   "duree": 1.3,
-   "volume_db": -20.3,
-   "sha256": "cbac01a69d797de389ea764ecb701b796cdb7c4f9dbc6f69a81344d5667f328d",
+   "duree": 1.69,
+   "volume_db": -20.7,
+   "sha256": "9f640574388c06541c73a5752f5a4f23d350ce6678fc181f3135b994b6380779",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "ʔiχtibˈaːrun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 1.0,
+   "timbre": 0.968,
+   "whisper": "اختبار",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8518,18 +8502,17 @@
    "ar": "الْقَدِيمُ",
    "usage": "mot",
    "fichier": "sons/T26e37803ab.mp3",
-   "duree": 1.33,
-   "volume_db": -22.5,
-   "sha256": "5c3ace997cd66f518384aecba8268769ff9ea5f99647b123dae78cc86472d09f",
+   "duree": 1.56,
+   "volume_db": -20.9,
+   "sha256": "a67882394d88009c502ce7907b057c62fb49f3f2ddab2039dccd0c5dd4349f55",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "ʔalqadˈiːmu.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.88,
+   "timbre": 0.941,
+   "whisper": "القديم",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8537,18 +8520,17 @@
    "ar": "لِذَٰلِكَ",
    "usage": "mot",
    "fichier": "sons/T273a4b397f.mp3",
-   "duree": 1.43,
-   "volume_db": -21.2,
-   "sha256": "5f9f43f71de69cbea3562670cb8a15a746fa491a0d5415ae5a7cbc8f442febae",
+   "duree": 1.33,
+   "volume_db": -21.7,
+   "sha256": "276b4b234bb0e450372ff78ce9a961b26be46d276846a13144d427869a360c6e",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6609,
+   "essais": 4,
    "phonemes": "liðˈaːlika.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.64,
+   "timbre": 0.911,
+   "whisper": "لذلك",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8556,18 +8538,17 @@
    "ar": "وَبَاءٌ",
    "usage": "mot",
    "fichier": "sons/T2751925a00.mp3",
-   "duree": 0.99,
-   "volume_db": -20.5,
-   "sha256": "66ccf2135868b7c56ea87d72ca0a0f8d85a76fb52d26471fd53aca3f1541136c",
+   "duree": 1.2,
+   "volume_db": -21.8,
+   "sha256": "4ff2468ee0cf9a01b94f9a3b87e3da837fc4caecfb089c96d2f53c3478f00a2e",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "wabˈaːʔun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.56,
+   "timbre": 0.941,
+   "whisper": "وباء",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8575,18 +8556,20 @@
    "ar": "أُورُبَّا",
    "usage": "mot",
    "fichier": "sons/T27ad398f78.mp3",
-   "duree": 1.3,
-   "volume_db": -19.5,
-   "sha256": "fa60b5589858ee881133a68bfbc5b938329eeaf7130f2a07311e754279190d50",
+   "duree": 1.25,
+   "volume_db": -21.3,
+   "sha256": "fd1f772804f738bd43fe1ee4b5b40cf5b5a10e039e0489d966aa2eadcaab771d",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6610,
+   "essais": 5,
    "phonemes": "ʔuːrˈubbaː.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.66,
+   "timbre": 0.947,
+   "whisper": "ربا",
+   "douteux": [
+    "Whisper entend « ربا »"
+   ],
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8594,18 +8577,17 @@
    "ar": "كِتابٌ",
    "usage": "mot",
    "fichier": "sons/T27b22c372f.mp3",
-   "duree": 1.2,
-   "volume_db": -21.6,
-   "sha256": "1e8ce5d32a90d56d389585873dd3c4dd327c7e335f06830af1fd6c8f46005e35",
+   "duree": 1.28,
+   "volume_db": -20.6,
+   "sha256": "cb53ba0c95b16309312b1e0e8b0b063131018cd843d1ba80128875d0e669780a",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6607,
+   "essais": 2,
    "phonemes": "kitˈaːbun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.78,
+   "timbre": 0.947,
+   "whisper": "كتاب",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8613,18 +8595,17 @@
    "ar": "فَقِيرُ",
    "usage": "mot",
    "fichier": "sons/T28748ab35f.mp3",
-   "duree": 1.22,
-   "volume_db": -19.4,
-   "sha256": "3684372b085a7d340d79f6739464ecc19ba9db9fbc7c65a72003d0501c7a9edd",
+   "duree": 1.41,
+   "volume_db": -20.7,
+   "sha256": "c1465e5bfd40527e4af0289d2579bdae067a1bd1bc153390f9279ea2b56d55b9",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6607,
+   "essais": 2,
    "phonemes": "faqˈiːru.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.8,
+   "timbre": 0.961,
+   "whisper": "فقير",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8632,18 +8613,17 @@
    "ar": "طُلَّابٌ",
    "usage": "mot",
    "fichier": "sons/T28fd9a2ac2.mp3",
-   "duree": 1.09,
-   "volume_db": -19.7,
-   "sha256": "67ee8e354198240ede001316324a8fc6d03a90563a636df29e4688906ffc3f99",
+   "duree": 1.17,
+   "volume_db": -22.0,
+   "sha256": "a34960e46e70f1c17c9b624803d044e3873ea76bdb0f3cd9f32e995f49d8e355",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "tˤullˈaːbun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.5,
+   "timbre": 0.968,
+   "whisper": "طلاب",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8651,18 +8631,20 @@
    "ar": "الثَّمَرُ",
    "usage": "mot",
    "fichier": "sons/T29693a0c29.mp3",
-   "duree": 1.17,
-   "volume_db": -23.2,
-   "sha256": "6c7827606e64de913ec4b50b6de162901739e67b71aeb9eddc32db9a1969f5af",
+   "duree": 1.38,
+   "volume_db": -21.5,
+   "sha256": "29d805b95f2e2be812ee7d2344fac96c9a927f8cafb086020fba4e7eb069c748",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6609,
+   "essais": 5,
    "phonemes": "ʔaθθˈamaru.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.7,
+   "timbre": 0.971,
+   "whisper": "السمارة",
+   "douteux": [
+    "Whisper entend « السمارة »"
+   ],
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8670,18 +8652,17 @@
    "ar": "النَّبِيُّ",
    "usage": "mot",
    "fichier": "sons/T2a0dd3d4fb.mp3",
-   "duree": 1.46,
-   "volume_db": -18.2,
-   "sha256": "f01a5b061790da26ec24a441aebb8b66cad49a5e4c9fda8e0656216b797be377",
+   "duree": 1.69,
+   "volume_db": -20.8,
+   "sha256": "cd63b5ab9636496314eee463cfe1295eda30378b9d9b092ee7e907332bade66d",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "ʔannabˈijju.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 1.0,
+   "timbre": 0.968,
+   "whisper": "النبي",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8689,18 +8670,17 @@
    "ar": "أُخْتٌ",
    "usage": "mot",
    "fichier": "sons/T2adfcda1c3.mp3",
-   "duree": 1.15,
+   "duree": 1.07,
    "volume_db": -22.1,
-   "sha256": "a23a1385306a416e4f22cdab16d70c9b02f68244c423e96a1c92dc3216c76345",
+   "sha256": "82c19d58926e69b619baeec79272aa16b43f1a1c06f4bfcbb7bf6bc38f17bf1f",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6610,
+   "essais": 5,
    "phonemes": "ʔˈuχtun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.42,
+   "timbre": 0.898,
+   "whisper": "أخت",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8708,18 +8688,17 @@
    "ar": "الْفَضْلُ",
    "usage": "mot",
    "fichier": "sons/T2bdb0297f7.mp3",
-   "duree": 1.3,
-   "volume_db": -21.7,
-   "sha256": "37886ed367c24359bfaa280a532e4a91c0314e66d1bda58f8702b9a4fe391685",
+   "duree": 1.43,
+   "volume_db": -21.1,
+   "sha256": "eab0ce44291eb2f8d3705dc3810289308575b8a0d3e72984588bdd0c6af6d549",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "ʔalfˈadˤlu.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.76,
+   "timbre": 0.965,
+   "whisper": "الفضل",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8727,18 +8706,16 @@
    "ar": "أَبٌ",
    "usage": "fragment",
    "fichier": "sons/T2c07cb543d.mp3",
-   "duree": 1.12,
-   "volume_db": -20.9,
-   "sha256": "993671cbbd39bd1258c53811812621b33765bf2fca5a7ba7b99f96eb4f5dba27",
+   "duree": 1.09,
+   "volume_db": -22.8,
+   "sha256": "aa70941eaa761c6f2e076a56307e5dfa368b81f0973889401e14f16b89d92641",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "ʔˈabun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.4,
+   "timbre": 0.957,
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8746,18 +8723,17 @@
    "ar": "وَالْبَيْتُ",
    "usage": "mot",
    "fichier": "sons/T2c54afbba9.mp3",
-   "duree": 1.28,
-   "volume_db": -22.5,
-   "sha256": "524f6f1190bafc7b017c145540ca34d83a02c0a770456879adef1c9629884444",
+   "duree": 1.59,
+   "volume_db": -20.5,
+   "sha256": "a875bc74293354ba5def3632981fe4b9867aff39b3e4a4c95efac428cdb9bd80",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "walbˈaitu.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 1.0,
+   "timbre": 0.969,
+   "whisper": "والبيت",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8765,18 +8741,17 @@
    "ar": "ذَهَبْتَ",
    "usage": "mot",
    "fichier": "sons/T2cfd58acca.mp3",
-   "duree": 1.17,
-   "volume_db": -22.1,
-   "sha256": "e7b271e678602c5fb7681b11cdaf2dc8bf6084893c1205c93dd51923c5a1522d",
+   "duree": 1.43,
+   "volume_db": -20.6,
+   "sha256": "e532f1115f568b89f0ba84520eb35458840ed14cf3da8c8945afd36e6e657c8c",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6607,
+   "essais": 2,
    "phonemes": "ðahˈabta.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.86,
+   "timbre": 0.914,
+   "whisper": "ذهبت",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8785,17 +8760,16 @@
    "usage": "fragment",
    "fichier": "sons/T2d1a1b533e.mp3",
    "duree": 1.28,
-   "volume_db": -20.7,
-   "sha256": "c1691cb2403c2e5cfb2f364e9360391186d4c898c5049cb52b1eb3615ed7a3df",
+   "volume_db": -21.5,
+   "sha256": "dba020ade657f150571418e429f12b4209a0ff9ba4d81a447b56db603cc330cc",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6607,
+   "essais": 2,
    "phonemes": "ɣˈaːlin.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.62,
+   "timbre": 0.964,
+   "whisper": "غال",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8803,18 +8777,17 @@
    "ar": "الْفَجْرُ",
    "usage": "mot",
    "fichier": "sons/T2db8a7dee6.mp3",
-   "duree": 1.17,
-   "volume_db": -21.1,
-   "sha256": "03eab0c298b65944d280fc613f460c6b3a24eb674454518434610ad1fdcc217a",
+   "duree": 1.25,
+   "volume_db": -21.7,
+   "sha256": "54cc72641d531aed5744e99c25c0498e8e2ff2bf94cd720c163b41f33a0d84e4",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "ʔalfˈadʒru.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.58,
+   "timbre": 0.92,
+   "whisper": "الفجر",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8822,18 +8795,17 @@
    "ar": "مُؤَذِّنٌ",
    "usage": "mot",
    "fichier": "sons/T2e905f02d7.mp3",
-   "duree": 1.67,
-   "volume_db": -19.1,
-   "sha256": "2f653662f570fda772c5857cb15867b8346b367ec6ca4b75a2a2db12f7c6ca6e",
+   "duree": 1.56,
+   "volume_db": -20.5,
+   "sha256": "b0db3991a664ba9ecc25fbde4518d355b2736b3008cf7af619d2e7c7e5fe95f5",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "muʔˈaððinun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.96,
+   "timbre": 0.982,
+   "whisper": "مؤذن",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8841,18 +8813,17 @@
    "ar": "تَعَارُفٌ",
    "usage": "mot",
    "fichier": "sons/T2ef610c434.mp3",
-   "duree": 1.3,
-   "volume_db": -20.8,
-   "sha256": "0a769d8af8ac8911e86eca6ce6712a9e22c5f2c5e7aa9585b0697f752002e448",
+   "duree": 1.43,
+   "volume_db": -21.0,
+   "sha256": "3d9691b3482aa610e581f67c7099e2d908b31b9b99d6f42131865b4aed2bd10b",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "taʕˈaːrufun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.78,
+   "timbre": 0.918,
+   "whisper": "تعارف",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8860,18 +8831,17 @@
    "ar": "الْيَابَانُ",
    "usage": "mot",
    "fichier": "sons/T2f4dc88cb7.mp3",
-   "duree": 1.3,
-   "volume_db": -20.0,
-   "sha256": "78e0d210a0f8a32e45534b55d1e0296fca5830efded9a4eb92090fa28c41be32",
+   "duree": 1.59,
+   "volume_db": -20.5,
+   "sha256": "f3e81e8f1d3557f14202b7d6f1eb7390e3c4fc3bf9e9301dbb933adca9b51f8d",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "ʔaljaːbˈaːnu.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.98,
+   "timbre": 0.976,
+   "whisper": "اليابان",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8879,18 +8849,17 @@
    "ar": "مُسْتَقْبَلٌ",
    "usage": "mot",
    "fichier": "sons/T2f5cbd5b02.mp3",
-   "duree": 1.38,
-   "volume_db": -22.5,
-   "sha256": "de2e2bd25310d2555359065db1c6392a4fc7f16d15cc78ad7bd5f1e80a635b7c",
+   "duree": 1.43,
+   "volume_db": -20.6,
+   "sha256": "282618a5428103473b77a33999348d26521b1e9a7d391ed0e31a0040f3a478ca",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6607,
+   "essais": 2,
    "phonemes": "mustˈaqbalun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.86,
+   "timbre": 0.937,
+   "whisper": "مستقبل",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8898,18 +8867,16 @@
    "ar": "حَظٌّ",
    "usage": "fragment",
    "fichier": "sons/T2ffd0251d8.mp3",
-   "duree": 1.2,
-   "volume_db": -24.0,
-   "sha256": "8549dec6f62c84f561de9ee47457b75e4425a6207519df51d46c346714d7f6ae",
+   "duree": 1.09,
+   "volume_db": -21.7,
+   "sha256": "d969ce4f083eeee231e85721185b515f3453425e62b8a8cb9cb87054c57c2e14",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "ħˈaðˤðˤun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.5,
+   "timbre": 0.85,
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8917,18 +8884,17 @@
    "ar": "الْحِبْرُ",
    "usage": "mot",
    "fichier": "sons/T301d93dd3c.mp3",
-   "duree": 1.2,
-   "volume_db": -24.8,
-   "sha256": "667e461a3a43f92ed8500dfbe5a53c0cd5b038e917c251277aee35d1e0ca85d0",
+   "duree": 1.43,
+   "volume_db": -21.0,
+   "sha256": "a6308dce6261ebc8c0b380721af9253d45e87f615933c89635a48d4d16692ed8",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "ʔalħˈibru.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.78,
+   "timbre": 0.978,
+   "whisper": "الحبر",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8936,18 +8902,17 @@
    "ar": "ذَٰلِكَ",
    "usage": "mot",
    "fichier": "sons/T3036dc5b53.mp3",
-   "duree": 1.2,
-   "volume_db": -20.7,
-   "sha256": "d66e156f2f9a67702cf5a5cc52f15024b0d564e140f819d7b175bff6c7acccb1",
+   "duree": 1.35,
+   "volume_db": -21.5,
+   "sha256": "a329c606f7b39da24aa9a49cd18d13ecc0e2f2a77a770f6127f278a7813af1c7",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6608,
+   "essais": 3,
    "phonemes": "ðˈaːlika.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.68,
+   "timbre": 0.962,
+   "whisper": "ذلك",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8955,18 +8920,17 @@
    "ar": "فَقِيرٌ",
    "usage": "mot",
    "fichier": "sons/T30c0e3e7e0.mp3",
-   "duree": 1.28,
-   "volume_db": -21.7,
-   "sha256": "ea6418d0dfebb8ff22f623e22ba1d719e18ce0a01af4a7370c2324b6a5048407",
+   "duree": 1.3,
+   "volume_db": -21.6,
+   "sha256": "17cf3db6c9de97bd03f5a3d7a54a8818d2b7614cd4cd5913dc4127162fbb0e4c",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6609,
+   "essais": 4,
    "phonemes": "faqˈiːrun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.62,
+   "timbre": 0.966,
+   "whisper": "فقير",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8974,18 +8938,17 @@
    "ar": "كَرَاسِيُّ",
    "usage": "mot",
    "fichier": "sons/T30e3ed0128.mp3",
-   "duree": 1.38,
+   "duree": 1.41,
    "volume_db": -21.1,
-   "sha256": "2fc8ef5f1b689275cb7de9ae7aa06f9fd10ee13eef5f4a6a0f2ec112a9679401",
+   "sha256": "e7f6df4912bc42be55dbffd685b286de8c36fb396dbd341b728a3e51b59f8360",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6609,
+   "essais": 4,
    "phonemes": "karaːsˈijju.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.72,
+   "timbre": 0.964,
+   "whisper": "كراسي",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8993,18 +8956,17 @@
    "ar": "مُسْلِمُونَ",
    "usage": "mot",
    "fichier": "sons/T312bb6942f.mp3",
-   "duree": 1.49,
-   "volume_db": -19.1,
-   "sha256": "2ff2a133d81380596a418e1b6891403200c5726fb2933bd9a7441e12b6de561c",
+   "duree": 1.43,
+   "volume_db": -20.8,
+   "sha256": "d3640e169d0d122bda289b434f059d4ca98a3bbd04ddf45e4668979601114ec6",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "muslimˈuːna.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.84,
+   "timbre": 0.94,
+   "whisper": "مسلمون",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -9012,18 +8974,17 @@
    "ar": "أَنْتَ",
    "usage": "mot",
    "fichier": "sons/T3165396e20.mp3",
-   "duree": 1.2,
-   "volume_db": -22.1,
-   "sha256": "5215f91ef98ec4a5c0f536fcd0828c05bbfa398bf89bf8672d2c9d770a3867e6",
+   "duree": 1.22,
+   "volume_db": -21.9,
+   "sha256": "7b08b7450d884c6fe6ac5a7813b8b29ffdd1ed8aae3b12291d0ba392822a1a10",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "ʔˈanta.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.54,
+   "timbre": 0.965,
+   "whisper": "أنت",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -9031,18 +8992,17 @@
    "ar": "لُغَاتٌ",
    "usage": "mot",
    "fichier": "sons/T31db7b943a.mp3",
-   "duree": 1.28,
-   "volume_db": -20.1,
-   "sha256": "f2d5cd5b28e4463154566966c1134b4a496ca1d772e4b8e3ab378add4f71f4e6",
+   "duree": 1.04,
+   "volume_db": -22.5,
+   "sha256": "b787536ccc8647e39da6ab842be0d8645990cb4ca4553827567db74c67ca4e21",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "luɣˈaːtun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.42,
+   "timbre": 0.973,
+   "whisper": "لغات",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -9050,18 +9010,17 @@
    "ar": "حَجَرٌ",
    "usage": "mot",
    "fichier": "sons/T326113d809.mp3",
-   "duree": 0.96,
-   "volume_db": -21.4,
-   "sha256": "ed82b878d611b15c8463acb9d264cae8167b54f66dfb6bd68eec7c40d135ca53",
+   "duree": 1.22,
+   "volume_db": -21.9,
+   "sha256": "c50ee5731b4c485e46ccb88e9c1299e600b4996b7a8aeb2b1f84dd9ed6a6ec7b",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "ħˈadʒarun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.54,
+   "timbre": 0.935,
+   "whisper": "حجر",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -9069,18 +9028,17 @@
    "ar": "اللَّذَانِ",
    "usage": "mot",
    "fichier": "sons/T327e2d2675.mp3",
-   "duree": 1.3,
-   "volume_db": -18.6,
-   "sha256": "243ddf21f1dd8a9f5bc2f6586a97497884b92ea8166612be7e1460d52ab53ee1",
+   "duree": 1.51,
+   "volume_db": -20.9,
+   "sha256": "c384ca0977cca45f3f85220bbb50bb61d727a268a700344b79c64afb28247578",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6608,
+   "essais": 3,
    "phonemes": "ʔallaðˈaːni.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.86,
+   "timbre": 0.973,
+   "whisper": "اللذان",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -9088,18 +9046,17 @@
    "ar": "ذَهَبَتْ",
    "usage": "mot",
    "fichier": "sons/T332cdf0227.mp3",
-   "duree": 1.02,
-   "volume_db": -23.0,
-   "sha256": "768e761ce38342a663a3cb4cbff5df6b31ae4fae8059915a683ca6b358fc35c4",
+   "duree": 1.2,
+   "volume_db": -21.8,
+   "sha256": "f28d2723750c804d3e059c7154e846654dec66d57a700bf87cc554f561db8009",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "ðˈahabat.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.54,
+   "timbre": 0.973,
+   "whisper": "ذهبت",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -9107,18 +9064,17 @@
    "ar": "سَهْلٌ",
    "usage": "mot",
    "fichier": "sons/T334c67bf62.mp3",
-   "duree": 1.2,
-   "volume_db": -21.2,
-   "sha256": "c2efce65787a3e34bb28e9e218285b8200891e338a30030ff6b6c4134fccff80",
+   "duree": 1.43,
+   "volume_db": -21.0,
+   "sha256": "1a10a45aafc1741de9a2a9ab3b1766f7bf1e00fbcbbe16d0c13ae0eb33543b5b",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "sˈahlun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.78,
+   "timbre": 0.953,
+   "whisper": "سهل",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -9126,18 +9082,17 @@
    "ar": "سَأَلَ",
    "usage": "mot",
    "fichier": "sons/T336255ee83.mp3",
-   "duree": 1.3,
-   "volume_db": -18.5,
-   "sha256": "6df5bd757f3a34bca2d88a7adb52d8da936fcfacc7f83fcf7a031a3a1e1ce1dd",
+   "duree": 1.17,
+   "volume_db": -22.0,
+   "sha256": "f113139b1ae7be7ca6543c8b658d263e594e07fc50d45cc1876b6cacbc0b60db",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "sˈaʔala.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.5,
+   "timbre": 0.935,
+   "whisper": "سأل",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -9145,18 +9100,17 @@
    "ar": "الْعَسَلُ",
    "usage": "fragment",
    "fichier": "sons/T33c9afa39c.mp3",
-   "duree": 1.22,
-   "volume_db": -21.9,
-   "sha256": "4ac617d40bb3c283480106153ff38cd7c6d1c69938e27126d715d6e627182008",
+   "duree": 1.43,
+   "volume_db": -21.1,
+   "sha256": "309df99cf9355c372589e212d5818fce22765de527187868ba4ca4600bfb8fb0",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "ʔalʕˈasalu.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.76,
+   "timbre": 0.971,
+   "whisper": "العسل",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -9164,18 +9118,17 @@
    "ar": "مُدُنٌ",
    "usage": "mot",
    "fichier": "sons/T33e1e9a6f6.mp3",
-   "duree": 1.09,
-   "volume_db": -17.0,
-   "sha256": "875a5fe8487de33f8da3f80b279fefe0a7056211d5699f49304f8a12a1039c0f",
+   "duree": 1.28,
+   "volume_db": -21.4,
+   "sha256": "f2a6c761c861ac4db2dc53f83fdbb02804f12649856fa6c6808259dd8b875849",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "mˈudunun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.68,
+   "timbre": 0.963,
+   "whisper": "مدنون",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -9183,18 +9136,17 @@
    "ar": "قَدِيمُ",
    "usage": "mot",
    "fichier": "sons/T348f899a8b.mp3",
-   "duree": 1.3,
-   "volume_db": -22.4,
-   "sha256": "dc42afd18aef5ea8516cedf151daa026da7df3af2bc062c694433175534c283b",
+   "duree": 1.2,
+   "volume_db": -21.5,
+   "sha256": "e082c2f0528af592dfb3ee1cae6cb6eaaae9390813721ba14a700792c93c646c",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6608,
+   "essais": 3,
    "phonemes": "qadˈiːmu.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.58,
+   "timbre": 0.949,
+   "whisper": "قديم",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -9202,18 +9154,17 @@
    "ar": "شَارِعٌ",
    "usage": "mot",
    "fichier": "sons/T34c115324f.mp3",
-   "duree": 1.54,
-   "volume_db": -19.8,
-   "sha256": "6cd8985b47ceb08fb35a82a32cdabb135cf8f955ed238ec83d916368dc7b4310",
+   "duree": 1.59,
+   "volume_db": -20.5,
+   "sha256": "37712029559d32a988a7dc2238c98255628df69ae9b7bf87db5c31fec3a47c45",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "ʃˈaːriʕun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 1.0,
+   "timbre": 0.977,
+   "whisper": "شارعون",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -9221,18 +9172,17 @@
    "ar": "ذَهَبْنَا",
    "usage": "mot",
    "fichier": "sons/T351d3c3c86.mp3",
-   "duree": 1.2,
-   "volume_db": -21.0,
-   "sha256": "a8ff9b18268d4e7d07afc7ab4e7c0a100d335b358aa2cb834c40db8484e38042",
+   "duree": 1.28,
+   "volume_db": -21.5,
+   "sha256": "e2b2405564f036a2e6f129cd2cdb3e5f9b66a9b32a8fa39849a357635941c2ef",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6607,
+   "essais": 2,
    "phonemes": "ðahˈabnaː.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.64,
+   "timbre": 0.977,
+   "whisper": "ذهبنا",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -9240,18 +9190,20 @@
    "ar": "بِيئَةٌ",
    "usage": "mot",
    "fichier": "sons/T35efb8d288.mp3",
-   "duree": 1.33,
-   "volume_db": -17.4,
-   "sha256": "4d4149e8363d892d333179a2e92dead7107c41a099facf604e49c92e7e7e2d08",
+   "duree": 1.12,
+   "volume_db": -21.4,
+   "sha256": "35af550d026db4d71c06d6ade129c65556bbe00999706af1e6efe22debfaf621",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 5,
    "phonemes": "bˈiːʔatun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.56,
+   "timbre": 0.984,
+   "whisper": "ب",
+   "douteux": [
+    "Whisper entend « ب »"
+   ],
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -9259,18 +9211,20 @@
    "ar": "اِجْتَمَعَ",
    "usage": "mot",
    "fichier": "sons/T3632c46750.mp3",
-   "duree": 1.28,
-   "volume_db": -23.2,
-   "sha256": "54f895fef13e81b792a9fac1df4a412a4983b12a0b94e832cf50836d235e4313",
+   "duree": 1.75,
+   "volume_db": -21.7,
+   "sha256": "13f7b9d08aca7e585109db910eec8ee84c224f26b6b141b3e73836050ea4b759",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6609,
+   "essais": 5,
    "phonemes": "ʔidʒtˈamaʕa.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.72,
+   "timbre": 0.968,
+   "whisper": "طمع",
+   "douteux": [
+    "Whisper entend « طمع »"
+   ],
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -9278,18 +9232,16 @@
    "ar": "هَلِ",
    "usage": "mot",
    "fichier": "sons/T380f98428e.mp3",
-   "duree": 1.12,
-   "volume_db": -21.7,
-   "sha256": "fe3f994d54d1d73d66f1ba7a1629f91972573ba020bb3ac27e6804b9c90262b4",
+   "duree": 1.25,
+   "volume_db": -21.1,
+   "sha256": "c89c9736aa40ba431014bc687902c666228b4fa931f04e055e3063c671375216",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "hˈali.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.68,
+   "timbre": 0.963,
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -9297,18 +9249,17 @@
    "ar": "عَدَالَةٌ",
    "usage": "mot",
    "fichier": "sons/T38c346649b.mp3",
-   "duree": 1.3,
-   "volume_db": -20.4,
-   "sha256": "3ddc89a02c833ac9a6666acf988bf84651205455106d5c8de479415b3e9c4fe6",
+   "duree": 1.43,
+   "volume_db": -21.0,
+   "sha256": "315021072168ff1d0f401c874736c3ab6a6a150c1e1e64a223e8b607792fb544",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "ʕadˈaːlatun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.8,
+   "timbre": 0.954,
+   "whisper": "عدالة",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -9316,18 +9267,17 @@
    "ar": "اِحْمَرَّ",
    "usage": "mot",
    "fichier": "sons/T397c65251d.mp3",
-   "duree": 1.15,
-   "volume_db": -20.7,
-   "sha256": "6073ffe766a6a7f351f40ed2e9c53c3c28ecf4693cc2555248fd1f6f9262e1f7",
+   "duree": 1.28,
+   "volume_db": -20.6,
+   "sha256": "88fed9529de8211d04486c99a88382ed3f9946a9f53220ef65938b1f25fa2514",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6607,
+   "essais": 2,
    "phonemes": "ʔiħmˈarra.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.72,
+   "timbre": 0.971,
+   "whisper": "أحمر",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -9335,18 +9285,16 @@
    "ar": "قِطٌّ",
    "usage": "mot",
    "fichier": "sons/T39b5062441.mp3",
-   "duree": 1.09,
-   "volume_db": -22.7,
-   "sha256": "0195254d337e0f8b6b7bd3e4ef370991cb59c4f360b9f70d3918603b0be43e1f",
+   "duree": 1.01,
+   "volume_db": -23.2,
+   "sha256": "a123e09b983388554c43d52fb9ff666985db4ab7469dc505ea0cee2181e75759",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "qˈitˤtˤun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.32,
+   "timbre": 0.926,
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -9354,18 +9302,20 @@
    "ar": "عَاصِمَةٌ",
    "usage": "mot",
    "fichier": "sons/T39e0b8d6d1.mp3",
-   "duree": 1.51,
-   "volume_db": -20.6,
-   "sha256": "683e2936a8f5426cff2bd32f7e08408acb3ae0933ce13b4d8cad04ff32599404",
+   "duree": 1.46,
+   "volume_db": -20.9,
+   "sha256": "53a64733f188bbad573ee574d53b74e25f2d6262394c3d97a58e9cb36d250e34",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6607,
+   "essais": 5,
    "phonemes": "ʕaːsˤˈimatun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.82,
+   "timbre": 0.963,
+   "whisper": "آسما",
+   "douteux": [
+    "Whisper entend « آسما »"
+   ],
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -9373,18 +9323,17 @@
    "ar": "مُتَعَاوِنٌ",
    "usage": "phrase",
    "fichier": "sons/T3c6fe825b5.mp3",
-   "duree": 1.72,
-   "volume_db": -18.0,
-   "sha256": "849cf2898ff05c27f678766113dacb4e52d7343dd26656cc8624807fa63fb2b0",
+   "duree": 1.77,
+   "volume_db": -20.2,
+   "sha256": "3d0d29464e2f80c1119f156d0e0574f933235c31e0788dd713d5a542a5604bda",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6607,
+   "essais": 2,
    "phonemes": "mutaʕˈaːwinun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 1.18,
+   "timbre": 0.963,
+   "whisper": "متعاونون",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -9392,18 +9341,17 @@
    "ar": "بارِدٌ",
    "usage": "mot",
    "fichier": "sons/T3c8615d168.mp3",
-   "duree": 1.12,
-   "volume_db": -19.9,
-   "sha256": "da428d4ee7266b82c887fd896544430d8221802929fbb2f48864d6a7be1c01c3",
+   "duree": 1.25,
+   "volume_db": -21.6,
+   "sha256": "ac2826402fee56bfd929dd106b425b51e90df3e14beda38e75357545c1bb23c3",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "bˈaːridun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.6,
+   "timbre": 0.966,
+   "whisper": "بارد",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -9412,17 +9360,16 @@
    "usage": "mot",
    "fichier": "sons/T3cdce2f89a.mp3",
    "duree": 1.25,
-   "volume_db": -19.6,
-   "sha256": "04199e7f8d5b7745f73de80ecb3f3fec120b661265947481e2b7760637856186",
+   "volume_db": -21.3,
+   "sha256": "948923c2342adcfea269bf8d7a7e1697563b951f43952f98208a5d9cc09eb024",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6607,
+   "essais": 2,
    "phonemes": "wˈaːħidun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.64,
+   "timbre": 0.953,
+   "whisper": "واحد",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -9430,18 +9377,17 @@
    "ar": "قَهْوَةٌ",
    "usage": "mot",
    "fichier": "sons/T3eb55ad84b.mp3",
-   "duree": 1.28,
-   "volume_db": -19.8,
-   "sha256": "719a7f74674de83539eab8afb8c4543e94c259cb642d357146981e2d06b737cf",
+   "duree": 0.99,
+   "volume_db": -22.3,
+   "sha256": "66a64ca9adddf095a6fa3ba179cf54978431ec6026b81bb57a180777f904b5b1",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6609,
+   "essais": 4,
    "phonemes": "qˈahwatun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.4,
+   "timbre": 0.932,
+   "whisper": "قهوة",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -9449,18 +9395,17 @@
    "ar": "بابٌ",
    "usage": "mot",
    "fichier": "sons/T3f225bef07.mp3",
-   "duree": 1.15,
-   "volume_db": -20.5,
-   "sha256": "1701c491416628d488ca0a7311d47a3aa27c6394cea4cae801ce1f16c5b3cb5b",
+   "duree": 1.43,
+   "volume_db": -20.6,
+   "sha256": "2b7d67ef1e276dcb7131413beb0eafef6c70f71b074335cc541b39652ee160dc",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6607,
+   "essais": 2,
    "phonemes": "bˈaːbun.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.86,
+   "timbre": 0.9,
+   "whisper": "باب",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
