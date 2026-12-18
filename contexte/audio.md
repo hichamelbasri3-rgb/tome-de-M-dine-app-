@@ -31,12 +31,13 @@
 - Une référence coupée avant la fin fait « finir la liste » au modèle en tête de chaque son : références seed 6607 rejetées.
 - L'inventaire doit parcourir **tout** le contenu (fiches de l'alphabet comprises) : la sonde « sons indisponibles » de `tests/e2e.js` révèle un oubli.
 
-## Voix définitive (MAD-012, en cours de choix)
-- Voix Piper actuelle **rejetée par le propriétaire** ; elle reste dans l'appli tant qu'aucune autre n'est choisie, validée (MAD-004) et commandée.
-- Candidates VoxCPM2 A, B, C (hommes), D (femme, demandée le 15 décembre 2026), E et F (présentateur et présentatrice « studio », demandées le 16 décembre 2026) ; traitement studio en copie (`studio` : niveau commun −20 dBFS RMS, coupe-bas 70 Hz, compression 2:1, crête −1 dBFS, aucun étirement) : `docs/audits/MAD-012_livraison.md`, `docs/audits/MAD-012_voix/`, script `scripts/voix.py` (modèle et environnement hors dépôt, environ 7 Go de mémoire, sans carte graphique : 20 à 30 s par mot).
-- Pièges : textes très courts (syllabe seule) instables ; mode « consigne » (clonage contrôlable + consigne) invente des suites ; Whisper hallucine sur un morceau presque silencieux ; mesure de hauteur peu fiable sous une seconde ; un clic au début d'une série décale le découpage (corrigé) ; E et F dosent mal brève et longue d'après les mesures.
+## Voix (MAD-013, 18 décembre 2026)
+- Voix F choisie par le propriétaire (17 décembre 2026) ; Piper et les candidates de MAD-012 ne servent plus (`docs/audits/MAD-012_livraison.md` pour l'historique).
+- Production : `scripts/sons.py produire` (VoxCPM2 local, 30 étapes, cfg 2,0 ; clonage sur `MAD-013_reference.wav` ; studio −18 dBFS ; MP3 44,1 kHz 96 kb/s). Environ 10 à 25 s par prise sur 4 processeurs ; lot lettres environ 6 h, lot mots environ 9 h.
+- Chaque son garde dans `sons.json` : `voix`, `seed`, `essais`, `parole_s`, `timbre`, `whisper`, `douteux`.
 
-## État (15 décembre 2026)
-- 1 474 cibles, 1 474 fichiers (17 Mo), 61 exclusions justifiées ; 0 écouté ni approuvé par un humain.
-- Page d'essai Claude : sons regroupés dans un seul fichier (limite de 512 fichiers), lus par `work/page_essai/essai-sons.js` ; hors ligne absent dans cette page (pas de service worker).
-- Timbre Piper rejeté ; F jugée bien par le propriétaire (16 décembre 2026), essai F sur l'alphabet et 22 mots livré (`MAD-012_voix/essai_F/`) ; décision attendue. Prises ratées repérées par la durée, refaites avec une seed notée (`--seed`). MAD-011 À AUDITER.
+## État (18 décembre 2026)
+- 979 cibles (lettres 387, mots et fragments 592), 979 fichiers F ; 504 exclusions justifiées (dont les phrases) ; 0 écouté ni approuvé par un humain.
+- 89 sons douteux d'après les contrôles automatiques (24 lettres, 65 mots ; 78 fois « Whisper entend » autre chose, souvent une simple graphie) : `docs/audits/MAD-013_ecoute.html`, douteux d'abord.
+- `verifier` : 13 refus brève/longue sur 10 paires de lettres (L05, L07, L13, L14, L21, L22, L24, L25, L28), restés après reprises : à juger à l'oreille (MAD-004).
+- Page d'essai Claude : pas mise à jour (aucune autorisation demandée).

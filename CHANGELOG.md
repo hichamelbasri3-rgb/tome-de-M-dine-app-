@@ -2,6 +2,12 @@
 
 Du plus récent au plus ancien. Détails et preuves dans `docs/`.
 
+## 18 décembre 2026 : MAD-013, voix F partout, fiches à 7 positions, appli simplifiée
+- 979 sons en voix F (VoxCPM2, local) pour toutes les lettres et tous les mots ; Piper retiré ; crédits mis à jour. Plus aucun son de phrase ; 14 exercices de B-001 à B-006 réécrits en lecture ou traduction.
+- Fiches de lettres : nom, 7 positions (َ ُ ِ, longues, soukoun), puis tanwīn et chadda ; ا et ء adaptés. Navigation Accueil / Alphabet / Séances / Révision / Profil ; ×3 retiré ; 6 scripts morts supprimés.
+- `scripts/sons.py produire` : contrôles automatiques, jusqu'à 5 seeds (15 pour une paire brève/longue), aucun étirement ; 89 sons douteux listés dans `docs/audits/MAD-013_ecoute.html` ; 10 paires brève/longue refusées par `verifier`, à juger à l'oreille.
+- Compte rendu : `docs/audits/MAD-013_livraison.md`. Cache `mam-2026-12-18-mad013-2`.
+
 ## 16 décembre 2026 : MAD-012, voix studio E et F (étude, aucun son de l'appli changé)
 - Demande du propriétaire : voix plus professionnelle, son studio, plus standardisée. Voix E (présentateur) et F (présentatrice), référence choisie parmi 4 seeds (Whisper exact, hauteur la plus régulière), 41 tests et 9 séries chacune.
 - Traitement studio en copie (`docs/audits/MAD-012_voix/studio/`) : niveau commun, coupe-bas, compression douce, crête −1 dBFS, aucun étirement (vérifié). Découpage des séries rendu insensible à un clic initial ; comptage des mots reconnus scripté.

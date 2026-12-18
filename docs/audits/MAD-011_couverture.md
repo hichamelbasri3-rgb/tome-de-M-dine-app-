@@ -1,8 +1,8 @@
 # MAD-011 — Couverture audio (généré par `python3 -I scripts/sons.py verifier --rapport`)
 
 - Cibles écoutables : 979 (haut-parleur ou lecture lancée : 700 ; arabe à toucher : 279).
-- Avec un fichier présent, décodable, non muet, au bon texte : 975 sur 979.
-- Statut : générés 975, valides techniquement 975, écoutés par un humain 0, approuvés 0 (MAD-004).
+- Avec un fichier présent, décodable, non muet, au bon texte : 979 sur 979.
+- Statut : générés 979, valides techniquement 979, écoutés par un humain 0, approuvés 0 (MAD-004).
 - Exclusions justifiées : 504 (à haut-parleur : seulement des phrases à trou, jamais lues).
 
 ## Par catégorie
@@ -12,11 +12,11 @@
 | breve | 84 | 84 |
 | chadda | 81 | 81 |
 | fragment | 94 | 94 |
-| longue | 84 | 81 |
+| longue | 84 | 84 |
 | mot | 489 | 489 |
 | nom | 29 | 29 |
 | phrase | 9 | 9 |
-| soukoun | 28 | 27 |
+| soukoun | 28 | 28 |
 | tanwin | 81 | 81 |
 
 ## Par séance
@@ -55,7 +55,7 @@
 
 | Écran | Cibles | Avec fichier |
 |---|---|---|
-| Alphabet (29 fiches : nom, syllabes, contrastes, mots) | 466 | 462 |
+| Alphabet (29 fiches : nom, syllabes, contrastes, mots) | 466 | 466 |
 | Lexique, cartes, Mes erreurs (mots, hors livre, phrases, tableaux) | 326 | 326 |
 
 ## Noms des 29 lettres

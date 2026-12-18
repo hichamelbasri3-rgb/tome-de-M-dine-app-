@@ -402,7 +402,7 @@ Astra contre-audite MAD-011 (C1 à C6) sur `main`. Le propriétaire donne son av
 ---
 
 ## MAD-013 — Voix F pour toutes les lettres et tous les mots, fiches à 7 positions, appli simplifiée
-- Priorité : P1 · Statut : **EN COURS** · Responsable actuel : Claude Code (agents ruflo) · Prochain intervenant : Astra (audit)
+- Priorité : P1 · Statut : **À AUDITER** · Responsable actuel : Astra (audit) · Prochain intervenant : Astra, puis arabophone (MAD-004)
 - Dépendances : MAD-012 (voix F) · Branche : `main` · Commit de référence : `612d678` · Pull Request : aucune
 ### Objectif
 Ordre du propriétaire du 17 décembre 2026 (`DECISIONS.md`) :
@@ -425,8 +425,14 @@ Ordre du propriétaire du 17 décembre 2026 (`DECISIONS.md`) :
 - C2 Chaque lettre et chaque mot écoutable a un son F ; aucun son de phrase ; aucun son Piper restant.
 - C3 Aucune voyelle étirée artificiellement ; chaque son garde sa seed et ses mesures ; les douteux sont listés pour MAD-004.
 - C4 Fiches de contexte, `STATUS.md`, `CHANGELOG.md` et relais à jour.
+### Livré (18 décembre 2026)
+- Compte rendu : [MAD-013_livraison.md](docs/audits/MAD-013_livraison.md) ; interface : [MAD-013_interface.md](docs/audits/MAD-013_interface.md) ; écoute : `docs/audits/MAD-013_ecoute.html`.
+- C1 : contrôles verts, sauf `verifier` (13 refus brève/longue sur 10 paires de lettres, écrits tels quels).
+- C2 : 979/979 sons F ; aucun son de phrase ; aucun son Piper.
+- C3 : aucun étirement ; seed et mesures gardées pour chaque son ; 89 douteux listés.
+- C4 : fiches de contexte, `STATUS.md`, `CHANGELOG.md`, relais à jour.
 ### Prochaine action
-Essai de débit posé (référence « liste »), puis production des lettres.
+Astra : audit de MAD-013. Puis écoute par un arabophone (MAD-004), douteux d'abord.
 
 ## MAD-012 — Recherche et conception de la voix arabe définitive (VoxCPM2, VoiceStudio)
 
