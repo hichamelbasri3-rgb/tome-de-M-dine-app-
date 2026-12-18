@@ -3,34 +3,22 @@
 ## Ordre et décisions
 `DECISIONS.md` (17 décembre 2026) et la fiche MAD-013 de `TASKS.md`.
 
-## Fait
-- `3084619` :
-  - pistes des lettres à 7 positions (`pistes_lettre`) ;
-  - plus de son pour un texte de plus d'un mot (`exclusion`) ;
-  - 499 sons sans cible retirés ;
-  - `test_sons.py` adapté.
-- `abd357c` :
-  - `scripts/sons.py produire` : voix F, contrôles `defauts`, jusqu'à 5 seeds (10 pour une paire brève / longue), studio, MP3 44,1 kHz 96 kb/s ;
-  - `scripts/sons.py ecoute` → `docs/audits/MAD-013_ecoute.html` ;
-  - chaîne Piper et étirement des voyelles retirés ;
-  - `voix.py` déplacé dans `scripts/`.
-- Essai de débit (`scratchpad/mad013/debit`) : la référence « liste » (M1) donne un timbre plus régulier que le paragraphe (M0) et plus de mots reconnus. Elle n'est pas plus lente. Le ع est faible dans les deux.
+## Fait (tout est dans `main`)
+- `3084619`, `abd357c` : pistes à 7 positions, plus de son de phrase, `sons.py produire` / `ecoute`, Piper retiré, `voix.py` dans `scripts/`.
+- Référence de production : liste « ʿayn » de F, seed 6606 (`docs/audits/MAD-013_reference.wav`, `TEXTE_PROD`).
+- Interface (agent, fusionné) : fiches à 7 positions + bloc tanwīn/chadda, navigation Accueil / Alphabet / Séances / Révision / Profil, ×3 retiré, 14 exercices de phrase réécrits, 6 scripts morts retirés. Rapport `docs/audits/MAD-013_interface.md`.
+- Crédits : VoxCPM2 (Apache 2.0) au lieu de Piper.
+- Essai de ponctuation finale (rien, « . », « ، ») : aucun effet constant, non retenu.
+- Règle de paire brève/longue alignée sur `verifier` (voyelle voisée, durée du son fini, marge 1,25) ; si aucune longue ne suffit, reprises de la brève et meilleure paire (`meilleure_paire`, testée dans `sons.py test`).
+- Lettres : 387/387 en F. 10 paires encore refusées par `verifier` après reprises (L05.ii, L07.uu, L13.ii, L14.uu, L21.ii, L22.uu, L24.aa, L25.ii, L28.ii, et brèves L13/L21/L22/L24/L28) : à juger à l'oreille, échec écrit tel quel.
 
 ## En cours
-- Choix de la référence de production : 2 listes (`ds`, `ain`) × seeds 6606 et 6607 (`scratchpad/mad013/ref`).
-  - Ensuite : copier la gagnante en `docs/audits/MAD-013_reference.wav` et fixer `TEXTE_PROD` dans `sons.py`.
-- Agent « interface » (worktree `.claude/worktrees/agent-…`, branche à fusionner dans `main`) :
-  - `app.js` : `aJouer` (آ), pas de commande de son sur une phrase, exercices à consigne sonore de phrase ;
-  - fiches à 7 positions, navigation, rangement, tests.
+- Lot `mots` (environ 592 sons), lancé par `scratchpad/mad013/chaine.sh`, journal `scratchpad/mad013/prod_mots.log`. Reprise après coupure : relancer la même commande (les sons déjà en F sont sautés).
 
 ## Ensuite
-1. `venv/bin/python -I scripts/sons.py produire --modele …/modele --whisper …/whisper --lot lettres --originaux …/originaux`, puis contrôles, commit et push.
-2. Puis `--lot mots`.
-3. Ensuite :
-   - `ecoute` ;
-   - ajuster `RAPPORT_MIN` sur les mesures ;
-   - `VERSION` dans `app/sw.js` ;
-   - fiches `contexte/`, `STATUS.md`, `CHANGELOG.md`, relais ;
-   - transmission à Astra.
+1. `verifier --rapport`, `ecoute`, contrôles de `ARCHITECTURE.md`.
+2. `VERSION` dans `app/sw.js` ; `contexte/audio.md` (voix définitive, état) ; `STATUS.md` ; `CHANGELOG.md` ; `TASKS.md` (À AUDITER) ; relais ; `docs/audits/MAD-013_livraison.md`.
+3. Transmission à Astra ; message au propriétaire avec quelques MP3 d'écoute.
 
 Environnement (hors dépôt) : `/tmp/claude-0/s/352603352477/scratchpad/mad012/venv`, `…/modele`, `…/whisper`.
+Commande : `cd …/mad012 && ./venv/bin/python /home/user/tome-de-M-dine-app-/scripts/sons.py produire --modele modele --whisper whisper --lot mots --originaux …/mad013/originaux`.
