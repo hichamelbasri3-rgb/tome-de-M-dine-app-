@@ -97,3 +97,4 @@ L'utilisateur a approuvé toutes les suggestions et demandé la correction des e
   - Production par lots poussés au fil : lettres, puis mots.
   - **Carte blanche** sur l'organisation : navigation plus simple, fiches de lettres claires, code et fichiers rangés.
   - Pas de validation intermédiaire du propriétaire. Travail réparti entre agents (ruflo), tout dans `main`.
+- **18 décembre 2026 (propriétaire, après écoute)** : le son produit avec la référence « liste » est jugé mauvais ; la fiche ب refaite avec la méthode de l'essai F est « mieux ». **Fiche de lettre : juste les 7 sons demandés** (tanwīn et chadda retirés). Production : méthode de l'essai F, simple et rapide (« simple, efficace »), sans reprises en boucle.
