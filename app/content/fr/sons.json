@@ -8102,18 +8102,17 @@
    "ar": "مُسْلِمَيْنِ",
    "usage": "mot",
    "fichier": "sons/T1f3df68cd2.mp3",
-   "duree": 1.38,
-   "volume_db": -18.9,
-   "sha256": "de505e1e497777945abafe9b262eeca2b66335bd2ea60843a2285e904d19fa5a",
+   "duree": 1.59,
+   "volume_db": -20.2,
+   "sha256": "118469851e84318da375fa39e847435b90f6097aeac7470821e3593a710f6fa5",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "muslimˈaini.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 1.06,
+   "timbre": 0.932,
+   "whisper": "مسلمين",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
@@ -8121,18 +8120,17 @@
    "ar": "مُدَرِّسُونَ",
    "usage": "mot",
    "fichier": "sons/T1f5d2520df.mp3",
-   "duree": 1.49,
-   "volume_db": -19.5,
-   "sha256": "b195d825ec3d084517035c5e1b6eb46852b50aa082524767695e7fb77fda3f6c",
+   "duree": 1.59,
+   "volume_db": -20.3,
+   "sha256": "9d2dcf42bb66f6adda156f41f505536dd3c6f23f459c468573fe8b35da5be909",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6606,
+   "essais": 1,
    "phonemes": "mudarrisˈuːna.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 1.06,
+   "timbre": 0.96,
+   "whisper": "مدرسون",
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
