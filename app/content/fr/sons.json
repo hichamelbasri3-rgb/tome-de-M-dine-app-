@@ -16604,18 +16604,20 @@
    "ar": "بَنَى",
    "usage": "fragment",
    "fichier": "sons/Te9f872f003.mp3",
-   "duree": 0.99,
-   "volume_db": -19.7,
-   "sha256": "bcc45478cdf8f7c48feea68bc177d9e762c0dbb9f05f2ef304bd0961d621d502",
+   "duree": 1.15,
+   "volume_db": -22.5,
+   "sha256": "273592a22b6b93b61149876d8dc923db53ceb8116b4ca4751015ddee73112165",
    "source": "synthese",
+   "voix": "F",
+   "seed": 6608,
+   "essais": 5,
    "phonemes": "bˈanaː.",
-   "reglages": {
-    "length_scale": 1.15,
-    "encodage": {
-     "hz": "22050",
-     "debit": "48k"
-    }
-   },
+   "parole_s": 0.46,
+   "timbre": 0.963,
+   "whisper": "بنا",
+   "douteux": [
+    "Whisper entend « بنا »"
+   ],
    "statut": "provisoire",
    "validation": "à écouter par un arabophone sur haut-parleur de téléphone (MAD-004)"
   },
