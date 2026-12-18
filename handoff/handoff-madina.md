@@ -154,7 +154,7 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 
 ## 12. Open questions ⚠️
 - 10 paires brève/longue de lettres et 89 sons douteux : jugement à l'oreille (MAD-004) ; si une faute est confirmée, enregistrement humain (`sons.py importer`) plutôt que nouvelles seeds.
-- Page d'essai privée : toujours avec les sons Piper ; mise à jour seulement sur autorisation.
+- Page d'essai privée : mise à jour le 18 décembre 2026 (version `1797636224-e25b`) ; prochaine mise à jour seulement sur autorisation.
 
 ## 13. Re-attach checklist
 - Avec Claude Code sur le dépôt : rien à joindre, tout est dans `main`. Lire `AGENTS.md`, `STATUS.md`, MAD-013 dans `TASKS.md`, puis `docs/audits/MAD-013_livraison.md`.

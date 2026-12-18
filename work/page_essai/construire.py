@@ -15,7 +15,7 @@ avant = '''  <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
   <link rel="stylesheet" href="style.css">
 '''
-apres = '''  <meta name="claude:search" content="Application d'apprentissage de l'arabe pas à pas, en français, d'après le programme des Tomes de Médine. On suit des séances courtes (rappel, leçon, exemples, exercices, synthèse, quiz) avec un son enregistré pour chaque mot, lettre et phrase arabe, des cartes de révision et un album de progression. Fond ivoire, vert pétrole et or mat, texte arabe vocalisé.">
+apres = '''  <meta name="claude:search" content="Application d'apprentissage de l'arabe pas à pas, en français, d'après le programme des Tomes de Médine. On suit des séances courtes (rappel, leçon, exemples, exercices, synthèse, quiz) avec un son pour chaque lettre et chaque mot arabe, des cartes de révision et un album de progression. Fond ivoire, vert pétrole et or mat, texte arabe vocalisé.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Manrope:wght@400..800&family=Noto+Naskh+Arabic:wght@400..700&display=swap">

@@ -8,7 +8,7 @@
 
 ## Situation actuelle
 - 26 séances construites (A-001 à A-015, B-001 à B-006, R-001 à R-005), au format V4 (révisions R adaptées).
-- Rien n'est publié ; page d'essai privée dans Claude mise à jour le 14 décembre 2026 sur `22b6d9c` (version `1797285303-62f8`), avec les 1 474 sons (accord du propriétaire : « Envoi le lien de l'appli pour que je test »).
+- Rien n'est publié ; page d'essai privée dans Claude mise à jour le 18 décembre 2026 sur demande du propriétaire (« Envoi le lien de l'appli »), version `1797636224-e25b`, 822 sons (`work/page_essai/construire.py`).
 - Audio : 979 sons intégrés, voix F (VoxCPM2) pour chaque lettre et chaque mot ; aucun son de phrase ; aucune voix de l'appareil ; tous provisoires jusqu'à MAD-004 (89 douteux listés). Pas de nouvelle leçon.
 
 ## Dernière livraison
