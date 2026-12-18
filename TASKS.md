@@ -431,8 +431,12 @@ Ordre du propriétaire du 17 décembre 2026 (`DECISIONS.md`) :
 - C2 : 979/979 sons F ; aucun son de phrase ; aucun son Piper.
 - C3 : aucun étirement ; seed et mesures gardées pour chaque son ; 89 douteux listés.
 - C4 : fiches de contexte, `STATUS.md`, `CHANGELOG.md`, relais à jour.
+### Suite (18 décembre 2026)
+- Synthèse arrêtée ; le propriétaire enregistre les 822 sons (`docs/audits/MAD-013_a_enregistrer.html`) ; plan d'intégration : `docs/audits/MAD-013_reprise.md`.
+- Ergonomie (modèle : applis d'apprentissage populaires, principes seulement) : indicateurs en tête de l'accueil, proposition de délais en bas, titre du niveau hors du dessin, grande lettre et « Écouter » après les formes, son manquant « à venir ».
+- 5 sons de tanwīn des séances remis ; contrôles : contenu « problemes: aucun », V4, profils, pannes de sons 0 échec, unitaires 77/77, recette 20/20, affichage 0 défaut, e2e ordinateur et iPhone SE propres, cas V18offre, V29, V4lettres, MAJ, MAD011, MAD013 réussis ; `verifier` non relancé.
 ### Prochaine action
-Astra : audit de MAD-013. Puis écoute par un arabophone (MAD-004), douteux d'abord.
+Propriétaire : enregistrer les 17 parties. Claude Code : découper, nettoyer, intégrer. Astra : audit de MAD-013.
 
 ## MAD-012 — Recherche et conception de la voix arabe définitive (VoxCPM2, VoiceStudio)
 

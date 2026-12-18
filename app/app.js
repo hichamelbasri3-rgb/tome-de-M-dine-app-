@@ -291,8 +291,8 @@ const boutonLent = (texte) => attenteSon(texte, () => h('button', { class: 'son 
 // (catalogue rechargé) : jamais de bouton factice, jamais de place vide muette (MAD-011). Lent n'ajoute rien de plus.
 // Phrase à trou : jamais lue (la réponse s'entendrait), aucune commande. Phrase (plus d'un mot) : aucune commande (MAD-013).
 function attenteSon(texte, fabrique, seul = false) { if (/[_…]/.test(texte || '')) return h('span', { hidden: true }); if (phrase(texte)) return null; return sonDispo(texte) ? fabrique() : enAttente(texte, seul ? h('span', { hidden: true }) : sonIndisponible(), fabrique); }
-const sonIndisponible = () => h('button', { type: 'button', class: 'son indisponible', 'data-son-indisponible': '', 'aria-label': 'Son indisponible, réessayer',
-  title: sonsEnPanne ? 'Les sons n’ont pas pu être chargés. Touchez pour réessayer.' : 'Pas de fichier son pour ce texte dans cette version. Touchez pour réessayer.', onclick: chargerSons }, icone('son'), h('span', { class: 'petit' }, 'indisponible'));
+const sonIndisponible = () => h('button', { type: 'button', class: 'son indisponible', 'data-son-indisponible': '', 'aria-label': sonsEnPanne ? 'Son indisponible, réessayer' : 'Son à venir, réessayer',
+  title: sonsEnPanne ? 'Les sons n’ont pas pu être chargés. Touchez pour réessayer.' : 'Pas de fichier son pour ce texte dans cette version. Touchez pour réessayer.', onclick: chargerSons }, icone('son'), h('span', { class: 'petit' }, sonsEnPanne ? 'indisponible' : 'à venir'));
 // Case d'une syllabe (fiche de lettre, série « Son ») : toute la case se touche pour écouter ; sans fichier, la case reste lisible.
 function caseSon(x) {
   const texte = () => [ar(x), h('span', { class: 'translit', dir: 'ltr' }, L.translitterer(x))];
@@ -534,8 +534,9 @@ function blocFormes(b) {
   const f = alphabet.get(b.formes[0]);
   const trace = h('div', { hidden: true });
   return h('div', { class: 'bloc fiche-lettre' },
-    h('div', { class: 'ligne' }, ar(b.formes[0], 'grand'), f && !b.fiche ? boutonSon(f.nom_ar) : null, h('div', { style: 'flex:1;min-width:0' }, h('strong', {}, b.nom), h('div', { class: 'doux petit' }, b.fr))),
+    h('div', { class: 'ligne' }, ar(b.formes[0], b.fiche ? 'grand geant' : 'grand'), f && !b.fiche ? boutonSon(f.nom_ar) : null, h('div', { style: 'flex:1;min-width:0' }, h('strong', {}, b.nom), h('div', { class: 'doux petit' }, b.fr))),
     h('div', { class: 'formes', dir: 'rtl' }, b.formes.map((x, i) => h('div', {}, ar(x), h('div', { class: 'doux petit', dir: 'ltr' }, POSITIONS[i])))),
+    b.fiche && f ? pistesLettre(f) : null,
     f && !b.fiche ? seriesSons(f, b.mot) : null,
     f ? detailsLettre(f) : null,
     f ? h('button', { class: 'large', onclick: () => feuilleEcriture(b.formes, f.nom) }, icone('imprimer'), 'Feuille d’écriture à imprimer (PDF)') : null,
@@ -1848,18 +1849,18 @@ function ecranAccueil() {
     : null;
   afficher(
     h('div', { class: 'salut' }, h('div', { class: 'surtitre' }, fmtJour(L.aujourdhui())), h('h1', {}, 'Bonjour, ', h('em', {}, etat.profil.pseudo), '.')),
-    action ? h('section', { class: `hero r-${c.cle}` }, chateau(actuel, 'hero-dessin'), action) : hero,
-    offreDelais(),
-    absence >= R().absenceJours ? h('div', { class: 'bandeau retour-absence', role: 'status' }, h('strong', {}, 'Bon retour. '),
-      `Votre dernière séance remonte à ${absence} jours. Rien n’est perdu : commencez par vos cartes, puis reprenez le parcours là où il vous attend.`) : null,
-    // Mes erreurs : à l'Accueil seulement s'il y a quelque chose à reprendre (toujours dans Révision et Profil)
-    nbErreurs ? h('a', { class: 'lien-ligne', href: '#/erreurs', 'data-lien': 'erreurs' }, icone('cible'), h('span', {}, h('strong', {}, 'Mes erreurs'), h('span', { class: 'petit doux' }, `${pluriel(nbErreurs, 'point')} à reprendre`)), icone('droite')) : null,
     h('div', { class: 'indicateurs' },
       h('a', { href: '#/semaine', class: 'indicateur', title: "jours d'étude d'affilée (jours choisis)" }, h('strong', {}, String(serie)), h('span', {}, serie > 1 ? 'jours de suite' : 'jour de suite')),
       h('a', { href: '#/cartes', class: 'indicateur', title: 'cartes à revoir aujourd’hui' }, h('strong', {}, String(dues)), h('span', {}, dues > 1 ? 'cartes à revoir' : 'carte à revoir')),
       h('a', { href: '#/semaine', class: 'indicateur' }, h('strong', {}, `${Math.min(js.faits, js.prevus)}/${js.prevus}`), h('span', {}, 'jours cette semaine'))),
+    action ? h('section', { class: `hero r-${c.cle}` }, chateau(actuel, 'hero-dessin'), action) : hero,
+    absence >= R().absenceJours ? h('div', { class: 'bandeau retour-absence', role: 'status' }, h('strong', {}, 'Bon retour. '),
+      `Votre dernière séance remonte à ${absence} jours. Rien n’est perdu : commencez par vos cartes, puis reprenez le parcours là où il vous attend.`) : null,
+    // Mes erreurs : à l'Accueil seulement s'il y a quelque chose à reprendre (toujours dans Révision et Profil)
+    nbErreurs ? h('a', { class: 'lien-ligne', href: '#/erreurs', 'data-lien': 'erreurs' }, icone('cible'), h('span', {}, h('strong', {}, 'Mes erreurs'), h('span', { class: 'petit doux' }, `${pluriel(nbErreurs, 'point')} à reprendre`)), icone('droite')) : null,
     h('a', { class: 'lien-ligne', href: '#/semaine' }, icone('calendrier'), h('span', {}, h('strong', {}, 'Ma semaine et mon calendrier'), h('span', { class: 'petit doux' }, `Fin prévue du parcours : ${fmtDate(finPrevue())}`)), icone('droite')),
     aideIPhone(),
+    offreDelais(),
     rappel ? h('div', { class: 'bandeau neutre' }, 'Pensez à sauvegarder votre progression (Profil, puis Sauvegardes). ', h('a', { href: '#/reglages' }, 'Y aller')) : null);
 }
 
@@ -2181,9 +2182,8 @@ function pistesLettre(f) {
   const { positions } = L.pistesLettre(f.lettre);
   const rangee = ([k, titre, xs]) => h('div', { class: 'piste', 'data-piste': k }, h('strong', {}, titre), h('div', { class: 'cases', dir: 'rtl' }, xs.map(caseSon)));
   const toutes = [f.nom_ar, ...positions.flatMap(([, , xs]) => xs)];
-  return h('div', { class: 'pistes-lettre' },
-    h('div', { class: 'bloc' }, h('h2', {}, 'Écouter'),
-      h('p', { class: 'doux petit' }, toutes.some(sonDispo) ? 'Touchez une case pour l’entendre.' : 'Écoute à vérifier : son indisponible. La translittération indique le son de façon approchée ; elle ne remplace pas l’écoute.'),
+  return h('div', { class: 'pistes-lettre' }, h('div', {}, h('h2', {}, 'Écouter'),
+      h('p', { class: 'doux petit' }, toutes.some(sonDispo) ? 'Touchez une case pour l’entendre.' : 'Écoute à vérifier : sons à venir. La translittération indique le son de façon approchée ; elle ne remplace pas l’écoute.'),
       rangee(['nom', 'Le nom de la lettre (à relire par un arabophone)', [f.nom_ar]]),
       h('h3', {}, f.lettre === 'ا' ? 'Le son a allongé' : 'Les 7 positions'),
       f.lettre === 'ا' ? h('p', { class: 'doux petit' }, 'L’alif ne porte pas de voyelle : il allonge le son a de la lettre qui le précède.')
@@ -2205,11 +2205,10 @@ function ecranLettre(lettres, k) {
     h('a', { href: '#/alphabet', class: 'lien-retour' }, icone('retour'), 'Toutes les lettres'),
     h('div', { class: 'surtitre' }, `Lettre ${k + 1} sur ${lettres.length}`),
     l === 'ء'
-      ? h('div', { class: 'bloc fiche-lettre' }, h('div', { class: 'ligne' }, ar(l, 'grand'), h('div', {}, h('strong', {}, f.nom), h('div', { class: 'doux petit' }, ...mixte(f.son)))),
+      ? h('div', { class: 'bloc fiche-lettre' }, h('div', { class: 'ligne' }, ar(l, 'grand geant'), h('div', {}, h('strong', {}, f.nom), h('div', { class: 'doux petit' }, ...mixte(f.son)))),
         h('div', { class: 'formes', dir: 'rtl' }, [['ء', 'seule'], ['أ', 'sur alif'], ['إ', 'sous alif'], ['ؤ', 'sur wāw'], ['ئ', 'sur yā’']].map(([x, t]) => h('div', {}, ar(x), h('div', { class: 'doux petit', dir: 'ltr' }, t)))),
-        detailsLettre(f))
+        pistesLettre(f), detailsLettre(f))
       : blocFormes({ nom: f.nom, fr: f.son, formes: formesDe(l), fiche: true }),
-    pistesLettre(f),
     f.mots?.length ? h('div', { class: 'bloc mots-lettre' }, h('h2', {}, 'Dans trois mots'),
       h('p', { class: 'doux petit' }, 'La lettre est mise en couleur : regardez sa forme selon sa place.'),
       f.mots.map((m) => h('div', { class: 'ligne mot-place', 'data-place': m.place }, h('span', { class: 'surtitre' }, PLACES[m.place]), motSouligne(m), boutonSon(m.ar), h('span', { class: 'doux' }, m.fr)))) : null,

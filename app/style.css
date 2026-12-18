@@ -143,6 +143,7 @@ main.entree > * { animation: monter .55s var(--doux-ease) both; animation-delay:
 /* ---------- Arabe ---------- */
 .ar { font-family: "Noto Naskh Arabic", serif; font-size: calc(26px * var(--ar)); line-height: 2; direction: rtl; unicode-bidi: isolate; letter-spacing: 0; }
 .ar.grand { font-size: calc(40px * var(--ar)); line-height: 1.8; }
+.ar.grand.geant { font-size: calc(88px * var(--ar)); line-height: 1.4; color: var(--lapis); } /* fiche de lettre : la lettre d'abord */
 .ar.geant { font-size: calc(64px * var(--ar)); line-height: 1.6; color: var(--couleur-ar); }
 .ar.petit { font-size: calc(20px * var(--ar)); line-height: 1.6; }
 .ar.titre-ar { font-size: calc(36px * var(--ar)); line-height: 1.6; color: var(--lapis); }
@@ -221,11 +222,10 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 /* Le château se voit en entier ; la carte ne recouvre que le sol. */
 .hero .chateau { position: relative; z-index: 0; border-radius: 0; aspect-ratio: 4 / 3; overflow: hidden; } /* overflow : le dessin suit la hauteur voulue */
 .hero .chateau svg { width: 100%; height: 100%; }
-.hero-niveau { position: absolute; top: 0; left: 0; right: 0; z-index: 1; display: flex; align-items: flex-start; gap: 12px; padding: 18px 20px 0; }
+.hero-niveau { order: -1; color: var(--encre); display: flex; align-items: flex-start; gap: 12px; padding: 16px 20px 12px; } /* au-dessus du dessin, jamais par-dessus */
 .hero-n { font: 700 69px/.8 var(--serif); letter-spacing: -.04em; }
 .hero-nom { font: 700 20px/1.1 var(--serif); padding-top: 4px; }
 .hero-nom small { display: block; font: 600 11.5px/1.4 var(--sans); font-stretch: 85%; letter-spacing: .14em; text-transform: uppercase; opacity: .7; margin-top: 4px; }
-.r-or .hero-niveau { color: #fbf3dc; }
 .hero-carte {
   position: relative; z-index: 1; margin: -46px 12px 12px; padding: 18px 18px 16px; border-radius: 16px; color: var(--encre);
   background: color-mix(in srgb, var(--surface) 84%, transparent); border: 1px solid color-mix(in srgb, var(--surface) 60%, transparent);
@@ -285,7 +285,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .bienvenue { padding-top: 4px; }
 .affiche { position: relative; height: 300px; border-radius: 18px; overflow: hidden; margin-bottom: 22px; }
 .affiche .chateau, .affiche svg { position: absolute; inset: 0; width: 100%; height: 100%; }
-.affiche-ar { position: absolute; left: 0; right: 0; top: 14px; text-align: center; font: 400 calc(54px * var(--ar))/1.6 "Noto Naskh Arabic", serif; color: #6b4513; opacity: .85; }
+.affiche-ar { position: absolute; left: 50%; transform: translateX(-50%); top: 14px; padding: 0 20px; border-radius: 14px; background: rgba(253, 246, 228, .9); text-align: center; font: 400 calc(46px * var(--ar))/1.5 "Noto Naskh Arabic", serif; color: #6b4513; } /* plaque lisible sur le dessin */
 .titre-affiche { font-size: 52px; line-height: 1; letter-spacing: .1em; margin: 10px 0 14px; }
 .titre-affiche-ar { display: block; text-align: left; font: 400 calc(30px * var(--ar))/1.7 "Noto Naskh Arabic", serif; letter-spacing: 0; color: var(--or-texte); }
 .titre-affiche em { display: block; font: 500 18px/1.3 var(--sans); letter-spacing: 0; color: var(--encre-3); }
@@ -625,7 +625,7 @@ body[data-theme="lecture"] .progression > span, body[data-theme="expression"] .p
   h1 { font-size: 56px; }
   .salut h1 { font-size: 60px; }
   .hero .chateau { aspect-ratio: 16 / 9; }
-  .hero-n { font-size: 110px; }
+  .hero-n { font-size: 84px; }
   .hero-carte { margin: -56px 16px 16px; }
 }
 /* Petit téléphone */

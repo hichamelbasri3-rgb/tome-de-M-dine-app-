@@ -3,6 +3,7 @@
 ## Règles
 - 29 fiches (28 lettres et la hamza) dans `app/content/fr/alphabet.json` : `lettre`, `nom`, `nom_ar`, formes, `mots` (`place`, `ar`, `fr`, `i` = indice de la lettre étudiée dans `ar`, à recalculer si le mot change), `confusions`.
 - Bloc « Écouter » (MAD-013) : le nom, puis **les 7 positions** (rangée َ ُ ِ, rangée des longues, soukoun أَ…ْ) ; rien d'autre (tanwīn et chadda retirés le 18 décembre 2026) ; ا : بَا تَا سَا (l'alif allonge le son a) ; ء : أَ أُ إِ ; آ أُو إِي ; بَأْ. `pistes_lettre` (`scripts/sons.py`) = `pistesLettre` (`app/logic.js`), vérifié par `app/lettres.test.mjs`.
+- Présentation (18 décembre 2026) : grande lettre en tête (`ar … 'grand geant'`), 4 formes, puis tout de suite « Écouter » (`pistesLettre` dans `blocFormes`, et dans la fiche ء), puis les explications.
 - Chaque case se touche pour écouter (`caseSon` dans `app.js`, 44 px, clavier, nom accessible) ; plus de lent ni de ×3 sur la fiche ; la série « Son » des séances reprend les 7 positions.
 - Mots de découverte (lettre pas encore apprise) : son et sens sur demande, jamais notés (G1b, `DECISIONS.md`).
 - Formes nues : on entend le nom de la lettre ; ة et ى ont leur nom propre (`FORMES` dans `app.js` et `sons.py`).
@@ -15,4 +16,4 @@
 - `node tests/recette.js V4lettres` ; `MAD011` (29 fiches cliquées) ; `MAD013` (ordre exact des cases, ا, ء, accessibilité) ; captures : `work/mad011_captures.js`.
 
 ## État (17 décembre 2026, MAD-013)
-- Fiches à 7 positions dans l'appli ; ids `L01.nom` … `L29.*` ; 4 sons de la fiche ء à produire (`L29.aa`, `L29.uu`, `L29.ii`, `L29.as`) : ils s'affichent « indisponible » d'ici là.
+- Fiches à 7 positions dans l'appli ; ids `L01.nom` … `L29.*` ; 4 sons de la fiche ء à produire (`L29.aa`, `L29.uu`, `L29.ii`, `L29.as`) : un son manquant s'affiche « à venir » (« indisponible » seulement si le chargement échoue). Le propriétaire enregistre tous les sons (`docs/audits/MAD-013_a_enregistrer.html`).

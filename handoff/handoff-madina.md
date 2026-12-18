@@ -1,6 +1,6 @@
 # active-memory handoff: MADINA — Mon arabe de Médine
 
-**Handoff #5** · 2026-12-18 · Lineage: #1 (2026-12-06) appli construite ; #2-#3 (2026-12-14) MAD-009, MAD-010, MAD-011 ; #4 (2026-12-14) MAD-011 livré ; #5 (2026-12-18) MAD-012 (voix F choisie) et MAD-013 (voix F partout, fiches à 7 positions, appli simplifiée), À AUDITER.
+**Handoff #6** · 2026-12-18 · Lineage: #1 (2026-12-06) appli construite ; #2-#3 (2026-12-14) MAD-009, MAD-010, MAD-011 ; #4 (2026-12-14) MAD-011 livré ; #5 (2026-12-18) MAD-012 (voix F choisie) et MAD-013 (voix F partout, fiches à 7 positions, appli simplifiée), À AUDITER.
 
 ## 0. Instructions for Claude (read first)
 
@@ -136,7 +136,7 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 ## 10. Work state
 | Item | Status | Version / location | Notes |
 |---|---|---|---|
-| MAD-013 | À AUDITER | `main` | voix F partout, fiches à 7 positions, navigation simplifiée ; `verifier` : 10 paires brève/longue refusées (à l'oreille) |
+| MAD-013 | À AUDITER | `main` | fiches à 7 positions, navigation simplifiée ; synthèse arrêtée : le propriétaire enregistre les 822 sons (`docs/audits/MAD-013_a_enregistrer.html`) ; ergonomie revue (accueil, fiches, « à venir ») ; cache `mam-2026-12-18-mad013-ux` |
 | MAD-012 | À AUDITER | `main` | étude des voix ; F choisie le 17 décembre 2026 |
 | MAD-011 | À AUDITER | `main` | contre-audit d'Astra attendu (voix remplacée par MAD-013) |
 | MAD-001, MAD-002 | VALIDÉ | `TASKS.md` | ne pas y toucher |
@@ -147,9 +147,9 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 | MAD-003, MAD-008 | À CADRER | — | par Astra |
 
 ## 11. Next steps
-1. **Next action (Astra) :** audit de MAD-013 (`docs/audits/MAD-013_livraison.md`, critères C1 à C4 de `TASKS.md`) ; contre-audits MAD-011 et MAD-009/010 toujours ouverts.
-2. **Claude Code :** corriger ce qu'Astra relève, d'un seul tenant (reproduire, test, passe complète, `VERSION`, relais, transmission).
-3. **Propriétaire :** écouter les échantillons (fiche ب, mots, douteux) ; trouver un arabophone pour MAD-004.
+1. **Propriétaire :** enregistrer les 17 parties (une prise par élément, 2 s de silence ; erreur : 5 s puis on répète). **Claude Code** à réception : découper, nettoyer, `sons.py importer`, contrôles, `VERSION` (plan : `docs/audits/MAD-013_reprise.md`).
+2. **Astra :** audit de MAD-013 (`docs/audits/MAD-013_livraison.md`, critères C1 à C4 de `TASKS.md`) ; contre-audits MAD-011 et MAD-009/010 toujours ouverts.
+3. **Claude Code :** corriger ce qu'Astra relève, d'un seul tenant (reproduire, test, passe complète, `VERSION`, relais, transmission).
 4. Ne lancer aucune nouvelle séance (dont B-007), ni MAD-008, ni MAD-005 avant les validations ; aucune publication ni mise à jour de la page privée sans accord.
 
 ## 12. Open questions ⚠️
@@ -161,4 +161,4 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 - [ ] Hors du dépôt (autre IA) : joindre `AGENTS.md`, `STATUS.md`, `TASKS.md` et `docs/audits/MAD-013_livraison.md`.
 
 ---
-<sub>Relais n° 5 · remplace le n° 4, conservé dans l'historique Git · 13 sections</sub>
+<sub>Relais n° 6 · remplace le n° 5, conservé dans l'historique Git · 13 sections</sub>

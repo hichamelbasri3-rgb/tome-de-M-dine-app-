@@ -1,7 +1,7 @@
 # STATUS : état de MADINA
 
-- Dernière mise à jour : 18 décembre 2026 (Claude Code, MAD-013 livré : voix F partout, fiches à 7 positions, appli simplifiée, À AUDITER).
-- Version : V4 généralisée (G1 à G6), MAD-001, MAD-009 à MAD-013 ; service worker `mam-2026-12-18-mad013-2`.
+- Dernière mise à jour : 18 décembre 2026 (Claude Code, MAD-013 : synthèse arrêtée, le propriétaire enregistre les 822 sons ; ergonomie de l'accueil et des fiches revue, À AUDITER).
+- Version : V4 généralisée (G1 à G6), MAD-001, MAD-009 à MAD-013 ; service worker `mam-2026-12-18-mad013-ux`.
 - Branche commune pour le développement et les audits : `main`.
 - Dernier commit fonctionnel : voir `git log` (MAD-013).
 - MAD-009/010 : corrections `5bd85c7` À AUDITER. MAD-011 À AUDITER. MAD-012 À AUDITER (voix F choisie). MAD-013 À AUDITER. MAD-001/MAD-002 validés sur leur périmètre.
@@ -12,6 +12,7 @@
 - Audio : 979 sons intégrés, voix F (VoxCPM2) pour chaque lettre et chaque mot ; aucun son de phrase ; aucune voix de l'appareil ; tous provisoires jusqu'à MAD-004 (89 douteux listés). Pas de nouvelle leçon.
 
 ## Dernière livraison
+- MAD-013, suite (18 décembre) : synthèse arrêtée ; liste des 822 sons à enregistrer par le propriétaire (`docs/audits/MAD-013_a_enregistrer.html`, plan d'intégration dans `MAD-013_reprise.md`) ; sons actuels gardés d'ici là. Ergonomie : accueil (indicateurs sous le salut, proposition de délais en bas), titre du niveau au-dessus du château, grande lettre et « Écouter » juste après les formes sur la fiche, son manquant « à venir » ; 5 sons de tanwīn des séances remis.
 - MAD-013 : voix F (979 sons, aucun étirement, 89 douteux à écouter d'abord) ; plus de son de phrase (14 exercices réécrits) ; fiches de lettres à 7 positions puis tanwīn et chadda ; navigation à 5 entrées. Compte rendu : `docs/audits/MAD-013_livraison.md`.
 - MAD-011 : haut-parleur à côté de chaque cible (29 fiches, 26 séances, épreuve, Lexique, cartes, Mes erreurs) ; lettre seule → son nom ; son absent → « son indisponible », jamais crédité ; catalogue entier hors ligne ; contrôle de couverture à chaque livraison. Compte rendu : `docs/audits/MAD-011_livraison.md`.
 - Contre-audit MAD-009/010, points 1 à 4 (`5bd85c7`) et MAD-010 (silence, sans micro) : comptes rendus `docs/audits/MAD-009_010_corrections.md`, `MAD-010_livraison.md`.
@@ -50,4 +51,4 @@
 ## Blocages
 - B-007 et suite : attendre l'audit et la validation de MAD-011 ; MAD-004 et MAD-005 restent distincts.
 ## Prochain intervenant et action exacte
-Astra : audit de MAD-013 (`docs/audits/MAD-013_livraison.md`), puis contre-audit de MAD-011. Propriétaire : écouter les échantillons envoyés. Pas de publication, dépense ou nouvelle leçon.
+Propriétaire : enregistrer les 17 parties (`docs/audits/MAD-013_a_enregistrer.html`) ; Claude Code les découpe, nettoie et intègre (`docs/audits/MAD-013_reprise.md`). Astra : audit de MAD-013, puis contre-audit de MAD-011. Pas de publication, dépense ou nouvelle leçon.

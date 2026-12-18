@@ -2376,7 +2376,7 @@ CAS.MAD011 = async () => {
 // une phrase (plus d'un mot) n'a aucune commande de son, n'est pas « écoutable » et n'est jamais lue d'office ; les mots seuls gardent tout.
 CAS.MAD013 = async () => {
   const obs = [], fautes = [];
-  const attendu = { 1: ['بَاءٌ', 'بَ', 'بُ', 'بِ', 'بَا', 'بُو', 'بِي', 'أَبْ', 'بٌ', 'بًا', 'بٍ', 'أَبَّ', 'أُبُّ', 'إِبِّ'], 0: ['أَلِفٌ', 'بَا', 'تَا', 'سَا'], 28: ['هَمْزَةٌ', 'أَ', 'أُ', 'إِ', 'آ', 'أُو', 'إِي', 'بَأْ'] };
+  const attendu = { 1: ['بَاءٌ', 'بَ', 'بُ', 'بِ', 'بَا', 'بُو', 'بِي', 'أَبْ'], 0: ['أَلِفٌ', 'بَا', 'تَا', 'سَا'], 28: ['هَمْزَةٌ', 'أَ', 'أُ', 'إِ', 'آ', 'أُو', 'إِي', 'بَأْ'] };
   const alpha = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'app', 'content', 'fr', 'alphabet.json'), 'utf8')).lettres;
   for (const [k, liste] of Object.entries(attendu)) {
     liste[0] = alpha[k].nom_ar;
@@ -2386,13 +2386,13 @@ CAS.MAD013 = async () => {
     if (k === '1') {
       const rangs = await p.locator('.pistes-lettre [data-piste]').evaluateAll((l) => l.map((e) => `${e.dataset.piste}:${e.querySelectorAll('.case-son').length}`));
       const apart = await p.locator('[data-bloc="tanwin-chadda"] [data-piste]').count();
-      if (rangs.join(' ') !== 'nom:1 breves:3 longues:3 soukoun:1 tanwin:3 chadda:3' || apart !== 2) fautes.push(`rangées : ${rangs.join(' ')} ; à part : ${apart}`);
+      if (rangs.join(' ') !== 'nom:1 breves:3 longues:3 soukoun:1' || apart !== 0) fautes.push(`rangées : ${rangs.join(' ')} ; à part : ${apart}`);
       const petites = await p.locator('.case-son').evaluateAll((l) => l.filter((e) => { const r = e.getBoundingClientRect(); return r.width < 44 || r.height < 44; }).length);
       const sansNom = await p.locator('button.case-son:not([aria-label])').count();
       await p.locator('.pistes-lettre [data-piste="soukoun"] .case-son').focus(); await p.keyboard.press('Enter'); await p.waitForTimeout(400);
       const dit = await p.evaluate(() => window.__parles.at(-1));
       if (petites || sansNom || dit !== 'أَبْ') fautes.push(`accessibilité : ${petites} case(s) < 44 px, ${sansNom} sans nom, clavier → ${dit}`);
-      else obs.push('ب : nom, 7 positions (3 brèves, 3 longues, soukoun) puis tanwīn et chadda à part ; cases ≥ 44 px, nommées, Entrée → أَبْ');
+      else obs.push('ب : nom et 7 positions (3 brèves, 3 longues, soukoun), sans tanwīn ni chadda (décision du 18 décembre) ; cases ≥ 44 px, nommées, Entrée → أَبْ');
     }
     if (k === '0' && !/ne porte pas de voyelle/.test(await texte(p))) fautes.push('ا : note sur l’alif absente');
     await p.context().close();

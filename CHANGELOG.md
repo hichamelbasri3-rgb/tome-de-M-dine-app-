@@ -2,6 +2,12 @@
 
 Du plus récent au plus ancien. Détails et preuves dans `docs/`.
 
+## 18 décembre 2026 : MAD-013, suite : enregistrements du propriétaire, ergonomie
+- Synthèse arrêtée : le propriétaire enregistre les 822 sons (liste en 17 parties : `docs/audits/MAD-013_a_enregistrer.html`) ; les sons actuels restent jusqu'à leur remplacement.
+- Accueil : jours de suite, cartes à revoir et jours de la semaine juste sous le salut ; proposition des nouveaux délais déplacée en bas. Titre du niveau au-dessus du dessin du château (plus de chevauchement) ; mot العربية de l'écran d'accueil sur une plaque lisible.
+- Fiche de lettre : grande lettre en tête ; bloc « Écouter » (nom + 7 positions) juste après les 4 formes. Son manquant : « à venir » (« indisponible » seulement si le chargement échoue).
+- 5 sons de tanwīn utilisés par des séances (`L02.un`, `L03.un`, `L08.un`, `L12.un`, `L24.un`), retirés à tort avec les fiches, remis. Cas `MAD013` de la recette aligné sur les 7 positions. Cache `mam-2026-12-18-mad013-ux`.
+
 ## 18 décembre 2026 : MAD-013, voix F partout, fiches à 7 positions, appli simplifiée
 - 979 sons en voix F (VoxCPM2, local) pour toutes les lettres et tous les mots ; Piper retiré ; crédits mis à jour. Plus aucun son de phrase ; 14 exercices de B-001 à B-006 réécrits en lecture ou traduction.
 - Fiches de lettres : nom, 7 positions (َ ُ ِ, longues, soukoun), puis tanwīn et chadda ; ا et ء adaptés. Navigation Accueil / Alphabet / Séances / Révision / Profil ; ×3 retiré ; 6 scripts morts supprimés.
