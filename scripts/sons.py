@@ -29,17 +29,14 @@ DOSSIER = RACINE / 'app' / 'sons'
 CATALOGUE = RACINE / 'app' / 'content' / 'fr' / 'sons.json'
 # Voix F (MAD-012, choisie par le propriétaire le 17 décembre 2026) : VoxCPM2 local, clonage « fidèle » de sa référence.
 REFERENCE_F = RACINE / 'docs' / 'audits' / 'MAD-012_voix' / 'F' / 'reference.wav'
-# MAD-013 : la production clone une « liste » récitée par F (elle-même clonée de REFERENCE_F) : timbre plus régulier sur
-# les syllabes et les mots seuls que le paragraphe d'origine (essai du 17 décembre 2026, MAD-013_livraison.md).
-REFERENCE_PROD = RACINE / 'docs' / 'audits' / 'MAD-013_reference.wav'
-# Liste choisie parmi 4 (2 textes × seeds 6606 / 6607) : la plus posée, riche en ع et ق, transcrite en entier ; une référence
-# coupée avant la fin fait « finir la liste » au début de chaque son (écarté).
-TEXTE_PROD = 'عَ. عُ. عِ. عَا. عُو. عِي. أَعْ. قَ. قُ. قِ. قَا. قُو. قِي. أَقْ. عَمَلٌ. صَبَاحٌ. طَعَامٌ. ضَيْفٌ.'
+# Production = méthode de l'essai F jugé « parfait » par le propriétaire (16 décembre 2026) : clonage fidèle de REFERENCE_F
+# avec sa transcription (voix.REFERENCE). La référence « liste » essayée ensuite a donné un son jugé mauvais (18 décembre 2026).
+REFERENCE_PROD = REFERENCE_F
 VOIX = {
     'nom': 'F, présentatrice (VoxCPM2, Voice Design, MAD-012)',
     'modele': 'openbmb/VoxCPM2, révision 7936080b41163874f38610f46f438e2c0757f9fd',
     'licence': 'Apache-2.0 (modèle VoxCPM2) ; voix entièrement synthétique, aucune personne réelle',
-    'reference': 'docs/audits/MAD-012_voix/F/reference.wav (seed 6606) ; production clonée de docs/audits/MAD-013_reference.wav (liste récitée par F, seed 6606)',
+    'reference': 'docs/audits/MAD-012_voix/F/reference.wav (seed 6606) ; production clonée de cette même référence (méthode de l’essai F)',
     'reglages': '30 étapes, cfg 2,0, clonage fidèle (référence + sa transcription), traitement studio, MP3 44,1 kHz 96 kb/s',
 }
 
@@ -255,9 +252,9 @@ def test():
         if jouable(t) != j:
             fautes.append(f'jouable({t}) = {jouable(t)} au lieu de {j}')
     q = lambda v, d, *f: {'voyelle': v, 'duree': d, 'defauts': list(f)}
-    b1, b2, l1, l2, l3 = q(0.3, 1.0), q(0.2, 1.0), q(0.4, 1.2), q(0.9, 1.3, 'timbre'), q(0.6, 0.9)
-    if meilleure_paire([b1, b2], [l1, l2, l3]) != (b2, l1) or meilleure_paire([b1], [l2, l3]) is not None:
-        fautes.append('meilleure_paire : mauvais choix')
+    b, l1, l2 = q(0.3, 1.0), q(0.4, 1.2), q(0.6, 0.9)
+    if trop_courte(l1, b) or not trop_courte(l2, b):
+        fautes.append('trop_courte : mauvais jugement')
     print('\n'.join(fautes) or f'convertisseur : {len(attendu)} cas justes, signes manquants refusés')
     return not fautes
 
@@ -515,7 +512,7 @@ def ecrire_catalogue(cat):
 
 
 # ---------- Production avec la voix F (MAD-013) ----------
-SEEDS = tuple(range(6606, 6611))  # 5 prises au plus par son ; 10 pour une paire brève / longue à départager
+SEEDS = (6606, 6607, 6608)  # 3 prises au plus par son, comme l'essai F (seed 6606, reprise 6607)
 NIVEAU = -18.0  # dBFS, RMS des passages parlés (studio)
 LETTRES = ('nom', 'breve', 'longue', 'soukoun', 'tanwin', 'chadda')
 PLAFOND = {'breve': 0.8, 'longue': 1.1, 'soukoun': 1.0, 'tanwin': 1.1, 'chadda': 1.2, 'nom': 1.5}
@@ -546,14 +543,6 @@ def trop_courte(l, b, rapport=RAPPORT_MIN + 0.05):
     return l['voyelle'] < rapport * b['voyelle'] or l['duree'] <= b['duree']
 
 
-def meilleure_paire(breves, longues):
-    """(brève, longue) sans défaut propre ni longue trop courte, au plus grand rapport de voyelle ; sinon None.
-    On choisit entre des prises naturelles : aucune voyelle n'est étirée."""
-    paires = [(l['voyelle'] / b['voyelle'], b, l) for b in breves for l in longues if not b['defauts'] and not l['defauts'] and not trop_courte(l, b)]
-    r = max(paires, key=lambda t: t[0], default=None)
-    return r[1:] if r else None
-
-
 def produire(modele, whisper, lot=None, refaire=(), originaux=None):
     """Voix F pour chaque cible (lot « lettres » ou « mots ») : prises successives (seeds 6606…) jusqu'à une prise sans défaut,
     sinon la meilleure, marquée « douteux » ; traitement studio ; MP3 ; catalogue écrit après chaque son (reprise possible)."""
@@ -575,7 +564,7 @@ def produire(modele, whisper, lot=None, refaire=(), originaux=None):
         torch.manual_seed(seed); np.random.seed(seed)
         w = np.asarray(m.generate(text=texte, cfg_value=voix.CFG, inference_timesteps=30, max_len=min(4096, max(256, len(texte) * 6)),
                                   retry_badcase=True, retry_badcase_max_times=3, normalize=False, denoise=False,
-                                  prompt_wav_path=str(REFERENCE_PROD), prompt_text=TEXTE_PROD, reference_wav_path=str(REFERENCE_PROD)),
+                                  prompt_wav_path=str(REFERENCE_PROD), prompt_text=voix.REFERENCE, reference_wav_path=str(REFERENCE_PROD)),
                        dtype=np.float32).squeeze()
         mes = voix.mesurer(w, sr)
         _, mf = voix.timbre(w, sr)
@@ -609,7 +598,7 @@ def produire(modele, whisper, lot=None, refaire=(), originaux=None):
         print(f"{ident:14} {c['texte_arabe']:14} seed {p['seed']} ({essais} essai{'s' if essais > 1 else ''}) {duree:.2f} s"
               + (f"  DOUTEUX : {' ; '.join(p['defauts'])}" if p['defauts'] else ''), flush=True)
 
-    faites, breves = {}, {}  # prise (ou mesures) gardée ; prises des brèves (pour la règle de paire)
+    faites = {}  # prise (ou mesures) gardée, pour la règle de paire
     for c in voulues:
         ident, texte = c['id_cible'], c['texte_arabe']
         ancien = cat['sons'].get(ident)
@@ -627,30 +616,19 @@ def produire(modele, whisper, lot=None, refaire=(), originaux=None):
         # longue : nettement plus longue que la brève de même consonne et même voyelle (L02.aa ↔ L02.a)
         bref_id = ident[:-1] if re.fullmatch(r'L\d\d\.(aa|uu|ii)', ident) else None
 
-        def manque(p):  # défauts propres + règle de paire
+        def manque(p):  # défauts propres + règle de paire (signalée « douteux », sans reprise forcée)
             b = faites.get(bref_id)
             return p['defauts'] + ([f"pas plus longue que la brève (voyelle {p['voyelle']:.2f} s contre {b['voyelle']:.2f} s ; "
                                     f"son {p['duree']:.2f} s contre {b['duree']:.2f} s)"] if b and trop_courte(p, b) else [])
         essayees = []
-        for seed in (SEEDS + tuple(range(6611, 6616)) if bref_id in faites else SEEDS):
+        for seed in SEEDS:
             essayees.append(prise(texte, c['usage'], seed))
-            if not manque(essayees[-1]):
+            if not essayees[-1]['defauts']:
                 break
-        else:
-            if bref_id in faites:  # aucune longue assez longue : d'autres prises de la brève, puis la meilleure paire
-                cb = next(x for x in voulues if x['id_cible'] == bref_id)
-                pb = breves.get(bref_id, [])
-                pb += [prise(cb['texte_arabe'], cb['usage'], s) for s in SEEDS if s not in {q['seed'] for q in pb}]
-                paire = meilleure_paire(pb, essayees)
-                if paire:
-                    garder(cb, paire[0], len(pb))
-                    faites[bref_id] = paire[0]
-        meilleure = min(essayees, key=lambda p: (len(manque(p)), -p['timbre']))
+        meilleure = next((p for p in essayees if not p['defauts']), min(essayees, key=lambda p: (len(p['defauts']), -p['timbre'])))
         meilleure['defauts'] = manque(meilleure)
         garder(c, meilleure, len(essayees))
         faites[ident] = meilleure
-        if re.fullmatch(r'L\d\d\.[aui]', ident):
-            breves[ident] = essayees
 
 
 def ecoute():
