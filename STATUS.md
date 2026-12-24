@@ -11,7 +11,7 @@
 - Séances avec contenu : 21 (+ 5 révisions R) sur 300 annoncées ; épreuves : 1.
 - Sons : 822 fichiers pour 824 cibles, 13691683 octets ; 157 marqués douteux ; 0 validés par un humain.
 <!-- chiffres:fin -->
-- Rien n'est publié ; page d'essai privée dans Claude mise à jour le 18 décembre 2026 sur demande du propriétaire (« Envoi le lien de l'appli »), version `1797636224-e25b`, 822 sons (`work/page_essai/construire.py`).
+- Rien n'est publié ; page d'essai privée de la branche `muse` créée le 24 décembre 2026 à la demande du propriétaire (« Permet moi de voir l'appli avec muse ») : https://claude.ai/artifact/A9BtBxm4G9ZvSJK46ioT9e, version `1798112133-f9c5` (`35260f5`). Page de `main` mise à jour le 18 décembre 2026 sur demande du propriétaire (« Envoi le lien de l'appli »), version `1797636224-e25b`, 822 sons (`work/page_essai/construire.py`).
 - Audio : 824 cibles, 822 fichiers intégrés (13,7 Mo), voix F (VoxCPM2) ; 2 noms de lettres à enregistrer (ة تَاءٌ مَرْبُوطَةٌ, ى أَلِفٌ مَقْصُورَةٌ, commande « à venir » affichée) ; aucun son de phrase ; aucune voix de l'appareil ; tous provisoires, 0 écouté par un humain (MAD-004). Les anciens chiffres 979 sons / 89 douteux décrivaient le lot d'avant la refonte des lettres. Pas de nouvelle leçon.
 
 ## Dernière livraison

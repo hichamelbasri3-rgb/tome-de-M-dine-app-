@@ -124,7 +124,8 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 | `verifier` | 13 refus brève/longue sur 10 paires de lettres : L05.ii, L07.uu, L13.ii, L14.uu, L21.ii, L25.ii, L28.ii ; L13.a, L13.i, L21.i, L22.u, L24.a, L28.i |
 | Tests (MAD-013, état livré) | voir `docs/audits/MAD-013_livraison.md` § 3 |
 | Environnement de synthèse (hors dépôt, perdu si le conteneur est remplacé) | `/tmp/claude-0/s/352603352477/scratchpad/mad012/` : `venv`, `modele`, `whisper` |
-| Page d'essai privée | https://claude.ai/artifact/Nq4RkwGKUMgqK3HTuJiuiQ, dernière mise à jour le 14 décembre 2026 (sons Piper) ; non mise à jour depuis, faute d'autorisation |
+| Page d'essai privée `muse` | https://claude.ai/artifact/A9BtBxm4G9ZvSJK46ioT9e, créée le 24 décembre 2026 sur demande (version `1798112133-f9c5`, commit `35260f5`) |
+| Page d'essai privée `main` | https://claude.ai/artifact/Nq4RkwGKUMgqK3HTuJiuiQ, dernière mise à jour le 14 décembre 2026 (sons Piper) ; non mise à jour depuis, faute d'autorisation |
 
 ## 9. People, terms & names
 - **People :** le propriétaire ; Astra (ChatGPT, auditeur) ; Claude Code.
