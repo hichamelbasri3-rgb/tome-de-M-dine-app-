@@ -2219,7 +2219,7 @@ function ecranCartes() {
   if (introduireNouveaux()) sauver(); // les mots en attente entrent aussi quand on ne fait que réviser (MAD-018)
   const absence = joursAbsence();
   const dues = L.cartesDues(etat.cartes, L.aujourdhui(), resteJour()), enAttente = L.cartesDues(etat.cartes, L.aujourdhui(), Infinity).length - dues.length;
-  const reprise = absence >= 7 && dues.length > 12 ? L.cartesReprise(etat.cartes, L.aujourdhui()) : [];
+  const reprise = absence >= 7 && !revuesFraiches()?.[L.aujourdhui()] && dues.length > 12 ? L.cartesReprise(etat.cartes, L.aujourdhui()) : [];
   const parSeance = new Map();
   for (const m of [...mots.values(), ...[...regles.values()].map((rg) => ({ seance: rg.seance, ar: rg.id }))]) parSeance.set(m.seance, [...(parSeance.get(m.seance) || []), m.ar]);
   const finRevision = () => {
