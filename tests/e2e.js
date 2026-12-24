@@ -16,10 +16,11 @@ function espacesOrdinaires(page) {
 const exact = (t) => new RegExp('^' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/ /g, '\\s') + '$'); // texte exact du bouton
 const index = JSON.parse(fs.readFileSync(require('path').join(__dirname, '..', 'app', 'content', 'fr', 'index.json'), 'utf8'));
 // P-03 : exercices des séances déjà faites mêlés à « S'entraîner » ; on y répond juste, puis on reprend la séance.
+let faites = 0; // séances déjà jouées dans ce parcours
 async function passerMeles(p) {
-  for (;;) {
+  for (let n = 0; ; n++) {
     const b = p.locator('[data-mele-id]');
-    if (!(await b.count())) return;
+    if (!(await b.count())) return n;
     const [sid, id] = [await b.getAttribute('data-mele'), await b.getAttribute('data-mele-id')];
     const e = seance(sid).exercices.find((x) => x.items.some((it) => it.id === id));
     await repondre(p, e.items.find((it) => it.id === id), e.forme);
@@ -171,11 +172,15 @@ async function faireSeance(p, id, fauteQuiz = -1) {
     await p.getByRole('button', { name: 'Commencer', exact: true }).click();
     await reviserCartes(p);
     for (const q of s.rappel || []) await repondre(p, q, q.forme);
+    const repris = await passerMeles(p); // MAD-017 : 2 questions sur la séance d'avant, 1 plus ancienne
+    if (faites && repris + (s.rappel?.length || 0) < 3) throw new Error(`rappel : ${repris} question(s) des séances d’avant`);
   }
+  faites++;
   if (s.objectif) {
     await p.screenshot({ path: SH + id + '-objectif.png', fullPage: true });
     await p.getByRole('button', { name: 'Commencer la leçon' }).click();
-    if (s.devinette) await repondre(p, s.devinette, s.devinette.forme, false); // une erreur à la devinette ne compte pas
+    await p.locator('.ecran').first().waitFor();
+    if (await p.locator('.choix button').count()) throw new Error('question posée avant la leçon : ' + id);
   }
   // MAD-016 : la leçon se lit un écran à la fois ; chaque écran est contrôlé puis passé (« Continuer » ou réponse).
   const verifs = s.contenu.filter((x) => x.t === 'verif'), fin = p.locator('.faq'); // dernier écran de la leçon : questions fréquentes
@@ -218,8 +223,9 @@ async function faireSeance(p, id, fauteQuiz = -1) {
   await p.getByRole('button', { name: versSuite }).click();
   if (s.exemples_corriges) for (const x of s.exemples_corriges.flatMap((n) => n.items)) { // un exemple par écran : chercher, puis dévoiler
     if (await p.locator('[data-exemple]').getAttribute('data-exemple') !== x.id) throw new Error('exemple corrigé manquant : ' + x.id);
-    if (await p.locator('.raisonnement:not([hidden])').count()) throw new Error('la correction doit rester cachée tant qu’on cherche : ' + x.id);
-    await p.locator('[data-voir]').click();
+    const resolu = x.sorte === 'direct'; // MAD-017 : le premier de chaque notion est montré résolu
+    if (!!(await p.locator('.raisonnement:not([hidden])').count()) !== resolu) throw new Error('correction montrée ou cachée à tort : ' + x.id);
+    if (!resolu) await p.locator('[data-voir]').click();
     if ((await p.locator('.raisonnement:not([hidden]) li').count()) !== x.raisonnement.length || !(await p.locator('main').innerText()).includes(x.ar)) throw new Error('correction incomplète : ' + x.id);
     await p.screenshot({ path: SH + x.id + '.png', fullPage: true });
     await p.locator('[data-continuer]').click();
@@ -346,6 +352,7 @@ let imageDe = null, page = null, L = null, oralEssaye = false, lectureVue = fals
       if (await p.getByRole('button', { name: 'Commencer', exact: true }).count()) {
         await p.getByRole('button', { name: 'Commencer', exact: true }).click(); await reviserCartes(p);
         for (const q of s2.rappel || []) await repondre(p, q, q.forme);
+        await passerMeles(p);
       }
       await p.locator('.fermer').click(); await p.locator('dialog[open]').waitFor();
       await p.getByRole('button', { name: 'Quitter', exact: true }).click(); await p.waitForTimeout(400);

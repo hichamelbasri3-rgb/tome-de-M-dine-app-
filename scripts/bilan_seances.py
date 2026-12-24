@@ -37,7 +37,7 @@ def mesures(s):
     quiz = s.get('quiz', [])
     exos = [dict(it, forme=e['forme']) for e in s.get('exercices', []) for it in e['items']]
     verif = [b for b in s.get('contenu', []) if b.get('t') == 'verif']
-    evalues = [x for x in quiz + exos + verif + s.get('rappel', []) + ([s['devinette']] if s.get('devinette') else []) if x['forme'] not in AUTO]
+    evalues = [x for x in quiz + exos + verif + s.get('rappel', []) if x['forme'] not in AUTO]
     return {
         'etapes': 6 if (s.get('objectif') or s.get('retenir')) else 4,
         'quiz': len(quiz), 'quiz_verif': sum(q['forme'] not in AUTO for q in quiz),

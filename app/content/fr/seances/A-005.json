@@ -183,6 +183,26 @@
       ]
     },
     {
+      "forme": "vf",
+      "consigne": "Le mot porte-t-il une chadda ?",
+      "items": [
+        {
+          "ar": "مُدَرِّسٌ",
+          "rep": true,
+          "corrige": "Oui, sur le ر.",
+          "id": "A-005.e2.1",
+          "comp": "A005.lettres"
+        },
+        {
+          "ar": "مَدْرَسَةٌ",
+          "rep": false,
+          "corrige": "Non : le د porte un soukoun, pas de chadda.",
+          "id": "A-005.e2.2",
+          "comp": "A005.signe"
+        }
+      ]
+    },
+    {
       "forme": "qcm",
       "consigne": "Choisissez la bonne réponse.",
       "items": [
@@ -234,26 +254,6 @@
           "rep": 0,
           "corrige": "La chadda est sur le د : ḥāddun.",
           "id": "A-005.e1.4",
-          "comp": "A005.signe"
-        }
-      ]
-    },
-    {
-      "forme": "vf",
-      "consigne": "Le mot porte-t-il une chadda ?",
-      "items": [
-        {
-          "ar": "مُدَرِّسٌ",
-          "rep": true,
-          "corrige": "Oui, sur le ر.",
-          "id": "A-005.e2.1",
-          "comp": "A005.lettres"
-        },
-        {
-          "ar": "مَدْرَسَةٌ",
-          "rep": false,
-          "corrige": "Non : le د porte un soukoun, pas de chadda.",
-          "id": "A-005.e2.2",
           "comp": "A005.signe"
         }
       ]
@@ -454,20 +454,6 @@
     "distinguer à l'oreille ذ et ث, qui se disent la langue entre les dents",
     "lire une consonne qui porte une chadda"
   ],
-  "devinette": {
-    "forme": "qcm",
-    "id": "A-005.d",
-    "comp": "A005.signe",
-    "consigne": "Dans مُدَرِّسٌ « un enseignant », un petit signe en forme de w est posé sur le ر. À votre avis, que demande-t-il ? Rien n'est compté.",
-    "choix": [
-      "prononcer la lettre deux fois",
-      "allonger la voyelle",
-      "ne pas prononcer la lettre"
-    ],
-    "rep": 0,
-    "corrige": "C'est la chadda : la consonne est doublée. مُدَرِّسٌ = mu-dar-ri-sun.",
-    "ar": "مُدَرِّسٌ"
-  },
   "retenir": [
     "د : pas de point ; ذ : un point dessus. Les deux ne s'attachent pas à la lettre suivante.",
     "ذ et ث : la langue entre les dents ; la gorge vibre pour ذ, elle reste immobile pour ث.",

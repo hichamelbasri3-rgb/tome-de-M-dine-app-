@@ -264,6 +264,170 @@
   ],
   "exercices": [
     {
+      "forme": "qcm",
+      "consigne": "Choisissez la bonne réponse.",
+      "items": [
+        {
+          "choix": [
+            "طُوكْيُو عَاصِمَةُ الْيَابَانِ.",
+            "الْيَابَانُ عَاصِمَةُ طُوكْيُو.",
+            "طُوكْيُو عَاصِمَةٌ الْيَابَانِ."
+          ],
+          "rep": 0,
+          "corrige": "La ville d'abord, puis عَاصِمَةُ sans tanwine, puis le pays : طُوكْيُو عَاصِمَةُ الْيَابَانِ.",
+          "consigne": "Quelle phrase veut dire « Tokyo est la capitale du Japon » ?",
+          "mot": "عَاصِمَةٌ",
+          "id": "B-005.e2.1",
+          "comp": "B005.capitales"
+        },
+        {
+          "choix": [
+            "أَنْقَرَةُ عَاصِمَةُ تُرْكِيَا.",
+            "أَنْقَرَةُ عَاصِمَةٌ تُرْكِيَا.",
+            "أَنْقَرَةُ تُرْكِيَا عَاصِمَةُ."
+          ],
+          "rep": 0,
+          "corrige": "عَاصِمَةُ, suivi du pays, ne prend pas de tanwine : أَنْقَرَةُ عَاصِمَةُ تُرْكِيَا.",
+          "consigne": "Quelle phrase veut dire « Ankara est la capitale de la Turquie » ?",
+          "mot": "عَاصِمَةٌ",
+          "id": "B-005.e2.2",
+          "comp": "B005.capitales"
+        }
+      ]
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Quel est le contraire ?",
+      "items": [
+        {
+          "ar": "صَعْبٌ",
+          "choix": [
+            "سَهْلٌ",
+            "جَدِيدٌ",
+            "بِخَيْرٍ"
+          ],
+          "rep": 0,
+          "corrige": "صَعْبٌ veut dire difficile ; son contraire est سَهْلٌ, facile. جَدِيدٌ veut dire nouveau.",
+          "mot": "سَهْلٌ",
+          "id": "B-005.e3.1",
+          "comp": "B005.vocabulaire"
+        }
+      ]
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Lisez la phrase, puis choisissez le drapeau qui correspond.",
+      "items": [
+        {
+          "choix": [
+            "🇸🇦",
+            "🇫🇷",
+            "🇮🇳"
+          ],
+          "rep": 0,
+          "corrige": "أَنَا سُعُودِيٌّ = Je suis saoudien.",
+          "id": "B-005.e7.1",
+          "comp": "B005.nationalites",
+          "ar": "أَنَا سُعُودِيٌّ."
+        },
+        {
+          "choix": [
+            "🇺🇸",
+            "🇸🇦",
+            "🇫🇷"
+          ],
+          "rep": 0,
+          "corrige": "أَنَا أَمْرِيكِيٌّ = Je suis américain.",
+          "id": "B-005.e7.2",
+          "comp": "B005.nationalites",
+          "ar": "أَنَا أَمْرِيكِيٌّ."
+        }
+      ]
+    },
+    {
+      "forme": "tri",
+      "consigne": "Rangez chaque nom dans sa colonne.",
+      "items": [
+        {
+          "colonnes": [
+            "بَلَدٌ",
+            "مَدِينَةٌ"
+          ],
+          "elements": [
+            [
+              "فَرَنْسَا",
+              0
+            ],
+            [
+              "الْهِنْدُ",
+              0
+            ],
+            [
+              "الْيَابَانُ",
+              0
+            ],
+            [
+              "تُرْكِيَا",
+              0
+            ],
+            [
+              "بَارِيسُ",
+              1
+            ],
+            [
+              "دَلْهِي",
+              1
+            ],
+            [
+              "طُوكْيُو",
+              1
+            ],
+            [
+              "أَنْقَرَةُ",
+              1
+            ]
+          ],
+          "corrige": "Pays (بَلَدٌ) : فَرَنْسَا, الْهِنْدُ, الْيَابَانُ, تُرْكِيَا. Villes (مَدِينَةٌ) : بَارِيسُ, دَلْهِي, طُوكْيُو, أَنْقَرَةُ. Demandez-vous : ce nom a-t-il une capitale ? Si oui, c'est un pays.",
+          "consigne": "Rangez chaque nom : بَلَدٌ (un pays) ou مَدِينَةٌ (une ville) ?",
+          "id": "B-005.e1.1",
+          "comp": "B005.vocabulaire"
+        }
+      ]
+    },
+    {
+      "forme": "relier",
+      "consigne": "Reliez chaque formule à son sens.",
+      "items": [
+        {
+          "paires": [
+            [
+              "كَيْفَ حَالُكَ؟",
+              "Comment vas-tu ?"
+            ],
+            [
+              "بِخَيْرٍ",
+              "Bien"
+            ],
+            [
+              "الْحَمْدُ لِلَّهِ",
+              "Louange à Allah"
+            ],
+            [
+              "إِلَى اللِّقَاءِ",
+              "Au revoir"
+            ],
+            [
+              "يَا أَخِي",
+              "Mon frère"
+            ]
+          ],
+          "corrige": "كَيْفَ حَالُكَ؟ Comment vas-tu ? · بِخَيْرٍ Bien · الْحَمْدُ لِلَّهِ Louange à Allah · إِلَى اللِّقَاءِ Au revoir · يَا أَخِي Mon frère.",
+          "id": "B-005.e5.1",
+          "comp": "B005.salutations"
+        }
+      ]
+    },
+    {
       "forme": "completer",
       "consigne": "Complétez la phrase.",
       "items": [
@@ -354,161 +518,6 @@
       ]
     },
     {
-      "forme": "tri",
-      "consigne": "Rangez chaque nom dans sa colonne.",
-      "items": [
-        {
-          "colonnes": [
-            "بَلَدٌ",
-            "مَدِينَةٌ"
-          ],
-          "elements": [
-            [
-              "فَرَنْسَا",
-              0
-            ],
-            [
-              "الْهِنْدُ",
-              0
-            ],
-            [
-              "الْيَابَانُ",
-              0
-            ],
-            [
-              "تُرْكِيَا",
-              0
-            ],
-            [
-              "بَارِيسُ",
-              1
-            ],
-            [
-              "دَلْهِي",
-              1
-            ],
-            [
-              "طُوكْيُو",
-              1
-            ],
-            [
-              "أَنْقَرَةُ",
-              1
-            ]
-          ],
-          "corrige": "Pays (بَلَدٌ) : فَرَنْسَا, الْهِنْدُ, الْيَابَانُ, تُرْكِيَا. Villes (مَدِينَةٌ) : بَارِيسُ, دَلْهِي, طُوكْيُو, أَنْقَرَةُ. Demandez-vous : ce nom a-t-il une capitale ? Si oui, c'est un pays.",
-          "consigne": "Rangez chaque nom : بَلَدٌ (un pays) ou مَدِينَةٌ (une ville) ?",
-          "id": "B-005.e1.1",
-          "comp": "B005.vocabulaire"
-        }
-      ]
-    },
-    {
-      "forme": "qcm",
-      "consigne": "Choisissez la bonne réponse.",
-      "items": [
-        {
-          "choix": [
-            "طُوكْيُو عَاصِمَةُ الْيَابَانِ.",
-            "الْيَابَانُ عَاصِمَةُ طُوكْيُو.",
-            "طُوكْيُو عَاصِمَةٌ الْيَابَانِ."
-          ],
-          "rep": 0,
-          "corrige": "La ville d'abord, puis عَاصِمَةُ sans tanwine, puis le pays : طُوكْيُو عَاصِمَةُ الْيَابَانِ.",
-          "consigne": "Quelle phrase veut dire « Tokyo est la capitale du Japon » ?",
-          "mot": "عَاصِمَةٌ",
-          "id": "B-005.e2.1",
-          "comp": "B005.capitales"
-        },
-        {
-          "choix": [
-            "أَنْقَرَةُ عَاصِمَةُ تُرْكِيَا.",
-            "أَنْقَرَةُ عَاصِمَةٌ تُرْكِيَا.",
-            "أَنْقَرَةُ تُرْكِيَا عَاصِمَةُ."
-          ],
-          "rep": 0,
-          "corrige": "عَاصِمَةُ, suivi du pays, ne prend pas de tanwine : أَنْقَرَةُ عَاصِمَةُ تُرْكِيَا.",
-          "consigne": "Quelle phrase veut dire « Ankara est la capitale de la Turquie » ?",
-          "mot": "عَاصِمَةٌ",
-          "id": "B-005.e2.2",
-          "comp": "B005.capitales"
-        }
-      ]
-    },
-    {
-      "forme": "qcm",
-      "consigne": "Quel est le contraire ?",
-      "items": [
-        {
-          "ar": "صَعْبٌ",
-          "choix": [
-            "سَهْلٌ",
-            "جَدِيدٌ",
-            "بِخَيْرٍ"
-          ],
-          "rep": 0,
-          "corrige": "صَعْبٌ veut dire difficile ; son contraire est سَهْلٌ, facile. جَدِيدٌ veut dire nouveau.",
-          "mot": "سَهْلٌ",
-          "id": "B-005.e3.1",
-          "comp": "B005.vocabulaire"
-        }
-      ]
-    },
-    {
-      "forme": "ecrire",
-      "consigne": "Formez la nationalité : touchez les lettres dans l'ordre.",
-      "items": [
-        {
-          "fr": "الْهِنْدُ (l'Inde) → indien",
-          "rep": "هِنْدِيٌّ",
-          "corrige": "هِنْدِيٌّ (hindiyyun) : l'article tombe et on ajoute ـِيٌّ.",
-          "id": "B-005.e4.1",
-          "comp": "B005.nationalites"
-        },
-        {
-          "fr": "فَرَنْسَا (la France) → français",
-          "rep": "فَرَنْسِيٌّ",
-          "corrige": "فَرَنْسِيٌّ (faransiyyun) : le ا final tombe et on ajoute ـِيٌّ.",
-          "mot": "فَرَنْسِيٌّ",
-          "id": "B-005.e4.2",
-          "comp": "B005.nationalites"
-        }
-      ]
-    },
-    {
-      "forme": "relier",
-      "consigne": "Reliez chaque formule à son sens.",
-      "items": [
-        {
-          "paires": [
-            [
-              "كَيْفَ حَالُكَ؟",
-              "Comment vas-tu ?"
-            ],
-            [
-              "بِخَيْرٍ",
-              "Bien"
-            ],
-            [
-              "الْحَمْدُ لِلَّهِ",
-              "Louange à Allah"
-            ],
-            [
-              "إِلَى اللِّقَاءِ",
-              "Au revoir"
-            ],
-            [
-              "يَا أَخِي",
-              "Mon frère"
-            ]
-          ],
-          "corrige": "كَيْفَ حَالُكَ؟ Comment vas-tu ? · بِخَيْرٍ Bien · الْحَمْدُ لِلَّهِ Louange à Allah · إِلَى اللِّقَاءِ Au revoir · يَا أَخِي Mon frère.",
-          "id": "B-005.e5.1",
-          "comp": "B005.salutations"
-        }
-      ]
-    },
-    {
       "forme": "ordre",
       "consigne": "Touchez les mots dans le bon ordre pour former la phrase.",
       "items": [
@@ -546,32 +555,23 @@
       ]
     },
     {
-      "forme": "qcm",
-      "consigne": "Lisez la phrase, puis choisissez le drapeau qui correspond.",
+      "forme": "ecrire",
+      "consigne": "Formez la nationalité : touchez les lettres dans l'ordre.",
       "items": [
         {
-          "choix": [
-            "🇸🇦",
-            "🇫🇷",
-            "🇮🇳"
-          ],
-          "rep": 0,
-          "corrige": "أَنَا سُعُودِيٌّ = Je suis saoudien.",
-          "id": "B-005.e7.1",
-          "comp": "B005.nationalites",
-          "ar": "أَنَا سُعُودِيٌّ."
+          "fr": "الْهِنْدُ (l'Inde) → indien",
+          "rep": "هِنْدِيٌّ",
+          "corrige": "هِنْدِيٌّ (hindiyyun) : l'article tombe et on ajoute ـِيٌّ.",
+          "id": "B-005.e4.1",
+          "comp": "B005.nationalites"
         },
         {
-          "choix": [
-            "🇺🇸",
-            "🇸🇦",
-            "🇫🇷"
-          ],
-          "rep": 0,
-          "corrige": "أَنَا أَمْرِيكِيٌّ = Je suis américain.",
-          "id": "B-005.e7.2",
-          "comp": "B005.nationalites",
-          "ar": "أَنَا أَمْرِيكِيٌّ."
+          "fr": "فَرَنْسَا (la France) → français",
+          "rep": "فَرَنْسِيٌّ",
+          "corrige": "فَرَنْسِيٌّ (faransiyyun) : le ا final tombe et on ajoute ـِيٌّ.",
+          "mot": "فَرَنْسِيٌّ",
+          "id": "B-005.e4.2",
+          "comp": "B005.nationalites"
         }
       ]
     },
@@ -944,19 +944,6 @@
     "dire qu'une ville est la capitale d'un pays",
     "tenir un court dialogue en jouant les deux rôles"
   ],
-  "devinette": {
-    "forme": "qcm",
-    "id": "B-005.d",
-    "comp": "B005.salutations",
-    "consigne": "On vous demande كَيْفَ حَالُكَ؟ « Comment vas-tu ? ». À votre avis, que répondez-vous ? Vous n'avez pas encore vu la leçon : l'erreur ne compte pas.",
-    "choix": [
-      "بِخَيْرٍ",
-      "إِلَى اللِّقَاءِ",
-      "مَدِينَةٌ"
-    ],
-    "rep": 0,
-    "corrige": "بِخَيْرٍ « bien ». إِلَى اللِّقَاءِ veut dire « au revoir », et مَدِينَةٌ « une ville »."
-  },
   "retenir": [
     "On salue avec السَّلَامُ عَلَيْكُمْ, on demande كَيْفَ حَالُكَ؟ et on répond بِخَيْرٍ، الْحَمْدُ لِلَّهِ.",
     "Nationalité : le nom du pays + ـِيٌّ, sans l’article : الْهِنْدُ → هِنْدِيٌّ ; فَرَنْسَا → فَرَنْسِيٌّ.",

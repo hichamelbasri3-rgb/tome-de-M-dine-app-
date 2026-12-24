@@ -194,6 +194,71 @@
   ],
   "exercices": [
     {
+      "forme": "vf",
+      "consigne": "Le mot contient-il la lettre indiquée ?",
+      "items": [
+        {
+          "ar": "كِتَابٌ",
+          "indice": "lettre ت ?",
+          "rep": true,
+          "corrige": "Oui : ت est au milieu de كِتَابٌ.",
+          "mot": "ت",
+          "id": "A-003.e1.1",
+          "comp": "A003.lettres"
+        },
+        {
+          "ar": "بَابٌ",
+          "indice": "lettre ث ?",
+          "rep": false,
+          "corrige": "Non : بَابٌ contient deux fois ب.",
+          "mot": "ب",
+          "id": "A-003.e1.2",
+          "comp": "A003.lettres"
+        },
+        {
+          "ar": "بَيْتٌ",
+          "indice": "lettre ب ?",
+          "rep": true,
+          "corrige": "Oui : ب au début.",
+          "mot": "ب",
+          "id": "A-003.e1.3",
+          "comp": "A003.lettres"
+        }
+      ]
+    },
+    {
+      "forme": "ecoute",
+      "consigne": "Écoutez le nombre, puis choisissez le chiffre.",
+      "items": [
+        {
+          "audio": "ثَلَاثَةٌ",
+          "choix": [
+            "3",
+            "6",
+            "1"
+          ],
+          "rep": 0,
+          "corrige": "ثَلَاثَةٌ (thalāthatun) = 3 : le nom commence par th, comme la lettre ث.",
+          "mot": "ثَلَاثَةٌ",
+          "id": "A-003.e4.1",
+          "comp": "A003.nombres"
+        },
+        {
+          "audio": "سِتَّةٌ",
+          "choix": [
+            "6",
+            "2",
+            "4"
+          ],
+          "rep": 0,
+          "corrige": "سِتَّةٌ (sittatun) = 6 : on entend s, puis un t appuyé.",
+          "mot": "سِتَّةٌ",
+          "id": "A-003.e4.2",
+          "comp": "A003.nombres"
+        }
+      ]
+    },
+    {
       "forme": "qcm",
       "consigne": "Choisissez la bonne lettre.",
       "items": [
@@ -253,67 +318,6 @@
       ]
     },
     {
-      "forme": "vf",
-      "consigne": "Le mot contient-il la lettre indiquée ?",
-      "items": [
-        {
-          "ar": "كِتَابٌ",
-          "indice": "lettre ت ?",
-          "rep": true,
-          "corrige": "Oui : ت est au milieu de كِتَابٌ.",
-          "mot": "ت",
-          "id": "A-003.e1.1",
-          "comp": "A003.lettres"
-        },
-        {
-          "ar": "بَابٌ",
-          "indice": "lettre ث ?",
-          "rep": false,
-          "corrige": "Non : بَابٌ contient deux fois ب.",
-          "mot": "ب",
-          "id": "A-003.e1.2",
-          "comp": "A003.lettres"
-        },
-        {
-          "ar": "بَيْتٌ",
-          "indice": "lettre ب ?",
-          "rep": true,
-          "corrige": "Oui : ب au début.",
-          "mot": "ب",
-          "id": "A-003.e1.3",
-          "comp": "A003.lettres"
-        }
-      ]
-    },
-    {
-      "forme": "ordre",
-      "consigne": "Touchez les lettres dans l'ordre pour écrire le mot.",
-      "items": [
-        {
-          "mots": [
-            "ب",
-            "ي",
-            "ت"
-          ],
-          "fr": "baytun : une maison",
-          "corrige": "بَيْتٌ : ب (un point dessous), ي, puis ت (deux points dessus). On entend b, puis y collé au a, puis t.",
-          "id": "A-003.e2.1",
-          "comp": "A003.lettres"
-        },
-        {
-          "mots": [
-            "ث",
-            "و",
-            "ب"
-          ],
-          "fr": "thawbun : un vêtement",
-          "corrige": "ثَوْبٌ : ث (trois points dessus), و, puis ب (un point dessous). و porte le soukoun : thaw-bun.",
-          "id": "A-003.e2.2",
-          "comp": "A003.lettres"
-        }
-      ]
-    },
-    {
       "forme": "relier",
       "consigne": "Reliez chaque nombre à son chiffre.",
       "items": [
@@ -351,34 +355,30 @@
       ]
     },
     {
-      "forme": "ecoute",
-      "consigne": "Écoutez le nombre, puis choisissez le chiffre.",
+      "forme": "ordre",
+      "consigne": "Touchez les lettres dans l'ordre pour écrire le mot.",
       "items": [
         {
-          "audio": "ثَلَاثَةٌ",
-          "choix": [
-            "3",
-            "6",
-            "1"
+          "mots": [
+            "ب",
+            "ي",
+            "ت"
           ],
-          "rep": 0,
-          "corrige": "ثَلَاثَةٌ (thalāthatun) = 3 : le nom commence par th, comme la lettre ث.",
-          "mot": "ثَلَاثَةٌ",
-          "id": "A-003.e4.1",
-          "comp": "A003.nombres"
+          "fr": "baytun : une maison",
+          "corrige": "بَيْتٌ : ب (un point dessous), ي, puis ت (deux points dessus). On entend b, puis y collé au a, puis t.",
+          "id": "A-003.e2.1",
+          "comp": "A003.lettres"
         },
         {
-          "audio": "سِتَّةٌ",
-          "choix": [
-            "6",
-            "2",
-            "4"
+          "mots": [
+            "ث",
+            "و",
+            "ب"
           ],
-          "rep": 0,
-          "corrige": "سِتَّةٌ (sittatun) = 6 : on entend s, puis un t appuyé.",
-          "mot": "سِتَّةٌ",
-          "id": "A-003.e4.2",
-          "comp": "A003.nombres"
+          "fr": "thawbun : un vêtement",
+          "corrige": "ثَوْبٌ : ث (trois points dessus), و, puis ب (un point dessous). و porte le soukoun : thaw-bun.",
+          "id": "A-003.e2.2",
+          "comp": "A003.lettres"
         }
       ]
     },
@@ -538,19 +538,6 @@
     "lire une lettre qui porte un soukoun",
     "reconnaître les nombres de 1 à 6 (à part : sans effet sur le résultat de lecture)"
   ],
-  "devinette": {
-    "forme": "qcm",
-    "id": "A-003.d",
-    "comp": "A003.lettres",
-    "consigne": "Les lettres ب ت ث ont le même corps. À votre avis, comment les distingue-t-on ? Rien n'est compté.",
-    "choix": [
-      "par leurs points",
-      "par leur longueur",
-      "par leur place sur la ligne"
-    ],
-    "rep": 0,
-    "corrige": "Par leurs points : un dessous pour ب, deux dessus pour ت, trois dessus pour ث."
-  },
   "retenir": [
     "ب : un point dessous. ت : deux points dessus. ث : trois points dessus. Le corps est le même.",
     "Le soukoun ( ـْ ) : la lettre se prononce sans voyelle, collée à la syllabe d'avant (بَيْتٌ = bay-tun)."

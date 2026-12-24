@@ -27,6 +27,10 @@
 - MAD-011 : seule retouche de contenu, رِيالٌ → رِيَالٌ (fiche ا, `work/mad011_riyal.py`).
 - MAD-013 (`work/mad013/phrases_sans_son.py`) : les 14 exercices dont la consigne était un son de phrase (B-001 à B-006) sont devenus des lectures (phrase écrite, choix en images), une traduction (dictées B-004, B-006) ou un choix de phrase (quiz B-006) ; consignes, conseils et libellés « écoutez » de ces exercices → « lisez » ; aucun mot arabe ajouté ni retiré. Un exercice `audio` d'un seul mot reste une écoute ; une phrase ne reçoit jamais de son.
 
+## MAD-017 (24 décembre 2026)
+- Aucune question avant la leçon ; exercices du plus guidé au plus autonome ; premier exemple de chaque notion résolu ; deux jours si la durée estimée dépasse 30 min (A-015, B-001 à B-006). Tout est contrôlé par `build_contenu.py` ; script rejouable `work/mad017_seances.py`.
+- Le rappel des séances d'avant est composé par l'appli : inutile de l'écrire en module A.
+
 ## MAD-016 (24 décembre 2026)
 - Leçon et exemples : un écran par idée (`ecransLecon`, `app/logic.js`) ; un titre ne reste jamais seul ; détails repliés ; reprise à l'écran quitté.
 - Une leçon de lettre s'appuie sur des mots qui contiennent la lettre : `work/mad016_lettres.py` ; A-001 contrôlée par `test_v4.py`.

@@ -262,6 +262,61 @@
       ]
     },
     {
+      "forme": "ecoute",
+      "consigne": "Bilan : écoutez le mot, puis choisissez la lettre entendue.",
+      "items": [
+        {
+          "audio": "طَبِيبٌ",
+          "choix": [
+            "ط",
+            "ت"
+          ],
+          "rep": 0,
+          "corrige": "طَبِيبٌ commence par ط, un t épais : la voyelle qui suit sonne plus grave. ت donne un t léger. Écoutez le timbre de la voyelle.",
+          "mot": "ط",
+          "id": "A-015.e3.1",
+          "comp": "A015.ecoute"
+        },
+        {
+          "audio": "غُرْفَةٌ",
+          "choix": [
+            "غ",
+            "خ"
+          ],
+          "rep": 0,
+          "corrige": "غُرْفَةٌ commence par غ, un r grasseyé au fond de la gorge, avec la voix. خ est un souffle rauque sans voix. Écoutez si la gorge vibre.",
+          "mot": "غ",
+          "id": "A-015.e3.2",
+          "comp": "A015.ecoute"
+        },
+        {
+          "audio": "حَقِيبَةٌ",
+          "choix": [
+            "ح",
+            "ه",
+            "خ"
+          ],
+          "rep": 0,
+          "corrige": "حَقِيبَةٌ commence par ح, un h serré. ه est un h léger, خ un souffle rauque (kh). Écoutez la gorge qui se serre.",
+          "mot": "ح",
+          "id": "A-015.e3.3",
+          "comp": "A015.ecoute"
+        },
+        {
+          "audio": "صَدِيقٌ",
+          "choix": [
+            "ص",
+            "س"
+          ],
+          "rep": 0,
+          "corrige": "صَدِيقٌ commence par ص, un s épais : la voyelle a sonne plus grave. س donne un s léger. Écoutez le timbre de la voyelle.",
+          "mot": "ص",
+          "id": "A-015.e3.4",
+          "comp": "A015.ecoute"
+        }
+      ]
+    },
+    {
       "forme": "qcm",
       "consigne": "Choisissez la bonne réponse.",
       "items": [
@@ -371,61 +426,6 @@
           "corrige": "ص, ض, ط, ظ ont un corps large : ce sont les sons épais. ق a deux points dessus ; ه est une boucle. Associez chaque forme à son son.",
           "id": "A-015.e2.2",
           "comp": "A015.lettres"
-        }
-      ]
-    },
-    {
-      "forme": "ecoute",
-      "consigne": "Bilan : écoutez le mot, puis choisissez la lettre entendue.",
-      "items": [
-        {
-          "audio": "طَبِيبٌ",
-          "choix": [
-            "ط",
-            "ت"
-          ],
-          "rep": 0,
-          "corrige": "طَبِيبٌ commence par ط, un t épais : la voyelle qui suit sonne plus grave. ت donne un t léger. Écoutez le timbre de la voyelle.",
-          "mot": "ط",
-          "id": "A-015.e3.1",
-          "comp": "A015.ecoute"
-        },
-        {
-          "audio": "غُرْفَةٌ",
-          "choix": [
-            "غ",
-            "خ"
-          ],
-          "rep": 0,
-          "corrige": "غُرْفَةٌ commence par غ, un r grasseyé au fond de la gorge, avec la voix. خ est un souffle rauque sans voix. Écoutez si la gorge vibre.",
-          "mot": "غ",
-          "id": "A-015.e3.2",
-          "comp": "A015.ecoute"
-        },
-        {
-          "audio": "حَقِيبَةٌ",
-          "choix": [
-            "ح",
-            "ه",
-            "خ"
-          ],
-          "rep": 0,
-          "corrige": "حَقِيبَةٌ commence par ح, un h serré. ه est un h léger, خ un souffle rauque (kh). Écoutez la gorge qui se serre.",
-          "mot": "ح",
-          "id": "A-015.e3.3",
-          "comp": "A015.ecoute"
-        },
-        {
-          "audio": "صَدِيقٌ",
-          "choix": [
-            "ص",
-            "س"
-          ],
-          "rep": 0,
-          "corrige": "صَدِيقٌ commence par ص, un s épais : la voyelle a sonne plus grave. س donne un s léger. Écoutez le timbre de la voyelle.",
-          "mot": "ص",
-          "id": "A-015.e3.4",
-          "comp": "A015.ecoute"
         }
       ]
     },
@@ -672,20 +672,6 @@
     "reconnaître ة et le distinguer de ه et de ت",
     "faire le bilan des 28 lettres de l'alphabet"
   ],
-  "devinette": {
-    "forme": "qcm",
-    "id": "A-015.d",
-    "comp": "A015.signe",
-    "consigne": "Dans وَلَدٌ « un garçon », و porte une fatha. À votre avis, comment se lit-il ? Rien n'est compté.",
-    "choix": [
-      "w, une consonne",
-      "ū, une voyelle longue",
-      "il ne se prononce pas"
-    ],
-    "rep": 0,
-    "corrige": "Avec une voyelle, و est une consonne : وَلَدٌ = waladun.",
-    "ar": "وَلَدٌ"
-  },
   "retenir": [
     "و et ي avec une voyelle sont des consonnes : وَلَدٌ (w), يَدٌ (y). Après une fatha, avec un soukoun : aw, ay (يَوْمٌ, بَيْتٌ).",
     "ة : la forme finale de ه avec deux points ; il se lit t, et h léger à la pause.",
@@ -988,5 +974,6 @@
       "ar": "ثَوْبٌ",
       "fr": "un vêtement"
     }
-  ]
+  ],
+  "jours": 2
 }

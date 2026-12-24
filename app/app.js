@@ -1042,8 +1042,9 @@ const conseilBloc = () => {
 function retour(juste, corrige, fini) {
   const bouton = h('button', { class: 'principal large', onclick: () => fini(juste) }, 'Continuer');
   const b = h('div', { class: `retour ${juste ? 'juste' : 'faux'}`, role: 'status' },
-    icone(juste ? 'coche' : 'refaire', 'icone marque-retour'), h('div', {}, h('strong', {}, juste ? 'Juste' : 'Pas tout à fait'), juste ? [' ', h('span', { class: 'petit' }, 'Bien vu.')] : null),
-    corrige ? h('div', { class: 'corrige' }, ...mixte(corrige)) : null, juste ? null : conseilBloc()); // juste : on passe vite à la suite
+    icone(juste ? 'coche' : 'refaire', 'icone marque-retour'), h('div', {}, h('strong', {}, juste ? 'Juste' : 'Pas tout à fait'), juste ? [' ', h('span', { class: 'petit' }, itemCourant?._reessai ? 'Bien rattrapé.' : 'Bien vu.')] : null),
+    corrige ? h('div', { class: 'corrige' }, ...mixte(corrige)) : null, juste ? null : conseilBloc(), // juste : on passe vite à la suite
+    !juste && itemCourant?._suite ? h('p', { class: 'petit suite-erreur', 'data-suite-erreur': '' }, itemCourant._suite) : null);
   focaliser(bouton);
   setTimeout(() => b.scrollIntoView?.({ block: 'nearest' }), 0); // « Continuer » reste collé en bas : le retour doit se voir aussi
   return [b, h('div', { class: 'actions pied' }, bouton)];
@@ -1388,6 +1389,8 @@ function aidesQuestion(item) {
     ...(item._indice ? bouton('Un indice', item._indice, 'indice') : []), ...(item._rappel ? bouton('Rappel de la règle', item._rappel, 'rappel') : []),
     h('p', { class: 'doux petit' }, 'Une aide ouverte compte la réponse comme « réussie avec aide ».')) : null;
 }
+// Coup de pouce du nouvel essai : le conseil de la compétence, et le début de la réponse pour une phrase ou un mot à écrire.
+const coupDePouce = (item) => h('div', { class: 'coup-de-pouce', 'data-coup-de-pouce': '' }, item._debut ? h('p', { class: 'petit' }, 'Commencez par ', ar(item._debut), '.') : null, conseilBloc());
 function suiteItems(items, entete, fin, { tentative = null, reprise = false, reessai = false, regle = null } = {}) {
   // items : [{ forme, consigne, ...item }]
   items = [...items];
@@ -1401,6 +1404,8 @@ function suiteItems(items, entete, fin, { tentative = null, reprise = false, ree
       resultats.push({ juste: dejaJugee.juste, statut: dejaJugee.statut, mot: item.mot, type: item._type, seance: item._seance, comp: compDe(item, item._seance || seanceOuverte?.id || ''), libelle: null });
       i++; return suivant();
     }
+    itemCourant = item; // le coup de pouce lit le conseil de cette question
+    item._suite = !reessai ? null : item._reessai === 'seul' ? 'Ce point demande encore un peu de temps : il reviendra dans vos révisions.' : 'Lisez la correction tranquillement : vous réessaierez dans un instant.';
     const zone = h('div', { 'data-item': item.id || '', 'data-variante': item._variante ? '' : null }); // identifiant de la question (essais automatiques)
     item._lu = false; item._hors = undefined; // F1 : chaque affichage (nouvel essai compris) doit prouver sa propre lecture
     // Admissibilité de l'écoute figée au premier envoi (sur papier : ouverture du modèle) ; une fin tardive ou une réécoute
@@ -1416,9 +1421,10 @@ function suiteItems(items, entete, fin, { tentative = null, reprise = false, ree
     const seul = item._aToi === 2;
     const revoir = regle ? h('p', { class: 'revoir-regle', hidden: seul }, h('button', { type: 'button', class: 'petit', onclick: () => { if (!seul) noterAide('regle'); regle(); } }, icone('regle'), 'Revoir la règle')) : null;
     if (seul && revoir) suivi(new MutationObserver((_, o) => { if (zone.querySelector('.retour, .bloc.accent')) { revoir.hidden = false; o.disconnect(); } })).observe(zone, { childList: true, subtree: true });
-    afficher(entete(i, items.length), item._reessai ? h('div', { class: 'badge-ancien' }, icone('refaire'), item._variante ? 'Nouvel essai : même point, autre question' : 'Nouvel essai') : item.ancien ? h('div', { class: 'badge-ancien', 'data-mele': item._mele ? item._seance : null, 'data-mele-id': item._mele ? item.id : null }, icone('refaire'), 'Notion déjà vue') : null,
-      h('h2', { class: 'consigne' }, ...mixte(item.consigne)), enonce(item), seul ? null : aidesQuestion(item), revoir, zone);
-    itemCourant = item;
+    afficher(entete(i, items.length), item._reessai ? h('div', { class: 'badge-ancien', 'data-essai': item._reessai }, icone('refaire'), item._reessai === 'aide' ? 'Nouvel essai, avec un coup de pouce' : item._variante ? 'Nouvel essai : même point, autre question' : 'Nouvel essai, sans aide') : item.ancien ? h('div', { class: 'badge-ancien', 'data-mele': item._mele ? item._seance : null, 'data-mele-id': item._mele ? item.id : null }, icone('refaire'), 'Notion déjà vue') : null,
+      h('h2', { class: 'consigne' }, ...mixte(item.consigne)), enonce(item), seul ? null : aidesQuestion(item),
+      item._reessai === 'aide' ? coupDePouce(item) : null, revoir, zone);
+    itemCourant = item; // afficher() l'efface
     RENDUS[item.forme](item, (juste, statut) => {
       // statut : 'auto' = jugé par l'élève ; 'non-juge' = écoute impossible ici (sans voix arabe) ; sinon jugé par l'application
       // Écoute impossible (pas de voix, voix muette ou en panne) : prime sur tout autre statut, réponse au clavier ou sur papier (F1).
@@ -1428,8 +1434,13 @@ function suiteItems(items, entete, fin, { tentative = null, reprise = false, ree
       statut ??= AUTO_EVALUES.includes(item.forme) ? 'auto' : undefined;
       if (statut === 'seul') statut = undefined; // réponse libre jugée par l'application (règles fiables) : vérifiée, pas autoévaluée
       if (aideConsultee && !statut) statut = 'aide'; // réussite accompagnée : jamais comptée comme autonome
-      // Nouvel essai : la variante prévue (autre question sur la même distinction) si la séance en a une, sinon la même question.
-      if (reessai && !juste && !statut && !item._reessai) items.splice(Math.min(i + 3, items.length), 0, { ...item, ...item.variante, _reessai: true, _variante: !!item.variante });
+      // Après une erreur (MAD-017) : un essai aidé, puis un essai sans aide (la variante prévue si la séance en a une), puis on avance.
+      // Deux reprises au plus : jamais une boucle. Relier et ranger n'ont que l'essai sans aide.
+      const plusTard = (x) => items.splice(Math.min(i + 3, items.length), 0, x);
+      if (reessai && !item._reessai && !juste && (!statut || statut === 'aide')) {
+        const autonome = { ...item, ...item.variante, _reessai: 'seul', _variante: !!item.variante }, aide = L.aider(item);
+        plusTard(aide ? { ...aide, _reessai: 'aide', _ensuite: autonome } : autonome);
+      } else if (item._ensuite) plusTard(item._ensuite);
       let deja = !!item._reessai;
       if (tentative && item.id && !item._reessai && !item._mele) { // item mêlé (P-03) : hors de la tentative de cette séance
         const vueAvant = tentative.vus?.includes(item.id) && !tentative.reponses?.[item.id]; // tentative d'une version précédente
@@ -1551,12 +1562,27 @@ async function composerRevision(s) {
 // Une séance peut être demandée deux fois de suite (deux événements de navigation) : seul le dernier chargement s'affiche,
 // sinon le premier, déjà commencé, ferait proposer « Reprendre » par le second (défaut vu sur R-004, plus lente à composer).
 let chargementSeance = 0;
+// Items vérifiables de séances déjà faites, comptés pour elles comme dans une révision ; jamais pour la validation de la séance en cours.
+const itemsAnciens = async (avant) => (await Promise.all(avant.map((x) => chargerJson(`content/fr/seances/${x.id}.json`))))
+  .flatMap((x) => x.exercices.flatMap((e) => e.items.filter((it) => !AUTO_EVALUES.includes(e.forme) && !it.audio)
+    .map((it) => ({ forme: e.forme, consigne: e.consigne, ...it, _type: x.type, _seance: x.id, _central: x.competence || null, _comps: x.competences, _conseils: x.conseils, _titre: x.titre_fr, _n: x.n, ancien: true, _mele: true }))));
+// Rappel (MAD-017) : 2 questions sur la séance d'avant (celles écrites dans la séance comptent) et 1 sur une séance plus ancienne.
+async function rappelAncien(s) {
+  const faites = index.seances.slice(0, index.seances.findIndex((x) => x.id === s.id)).filter((x) => x.type !== 'revision' && etat.seances[x.id]);
+  if (!faites.length) return [];
+  try {
+    const [recents, vieux] = [melanger(await itemsAnciens(faites.slice(-1))), melanger(await itemsAnciens(faites.slice(-7, -1)))];
+    const n = Math.max(0, 2 - (s.rappel?.length || 0));
+    return L.duPlusGuide([...recents.slice(0, vieux.length ? n : n + 1), ...vieux.slice(0, 1)]);
+  } catch { return []; } // hors ligne sans ces séances : le rappel se limite aux cartes et aux questions de la séance
+}
 async function lancerSeance(id) {
   const jeton = ++chargementSeance;
   let s;
   try {
     s = await chargerJson(`content/fr/seances/${id}.json`);
     if (s.type === 'revision') s = await composerRevision(s);
+    else s = { ...s, rappel: [...(s.rappel || []), ...await rappelAncien(s)] };
   } catch { if (jeton === chargementSeance && location.hash === `#/seance/${id}`) ecranErreurChargement(() => lancerSeance(id), '#/parcours'); return; }
   if (jeton !== chargementSeance || location.hash !== `#/seance/${id}`) return; // autre chargement plus récent, ou autre page
   protegerSeance();
@@ -1582,7 +1608,7 @@ async function lancerSeance(id) {
   const nouveauxMots = s.type === 'revision' ? [] : s.mots.filter((m) => !m.singulier && !fiches.has(m.ar));
   const ecransL = s.type === 'revision' ? [{}] : [...L.parPaquets(nouveauxMots, 4).map((l) => ({ mots: l })), ...L.ecransLecon(contenu, s.type === 'lecture' || s.type === 'expression'),
     ...(s.album ? [{ album: true, bloc: contenu.length }] : []), { fin: true, bloc: contenu.length + 1 }];
-  const avantLecon = (s.objectif ? 1 : 0) + (s.devinette ? 1 : 0);
+  const avantLecon = s.objectif ? 1 : 0;
   const listeEx = (s.exemples_corriges || []).flatMap((n) => n.items.map((x) => ({ ...x, notion: n.notion })));
   // Poids des volets : la barre avance d'un cran visible à chaque écran.
   const POIDS = { Rappel: 1 + (s.rappel?.length || 0), 'Leçon': avantLecon + ecransL.length, 'Exemples corrigés': listeEx.length + 1,
@@ -1629,23 +1655,17 @@ async function lancerSeance(id) {
     if (!dues.length && !nq) return objectif();
     afficher(etapeHaut('Rappel'), h('h1', {}, 'Rappel'), h('p', { class: 'chapeau' }, 'De mémoire, avant la nouveauté.'), ligneDuree(),
       h('ul', { class: 'liste-sobre' }, dues.length ? h('li', {}, h('strong', {}, String(dues.length)), ` carte${dues.length > 1 ? 's' : ''} à revoir aujourd'hui`) : null,
-        nq ? h('li', {}, h('strong', {}, String(nq)), ` question${nq > 1 ? 's' : ''} sur la séance d'avant`) : null),
+        nq ? h('li', {}, h('strong', {}, String(nq)), ` question${nq > 1 ? 's' : ''} sur ce que vous avez déjà appris`) : null),
       pied(h('button', { class: 'principal large', onclick: () => (dues.length ? revision(dues, questions, { entete: compteur('Rappel') }) : questions()) }, 'Commencer')));
   };
-  // 2. Objectif : ce que l'on saura faire, puis une devinette avant la leçon (une erreur ici ne compte pas)
+  // 2. Objectif : ce que l'on saura faire, puis la leçon tout de suite (MAD-017 : aucune question sur ce qui n'est pas encore expliqué)
   const objectif = () => {
     noter('objectif');
     if (!s.objectif) return comprendre();
-    const devinette = () => {
-      const zone = h('div', { class: 'reponses' });
-      afficher(etapeHaut('Objectif', null, 1 / POIDS['Leçon'], objectif), h('div', { class: 'surtitre' }, 'Devinez avant d’apprendre'),
-        h('h2', { class: 'consigne' }, ...mixte(s.devinette.consigne)), enonce(s.devinette), zone);
-      RENDUS[s.devinette.forme](s.devinette, () => comprendre(), zone);
-    };
     afficher(etapeHaut('Objectif'), titreSeance(),
       h('div', { class: 'bloc objectif' }, h('div', { class: 'surtitre' }, 'À la fin, vous saurez'),
         h('ul', {}, s.objectif.map((o) => h('li', {}, ...mixte(o))))),
-      pied(h('button', { class: 'principal large', onclick: s.devinette ? devinette : () => comprendre() }, 'Commencer la leçon')));
+      pied(h('button', { class: 'principal large', onclick: () => comprendre() }, 'Commencer la leçon')));
   };
   // 3. Comprendre : une idée par écran ; chaque « verif » a le sien et ne laisse continuer qu'après la réponse
   let premier = null, aRetenir = false, lignes = []; // premier locuteur d'un dialogue ; encadré après « En résumé » / « À retenir » ; répliques du dialogue en cours
@@ -1776,8 +1796,8 @@ async function lancerSeance(id) {
         h('p', { class: 'petit' }, h('a', { href: `#/seance/${x.id}` }, 'Refaire cette séance'))))),
       pied(h('button', { class: 'principal large', onclick: s.exercices.length ? entrainer : verifier }, s.exercices.length ? 'Passer aux exercices' : 'Commencer le test')));
   };
-  // Exemples corrigés : trois applications par notion (direct, variation, contraste), une par écran : on cherche, puis on dévoile
-  // le raisonnement. L'arabe n'est montré d'abord que s'il est l'énoncé ; s'il est la réponse, il vient avec la correction.
+  // Exemples corrigés : trois applications par notion (direct, variation, contraste), une par écran. Le premier de chaque notion est
+  // montré entièrement résolu (MAD-017) ; pour les suivants, on cherche, puis on dévoile le raisonnement. L'arabe n'est montré d'abord que s'il est l'énoncé ; s'il est la réponse, il vient avec la correction.
   const estEnonce = (x) => s.type === 'lecture' || /^Comparez/.test(x.consigne) || x.consigne.includes(x.ar.replace(/[.؟]$/, ''));
   const exemples = () => {
     const contenus = [], premiers = tentative()?.etape === 'exemples' ? Math.min(tentative().pos || 0, listeEx.length) : 0;
@@ -1785,14 +1805,15 @@ async function lancerSeance(id) {
       const x = listeEx[i];
       if (!x) return [h('div', { class: 'carte-pause' }, h('div', { class: 'pause-icone' }, icone('ampoule')), h('h1', {}, 'À vous de pratiquer'), h('p', {}, 'Vous avez vu comment raisonner. Les exercices vous donnent la main.')),
         ...pointArret('exemples', entrainer, 'entrainer', 'Passer aux exercices')];
-      const arabe = h('div', { class: `phrase-ar${/\s/.test(x.ar) ? ' longue' : ''}` }, arP(x.ar, 'grand'), ' ', boutonSon(x.ar), boutonLent(x.ar)), enonce = estEnonce(x);
-      const corr = h('div', { class: 'raisonnement', hidden: true, tabindex: -1, 'aria-label': 'Correction expliquée' }, enonce ? null : arabe,
+      const arabe = h('div', { class: `phrase-ar${/\s/.test(x.ar) ? ' longue' : ''}` }, arP(x.ar, 'grand'), ' ', boutonSon(x.ar), boutonLent(x.ar)), enonce = estEnonce(x), resolu = x.sorte === 'direct';
+      const corr = h('div', { class: 'raisonnement', hidden: !resolu, tabindex: -1, 'aria-label': 'Correction expliquée' }, enonce ? null : arabe,
         R().translit ? h('div', { class: 'translit' }, L.translitterer(x.ar)) : null, h('div', { class: 'fr doux' }, ...mixte(x.fr)),
         h('ol', {}, x.raisonnement.map((t) => h('li', {}, ...mixte(t)))),
         x.contraste ? h('div', { class: 'contraste' }, h('span', { class: 'doux petit' }, 'À comparer : '), arP(x.contraste.ar), ' ', boutonSon(x.contraste.ar), h('span', { class: 'doux' }, ' ', ...mixte(x.contraste.fr))) : null);
-      const cherche = h('p', { class: 'doux', 'data-p04': '' }, 'Cherchez d’abord dans votre tête. Rien n’est noté ici.');
+      const cherche = h('p', { class: 'doux', 'data-p04': '' }, resolu ? 'Exemple résolu : suivez le raisonnement.' : 'Cherchez d’abord dans votre tête. Rien n’est noté ici.');
+      const continuer = () => h('button', { class: 'principal large', 'data-continuer': '', onclick: () => aller(i + 1) }, 'Continuer');
       const bas = pied(h('button', { type: 'button', class: 'lien', 'data-passer': 'exemples', onclick: () => aller(listeEx.length) }, 'Tout passer'),
-        h('button', { class: 'principal large', 'data-voir': x.id, onclick: () => { corr.hidden = false; cherche.remove(); bas.replaceChildren(h('button', { class: 'principal large', 'data-continuer': '', onclick: () => aller(i + 1) }, 'Continuer')); focaliser(corr); } }, 'Voir la réponse'));
+        resolu ? continuer() : h('button', { class: 'principal large', 'data-voir': x.id, onclick: () => { corr.hidden = false; cherche.remove(); bas.replaceChildren(continuer()); focaliser(corr); } }, 'Voir la réponse'));
       return [h('article', { class: 'ecran exemple-corrige', 'data-exemple': x.id, 'data-sorte': x.sorte },
         h('p', { class: 'notion' }, ...mixte(x.notion)), h('h2', { class: 'consigne' }, ...mixte(x.consigne)),
         x.img ? vignette(x.img, 'img') : null, enonce ? arabe : null, cherche, corr), bas];
@@ -1807,14 +1828,21 @@ async function lancerSeance(id) {
   const aToi = (a, n) => ({ ...a, consigne: a.consigne, indice: undefined, rappel: undefined, _indice: a.indice, _rappel: a.rappel,
     explication: a.correction, corrige: a.correction, _aToi: n, inedite: undefined });
   // 4. S'entraîner : du plus facile (reconnaître) au plus difficile (produire), avec des notions anciennes mêlées
-  // Exercices déjà mêlés à cette séance (P-03) : le parcours approfondi ne les redonne pas.
-  const meles = new Set();
-  // Items des séances données (déjà vues), comptés pour elles comme dans une révision ; jamais pour la validation de celle-ci.
-  const anciensDe = async (avant) => (await Promise.all(avant.map((x) => chargerJson(`content/fr/seances/${x.id}.json`))))
-    .flatMap((x) => x.exercices.flatMap((e) => e.items.filter((it) => !AUTO_EVALUES.includes(e.forme) && !it.audio && !meles.has(it.id))
-      .map((it) => ({ forme: e.forme, consigne: e.consigne, ...it, _type: x.type, _seance: x.id, _central: x.competence || null, _comps: x.competences, _conseils: x.conseils, ancien: true, _mele: true }))));
+  // Exercices déjà mêlés à cette séance (P-03) ou posés au Rappel : ils ne sont pas redonnés.
+  const meles = new Set((s.rappel || []).filter((x) => x._mele).map((x) => x.id));
+  const anciensDe = async (avant) => (await itemsAnciens(avant)).filter((it) => !meles.has(it.id));
+  // Jour 2 d'une séance en deux jours (MAD-017) : les cartes du jour et les vérifications de la leçon, de mémoire, avant les exercices.
+  const rappelJour2 = () => {
+    const questions = contenu.filter((b) => b.t === 'verif').map((b) => ({ ...b, ancien: true, _mele: true, _seance: s.id, _central: s.competence || null, _conseils: s.conseils }));
+    const suite = () => { noter('entrainer', { jour2: true }); entrainer(); };
+    const verifs = () => suiteItems(questions, compteur('Rappel'), suite);
+    afficher(etapeHaut('Rappel'), h('h1', { 'data-jour2': '' }, 'Jour 2'), h('p', { class: 'chapeau' }, 'D’abord, retrouvez de mémoire ce que vous avez appris au jour 1. Les exercices viennent juste après.'),
+      pied(h('button', { class: 'principal large', onclick: () => (dues.length ? revision(dues, verifs, { entete: compteur('Rappel') }) : verifs()) }, 'Commencer')));
+  };
   const entrainer = async () => {
     noter('entrainer');
+    const t = tentative();
+    if (t.finJour1 && t.finJour1 < L.aujourdhui() && !t.jour2) return rappelJour2();
     const propres = [...s.exercices.flatMap((e) => e.items.map((it) => ({ forme: e.forme, consigne: e.consigne, ...it }))),
       ...(s.a_toi ? [aToi(s.a_toi, 1), ...(s.a_toi.inedite ? [aToi(s.a_toi.inedite, 2)] : [])] : [])];
     // P-03 (lot 4.3) : environ 1 item sur 5 vient des séances du même module déjà faites (notions vues : rien d'inédit).

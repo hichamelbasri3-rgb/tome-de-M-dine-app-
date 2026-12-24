@@ -169,65 +169,6 @@
   ],
   "exercices": [
     {
-      "forme": "qcm",
-      "consigne": "Choisissez la bonne lettre.",
-      "items": [
-        {
-          "consigne": "Quelle lettre a un point à l'intérieur de sa courbe ?",
-          "choix": [
-            "ج",
-            "ح",
-            "خ"
-          ],
-          "rep": 0,
-          "corrige": "ج : un point à l’intérieur de la courbe. Ne confondez pas : ح n'a aucun point ; خ a un point au-dessus de la courbe.",
-          "mot": "ج",
-          "id": "A-004.e0.1",
-          "comp": "A004.lettres"
-        },
-        {
-          "consigne": "Quelle lettre n'a pas de point ?",
-          "choix": [
-            "ح",
-            "خ",
-            "ج"
-          ],
-          "rep": 0,
-          "corrige": "ح : aucun point. Ne confondez pas : خ a un point au-dessus de la courbe ; ج a un point à l'intérieur de la courbe.",
-          "mot": "ح",
-          "id": "A-004.e0.2",
-          "comp": "A004.lettres"
-        },
-        {
-          "consigne": "Quelle lettre a un son rauque et soufflé, l'air frottant au fond du palais ?",
-          "choix": [
-            "خ",
-            "ح",
-            "ج"
-          ],
-          "rep": 0,
-          "corrige": "خ : un point au-dessus de la courbe. Ne confondez pas : ح n'a aucun point ; ج a un point à l'intérieur de la courbe.",
-          "mot": "خ",
-          "id": "A-004.e0.3",
-          "comp": "A004.lettres"
-        },
-        {
-          "consigne": "Par quelle lettre commence ce mot ?",
-          "ar": "جَمَلٌ",
-          "choix": [
-            "ج",
-            "خ",
-            "ح"
-          ],
-          "rep": 0,
-          "corrige": "جَمَلٌ commence par ج : un point à l'intérieur. خ a son point au-dessus ; ح n'en a pas.",
-          "mot": "ج",
-          "id": "A-004.e0.4",
-          "comp": "A004.lettres"
-        }
-      ]
-    },
-    {
       "forme": "ecoute",
       "consigne": "Écoute guidée : ح se souffle sans raclement, خ frotte au fond de la bouche. Écoutez la syllabe, puis choisissez.",
       "items": [
@@ -532,6 +473,65 @@
     },
     {
       "forme": "qcm",
+      "consigne": "Choisissez la bonne lettre.",
+      "items": [
+        {
+          "consigne": "Quelle lettre a un point à l'intérieur de sa courbe ?",
+          "choix": [
+            "ج",
+            "ح",
+            "خ"
+          ],
+          "rep": 0,
+          "corrige": "ج : un point à l’intérieur de la courbe. Ne confondez pas : ح n'a aucun point ; خ a un point au-dessus de la courbe.",
+          "mot": "ج",
+          "id": "A-004.e0.1",
+          "comp": "A004.lettres"
+        },
+        {
+          "consigne": "Quelle lettre n'a pas de point ?",
+          "choix": [
+            "ح",
+            "خ",
+            "ج"
+          ],
+          "rep": 0,
+          "corrige": "ح : aucun point. Ne confondez pas : خ a un point au-dessus de la courbe ; ج a un point à l'intérieur de la courbe.",
+          "mot": "ح",
+          "id": "A-004.e0.2",
+          "comp": "A004.lettres"
+        },
+        {
+          "consigne": "Quelle lettre a un son rauque et soufflé, l'air frottant au fond du palais ?",
+          "choix": [
+            "خ",
+            "ح",
+            "ج"
+          ],
+          "rep": 0,
+          "corrige": "خ : un point au-dessus de la courbe. Ne confondez pas : ح n'a aucun point ; ج a un point à l'intérieur de la courbe.",
+          "mot": "خ",
+          "id": "A-004.e0.3",
+          "comp": "A004.lettres"
+        },
+        {
+          "consigne": "Par quelle lettre commence ce mot ?",
+          "ar": "جَمَلٌ",
+          "choix": [
+            "ج",
+            "خ",
+            "ح"
+          ],
+          "rep": 0,
+          "corrige": "جَمَلٌ commence par ج : un point à l'intérieur. خ a son point au-dessus ; ح n'en a pas.",
+          "mot": "ج",
+          "id": "A-004.e0.4",
+          "comp": "A004.lettres"
+        }
+      ]
+    },
+    {
+      "forme": "qcm",
       "consigne": "Le tanwine.",
       "items": [
         {
@@ -602,6 +602,27 @@
       ]
     },
     {
+      "forme": "ecrire",
+      "consigne": "Dictée de syllabe : écoutez, puis écrivez la lettre et sa voyelle.",
+      "items": [
+        {
+          "id": "A-004.e8.1",
+          "audio": "خِ",
+          "rep": "خِ",
+          "mode": "vocalisation",
+          "pieges": [
+            "ح",
+            "ج",
+            "َ",
+            "ُ"
+          ],
+          "comp": "A004.ecoute",
+          "fr": "une syllabe (lettre + voyelle)",
+          "corrige": "خِ : le frottement donne خ (point au-dessus) ; la voyelle i est une kasra, sous la lettre."
+        }
+      ]
+    },
+    {
       "forme": "libre",
       "consigne": "Dictée : écoutez le mot et écrivez-le.",
       "items": [
@@ -620,27 +641,6 @@
           "id": "A-004.e5.2",
           "comp": "A004.ecoute",
           "explication": "تَحْتَ : تَ + حْ + تَ. Au milieu, ḥāʾ est un souffle sans raclement : ح, sans point, avec soukoun. Le mot commence et finit par تَ."
-        }
-      ]
-    },
-    {
-      "forme": "ecrire",
-      "consigne": "Dictée de syllabe : écoutez, puis écrivez la lettre et sa voyelle.",
-      "items": [
-        {
-          "id": "A-004.e8.1",
-          "audio": "خِ",
-          "rep": "خِ",
-          "mode": "vocalisation",
-          "pieges": [
-            "ح",
-            "ج",
-            "َ",
-            "ُ"
-          ],
-          "comp": "A004.ecoute",
-          "fr": "une syllabe (lettre + voyelle)",
-          "corrige": "خِ : le frottement donne خ (point au-dessus) ; la voyelle i est une kasra, sous la lettre."
         }
       ]
     }
@@ -786,20 +786,6 @@
     "distinguer à l'oreille le souffle de ح et le son rauque de خ",
     "lire la fin d'un nom qui porte le tanwine"
   ],
-  "devinette": {
-    "forme": "qcm",
-    "id": "A-004.d",
-    "comp": "A004.signe",
-    "consigne": "Regardez la fin de جَمَلٌ « un chameau » : la voyelle y est écrite deux fois. À votre avis, comment se lit cette fin ? Rien n'est compté.",
-    "choix": [
-      "-un : la voyelle, puis un son n",
-      "-ū : un u long",
-      "-u : un u bref"
-    ],
-    "rep": 0,
-    "corrige": "On lit -un : جَمَلٌ = jamalun. C'est le tanwine, présenté dans la leçon.",
-    "ar": "جَمَلٌ"
-  },
   "retenir": [
     "Même corps : ج a un point dedans, ح n'a pas de point, خ a un point dessus.",
     "Tanwine : ـٌ = -un, ـٍ = -in, ـً = -an (souvent suivi d'un alif : شُكْرًا)."

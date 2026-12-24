@@ -56,20 +56,6 @@
     "connaître 12 adjectifs courants, dont 5 paires de contraires",
     "relier deux phrases avec وَ « et »"
   ],
-  "devinette": {
-    "forme": "qcm",
-    "consigne": "Voici بَابٌ « une porte ». À votre avis, comment dit-on « la porte » ? Vous n'avez pas encore vu la leçon : l'erreur ne compte pas.",
-    "img": "🚪",
-    "choix": [
-      "الْبَابُ",
-      "بَابٌ",
-      "الْبَابٌ"
-    ],
-    "rep": 0,
-    "corrige": "On attache الْـ au nom, et le tanwine disparaît : بَابٌ → الْبَابُ. La leçon va vous le montrer.",
-    "id": "B-006.d",
-    "comp": "B006.article.tanwine"
-  },
   "mots": [
     {
       "ar": "جَدِيدٌ",
@@ -348,6 +334,134 @@
   ],
   "exercices": [
     {
+      "forme": "qcm",
+      "consigne": "Voici بَابٌ « une porte ». Comment dit-on « la porte » ?",
+      "items": [
+        {
+          "choix": [
+            "الْبَابُ",
+            "بَابٌ",
+            "الْبَابٌ"
+          ],
+          "rep": 0,
+          "id": "B-006.e10.1",
+          "comp": "B006.article.tanwine",
+          "corrige": "On ajoute الْـ au début et le tanwine disparaît : بَابٌ devient الْبَابُ."
+        }
+      ]
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Choisissez le contraire.",
+      "items": [
+        {
+          "ar": "كَبِيرٌ",
+          "choix": [
+            "صَغِيرٌ",
+            "جَدِيدٌ",
+            "نَظِيفٌ"
+          ],
+          "rep": 0,
+          "corrige": "كَبِيرٌ (grand) a pour contraire صَغِيرٌ (petit). جَدِيدٌ (neuf) et نَظِيفٌ (propre) parlent d'autre chose.",
+          "mot": "صَغِيرٌ",
+          "id": "B-006.e2.1",
+          "comp": "B006.vocabulaire"
+        },
+        {
+          "ar": "حَارٌّ",
+          "choix": [
+            "مَكْسُورٌ",
+            "بَارِدٌ",
+            "قَدِيمٌ"
+          ],
+          "rep": 1,
+          "corrige": "حَارٌّ (chaud) a pour contraire بَارِدٌ (froid). مَكْسُورٌ (cassé) et قَدِيمٌ (ancien) ne parlent pas de température.",
+          "mot": "بَارِدٌ",
+          "id": "B-006.e2.2",
+          "comp": "B006.vocabulaire"
+        },
+        {
+          "ar": "جَالِسٌ",
+          "choix": [
+            "وَاقِفٌ",
+            "مَفْتُوحٌ",
+            "وَسِخٌ"
+          ],
+          "rep": 0,
+          "corrige": "جَالِسٌ (assis) a pour contraire وَاقِفٌ (debout). مَفْتُوحٌ (ouvert) et وَسِخٌ (sale) parlent d'autre chose.",
+          "mot": "وَاقِفٌ",
+          "id": "B-006.e2.3",
+          "comp": "B006.vocabulaire"
+        },
+        {
+          "consigne": "Notion déjà vue : quelle question pose-t-on pour une personne ?",
+          "choix": [
+            "مَنْ هَٰذَا؟",
+            "مَا هَٰذَا؟",
+            "هَٰذَا مَنْ؟"
+          ],
+          "rep": 0,
+          "corrige": "Pour une personne, مَنْ : مَنْ هَٰذَا؟ « Qui est-ce ? »",
+          "mot": "مَنْ",
+          "ancien": true,
+          "id": "B-006.e2.4",
+          "comp": "B006.ancien"
+        },
+        {
+          "ar": "قَدِيمٌ",
+          "choix": [
+            "جَدِيدٌ",
+            "كَبِيرٌ",
+            "بَارِدٌ"
+          ],
+          "rep": 0,
+          "corrige": "قَدِيمٌ (ancien) a pour contraire جَدِيدٌ (neuf). كَبِيرٌ (grand) et بَارِدٌ (froid) parlent d'autre chose.",
+          "mot": "جَدِيدٌ",
+          "id": "B-006.e2.5",
+          "comp": "B006.vocabulaire"
+        }
+      ]
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Notion déjà vue : quelle phrase répond à la question ?",
+      "items": [
+        {
+          "img": "🔑",
+          "ar": "مَا هَٰذَا؟",
+          "choix": [
+            "هَٰذَا مِفْتَاحٌ.",
+            "الْمِفْتَاحُ جَدِيدٌ.",
+            "هَٰذَا قَلَمٌ."
+          ],
+          "rep": 0,
+          "corrige": "On demande ce qu'est la chose : هَٰذَا مِفْتَاحٌ. (« C'est une clé. »). الْمِفْتَاحُ جَدِيدٌ dit comment elle est.",
+          "mot": "مِفْتَاحٌ",
+          "ancien": true,
+          "id": "B-006.e3.1",
+          "comp": "B006.ancien"
+        }
+      ]
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Comment se lit ce mot ?",
+      "items": [
+        {
+          "ar": "وَالْبَيْتُ",
+          "choix": [
+            "wa-l-baytu",
+            "wa-al-baytun",
+            "wal-baytan"
+          ],
+          "rep": 0,
+          "corrige": "Après وَ, le a de l'article ne se prononce pas, et il n'y a pas de tanwine : wa-l-baytu.",
+          "id": "B-006.e5.1",
+          "comp": "B006.wa"
+        }
+      ]
+    },
+    {
       "forme": "relier",
       "consigne": "Reliez chaque adjectif à son sens : touchez un mot, puis sa traduction.",
       "items": [
@@ -457,99 +571,6 @@
       ]
     },
     {
-      "forme": "qcm",
-      "consigne": "Choisissez le contraire.",
-      "items": [
-        {
-          "ar": "كَبِيرٌ",
-          "choix": [
-            "صَغِيرٌ",
-            "جَدِيدٌ",
-            "نَظِيفٌ"
-          ],
-          "rep": 0,
-          "corrige": "كَبِيرٌ (grand) a pour contraire صَغِيرٌ (petit). جَدِيدٌ (neuf) et نَظِيفٌ (propre) parlent d'autre chose.",
-          "mot": "صَغِيرٌ",
-          "id": "B-006.e2.1",
-          "comp": "B006.vocabulaire"
-        },
-        {
-          "ar": "حَارٌّ",
-          "choix": [
-            "مَكْسُورٌ",
-            "بَارِدٌ",
-            "قَدِيمٌ"
-          ],
-          "rep": 1,
-          "corrige": "حَارٌّ (chaud) a pour contraire بَارِدٌ (froid). مَكْسُورٌ (cassé) et قَدِيمٌ (ancien) ne parlent pas de température.",
-          "mot": "بَارِدٌ",
-          "id": "B-006.e2.2",
-          "comp": "B006.vocabulaire"
-        },
-        {
-          "ar": "جَالِسٌ",
-          "choix": [
-            "وَاقِفٌ",
-            "مَفْتُوحٌ",
-            "وَسِخٌ"
-          ],
-          "rep": 0,
-          "corrige": "جَالِسٌ (assis) a pour contraire وَاقِفٌ (debout). مَفْتُوحٌ (ouvert) et وَسِخٌ (sale) parlent d'autre chose.",
-          "mot": "وَاقِفٌ",
-          "id": "B-006.e2.3",
-          "comp": "B006.vocabulaire"
-        },
-        {
-          "consigne": "Notion déjà vue : quelle question pose-t-on pour une personne ?",
-          "choix": [
-            "مَنْ هَٰذَا؟",
-            "مَا هَٰذَا؟",
-            "هَٰذَا مَنْ؟"
-          ],
-          "rep": 0,
-          "corrige": "Pour une personne, مَنْ : مَنْ هَٰذَا؟ « Qui est-ce ? »",
-          "mot": "مَنْ",
-          "ancien": true,
-          "id": "B-006.e2.4",
-          "comp": "B006.ancien"
-        },
-        {
-          "ar": "قَدِيمٌ",
-          "choix": [
-            "جَدِيدٌ",
-            "كَبِيرٌ",
-            "بَارِدٌ"
-          ],
-          "rep": 0,
-          "corrige": "قَدِيمٌ (ancien) a pour contraire جَدِيدٌ (neuf). كَبِيرٌ (grand) et بَارِدٌ (froid) parlent d'autre chose.",
-          "mot": "جَدِيدٌ",
-          "id": "B-006.e2.5",
-          "comp": "B006.vocabulaire"
-        }
-      ]
-    },
-    {
-      "forme": "qcm",
-      "consigne": "Notion déjà vue : quelle phrase répond à la question ?",
-      "items": [
-        {
-          "img": "🔑",
-          "ar": "مَا هَٰذَا؟",
-          "choix": [
-            "هَٰذَا مِفْتَاحٌ.",
-            "الْمِفْتَاحُ جَدِيدٌ.",
-            "هَٰذَا قَلَمٌ."
-          ],
-          "rep": 0,
-          "corrige": "On demande ce qu'est la chose : هَٰذَا مِفْتَاحٌ. (« C'est une clé. »). الْمِفْتَاحُ جَدِيدٌ dit comment elle est.",
-          "mot": "مِفْتَاحٌ",
-          "ancien": true,
-          "id": "B-006.e3.1",
-          "comp": "B006.ancien"
-        }
-      ]
-    },
-    {
       "forme": "completer",
       "consigne": "Choisissez le mot qui convient.",
       "items": [
@@ -613,24 +634,6 @@
       ]
     },
     {
-      "forme": "qcm",
-      "consigne": "Comment se lit ce mot ?",
-      "items": [
-        {
-          "ar": "وَالْبَيْتُ",
-          "choix": [
-            "wa-l-baytu",
-            "wa-al-baytun",
-            "wal-baytan"
-          ],
-          "rep": 0,
-          "corrige": "Après وَ, le a de l'article ne se prononce pas, et il n'y a pas de tanwine : wa-l-baytu.",
-          "id": "B-006.e5.1",
-          "comp": "B006.wa"
-        }
-      ]
-    },
-    {
       "forme": "erreur",
       "consigne": "Une erreur s'est glissée : touchez le mot faux, puis choisissez la correction.",
       "items": [
@@ -674,28 +677,6 @@
       ]
     },
     {
-      "forme": "ecrire",
-      "consigne": "Écrivez l'adjectif en arabe : touchez les lettres dans l'ordre.",
-      "items": [
-        {
-          "fr": "froid",
-          "rep": "بَارِدٌ",
-          "corrige": "بَارِدٌ (bāridun, froid) : ب, ا, ر, د. Le a long après ب s'écrit avec ا.",
-          "mot": "بَارِدٌ",
-          "id": "B-006.e7.1",
-          "comp": "B006.vocabulaire"
-        },
-        {
-          "fr": "neuf, nouveau",
-          "rep": "جَدِيدٌ",
-          "corrige": "جَدِيدٌ (jadīdun, neuf) : ج, د, ي, د. Le i long s'écrit avec ي.",
-          "mot": "جَدِيدٌ",
-          "id": "B-006.e7.2",
-          "comp": "B006.vocabulaire"
-        }
-      ]
-    },
-    {
       "forme": "ordre",
       "consigne": "Touchez les mots dans le bon ordre pour former la phrase.",
       "items": [
@@ -722,6 +703,28 @@
           "corrige": "الْخُبْزُ حَارٌّ وَاللَّبَنُ بَارِدٌ. Chaque phrase commence par ce dont on parle (avec الْـ), puis l'information (sans الْـ) ; وَ relie les deux phrases.",
           "id": "B-006.e8.2",
           "comp": "B006.wa"
+        }
+      ]
+    },
+    {
+      "forme": "ecrire",
+      "consigne": "Écrivez l'adjectif en arabe : touchez les lettres dans l'ordre.",
+      "items": [
+        {
+          "fr": "froid",
+          "rep": "بَارِدٌ",
+          "corrige": "بَارِدٌ (bāridun, froid) : ب, ا, ر, د. Le a long après ب s'écrit avec ا.",
+          "mot": "بَارِدٌ",
+          "id": "B-006.e7.1",
+          "comp": "B006.vocabulaire"
+        },
+        {
+          "fr": "neuf, nouveau",
+          "rep": "جَدِيدٌ",
+          "corrige": "جَدِيدٌ (jadīdun, neuf) : ج, د, ي, د. Le i long s'écrit avec ي.",
+          "mot": "جَدِيدٌ",
+          "id": "B-006.e7.2",
+          "comp": "B006.vocabulaire"
         }
       ]
     },
@@ -772,15 +775,6 @@
   ],
   "quiz": [
     {
-      "forme": "ecrire",
-      "consigne": "Mettez l'article à قِطٌّ « un chat » : touchez les lettres dans l'ordre.",
-      "fr": "« le chat »",
-      "rep": "الْقِطُّ",
-      "corrige": "الْقِطُّ (al-qiṭṭu) : l'article, et plus de tanwine.",
-      "id": "B-006.q1",
-      "comp": "B006.article.tanwine"
-    },
-    {
       "forme": "qcm",
       "consigne": "Que veut dire cette phrase ?",
       "ar": "الْحِصَانُ كَبِيرٌ.",
@@ -794,6 +788,15 @@
       "mot": "كَبِيرٌ",
       "id": "B-006.q2",
       "comp": "B006.phrase.nominale"
+    },
+    {
+      "forme": "ecrire",
+      "consigne": "Mettez l'article à قِطٌّ « un chat » : touchez les lettres dans l'ordre.",
+      "fr": "« le chat »",
+      "rep": "الْقِطُّ",
+      "corrige": "الْقِطُّ (al-qiṭṭu) : l'article, et plus de tanwine.",
+      "id": "B-006.q1",
+      "comp": "B006.article.tanwine"
     },
     {
       "forme": "qcm",
@@ -1179,5 +1182,6 @@
     "B006.vocabulaire": "Apprenez les adjectifs par paires de contraires : grand et petit, chaud et froid.",
     "B006.wa": "وَ se colle au mot qui le suit. Devant l'article, on ne prononce plus le a : wa-l-.",
     "B006.ancien": "Revoyez هَٰذَا, ذَٰلِكَ et les questions مَا et مَنْ : séances 16 à 18."
-  }
+  },
+  "jours": 2
 }

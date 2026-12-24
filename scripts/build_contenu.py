@@ -19,7 +19,7 @@ Contrôles :
 - séances d'écriture (module A) : une carte peut être une lettre (cat « lettre ») ; syllabes d'au plus 2 lettres
   y sont admises sans être des mots du relevé ; partout, une lettre seule est admise (et peut rester sans voyelle) ;
 - parties facultatives de la séance en 6 étapes : rappel (questions sur la séance d'avant), objectif (1 à 4 phrases),
-  devinette (une question avant la leçon), retenir (1 à 3 points), regles (cartes de règles {q, r}),
+  retenir (1 à 3 points), regles (cartes de règles {q, r}),
   questions (5 questions fréquentes {q, r}, réponse dépliable en fin de leçon).
 - aucune référence de verset (mots « verset », « sourate », آية, سورة) dans une séance ni dans alphabet.json (décision du 5 décembre 2026).
 Le contrôle ne peut pas vérifier qu'aucune phrase n'est recopiée d'un livre : cela reste une relecture humaine.
@@ -165,11 +165,14 @@ def base(mot):
 
 
 PRODUCTION = {"ecrire", "ordre"}
+# Reconnaître (rang 1), associer, compléter, reconstruire, écrire avec les lettres proposées, écrire seul (MAD-017).
+GUIDAGE = {"rapide": 0, "vf": 1, "ecoute": 1, "qcm": 1, "relier": 3, "tri": 3, "completer": 4, "ordre": 5, "erreur": 5,
+           "ecrire": 6, "libre": 7, "oral": 7, "redaction": 8}
 # V2, lot 3 : plus d'exemption par numéro. Toute leçon suit le socle commun, puis le profil de son type.
 # Une règle assouplie dans un profil ou une exception dit pourquoi, et par quel contrôle elle est remplacée.
 PROFILS = {
     "ecriture": {"exiges": {"libre"}, "rappel": False, "b": False,
-                 "note": "Rappel facultatif : en module A, le rappel est fait par les cartes des lettres du jour (étape Rappel) ; "
+                 "note": "Rappel facultatif dans le fichier : l'appli pose 3 questions des séances d'avant (rappelAncien, MAD-017) ; "
                          "la première séance n'a rien à revoir. Contrôle de remplacement : copie ou dictée (libre) exigée."},
     "grammaire": {"exiges": {"tri", "erreur", "ecrire"}, "rappel": True, "b": True},
     # MAD-013 : plus de dictée de phrase exigée (une phrase n'a plus de son, décision du 17 décembre 2026) ;
@@ -219,8 +222,14 @@ def controler_profil(s, sid, problemes):
             if s.get(cle): p("une révision n'a pas de « %s » propre : elle est composée à partir des séances" % cle)
         return
     prof = PROFILS[s["type"]]
-    for cle in ("objectif", "devinette", "retenir"):
+    for cle in ("objectif", "retenir"):
         if not s.get(cle): p("« %s » manquant (séance en 6 étapes)" % cle)
+    # MAD-017 : on explique avant d'interroger, on va du plus guidé au plus autonome, on coupe au-delà de 30 min.
+    if "devinette" in s: p("question posée avant la leçon : à placer après l'explication")
+    rangs = [GUIDAGE[e["forme"]] for e in s.get("exercices", []) if e.get("forme") in GUIDAGE]
+    if rangs != sorted(rangs): p("exercices à ranger du plus guidé au plus autonome")
+    if s.get("quiz") and GUIDAGE.get(s["quiz"][0]["forme"], 0) >= 5: p("le quiz commence par une question à écrire")
+    if (duree.estimer(s)["Séance"] > 30) != (s.get("jours") == 2): p("deux jours si, et seulement si, la séance dépasse 30 min (estimées)")
     if len(s.get("questions", [])) != 5: p("5 questions fréquentes attendues")
     nv = sum(b.get("t") == "verif" for b in s.get("contenu", []))
     if not 1 <= nv <= 3: p("%d vérification(s) dans la leçon : une par partie, 3 parties au plus" % nv)
@@ -461,7 +470,7 @@ def main():
         # Cahier du 6 décembre 2026 : chaque question évaluée porte un identifiant stable et unique (<séance>.q1, .e0.1…),
         # et sa compétence (« comp ») est déclarée dans « competences » ; réponse libre : mode, variantes et critères valides.
         evalues = [*s.get("quiz", []), *[i for e in s.get("exercices", []) for i in e.get("items", [])], *s.get("rappel", []),
-                   *[b for b in s.get("contenu", []) if b.get("t") == "verif"], *([s["devinette"]] if s.get("devinette") else [])]
+                   *[b for b in s.get("contenu", []) if b.get("t") == "verif"]]
         vus_id = set()
         ordres = {id(i) for e in s.get("exercices", []) if e.get("forme") == "ordre" for i in e.get("items", [])} | {id(i) for i in s.get("quiz", []) if i.get("forme") == "ordre"}
         for it in evalues:
@@ -557,12 +566,6 @@ def main():
                 problemes.append("%s : question de rappel n°%d invalide" % (sid, i + 1))
             else:
                 controler_item(q, q["forme"], "%s rappel n°%d" % (sid, i + 1), problemes)
-        if "devinette" in s:
-            d = s["devinette"]
-            if d.get("forme") not in FORMES or not d.get("consigne"):
-                problemes.append("%s : devinette invalide" % sid)
-            else:
-                controler_item(d, d["forme"], "%s devinette" % sid, problemes)
         for cle, maxi in (("objectif", 4), ("retenir", 3)):
             if cle in s and not (1 <= len(s[cle]) <= maxi and all(isinstance(x, str) and x for x in s[cle])):
                 problemes.append("%s : « %s » doit compter 1 à %d phrases" % (sid, cle, maxi))
@@ -604,7 +607,7 @@ def main():
         for it in [x for x in ((s.get("a_toi") or {}), (s.get("a_toi") or {}).get("inedite") or {}) if x.get("pieges") and x.get("mots")]:
             if not connu("".join(it["mots"]), connus_s):
                 problemes.append("%s : mot à assembler inconnu du relevé : %s" % (sid, "".join(it["mots"])))
-        for texte in chaines({k: s[k] for k in ("titre_ar", "titre_fr", "mots", "glossaire", "contenu", "exercices", "quiz", "rappel", "objectif", "devinette", "retenir", "regles", "questions", "album", "exemples_corriges", "a_toi", "aides") if k in s}):
+        for texte in chaines({k: s[k] for k in ("titre_ar", "titre_fr", "mots", "glossaire", "contenu", "exercices", "quiz", "rappel", "objectif", "retenir", "regles", "questions", "album", "exemples_corriges", "a_toi", "aides") if k in s}):
             # Décision du 5 décembre 2026 : aucune référence de verset dans les séances.
             if verset(texte):
                 problemes.append("%s : référence de verset interdite : %s" % (sid, texte[:60]))
@@ -670,9 +673,9 @@ def main():
     # P03 (V4) : les exemples corrigés, « À vous de jouer » et les aides d'une leçon de module B n'emploient que des mots
     # déjà montrés ; P13 : l'album non plus. Module A : les mots sont montrés comme des formes (G1b).
     # MAD-001 F6 : seul compte ce qui vient AVANT à l'écran. Ordre d'une séance : Rappel, Leçon (titre, objectif,
-    # devinette, contenu, mots, glossaire, aides de la leçon), Exemples corrigés, Exercices puis « À vous de jouer »,
+    # contenu, mots, glossaire, aides de la leçon), Exemples corrigés, Exercices puis « À vous de jouer »,
     # Synthèse (album), Quiz. Une séance d'avant compte en entier.
-    ECRANS = (("lecon", ("titre_ar", "objectif", "devinette", "rappel", "mots", "glossaire", "contenu")),
+    ECRANS = (("lecon", ("titre_ar", "objectif", "rappel", "mots", "glossaire", "contenu")),
               ("exemples", ("exemples_corriges",)), ("exercices", ("exercices",)), ("a_toi", ("a_toi",)),
               ("album", ("album",)), ("quiz", ("quiz",)))
     def mots_de(s, cles):
@@ -729,7 +732,7 @@ def main():
             continue
         sens = {base(g["ar"]): g["fr"] for g in s.get("glossaire", [])}
         trouves = {}
-        for x in chaines({k: s[k] for k in ("album", "exemples_corriges", "contenu", "exercices", "quiz", "rappel", "devinette", "a_toi", "aides") if k in s}):
+        for x in chaines({k: s[k] for k in ("album", "exemples_corriges", "contenu", "exercices", "quiz", "rappel", "a_toi", "aides") if k in s}):
             for tk in tokens_arabes(x):
                 if niveau(tk) == "decouverte" and len(lettres_de(tk)) > 2 and tk not in morceaux(s):  # syllabe ou lettre : du son, pas de sens
                     fr = sens.get(base(tk)) or (mots.get(tk) or {}).get("fr")

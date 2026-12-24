@@ -166,6 +166,26 @@
       ]
     },
     {
+      "forme": "vf",
+      "consigne": "Le mot est-il bien écrit ?",
+      "items": [
+        {
+          "ar": "الْقِطَارُ",
+          "rep": true,
+          "corrige": "الْقِطَارُ est bien écrit : l'article, puis une seule damma à la fin.",
+          "id": "A-011.e2.1",
+          "comp": "A011.signe"
+        },
+        {
+          "ar": "الْقِطَارٌ",
+          "rep": false,
+          "corrige": "الْقِطَارٌ est mal écrit : après l'article, le tanwine tombe. On écrit الْقِطَارُ.",
+          "id": "A-011.e2.2",
+          "comp": "A011.signe"
+        }
+      ]
+    },
+    {
       "forme": "qcm",
       "consigne": "Choisissez la bonne réponse.",
       "items": [
@@ -217,26 +237,6 @@
           "rep": 0,
           "corrige": "الْوَرَقُ = le papier : وَرَقٌ (du papier) avec l'article.",
           "id": "A-011.e1.4",
-          "comp": "A011.signe"
-        }
-      ]
-    },
-    {
-      "forme": "vf",
-      "consigne": "Le mot est-il bien écrit ?",
-      "items": [
-        {
-          "ar": "الْقِطَارُ",
-          "rep": true,
-          "corrige": "الْقِطَارُ est bien écrit : l'article, puis une seule damma à la fin.",
-          "id": "A-011.e2.1",
-          "comp": "A011.signe"
-        },
-        {
-          "ar": "الْقِطَارٌ",
-          "rep": false,
-          "corrige": "الْقِطَارٌ est mal écrit : après l'article, le tanwine tombe. On écrit الْقِطَارُ.",
-          "id": "A-011.e2.2",
           "comp": "A011.signe"
         }
       ]
@@ -420,20 +420,6 @@
     "reconnaître ف et ق, en particulier à la fin du mot",
     "dire « le, la » en ajoutant l'article الْ devant un nom"
   ],
-  "devinette": {
-    "forme": "qcm",
-    "id": "A-011.d",
-    "comp": "A011.signe",
-    "consigne": "« Un stylo » se dit قَلَمٌ. À votre avis, que devient la fin du mot quand on ajoute « le » ? Rien n'est compté.",
-    "choix": [
-      "une seule voyelle : -u",
-      "le tanwine reste : -un",
-      "plus aucune voyelle"
-    ],
-    "rep": 0,
-    "corrige": "Le nom perd son tanwine : الْقَلَمُ « le stylo » finit par -u.",
-    "ar": "قَلَمٌ"
-  },
   "retenir": [
     "ف : un point dessus, queue plate à la fin. ق : deux points dessus, courbe profonde sous la ligne à la fin.",
     "Avec l'article الْ, le nom perd son tanwine : قَلَمٌ → الْقَلَمُ."

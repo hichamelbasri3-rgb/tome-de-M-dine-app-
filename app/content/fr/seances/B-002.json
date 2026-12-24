@@ -275,6 +275,128 @@
       ]
     },
     {
+      "forme": "qcm",
+      "consigne": "Lisez la phrase, puis choisissez l'image qui correspond.",
+      "items": [
+        {
+          "choix": [
+            "👦",
+            "👨",
+            "🧑‍⚕️"
+          ],
+          "rep": 0,
+          "corrige": "هَٰذَا وَلَدٌ = C'est un garçon.",
+          "mot": "وَلَدٌ",
+          "id": "B-002.e3.1",
+          "comp": "B002.ecoute",
+          "ar": "هَٰذَا وَلَدٌ."
+        },
+        {
+          "choix": [
+            "🫏",
+            "🐎",
+            "🐪"
+          ],
+          "rep": 0,
+          "corrige": "هَٰذَا حِمَارٌ = C'est un âne.",
+          "id": "B-002.e3.2",
+          "comp": "B002.ecoute",
+          "ar": "هَٰذَا حِمَارٌ."
+        },
+        {
+          "choix": [
+            "🧑‍⚕️",
+            "🧑‍🏫",
+            "🧑‍🎓"
+          ],
+          "rep": 0,
+          "corrige": "هَٰذَا طَبِيبٌ = C'est un médecin.",
+          "mot": "طَبِيبٌ",
+          "id": "B-002.e3.3",
+          "comp": "B002.ecoute",
+          "ar": "مَنْ هَٰذَا؟ هَٰذَا طَبِيبٌ."
+        }
+      ]
+    },
+    {
+      "forme": "tri",
+      "consigne": "Pour chaque mot, quelle question pose-t-on ?",
+      "items": [
+        {
+          "colonnes": [
+            "مَنْ هَٰذَا؟",
+            "مَا هَٰذَا؟"
+          ],
+          "elements": [
+            [
+              "رَجُلٌ",
+              0
+            ],
+            [
+              "طَبِيبٌ",
+              0
+            ],
+            [
+              "وَلَدٌ",
+              0
+            ],
+            [
+              "كَلْبٌ",
+              1
+            ],
+            [
+              "جَمَلٌ",
+              1
+            ],
+            [
+              "بَيْتٌ",
+              1
+            ]
+          ],
+          "corrige": "مَنْ pour une personne (رَجُلٌ, طَبِيبٌ, وَلَدٌ) ; مَا pour un animal ou une chose (كَلْبٌ, جَمَلٌ, بَيْتٌ).",
+          "id": "B-002.e2.1",
+          "comp": "B002.choix"
+        }
+      ]
+    },
+    {
+      "forme": "relier",
+      "consigne": "Reliez chaque mot arabe à son sens : touchez un mot, puis sa traduction.",
+      "items": [
+        {
+          "paires": [
+            [
+              "كَلْبٌ",
+              "un chien"
+            ],
+            [
+              "حِصَانٌ",
+              "un cheval"
+            ],
+            [
+              "جَمَلٌ",
+              "un chameau"
+            ],
+            [
+              "تَاجِرٌ",
+              "un commerçant"
+            ],
+            [
+              "طَالِبٌ",
+              "un étudiant"
+            ],
+            [
+              "رَجُلٌ",
+              "un homme"
+            ]
+          ],
+          "corrige": "كَلْبٌ chien · حِصَانٌ cheval · جَمَلٌ chameau · تَاجِرٌ commerçant · طَالِبٌ étudiant · رَجُلٌ homme.",
+          "id": "B-002.e6.1",
+          "comp": "B002.vocab"
+        }
+      ]
+    },
+    {
       "forme": "completer",
       "consigne": "Complétez avec مَا ou مَنْ.",
       "items": [
@@ -345,91 +467,6 @@
             "corrige": "Un enseignant est une personne : مَنْ هَٰذَا؟"
           },
           "comp": "B002.choix"
-        }
-      ]
-    },
-    {
-      "forme": "tri",
-      "consigne": "Pour chaque mot, quelle question pose-t-on ?",
-      "items": [
-        {
-          "colonnes": [
-            "مَنْ هَٰذَا؟",
-            "مَا هَٰذَا؟"
-          ],
-          "elements": [
-            [
-              "رَجُلٌ",
-              0
-            ],
-            [
-              "طَبِيبٌ",
-              0
-            ],
-            [
-              "وَلَدٌ",
-              0
-            ],
-            [
-              "كَلْبٌ",
-              1
-            ],
-            [
-              "جَمَلٌ",
-              1
-            ],
-            [
-              "بَيْتٌ",
-              1
-            ]
-          ],
-          "corrige": "مَنْ pour une personne (رَجُلٌ, طَبِيبٌ, وَلَدٌ) ; مَا pour un animal ou une chose (كَلْبٌ, جَمَلٌ, بَيْتٌ).",
-          "id": "B-002.e2.1",
-          "comp": "B002.choix"
-        }
-      ]
-    },
-    {
-      "forme": "qcm",
-      "consigne": "Lisez la phrase, puis choisissez l'image qui correspond.",
-      "items": [
-        {
-          "choix": [
-            "👦",
-            "👨",
-            "🧑‍⚕️"
-          ],
-          "rep": 0,
-          "corrige": "هَٰذَا وَلَدٌ = C'est un garçon.",
-          "mot": "وَلَدٌ",
-          "id": "B-002.e3.1",
-          "comp": "B002.ecoute",
-          "ar": "هَٰذَا وَلَدٌ."
-        },
-        {
-          "choix": [
-            "🫏",
-            "🐎",
-            "🐪"
-          ],
-          "rep": 0,
-          "corrige": "هَٰذَا حِمَارٌ = C'est un âne.",
-          "id": "B-002.e3.2",
-          "comp": "B002.ecoute",
-          "ar": "هَٰذَا حِمَارٌ."
-        },
-        {
-          "choix": [
-            "🧑‍⚕️",
-            "🧑‍🏫",
-            "🧑‍🎓"
-          ],
-          "rep": 0,
-          "corrige": "هَٰذَا طَبِيبٌ = C'est un médecin.",
-          "mot": "طَبِيبٌ",
-          "id": "B-002.e3.3",
-          "comp": "B002.ecoute",
-          "ar": "مَنْ هَٰذَا؟ هَٰذَا طَبِيبٌ."
         }
       ]
     },
@@ -513,43 +550,6 @@
           "corrige": "هَٰذَا رَجُلٌ وَهَٰذَا وَلَدٌ. : deux phrases reliées par وَ, collé au second هَٰذَا.",
           "id": "B-002.e5.3",
           "comp": "B002.wa"
-        }
-      ]
-    },
-    {
-      "forme": "relier",
-      "consigne": "Reliez chaque mot arabe à son sens : touchez un mot, puis sa traduction.",
-      "items": [
-        {
-          "paires": [
-            [
-              "كَلْبٌ",
-              "un chien"
-            ],
-            [
-              "حِصَانٌ",
-              "un cheval"
-            ],
-            [
-              "جَمَلٌ",
-              "un chameau"
-            ],
-            [
-              "تَاجِرٌ",
-              "un commerçant"
-            ],
-            [
-              "طَالِبٌ",
-              "un étudiant"
-            ],
-            [
-              "رَجُلٌ",
-              "un homme"
-            ]
-          ],
-          "corrige": "كَلْبٌ chien · حِصَانٌ cheval · جَمَلٌ chameau · تَاجِرٌ commerçant · طَالِبٌ étudiant · رَجُلٌ homme.",
-          "id": "B-002.e6.1",
-          "comp": "B002.vocab"
         }
       ]
     },
@@ -766,20 +766,6 @@
     "répondre « non » et donner le bon nom",
     "demander « qui est-ce ? » pour une personne"
   ],
-  "devinette": {
-    "forme": "qcm",
-    "id": "B-002.d",
-    "img": "🐕",
-    "ar": "أَهَٰذَا كَلْبٌ؟",
-    "consigne": "À votre avis, que veut dire cette phrase ? Vous n'avez pas encore vu la leçon : l'erreur ne compte pas.",
-    "choix": [
-      "Est-ce un chien ?",
-      "C'est un chien.",
-      "Qui est-ce ?"
-    ],
-    "rep": 0,
-    "corrige": "أَ devant la phrase en fait une question : « Est-ce un chien ? ». La leçon va vous le montrer."
-  },
   "competence": "B002.fermee",
   "competences": {
     "B002.fermee": "Poser une question oui / non avec أَ et répondre نَعَمْ ou لَا",
@@ -1074,5 +1060,6 @@
     "B002.wa": "وَ « et » s'écrit collé au mot suivant : وَهَٰذَا.",
     "B002.vocab": "Cherchez d'abord ce que veut dire le mot en français, puis répondez.",
     "B002.ecoute": "Lisez le mot qui suit هَٰذَا : c'est lui qui nomme la personne ou l'animal."
-  }
+  },
+  "jours": 2
 }

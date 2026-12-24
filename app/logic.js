@@ -940,11 +940,27 @@ export function jugerOrdre(item, choisis) {
 // P-03 / lot 4.3 (MAD-015) : intercalage. Au moins 1 item sur 5 (20 %, contrôle ≥ 15 %) reprend une notion déjà vue.
 // Les items marqués ancien dans la séance comptent ; le complément vient d'anciens (séances déjà faites du même module),
 // répartis à intervalle régulier, jamais en premier (on commence par la nouveauté de la séance).
+// Du plus guidé au plus autonome (MAD-017) : deux choix, plusieurs choix, compléter, remettre en ordre, écrire guidé, écrire seul.
+const NIVEAUX = { rapide: 0, vf: 1, ecoute: 1, qcm: 2, relier: 3, tri: 3, completer: 4, ordre: 5, erreur: 5, ecrire: 6, libre: 7, oral: 7, redaction: 8 };
+export const duPlusGuide = (items) => [...items].sort((a, b) => NIVEAUX[a.forme] - NIVEAUX[b.forme]);
+// Nouvel essai aidé après une erreur (MAD-017) : deux choix au lieu de plusieurs, ou le début de la réponse.
+// null : pas d'aide utile (relier et ranger se corrigent déjà en chemin).
+export function aider(item) {
+  if (item.forme === 'relier' || item.forme === 'tri') return null;
+  if (item.choix?.length > 2) {
+    const garde = [item.rep, item.choix.findIndex((_, i) => i !== item.rep)].sort((a, b) => a - b);
+    return { ...item, choix: garde.map((i) => item.choix[i]), rep: garde.indexOf(item.rep) };
+  }
+  if (item.forme === 'ordre') return { ...item, _debut: item.mots[0] };
+  if (item.forme === 'ecrire') return { ...item, _debut: item.rep.match(/^.[\u064B-\u0652\u0670]*/u)[0] };
+  return { ...item };
+}
 export function entrelacer(items, anciens) {
   const deja = items.filter((x) => x.ancien).length;
   const n = Math.min(anciens.length, Math.max(0, Math.ceil((items.length - deja) / 4) - deja));
   if (!n) return items;
   const out = [...items], pas = (items.length + 1) / (n + 1);
+  anciens = duPlusGuide(anciens.slice(0, n));
   for (let k = n; k >= 1; k--) out.splice(Math.round(k * pas), 0, anciens[k - 1]);
   return out;
 }

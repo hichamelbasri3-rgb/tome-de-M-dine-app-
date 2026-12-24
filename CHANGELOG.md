@@ -2,6 +2,14 @@
 
 Du plus récent au plus ancien. Détails et preuves dans `docs/`.
 
+## 24 décembre 2026 : MAD-017, accompagnement pas à pas (dans `main`, rien publié)
+- Devinettes retirées des 21 séances ; celle de B-006 est devenue un exercice après la leçon (`B-006.e10.1`).
+- Rappel : 2 questions sur la séance d'avant et 1 plus ancienne, prises dans les séances déjà faites (`rappelAncien`, `app/app.js`).
+- Exercices rangés du plus guidé au plus autonome ; premier exemple de chaque notion montré résolu.
+- Après une erreur : essai aidé (deux choix, début de la réponse, conseil), puis essai sans aide ; ton encourageant, ocre au lieu du rouge, plus de secousse.
+- A-015 et B-001 à B-006 en deux jours ; le jour 2 s'ouvre sur les cartes dues et les vérifications du jour 1.
+- Contrôles ajoutés dans `build_contenu.py` ; tests `app/mad017.test.mjs`, cas `MAD017`.
+
 ## 24 décembre 2026 : MAD-016, refonte « 5 étoiles » (dans `main`, rien publié)
 - Demande du propriétaire : « trop d'erreurs de contenu », « appli 1 étoile », carte blanche. `muse` fusionnée dans `main`.
 - Séances A : A-001 rebâtie sur des mots avec ب (بَابٌ, بَيْتٌ, بَارِدٌ, كِتَابٌ, كَلْبٌ, بَرِيدٌ, ثَوْبٌ) ; règle fausse après ا corrigée dans deux conseils ; point de ج « à l'intérieur » partout ; ح « sans raclement » ; ه du début « côte à côte » ; chadda montrée sur جَيِّدٌ, جِدًّا, حَادٌّ (plus سُكَّرٌ) ; A-011 : dictée et album avec ف ou ق ; notes « à relire par un arabophone » retirées du texte de l'élève.

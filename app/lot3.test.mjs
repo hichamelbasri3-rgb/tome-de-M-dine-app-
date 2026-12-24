@@ -18,7 +18,6 @@ const contient = (v, c) => { const a = mots(v), b = mots(c); return b.length > 0
 function items(s) {
   const out = [];
   const pousser = (it, ou, consigne) => out.push({ ...it, consigne: it.consigne || consigne, _ou: ou, _type: s.type });
-  if (s.devinette) pousser(s.devinette, 'devinette');
   (s.rappel || []).forEach((it) => pousser(it, 'rappel'));
   s.contenu.filter((b) => b.t === 'verif').forEach((b) => pousser(b, 'verification'));
   s.exercices.forEach((g) => g.items.forEach((it) => {
@@ -52,10 +51,6 @@ export function reponsesVisibles(s) {
       if (mots(rep).join('').length >= 2 && visibles.some((v) => contient(v, rep)) && !tous(contient)) fuites.push(`${it.id} (${it._ou}) : « ${rep} » se lit à côté`);
     }
   }
-  if (s.devinette) {
-    const r = s.devinette.choix[s.devinette.rep];
-    for (const t of [s.titre_fr, ...(s.objectif || [])]) if (t.includes(r)) fuites.push(`${s.id}.d : la réponse « ${r} » se lit dans « ${t} »`);
-  }
   return fuites;
 }
 
@@ -70,8 +65,6 @@ test('V16 : contre-exemples sur A-001, A-002, A-005 et B-006 (le contrôle les r
   assert.equal(casse('A-001', (s) => { s.exercices.flatMap((g) => g.items).find((q) => q.id === 'A-001.e3.1').consigne = 'Réponse : بَابٌ'; }).length, 1);
   // A-002 : la syllabe demandée donnée en clair dans la vérification
   assert.equal(casse('A-002', (s) => { s.contenu.find((b) => b.id === 'A-002.v1').fr = 'bi'; }).length, 1);
-  // A-002 : la devinette répondue par l'objectif
-  assert.equal(casse('A-002', (s) => { s.objectif.push('savoir que l’arabe a trois, chacune brève ou longue voyelles'); s.devinette.choix[0] = 'trois, chacune brève ou longue'; }).length, 1);
   // A-005 : une image dont le nom est la réponse
   assert.equal(casse('A-005', (s) => { const q = s.quiz.find((x) => x.forme === 'qcm' && !arabe(x.choix[x.rep])); q.img = '👂'; q.choix[q.rep] = 'une oreille'; }).length, 1);
   // B-006 : sous وَالْبَيْتُ, la translittération affichée donnait la lecture demandée (défaut trouvé par V16) ; l'énoncé la masque

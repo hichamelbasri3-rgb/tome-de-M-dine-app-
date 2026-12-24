@@ -178,6 +178,30 @@
       ]
     },
     {
+      "forme": "vf",
+      "consigne": "Le mot contient-il la lettre indiquée ?",
+      "items": [
+        {
+          "ar": "صَغِيرٌ",
+          "indice": "lettre غ ?",
+          "rep": true,
+          "corrige": "Oui, au milieu.",
+          "mot": "غ",
+          "id": "A-010.e3.1",
+          "comp": "A010.lettres"
+        },
+        {
+          "ar": "مَطْعَمٌ",
+          "indice": "lettre غ ?",
+          "rep": false,
+          "corrige": "Non : مَطْعَمٌ contient ع (pas de point).",
+          "mot": "ع",
+          "id": "A-010.e3.2",
+          "comp": "A010.lettres"
+        }
+      ]
+    },
+    {
       "forme": "qcm",
       "consigne": "Choisissez la bonne réponse.",
       "items": [
@@ -218,30 +242,6 @@
           "corrige": "عَيْنٌ commence par la forme ouverte, sans point : ع.",
           "mot": "ع",
           "id": "A-010.e2.3",
-          "comp": "A010.lettres"
-        }
-      ]
-    },
-    {
-      "forme": "vf",
-      "consigne": "Le mot contient-il la lettre indiquée ?",
-      "items": [
-        {
-          "ar": "صَغِيرٌ",
-          "indice": "lettre غ ?",
-          "rep": true,
-          "corrige": "Oui, au milieu.",
-          "mot": "غ",
-          "id": "A-010.e3.1",
-          "comp": "A010.lettres"
-        },
-        {
-          "ar": "مَطْعَمٌ",
-          "indice": "lettre غ ?",
-          "rep": false,
-          "corrige": "Non : مَطْعَمٌ contient ع (pas de point).",
-          "mot": "ع",
-          "id": "A-010.e3.2",
           "comp": "A010.lettres"
         }
       ]
@@ -426,19 +426,6 @@
     "reconnaître ع et غ au début, au milieu et à la fin du mot",
     "distinguer à l'oreille غ et خ"
   ],
-  "devinette": {
-    "forme": "qcm",
-    "id": "A-010.d",
-    "comp": "A010.lettres",
-    "consigne": "ع change de forme selon sa place dans le mot. À votre avis, comment est-il au milieu d'un mot ? Rien n'est compté.",
-    "choix": [
-      "fermé en boucle",
-      "ouvert, comme au début",
-      "identique à sa forme seule"
-    ],
-    "rep": 0,
-    "corrige": "Fermé en boucle : regardez سَاعَةٌ. Au début, il est ouvert : عَيْنٌ."
-  },
   "retenir": [
     "ع : pas de point ; غ : même corps, un point dessus. Ouverts au début, fermés en boucle au milieu.",
     "خ : raclement soufflé. غ : le même geste, avec la voix (خَالٌ « un oncle maternel », غَالٍ « cher »)."

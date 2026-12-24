@@ -428,19 +428,6 @@
     "reconnaître une même lettre selon sa place dans le mot",
     "dire si une lettre touche celle qui la précède, et choisir sa forme"
   ],
-  "devinette": {
-    "forme": "qcm",
-    "id": "A-001.d",
-    "comp": "A001.formes",
-    "consigne": "À votre avis, combien de formes peut prendre une même lettre arabe dans l'écriture ? Rien n'est compté.",
-    "choix": [
-      "quatre",
-      "une seule",
-      "deux"
-    ],
-    "rep": 0,
-    "corrige": "Quatre : seule, au début, au milieu, à la fin d'un groupe de lettres. La leçon va vous les montrer."
-  },
   "retenir": [
     "L'arabe s'écrit et se lit de droite à gauche.",
     "Une lettre a quatre formes : seule, au début, au milieu, à la fin. Ses points ne changent pas.",

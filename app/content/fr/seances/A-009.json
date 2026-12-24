@@ -181,6 +181,30 @@
       ]
     },
     {
+      "forme": "vf",
+      "consigne": "Le mot contient-il la lettre indiquée ?",
+      "items": [
+        {
+          "ar": "مَطْعَمٌ",
+          "indice": "lettre ط ?",
+          "rep": true,
+          "corrige": "Oui, au milieu.",
+          "mot": "ط",
+          "id": "A-009.e3.1",
+          "comp": "A009.lettres"
+        },
+        {
+          "ar": "ظَرْفٌ",
+          "indice": "lettre ط ?",
+          "rep": false,
+          "corrige": "Non : ظَرْفٌ commence par ظ (un point dessus).",
+          "mot": "ظ",
+          "id": "A-009.e3.2",
+          "comp": "A009.lettres"
+        }
+      ]
+    },
+    {
       "forme": "qcm",
       "consigne": "Choisissez la bonne réponse.",
       "items": [
@@ -220,30 +244,6 @@
           "rep": 0,
           "corrige": "ص ض ط ظ : les quatre lettres « épaisses ».",
           "id": "A-009.e2.3",
-          "comp": "A009.lettres"
-        }
-      ]
-    },
-    {
-      "forme": "vf",
-      "consigne": "Le mot contient-il la lettre indiquée ?",
-      "items": [
-        {
-          "ar": "مَطْعَمٌ",
-          "indice": "lettre ط ?",
-          "rep": true,
-          "corrige": "Oui, au milieu.",
-          "mot": "ط",
-          "id": "A-009.e3.1",
-          "comp": "A009.lettres"
-        },
-        {
-          "ar": "ظَرْفٌ",
-          "indice": "lettre ط ?",
-          "rep": false,
-          "corrige": "Non : ظَرْفٌ commence par ظ (un point dessus).",
-          "mot": "ظ",
-          "id": "A-009.e3.2",
           "comp": "A009.lettres"
         }
       ]
@@ -431,19 +431,6 @@
     "reconnaître ط et ظ à leur haute barre droite",
     "distinguer à l'oreille ت de ط, et ذ de ظ"
   ],
-  "devinette": {
-    "forme": "qcm",
-    "id": "A-009.d",
-    "comp": "A009.lettres",
-    "consigne": "ط et ظ ont le même corps, avec une haute barre droite. À votre avis, qu'est-ce qui les distingue à l'écrit ? Rien n'est compté.",
-    "choix": [
-      "un point sur ظ",
-      "la longueur de la barre",
-      "un point sous ط"
-    ],
-    "rep": 0,
-    "corrige": "Un point : ظ en a un dessus, ط n'en a pas."
-  },
   "retenir": [
     "ط : pas de point ; ظ : même corps, un point dessus.",
     "ت / ط : t léger, t épais. ذ / ظ : dh léger, dh épais, la langue entre les dents.",

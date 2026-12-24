@@ -17,7 +17,7 @@ const CAS = {
   'A-001-cours': { etat: reprise('A-001', 'comprendre'), hash: '#/seance/A-001', avant: async (p) => { await p.getByRole('button', { name: /Reprendre/ }).click(); } },
   // A-002 : le cours sur la durée des voyelles
   'A-002-cours': { etat: reprise('A-002', 'comprendre'), hash: '#/seance/A-002', avant: async (p) => { await p.getByRole('button', { name: /Reprendre/ }).click(); } },
-  // B-006 : objectif et devinette
+  // B-006 : objectif
   'B-006-objectif': { etat: reprise('B-006', 'objectif'), hash: '#/seance/B-006', avant: async (p) => { await p.getByRole('button', { name: /Reprendre/ }).click(); } },
   // Album B-006
   'B-006-album': { etat: neuf(), hash: '#/album/B-006' },

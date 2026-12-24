@@ -182,6 +182,36 @@
       ]
     },
     {
+      "forme": "ecoute",
+      "consigne": "Écoutez le mot : ك ou ق ?",
+      "items": [
+        {
+          "audio": "كِتَابٌ",
+          "choix": [
+            "ك",
+            "ق"
+          ],
+          "rep": 0,
+          "corrige": "كِتَابٌ commence par ك, le k ordinaire, dit à l'avant de la bouche. ق se dit plus au fond. Écoutez où naît le son.",
+          "mot": "ك",
+          "id": "A-012.e2.1",
+          "comp": "A012.ecoute"
+        },
+        {
+          "audio": "قَلَمٌ",
+          "choix": [
+            "ق",
+            "ك"
+          ],
+          "rep": 0,
+          "corrige": "قَلَمٌ commence par ق, un k dit très au fond de la bouche. ك se dit plus en avant. Comparez kalbun et qalamun.",
+          "mot": "ق",
+          "id": "A-012.e2.2",
+          "comp": "A012.ecoute"
+        }
+      ]
+    },
+    {
       "forme": "qcm",
       "consigne": "Choisissez la bonne réponse.",
       "items": [
@@ -233,36 +263,6 @@
           "mot": "ل",
           "id": "A-012.e1.4",
           "comp": "A012.signe"
-        }
-      ]
-    },
-    {
-      "forme": "ecoute",
-      "consigne": "Écoutez le mot : ك ou ق ?",
-      "items": [
-        {
-          "audio": "كِتَابٌ",
-          "choix": [
-            "ك",
-            "ق"
-          ],
-          "rep": 0,
-          "corrige": "كِتَابٌ commence par ك, le k ordinaire, dit à l'avant de la bouche. ق se dit plus au fond. Écoutez où naît le son.",
-          "mot": "ك",
-          "id": "A-012.e2.1",
-          "comp": "A012.ecoute"
-        },
-        {
-          "audio": "قَلَمٌ",
-          "choix": [
-            "ق",
-            "ك"
-          ],
-          "rep": 0,
-          "corrige": "قَلَمٌ commence par ق, un k dit très au fond de la bouche. ك se dit plus en avant. Comparez kalbun et qalamun.",
-          "mot": "ق",
-          "id": "A-012.e2.2",
-          "comp": "A012.ecoute"
         }
       ]
     },
@@ -441,20 +441,6 @@
     "reconnaître ك et ل, et la forme لَا",
     "dire si le lām de l'article se prononce, selon la lettre qui le suit"
   ],
-  "devinette": {
-    "forme": "qcm",
-    "id": "A-012.d",
-    "comp": "A012.signe",
-    "consigne": "Dans الشَّمْسُ « le soleil », regardez le ل de l'article. À votre avis, se prononce-t-il ? Rien n'est compté.",
-    "choix": [
-      "non : on ne l'entend pas",
-      "oui : on l'entend",
-      "seulement en fin de phrase"
-    ],
-    "rep": 0,
-    "corrige": "Non : devant ش, le lām est muet, et ش porte une chadda. C'est une lettre « solaire ».",
-    "ar": "الشَّمْسُ"
-  },
   "retenir": [
     "ك : petit signe à l'intérieur ; ل descend sous la ligne à la fin. ل suivi de ا s'écrit لَا.",
     "Lettre lunaire : le lām se prononce (الْقَمَرُ). Lettre solaire : le lām est muet, la lettre suivante porte une chadda (الشَّمْسُ)."

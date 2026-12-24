@@ -177,6 +177,39 @@
       ]
     },
     {
+      "forme": "vf",
+      "consigne": "Le mot contient-il la lettre indiquée ?",
+      "items": [
+        {
+          "ar": "خُبْزٌ",
+          "indice": "lettre ز ?",
+          "rep": true,
+          "corrige": "Oui : ز à la fin.",
+          "mot": "ز",
+          "id": "A-006.e2.1",
+          "comp": "A006.lettres"
+        },
+        {
+          "ar": "هَٰذَا",
+          "indice": "lettre ز ?",
+          "rep": false,
+          "corrige": "Non : هَٰذَا s'écrit avec ذ.",
+          "mot": "ذ",
+          "id": "A-006.e2.2",
+          "comp": "A006.lettres"
+        },
+        {
+          "ar": "كُرْسِيٌّ",
+          "indice": "lettre ر ?",
+          "rep": true,
+          "corrige": "Oui : ر au milieu.",
+          "mot": "ر",
+          "id": "A-006.e2.3",
+          "comp": "A006.lettres"
+        }
+      ]
+    },
+    {
       "forme": "qcm",
       "consigne": "Choisissez la bonne réponse.",
       "items": [
@@ -218,39 +251,6 @@
           "corrige": "Le premier trait descend sous la ligne et porte un point : ز.",
           "mot": "ز",
           "id": "A-006.e1.3",
-          "comp": "A006.lettres"
-        }
-      ]
-    },
-    {
-      "forme": "vf",
-      "consigne": "Le mot contient-il la lettre indiquée ?",
-      "items": [
-        {
-          "ar": "خُبْزٌ",
-          "indice": "lettre ز ?",
-          "rep": true,
-          "corrige": "Oui : ز à la fin.",
-          "mot": "ز",
-          "id": "A-006.e2.1",
-          "comp": "A006.lettres"
-        },
-        {
-          "ar": "هَٰذَا",
-          "indice": "lettre ز ?",
-          "rep": false,
-          "corrige": "Non : هَٰذَا s'écrit avec ذ.",
-          "mot": "ذ",
-          "id": "A-006.e2.2",
-          "comp": "A006.lettres"
-        },
-        {
-          "ar": "كُرْسِيٌّ",
-          "indice": "lettre ر ?",
-          "rep": true,
-          "corrige": "Oui : ر au milieu.",
-          "mot": "ر",
-          "id": "A-006.e2.3",
           "comp": "A006.lettres"
         }
       ]
@@ -435,19 +435,6 @@
     "reconnaître ر et ز à leur point et à leur place sur la ligne",
     "distinguer à l'oreille ز de ذ et de ج"
   ],
-  "devinette": {
-    "forme": "qcm",
-    "id": "A-006.d",
-    "comp": "A006.lettres",
-    "consigne": "ر et ز ont le même corps. À votre avis, s'attachent-elles à la lettre qui les suit ? Rien n'est compté.",
-    "choix": [
-      "non, jamais",
-      "oui, toujours",
-      "seulement au début d'un mot"
-    ],
-    "rep": 0,
-    "corrige": "Non : comme ا, د et ذ, elles ne s'attachent jamais à la lettre suivante."
-  },
   "retenir": [
     "ر : pas de point ; ز : un point dessus. Les deux descendent sous la ligne et ne s'attachent pas à la lettre suivante.",
     "ز (z) descend sous la ligne ; ذ (langue entre les dents) reste posé sur la ligne."

@@ -268,7 +268,7 @@ FRAGMENT = re.compile(r'([؀-ۿ][؀-ۿ\sً-ْٰ،؟]*)')  # même découpage que
 # Champs où l'application pose un haut-parleur ou lance la lecture (app.js : boutonSon, parler, suite, dictées) :
 # le reste de l'arabe affiché s'écoute en le touchant (rendreEcoutable).
 BOUTONS = re.compile(r'(contenu\[\]\.(ar|audio|mot|paires\[\]\[\])|exemples_corriges\[\]\.items\[\]\.(ar|contraste\.ar)'
-                     r'|aides\[\]\.exemple\.ar|\.(audio|modele|question)$|(exercices\[\]\.items|quiz|rappel|a_toi|inedite|devinette|album\.questions)(\[\])?\.ar$'
+                     r'|aides\[\]\.exemple\.ar|\.(audio|modele|question)$|(exercices\[\]\.items|quiz|rappel|a_toi|inedite|album\.questions)(\[\])?\.ar$'
                      r'|compare\.paires\[\]\[\]|^S\.mots\[\]\.ar|^mots\.(mots|hors_livre)\[\]\.ar|^alphabet\.lettres\[\]\.(mots\[\]\.ar|exemple\.ar))')
 
 

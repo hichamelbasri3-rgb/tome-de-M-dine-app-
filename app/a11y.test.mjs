@@ -229,12 +229,13 @@ test('E-08 : boutons Écouter et mots touchables nommés par leur contexte', asy
 });
 
 test('E-07 : focus après réponse — exercice (Continuer) et cartes (première note)', async () => {
-  // Devinette de l'objectif A-001 : QCM, réponse -> retour + Continuer focalisé
-  const a = await demarrerApp({ stockage: { mam_v1: etatNeuf() }, hash: '#/seance/A-001' });
-  a.bouton(/Commencer la leçon/).click(); // MAD-016 : la devinette a son propre écran, après l'objectif
+  // Première vérification de la leçon A-002 : QCM, réponse -> retour + Continuer focalisé
+  const a = await demarrerApp({ stockage: { mam_v1: etatNeuf() }, hash: '#/seance/A-002' });
+  a.bouton(/Commencer la leçon/).click();
   await a.attendre();
-  const choix = a.bouton(/^quatre$/);
-  assert.ok(choix, 'choix de la devinette présent');
+  for (let i = 0; i < 20 && !a.bouton(/^bi$/); i++) { a.bouton(/^Continuer$/).click(); await a.attendre(); }
+  const choix = a.bouton(/^bi$/);
+  assert.ok(choix, 'choix de la vérification présent');
   choix.click();
   await a.attendre();
   assert.match(a.texte(), /Juste/);

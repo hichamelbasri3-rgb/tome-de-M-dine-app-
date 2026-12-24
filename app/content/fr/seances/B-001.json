@@ -50,20 +50,6 @@
     "demander « qu'est-ce que c'est ? » : مَا هَٰذَا؟",
     "lire la terminaison « -un » à la fin des noms"
   ],
-  "devinette": {
-    "forme": "qcm",
-    "consigne": "À votre avis, que veut dire cette phrase ? Vous n'avez pas encore vu la leçon : devinez avec l'image !",
-    "img": "🔑",
-    "ar": "هَٰذَا مِفْتَاحٌ.",
-    "choix": [
-      "C'est une clé.",
-      "Où est la clé ?",
-      "La clé est petite."
-    ],
-    "rep": 0,
-    "corrige": "هَٰذَا = « ceci » et مِفْتَاحٌ = « une clé » : « C'est une clé. » La leçon va vous montrer pourquoi.",
-    "id": "B-001.d"
-  },
   "mots": [
     {
       "ar": "هَٰذَا",
@@ -346,57 +332,6 @@
   ],
   "exercices": [
     {
-      "forme": "oral",
-      "consigne": "Un objet, une phrase : lisez le modèle, masquez-le, puis écrivez-le de mémoire et comparez.",
-      "items": [
-        {
-          "id": "B-001.e10.1",
-          "img": "🖊️",
-          "fr": "On vous montre un stylo. Lisez, masquez, puis écrivez de mémoire : « C'est un stylo. »",
-          "modele": "هَٰذَا قَلَمٌ.",
-          "comp": "B001.reponse",
-          "corrige": "هَٰذَا montre l'objet proche ; قَلَمٌ le nomme ; la fin -un veut dire « un »."
-        },
-        {
-          "id": "B-001.e10.2",
-          "img": "📖",
-          "question": "مَا هَٰذَا؟",
-          "fr": "Autre objet : on vous montre un livre. Écrivez votre réponse (au clavier ou sur papier).",
-          "debuts": [
-            "هَٰذَا …"
-          ],
-          "modele": "هَٰذَا كِتَابٌ.",
-          "comp": "B001.reponse",
-          "corrige": "Même phrase, autre objet : seul le nom change. هَٰذَا كِتَابٌ.",
-          "consigne": "Répondez par écrit à la question, puis comparez avec le modèle."
-        }
-      ]
-    },
-    {
-      "forme": "libre",
-      "consigne": "Inversez les rôles : au clavier arabe ou sur papier, puis comparez avec le modèle.",
-      "items": [
-        {
-          "id": "B-001.e11.1",
-          "img": "🔑",
-          "fr": "C'est vous qui tenez la clé et qui demandez : « Qu'est-ce que c'est ? »",
-          "modele": "مَا هَٰذَا؟",
-          "mode": "lettres",
-          "comp": "B001.question",
-          "explication": "مَا demande « quoi ? », هَٰذَا désigne l'objet proche, et le point d'interrogation arabe ؟ est retourné. On ne met pas de verbe « être »."
-        },
-        {
-          "id": "B-001.e11.2",
-          "img": "🪑",
-          "fr": "On vous répond pour un autre objet connu : « C'est une chaise. » Écrivez cette réponse.",
-          "modele": "هَٰذَا كُرْسِيٌّ.",
-          "mode": "lettres",
-          "comp": "B001.reponse",
-          "explication": "La réponse reprend هَٰذَا puis le nom de l'objet, avec sa fin : كُرْسِيٌّ (chadda sur ي, puis -un)."
-        }
-      ]
-    },
-    {
       "forme": "qcm",
       "consigne": "Regardez l'image et choisissez la bonne réponse à la question.",
       "items": [
@@ -487,47 +422,6 @@
       ]
     },
     {
-      "forme": "tri",
-      "consigne": "Rangez chaque mot dans sa colonne.",
-      "items": [
-        {
-          "colonnes": [
-            "un meuble",
-            "un objet que l'on tient à la main"
-          ],
-          "elements": [
-            [
-              "سَرِيرٌ",
-              0
-            ],
-            [
-              "كُرْسِيٌّ",
-              0
-            ],
-            [
-              "مَكْتَبٌ",
-              0
-            ],
-            [
-              "قَلَمٌ",
-              1
-            ],
-            [
-              "مِفْتَاحٌ",
-              1
-            ],
-            [
-              "كِتَابٌ",
-              1
-            ]
-          ],
-          "corrige": "Meubles : سَرِيرٌ, كُرْسِيٌّ, مَكْتَبٌ (on dort, on s'assoit ou on travaille dessus). Objets : قَلَمٌ, مِفْتَاحٌ, كِتَابٌ (on les tient à la main).",
-          "id": "B-001.e1.1",
-          "comp": "B001.vocab"
-        }
-      ]
-    },
-    {
       "forme": "qcm",
       "consigne": "Lisez la phrase, puis choisissez l'image qui correspond.",
       "items": [
@@ -573,40 +467,6 @@
       ]
     },
     {
-      "forme": "completer",
-      "consigne": "Choisissez la bonne fin du nom.",
-      "items": [
-        {
-          "ar": "هَٰذَا بَيْت___.",
-          "indice": "« C'est une maison. »",
-          "choix": [
-            "ـٌ",
-            "ـَ",
-            "ـْ"
-          ],
-          "rep": 0,
-          "corrige": "Nom indéfini : بَيْتٌ (baytun), avec le tanwine -un.",
-          "mot": "بَيْتٌ",
-          "id": "B-001.e3.1",
-          "comp": "B001.tanwine"
-        },
-        {
-          "ar": "هَٰذَا قَمِيص___.",
-          "indice": "« C'est une chemise. »",
-          "choix": [
-            "ـْ",
-            "ـٌ",
-            "ـِ"
-          ],
-          "rep": 1,
-          "corrige": "Nom indéfini : قَمِيصٌ (qamīṣun).",
-          "mot": "قَمِيصٌ",
-          "id": "B-001.e3.2",
-          "comp": "B001.tanwine"
-        }
-      ]
-    },
-    {
       "forme": "qcm",
       "consigne": "Notion déjà vue : comment se lit السَّرِيرُ ?",
       "items": [
@@ -626,27 +486,43 @@
       ]
     },
     {
-      "forme": "erreur",
-      "consigne": "Une erreur s'est glissée : touchez le mot faux, puis choisissez la correction.",
+      "forme": "tri",
+      "consigne": "Rangez chaque mot dans sa colonne.",
       "items": [
         {
-          "mots": [
-            "هَٰذَا",
-            "قَلَمْ",
-            "."
+          "colonnes": [
+            "un meuble",
+            "un objet que l'on tient à la main"
           ],
-          "faux": 1,
-          "choix": [
-            "قَلَمٌ",
-            "قَلَمُ",
-            "قَلَمِ"
+          "elements": [
+            [
+              "سَرِيرٌ",
+              0
+            ],
+            [
+              "كُرْسِيٌّ",
+              0
+            ],
+            [
+              "مَكْتَبٌ",
+              0
+            ],
+            [
+              "قَلَمٌ",
+              1
+            ],
+            [
+              "مِفْتَاحٌ",
+              1
+            ],
+            [
+              "كِتَابٌ",
+              1
+            ]
           ],
-          "rep": 0,
-          "indice": "« C'est un stylo. »",
-          "corrige": "Un nom indéfini se termine par -un : قَلَمٌ.",
-          "mot": "قَلَمٌ",
-          "id": "B-001.e5.1",
-          "comp": "B001.tanwine"
+          "corrige": "Meubles : سَرِيرٌ, كُرْسِيٌّ, مَكْتَبٌ (on dort, on s'assoit ou on travaille dessus). Objets : قَلَمٌ, مِفْتَاحٌ, كِتَابٌ (on les tient à la main).",
+          "id": "B-001.e1.1",
+          "comp": "B001.vocab"
         }
       ]
     },
@@ -684,6 +560,65 @@
           "corrige": "بَابٌ porte · قَلَمٌ stylo · مَكْتَبٌ bureau · مِنْدِيلٌ mouchoir · كُرْسِيٌّ chaise · مَسْجِدٌ mosquée.",
           "id": "B-001.e6.1",
           "comp": "B001.vocab"
+        }
+      ]
+    },
+    {
+      "forme": "completer",
+      "consigne": "Choisissez la bonne fin du nom.",
+      "items": [
+        {
+          "ar": "هَٰذَا بَيْت___.",
+          "indice": "« C'est une maison. »",
+          "choix": [
+            "ـٌ",
+            "ـَ",
+            "ـْ"
+          ],
+          "rep": 0,
+          "corrige": "Nom indéfini : بَيْتٌ (baytun), avec le tanwine -un.",
+          "mot": "بَيْتٌ",
+          "id": "B-001.e3.1",
+          "comp": "B001.tanwine"
+        },
+        {
+          "ar": "هَٰذَا قَمِيص___.",
+          "indice": "« C'est une chemise. »",
+          "choix": [
+            "ـْ",
+            "ـٌ",
+            "ـِ"
+          ],
+          "rep": 1,
+          "corrige": "Nom indéfini : قَمِيصٌ (qamīṣun).",
+          "mot": "قَمِيصٌ",
+          "id": "B-001.e3.2",
+          "comp": "B001.tanwine"
+        }
+      ]
+    },
+    {
+      "forme": "erreur",
+      "consigne": "Une erreur s'est glissée : touchez le mot faux, puis choisissez la correction.",
+      "items": [
+        {
+          "mots": [
+            "هَٰذَا",
+            "قَلَمْ",
+            "."
+          ],
+          "faux": 1,
+          "choix": [
+            "قَلَمٌ",
+            "قَلَمُ",
+            "قَلَمِ"
+          ],
+          "rep": 0,
+          "indice": "« C'est un stylo. »",
+          "corrige": "Un nom indéfini se termine par -un : قَلَمٌ.",
+          "mot": "قَلَمٌ",
+          "id": "B-001.e5.1",
+          "comp": "B001.tanwine"
         }
       ]
     },
@@ -735,6 +670,57 @@
           "corrige": "هَٰذَا قَمِيصٌ. : la terminaison ـٌ s'écrit sur la dernière lettre du nom.",
           "id": "B-001.e9.2",
           "comp": "B001.reponse"
+        }
+      ]
+    },
+    {
+      "forme": "oral",
+      "consigne": "Un objet, une phrase : lisez le modèle, masquez-le, puis écrivez-le de mémoire et comparez.",
+      "items": [
+        {
+          "id": "B-001.e10.1",
+          "img": "🖊️",
+          "fr": "On vous montre un stylo. Lisez, masquez, puis écrivez de mémoire : « C'est un stylo. »",
+          "modele": "هَٰذَا قَلَمٌ.",
+          "comp": "B001.reponse",
+          "corrige": "هَٰذَا montre l'objet proche ; قَلَمٌ le nomme ; la fin -un veut dire « un »."
+        },
+        {
+          "id": "B-001.e10.2",
+          "img": "📖",
+          "question": "مَا هَٰذَا؟",
+          "fr": "Autre objet : on vous montre un livre. Écrivez votre réponse (au clavier ou sur papier).",
+          "debuts": [
+            "هَٰذَا …"
+          ],
+          "modele": "هَٰذَا كِتَابٌ.",
+          "comp": "B001.reponse",
+          "corrige": "Même phrase, autre objet : seul le nom change. هَٰذَا كِتَابٌ.",
+          "consigne": "Répondez par écrit à la question, puis comparez avec le modèle."
+        }
+      ]
+    },
+    {
+      "forme": "libre",
+      "consigne": "Inversez les rôles : au clavier arabe ou sur papier, puis comparez avec le modèle.",
+      "items": [
+        {
+          "id": "B-001.e11.1",
+          "img": "🔑",
+          "fr": "C'est vous qui tenez la clé et qui demandez : « Qu'est-ce que c'est ? »",
+          "modele": "مَا هَٰذَا؟",
+          "mode": "lettres",
+          "comp": "B001.question",
+          "explication": "مَا demande « quoi ? », هَٰذَا désigne l'objet proche, et le point d'interrogation arabe ؟ est retourné. On ne met pas de verbe « être »."
+        },
+        {
+          "id": "B-001.e11.2",
+          "img": "🪑",
+          "fr": "On vous répond pour un autre objet connu : « C'est une chaise. » Écrivez cette réponse.",
+          "modele": "هَٰذَا كُرْسِيٌّ.",
+          "mode": "lettres",
+          "comp": "B001.reponse",
+          "explication": "La réponse reprend هَٰذَا puis le nom de l'objet, avec sa fin : كُرْسِيٌّ (chadda sur ي, puis -un)."
         }
       ]
     },
@@ -1195,5 +1181,6 @@
     "B001.vocab": "Cherchez d'abord ce que veut dire chaque mot en français, puis répondez.",
     "B001.ecoute": "Lisez d'abord le mot qui suit هَٰذَا : c'est lui qui change d'une phrase à l'autre.",
     "B001.ancien": "Relisez les signes vus dans l'alphabet : voyelles, soukoun, chadda, tanwine."
-  }
+  },
+  "jours": 2
 }

@@ -97,16 +97,16 @@ const CAS = {
     return `بَا → ${r[0]}, بَيْ → ${r[1]}, يَوْمٌ → ${r[2]} ; A-002 prévient que بَيْ se lit bay`;
   },
   async T03() {
-    const s = seance('B-006'), cible = s.devinette.choix[s.devinette.rep];
+    const cible = 'الْبَابُ';
     const p = await ouvrir(neuf({ enCours: { id: 'B-006', etape: 'objectif', date: auj } }), '#/seance/B-006');
     await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
     const objectif = await p.locator('.objectif').innerText(), titre = await p.locator('.titre-seance').innerText();
-    verifier(!objectif.includes(cible) && !titre.includes(cible), 'la réponse de la devinette se lit dans l’objectif ou le titre');
+    verifier(!objectif.includes(cible) && !titre.includes(cible), 'la réponse d’un exercice se lit dans l’objectif ou le titre');
     verifier(!/porte/i.test(objectif + titre), 'la traduction de la cible se lit dans l’objectif ou le titre');
-    await p.getByRole('button', { name: 'Commencer la leçon' }).click(); await p.locator('.choix button').first().waitFor();
-    const sansAide = await p.locator('.translit').count();
+    await p.getByRole('button', { name: 'Commencer la leçon' }).click(); await p.locator('.ecran').first().waitFor();
+    verifier(await p.locator('.choix button').count() === 0, 'une question est posée avant la leçon');
     await capture(p, 'T03');
-    return `devinette « ${cible} » : absente du titre et de l’objectif ; ${sansAide} translittération affichée avant la réponse`;
+    return `« ${cible} » absent du titre et de l’objectif ; « Commencer la leçon » ouvre la leçon, sans question avant`;
   },
   async T04() { return await expression(true); },
   async T05() { return await expression(false); },
@@ -165,16 +165,17 @@ const CAS = {
     const s = seance('B-006');
     const p = await ouvrir(neuf({ enCours: { id: 'B-006', etape: 'verifier', date: auj, tentative: 'essai-T11' } }), '#/seance/B-006');
     await p.getByRole('button', { name: /Reprendre/ }).click();
-    await jouerQuiz(p, s.quiz.slice(0, 2), (item, i) => i !== 1); // la 2e question est ratée
+    const k = s.quiz.findIndex((q) => q.mot); // première question liée à un mot : ratée
+    await jouerQuiz(p, s.quiz.slice(0, k + 1), (item, i) => i !== k);
     const avant = await lireEtat(p);
     await p.reload(); await p.waitForTimeout(500);
     await p.getByRole('button', { name: /Reprendre/ }).click();
-    // V2 (V09) : les deux questions déjà jugées ne reviennent pas ; la reprise ouvre la 3e, la première réponse reste.
-    await jouerQuiz(p, s.quiz.slice(2, 3), () => true);
+    // V2 (V09) : les deux questions déjà jugées ne reviennent pas ; la reprise ouvre la suivante, la première réponse reste.
+    await jouerQuiz(p, s.quiz.slice(k + 1, k + 2), () => true);
     const apres = await lireEtat(p);
-    const mot = s.quiz[1].mot;
+    const mot = s.quiz[k].mot;
     verifier(apres.erreurs[mot] === avant.erreurs[mot] && apres.erreurs[mot] === 1, `erreur comptée ${apres.erreurs[mot]} fois`);
-    return `2e question ratée puis rechargement : elle ne revient pas, la reprise ouvre la 3e ; 1 seule erreur (« ${mot} »)`;
+    return `question ${k + 1} ratée puis rechargement : elle ne revient pas, la reprise ouvre la suivante ; 1 seule erreur (« ${mot} »)`;
   },
   async T12() {
     const p = await ouvrir(neuf());
@@ -685,13 +686,16 @@ CAS.V14 = async () => {
   const imgAvant = await p.locator('.centre svg[aria-label]').first().getAttribute('aria-label');
   await repondre(p, item, false); // مَا au lieu de مَنْ
   await p.getByRole('button', { name: 'Continuer' }).last().click(); await p.waitForTimeout(150);
-  for (let n = 0; n < 6 && !(await p.locator('[data-variante]').count()); n++) {
+  let aide = 0;
+  for (let n = 0; n < 9 && !(await p.locator('[data-variante]').count()); n++) {
     const id = await p.locator('[data-item]').first().getAttribute('data-item');
+    if (await p.locator('[data-essai="aide"]').count()) { aide++; verifier(id === cible && n === 2, `essai aidé : ${id}, ${n} activités après`); }
     await repondre(p, tous.find((x) => x.id === id), true);
     const cont = p.getByRole('button', { name: 'Continuer' });
     if (await cont.count()) await cont.last().click();
     await p.waitForTimeout(150);
   }
+  verifier(aide === 1, `essais aidés : ${aide}`);
   verifier(await p.locator('[data-variante]').count(), 'aucune variante après l’erreur sur مَنْ');
   const t = await texte(p), imgApres = await p.locator('.centre svg[aria-label]').first().getAttribute('aria-label');
   verifier(/Nouvel essai : même point, autre question/i.test(t) && /مَنْ/.test(t) && /مَا/.test(t), 'variante sans le même choix : ' + t.replace(/\n/g, ' | ').slice(0, 300));
@@ -701,7 +705,7 @@ CAS.V14 = async () => {
   await p.waitForTimeout(200);
   const e = await lireEtat(p), c = e.competences?.['B002.choix'];
   verifier(c?.ko === 1 && e.historique?.[cible]?.pj === false, 'erreur comptée deux fois ou effacée : ' + JSON.stringify({ c, h: e.historique?.[cible] }));
-  return `مَا choisi pour « un homme » → 3 activités plus loin, « Nouvel essai : même point, autre question » (image : ${imgApres}, choix مَنْ / مَا) ; réponse juste à la variante : l'erreur reste comptée une fois, le premier essai reste faux`;
+  return `مَا choisi pour « un homme » → un essai avec un coup de pouce, puis « Nouvel essai : même point, autre question » (image : ${imgApres}, choix مَنْ / مَا) ; réponse juste à la variante : l'erreur reste comptée une fois, le premier essai reste faux`;
 };
 // V16 : A-001, A-002, A-005, B-006 jouées dans le navigateur ; avant chaque réponse, l'écran (hors options) ne montre pas la réponse.
 CAS.V16 = async () => {
@@ -1018,6 +1022,10 @@ CAS.MAD009pedagogie = async () => {
     const x = it(a4, id);
     if (id === 'A-004.e7.1') { await p.locator(`[data-item="${id}"]`).waitFor(); if (await p.locator(`[data-item="${id}"] .translit`).count()) fautes.push('sans modèle : translittération visible avant la réponse'); }
     await jouer(x, true); await p.getByRole('button', { name: 'Continuer' }).last().click(); await p.waitForTimeout(150);
+  }
+  for (let n = 0; n < 4 && !(await p.locator('[data-variante]').count()); n++) { // MAD-017 : l'essai aidé, puis deux questions
+    const id = await p.locator('[data-item]').first().getAttribute('data-item');
+    await jouer(it(a4, id), true); await p.getByRole('button', { name: 'Continuer' }).last().click(); await p.waitForTimeout(150);
   }
   await p.locator('[data-variante]').waitFor({ timeout: 5000 }).catch(() => fautes.push('pas d’autre exemple après l’erreur'));
   const autre = await p.locator('[data-variante] .choix').innerText().catch(() => '');
@@ -1473,8 +1481,13 @@ CAS.MAD002 = async () => {
     const d = await q.locator('[data-duree]').innerText();
     verifier(/deux jours/.test(d), 'durée : ' + d);
     await q.getByRole('button', { name: /Reprendre/ }).click();
-    await q.locator('[data-item]').first().waitFor();
-    verifier(await q.locator('[data-item]').first().getAttribute('data-item') === premier, 'jour 2 : ne reprend pas au premier exercice');
+    await q.locator('[data-jour2]').waitFor(); await q.getByRole('button', { name: 'Commencer', exact: true }).click(); // MAD-017 : rappel du jour 1
+    for (const v of s.contenu.filter((b) => b.t === 'verif')) {
+      await q.locator(`[data-item="${v.id}"]`).waitFor(); await repondre(q, v, true);
+      const c = q.getByRole('button', { name: 'Continuer' }); if (await c.count()) await c.last().click();
+    }
+    await q.locator(`[data-item="${premier}"]`).waitFor();
+    await q.reload(); await q.getByRole('button', { name: /Reprendre/ }).click(); await q.locator(`[data-item="${premier}"]`).waitFor(); // rappel fait : pas redemandé
     await q.context().close();
   }
   // Calendrier : B-005 occupe deux jours d'étude
@@ -1483,7 +1496,7 @@ CAS.MAD002 = async () => {
   const jours = await p.locator('.jour-seance').allInnerTexts();
   verifier(jours.filter((x) => x.split(', ').includes('20')).length === 2, 'calendrier : B-005 (séance 20) sur ' + JSON.stringify(jours));
   await p.context().close();
-  return 'B-005 : fin du jour 1 après les exemples (standard, libre, fractionné) ; jour 2 : reprise au premier exercice, sans la leçon ; durée annoncée en deux jours ; calendrier : deux jours';
+  return 'B-005 : fin du jour 1 après les exemples (standard, libre, fractionné) ; jour 2 : vérifications du jour 1 de mémoire (une fois), puis premier exercice, sans la leçon ; durée annoncée en deux jours ; calendrier : deux jours';
 };
 // V04 : voix annoncée mais muette → écoute « à vérifier », hors score ; le lendemain, avec une voix qui répond, elle revient dans Mes erreurs.
 CAS.V04 = async () => {
@@ -2056,6 +2069,48 @@ CAS.MAD016seance = async () => {
   return 'reprise : ancienne sauvegarde après la vérification faite, nouvelle à l’écran quitté ; ' + obs.join(' ; ');
 };
 
+// MAD-017 : rappel des séances d'avant ; après une erreur, un essai aidé puis un essai sans aide, jamais plus ; ton encourageant.
+CAS.MAD017 = async () => {
+  const obs = [], tousItems = (id) => seance(id).exercices.flatMap((g) => g.items.map((x) => ({ forme: g.forme, ...x })));
+  const suivre = async (p) => { const c = p.getByRole('button', { name: 'Continuer' }); if (await c.count()) await c.last().click(); await p.waitForTimeout(120); };
+  // Rappel de A-004 : 2 questions de A-003, 1 plus ancienne
+  let p = await ouvrir(neuf({ seances: Object.fromEntries(['A-001', 'A-002', 'A-003'].map((k) => [k, { date: auj, pct: 90 }])) }), '#/seance/A-004');
+  await p.getByRole('button', { name: 'Commencer', exact: true }).click();
+  const vues = [];
+  while (await p.locator('[data-mele-id]').count()) {
+    const sid = await p.locator('[data-mele]').getAttribute('data-mele'), id = await p.locator('[data-mele]').getAttribute('data-mele-id'); vues.push(sid);
+    await repondre(p, tousItems(sid).find((x) => x.id === id), true); await suivre(p);
+  }
+  verifier(vues.filter((x) => x === 'A-003').length === 2 && vues.length === 3 && vues.some((x) => x < 'A-003'), 'rappel de A-004 : ' + vues);
+  verifier(await p.getByRole('button', { name: 'Commencer la leçon' }).count() === 1, 'le rappel ne mène pas à l’objectif');
+  await p.context().close(); obs.push(`rappel de A-004 : ${vues.join(', ')}`);
+  // A-005 : premier QCM à 3 choix raté trois fois
+  const items = tousItems('A-005'), cible = items.find((x) => x.forme === 'qcm' && x.choix.length > 2 && !x.audio), avant = {};
+  for (const x of items) { if (x.id === cible.id) break; avant[x.id] = { juste: true }; }
+  p = await ouvrir(neuf({ enCours: { id: 'A-005', etape: 'entrainer', date: auj, tentative: 'm17', reponses: avant } }), '#/seance/A-005');
+  await p.getByRole('button', { name: /Reprendre/ }).click();
+  const essais = [];
+  for (let n = 0; n < 40 && await p.locator('[data-item]').count(); n++) {
+    const id = await p.locator('[data-item]').first().getAttribute('data-item');
+    if (id === cible.id) {
+      const b = p.locator('[data-essai]'), genre = await b.count() ? await b.getAttribute('data-essai') : 'premier', nb = await p.locator('.choix button').count();
+      const bon = cible.choix[cible.rep], k = await p.locator('.choix button').evaluateAll((l, x) => l.findIndex((y) => y.textContent.trim() !== x), bon);
+      await p.locator('.choix button').nth(k).click();
+      const fond = await p.locator('.retour').evaluate((x) => getComputedStyle(x).backgroundColor);
+      essais.push({ genre, nb, suite: await p.locator('[data-suite-erreur]').innerText(), n, fond }); await suivre(p);
+      if (essais.length === 1) await capture(p, 'MAD017-apres'); continue;
+    }
+    if (essais.length === 3 && n > essais[2].n + 5) break;
+    const x = items.find((y) => y.id === id); if (!x) break; // « À vous de jouer »
+    if (x.audio && x.forme === 'libre') { await p.getByRole('button', { name: 'Voir le corrigé' }).click(); await p.getByRole('button', { name: 'Juste', exact: true }).click(); await p.waitForTimeout(120); continue; }
+    await repondre(p, x, true); await suivre(p);
+  }
+  verifier(essais.map((x) => x.genre).join() === 'premier,aide,seul' && essais[1].nb === 2 && essais[0].nb === cible.choix.length && essais[2].nb === cible.choix.length, 'essais : ' + JSON.stringify(essais));
+  verifier(/réessaierez/.test(essais[0].suite) && /reviendra dans vos révisions/.test(essais[2].suite), 'ton : ' + JSON.stringify(essais));
+  verifier((await lireEtat(p)).competences[cible.comp].ko === 1, 'une même difficulté comptée plusieurs fois');
+  await p.context().close(); obs.push(`${cible.id} raté 3 fois : ${essais.map((x) => `${x.genre} (${x.nb} choix)`).join(', ')}, puis on avance ; comptée une seule fois`);
+  return obs.join(' ; ');
+};
 CAS.V4volets = async () => {
   const s = seance('B-006'), obs = [];
   const p = await ouvrir(neuf({ enCours: { id: 'B-006', etape: 'comprendre', date: auj } }), '#/seance/B-006');
@@ -2083,20 +2138,20 @@ CAS.V4volets = async () => {
   const compAvant = JSON.stringify((await lireEtat(p)).competences || {});
   await p.getByRole('button', { name: 'Voir les exemples corrigés' }).click(); await p.waitForTimeout(300);
   const nEx = s.exemples_corriges.reduce((t, n) => t + n.items.length, 0);
-  verifier(await p.locator('.exemple-corrige').count() === 1 && await p.locator('.raisonnement[hidden]').count() === 1, 'exemple : un par écran, correction cachée d’abord');
-  await p.locator('[data-voir]').click();
-  verifier(await p.locator('.raisonnement:not([hidden]) ol li').count() >= 2, '« Voir la réponse » sans effet');
+  verifier(await p.locator('.exemple-corrige').count() === 1 && await p.locator('.raisonnement:not([hidden])').count() === 1 && !(await p.locator('[data-voir]').count()), 'premier exemple : un par écran, résolu d’emblée (MAD-017)');
+  verifier(await p.locator('.raisonnement:not([hidden]) ol li').count() >= 2, 'premier exemple : raisonnement absent');
   await capture(p, 'V4-exemples');
   const exVus = new Set();
   await p.locator('[data-continuer]').click(); await p.waitForTimeout(150);
   e = await lireEtat(p);
   verifier(JSON.stringify(e.competences || {}) === compAvant && e.enCours.etape === 'exemples' && e.enCours.pos === 1, 'étudier un exemple a changé les compétences (P04) ou la position');
-  obs.push(`${nEx} exemples corrigés, un par écran, on cherche puis on dévoile, aucune compétence modifiée (P04)`);
+  obs.push(`${nEx} exemples corrigés, un par écran, le premier résolu, ensuite on cherche puis on dévoile, aucune compétence modifiée (P04)`);
   // reprise après rechargement : au volet « Exemples corrigés »
   await p.reload(); await p.waitForTimeout(400);
   verifier((await texte(p)).includes('Reprendre à l\'étape « Exemples corrigés »'), 'reprise : volet perdu');
   await p.getByRole('button', { name: /Reprendre/ }).click(); await p.locator('[data-exemple]').waitFor();
   verifier(await p.locator('[data-exemple]').getAttribute('data-exemple') === s.exemples_corriges[0].items[1].id, 'reprise : pas au 2e exemple');
+  verifier(await p.locator('.raisonnement[hidden]').count() === 1 && await p.locator('[data-voir]').count() === 1, '2e exemple : correction cachée d’abord');
   exVus.add(s.exemples_corriges[0].items[0].id);
   await avancer(p, s, null, async () => { if (await p.locator('[data-exemple]').count()) exVus.add(await p.locator('[data-exemple]').getAttribute('data-exemple')); });
   verifier(exVus.size === nEx, `exemples vus : ${exVus.size} sur ${nEx}`);

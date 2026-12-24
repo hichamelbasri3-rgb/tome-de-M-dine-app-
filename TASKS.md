@@ -490,3 +490,6 @@ Fait et poussé sur `muse`. Reprise : `docs/audits/MAD-015_reprise.md`.
 
 ## MAD-016 — Refonte « 5 étoiles » : contenu et écrans (24 décembre 2026)
 Statut : À AUDITER. Demande du propriétaire : corriger le contenu, d'abord les premiers cours, et rendre l'appli simple et vendable, dans `main`, avec des agents. Fait : voir `docs/audits/MAD-016_reprise.md`.
+
+## MAD-017 — Accompagnement pas à pas (24 décembre 2026)
+Statut : À AUDITER. Demande du propriétaire : leçon avant toute question, révisions, progression douce, erreurs reprises avec mesure. Fait : voir `CHANGELOG.md` et `PEDAGOGY.md` (« Structure d'une séance », « Règles permanentes »). Reste : essai avec de vrais débutants ; durées réelles.

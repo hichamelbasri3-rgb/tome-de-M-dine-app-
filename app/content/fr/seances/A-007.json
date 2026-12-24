@@ -202,6 +202,38 @@
       ]
     },
     {
+      "forme": "ecoute",
+      "consigne": "Écoutez le nombre, puis choisissez le chiffre.",
+      "items": [
+        {
+          "audio": "عَشَرَةٌ",
+          "choix": [
+            "10",
+            "7",
+            "3"
+          ],
+          "rep": 0,
+          "corrige": "عَشَرَةٌ (ʿasharatun) = 10 : ١ suivi du zéro arabe ٠.",
+          "mot": "عَشَرَةٌ",
+          "id": "A-007.e3.1",
+          "comp": "A007.nombres"
+        },
+        {
+          "audio": "ثَمَانِيَةٌ",
+          "choix": [
+            "8",
+            "3",
+            "9"
+          ],
+          "rep": 0,
+          "corrige": "ثَمَانِيَةٌ (thamāniyatun) = 8 : le nom commence par th, comme ث.",
+          "mot": "ثَمَانِيَةٌ",
+          "id": "A-007.e3.2",
+          "comp": "A007.nombres"
+        }
+      ]
+    },
+    {
       "forme": "qcm",
       "consigne": "Choisissez la bonne réponse.",
       "items": [
@@ -280,38 +312,6 @@
           ],
           "corrige": "خَمْسَةٌ ٥, سِتَّةٌ ٦, سَبْعَةٌ ٧, ثَمَانِيَةٌ ٨, تِسْعَةٌ ٩, عَشَرَةٌ ١٠ : relisez-les dans l'ordre.",
           "id": "A-007.e2.1",
-          "comp": "A007.nombres"
-        }
-      ]
-    },
-    {
-      "forme": "ecoute",
-      "consigne": "Écoutez le nombre, puis choisissez le chiffre.",
-      "items": [
-        {
-          "audio": "عَشَرَةٌ",
-          "choix": [
-            "10",
-            "7",
-            "3"
-          ],
-          "rep": 0,
-          "corrige": "عَشَرَةٌ (ʿasharatun) = 10 : ١ suivi du zéro arabe ٠.",
-          "mot": "عَشَرَةٌ",
-          "id": "A-007.e3.1",
-          "comp": "A007.nombres"
-        },
-        {
-          "audio": "ثَمَانِيَةٌ",
-          "choix": [
-            "8",
-            "3",
-            "9"
-          ],
-          "rep": 0,
-          "corrige": "ثَمَانِيَةٌ (thamāniyatun) = 8 : le nom commence par th, comme ث.",
-          "mot": "ثَمَانِيَةٌ",
-          "id": "A-007.e3.2",
           "comp": "A007.nombres"
         }
       ]
@@ -500,19 +500,6 @@
     "distinguer à l'œil et à l'oreille س et ث",
     "reconnaître les nombres de 7 à 10 (à part : sans effet sur le résultat de lecture)"
   ],
-  "devinette": {
-    "forme": "qcm",
-    "id": "A-007.d",
-    "comp": "A007.lettres",
-    "consigne": "س et ش ont le même corps, avec de petites dents. À votre avis, combien de points porte ش ? Rien n'est compté.",
-    "choix": [
-      "trois",
-      "un",
-      "deux"
-    ],
-    "rep": 0,
-    "corrige": "Trois points dessus. س n'en a pas."
-  },
   "retenir": [
     "س : trois dents, pas de point ; ش : même corps, trois points dessus.",
     "س est un s ordinaire ; ث se dit la langue entre les dents. Leurs formes n'ont rien de commun."

@@ -129,51 +129,6 @@
   ],
   "exercices": [
     {
-      "forme": "qcm",
-      "consigne": "Choisissez la bonne réponse.",
-      "items": [
-        {
-          "consigne": "Quelle lettre a un point dessus ?",
-          "choix": [
-            "ن",
-            "م"
-          ],
-          "rep": 0,
-          "corrige": "ن (nūn) a un point dessus. م (mīm) n'a aucun point : c'est une petite boucle. Cherchez d'abord le point.",
-          "mot": "ن",
-          "id": "A-013.e0.1",
-          "comp": "A013.lettres"
-        },
-        {
-          "consigne": "Par quelle lettre finit ce mot ?",
-          "ar": "قَلَمٌ",
-          "choix": [
-            "م",
-            "ن",
-            "ل"
-          ],
-          "rep": 0,
-          "corrige": "قَلَمٌ finit par م : la boucle de mīm, avec sa queue qui descend. Un ن final serait un corps arrondi avec un point.",
-          "mot": "م",
-          "id": "A-013.e0.2",
-          "comp": "A013.lettres"
-        },
-        {
-          "consigne": "Comment se prononce le ى final de عَلَى ?",
-          "choix": [
-            "ā",
-            "ī",
-            "y"
-          ],
-          "rep": 0,
-          "corrige": "L'alif maqṣūra se lit ā : ʿalā.",
-          "mot": "ى",
-          "id": "A-013.e0.3",
-          "comp": "A013.signe"
-        }
-      ]
-    },
-    {
       "forme": "ecoute",
       "consigne": "Écoutez, puis choisissez le mot entendu.",
       "items": [
@@ -232,6 +187,51 @@
           "mot": "ى",
           "id": "A-013.e2.3",
           "comp": "A013.lettres"
+        }
+      ]
+    },
+    {
+      "forme": "qcm",
+      "consigne": "Choisissez la bonne réponse.",
+      "items": [
+        {
+          "consigne": "Quelle lettre a un point dessus ?",
+          "choix": [
+            "ن",
+            "م"
+          ],
+          "rep": 0,
+          "corrige": "ن (nūn) a un point dessus. م (mīm) n'a aucun point : c'est une petite boucle. Cherchez d'abord le point.",
+          "mot": "ن",
+          "id": "A-013.e0.1",
+          "comp": "A013.lettres"
+        },
+        {
+          "consigne": "Par quelle lettre finit ce mot ?",
+          "ar": "قَلَمٌ",
+          "choix": [
+            "م",
+            "ن",
+            "ل"
+          ],
+          "rep": 0,
+          "corrige": "قَلَمٌ finit par م : la boucle de mīm, avec sa queue qui descend. Un ن final serait un corps arrondi avec un point.",
+          "mot": "م",
+          "id": "A-013.e0.2",
+          "comp": "A013.lettres"
+        },
+        {
+          "consigne": "Comment se prononce le ى final de عَلَى ?",
+          "choix": [
+            "ā",
+            "ī",
+            "y"
+          ],
+          "rep": 0,
+          "corrige": "L'alif maqṣūra se lit ā : ʿalā.",
+          "mot": "ى",
+          "id": "A-013.e0.3",
+          "comp": "A013.signe"
         }
       ]
     },
@@ -431,19 +431,6 @@
     "reconnaître م et ن sous leurs quatre formes",
     "lire le son ā à la fin d'un mot, quelle que soit la lettre qui l'écrit"
   ],
-  "devinette": {
-    "forme": "qcm",
-    "id": "A-013.d",
-    "comp": "A013.signe",
-    "consigne": "À votre avis, en fin de mot, le son ā s'écrit-il toujours avec ا ? Rien n'est compté.",
-    "choix": [
-      "non : parfois avec un yāʾ sans points",
-      "oui, toujours",
-      "non : parfois avec و"
-    ],
-    "rep": 0,
-    "corrige": "Non : il s'écrit aussi ى, un yāʾ sans ses deux points (عَلَى « sur »)."
-  },
   "retenir": [
     "م : petite boucle, queue qui descend. ن : corps arrondi, un point dessus.",
     "Le son ā final s'écrit ا (لَا, أَنَا) ou ى, sans points (عَلَى, إِلَى). Les deux se lisent ā."

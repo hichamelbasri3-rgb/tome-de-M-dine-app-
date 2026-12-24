@@ -35,7 +35,9 @@ def item(it, forme=None):
 def estimer(s):
     """Minutes par volet, plus « Approfondir » (parcours de 45 min) et « Album » (hors séance)."""
     v = {}
-    v['Rappel'] = sum(item(x) for x in s.get('rappel', [])) + 120  # + cartes du jour (2 min ici)
+    # Rappel : cartes du jour (2 min ici), questions de la séance, puis celles que l'appli reprend des séances d'avant (MAD-017)
+    repris = max(0, 2 - len(s.get('rappel', []))) + 1 if s.get('id') not in (None, 'A-001') else 0
+    v['Rappel'] = sum(item(x) for x in s.get('rappel', [])) + 20 * repris + 120
     lecon = [b for b in s.get('contenu', []) if b.get('t') not in ('verif', 'pratique')]
     # pratique d'un dialogue (G2) : chaque réplique écoutée, répétée, jouée dans les deux rôles (environ 30 s par réplique)
     repliques, pratique = 0, 0
@@ -43,7 +45,7 @@ def estimer(s):
         if b.get('t') == 'exemple' and re.match(r"^[A-ZÀ-Ý][\w'-]+ : ", b.get('fr', '')): repliques += 1
         elif b.get('t') == 'pratique': pratique += 30 * repliques; repliques = 0
         elif b.get('t') == 'titre': repliques = 0
-    v['Leçon'] = lire(lecon) + pratique + sum(item(b) for b in s.get('contenu', []) if b.get('t') == 'verif') + lire(s.get('objectif', [])) + (item(s['devinette']) if s.get('devinette') else 0)
+    v['Leçon'] = lire(lecon) + pratique + sum(item(b) for b in s.get('contenu', []) if b.get('t') == 'verif') + lire(s.get('objectif', []))
     v['Exemples corrigés'] = sum(lire({k: it.get(k) for k in ('consigne', 'ar', 'fr', 'raisonnement', 'contraste')}) for n in s.get('exemples_corriges', []) for it in n['items'])
     exos = [item(it, g.get('forme')) for g in s.get('exercices', []) for it in g['items']]
     t = s.get('a_toi')

@@ -319,38 +319,6 @@
       ]
     },
     {
-      "forme": "completer",
-      "consigne": "Complétez la phrase.",
-      "items": [
-        {
-          "ar": "وَعَلَيْكُمُ ___ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
-          "choix": [
-            "السَّلَامُ",
-            "مَرْحَبًا",
-            "نَعَمْ"
-          ],
-          "rep": 0,
-          "corrige": "On répond à la salutation par وَعَلَيْكُمُ السَّلَامُ.",
-          "mot": "وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-          "id": "B-004.e4.1",
-          "comp": "B004.salut"
-        },
-        {
-          "ar": "___ أَنْتَ؟ — أَنَا مِنْ فَرَنْسَا.",
-          "choix": [
-            "مِنْ أَيْنَ",
-            "أَيْنَ",
-            "مَنْ"
-          ],
-          "rep": 0,
-          "corrige": "La réponse donne un pays : la question est مِنْ أَيْنَ أَنْتَ؟",
-          "mot": "مِنْ أَيْنَ",
-          "id": "B-004.e4.2",
-          "comp": "B004.vocab"
-        }
-      ]
-    },
-    {
       "forme": "relier",
       "consigne": "Reliez chaque pays à son nom en français.",
       "items": [
@@ -379,6 +347,38 @@
           ],
           "corrige": "الصِّينُ Chine · الْهِنْدُ Inde · الْيَابَانُ Japon · تُرْكِيَا Turquie · فَرَنْسَا France.",
           "id": "B-004.e5.1",
+          "comp": "B004.vocab"
+        }
+      ]
+    },
+    {
+      "forme": "completer",
+      "consigne": "Complétez la phrase.",
+      "items": [
+        {
+          "ar": "وَعَلَيْكُمُ ___ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+          "choix": [
+            "السَّلَامُ",
+            "مَرْحَبًا",
+            "نَعَمْ"
+          ],
+          "rep": 0,
+          "corrige": "On répond à la salutation par وَعَلَيْكُمُ السَّلَامُ.",
+          "mot": "وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+          "id": "B-004.e4.1",
+          "comp": "B004.salut"
+        },
+        {
+          "ar": "___ أَنْتَ؟ — أَنَا مِنْ فَرَنْسَا.",
+          "choix": [
+            "مِنْ أَيْنَ",
+            "أَيْنَ",
+            "مَنْ"
+          ],
+          "rep": 0,
+          "corrige": "La réponse donne un pays : la question est مِنْ أَيْنَ أَنْتَ؟",
+          "mot": "مِنْ أَيْنَ",
+          "id": "B-004.e4.2",
           "comp": "B004.vocab"
         }
       ]
@@ -653,19 +653,6 @@
     "saluer et répondre à un salut",
     "dire son nom et d’où l’on vient"
   ],
-  "devinette": {
-    "forme": "qcm",
-    "id": "B-004.d",
-    "ar": "مَرْحَبًا بِكَ!",
-    "consigne": "Dans un dialogue, quelqu'un dit ces mots à un nouvel arrivant. À votre avis, que fait-il ? L'erreur ne compte pas.",
-    "choix": [
-      "il lui souhaite la bienvenue",
-      "il lui dit au revoir",
-      "il lui demande son nom"
-    ],
-    "rep": 0,
-    "corrige": "مَرْحَبًا بِكَ = « bienvenue à toi »."
-  },
   "retenir": [
     "On salue par السَّلَامُ عَلَيْكُمْ ; on répond en inversant : وَعَلَيْكُمُ السَّلَامُ.",
     "اسْمِي : « mon nom (est) » ; مَا اسْمُكَ؟ : « comment t’appelles-tu ? »",
@@ -965,5 +952,6 @@
     "B004.presenter": "Pour vous présenter : اسْمِي + votre nom, puis أَنَا مِنْ + votre pays. Pour demander à l'autre : مِنْ أَيْنَ أَنْتَ؟",
     "B004.lecture": "Lisez d'abord lentement, en entier, puis relisez d'une traite.",
     "B004.ecoute": "Cherchez d'abord le mot important (un nom, un pays), puis vérifiez les autres mots un par un."
-  }
+  },
+  "jours": 2
 }
