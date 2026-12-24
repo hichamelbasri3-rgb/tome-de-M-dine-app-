@@ -274,9 +274,9 @@
       "consigne": "Dictée : écoutez le mot et écrivez-le.",
       "items": [
         {
-          "audio": "الْبَابُ",
-          "fr": "indice : la porte",
-          "modele": "الْبَابُ",
+          "audio": "الْفَرَحُ",
+          "fr": "indice : la joie",
+          "modele": "الْفَرَحُ",
           "id": "A-011.e4.1",
           "comp": "A011.ecoute"
         },
@@ -424,7 +424,7 @@
     "forme": "qcm",
     "id": "A-011.d",
     "comp": "A011.signe",
-    "consigne": "« Un stylo » se dit قَلَمٌ. À votre avis, que devient la fin du mot quand on ajoute « le » ? Vous n'avez pas encore vu la leçon : l'erreur ne compte pas.",
+    "consigne": "« Un stylo » se dit قَلَمٌ. À votre avis, que devient la fin du mot quand on ajoute « le » ? Rien n'est compté.",
     "choix": [
       "une seule voyelle : -u",
       "le tanwine reste : -un",
@@ -593,8 +593,8 @@
   "album": {
     "titre": "Pour écrire",
     "dessin": "lettre",
-    "ar": "الْوَرَقُ\nالْحِبْرُ",
-    "fr": "le papier\nl'encre",
+    "ar": "الْوَرَقُ\nالْقَلَمُ\nالْحِبْرُ",
+    "fr": "le papier\nle stylo\nl'encre",
     "regle": "ف : un point, queue plate à la fin\nق : deux points, courbe profonde à la fin\nالْ + nom : le tanwine tombe",
     "schema": {
       "titre": "ف, ق et l'article",
@@ -616,8 +616,8 @@
         {
           "titre": "Article",
           "items": [
-            "حِبْرٌ",
-            "الْحِبْرُ"
+            "قَلَمٌ",
+            "الْقَلَمُ"
           ]
         }
       ],
@@ -639,25 +639,25 @@
     "questions": [
       {
         "forme": "qcm",
-        "consigne": "Question globale : de quoi parlent ces deux mots ?",
+        "consigne": "Question globale : de quoi parlent ces trois mots ?",
         "choix": [
           "de ce qu'il faut pour écrire",
           "d'un voyage",
           "d'un repas"
         ],
         "rep": 0,
-        "corrige": "الْوَرَقُ (le papier) et الْحِبْرُ (l'encre) : ce qu'il faut pour écrire."
+        "corrige": "الْوَرَقُ (le papier), الْقَلَمُ (le stylo) et الْحِبْرُ (l'encre) : ce qu'il faut pour écrire."
       },
       {
         "forme": "qcm",
         "consigne": "Détail : lequel de ces mots porte l'article ?",
         "choix": [
-          "الْحِبْرُ",
-          "حِبْرٌ",
+          "الْقَلَمُ",
+          "قَلَمٌ",
           "وَرَقٌ"
         ],
         "rep": 0,
-        "corrige": "الْحِبْرُ commence par الْ et finit par une seule voyelle."
+        "corrige": "الْقَلَمُ commence par الْ et finit par une seule voyelle."
       },
       {
         "forme": "qcm",
@@ -674,7 +674,7 @@
   },
   "conseils": {
     "A011.lettres": "ف et ق : comptez les points (un : ف ; deux : ق) ; à la fin du mot, regardez la queue (plate ou profonde).",
-    "A011.ecoute": "ق se dit tout au fond de la gorge, plus loin que le k français (approximation).",
+    "A011.ecoute": "ق se dit tout au fond de la gorge, plus loin que le k français.",
     "A011.signe": "Avec الْ devant le nom, enlevez le tanwine : une seule voyelle à la fin."
   },
   "glossaire": [

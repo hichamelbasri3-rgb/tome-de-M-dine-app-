@@ -504,7 +504,7 @@
     "forme": "qcm",
     "id": "A-007.d",
     "comp": "A007.lettres",
-    "consigne": "س et ش ont le même corps, avec de petites dents. À votre avis, combien de points porte ش ? Vous n'avez pas encore vu la leçon : l'erreur ne compte pas.",
+    "consigne": "س et ش ont le même corps, avec de petites dents. À votre avis, combien de points porte ش ? Rien n'est compté.",
     "choix": [
       "trois",
       "un",
@@ -531,7 +531,7 @@
           "raisonnement": [
             "La dernière lettre a trois petites dents, puis une courbe sous la ligne.",
             "Elle n'a pas de point : c'est س (sīn), son s.",
-            "ر avant elle ne s'attache pas : س est écrit seul, en entier."
+            "ر avant elle ne s'attache pas : س est écrit seul, en entier. Avec sa fin -un, il s'écrit سٌ."
           ]
         },
         {
@@ -601,7 +601,7 @@
           "raisonnement": [
             "سَبَبٌ commence par س : trois dents, son s, la langue derrière les dents.",
             "ثَلَاثَةٌ commence par ث : corps horizontal et trois points, la langue entre les dents.",
-            "Piège fréquent : prononcer ث comme un s. Gardez la langue entre les dents (indication approchée, à relire par un arabophone)."
+            "Piège fréquent : prononcer ث comme un s. Gardez la langue entre les dents."
           ],
           "contraste": {
             "ar": "ثَلَاثَةٌ",
@@ -770,7 +770,7 @@
   },
   "conseils": {
     "A007.lettres": "س et ش : trois dents ; regardez s'il y a trois points dessus (ش). ث a trois points mais pas de dents.",
-    "A007.ecoute": "s (س) se dit la langue derrière les dents ; th (ث) la langue entre les dents (approximation).",
+    "A007.ecoute": "s (س) se dit la langue derrière les dents ; th (ث) la langue entre les dents.",
     "A007.nombres": "Relisez les nombres dans l'ordre : un oubli ne change pas le résultat de lecture."
   },
   "glossaire": [

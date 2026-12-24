@@ -220,6 +220,12 @@ mauvaise = complet('B-001', ordre_variante(lambda m: m[:-1] + ['قَلَمٌ']))
 ok = "variantes d'ordre invalides" not in bonne and "variantes d'ordre invalides" in mauvaise
 echecs += not ok
 print('%s B-001 · P-09 (variante d\'ordre : mêmes mots admis, autres mots refusés) → %s' % ('ok ' if ok else 'ÉCHEC', 'conforme' if ok else 'contrôle absent'))
+# MAD-016 : la première leçon porte sur ب ; tout mot arabe qu'elle montre contient ب (le propriétaire y avait trouvé des mots sans ب).
+import re
+texte = json.dumps({k: v for k, v in charger('A-001').items() if k != 'titre_ar'}, ensure_ascii=False)
+sans = {m for m in re.findall('[\u0621-\u0652]+', texte) if len(re.sub('[\u064b-\u0652\u0640]', '', m)) >= 3 and 'ب' not in m and m != 'كِتَا'}
+echecs += bool(sans)
+print('%s A-001 · MAD-016 (chaque mot contient ب) → %s' % ('ÉCHEC' if sans else 'ok ', ' '.join(sans) or 'conforme'))
 # Admis : choix qui ne diffèrent que par la lettre ciblée (حَالٌ / خَالٌ), copie d'un modèle affiché, lettres nommées dans la consigne
 sortie = complet('A-004', lambda s: None)
 # Seuls refus admis : les 2 sons ة/ى à enregistrer (revérification du 24 décembre 2026), nommés par la couverture.

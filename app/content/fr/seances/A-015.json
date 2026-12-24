@@ -108,7 +108,7 @@
     },
     {
       "t": "texte",
-      "fr": "Pour retenir l'alphabet, regroupez les lettres qui ont le même corps : seuls les points les distinguent. Toutes les fiches des lettres sont dans Lexique → L'alphabet."
+      "fr": "Pour retenir l'alphabet, regroupez les lettres qui ont le même corps : seuls les points les distinguent. Toutes les fiches des lettres sont dans l'onglet Alphabet."
     },
     {
       "t": "carte",
@@ -218,7 +218,10 @@
       "forme": "qcm",
       "consigne": "Vérifiez la liaison : dans وَلَدٌ, laquelle des deux premières lettres ne touche pas celle qui la suit ?",
       "ar": "وَلَدٌ",
-      "choix": ["و", "ل"],
+      "choix": [
+        "و",
+        "ل"
+      ],
       "rep": 0,
       "corrige": "و ne s’attache jamais à la lettre suivante ; ل touche د. (د est la dernière lettre : rien ne la suit, elle n’est donc pas proposée.)"
     },
@@ -407,7 +410,7 @@
             "خ"
           ],
           "rep": 0,
-          "corrige": "حَقِيبَةٌ commence par ح, un h serré. ه est un h léger, خ un souffle rauque (kh). Écoutez le frottement dans la gorge.",
+          "corrige": "حَقِيبَةٌ commence par ح, un h serré. ه est un h léger, خ un souffle rauque (kh). Écoutez la gorge qui se serre.",
           "mot": "ح",
           "id": "A-015.e3.3",
           "comp": "A015.ecoute"
@@ -548,7 +551,7 @@
         "ء"
       ],
       "rep": 0,
-      "corrige": "عَيْنٌ commence par ع, un son serré du fond de la gorge. ء n'est qu'un arrêt bref de la voix. Écoutez s'il y a un frottement.",
+      "corrige": "عَيْنٌ commence par ع, un son serré du fond de la gorge. ء n'est qu'un arrêt bref de la voix. Écoutez si le son dure (ع) ou s'il s'arrête net (ء).",
       "mot": "ع",
       "id": "A-015.q5",
       "comp": "A015.ecoute"
@@ -655,7 +658,7 @@
     },
     {
       "q": "Comment réviser tout l'alphabet ?",
-      "r": "Regroupez les lettres qui ont le même corps : seuls les points les distinguent. Les fiches des 29 lettres sont dans Lexique → L'alphabet."
+      "r": "Regroupez les lettres qui ont le même corps : seuls les points les distinguent. Les fiches des 29 lettres sont dans l'onglet Alphabet."
     }
   ],
   "competence": "A015.lettres",
@@ -673,7 +676,7 @@
     "forme": "qcm",
     "id": "A-015.d",
     "comp": "A015.signe",
-    "consigne": "Dans وَلَدٌ « un garçon », و porte une fatha. À votre avis, comment se lit-il ? Vous n'avez pas encore vu la leçon : l'erreur ne compte pas.",
+    "consigne": "Dans وَلَدٌ « un garçon », و porte une fatha. À votre avis, comment se lit-il ? Rien n'est compté.",
     "choix": [
       "w, une consonne",
       "ū, une voyelle longue",
@@ -941,7 +944,7 @@
   },
   "conseils": {
     "A015.lettres": "ة : la forme finale de ه, avec deux points ; ne la confondez ni avec ه (sans points) ni avec ت (corps horizontal).",
-    "A015.ecoute": "Pour les sons proches (ط / ت, غ / خ, ص / س, ح / ه), écoutez la voyelle voisine et le fond de la gorge (approximations).",
+    "A015.ecoute": "Pour les sons proches (ط / ت, غ / خ, ص / س, ح / ه), écoutez la voyelle voisine et le fond de la gorge.",
     "A015.signe": "Sur و ou ي : une voyelle = consonne ; un soukoun après une fatha = aw, ay ; aucun signe après la voyelle de même son = voyelle longue."
   },
   "glossaire": [

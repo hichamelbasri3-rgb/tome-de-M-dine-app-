@@ -103,8 +103,8 @@
     },
     {
       "t": "exemple",
-      "ar": "سُكَّرٌ",
-      "fr": "« du sucre » : suk-ka-run, le ك est doublé."
+      "ar": "جَيِّدٌ",
+      "fr": "« bon » : jay-yi-dun, le ي est doublé."
     },
     {
       "t": "exemple",
@@ -116,15 +116,15 @@
       "id": "A-005.v2",
       "comp": "A005.signe",
       "forme": "qcm",
-      "consigne": "Vérifiez : dans سُكَّرٌ, quelle lettre se prononce deux fois ?",
-      "ar": "سُكَّرٌ",
+      "consigne": "Vérifiez : dans جِدًّا « très », quelle lettre se prononce deux fois ?",
+      "ar": "جِدًّا",
       "choix": [
-        "ك",
-        "س",
-        "ر"
+        "د",
+        "ج",
+        "ا"
       ],
       "rep": 0,
-      "corrige": "La chadda est sur ك : suk-ka-run."
+      "corrige": "La chadda est sur د : jid-dan."
     }
   ],
   "exercices": [
@@ -225,14 +225,14 @@
         },
         {
           "consigne": "Quelle lettre est doublée dans ce mot ?",
-          "ar": "سُكَّرٌ",
+          "ar": "حَادٌّ",
           "choix": [
-            "ك",
-            "س",
-            "ر"
+            "د",
+            "ح",
+            "ا"
           ],
           "rep": 0,
-          "corrige": "La chadda est sur le ك : sukkarun.",
+          "corrige": "La chadda est sur le د : ḥāddun.",
           "id": "A-005.e1.4",
           "comp": "A005.signe"
         }
@@ -269,7 +269,7 @@
             "د"
           ],
           "fr": "yajidu : il trouve",
-          "corrige": "يَجِدُ : ي, ج, د. On entend y, puis j, puis d à la fin.",
+          "corrige": "يَجِدُ : ي, ج, د. On entend y, puis dj, puis d à la fin.",
           "id": "A-005.e3.1",
           "comp": "A005.lettres"
         },
@@ -366,14 +366,14 @@
     },
     {
       "forme": "qcm",
-      "consigne": "Comment se lit سُكَّرٌ ?",
+      "consigne": "Comment se lit جِدًّا « très » ?",
       "choix": [
-        "sukkarun",
-        "sukarun",
-        "sūkarun"
+        "jiddan",
+        "jidan",
+        "jīdan"
       ],
       "rep": 0,
-      "corrige": "La chadda double le k : sukkarun.",
+      "corrige": "La chadda double le d : jiddan.",
       "id": "A-005.q4",
       "comp": "A005.signe"
     },
@@ -458,7 +458,7 @@
     "forme": "qcm",
     "id": "A-005.d",
     "comp": "A005.signe",
-    "consigne": "Dans مُدَرِّسٌ « un enseignant », un petit signe en forme de w est posé sur le ر. À votre avis, que demande-t-il ? Vous n'avez pas encore vu la leçon : l'erreur ne compte pas.",
+    "consigne": "Dans مُدَرِّسٌ « un enseignant », un petit signe en forme de w est posé sur le ر. À votre avis, que demande-t-il ? Rien n'est compté.",
     "choix": [
       "prononcer la lettre deux fois",
       "allonger la voyelle",
@@ -471,7 +471,7 @@
   "retenir": [
     "د : pas de point ; ذ : un point dessus. Les deux ne s'attachent pas à la lettre suivante.",
     "ذ et ث : la langue entre les dents ; la gorge vibre pour ذ, elle reste immobile pour ث.",
-    "La chadda ( ـّ ) double la consonne : سُكَّرٌ = suk-ka-run."
+    "La chadda ( ـّ ) double la consonne : جِدًّا = jid-dan."
   ],
   "exemples_corriges": [
     {
@@ -511,7 +511,7 @@
           "raisonnement": [
             "د n'a pas de point : son d, la langue derrière les dents.",
             "ذ a le même corps avec un point dessus : la langue entre les dents, la gorge vibre.",
-            "Piège fréquent : confondre ذ et ث à l'oreille. Même place de la langue ; la gorge vibre pour ذ, pas pour ث (approximation)."
+            "Piège fréquent : confondre ذ et ث à l'oreille. Même place de la langue ; la gorge vibre pour ذ, pas pour ث."
           ],
           "contraste": {
             "ar": "هَٰذَا",
@@ -580,16 +580,16 @@
     "inedite": {
       "id": "A-005.t2",
       "forme": "qcm",
-      "consigne": "Nouvelle question : dans جِدًّا « très », quelle lettre est doublée ?",
-      "ar": "جِدًّا",
+      "consigne": "Mot nouveau : dans دَرَّسَ « il a enseigné », quelle lettre est doublée ?",
+      "ar": "دَرَّسَ",
       "choix": [
+        "ر",
         "د",
-        "ج",
-        "ا"
+        "س"
       ],
       "rep": 0,
       "comp": "A005.signe",
-      "correction": "La chadda est sur د : jid-dan, avec un d appuyé."
+      "correction": "La chadda est sur ر : dar-ra-sa, avec un r appuyé."
     }
   },
   "aides": [
@@ -710,7 +710,7 @@
   },
   "conseils": {
     "A005.lettres": "د et ذ : regardez le point (aucun ou un dessus) ; ni l'une ni l'autre ne s'attache à la lettre suivante.",
-    "A005.ecoute": "Pour d, la langue touche derrière les dents ; pour dh, elle avance entre les dents et la gorge vibre (approximation).",
+    "A005.ecoute": "Pour d, la langue touche derrière les dents ; pour dh, elle avance entre les dents et la gorge vibre.",
     "A005.signe": "Une chadda ( ـّ ) = consonne dite deux fois : la première moitié sans voyelle, la seconde avec la voyelle écrite."
   },
   "glossaire": [
@@ -733,10 +733,6 @@
     {
       "ar": "وَلَدٌ",
       "fr": "un garçon"
-    },
-    {
-      "ar": "سُكَّرٌ",
-      "fr": "du sucre"
     },
     {
       "ar": "مُدَرِّسٌ",
@@ -777,6 +773,10 @@
     {
       "ar": "يَجِدُ",
       "fr": "il trouve"
+    },
+    {
+      "ar": "دَرَّسَ",
+      "fr": "il a enseigné"
     }
   ]
 }

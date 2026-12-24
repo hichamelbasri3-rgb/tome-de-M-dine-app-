@@ -115,7 +115,7 @@
     {
       "t": "exemple",
       "ar": "الظُّهْرُ — الزَّهْرُ",
-      "fr": "« midi » — « la fleur »."
+      "fr": "« midi » — « les fleurs »."
     }
   ],
   "exercices": [
@@ -435,7 +435,7 @@
     "forme": "qcm",
     "id": "A-009.d",
     "comp": "A009.lettres",
-    "consigne": "ط et ظ ont le même corps, avec une haute barre droite. À votre avis, qu'est-ce qui les distingue à l'écrit ? Vous n'avez pas encore vu la leçon : l'erreur ne compte pas.",
+    "consigne": "ط et ظ ont le même corps, avec une haute barre droite. À votre avis, qu'est-ce qui les distingue à l'écrit ? Rien n'est compté.",
     "choix": [
       "un point sur ظ",
       "la longueur de la barre",
@@ -533,7 +533,7 @@
           "raisonnement": [
             "سَطَرَ : au milieu ط, t épais, voyelles graves.",
             "سَتَرَ : au milieu ت, t léger, voyelles claires.",
-            "Piège fréquent : entendre un seul mot. Seul le t change, et le sens change avec lui (indication approchée, à relire par un arabophone)."
+            "Piège fréquent : entendre un seul mot. Seul le t change, et le sens change avec lui."
           ],
           "contraste": {
             "ar": "سَتَرَ",
@@ -686,7 +686,7 @@
   },
   "conseils": {
     "A009.lettres": "ط et ظ : cherchez la haute barre, puis le point (aucun : ط ; un dessus : ظ).",
-    "A009.ecoute": "t léger (ت) ou épais (ط), dh léger (ذ) ou épais (ظ) : écoutez si la voyelle voisine sonne grave (approximation)."
+    "A009.ecoute": "t léger (ت) ou épais (ط), dh léger (ذ) ou épais (ظ) : écoutez si la voyelle voisine sonne grave."
   },
   "glossaire": [
     {

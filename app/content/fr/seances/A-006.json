@@ -73,6 +73,16 @@
     },
     {
       "t": "exemple",
+      "ar": "وَرْدٌ",
+      "fr": "« des roses » (ر au milieu) : aucune lettre du mot ne touche la suivante."
+    },
+    {
+      "t": "exemple",
+      "ar": "دَارٌ",
+      "fr": "« une maison » (ر à la fin) : trois lettres, toutes séparées."
+    },
+    {
+      "t": "exemple",
       "ar": "مَنْزِلٌ",
       "fr": "« une maison, une demeure » (ز au milieu).",
       "img": "🏡"
@@ -429,7 +439,7 @@
     "forme": "qcm",
     "id": "A-006.d",
     "comp": "A006.lettres",
-    "consigne": "ر et ز ont le même corps. À votre avis, s'attachent-elles à la lettre qui les suit ? Vous n'avez pas encore vu la leçon : l'erreur ne compte pas.",
+    "consigne": "ر et ز ont le même corps. À votre avis, s'attachent-elles à la lettre qui les suit ? Rien n'est compté.",
     "choix": [
       "non, jamais",
       "oui, toujours",
@@ -513,7 +523,7 @@
           "fr": "un époux",
           "raisonnement": [
             "Au début, ز : z.",
-            "À la fin, ج : un son proche de « dj » (approximation).",
+            "À la fin, ج : un son proche de « dj ».",
             "On lit zawjun : z, puis w sans voyelle, puis j."
           ]
         },
@@ -526,7 +536,7 @@
           "raisonnement": [
             "زَوْجٌ commence par ز : z, la langue derrière les dents.",
             "ذَابَ commence par ذ : dh, la langue entre les dents, la gorge vibre.",
-            "Piège fréquent : dire z pour ذ. Regardez la lettre : ذ reste posé sur la ligne (indication approchée, à relire par un arabophone)."
+            "Piège fréquent : dire z pour ذ. Regardez la lettre : ذ reste posé sur la ligne."
           ],
           "contraste": {
             "ar": "زَوْجٌ",
@@ -680,7 +690,7 @@
   },
   "conseils": {
     "A006.lettres": "ر et ز : même trait sous la ligne ; regardez s'il y a un point dessus (ز) ou non (ر).",
-    "A006.ecoute": "Distinguez z (ز, langue derrière les dents), dh (ذ, langue entre les dents) et dj (ج) : réécoutez les trois l'un après l'autre (approximations)."
+    "A006.ecoute": "Distinguez z (ز, langue derrière les dents), dh (ذ, langue entre les dents) et dj (ج) : réécoutez les trois l'un après l'autre."
   },
   "glossaire": [
     {

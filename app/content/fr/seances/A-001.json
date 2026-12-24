@@ -93,8 +93,8 @@
     },
     {
       "t": "exemple",
-      "ar": "دَرْسٌ",
-      "fr": "« une leçon » : د et ر ne touchent pas la lettre qui les suit."
+      "ar": "بَارِدٌ",
+      "fr": "« froid » : ا et ر ne touchent pas la lettre qui les suit. Le mot se coupe deux fois."
     },
     {
       "t": "titre",
@@ -250,10 +250,10 @@
           "comp": "A001.liaison.apres_alif"
         },
         {
-          "ar": "دَرْسٌ",
-          "fr": "une leçon",
-          "rep": "دَرْسٌ",
-          "corrige": "دَرْسٌ : د, ر, س. د et ر ne s'attachent pas à la lettre suivante : les trois lettres restent séparées.",
+          "ar": "بَارِدٌ",
+          "fr": "froid",
+          "rep": "بَارِدٌ",
+          "corrige": "بَارِدٌ : ب, ا, ر, د. ب s'attache à ا ; ا et ر ne s'attachent pas à la lettre suivante : بَا · رِ · دٌ.",
           "id": "A-001.e3.2",
           "comp": "A001.non_liees"
         }
@@ -288,7 +288,7 @@
         "ـب"
       ],
       "rep": 0,
-      "corrige": "Au début, ب est liée seulement à la lettre suivante (à gauche) : بـ.",
+      "corrige": "Au début, ب est lié seulement à la lettre suivante (à gauche) : بـ.",
       "mot": "ب",
       "id": "A-001.q1",
       "comp": "A001.formes"
@@ -320,7 +320,7 @@
         "بَ",
         "ابٌ"
       ],
-      "corrige": "بَا · بٌ : ب s'attache à ا, mais ا ne s'attache jamais à la lettre suivante. La coupure vient après ا ; le dernier ب commence un nouveau groupe. Dans بَ · ابٌ, ب serait seule alors qu'elle s'attache à ا."
+      "corrige": "بَا · بٌ : ب s'attache à ا, mais ا ne s'attache jamais à la lettre suivante. La coupure vient après ا ; le dernier ب commence un nouveau groupe. Dans بَ · ابٌ, ب serait seul alors qu'il s'attache à ا."
     },
     {
       "forme": "qcm",
@@ -339,15 +339,15 @@
       "forme": "qcm",
       "id": "A-001.q5",
       "comp": "A001.non_liees",
-      "consigne": "Dans دَرْسٌ « une leçon », combien de groupes de lettres attachées voyez-vous ?",
-      "ar": "دَرْسٌ",
+      "consigne": "Dans ثَوْبٌ « un vêtement », combien de groupes de lettres attachées voyez-vous ?",
+      "ar": "ثَوْبٌ",
       "choix": [
-        "3",
         "2",
-        "1"
+        "1",
+        "3"
       ],
       "rep": 0,
-      "corrige": "3 groupes : د ne s'attache pas à ر, et ر ne s'attache pas à س. Après د et après ر, il y a toujours une coupure."
+      "corrige": "2 groupes : ث et و, puis ب. و ne s'attache pas à la lettre suivante : le dernier ب est seul."
     },
     {
       "forme": "qcm",
@@ -377,7 +377,7 @@
         "بَ",
         "رْدٌ"
       ],
-      "corrige": "بَرْ · دٌ : ب s'attache à ر ; ر ne s'attache jamais à la lettre suivante, donc la coupure vient après ر et د reste seule. Dans بَ · رْدٌ, ب serait seule alors qu'elle s'attache à ر."
+      "corrige": "بَرْ · دٌ : ب s'attache à ر ; ر ne s'attache jamais à la lettre suivante, donc la coupure vient après ر et د reste seul. Dans بَ · رْدٌ, ب serait seul alors qu'il s'attache à ر."
     },
     {
       "forme": "qcm",
@@ -432,7 +432,7 @@
     "forme": "qcm",
     "id": "A-001.d",
     "comp": "A001.formes",
-    "consigne": "À votre avis, combien de formes peut prendre une même lettre arabe dans l'écriture ? Vous n'avez pas encore vu la leçon : l'erreur ne compte pas.",
+    "consigne": "À votre avis, combien de formes peut prendre une même lettre arabe dans l'écriture ? Rien n'est compté.",
     "choix": [
       "quatre",
       "une seule",
@@ -515,37 +515,38 @@
         {
           "id": "A-001.x4",
           "sorte": "direct",
-          "consigne": "Combien de groupes de lettres dans دَرْسٌ « une leçon » ?",
-          "ar": "دَرْسٌ",
-          "fr": "une leçon",
+          "consigne": "Combien de groupes de lettres dans بَارِدٌ « froid » ?",
+          "ar": "بَارِدٌ",
+          "fr": "froid",
           "raisonnement": [
-            "د ne s'attache pas à la lettre suivante : le premier groupe s'arrête après د.",
-            "ر non plus : un deuxième groupe s'arrête après ر.",
-            "س est seul à la fin : trois groupes, د · ر · سٌ."
+            "ب s'attache à ا, mais ا ne s'attache pas à la lettre suivante : le premier groupe est بَا.",
+            "ر ne s'attache pas non plus à la lettre suivante : il est seul.",
+            "د est seul à la fin : trois groupes, بَا · رِ · دٌ."
           ]
         },
         {
           "id": "A-001.x5",
           "sorte": "variation",
-          "consigne": "Regardez وَرْدٌ « des roses » : quelles lettres se touchent ?",
-          "ar": "وَرْدٌ",
-          "fr": "des roses",
+          "consigne": "Où se coupe بَرِيدٌ « le courrier » ?",
+          "ar": "بَرِيدٌ",
+          "fr": "le courrier, la poste",
           "raisonnement": [
-            "و, ر et د sont trois des six lettres qui ne s'attachent pas à la suivante.",
-            "Aucune lettre de ce mot ne touche donc sa voisine de gauche : chaque lettre est seule.",
-            "Le mot reste un seul mot : l'espace entre deux mots est plus large que l'écart entre deux groupes."
+            "De droite à gauche : ب, ر, ي, د.",
+            "ب s'attache à ر, mais ر ne s'attache pas à la lettre suivante : le mot se coupe après ر.",
+            "ي commence un nouveau groupe et s'attache à د : deux groupes, ب et ر, puis ي et د.",
+            "C'est toujours un seul mot : l'espace entre deux mots est plus large que cette petite coupure."
           ]
         },
         {
           "id": "A-001.x6",
           "sorte": "contraste",
-          "consigne": "Dans دَارٌ « une maison », ا touche-t-il د ?",
-          "ar": "دَارٌ",
+          "consigne": "Dans بَيْتٌ « une maison », le mot se coupe-t-il ?",
+          "ar": "بَيْتٌ",
           "fr": "une maison",
           "raisonnement": [
-            "د ne s'attache jamais à la lettre qui le suit : ا est donc séparé de د.",
-            "ا ne s'attache pas non plus à ر.",
-            "Contraste avec بَابٌ : là, ا touche le ب qui le précède, parce que ب s'attache à la suivante."
+            "De droite à gauche : ب, ي, ت. Aucune de ces lettres ne fait partie de ا د ذ ر ز و.",
+            "Elles s'attachent donc toutes : un seul groupe, sans coupure.",
+            "Contraste avec بَابٌ : là, ا arrête le groupe, et le dernier ب reste seul."
           ],
           "contraste": {
             "ar": "بَابٌ",
@@ -603,9 +604,9 @@
       "notion": "Les lettres qui ne s'attachent pas",
       "simple": "Six lettres ne s'attachent jamais à la lettre qui les suit : ا د ذ ر ز و. Après elles, on recommence un groupe.",
       "exemple": {
-        "ar": "دَرْسٌ",
-        "fr": "une leçon",
-        "explication": "د et ر ne s'attachent pas : trois groupes, د · ر · سٌ."
+        "ar": "بَارِدٌ",
+        "fr": "froid",
+        "explication": "ا et ر ne s'attachent pas à la suivante : trois groupes, بَا · رِ · دٌ."
       },
       "compare": "ب s'attache des deux côtés ; ا ne s'attache qu'à la lettre d'avant. بَابٌ : بَا (attachés) puis بٌ (seul).",
       "erreur": "Confusion fréquente : croire que la lettre après ا se colle à ا. C'est l'inverse : ا ne s'attache jamais à la suivante.",
@@ -617,8 +618,8 @@
   "album": {
     "titre": "La porte de la maison",
     "dessin": "maison",
-    "ar": "بَابٌ\nدَارٌ\n\nدَرْسٌ",
-    "fr": "une porte\nune maison\n\nune leçon",
+    "ar": "بَيْتٌ\nبَابٌ\n\nكِتَابٌ",
+    "fr": "une maison\nune porte\n\nun livre",
     "regle": "On lit de droite à gauche\nUne lettre change de forme selon sa place\nا د ذ ر ز و ne s'attachent pas à la suivante",
     "schema": {
       "titre": "Une lettre dans le mot",
@@ -664,25 +665,25 @@
     "questions": [
       {
         "forme": "qcm",
-        "consigne": "Question globale : qu'ont en commun بَابٌ et دَارٌ ?",
+        "consigne": "Question globale : quelle lettre retrouvez-vous dans ces trois mots ?",
         "choix": [
-          "une lettre qui ne s'attache pas à la suivante",
-          "aucune lettre liée",
-          "trois fois la même lettre"
+          "ب",
+          "ر",
+          "د"
         ],
         "rep": 0,
-        "corrige": "Les deux ont ا, qui ne s'attache pas à la lettre suivante ; دَارٌ a aussi د et ر."
+        "corrige": "ب est dans les trois mots, sous des formes différentes. Son point reste toujours dessous."
       },
       {
         "forme": "qcm",
-        "consigne": "Détail : combien de groupes de lettres dans دَرْسٌ ?",
+        "consigne": "Détail : combien de groupes de lettres dans بَيْتٌ ?",
         "choix": [
-          "trois",
           "un",
-          "deux"
+          "deux",
+          "trois"
         ],
         "rep": 0,
-        "corrige": "Trois : د · ر · سٌ. د et ر ne s'attachent pas à la suivante."
+        "corrige": "Un seul : ب, ي et ت s'attachent toutes à la lettre suivante."
       },
       {
         "forme": "vf",
@@ -695,26 +696,30 @@
   },
   "glossaire": [
     {
-      "ar": "دَارٌ",
+      "ar": "بَيْتٌ",
       "fr": "une maison"
     },
     {
-      "ar": "دَرْسٌ",
-      "fr": "une leçon"
-    },
-    {
-      "ar": "وَرْدٌ",
-      "fr": "des roses"
+      "ar": "بَارِدٌ",
+      "fr": "froid"
     },
     {
       "ar": "بَرْدٌ",
       "fr": "le froid"
+    },
+    {
+      "ar": "بَرِيدٌ",
+      "fr": "le courrier, la poste"
+    },
+    {
+      "ar": "ثَوْبٌ",
+      "fr": "un vêtement"
     }
   ],
   "conseils": {
     "A001.sens": "Partez toujours de la droite : la première lettre d'un mot est celle de droite.",
     "A001.formes": "Regardez de quel côté la lettre est attachée (à droite, à gauche, des deux côtés, pas du tout) : c'est ce qui donne sa forme.",
-    "A001.non_liees": "Repérez ا د ذ ر ز و : après elles, le mot se coupe et la lettre suivante prend sa forme de début.",
-    "A001.liaison.apres_alif": "Après ا (ou د ذ ر ز و), écrivez la lettre suivante comme au début d'un mot."
+    "A001.non_liees": "Repérez ا د ذ ر ز و : le mot se coupe juste après elles.",
+    "A001.liaison.apres_alif": "Après ا (ou د ذ ر ز و), la lettre suivante ne touche rien à sa droite. Elle s'attache à gauche s'il reste une lettre ; sinon, elle est seule."
   }
 }

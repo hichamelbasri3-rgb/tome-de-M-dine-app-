@@ -74,7 +74,7 @@
     {
       "t": "contraste",
       "titre": "Entendre ح et خ",
-      "fr": "Écoutez chaque paire, normalement puis lentement. Même voyelle, même longueur : seule la consonne change. ح : l'air passe, la gorge serrée, sans aucun frottement. خ : l'air frotte au fond de la bouche (raclé, sans vibration).",
+      "fr": "Écoutez chaque paire, normalement puis lentement. Même voyelle, même longueur : seule la consonne change. ح : l'air passe, la gorge serrée, sans aucun raclement. خ : l'air frotte au fond de la bouche (raclé, sans vibration).",
       "paires": [
         [
           "حَ",
@@ -220,7 +220,7 @@
             "ح"
           ],
           "rep": 0,
-          "corrige": "جَمَلٌ commence par ج : un point sous le corps. خ a son point au-dessus ; ح n'en a pas.",
+          "corrige": "جَمَلٌ commence par ج : un point à l'intérieur. خ a son point au-dessus ; ح n'en a pas.",
           "mot": "ج",
           "id": "A-004.e0.4",
           "comp": "A004.lettres"
@@ -229,7 +229,7 @@
     },
     {
       "forme": "ecoute",
-      "consigne": "Écoute guidée : ح se souffle sans frottement, خ frotte au fond de la bouche. Écoutez la syllabe, puis choisissez.",
+      "consigne": "Écoute guidée : ح se souffle sans raclement, خ frotte au fond de la bouche. Écoutez la syllabe, puis choisissez.",
       "items": [
         {
           "id": "A-004.e6.1",
@@ -249,7 +249,7 @@
                 "حَ"
               ]
             ],
-            "fr": "ح : l'air passe, la gorge serrée, sans aucun frottement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
+            "fr": "ح : l'air passe, la gorge serrée, sans aucun raclement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
           },
           "variante": {
             "audio": "خَا",
@@ -266,7 +266,7 @@
                   "حَا"
                 ]
               ],
-              "fr": "ح : l'air passe, la gorge serrée, sans aucun frottement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
+              "fr": "ح : l'air passe, la gorge serrée, sans aucun raclement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
             }
           }
         },
@@ -280,7 +280,7 @@
           "rep": 1,
           "comp": "A004.ecoute",
           "mot": "ح",
-          "corrige": "حِ : souffle lisse, sans frottement, puis i.",
+          "corrige": "حِ : souffle lisse, sans raclement, puis i.",
           "compare": {
             "paires": [
               [
@@ -288,7 +288,7 @@
                 "خِ"
               ]
             ],
-            "fr": "ح : l'air passe, la gorge serrée, sans aucun frottement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
+            "fr": "ح : l'air passe, la gorge serrée, sans aucun raclement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
           },
           "variante": {
             "audio": "حِي",
@@ -305,7 +305,7 @@
                   "خِي"
                 ]
               ],
-              "fr": "ح : l'air passe, la gorge serrée, sans aucun frottement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
+              "fr": "ح : l'air passe, la gorge serrée, sans aucun raclement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
             }
           }
         }
@@ -334,7 +334,7 @@
                 "حُ"
               ]
             ],
-            "fr": "ح : l'air passe, la gorge serrée, sans aucun frottement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
+            "fr": "ح : l'air passe, la gorge serrée, sans aucun raclement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
           },
           "variante": {
             "audio": "خُو",
@@ -352,7 +352,7 @@
                   "حُو"
                 ]
               ],
-              "fr": "ح : l'air passe, la gorge serrée, sans aucun frottement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
+              "fr": "ح : l'air passe, la gorge serrée, sans aucun raclement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
             }
           }
         },
@@ -367,7 +367,7 @@
           "rep": 0,
           "comp": "A004.ecoute",
           "mot": "ح",
-          "corrige": "حُ : souffle lisse, sans frottement ni « dj » : c'est ح, sans point.",
+          "corrige": "حُ : souffle lisse, sans raclement ni « dj » : c'est ح, sans point.",
           "compare": {
             "paires": [
               [
@@ -375,7 +375,7 @@
                 "خُ"
               ]
             ],
-            "fr": "ح : l'air passe, la gorge serrée, sans aucun frottement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
+            "fr": "ح : l'air passe, la gorge serrée, sans aucun raclement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
           },
           "variante": {
             "audio": "حُو",
@@ -393,7 +393,7 @@
                   "خُو"
                 ]
               ],
-              "fr": "ح : l'air passe, la gorge serrée, sans aucun frottement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
+              "fr": "ح : l'air passe, la gorge serrée, sans aucun raclement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
             }
           }
         }
@@ -421,7 +421,7 @@
                 "حَالٌ"
               ]
             ],
-            "fr": "ح : l'air passe, la gorge serrée, sans aucun frottement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
+            "fr": "ح : l'air passe, la gorge serrée, sans aucun raclement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
           },
           "variante": {
             "audio": "خَا",
@@ -438,7 +438,7 @@
                   "حَا"
                 ]
               ],
-              "fr": "ح : l'air passe, la gorge serrée, sans aucun frottement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
+              "fr": "ح : l'air passe, la gorge serrée, sans aucun raclement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
             }
           }
         },
@@ -460,7 +460,7 @@
                 "خَالٌ"
               ]
             ],
-            "fr": "ح : l'air passe, la gorge serrée, sans aucun frottement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
+            "fr": "ح : l'air passe, la gorge serrée, sans aucun raclement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
           },
           "variante": {
             "audio": "حَا",
@@ -477,7 +477,7 @@
                   "خَا"
                 ]
               ],
-              "fr": "ح : l'air passe, la gorge serrée, sans aucun frottement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
+              "fr": "ح : l'air passe, la gorge serrée, sans aucun raclement. خ : l'air frotte au fond de la bouche (raclé, sans vibration)."
             }
           }
         },
@@ -611,7 +611,7 @@
           "modele": "جَيْبٌ",
           "id": "A-004.e5.1",
           "comp": "A004.ecoute",
-          "explication": "جَيْبٌ : jīm au début (proche de « dj »), puis yāʾ avec soukoun (ay), puis bāʾ avec -un. Le son du début est ج : point sous le corps."
+          "explication": "جَيْبٌ : jīm au début (proche de « dj »), puis yāʾ avec soukoun (ay), puis bāʾ avec -un. Le son du début est ج : point à l'intérieur."
         },
         {
           "audio": "تَحْتَ",
@@ -619,7 +619,7 @@
           "modele": "تَحْتَ",
           "id": "A-004.e5.2",
           "comp": "A004.ecoute",
-          "explication": "تَحْتَ : تَ + حْ + تَ. Au milieu, ḥāʾ est un souffle sans frottement : ح, sans point, avec soukoun. Le mot commence et finit par تَ."
+          "explication": "تَحْتَ : تَ + حْ + تَ. Au milieu, ḥāʾ est un souffle sans raclement : ح, sans point, avec soukoun. Le mot commence et finit par تَ."
         }
       ]
     },
@@ -790,7 +790,7 @@
     "forme": "qcm",
     "id": "A-004.d",
     "comp": "A004.signe",
-    "consigne": "Regardez la fin de جَمَلٌ « un chameau » : la voyelle y est écrite deux fois. À votre avis, comment se lit cette fin ? Vous n'avez pas encore vu la leçon : l'erreur ne compte pas.",
+    "consigne": "Regardez la fin de جَمَلٌ « un chameau » : la voyelle y est écrite deux fois. À votre avis, comment se lit cette fin ? Rien n'est compté.",
     "choix": [
       "-un : la voyelle, puis un son n",
       "-ū : un u long",
@@ -841,8 +841,8 @@
           "fr": "du pain",
           "raisonnement": [
             "خُبْزٌ commence par le corps commun avec un point au-dessus : خ (khāʾ), son rauque.",
-            "حَقِيبَةٌ commence par le même corps sans point : ح (ḥāʾ), souffle sans frottement rauque.",
-            "Piège fréquent pour un francophone : prononcer ح comme un h français. ح se souffle du fond de la gorge, sans frottement ; خ frotte au fond de la bouche (indication approchée, à relire par un arabophone)."
+            "حَقِيبَةٌ commence par le même corps sans point : ح (ḥāʾ), souffle sans raclement rauque.",
+            "Piège fréquent pour un francophone : prononcer ح comme un h français. ح se souffle du fond de la gorge, sans raclement ; خ frotte au fond de la bouche."
           ],
           "contraste": {
             "ar": "حَقِيبَةٌ",
@@ -909,7 +909,7 @@
           "fr": "ḥa",
           "raisonnement": [
             "Les deux syllabes ont la même voyelle a, brève.",
-            "حَ : souffle serré dans la gorge, sans frottement.",
+            "حَ : souffle serré dans la gorge, sans raclement.",
             "خَ : l'air frotte au fond de la bouche. À l'écrit, seul le point au-dessus les distingue."
           ],
           "contraste": {
@@ -1137,8 +1137,8 @@
     }
   ],
   "conseils": {
-    "A004.lettres": "ج ح خ ont le même corps : regardez le point (sous le corps, absent, au-dessus).",
-    "A004.ecoute": "Repérez où est le son : au début (جَيْبٌ : jīm, proche de « dj ») ou au milieu (تَ + حْ + تَ : ḥāʾ, souffle sans frottement). khāʾ frotte au fond de la bouche (approximations, à relire).",
+    "A004.lettres": "ج ح خ ont le même corps : regardez le point (à l'intérieur, absent, au-dessus).",
+    "A004.ecoute": "Repérez où est le son : au début (جَيْبٌ : jīm, proche de « dj ») ou au milieu (تَ + حْ + تَ : ḥāʾ, souffle sans raclement). khāʾ frotte au fond de la bouche.",
     "A004.signe": "Deux signes sur la dernière lettre = tanwine : deux fatha -an, deux kasra -in, deux damma -un."
   }
 }

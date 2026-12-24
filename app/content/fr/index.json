@@ -16,7 +16,7 @@
   "expression": 39,
   "revision": 20
  },
- "version": "eb36a6307f",
+ "version": "b0c32f508e",
  "seances": [
   {
    "id": "A-001",
@@ -32,21 +32,22 @@
    },
    "duree": {
     "Rappel": 2.0,
-    "Leçon": 4.9,
-    "Exemples corrigés": 5.7,
+    "Leçon": 5.0,
+    "Exemples corrigés": 6.5,
     "Exercices": 7.3,
     "Synthèse": 3.3,
     "Quiz": 3.3,
     "Approfondir": 2.5,
     "Album": 1.3,
-    "Séance": 26.5
+    "Séance": 27.4
    },
    "decouverte": {
-    "دَارٌ": "une maison",
-    "دَرْسٌ": "une leçon",
+    "بَارِدٌ": "froid",
+    "بَرِيدٌ": "le courrier, la poste",
+    "بَيْتٌ": "une maison",
+    "ثَوْبٌ": "un vêtement",
     "كَلْبٌ": "un chien",
-    "كِتَابٌ": "un livre",
-    "وَرْدٌ": "des roses"
+    "كِتَابٌ": "un livre"
    },
    "cibles": "ب"
   },
@@ -124,13 +125,13 @@
    "duree": {
     "Rappel": 2.0,
     "Leçon": 5.4,
-    "Exemples corrigés": 5.4,
+    "Exemples corrigés": 5.3,
     "Exercices": 9.7,
     "Synthèse": 3.0,
     "Quiz": 3.5,
     "Approfondir": 2.5,
     "Album": 1.3,
-    "Séance": 29.0
+    "Séance": 28.9
    },
    "decouverte": {
     "بِخَيْرٍ": "bien, en bonne santé",
@@ -172,9 +173,9 @@
    },
    "decouverte": {
     "أُذُنٌ": "une oreille",
-    "دَرْسٌ": "une leçon",
+    "دَرَّسَ": "il a enseigné",
+    "دَرْسٌ": "il a enseigné",
     "دَفْتَرٌ": "un cahier",
-    "سُكَّرٌ": "du sucre",
     "مَدْرَسَةٌ": "une école",
     "مُدَرِّسٌ": "un enseignant",
     "هَٰذَا": "ceci",
@@ -196,14 +197,14 @@
    },
    "duree": {
     "Rappel": 2.0,
-    "Leçon": 3.4,
+    "Leçon": 3.8,
     "Exemples corrigés": 4.0,
     "Exercices": 6.6,
     "Synthèse": 3.0,
     "Quiz": 3.5,
     "Approfondir": 2.5,
     "Album": 1.2,
-    "Séance": 22.5
+    "Séance": 22.9
    },
    "decouverte": {
     "تِلْمِيذٌ": "un élève",
@@ -232,13 +233,13 @@
    "duree": {
     "Rappel": 2.0,
     "Leçon": 4.3,
-    "Exemples corrigés": 3.7,
+    "Exemples corrigés": 3.8,
     "Exercices": 7.4,
     "Synthèse": 2.9,
     "Quiz": 3.5,
     "Approfondir": 2.5,
     "Album": 1.3,
-    "Séance": 23.8
+    "Séance": 23.9
    },
    "decouverte": {
     "الشَّمْسُ": "le soleil",
@@ -297,13 +298,13 @@
    "duree": {
     "Rappel": 2.0,
     "Leçon": 3.8,
-    "Exemples corrigés": 3.8,
+    "Exemples corrigés": 3.7,
     "Exercices": 6.8,
     "Synthèse": 3.2,
     "Quiz": 3.5,
     "Approfondir": 2.5,
     "Album": 1.3,
-    "Séance": 23.1
+    "Séance": 23.0
    },
    "decouverte": {
     "الزَّهْرُ": "les fleurs",
