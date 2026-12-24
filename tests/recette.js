@@ -1201,10 +1201,11 @@ CAS.B_reprise = async () => {
   const seulA004 = (c) => c.route('**/content/fr/sons.json', async (r) => { const res = await r.fetch(), j = await res.json();
     j.sons = Object.fromEntries(Object.entries(j.sons).filter(([k]) => k.startsWith('A-004.'))); await r.fulfill({ response: res, json: j }); });
   const prep = (ecoutes, mode = 'absente', complet = false) => ouvrir(neuf({ ecoutes }), '#/erreurs', { horloge: J1 + 'T10:00:00', sons: true, init: voixSimulee(mode), avant: complet ? null : seulA004 });
-  // 1. une seule entrée sans son ici (ancien format, sans texte), catalogue A-004 chargé : pas de bouton, attente dite
-  let p = await prep({ 'A-015.e5.1': { seance: 'A-015', date: J1 } });
-  verifier(!(await p.getByRole('button', { name: 'Reprendre les écoutes' }).count()) && await p.locator('[data-ecoutes-sans-son="1"]').count(), 'A-015 seule : bouton proposé sans son');
-  obs.push('A-015 seule (ancien format) : pas de bouton, « en attente »'); await p.context().close();
+  // 1. une seule entrée sans son ici, catalogue A-004 chargé : pas de bouton, attente dite
+  let p = await prep({ 'A-015.e5.1': { seance: 'A-015', date: J1, audio: e9 } }); // sans texte, l'entrée est écartée au chargement (migration)
+  await p.locator('[data-ecoutes-sans-son="1"]').waitFor({ timeout: 5000 }); // la rubrique se pose après la lecture de la séance
+  verifier(!(await p.getByRole('button', { name: 'Reprendre les écoutes' }).count()), 'A-015 seule : bouton proposé sans son');
+  obs.push('A-015 seule : pas de bouton, « en attente »'); await p.context().close();
   // 2. liste mixte : seule A-004.e5.1 (fichier) est reprise ; A-015 reste en attente
   p = await prep({ 'A-015.e5.1': { seance: 'A-015', date: J1, audio: e9, raison: 'interrompue' }, 'A-004.e5.1': { seance: 'A-004', date: J1, audio: 'جَيْبٌ', raison: 'absent' } });
   const tx = await texte(p);
@@ -1892,8 +1893,8 @@ CAS.G1bdecouverte = async () => {
   const d = p.locator('.decouverte', { has: p.locator('.lettre-cible') }).first();
   const mot = await d.getAttribute('data-mot');
   verifier(Object.keys(idx.decouverte).includes(mot), 'mot marqué hors de la liste : ' + mot);
-  const ecart = await d.evaluate((el) => { const t = document.createElement('span'); t.className = el.closest('.ar').className; t.textContent = el.textContent; el.closest('.ar').after(t);
-    const r = Math.abs(t.getBoundingClientRect().width - el.getBoundingClientRect().width); t.remove(); return r; });
+  const ecart = await d.evaluate((el) => { const html = el.innerHTML, avec = el.getBoundingClientRect().width; el.textContent = el.textContent; // même place, sans couleur
+    const r = Math.abs(el.getBoundingClientRect().width - avec); el.innerHTML = html; return r; });
   verifier(ecart < 2, `liaisons rompues par la couleur : écart de ${ecart.toFixed(1)} px`);
   await d.click(); await p.waitForTimeout(150);
   const sens = await p.locator('.sens-mot:not([hidden]), .sens-decouverte').first().innerText();
