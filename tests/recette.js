@@ -1046,7 +1046,7 @@ CAS.MAD009pedagogie = async () => {
   await p.context().close();
   // B-001 : objet, écouter-répéter, autre objet, rôles inversés (مَا هَٰذَا؟), phrase sur un autre objet ; clavier ou papier.
   const b1 = seance('B-001');
-  p = await ouvrir(neuf({ enCours: { id: 'B-001', etape: 'entrainer', date: J1, tentative: 'p5' } }), '#/seance/B-001', { horloge: J1 + 'T10:00:00' });
+  p = await ouvrir(neuf({ enCours: { id: 'B-001', etape: 'entrainer', date: J1, tentative: 'p5', reponses: avantItem(b1, 'B-001.e10.1') } }), '#/seance/B-001', { horloge: J1 + 'T10:00:00' });
   await p.getByRole('button', { name: /Reprendre/ }).click();
   const vus = [];
   for (const id of ['B-001.e10.1', 'B-001.e10.2', 'B-001.e11.1', 'B-001.e11.2']) {
