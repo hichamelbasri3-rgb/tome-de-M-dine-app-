@@ -31,13 +31,7 @@
    "confusions": {
     "son": [],
     "forme": [
-     "ك",
-     "ل",
-     "م",
-     "ن",
-     "ه",
-     "و",
-     "ي"
+     "ل"
     ]
    }
   },
@@ -231,7 +225,7 @@
     {
      "place": "milieu",
      "ar": "أَحَدٌ",
-     "fr": "quelqu'un ; (apres negation) personne",
+     "fr": "quelqu'un ; personne (après une négation)",
      "i": 2
     },
     {
@@ -275,13 +269,13 @@
     {
      "place": "milieu",
      "ar": "دَخَلَ",
-     "fr": "il est entre",
+     "fr": "il est entré",
      "i": 2
     },
     {
      "place": "fin",
      "ar": "شَيْخٌ",
-     "fr": "cheikh, homme age ou savant",
+     "fr": "cheikh, homme âgé ou savant",
      "i": 4
     }
    ],
@@ -611,7 +605,7 @@
     {
      "place": "milieu",
      "ar": "وَضَعَ",
-     "fr": "il a pose",
+     "fr": "il a posé",
      "i": 2
     },
     {
@@ -653,7 +647,7 @@
     {
      "place": "milieu",
      "ar": "الطَّبِيبُ",
-     "fr": "le medecin",
+     "fr": "le médecin",
      "i": 2
     },
     {
@@ -701,7 +695,7 @@
     {
      "place": "fin",
      "ar": "حَفِظَ",
-     "fr": "il a memorise",
+     "fr": "il a mémorisé",
      "i": 4
     }
    ],
@@ -731,7 +725,7 @@
     {
      "place": "debut",
      "ar": "عِنْدَ",
-     "fr": "chez, aupres de",
+     "fr": "chez, auprès de",
      "i": 0
     },
     {
@@ -916,13 +910,7 @@
      "ق"
     ],
     "forme": [
-     "ا",
-     "ل",
-     "م",
-     "ن",
-     "ه",
-     "و",
-     "ي"
+     "ل"
     ]
    }
   },
@@ -955,7 +943,7 @@
     {
      "place": "fin",
      "ar": "سَأَلَ",
-     "fr": "il a demande",
+     "fr": "il a demandé",
      "i": 4
     }
    ],
@@ -963,12 +951,7 @@
     "son": [],
     "forme": [
      "ا",
-     "ك",
-     "م",
-     "ن",
-     "ه",
-     "و",
-     "ي"
+     "ك"
     ]
    }
   },
@@ -1007,15 +990,7 @@
    ],
    "confusions": {
     "son": [],
-    "forme": [
-     "ا",
-     "ك",
-     "ل",
-     "ن",
-     "ه",
-     "و",
-     "ي"
-    ]
+    "forme": []
    }
   },
   {
@@ -1041,25 +1016,22 @@
     {
      "place": "milieu",
      "ar": "عِنْدَ",
-     "fr": "chez, aupres de",
+     "fr": "chez, auprès de",
      "i": 2
     },
     {
      "place": "fin",
      "ar": "أَيْنَ",
-     "fr": "ou ?",
+     "fr": "où ?",
      "i": 4
     }
    ],
    "confusions": {
     "son": [],
     "forme": [
-     "ا",
-     "ك",
-     "ل",
-     "م",
-     "ه",
-     "و",
+     "ب",
+     "ت",
+     "ث",
      "ي"
     ]
    }
@@ -1101,15 +1073,7 @@
     "son": [
      "ح"
     ],
-    "forme": [
-     "ا",
-     "ك",
-     "ل",
-     "م",
-     "ن",
-     "و",
-     "ي"
-    ]
+    "forme": []
    }
   },
   {
@@ -1129,13 +1093,13 @@
     {
      "place": "debut",
      "ar": "وَضَعَ",
-     "fr": "il a pose",
+     "fr": "il a posé",
      "i": 0
     },
     {
      "place": "milieu",
      "ar": "إِخْوَةٌ",
-     "fr": "freres (pluriel)",
+     "fr": "frères",
      "i": 4
     },
     {
@@ -1148,13 +1112,8 @@
    "confusions": {
     "son": [],
     "forme": [
-     "ا",
-     "ك",
-     "ل",
-     "م",
-     "ن",
-     "ه",
-     "ي"
+     "ف",
+     "ق"
     ]
    }
   },
@@ -1187,20 +1146,17 @@
     {
      "place": "fin",
      "ar": "النَّبِيُّ",
-     "fr": "le Prophete",
+     "fr": "le Prophète",
      "i": 7
     }
    ],
    "confusions": {
     "son": [],
     "forme": [
-     "ا",
-     "ك",
-     "ل",
-     "م",
-     "ن",
-     "ه",
-     "و"
+     "ب",
+     "ت",
+     "ث",
+     "ن"
     ]
    }
   },
@@ -1221,13 +1177,13 @@
     {
      "place": "debut",
      "ar": "أَيْنَ",
-     "fr": "ou ?",
+     "fr": "où ?",
      "i": 0
     },
     {
      "place": "milieu",
      "ar": "سَأَلَ",
-     "fr": "il a demande",
+     "fr": "il a demandé",
      "i": 2
     },
     {
