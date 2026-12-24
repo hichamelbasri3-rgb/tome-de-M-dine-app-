@@ -16,7 +16,7 @@
   "expression": 39,
   "revision": 20
  },
- "version": "f21e47b574",
+ "version": "2b2856f0d4",
  "seances": [
   {
    "id": "A-001",
@@ -86,7 +86,7 @@
    "module": "A",
    "semaine": 1,
    "type": "ecriture",
-   "titre_fr": "Les lettres bā', tā', thā' ; le soukoun ; les nombres de 1 à 6",
+   "titre_fr": "Les lettres bāʾ, tāʾ, thāʾ ; le soukoun ; les nombres de 1 à 6",
    "titre_ar": "ب ت ث",
    "album": {
     "titre": "Une maison, des maisons",
@@ -115,7 +115,7 @@
    "module": "A",
    "semaine": 1,
    "type": "ecriture",
-   "titre_fr": "Les lettres jīm, ḥā', khā' ; le tanwine",
+   "titre_fr": "Les lettres jīm, ḥāʾ, khāʾ ; le tanwine",
    "titre_ar": "ج ح خ",
    "album": {
     "titre": "Un corps, trois lettres",
@@ -123,14 +123,14 @@
    },
    "duree": {
     "Rappel": 2.0,
-    "Leçon": 5.2,
-    "Exemples corrigés": 5.3,
+    "Leçon": 5.4,
+    "Exemples corrigés": 5.4,
     "Exercices": 9.7,
     "Synthèse": 3.0,
     "Quiz": 3.5,
     "Approfondir": 2.5,
     "Album": 1.3,
-    "Séance": 28.7
+    "Séance": 29.0
    },
    "decouverte": {
     "بِخَيْرٍ": "bien, en bonne santé",
@@ -188,7 +188,7 @@
    "module": "A",
    "semaine": 2,
    "type": "ecriture",
-   "titre_fr": "Les lettres rā' et zāy",
+   "titre_fr": "Les lettres rāʾ et zāy",
    "titre_ar": "ر ز",
    "album": {
     "titre": "Du pain chaud",
@@ -288,7 +288,7 @@
    "module": "A",
    "semaine": 2,
    "type": "ecriture",
-   "titre_fr": "Les lettres ṭā' et ẓā'",
+   "titre_fr": "Les lettres ṭāʾ et ẓāʾ",
    "titre_ar": "ط ظ",
    "album": {
     "titre": "Une lettre",
@@ -355,7 +355,7 @@
    "module": "A",
    "semaine": 3,
    "type": "ecriture",
-   "titre_fr": "Les lettres fā' et qāf ; l'article « le, la »",
+   "titre_fr": "Les lettres fāʾ et qāf ; l'article « le, la »",
    "titre_ar": "ف ق",
    "album": {
     "titre": "Pour écrire",
@@ -454,7 +454,7 @@
    "module": "A",
    "semaine": 3,
    "type": "ecriture",
-   "titre_fr": "La lettre hā' ; la hamza",
+   "titre_fr": "La lettre hāʾ ; la hamza",
    "titre_ar": "ه ء",
    "album": {
     "titre": "Ici, de l'eau",
@@ -483,7 +483,7 @@
    "module": "A",
    "semaine": 3,
    "type": "ecriture",
-   "titre_fr": "wāw et yā' consonnes ; le tā' marbūṭa ; bilan de l'alphabet",
+   "titre_fr": "wāw et yāʾ consonnes ; le tāʾ marbūṭa ; bilan de l'alphabet",
    "titre_ar": "و ي ة",
    "album": {
     "titre": "Une ville",
@@ -614,14 +614,14 @@
    "jours": 2,
    "duree": {
     "Rappel": 2.8,
-    "Leçon": 12.3,
+    "Leçon": 13.3,
     "Exemples corrigés": 7.9,
     "Exercices": 22.6,
     "Synthèse": 3.6,
     "Quiz": 3.6,
     "Approfondir": 2.5,
     "Album": 1.8,
-    "Séance": 52.8
+    "Séance": 53.8
    }
   },
   {
@@ -654,7 +654,7 @@
    "module": "R",
    "semaine": 15,
    "type": "revision",
-   "titre_fr": "Révision : grammaire du tome 1 (leçons 1 à 12)",
+   "titre_fr": "Révision sur les séances disponibles : grammaire (tome 1, leçons 1 à 12)",
    "titre_ar": "مُرَاجَعَةٌ",
    "source": {
     "modules": [
@@ -675,7 +675,7 @@
    "module": "R",
    "semaine": 15,
    "type": "revision",
-   "titre_fr": "Révision : grammaire du tome 1 (leçons 13 à 23)",
+   "titre_fr": "Révision sur les séances disponibles : grammaire (tome 1, leçons 13 à 23)",
    "titre_ar": "مُرَاجَعَةٌ",
    "source": {
     "modules": [
@@ -697,7 +697,7 @@
    "module": "R",
    "semaine": 15,
    "type": "revision",
-   "titre_fr": "Révision : lecture et écriture du tome 1",
+   "titre_fr": "Révision sur les séances disponibles : lecture et écriture (tome 1)",
    "titre_ar": "مُرَاجَعَةٌ",
    "source": {
     "modules": [
@@ -716,7 +716,7 @@
    "module": "R",
    "semaine": 15,
    "type": "revision",
-   "titre_fr": "Révision : expression du tome 1",
+   "titre_fr": "Révision sur les séances disponibles : expression (tome 1)",
    "titre_ar": "مُرَاجَعَةٌ",
    "source": {
     "modules": [
@@ -733,7 +733,7 @@
    "module": "R",
    "semaine": 15,
    "type": "revision",
-   "titre_fr": "Test de fin de château : le tome 1",
+   "titre_fr": "Test de fin de château sur les séances disponibles (tome 1)",
    "titre_ar": "اخْتِبَارٌ",
    "source": {
     "modules": [

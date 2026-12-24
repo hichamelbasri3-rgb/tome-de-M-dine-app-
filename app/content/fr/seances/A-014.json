@@ -7,12 +7,12 @@
   "fiche": "T1-ECR-L14",
   "partie": "1/1",
   "titre_ar": "ه ء",
-  "titre_fr": "La lettre hā' ; la hamza",
+  "titre_fr": "La lettre hāʾ ; la hamza",
   "mots": [
     {
       "ar": "ه",
       "cat": "lettre",
-      "fr": "hā' : un h léger que l'on entend : un simple souffle expiré"
+      "fr": "hāʾ : un h léger que l'on entend : un simple souffle expiré"
     },
     {
       "ar": "ء",
@@ -27,7 +27,7 @@
     },
     {
       "t": "formes",
-      "nom": "hā'",
+      "nom": "hāʾ",
       "fr": "h expiré, léger",
       "formes": [
         "ه",
@@ -72,7 +72,7 @@
     },
     {
       "t": "texte",
-      "fr": "La hamza est une vraie consonne : un léger arrêt de la voix. Elle s'écrit seule ( ء ) ou posée sur un support : sur un alif ( أ, إ ), sur un wāw ( ؤ ) ou sur un yā' sans points ( ئ )."
+      "fr": "La hamza est une vraie consonne : un léger arrêt de la voix. Elle s'écrit seule ( ء ) ou posée sur un support : sur un alif ( أ, إ ), sur un wāw ( ؤ ) ou sur un yāʾ sans points ( ئ )."
     },
     {
       "t": "exemple",
@@ -92,7 +92,7 @@
     {
       "t": "exemple",
       "ar": "طَائِرَةٌ",
-      "fr": "« un avion » : hamza sur le yā' sans points.",
+      "fr": "« un avion » : hamza sur le yāʾ sans points.",
       "img": "✈️"
     },
     {
@@ -248,14 +248,14 @@
       "consigne": "Choisissez la bonne réponse.",
       "items": [
         {
-          "consigne": "Quelle est la forme de hā' à la fin d'un mot ?",
+          "consigne": "Quelle est la forme de hāʾ à la fin d'un mot ?",
           "choix": [
             "ـه",
             "هـ",
             "ـهـ"
           ],
           "rep": 0,
-          "corrige": "À la fin, hā' attachée s'écrit ـه : une petite boucle au bout du trait. هـ est la forme du début, ـهـ celle du milieu.",
+          "corrige": "À la fin, hāʾ attachée s'écrit ـه : une petite boucle au bout du trait. هـ est la forme du début, ـهـ celle du milieu.",
           "mot": "ه",
           "id": "A-014.e2.1",
           "comp": "A014.lettres"
@@ -265,7 +265,7 @@
           "choix": [
             "sur un wāw",
             "sur un alif",
-            "sur un yā'"
+            "sur un yāʾ"
           ],
           "rep": 0,
           "corrige": "ؤ : hamza sur un wāw.",
@@ -359,7 +359,7 @@
         "خ"
       ],
       "rep": 0,
-      "corrige": "ه (hā') est le h léger. ح est un h serré, sans point ; خ a un point dessus (kh). Regardez la forme : ه est une boucle.",
+      "corrige": "ه (hāʾ) est le h léger. ح est un h serré, sans point ; خ a un point dessus (kh). Regardez la forme : ه est une boucle.",
       "mot": "ه",
       "id": "A-014.q1",
       "comp": "A014.lettres"
@@ -464,7 +464,7 @@
     },
     {
       "q": "Où s'écrit la hamza ?",
-      "r": "Seule ( ء ) ou sur un support : un alif ( أ, إ ), un wāw ( ؤ ) ou un yā' sans points ( ئ )."
+      "r": "Seule ( ء ) ou sur un support : un alif ( أ, إ ), un wāw ( ؤ ) ou un yāʾ sans points ( ئ )."
     },
     {
       "q": "Quelle différence entre hamza de coupure et hamza de liaison ?",
@@ -498,8 +498,18 @@
   },
   "retenir": [
     "ه : souffle léger ; ح : souffle forcé du fond de la gorge.",
-    "La hamza est un léger arrêt de la voix : seule ( ء ) ou sur un alif, un wāw, un yā' sans points ( أ إ ؤ ئ ).",
+    "La hamza est un léger arrêt de la voix : seule ( ء ) ou sur un alif, un wāw, un yāʾ sans points ( أ إ ؤ ئ ).",
     "Hamza de liaison (اسْمٌ, ابْنٌ, l'article) : on ne la prononce qu'en début de phrase."
+  ],
+  "regles": [
+    {
+      "q": "Qu'est-ce que la hamza, et où s'écrit-elle ?",
+      "r": "Un léger arrêt de la voix : seule ( ء ) ou sur un alif, un wāw, un yāʾ sans points ( أ إ ؤ ئ )."
+    },
+    {
+      "q": "Quand prononce-t-on la hamza de liaison (اسْمٌ, ابْنٌ, l'article) ?",
+      "r": "Seulement en début de phrase ; dans la phrase, on enchaîne sans la prononcer."
+    }
   ],
   "exemples_corriges": [
     {

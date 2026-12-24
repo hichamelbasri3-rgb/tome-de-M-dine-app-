@@ -428,7 +428,7 @@ function marqueDeMoi(m) {
 function formesMot(m, lien = false) {
   const l = [['pluriel', m.pluriel], ['passé', m.passe], ['présent', m.present], ['nom d’action', m.masdar]].filter((x) => x[1]);
   if (!l.length && !m.racine) return null;
-  return h('div', { class: 'formes-mot' }, l.map(([k, v]) => h('span', {}, h('small', {}, k), ' ', ar(v, 'petit'))),
+  return h('div', { class: 'formes-mot' }, h('small', { class: 'a-consulter' }, 'À consulter (non évalué) :'), l.map(([k, v]) => h('span', {}, h('small', {}, k), ' ', ar(v, 'petit'))),
     m.racine ? h('span', {}, h('small', {}, 'racine'), ' ', lien ? h('a', { href: `#/famille/${encodeURIComponent(m.racine)}` }, ar(m.racine, 'petit')) : ar(m.racine, 'petit')) : null);
 }
 const marqueHorsLivre = (m) => (m.hors_livre ? h('span', { class: 'hors-livre', title: 'Mot courant absent des quatre tomes (module « Vers le B2 »)' }, 'hors livre') : null);
@@ -867,7 +867,7 @@ const plafondAtteint = () => L.resteRevisions(R().revisionsMax, revuesFraiches()
 const delaiTexte = (d) => (d <= 0 ? 'aujourd’hui' : d === 1 ? 'demain' : `${d} jours`);
 const resteJour = () => L.resteRevisions(R().revisionsMax, revuesFraiches(), L.aujourdhui()); // révisions encore possibles aujourd'hui
 // Ce que la carte permet ici : voix, phrase d'exemple, pluriel, masdar ; expression longue = à dire ; règle = une seule forme.
-const dispoCarte = (k) => { const m = motDe(k) || { ar: k }; return { voix: sonDispo(m.ar), phrase: phrasesDe(k).length > 0, pluriel: !!m.pluriel, masdar: !!m.masdar, long: L.squelette(m.ar).length > 12, regle: regles.has(k) }; };
+const dispoCarte = (k) => { const m = motDe(k) || { ar: k }; return { voix: sonDispo(m.ar), phrase: phrasesDe(k).length > 0, pluriel: !!m.pluriel && !!motDe(m.pluriel), masdar: !!m.masdar, long: L.squelette(m.ar).length > 12, regle: regles.has(k) }; };
 function introduireNouveaux() {
   const date = L.aujourdhui();
   const retard = L.cartesDues(etat.cartes, date, Infinity).length;
@@ -2258,11 +2258,14 @@ function etatMot(a) {
 }
 function ecranLexique() {
   const champ = h('input', { type: 'search', maxlength: 100, placeholder: 'Chercher un mot (français, arabe ou translittération)', 'aria-label': 'Chercher un mot' });
-  const liste = h('div', { class: 'bloc' });
+  const liste = h('div', { class: 'bloc' }), annonce = h('p', { class: 'doux petit', role: 'status' });
+  // Translittérations calculées une fois ; filtre différé ; nombre de résultats annoncé ; rendu limité (MAD-014, 6.7).
+  const fiches = [...mots.values()].map((m) => [m, m.fr.toLowerCase(), L.translitterer(m.ar).toLowerCase()]), MAX = 80;
   const remplir = () => {
     const q = champ.value.trim().toLowerCase();
-    const tous = [...mots.values()].filter((m) => !q || m.fr.toLowerCase().includes(q) || m.ar.includes(q) || L.translitterer(m.ar).toLowerCase().includes(q));
-    liste.replaceChildren(...(tous.length ? tous.map((m) => {
+    const tous = fiches.filter(([m, fr, tr]) => !q || fr.includes(q) || m.ar.includes(q) || tr.includes(q)).map(([m]) => m);
+    annonce.textContent = q ? `${pluriel(tous.length, 'mot')} trouvé${tous.length > 1 ? 's' : ''}${tous.length > MAX ? ` : les ${MAX} premiers sont affichés, précisez la recherche` : ''}.` : '';
+    liste.replaceChildren(...(tous.length ? tous.slice(0, MAX).map((m) => {
       const statut = etatMot(m.ar);
       const ajout = statut === 'pas en carte'
         ? h('button', { class: 'petit', onclick: () => { etat.cartes[m.ar] = L.nouvelleCarte(L.aujourdhui()); sauver(); remplir(); } }, '+ carte')
@@ -2270,9 +2273,15 @@ function ecranLexique() {
       return blocMot(m, ajout);
     }) : [h('p', { class: 'doux' }, 'Aucun mot trouvé.')]));
   };
-  champ.addEventListener('input', remplir);
+  let attente; champ.addEventListener('input', () => { clearTimeout(attente); attente = setTimeout(remplir, 150); });
   afficher(h('a', { href: '#/cartes', class: 'lien-retour' }, icone('retour'), 'Révision'), h('div', { class: 'surtitre' }, 'Retrouver un mot, l’écouter'), h('h1', {}, 'Lexique'),
-    h('p', { class: 'doux petit' }, `${mots.size} mots des séances disponibles. « + carte » ajoute un mot à vos révisions. Touchez une racine pour voir la famille du mot.`), champ, liste,
+    h('p', { class: 'doux petit' }, `${mots.size} mots des séances disponibles. « + carte » ajoute un mot à vos révisions. Touchez une racine pour voir la famille du mot.`),
+    h('details', { class: 'glossaire', 'data-translit': '' }, h('summary', {}, 'Lire la translittération'),
+      h('p', {}, 'Les lettres latines indiquent le son de façon approchée ; elles ne remplacent pas l’écoute ni l’écriture arabe.'),
+      h('ul', {}, ['ā, ī, ū (trait sur la voyelle) : voyelle longue ; a, i, u : voyelle brève.', 'ʾ : hamza, un petit arrêt de la voix (bāʾ). ʿ : ʿayn, son serré du fond de la gorge.',
+        'ḥ, ṣ, ḍ, ṭ, ẓ (point dessous) : lettres prononcées plus en arrière ou plus « épaisses » que h, s, d, t, z.',
+        'th, dh, kh, gh, sh : une seule lettre arabe chacune (ث, ذ, خ, غ, ش).', 'Une consonne doublée (bb, ll) : la chadda.', '-un, -in, -an en fin de mot : le tanwīn.'].map((x) => h('li', {}, x)))),
+    champ, annonce, liste,
     horsLivre.length ? h('details', { class: 'glossaire' }, h('summary', {}, `Mots courants hors livres (${horsLivre.length}) · vers le B2`),
       h('p', { class: 'doux petit' }, 'Mots utiles absents des quatre tomes, réunis pour le module « Vers le B2 ». Ils sont marqués « hors livre ».'),
       horsLivre.map((m) => blocMot(m, etat.cartes[m.ar] ? h('span', { class: 'doux petit' }, etatMot(m.ar)) : h('button', { class: 'petit', onclick: (e) => { etat.cartes[m.ar] = L.nouvelleCarte(L.aujourdhui()); sauver(); e.currentTarget.replaceWith(h('span', { class: 'doux petit' }, etatMot(m.ar))); } }, '+ carte')))) : null);

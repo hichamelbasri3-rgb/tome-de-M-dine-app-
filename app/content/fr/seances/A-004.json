@@ -7,7 +7,7 @@
   "fiche": "T1-ECR-L4",
   "partie": "1/1",
   "titre_ar": "ج ح خ",
-  "titre_fr": "Les lettres jīm, ḥā', khā' ; le tanwine",
+  "titre_fr": "Les lettres jīm, ḥāʾ, khāʾ ; le tanwine",
   "mots": [
     {
       "ar": "ج",
@@ -17,12 +17,12 @@
     {
       "ar": "ح",
       "cat": "lettre",
-      "fr": "ḥā' : un h soufflé du fond de la gorge, comme pour embuer une vitre (pas de point)"
+      "fr": "ḥāʾ : un h soufflé du fond de la gorge, comme pour embuer une vitre (pas de point)"
     },
     {
       "ar": "خ",
       "cat": "lettre",
-      "fr": "khā' : son rauque et soufflé, l'air frotte au fond du palais ; ce n'est pas un r (un point dessus)"
+      "fr": "khāʾ : son rauque et soufflé, l'air frotte au fond du palais ; ce n'est pas un r (un point dessus)"
     }
   ],
   "contenu": [
@@ -44,7 +44,7 @@
     },
     {
       "t": "formes",
-      "nom": "ḥā'",
+      "nom": "ḥāʾ",
       "fr": "h soufflé du fond de la gorge, qui se serre un peu, sans raclement ; pas de point",
       "formes": [
         "ح",
@@ -56,7 +56,7 @@
     },
     {
       "t": "formes",
-      "nom": "khā'",
+      "nom": "khāʾ",
       "fr": "son rauque et soufflé : l'air frotte au fond du palais, sans que la gorge vibre (ce n'est pas un r) ; un point dessus",
       "formes": [
         "خ",
@@ -144,12 +144,12 @@
     {
       "t": "exemple",
       "ar": "بِخَيْرٍ",
-      "fr": "ـٍ : on lit « in » à la fin : « bien, en bonne santé »."
+      "fr": "ـٍ : on lit « in » à la fin : « bien, en bonne santé ». C'est une formule toute faite : ici, le tanwine ne se traduit pas par « un »."
     },
     {
       "t": "exemple",
       "ar": "شُكْرًا",
-      "fr": "ـً : on lit « an » à la fin : « merci ». Ce tanwine s'écrit en général avec un alif, qui ne se prononce pas."
+      "fr": "ـً : on lit « an » à la fin : « merci », autre formule toute faite (pas de « un » en français). Ce tanwine s'écrit en général avec un alif, qui ne se prononce pas."
     },
     {
       "t": "verif",

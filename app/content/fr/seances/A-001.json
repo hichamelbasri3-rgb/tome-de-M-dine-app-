@@ -28,7 +28,7 @@
     },
     {
       "t": "formes",
-      "nom": "Exemple : la lettre bā'",
+      "nom": "Exemple : la lettre bāʾ",
       "fr": "La même lettre sous ses quatre formes. Le point sous la lettre ne change jamais.",
       "formes": [
         "ب",
@@ -210,7 +210,7 @@
     },
     {
       "forme": "relier",
-      "consigne": "Reliez chaque forme de bā' à sa place dans le mot.",
+      "consigne": "Reliez chaque forme de bāʾ à sa place dans le mot.",
       "items": [
         {
           "paires": [
@@ -270,7 +270,7 @@
           "comp": "A001.formes"
         },
         {
-          "fr": "Recopiez la lettre bā' sous ses quatre formes : seule, au début, au milieu, à la fin.",
+          "fr": "Recopiez la lettre bāʾ sous ses quatre formes : seule, au début, au milieu, à la fin.",
           "modele": "ب بـ ـبـ ـب",
           "id": "A-001.e4.2",
           "comp": "A001.formes"
@@ -295,7 +295,7 @@
     },
     {
       "forme": "qcm",
-      "consigne": "Quelle est la forme de bā' au milieu d'un mot ?",
+      "consigne": "Quelle est la forme de bāʾ au milieu d'un mot ?",
       "choix": [
         "ـبـ",
         "بـ",

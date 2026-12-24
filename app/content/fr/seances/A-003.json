@@ -7,22 +7,22 @@
   "fiche": "T1-ECR-L3",
   "partie": "1/1",
   "titre_ar": "ب ت ث",
-  "titre_fr": "Les lettres bā', tā', thā' ; le soukoun ; les nombres de 1 à 6",
+  "titre_fr": "Les lettres bāʾ, tāʾ, thāʾ ; le soukoun ; les nombres de 1 à 6",
   "mots": [
     {
       "ar": "ب",
       "cat": "lettre",
-      "fr": "bā' : le son b (un point dessous)"
+      "fr": "bāʾ : le son b (un point dessous)"
     },
     {
       "ar": "ت",
       "cat": "lettre",
-      "fr": "tā' : le son t (deux points dessus)"
+      "fr": "tāʾ : le son t (deux points dessus)"
     },
     {
       "ar": "ث",
       "cat": "lettre",
-      "fr": "thā' : la pointe de la langue posée légèrement entre les dents, l'air passe sans que la gorge vibre (trois points dessus)"
+      "fr": "thāʾ : la pointe de la langue posée légèrement entre les dents, l'air passe sans que la gorge vibre (trois points dessus)"
     },
     {
       "ar": "وَاحِدٌ",
@@ -58,7 +58,7 @@
     },
     {
       "t": "formes",
-      "nom": "bā'",
+      "nom": "bāʾ",
       "fr": "son b ; un point dessous",
       "formes": [
         "ب",
@@ -69,7 +69,7 @@
     },
     {
       "t": "formes",
-      "nom": "tā'",
+      "nom": "tāʾ",
       "fr": "son t ; deux points dessus",
       "formes": [
         "ت",
@@ -80,7 +80,7 @@
     },
     {
       "t": "formes",
-      "nom": "thā'",
+      "nom": "thāʾ",
       "fr": "la pointe de la langue posée légèrement entre les dents, l'air passe sans que la gorge vibre ; trois points dessus",
       "formes": [
         "ث",
@@ -189,7 +189,7 @@
     },
     {
       "t": "texte",
-      "fr": "Dans ces nombres, quelques signes viendront plus tard : le tanwine (ـٌ, « -un ») à la séance 4, la chadda de سِتَّةٌ (consonne doublée) à la séance 5, la hamza de أَرْبَعَةٌ à la séance 14, et le ة final (tā' marbūṭa) à la séance 15. Pour l'instant, écoutez-les et lisez-les."
+      "fr": "Dans ces nombres, quelques signes viendront plus tard : le tanwine (ـٌ, « -un ») à la séance 4, la chadda de سِتَّةٌ (consonne doublée) à la séance 5, la hamza de أَرْبَعَةٌ à la séance 14, et le ة final (tāʾ marbūṭa) à la séance 15. Pour l'instant, écoutez-les et lisez-les."
     }
   ],
   "exercices": [
@@ -205,7 +205,7 @@
             "ب"
           ],
           "rep": 0,
-          "corrige": "ث (thā') : trois points dessus.",
+          "corrige": "ث (thāʾ) : trois points dessus.",
           "mot": "ث",
           "id": "A-003.e0.1",
           "comp": "A003.lettres"
@@ -218,7 +218,7 @@
             "ث"
           ],
           "rep": 0,
-          "corrige": "ب (bā') : un point dessous.",
+          "corrige": "ب (bāʾ) : un point dessous.",
           "mot": "ب",
           "id": "A-003.e0.2",
           "comp": "A003.lettres"
@@ -231,7 +231,7 @@
             "ب"
           ],
           "rep": 0,
-          "corrige": "ت (tā') : deux points dessus.",
+          "corrige": "ت (tāʾ) : deux points dessus.",
           "mot": "ت",
           "id": "A-003.e0.3",
           "comp": "A003.lettres"

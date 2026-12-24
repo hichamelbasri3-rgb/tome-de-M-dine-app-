@@ -22,7 +22,7 @@
     {
       "ar": "ى",
       "cat": "lettre",
-      "fr": "alif maqṣūra : un ā en fin de mot, écrit comme un yā' sans points"
+      "fr": "alif maqṣūra : un ā en fin de mot, écrit comme un yāʾ sans points"
     }
   ],
   "contenu": [
@@ -96,7 +96,7 @@
     },
     {
       "t": "texte",
-      "fr": "En fin de mot, le son ā s'écrit tantôt avec ا (alif ordinaire), tantôt avec ى : c'est l'« alif maqṣūra », qui a la forme d'un yā' sans ses deux points. Les deux se prononcent ā."
+      "fr": "En fin de mot, le son ā s'écrit tantôt avec ا (alif ordinaire), tantôt avec ى : c'est l'« alif maqṣūra », qui a la forme d'un yāʾ sans ses deux points. Les deux se prononcent ā."
     },
     {
       "t": "exemple",
@@ -353,12 +353,12 @@
       "forme": "qcm",
       "consigne": "L'alif maqṣūra ى ressemble à…",
       "choix": [
-        "un yā' sans points",
+        "un yāʾ sans points",
         "un nūn",
         "un wāw"
       ],
       "rep": 0,
-      "corrige": "Un yā' sans ses deux points.",
+      "corrige": "Un yāʾ sans ses deux points.",
       "mot": "ى",
       "id": "A-013.q5",
       "comp": "A013.signe"
@@ -410,7 +410,7 @@
     },
     {
       "q": "Qu'est-ce que l'alif maqṣūra ( ى ) ?",
-      "r": "Une façon d'écrire le son ā en fin de mot : elle a la forme d'un yā' sans ses deux points."
+      "r": "Une façon d'écrire le son ā en fin de mot : elle a la forme d'un yāʾ sans ses deux points."
     },
     {
       "q": "ى et ي se prononcent-ils pareil ?",
@@ -437,12 +437,12 @@
     "comp": "A013.signe",
     "consigne": "À votre avis, en fin de mot, le son ā s'écrit-il toujours avec ا ? Vous n'avez pas encore vu la leçon : l'erreur ne compte pas.",
     "choix": [
-      "non : parfois avec un yā' sans points",
+      "non : parfois avec un yāʾ sans points",
       "oui, toujours",
       "non : parfois avec و"
     ],
     "rep": 0,
-    "corrige": "Non : il s'écrit aussi ى, un yā' sans ses deux points (عَلَى « sur »)."
+    "corrige": "Non : il s'écrit aussi ى, un yāʾ sans ses deux points (عَلَى « sur »)."
   },
   "retenir": [
     "م : petite boucle, queue qui descend. ن : corps arrondi, un point dessus.",

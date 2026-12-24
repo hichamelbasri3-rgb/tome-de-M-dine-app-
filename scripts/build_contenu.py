@@ -756,7 +756,7 @@ def main():
                 if champ in ("rep", "modele"):  # copie d'un modèle affiché, ou lettres nommées une à une dans la consigne
                     copie = squelette(it.get("ar", "")) == squelette(it[champ])
                     # lettres nommées dans la consigne, sauf celles de la séance (on les étudie : MAD-001 F3)
-                    nommees = all(c in cibles or noms_lettres.get(c, "\0") in re.sub("[ʾ’]", "'", it.get("consigne", "")) for c in squelette(it[champ]) if c in noms_lettres)
+                    nommees = all(c in cibles or re.sub("[ʾ’]", "'", noms_lettres.get(c, "\0")) in re.sub("[ʾ’]", "'", it.get("consigne", "")) for c in squelette(it[champ]) if c in noms_lettres)
                     if copie or nommees:
                         continue
                 problemes.append("%s (G1b, découverte) : %s demande de déchiffrer un mot de découverte (%s) : %s" % (sid, it.get("id", "?"), champ, " ".join(durs)))
@@ -867,6 +867,18 @@ def main():
         problemes.append("aucune séance trouvée dans %s" % CONTENU)
     if len({x["n"] for x in seances}) != len(seances):
         problemes.append("numéros de séance en double")
+    # MAD-014 (4.1) : une chadda porte toujours sa voyelle (le signe seul « ـّ » et les relevés du livre sont exceptés).
+    sans_voyelle = re.compile("(?<![\u064B-\u0650\u0640])\u0651(?![\u064B-\u0650])")
+    def chaddas(x, ou, cle=""):
+        if isinstance(x, dict):
+            for k, v in x.items():
+                if k != "releve": chaddas(v, ou, k)
+        elif isinstance(x, list):
+            for v in x: chaddas(v, ou, cle)
+        elif isinstance(x, str) and sans_voyelle.search(x):
+            problemes.append("%s : chadda sans voyelle dans %s" % (ou, x[:40]))
+    for f in sorted(glob.glob(os.path.join(CONTENU, "seances", "*.json"))) + [os.path.join(CONTENU, "alphabet.json")]:
+        chaddas(json.load(open(f, encoding="utf-8")), os.path.basename(f))
     # MAD-011 (C1) : tout l'arabe écoutable a son fichier son (une séance avec une cible sans son est refusée).
     import sons  # noqa: E402
     problemes += ["sons : " + x for x in sons.couverture()]

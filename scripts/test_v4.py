@@ -204,6 +204,11 @@ for sid, ctrl, atteinte, attendu in F3:
     ok = attendu in sortie
     echecs += not ok
     print('%s %s · F3 (%s, contrôle complet sur copie) → %s' % ('ok ' if ok else 'ÉCHEC', sid, ctrl, next((l.strip() for l in sortie.splitlines() if l.strip().startswith(sid)), 'aucun refus')))
+# MAD-014 (4.1) : une chadda sans voyelle est refusée (hors relevé du livre et signe seul « ـّ »).
+sortie = complet('A-015', lambda s: s['contenu'].append({'t': 'texte', 'ar': 'إِلّا'}))
+ok = 'chadda sans voyelle dans إِلّا' in sortie
+echecs += not ok
+print('%s A-015 · 4.1 (chadda sans voyelle, contrôle complet sur copie) → %s' % ('ok ' if ok else 'ÉCHEC', next((l.strip() for l in sortie.splitlines() if 'chadda' in l), 'aucun refus')))
 # Admis : choix qui ne diffèrent que par la lettre ciblée (حَالٌ / خَالٌ), copie d'un modèle affiché, lettres nommées dans la consigne
 sortie = complet('A-004', lambda s: None)
 # Seuls refus admis : les 2 sons ة/ى à enregistrer (revérification du 24 décembre 2026), nommés par la couverture.

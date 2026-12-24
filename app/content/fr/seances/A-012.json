@@ -459,6 +459,12 @@
     "ك : petit signe à l'intérieur ; ل descend sous la ligne à la fin. ل suivi de ا s'écrit لَا.",
     "Lettre lunaire : le lām se prononce (الْقَمَرُ). Lettre solaire : le lām est muet, la lettre suivante porte une chadda (الشَّمْسُ)."
   ],
+  "regles": [
+    {
+      "q": "Lettre lunaire ou lettre solaire : que devient le lām de l'article ?",
+      "r": "Lettre lunaire : le lām se prononce (الْقَمَرُ). Lettre solaire : le lām est muet et la lettre suivante porte une chadda (الشَّمْسُ)."
+    }
+  ],
   "exemples_corriges": [
     {
       "notion": "ك et ل : deux grandes lettres montantes",

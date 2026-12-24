@@ -185,12 +185,12 @@ async function demarrerApp({ stockage = {}, hash = '#/' } = {}) {
 const etatNeuf = (extra = {}) => JSON.stringify({ ...base, enAttente: [], introduits: {}, erreurs: {}, ...extra });
 
 test('E-05 : fiche de lettre avec un seul h1, document.title suit l’écran', async () => {
-  const a = await demarrerApp({ stockage: { mam_v1: etatNeuf() }, hash: '#/alphabet/5' }); // ḥā' ح
+  const a = await demarrerApp({ stockage: { mam_v1: etatNeuf() }, hash: '#/alphabet/5' }); // ḥāʾ ح
   const h1 = a.tous().filter((e) => e.tagName === 'H1');
   assert.equal(h1.length, 1, 'exactement un h1 sur la fiche de lettre');
-  assert.match(h1[0].textContent, /ḥā'/);
+  assert.match(h1[0].textContent, /ḥāʾ/);
   assert.match(h1[0].textContent, /ح/);
-  assert.equal(a.titre(), "ḥā' ح · MADINA");
+  assert.equal(a.titre(), "ḥāʾ ح · MADINA");
   assert.deepEqual(a.erreurs, []);
 
   const b = await demarrerApp({ stockage: { mam_v1: etatNeuf() }, hash: '#/lexique' });

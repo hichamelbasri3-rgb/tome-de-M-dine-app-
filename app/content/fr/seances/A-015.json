@@ -10,12 +10,12 @@
   ],
   "partie": "1/1",
   "titre_ar": "و ي ة",
-  "titre_fr": "wāw et yā' consonnes ; le tā' marbūṭa ; bilan de l'alphabet",
+  "titre_fr": "wāw et yāʾ consonnes ; le tāʾ marbūṭa ; bilan de l'alphabet",
   "mots": [
     {
       "ar": "ة",
       "cat": "lettre",
-      "fr": "tā' marbūṭa : fin de mot, souvent féminine ; se lit t (h à la pause)"
+      "fr": "tāʾ marbūṭa : fin de mot, souvent féminine ; se lit t (h à la pause)"
     }
   ],
   "contenu": [
@@ -67,11 +67,11 @@
     },
     {
       "t": "titre",
-      "fr": "Le tā' marbūṭa ( ة )"
+      "fr": "Le tāʾ marbūṭa ( ة )"
     },
     {
       "t": "texte",
-      "fr": "Le tā' marbūṭa (« t noué ») ressemble à un hā' final surmonté de deux points. Il termine surtout des noms féminins. Il se lit t, sauf à la pause, où l'on entend un léger h."
+      "fr": "Le tāʾ marbūṭa (« t noué ») ressemble à un hāʾ final surmonté de deux points. Il termine surtout des noms féminins. Il se lit t, sauf à la pause, où l'on entend un léger h."
     },
     {
       "t": "exemple",
@@ -194,37 +194,33 @@
     {
       "t": "exemple",
       "ar": "ا ب ت ث ج ح خ",
-      "fr": "alif, bā', tā', thā', jīm, ḥā', khā'"
+      "fr": "alif, bāʾ, tāʾ, thāʾ, jīm, ḥāʾ, khāʾ"
     },
     {
       "t": "exemple",
       "ar": "د ذ ر ز س ش ص",
-      "fr": "dāl, dhāl, rā', zāy, sīn, shīn, ṣād"
+      "fr": "dāl, dhāl, rāʾ, zāy, sīn, shīn, ṣād"
     },
     {
       "t": "exemple",
       "ar": "ض ط ظ ع غ ف ق",
-      "fr": "ḍād, ṭā', ẓā', ʿayn, ghayn, fā', qāf"
+      "fr": "ḍād, ṭāʾ, ẓāʾ, ʿayn, ghayn, fāʾ, qāf"
     },
     {
       "t": "exemple",
       "ar": "ك ل م ن ه و ي",
-      "fr": "kāf, lām, mīm, nūn, hā', wāw, yā'"
+      "fr": "kāf, lām, mīm, nūn, hāʾ, wāw, yāʾ"
     },
     {
       "t": "verif",
       "id": "A-015.v3",
       "comp": "A015.lettres",
       "forme": "qcm",
-      "consigne": "Vérifiez la liaison : dans وَلَدٌ, quelle lettre ne touche pas celle qui la suit ?",
+      "consigne": "Vérifiez la liaison : dans وَلَدٌ, laquelle des deux premières lettres ne touche pas celle qui la suit ?",
       "ar": "وَلَدٌ",
-      "choix": [
-        "و",
-        "ل",
-        "د"
-      ],
+      "choix": ["و", "ل"],
       "rep": 0,
-      "corrige": "و ne s’attache jamais à la lettre suivante ; ل touche د."
+      "corrige": "و ne s’attache jamais à la lettre suivante ; ل touche د. (د est la dernière lettre : rien ne la suit, elle n’est donc pas proposée.)"
     },
     {
       "t": "texte",
@@ -234,12 +230,12 @@
   "exercices": [
     {
       "forme": "vf",
-      "consigne": "Le mot finit-il par un tā' marbūṭa ( ة ) ?",
+      "consigne": "Le mot finit-il par un tāʾ marbūṭa ( ة ) ?",
       "items": [
         {
           "ar": "شَجَرَةٌ",
           "rep": true,
-          "corrige": "Oui : ة, deux points sur un hā' final.",
+          "corrige": "Oui : ة, deux points sur un hāʾ final.",
           "mot": "ة",
           "id": "A-015.e0.1",
           "comp": "A015.lettres"
@@ -255,7 +251,7 @@
         {
           "ar": "بِنْتٌ",
           "rep": false,
-          "corrige": "Non : بِنْتٌ finit par ت, un t ouvert avec deux points. Le tā' marbūṭa ة est une boucle fermée. Regardez si la lettre est fermée.",
+          "corrige": "Non : بِنْتٌ finit par ت, un t ouvert avec deux points. Le tāʾ marbūṭa ة est une boucle fermée. Regardez si la lettre est fermée.",
           "mot": "ت",
           "id": "A-015.e0.3",
           "comp": "A015.lettres"
@@ -465,7 +461,7 @@
       "items": [
         {
           "audio": "مَدِينَةٌ",
-          "fr": "indice : une ville (tā' marbūṭa)",
+          "fr": "indice : une ville (tāʾ marbūṭa)",
           "modele": "مَدِينَةٌ",
           "id": "A-015.e5.1",
           "comp": "A015.ecoute"
@@ -497,7 +493,7 @@
         "ت"
       ],
       "rep": 0,
-      "corrige": "ث (thā') : corps horizontal et trois points ; ش a trois dents.",
+      "corrige": "ث (thāʾ) : corps horizontal et trois points ; ش a trois dents.",
       "mot": "ث",
       "id": "A-015.q1",
       "comp": "A015.lettres"
@@ -559,7 +555,7 @@
     },
     {
       "forme": "vf",
-      "consigne": "Le mot finit-il par un tā' marbūṭa ?",
+      "consigne": "Le mot finit-il par un tāʾ marbūṭa ?",
       "ar": "سَاعَةٌ",
       "rep": true,
       "corrige": "Oui : سَاعَةٌ finit par ة, une boucle fermée avec deux points. Avec le tanwine, on lit sāʿatun ; à la pause, sāʿah.",
@@ -635,7 +631,7 @@
       "audio": "شَجَرَةٌ",
       "fr": "indice : un arbre",
       "rep": "شَجَرَةٌ",
-      "corrige": "شَجَرَةٌ s'écrit ش, ج, ر, ة. Le mot finit par ة (tā' marbūṭa), pas par ت : c'est la marque d'un nom féminin.",
+      "corrige": "شَجَرَةٌ s'écrit ش, ج, ر, ة. Le mot finit par ة (tāʾ marbūṭa), pas par ت : c'est la marque d'un nom féminin.",
       "id": "A-015.q12",
       "comp": "A015.ecoute"
     }
@@ -650,8 +646,8 @@
       "r": "Une fatha suivie de و ou de ي avec soukoun : on prononce aw ou ay."
     },
     {
-      "q": "Qu'est-ce que le tā' marbūṭa ( ة ) ?",
-      "r": "Un hā' final surmonté de deux points. Il termine surtout des noms féminins."
+      "q": "Qu'est-ce que le tāʾ marbūṭa ( ة ) ?",
+      "r": "Un hāʾ final surmonté de deux points. Il termine surtout des noms féminins."
     },
     {
       "q": "Comment se lit ة ?",

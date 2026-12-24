@@ -16,28 +16,28 @@
   },
   {
    "ar": "ي",
-   "fr": "yā' : allonge le son i → ī (se lit aussi y)",
+   "fr": "yāʾ : allonge le son i → ī (se lit aussi y)",
    "cat": "lettre",
    "essentiel": true,
    "seance": "A-002"
   },
   {
    "ar": "ب",
-   "fr": "bā' : le son b (un point dessous)",
+   "fr": "bāʾ : le son b (un point dessous)",
    "cat": "lettre",
    "essentiel": true,
    "seance": "A-003"
   },
   {
    "ar": "ت",
-   "fr": "tā' : le son t (deux points dessus)",
+   "fr": "tāʾ : le son t (deux points dessus)",
    "cat": "lettre",
    "essentiel": true,
    "seance": "A-003"
   },
   {
    "ar": "ث",
-   "fr": "thā' : la pointe de la langue posée légèrement entre les dents, l'air passe sans que la gorge vibre (trois points dessus)",
+   "fr": "thāʾ : la pointe de la langue posée légèrement entre les dents, l'air passe sans que la gorge vibre (trois points dessus)",
    "cat": "lettre",
    "essentiel": true,
    "seance": "A-003"
@@ -93,14 +93,14 @@
   },
   {
    "ar": "ح",
-   "fr": "ḥā' : un h soufflé du fond de la gorge, comme pour embuer une vitre (pas de point)",
+   "fr": "ḥāʾ : un h soufflé du fond de la gorge, comme pour embuer une vitre (pas de point)",
    "cat": "lettre",
    "essentiel": true,
    "seance": "A-004"
   },
   {
    "ar": "خ",
-   "fr": "khā' : son rauque et soufflé, l'air frotte au fond du palais ; ce n'est pas un r (un point dessus)",
+   "fr": "khāʾ : son rauque et soufflé, l'air frotte au fond du palais ; ce n'est pas un r (un point dessus)",
    "cat": "lettre",
    "essentiel": true,
    "seance": "A-004"
@@ -121,7 +121,7 @@
   },
   {
    "ar": "ر",
-   "fr": "rā' : un r roulé du bout de la langue (ne s'attache pas à la suivante)",
+   "fr": "rāʾ : un r roulé du bout de la langue (ne s'attache pas à la suivante)",
    "cat": "lettre",
    "essentiel": true,
    "seance": "A-006"
@@ -191,14 +191,14 @@
   },
   {
    "ar": "ط",
-   "fr": "ṭā' : un t « épais », langue contre le palais (pas de point)",
+   "fr": "ṭāʾ : un t « épais », langue contre le palais (pas de point)",
    "cat": "lettre",
    "essentiel": true,
    "seance": "A-009"
   },
   {
    "ar": "ظ",
-   "fr": "ẓā' : un dh « épais », langue entre les dents (un point dessus)",
+   "fr": "ẓāʾ : un dh « épais », langue entre les dents (un point dessus)",
    "cat": "lettre",
    "essentiel": true,
    "seance": "A-009"
@@ -219,7 +219,7 @@
   },
   {
    "ar": "ف",
-   "fr": "fā' : le son f (un point dessus)",
+   "fr": "fāʾ : le son f (un point dessus)",
    "cat": "lettre",
    "essentiel": true,
    "seance": "A-011"
@@ -261,14 +261,14 @@
   },
   {
    "ar": "ى",
-   "fr": "alif maqṣūra : un ā en fin de mot, écrit comme un yā' sans points",
+   "fr": "alif maqṣūra : un ā en fin de mot, écrit comme un yāʾ sans points",
    "cat": "lettre",
    "essentiel": true,
    "seance": "A-013"
   },
   {
    "ar": "ه",
-   "fr": "hā' : un h léger que l'on entend : un simple souffle expiré",
+   "fr": "hāʾ : un h léger que l'on entend : un simple souffle expiré",
    "cat": "lettre",
    "essentiel": true,
    "seance": "A-014"
@@ -282,7 +282,7 @@
   },
   {
    "ar": "ة",
-   "fr": "tā' marbūṭa : fin de mot, souvent féminine ; se lit t (h à la pause)",
+   "fr": "tāʾ marbūṭa : fin de mot, souvent féminine ; se lit t (h à la pause)",
    "cat": "lettre",
    "essentiel": true,
    "seance": "A-015"
@@ -852,6 +852,24 @@
    "seance": "A-001"
   },
   {
+   "id": "A-012#1",
+   "q": "Lettre lunaire ou lettre solaire : que devient le lām de l'article ?",
+   "r": "Lettre lunaire : le lām se prononce (الْقَمَرُ). Lettre solaire : le lām est muet et la lettre suivante porte une chadda (الشَّمْسُ).",
+   "seance": "A-012"
+  },
+  {
+   "id": "A-014#1",
+   "q": "Qu'est-ce que la hamza, et où s'écrit-elle ?",
+   "r": "Un léger arrêt de la voix : seule ( ء ) ou sur un alif, un wāw, un yāʾ sans points ( أ إ ؤ ئ ).",
+   "seance": "A-014"
+  },
+  {
+   "id": "A-014#2",
+   "q": "Quand prononce-t-on la hamza de liaison (اسْمٌ, ابْنٌ, l'article) ?",
+   "r": "Seulement en début de phrase ; dans la phrase, on enchaîne sans la prononcer.",
+   "seance": "A-014"
+  },
+  {
    "id": "B-001#1",
    "q": "Comment dit-on « C'est un livre. » ?",
    "r": "هَٰذَا كِتَابٌ. — هَٰذَا + nom, sans verbe « être ».",
@@ -892,6 +910,18 @@
    "q": "Comment demande-t-on « Qui est-ce (là-bas) ? » ?",
    "r": "مَنْ ذَٰلِكَ؟",
    "seance": "B-003"
+  },
+  {
+   "id": "B-004#1",
+   "q": "Comment répond-on à السَّلَامُ عَلَيْكُمْ ?",
+   "r": "En inversant les mots : وَعَلَيْكُمُ السَّلَامُ.",
+   "seance": "B-004"
+  },
+  {
+   "id": "B-004#2",
+   "q": "Que devient مِنْ devant un nom qui commence par l'article (al-) ?",
+   "r": "مِنَ (mina) : la voyelle a permet d'enchaîner les deux mots, comme devant الْهِنْدُ.",
+   "seance": "B-004"
   },
   {
    "id": "B-005#1",
@@ -1488,6 +1518,31 @@
    "seance": "B-005",
    "mots": [
     "نَعَمْ"
+   ]
+  },
+  {
+   "ar": "أَنْتَ / أَنْتِ",
+   "fr": "tu, à un homme (anta) / tu, à une femme (anti)",
+   "seance": "B-005",
+   "mots": [
+    "أَنْتَ"
+   ]
+  },
+  {
+   "ar": "مَا اسْمُكَ؟ / مَا اسْمُكِ؟",
+   "fr": "Quel est ton nom ? à un homme (ismuka) / à une femme (ismuki)",
+   "seance": "B-005",
+   "mots": [
+    "مَا"
+   ]
+  },
+  {
+   "ar": "أَنَا طَالِبٌ / أَنَا طَالِبَةٌ",
+   "fr": "Je suis étudiant / Je suis étudiante",
+   "seance": "B-005",
+   "mots": [
+    "أَنَا",
+    "طَالِبٌ"
    ]
   },
   {
