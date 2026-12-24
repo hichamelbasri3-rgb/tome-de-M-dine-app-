@@ -702,7 +702,7 @@ async function feuilleEcriture(formes, nom) {
   const W = 1240, H = 1754, c = h('canvas', { width: W, height: H }), ctx = c.getContext('2d');
   await document.fonts?.load('120px "Noto Naskh Arabic"', formes.join('')).catch(() => {});
   ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, W, H);
-  ctx.fillStyle = '#102d32'; ctx.font = '700 44px Manrope, sans-serif'; ctx.textAlign = 'left'; ctx.fillText(`Écrire la lettre ${nom}`, 90, 120);
+  ctx.fillStyle = '#102d32'; ctx.font = '700 44px "Source Serif 4", Georgia, serif'; ctx.textAlign = 'left'; ctx.fillText(`Écrire la lettre ${nom}`, 90, 120);
   ctx.font = '400 26px Inter, sans-serif'; ctx.fillStyle = '#555';
   ctx.fillText('Repassez sur les lettres en pointillés, de droite à gauche, puis écrivez-les seul sur la ligne vide en dessous.', 90, 170);
   const ligneH = 370;
@@ -2319,7 +2319,7 @@ function ecranAlphabet(param) {
     h('p', { class: 'doux' }, "Les 28 lettres et la hamza. Touchez une lettre pour ouvrir sa fiche : prononciation, tracé, pièges, et un espace pour vous exercer à l'écrire."),
     h('div', { class: 'grille-lettres', dir: 'rtl' }, lettres.map((x, k) => h('a', { href: `#/alphabet/${k}`, class: `tuile-lettre ${NON_LIEES.includes(x.lettre) ? 'non-liee' : ''}`, 'aria-label': x.nom },
       ar(x.lettre, 'grand'), h('span', { class: 'petit', dir: 'ltr' }, x.nom)))),
-    h('p', { class: 'petit doux' }, "Bord en pointillés : les 6 lettres qui ne s'attachent jamais à la suivante (", ar('ا د ذ ر ز و', 'petit'), ')'),
+    h('p', { class: 'petit doux' }, "Cadre en pointillés : les 6 lettres qui ne s'attachent jamais à la suivante (", ar('ا د ذ ر ز و', 'petit'), ')'),
     h('h2', {}, 'Les familles de formes'),
     h('p', { class: 'doux petit' }, 'Beaucoup de lettres ont la même forme : seuls les points les distinguent. Apprenez-les par famille.'),
     blocCarte({ centre: 'الْحُرُوفُ', fr: 'Les lettres, par familles de formes', branches: familles.map((f) => ({ titre: f.nom, items: [f.lettres, f.note] })) }));
@@ -2616,7 +2616,7 @@ function dessinerTampon(ctx, x, y, r) {
   ctx.beginPath(); ctx.arc(0, 0, r * 0.62, 0, Math.PI * 2); ctx.stroke();
   // texte autour du cercle
   const texte = 'MADINA · MON ARABE DE MÉDINE · CERTIFIÉ · ';
-  ctx.font = `700 ${r * 0.13}px Manrope, sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.font = `700 ${r * 0.13}px "Source Serif 4", Georgia, serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   const pas = (Math.PI * 2) / texte.length;
   [...texte].forEach((ch, i) => { ctx.save(); ctx.rotate(i * pas); ctx.fillText(ch, 0, -r * 0.76); ctx.restore(); });
   // centre : arc en fer à cheval et ع (comme l'icône)
@@ -2650,21 +2650,21 @@ function dessinerCertificat(W, { prenom, nom, m, info }) {
     if ('letterSpacing' in ctx) ctx.letterSpacing = '0px';
   };
   const c = CHATEAUX[m], niveau = Object.keys(CHATEAUX).indexOf(m) + 1;
-  ligne('MADINA', 34, `800 ${10 * u}px Manrope, sans-serif`, P, 3.2);
-  ctx.direction = 'rtl'; ctx.font = `400 ${7.5 * u}px "Noto Naskh Arabic", serif`; ctx.fillStyle = O; ctx.fillText('مَدِينَة', W / 2, 45 * u);
+  ligne('MADINA', 34, `800 ${10 * u}px "Source Serif 4", Georgia, serif`, P, 3.2);
+  ctx.direction = 'rtl'; ctx.font = `400 ${7.5 * u}px "Noto Naskh Arabic", serif`; ctx.fillStyle = E; ctx.fillText('مَدِينَة', W / 2, 45 * u);
   ligne('MON ARABE DE MÉDINE', 52, `600 ${2.9 * u}px Inter, sans-serif`, GRIS, 1.1);
   ctx.strokeStyle = OC; ctx.lineWidth = 0.3 * u; ctx.beginPath(); ctx.moveTo(W / 2 - 22 * u, 58 * u); ctx.lineTo(W / 2 + 22 * u, 58 * u); ctx.stroke();
-  ligne(info.titre || 'Certificat de réussite', 75, `700 ${12.5 * u}px Manrope, sans-serif`, P, -0.2);
+  ligne(info.titre || 'Certificat de réussite', 75, `700 ${12.5 * u}px "Source Serif 4", Georgia, serif`, P, -0.2);
   ctx.direction = 'rtl'; ctx.font = `400 ${6 * u}px "Noto Naskh Arabic", serif`; ctx.fillStyle = E; ctx.fillText(info.titreAr || 'شَهَادَةُ النَّجَاحِ', W / 2, 86 * u);
   ligne('DÉCERNÉ À', 100, `600 ${3 * u}px Inter, sans-serif`, GRIS, 1.4);
   const plein = `${prenom} ${nom.toLocaleUpperCase('fr-FR')}`.trim();
   let taille = 13;
-  ctx.font = `600 ${taille * u}px Manrope, sans-serif`;
-  while (ctx.measureText(plein).width > 220 * u && taille > 7) ctx.font = `600 ${(taille -= 0.5) * u}px Manrope, sans-serif`;
+  ctx.font = `600 ${taille * u}px "Source Serif 4", Georgia, serif`;
+  while (ctx.measureText(plein).width > 220 * u && taille > 7) ctx.font = `600 ${(taille -= 0.5) * u}px "Source Serif 4", Georgia, serif`;
   ligne(plein, 116, ctx.font, P);
   ctx.strokeStyle = OC; ctx.lineWidth = 0.4 * u; ctx.beginPath(); ctx.moveTo(W / 2 - 80 * u, 121 * u); ctx.lineTo(W / 2 + 80 * u, 121 * u); ctx.stroke();
   ligne(info.mention || `pour avoir mené à bien le niveau ${String(niveau).padStart(2, '0')} du parcours d’arabe classique MADINA :`, 132, `400 ${4 * u}px Inter, sans-serif`, '#3d5357');
-  ligne(`${c.nom} · ${c.sous}`, 143, `700 ${5.6 * u}px Manrope, sans-serif`, E);
+  ligne(`${c.nom} · ${c.sous}`, 143, `700 ${5.6 * u}px "Source Serif 4", Georgia, serif`, E);
   ligne(info.detail, 152, `400 ${3.7 * u}px Inter, sans-serif`, '#3d5357');
   // bas de page : date et numéro à gauche, tampon à droite
   const date = new Date(info.date + 'T12:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
@@ -2678,7 +2678,7 @@ function dessinerCertificat(W, { prenom, nom, m, info }) {
   return toile;
 }
 async function policesCertificat() {
-  await Promise.all(['800 40px Manrope', '600 40px Manrope', '400 20px Inter', '600 20px Inter', '400 40px "Noto Naskh Arabic"'].map((f) => document.fonts.load(f, 'Aé مَدِينَة'))).catch(() => {}); // police absente : dessin avec la police de secours
+  await Promise.all(['800 40px "Source Serif 4"', '600 40px "Source Serif 4"', '400 20px Inter', '600 20px Inter', '400 40px "Noto Naskh Arabic"'].map((f) => document.fonts.load(f, 'Aé مَدِينَة'))).catch(() => {}); // police absente : dessin avec la police de secours
 }
 function ecranCertificat(m) {
   if (!CHATEAUX[m]) return ecranProgres();
@@ -2960,7 +2960,7 @@ function ecranCredits() {
     h('h2', {}, 'Signes utilisés'),
     h('p', {}, h('span', { class: 'de-moi' }, '✎'), " signale des voyelles, un sens ou une réponse qui ne sont pas imprimés dans le livre et ont été ajoutés par nous."),
     h('h2', {}, 'Polices, icônes, sons'),
-    h('p', { class: 'doux petit' }, 'Polices : Amiri, Source Serif 4, Noto Naskh Arabic, Manrope et Inter (licence SIL OFL 1.1). Icônes : Tabler Icons (licence MIT) ; animaux, pierre, chaise, drapeaux et châteaux : dessins originaux. Voix : sons intégrés, synthèse préparée à l’avance avec le modèle VoxCPM2 (licence Apache 2.0), une seule lectrice ; aucune phrase n’est lue, seulement les lettres et les mots ; provisoires tant qu’un arabophone ne les a pas validés.'));
+    h('p', { class: 'doux petit' }, 'Polices : Amiri, Source Serif 4, Noto Naskh Arabic et Inter (licence SIL OFL 1.1). Icônes : Tabler Icons (licence MIT) ; animaux, pierre, chaise, drapeaux et châteaux : dessins originaux. Voix : sons intégrés, synthèse préparée à l’avance avec le modèle VoxCPM2 (licence Apache 2.0), une seule lectrice ; aucune phrase n’est lue, seulement les lettres et les mots ; provisoires tant qu’un arabophone ne les a pas validés.'));
 }
 
 // ---------- Navigation ----------

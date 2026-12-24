@@ -145,7 +145,7 @@
 - **Charte MADINA** (6 décembre 2026, d'après l'identité visuelle fournie par l'utilisateur, adaptée sans changer l'organisation de l'appli : châteaux, 6 étapes, onglets gardés) :
   - couleurs : ivoire `#f8f7f2` (fond), vert pétrole `#102d32` (texte, titres, boutons principaux ; variable `--encre`), émeraude `#246b61` (action, progression ; variable `--lapis`), or mat `#c5a36a` (distinction, certificats) ; ajoutées : vert `#1f7a55` (juste), brique `#b3402e` (faux), catégories de cours `--t-ecriture`, `--t-grammaire`, `--t-lecture`, `--t-expression`, `--t-revision` ; sombre : fond `#0b1f23`, cartes `#102d32`, texte ivoire, accents émeraude clair et or ;
   - cartes 16 px de rayon, boutons 12 px, contours fins, ombres légères ;
-  - polices intégrées (SIL OFL, `app/fonts/`) : Manrope (titres), Inter (interface), Noto Naskh Arabic (arabe) ;
+  - polices intégrées (SIL OFL, `app/fonts/`) : Source Serif 4 (titres et certificat), Inter (interface), Amiri (arabe ≥ 24 px) et Noto Naskh Arabic (arabe plus petit) ;
   - l'ancien design « encre et lapis » (5 décembre 2026) est remplacé ; ses principes restent : rien qui fasse « IA », transitions fluides, aucun émoji ;
   - **plus aucun émoji dans l'interface** : icônes Tabler (licence MIT, `app/icones-LICENCE.txt`) et dessins originaux (chameau, âne, coq, éléphant, pierre, chaise, drapeaux), dans `app/icones.js`, généré par `python3 -I scripts/build_icones.py <dossier icons/outline de Tabler>`. Les émojis du contenu (`img`, `choix`) sont remplacés à l'affichage par `image()` ; tout nouvel émoji du contenu doit être ajouté à `IMAGES` dans ce script ;
   - icône de l'appli (d'attente, avant le logo) : fond pétrole, ع ivoire (tracé tiré de Noto Naskh), arc en fer à cheval or mat ;

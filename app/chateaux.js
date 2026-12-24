@@ -3,15 +3,15 @@
 // faite de formes simples (aucune image extérieure). teinte = couleur du niveau dans l'interface.
 export const CHATEAUX = {
   A: { cle: 'sable', nom: 'Château de sable', sous: 'Les lettres : lire et écrire', teinte: '#a8721f',
-    ciel: ['#fbeed6', '#f2cf95'], astre: '#fff7e6', sol: ['#e8c07f', '#d9a95e'], mur: '#e5b86f', ombre: '#c99550', detail: '#94621f', haut: 'pointes', matiere: 'grains' },
+    ciel: ['#f6efe0', '#f6efe0'], astre: '#fff7e6', sol: ['#e8c07f', '#d9a95e'], mur: '#e5b86f', ombre: '#c99550', detail: '#94621f', haut: 'pointes', matiere: 'grains' },
   B: { cle: 'bois', nom: 'Château en bois', sous: 'Les bases (Tome 1)', teinte: '#8a4f28',
-    ciel: ['#eef1e6', '#d2dfc2'], astre: '#fbfaf2', sol: ['#9fb381', '#7e9862'], mur: '#b07745', ombre: '#87552e', detail: '#55321a', haut: 'pieux', matiere: 'planches' },
+    ciel: ['#f6efe0', '#f6efe0'], astre: '#fbfaf2', sol: ['#9fb381', '#7e9862'], mur: '#b07745', ombre: '#87552e', detail: '#55321a', haut: 'pieux', matiere: 'planches' },
   C: { cle: 'pierre', nom: 'Château en pierre', sous: 'Tome 2', teinte: '#46596c',
-    ciel: ['#e8eef5', '#c5d2e2'], astre: '#f8fafd', sol: ['#9cad9c', '#7f937f'], mur: '#b4bdc7', ombre: '#8893a1', detail: '#47525f', haut: 'creneaux', matiere: 'blocs' },
+    ciel: ['#f6efe0', '#f6efe0'], astre: '#f8fafd', sol: ['#9cad9c', '#7f937f'], mur: '#b4bdc7', ombre: '#8893a1', detail: '#47525f', haut: 'creneaux', matiere: 'blocs' },
   D: { cle: 'or', nom: 'Château en or', sous: 'Tome 3', teinte: '#9a6d00',
-    ciel: ['#18245e', '#3a3b8c'], astre: '#f5e6ae', sol: ['#2a2d68', '#1d2052'], mur: '#e7b941', ombre: '#b98a1f', detail: '#6e4c05', haut: 'pointes', matiere: 'frise', dome: true, etoiles: true },
+    ciel: ['#f6efe0', '#f6efe0'], astre: '#f5e6ae', sol: ['#e2cd96', '#d3b676'], mur: '#e7b941', ombre: '#b98a1f', detail: '#6e4c05', haut: 'pointes', matiere: 'frise', dome: true },
   E: { cle: 'lumiere', nom: 'Château de lumière', sous: 'Tome 4, puis vers le B2', teinte: '#97781f',
-    ciel: ['#fffaf0', '#f6dc9c'], astre: '#ffffff', sol: ['#f7eacb', '#eed7a0'], mur: '#fffdf8', ombre: '#ecdfbd', detail: '#c8a24a', haut: 'pointes', matiere: 'frise', dome: true, rayons: true, trait: true },
+    ciel: ['#f6efe0', '#f6efe0'], astre: '#ffffff', sol: ['#f7eacb', '#eed7a0'], mur: '#fffdf8', ombre: '#ecdfbd', detail: '#c8a24a', haut: 'pointes', matiere: 'frise', dome: true, rayons: true, trait: true },
 };
 
 let compteur = 0;
