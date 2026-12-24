@@ -163,7 +163,7 @@
     },
     {
       "t": "texte",
-      "fr": "الْـ (al-) veut dire « le » ou « la ». Il se colle au nom, et le nom perd son tanwine : -un devient -u."
+      "fr": "الْـ (al-) veut dire « le » ou « la ». Il se colle au nom, et le nom perd son tanwine : -un devient -u. On dit alors que le nom est défini."
     },
     {
       "t": "decomposition",
@@ -217,7 +217,7 @@
     },
     {
       "t": "texte",
-      "fr": "Pour décrire une chose : le premier mot, défini, nomme ce dont on parle ; le second donne l'information. Au présent, cette phrase se construit sans verbe « être »."
+      "fr": "Pour décrire une chose, deux mots suffisent. Le premier, avec الْـ, nomme ce dont on parle. Le second donne l'information et garde sa fin -un. Il n'y a pas de verbe « être »."
     },
     {
       "t": "decomposition",
@@ -244,25 +244,25 @@
     {
       "t": "exemple",
       "ar": "الْبَابُ مَفْتُوحٌ.",
-      "fr": "La porte est ouverte. : une phrase complète.",
+      "fr": "La porte est ouverte. (une phrase complète)",
       "img": "🚪"
     },
     {
       "t": "exemple",
       "ar": "الْبَابُ الْمَفْتُوحُ",
-      "fr": "la porte ouverte : un groupe de mots, pas une phrase (vu plus tard)."
+      "fr": "la porte ouverte (un groupe de mots, pas une phrase)"
     },
     {
       "t": "verif",
       "forme": "qcm",
-      "consigne": "Vérifiez : quelle phrase veut dire « L'enfant est assis. » ?",
+      "consigne": "Vérifiez : quelle phrase veut dire « Le garçon est assis. » ?",
       "choix": [
         "الْوَلَدُ جَالِسٌ.",
         "وَلَدٌ جَالِسٌ.",
         "الْوَلَدُ الْجَالِسُ"
       ],
       "rep": 0,
-      "corrige": "Ce dont on parle, défini, puis l'information, indéfinie : الْوَلَدُ جَالِسٌ. Les deux autres ne forment pas une phrase : « un enfant assis » et « l'enfant assis ».",
+      "corrige": "Ce dont on parle, défini, puis l'information, indéfinie : الْوَلَدُ جَالِسٌ. Les deux autres ne forment pas une phrase : « un garçon assis » et « le garçon assis ».",
       "id": "B-006.v2",
       "comp": "B006.phrase.nominale"
     },
@@ -754,7 +754,7 @@
   "retenir": [
     "Pour dire « le, la », on attache الْـ au nom, et le tanwine disparaît : كِتَابٌ → الْكِتَابُ.",
     "Phrase nominale : ce dont on parle, défini (الْمُبْتَدَأُ), puis l'information (الْخَبَرُ, ici un adjectif indéfini), sans verbe « être » : الْمَكْتَبُ كَبِيرٌ.",
-    "وَ (« et ») se colle au mot suivant ; devant l'article, on lit wa-l- : وَالْمَسْجِدُ."
+    "وَ (« et ») se colle au mot suivant ; après وَ, le a de l'article ne se prononce pas : وَالْمَسْجِدُ se lit wa-l-masjidu."
   ],
   "regles": [
     {
@@ -835,10 +835,11 @@
       "consigne": "Choisissez la phrase qui veut dire « Le lait est chaud. »",
       "choix": [
         "اللَّبَنُ حَارٌّ.",
-        "اللَّبَنُ بَارِدٌ."
+        "اللَّبَنُ بَارِدٌ.",
+        "الْخُبْزُ حَارٌّ."
       ],
       "rep": 0,
-      "corrige": "اللَّبَنُ حَارٌّ. : « Le lait est chaud. »",
+      "corrige": "اللَّبَنُ حَارٌّ. : « Le lait est chaud. » بَارِدٌ veut dire « froid », et الْخُبْزُ « le pain ».",
       "mot": "حَارٌّ",
       "id": "B-006.q5",
       "comp": "B006.vocabulaire"
@@ -848,7 +849,7 @@
       "consigne": "Écrivez la phrase en arabe : touchez les lettres dans l'ordre.",
       "fr": "« La maison est grande. »",
       "rep": "الْبَيْتُ كَبِيرٌ.",
-      "corrige": "الْبَيْتُ كَبِيرٌ. (al-baytu kabīrun)",
+      "corrige": "الْبَيْتُ كَبِيرٌ. (al-baytu kabīrun) : « la maison » avec الْـ, puis « grand » avec -un, sans verbe « être ».",
       "id": "B-006.q6",
       "comp": "B006.phrase.nominale"
     },
@@ -870,7 +871,7 @@
     {
       "forme": "libre",
       "consigne": "Décrivez un objet en une phrase, sans modèle (au clavier arabe ou sur papier).",
-      "fr": "Choisissez un objet de la séance qui n'a pas encore été décrit : la porte, la clé, le stylo…",
+      "fr": "Choisissez un objet (la porte, la clé, le stylo…) et écrivez comment il est : neuf, ancien, propre, cassé…",
       "modele": "الْبَابُ مَفْتُوحٌ.",
       "ouvert": true,
       "id": "B-006.q8",
@@ -896,7 +897,7 @@
     },
     {
       "q": "Comment dire « une grande maison » ?",
-      "r": "Le nom puis l'adjectif, tous deux indéfinis : بَيْتٌ كَبِيرٌ. Ce n'est pas une phrase complète. Cette construction sera étudiée à la leçon 9 du Tome 1."
+      "r": "Le nom puis l'adjectif, tous deux indéfinis : بَيْتٌ كَبِيرٌ. Ce n'est pas une phrase complète. Vous étudierez cela plus tard."
     }
   ],
   "glossaire": [
@@ -997,7 +998,7 @@
     "B006.phrase.nominale": "La phrase nominale : ce dont on parle, puis l’information",
     "B006.vocabulaire": "Les 12 adjectifs de la séance",
     "B006.wa": "Relier deux phrases avec وَ",
-    "B006.ancien": "Notions déjà vues (séances 17 et 18)"
+    "B006.ancien": "Notions déjà vues (séances 16 à 18)"
   },
   "secondaires": [
     "B006.article.tanwine",
@@ -1015,9 +1016,9 @@
           "ar": "الْكِتَابُ جَدِيدٌ.",
           "fr": "Le livre est neuf.",
           "raisonnement": [
-            "Commencez par le sujet الْكِتَابُ « le livre », appelé الْمُبْتَدَأُ : l'article désigne un livre précis.",
-            "Donnez ensuite l'information جَدِيدٌ « neuf », appelée الْخَبَرُ.",
-            "Dans cette construction, l'attribut reste indéfini (-un) et le verbe « être » au présent est sous-entendu."
+            "Commencez par ce dont on parle : الْكِتَابُ « le livre ». C'est الْمُبْتَدَأُ.",
+            "Donnez ensuite l'information : جَدِيدٌ « neuf ». C'est الْخَبَرُ.",
+            "Le second mot garde sa fin -un, et il n'y a pas de verbe « être »."
           ],
           "img": "📖"
         },
@@ -1047,7 +1048,7 @@
           ],
           "contraste": {
             "ar": "الْكِتَابُ الْجَدِيدُ",
-            "fr": "le livre neuf (groupe nominal)"
+            "fr": "le livre neuf (un groupe de mots)"
           }
         }
       ]
@@ -1089,7 +1090,7 @@
           "raisonnement": [
             "Devant س (lettre solaire), le l ne se prononce pas : la lettre suivante est doublée, as-sarīru.",
             "Devant ق (lettre lunaire), on entend le l : al-qamīṣu.",
-            "Le l s'écrit toujours ; seule la prononciation change (vu en détail à la séance suivante)."
+            "Le l s'écrit toujours ; seule la prononciation change (vu à la séance 12)."
           ],
           "contraste": {
             "ar": "الْقَمِيصُ",
@@ -1176,7 +1177,7 @@
     "B006.article.tanwine": "Avec الْـ, le nom perd son tanwine : كِتَابٌ devient الْكِتَابُ.",
     "B006.phrase.nominale": "Commencez par ce dont on parle (avec الْـ), puis l'information (sans الْـ).",
     "B006.vocabulaire": "Apprenez les adjectifs par paires de contraires : grand et petit, chaud et froid.",
-    "B006.wa": "وَ s'attache au mot qui le suit ; chaque phrase garde son ordre : ce dont on parle, puis l'information.",
-    "B006.ancien": "Revoyez هَٰذَا et la question مَا هَٰذَا؟ des séances 17 et 18."
+    "B006.wa": "وَ se colle au mot qui le suit. Devant l'article, on ne prononce plus le a : wa-l-.",
+    "B006.ancien": "Revoyez هَٰذَا, ذَٰلِكَ et les questions مَا et مَنْ : séances 16 à 18."
   }
 }
