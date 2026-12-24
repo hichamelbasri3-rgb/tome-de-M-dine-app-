@@ -271,20 +271,30 @@ let imageDe = null, page = null, L = null, oralEssaye = false, lectureVue = fals
   p.on('pageerror', (e) => erreurs.push(String(e)));
   await p.addInitScript(SONDE_SILENCE);
   await p.addInitScript(SONDE_SON);
-  // premier lancement : présentation, puis profil (un pseudo vide est refusé)
-  await p.goto(URL); await p.getByRole('button', { name: 'Créer mon profil' }).waitFor();
+  // MAD-016 : un seul toucher ouvre la première leçon ; aucun prénom ni réglage demandé
+  const c1 = await b.newContext({ viewport: { width: 390, height: 844 } }), p1 = await c1.newPage();
+  await p1.goto(URL); await p1.getByRole('button', { name: 'Commencer ma première leçon' }).click(); await p1.locator('.fermer').waitFor();
+  if (!p1.url().endsWith('#/seance/' + index.seances[0].id) || await p1.locator('input').count()) throw new Error('premier lancement : la leçon ne s’ouvre pas directement : ' + p1.url());
+  await c1.close();
+  await p.goto(URL); await p.getByRole('button', { name: 'Je connais déjà un peu l’arabe' }).waitFor();
   await p.screenshot({ path: SH + 'bienvenue.png' });
-  await p.getByRole('button', { name: 'Créer mon profil' }).click();
+  await p.getByRole('button', { name: 'Je connais déjà un peu l’arabe' }).click();
+  await p.getByRole('button', { name: 'Choisir moi-même dans la liste' }).click();
+  await p.goto(URL + '#/'); await p.getByText('Commencer la séance').waitFor();
+  if (!/^Bonjour\.$/.test((await p.locator('h1').innerText()).trim())) throw new Error('prénom inventé à l’accueil : ' + await p.locator('h1').innerText());
+  // prénom donné plus tard, dans Réglages : trop court, il est refusé
+  await p.goto(URL + '#/reglages/rythme');
+  const enregistre = () => p.evaluate(() => JSON.parse(localStorage.getItem('mam_v1')).profil);
+  await p.fill('#pseudo', ' x '); await p.locator('#pseudo').blur();
+  if (!(await enregistre()).anonyme) throw new Error('pseudo trop court accepté');
+  await p.fill('#pseudo', '  Testeur  '); await p.locator('#pseudo').blur();
   await p.screenshot({ path: SH + 'profil.png' });
-  await p.getByRole('button', { name: "C'est parti" }).click();
-  if (!(await p.locator('.erreur-champ').innerText()).includes('pseudo')) throw new Error('pseudo vide accepté');
-  await p.fill('#pseudo', '  Testeur  '); await p.getByRole('button', { name: "C'est parti" }).click();
-  await p.getByText('Commencer la séance').waitFor();
+  await p.goto(URL + '#/'); await p.getByText('Commencer la séance').waitFor();
   if (!(await p.locator('h1').innerText()).includes('Bonjour, Testeur')) throw new Error('pseudo absent de l’accueil');
   await p.screenshot({ path: SH + 'accueil.png', fullPage: true });
   // V4 (5A) : le chemin des séances est dans l'espace Parcours ; l'Accueil garde l'action principale
-  await p.goto(URL + '#/parcours'); await p.locator('a[href="#/seance/B-005"]').first().waitFor({ timeout: 5000 }).catch(() => {});
-  if (!(await p.locator('a[href="#/seance/B-005"]').count())) throw new Error('les séances ne sont pas toutes ouvertes');
+  await p.goto(URL + '#/parcours'); await p.locator('#niveau-B summary').click(); await p.locator('a[href="#/seance/B-005"]').first().waitFor({ timeout: 5000 }).catch(() => {});
+  if (!(await p.locator('a[href="#/seance/B-005"]').first().isVisible())) throw new Error('les séances ne sont pas toutes ouvertes');
   await p.screenshot({ path: SH + 'parcours.png', fullPage: true });
   await p.goto(URL + '#/'); await p.getByText('Commencer la séance').waitFor();
   await p.evaluate(() => document.fonts.ready);
@@ -341,13 +351,13 @@ let imageDe = null, page = null, L = null, oralEssaye = false, lectureVue = fals
   await p.locator('.fermer').click(); await p.getByRole('button', { name: 'Quitter', exact: true }).click(); await p.waitForTimeout(200);
   if (p.url().includes('#/seance')) throw new Error('✕ puis Quitter : la séance reste ouverte');
   // réglages : mode sombre et taille de l'arabe, jours d'étude
-  await p.goto(URL + '#/reglages'); await p.getByRole('group', { name: 'Thème' }).getByRole('button', { name: 'Sombre', exact: true }).click(); await p.getByRole('group', { name: "Taille de l'arabe" }).getByRole('button', { name: 'Très grande', exact: true }).click();
+  await p.goto(URL + '#/reglages/affichage'); await p.getByRole('group', { name: 'Thème' }).getByRole('button', { name: 'Sombre', exact: true }).click(); await p.getByRole('group', { name: "Taille de l'arabe" }).getByRole('button', { name: 'Très grande', exact: true }).click();
   if ((await p.evaluate(() => document.documentElement.dataset.mode)) !== 'sombre') throw new Error('mode sombre non appliqué');
   if ((await p.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue('--ar').trim())) !== '1.3') throw new Error('taille de l’arabe non appliquée');
-  await p.getByRole('button', { name: 'samedi' }).click();
+  await p.goto(URL + '#/reglages/rythme'); await p.getByRole('button', { name: 'samedi' }).click();
   await p.goto(URL + '#/semaine'); await p.waitForTimeout(200);
   await p.screenshot({ path: SH + 'semaine-sombre.png', fullPage: true });
-  await p.goto(URL + '#/reglages'); await p.getByRole('group', { name: 'Thème' }).getByRole('button', { name: 'Clair', exact: true }).click(); await p.getByRole('group', { name: "Taille de l'arabe" }).getByRole('button', { name: 'Normale', exact: true }).click();
+  await p.goto(URL + '#/reglages/affichage'); await p.getByRole('group', { name: 'Thème' }).getByRole('button', { name: 'Clair', exact: true }).click(); await p.getByRole('group', { name: "Taille de l'arabe" }).getByRole('button', { name: 'Normale', exact: true }).click();
   const mj = JSON.parse(fs.readFileSync(require('path').join(__dirname, '..', 'app', 'content', 'fr', 'mots.json'), 'utf8'));
   const gram = JSON.parse(fs.readFileSync(require('path').join(__dirname, '..', 'app', 'content', 'fr', 'grammaire.json'), 'utf8'));
   const racine = mj.mots.find((m) => m.racine).racine;
@@ -373,7 +383,7 @@ let imageDe = null, page = null, L = null, oralEssaye = false, lectureVue = fals
   await p.goto(URL + '#/alphabet'); await p.waitForTimeout(300);
   await p.screenshot({ path: SH + 'alphabet.png', fullPage: true });
   if ((await p.locator('.tuile-lettre').count()) !== 29) throw new Error('il faut 29 lettres');
-  await p.locator('.tuile-lettre').nth(4).click(); await p.getByText('Où se prononce-t-elle ?').waitFor();
+  await p.locator('.tuile-lettre').nth(4).click(); await p.locator('summary', { hasText: 'Prononcer et écrire' }).click(); await p.getByText('Où se prononce-t-elle ?').waitFor();
   await p.getByRole('button', { name: 'M’exercer à la tracer' }).click();
   const box = await p.locator('canvas.trace').boundingBox();
   await p.mouse.move(box.x + 250, box.y + 120); await p.mouse.down(); await p.mouse.move(box.x + 120, box.y + 200, { steps: 8 }); await p.mouse.up();
@@ -384,11 +394,11 @@ let imageDe = null, page = null, L = null, oralEssaye = false, lectureVue = fals
   const plus = p.locator('main .bloc button', { hasText: '+ carte' });
   if (await plus.count()) { await plus.first().click(); console.log('après + carte:', (await p.locator('main .bloc').innerText()).replace(/\n/g, ' | ')); }
   // réglages : translittération désactivée, traduction d'abord
-  await p.goto(URL + '#/reglages'); await p.uncheck('#translit'); await p.selectOption('#ordre', 'fr');
+  await p.goto(URL + '#/reglages/affichage'); await p.uncheck('#translit'); await p.selectOption('#ordre', 'fr');
   await p.goto(URL + '#/lexique'); await p.waitForTimeout(100);
   console.log('lexique sans translit, fr d’abord:', (await p.locator('.mot').first().innerText()).replace(/\n/g, ' | '));
   // export
-  await p.goto(URL + '#/reglages');
+  await p.goto(URL + '#/reglages/sauvegarde');
   const [dl] = await Promise.all([p.waitForEvent('download'), p.getByRole('button', { name: 'Exporter ma progression' }).click()]);
   console.log('export:', dl.suggestedFilename());
   // hors ligne
