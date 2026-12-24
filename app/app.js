@@ -1777,7 +1777,7 @@ async function lancerSeance(id) {
     const propres = [...s.exercices.flatMap((e) => e.items.map((it) => ({ forme: e.forme, consigne: e.consigne, ...it }))),
       ...(s.a_toi ? [aToi(s.a_toi, 1), ...(s.a_toi.inedite ? [aToi(s.a_toi.inedite, 2)] : [])] : [])];
     // P-03 (lot 4.3) : environ 1 item sur 5 vient des séances du même module déjà faites (notions vues : rien d'inédit).
-    const faites = index.seances.filter((x) => x.module === s.module && x.type !== 'revision' && x.n < s.n && etat.seances[x.id]).slice(-4);
+    const faites = index.seances.filter((x) => x.module === s.module && x.type !== 'revision' && x.n < s.n && etat.seances[x.id] && (s.module !== 'A' || s.n >= 5)).slice(-4); // premières lettres : rien que la leçon du jour
     let anciens = [];
     try { anciens = faites.length ? melanger(await anciensDe(faites)) : []; } catch { /* hors ligne sans ces séances : pas d'intercalage */ }
     const items = L.entrelacer(propres, anciens);
@@ -2073,7 +2073,7 @@ function ecranParcours() {
 
 // Ordres V2 : un ancien profil garde ses délais ; on lui propose une fois, explicitement, le nouveau modèle (réversible).
 function offreDelais() {
-  if (R().delais !== 'valides' || etat.choixDelais) return null;
+  if (R().delais !== 'valides' || etat.choixDelais || !Object.values(etat.cartes || {}).some((c) => c.ok || c.ko)) return null; // rien à choisir avant la première révision
   const choisir = (v) => { etat.choixDelais = { choix: v, date: L.aujourdhui() }; etat.reglages.delais = v; sauver(); ecranAccueil(); };
   return h('div', { class: 'message', 'data-offre': 'delais' }, h('div', {}, h('strong', {}, 'Un rythme de révision plus souple. '),
     'Un mot jugé difficile reviendrait plus tôt. Vos dates actuelles ne bougent pas, et vous pourrez changer d’avis dans Réglages.',
@@ -2414,7 +2414,7 @@ function ecranLettre(lettres, k) {
       ...memeSon.map((x) => { const a = `${l === 'ء' ? 'أ' : l}َ`, b = `${x === 'ء' ? 'أ' : x}َ`;
         return h('div', { class: 'ligne contraste-son', 'data-contraste': `${l}-${x}` }, ar(a), boutonSon(a), h('span', { class: 'doux' }, ' / '), ar(b), boutonSon(b),
           h('span', { class: 'translit' }, `${L.translitterer(a)} / ${L.translitterer(b)}`), sonDispo(a) ? null : h('span', { class: 'doux petit' }, ' (écoute à vérifier)')); }),
-      memeForme.length ? h('p', {}, 'Par la forme (même corps, autres points) : ', ...memeForme.flatMap((x, i) => [i ? ', ' : '', versLettre(x)])) : null, famille]) : null,
+      memeForme.length ? h('p', {}, 'Par la forme : ', ...memeForme.flatMap((x, i) => [i ? ', ' : '', versLettre(x)])) : null, famille]) : null,
     h('div', { class: 'actions' }, lien(k - 1, [icone('gauche'), 'Précédente']), lien(k + 1, ['Suivante', icone('droite')])));
 }
 
