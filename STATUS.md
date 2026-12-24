@@ -7,7 +7,10 @@
 - MAD-009/010 : corrections `5bd85c7` À AUDITER. MAD-011 À AUDITER. MAD-012 À AUDITER (voix F choisie). MAD-013 À AUDITER. MAD-001/MAD-002 validés sur leur périmètre.
 
 ## Situation actuelle
-- 26 séances construites (A-001 à A-015, B-001 à B-006, R-001 à R-005), au format V4 (révisions R adaptées).
+<!-- chiffres:debut (scripts/chiffres.py) -->
+- Séances avec contenu : 21 (+ 5 révisions R) sur 300 annoncées ; épreuves : 1.
+- Sons : 822 fichiers pour 824 cibles, 13691683 octets ; 157 marqués douteux ; 0 validés par un humain.
+<!-- chiffres:fin -->
 - Rien n'est publié ; page d'essai privée dans Claude mise à jour le 18 décembre 2026 sur demande du propriétaire (« Envoi le lien de l'appli »), version `1797636224-e25b`, 822 sons (`work/page_essai/construire.py`).
 - Audio : 824 cibles, 822 fichiers intégrés (13,7 Mo), voix F (VoxCPM2) ; 2 noms de lettres à enregistrer (ة تَاءٌ مَرْبُوطَةٌ, ى أَلِفٌ مَقْصُورَةٌ, commande « à venir » affichée) ; aucun son de phrase ; aucune voix de l'appareil ; tous provisoires, 0 écouté par un humain (MAD-004). Les anciens chiffres 979 sons / 89 douteux décrivaient le lot d'avant la refonte des lettres. Pas de nouvelle leçon.
 

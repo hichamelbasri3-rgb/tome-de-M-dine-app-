@@ -2054,7 +2054,7 @@ function ecranParcours() {
         ? [...parChateau.get(m)].map(([sem, liste]) => h('div', { class: 'unite' },
           h('div', { class: 'entete-unite' }, h('span', { class: 'surtitre' }, `Semaine ${sem}`), h('span', { class: 'petit doux' }, NOMS_MODULES[liste[0].module]),
             h('span', { class: 'compte' }, `${liste.filter((x) => etat.seances[x.id]).length} / ${liste.length}`)),
-          h('ol', { class: 'chemin' }, liste.map(noeud))))
+          h('ol', { class: 'chemin' }, liste.filter((s) => !s.vide || etat.seances[s.id]).map(noeud))))
         : h('p', { class: 'petit doux a-venir' }, 'Séances à venir.'))));
 }
 
@@ -2561,7 +2561,8 @@ function certificat(m) {
   if (!test) return { etat: 'a-venir', condition: 'Le test de fin de château arrive avec ses séances.' };
   const construites = index.seances.filter((s) => royaume(s) === m && s.type !== 'revision').length, prevues = index.modules[m] || 0;
   const c = L.certificatTome({ test: t, migreLe: etat.migreLe }); // statut figé le jour de l'examen : jamais rétroactif
-  if (c.etat === 'en-cours') return { etat: 'en-cours', test, condition: `Réussissez le test de fin de château (séance ${test.n}) à ${L.SEUIL_VALIDATION} % au moins${t ? ` ; dernier essai : ${t.pct} %` : ''}.` };
+  const partiel = construites < prevues ? ` Tant que le tome n'est pas complet, ce test est un diagnostic partiel (${construites} / ${prevues} séances disponibles), sans certificat.` : '';
+  if (c.etat === 'en-cours') return { etat: 'en-cours', test, condition: `Réussissez le test de fin de château (séance ${test.n}) à ${L.SEUIL_VALIDATION} % au moins${t ? ` ; dernier essai : ${t.pct} %` : ''}.${partiel}` };
   const incomplet = `Le tome n'est pas encore complet dans l'application (${construites} / ${prevues} séances) : le certificat attendra le test complet.`;
   if (c.etat === 'diagnostic') return { etat: 'diagnostic', test, date: c.date, condition: `Diagnostic partiel réussi le ${fmtDate(c.date)} (${t.meilleur ?? t.pct} %), sur les séances déjà disponibles. ${incomplet}` };
   return { etat: c.etat, test, date: c.date, detail: `Test de fin de château réussi à ${t.meilleur ?? t.pct} %.`, condition: incomplet };

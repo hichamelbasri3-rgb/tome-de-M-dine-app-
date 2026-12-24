@@ -13,7 +13,7 @@
 | Dossier | Rôle |
 |---|---|
 | `app/` | L'application servie telle quelle |
-| `app/content/fr/` | Contenu : `seances/`, `epreuves/`, `alphabet.json`, `grammaire.json`, `hors_livre.json` ; `index.json` et `mots.json` sont générés |
+| `app/content/fr/` | Contenu : `seances/`, `epreuves/`, `alphabet.json`, `grammaire.json`, `hors_livre.json` (source de construction lue par `build_contenu.py`, ni chargée ni précachée par l'appli, qui lit ces mots dans `mots.json` : ne pas supprimer) ; `index.json` et `mots.json` sont générés |
 | `inventaire/` | Relevé des quatre tomes : fiches JSON, banque de mots (source des mots admis) |
 | `scripts/` | Contrôles et générateurs : `build_contenu.py`, `check_fiches.py`, `build_bank.py`, `test_v4.py`, `test_profils.py`, `bilan_seances.py`, `duree.py`, `build_icones.py`, `zoom.py`, `pairs.py`, `autonomie.py` |
 | `tests/` | Navigateur : `recette.js`, `e2e.js`, `affichage.js`, `captures.js`, `captures_pilotes.js`, `fixtures/` |
@@ -68,6 +68,7 @@
 | Contrôle | Commande | Attendu |
 |---|---|---|
 | Contenu | `python3 -I scripts/build_contenu.py` | `problemes: aucun` |
+| Chiffres d'état | `python3 -I scripts/chiffres.py` (écrit le bloc de `STATUS.md`) ; `--verifier` avant chaque livraison | « conformes » |
 | Défauts provoqués V4 | `python3 -I scripts/test_v4.py` | 0 échec |
 | Refus par type de séance | `python3 -I scripts/test_profils.py` | 0 échec |
 | Unitaires | `node --test app/*.test.mjs` | 0 échec |
