@@ -10,7 +10,7 @@ const CAPT = process.env.CAPTURES || null;
 const auj = (() => { const d = new Date(), p = (n) => String(n).padStart(2, '0'); return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`; })();
 const etat = (mode) => ({ version: 1, profil: { pseudo: 'Essai', cree: auj }, reglages: { jours: [1, 2, 3, 4, 5], mode }, seances: { 'A-001': { date: auj, pct: 100 } }, cartes: {}, enAttente: [], introduits: {}, jours: [auj], erreurs: { 'A-001#1': 1 }, raisons: { 'A-001#1': { mod: 'reconnaissance', le: auj, src: 'revision' } }, dernierExport: auj, rappelExport: auj });
 
-const ECRANS = [['accueil', '#/'], ['parcours', '#/parcours'], ['lettre', '#/alphabet/2'], ['erreurs', '#/erreurs'], ['album', '#/album/B-006'], ['lecon', '#/seance/B-006'], ['semaine', '#/semaine'], ['reglages', '#/reglages'], ['lettres', '#/lettres'], ['progres', '#/progres']];
+const ECRANS = [['accueil', '#/'], ['alphabet', '#/alphabet'], ['revision', '#/cartes'], ['profil', '#/profil'], ['parcours', '#/parcours'], ['lettre', '#/alphabet/2'], ['erreurs', '#/erreurs'], ['album', '#/album/B-006'], ['lecon', '#/seance/B-006'], ['semaine', '#/semaine'], ['reglages', '#/reglages'], ['lettres', '#/lettres'], ['progres', '#/progres']];
 // Zones à toucher < 44 px : défaut bloquant (MAD-014, lot 6.1). La zone d'une case à cocher comprend son libellé cliquable.
 // Exceptions : .mot-touche, .ecoutable = mots touchables dans une phrase arabe (exception « en ligne » du critère WCAG 2.5.8).
 // SEANCES=A-003,B-002… : ajoute la fiche d'album de ces séances (audit de la généralisation, G6)
@@ -55,8 +55,11 @@ async function focusVisible(p) {
     for (const [ecran, hash] of ECRANS) {
       await p.goto(URL + hash); await p.waitForTimeout(500);
       if (ecran === 'lecon' && await p.getByRole('button', { name: /Commencer/ }).count()) { await p.getByRole('button', { name: /Commencer/ }).first().click(); await p.waitForTimeout(300); }
+      // MAD-016 : le premier bouton de l'Accueil est entier au-dessus de la barre d'onglets (téléphone tenu droit)
+      const cache = ecran === 'accueil' && vp.height > vp.width ? await p.evaluate(() => { const b = document.querySelector('main .principal').getBoundingClientRect().bottom, m = document.querySelector('.menu').getBoundingClientRect().top; return b > m ? Math.round(b - m) : 0; }) : 0;
+      if (ecran !== 'lecon') await p.locator('main details').evaluateAll((l) => l.forEach((x) => { x.open = true; })); // les rubriques repliées sont mesurées aussi
       const m = await mesurer(p), f = ecran === 'accueil' ? await focusVisible(p) : 'visible';
-      const pb = [m.horizontal && `défilement horizontal ${m.horizontal} px`, m.deborde.length && `texte qui déborde : ${m.deborde.join(', ')}`, m.collés.length && `libellés collés : ${m.collés.join(', ')}`, f !== 'visible' && `focus ${f}`, m.petits.length && `zones < 44 px : ${m.petits.join(', ')}`, erreurs.length && `erreur JS : ${erreurs.join(' | ')}`].filter(Boolean);
+      const pb = [cache && `bouton principal caché de ${cache} px par la barre`, m.horizontal && `défilement horizontal ${m.horizontal} px`, m.deborde.length && `texte qui déborde : ${m.deborde.join(', ')}`, m.collés.length && `libellés collés : ${m.collés.join(', ')}`, f !== 'visible' && `focus ${f}`, m.petits.length && `zones < 44 px : ${m.petits.join(', ')}`, erreurs.length && `erreur JS : ${erreurs.join(' | ')}`].filter(Boolean);
       lignes.push(`| ${mode} | ${nom} | ${ecran} | ${pb.length ? pb.join(' ; ') : 'rien à signaler'} | ${m.petits.length ? m.petits.slice(0, 4).join(', ') + (m.petits.length > 4 ? ` (+${m.petits.length - 4})` : '') : '—'} |`);
       if (pb.length) defauts.push(`${mode} ${nom} ${ecran} : ${pb.join(' ; ')}`);
       if (CAPT) { fs.mkdirSync(CAPT, { recursive: true }); await p.screenshot({ path: path.join(CAPT, `${ecran}-${nom}-${mode}.png`) }); }

@@ -35,6 +35,13 @@ async function ouvrir(etat, hash = '#/', { horloge, init, avant, sons = false, .
   await p.waitForTimeout(600);
   return p;
 }
+// Profil créé au premier lancement (MAD-016 : rien n'est demandé), puis Accueil.
+async function premierLancement(p) {
+  await p.getByRole('button', { name: 'Je connais déjà un peu l’arabe' }).click();
+  await p.getByRole('button', { name: 'Choisir moi-même dans la liste' }).click(); await p.waitForTimeout(300);
+  await p.goto(URL + '#/'); await p.getByText('Commencer la séance').waitFor();
+}
+const deplier = (p) => p.locator('main details').evaluateAll((l) => l.forEach((x) => { x.open = true; })); // rubriques repliées (MAD-016)
 const texte = (p) => p.locator('main').innerText();
 const lireEtat = (p) => p.evaluate(() => JSON.parse(localStorage.getItem('mam_v1')));
 const logique = (p, code) => p.evaluate(async (c) => { const L = await import('./logic.js'); return new Function('L', c)(L); }, code);
@@ -244,7 +251,7 @@ const CAS = {
     const e = await lireEtat(p), f = fixture();
     verifier(Object.keys(e.seances).length === Object.keys(f.seances).length && e.reglages.tailleAr === 1.15 && e.reglages.jours.length === 3, 'séances ou réglages perdus');
     verifier(e.cartes['بَابٌ'].box === 6 && e.cartes['ب'].due === '2026-11-28' && e.cartes['T1-GRAM-L1#1'].due === '2026-12-01', 'cartes ou échéances perdues : ' + JSON.stringify(e.cartes));
-    await p.goto(URL + '#/reglages'); await p.waitForTimeout(400);
+    await p.goto(URL + '#/reglages/sauvegarde'); await p.waitForTimeout(400);
     const [dl] = await Promise.all([p.waitForEvent('download'), p.getByRole('button', { name: /Exporter ma progression/ }).click()]);
     const fichier = path.join(os.tmpdir(), 'madina-reexport.json'); await dl.saveAs(fichier);
     const re = JSON.parse(fs.readFileSync(fichier, 'utf8'));
@@ -385,9 +392,7 @@ CAS.V06 = async () => {
 // V18 (partie déjà construite) : un profil créé aujourd'hui prend les délais du cahier ; un ancien profil garde les siens.
 CAS.V18 = async () => {
   const p = await ouvrir(null, '#/');
-  await p.getByRole('button', { name: 'Créer mon profil' }).click();
-  await p.fill('#pseudo', 'Essai'); await p.getByRole('button', { name: "C'est parti" }).click();
-  await p.getByText('Commencer la séance').waitFor();
+  await premierLancement(p);
   const neufDelais = (await lireEtat(p)).reglages.delais;
   await p.goto(URL + '#/reglages'); await p.waitForTimeout(300);
   const ecranNeuf = await p.locator('#delais').inputValue();
@@ -456,25 +461,23 @@ CAS.V18offre = async () => {
   const p = await ouvrir(neuf({ cartes, reglages: { jours: [1, 3, 5], revisionsMax: 100 } }), '#/');
   verifier(await p.locator('[data-offre="delais"]').count() === 1, 'ancien profil : pas de proposition');
   await capture(p, 'V18-offre');
-  await p.getByRole('button', { name: 'Garder mes délais' }).click();
+  await p.getByRole('button', { name: 'Garder mon rythme' }).click();
   let e = await lireEtat(p);
   verifier(e.reglages.delais === 'valides' && e.choixDelais?.choix === 'valides' && JSON.stringify(e.cartes) === JSON.stringify(cartes), 'garder : ' + JSON.stringify(e.reglages.delais));
   await p.reload(); await p.waitForTimeout(500);
   verifier(await p.locator('[data-offre="delais"]').count() === 0, 'la proposition revient après un refus');
   const q = await ouvrir(neuf({ cartes, reglages: { jours: [1, 3, 5], revisionsMax: 100 } }), '#/');
-  await q.getByRole('button', { name: 'Essayer le nouveau modèle' }).click();
+  await q.getByRole('button', { name: 'Essayer', exact: true }).click();
   e = await lireEtat(q);
   verifier(e.reglages.delais === 'essai' && JSON.stringify(e.cartes) === JSON.stringify(cartes) && e.reglages.revisionsMax === 100 && e.reglages.jours.join() === '1,3,5', 'essayer : ' + JSON.stringify(e.reglages));
-  await q.goto(URL + '#/reglages'); await q.waitForTimeout(300);
+  await q.goto(URL + '#/reglages/cartes'); await q.waitForTimeout(300);
   const ecran = await q.locator('#delais').inputValue();
   await q.locator('#delais').selectOption('valides'); await q.waitForTimeout(200);
   e = await lireEtat(q);
   await q.goto(URL + '#/'); await q.waitForTimeout(300);
   verifier(ecran === 'essai' && e.reglages.delais === 'valides' && await q.locator('[data-offre="delais"]').count() === 0, `retour arrière : écran ${ecran}, enregistré ${e.reglages.delais}`);
   const r = await ouvrir(null, '#/');
-  await r.getByRole('button', { name: 'Créer mon profil' }).click();
-  await r.fill('#pseudo', 'Essai'); await r.getByRole('button', { name: "C'est parti" }).click();
-  await r.getByText('Commencer la séance').waitFor();
+  await premierLancement(r);
   verifier(await r.locator('[data-offre="delais"]').count() === 0, 'proposition montrée à un profil neuf');
   return 'ancien profil : proposition affichée une fois ; « Garder » : délais validés, cartes identiques, plus de proposition après rechargement ; « Essayer » : modèle du cahier, échéances, plafond et jours d’étude identiques ; retour aux délais validés dans Réglages ; profil neuf : aucune proposition';
 };
@@ -538,6 +541,7 @@ CAS.V19 = async () => {
   const deB = MOTS.mots.filter((m) => m.seance === 'B-001').map((m) => m.ar);
   const cartesB = Object.fromEntries(deB.map((x) => [x, { box: 2, due: jours(auj, 3), ok: 1, ko: 0 }]));
   p = await ouvrir(neuf({ cartes: cartesB, seances: { 'B-001': fixture().seances?.['B-001'] || { date: auj, score: 100 } } }), '#/cartes');
+  await deplier(p);
   await p.locator('.chapitre', { hasText: seance('B-001').titre_fr }).getByRole('button', { name: /Entraînement/ }).click();
   const vus2 = await reviserTout(p, 0);
   e = await lireEtat(p);
@@ -922,7 +926,7 @@ CAS.MAD009son = async () => {
   else obs.push('voix arrivée après l’ouverture : bouton ajouté, réponse gardée');
   await q.context().close();
   // Diagnostic visible dans Réglages.
-  const g = await ouvrir(neuf(), '#/reglages', { init: voixSimulee('absente'), sons: true });
+  const g = await ouvrir(neuf(), '#/reglages/son', { init: voixSimulee('absente'), sons: true });
   await g.locator('[data-tester-son]').first().click();
   const diag = await g.locator('[data-diagnostic]').first().getAttribute('data-diagnostic', { timeout: 8000 }).catch(() => '');
   if (!/Son intégré : lu jusqu’au bout/.test(diag) || /voix/i.test(diag) || await g.evaluate(() => window.__voixAppelee)) fautes.push('diagnostic : ' + diag); else obs.push(`diagnostic : « ${diag} »`);
@@ -1245,7 +1249,7 @@ CAS.MAD010silence = async () => {
   obs.push('leçons : séries Nom / Son / Mot, contraste, dialogue (tout, réplique par réplique, deux rôles écrits)');
   await p.context().close();
   // 2. Fiche de lettre (pistes à écouter)
-  p = await ouvrir(neuf(), '#/alphabet/5', opt()); await sonde(p, 'fiche de lettre'); await p.context().close();
+  p = await ouvrir(neuf(), '#/alphabet/5', opt()); await deplier(p); await sonde(p, 'fiche de lettre'); await p.context().close();
   // 3. Les dix exercices de forme historique « oral » : écouter, écrire (modèle caché s'il était sous les yeux), comparer, se juger
   const oraux = [];
   for (const sid of ['A-008', 'B-001', 'B-004', 'B-005']) for (const g of seance(sid).exercices) if (g.forme === 'oral') for (const it of g.items) oraux.push([sid, it]);
@@ -1276,7 +1280,7 @@ CAS.MAD010silence = async () => {
   const e = await lireEtat(p), c = e.cartes[K];
   if (!(c && c.box !== carte.box && c.due > J1 && !e.raisons?.[K]?.prononciation)) fautes.push('carte longue : ' + JSON.stringify({ c, r: e.raisons?.[K] }));
   obs.push('ancien profil : carte longue révisée en silence, boîte et échéance avancées, ancienne difficulté levée');
-  for (const h of ['#/progres', '#/cartes', '#/reglages']) { await p.goto(URL + h); await p.waitForTimeout(300); await sonde(p, h); }
+  for (const h of ['#/progres', '#/cartes', '#/reglages']) { await p.goto(URL + h); await deplier(p); await p.waitForTimeout(300); await sonde(p, h); }
   await p.context().close();
   verifier(!fautes.length, `${fautes.length} écart(s) : ` + fautes.join(' ‖ '));
   return obs.join(' ; ') + ' ; 0 appel au micro, permission accordée ; aucune invitation à parler affichée';
@@ -1515,6 +1519,7 @@ CAS.L3 = async () => {
   const e1 = await lireEtat(p);
   verifier(e1.seances['B-006'].valideLe === J1 && e1.competences[central].ko === 1 && !e1.seances['B-006'].revuLe, 'jour 1 : ' + JSON.stringify(e1.seances['B-006']));
   const memeJour = await ouvrir(e1, '#/progres', { horloge: J1 + 'T18:00:00' });
+  await deplier(memeJour);
   verifier(!/maîtrisée/i.test(await texte(memeJour)), 'maîtrisée dès le jour 1');
   delete e1.enCours;
   const q = await ouvrir(e1, '#/erreurs', { horloge: J2 + 'T10:00:00' });
@@ -1537,7 +1542,7 @@ CAS.L3 = async () => {
   await capture(q, 'L3-jour2-reprise');
   const e2 = await lireEtat(q);
   verifier(!e2.competences[central].ko && e2.seances['B-006'].revuLe === J2, 'jour 2 : ' + JSON.stringify({ c: e2.competences[central], s: e2.seances['B-006'] }));
-  await q.goto(URL + '#/progres'); await q.waitForTimeout(400);
+  await q.goto(URL + '#/progres'); await q.waitForTimeout(400); await deplier(q);
   verifier(/maîtrisée/i.test(await texte(q)), 'Progrès ne dit pas « maîtrisée »');
   await capture(q, 'L3-jour2-progres');
   return `jour 1 (${J1}) : 7/8, validée, « ${s.competences[central]} » à revoir ; même jour : pas « maîtrisée » ; jour 2 (${J2}) : reprise sur ${poses.join(', ')} (pas ${s.quiz[iq].id}), réussie → compétence sortie de la liste, séance « maîtrisée »`;
@@ -1829,7 +1834,7 @@ CAS.V33 = async () => {
 CAS.G1parcours = async () => {
   const s = seance('B-006'), obs = [];
   // Réglages : quatre parcours ; sans choix, 30 min par jour donne « standard » ; le choix est gardé en texte
-  let p = await ouvrir(neuf(), '#/reglages');
+  let p = await ouvrir(neuf(), '#/reglages/rythme');
   const opts = await p.locator('#parcours option').evaluateAll((l) => l.map((o) => o.value));
   verifier(JSON.stringify(opts) === '["fractionne","standard","approfondi","libre"]', 'parcours proposés : ' + opts);
   verifier(await p.locator('#parcours').inputValue() === 'standard', 'parcours par défaut');
@@ -2299,7 +2304,7 @@ CAS.MAD011 = async () => {
       ['#/alphabet/1', '.pistes-lettre [data-piste="breves"] .case-son', 'بَ'], ['#/alphabet/1', '.pistes-lettre [data-piste="longues"] .case-son', 'بَا (longue)'],
       ['#/alphabet/1', '.pistes-lettre [data-piste="soukoun"] .case-son', 'أَبْ (soukoun)'], ['#/alphabet/1', '.mot-place button.son', 'mot de ب'],
       ['#/lexique', 'button.son[data-son="بَيْتٌ"]', 'بَيْتٌ'], ['#/lexique', 'button.son[data-son="كِتَابٌ"]', 'كِتَابٌ']]) {
-      const p = await ouvrir(neuf(), hash, { init, sons: true }); await p.waitForTimeout(300);
+      const p = await ouvrir(neuf(), hash, { init, sons: true }); await deplier(p); await p.waitForTimeout(300);
       await ecouter(p, sel, `${mode}, ${quoi}`); n++;
       if (await p.evaluate(() => window.__voixAppelee || 0)) fautes.push(`${mode} : voix de l’appareil appelée`);
       await p.context().close();
@@ -2319,6 +2324,7 @@ CAS.MAD011 = async () => {
   for (const [hash, sid] of ecrans) {
     const p = await ouvrir(sid ? neuf({ enCours: { id: sid, etape: 'comprendre', date: J1, tentative: 'c' } }) : neuf(), hash, { horloge: J1 + 'T10:00:00', init: voixSimulee('parlante') });
     if (sid) { await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(400); }
+    if (hash.startsWith('#/alphabet')) await deplier(p);
     const indispo = await p.locator('[data-son-indisponible]').count();
     if (indispo) fautes.push(`${hash} : ${indispo} son(s) indisponible(s)`);
     const textes = await p.locator('button[data-son]:not(.lent)').evaluateAll((l) => l.filter((b) => b.offsetParent).map((b) => b.dataset.son));
@@ -2427,6 +2433,34 @@ CAS.MAD015 = async () => {
   verifier(!fautes.length, fautes.join(' ‖ '));
   return obs.join(' ; ');
 };
+// MAD-016 : premier lancement, point de départ suivi à l'Accueil, un seul message fermable, compteurs des séances disponibles.
+CAS.MAD016ecrans = async () => {
+  const idx = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'app', 'content', 'fr', 'index.json'), 'utf8'));
+  const dispo = idx.seances.filter((s) => !s.vide).length, obs = [];
+  let p = await ouvrir(null, '#/');
+  await p.getByRole('button', { name: 'Je connais déjà un peu l’arabe' }).click();
+  await p.locator('[data-depart="bases"]').click();
+  for (let i = 0; i < 3; i++) { await p.locator('.choix button').first().click(); await p.getByRole('button', { name: 'Continuer' }).click(); }
+  await p.getByRole('button', { name: 'Commencer cette séance' }).click(); await p.locator('.fermer').waitFor();
+  verifier(p.url().endsWith('#/seance/B-001'), 'séance conseillée non ouverte : ' + p.url());
+  let e = await lireEtat(p); delete e.enCours; await p.context().close();
+  p = await ouvrir(e, '#/');
+  verifier(await p.locator('main .principal').first().getAttribute('href') === '#/seance/B-001', 'Accueil : le point de départ choisi n’est pas suivi');
+  await p.context().close();
+  p = await ouvrir({ ...e, seances: { 'A-001': { date: auj, pct: 90 } } }, '#/');
+  verifier(await p.locator('main .principal').first().getAttribute('href') === '#/seance/A-002', 'reprise au début : la suite n’est pas A-002');
+  obs.push('point de départ B-001 suivi à l’Accueil ; A-001 faite → A-002');
+  verifier(await p.locator('.message').count() === 1 && await p.locator('.message #pseudo').count() === 1, 'prénom : un seul message attendu');
+  await p.getByRole('button', { name: 'Fermer ce message' }).click(); await p.reload(); await p.waitForTimeout(500);
+  verifier(await p.locator('.message #pseudo').count() === 0 && await p.locator('.message').count() <= 1, 'message fermé revenu');
+  obs.push('un seul message à la fois, fermé pour de bon');
+  await p.goto(URL + '#/parcours'); await p.waitForTimeout(300);
+  const t = await texte(p);
+  verifier(t.toLowerCase().includes(`1 séance faite sur ${dispo}`) && !t.includes(String(idx.total)) && await p.locator('.repli').count() === 2 && /La suite arrive/.test(t), 'Séances : ' + t.slice(0, 200));
+  obs.push(`Séances : 1 sur ${dispo}, deux châteaux disponibles, « La suite arrive »`);
+  await p.context().close();
+  return obs.join(' ; ');
+};
 CAS.MUSE = async () => {
   const fautes = [], obs = [];
   // Réglages corrompus : l'accueil s'affiche au lieu de geler.
@@ -2444,7 +2478,7 @@ CAS.MUSE = async () => {
   if (!e.epreuves?.['EPR-A'] || !p.alertes.includes('Progression importée.')) fautes.push('import après EPR-A : ' + JSON.stringify(p.alertes)); else obs.push('import après EPR-A accepté');
   // Tout effacer : progression et copies de secours retirées.
   const avant = await p.evaluate(() => localStorage.getItem('mam_v1_avant_import') !== null);
-  await p.goto(URL + '#/reglages'); await p.waitForTimeout(300);
+  await p.goto(URL + '#/reglages/sauvegarde'); await p.waitForTimeout(300);
   await p.getByRole('button', { name: 'Tout effacer et recommencer' }).click(); await p.waitForTimeout(500);
   const apres = await p.evaluate(() => [localStorage.getItem('mam_v1_avant_import'), localStorage.getItem('mam_v1_illisible')]);
   if (!avant || apres.some((x) => x !== null)) fautes.push(`tout effacer : copie avant ${avant}, restes ${JSON.stringify(apres)}`); else obs.push('tout effacer : copies de secours retirées');
@@ -2463,7 +2497,7 @@ CAS.MUSE = async () => {
   const o1 = await ouvrir(neuf(), '#/parcours'), o2 = await o1.context().newPage();
   await o2.goto(URL + '#/'); await o2.waitForTimeout(400);
   await o2.evaluate(() => { const e = JSON.parse(localStorage.getItem('mam_v1')); e.seances['A-001'] = { date: new Date().toISOString().slice(0, 10), pct: 100 }; localStorage.setItem('mam_v1', JSON.stringify(e)); });
-  const suit = await o1.getByText(/^1 \/ \d+ séances faites$/).waitFor({ timeout: 3000 }).then(() => true, () => false);
+  const suit = await o1.getByText(/^1 séance faite sur \d+$/).waitFor({ timeout: 3000 }).then(() => true, () => false);
   if (!suit) fautes.push('deux onglets : Séances non redessiné après la fusion'); else obs.push('deux onglets : Séances redessiné après la fusion');
   await o1.context().close();
   verifier(!fautes.length, fautes.join(' ‖ '));
@@ -2476,6 +2510,7 @@ CAS.MAD013 = async () => {
   for (const [k, liste] of Object.entries(attendu)) {
     liste[0] = alpha[k].nom_ar;
     const p = await ouvrir(neuf(), `#/alphabet/${k}`, { init: voixSimulee('parlante') });
+    await deplier(p);
     const vus = await p.locator('.pistes-lettre .case-son .ar').allInnerTexts();
     if (JSON.stringify(vus) !== JSON.stringify(liste)) fautes.push(`fiche ${k} : ${vus.join(' ')}`);
     if (k === '1') {
