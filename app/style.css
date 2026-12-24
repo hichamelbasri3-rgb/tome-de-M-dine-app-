@@ -938,6 +938,17 @@ canvas.trace { border-radius: 6px; background: var(--surface); }
 /* Cibles de 44 px à 320-360 px (MAD-014, lot 6.1) : les grilles de 7 jours prennent toute la largeur de l’écran, sans espace entre cases. */
 @media (max-width: 360px) { .jours, .mois, .semaine { margin-inline: calc(50% - 50vw); gap: 0; } }
 
+/* Protection de la progression (P-05, MAD-015) */
+.protection { border-inline-start: 4px solid var(--trait-fort); }
+.protection.protegee { border-inline-start-color: var(--vert); }
+.protection.risque { border-inline-start-color: var(--brique); }
+.protection ul { margin: 8px 0 0; padding-left: 20px; }
+.transfert { margin: 14px 0; }
+.transfert summary { padding: 12px 0; cursor: pointer; font-weight: 600; }
+
+.par-competence { list-style: none; padding: 0; margin: 8px 0; }
+.par-competence li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 6px 0; border-bottom: 1px solid var(--trait); }
+
 /* --- Responsive --- */
 @media (min-width: 700px) {
   h1 { font-size: 2.75rem; }

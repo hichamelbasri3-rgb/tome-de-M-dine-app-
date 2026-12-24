@@ -358,6 +358,7 @@ export function validerSauvegarde(d, connues = null) {
       if (s.v === 2 && !(objet(s.dernier) && typeof s.dernier.verdict === 'string' && Array.isArray(s.tentatives))) err.push(`séance ${id} : tentatives illisibles`);
     }
   }
+  if (d.journal !== undefined && !(Array.isArray(d.journal) && d.journal.length <= JOURNAL_MAX && d.journal.every(entreeJournalValide))) err.push('journal des révisions illisible');
   if (!objet(d.cartes)) err.push('cartes illisibles');
   else {
     const cles = Object.keys(d.cartes);
@@ -846,4 +847,56 @@ export function pistesLettre(l) {
     positions: [['breves', 'Brèves (a, ou, i)', ['َ', 'ُ', 'ِ'].map((v) => l + v)], ['longues', 'Longues (ā, ū, ī)', [`${l}َا`, `${l}ُو`, `${l}ِي`]], ['soukoun', 'Soukoun', [`أَ${l}ْ`]]],
     plus: [],
   };
+}
+
+// État de protection de la progression (P-05, MAD-015) : ce que l'élève doit savoir en 10 secondes, et quoi faire.
+// persistee : résultat de navigator.storage.persisted() ; installee : ouverte depuis l'écran d'accueil ; ios : iPhone/iPad.
+export function etatProtection({ persistee = false, installee = false, ios = false, dernierExport = null, aujourdhui }) {
+  const niveau = persistee ? 'protegee' : ios && !installee ? 'risque' : 'fragile';
+  const titre = {
+    protegee: 'Progression protégée sur cet appareil : le navigateur s’est engagé à ne pas l’effacer de lui-même.',
+    risque: 'Progression à risque : sur iPhone et iPad, Safari peut effacer les données d’un site resté 7 jours sans être ouvert.',
+    fragile: 'Progression non garantie : le navigateur peut l’effacer s’il manque de place ou si l’on vide ses données.',
+  }[niveau];
+  const conseils = [];
+  if (!installee && niveau !== 'protegee') conseils.push(ios ? 'Ajoutez MADINA à l’écran d’accueil : bouton Partager, puis « Sur l’écran d’accueil ».' : 'Installez l’application (menu du navigateur, « Installer » ou « Ajouter à l’écran d’accueil »).');
+  const age = dernierExport ? ecartJours(dernierExport, aujourdhui) : null;
+  if (age === null) conseils.push('Exportez votre progression : aucun fichier de sauvegarde pour l’instant.');
+  else if (age > 14) conseils.push(`Exportez votre progression : dernier export il y a ${age} jours.`);
+  return { niveau, titre, conseils };
+}
+
+// ---------- Journal des révisions (P-02, MAD-015) ----------
+// Une entrée par réponse notée (révision ou exercice) : [horodatage ms, mot, note, boîte avant, boîte après, modalité, latence en ds].
+// note : 0 à 3 (boutons), -1 = erreur d'exercice. Boîte 0 = pas de carte. Append-only, borné : au-delà de JOURNAL_MAX,
+// les plus anciennes sortent et ne restent que dans le résumé (nombre, justes, depuis). Aucune donnée personnelle.
+export const JOURNAL_MAX = 5000;
+const entreeJournalValide = (e) => Array.isArray(e) && e.length === 7 && entier(e[0], 0, 1e14) && chaine(e[1], 200) && entier(e[2], -1, 3)
+  && entier(e[3], 0, 6) && entier(e[4], 0, 6) && (e[5] === null || MODALITES.includes(e[5])) && (e[6] === null || entier(e[6], 0, 1e6));
+export function entreeJournal({ t, mot, note, avant, apres, mod = null, latence = null }) {
+  return [t, mot, note === false ? -1 : note === true ? 2 : note, avant?.box || 0, apres?.box || 0, MODALITES.includes(mod) ? mod : null,
+    Number.isFinite(latence) && latence >= 0 ? Math.min(1e6, Math.round(latence / 100)) : null];
+}
+export function ajouterJournal(journal = [], entree, resume = null, max = JOURNAL_MAX) {
+  const j = [...journal, entree];
+  if (j.length <= max) return { journal: j, resume };
+  const sortis = j.splice(0, j.length - max), r = { n: 0, justes: 0, depuis: null, ...(resume || {}) };
+  for (const e of sortis) { r.n++; if (e[2] > 0) r.justes++; r.depuis ||= aujourdhui(new Date(e[0])); }
+  return { journal: j, resume: r };
+}
+// Deux onglets : union des deux journaux, sans doublon, dans l'ordre du temps, bornée.
+export function fusionJournal(a = [], b = [], max = JOURNAL_MAX) {
+  const vu = new Map();
+  for (const e of [...a, ...b]) vu.set(`${e[0]}|${e[1]}|${e[2]}`, e);
+  return [...vu.values()].sort((x, y) => x[0] - y[0]).slice(-max);
+}
+// ---------- Statistiques sobres (P-13, MAD-015) ----------
+// Complète l'écran Progrès (régularité et cartes dues y sont déjà) : mots les plus oubliés et réussite par compétence.
+export function statsJournal(journal = []) {
+  const oublis = new Map(), parMod = {};
+  for (const [, mot, note, , , mod] of journal) {
+    if (note <= 0) oublis.set(mot, (oublis.get(mot) || 0) + 1);
+    const k = mod || 'autre'; (parMod[k] ||= { n: 0, justes: 0 }).n++; if (note > 0) parMod[k].justes++;
+  }
+  return { total: journal.length, oublies: [...oublis].sort((x, y) => y[1] - x[1]).slice(0, 8), parMod };
 }

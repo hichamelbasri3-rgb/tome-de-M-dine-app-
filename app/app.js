@@ -128,6 +128,7 @@ window.addEventListener('storage', (e) => {
   for (const k of new Set([...Object.keys(eux), ...Object.keys(etat)])) {
     if (txt(etat[k]) === txt(eux[k])) continue;
     if (k === 'revues') etat.revues = L.fusionRevues(etat.revues, eux.revues, auj);
+    else if (k === 'journal') etat.journal = L.fusionJournal(etat.journal, eux.journal);
     else if (k === 'cartes' || k === 'raisons' || k === 'erreurs') { // mot par mot
       const a = avant[k] || {}, ici = etat[k] || {}, la = eux[k] || {};
       for (const m of new Set([...Object.keys(ici), ...Object.keys(la)])) if (txt(ici[m]) === txt(a[m])) { if (m in la) ici[m] = la[m]; else delete ici[m]; }
@@ -227,7 +228,9 @@ const premierBouton = (el) => {
   return null;
 };
 // Nouvel écran : les blocs apparaissent en cascade (animation CSS « entree », coupée si l'appareil demande moins d'animations).
+let debutEcran = performance.now(); // latence des réponses notées (journal P-02) : temps depuis l'affichage de l'écran
 function afficher(...enfants) {
+  debutEcran = performance.now();
   itemCourant = null; // la question en cours est reposée par suiteItems ou par la vérification de la leçon
   lecteur.arreter(); // nouvel écran (question suivante comprise) : son en cours et départs en attente coupés (contre-audit MAD-009, C)
   const blocs = enfants.flat(2).filter((e) => e != null && e !== false);
@@ -854,7 +857,11 @@ function noterCarte(motAr, note, { mod = null, src = 'revision', repasse = false
   if (repasse) return false;
   // Plafond commun (V26), contrôlé ici pour toutes les entrées (Cartes, Rappel, révision R, Mes erreurs, autre onglet) :
   // au-delà, une réponse de révision ne change ni la carte, ni le compteur, ni les difficultés.
-  if (note !== false && r.change && plafondAtteint()) return false;
+  const libre = note !== false && r.change && plafondAtteint();
+  // Journal (P-02) : toute réponse notée y entre, même en entraînement libre (la boîte ne bouge alors pas).
+  ({ journal: etat.journal, resume: etat.journalResume } = L.ajouterJournal(etat.journal, L.entreeJournal({ t: Date.now(), mot: motAr, note,
+    avant: etat.cartes[motAr], apres: r.change && !libre ? r.carte : etat.cartes[motAr], mod, latence: performance.now() - debutEcran }), etat.journalResume));
+  if (libre) return false;
   // Carte pas encore due (révision R, Mes erreurs) : une réponse juste ne la fait pas monter ; une erreur compte.
   if (r.change) etat.cartes[motAr] = r.carte;
   if (r.change && note !== false) etat.revues = { [date]: ((etat.revues || {})[date] || 0) + 1 }; // plafond du jour, toutes ouvertures comprises
@@ -2550,7 +2557,18 @@ function statistiques(cartes) {
     h('div', { class: 'bloc' }, h('div', { class: 'surtitre' }, 'Cartes prévues · 7 prochains jours'),
       h('div', { class: 'charge' }, prevues.map(({ d, n }) => h('div', { class: 'charge-jour' }, h('span', { class: 'petit' }, String(n)),
         h('span', { class: 'charge-barre', style: `height:${Math.round((60 * n) / max)}px` }), h('span', { class: 'petit doux' }, NOMS_JOURS[L.jourSemaine(d)].slice(0, 3)))))),
+    ...memoire(),
   ];
+}
+// P-13 (MAD-015) : ce que le journal des réponses dit, sans points ni série ; rien ne quitte l'appareil.
+const NOMS_MODALITES = { reconnaissance: 'Reconnaître', ecriture: 'Écrire', ecoute: 'Écouter', prononciation: 'Dire', reemploi: 'Réemployer', autre: 'Autres cartes' };
+function memoire() {
+  const s = L.statsJournal(etat.journal);
+  if (!s.total) return [h('div', { class: 'bloc', 'data-memoire': '0' }, h('div', { class: 'surtitre' }, 'Mémoire'), h('p', { class: 'petit doux' }, 'Vos réponses notées apparaîtront ici après vos premières révisions.'))];
+  return [h('div', { class: 'bloc', 'data-memoire': String(s.total) }, h('div', { class: 'surtitre' }, `Mémoire · ${pluriel(s.total, 'réponse')} notée${s.total > 1 ? 's' : ''}`),
+    h('ul', { class: 'par-competence' }, Object.entries(s.parMod).map(([k, x]) => h('li', {}, h('span', {}, NOMS_MODALITES[k] || k), h('span', { class: 'doux' }, `${Math.round((100 * x.justes) / x.n)} % de justes (${x.justes} sur ${x.n})`)))),
+    s.oublies.length ? [h('p', { class: 'petit' }, 'Les plus souvent oubliés :'), h('ul', { class: 'par-competence' }, s.oublies.map(([m, n]) => h('li', {},
+      h('span', {}, ...(regles.has(m) ? mixte(regles.get(m).q) : [ar(m), ' ', motDe(m)?.fr || ''])), h('span', { class: 'doux' }, pluriel(n, 'oubli')))))] : null)];
 }
 
 // ---------- Certificats : un par château ----------
@@ -2863,6 +2881,7 @@ function ecranReglages() {
       h('select', { id: 'delais', onchange: (e) => { etat.choixDelais = { choix: e.target.value, date: L.aujourdhui() }; changer('delais', e.target.value); } }, [['valides', 'Validés'], ['essai', 'Essai du cahier']].map(([v, x]) => h('option', { value: v, selected: R().delais === v }, x)))),
     h('p', { class: 'aide' }, "En cas de retard dans les cartes, les mots nouveaux arrivent moins vite le temps de rattraper. Un mot acquis revient tous les 90 jours."),
     h('h2', { id: 'sauvegarde' }, 'Sauvegarde'),
+    blocProtection(),
     h('p', { class: 'aide' }, "Votre progression est enregistrée uniquement sur cet appareil. Exportez-la régulièrement : le fichier permet de la retrouver sur un autre appareil, ou après avoir vidé le navigateur."),
     h('div', { class: 'actions' }, h('button', { class: 'principal', onclick: exporter }, icone('telecharger'), 'Exporter ma progression'), h('button', { onclick: () => fichier.click() }, icone('envoyer'), 'Importer')), fichier,
     etat.dernierExport ? h('p', { class: 'aide' }, `Dernier export demandé le ${fmtDate(etat.dernierExport)}. Pour être sûr du fichier enregistré, vérifiez-le ci-dessous.`) : null,
@@ -2870,9 +2889,27 @@ function ecranReglages() {
     lireCopieAvantImport() ? h('div', { class: 'actions' }, h('button', { onclick: restaurerAvantImport }, `Revenir à la progression d'avant l'import (${fmtDate(lireCopieAvantImport().date)})`)) : null,
     lireCopiesIllisibles().length ? h('div', { class: 'bloc' }, h('p', { class: 'petit' }, "Une ancienne sauvegarde illisible a été trouvée sur cet appareil. Elle a été mise de côté, sans être effacée."),
       h('div', { class: 'actions' }, h('button', { onclick: exporterIllisible }, icone('telecharger'), 'Télécharger cette copie'))) : null,
+    h('details', { class: 'transfert' }, h('summary', {}, 'Changer d’appareil, en 3 étapes'),
+      h('ol', {}, h('li', {}, 'Ici : « Exporter ma progression ». Un fichier madina-sauvegarde-….json est enregistré.'),
+        h('li', {}, 'Faites passer ce fichier sur l’autre appareil : courriel à vous-même, messagerie, câble ou nuage.'),
+        h('li', {}, 'Là-bas : ouvrez MADINA, Profil, puis Sauvegardes, « Importer » et « Remplacer ». L’ancienne progression de cet appareil reste récupérable par « Revenir à la progression d’avant l’import ».'))),
     h('h2', {}, 'À propos'),
     h('a', { class: 'lien-ligne', href: '#/credits' }, icone('livre'), h('span', {}, h('strong', {}, 'Sources et crédits')), icone('droite')),
     h('div', { class: 'actions' }, h('button', { class: 'danger', onclick: reinitialiser }, 'Tout effacer et recommencer')));
+}
+// P-05 (MAD-015) : protection de la progression dite en clair, d'après navigator.storage.persisted() (lu, plus seulement demandé).
+const estIOS = () => /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const estInstallee = () => !!navigator.standalone || !!window.matchMedia?.('(display-mode: standalone)').matches;
+function blocProtection() {
+  const b = h('div', { class: 'bloc protection', role: 'status', 'data-protection': '' });
+  const remplir = (persistee) => {
+    const p = L.etatProtection({ persistee, installee: estInstallee(), ios: estIOS(), dernierExport: etat.dernierExport, aujourdhui: L.aujourdhui() });
+    b.className = `bloc protection ${p.niveau}`; b.dataset.protection = p.niveau;
+    b.replaceChildren(h('strong', {}, p.titre), p.conseils.length ? h('ul', {}, p.conseils.map((c) => h('li', {}, c))) : null);
+  };
+  remplir(false);
+  Promise.resolve(navigator.storage?.persisted?.()).then((x) => remplir(!!x), () => {});
+  return b;
 }
 // Export : le navigateur reçoit le fichier ; l'application ne peut pas savoir s'il a bien été enregistré.
 // On note donc un « export demandé », et l'on propose de vérifier le fichier (relu sans rien remplacer).
