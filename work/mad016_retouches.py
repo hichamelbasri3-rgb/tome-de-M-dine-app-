@@ -13,3 +13,13 @@ modifier("A-003", ("Réécoutez chaque nom de nombre en regardant son chiffre : 
     ("Les nombres (à part : un oubli ne change pas le résultat de lecture)", "Les nombres"))
 modifier("A-007", ("Relisez les nombres dans l'ordre : un oubli ne change pas le résultat de lecture.", "Relisez les nombres dans l'ordre, en regardant leur chiffre."),
     ("Les nombres (à part : un oubli ne change pas le résultat de lecture)", "Les nombres"))
+
+# ---------- Point arabe au milieu d'une phrase française (« هَٰذَا قَلَمٌ. = … ») : retiré ----------
+def ponctuation():
+    import glob, re
+    for p in sorted(glob.glob(f"{D}/B-*.json")):
+        t = open(p, encoding="utf-8").read()
+        n = re.sub(r"([\u0600-\u06FF])\.(?=,| =| est | devient | dit | et )", r"\1", t)
+        if n != t: json.loads(n); open(p, "w", encoding="utf-8").write(n)
+ponctuation()
+modifier("A-006", ("z au début, puis w sans voyelle, puis j.", "z au début, puis w sans voyelle, puis dj."))
