@@ -89,7 +89,7 @@
   "contenu": [
     {
       "t": "texte",
-      "fr": "Séance de lecture : un dialogue, puis un court texte. Lisez d'abord tout le dialogue une fois, en arabe seul, sans toucher les mots, puis répondez à la question de sens. Ensuite seulement, touchez un mot pour voir son sens ; la traduction reste repliée."
+      "fr": "Vous allez lire un dialogue, puis un court texte. Lisez d'abord tout le dialogue en arabe, sans aide, puis répondez à la question. Ensuite, touchez un mot pour voir son sens, ou ouvrez la traduction."
     },
     {
       "t": "titre",
@@ -145,7 +145,15 @@
     },
     {
       "t": "texte",
-      "fr": "On salue par السَّلَامُ عَلَيْكُمْ et on répond en inversant : وَعَلَيْكُمُ السَّلَامُ. اسْمِي veut dire « mon nom (est) », اسْمُكَ « ton nom ». أَ devant أَنْتَ pose la question : أَأَنْتَ…؟ « es-tu… ? ». Devant un nom qui commence par l'article (al-), comme الْهِنْدُ, مِنْ devient مِنَ (mina) pour enchaîner les deux mots."
+      "fr": "On salue par السَّلَامُ عَلَيْكُمْ. On répond en inversant : وَعَلَيْكُمُ السَّلَامُ."
+    },
+    {
+      "t": "texte",
+      "fr": "اسْمِي veut dire « mon nom (est) », et اسْمُكَ « ton nom ». أَ devant أَنْتَ pose la question : أَأَنْتَ…؟ « es-tu… ? »."
+    },
+    {
+      "t": "texte",
+      "fr": "Devant un pays qui commence par l'article (al-), comme الْهِنْدُ, مِنْ devient مِنَ (mina) pour enchaîner les deux mots."
     },
     {
       "t": "titre",
@@ -418,20 +426,22 @@
     },
     {
       "forme": "oral",
-      "consigne": "Lisez le modèle, puis écrivez (de mémoire, modèle masqué, ou en réponse) et comparez.",
+      "consigne": "Écrivez en arabe, puis comparez avec le modèle.",
       "items": [
         {
           "fr": "Lisez la réplique de Hasan, puis masquez-la et écrivez-la de mémoire.",
           "modele": "اسْمِي حَسَنٌ. أَنَا مِنَ الْهِنْدِ.",
           "id": "B-004.e8.1",
-          "comp": "B004.lecture"
+          "comp": "B004.lecture",
+          "consigne": "Lisez le modèle, masquez-le, écrivez-le de mémoire, puis comparez."
         },
         {
           "question": "مِنْ أَيْنَ أَنْتَ؟",
           "fr": "Jeu de rôle : on vous demande d'où vous êtes. Répondez par écrit : vous êtes de France.",
           "modele": "أَنَا مِنْ فَرَنْسَا.",
           "id": "B-004.e8.2",
-          "comp": "B004.presenter"
+          "comp": "B004.presenter",
+          "consigne": "Répondez par écrit à la question, puis comparez avec le modèle."
         }
       ]
     },
@@ -489,7 +499,7 @@
       "consigne": "D'après le texte, est-ce vrai ?",
       "ar": "عَلِيٌّ مِنَ الْهِنْدِ.",
       "rep": false,
-      "corrige": "Faux : عَلِيٌّ مِنَ الصِّينِ. C'est حَسَنٌ qui est de l'Inde.",
+      "corrige": "Faux : عَلِيٌّ مِنَ الصِّينِ. C'est حَسَنٌ qui est d'Inde.",
       "id": "B-004.q3",
       "comp": "B004.detail"
     },
@@ -581,7 +591,7 @@
     },
     {
       "q": "أَنْتَ s'emploie-t-il pour une femme ?",
-      "r": "Non : أَنْتَ (anta) s'adresse à un homme. Pour une femme, on dit anti : la séance d'expression B-005 montre les formes au féminin en regard."
+      "r": "Non : أَنْتَ (anta) s'adresse à un homme. Pour une femme, on dit anti : vous verrez les formes au féminin à la prochaine séance."
     }
   ],
   "glossaire": [
@@ -785,9 +795,9 @@
           "ar": "مَا اسْمُكَ؟",
           "fr": "Comment t'appelles-tu ?",
           "raisonnement": [
-            "On retrouve اسْمٌ « nom », mais avec la fin ـُكَ « ton ».",
+            "On retrouve اسْمٌ « nom », mais avec la fin ـكَ « ton ».",
             "مَا demande quel est ce nom : « quel est ton nom ? ».",
-            "ـِي parle de moi ; ـُكَ parle de toi."
+            "ـِي parle de moi ; ـكَ parle de toi."
           ]
         },
         {
@@ -825,8 +835,8 @@
       "forme": "libre",
       "comp": "B004.interlocuteurs",
       "mode": "lettres",
-      "consigne": "Présentez un camarade en arabe : il s'appelle Khalid et il est de Turquie. Commencez par « il ».",
-      "fr": "Il est Khalid. Il est de Turquie.",
+      "consigne": "Présentez Khalid en arabe : dans les deux phrases, commencez par le mot « il ».",
+      "fr": "C'est Khalid. Il est de Turquie.",
       "modele": "هُوَ خَالِدٌ. هُوَ مِنْ تُرْكِيَا.",
       "correction": "هُوَ خَالِدٌ. هُوَ مِنْ تُرْكِيَا. : هُوَ parle d'un autre que vous ; مِنْ + le pays dit d'où il vient."
     }
@@ -838,7 +848,7 @@
       "simple": "Lisez tout une fois sans vous arrêter. Cherchez seulement : qui parle, et de quoi ?",
       "exemple": {
         "ar": "السَّلَامُ عَلَيْكُمْ — اسْمِي مُحَمَّدٌ.",
-        "fr": "Bonjour — je m'appelle Muhammad.",
+        "fr": "Que la paix soit sur vous. — Je m'appelle Muhammad.",
         "explication": "Un salut, puis un nom : on fait connaissance."
       },
       "compare": "Comme pour un dialogue en français : les premiers mots (salut, nom, pays) suffisent à deviner la situation.",
@@ -949,11 +959,11 @@
   "conseils": {
     "B004.detail": "Repérez d'abord le nom de la personne dans le texte, puis lisez les mots qui le suivent.",
     "B004.global": "Lisez tout une fois sans traduire ; cherchez qui parle et de quoi.",
-    "B004.interlocuteurs": "Regardez la fin du mot : ـِي = mon (moi), ـُكَ = ton (toi) ; هُوَ = il.",
-    "B004.vocab": "Relisez chaque mot dans sa phrase du texte avant de répondre.",
+    "B004.interlocuteurs": "أَنَا = je, أَنْتَ = tu, هُوَ = il. À la fin d'un nom : ـِي = mon, ـكَ = ton.",
+    "B004.vocab": "Pensez à une phrase où vous avez déjà vu ce mot : elle aide à retrouver son sens.",
     "B004.salut": "Au salut, on répond en inversant l'ordre : وَعَلَيْكُمُ السَّلَامُ.",
-    "B004.presenter": "Pour vous présenter : اسْمِي + votre nom, puis أَنَا مِنْ + votre pays.",
+    "B004.presenter": "Pour vous présenter : اسْمِي + votre nom, puis أَنَا مِنْ + votre pays. Pour demander à l'autre : مِنْ أَيْنَ أَنْتَ؟",
     "B004.lecture": "Lisez d'abord lentement, en entier, puis relisez d'une traite.",
-    "B004.ecoute": "Lisez le dernier mot : c'est souvent le pays ou le nom demandé."
+    "B004.ecoute": "Cherchez d'abord le mot important (un nom, un pays), puis vérifiez les autres mots un par un."
   }
 }

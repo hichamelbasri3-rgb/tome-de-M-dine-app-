@@ -22,7 +22,7 @@
     {
       "ar": "الْحَمْدُ لِلَّهِ",
       "releve": "الحَمْدُ لِلَّهِ",
-      "fr": "louange à Allah ; s'emploie aussi comme « Dieu merci » (بِخَيْرٍ، الْحَمْدُ لِلَّهِ : bien, Dieu merci)",
+      "fr": "louange à Allah ; s'emploie aussi pour « Dieu merci »",
       "carte": true
     },
     {
@@ -87,7 +87,7 @@
   "contenu": [
     {
       "t": "texte",
-      "fr": "Séance d'expression : on apprend des phrases toutes faites pour parler avec quelqu'un. Lisez le dialogue, puis jouez les deux rôles par écrit."
+      "fr": "Vous allez apprendre des phrases toutes prêtes pour faire connaissance. Lisez le dialogue, puis jouez les deux rôles par écrit."
     },
     {
       "t": "titre",
@@ -143,7 +143,7 @@
     },
     {
       "t": "texte",
-      "fr": "Dans ces dialogues, on s'adresse à un homme (أَنْتَ, كَيْفَ حَالُكَ؟, يَا أَخِي) et l'on parle de soi au masculin (فَرَنْسِيٌّ). Pour une femme, voici des formes en regard : lisez-les, elles ne sont pas évaluées ici."
+      "fr": "Dans ces dialogues, on s'adresse à un homme (أَنْتَ, كَيْفَ حَالُكَ؟, يَا أَخِي) et l'on parle de soi au masculin (فَرَنْسِيٌّ). Voici, à côté, les formes pour une femme : lisez-les, aucune question ne porte dessus."
     },
     {
       "t": "exemple",
@@ -224,7 +224,7 @@
       "id": "B-005.v2",
       "comp": "B005.capitales",
       "forme": "qcm",
-      "consigne": "Vérifiez avec un autre pays : quelle phrase veut dire « Le Caire est la capitale de l'Égypte » ?",
+      "consigne": "Vérifiez avec un autre pays : quelle phrase veut dire « Le Caire est la capitale de l'Égypte » ? (le Caire : al-qāhiratu ; l'Égypte : miṣru)",
       "choix": [
         "الْقَاهِرَةُ عَاصِمَةُ مِصْرَ.",
         "مِصْرُ عَاصِمَةُ الْقَاهِرَةِ.",
@@ -276,7 +276,7 @@
             "بَلَدٌ"
           ],
           "rep": 0,
-          "corrige": "Paris est la capitale : on dit عَاصِمَةُ, collé au pays. مَدِينَةٌ dirait seulement « une ville ».",
+          "corrige": "Paris est la capitale : on dit عَاصِمَةُ, juste avant le pays. مَدِينَةٌ dirait seulement « une ville ».",
           "mot": "عَاصِمَةٌ",
           "id": "B-005.e0.1",
           "comp": "B005.capitales"
@@ -315,7 +315,7 @@
             "بَلَدٌ"
           ],
           "rep": 0,
-          "corrige": "Delhi est une ville d'Inde, pas sa capitale : مَدِينَةٌ فِي الْهِنْدِ. عَاصِمَةُ ne se dit que de la capitale.",
+          "corrige": "« Une ville en Inde » : مَدِينَةٌ فِي الْهِنْدِ. عَاصِمَةُ veut dire « capitale de » et بَلَدٌ « un pays ».",
           "mot": "مَدِينَةٌ",
           "id": "B-005.e0.4",
           "comp": "B005.vocabulaire"
@@ -334,7 +334,7 @@
           "rep": 0,
           "mot": "بِخَيْرٍ",
           "comp": "B005.salutations",
-          "corrige": "بِخَيْرٍ، الْحَمْدُ لِلَّهِ : à كَيْفَ حَالُكَ؟ on répond « bien ». إِلَى اللِّقَاءِ sert à se quitter ; نَعَمْ répond par oui à une question fermée."
+          "corrige": "بِخَيْرٍ، الْحَمْدُ لِلَّهِ : à كَيْفَ حَالُكَ؟ on répond « bien ». إِلَى اللِّقَاءِ sert à se quitter ; نَعَمْ veut dire « oui »."
         },
         {
           "id": "B-005.e0.6",
@@ -396,7 +396,7 @@
               1
             ]
           ],
-          "corrige": "Pays (بَلَدٌ) : فَرَنْسَا, الْهِنْدُ, الْيَابَانُ, تُرْكِيَا. Villes (مَدِينَةٌ) : بَارِيسُ, دَلْهِي, طُوكْيُو, أَنْقَرَةُ. Demandez-vous : peut-on dire « capitale de » devant ce nom ?",
+          "corrige": "Pays (بَلَدٌ) : فَرَنْسَا, الْهِنْدُ, الْيَابَانُ, تُرْكِيَا. Villes (مَدِينَةٌ) : بَارِيسُ, دَلْهِي, طُوكْيُو, أَنْقَرَةُ. Demandez-vous : ce nom a-t-il une capitale ? Si oui, c'est un pays.",
           "consigne": "Rangez chaque nom : بَلَدٌ (un pays) ou مَدِينَةٌ (une ville) ?",
           "id": "B-005.e1.1",
           "comp": "B005.vocabulaire"
@@ -531,9 +531,17 @@
             "أَخِي"
           ],
           "fr": "Au revoir, mon frère.",
-          "corrige": "إِلَى اللِّقَاءِ يَا أَخِي. : l'expression إِلَى اللِّقَاءِ d'abord, puis يَا pour interpeller l'ami.",
+          "corrige": "إِلَى اللِّقَاءِ يَا أَخِي. : l'expression إِلَى اللِّقَاءِ d'abord, puis يَا أَخِي « mon frère ».",
           "id": "B-005.e6.2",
-          "comp": "B005.salutations"
+          "comp": "B005.salutations",
+          "variantes": [
+            [
+              "يَا",
+              "أَخِي",
+              "إِلَى",
+              "اللِّقَاءِ"
+            ]
+          ]
         }
       ]
     },
@@ -569,7 +577,7 @@
     },
     {
       "forme": "oral",
-      "consigne": "Échange guidé : lisez la question, préparez votre réponse avec les amorces, écrivez-la (au clavier ou sur papier), puis comparez avec le modèle.",
+      "consigne": "Lisez la question, écrivez votre réponse (au clavier ou sur papier), puis comparez avec le modèle.",
       "items": [
         {
           "question": "كَيْفَ حَالُكَ؟",
@@ -687,7 +695,7 @@
           "grille": [
             "J'ai écrit 4 phrases.",
             "Chaque phrase commence comme le modèle (اسْمِي, أَنَا مِنْ…).",
-            "J'ai mis l'article الْـ devant اللُّغَةَ الْعَرَبِيَّةَ.",
+            "J'ai écrit « la langue arabe » avec l'article : اللُّغَةَ الْعَرَبِيَّةَ.",
             "J'ai relu mon texte."
           ],
           "modele": "اسْمِي مُحَمَّدٌ. أَنَا مِنْ فَرَنْسَا. أَنَا فَرَنْسِيٌّ. أَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ.",
@@ -1027,7 +1035,7 @@
           "fr": "Paris est la capitale de la France.",
           "raisonnement": [
             "On commence par la ville : بَارِيسُ.",
-            "Puis عَاصِمَةُ « capitale de », sans tanwine, collé au pays qui suit.",
+            "Puis عَاصِمَةُ « capitale de », sans tanwine, juste avant le pays.",
             "Pas de verbe « être », comme avec هَٰذَا."
           ]
         },
@@ -1046,7 +1054,7 @@
         {
           "id": "B-005.x6",
           "sorte": "contraste",
-          "consigne": "Delhi n'est pas la capitale de l'Inde. Comment dire où elle se trouve ?",
+          "consigne": "Cette fois, on ne parle pas de capitale : comment dire que Delhi est une ville en Inde ?",
           "ar": "دَلْهِي مَدِينَةٌ فِي الْهِنْدِ.",
           "fr": "Delhi est une ville en Inde.",
           "raisonnement": [
@@ -1056,7 +1064,7 @@
           ],
           "contraste": {
             "ar": "طُوكْيُو عَاصِمَةُ الْيَابَانِ.",
-            "fr": "Tokyo est la capitale du Japon. (عَاصِمَةُ, sans -un, collé au pays)"
+            "fr": "Tokyo est la capitale du Japon. (عَاصِمَةُ, sans -un, juste avant le pays)"
           }
         }
       ]
@@ -1150,7 +1158,7 @@
     {
       "partie": 2,
       "notion": "Dire la capitale d'un pays",
-      "simple": "Ville + عَاصِمَةُ + pays. عَاصِمَةُ veut dire « capitale de » : il est collé au pays, sans -un.",
+      "simple": "Ville + عَاصِمَةُ + pays. عَاصِمَةُ veut dire « capitale de » : il se place juste avant le pays, sans -un.",
       "exemple": {
         "ar": "بَارِيسُ عَاصِمَةُ فَرَنْسَا.",
         "fr": "Paris est la capitale de la France.",
@@ -1263,10 +1271,10 @@
     }
   },
   "conseils": {
-    "B005.salutations": "Regardez le premier mot de la question : كَيْفَ (des nouvelles) ou مِنْ أَيْنَ (le pays).",
+    "B005.salutations": "Regardez le moment : on salue, on demande des nouvelles (كَيْفَ حَالُكَ؟), on répond (بِخَيْرٍ), on se quitte (إِلَى اللِّقَاءِ).",
     "B005.nationalites": "Nationalité : le pays sans article ni ā final, puis ـِيٌّ.",
     "B005.capitales": "Capitale : la ville, puis عَاصِمَةُ (sans -un), puis le pays.",
-    "B005.vocabulaire": "Classez les noms : un pays (بَلَدٌ) ou une ville (مَدِينَةٌ) ?"
+    "B005.vocabulaire": "Cherchez d'abord ce que veut dire le mot en français, puis répondez."
   },
   "jours": 2
 }

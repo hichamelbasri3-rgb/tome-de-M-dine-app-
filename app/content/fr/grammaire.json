@@ -81,7 +81,7 @@
   {
    "id": "demonstratifs",
    "titre": "Les démonstratifs",
-   "note": "هَٰذَا et ses formes pour ce qui est proche ; ذَٰلِكَ et ses formes pour ce qui est loin.",
+   "note": "هَٰذَا et ses formes pour ce qui est proche ; ذَٰلِكَ et ses formes pour ce qui est loin. « — » : forme rare, non étudiée ici.",
    "colonnes": [
     "",
     "Proche",
@@ -118,6 +118,7 @@
   {
    "id": "relatifs",
    "titre": "Les pronoms relatifs (« qui », « que »)",
+   "note": "Le duel montré ici est celui du sujet (nominatif).",
    "colonnes": [
     "",
     "Singulier",
@@ -238,7 +239,7 @@
     ],
     [
      "apocopé (majzūm) : soukoun",
-     "après لَمْ (« ne… pas », passé) ou لَا de la défense",
+     "après لَمْ (« ne… pas », passé) ou لَا qui interdit (« ne… pas ! »)",
      "لَمْ يَذْهَبْ"
     ],
     [
@@ -296,7 +297,7 @@
      "أَبِيكَ"
     ],
     [
-     "nom sans tanwine (diptote)",
+     "nom sans tanwine ni article (diptote)",
      "مَسَاجِدُ",
      "مَسَاجِدَ",
      "مَسَاجِدَ"
@@ -306,7 +307,7 @@
   {
    "id": "formes",
    "titre": "Les formes du verbe (I à X)",
-   "note": "Chaque forme ajoute un sens à la racine (II : faire faire ; V : se faire ; VI : l'un l'autre ; VII : être… ; X : demander, considérer…). « — » : forme peu employée pour ce verbe.",
+   "note": "Chaque forme ajoute souvent un sens à la racine. II et IV : faire faire ; V : le faire pour soi-même ; VI : l'un l'autre ; VII : subir l'action ; IX : prendre une couleur ; X : demander, considérer. Ce sont des repères, avec des exceptions. « — » : forme peu employée pour ce verbe.",
    "colonnes": [
     "Forme",
     "Passé",
@@ -412,7 +413,7 @@
   {
    "id": "nombres",
    "titre": "Les nombres de 1 à 10",
-   "note": "De 3 à 10, le nombre prend le genre inverse du nom compté : ثَلَاثَةُ كُتُبٍ (trois livres), ثَلَاثُ سَاعَاتٍ (trois heures).",
+   "note": "1 et 2 ont le même genre que le nom. De 3 à 10, le nombre prend le genre inverse du nom compté : ثَلَاثَةُ كُتُبٍ (trois livres), ثَلَاثُ سَاعَاتٍ (trois heures).",
    "colonnes": [
     "",
     "Avec un nom masculin",

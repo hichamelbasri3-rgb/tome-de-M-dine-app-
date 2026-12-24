@@ -97,7 +97,7 @@
   "contenu": [
     {
       "t": "texte",
-      "fr": "Dans cette séance, vous apprenez à poser une question fermée (« est-ce un… ? »), à répondre oui ou non, et à demander « qui est-ce ? »."
+      "fr": "Dans cette séance, vous apprenez à demander « est-ce un… ? », à répondre oui ou non, et à demander « qui est-ce ? »."
     },
     {
       "t": "titre",
@@ -131,7 +131,7 @@
     },
     {
       "t": "texte",
-      "fr": "On répond نَعَمْ (naʿam, « oui ») ou لَا (lā, « non »). Si l'on vous demande seulement « oui ou non ? », ce mot suffit. Pour corriger une désignation fausse, on ajoute la bonne : لَا، هَٰذَا…"
+      "fr": "On répond نَعَمْ (naʿam, « oui ») ou لَا (lā, « non »). Ce mot peut suffire. Si la réponse est non, on ajoute le bon nom : لَا، هَٰذَا…"
     },
     {
       "t": "exemple",
@@ -149,7 +149,7 @@
       "t": "verif",
       "id": "B-002.v2",
       "forme": "qcm",
-      "consigne": "Vérifiez : l’image montre un coq. Corrigez la désignation.",
+      "consigne": "Vérifiez : l’image montre un coq. Répondez non, puis donnez le bon nom.",
       "img": "🐓",
       "ar": "أَهَٰذَا كَلْبٌ؟",
       "choix": [
@@ -158,7 +158,7 @@
         "لَا، هَٰذَا كَلْبٌ."
       ],
       "rep": 0,
-      "corrige": "لَا, puis la bonne désignation : لَا، هَٰذَا دِيكٌ.",
+      "corrige": "لَا, puis le bon nom : لَا، هَٰذَا دِيكٌ. دِيكٌ = un coq.",
       "comp": "B002.rectifier"
     },
     {
@@ -467,9 +467,11 @@
               "وَلَدٌ",
               "."
             ],
-            "corrige": "Un garçon est une personne : on demande مَنْ هَٰذَا؟"
+            "corrige": "Un garçon est une personne : on demande مَنْ هَٰذَا؟",
+            "indice": "On montre un garçon et l'on demande qui c'est."
           },
-          "comp": "B002.choix"
+          "comp": "B002.choix",
+          "indice": "On montre un médecin et l'on demande qui c'est."
         }
       ]
     },
@@ -496,7 +498,7 @@
             "تَاجِرٌ"
           ],
           "fr": "Non, c'est un commerçant.",
-          "corrige": "لَا، هَٰذَا تَاجِرٌ. : d'abord لَا, puis la virgule, puis la bonne désignation avec هَٰذَا.",
+          "corrige": "لَا، هَٰذَا تَاجِرٌ. : d'abord لَا, puis la virgule, puis هَٰذَا et le bon nom.",
           "id": "B-002.e5.2",
           "comp": "B002.rectifier"
         },
@@ -652,7 +654,7 @@
     {
       "forme": "qcm",
       "id": "B-002.q5",
-      "consigne": "L’image montre un cheval. Corrigez la désignation.",
+      "consigne": "L’image montre un cheval. Répondez à la question.",
       "img": "🐎",
       "ar": "أَهَٰذَا جَمَلٌ؟",
       "choix": [
@@ -686,7 +688,7 @@
       "consigne": "Écrivez le mot en arabe : touchez les lettres dans l'ordre.",
       "fr": "un chien",
       "rep": "كَلْبٌ",
-      "corrige": "كَلْبٌ (kalbun) s'écrit ك, ل, ب ; la fin -un est le tanwine, posé sur ب. Un son, une lettre.",
+      "corrige": "كَلْبٌ (kalbun) s'écrit ك, ل, ب ; la fin -un est le tanwine, posé sur ب.",
       "mot": "كَلْبٌ",
       "id": "B-002.q7",
       "comp": "B002.vocab"
@@ -715,11 +717,11 @@
     },
     {
       "q": "Comment répond-on oui ou non ?",
-      "r": "نَعَمْ (oui) ou لَا (non), suivis de la phrase complète."
+      "r": "نَعَمْ (oui) ou لَا (non). On ajoute souvent la phrase complète : نَعَمْ، هَٰذَا كَلْبٌ."
     },
     {
       "q": "Quelle différence entre مَا et مَنْ ?",
-      "r": "مَا demande ce qu'est une chose ; مَنْ demande qui est une personne."
+      "r": "مَا demande ce qu'est une chose ou un animal ; مَنْ demande qui est une personne."
     },
     {
       "q": "Comment dit-on « qui est-ce ? » ?",
@@ -745,13 +747,13 @@
     }
   ],
   "retenir": [
-    "Pour une question fermée, on met أَ devant la phrase : أَهَٰذَا كَلْبٌ؟ « Est-ce un chien ? »",
+    "Pour une question oui / non, on met أَ devant la phrase : أَهَٰذَا كَلْبٌ؟ « Est-ce un chien ? »",
     "On répond نَعَمْ (oui) ou لَا (non) ; après لَا, on donne la bonne réponse : لَا، هَٰذَا قِطٌّ.",
     "مَنْ (qui ?) pour une personne ; مَا (quoi ?) pour un animal ou une chose."
   ],
   "regles": [
     {
-      "q": "Comment pose-t-on une question fermée (« est-ce… ? ») ?",
+      "q": "Comment pose-t-on une question oui / non (« est-ce… ? ») ?",
       "r": "On met أَ devant la phrase : أَهَٰذَا بَيْتٌ؟ « Est-ce une maison ? »"
     },
     {
@@ -760,8 +762,8 @@
     }
   ],
   "objectif": [
-    "poser une question fermée et y répondre par oui ou par non",
-    "corriger une désignation fausse",
+    "poser une question « est-ce un… ? » et y répondre par oui ou par non",
+    "répondre « non » et donner le bon nom",
     "demander « qui est-ce ? » pour une personne"
   ],
   "devinette": {
@@ -780,8 +782,8 @@
   },
   "competence": "B002.fermee",
   "competences": {
-    "B002.fermee": "Poser une question fermée avec أَ et répondre نَعَمْ ou لَا",
-    "B002.rectifier": "Corriger une désignation fausse : لَا، هَٰذَا…",
+    "B002.fermee": "Poser une question oui / non avec أَ et répondre نَعَمْ ou لَا",
+    "B002.rectifier": "Répondre non et donner le bon nom : لَا، هَٰذَا…",
     "B002.choix": "Choisir مَنْ (personne) ou مَا (animal, chose)",
     "B002.wa": "Relier avec وَ « et »",
     "B002.vocab": "Les noms de personnes et d'animaux de la séance",
@@ -820,7 +822,7 @@
   ],
   "exemples_corriges": [
     {
-      "notion": "Question fermée avec أَ, réponse نَعَمْ ou لَا",
+      "notion": "Question oui / non avec أَ, réponse نَعَمْ ou لَا",
       "comp": "B002.fermee",
       "items": [
         {
@@ -843,7 +845,7 @@
           "fr": "Est-ce une porte ? — Non, c'est une maison.",
           "raisonnement": [
             "La question garde la même forme : أَ + هَٰذَا + nom.",
-            "La désignation est fausse : on commence par لَا « non ».",
+            "Ce n'est pas une porte : on commence par لَا « non ».",
             "Après la virgule, on donne le bon nom : هَٰذَا بَيْتٌ."
           ]
         },
@@ -877,7 +879,7 @@
           "fr": "Qui est-ce ? — C'est un enseignant.",
           "raisonnement": [
             "Un enseignant est une personne : on demande avec مَنْ « qui ? ».",
-            "La réponse reprend هَٰذَا et donne le nom de la personne.",
+            "La réponse reprend هَٰذَا, puis dit qui est cette personne.",
             "مَنْ disparaît dans la réponse : il ne sert qu'à demander."
           ]
         },
@@ -921,7 +923,7 @@
     "fr": "Non, c'est un chameau.",
     "modele": "لَا، هَٰذَا جَمَلٌ.",
     "indice": "Commencez par le mot « non », puis nommez l'animal : il commence par ج.",
-    "rappel": "Désignation fausse : لَا, une virgule, puis هَٰذَا + le bon nom.",
+    "rappel": "Pour dire non : لَا, une virgule, puis هَٰذَا + le bon nom.",
     "correction": "لَا، هَٰذَا جَمَلٌ. : لَا refuse « cheval », puis هَٰذَا جَمَلٌ donne le bon nom. Ne reprenez pas حِصَانٌ après لَا.",
     "inedite": {
       "id": "B-002.t2",
@@ -937,7 +939,7 @@
   "aides": [
     {
       "partie": 1,
-      "notion": "أَ : poser une question fermée",
+      "notion": "أَ : poser une question oui / non",
       "simple": "Pour demander « est-ce que… ? », on colle أَ devant la phrase. Rien d'autre ne change.",
       "exemple": {
         "ar": "أَهَٰذَا بَيْتٌ؟",
@@ -953,7 +955,7 @@
     },
     {
       "partie": 2,
-      "notion": "نَعَمْ ou لَا, puis la bonne désignation",
+      "notion": "نَعَمْ ou لَا, puis le bon nom",
       "simple": "On répond نَعَمْ (oui) ou لَا (non). Si c'est non, on donne ensuite le bon nom avec هَٰذَا.",
       "exemple": {
         "ar": "أَهَٰذَا كَلْبٌ؟ — لَا، هَٰذَا قِطٌّ.",
@@ -963,7 +965,7 @@
       "compare": "نَعَمْ confirme la phrase de la question ; لَا la remplace par une autre.",
       "erreur": "Confusion fréquente : écrire لَا puis reprendre le mot faux (لَا، هَٰذَا كَلْبٌ). Après لَا vient le bon nom.",
       "prerequis": {
-        "texte": "أَ pour la question fermée (partie 1 de cette séance)."
+        "texte": "أَ pour la question oui / non (partie 1 de cette séance)."
       }
     },
     {
@@ -1021,14 +1023,14 @@
           "نَعَمْ، رَجُلٌ."
         ],
         "rep": 0,
-        "corrige": "On répond avec هَٰذَا + le nom : هَٰذَا رَجُلٌ. مَنْ ne sert qu'à demander, et نَعَمْ répond à une question fermée."
+        "corrige": "On répond avec هَٰذَا + le nom : هَٰذَا رَجُلٌ. مَنْ ne sert qu'à demander, et نَعَمْ répond à une question oui / non."
       }
     ],
     "schema": {
       "titre": "Demander et répondre",
       "branches": [
         {
-          "titre": "Question fermée",
+          "titre": "Question oui / non",
           "items": [
             "أَ + phrase",
             "أَهَٰذَا طَالِبٌ؟"
@@ -1066,11 +1068,11 @@
     }
   },
   "conseils": {
-    "B002.fermee": "Pour une question fermée, collez أَ devant la phrase, sans changer l'ordre des mots.",
+    "B002.fermee": "Pour demander : collez أَ devant la phrase, sans changer l'ordre des mots. Pour répondre : نَعَمْ (oui) ou لَا (non).",
     "B002.rectifier": "Après لَا, donnez le bon nom avec هَٰذَا ; ne reprenez pas le mot refusé.",
     "B002.choix": "Demandez-vous d'abord : est-ce une personne ? Oui : مَنْ ; non : مَا.",
     "B002.wa": "وَ « et » s'écrit collé au mot suivant : وَهَٰذَا.",
-    "B002.vocab": "Réécoutez chaque mot en regardant son image avant de répondre.",
-    "B002.ecoute": "Lisez d'abord le premier mot : مَنْ, مَا ou أَ annonce le type de question."
+    "B002.vocab": "Cherchez d'abord ce que veut dire le mot en français, puis répondez.",
+    "B002.ecoute": "Lisez le mot qui suit هَٰذَا : c'est lui qui nomme la personne ou l'animal."
   }
 }

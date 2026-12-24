@@ -178,7 +178,7 @@
     },
     {
       "t": "texte",
-      "fr": "Pas de verbe « être » : mot à mot, on dit « ceci mosquée ». La phrase = هَٰذَا (défini) + un nom indéfini (مَسْجِدٌ)."
+      "fr": "Il n'y a pas de verbe « être ». Mot à mot, on lit « ceci, une mosquée ». La phrase, c'est هَٰذَا + le nom."
     },
     {
       "t": "decomposition",
@@ -216,7 +216,7 @@
     },
     {
       "t": "texte",
-      "fr": "Le signe doublé à la fin du nom (ـٌ) se lit « -un » : c'est le tanwine. Sur un nom commun, il indique en général que le nom est indéfini : مَسْجِدٌ (masjidun) = « une mosquée ». Exception : un prénom comme مُحَمَّدٌ le porte aussi."
+      "fr": "Le signe doublé à la fin du nom (ـٌ) se lit « -un » : c'est le tanwine. Il veut dire en général « un » ou « une » : مَسْجِدٌ (masjidun) = « une mosquée ». On dit alors que le nom est indéfini. Exception : un prénom comme مُحَمَّدٌ porte aussi ce signe."
     },
     {
       "t": "decomposition",
@@ -249,7 +249,7 @@
       "choix": [
         "baytun",
         "bayta",
-        "bayt"
+        "bayti"
       ],
       "rep": 0,
       "corrige": "Le signe doublé ـٌ se lit « -un » : baytun, « une maison ».",
@@ -367,7 +367,8 @@
           ],
           "modele": "هَٰذَا كِتَابٌ.",
           "comp": "B001.reponse",
-          "corrige": "Même phrase, autre objet : seul le nom change. هَٰذَا كِتَابٌ."
+          "corrige": "Même phrase, autre objet : seul le nom change. هَٰذَا كِتَابٌ.",
+          "consigne": "Répondez par écrit à la question, puis comparez avec le modèle."
         }
       ]
     },
@@ -923,7 +924,7 @@
     "dessin": "maison",
     "ar": "مَا هَٰذَا؟\nهَٰذَا مِفْتَاحٌ.\n\nمَا هَٰذَا؟\nهَٰذَا كُرْسِيٌّ.\n\nمَا هَٰذَا؟\nهَٰذَا سَرِيرٌ.",
     "fr": "Qu'est-ce que c'est ?\nC'est une clé.\n\nQu'est-ce que c'est ?\nC'est une chaise.\n\nQu'est-ce que c'est ?\nC'est un lit.",
-    "regle": "Pour demander : مَا هَٰذَا؟\nPour répondre : هَٰذَا + un nom indéfini (-un)\nهَٰذَا مِفْتَاحٌ. = « C'est une clé. »",
+    "regle": "Pour demander : مَا هَٰذَا؟\nPour répondre : هَٰذَا + le nom, avec sa fin -un\nهَٰذَا مِفْتَاحٌ. = « C'est une clé. »",
     "questions": [
       {
         "forme": "qcm",
@@ -1090,7 +1091,7 @@
           "raisonnement": [
             "La question ne change pas : مَا هَٰذَا؟",
             "La réponse garde هَٰذَا ; seul le nom change : بَيْتٌ.",
-            "Substitution : la structure reste, un seul mot change."
+            "Un seul mot change : le reste de la phrase ne bouge pas."
           ],
           "img": "🏠"
         },
@@ -1102,7 +1103,7 @@
           "fr": "C'est une mosquée.",
           "raisonnement": [
             "Question : مَا هَٰذَا؟ — trois éléments : مَا, هَٰذَا, ؟",
-            "Réponse : هَٰذَا مَسْجِدٌ. — مَا disparaît, le nom prend sa place.",
+            "Réponse : هَٰذَا مَسْجِدٌ. — مَا disparaît, et le nom vient après هَٰذَا.",
             "Piège fréquent : répondre مَا هَٰذَا مَسْجِدٌ. مَا sert seulement à demander."
           ],
           "contraste": {
@@ -1179,7 +1180,7 @@
         "fr": "Qu'est-ce que c'est ? — C'est une chaise.",
         "explication": "La réponse reprend هَٰذَا et nomme l'objet."
       },
-      "compare": "Question et réponse ont le même ordre : مَا prend la place du nom que l'on cherche.",
+      "compare": "Dans la question, مَا vient avant هَٰذَا. Dans la réponse, le nom vient après هَٰذَا.",
       "erreur": "Confusion fréquente : garder مَا dans la réponse. مَا ne sert qu'à demander.",
       "prerequis": {
         "texte": "هَٰذَا + nom (partie 1 de cette séance)."
@@ -1190,8 +1191,8 @@
     "B001.reponse": "Pour répondre, écrivez هَٰذَا puis le nom terminé par -un, sans verbe « être ».",
     "B001.question": "La question commence par مَا et se termine par ؟.",
     "B001.demonstratif": "هَٰذَا montre une chose proche ; rien ne s'écrit entre هَٰذَا et le nom.",
-    "B001.tanwine": "Un nom sans الْـ se termine par deux damma, lues -un : كِتَابٌ = kitābun.",
-    "B001.vocab": "Associez chaque mot à son image, puis réécoutez-le avant de répondre.",
+    "B001.tanwine": "La fin ـٌ (deux damma) se lit -un : كِتَابٌ = kitābun, « un livre ».",
+    "B001.vocab": "Cherchez d'abord ce que veut dire chaque mot en français, puis répondez.",
     "B001.ecoute": "Lisez d'abord le mot qui suit هَٰذَا : c'est lui qui change d'une phrase à l'autre.",
     "B001.ancien": "Relisez les signes vus dans l'alphabet : voyelles, soukoun, chadda, tanwine."
   }
