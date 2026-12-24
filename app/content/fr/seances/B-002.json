@@ -400,7 +400,7 @@
             "🧑‍⚕️"
           ],
           "rep": 0,
-          "corrige": "هَٰذَا وَلَدٌ. = C'est un garçon.",
+          "corrige": "هَٰذَا وَلَدٌ = C'est un garçon.",
           "mot": "وَلَدٌ",
           "id": "B-002.e3.1",
           "comp": "B002.ecoute",
@@ -413,7 +413,7 @@
             "🐪"
           ],
           "rep": 0,
-          "corrige": "هَٰذَا حِمَارٌ. = C'est un âne.",
+          "corrige": "هَٰذَا حِمَارٌ = C'est un âne.",
           "id": "B-002.e3.2",
           "comp": "B002.ecoute",
           "ar": "هَٰذَا حِمَارٌ."
@@ -425,7 +425,7 @@
             "🧑‍🎓"
           ],
           "rep": 0,
-          "corrige": "هَٰذَا طَبِيبٌ. = C'est un médecin.",
+          "corrige": "هَٰذَا طَبِيبٌ = C'est un médecin.",
           "mot": "طَبِيبٌ",
           "id": "B-002.e3.3",
           "comp": "B002.ecoute",
@@ -944,7 +944,7 @@
       "exemple": {
         "ar": "أَهَٰذَا بَيْتٌ؟",
         "fr": "Est-ce une maison ?",
-        "explication": "هَٰذَا بَيْتٌ. devient une question avec أَ devant."
+        "explication": "هَٰذَا بَيْتٌ devient une question avec أَ devant."
       },
       "compare": "En français, on ajoute « est-ce que » ou l'on change le ton. En arabe, une seule lettre suffit : أَ.",
       "erreur": "Confusion fréquente : séparer أَ du mot. Il s'écrit collé : أَهَٰذَا.",

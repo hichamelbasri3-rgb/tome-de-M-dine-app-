@@ -1961,9 +1961,15 @@ CAS.G1correction = async () => {
     const p = await ouvrir(neuf({ enCours: { id: sid, etape: 'entrainer', date: auj } }), '#/seance/' + sid);
     await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
     const tous = s.exercices.flatMap((g) => g.items.map((it) => ({ forme: g.forme, consigne: g.consigne, ...it })));
-    const id = await p.locator('[data-item]').first().getAttribute('data-item');
-    const it = tous.find((x) => x.id === id);
-    await repondre(p, it, false); await p.waitForTimeout(200);
+    let id, it; // le conseil n'apparaît qu'après une erreur : on avance jusqu'à une question que l'on peut rater
+    for (;;) {
+      id = await p.locator('[data-item]').first().getAttribute('data-item'); it = tous.find((x) => x.id === id);
+      const ratable = it.forme !== 'relier';
+      await repondre(p, it, !ratable); await p.waitForTimeout(200);
+      if (ratable) break;
+      verifier(!(await p.locator('[data-conseil]').count()), `${sid} : conseil affiché après une réponse juste`);
+      await p.getByRole('button', { name: 'Continuer' }).click(); await p.waitForTimeout(200);
+    }
     const conseil = s.conseils[it.comp || s.competence];
     const txt = await p.locator('[data-conseil]').first().innerText();
     verifier(txt.startsWith('Pour une question semblable') && txt.replace(/\s+/g, ' ').includes(conseil.replace(/\s+/g, ' ').slice(0, 30)), `${sid} : conseil absent ou faux : ${txt}`);

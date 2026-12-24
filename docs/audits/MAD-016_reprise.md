@@ -1,7 +1,7 @@
 # MAD-016 : reprise
 
 ## Fait
-- Contenu A : `work/mad016_seances_a.py`, puis `work/mad016_retouches.py` (à ne lancer qu'une fois) ; alphabet : `work/mad016_alphabet.py`.
+- Contenu A : `work/mad016_seances_a.py`, puis `work/mad016_retouches.py`, `work/mad016_ponctuation.py` (à ne lancer qu'une fois) ; alphabet : `work/mad016_alphabet.py`.
 - Contenu B, grammaire, EPR-A : relus en entier, corrigés directement (commit de fusion « relecture des séances B »).
 - Contrôle : `work/mad016_lettres.py [séance]` liste les mots sans la lettre étudiée ; `scripts/test_v4.py` refuse un mot sans ب dans A-001.
 - Régénérer `index.json` et `mots.json` malgré les sons ة et ى manquants : `python3 -I work/mad016_generer.py` (le contrôle réel reste `build_contenu.py`).

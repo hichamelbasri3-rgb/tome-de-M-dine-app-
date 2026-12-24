@@ -1,7 +1,7 @@
 # STATUS : état de MADINA
 
 - Dernière mise à jour : 24 décembre 2026 (MAD-016 : refonte « 5 étoiles », contenu et écrans, dans `main` ; rien publié).
-- Version : V4 généralisée (G1 à G6), MAD-001, MAD-009 à MAD-016 ; service worker `mam-2026-12-24-mad016-4`.
+- Version : V4 généralisée (G1 à G6), MAD-001, MAD-009 à MAD-016 ; service worker `mam-2026-12-24-mad016-5`.
 - Branche commune : `main`. `muse` (MAD-014, MAD-015) fusionnée dans `main` le 24 décembre 2026 sur ordre du propriétaire (« améliore tout dans main directement »).
 - Dernier commit fonctionnel : voir `git log` sur `main` (MAD-016).
 - MAD-014, MAD-015 et MAD-016 À AUDITER. MAD-009/010 : corrections `5bd85c7` À AUDITER. MAD-011, MAD-012 (voix F choisie), MAD-013 À AUDITER. MAD-001/MAD-002 validés sur leur périmètre.
@@ -43,6 +43,7 @@
 3. Pas de nouvelle leçon (MAD-006), ni publication ou mise à jour de l'aperçu sans accord ; MAD-008 reste à cadrer.
 
 ## Tests de Claude Code (MAD-013, état livré ; détail dans `docs/audits/MAD-013_livraison.md`)
+- **MAD-016 (24 déc.)** : unitaires 99/99 ; défauts V4, profils, sons 0 échec ; affichage 0 défaut ; recette 20/20 ; cas nommés : tous réussis sauf MAD011 (attendu) ; e2e ordinateur et iPhone SE simulé : seul « sons indisponibles [ى, ة] ». Après cette série, seuls des signes de ponctuation ont changé (contrôles de contenu, unitaires et 2 cas rejoués).
 - **MAD-015 (24 déc., `muse`)** : unitaires 97/97 ; défauts V4 (dont variante d'ordre), profils, sons 0 échec ; affichage 0 défaut (écrans `lettres` et `progres` ajoutés) ; recette 20/20 ; cas nommés 9/10 (MAD011 rouge attendu) ; cas `MAD015` réussi (intercalage compris) ; e2e : seul « sons indisponibles [ى, ة] » ; import réel dans Anki non essayé.
 - **MAD-014 (24 déc., `muse`)** : unitaires 90/90 ; défauts V4, profils, sons 0 échec ; affichage 0 défaut (zones < 44 px désormais bloquantes) ; recette T01-T20 20/20 ; cas nommés 8/9 (MAD011 rouge attendu : ة/ى sans son) ; e2e ordinateur et iPhone SE : seul échec « sons indisponibles [ى, ة] » ; `build_contenu.py` : seules les 2 lignes ة/ى ; `chiffres.py --verifier` conforme.
 - **Réussis (18 déc.)** : défauts V4, profils, pannes de sons : 0 échec ; unitaires 77/77 ; recette T01-T20 20/20 ; affichage 0 défaut ; essais complets ordinateur et iPhone SE simulé. **Revérification 24 déc.** : unitaires 83/83, défauts V4/profils/sons 0 échec ; `build_contenu.py` signale uniquement les 2 sons ة/ى manquants ; recette/affichage/e2e non rejoués (Playwright absent de l'environnement).

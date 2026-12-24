@@ -180,7 +180,7 @@
             "خ"
           ],
           "rep": 0,
-          "corrige": "ج : un point à l’intérieur de la courbe. Ne confondez pas : ح : aucun point. ; خ : un point au-dessus de la courbe.",
+          "corrige": "ج : un point à l’intérieur de la courbe. Ne confondez pas : ح n'a aucun point ; خ a un point au-dessus de la courbe.",
           "mot": "ج",
           "id": "A-004.e0.1",
           "comp": "A004.lettres"
@@ -193,7 +193,7 @@
             "ج"
           ],
           "rep": 0,
-          "corrige": "ح : aucun point. Ne confondez pas : خ : un point au-dessus de la courbe. ; ج : un point à l’intérieur de la courbe.",
+          "corrige": "ح : aucun point. Ne confondez pas : خ a un point au-dessus de la courbe ; ج a un point à l'intérieur de la courbe.",
           "mot": "ح",
           "id": "A-004.e0.2",
           "comp": "A004.lettres"
@@ -206,7 +206,7 @@
             "ج"
           ],
           "rep": 0,
-          "corrige": "خ : un point au-dessus de la courbe. Ne confondez pas : ح : aucun point. ; ج : un point à l’intérieur de la courbe.",
+          "corrige": "خ : un point au-dessus de la courbe. Ne confondez pas : ح n'a aucun point ; ج a un point à l'intérieur de la courbe.",
           "mot": "خ",
           "id": "A-004.e0.3",
           "comp": "A004.lettres"
@@ -655,7 +655,7 @@
         "ح"
       ],
       "rep": 0,
-      "corrige": "خ : un point au-dessus de la courbe. Ne confondez pas : ج : un point à l’intérieur de la courbe. ; ح : aucun point.",
+      "corrige": "خ : un point au-dessus de la courbe. Ne confondez pas : ج a un point à l'intérieur de la courbe ; ح n'a aucun point.",
       "mot": "خ",
       "id": "A-004.q1",
       "comp": "A004.lettres"
@@ -669,7 +669,7 @@
         "خ"
       ],
       "rep": 0,
-      "corrige": "ج : un point à l’intérieur de la courbe. Ne confondez pas : ح : aucun point. ; خ : un point au-dessus de la courbe.",
+      "corrige": "ج : un point à l’intérieur de la courbe. Ne confondez pas : ح n'a aucun point ; خ a un point au-dessus de la courbe.",
       "mot": "ج",
       "id": "A-004.q2",
       "comp": "A004.lettres"

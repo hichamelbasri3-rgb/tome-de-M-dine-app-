@@ -199,7 +199,7 @@
     {
       "t": "verif",
       "forme": "qcm",
-      "consigne": "Vérifiez : dans هَٰذَا مَسْجِدٌ., où est le verbe « être » ?",
+      "consigne": "Vérifiez : dans هَٰذَا مَسْجِدٌ, où est le verbe « être » ?",
       "choix": [
         "Nulle part : il ne s'écrit pas.",
         "C'est هَٰذَا.",
@@ -315,7 +315,7 @@
           "titre": "Affirmer",
           "items": [
             "هَٰذَا + nom",
-            "هَٰذَا بَيْتٌ. = C'est une maison.",
+            "هَٰذَا بَيْتٌ = C'est une maison.",
             "pas de verbe « être »"
           ]
         },
@@ -538,7 +538,7 @@
             "🚪"
           ],
           "rep": 0,
-          "corrige": "On lit هَٰذَا, puis sarīrun : c'est le mot qui change d'une phrase à l'autre. سَرِيرٌ = un lit. هَٰذَا سَرِيرٌ. = C'est un lit.",
+          "corrige": "On lit هَٰذَا, puis sarīrun : c'est le mot qui change d'une phrase à l'autre. سَرِيرٌ = un lit. هَٰذَا سَرِيرٌ = C'est un lit.",
           "mot": "سَرِيرٌ",
           "id": "B-001.e2.1",
           "comp": "B001.ecoute",
@@ -551,7 +551,7 @@
             "🔑"
           ],
           "rep": 0,
-          "corrige": "On lit هَٰذَا, puis qalamun : c'est le mot qui change d'une phrase à l'autre. قَلَمٌ = un stylo. هَٰذَا قَلَمٌ. = C'est un stylo.",
+          "corrige": "On lit هَٰذَا, puis qalamun : c'est le mot qui change d'une phrase à l'autre. قَلَمٌ = un stylo. هَٰذَا قَلَمٌ = C'est un stylo.",
           "mot": "قَلَمٌ",
           "id": "B-001.e2.2",
           "comp": "B001.ecoute",
@@ -564,7 +564,7 @@
             "⭐"
           ],
           "rep": 0,
-          "corrige": "On lit هَٰذَا, puis masjidun : c'est le mot qui change d'une phrase à l'autre. مَسْجِدٌ = une mosquée. هَٰذَا مَسْجِدٌ. = C'est une mosquée.",
+          "corrige": "On lit هَٰذَا, puis masjidun : c'est le mot qui change d'une phrase à l'autre. مَسْجِدٌ = une mosquée. هَٰذَا مَسْجِدٌ = C'est une mosquée.",
           "mot": "مَسْجِدٌ",
           "id": "B-001.e2.3",
           "comp": "B001.ecoute",
@@ -826,7 +826,7 @@
         "قَمِيصٌ"
       ],
       "rep": 0,
-      "corrige": "هَٰذَا مَسْجِدٌ. = C'est une mosquée.",
+      "corrige": "هَٰذَا مَسْجِدٌ = C'est une mosquée.",
       "mot": "مَسْجِدٌ",
       "id": "B-001.q4",
       "comp": "B001.vocab"
@@ -924,7 +924,7 @@
     "dessin": "maison",
     "ar": "مَا هَٰذَا؟\nهَٰذَا مِفْتَاحٌ.\n\nمَا هَٰذَا؟\nهَٰذَا كُرْسِيٌّ.\n\nمَا هَٰذَا؟\nهَٰذَا سَرِيرٌ.",
     "fr": "Qu'est-ce que c'est ?\nC'est une clé.\n\nQu'est-ce que c'est ?\nC'est une chaise.\n\nQu'est-ce que c'est ?\nC'est un lit.",
-    "regle": "Pour demander : مَا هَٰذَا؟\nPour répondre : هَٰذَا + le nom, avec sa fin -un\nهَٰذَا مِفْتَاحٌ. = « C'est une clé. »",
+    "regle": "Pour demander : مَا هَٰذَا؟\nPour répondre : هَٰذَا + le nom, avec sa fin -un\nهَٰذَا مِفْتَاحٌ = « C'est une clé. »",
     "questions": [
       {
         "forme": "qcm",
@@ -1028,7 +1028,7 @@
           "raisonnement": [
             "On montre une chose proche : هَٰذَا « ceci ».",
             "On ajoute le nom de la chose : قَلَمٌ, avec sa fin -un (un stylo).",
-            "Pas de verbe « être » : هَٰذَا قَلَمٌ. est une phrase complète."
+            "Pas de verbe « être » : هَٰذَا قَلَمٌ est une phrase complète."
           ],
           "img": "🖊️"
         },
