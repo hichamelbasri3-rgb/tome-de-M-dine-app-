@@ -480,10 +480,10 @@ Fait et poussé sur `muse`. Détail et reprise : `docs/audits/MAD-014_reprise.md
 ### Objectif
 Appliquer les propositions de la Partie II qui ne touchent ni l'audio ni une décision réservée au propriétaire.
 ### Périmètre
-- Faits : P-05, P-02, P-13, P-11, P-06, P-09, P-08 (contrôle seulement).
-- Exclus : P-01, P-04, P-07, P-12 (audio, précache) ; P-03 (intercalage, décision) ; P-14, P-15 (différés) ; P-10 (fait en MAD-014).
+- Faits : P-05, P-02, P-13, P-11, P-06, P-09 ; après décisions du propriétaire (24 déc.) : P-08 (8 cartes par séance B), P-03 / lot 4.3 (intercalage dans « S'entraîner »), licence : aucune.
+- Exclus : P-01, P-04, P-07, P-12 (audio, précache) ; rappel d'ouverture et ancien item au quiz (P-03) ; P-14, P-15 (différés) ; P-10 (fait en MAD-014).
 ### Critères d'acceptation
-- Unitaires (`app/mad015.test.mjs`), `test_v4.py` (variante d'ordre), cas recette `MAD015`, affichage 0 défaut (`#/lettres`, `#/progres`).
+- Unitaires (`app/mad015.test.mjs`, dont `entrelacer` ≥ 15 %), `test_v4.py` (variante d'ordre), build : charge B bloquante et conforme, cas recette `MAD015` (item mêlé venu d'une séance déjà faite), affichage 0 défaut (`#/lettres`, `#/progres`).
 - Rouges attendus inchangés (ة/ى sans son).
 ### État
 Fait et poussé sur `muse`. Reprise : `docs/audits/MAD-015_reprise.md`.

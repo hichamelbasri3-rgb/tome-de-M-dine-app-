@@ -29,4 +29,6 @@
 
 ## MAD-015 (24 décembre 2026, branche `muse`)
 - `variantes` : textes pour `libre`, autres ordres des mêmes mots pour `ordre` (contrôlés) ; retour « Juste (forme admise) » / « Ordre admis lui aussi ».
-- Charge B signalée par le build (cible 8 mots nouveaux évalués ; 5 séances à 12) : couper est une décision du propriétaire.
+- Charge B (décision du propriétaire, 24 déc.) : 8 mots nouveaux en carte au plus par séance B, contrôle bloquant ; le surplus reste en découverte (`"carte": false`, `work/mad015_charge_b.py`).
+- Intercalage (P-03) : l'appli mêle à « S'entraîner » jusqu'à 1 item sur 5 des séances du même module déjà faites (`entrelacer`) ; inutile d'en écrire dans le contenu (les `"ancien": true` écrits comptent).
+- Licence du contenu : aucune pour l'instant.

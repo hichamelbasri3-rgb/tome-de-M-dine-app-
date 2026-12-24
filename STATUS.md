@@ -1,7 +1,7 @@
 # STATUS : état de MADINA
 
-- Dernière mise à jour : 24 décembre 2026 (branche `muse`, non fusionnée, rien publié : MAD-014 missions de correction sauf audio ; MAD-015 propositions du « Document unique » P-02, P-05, P-06, P-08 (contrôle), P-09, P-11, P-13).
-- Version : V4 généralisée (G1 à G6), MAD-001, MAD-009 à MAD-015 ; service worker `mam-2026-12-24-mad015-2` (branche `muse`).
+- Dernière mise à jour : 24 décembre 2026 (branche `muse`, non fusionnée, rien publié : MAD-014 missions de correction sauf audio ; MAD-015 propositions du « Document unique » P-02, P-03, P-05, P-06, P-08, P-09, P-11, P-13).
+- Version : V4 généralisée (G1 à G6), MAD-001, MAD-009 à MAD-015 ; service worker `mam-2026-12-24-mad015-3` (branche `muse`).
 - Branche commune : `main` ; travail en cours sur `muse` (MAD-014, MAD-015), à fusionner seulement avec l'accord du propriétaire.
 - Dernier commit fonctionnel : voir `git log` sur `muse` (MAD-015).
 - MAD-014 et MAD-015 À AUDITER (branche `muse`). MAD-009/010 : corrections `5bd85c7` À AUDITER. MAD-011, MAD-012 (voix F choisie), MAD-013 À AUDITER. MAD-001/MAD-002 validés sur leur périmètre.
@@ -30,7 +30,7 @@
 - Hors ligne, profil local, sauvegarde et restauration, rappels par agenda.
 
 ## Tâches actives
-- **MAD-015 — À AUDITER** : branche `muse` ; [reprise](docs/audits/MAD-015_reprise.md) ; à décider : charge B (8 mots), licence du contenu, intercalage et rappel d'ouverture (P-03).
+- **MAD-015 — À AUDITER** : branche `muse` ; [reprise](docs/audits/MAD-015_reprise.md) ; décidé le 24 déc. : charge B à 8 cartes, aucune licence, intercalage dans l'appli (P-03) ; reste : émojis, cap, fusion (après essai de la page `muse`).
 - **MAD-014 — À AUDITER** : branche `muse` ; [reprise](docs/audits/MAD-014_reprise.md) ; questions au propriétaire : émojis, intercalage, cap (lot 7), fusion dans `main`, relecture arabophone de B-005.
 - **MAD-013 — À AUDITER** : Astra ; [livraison](docs/audits/MAD-013_livraison.md) ; `verifier` refuse 10 paires brève/longue de lettres (à juger à l'oreille).
 - **MAD-012 — À AUDITER** : étude des voix ([livraison](docs/audits/MAD-012_livraison.md)) ; F choisie par le propriétaire le 17 décembre 2026.
@@ -43,7 +43,7 @@
 3. Pas de nouvelle leçon (MAD-006), ni publication ou mise à jour de l'aperçu sans accord ; MAD-008 reste à cadrer.
 
 ## Tests de Claude Code (MAD-013, état livré ; détail dans `docs/audits/MAD-013_livraison.md`)
-- **MAD-015 (24 déc., `muse`)** : unitaires 96/96 ; défauts V4 (dont variante d'ordre), profils, sons 0 échec ; affichage 0 défaut (écrans `lettres` et `progres` ajoutés) ; recette 20/20 ; cas nommés 9/10 (MAD011 rouge attendu) ; cas `MAD015` réussi ; e2e : seul « sons indisponibles [ى, ة] » ; import réel dans Anki non essayé.
+- **MAD-015 (24 déc., `muse`)** : unitaires 97/97 ; défauts V4 (dont variante d'ordre), profils, sons 0 échec ; affichage 0 défaut (écrans `lettres` et `progres` ajoutés) ; recette 20/20 ; cas nommés 9/10 (MAD011 rouge attendu) ; cas `MAD015` réussi (intercalage compris) ; e2e : seul « sons indisponibles [ى, ة] » ; import réel dans Anki non essayé.
 - **MAD-014 (24 déc., `muse`)** : unitaires 90/90 ; défauts V4, profils, sons 0 échec ; affichage 0 défaut (zones < 44 px désormais bloquantes) ; recette T01-T20 20/20 ; cas nommés 8/9 (MAD011 rouge attendu : ة/ى sans son) ; e2e ordinateur et iPhone SE : seul échec « sons indisponibles [ى, ة] » ; `build_contenu.py` : seules les 2 lignes ة/ى ; `chiffres.py --verifier` conforme.
 - **Réussis (18 déc.)** : défauts V4, profils, pannes de sons : 0 échec ; unitaires 77/77 ; recette T01-T20 20/20 ; affichage 0 défaut ; essais complets ordinateur et iPhone SE simulé. **Revérification 24 déc.** : unitaires 83/83, défauts V4/profils/sons 0 échec ; `build_contenu.py` signale uniquement les 2 sons ة/ى manquants ; recette/affichage/e2e non rejoués (Playwright absent de l'environnement).
 - **Échecs** : `sons.py verifier` relancé le 24 décembre 2026 sur le lot actuel : 824 cibles, 822 fichiers décodables et non muets, 0 approuvé par un humain, 85 fautes (83 brève/longue + 2 fichiers ة/ى manquants). Les « 13 refus » dataient d'avant la refonte.

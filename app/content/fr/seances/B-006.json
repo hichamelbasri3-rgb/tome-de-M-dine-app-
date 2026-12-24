@@ -94,7 +94,8 @@
       "ar": "وَسِخٌ",
       "fr": "sale",
       "cat": "adjectif",
-      "racine": "و س خ"
+      "racine": "و س خ",
+      "carte": false
     },
     {
       "ar": "كَبِيرٌ",
@@ -114,13 +115,15 @@
       "ar": "مَفْتُوحٌ",
       "fr": "ouvert",
       "cat": "adjectif",
-      "racine": "ف ت ح"
+      "racine": "ف ت ح",
+      "carte": false
     },
     {
       "ar": "مَكْسُورٌ",
       "fr": "cassé",
       "cat": "adjectif",
-      "racine": "ك س ر"
+      "racine": "ك س ر",
+      "carte": false
     },
     {
       "ar": "جَالِسٌ",
@@ -135,7 +138,8 @@
       "releve": "واقِفٌ",
       "fr": "debout",
       "cat": "adjectif",
-      "racine": "و ق ف"
+      "racine": "و ق ف",
+      "carte": false
     },
     {
       "ar": "حَارٌّ",

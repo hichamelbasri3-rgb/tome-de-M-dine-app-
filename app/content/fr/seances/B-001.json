@@ -83,7 +83,8 @@
       "img": "🏠",
       "fr": "une maison",
       "pluriel": "بُيُوتٌ",
-      "racine": "ب ي ت"
+      "racine": "ب ي ت",
+      "carte": false
     },
     {
       "ar": "مَسْجِدٌ",
@@ -98,7 +99,8 @@
       "fr": "une porte",
       "releve": "بابٌ",
       "pluriel": "أَبْوَابٌ",
-      "racine": "ب و ب"
+      "racine": "ب و ب",
+      "carte": false
     },
     {
       "ar": "كِتَابٌ",
@@ -127,7 +129,8 @@
       "ar": "مَكْتَبٌ",
       "fr": "un bureau (le meuble, et aussi la pièce)",
       "pluriel": "مَكَاتِبُ",
-      "racine": "ك ت ب"
+      "racine": "ك ت ب",
+      "carte": false
     },
     {
       "ar": "سَرِيرٌ",
@@ -148,7 +151,8 @@
       "img": "👕",
       "fr": "une chemise",
       "pluriel": "قُمْصَانٌ",
-      "racine": "ق م ص"
+      "racine": "ق م ص",
+      "carte": false
     }
   ],
   "contenu": [

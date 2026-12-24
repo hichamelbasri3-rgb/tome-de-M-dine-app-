@@ -15,12 +15,14 @@
     {
       "ar": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
       "releve": "السَّلامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكاتُهُ",
-      "fr": "que la paix soit sur vous, ainsi que la miséricorde d'Allah et Ses bénédictions (salutation)"
+      "fr": "que la paix soit sur vous, ainsi que la miséricorde d'Allah et Ses bénédictions (salutation)",
+      "carte": false
     },
     {
       "ar": "وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
       "releve": "وَعَلَيْكُمُ السَّلامُ وَرَحْمَةُ اللهِ وَبَرَكاتُهُ",
-      "fr": "et sur vous la paix, la miséricorde d'Allah et Ses bénédictions (réponse)"
+      "fr": "et sur vous la paix, la miséricorde d'Allah et Ses bénédictions (réponse)",
+      "carte": false
     },
     {
       "ar": "أَنَا",
@@ -61,13 +63,14 @@
     {
       "ar": "مَرْحَبًا بِكَ",
       "fr": "bienvenue à toi",
-      "carte": true
+      "carte": false
     },
     {
       "ar": "كُلِّيَّةٌ",
       "fr": "une faculté",
       "pluriel": "كُلِّيَّاتٌ",
-      "racine": "ك ل ل"
+      "racine": "ك ل ل",
+      "carte": false
     },
     {
       "ar": "يَدْرُسُ",

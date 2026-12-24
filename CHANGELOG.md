@@ -8,8 +8,10 @@ Du plus récent au plus ancien. Détails et preuves dans `docs/`.
 - P-11 : export TSV des mots en carte pour Anki ou un tableur (en-têtes Anki, aucune donnée personnelle).
 - P-06 : « S'entraîner sur les lettres » (`#/lettres`) : son → lettre, lettre → nom, nom → forme selon la position, syllabe lue puis vérifiée à l'écoute ; tirage pondéré par les erreurs du jour et anciennes ; première réponse comptée.
 - P-09 : « Juste (forme admise) » pour une variante de réponse libre ; autres ordres admis pour « Remettre dans l'ordre » (`variantes`, contrôlées au build) ; normalisation et provenance documentées (`fiche` + `releve`, déjà exigés).
-- P-08 : le build signale la charge des séances B (5 séances à 12 mots évalués, cible 8), sans bloquer ni couper.
-- Non faits : P-01, P-04, P-07, P-12 (audio ou précache, exclus) ; P-03 (lié à l'intercalage, décision du propriétaire) ; P-10 déjà fait en MAD-014 ; P-14, P-15 (différés par le document).
+- P-08 (décision du propriétaire) : 8 mots nouveaux en carte au plus par séance B ; 20 mots (4 par séance B-001, B-002, B-004, B-005, B-006) restent dans la séance en découverte (`"carte": false`, choix par `work/mad015_charge_b.py`) ; contrôle bloquant au build.
+- P-03 / lot 4.3 (règle choisie, accord du propriétaire) : « S'entraîner » mêle jusqu'à 1 item sur 5 venant des séances du même module déjà faites (`entrelacer`), jamais en premier, hors de la tentative de la séance ; le parcours approfondi ne les redonne pas.
+- Licence du contenu : aucune pour l'instant (propriétaire).
+- Non faits : P-01, P-04, P-07, P-12 (audio ou précache, exclus) ; rappel d'ouverture et ancien item au quiz (P-03, non faits) ; P-10 déjà fait en MAD-014 ; P-14, P-15 (différés par le document).
 
 ## 24 décembre 2026 : MAD-014, missions de correction sauf audio (branche `muse`, non fusionnée, rien publié)
 - Lot 1 : séance inconnue d'une sauvegarde gardée sans être comptée ; cas recette MUSE (réglages corrompus, import après EPR-A, tout effacer, ة/ى « à venir », séance sans fichier, deux onglets).

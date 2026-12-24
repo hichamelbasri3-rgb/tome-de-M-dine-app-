@@ -1,6 +1,6 @@
 # active-memory handoff: MADINA — Mon arabe de Médine
 
-**Handoff #8** · 2026-12-24 · Lineage: #1 (2026-12-06) appli construite ; #2-#3 (2026-12-14) MAD-009, MAD-010, MAD-011 ; #4 (2026-12-14) MAD-011 livré ; #5 (2026-12-18) MAD-012 et MAD-013 ; #6 (2026-12-18) ergonomie MAD-013 ; #7 (2026-12-24) MAD-014 sur la branche `muse` (missions de correction sauf audio), À AUDITER, non fusionné ; #8 (2026-12-24) MAD-015 sur `muse` (propositions du « Document unique » sauf audio), À AUDITER.
+**Handoff #9** · 2026-12-24 · Lineage: #1 (2026-12-06) appli construite ; #2-#3 (2026-12-14) MAD-009, MAD-010, MAD-011 ; #4 (2026-12-14) MAD-011 livré ; #5 (2026-12-18) MAD-012 et MAD-013 ; #6 (2026-12-18) ergonomie MAD-013 ; #7 (2026-12-24) MAD-014 sur la branche `muse` (missions de correction sauf audio), À AUDITER, non fusionné ; #8 (2026-12-24) MAD-015 sur `muse` (propositions du « Document unique » sauf audio), À AUDITER ; #9 (2026-12-24) décisions du propriétaire appliquées : charge B à 8 cartes, aucune licence, intercalage P-03.
 
 ## 0. Instructions for Claude (read first)
 
@@ -96,7 +96,7 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 | Voix F (VoxCPM2, présentatrice) pour chaque lettre et chaque mot ; plus aucun son de phrase ; fiches de lettres à 7 positions puis tanwīn et chadda ; débit posé, jamais d'étirement | propriétaire, 17 décembre 2026 (`DECISIONS.md`, MAD-013) |
 | Branche `muse` pour MAD-014 : aucune fusion dans `main`, aucune publication, aucun push forcé sans accord explicite du propriétaire | document « Missions de correction » du 24 décembre 2026 |
 | MAD-014 : appliquer tout le document sauf l'audio (lot 2, 1.4, 1.5, 4.2, doublon طُلّاب) ; direction artistique 1 « Manuscrit contemporain » et révisions (a)+(b) appliquées | propriétaire, 24 décembre 2026 : « Applique ce que muse a dit sauf pour les audio » |
-| MAD-015 : appliquer les propositions du « Document unique » hors audio et hors décisions réservées (P-02, P-05, P-06, P-08 en contrôle, P-09, P-11, P-13) | document reçu le 24 décembre 2026, règle « sauf audio » maintenue |
+| MAD-015 : appliquer les propositions du « Document unique » hors audio et hors décisions réservées (P-02, P-03, P-05, P-06, P-08, P-09, P-11, P-13) | document reçu le 24 décembre 2026, règle « sauf audio » maintenue |
 | Les autres décisions (charte, plan de 300 séances, révision à 4 boutons, paliers de voyelles…) | `DECISIONS.md`, inchangées |
 
 ## 7. Changed / rejected
@@ -116,7 +116,7 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 | Élément | Valeur |
 |---|---|
 | Séances | 26 : A-001 à A-015, B-001 à B-006, R-001 à R-005 |
-| `VERSION` du service worker | `main` : `mam-2026-12-18-mad013-2` ; `muse` : `mam-2026-12-24-mad015-2` |
+| `VERSION` du service worker | `main` : `mam-2026-12-18-mad013-2` ; `muse` : `mam-2026-12-24-mad015-3` |
 | MAD-015 (`muse`) | reprise `docs/audits/MAD-015_reprise.md` ; tests `app/mad015.test.mjs`, cas recette `MAD015` |
 | Commits MAD-014 (`muse`) | `404368c` patch, `9e8987f` lot 1, `754c1cd` lot 3, `d23ac61` lot 4, `0bf659c` lot 5, puis lot 6 ; reprise `docs/audits/MAD-014_reprise.md` |
 | Chiffres d'état | générés par `python3 -I scripts/chiffres.py` (bloc de STATUS.md) : 21 séances + 5 R sur 300 ; 822 fichiers pour 824 cibles ; 157 douteux ; 0 validé |
@@ -143,7 +143,7 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 ## 10. Work state
 | Item | Status | Version / location | Notes |
 |---|---|---|---|
-| MAD-015 | À AUDITER | branche `muse` | protection, journal, mémoire, export Anki, entraînement des lettres, variantes, charge B signalée |
+| MAD-015 | À AUDITER | branche `muse` | protection, journal, mémoire, export Anki, entraînement des lettres, variantes, charge B à 8 cartes (bloquant), intercalage dans « S'entraîner » |
 | MAD-014 | À AUDITER | branche `muse` | missions de correction sauf audio ; rouges attendus nommés : build (2 lignes ة/ى), cas MAD011, e2e « sons indisponibles [ى, ة] » |
 | MAD-013 | À AUDITER | `main` | fiches à 7 positions, navigation simplifiée ; synthèse arrêtée : le propriétaire enregistre les 822 sons (`docs/audits/MAD-013_a_enregistrer.html`) ; ergonomie revue (accueil, fiches, « à venir ») ; cache `mam-2026-12-18-mad013-ux` |
 | MAD-012 | À AUDITER | `main` | étude des voix ; F choisie le 17 décembre 2026 |
@@ -163,7 +163,7 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 4. Ne lancer aucune nouvelle séance (dont B-007), ni MAD-008, ni MAD-005 avant les validations ; aucune publication ni mise à jour de la page privée sans accord.
 
 ## 12. Open questions ⚠️
-- MAD-015 (propriétaire) : couper les séances B à 8 mots évalués (5 séances à 12) ; licence du contenu ; intercalage et rappel d'ouverture (P-03).
+- MAD-015 : décidé le 24 déc. (charge B à 8 cartes, aucune licence, intercalage : règle choisie par Claude Code). Reste au propriétaire, après essai de la page `muse` : émojis, cap, fusion dans `main`. Ajouts arabes (B-005 féminin, tanwīn) : relecture arabophone avant toute fusion.
 - MAD-014 (propriétaire) : émojis du contenu (≈ 250) ; intercalage (règle 1/5 ou règle réécrite) ; cap (usage perso ou publication, lot 7) ; lot 8 (rythme) ; direction artistique à confirmer sur vrai téléphone ; fusion de `muse`. Relecture arabophone avant fusion : formes au féminin de B-005, tanwīn des formules (A-004).
 - 10 paires brève/longue de lettres et 89 sons douteux : jugement à l'oreille (MAD-004) ; si une faute est confirmée, enregistrement humain (`sons.py importer`) plutôt que nouvelles seeds.
 - Page d'essai privée : mise à jour le 18 décembre 2026 (version `1797636224-e25b`) ; prochaine mise à jour seulement sur autorisation.

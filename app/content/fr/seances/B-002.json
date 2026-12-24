@@ -40,28 +40,32 @@
       "img": "👦",
       "fr": "un garçon",
       "pluriel": "أَوْلَادٌ",
-      "racine": "و ل د"
+      "racine": "و ل د",
+      "carte": false
     },
     {
       "ar": "طَالِبٌ",
       "img": "🧑‍🎓",
       "fr": "un étudiant",
       "releve": "طالِبٌ",
-      "racine": "ط ل ب"
+      "racine": "ط ل ب",
+      "carte": false
     },
     {
       "ar": "مُدَرِّسٌ",
       "img": "🧑‍🏫",
       "fr": "un enseignant",
       "pluriel": "مُدَرِّسُونَ",
-      "racine": "د ر س"
+      "racine": "د ر س",
+      "carte": false
     },
     {
       "ar": "طَبِيبٌ",
       "img": "🧑‍⚕️",
       "fr": "un médecin",
       "pluriel": "أَطِبَّاءُ",
-      "racine": "ط ب ب"
+      "racine": "ط ب ب",
+      "carte": false
     },
     {
       "ar": "كَلْبٌ",

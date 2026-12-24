@@ -78,3 +78,17 @@ test('P-09 : variantes admises nommées (réponse libre, ordre des mots)', () =>
   assert.equal(L.jugerOrdre(o, ['كَبِيرٌ', 'هَذَا', 'بَيْتٌ']).juste, false);
   assert.equal(L.jugerOrdre({ mots: ['a', 'b'] }, ['b', 'a']).juste, false);
 });
+
+test('P-03 : entrelacer met au moins 15 % d’items anciens, répartis, jamais en premier', () => {
+  const nouveaux = Array.from({ length: 14 }, (_, i) => ({ id: `n${i}` }));
+  const anciens = Array.from({ length: 6 }, (_, i) => ({ id: `a${i}`, ancien: true }));
+  const r = L.entrelacer(nouveaux, anciens);
+  const pos = r.map((x, i) => (x.ancien ? i : -1)).filter((i) => i >= 0);
+  assert.equal(pos.length, 4);
+  assert.ok(pos.length / r.length >= 0.15 && pos[0] > 0);
+  assert.ok(pos.every((p, i) => !i || p - pos[i - 1] > 1)); // jamais deux anciens à la suite
+  assert.deepEqual(r.filter((x) => !x.ancien), nouveaux); // ordre de la séance gardé
+  const dejaMeles = [...nouveaux.slice(0, 8), { id: 'x', ancien: true }, { id: 'y', ancien: true }];
+  assert.equal(L.entrelacer(dejaMeles, anciens).length, dejaMeles.length); // la séance en a déjà assez
+  assert.equal(L.entrelacer(nouveaux, []), nouveaux); // première séance du module : rien à mêler
+});

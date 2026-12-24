@@ -15,6 +15,12 @@ Journal détaillé des écarts V4 (J1 à J25) : `docs/v4/journal_decisions.md`. 
 
 ## Validé
 
+### 24 décembre 2026 — MAD-015 (branche `muse`, propriétaire)
+- Charge B (P-08) : « fais le mieux selon toi ». Retenu : 8 mots nouveaux en carte au plus par séance B ; les 4 autres restent dans la séance, en découverte (`"carte": false`) ; contrôle bloquant au build.
+- Licence du contenu : « aucune pour l'instant ».
+- Intercalage (P-03, lot 4.3) : « la meilleure règle, choisis-la ». Retenu : l'appli mêle à « S'entraîner » des exercices des séances du même module déjà faites, jusqu'à 1 item sur 5, jamais pour la validation de la séance ; rappel d'ouverture et ancien item au quiz non faits.
+- Émojis, plafond, fusion de `muse` dans `main` : à décider après essai de la page `muse`.
+
 ### 14 décembre 2026 — MAD-011 : audio intégré
 - Décision du propriétaire : toutes les lettres (nom ou syllabe), tous les mots et les autres éléments pédagogiques destinés à l'écoute doivent avoir un petit bouton haut-parleur adjacent et lire un fichier audio préparé à l'avance par Claude. Une seule voix masculine, neutre, claire, en arabe standard ; même voix sur tous les appareils, sans synthèse vocale du téléphone, même en secours. Hors ligne après installation. Le parcours sans micro ni parole (MAD-010) reste la règle.
 - Priorité absolue aux lettres et au vocabulaire des premières séances, puis couverture de toutes les 26 séances déjà construites et écrans communs écoutables. Pas de nouvelle séance avant audit de l'audio. Les MP3 peuvent être produits avec le moteur local déjà autorisé ; le timbre doit être vérifié et les prononciations restent provisoires jusqu'à validation humaine (MAD-004). Aucune autorisation de dépense, service externe, publication ou mise à jour de la page d'essai n'est donnée ici.

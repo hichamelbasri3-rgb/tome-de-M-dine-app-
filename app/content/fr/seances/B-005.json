@@ -46,7 +46,8 @@
     {
       "ar": "بَلَدٌ",
       "fr": "un pays",
-      "racine": "ب ل د"
+      "racine": "ب ل د",
+      "carte": false
     },
     {
       "ar": "بِلَادٌ",
@@ -67,19 +68,20 @@
       "ar": "لُغَةٌ",
       "fr": "une langue",
       "pluriel": "لُغَاتٌ",
-      "racine": "ل غ و"
+      "racine": "ل غ و",
+      "carte": false
     },
     {
       "ar": "صَعْبٌ",
       "fr": "difficile",
       "racine": "ص ع ب",
-      "carte": true
+      "carte": false
     },
     {
       "ar": "سَهْلٌ",
       "fr": "facile",
       "racine": "س ه ل",
-      "carte": true
+      "carte": false
     }
   ],
   "contenu": [

@@ -62,7 +62,7 @@ ALPHABET = set("ابتثجحخدذرزسشصضطظعغفقكلمنهويءىة")
 # Album (demande du 6 décembre 2026) : une fiche par séance, en fin de leçon = un dessin sans être vivant (app/dessins.js),
 # un texte très court avec les mots et règles de la séance, sa traduction, la règle en une phrase.
 DESSINS = set(re.findall(r"^  '?([a-z0-9-]+)'?: ", open(os.path.join(RACINE, "app", "dessins.js"), encoding="utf-8").read(), re.M))
-CHARGE_B_MAX = 8  # P-08 (MAD-015) : mots nouveaux évalués par séance B, au plus (signalé, non bloquant)
+CHARGE_B_MAX = 8  # P-08 (MAD-015) : mots nouveaux en carte par séance B, au plus (bloquant ; le surplus : "carte": false)
 BLOCS = ("texte", "titre", "exemple", "formes", "verif", "decomposition", "carte", "pratique", "contraste")  # contraste : paires de sons à comparer (MAD-009)  # pratique : pratique du dialogue qui précède (G2)  # verif : vérification ; carte : carte mentale
 TYPES = ("ecriture", "grammaire", "lecture", "expression", "revision")
 # Totaux du programme « langue seule » (docs/programme_54_semaines.md), plus le module F « Vers le B2 » (6 décembre 2026)
@@ -888,14 +888,15 @@ def main():
     import sons  # noqa: E402
     problemes += ["sons : " + x for x in sons.couverture()]
     print("seances:", len(seances), "| mots:", len(mots), "| essentiels:", sum(m["essentiel"] for m in mots.values()))
-    # P-08 (MAD-015) : charge des séances B, mesurée et signalée sans bloquer (cible : 8 mots nouveaux évalués au plus ;
-    # couper ou passer le surplus en découverte non évaluée est une décision de contenu du propriétaire).
+    # P-08 (MAD-015) : 8 mots nouveaux en carte au plus par séance B (décision du propriétaire, 24 décembre 2026) ;
+    # les autres mots de la séance restent affichés, en découverte ("carte": false, choix : work/mad015_charge_b.py).
     charge = {}
     for m in mots.values():
         if m.get("essentiel") and str(m.get("seance", "")).startswith("B-"):
             charge[m["seance"]] = charge.get(m["seance"], 0) + 1
     trop = ["%s : %d" % (k, n) for k, n in sorted(charge.items()) if n > CHARGE_B_MAX]
-    print("charge B (mots nouveaux évalués, cible <= %d) :" % CHARGE_B_MAX, ", ".join(trop) if trop else "conforme")
+    print("charge B (mots nouveaux en carte, <= %d) :" % CHARGE_B_MAX, ", ".join(trop) if trop else "conforme")
+    problemes += ["charge B : %s mots nouveaux en carte (au plus %d)" % (x, CHARGE_B_MAX) for x in trop]
     problemes = list(dict.fromkeys(problemes))  # sans doublons, dans l'ordre
     print("problemes:", "\n  " + "\n  ".join(problemes) if problemes else "aucun")
     if problemes:

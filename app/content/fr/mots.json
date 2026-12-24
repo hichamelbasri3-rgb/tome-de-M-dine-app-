@@ -308,7 +308,7 @@
    "fr": "une maison",
    "cat": "nom",
    "img": "🏠",
-   "essentiel": true,
+   "essentiel": false,
    "seance": "B-001",
    "pluriel": "بُيُوتٌ",
    "racine": "ب ي ت"
@@ -328,7 +328,7 @@
    "fr": "une porte",
    "cat": "nom",
    "img": "🚪",
-   "essentiel": true,
+   "essentiel": false,
    "seance": "B-001",
    "pluriel": "أَبْوَابٌ",
    "racine": "ب و ب"
@@ -367,7 +367,7 @@
    "ar": "مَكْتَبٌ",
    "fr": "un bureau (le meuble, et aussi la pièce)",
    "cat": "nom",
-   "essentiel": true,
+   "essentiel": false,
    "seance": "B-001",
    "pluriel": "مَكَاتِبُ",
    "racine": "ك ت ب"
@@ -397,7 +397,7 @@
    "fr": "une chemise",
    "cat": "nom",
    "img": "👕",
-   "essentiel": true,
+   "essentiel": false,
    "seance": "B-001",
    "pluriel": "قُمْصَانٌ",
    "racine": "ق م ص"
@@ -439,7 +439,7 @@
    "fr": "un garçon",
    "cat": "nom",
    "img": "👦",
-   "essentiel": true,
+   "essentiel": false,
    "seance": "B-002",
    "pluriel": "أَوْلَادٌ",
    "racine": "و ل د"
@@ -449,7 +449,7 @@
    "fr": "un étudiant",
    "cat": "nom",
    "img": "🧑‍🎓",
-   "essentiel": true,
+   "essentiel": false,
    "seance": "B-002",
    "racine": "ط ل ب",
    "pluriel": "طُلَّابٌ"
@@ -459,7 +459,7 @@
    "fr": "un enseignant",
    "cat": "nom",
    "img": "🧑‍🏫",
-   "essentiel": true,
+   "essentiel": false,
    "seance": "B-002",
    "pluriel": "مُدَرِّسُونَ",
    "racine": "د ر س"
@@ -469,7 +469,7 @@
    "fr": "un médecin",
    "cat": "nom",
    "img": "🧑‍⚕️",
-   "essentiel": true,
+   "essentiel": false,
    "seance": "B-002",
    "pluriel": "أَطِبَّاءُ",
    "racine": "ط ب ب"
@@ -558,14 +558,14 @@
    "ar": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
    "fr": "que la paix soit sur vous, ainsi que la miséricorde d'Allah et Ses bénédictions (salutation)",
    "cat": "expression",
-   "essentiel": true,
+   "essentiel": false,
    "seance": "B-004"
   },
   {
    "ar": "وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
    "fr": "et sur vous la paix, la miséricorde d'Allah et Ses bénédictions (réponse)",
    "cat": "expression",
-   "essentiel": true,
+   "essentiel": false,
    "seance": "B-004"
   },
   {
@@ -623,14 +623,14 @@
    "ar": "مَرْحَبًا بِكَ",
    "fr": "bienvenue à toi",
    "cat": "expression",
-   "essentiel": true,
+   "essentiel": false,
    "seance": "B-004"
   },
   {
    "ar": "كُلِّيَّةٌ",
    "fr": "une faculté",
    "cat": "nom",
-   "essentiel": true,
+   "essentiel": false,
    "seance": "B-004",
    "pluriel": "كُلِّيَّاتٌ",
    "racine": "ك ل ل"
@@ -693,7 +693,7 @@
    "ar": "بَلَدٌ",
    "fr": "un pays",
    "cat": "nom",
-   "essentiel": true,
+   "essentiel": false,
    "seance": "B-005",
    "racine": "ب ل د",
    "pluriel": "بِلَادٌ"
@@ -716,7 +716,7 @@
    "ar": "لُغَةٌ",
    "fr": "une langue",
    "cat": "nom",
-   "essentiel": true,
+   "essentiel": false,
    "seance": "B-005",
    "pluriel": "لُغَاتٌ",
    "racine": "ل غ و"
@@ -725,7 +725,7 @@
    "ar": "صَعْبٌ",
    "fr": "difficile",
    "cat": "adjectif",
-   "essentiel": true,
+   "essentiel": false,
    "seance": "B-005",
    "racine": "ص ع ب"
   },
@@ -733,7 +733,7 @@
    "ar": "سَهْلٌ",
    "fr": "facile",
    "cat": "adjectif",
-   "essentiel": true,
+   "essentiel": false,
    "seance": "B-005",
    "racine": "س ه ل"
   },
@@ -766,7 +766,7 @@
    "ar": "وَسِخٌ",
    "fr": "sale",
    "cat": "adjectif",
-   "essentiel": true,
+   "essentiel": false,
    "seance": "B-006",
    "racine": "و س خ"
   },
@@ -792,7 +792,7 @@
    "ar": "مَفْتُوحٌ",
    "fr": "ouvert",
    "cat": "adjectif",
-   "essentiel": true,
+   "essentiel": false,
    "seance": "B-006",
    "racine": "ف ت ح"
   },
@@ -800,7 +800,7 @@
    "ar": "مَكْسُورٌ",
    "fr": "cassé",
    "cat": "adjectif",
-   "essentiel": true,
+   "essentiel": false,
    "seance": "B-006",
    "racine": "ك س ر"
   },
@@ -817,7 +817,7 @@
    "ar": "وَاقِفٌ",
    "fr": "debout",
    "cat": "adjectif",
-   "essentiel": true,
+   "essentiel": false,
    "seance": "B-006",
    "racine": "و ق ف"
   },
@@ -1053,8 +1053,7 @@
    "seance": "B-001",
    "mots": [
     "مَا",
-    "هَٰذَا",
-    "قَمِيصٌ"
+    "هَٰذَا"
    ]
   },
   {
@@ -1107,8 +1106,7 @@
    "fr": "C'est un bureau.",
    "seance": "B-001",
    "mots": [
-    "هَٰذَا",
-    "مَكْتَبٌ"
+    "هَٰذَا"
    ]
   },
   {
@@ -1116,8 +1114,7 @@
    "fr": "C'est une porte.",
    "seance": "B-001",
    "mots": [
-    "هَٰذَا",
-    "بَابٌ"
+    "هَٰذَا"
    ]
   },
   {
@@ -1163,8 +1160,7 @@
    "seance": "B-002",
    "mots": [
     "مَنْ",
-    "هَٰذَا",
-    "طَبِيبٌ"
+    "هَٰذَا"
    ]
   },
   {
@@ -1183,8 +1179,7 @@
    "seance": "B-002",
    "mots": [
     "هَٰذَا",
-    "رَجُلٌ",
-    "وَلَدٌ"
+    "رَجُلٌ"
    ]
   },
   {
@@ -1202,8 +1197,7 @@
    "seance": "B-002",
    "mots": [
     "هَٰذَا",
-    "رَجُلٌ",
-    "وَلَدٌ"
+    "رَجُلٌ"
    ]
   },
   {
@@ -1212,8 +1206,7 @@
    "seance": "B-002",
    "mots": [
     "مَنْ",
-    "هَٰذَا",
-    "مُدَرِّسٌ"
+    "هَٰذَا"
    ]
   },
   {
@@ -1221,7 +1214,6 @@
    "fr": "Est-ce une maison ? — Non, c'est une mosquée.",
    "seance": "B-002",
    "mots": [
-    "بَيْتٌ",
     "لَا",
     "هَٰذَا",
     "مَسْجِدٌ"
@@ -1270,7 +1262,6 @@
    "fr": "Est-ce une maison, là-bas ? — Non, c'est une mosquée.",
    "seance": "B-003",
    "mots": [
-    "بَيْتٌ",
     "لَا",
     "ذَٰلِكَ",
     "مَسْجِدٌ"
@@ -1330,7 +1321,6 @@
    "fr": "Et sur vous la paix, la miséricorde d'Allah et Ses bénédictions. Es-tu un nouvel étudiant ?",
    "seance": "B-004",
    "mots": [
-    "طَالِبٌ",
     "جَدِيدٌ"
    ]
   },
@@ -1341,7 +1331,6 @@
    "mots": [
     "نَعَمْ",
     "أَنَا",
-    "طَالِبٌ",
     "جَدِيدٌ"
    ]
   },
@@ -1378,7 +1367,6 @@
    "fr": "Muhammad est un nouvel étudiant, de France.",
    "seance": "B-004",
    "mots": [
-    "طَالِبٌ",
     "جَدِيدٌ",
     "مِنْ"
    ]
@@ -1434,7 +1422,6 @@
    "seance": "B-004",
    "mots": [
     "أَنَا",
-    "طَالِبٌ",
     "جَدِيدٌ"
    ]
   },
@@ -1444,7 +1431,6 @@
    "seance": "B-004",
    "mots": [
     "أَنَا",
-    "طَالِبٌ",
     "جَدِيدٌ"
    ]
   },
@@ -1541,8 +1527,7 @@
    "fr": "Je suis étudiant / Je suis étudiante",
    "seance": "B-005",
    "mots": [
-    "أَنَا",
-    "طَالِبٌ"
+    "أَنَا"
    ]
   },
   {
@@ -1554,20 +1539,11 @@
    ]
   },
   {
-   "ar": "هَلِ الدَّرْسُ صَعْبٌ؟",
-   "fr": "Est-ce que la leçon est difficile ?",
-   "seance": "B-005",
-   "mots": [
-    "صَعْبٌ"
-   ]
-  },
-  {
    "ar": "لَا، الدَّرْسُ سَهْلٌ.",
    "fr": "Non, la leçon est facile.",
    "seance": "B-005",
    "mots": [
-    "لَا",
-    "سَهْلٌ"
+    "لَا"
    ]
   },
   {
@@ -1666,14 +1642,6 @@
    ]
   },
   {
-   "ar": "الْبَابُ مَفْتُوحٌ.",
-   "fr": "La porte est ouverte. : une phrase complète.",
-   "seance": "B-006",
-   "mots": [
-    "مَفْتُوحٌ"
-   ]
-  },
-  {
    "ar": "الْبَيْتُ قَدِيمٌ وَالْمَسْجِدُ جَدِيدٌ.",
    "fr": "La maison est ancienne et la mosquée est neuve.",
    "seance": "B-006",
@@ -1696,7 +1664,6 @@
    "fr": "L'imam est debout et l'étudiant est assis.",
    "seance": "B-006",
    "mots": [
-    "وَاقِفٌ",
     "جَالِسٌ"
    ]
   },

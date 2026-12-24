@@ -2411,6 +2411,19 @@ CAS.MAD015 = async () => {
   const bil = await q.locator('[data-bilan-lettres]').getAttribute('data-bilan-lettres'), st = (await lireEtat(q)).lettres;
   if (bil !== '9' || st[premiere]?.dernierKo !== auj) fautes.push(`lettres : bilan ${bil}, ${JSON.stringify(st)}`); else obs.push(`lettres : 10 questions (${[...modes].join(', ')}), 9/10, erreur gardée pour le tirage`);
   await q.context().close();
+  // P-03 : B-001 faite, S'entraîner de B-002 mêle des items de B-001 seulement, hors de la tentative de B-002.
+  const s2 = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'app', 'content', 'fr', 'seances', 'B-002.json'), 'utf8'));
+  const propres = s2.exercices.flatMap((x) => x.items.map((it) => ({ forme: x.forme, ...it })));
+  const r = await ouvrir(neuf({ seances: { 'B-001': { date: auj, pct: 90 } }, enCours: { id: 'B-002', etape: 'entrainer', date: auj, tentative: 'p03' } }), '#/seance/B-002');
+  await r.getByRole('button', { name: /Reprendre/ }).click(); await r.waitForTimeout(300);
+  let mele = null;
+  for (let i = 0; i < 6 && !mele; i++) {
+    mele = await r.locator('[data-mele]').getAttribute('data-mele', { timeout: 300 }).catch(() => null);
+    if (!mele) { await repondre(r, propres[i], true); await r.getByRole('button', { name: /Continuer|Suivant/ }).first().click(); await r.waitForTimeout(150); }
+  }
+  const t2 = (await lireEtat(r)).enCours?.reponses || {};
+  if (mele !== 'B-001' || Object.keys(t2).some((k) => !k.startsWith('B-002.'))) fautes.push(`intercalage : ${mele}, ${Object.keys(t2)}`); else obs.push('intercalage : item de B-001 (déjà faite) mêlé à B-002, hors de sa tentative');
+  await r.context().close();
   verifier(!fautes.length, fautes.join(' ‖ '));
   return obs.join(' ; ');
 };

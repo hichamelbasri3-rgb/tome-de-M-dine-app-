@@ -936,3 +936,15 @@ export function jugerOrdre(item, choisis) {
   if (t === item.mots.join(' ')) return { juste: true, admise: false };
   return { juste: (item.variantes || []).some((v) => v.join(' ') === t), admise: true };
 }
+
+// P-03 / lot 4.3 (MAD-015) : intercalage. Au moins 1 item sur 5 (20 %, contrôle ≥ 15 %) reprend une notion déjà vue.
+// Les items marqués ancien dans la séance comptent ; le complément vient d'anciens (séances déjà faites du même module),
+// répartis à intervalle régulier, jamais en premier (on commence par la nouveauté de la séance).
+export function entrelacer(items, anciens) {
+  const deja = items.filter((x) => x.ancien).length;
+  const n = Math.min(anciens.length, Math.max(0, Math.ceil((items.length - deja) / 4) - deja));
+  if (!n) return items;
+  const out = [...items], pas = (items.length + 1) / (n + 1);
+  for (let k = n; k >= 1; k--) out.splice(Math.round(k * pas), 0, anciens[k - 1]);
+  return out;
+}

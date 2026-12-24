@@ -8,6 +8,16 @@ const seance = (id) => JSON.parse(fs.readFileSync(require('path').join(__dirname
 const erreurs = [];
 const exact = (t) => new RegExp('^' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '$'); // texte exact du bouton
 const index = JSON.parse(fs.readFileSync(require('path').join(__dirname, '..', 'app', 'content', 'fr', 'index.json'), 'utf8'));
+// P-03 : exercices des séances déjà faites mêlés à « S'entraîner » ; on y répond juste, puis on reprend la séance.
+async function passerMeles(p) {
+  for (;;) {
+    const b = p.locator('[data-mele-id]');
+    if (!(await b.count())) return;
+    const [sid, id] = [await b.getAttribute('data-mele'), await b.getAttribute('data-mele-id')];
+    const e = seance(sid).exercices.find((x) => x.items.some((it) => it.id === id));
+    await repondre(p, e.items.find((it) => it.id === id), e.forme);
+  }
+}
 async function repondre(p, item, forme, juste = true) {
   const t = await p.locator('main').innerText(); if (/\bnull\b|undefined|NaN/.test(t)) throw new Error('texte parasite : ' + t.slice(0, 200));
   if (['qcm', 'completer', 'ecoute'].includes(forme)) {
@@ -194,6 +204,7 @@ async function faireSeance(p, id, fauteQuiz = -1) {
   }
   let k = 0;
   for (const e of s.exercices) for (const it of e.items) {
+    await passerMeles(p);
     if (k++ === 0) await p.screenshot({ path: SH + id + '-ex1.png' });
     if (it.ancien) await p.screenshot({ path: SH + id + '-ancien.png' });
     if (e.forme === 'relier') await p.screenshot({ path: SH + id + '-relier.png' });
@@ -202,9 +213,11 @@ async function faireSeance(p, id, fauteQuiz = -1) {
     await repondre(p, it, e.forme);
   }
   if (s.a_toi) for (const a of [s.a_toi, s.a_toi.inedite].filter(Boolean)) { // « À vous de jouer », puis la phrase inédite
+    await passerMeles(p);
     if (a === s.a_toi) await p.screenshot({ path: SH + id + '-a-toi.png', fullPage: true });
     await repondre(p, a, a.forme);
   }
+  await passerMeles(p);
   if (s.retenir) {
     if (s.album?.schema) { // V4 (5I) : schéma à reconstruire avant la synthèse complète
       for (const l of await p.locator('.schema-album select').all()) await l.selectOption(await l.getAttribute('data-attendu'));
@@ -366,7 +379,7 @@ let imageDe = null, page = null, L = null, oralEssaye = false, lectureVue = fals
   await p.mouse.move(box.x + 250, box.y + 120); await p.mouse.down(); await p.mouse.move(box.x + 120, box.y + 200, { steps: 8 }); await p.mouse.up();
   await p.screenshot({ path: SH + 'lettre.png', fullPage: true });
   const t = await p.locator('main').innerText(); if (/\bnull\b|undefined|NaN/.test(t)) throw new Error('texte parasite sur la fiche de lettre');
-  await p.goto(URL + '#/lexique'); await p.fill('input[type=search]', 'chat'); await p.waitForTimeout(100);
+  await p.goto(URL + '#/lexique'); await p.fill('input[type=search]', 'chat'); await p.waitForTimeout(400); // filtre différé de 150 ms (MAD-014)
   console.log('lexique "chat":', (await p.locator('main .bloc').innerText()).replace(/\n/g, ' | '));
   const plus = p.locator('main .bloc button', { hasText: '+ carte' });
   if (await plus.count()) { await plus.first().click(); console.log('après + carte:', (await p.locator('main .bloc').innerText()).replace(/\n/g, ' | ')); }

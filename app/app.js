@@ -1394,7 +1394,7 @@ function suiteItems(items, entete, fin, { tentative = null, reprise = false, ree
   const suivant = () => {
     if (i >= items.length) return fin(resultats);
     const item = items[i];
-    const dejaJugee = tentative && item.id && !item._reessai && tentative.reponses?.[item.id];
+    const dejaJugee = tentative && item.id && !item._reessai && !item._mele && tentative.reponses?.[item.id];
     if (dejaJugee) { // reprise après un rechargement : la réponse déjà donnée reste celle qui compte
       resultats.push({ juste: dejaJugee.juste, statut: dejaJugee.statut, mot: item.mot, type: item._type, seance: item._seance, comp: compDe(item, item._seance || seanceOuverte?.id || ''), libelle: null });
       i++; return suivant();
@@ -1414,7 +1414,7 @@ function suiteItems(items, entete, fin, { tentative = null, reprise = false, ree
     const seul = item._aToi === 2;
     const revoir = regle ? h('p', { class: 'revoir-regle', hidden: seul }, h('button', { type: 'button', class: 'petit', onclick: () => { if (!seul) noterAide('regle'); regle(); } }, icone('regle'), 'Revoir la règle')) : null;
     if (seul && revoir) suivi(new MutationObserver((_, o) => { if (zone.querySelector('.retour, .bloc.accent')) { revoir.hidden = false; o.disconnect(); } })).observe(zone, { childList: true, subtree: true });
-    afficher(entete(i, items.length), item._reessai ? h('div', { class: 'badge-ancien' }, icone('refaire'), item._variante ? 'Nouvel essai : même point, autre question' : 'Nouvel essai') : item.ancien ? h('div', { class: 'badge-ancien' }, icone('refaire'), 'Notion déjà vue') : null,
+    afficher(entete(i, items.length), item._reessai ? h('div', { class: 'badge-ancien' }, icone('refaire'), item._variante ? 'Nouvel essai : même point, autre question' : 'Nouvel essai') : item.ancien ? h('div', { class: 'badge-ancien', 'data-mele': item._mele ? item._seance : null, 'data-mele-id': item._mele ? item.id : null }, icone('refaire'), 'Notion déjà vue') : null,
       h('h2', { class: 'consigne' }, ...mixte(item.consigne)), enonce(item), seul ? null : aidesQuestion(item), revoir, zone);
     itemCourant = item;
     RENDUS[item.forme](item, (juste, statut) => {
@@ -1429,7 +1429,7 @@ function suiteItems(items, entete, fin, { tentative = null, reprise = false, ree
       // Nouvel essai : la variante prévue (autre question sur la même distinction) si la séance en a une, sinon la même question.
       if (reessai && !juste && !statut && !item._reessai) items.splice(Math.min(i + 3, items.length), 0, { ...item, ...item.variante, _reessai: true, _variante: !!item.variante });
       let deja = !!item._reessai;
-      if (tentative && item.id && !item._reessai) {
+      if (tentative && item.id && !item._reessai && !item._mele) { // item mêlé (P-03) : hors de la tentative de cette séance
         const vueAvant = tentative.vus?.includes(item.id) && !tentative.reponses?.[item.id]; // tentative d'une version précédente
         const p = L.premiereReponse(tentative, item.id, { juste, statut });
         if (p.deja) { deja = true; juste = p.juste; statut = p.statut; } else if (vueAvant) deja = true;
@@ -1766,10 +1766,22 @@ async function lancerSeance(id) {
   const aToi = (a, n) => ({ ...a, consigne: a.consigne, indice: undefined, rappel: undefined, _indice: a.indice, _rappel: a.rappel,
     explication: a.correction, corrige: a.correction, _aToi: n, inedite: undefined });
   // 4. S'entraîner : du plus facile (reconnaître) au plus difficile (produire), avec des notions anciennes mêlées
-  const entrainer = () => {
+  // Exercices déjà mêlés à cette séance (P-03) : le parcours approfondi ne les redonne pas.
+  const meles = new Set();
+  // Items des séances données (déjà vues), comptés pour elles comme dans une révision ; jamais pour la validation de celle-ci.
+  const anciensDe = async (avant) => (await Promise.all(avant.map((x) => chargerJson(`content/fr/seances/${x.id}.json`))))
+    .flatMap((x) => x.exercices.flatMap((e) => e.items.filter((it) => !AUTO_EVALUES.includes(e.forme) && !it.audio && !meles.has(it.id))
+      .map((it) => ({ forme: e.forme, consigne: e.consigne, ...it, _type: x.type, _seance: x.id, _central: x.competence || null, _comps: x.competences, _conseils: x.conseils, ancien: true, _mele: true }))));
+  const entrainer = async () => {
     noter('entrainer');
-    const items = [...s.exercices.flatMap((e) => e.items.map((it) => ({ forme: e.forme, consigne: e.consigne, ...it }))),
+    const propres = [...s.exercices.flatMap((e) => e.items.map((it) => ({ forme: e.forme, consigne: e.consigne, ...it }))),
       ...(s.a_toi ? [aToi(s.a_toi, 1), ...(s.a_toi.inedite ? [aToi(s.a_toi.inedite, 2)] : [])] : [])];
+    // P-03 (lot 4.3) : environ 1 item sur 5 vient des séances du même module déjà faites (notions vues : rien d'inédit).
+    const faites = index.seances.filter((x) => x.module === s.module && x.type !== 'revision' && x.n < s.n && etat.seances[x.id]).slice(-4);
+    let anciens = [];
+    try { anciens = faites.length ? melanger(await anciensDe(faites)) : []; } catch { /* hors ligne sans ces séances : pas d'intercalage */ }
+    const items = L.entrelacer(propres, anciens);
+    items.forEach((x) => x._mele && meles.add(x.id));
     suiteItems(items, compteur("S'entraîner"), L.parcoursDe(R()) === 'approfondi' ? approfondir : retenir, { tentative: tentative(), reessai: true, regle: s.contenu?.length ? revoirRegle : null });
   };
   // Parcours approfondi (45 min, G1) : exercices facultatifs pris dans les deux séances précédentes du même module
@@ -1777,11 +1789,9 @@ async function lancerSeance(id) {
   const approfondir = async () => {
     noter('approfondir');
     const avant = index.seances.filter((x) => x.module === s.module && x.type !== 'revision' && x.n < s.n).slice(-2);
-    let sources;
-    try { sources = await Promise.all(avant.map((x) => chargerJson(`content/fr/seances/${x.id}.json`))); }
+    let items;
+    try { items = melanger(await anciensDe(avant)).slice(0, 6); }
     catch { return ecranErreurChargement(() => lancerSeance(s.id), '#/parcours'); }
-    const items = melanger(sources.flatMap((x) => x.exercices.flatMap((e) => e.items.filter((it) => !AUTO_EVALUES.includes(e.forme) && !it.audio)
-      .map((it) => ({ forme: e.forme, consigne: e.consigne, ...it, _type: x.type, _seance: x.id, _central: x.competence || null, _comps: x.competences, _conseils: x.conseils, ancien: true }))))).slice(0, 6);
     if (!items.length) return retenir();
     afficher(etapeHaut("S'entraîner"), h('div', { class: 'carte-pause', 'data-approfondir': '' }, h('div', { class: 'pause-icone' }, icone('refaire')),
       h('h1', {}, 'Pour aller plus loin'), h('p', {}, `Facultatif : ${pluriel(items.length, 'exercice')} des séances précédentes (${avant.map((x) => x.n).join(' et ')}), pour garder en mémoire ce qui est déjà appris. Ils ne changent pas la validation de cette séance.`)),
