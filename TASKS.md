@@ -460,3 +460,17 @@ Propriétaire : enregistrer les 17 parties. Claude Code : découper, nettoyer, i
 - 16 décembre 2026 : le propriétaire trouve F bien ; essai F sur les 29 noms de lettres et 22 mots de l'appli (`docs/audits/MAD-012_voix/essai_F/`, compte rendu section 4 ter) : récitations complètes, 2 lettres reprises (seed 6607), doutes à écouter (ع, ك, ح, خ, ظ, ق).
 - Propriétaire : écouter l'essai F (alphabet et mots) et décider si l'on poursuit avec F. Puis MAD-004 : écoute par un arabophone. La production des 1 474 fichiers attend ces deux validations et un nouvel ordre.
 
+## MAD-014 — Missions de correction du 24 décembre 2026, sauf audio
+- Priorité : P1 · Statut : **À AUDITER** · Responsable actuel : Astra (audit) · Prochain intervenant : propriétaire (décisions), Astra (audit)
+- Dépendances : revérification A (patch `muse`) · Branche : `muse` (aucune fusion sans accord) · Commits : `404368c`, `9e8987f`, `754c1cd`, `d23ac61`, `0bf659c`, lot 6 · Pull Request : aucune
+### Objectif
+Ordre du propriétaire (24 décembre 2026) : « Applique ce que muse a dit sauf pour les audio ».
+### Périmètre
+- Lots 0, 1 (sauf 1.4, 1.5), 3, 4 (sauf 4.2, 4.3), 5 (direction 1), 6 ; recommandations claires appliquées (direction artistique 1, révisions a + b).
+- Exclus : lot 2 et tout l'audio ; lots 7, 8, émojis, intercalage (questions au propriétaire).
+### Critères d'acceptation
+- Contrôles de `ARCHITECTURE.md` verts, sauf les rouges nommés dus aux 2 sons ة/ى absents (build : 2 lignes ; cas MAD011 ; e2e « sons indisponibles [ى, ة] »).
+- Aucune fusion dans `main`, aucune publication, aucun push forcé.
+### État
+Fait et poussé sur `muse`. Détail et reprise : `docs/audits/MAD-014_reprise.md`.
+

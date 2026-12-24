@@ -124,7 +124,7 @@ window.addEventListener('storage', (e) => {
   if (e.key !== CLE || !e.newValue || !etat) return;
   let eux, avant;
   try { eux = completer(JSON.parse(e.newValue)); avant = base ? completer(JSON.parse(base)) : {}; } catch { return; }
-  const auj = L.aujourdhui(), txt = (x) => JSON.stringify(x);
+  const auj = L.aujourdhui(), txt = (x) => JSON.stringify(x), ici0 = txt(etat);
   for (const k of new Set([...Object.keys(eux), ...Object.keys(etat)])) {
     if (txt(etat[k]) === txt(eux[k])) continue;
     if (k === 'revues') etat.revues = L.fusionRevues(etat.revues, eux.revues, auj);
@@ -135,7 +135,13 @@ window.addEventListener('storage', (e) => {
     } else if (txt(etat[k]) === txt(avant[k])) etat[k] = eux[k];
   }
   base = e.newValue;
+  if (txt(etat) !== ici0) rafraichirSiPassif(); // l'écran montré suit la fusion (MAD-014, lot 6)
 });
+// Écrans sans saisie en cours : on peut les redessiner sans rien faire perdre (fusion d'onglets, changement de jour).
+const ECRANS_PASSIFS = ['', 'parcours', 'cartes', 'semaine', 'progres', 'erreurs'];
+function rafraichirSiPassif() {
+  if (ECRANS_PASSIFS.includes(location.hash.split('/')[1] || '') && !document.querySelector('.carte-revision')) router();
+}
 // Rappel d'absence : le service worker (sw.js) ne lit pas la sauvegarde ; on lui laisse le dernier jour d'étude
 // et le réglage dans un petit cache, qu'il consulte quand le téléphone le réveille (Android, application installée).
 let rappelMemo = '';
@@ -369,6 +375,9 @@ function rendreEcoutable() {
   }
 }
 new MutationObserver(rendreEcoutable).observe(vue, { childList: true, subtree: true });
+// Observateurs propres à un écran : déconnectés au changement d'écran (router), jamais laissés sur un écran quitté (MAD-014, lot 6).
+const observateurs = [];
+const suivi = (o) => (observateurs.push(o), o);
 vue.addEventListener('click', (e) => {
   const dec = e.target.closest?.('.decouverte');
   if (dec) return montrerDecouverte(dec); // le mot seul, pas toute la phrase
@@ -728,11 +737,11 @@ async function feuilleEcriture(formes, nom) {
 // (shortcut: révélation du dessin entier, pas l'ordre réel des traits ; à remplacer par des tracés animés trait par trait).
 const TEMPS_TRACE = [['observer', 'Observer'], ['repasser', 'Repasser'], ['copier', 'Copier'], ['memoire', 'De mémoire'], ['dictee', 'Dictée']];
 function zoneTrace(formes, { nom = '', nomAr = '' } = {}) {
-  const T = 600, c = h('canvas', { class: 'trace', width: T, height: T, 'aria-label': 'Zone de tracé : écrivez la lettre avec le doigt' });
+  const T = 600, c = h('canvas', { class: 'trace', width: T, height: T, role: 'img', 'aria-label': 'Zone de tracé : écrivez la lettre avec le doigt ou la souris (pas de saisie au clavier ; la feuille d’écriture à imprimer la remplace)', 'aria-describedby': 'consigne-trace' });
   const ctx = c.getContext('2d');
   let forme = formes[0], temps = 'repasser', dernier = null, anim = null;
   const modele = h('div', { class: 'modele-trace', hidden: true }, ar(forme, 'grand'));
-  const consigne = h('p', { class: 'petit doux', role: 'status' });
+  const consigne = h('p', { class: 'petit doux', role: 'status', id: 'consigne-trace' });
   const comparaison = h('div', { class: 'comparaison-trace', hidden: true });
   const glyphe = (couleur) => { ctx.fillStyle = couleur; ctx.font = '300px "Noto Naskh Arabic", serif'; ctx.textAlign = 'center'; ctx.direction = 'rtl'; ctx.fillText(forme, T / 2, 380); };
   const fond = () => {
@@ -784,7 +793,7 @@ function zoneTrace(formes, { nom = '', nomAr = '' } = {}) {
   const maj = () => { onglets.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.temps === temps))); boutonComparer.hidden = !['copier', 'memoire', 'dictee'].includes(temps); ecoute.hidden = temps !== 'dictee' || !sonDispo(nomAr); preparer(); };
   const boutonComparer = h('button', { type: 'button', class: 'principal', onclick: comparer }, 'Comparer avec le modèle');
   const ecoute = h('button', { type: 'button', onclick: (e) => parler(nomAr, e.currentTarget) }, icone('son'), 'Réécouter');
-  const choix = formes.map((x, i) => h('button', { class: i ? '' : 'choisi', onclick: (e) => { forme = x; choix.forEach((b) => b.classList.remove('choisi')); e.currentTarget.classList.add('choisi'); preparer(); } },
+  const choix = formes.map((x, i) => h('button', { class: i ? '' : 'choisi', 'aria-pressed': String(!i), onclick: (e) => { forme = x; choix.forEach((b) => { b.classList.remove('choisi'); b.setAttribute('aria-pressed', 'false'); }); e.currentTarget.classList.add('choisi'); e.currentTarget.setAttribute('aria-pressed', 'true'); preparer(); } },
     ar(x, 'petit'), h('span', { class: 'petit' }, ` ${POSITIONS[i]}`)));
   const zone = h('div', { class: 'zone-trace' },
     h('div', { class: 'temps-trace', role: 'group', 'aria-label': 'Étapes du tracé' }, onglets), consigne,
@@ -830,7 +839,7 @@ function blocCarte(b) {
       return `<path class="c${i % 6}" d="M${n(x - o.left)} ${n(y1)}C${n(x - o.left)} ${n(my)} ${n(x2 - o.left)} ${n(my)} ${n(x2 - o.left)} ${n(y2)}"/>`;
     }).join('');
   };
-  new ResizeObserver(dessiner).observe(carte);
+  suivi(new ResizeObserver(dessiner)).observe(carte);
   return h('div', { class: 'bloc bloc-carte' }, h('div', { class: 'surtitre' }, 'Synthèse'), carte);
 }
 
@@ -1389,15 +1398,15 @@ function suiteItems(items, entete, fin, { tentative = null, reprise = false, ree
     // du corrigé ne la change plus (contre-audit MAD-009, A). Réponse donnée avant la fin : dite hors score tout de suite.
     // Raison d'une écoute non jugeable, ou null si la lecture de cette question est allée au bout avant la réponse.
     const horsEcoute = () => (!sonDispo(item.audio) ? 'absent' : item._voixEchouee ? 'panne' : !item._lu ? 'interrompue' : null);
-    if (item.audio) new MutationObserver((_, o) => { const r = zone.querySelector('.retour, .bloc.accent'); if (!r) return; o.disconnect();
+    if (item.audio) suivi(new MutationObserver((_, o) => { const r = zone.querySelector('.retour, .bloc.accent'); if (!r) return; o.disconnect();
       item._hors = horsEcoute();
-      if (!item._lu && !zone.querySelector('[data-ecoute="a-verifier"], [data-ecoute-hors]')) r.after(h('p', { class: 'doux petit', 'data-ecoute-hors': '' }, h('span', { class: 'mention' }, 'Écoute à reprendre'), ' Le son n’a pas été entendu jusqu’au bout : cette réponse ne compte ni comme réussite ni comme erreur. L’écoute vous sera proposée de nouveau.')); }).observe(zone, { childList: true, subtree: true });
+      if (!item._lu && !zone.querySelector('[data-ecoute="a-verifier"], [data-ecoute-hors]')) r.after(h('p', { class: 'doux petit', 'data-ecoute-hors': '' }, h('span', { class: 'mention' }, 'Écoute à reprendre'), ' Le son n’a pas été entendu jusqu’au bout : cette réponse ne compte ni comme réussite ni comme erreur. L’écoute vous sera proposée de nouveau.')); })).observe(zone, { childList: true, subtree: true });
     aideConsultee = false;
     // Phrase inédite (« À vous de jouer », t2) : essai seul, sans aide ; la règle revient après la première réponse,
     // sans changer son résultat (F2).
     const seul = item._aToi === 2;
     const revoir = regle ? h('p', { class: 'revoir-regle', hidden: seul }, h('button', { type: 'button', class: 'petit', onclick: () => { if (!seul) noterAide('regle'); regle(); } }, icone('regle'), 'Revoir la règle')) : null;
-    if (seul && revoir) new MutationObserver((_, o) => { if (zone.querySelector('.retour, .bloc.accent')) { revoir.hidden = false; o.disconnect(); } }).observe(zone, { childList: true, subtree: true });
+    if (seul && revoir) suivi(new MutationObserver((_, o) => { if (zone.querySelector('.retour, .bloc.accent')) { revoir.hidden = false; o.disconnect(); } })).observe(zone, { childList: true, subtree: true });
     afficher(entete(i, items.length), item._reessai ? h('div', { class: 'badge-ancien' }, icone('refaire'), item._variante ? 'Nouvel essai : même point, autre question' : 'Nouvel essai') : item.ancien ? h('div', { class: 'badge-ancien' }, icone('refaire'), 'Notion déjà vue') : null,
       h('h2', { class: 'consigne' }, ...mixte(item.consigne)), enonce(item), seul ? null : aidesQuestion(item), revoir, zone);
     itemCourant = item;
@@ -2307,7 +2316,7 @@ function ecranGrammaire(param) {
   const cellule = (c, i) => (estArabe(c.replace('✎', '')) ? h('td', { class: 'ar-cell' }, ar(c.replace(' ✎', '')), c.includes('✎') ? h('span', { class: 'de-moi', title: 'Forme régulière non imprimée dans les livres' }, '✎') : null) : h('td', { class: i ? '' : 'entete-ligne' }, ...mixte(c)));
   afficher(h('a', { href: '#/grammaire', class: 'lien-retour' }, icone('retour'), 'Tous les tableaux'), h('div', { class: 'surtitre' }, 'Tableau de grammaire'), h('h1', {}, ...mixte(t.titre)),
     t.note ? h('p', {}, ...mixte(t.note)) : null,
-    h('div', { class: 'tableau-defile' }, h('table', { class: 'tableau-gram' }, h('thead', {}, h('tr', {}, t.colonnes.map((c) => h('th', {}, c)))),
+    h('div', { class: 'tableau-defile', tabindex: '0', role: 'region', 'aria-label': `Tableau : ${t.titre} (défilement horizontal possible)` }, h('table', { class: 'tableau-gram' }, h('thead', {}, h('tr', {}, t.colonnes.map((c) => h('th', { scope: 'col' }, c)))),
       h('tbody', {}, t.lignes.map((l) => h('tr', {}, l.map(cellule)))))));
 }
 
@@ -2972,6 +2981,7 @@ const ESPACES = { '': '', semaine: '', alphabet: 'alphabet', parcours: 'parcours
 function router() {
   const [, page, param] = location.hash.split('/');
   lecteur.arreter(); // changer d'écran coupe la lecture en cours
+  observateurs.splice(0).forEach((o) => o.disconnect());
   decouv = null; // remis par la séance ou la fiche d'album qui s'ouvre
   // Cinq espaces ; les anciennes adresses restent valables et allument l'espace qui les contient.
   const onglet = ESPACES[page] ?? '';
@@ -3034,8 +3044,7 @@ async function demarrer() {
     const j = L.aujourdhui();
     if (j === jourAffiche) return;
     jourAffiche = j;
-    const page = location.hash.split('/')[1] || '';
-    if (['', 'cartes', 'semaine', 'progres', 'erreurs'].includes(page) && !document.querySelector('.carte-revision')) router();
+    rafraichirSiPassif();
   };
   setInterval(nouveauJour, 30000);
   document.addEventListener('visibilitychange', () => { if (!document.hidden) nouveauJour(); });

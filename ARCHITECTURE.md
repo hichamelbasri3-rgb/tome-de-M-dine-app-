@@ -74,7 +74,7 @@
 | Unitaires | `node --test app/*.test.mjs` | 0 échec |
 | Serveur local | `(cd app && python3 -m http.server 8765)` | pour les essais suivants |
 | Recette | `node tests/recette.js` (T01-T20) ; `node tests/recette.js <cas>` (V…, L…, V4…, G5revision, F1…, MAD…, liste complète : `docs/audits/preuves_MAD-009/contre_audit2/liste_cas.txt`) | tout réussi |
-| Affichage | `node tests/affichage.js` (`SEANCES=` pour les albums) | 0 défaut |
+| Affichage | `node tests/affichage.js` (`SEANCES=` pour les albums) | 0 défaut (dont zones à toucher < 44 px, sauf mots touchables d’une phrase) |
 | Essai complet | `node tests/e2e.js` ; `TELEPHONE="iPhone SE" node tests/e2e.js` | FIN sans erreur ; sonde MAD-010 : 0 appel au micro, aucune invitation à parler ; sonde MAD-011 : 0 appel à la voix de l'appareil, 0 « son indisponible » |
 | Captures | `node tests/captures.js <dossier> [noms]` ; `IDS=… ETIQUETTE=… node tests/captures_pilotes.js` | images |
 | Sons intégrés | `python3 -I scripts/sons.py test` ; `python3 -I scripts/sons.py verifier --rapport` ; `python3 -I scripts/test_sons.py` (pannes provoquées : piste supprimée, fichier corrompu, muet, texte faux, son sans cible, séance sans son) | cas justes ; `problemes: aucun` (prévus, décodables, approuvés comptés à part) ; 0 échec |

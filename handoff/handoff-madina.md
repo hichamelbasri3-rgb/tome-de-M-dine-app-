@@ -1,6 +1,6 @@
 # active-memory handoff: MADINA — Mon arabe de Médine
 
-**Handoff #6** · 2026-12-18 · Lineage: #1 (2026-12-06) appli construite ; #2-#3 (2026-12-14) MAD-009, MAD-010, MAD-011 ; #4 (2026-12-14) MAD-011 livré ; #5 (2026-12-18) MAD-012 (voix F choisie) et MAD-013 (voix F partout, fiches à 7 positions, appli simplifiée), À AUDITER.
+**Handoff #7** · 2026-12-24 · Lineage: #1 (2026-12-06) appli construite ; #2-#3 (2026-12-14) MAD-009, MAD-010, MAD-011 ; #4 (2026-12-14) MAD-011 livré ; #5 (2026-12-18) MAD-012 et MAD-013 ; #6 (2026-12-18) ergonomie MAD-013 ; #7 (2026-12-24) MAD-014 sur la branche `muse` (missions de correction sauf audio), À AUDITER, non fusionné.
 
 ## 0. Instructions for Claude (read first)
 
@@ -94,6 +94,8 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 | Lettre seule ou liste de lettres : on entend leur nom ; mot coupé par la tatouil : le mot entier ; jamais de consonne nue | fiche MAD-011 (formes nues) ; `aJouer` (app.js) = `jouable` (sons.py) |
 | Fichiers du service worker téléchargés à neuf à l'installation (`cache: 'reload'`) | sinon le cache du navigateur redonne l'ancien code |
 | Voix F (VoxCPM2, présentatrice) pour chaque lettre et chaque mot ; plus aucun son de phrase ; fiches de lettres à 7 positions puis tanwīn et chadda ; débit posé, jamais d'étirement | propriétaire, 17 décembre 2026 (`DECISIONS.md`, MAD-013) |
+| Branche `muse` pour MAD-014 : aucune fusion dans `main`, aucune publication, aucun push forcé sans accord explicite du propriétaire | document « Missions de correction » du 24 décembre 2026 |
+| MAD-014 : appliquer tout le document sauf l'audio (lot 2, 1.4, 1.5, 4.2, doublon طُلّاب) ; direction artistique 1 « Manuscrit contemporain » et révisions (a)+(b) appliquées | propriétaire, 24 décembre 2026 : « Applique ce que muse a dit sauf pour les audio » |
 | Les autres décisions (charte, plan de 300 séances, révision à 4 boutons, paliers de voyelles…) | `DECISIONS.md`, inchangées |
 
 ## 7. Changed / rejected
@@ -113,7 +115,9 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 | Élément | Valeur |
 |---|---|
 | Séances | 26 : A-001 à A-015, B-001 à B-006, R-001 à R-005 |
-| `VERSION` du service worker | `mam-2026-12-18-mad013-2` |
+| `VERSION` du service worker | `main` : `mam-2026-12-18-mad013-2` ; `muse` : `mam-2026-12-24-mad014-6` |
+| Commits MAD-014 (`muse`) | `404368c` patch, `9e8987f` lot 1, `754c1cd` lot 3, `d23ac61` lot 4, `0bf659c` lot 5, puis lot 6 ; reprise `docs/audits/MAD-014_reprise.md` |
+| Chiffres d'état | générés par `python3 -I scripts/chiffres.py` (bloc de STATUS.md) : 21 séances + 5 R sur 300 ; 822 fichiers pour 824 cibles ; 157 douteux ; 0 validé |
 | Commits MAD-013 | depuis `cb54580` (cadrage) ; interface `9c255df` (agent, fusionné) ; voir `git log` |
 | Sons | 979 cibles (lettres 387, mots 592), 979 fichiers F (17 Mo, MP3 44,1 kHz 96 kb/s) ; 504 exclusions justifiées ; 89 douteux ; 0 écouté ni approuvé par un humain |
 | Voix | F : VoxCPM2 (`openbmb/VoxCPM2`, révision `7936080b41163874f38610f46f438e2c0757f9fd`, Apache 2.0), clonée sur `docs/audits/MAD-013_reference.wav` (seed 6606), 30 étapes, cfg 2,0, studio −18 dBFS ; seeds 6606 à 6615 |
@@ -136,6 +140,7 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 ## 10. Work state
 | Item | Status | Version / location | Notes |
 |---|---|---|---|
+| MAD-014 | À AUDITER | branche `muse` | missions de correction sauf audio ; rouges attendus nommés : build (2 lignes ة/ى), cas MAD011, e2e « sons indisponibles [ى, ة] » |
 | MAD-013 | À AUDITER | `main` | fiches à 7 positions, navigation simplifiée ; synthèse arrêtée : le propriétaire enregistre les 822 sons (`docs/audits/MAD-013_a_enregistrer.html`) ; ergonomie revue (accueil, fiches, « à venir ») ; cache `mam-2026-12-18-mad013-ux` |
 | MAD-012 | À AUDITER | `main` | étude des voix ; F choisie le 17 décembre 2026 |
 | MAD-011 | À AUDITER | `main` | contre-audit d'Astra attendu (voix remplacée par MAD-013) |
@@ -147,18 +152,20 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 | MAD-003, MAD-008 | À CADRER | — | par Astra |
 
 ## 11. Next steps
+0. **Propriétaire :** répondre aux questions MAD-014 (§ 12) et décider de la fusion de `muse` dans `main` ; Astra audite MAD-014.
 1. **Propriétaire :** enregistrer les 17 parties (une prise par élément, 2 s de silence ; erreur : 5 s puis on répète). **Claude Code** à réception : découper, nettoyer, `sons.py importer`, contrôles, `VERSION` (plan : `docs/audits/MAD-013_reprise.md`).
 2. **Astra :** audit de MAD-013 (`docs/audits/MAD-013_livraison.md`, critères C1 à C4 de `TASKS.md`) ; contre-audits MAD-011 et MAD-009/010 toujours ouverts.
 3. **Claude Code :** corriger ce qu'Astra relève, d'un seul tenant (reproduire, test, passe complète, `VERSION`, relais, transmission).
 4. Ne lancer aucune nouvelle séance (dont B-007), ni MAD-008, ni MAD-005 avant les validations ; aucune publication ni mise à jour de la page privée sans accord.
 
 ## 12. Open questions ⚠️
+- MAD-014 (propriétaire) : émojis du contenu (≈ 250) ; intercalage (règle 1/5 ou règle réécrite) ; cap (usage perso ou publication, lot 7) ; lot 8 (rythme) ; direction artistique à confirmer sur vrai téléphone ; fusion de `muse`. Relecture arabophone avant fusion : formes au féminin de B-005, tanwīn des formules (A-004).
 - 10 paires brève/longue de lettres et 89 sons douteux : jugement à l'oreille (MAD-004) ; si une faute est confirmée, enregistrement humain (`sons.py importer`) plutôt que nouvelles seeds.
 - Page d'essai privée : mise à jour le 18 décembre 2026 (version `1797636224-e25b`) ; prochaine mise à jour seulement sur autorisation.
 
 ## 13. Re-attach checklist
-- Avec Claude Code sur le dépôt : rien à joindre, tout est dans `main`. Lire `AGENTS.md`, `STATUS.md`, MAD-013 dans `TASKS.md`, puis `docs/audits/MAD-013_livraison.md`.
+- Avec Claude Code sur le dépôt : rien à joindre ; `main` pour l'état stable, `muse` pour MAD-014 (`docs/audits/MAD-014_reprise.md`). Lire `AGENTS.md`, `STATUS.md`, MAD-013 dans `TASKS.md`, puis `docs/audits/MAD-013_livraison.md`.
 - [ ] Hors du dépôt (autre IA) : joindre `AGENTS.md`, `STATUS.md`, `TASKS.md` et `docs/audits/MAD-013_livraison.md`.
 
 ---
-<sub>Relais n° 6 · remplace le n° 5, conservé dans l'historique Git · 13 sections</sub>
+<sub>Relais n° 7 · remplace le n° 6, conservé dans l'historique Git · 13 sections</sub>

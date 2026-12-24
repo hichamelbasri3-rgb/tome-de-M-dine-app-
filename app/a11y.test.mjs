@@ -266,3 +266,28 @@ test('M7 : toute saisie libre est bornée par maxlength (source)', () => {
   assert.equal(generiques.length, 1, 'seule la carte d’écoute garde « Écouter » (le son est la réponse)');
   assert.match(app, /document\.title =/);
 });
+
+test('6.2 : tableau défilant atteignable au clavier, en-têtes de colonne, canevas de tracé décrit', async () => {
+  const a = await demarrerApp({ stockage: { mam_v1: etatNeuf() }, hash: '#/grammaire/pronoms' });
+  const zones = a.tous().filter((e) => e.classList?.contains('tableau-defile'));
+  assert.ok(zones.length >= 1, 'un tableau défilant');
+  for (const z of zones) {
+    assert.equal(z.getAttribute('tabindex'), '0');
+    assert.equal(z.getAttribute('role'), 'region');
+    assert.match(z.getAttribute('aria-label') || '', /^Tableau : /);
+  }
+  const th = a.tous().filter((e) => e.tagName === 'TH');
+  assert.ok(th.length && th.every((e) => e.getAttribute('scope') === 'col'), 'th scope="col"');
+  assert.deepEqual(a.erreurs, []);
+  const app = fs.readFileSync(path.join(APP, 'app.js'), 'utf8');
+  assert.match(app, /h\('canvas', \{ class: 'trace'[^}]*role: 'img'[^}]*'aria-describedby': 'consigne-trace'/);
+  assert.match(app, /id: 'consigne-trace'/);
+});
+
+test('6.4 : tout observateur propre à un écran est suivi et déconnecté au changement d’écran (source)', () => {
+  const app = fs.readFileSync(path.join(APP, 'app.js'), 'utf8');
+  const tous = [...app.matchAll(/new (Mutation|Resize|Intersection)Observer\(/g)].map((m) => app.slice(Math.max(0, m.index - 6), m.index + 40));
+  const libres = tous.filter((t) => !t.startsWith('suivi(') && !t.includes('(rendreEcoutable)')); // seul l'observateur global de la vue reste
+  assert.deepEqual(libres, []);
+  assert.match(app, /function router\(\) \{[\s\S]{0,300}observateurs\.splice\(0\)\.forEach\(\(o\) => o\.disconnect\(\)\)/);
+});

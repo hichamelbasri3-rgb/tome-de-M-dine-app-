@@ -2,6 +2,14 @@
 
 Du plus récent au plus ancien. Détails et preuves dans `docs/`.
 
+## 24 décembre 2026 : MAD-014, missions de correction sauf audio (branche `muse`, non fusionnée, rien publié)
+- Lot 1 : séance inconnue d'une sauvegarde gardée sans être comptée ; cas recette MUSE (réglages corrompus, import après EPR-A, tout effacer, ة/ى « à venir », séance sans fichier, deux onglets).
+- Lot 3 : `scripts/chiffres.py` écrit et vérifie les chiffres de STATUS ; R-001 à R-005 « sur les séances disponibles » ; R-002 vide masquée ; test annoncé comme diagnostic partiel ; `hors_livre.json` documenté.
+- Lot 4 : A-015.v3 sans ambiguïté ; contrôle « chadda sans voyelle » ; formes au féminin en regard dans B-005 (non évaluées, relecture arabophone à faire) ; translittération `ʾ` ; page « Lire la translittération » ; pluriel interrogé seulement s'il a été vu ; cartes de règles A-012, A-014, B-004 ; tanwīn des formules expliqué.
+- Lot 5 : direction artistique « Manuscrit contemporain » généralisée ; Manrope retirée ; grille des lettres en filets, lettres non liées en pointillés ; châteaux sur fond ivoire.
+- Lot 6 : zones < 44 px bloquantes dans le test d'affichage (grilles de jours pleine largeur à 320-360 px) ; tableau défilant atteignable au clavier, `th scope` ; canevas de tracé décrit ; Noto Naskh en woff2 sans perte (308 → 123 Ko, rendu identique) ; tailles de texte en rem (rendu identique) ; observateurs déconnectés au changement d'écran ; écran passif redessiné après fusion d'onglets. Aide de recette corrigée pour un tri raté (G5revision intermittent).
+- Exclus (audio) : lot 2, 1.4, 1.5, 4.2, doublon طُلّاب. Non faits : émojis, intercalage, lots 7 et 8 (décisions du propriétaire) ; version de cache tirée du contenu (facultative).
+
 ## 24 décembre 2026 : revérification A (branche `muse`, non fusionnée, rien publié)
 - Sauvegarde/progression : import après épreuve réparé, réglages validés et normalisés, copies illisibles horodatées en liste bornée, version future protégée, « Tout effacer » complet, restauration réversible.
 - ة et ى : commande son « à venir » visible (2 fichiers à enregistrer, cibles 824) ; erreurs de chargement dites avec réessai ; service worker limité à son cache, échec d'installation signalé, mise à jour jamais pendant séance/épreuve/cartes ; cache `mam-2026-12-24-reverification-a`.

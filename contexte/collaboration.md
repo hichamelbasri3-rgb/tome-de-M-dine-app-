@@ -20,3 +20,6 @@
 
 ## État (14 décembre 2026)
 - MAD-012 À AUDITER (choix de voix par le propriétaire, audit Astra) ; MAD-011 À AUDITER (Astra) ; MAD-009/010 À AUDITER ; MAD-004, MAD-005, MAD-006 bloqués ; MAD-007 bloqué pour toute mise en ligne (page d'essai privée mise à jour sur `22b6d9c` à la demande du propriétaire, version `1797285303-62f8`) ; MAD-003, MAD-008 à cadrer.
+
+## État (24 décembre 2026, MAD-014)
+- Travail sur la branche `muse` (document « Missions de correction » du 24 décembre, ordre du propriétaire : tout sauf l'audio) ; aucune fusion dans `main`, aucune publication, aucun push forcé sans accord explicite du propriétaire. Reprise : `docs/audits/MAD-014_reprise.md`.

@@ -2115,7 +2115,8 @@ async function repondre(p, item, juste) {
     if (await p.getByRole('button', { name: 'Voir le modèle' }).count()) { await p.getByRole('button', { name: 'Voir le modèle' }).click(); await b.first().waitFor(); }
     if (!(await p.getByRole('button', { name: 'Continuer' }).count())) await p.getByRole('button', { name: juste ? /Juste|Réussi|juste aussi/ : /À revoir|À reprendre/ }).first().click();
   } else if (f === 'tri') {
-    for (const [x, c] of item.elements) { await p.locator('.tuiles button').filter({ hasText: exact(x) }).first().click(); await p.locator('.tri-titre').nth(juste ? c : (c + 1) % item.colonnes.length).click(); }
+    // réponse fausse : une mauvaise colonne d'abord (erreur en chemin), puis la bonne, sinon la question ne se termine jamais
+    for (const [x, c] of item.elements) { await p.locator('.tuiles button').filter({ hasText: exact(x) }).first().click(); if (!juste) await p.locator('.tri-titre').nth((c + 1) % item.colonnes.length).click(); await p.locator('.tri-titre').nth(c).click(); }
   } else if (f === 'relier') {
     for (const [a, b] of item.paires) { await p.locator('.colonnes button').filter({ hasText: exact(a) }).first().click(); await p.locator('.colonnes button').filter({ hasText: exact(b) }).first().click(); }
   } else if (f === 'oral') { // MAD-010 : écouter (le modèle se cache), écrire, puis voir le modèle
@@ -2407,6 +2408,13 @@ CAS.MUSE = async () => {
   await h.goto(URL + '#/seance/A-002'); await h.waitForTimeout(800);
   if (!(await h.getByRole('button', { name: 'Réessayer' }).count())) fautes.push('séance sans fichier : pas de « Réessayer »'); else obs.push('séance sans fichier : « Réessayer » proposé');
   await h.context().close();
+  // Deux onglets : une séance finie dans l'onglet B apparaît dans Séances de l'onglet A sans recharger (lot 6).
+  const o1 = await ouvrir(neuf(), '#/parcours'), o2 = await o1.context().newPage();
+  await o2.goto(URL + '#/'); await o2.waitForTimeout(400);
+  await o2.evaluate(() => { const e = JSON.parse(localStorage.getItem('mam_v1')); e.seances['A-001'] = { date: new Date().toISOString().slice(0, 10), pct: 100 }; localStorage.setItem('mam_v1', JSON.stringify(e)); });
+  const suit = await o1.getByText(/^1 \/ \d+ séances faites$/).waitFor({ timeout: 3000 }).then(() => true, () => false);
+  if (!suit) fautes.push('deux onglets : Séances non redessiné après la fusion'); else obs.push('deux onglets : Séances redessiné après la fusion');
+  await o1.context().close();
   verifier(!fautes.length, fautes.join(' ‖ '));
   return obs.join(' ; ');
 };

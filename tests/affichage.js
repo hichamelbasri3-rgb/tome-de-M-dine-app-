@@ -10,7 +10,9 @@ const CAPT = process.env.CAPTURES || null;
 const auj = (() => { const d = new Date(), p = (n) => String(n).padStart(2, '0'); return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`; })();
 const etat = (mode) => ({ version: 1, profil: { pseudo: 'Essai', cree: auj }, reglages: { jours: [1, 2, 3, 4, 5], mode }, seances: { 'A-001': { date: auj, pct: 100 } }, cartes: {}, enAttente: [], introduits: {}, jours: [auj], erreurs: { 'A-001#1': 1 }, raisons: { 'A-001#1': { mod: 'reconnaissance', le: auj, src: 'revision' } }, dernierExport: auj, rappelExport: auj });
 
-const ECRANS = [['accueil', '#/'], ['parcours', '#/parcours'], ['lettre', '#/alphabet/2'], ['erreurs', '#/erreurs'], ['album', '#/album/B-006'], ['lecon', '#/seance/B-006']];
+const ECRANS = [['accueil', '#/'], ['parcours', '#/parcours'], ['lettre', '#/alphabet/2'], ['erreurs', '#/erreurs'], ['album', '#/album/B-006'], ['lecon', '#/seance/B-006'], ['semaine', '#/semaine'], ['reglages', '#/reglages']];
+// Zones à toucher < 44 px : défaut bloquant (MAD-014, lot 6.1). La zone d'une case à cocher comprend son libellé cliquable.
+// Exceptions : .mot-touche, .ecoutable = mots touchables dans une phrase arabe (exception « en ligne » du critère WCAG 2.5.8).
 // SEANCES=A-003,B-002… : ajoute la fiche d'album de ces séances (audit de la généralisation, G6)
 if (process.env.SEANCES) ECRANS.push(...process.env.SEANCES.split(',').map((id) => [`album-${id}`, `#/album/${id}`]));
 const FORMATS = [
@@ -32,7 +34,7 @@ async function mesurer(p) {
     if (larg.length && Math.max(...larg) - Math.min(...larg) > 1) deborde.push('onglets de largeurs inégales (la pastille ne suit plus)');
     onglets.forEach((a, i) => { const t = liens[i]; if (t && t.d - t.g > larg[i] - 2) /* 1 px de chaque côté : au-delà, l'arrondi de la pastille rogne les lettres */ deborde.push(`${t.t} (${Math.round(t.d - t.g)} px dans ${Math.round(larg[i])} px)`); });
     const petits = [...document.querySelectorAll('main button, main a.bouton, main select, main input[type=checkbox], .menu a')].filter(vis)
-      .filter((e) => { const r = e.getBoundingClientRect(); return (r.height < 44 || r.width < 44) && !e.closest('.mot-touche, .ecoutable'); })
+      .filter((e) => { const rs = [e, ...(e.labels || [])].map((x) => x.getBoundingClientRect()), h = Math.max(...rs.map((r) => r.height)), w = Math.max(...rs.map((r) => r.width)); return (h < 44 || w < 43.5) && !e.closest('.mot-touche, .ecoutable'); })
       .map((e) => `${(e.textContent.trim() || e.getAttribute('aria-label') || e.tagName).slice(0, 20)} ${Math.round(e.getBoundingClientRect().width)}×${Math.round(e.getBoundingClientRect().height)}`);
     return { horizontal: document.documentElement.scrollWidth > innerWidth + 1 ? document.documentElement.scrollWidth - innerWidth : 0, deborde, collés, petits: [...new Set(petits)] };
   });
@@ -54,7 +56,7 @@ async function focusVisible(p) {
       await p.goto(URL + hash); await p.waitForTimeout(500);
       if (ecran === 'lecon' && await p.getByRole('button', { name: /Commencer/ }).count()) { await p.getByRole('button', { name: /Commencer/ }).first().click(); await p.waitForTimeout(300); }
       const m = await mesurer(p), f = ecran === 'accueil' ? await focusVisible(p) : 'visible';
-      const pb = [m.horizontal && `défilement horizontal ${m.horizontal} px`, m.deborde.length && `texte qui déborde : ${m.deborde.join(', ')}`, m.collés.length && `libellés collés : ${m.collés.join(', ')}`, f !== 'visible' && `focus ${f}`, erreurs.length && `erreur JS : ${erreurs.join(' | ')}`].filter(Boolean);
+      const pb = [m.horizontal && `défilement horizontal ${m.horizontal} px`, m.deborde.length && `texte qui déborde : ${m.deborde.join(', ')}`, m.collés.length && `libellés collés : ${m.collés.join(', ')}`, f !== 'visible' && `focus ${f}`, m.petits.length && `zones < 44 px : ${m.petits.join(', ')}`, erreurs.length && `erreur JS : ${erreurs.join(' | ')}`].filter(Boolean);
       lignes.push(`| ${mode} | ${nom} | ${ecran} | ${pb.length ? pb.join(' ; ') : 'rien à signaler'} | ${m.petits.length ? m.petits.slice(0, 4).join(', ') + (m.petits.length > 4 ? ` (+${m.petits.length - 4})` : '') : '—'} |`);
       if (pb.length) defauts.push(`${mode} ${nom} ${ecran} : ${pb.join(' ; ')}`);
       if (CAPT) { fs.mkdirSync(CAPT, { recursive: true }); await p.screenshot({ path: path.join(CAPT, `${ecran}-${nom}-${mode}.png`) }); }
@@ -62,7 +64,7 @@ async function focusVisible(p) {
     await ctx.close();
   }
   await nav.close();
-  console.log('| Thème | Format | Écran | Constat | Zones < 44 px (information) |\n|---|---|---|---|---|\n' + lignes.join('\n'));
+  console.log('| Thème | Format | Écran | Constat | Zones < 44 px |\n|---|---|---|---|---|\n' + lignes.join('\n'));
   console.log(`\n${defauts.length} défaut(s)`); defauts.forEach((d) => console.log('- ' + d));
   process.exit(defauts.length ? 1 : 0);
 })();
