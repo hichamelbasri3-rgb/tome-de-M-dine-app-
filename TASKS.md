@@ -496,3 +496,6 @@ Statut : À AUDITER. Demande du propriétaire : leçon avant toute question, ré
 
 ## MAD-018 — Tri du document « hors audio » (24 décembre 2026)
 Statut : À AUDITER. Fait, écarté, différé et raisons : `docs/audits/MAD-018_tri.md`. Reste : essai par de vrais débutants (propriétaire), puis décider de la banque EPR-A, du journal v2 et des révisions proposées.
+
+## MAD-019 — Police arabe et mise en page des textes (24 décembre 2026)
+Statut : À AUDITER. Fait : voir `CHANGELOG.md`. Reste : avis du propriétaire sur son téléphone ; proposition visuelle de Gemini à étudier avant toute refonte.

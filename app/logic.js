@@ -1003,3 +1003,35 @@ export function ecransLecon(contenu, paires = false) {
   });
   return ecrans;
 }
+
+// ---- Mise en page des textes français (MAD-019) : une idée par ligne, jamais une coupure dans une parenthèse, une citation ou une phrase arabe ----
+const EST_ARABE = /[\u0600-\u06FF]/;
+// Une transcription (bābun, al-qāhiratu…) garde sa minuscule.
+const majuscule = (t) => (/^[^\s(]*[āīūḥṣḍṭẓʿʾ]/.test(t) ? t : t.charAt(0).toUpperCase() + t.slice(1));
+// Coupe après « . ? ! » (et, avec pointVirgule, à « ; ») hors parenthèses et guillemets.
+function phrases(texte, pointVirgule) {
+  const sortie = []; let debut = 0, profondeur = 0;
+  for (let i = 0; i < texte.length; i++) {
+    const c = texte[i], suite = texte[i + 2] || '';
+    if (c === '(' || c === '«') profondeur++;
+    if (c === ')' || c === '»') profondeur = Math.max(0, profondeur - 1);
+    if (profondeur || texte[i + 1] !== ' ' || !suite) continue;
+    if (/[.?!؟»)]/.test(c) && (/[.?!؟]/.test(c) || /[.?!؟]/.test(texte[i - 1])) && /[A-ZÀ-ÖØ-ÞŒ«\u0600-\u06FF]/.test(suite)) {
+      if (EST_ARABE.test(suite) && EST_ARABE.test(texte[i - 1])) continue; // deux phrases arabes d'une même citation
+      sortie.push(texte.slice(debut, i + 1)); debut = i + 2;
+    } else if (pointVirgule && c === ';') { sortie.push(`${texte.slice(debut, i).trim()}.`); debut = i + 2; }
+  }
+  sortie.push(texte.slice(debut));
+  return sortie.map((x) => x.trim()).filter(Boolean);
+}
+export function lignesTexte(texte) {
+  return texte.split('\n').flatMap((l) => phrases(l).flatMap((p) => (p.length > 90 ? phrases(p, true) : [p]))).map(majuscule);
+}
+// Consigne : une amorce (« Vérifiez : »), la question, puis la longue parenthèse finale en note.
+export function lignesConsigne(texte) {
+  const note = /^(.+[.?!؟:]) \(([^()]{25,})\)$/.exec(texte);
+  const amorce = /^([A-ZÀ-Ý][^:«(?.\u0600-\u06FF]{1,44}) : (.{15,})$/.exec(note ? note[1] : texte);
+  const reste = amorce ? amorce[2] : note ? note[1] : texte;
+  return [...(amorce ? [{ texte: `${amorce[1]} :`, role: 'amorce' }] : []), ...phrases(reste).map((x) => ({ texte: majuscule(x), role: '' })),
+    ...(note ? note[2].split(' ; ').map((x) => ({ texte: majuscule(x), role: 'note' })) : [])];
+}

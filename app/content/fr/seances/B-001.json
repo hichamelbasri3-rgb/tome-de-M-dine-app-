@@ -936,7 +936,7 @@
       },
       {
         "forme": "qcm",
-        "consigne": "Réutilisation, avec un autre objet : on vous montre une porte et l’on vous demande مَا هَٰذَا؟. Que répondez-vous ?",
+        "consigne": "Réutilisation, avec un autre objet : on vous montre une porte et l’on vous demande مَا هَٰذَا؟ Que répondez-vous ?",
         "choix": [
           "هَٰذَا بَابٌ.",
           "بَابٌ هَٰذَا.",
@@ -1104,7 +1104,7 @@
   "a_toi": {
     "id": "B-001.t1",
     "forme": "libre",
-    "consigne": "À vous : on vous montre un lit et l'on demande مَا هَٰذَا؟. Répondez en arabe.",
+    "consigne": "À vous : on vous montre un lit et l'on demande مَا هَٰذَا؟ Répondez en arabe.",
     "fr": "C'est un lit.",
     "modele": "هَٰذَا سَرِيرٌ.",
     "comp": "B001.reponse",
@@ -1160,7 +1160,7 @@
     {
       "partie": 3,
       "notion": "مَا هَٰذَا؟",
-      "simple": "Pour demander ce qu'est une chose : مَا هَٰذَا؟. Pour répondre : هَٰذَا + le nom.",
+      "simple": "Pour demander ce qu'est une chose : مَا هَٰذَا؟ Pour répondre : هَٰذَا + le nom.",
       "exemple": {
         "ar": "مَا هَٰذَا؟ — هَٰذَا كُرْسِيٌّ.",
         "fr": "Qu'est-ce que c'est ? — C'est une chaise.",
@@ -1175,7 +1175,7 @@
   ],
   "conseils": {
     "B001.reponse": "Pour répondre, écrivez هَٰذَا puis le nom terminé par -un, sans verbe « être ».",
-    "B001.question": "La question commence par مَا et se termine par ؟.",
+    "B001.question": "La question commence par مَا et se termine par ؟",
     "B001.demonstratif": "هَٰذَا montre une chose proche ; rien ne s'écrit entre هَٰذَا et le nom.",
     "B001.tanwine": "La fin ـٌ (deux damma) se lit -un : كِتَابٌ = kitābun, « un livre ».",
     "B001.vocab": "Cherchez d'abord ce que veut dire chaque mot en français, puis répondez.",

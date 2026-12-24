@@ -897,7 +897,7 @@ def main():
     vf, vues = {True: 0, False: 0}, set()
     for s in seances_a + [json.load(open(c, encoding="utf-8")) for c in glob.glob(os.path.join(CONTENU, "seances", "B-*.json"))]:
         for x in chaines(s):
-            m = re.search(r"[؀-ۿ]\. : |\. = |؟ \?|[āīū]’", x)
+            m = re.search(r"[؀-ۿ]\. : |\. = |؟ \?|؟\.(?!\.)|[āīū]’", x)
             if m:
                 problemes.append("%s : ponctuation ou translittération à corriger (« %s ») : %s" % (s["id"], m.group(), x[:50]))
         if s["module"] != "A":

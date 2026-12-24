@@ -193,7 +193,7 @@
         "مَا"
       ],
       "rep": 0,
-      "corrige": "Un étudiant est une personne : on demande مَنْ هَٰذَا؟. مَا servirait pour un animal ou une chose.",
+      "corrige": "Un étudiant est une personne : on demande مَنْ هَٰذَا؟ Le mot مَا servirait pour un animal ou une chose.",
       "mot": "مَنْ",
       "comp": "B002.choix"
     },
@@ -843,7 +843,7 @@
           "fr": "Est-ce un chien ?",
           "raisonnement": [
             "Les deux phrases ont les mêmes mots : هَٰذَا et كَلْبٌ.",
-            "Seule la question porte أَ au début, et le point d'interrogation retourné ؟.",
+            "Seule la question porte أَ au début, et le point d'interrogation retourné ؟",
             "Piège fréquent : chercher un autre ordre des mots. L'ordre ne change pas ; seul أَ s'ajoute."
           ],
           "contraste": {
@@ -876,7 +876,7 @@
           "ar": "مَنْ هَٰذَا؟ — هَٰذَا تَاجِرٌ.",
           "fr": "Qui est-ce ? — C'est un commerçant.",
           "raisonnement": [
-            "C'est encore une personne : la question reste مَنْ هَٰذَا؟.",
+            "C'est encore une personne : la question reste مَنْ هَٰذَا؟",
             "Seul le nom de la réponse change : تَاجِرٌ « un commerçant ».",
             "Même structure, un seul mot remplacé."
           ]
@@ -905,7 +905,7 @@
     "forme": "libre",
     "comp": "B002.rectifier",
     "mode": "lettres",
-    "consigne": "À vous : on vous montre un chameau et l'on vous demande أَهَٰذَا حِصَانٌ؟. Répondez en arabe, en corrigeant.",
+    "consigne": "À vous : on vous montre un chameau et l'on vous demande أَهَٰذَا حِصَانٌ؟ Répondez en arabe, en corrigeant.",
     "fr": "Non, c'est un chameau.",
     "modele": "لَا، هَٰذَا جَمَلٌ.",
     "indice": "Commencez par le mot « non », puis nommez l'animal : il commence par ج.",
@@ -987,7 +987,7 @@
           "on décrit une maison"
         ],
         "rep": 0,
-        "corrige": "Chaque groupe pose une question sur une personne : مَنْ هَٰذَا؟ ou أَهَٰذَا…؟."
+        "corrige": "Chaque groupe pose une question sur une personne : مَنْ هَٰذَا؟ ou أَهَٰذَا…؟"
       },
       {
         "forme": "qcm",
@@ -1002,7 +1002,7 @@
       },
       {
         "forme": "qcm",
-        "consigne": "Réutilisation, avec une autre personne : on vous montre un homme et l'on demande مَنْ هَٰذَا؟. Que répondez-vous ?",
+        "consigne": "Réutilisation, avec une autre personne : on vous montre un homme et l'on demande مَنْ هَٰذَا؟ Que répondez-vous ?",
         "choix": [
           "هَٰذَا رَجُلٌ.",
           "مَنْ رَجُلٌ.",

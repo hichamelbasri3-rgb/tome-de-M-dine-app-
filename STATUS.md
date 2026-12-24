@@ -1,10 +1,10 @@
 # STATUS : état de MADINA
 
-- Dernière mise à jour : 24 décembre 2026 (MAD-018 : tri du document « hors audio », dans `main` ; rien publié).
-- Version : V4 généralisée (G1 à G6), MAD-001, MAD-009 à MAD-018 ; service worker `mam-2026-12-24-mad018-3`.
+- Dernière mise à jour : 24 décembre 2026 (MAD-019 : police arabe et mise en page des textes, dans `main` ; rien publié).
+- Version : V4 généralisée (G1 à G6), MAD-001, MAD-009 à MAD-019 ; service worker `mam-2026-12-24-mad019-1`.
 - Branche commune : `main`. `muse` (MAD-014, MAD-015) fusionnée dans `main` le 24 décembre 2026 sur ordre du propriétaire (« améliore tout dans main directement »).
-- Dernier commit fonctionnel : voir `git log` sur `main` (MAD-018).
-- MAD-014 à MAD-018 À AUDITER. MAD-009/010 : corrections `5bd85c7` À AUDITER. MAD-011, MAD-012 (voix F choisie), MAD-013 À AUDITER. MAD-001/MAD-002 validés sur leur périmètre.
+- Dernier commit fonctionnel : voir `git log` sur `main` (MAD-019).
+- MAD-014 à MAD-019 À AUDITER. MAD-009/010 : corrections `5bd85c7` À AUDITER. MAD-011, MAD-012 (voix F choisie), MAD-013 À AUDITER. MAD-001/MAD-002 validés sur leur périmètre.
 
 ## Situation actuelle
 <!-- chiffres:debut (scripts/chiffres.py) -->
@@ -15,10 +15,10 @@
 - Audio : 824 cibles, 822 fichiers intégrés (13,7 Mo), voix F (VoxCPM2) ; 2 noms de lettres à enregistrer (ة تَاءٌ مَرْبُوطَةٌ, ى أَلِفٌ مَقْصُورَةٌ, commande « à venir » affichée) ; aucun son de phrase ; aucune voix de l'appareil ; tous provisoires, 0 écouté par un humain (MAD-004). Les anciens chiffres 979 sons / 89 douteux décrivaient le lot d'avant la refonte des lettres. Pas de nouvelle leçon.
 
 ## Dernière livraison
+- MAD-019 (24 décembre) : tout l'arabe en Scheherazade New, plus grand ; une idée par ligne, consigne en amorce, question et note ; document de présentation du design remis au propriétaire pour Gemini.
 - MAD-018 (24 décembre) : fautes du contenu fermées par des contrôles, 30 cartes par jour, reprise douce, Progrès exact, contrôle automatique GitHub ([tri](docs/audits/MAD-018_tri.md)).
 - MAD-017 (24 décembre) : plus de question avant la leçon ; 3 questions de rappel par séance ; exercices du plus guidé au plus autonome ; essai aidé puis sans aide après une erreur ; deux jours au-delà de 30 min.
 - MAD-016 (24 décembre) : séances A et B relues et corrigées (A-001 : uniquement des mots avec ب, contrôle dans `test_v4.py`) ; leçon et exemples en écrans courts (`ecransLecon`) ; ouverture en une touche ; Accueil, Séances (25 disponibles), Alphabet, Progrès, Réglages raccourcis. Reprise : `docs/audits/MAD-016_reprise.md`.
-- MAD-015 (24 décembre, `muse`) : protection de la progression lue et dite (P-05, avertissement iPhone 7 jours, transfert en 3 étapes) ; journal local borné des réponses notées (P-02) et mémoire dans Progrès (P-13) ; export TSV pour Anki (P-11) ; entraînement des lettres réversible à tirage pondéré, `#/lettres` (P-06) ; variantes admises nommées, ordres admis (P-09) ; charge B signalée par le build (P-08 : 5 séances à 12 mots pour une cible de 8, à décider). Reprise : `docs/audits/MAD-015_reprise.md`.
 - MAD-013, suite (18 décembre) : synthèse arrêtée ; liste des 822 sons à enregistrer par le propriétaire (`docs/audits/MAD-013_a_enregistrer.html`, plan d'intégration dans `MAD-013_reprise.md`) ; sons actuels gardés d'ici là. Ergonomie : accueil (indicateurs sous le salut, proposition de délais en bas), titre du niveau au-dessus du château, grande lettre et « Écouter » juste après les formes sur la fiche, son manquant « à venir » ; 5 sons de tanwīn des séances remis.
 - MAD-011 : haut-parleur à côté de chaque cible (29 fiches, 26 séances, épreuve, Lexique, cartes, Mes erreurs) ; lettre seule → son nom ; son absent → « son indisponible », jamais crédité ; catalogue entier hors ligne ; contrôle de couverture à chaque livraison. Compte rendu : `docs/audits/MAD-011_livraison.md`.
 

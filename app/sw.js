@@ -1,10 +1,10 @@
 // Fonctionnement hors ligne : tout est mis en cache à l'installation, puis servi depuis le cache.
 // Changer VERSION à chaque mise à jour du code ou du contenu pour que l'appareil la récupère.
-const VERSION = 'mam-2026-12-24-mad018-3';
+const VERSION = 'mam-2026-12-24-mad019-1';
 const FICHIERS = [
   './', 'index.html', 'style.css', 'app.js', 'logic.js', 'chateaux.js', 'dessins.js', 'manifest.webmanifest', 'icon.svg', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'fonts/NotoNaskhArabic.woff2', 'icones.js',
   'fonts/inter-latin-wght-normal.woff2', 'fonts/inter-latin-ext-wght-normal.woff2',
-  'fonts/amiri-regular.woff2', 'fonts/amiri-bold.woff2', 'fonts/source-serif-4-latin-wght-normal.woff2',
+  'fonts/scheherazade-new-500.woff2', 'fonts/scheherazade-new-700.woff2', 'fonts/source-serif-4-latin-wght-normal.woff2',
   'content/fr/index.json', 'content/fr/mots.json', 'content/fr/alphabet.json', 'content/fr/grammaire.json', 'lecteur.js', 'content/fr/sons.json',
 ];
 // Téléchargés à neuf (cache: 'reload') : sinon le cache HTTP du navigateur peut redonner l'ancienne version des fichiers.

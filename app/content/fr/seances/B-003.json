@@ -407,7 +407,7 @@
             "؟"
           ],
           "fr": "Qui est-ce, là-bas ?",
-          "corrige": "مَنْ ذَٰلِكَ؟ : مَنْ pour une personne, ذَٰلِكَ parce qu'elle est loin, puis ؟.",
+          "corrige": "مَنْ ذَٰلِكَ؟ : مَنْ pour une personne, ذَٰلِكَ parce qu'elle est loin, puis ؟",
           "id": "B-003.e5.1",
           "comp": "B003.questions"
         },
@@ -768,7 +768,7 @@
     "fr": "Qui est-ce, là-bas ?",
     "modele": "مَنْ ذَٰلِكَ؟",
     "indice": "Une personne : le mot pour « qui ? » ; loin : le mot qui commence par ذ.",
-    "rappel": "Personne → مَنْ ; éloigné → ذَٰلِكَ ; la question finit par ؟.",
+    "rappel": "Personne → مَنْ ; éloigné → ذَٰلِكَ ; la question finit par ؟",
     "correction": "مَنْ ذَٰلِكَ؟ : مَنْ parce que c'est une personne, ذَٰلِكَ parce qu'elle est loin.",
     "inedite": {
       "id": "B-003.t2",

@@ -43,5 +43,10 @@
 - Intercalage (P-03) : l'appli mêle à « S'entraîner » jusqu'à 1 item sur 5 des séances du même module déjà faites (`entrelacer`) ; inutile d'en écrire dans le contenu (les `"ancien": true` écrits comptent).
 - Licence du contenu : aucune pour l'instant.
 
+## MAD-019 (24 décembre 2026) : mise en page des textes
+- Rien à écrire de spécial : `aere()` et `consigne()` (`app/app.js`) coupent les textes à l'affichage, une phrase par ligne avec majuscule, jamais dans une parenthèse, une citation ou une phrase arabe.
+- Une énumération s'écrit avec `\n` dans `fr` (un élément par ligne). Une consigne s'écrit « Amorce : question ? (note longue) ».
+- « ؟. » est refusé par `build_contenu.py` : le « ؟ » suffit.
+
 ## MAD-018 (24 décembre 2026)
 Sens des mots de découverte pris sur la forme exacte ; vrai/faux du module A équilibrés (contrôle : 60 % au plus) ; une lettre ne peut être proposée dans une question notée avant sa leçon ; motifs « . : », « . = », « ؟ ? » et « ā’ » interdits. Script : `work/mad018_contenu.py`. Seuil du quiz affiché en réponses (`seuilQuiz`). Révisions R numérotées 22 à 26 : à décaler quand B-007 arrivera (le build refuse un numéro en double).

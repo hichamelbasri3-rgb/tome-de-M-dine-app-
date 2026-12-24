@@ -2,6 +2,12 @@
 
 Du plus récent au plus ancien. Détails et preuves dans `docs/`.
 
+## 24 décembre 2026 : MAD-019, police arabe et mise en page des textes (dans `main`, rien publié)
+- Demande du propriétaire : « La police arabe est pas bonne », « il faut espacer mettre des majuscules et sauter des ligne si nécessaire ».
+- Tout l'arabe affiché passe en Scheherazade New (SIL OFL, graisses 500 et 700) ; Amiri retirée ; arabe dans une phrase française : 24 à 28 px au lieu de 20 à 24.
+- Textes, corrigés, conseils, aides : une phrase par ligne, avec majuscule. Consignes : amorce, question, note (`lignesTexte`, `lignesConsigne` dans `app/logic.js`).
+- Neuf énumérations denses mises en liste ; 17 « ؟. » corrigés et désormais refusés par `build_contenu.py`.
+
 ## 24 décembre 2026 : MAD-018, tri du document « hors audio » (dans `main`, rien publié)
 - Contenu : sens faux de quatre mots de découverte, forme fautive retirée, ponctuation des corrigés B, translittération, vrai/faux 25 / 25, compétences de A-005, A-013 et A-014, lettres proposées avant leur leçon (ء, ك), énoncé EPR-A.q8.
 - Révision : 30 cartes par jour par défaut (nouveaux profils), reprise de 12 cartes après 7 jours d'absence, mots en attente introduits aussi depuis Révision.

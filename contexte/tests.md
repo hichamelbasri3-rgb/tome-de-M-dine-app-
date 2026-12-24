@@ -23,4 +23,5 @@
 - MAD-015 : `app/mad015.test.mjs` ; cas `MAD015` (protection, export Anki, journal, mémoire, entraînement des lettres, intercalage) ; `test_v4.py` : variante d'ordre ; affichage : écrans `lettres` et `progres` ; e2e : `passerMeles` répond aux items mêlés.
 - MAD-016 : `app/ecrans.test.mjs` ; cas `MAD016ecrans`, `MAD016seance` ; `affichage.js` parcourt les écrans de A-003, B-001 et B-004 ; `test_v4.py` : mots de A-001 avec ب.
 - MAD-017 : `app/mad017.test.mjs` ; cas `MAD017` (rappel, trois erreurs de suite) ; `MAD002` (jour 2) ; `e2e.js` vérifie le rappel et l'absence de question avant la leçon.
+- MAD-019 : `app/mad019.test.mjs` (découpage des textes et des consignes).
 - MAD-018 : `app/mad018.test.mjs` ; cas `MAD018` (reprise après absence, mots en attente) ; `.github/workflows/controles.yml` à chaque envoi dans `main` (seuls les 2 sons ة/ى sont attendus en rouge ; à retirer du fichier quand ils seront enregistrés).
