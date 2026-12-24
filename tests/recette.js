@@ -2374,6 +2374,42 @@ CAS.MAD011 = async () => {
 };
 // MAD-013 : fiche de lettre à 7 positions (mêmes textes et même ordre que pistes_lettre de scripts/sons.py), accessible ;
 // une phrase (plus d'un mot) n'a aucune commande de son, n'est pas « écoutable » et n'est jamais lue d'office ; les mots seuls gardent tout.
+// MAD-014 (revérification muse, lot 1.3) : sauvegarde et chargement rejoués dans un vrai navigateur.
+CAS.MUSE = async () => {
+  const fautes = [], obs = [];
+  // Réglages corrompus : l'accueil s'affiche au lieu de geler.
+  const a = await ouvrir(neuf({ reglages: { jours: [9], depart: 'zz', minParJour: 0 } }), '#/');
+  const ok = await a.getByText('Bonjour').first().waitFor({ timeout: 5000 }).then(() => true, () => false);
+  if (!ok) fautes.push('réglages corrompus : accueil non affiché'); else obs.push('réglages corrompus : accueil affiché');
+  await a.context().close();
+  // Export après EPR-A, puis import par l'écran Réglages.
+  const passe = { date: auj, correct: 10, verifie: 12, prevu: 12, pct: 83.3, verdict: 'valide' };
+  const sauvegarde = neuf({ epreuves: { 'EPR-A': { date: auj, version: '', dernier: passe, passations: [passe], premierValide: auj } } });
+  const p = await ouvrir(neuf({ seances: { 'A-001': { date: auj, pct: 90 } } }), '#/reglages');
+  await p.locator('input[type=file]').first().setInputFiles({ name: 'madina.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(sauvegarde)) });
+  await p.getByRole('button', { name: 'Remplacer' }).click(); await p.waitForTimeout(500);
+  const e = await lireEtat(p);
+  if (!e.epreuves?.['EPR-A'] || !p.alertes.includes('Progression importée.')) fautes.push('import après EPR-A : ' + JSON.stringify(p.alertes)); else obs.push('import après EPR-A accepté');
+  // Tout effacer : progression et copies de secours retirées.
+  const avant = await p.evaluate(() => localStorage.getItem('mam_v1_avant_import') !== null);
+  await p.goto(URL + '#/reglages'); await p.waitForTimeout(300);
+  await p.getByRole('button', { name: 'Tout effacer et recommencer' }).click(); await p.waitForTimeout(500);
+  const apres = await p.evaluate(() => [localStorage.getItem('mam_v1_avant_import'), localStorage.getItem('mam_v1_illisible')]);
+  if (!avant || apres.some((x) => x !== null)) fautes.push(`tout effacer : copie avant ${avant}, restes ${JSON.stringify(apres)}`); else obs.push('tout effacer : copies de secours retirées');
+  await p.context().close();
+  // ة et ى au Lexique : commande « à venir », jamais cachée.
+  const l = await ouvrir(neuf(), '#/lexique', { sons: true });
+  const venir = await l.locator('[data-son-indisponible]', { hasText: 'à venir' }).count();
+  if (venir < 2) fautes.push(`lexique : ${venir} commande(s) « à venir »`); else obs.push(`lexique : ${venir} commandes « à venir » (ة, ى)`);
+  await l.context().close();
+  // Séance introuvable (hors ligne sans cache) : écran avec « Réessayer », pas d'écran figé.
+  const h = await ouvrir(neuf(), '#/', { avant: (ctx) => ctx.route('**/content/fr/seances/A-002.json', (r) => r.abort()) });
+  await h.goto(URL + '#/seance/A-002'); await h.waitForTimeout(800);
+  if (!(await h.getByRole('button', { name: 'Réessayer' }).count())) fautes.push('séance sans fichier : pas de « Réessayer »'); else obs.push('séance sans fichier : « Réessayer » proposé');
+  await h.context().close();
+  verifier(!fautes.length, fautes.join(' ‖ '));
+  return obs.join(' ; ');
+};
 CAS.MAD013 = async () => {
   const obs = [], fautes = [];
   const attendu = { 1: ['بَاءٌ', 'بَ', 'بُ', 'بِ', 'بَا', 'بُو', 'بِي', 'أَبْ'], 0: ['أَلِفٌ', 'بَا', 'تَا', 'سَا'], 28: ['هَمْزَةٌ', 'أَ', 'أُ', 'إِ', 'آ', 'أُو', 'إِي', 'بَأْ'] };

@@ -1959,7 +1959,7 @@ const chateauActuel = () => { const s = index.seances.find(aFaire) || index.sean
 function ecranAccueil() {
   const prochaine = index.seances.find(aFaire);
   const dues = L.cartesDues(etat.cartes, L.aujourdhui(), resteJour()).length;
-  const nbFaites = Object.keys(etat.seances).length;
+  const nbFaites = nbFaitesConnues();
   // Rappel de sauvegarde : au plus un jour par semaine (et toute cette journée-là), tant qu'aucun export n'a moins de 7 jours.
   const auj = L.aujourdhui(), vieux = (d) => !d || L.ecartJours(d, auj) >= 7;
   const rappel = nbFaites && vieux(etat.dernierExport) && (etat.rappelExport === auj || vieux(etat.rappelExport));
@@ -2007,7 +2007,7 @@ function ecranAccueil() {
 // Parcours : choisir une séance et retrouver sa progression (châteaux, puis semaines).
 function ecranParcours() {
   const prochaine = index.seances.find(aFaire);
-  const nbFaites = Object.keys(etat.seances).length;
+  const nbFaites = nbFaitesConnues();
   const actuel = chateauActuel(), c = CHATEAUX[actuel];
   const faitesPar = {};
   for (const s of index.seances) if (etat.seances[s.id]) faitesPar[royaume(s)] = (faitesPar[royaume(s)] || 0) + 1;
@@ -2719,7 +2719,7 @@ function ecranCertificat(m) {
 function ecranProfil() {
   const lien = (href, ic, titre, sous) => h('a', { class: 'lien-ligne', href }, icone(ic), h('span', {}, h('strong', {}, titre), h('span', { class: 'petit doux' }, sous)), icone('droite'));
   afficher(h('div', { class: 'surtitre' }, 'Gardé sur cet appareil'), h('h1', {}, etat.profil.pseudo),
-    lien('#/progres', 'progres', 'Mes acquis', `${pluriel(Object.keys(etat.seances).length, 'séance')} faite${Object.keys(etat.seances).length > 1 ? 's' : ''} · ${pluriel(Object.keys(etat.cartes).length, 'carte')} · statistiques`),
+    lien('#/progres', 'progres', 'Mes acquis', `${pluriel(nbFaitesConnues(), 'séance')} faite${nbFaitesConnues() > 1 ? 's' : ''} · ${pluriel(Object.keys(etat.cartes).length, 'carte')} · statistiques`),
     lien('#/erreurs', 'cible', 'Mes erreurs', 'Compétences et mots à reprendre'),
     lien('#/reglages', 'reglages', 'Réglages', 'Rythme, affichage, son, cartes, rappels'),
     lien('#/reglages/sauvegarde', 'telecharger', 'Sauvegardes', 'Exporter, vérifier ou restaurer un fichier de progression'),
@@ -2862,13 +2862,16 @@ function exporter() {
   telecharger(new Blob([JSON.stringify(etat, null, 1)], { type: 'application/json' }), `madina-sauvegarde-${L.aujourdhui()}.json`);
   ecranReglages();
 }
-const resumeSauvegarde = (r) => `${r.pseudo ? `profil « ${r.pseudo} », ` : ''}${pluriel(r.seances, 'séance')} faite${r.seances > 1 ? 's' : ''}, ${pluriel(r.cartes, 'carte')}, ${pluriel(r.jours, "jour")} d'étude${r.dernier ? ` (dernier : ${fmtDate(r.dernier)})` : ''}`;
+const idsConnus = () => new Set(index.seances.map((s) => s.id));
+// Séances comptées : seulement celles de cette version (une séance inconnue reste dans la sauvegarde, sans gonfler « X / total »).
+const nbFaitesConnues = () => L.compterSeances(etat.seances, idsConnus()).seances;
+const resumeSauvegarde = (r) => `${r.pseudo ? `profil « ${r.pseudo} », ` : ''}${pluriel(r.seances, 'séance')} faite${r.seances > 1 ? 's' : ''}${r.inconnues ? ` (et ${pluriel(r.inconnues, 'séance')} inconnue${r.inconnues > 1 ? 's' : ''} de cette version, gardée${r.inconnues > 1 ? 's' : ''} sans être comptée${r.inconnues > 1 ? 's' : ''})` : ''}, ${pluriel(r.cartes, 'carte')}, ${pluriel(r.jours, "jour")} d'étude${r.dernier ? ` (dernier : ${fmtDate(r.dernier)})` : ''}`;
 // Lecture et contrôle complet d'un fichier : renvoie { d, v } ou un message d'erreur.
 async function lireSauvegarde(f) {
   if (f.size > 5e6) return { erreur: 'Ce fichier est trop gros pour être une sauvegarde de MADINA.' };
   let d;
   try { d = JSON.parse(await f.text()); } catch { return { erreur: "Ce fichier n'est pas une sauvegarde de MADINA (Mon arabe de Médine) : il est illisible." }; }
-  const v = L.validerSauvegarde(d);
+  const v = L.validerSauvegarde(d, idsConnus());
   if (!v.ok) return { erreur: `Ce fichier ne peut pas être importé : ${v.erreurs.slice(0, 3).join(' ; ')}${v.erreurs.length > 3 ? '…' : ''}. Votre progression n'a pas été modifiée.` };
   return { d, v };
 }

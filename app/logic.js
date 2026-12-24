@@ -326,7 +326,12 @@ export function normaliserReglages(reglages, defauts = {}) {
 }
 const CLES_DANGEREUSES = ['__proto__', 'constructor', 'prototype'];
 const clesSaines = (x) => !objet(x) || Object.keys(x).every((k) => k.length <= 200 && !CLES_DANGEREUSES.includes(k));
-export function validerSauvegarde(d) {
+// connues : identifiants des séances de cette version ; une séance inconnue (A-999, ou séance d'une version future) est gardée mais pas comptée.
+export const compterSeances = (seances, connues = null) => {
+  const ids = Object.keys(seances), n = connues ? ids.filter((id) => connues.has(id)).length : ids.length;
+  return { seances: n, inconnues: ids.length - n };
+};
+export function validerSauvegarde(d, connues = null) {
   const err = [];
   if (!objet(d)) return { ok: false, erreurs: ["Ce fichier n'est pas une sauvegarde de MADINA."] };
   if (d.version !== 1) err.push(`version de sauvegarde inconnue (${JSON.stringify(d.version)})`);
@@ -410,7 +415,7 @@ export function validerSauvegarde(d) {
   for (const k of ['cartes', 'erreurs', 'introduits', 'raisons', 'historique']) if (d[k] !== undefined && !clesSaines(d[k])) err.push(`clés illisibles (${k})`);
   for (const k of ['dernierExport', 'rappelExport']) if (d[k] !== undefined && d[k] !== null && !dateValide(d[k])) err.push(`date « ${k} » illisible`);
   const jours = Array.isArray(d.jours) ? [...d.jours].sort() : [];
-  return { ok: !err.length, erreurs: err, resume: { pseudo: d.profil?.pseudo ?? null, seances: objet(d.seances) ? Object.keys(d.seances).length : 0, cartes: objet(d.cartes) ? Object.keys(d.cartes).length : 0, jours: jours.length, dernier: jours.at(-1) ?? null } };
+  return { ok: !err.length, erreurs: err, resume: { pseudo: d.profil?.pseudo ?? null, ...compterSeances(objet(d.seances) ? d.seances : {}, connues), cartes: objet(d.cartes) ? Object.keys(d.cartes).length : 0, jours: jours.length, dernier: jours.at(-1) ?? null } };
 }
 // ---- Calendrier ----
 // Jour de la semaine d'une date AAAA-MM-JJ : 0 dimanche, 1 lundi … 6 samedi (comme Date.getDay).

@@ -145,3 +145,14 @@ test('B1/B3/B5 : service worker limité à son cache, repli navigation, manifest
   assert.match(app, /'#\/epreuve', '#\/cartes'/); // jamais de rechargement pendant épreuve/cartes
   assert.match(app, /signalerHorsLigneIncomplet/);
 });
+
+test('1.2 : une séance inconnue (A-999) est gardée mais pas comptée ; une sauvegarde actuelle reste acceptée', () => {
+  const connues = new Set(JSON.parse(fs.readFileSync(path.join(APP, 'content/fr/index.json'), 'utf8')).seances.map((s) => s.id));
+  const s = { date: '2026-12-20', pct: 90 };
+  const v = L.validerSauvegarde({ ...base, seances: { 'A-001': s, 'A-999': s } }, connues);
+  assert.equal(v.ok, true, v.erreurs.join(' | '));
+  assert.deepEqual([v.resume.seances, v.resume.inconnues], [1, 1]);
+  const actuelle = L.validerSauvegarde({ ...base, seances: { 'A-001': s, 'B-006': s } }, connues);
+  assert.deepEqual([actuelle.ok, actuelle.resume.seances, actuelle.resume.inconnues], [true, 2, 0]);
+  assert.equal(L.validerSauvegarde({ ...base, seances: { 'A-999': s } }).resume.seances, 1); // sans liste : comportement d'avant
+});
