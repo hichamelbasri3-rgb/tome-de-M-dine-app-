@@ -33,19 +33,20 @@ test('P-02 : journal borné, entrées valides, fusion sans doublon, import contr
 
 test('P-13 : statistiques sobres tirées du journal', () => {
   const journal = [[1, 'أ', 0, 1, 1, 'ecoute', null], [2, 'أ', -1, 1, 1, 'ecoute', null], [3, 'ب', 2, 1, 2, 'reconnaissance', null], [4, 'ج', 0, 1, 1, null, null]];
-  const s = L.statsJournal(journal);
-  assert.equal(s.total, 4);
+  const s = L.statsJournal(journal, 5);
+  assert.equal(s.total, 3); // MAD-018 : l'erreur d'exercice (-1) n'entre pas dans la réussite, seulement dans les oublis
   assert.deepEqual(s.oublies, [['أ', 2], ['ج', 1]]);
-  assert.deepEqual(s.parMod, { ecoute: { n: 2, justes: 0 }, reconnaissance: { n: 1, justes: 1 }, autre: { n: 1, justes: 0 } });
+  assert.deepEqual(L.statsJournal(journal, 31 * 86400000).oublies, []); // oublis des 30 derniers jours seulement
+  assert.deepEqual(s.parMod, { ecoute: { n: 1, justes: 0 }, reconnaissance: { n: 1, justes: 1 }, autre: { n: 1, justes: 0 } });
 });
 
 test('P-11 : export TSV compatible Anki, champs nettoyés', () => {
-  const t = L.exportAnki([{ ar: 'بَيْتٌ', fr: 'une maison', exemple: 'هَذَا بَيْتٌ — Ceci est\tune maison', son: 'w_1.mp3' }, { ar: 'قَلَمٌ', fr: 'un stylo\nbleu' }]);
+  const t = L.exportAnki([{ ar: 'بَيْتٌ', fr: 'une maison', exemple: 'هَذَا بَيْتٌ — Ceci est\tune maison' }, { ar: 'قَلَمٌ', fr: 'un stylo\nbleu' }]);
   assert.ok(t.endsWith('\n')); const l = t.slice(0, -1).split('\n');
-  assert.deepEqual(l.slice(0, 4), ['#separator:tab', '#html:false', '#columns:Arabe\tSens\tExemple\tSon', '#tags:madina']);
-  assert.equal(l[4], 'بَيْتٌ\tune maison\tهَذَا بَيْتٌ — Ceci est une maison\tw_1.mp3');
-  assert.equal(l[5], 'قَلَمٌ\tun stylo bleu\t\t');
-  assert.ok(l.slice(4).every((x) => x.split('\t').length === 4));
+  assert.deepEqual(l.slice(0, 4), ['#separator:tab', '#html:false', '#columns:Arabe\tSens\tExemple', '#tags:madina']);
+  assert.equal(l[4], 'بَيْتٌ\tune maison\tهَذَا بَيْتٌ — Ceci est une maison');
+  assert.equal(l[5], 'قَلَمٌ\tun stylo bleu\t');
+  assert.ok(l.slice(4).every((x) => x.split('\t').length === 3));
 });
 
 test('P-06 : tirage pondéré par les erreurs du jour et anciennes, notation, import contrôlé', () => {

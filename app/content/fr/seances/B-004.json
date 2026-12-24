@@ -406,7 +406,7 @@
             "جَدِيدٌ"
           ],
           "fr": "Je suis un nouvel étudiant.",
-          "corrige": "أَنَا طَالِبٌ جَدِيدٌ. : « je » d'abord, puis le nom, puis l'adjectif qui le suit, comme dans le texte.",
+          "corrige": "أَنَا طَالِبٌ جَدِيدٌ : « je » d'abord, puis le nom, puis l'adjectif qui le suit, comme dans le texte.",
           "id": "B-004.e6.2",
           "comp": "B004.presenter"
         }
@@ -482,7 +482,7 @@
     },
     {
       "forme": "qcm",
-      "consigne": "Que veut dire مِنْ أَيْنَ أَنْتَ؟ ?",
+      "consigne": "Que veut dire مِنْ أَيْنَ أَنْتَ؟",
       "choix": [
         "D'où es-tu ?",
         "Comment t'appelles-tu ?",
@@ -567,7 +567,7 @@
         "."
       ],
       "fr": "Je suis de France.",
-      "corrige": "أَنَا مِنْ فَرَنْسَا. : « je » d'abord, puis مِنْ « de », puis le pays.",
+      "corrige": "أَنَا مِنْ فَرَنْسَا : « je » d'abord, puis مِنْ « de », puis le pays.",
       "id": "B-004.q8",
       "comp": "B004.presenter"
     }
@@ -665,7 +665,7 @@
     },
     {
       "q": "Que devient مِنْ devant un nom qui commence par l'article (al-) ?",
-      "r": "مِنَ (mina) : la voyelle a permet d'enchaîner les deux mots, comme devant الْهِنْدُ."
+      "r": "مِنَ (mina) : la voyelle a permet d'enchaîner les deux mots, comme dans مِنَ الْهِنْدِ."
     }
   ],
   "competence": "B004.detail",
@@ -816,7 +816,7 @@
     "modele": "عَلِيٌّ مِنَ الصِّينِ.",
     "indice": "Cherchez le nom d'Ali dans la quatrième phrase du texte ; le pays vient juste après « de ».",
     "rappel": "Nom de la personne + مِنْ + pays (مِنَ devant l'article).",
-    "correction": "عَلِيٌّ مِنَ الصِّينِ. : le texte place الصِّينِ juste après le nom d'Ali ; devant l'article, مِنْ devient مِنَ.",
+    "correction": "عَلِيٌّ مِنَ الصِّينِ : le texte place الصِّينِ juste après le nom d'Ali ; devant l'article, مِنْ devient مِنَ.",
     "inedite": {
       "id": "B-004.t2",
       "forme": "libre",
@@ -825,7 +825,7 @@
       "consigne": "Présentez Khalid en arabe : dans les deux phrases, commencez par le mot « il ».",
       "fr": "C'est Khalid. Il est de Turquie.",
       "modele": "هُوَ خَالِدٌ. هُوَ مِنْ تُرْكِيَا.",
-      "correction": "هُوَ خَالِدٌ. هُوَ مِنْ تُرْكِيَا. : هُوَ parle d'un autre que vous ; مِنْ + le pays dit d'où il vient."
+      "correction": "هُوَ خَالِدٌ. هُوَ مِنْ تُرْكِيَا : هُوَ parle d'un autre que vous ; مِنْ + le pays dit d'où il vient."
     }
   },
   "aides": [

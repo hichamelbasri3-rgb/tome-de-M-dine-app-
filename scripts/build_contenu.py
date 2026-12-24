@@ -730,14 +730,20 @@ def main():
         appris, mots_avant = ici, mots_avant | mots_ici
         if sid not in DECOUVERTE:
             continue
+        # MAD-018 : la forme exacte d'abord (دَرْسٌ n'est pas دَرَّسَ, « un stylo » n'est pas « le stylo »), puis le mot sans voyelles
+        exact = {**{k: m["fr"] for k, m in mots.items()}, **{g["ar"]: g["fr"] for g in s.get("glossaire", [])}}
         sens = {base(g["ar"]): g["fr"] for g in s.get("glossaire", [])}
         trouves = {}
         for x in chaines({k: s[k] for k in ("album", "exemples_corriges", "contenu", "exercices", "quiz", "rappel", "a_toi", "aides") if k in s}):
             for tk in tokens_arabes(x):
                 if niveau(tk) == "decouverte" and len(lettres_de(tk)) > 2 and tk not in morceaux(s):  # syllabe ou lettre : du son, pas de sens
-                    fr = sens.get(base(tk)) or (mots.get(tk) or {}).get("fr")
+                    if tk.startswith("الْ") and tk[-1] in "ًٌٍ":  # forme volontairement fautive (article + tanwine) : ce n'est pas un mot
+                        continue
+                    fr = exact.get(tk) or sens.get(base(tk))
                     if not fr:
                         problemes.append("%s (G1b, découverte) : mot de découverte sans traduction (à mettre dans le glossaire) : %s" % (sid, tk))
+                    elif tk not in exact and re.match("(le|la|les) |l['’]" if tk[-1] in "ًٌٍ" else "(un|une|du|de la|des) ", fr):
+                        problemes.append("%s (découverte) : l'article de « %s » ne va pas avec %s (l'ajouter au glossaire)" % (sid, fr, tk))
                     trouves[tk] = fr
         items = [({"forme": e["forme"], "consigne": e.get("consigne", ""), **it}) for e in s.get("exercices", []) for it in e["items"]]
         items += s.get("quiz", []) + s.get("rappel", []) + [b for b in s.get("contenu", []) if b.get("t") == "verif"]
@@ -887,6 +893,27 @@ def main():
             problemes.append("%s : chadda sans voyelle dans %s" % (ou, x[:40]))
     for f in sorted(glob.glob(os.path.join(CONTENU, "seances", "*.json"))) + [os.path.join(CONTENU, "alphabet.json")]:
         chaddas(json.load(open(f, encoding="utf-8")), os.path.basename(f))
+    # MAD-018 : fautes de l'audit du 24 décembre 2026, fermées par un contrôle.
+    vf, vues = {True: 0, False: 0}, set()
+    for s in seances_a + [json.load(open(c, encoding="utf-8")) for c in glob.glob(os.path.join(CONTENU, "seances", "B-*.json"))]:
+        for x in chaines(s):
+            m = re.search(r"[؀-ۿ]\. : |\. = |؟ \?|[āīū]’", x)
+            if m:
+                problemes.append("%s : ponctuation ou translittération à corriger (« %s ») : %s" % (s["id"], m.group(), x[:50]))
+        if s["module"] != "A":
+            continue
+        vues |= set("اوي") if s["n"] == 2 else {m["ar"] for m in s["mots"] if m.get("cat") == "lettre"}
+        notes = [({"forme": e["forme"], "consigne": e.get("consigne", ""), **it}) for e in s["exercices"] for it in e["items"]] + s["quiz"]
+        for it in notes:
+            if it["forme"] == "vf":
+                vf[it["rep"]] += 1
+            # A-001 présente les formes avant les lettres ; une lettre visible dans le mot montré peut être proposée
+            seules = {str(c).strip("ـ") for c in it.get("choix", [])}
+            tard = sorted(c for c in seules if s["n"] > 1 and len(c) == 1 and LETTRE.search(c) and c not in vues and c not in squelette(it.get("ar", "") + it["consigne"]))
+            if tard:
+                problemes.append("%s : %s propose une lettre pas encore enseignée : %s" % (s["id"], it["id"], " ".join(tard)))
+    if max(vf.values()) > 0.6 * sum(vf.values()):
+        problemes.append("module A : vrai/faux déséquilibrés (%d vrais, %d faux)" % (vf[True], vf[False]))
     # MAD-011 (C1) : tout l'arabe écoutable a son fichier son (une séance avec une cible sans son est refusée).
     import sons  # noqa: E402
     problemes += ["sons : " + x for x in sons.couverture()]

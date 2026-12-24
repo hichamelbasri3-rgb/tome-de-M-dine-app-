@@ -7,7 +7,7 @@ import { DESSINS } from './dessins.js';
 const CLE = 'mam_v1';
 const DEFAUTS = {
   translit: true, arabeDabord: true, minParJour: 30, joursParSemaine: 5,
-  depart: L.aujourdhui(), nouveauxMax: 10, revisionsMax: 60, mode: 'auto', tailleAr: 1,
+  depart: L.aujourdhui(), nouveauxMax: 10, revisionsMax: 30, mode: 'auto', tailleAr: 1,
   translitQuiz: true, voix: '', vitesseVoix: 0.8, // translittération pendant le quiz ; voix : ancien choix de voix de l'appareil (gardé, inutilisé depuis MAD-011) ; vitesse des sons
   lectureAuto: true, // comme Anki : le téléphone lit l'arabe d'une carte dès qu'elle apparaît, puis à la réponse
   jours: null, // jours d'étude choisis (0 dimanche … 6 samedi) ; complété à partir de joursParSemaine
@@ -668,6 +668,7 @@ function blocFormes(b) {
   return h('div', { class: 'bloc fiche-lettre' },
     h('div', { class: 'ligne' }, ar(b.formes[0], b.fiche ? 'grand geant' : 'grand'), f && !b.fiche ? boutonSon(f.nom_ar) : null, h('div', { class: 'nom-lettre' }, h('strong', {}, b.nom), h('div', { class: 'doux petit' }, ...mixte(b.fr)))),
     h('div', { class: 'formes', dir: 'rtl' }, b.formes.map((x, i) => h('div', {}, ar(x), h('div', { class: 'doux petit', dir: 'ltr' }, POSITIONS[i])))),
+    b.formes[0] === b.formes[1] && b.formes[2] === b.formes[3] ? h('p', { class: 'petit doux', 'data-non-liante': '' }, 'Deux dessins seulement : cette lettre ne s’attache jamais à la suivante.') : null,
     ...(b.fiche ? [f ? pistesLettre(f) : null, ...details]
       : [f ? seriesSons(f, b.mot) : null, f ? h('details', { class: 'traduction savoir-plus' }, h('summary', {}, 'En savoir plus : prononcer, tracer'), b.plus ? h('p', {}, ...mixte(b.plus)) : null, ...details) : null]));
 }
@@ -1872,12 +1873,12 @@ async function lancerSeance(id) {
     noter(s.retenir ? 'retenir' : 'verifier'); // sans « Retenir », cet écran est le seuil du quiz
     if (!s.retenir) {
       return afficher(etapeHaut('Vérifier'), h('div', { class: 'carte-pause' }, h('div', { class: 'pause-icone' }, icone('coche')),
-        h('h1', {}, 'Exercices terminés'), h('p', {}, 'Reste le quiz. Il valide la séance à partir de 80 % de bonnes réponses.')),
+        h('h1', {}, 'Exercices terminés'), h('p', {}, 'Reste le quiz. '), h('p', {}, seuilQuiz(s))),
       pied(h('button', { class: 'principal large', onclick: verifier }, 'Commencer le quiz')));
     }
     const essentiel = () => afficher(etapeHaut('Retenir', null, .5, retenir), h('section', { class: 'ecran' }, h('h2', {}, "L'essentiel"),
       h('div', { class: 'bloc encadre-retenir' }, h('ol', {}, s.retenir.map((x) => h('li', {}, ...mixte(x))))),
-      h('p', { class: 'doux petit' }, `${s.regles?.length ? 'Vous le reverrez en cartes de révision. ' : ''}Reste le quiz : 80 % de bonnes réponses valident la séance.`)),
+      h('p', { class: 'doux petit' }, `${s.regles?.length ? 'Vous le reverrez en cartes de révision. ' : ''}Reste le quiz. ${seuilQuiz(s)}`)),
     pied(h('button', { class: 'principal large', onclick: verifier }, 'Commencer le quiz')));
     const voir = pied(h('button', { class: 'principal large', onclick: essentiel }, "Voir l'essentiel"));
     const schema = s.album?.schema ? blocSchema(s.album.schema, () => { voir.hidden = false; }) : null; // reconstruire les liens de mémoire avant la synthèse complète
@@ -2082,6 +2083,7 @@ function ecranAccueil() {
     nbErreurs ? lienLigne('#/erreurs', 'cible', 'Mes erreurs', `${pluriel(nbErreurs, 'point')} à reprendre`, { 'data-lien': 'erreurs' }) : null,
     lienLigne('#/semaine', 'calendrier', 'Ma semaine', 'Vos jours d’étude et ce qui vient'));
 }
+const joursAbsence = () => { const d = [...etat.jours].sort().at(-1); return d ? L.ecartJours(d, L.aujourdhui()) : 0; };
 // Messages de l'Accueil : un seul à la fois, le plus utile d'abord ; chacun se ferme (etat.fermes : jour de fermeture).
 function messageAccueil() {
   const auj = L.aujourdhui(), fermes = etat.fermes || {}, nbFaites = nbFaitesConnues();
@@ -2093,8 +2095,9 @@ function messageAccueil() {
   };
   const fermer = (cle) => () => { etat.fermes = { ...etat.fermes, [cle]: auj }; sauver(); };
   if (horsLigneIncomplet) return message('', [h('strong', {}, 'Le hors-ligne n’est pas prêt. '), 'Gardez internet pour vos séances, ou reconnectez-vous puis ', h('button', { type: 'button', class: 'texte', onclick: () => location.reload() }, 'réessayez'), '.'], () => { horsLigneIncomplet = false; });
-  const dernierJour = [...etat.jours].sort().at(-1), absence = dernierJour ? L.ecartJours(dernierJour, auj) : 0;
-  if (absence >= R().absenceJours && !(fermes.absence > dernierJour)) return message('retour-absence', [h('strong', {}, 'Bon retour. '), `Votre dernière séance remonte à ${absence} jours. Rien n’est perdu : reprenez là où vous en étiez.`], fermer('absence'));
+  const dernierJour = [...etat.jours].sort().at(-1), absence = joursAbsence();
+  if (absence >= R().absenceJours && !(fermes.absence > dernierJour)) return message('retour-absence', [h('strong', {}, 'Bon retour. '), `Votre dernière séance remonte à ${absence} jours. Rien n’est perdu : reprenez là où vous en étiez.`,
+    ...(absence >= 7 && L.cartesDues(etat.cartes, auj, 13).length > 12 ? [' ', h('a', { href: '#/cartes' }, 'Commencer par une courte révision')] : [])], fermer('absence'));
   const delais = offreDelais();
   if (delais) return delais;
   if (etat.profil.anonyme && nbFaites && !fermes.prenom) {
@@ -2213,7 +2216,10 @@ function ecranBienvenue(etape = 1) {
 }
 
 function ecranCartes() {
+  if (introduireNouveaux()) sauver(); // les mots en attente entrent aussi quand on ne fait que réviser (MAD-018)
+  const absence = joursAbsence();
   const dues = L.cartesDues(etat.cartes, L.aujourdhui(), resteJour()), enAttente = L.cartesDues(etat.cartes, L.aujourdhui(), Infinity).length - dues.length;
+  const reprise = absence >= 7 && dues.length > 12 ? L.cartesReprise(etat.cartes, L.aujourdhui()) : [];
   const parSeance = new Map();
   for (const m of [...mots.values(), ...[...regles.values()].map((rg) => ({ seance: rg.seance, ar: rg.id }))]) parSeance.set(m.seance, [...(parSeance.get(m.seance) || []), m.ar]);
   const finRevision = () => {
@@ -2231,9 +2237,9 @@ function ecranCartes() {
   afficher(h('div', { class: 'surtitre' }, 'Un peu chaque jour'), h('h1', {}, 'Révision'),
     h('div', { class: 'reprendre' }, h('div', { class: 'surtitre' }, "À réviser aujourd'hui"),
       h('div', { class: 'grand-chiffre' }, String(dues.length), h('span', {}, dues.length > 1 ? 'cartes' : 'carte')),
-      h('p', { class: 'petit' }, dues.length ? 'Chaque mot revient juste avant d’être oublié.' : enAttente ? 'C’est assez pour aujourd’hui.' : total ? `Rien d’autre aujourd’hui.${suivante ? ` Prochaine révision ${echeance(suivante)}.` : ''}` : 'Vos premières cartes apparaîtront après votre première séance.'),
+      h('p', { class: 'petit' }, reprise.length ? `Bon retour. Commencez par ${reprise.length} cartes, les mieux sues d’abord ; le reste viendra peu à peu, rien n’est perdu.` : dues.length ? 'Chaque mot revient juste avant d’être oublié.' : enAttente ? 'C’est assez pour aujourd’hui.' : total ? `Rien d’autre aujourd’hui.${suivante ? ` Prochaine révision ${echeance(suivante)}.` : ''}` : 'Vos premières cartes apparaîtront après votre première séance.'),
       enAttente ? h('p', { class: 'petit doux', 'data-plafond': enAttente }, `${pluriel(enAttente, 'carte')} en attente reviendr${enAttente > 1 ? 'ont' : 'a'} les jours suivants : ${R().revisionsMax} au plus par jour, modifiable dans Réglages.`) : null,
-      dues.length ? h('button', { class: 'bouton principal large', onclick: () => revision(dues, finRevision) }, ...avecIcone('Commencer', 'fleche')) : null,
+      dues.length ? h('button', { class: 'bouton principal large', ...(reprise.length ? { 'data-reprise': reprise.length } : {}), onclick: () => revision(reprise.length ? reprise : dues, finRevision) }, ...avecIcone(reprise.length ? 'Reprendre en douceur' : 'Commencer', 'fleche')) : null,
       // Plafond atteint : les cartes en attente peuvent être revues en entraînement libre, annoncé, sans effet (V26).
       !dues.length && enAttente ? h('button', { class: 'bouton large', 'data-entrainement-libre': '', onclick: () => revision(L.cartesDues(etat.cartes, L.aujourdhui(), 20), finEntrainement, { libre: true }) }, icone('melanger'), 'M’entraîner quand même') : null,
       !dues.length && !enAttente && prochaine ? h('a', { class: 'bouton principal large', href: `#/seance/${prochaine.id}` }, ...avecIcone(etat.enCours?.id === prochaine.id ? 'Reprendre la séance' : 'Commencer la séance', 'fleche')) : null),
@@ -2458,7 +2464,7 @@ function ecranLettre(lettres, k) {
   const fam = familles.find((x) => x.lettres.split(' ').includes(l));
   const lien = (j, texte) => (lettres[j] ? h('a', { class: 'bouton', href: `#/alphabet/${j}` }, texte) : h('span', {}));
   const versLettre = (x) => h('a', { href: `#/alphabet/${lettres.findIndex((y) => y.lettre === x)}` }, ar(x));
-  const formes = l === 'ء' ? [['ء', 'seule'], ['أ', 'sur alif'], ['إ', 'sous alif'], ['ؤ', 'sur wāw'], ['ئ', 'sur yā’']] : formesDe(l).map((x, i) => [x, POSITIONS[i]]);
+  const formes = l === 'ء' ? [['ء', 'seule'], ['أ', 'sur alif'], ['إ', 'sous alif'], ['ؤ', 'sur wāw'], ['ئ', 'sur yāʾ']] : formesDe(l).map((x, i) => [x, POSITIONS[i]]);
   const trace = h('div', { hidden: true });
   const boutonTrace = l === 'ء' ? null : h('button', { class: 'large', onclick: () => {
     trace.hidden = !trace.hidden;
@@ -2663,10 +2669,10 @@ function statistiques(cartes) {
 const NOMS_MODALITES = { reconnaissance: 'Reconnaître', ecriture: 'Écrire', ecoute: 'Écouter', prononciation: 'Dire', reemploi: 'Réemployer', autre: 'Autres cartes' };
 function memoire() {
   const s = L.statsJournal(etat.journal);
-  if (!s.total) return [h('div', { 'data-memoire': '0' }, h('div', { class: 'surtitre' }, 'Mémoire'), h('p', { class: 'petit doux' }, 'Vos réponses notées apparaîtront ici après vos premières révisions.'))];
-  return [h('div', { 'data-memoire': String(s.total) }, h('div', { class: 'surtitre' }, `Mémoire · ${pluriel(s.total, 'réponse')} notée${s.total > 1 ? 's' : ''}`),
-    h('ul', { class: 'par-competence' }, Object.entries(s.parMod).map(([k, x]) => h('li', {}, h('span', {}, NOMS_MODALITES[k] || k), h('span', { class: 'doux' }, `${Math.round((100 * x.justes) / x.n)} % de justes (${x.justes} sur ${x.n})`)))),
-    s.oublies.length ? [h('p', { class: 'petit' }, 'Les plus souvent oubliés :'), h('ul', { class: 'par-competence' }, s.oublies.map(([m, n]) => h('li', {},
+  if (!s.total) return [h('div', { 'data-memoire': '0' }, h('div', { class: 'surtitre' }, 'Mémoire'), h('p', { class: 'petit doux' }, 'Vos cartes revues apparaîtront ici après vos premières révisions.'))];
+  return [h('div', { 'data-memoire': String(s.total) }, h('div', { class: 'surtitre' }, `Mémoire · ${pluriel(s.total, 'carte')} revue${s.total > 1 ? 's' : ''}`),
+    h('ul', { class: 'par-competence' }, Object.entries(s.parMod).map(([k, x]) => h('li', {}, h('span', {}, NOMS_MODALITES[k] || k), h('span', { class: 'doux' }, `${Math.round((100 * x.justes) / x.n)} % retrouvés (${x.justes} sur ${x.n})`)))),
+    s.oublies.length ? [h('p', { class: 'petit' }, 'Les plus souvent oubliés depuis 30 jours :'), h('ul', { class: 'par-competence' }, s.oublies.map(([m, n]) => h('li', {},
       h('span', {}, ...(regles.has(m) ? mixte(regles.get(m).q) : [ar(m), ' ', motDe(m)?.fr || ''])), h('span', { class: 'doux' }, pluriel(n, 'oubli')))))] : null)];
 }
 
@@ -3004,11 +3010,13 @@ function blocProtection() {
   Promise.resolve(navigator.storage?.persisted?.()).then((x) => remplir(!!x), () => {});
   return b;
 }
+// Seuil dit en réponses, pas en pourcentage (MAD-018) : 80 % de 8 questions, c'est 7.
+const seuilQuiz = (s) => `Il valide la séance à partir de ${Math.ceil((L.SEUIL_VALIDATION * s.quiz.length) / 100)} réponses justes sur ${s.quiz.length}.`;
 // P-11 (MAD-015) : les mots en carte, pour Anki ou un tableur ; les cartes de règle (pas des mots) restent ici.
 const motsExportables = () => Object.keys(etat.cartes).filter((k) => !regles.has(k));
 function exporterAnki() {
   const lignes = motsExportables().map((k) => { const m = motDe(k) || { ar: k, fr: '' }, p = phrasesDe(k)[0];
-    return { ar: m.ar, fr: m.fr, exemple: p ? `${p.ar} — ${p.fr}` : '', son: (lecteur.fichierDe(aJouer(m.ar))?.fichier || '').split('/').pop() }; });
+    return { ar: m.ar, fr: m.fr, exemple: p ? `${p.ar} — ${p.fr}` : '' }; });
   telecharger(new Blob([L.exportAnki(lignes)], { type: 'text/tab-separated-values;charset=utf-8' }), `madina-mots-${L.aujourdhui()}.tsv`);
 }
 // Export : le navigateur reçoit le fichier ; l'application ne peut pas savoir s'il a bien été enregistré.

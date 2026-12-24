@@ -2070,6 +2070,33 @@ CAS.MAD016seance = async () => {
 };
 
 // MAD-017 : rappel des séances d'avant ; après une erreur, un essai aidé puis un essai sans aide, jamais plus ; ton encourageant.
+// MAD-018 : retour après une absence (12 cartes les mieux sues d'abord, le reste gardé), seuil en réponses, lettres non liantes.
+CAS.MAD018 = async () => {
+  const cles = MOTS.mots.slice(0, 40).map((m) => m.ar), jadis = jours(auj, -10);
+  const cartes = Object.fromEntries(cles.map((k, i) => [k, { box: i < 28 ? 1 : 2, due: jours(auj, -3), ok: 1, ko: 0 }]));
+  const depart = { cartes, jours: [jadis], seances: { 'A-001': { date: jadis, pct: 90 } }, reglages: { jours: [1, 2, 3, 4, 5], revisionsMax: 30 } };
+  let p = await ouvrir(neuf(depart), '#/');
+  verifier(await p.locator('.retour-absence a[href="#/cartes"]').count() === 1, 'l’accueil propose une courte révision');
+  await p.context().close();
+  p = await ouvrir(neuf(depart), '#/cartes');
+  verifier(await p.locator('[data-reprise]').getAttribute('data-reprise') === '12', 'reprise de 12 cartes');
+  await capture(p, 'MAD018-reprise');
+  await p.locator('[data-reprise]').click(); await reviserTout(p, 2);
+  const e = await lireEtat(p), vues = cles.filter((k) => e.cartes[k].due > auj);
+  verifier(vues.length === 12 && vues.every((k) => cartes[k].box === 2) && Object.keys(e.cartes).length === 40, `12 cartes les mieux sues revues, aucune perdue : ${vues.length}`);
+  await p.context().close();
+  p = await ouvrir(e, '#/cartes'); // la reprise faite, la journée redevient ordinaire : 30 - 12
+  verifier(await p.locator('[data-reprise]').count() === 0 && (await p.locator('.grand-chiffre').innerText()).startsWith('18'), 'ensuite : 18 cartes au plus');
+  await p.context().close();
+  p = await ouvrir(neuf({ ...depart, jours: [jours(auj, -3)] }), '#/cartes');
+  verifier(await p.locator('[data-reprise]').count() === 0, 'absence de 3 jours : révision ordinaire');
+  await p.context().close();
+  // mots restés en attente : ils entrent en ouvrant Révision
+  p = await ouvrir(neuf({ enAttente: cles.slice(0, 3) }), '#/cartes');
+  verifier(Object.keys((await lireEtat(p)).cartes).length === 3, 'mots en attente introduits sans refaire de séance');
+  await p.context().close();
+  return 'reprise douce, plafond, mots en attente';
+};
 CAS.MAD017 = async () => {
   const obs = [], tousItems = (id) => seance(id).exercices.flatMap((g) => g.items.map((x) => ({ forme: g.forme, ...x })));
   const suivre = async (p) => { const c = p.getByRole('button', { name: 'Continuer' }); if (await c.count()) await c.last().click(); await p.waitForTimeout(120); };

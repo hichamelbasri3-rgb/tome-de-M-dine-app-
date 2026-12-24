@@ -236,7 +236,7 @@
           "choix": [
             "ع",
             "غ",
-            "ء"
+            "ح"
           ],
           "rep": 0,
           "corrige": "عَيْنٌ commence par la forme ouverte, sans point : ع.",
@@ -353,10 +353,10 @@
     },
     {
       "forme": "vf",
-      "consigne": "Le mot contient-il la lettre ع ?",
+      "consigne": "Le mot contient-il la lettre غ ?",
       "ar": "سَاعَةٌ",
-      "rep": true,
-      "corrige": "Oui, au milieu.",
+      "rep": false,
+      "corrige": "Non : سَاعَةٌ contient ع, sans point. غ a un point dessus.",
       "mot": "ع",
       "id": "A-010.q5",
       "comp": "A010.lettres"

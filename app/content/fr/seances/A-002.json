@@ -446,10 +446,10 @@
     },
     {
       "forme": "vf",
-      "consigne": "Ce mot contient-il un ā long ?",
+      "consigne": "Ce mot contient-il un ū long ?",
       "ar": "بَابٌ",
-      "rep": true,
-      "corrige": "Oui : بَابٌ se lit bābun ; la fatha du premier ب suivie de ا donne un a long.",
+      "rep": false,
+      "corrige": "Non : بَابٌ se lit bābun ; la fatha du premier ب suivie de ا donne un ā long.",
       "mot": "ا",
       "id": "A-002.q6",
       "comp": "A002.longues"

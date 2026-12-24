@@ -419,7 +419,7 @@
             "لَبَنٌ"
           ],
           "fr": "Ceci est du sucre, et cela du lait.",
-          "corrige": "هَٰذَا سُكَّرٌ وَذَٰلِكَ لَبَنٌ. : le proche d'abord avec هَٰذَا, puis وَ collé à ذَٰلِكَ pour le lointain.",
+          "corrige": "هَٰذَا سُكَّرٌ وَذَٰلِكَ لَبَنٌ : le proche d'abord avec هَٰذَا, puis وَ collé à ذَٰلِكَ pour le lointain.",
           "id": "B-003.e5.2",
           "comp": "B003.distance"
         }
@@ -580,7 +580,7 @@
         "."
       ],
       "fr": "Qu'est-ce que c'est (là-bas) ? C'est une pierre.",
-      "corrige": "مَا ذَٰلِكَ؟ ذَٰلِكَ حَجَرٌ. : la question commence par مَا ; la réponse garde ذَٰلِكَ et nomme la chose.",
+      "corrige": "مَا ذَٰلِكَ؟ ذَٰلِكَ حَجَرٌ : la question commence par مَا ; la réponse garde ذَٰلِكَ et nomme la chose.",
       "id": "B-003.q8",
       "comp": "B003.questions"
     }
@@ -778,7 +778,7 @@
       "consigne": "Une étoile brille au loin. Écrivez en arabe ce que c'est.",
       "fr": "C'est une étoile (là-bas).",
       "modele": "ذَٰلِكَ نَجْمٌ.",
-      "correction": "ذَٰلِكَ نَجْمٌ. : l'étoile est loin, donc ذَٰلِكَ, puis le nom avec sa fin -un."
+      "correction": "ذَٰلِكَ نَجْمٌ : l'étoile est loin, donc ذَٰلِكَ, puis le nom avec sa fin -un."
     }
   },
   "aides": [

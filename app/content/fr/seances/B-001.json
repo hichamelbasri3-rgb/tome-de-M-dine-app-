@@ -658,7 +658,7 @@
           "ar": "مَا هَٰذَا؟",
           "fr": "Répondez par une phrase complète.",
           "rep": "هَٰذَا سَرِيرٌ.",
-          "corrige": "هَٰذَا سَرِيرٌ. : هَٰذَا, puis le nom avec sa terminaison -un, sans verbe « être ».",
+          "corrige": "هَٰذَا سَرِيرٌ : هَٰذَا, puis le nom avec sa terminaison -un, sans verbe « être ».",
           "id": "B-001.e9.1",
           "comp": "B001.reponse"
         },
@@ -667,7 +667,7 @@
           "ar": "مَا هَٰذَا؟",
           "fr": "Répondez par une phrase complète.",
           "rep": "هَٰذَا قَمِيصٌ.",
-          "corrige": "هَٰذَا قَمِيصٌ. : la terminaison ـٌ s'écrit sur la dernière lettre du nom.",
+          "corrige": "هَٰذَا قَمِيصٌ : la terminaison ـٌ s'écrit sur la dernière lettre du nom.",
           "id": "B-001.e9.2",
           "comp": "B001.reponse"
         }
@@ -1112,7 +1112,7 @@
     "img": "🛏️",
     "indice": "Gardez هَٰذَا, puis le nom de l'objet : il commence par س.",
     "rappel": "Réponse = هَٰذَا + nom avec la fin -un, sans verbe « être ».",
-    "correction": "هَٰذَا سَرِيرٌ. : هَٰذَا montre l'objet, سَرِيرٌ le nomme, la fin -un dit « un ».",
+    "correction": "هَٰذَا سَرِيرٌ : هَٰذَا montre l'objet, سَرِيرٌ le nomme, la fin -un dit « un ».",
     "inedite": {
       "id": "B-001.t2",
       "forme": "libre",

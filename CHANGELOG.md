@@ -2,6 +2,12 @@
 
 Du plus récent au plus ancien. Détails et preuves dans `docs/`.
 
+## 24 décembre 2026 : MAD-018, tri du document « hors audio » (dans `main`, rien publié)
+- Contenu : sens faux de quatre mots de découverte, forme fautive retirée, ponctuation des corrigés B, translittération, vrai/faux 25 / 25, compétences de A-005, A-013 et A-014, lettres proposées avant leur leçon (ء, ك), énoncé EPR-A.q8.
+- Révision : 30 cartes par jour par défaut (nouveaux profils), reprise de 12 cartes après 7 jours d'absence, mots en attente introduits aussi depuis Révision.
+- Progrès : réussite calculée sur les cartes seules, oublis des 30 derniers jours ; seuil du quiz dit en réponses ; révisions numérotées 22 à 25 ; export Anki sans colonne Son.
+- Contrôles ajoutés dans `build_contenu.py` ; contrôle automatique GitHub `controles.yml` ; `app/mad018.test.mjs`, cas `MAD018`. Ce qui est écarté et pourquoi : `docs/audits/MAD-018_tri.md`.
+
 ## 24 décembre 2026 : MAD-017, accompagnement pas à pas (dans `main`, rien publié)
 - Devinettes retirées des 21 séances ; celle de B-006 est devenue un exercice après la leçon (`B-006.e10.1`).
 - Rappel : 2 questions sur la séance d'avant et 1 plus ancienne, prises dans les séances déjà faites (`rappelAncien`, `app/app.js`).

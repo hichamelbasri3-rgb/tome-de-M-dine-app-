@@ -16,7 +16,7 @@
   "expression": 39,
   "revision": 20
  },
- "version": "32ad00c68c",
+ "version": "a64e2d5da6",
  "seances": [
   {
    "id": "A-001",
@@ -95,14 +95,14 @@
    },
    "duree": {
     "Rappel": 3.0,
-    "Leçon": 5.2,
+    "Leçon": 5.1,
     "Exemples corrigés": 4.0,
     "Exercices": 7.2,
     "Synthèse": 3.0,
     "Quiz": 3.4,
     "Approfondir": 2.5,
     "Album": 1.2,
-    "Séance": 25.8
+    "Séance": 25.7
    },
    "decouverte": {
     "كِتَابٌ": "un livre",
@@ -174,7 +174,7 @@
    "decouverte": {
     "أُذُنٌ": "une oreille",
     "دَرَّسَ": "il a enseigné",
-    "دَرْسٌ": "il a enseigné",
+    "دَرْسٌ": "une leçon",
     "دَفْتَرٌ": "un cahier",
     "مَدْرَسَةٌ": "une école",
     "مُدَرِّسٌ": "un enseignant",
@@ -374,12 +374,11 @@
     "Séance": 22.8
    },
    "decouverte": {
-    "الْقَلَمٌ": "le stylo",
     "الْقَلَمُ": "le stylo",
     "الْقَمَرُ": "la lune",
-    "غُرْفَةٌ": "la chambre",
+    "غُرْفَةٌ": "une chambre",
     "فِيلٌ": "un éléphant",
-    "قَلَمٌ": "le stylo"
+    "قَلَمٌ": "un stylo"
    },
    "cibles": "فق"
   },
@@ -413,7 +412,7 @@
     "النَّوْمُ": "le sommeil",
     "الْجَمَلُ": "le chameau",
     "الْقَمَرُ": "la lune",
-    "سَمَكٌ": "le poisson",
+    "سَمَكٌ": "du poisson",
     "قَلَمٌ": "un stylo",
     "لَبَنٌ": "du lait"
    },
@@ -657,11 +656,11 @@
   },
   {
    "id": "R-001",
-   "n": 71,
+   "n": 22,
    "module": "R",
    "semaine": 15,
    "type": "revision",
-   "titre_fr": "Révision sur les séances disponibles : grammaire (tome 1, leçons 1 à 12)",
+   "titre_fr": "Révision sur les séances disponibles : grammaire (tome 1)",
    "titre_ar": "مُرَاجَعَةٌ",
    "source": {
     "modules": [
@@ -677,30 +676,8 @@
    }
   },
   {
-   "id": "R-002",
-   "n": 72,
-   "module": "R",
-   "semaine": 15,
-   "type": "revision",
-   "titre_fr": "Révision sur les séances disponibles : grammaire (tome 1, leçons 13 à 23)",
-   "titre_ar": "مُرَاجَعَةٌ",
-   "source": {
-    "modules": [
-     "B"
-    ],
-    "types": [
-     "grammaire"
-    ],
-    "lecons": [
-     13,
-     23
-    ]
-   },
-   "vide": true
-  },
-  {
    "id": "R-003",
-   "n": 73,
+   "n": 23,
    "module": "R",
    "semaine": 15,
    "type": "revision",
@@ -719,7 +696,7 @@
   },
   {
    "id": "R-004",
-   "n": 74,
+   "n": 24,
    "module": "R",
    "semaine": 15,
    "type": "revision",
@@ -736,7 +713,7 @@
   },
   {
    "id": "R-005",
-   "n": 75,
+   "n": 25,
    "module": "R",
    "semaine": 15,
    "type": "revision",
@@ -749,6 +726,28 @@
     ],
     "test": true
    }
+  },
+  {
+   "id": "R-002",
+   "n": 26,
+   "module": "R",
+   "semaine": 15,
+   "type": "revision",
+   "titre_fr": "Révision sur les séances disponibles : grammaire (tome 1, leçons 13 à 23)",
+   "titre_ar": "مُرَاجَعَةٌ",
+   "source": {
+    "modules": [
+     "B"
+    ],
+    "types": [
+     "grammaire"
+    ],
+    "lecons": [
+     13,
+     23
+    ]
+   },
+   "vide": true
   }
  ],
  "epreuves": [

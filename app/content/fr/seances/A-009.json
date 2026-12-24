@@ -357,10 +357,10 @@
     },
     {
       "forme": "vf",
-      "consigne": "Le mot contient-il la lettre ظ ?",
+      "consigne": "Le mot contient-il la lettre ط ?",
       "ar": "نَظِيفٌ",
-      "rep": true,
-      "corrige": "Oui, au milieu.",
+      "rep": false,
+      "corrige": "Non : نَظِيفٌ contient ظ, avec un point dessus. ط n'a pas de point.",
       "mot": "ظ",
       "id": "A-009.q5",
       "comp": "A009.lettres"

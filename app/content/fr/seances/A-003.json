@@ -475,10 +475,10 @@
     },
     {
       "forme": "vf",
-      "consigne": "Ce mot finit-il par la lettre ب ?",
+      "consigne": "Ce mot finit-il par la lettre ت ?",
       "ar": "كِتَابٌ",
-      "rep": true,
-      "corrige": "Oui : كِتَابٌ finit par ب.",
+      "rep": false,
+      "corrige": "Non : كِتَابٌ finit par ب, un point dessous. ت, deux points dessus, est au milieu du mot.",
       "mot": "ب",
       "id": "A-003.q6",
       "comp": "A003.lettres"
@@ -536,7 +536,7 @@
   "objectif": [
     "reconnaître ب, ت et ث sous leurs quatre formes",
     "lire une lettre qui porte un soukoun",
-    "reconnaître les nombres de 1 à 6 (à part : sans effet sur le résultat de lecture)"
+    "reconnaître les nombres de 1 à 6"
   ],
   "retenir": [
     "ب : un point dessous. ت : deux points dessus. ث : trois points dessus. Le corps est le même.",

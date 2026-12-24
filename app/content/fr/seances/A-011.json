@@ -80,7 +80,7 @@
       "choix": [
         "ق",
         "ف",
-        "ك"
+        "خ"
       ],
       "rep": 0,
       "corrige": "ق : deux points dessus. ف n’en a qu’un."
@@ -143,7 +143,7 @@
           "choix": [
             "ق",
             "ف",
-            "ك"
+            "خ"
           ],
           "rep": 0,
           "corrige": "قَلَمٌ commence par un k du fond de la gorge : ق, deux points dessus.",
@@ -296,11 +296,11 @@
       "consigne": "Quelle lettre est un k profond ?",
       "choix": [
         "ق",
-        "ك",
+        "خ",
         "ف"
       ],
       "rep": 0,
-      "corrige": "ق est le k profond ; ك est un k plus en avant ; ف est un f.",
+      "corrige": "ق est le k profond, prononcé tout au fond de la bouche ; خ est un son soufflé ; ف est un f.",
       "mot": "ق",
       "id": "A-011.q1",
       "comp": "A011.lettres"
@@ -320,11 +320,11 @@
     },
     {
       "forme": "ecoute",
-      "consigne": "Écoutez la deuxième lettre : ق ou ك ?",
+      "consigne": "Écoutez la deuxième lettre : ق ou خ ?",
       "audio": "فَقِيرٌ",
       "choix": [
         "ق",
-        "ك"
+        "خ"
       ],
       "rep": 0,
       "corrige": "فَقِيرٌ (faqīrun) : q profond, donc ق.",

@@ -438,10 +438,10 @@
     },
     {
       "forme": "vf",
-      "consigne": "Le mot contient-il la lettre ش ?",
+      "consigne": "Le mot contient-il la lettre ث ?",
       "ar": "الشَّمْسُ",
-      "rep": true,
-      "corrige": "Oui : ash-shamsu, « le soleil ».",
+      "rep": false,
+      "corrige": "Non : الشَّمْسُ contient ش, trois points sur trois petites dents. ث a trois points sur une seule dent.",
       "mot": "ش",
       "id": "A-007.q6",
       "comp": "A007.lettres"
@@ -498,7 +498,7 @@
   "objectif": [
     "reconnaître س et ش sous leurs quatre formes",
     "distinguer à l'œil et à l'oreille س et ث",
-    "reconnaître les nombres de 7 à 10 (à part : sans effet sur le résultat de lecture)"
+    "reconnaître les nombres de 7 à 10"
   ],
   "retenir": [
     "س : trois dents, pas de point ; ش : même corps, trois points dessus.",

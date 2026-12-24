@@ -528,7 +528,7 @@
             "إِنْجِلْتِرَا"
           ],
           "fr": "Londres est la capitale de l'Angleterre.",
-          "corrige": "لَنْدَنُ عَاصِمَةُ إِنْجِلْتِرَا. : la ville d'abord, puis عَاصِمَةُ, puis le pays.",
+          "corrige": "لَنْدَنُ عَاصِمَةُ إِنْجِلْتِرَا : la ville d'abord, puis عَاصِمَةُ, puis le pays.",
           "id": "B-005.e6.1",
           "comp": "B005.capitales"
         },
@@ -540,7 +540,7 @@
             "أَخِي"
           ],
           "fr": "Au revoir, mon frère.",
-          "corrige": "إِلَى اللِّقَاءِ يَا أَخِي. : l'expression إِلَى اللِّقَاءِ d'abord, puis يَا أَخِي « mon frère ».",
+          "corrige": "إِلَى اللِّقَاءِ يَا أَخِي : l'expression إِلَى اللِّقَاءِ d'abord, puis يَا أَخِي « mon frère ».",
           "id": "B-005.e6.2",
           "comp": "B005.salutations",
           "variantes": [
@@ -759,7 +759,7 @@
     },
     {
       "forme": "qcm",
-      "consigne": "Que répond-on à كَيْفَ حَالُكَ؟ ?",
+      "consigne": "Que répond-on à كَيْفَ حَالُكَ؟",
       "choix": [
         "بِخَيْرٍ، الْحَمْدُ لِلَّهِ.",
         "أَنَا مِنْ فَرَنْسَا.",
@@ -805,7 +805,7 @@
         "."
       ],
       "fr": "Tokyo est la capitale du Japon.",
-      "corrige": "طُوكْيُو عَاصِمَةُ الْيَابَانِ. : la ville, puis عَاصِمَةُ, puis le pays avec l'article.",
+      "corrige": "طُوكْيُو عَاصِمَةُ الْيَابَانِ : la ville, puis عَاصِمَةُ, puis le pays avec l'article.",
       "id": "B-005.q8",
       "comp": "B005.capitales"
     }
@@ -913,7 +913,7 @@
     {
       "forme": "qcm",
       "id": "B-005.r1",
-      "consigne": "Rappel de la séance d'avant : que veut dire مِنْ أَيْنَ أَنْتَ؟ ?",
+      "consigne": "Rappel de la séance d'avant : que veut dire مِنْ أَيْنَ أَنْتَ؟",
       "choix": [
         "D'où es-tu ?",
         "Où es-tu ?",
@@ -1113,7 +1113,7 @@
     "modele": "بِخَيْرٍ، الْحَمْدُ لِلَّهِ.",
     "indice": "Le mot « bien » commence par بِـ ; l'expression qui suit commence par l'article.",
     "rappel": "كَيْفَ حَالُكَ؟ demande des nouvelles ; on répond بِخَيْرٍ, puis الْحَمْدُ لِلَّهِ.",
-    "correction": "بِخَيْرٍ، الْحَمْدُ لِلَّهِ. : بِخَيْرٍ dit que vous allez bien ; الْحَمْدُ لِلَّهِ est l'expression habituelle qui suit.",
+    "correction": "بِخَيْرٍ، الْحَمْدُ لِلَّهِ : بِخَيْرٍ dit que vous allez bien ; الْحَمْدُ لِلَّهِ est l'expression habituelle qui suit.",
     "inedite": {
       "id": "B-005.t2",
       "forme": "libre",
@@ -1122,7 +1122,7 @@
       "consigne": "Un ami est d'Inde. Écrivez sa nationalité en arabe, en commençant par « il ».",
       "fr": "Il est indien.",
       "modele": "هُوَ هِنْدِيٌّ.",
-      "correction": "هُوَ هِنْدِيٌّ. : هُوَ parle de l'ami ; الْهِنْدُ perd son article et prend ـِيٌّ."
+      "correction": "هُوَ هِنْدِيٌّ : هُوَ parle de l'ami ; الْهِنْدُ perd son article et prend ـِيٌّ."
     }
   },
   "aides": [
@@ -1202,7 +1202,7 @@
           "saoudienne"
         ],
         "rep": 0,
-        "corrige": "Elle dit أَنَا مِنَ الْهِنْدِ. أَنَا هِنْدِيٌّ. : d'Inde, donc indienne."
+        "corrige": "Elle dit أَنَا مِنَ الْهِنْدِ. أَنَا هِنْدِيٌّ : d'Inde, donc indienne."
       },
       {
         "forme": "qcm",

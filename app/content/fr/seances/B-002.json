@@ -535,7 +535,7 @@
             "تَاجِرٌ"
           ],
           "fr": "Non, c'est un commerçant.",
-          "corrige": "لَا، هَٰذَا تَاجِرٌ. : d'abord لَا, puis la virgule, puis هَٰذَا et le bon nom.",
+          "corrige": "لَا، هَٰذَا تَاجِرٌ : d'abord لَا, puis la virgule, puis هَٰذَا et le bon nom.",
           "id": "B-002.e5.2",
           "comp": "B002.rectifier"
         },
@@ -547,7 +547,7 @@
             "وَلَدٌ"
           ],
           "fr": "Voici un homme, et voici un garçon.",
-          "corrige": "هَٰذَا رَجُلٌ وَهَٰذَا وَلَدٌ. : deux phrases reliées par وَ, collé au second هَٰذَا.",
+          "corrige": "هَٰذَا رَجُلٌ وَهَٰذَا وَلَدٌ : deux phrases reliées par وَ, collé au second هَٰذَا.",
           "id": "B-002.e5.3",
           "comp": "B002.wa"
         }
@@ -705,7 +705,7 @@
         "."
       ],
       "fr": "Qui est-ce ? C'est un étudiant.",
-      "corrige": "مَنْ هَٰذَا؟ هَٰذَا طَالِبٌ. : la question commence par مَنْ ; la réponse reprend هَٰذَا et nomme la personne.",
+      "corrige": "مَنْ هَٰذَا؟ هَٰذَا طَالِبٌ : la question commence par مَنْ ; la réponse reprend هَٰذَا et nomme la personne.",
       "id": "B-002.q8",
       "comp": "B002.choix"
     }
@@ -910,7 +910,7 @@
     "modele": "لَا، هَٰذَا جَمَلٌ.",
     "indice": "Commencez par le mot « non », puis nommez l'animal : il commence par ج.",
     "rappel": "Pour dire non : لَا, une virgule, puis هَٰذَا + le bon nom.",
-    "correction": "لَا، هَٰذَا جَمَلٌ. : لَا refuse « cheval », puis هَٰذَا جَمَلٌ donne le bon nom. Ne reprenez pas حِصَانٌ après لَا.",
+    "correction": "لَا، هَٰذَا جَمَلٌ : لَا refuse « cheval », puis هَٰذَا جَمَلٌ donne le bon nom. Ne reprenez pas حِصَانٌ après لَا.",
     "inedite": {
       "id": "B-002.t2",
       "forme": "libre",

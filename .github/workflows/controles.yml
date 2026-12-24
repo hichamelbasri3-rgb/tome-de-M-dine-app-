@@ -1,0 +1,30 @@
+# Contrôles rapides à chaque envoi (MAD-018). La recette et les essais dans un navigateur se lancent à la main (ARCHITECTURE.md).
+name: Contrôles
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  controles:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - name: Unitaires
+        run: node --test app/*.test.mjs
+      - name: Défauts provoqués et profils
+        run: python3 -I scripts/test_v4.py && python3 -I scripts/test_profils.py
+      - name: Contenu (seuls les sons ة et ى, à enregistrer par le propriétaire, sont attendus en rouge)
+        run: |
+          python3 -I scripts/build_contenu.py | tee bilan.txt || true
+          sed -n '/^problemes:/,$p' bilan.txt | tail -n +2 > rouges.txt
+          test "$(grep -c '^  sons : cible sans fichier son : \(أَلِفٌ مَقْصُورَةٌ\|تَاءٌ مَرْبُوطَةٌ\)' rouges.txt)" = 2
+          test "$(wc -l < rouges.txt)" = 2
+      - name: Chiffres d'état
+        run: python3 -I scripts/chiffres.py --verifier

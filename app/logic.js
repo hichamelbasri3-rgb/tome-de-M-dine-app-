@@ -143,6 +143,8 @@ export function cartesDues(cartes, date, max) {
     .slice(0, max)
     .map(([ar]) => ar);
 }
+// Retour après une absence d'une semaine ou plus (MAD-018) : une courte reprise choisie pour réussir, les mots les mieux sus d'abord.
+export const cartesReprise = (cartes, date, n = 12) => cartesDues(cartes, date, Infinity).reverse().slice(0, n);
 // Cartes montrées dans l'étape Rappel : 20 par tranche de 30 min, au moins 10 (le reste se fait dans l'onglet Cartes).
 export const plafondRappel = (minParJour) => Math.max(10, Math.round((20 * minParJour) / 30));
 // Sens de la carte. Boîtes 1-2 : arabe → français. Dès la boîte 3 : aussi français → arabe écrit, et écoute → sens
@@ -712,7 +714,7 @@ export function comparerLettres(attendu, saisi, mode = 'lettres') {
   paires.forEach(([i, j], k) => {
     const a = A[i].l, b = B[j].l;
     if (a !== b) {
-      if ('ةه'.includes(a) && 'ةه'.includes(b)) { taMarbuta = true; remarques.add(a === 'ة' ? 'Revoyez les deux points de la dernière lettre : ة (tā’ marbūṭa), pas ه.' : 'Revoyez la dernière lettre : ه, sans les deux points de ة.'); }
+      if ('ةه'.includes(a) && 'ةه'.includes(b)) { taMarbuta = true; remarques.add(a === 'ة' ? 'Revoyez les deux points de la dernière lettre : ة (tāʾ marbūṭa), pas ه.' : 'Revoyez la dernière lettre : ه, sans les deux points de ة.'); }
       else if (HAMZA.includes(a) || HAMZA.includes(b)) remarques.add(`Revoyez la hamza : ${a}, pas ${b}.`);
       else remarques.add(a === 'ى' ? 'Revoyez la fin du mot : ى, sans points, pas ي.' : 'Revoyez la fin du mot : ي, avec deux points, pas ى.');
       if (strict) { ecarts++; return; }
@@ -893,22 +895,27 @@ export function fusionJournal(a = [], b = [], max = JOURNAL_MAX) {
 }
 // ---------- Statistiques sobres (P-13, MAD-015) ----------
 // Complète l'écran Progrès (régularité et cartes dues y sont déjà) : mots les plus oubliés et réussite par compétence.
-export function statsJournal(journal = []) {
+// MAD-018 : seules les cartes entrent dans la réussite (les exercices n'inscrivent que leurs erreurs, note -1 : un pourcentage
+// qui les compterait serait faux) ; les oublis sont ceux des 30 derniers jours, pas ceux de toute la vie du profil.
+export function statsJournal(journal = [], maintenant = Date.now()) {
   const oublis = new Map(), parMod = {};
-  for (const [, mot, note, , , mod] of journal) {
-    if (note <= 0) oublis.set(mot, (oublis.get(mot) || 0) + 1);
+  let total = 0;
+  for (const [t, mot, note, , , mod] of journal) {
+    if (note <= 0 && maintenant - t < 30 * 86400000) oublis.set(mot, (oublis.get(mot) || 0) + 1);
+    if (note < 0) continue;
+    total++;
     const k = mod || 'autre'; (parMod[k] ||= { n: 0, justes: 0 }).n++; if (note > 0) parMod[k].justes++;
   }
-  return { total: journal.length, oublies: [...oublis].sort((x, y) => y[1] - x[1]).slice(0, 8), parMod };
+  return { total, oublies: [...oublis].sort((x, y) => y[1] - x[1]).slice(0, 8), parMod };
 }
 
 // ---------- Export Anki (P-11, MAD-015) ----------
-// TSV avec en-têtes de fichier Anki (séparateur, colonnes) ; un mot par ligne : arabe voyellé, sens, exemple, nom du fichier son.
+// TSV avec en-têtes de fichier Anki (séparateur, colonnes) ; un mot par ligne : arabe voyellé, sens, exemple. Pas de son : le fichier ne peut pas le contenir.
 // Aucun champ personnel. Tabulations et retours à la ligne d'un champ remplacés par une espace.
 export function exportAnki(lignes) {
   const champ = (x) => String(x ?? '').replace(/[\t\r\n]+/g, ' ').trim();
-  return ['#separator:tab', '#html:false', '#columns:Arabe\tSens\tExemple\tSon', '#tags:madina',
-    ...lignes.map((l) => [l.ar, l.fr, l.exemple, l.son].map(champ).join('\t'))].join('\n') + '\n';
+  return ['#separator:tab', '#html:false', '#columns:Arabe\tSens\tExemple', '#tags:madina',
+    ...lignes.map((l) => [l.ar, l.fr, l.exemple].map(champ).join('\t'))].join('\n') + '\n';
 }
 
 // ---------- Entraînement des lettres (P-06, MAD-015) ----------

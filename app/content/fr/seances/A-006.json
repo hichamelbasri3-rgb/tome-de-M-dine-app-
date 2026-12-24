@@ -348,10 +348,10 @@
     },
     {
       "forme": "vf",
-      "consigne": "Le mot contient-il la lettre ر ?",
+      "consigne": "Le mot contient-il la lettre ز ?",
       "ar": "سَرِيرٌ",
-      "rep": true,
-      "corrige": "Oui, deux fois.",
+      "rep": false,
+      "corrige": "Non : سَرِيرٌ contient deux fois ر, sans point. ز a un point dessus.",
       "mot": "ر",
       "id": "A-006.q4",
       "comp": "A006.lettres"

@@ -42,3 +42,6 @@
 - Charge B (décision du propriétaire, 24 déc.) : 8 mots nouveaux en carte au plus par séance B, contrôle bloquant ; le surplus reste en découverte (`"carte": false`, `work/mad015_charge_b.py`).
 - Intercalage (P-03) : l'appli mêle à « S'entraîner » jusqu'à 1 item sur 5 des séances du même module déjà faites (`entrelacer`) ; inutile d'en écrire dans le contenu (les `"ancien": true` écrits comptent).
 - Licence du contenu : aucune pour l'instant.
+
+## MAD-018 (24 décembre 2026)
+Sens des mots de découverte pris sur la forme exacte ; vrai/faux du module A équilibrés (contrôle : 60 % au plus) ; une lettre ne peut être proposée dans une question notée avant sa leçon ; motifs « . : », « . = », « ؟ ? » et « ā’ » interdits. Script : `work/mad018_contenu.py`. Seuil du quiz affiché en réponses (`seuilQuiz`). Révisions R numérotées 22 à 26 : à décaler quand B-007 arrivera (le build refuse un numéro en double).

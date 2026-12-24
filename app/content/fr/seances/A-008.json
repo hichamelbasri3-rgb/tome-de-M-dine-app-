@@ -335,10 +335,10 @@
     },
     {
       "forme": "vf",
-      "consigne": "Le mot contient-il la lettre ض ?",
+      "consigne": "Le mot contient-il la lettre ص ?",
       "ar": "بَيْضَةٌ",
-      "rep": true,
-      "corrige": "Oui, au milieu.",
+      "rep": false,
+      "corrige": "Non : بَيْضَةٌ contient ض, avec un point dessus. ص n'a pas de point.",
       "mot": "ض",
       "id": "A-008.q4",
       "comp": "A008.lettres"
