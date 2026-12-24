@@ -1,7 +1,7 @@
 # STATUS : état de MADINA
 
 - Dernière mise à jour : 24 décembre 2026 (MAD-017 : accompagnement pas à pas, dans `main` ; rien publié).
-- Version : V4 généralisée (G1 à G6), MAD-001, MAD-009 à MAD-017 ; service worker `mam-2026-12-24-mad017-1`.
+- Version : V4 généralisée (G1 à G6), MAD-001, MAD-009 à MAD-017 ; service worker `mam-2026-12-24-mad017-2`.
 - Branche commune : `main`. `muse` (MAD-014, MAD-015) fusionnée dans `main` le 24 décembre 2026 sur ordre du propriétaire (« améliore tout dans main directement »).
 - Dernier commit fonctionnel : voir `git log` sur `main` (MAD-017).
 - MAD-014 à MAD-017 À AUDITER. MAD-009/010 : corrections `5bd85c7` À AUDITER. MAD-011, MAD-012 (voix F choisie), MAD-013 À AUDITER. MAD-001/MAD-002 validés sur leur périmètre.

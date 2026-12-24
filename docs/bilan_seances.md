@@ -5,27 +5,27 @@ Légende : *vérif.* = questions jugées par l’application (hors réponses jug
 
 | Séance | Étapes | Quiz (vérif. / total) | Prod. | Éc. | Exercices (dont jugés par l’élève) | Vérifications du cours | Questions évaluées avec identifiant | Compétences (détaillées) | Questions fréquentes | Album |
 |---|---|---|---|---|---|---|---|---|---|---|
-| A-001 | 6 | 8 / 8 | 2 | 0 | 12 (2) | 1 | 20 / 20 | 4 (20 questions rattachées) | 5 | oui |
-| A-002 | 6 | 8 / 8 | 2 | 2 | 13 (1) | 3 | 24 / 24 | 4 (24 questions rattachées) | 5 | oui |
-| A-003 | 6 | 8 / 8 | 2 | 2 | 14 (2) | 3 | 24 / 24 | 4 (24 questions rattachées) | 5 | oui |
-| A-004 | 6 | 8 / 8 | 2 | 3 | 22 (2) | 2 | 31 / 31 | 3 (31 questions rattachées) | 5 | oui |
-| A-005 | 6 | 8 / 8 | 2 | 3 | 15 (3) | 2 | 23 / 23 | 3 (23 questions rattachées) | 5 | oui |
-| A-006 | 6 | 8 / 8 | 2 | 3 | 13 (2) | 2 | 22 / 22 | 2 (22 questions rattachées) | 5 | oui |
-| A-007 | 6 | 8 / 8 | 2 | 3 | 13 (2) | 3 | 23 / 23 | 3 (23 questions rattachées) | 5 | oui |
-| A-008 | 6 | 8 / 8 | 2 | 3 | 13 (3) | 2 | 21 / 21 | 2 (21 questions rattachées) | 5 | oui |
-| A-009 | 6 | 8 / 8 | 2 | 3 | 13 (2) | 2 | 22 / 22 | 2 (22 questions rattachées) | 5 | oui |
-| A-010 | 6 | 8 / 8 | 2 | 3 | 13 (2) | 2 | 22 / 22 | 2 (22 questions rattachées) | 5 | oui |
-| A-011 | 6 | 8 / 8 | 2 | 3 | 12 (2) | 2 | 21 / 21 | 3 (21 questions rattachées) | 5 | oui |
-| A-012 | 6 | 8 / 8 | 2 | 2 | 15 (2) | 2 | 24 / 24 | 3 (24 questions rattachées) | 5 | oui |
-| A-013 | 6 | 8 / 8 | 2 | 3 | 13 (3) | 2 | 21 / 21 | 3 (21 questions rattachées) | 5 | oui |
-| A-014 | 6 | 8 / 8 | 2 | 3 | 16 (3) | 3 | 25 / 25 | 3 (25 questions rattachées) | 5 | oui |
-| A-015 | 6 | 12 / 12 | 2 | 3 | 17 (3) | 3 | 30 / 30 | 3 (30 questions rattachées) | 5 | oui |
-| B-001 | 6 | 8 / 8 | 2 | 0 | 25 (6) | 3 | 34 / 34 | 7 (30 questions rattachées) | 5 | oui |
-| B-002 | 6 | 8 / 8 | 2 | 0 | 21 (2) | 3 | 33 / 33 | 6 (30 questions rattachées) | 5 | oui |
-| B-003 | 6 | 8 / 8 | 2 | 0 | 18 (3) | 2 | 28 / 28 | 4 (25 questions rattachées) | 5 | oui |
-| B-004 | 6 | 8 / 8 | 2 | 1 | 20 (6) | 2 | 27 / 27 | 8 (24 questions rattachées) | 5 | oui |
-| B-005 | 6 | 8 / 8 | 2 | 0 | 25 (8) | 3 | 31 / 31 | 4 (29 questions rattachées) | 5 | oui |
-| B-006 | 6 | 7 / 8 | 3 | 1 | 23 (3) | 3 | 34 / 34 | 5 (31 questions rattachées) | 5 | oui |
+| A-001 | 6 | 8 / 8 | 2 | 0 | 12 (2) | 1 | 19 / 19 | 4 (19 questions rattachées) | 5 | oui |
+| A-002 | 6 | 8 / 8 | 2 | 2 | 13 (1) | 3 | 23 / 23 | 4 (23 questions rattachées) | 5 | oui |
+| A-003 | 6 | 8 / 8 | 2 | 2 | 14 (2) | 3 | 23 / 23 | 4 (23 questions rattachées) | 5 | oui |
+| A-004 | 6 | 8 / 8 | 2 | 3 | 22 (2) | 2 | 30 / 30 | 3 (30 questions rattachées) | 5 | oui |
+| A-005 | 6 | 8 / 8 | 2 | 3 | 15 (3) | 2 | 22 / 22 | 3 (22 questions rattachées) | 5 | oui |
+| A-006 | 6 | 8 / 8 | 2 | 3 | 13 (2) | 2 | 21 / 21 | 2 (21 questions rattachées) | 5 | oui |
+| A-007 | 6 | 8 / 8 | 2 | 3 | 13 (2) | 3 | 22 / 22 | 3 (22 questions rattachées) | 5 | oui |
+| A-008 | 6 | 8 / 8 | 2 | 3 | 13 (3) | 2 | 20 / 20 | 2 (20 questions rattachées) | 5 | oui |
+| A-009 | 6 | 8 / 8 | 2 | 3 | 13 (2) | 2 | 21 / 21 | 2 (21 questions rattachées) | 5 | oui |
+| A-010 | 6 | 8 / 8 | 2 | 3 | 13 (2) | 2 | 21 / 21 | 2 (21 questions rattachées) | 5 | oui |
+| A-011 | 6 | 8 / 8 | 2 | 3 | 12 (2) | 2 | 20 / 20 | 3 (20 questions rattachées) | 5 | oui |
+| A-012 | 6 | 8 / 8 | 2 | 2 | 15 (2) | 2 | 23 / 23 | 3 (23 questions rattachées) | 5 | oui |
+| A-013 | 6 | 8 / 8 | 2 | 3 | 13 (3) | 2 | 20 / 20 | 3 (20 questions rattachées) | 5 | oui |
+| A-014 | 6 | 8 / 8 | 2 | 3 | 16 (3) | 3 | 24 / 24 | 3 (24 questions rattachées) | 5 | oui |
+| A-015 | 6 | 12 / 12 | 2 | 3 | 17 (3) | 3 | 29 / 29 | 3 (29 questions rattachées) | 5 | oui |
+| B-001 | 6 | 8 / 8 | 2 | 0 | 25 (6) | 3 | 33 / 33 | 7 (30 questions rattachées) | 5 | oui |
+| B-002 | 6 | 8 / 8 | 2 | 0 | 21 (2) | 3 | 32 / 32 | 6 (30 questions rattachées) | 5 | oui |
+| B-003 | 6 | 8 / 8 | 2 | 0 | 18 (3) | 2 | 27 / 27 | 4 (25 questions rattachées) | 5 | oui |
+| B-004 | 6 | 8 / 8 | 2 | 0 | 20 (6) | 2 | 26 / 26 | 8 (24 questions rattachées) | 5 | oui |
+| B-005 | 6 | 8 / 8 | 2 | 0 | 25 (8) | 3 | 30 / 30 | 4 (28 questions rattachées) | 5 | oui |
+| B-006 | 6 | 7 / 8 | 3 | 0 | 24 (3) | 3 | 34 / 34 | 5 (31 questions rattachées) | 5 | oui |
 | R-001 | révision | composée à l’ouverture | — | — | — | — | — | par séance source | — | — |
 | R-002 | révision | composée à l’ouverture | — | — | — | — | — | par séance source | — | — |
 | R-003 | révision | composée à l’ouverture | — | — | — | — | — | par séance source | — | — |
@@ -62,7 +62,7 @@ Le texte des demandes est dans le cahier (document privé, non versé au dépôt
 | R-001 | **fait** | Lot 5 : séances disponibles annoncées, « consolidation, pas une couverture complète ». G5 : pièges des exemples corrigés repliés, conseil de la séance d’origine. |
 | R-002 | **fait** | Saut automatique ; ouverture directe et arrivée d’une source essayées (T15). G5 : mêmes ajouts dès qu’une source existe. |
 | R-003 | **fait** | Lot 5 : exercices et quiz répartis à parts égales entre lecture et écriture. G5 : pièges des exemples corrigés repliés, conseil de la séance d’origine. |
-| R-004 | **fait** | Lot 5 : une prise de parole guidée et un écrit, jugés par l’élève, annoncés hors score. G5 : pièges des exemples corrigés repliés, conseil de la séance d’origine. |
+| R-004 | **fait** | Lot 5 : une réponse écrite à un modèle entendu (sans parole depuis MAD-010) et un écrit, jugés par l’élève, annoncés hors score. G5 : pièges des exemples corrigés repliés, conseil de la séance d’origine. |
 | R-005 | **fait** | Lot 1 : diagnostic partiel tant que le tome est incomplet, aucun certificat complet (T14). Banque indépendante : à faire. G5 : conseil de la séance d’origine après chaque réponse ; pas de pièges avant le test (sans aide). |
 
 Les trois fiches d’Album (A-002, B-001, B-006) : voir `docs/suivi_cahier.md`, lot 5.
