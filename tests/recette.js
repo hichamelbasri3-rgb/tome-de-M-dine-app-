@@ -1895,18 +1895,18 @@ CAS.G1parcours = async () => {
   let e = await lireEtat(p);
   verifier(e.enCours.etape === 'exemples' && e.jours.includes(auj), 'arrêt après la leçon : reprise ou jour d’étude perdus ' + JSON.stringify(e.enCours.etape));
   obs.push('fractionné : arrêt conseillé après la leçon, reprise aux exemples corrigés');
-  // Standard : l'arrêt conseillé est après les exemples ; il reprend aux exercices
-  p = await ouvrir(neuf({ reglages: { jours: [1, 2, 3, 4, 5], parcours: 'standard' }, enCours: { id: 'B-006', etape: 'exemples', date: auj } }), '#/seance/B-006');
+  // Standard : l'arrêt conseillé est après les exemples ; il reprend aux exercices (A-014 : séance en un jour)
+  p = await ouvrir(neuf({ reglages: { jours: [1, 2, 3, 4, 5], parcours: 'standard' }, enCours: { id: 'A-014', etape: 'exemples', date: auj } }), '#/seance/A-014');
   await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
-  await avancer(p, s, '[data-arret="exemples"]');
+  await avancer(p, seance('A-014'), '[data-arret="exemples"]');
   verifier(await p.locator('[data-arret-conseille="exemples"]').count() === 1 && await p.locator('[data-arret="exemples"]').count() === 1, 'standard : arrêt après les exemples absent');
   await p.locator('[data-arret="exemples"]').click(); await p.waitForTimeout(300);
   verifier((await lireEtat(p)).enCours.etape === 'entrainer', 'arrêt après les exemples : reprise perdue');
   obs.push('standard : arrêt conseillé après les exemples corrigés, reprise aux exercices');
   // Libre : arrêt possible, jamais « conseillé »
-  p = await ouvrir(neuf({ reglages: { jours: [1, 2, 3, 4, 5], parcours: 'libre' }, enCours: { id: 'B-006', etape: 'exemples', date: auj } }), '#/seance/B-006');
+  p = await ouvrir(neuf({ reglages: { jours: [1, 2, 3, 4, 5], parcours: 'libre' }, enCours: { id: 'A-014', etape: 'exemples', date: auj } }), '#/seance/A-014');
   await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
-  await avancer(p, s, '[data-arret="exemples"]');
+  await avancer(p, seance('A-014'), '[data-arret="exemples"]');
   verifier(await p.locator('[data-arret="exemples"]').count() === 1 && !(await p.locator('[data-arret-conseille]').count()), 'libre : arrêt possible sans conseil attendu');
   // Approfondi : exercices facultatifs des séances précédentes, que l'on peut passer
   p = await ouvrir(neuf({ reglages: { jours: [1, 2, 3, 4, 5], parcours: 'approfondi' }, enCours: { id: 'B-006', etape: 'approfondir', date: auj } }), '#/seance/B-006');
@@ -1916,7 +1916,7 @@ CAS.G1parcours = async () => {
   verifier((await texte(p)).includes('Se rappeler de mémoire'), 'passer les exercices facultatifs ne mène pas à la synthèse');
   obs.push('approfondi : exercices facultatifs proposés, que l’on peut passer');
   // Durée : estimation affichée au début ; durée mesurée distinguée après un passage complet
-  p = await ouvrir(neuf({ durees: { 'B-006': { le: auj, durees: { comprendre: 900, entrainer: 900 }, aides: 0 } } }), '#/seance/B-006');
+  p = await ouvrir(neuf({ durees: { 'A-014': { le: auj, durees: { comprendre: 900, entrainer: 900 }, aides: 0 } } }), '#/seance/A-014');
   const d = await p.locator('[data-duree]').first().innerText();
   verifier(/environ \d+ min \(estimation\)/.test(d) && /30 min mesurées/.test(d), 'durée : ' + d);
   obs.push('durée : « ' + d + ' »');
