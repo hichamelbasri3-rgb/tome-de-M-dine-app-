@@ -948,3 +948,35 @@ export function entrelacer(items, anciens) {
   for (let k = n; k >= 1; k--) out.splice(Math.round(k * pas), 0, anciens[k - 1]);
   return out;
 }
+
+// ---- Leçon : une idée par écran (MAD-016) ----
+// n éléments en paquets de « max » au plus, de tailles voisines (13 par 4 → 4, 3, 3, 3 : jamais un écran avec un seul reste).
+export function parPaquets(liste, max) {
+  const n = Math.ceil(liste.length / max), r = [];
+  for (let i = 0, k = 0; k < n; k++) r.push(liste.slice(i, i += Math.ceil((liste.length - i) / (n - k))));
+  return r;
+}
+// Regroupe les blocs d'une leçon en écrans { bloc (premier bloc), blocs, partie, verif } : un titre reste avec ce qui le suit,
+// un texte garde son premier exemple s'ils tiennent, une vérification est toujours seule. paires : phrases d'un texte ou d'un
+// dialogue, deux par écran (question et réponse).
+// shortcut: hauteurs estimées en pixels pour un écran de 375 × 667 ; à mesurer dans la page si un écran déborde souvent.
+const HAUTEUR_ECRAN = 470;
+const hauteurBloc = (b) => {
+  const lignes = Math.ceil((b.fr || '').length / 36) * 27;
+  return { titre: 60, texte: 16 + lignes, exemple: 150 + lignes + (b.img ? 100 : 0), decomposition: 270 }[b.t] ?? HAUTEUR_ECRAN;
+};
+export function ecransLecon(contenu, paires = false) {
+  const ecrans = [];
+  let partie = 1, courant = null, h = 0;
+  contenu.forEach((b, i) => {
+    if (b.t === 'verif') { ecrans.push({ bloc: i, blocs: [i], partie, verif: true }); partie++; courant = null; return; }
+    const types = courant?.blocs.map((k) => contenu[k].t) || [], seulTitre = types.every((t) => t === 'titre');
+    const exemples = types.filter((t) => t === 'exemple').length;
+    const tient = courant && (seulTitre || (b.t !== 'titre' && h + hauteurBloc(b) <= HAUTEUR_ECRAN
+      && (b.t === 'exemple' ? exemples < (paires ? 2 : 1)
+        : types.every((t) => ['titre', 'texte'].includes(t)) || (b.t === 'texte' && ['titre', 'verif', undefined].includes(contenu[i + 1]?.t))))); // un texte qui conclut reste avec son exemple
+    if (!tient) { courant = { bloc: i, blocs: [], partie }; ecrans.push(courant); h = 0; }
+    courant.blocs.push(i); h += hauteurBloc(b);
+  });
+  return ecrans;
+}
