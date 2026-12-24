@@ -509,7 +509,7 @@ const motsTouchables = (texte) => texte.split(/\s+/).flatMap((w, i) => [i ? ' ' 
 // lecture = texte de lecture ou d'expression : l'arabe seul d'abord, la traduction s'ouvre à la demande.
 function blocPhrase(texteAr, texteFr, img, locuteur = null, cote = '', lecture = false) {
   const a = h('div', { class: 'phrase-ar' }, lecture ? h('span', { class: 'ar', lang: 'ar', dir: 'rtl' }, motsTouchables(texteAr)) : arP(texteAr), ' ', boutonSon(texteAr));
-  const tr = R().translit ? h('div', { class: 'translit' }, L.translitterer(texteAr)) : null;
+  const tr = R().translit && !/^(\S(\s+|$))+$/.test(texteAr) ? h('div', { class: 'translit' }, L.translitterer(texteAr)) : null; // lettres nues : leur nom suffit
   const f = h('div', { class: 'fr doux' }, ...mixte(texteFr));
   return h('div', { class: `bloc exemple ${locuteur ? 'bulle ' + cote : /\s/.test(texteAr) ? '' : 'mot-seul'}` },
     locuteur ? h('div', { class: 'locuteur' }, locuteur) : null,
@@ -1043,7 +1043,7 @@ function retour(juste, corrige, fini) {
   const bouton = h('button', { class: 'principal large', onclick: () => fini(juste) }, 'Continuer');
   const b = h('div', { class: `retour ${juste ? 'juste' : 'faux'}`, role: 'status' },
     icone(juste ? 'coche' : 'refaire', 'icone marque-retour'), h('div', {}, h('strong', {}, juste ? 'Juste' : 'Pas tout à fait'), juste ? [' ', h('span', { class: 'petit' }, 'Bien vu.')] : null),
-    corrige ? h('div', { class: 'corrige' }, ...mixte(corrige)) : null, conseilBloc());
+    corrige ? h('div', { class: 'corrige' }, ...mixte(corrige)) : null, juste ? null : conseilBloc()); // juste : on passe vite à la suite
   focaliser(bouton);
   setTimeout(() => b.scrollIntoView?.({ block: 'nearest' }), 0); // « Continuer » reste collé en bas : le retour doit se voir aussi
   return [b, h('div', { class: 'actions pied' }, bouton)];
