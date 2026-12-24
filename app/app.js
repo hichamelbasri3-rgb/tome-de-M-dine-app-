@@ -2236,7 +2236,7 @@ function ecranCartes() {
   const prochaine = prochaineSeance(), suivante = total ? Object.values(etat.cartes).map((c) => c.due).filter((d) => d > L.aujourdhui()).sort()[0] : null;
   afficher(h('div', { class: 'surtitre' }, 'Un peu chaque jour'), h('h1', {}, 'Révision'),
     h('div', { class: 'reprendre' }, h('div', { class: 'surtitre' }, "À réviser aujourd'hui"),
-      h('div', { class: 'grand-chiffre' }, String(dues.length), h('span', {}, dues.length > 1 ? 'cartes' : 'carte')),
+      h('div', { class: 'grand-chiffre' }, String(reprise.length || dues.length), h('span', {}, dues.length > 1 ? 'cartes' : 'carte')),
       h('p', { class: 'petit' }, reprise.length ? `Bon retour. Commencez par ${reprise.length} cartes, les mieux sues d’abord ; le reste viendra peu à peu, rien n’est perdu.` : dues.length ? 'Chaque mot revient juste avant d’être oublié.' : enAttente ? 'C’est assez pour aujourd’hui.' : total ? `Rien d’autre aujourd’hui.${suivante ? ` Prochaine révision ${echeance(suivante)}.` : ''}` : 'Vos premières cartes apparaîtront après votre première séance.'),
       enAttente ? h('p', { class: 'petit doux', 'data-plafond': enAttente }, `${pluriel(enAttente, 'carte')} en attente reviendr${enAttente > 1 ? 'ont' : 'a'} les jours suivants : ${R().revisionsMax} au plus par jour, modifiable dans Réglages.`) : null,
       dues.length ? h('button', { class: 'bouton principal large', ...(reprise.length ? { 'data-reprise': reprise.length } : {}), onclick: () => revision(reprise.length ? reprise : dues, finRevision) }, ...avecIcone(reprise.length ? 'Reprendre en douceur' : 'Commencer', 'fleche')) : null,

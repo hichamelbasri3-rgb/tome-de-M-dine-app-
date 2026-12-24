@@ -598,7 +598,7 @@ CAS.V19 = async () => {
   // 4. retour après 12 jours : 80 cartes en retard ; Rappel de séance (20 au plus) puis onglet Cartes, total du jour ≤ 60
   const quatreVingts = MOTS.mots.slice(0, 80).map((m) => m.ar);
   const cartes80 = Object.fromEntries(quatreVingts.map((x) => [x, { box: 1, due: jours(auj, -10), ok: 0, ko: 0 }]));
-  p = await ouvrir(neuf({ cartes: cartes80, jours: [jours(auj, -12)], seances: { 'A-001': { date: jours(auj, -12) } } }), '#/');
+  p = await ouvrir(neuf({ cartes: cartes80, reglages: { jours: [1, 2, 3, 4, 5], revisionsMax: 60 }, jours: [jours(auj, -12)], seances: { 'A-001': { date: jours(auj, -12) } } }), '#/');
   const bandeau = await p.locator('.retour-absence').count(), indic = await p.locator('.indicateur').nth(1).innerText();
   await p.goto(URL + '#/seance/B-001'); await p.waitForTimeout(400);
   await p.getByRole('button', { name: 'Commencer', exact: true }).click();
@@ -2079,7 +2079,7 @@ CAS.MAD018 = async () => {
   verifier(await p.locator('.retour-absence a[href="#/cartes"]').count() === 1, 'l’accueil propose une courte révision');
   await p.context().close();
   p = await ouvrir(neuf(depart), '#/cartes');
-  verifier(await p.locator('[data-reprise]').getAttribute('data-reprise') === '12', 'reprise de 12 cartes');
+  verifier(await p.locator('[data-reprise]').getAttribute('data-reprise') === '12' && (await p.locator('.grand-chiffre').innerText()).startsWith('12'), 'reprise de 12 cartes');
   await capture(p, 'MAD018-reprise');
   await p.locator('[data-reprise]').click(); await reviserTout(p, 2);
   const e = await lireEtat(p), vues = cles.filter((k) => e.cartes[k].due > auj);

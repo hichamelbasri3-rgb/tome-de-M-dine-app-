@@ -1,7 +1,7 @@
 # STATUS : état de MADINA
 
 - Dernière mise à jour : 24 décembre 2026 (MAD-018 : tri du document « hors audio », dans `main` ; rien publié).
-- Version : V4 généralisée (G1 à G6), MAD-001, MAD-009 à MAD-018 ; service worker `mam-2026-12-24-mad018-1`.
+- Version : V4 généralisée (G1 à G6), MAD-001, MAD-009 à MAD-018 ; service worker `mam-2026-12-24-mad018-2`.
 - Branche commune : `main`. `muse` (MAD-014, MAD-015) fusionnée dans `main` le 24 décembre 2026 sur ordre du propriétaire (« améliore tout dans main directement »).
 - Dernier commit fonctionnel : voir `git log` sur `main` (MAD-018).
 - MAD-014 à MAD-018 À AUDITER. MAD-009/010 : corrections `5bd85c7` À AUDITER. MAD-011, MAD-012 (voix F choisie), MAD-013 À AUDITER. MAD-001/MAD-002 validés sur leur périmètre.
@@ -45,7 +45,7 @@
 ## Tests de Claude Code (MAD-013, état livré ; détail dans `docs/audits/MAD-013_livraison.md`)
 - **MAD-016 (24 déc.)** : unitaires 99/99 ; défauts V4, profils, sons 0 échec ; affichage 0 défaut ; recette 20/20 ; cas nommés : tous réussis sauf MAD011 (attendu) ; e2e ordinateur et iPhone SE simulé : seul « sons indisponibles [ى, ة] ». Après cette série, seuls des signes de ponctuation ont changé (contrôles de contenu, unitaires et 2 cas rejoués).
 - **MAD-015 (24 déc., `muse`)** : unitaires 97/97 ; défauts V4 (dont variante d'ordre), profils, sons 0 échec ; affichage 0 défaut (écrans `lettres` et `progres` ajoutés) ; recette 20/20 ; cas nommés 9/10 (MAD011 rouge attendu) ; cas `MAD015` réussi (intercalage compris) ; e2e : seul « sons indisponibles [ى, ة] » ; import réel dans Anki non essayé.
-- **MAD-018 (24 déc.)** : unitaires 102/102 ; défauts V4, profils, sons 0 échec ; recette, affichage et essais complets en cours au moment de cet envoi.
+- **MAD-018 (24 déc.)** : unitaires 102/102 ; défauts V4, profils, sons 0 échec ; recette 20/20 ; cas nommés : tous réussis sauf MAD011 (rouge attendu, sons ة/ى) ; V19 adapté au plafond de 30, V17 échoué une fois sous charge puis réussi seul ; affichage 0 défaut ; e2e ordinateur et iPhone SE simulé : seul « sons indisponibles [ى, ة] » ; contrôle GitHub vert.
 - **MAD-017 (24 déc.)** : unitaires 101/101 ; défauts V4, profils, sons 0 échec ; affichage 0 défaut ; recette et cas nommés : 78 sur 79, MAD011 rouge attendu (sons ة/ى absents) ; G1parcours et MAD009pedagogie adaptés au nouvel ordre puis rejoués ; e2e ordinateur et iPhone SE simulé : seul « sons indisponibles [ى, ة] ».
 - **Échecs** : `sons.py verifier` relancé le 24 décembre 2026 sur le lot actuel : 824 cibles, 822 fichiers décodables et non muets, 0 approuvé par un humain, 85 fautes (83 brève/longue + 2 fichiers ة/ى manquants). Les « 13 refus » dataient d'avant la refonte.
 - **Non exécutés** : Safari, vrais téléphones, lecteur d'écran ; écoute humaine des sons ; page d'essai Claude sur un vrai téléphone (à faire par le propriétaire).
