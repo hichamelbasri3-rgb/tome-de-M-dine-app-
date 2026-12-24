@@ -6,7 +6,14 @@ const SH = process.env.CAPTURES ? process.env.CAPTURES + '/' : require('os').tmp
 const URL = process.env.URL || 'http://localhost:8765/';
 const seance = (id) => JSON.parse(fs.readFileSync(require('path').join(__dirname, '..', 'app', 'content') + `/fr/seances/${id}.json`, 'utf8'));
 const erreurs = [];
-const exact = (t) => new RegExp('^' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '$'); // texte exact du bouton
+// MAD-016 : l'appli met des espaces insécables (« … », avant : ; ? !) ; les textes lus par les tests les rendent ordinaires.
+function espacesOrdinaires(page) {
+  const l = Object.getPrototypeOf(page.locator('main')); if (l._ordinaires) return; l._ordinaires = true;
+  const un = l.innerText, tous = l.allInnerTexts, net = (t) => t.replace(/\u00a0/g, ' ');
+  l.innerText = async function (...a) { return net(await un.apply(this, a)); };
+  l.allInnerTexts = async function (...a) { return (await tous.apply(this, a)).map(net); };
+}
+const exact = (t) => new RegExp('^' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/ /g, '\\s') + '$'); // texte exact du bouton
 const index = JSON.parse(fs.readFileSync(require('path').join(__dirname, '..', 'app', 'content', 'fr', 'index.json'), 'utf8'));
 // P-03 : exercices des séances déjà faites mêlés à « S'entraîner » ; on y répond juste, puis on reprend la séance.
 async function passerMeles(p) {
@@ -167,41 +174,57 @@ async function faireSeance(p, id, fauteQuiz = -1) {
   }
   if (s.objectif) {
     await p.screenshot({ path: SH + id + '-objectif.png', fullPage: true });
+    await p.getByRole('button', { name: 'Commencer la leçon' }).click();
     if (s.devinette) await repondre(p, s.devinette, s.devinette.forme, false); // une erreur à la devinette ne compte pas
-    else await p.getByRole('button', { name: 'Commencer la leçon' }).click();
   }
-  for (const b of s.contenu.filter((x) => x.t === 'verif')) {
-    if (b === s.contenu.find((x) => x.t === 'verif')) await p.screenshot({ path: SH + id + '-verif.png', fullPage: true });
-    await repondre(p, b, b.forme);
+  // MAD-016 : la leçon se lit un écran à la fois ; chaque écran est contrôlé puis passé (« Continuer » ou réponse).
+  const verifs = s.contenu.filter((x) => x.t === 'verif'), fin = p.locator('.faq'); // dernier écran de la leçon : questions fréquentes
+  let nv = 0, aides = 0, sensVu = false, pdfVu = false;
+  for (let k = 0; ; k++) {
+    if (k > 60) throw new Error('leçon sans fin');
+    const t = await p.locator('main').innerText(); if (/\bnull\b|undefined|NaN/.test(t)) throw new Error('texte parasite : ' + t.slice(0, 200));
+    await p.screenshot({ path: SH + id + `-lecon-${String(k).padStart(2, '0')}.png`, fullPage: true });
+    if (await p.locator('[data-verif]').count()) {
+      const b = verifs[nv++]; if (await p.locator('[data-verif]').getAttribute('data-verif') !== b.id) throw new Error('vérification hors de l’ordre : ' + b.id);
+      aides += await p.locator('details.pas-compris').count(); await repondre(p, b, b.forme); continue;
+    }
+    aides += await p.locator('details.pas-compris').count();
+    if (!sensVu && await p.locator('.mot-lu').count()) { // mode lecture : toucher un mot affiche son sens
+      sensVu = true; await p.locator('.mot-lu').first().click();
+      const sens = await p.locator('.sens-mot:not([hidden])').first().innerText();
+      if (!sens.trim() || /undefined|null/.test(sens)) throw new Error('sens du mot touché absent : ' + sens);
+      if (!lectureVue) { lectureVue = true; console.log('mot touché en lecture :', sens.replace(/\n/g, ' ')); }
+    }
+    if (id === 'A-001' && !pdfVu && await p.locator('.savoir-plus').count()) {
+      pdfVu = true; await p.locator('.savoir-plus summary').click();
+      const [pdf] = await Promise.all([p.waitForEvent('download'), p.getByRole('button', { name: /Feuille d’écriture/ }).first().click()]);
+      console.log('feuille d’écriture :', pdf.suggestedFilename());
+    }
+    if (!(await p.locator('[data-continuer]').count())) break;
+    await p.locator('[data-continuer]').click();
   }
+  if (nv !== verifs.length) throw new Error(`${nv} vérifications vues sur ${verifs.length}`);
+  if (s.album && !sensVu) throw new Error('aucun mot à toucher dans la leçon');
+  if (id === 'A-001' && !pdfVu) throw new Error('feuille d’écriture introuvable');
   // V4 (5B) : une séance pilote passe par le volet « Exemples corrigés » avant les exercices
   const versSuite = s.exemples_corriges ? 'Voir les exemples corrigés' : 'Passer aux exercices';
   await p.getByRole('button', { name: versSuite }).waitFor();
-  if (s.aides && (await p.locator('details.pas-compris').count()) !== s.aides.length) throw new Error('il faut un « Je n’ai pas compris » par partie');
+  if (s.aides && aides !== s.aides.length) throw new Error(`il faut un « Je n’ai pas compris » par partie : ${aides} sur ${s.aides.length}`);
   if (s.questions) { // questions fréquentes : la réponse se déplie sous la question
-    if ((await p.locator('.faq details').count()) !== 5) throw new Error('il faut 5 questions');
-    await p.locator('.faq summary').first().click();
-    if (!(await p.locator('.faq details').first().evaluate((d) => d.open))) throw new Error('la réponse ne se déplie pas');
+    if ((await fin.locator('details').count()) !== 5) throw new Error('il faut 5 questions');
+    await fin.locator('summary').first().click();
+    if (!(await fin.locator('details').first().evaluate((d) => d.open))) throw new Error('la réponse ne se déplie pas');
   }
-  if (await p.locator('.mot-lu').count()) { // mode lecture : toucher un mot affiche son sens
-    await p.locator('.mot-lu').first().click();
-    const sens = await p.locator('.sens-mot:not([hidden])').first().innerText();
-    if (!sens.trim() || /undefined|null/.test(sens)) throw new Error('sens du mot touché absent : ' + sens);
-    if (!lectureVue) { lectureVue = true; console.log('mot touché en lecture :', sens.replace(/\n/g, ' ')); }
-  }
-  if (id === 'A-001') {
-    const [pdf] = await Promise.all([p.waitForEvent('download'), p.getByRole('button', { name: /Feuille d’écriture/ }).first().click()]);
-    console.log('feuille d’écriture :', pdf.suggestedFilename());
-  }
-  await p.screenshot({ path: SH + id + '-contenu.png', fullPage: true });
   await p.getByRole('button', { name: versSuite }).click();
-  if (s.exemples_corriges) {
-    const n = s.exemples_corriges.reduce((t, x) => t + x.items.length, 0);
-    if ((await p.locator('.exemple-corrige').count()) !== n) throw new Error('exemples corrigés manquants');
-    if (await p.locator('.raisonnement[hidden]').count()) throw new Error('la correction doit être visible à l’ouverture');
-    await p.screenshot({ path: SH + id + '-exemples.png', fullPage: true });
-    await p.getByRole('button', { name: 'Passer aux exercices' }).click();
+  if (s.exemples_corriges) for (const x of s.exemples_corriges.flatMap((n) => n.items)) { // un exemple par écran : chercher, puis dévoiler
+    if (await p.locator('[data-exemple]').getAttribute('data-exemple') !== x.id) throw new Error('exemple corrigé manquant : ' + x.id);
+    if (await p.locator('.raisonnement:not([hidden])').count()) throw new Error('la correction doit rester cachée tant qu’on cherche : ' + x.id);
+    await p.locator('[data-voir]').click();
+    if ((await p.locator('.raisonnement:not([hidden]) li').count()) !== x.raisonnement.length || !(await p.locator('main').innerText()).includes(x.ar)) throw new Error('correction incomplète : ' + x.id);
+    await p.screenshot({ path: SH + x.id + '.png', fullPage: true });
+    await p.locator('[data-continuer]').click();
   }
+  if (s.exemples_corriges) await p.getByRole('button', { name: 'Passer aux exercices' }).click();
   let k = 0;
   for (const e of s.exercices) for (const it of e.items) {
     await passerMeles(p);
@@ -267,6 +290,7 @@ let imageDe = null, page = null, L = null, oralEssaye = false, lectureVue = fals
   const b = await chromium.launch({ args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream'] });
   // TELEPHONE="iPhone SE" (ou un autre nom de playwright.devices) : même essai avec écran, doigt et navigateur de téléphone
   const p = page = await b.newPage(process.env.TELEPHONE ? require('playwright').devices[process.env.TELEPHONE] : { viewport: { width: 390, height: 844 } });
+  espacesOrdinaires(p);
   p.on('console', (m) => { if (m.type() === 'error') erreurs.push(m.text()); });
   p.on('pageerror', (e) => erreurs.push(String(e)));
   await p.addInitScript(SONDE_SILENCE);

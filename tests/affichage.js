@@ -15,6 +15,7 @@ const ECRANS = [['accueil', '#/'], ['alphabet', '#/alphabet'], ['revision', '#/c
 // Exceptions : .mot-touche, .ecoutable = mots touchables dans une phrase arabe (exception « en ligne » du critère WCAG 2.5.8).
 // SEANCES=A-003,B-002… : ajoute la fiche d'album de ces séances (audit de la généralisation, G6)
 if (process.env.SEANCES) ECRANS.push(...process.env.SEANCES.split(',').map((id) => [`album-${id}`, `#/album/${id}`]));
+const SEANCES_LUES = ['A-003', 'B-001', 'B-004'];
 const FORMATS = [
   ['320', { width: 320, height: 568 }], ['360', { width: 360, height: 740 }], ['390', { width: 390, height: 844 }],
   ['430', { width: 430, height: 932 }], ['768', { width: 768, height: 1024 }], ['ordinateur', { width: 1280, height: 800 }],
@@ -58,7 +59,24 @@ async function focusVisible(p) {
       // MAD-016 : le premier bouton de l'Accueil est entier au-dessus de la barre d'onglets (téléphone tenu droit)
       const cache = ecran === 'accueil' && vp.height > vp.width ? await p.evaluate(() => { const b = document.querySelector('main .principal').getBoundingClientRect().bottom, m = document.querySelector('.menu').getBoundingClientRect().top; return b > m ? Math.round(b - m) : 0; }) : 0;
       if (ecran !== 'lecon') await p.locator('main details').evaluateAll((l) => l.forEach((x) => { x.open = true; })); // les rubriques repliées sont mesurées aussi
-      const m = await mesurer(p), f = ecran === 'accueil' ? await focusVisible(p) : 'visible';
+      await constater(ecran, ecran === 'accueil' ? await focusVisible(p) : 'visible', cache);
+    }
+    // MAD-016 : tous les écrans d'une séance (rappel, leçon, exemples dévoilés, synthèse, bilan), un par un.
+    for (const id of SEANCES_LUES) for (const etape of ['objectif', 'comprendre', 'exemples', 'retenir', 'verifier']) {
+      const quiz = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'app', 'content', 'fr', 'seances', id + '.json'), 'utf8')).quiz;
+      await p.goto(URL + '#/'); await p.waitForTimeout(100);
+      await p.evaluate((enCours) => { const e = JSON.parse(localStorage.getItem('mam_v1')); e.enCours = enCours; localStorage.setItem('mam_v1', JSON.stringify(e)); history.replaceState(null, '', '#/seance/' + enCours.id); },
+        { id, etape, date: auj, tentative: 'aff', vus: [], reponses: etape === 'verifier' ? Object.fromEntries(quiz.map((q) => [q.id, { juste: true }])) : {} });
+      await p.reload(); await p.getByRole('button', { name: /Reprendre/ }).click();
+      for (let k = 0; k < 60; k++) {
+        await p.waitForTimeout(80);
+        await constater(`${id}-${etape}-${k}`, await p.evaluate(() => (document.activeElement?.id === 'vue' || document.querySelector('main').contains(document.activeElement)) ? 'visible' : 'perdu au changement d’écran'));
+        const suite = p.locator('[data-voir], [data-continuer]'), choix = p.locator('[data-verif] .choix button:not([disabled])'), cont = p.locator('[data-verif]').getByRole('button', { name: 'Continuer' });
+        if (await suite.count()) await suite.first().click(); else if (await choix.count()) await choix.first().click(); else if (await cont.count()) await cont.last().click(); else break;
+      }
+    }
+    async function constater(ecran, f, cache = 0) {
+      const m = await mesurer(p);
       const pb = [cache && `bouton principal caché de ${cache} px par la barre`, m.horizontal && `défilement horizontal ${m.horizontal} px`, m.deborde.length && `texte qui déborde : ${m.deborde.join(', ')}`, m.collés.length && `libellés collés : ${m.collés.join(', ')}`, f !== 'visible' && `focus ${f}`, m.petits.length && `zones < 44 px : ${m.petits.join(', ')}`, erreurs.length && `erreur JS : ${erreurs.join(' | ')}`].filter(Boolean);
       lignes.push(`| ${mode} | ${nom} | ${ecran} | ${pb.length ? pb.join(' ; ') : 'rien à signaler'} | ${m.petits.length ? m.petits.slice(0, 4).join(', ') + (m.petits.length > 4 ? ` (+${m.petits.length - 4})` : '') : '—'} |`);
       if (pb.length) defauts.push(`${mode} ${nom} ${ecran} : ${pb.join(' ; ')}`);

@@ -15,6 +15,13 @@ const auj = (() => { const d = new Date(), p = (n) => String(n).padStart(2, '0')
 const neuf = (extra = {}) => ({ version: 1, profil: { pseudo: 'Essai', cree: auj }, reglages: { jours: [1, 2, 3, 4, 5] }, seances: {}, cartes: {}, enAttente: [], introduits: {}, jours: [], erreurs: {}, dernierExport: auj, rappelExport: auj, ...extra });
 const ids15 = Array.from({ length: 15 }, (_, i) => `A-${String(i + 1).padStart(3, '0')}`);
 
+// MAD-016 : l'appli met des espaces insécables (« … », avant : ; ? !) ; les textes lus par les tests les rendent ordinaires.
+function espacesOrdinaires(page) {
+  const l = Object.getPrototypeOf(page.locator('main')); if (l._ordinaires) return; l._ordinaires = true;
+  const un = l.innerText, tous = l.allInnerTexts, net = (t) => t.replace(/\u00a0/g, ' ');
+  l.innerText = async function (...a) { return net(await un.apply(this, a)); };
+  l.allInnerTexts = async function (...a) { return (await tous.apply(this, a)).map(net); };
+}
 let nav, imageDe = null;
 // Contexte neuf avec un état posé dans le stockage local avant le premier chargement (une seule fois).
 // options.horloge : date simulée (« 2026-12-08T10:00:00 ») ; le temps s'écoule normalement à partir de là.
@@ -29,7 +36,7 @@ async function ouvrir(etat, hash = '#/', { horloge, init, avant, sons = false, .
     globalThis.Date = class extends D { constructor(...a) { super(...(a.length ? a : [fixe + D.now() - debut])); } static now() { return fixe + D.now() - debut; } }; })()`);
   if (etat) await ctx.addInitScript((e) => { if (!sessionStorage.getItem('pose')) { localStorage.setItem('mam_v1', JSON.stringify(e)); sessionStorage.setItem('pose', '1'); } }, etat);
   const p = await ctx.newPage();
-  p.alertes = [];
+  espacesOrdinaires(p); p.alertes = [];
   p.on('dialog', (d) => { p.alertes.push(d.message()); d.accept(); });
   await p.goto(URL + hash);
   await p.waitForTimeout(600);
@@ -47,13 +54,31 @@ const lireEtat = (p) => p.evaluate(() => JSON.parse(localStorage.getItem('mam_v1
 const logique = (p, code) => p.evaluate(async (c) => { const L = await import('./logic.js'); return new Function('L', c)(L); }, code);
 async function capture(p, nom) { if (CAPT) { fs.mkdirSync(CAPT, { recursive: true }); await p.screenshot({ path: path.join(CAPT, `${nom}.png`), fullPage: true }); } }
 const etatCertificat = async (p) => { await p.locator('[data-certificat]').first().waitFor(); return p.locator('[data-certificat]').first().getAttribute('data-certificat'); };
+// MAD-016 : la leçon et les exemples corrigés se lisent un écran à la fois. On avance comme l'élève (« Continuer », « Voir la
+// réponse », réponse juste aux vérifications) jusqu'à l'élément voulu, ou jusqu'au dernier écran de l'étape.
+// surEcran : appelé sur chaque écran traversé, le dernier compris.
+async function avancer(p, s, jusqua = null, surEcran = null) {
+  for (let k = 0; k < 90; k++) {
+    if (surEcran) await surEcran();
+    if (jusqua && await p.locator(jusqua).count()) return;
+    const v = p.locator('[data-verif]'), voir = p.locator('[data-voir]'), suite = p.locator('[data-continuer]');
+    if (await suite.count()) await suite.click();
+    else if (await voir.count()) await voir.click();
+    else if (await v.locator('.retour').count()) await v.getByRole('button', { name: 'Continuer' }).click(); // déjà répondue, revue par « Précédent »
+    else if (await v.count()) { const id = await v.getAttribute('data-verif'); await repondre(p, s.contenu.find((b) => b.id === id), true);
+      const cont = p.getByRole('button', { name: 'Continuer' }); if (await cont.count()) await cont.last().click(); }
+    else { if (jusqua) throw new Error(`« ${jusqua} » absent de l'étape`); return; }
+    await p.waitForTimeout(60);
+  }
+  throw new Error('étape sans fin');
+}
 const verifier = (cond, message) => { if (!cond) throw new Error(message); };
 
 const CAS = {
   async T01() {
     const p = await ouvrir(neuf({ enCours: { id: 'A-001', etape: 'comprendre', date: auj } }), '#/seance/A-001');
     await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
-    const t = await texte(p);
+    let t = ''; await avancer(p, seance('A-001'), null, async () => { t += await texte(p) + '\n'; });
     verifier(/Le dernier ب vient après ا, qui ne s'attache pas : il est seul/.test(t), 'le cours ne dit pas que le dernier ب de بَابٌ est seul');
     verifier(!/puis ب à la fin/.test(t), 'ancienne phrase fausse encore présente');
     await capture(p, 'T01');
@@ -78,6 +103,7 @@ const CAS = {
     const objectif = await p.locator('.objectif').innerText(), titre = await p.locator('.titre-seance').innerText();
     verifier(!objectif.includes(cible) && !titre.includes(cible), 'la réponse de la devinette se lit dans l’objectif ou le titre');
     verifier(!/porte/i.test(objectif + titre), 'la traduction de la cible se lit dans l’objectif ou le titre');
+    await p.getByRole('button', { name: 'Commencer la leçon' }).click(); await p.locator('.choix button').first().waitFor();
     const sansAide = await p.locator('.translit').count();
     await capture(p, 'T03');
     return `devinette « ${cible} » : absente du titre et de l’objectif ; ${sansAide} translittération affichée avant la réponse`;
@@ -793,6 +819,7 @@ CAS.G5revision = async () => {
   await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
   const pieges = await p.locator('[data-piege]').evaluateAll((l) => l.map((x) => x.getAttribute('data-piege')));
   verifier(contrastes.length > 0 && JSON.stringify(pieges.sort()) === JSON.stringify(contrastes.map((x) => x.id).sort()), `R-001 : pièges ${pieges} au lieu de ${contrastes.map((x) => x.id)}`);
+  for (const d of await p.locator('details.reprise > summary').all()) await d.click(); // MAD-016 : l'essentiel de chaque séance est replié
   for (const d of await p.locator('[data-pieges] summary').all()) await d.click();
   const tp = await texte(p);
   verifier(contrastes.every((x) => tp.includes(x.raisonnement.at(-1).slice(0, 30))), 'R-001 : texte du piège absent');
@@ -935,8 +962,9 @@ CAS.MAD009son = async () => {
   // jamais une consonne nue (MAD-011, fiche : « formes nues … nom de la lettre » ; remplace « aucune lettre nue écoutable »).
   const l = await ouvrir(neuf({ enCours: { id: sid, etape: 'comprendre', date: J1, tentative: 'lecon' } }), '#/seance/' + sid, { horloge: J1 + 'T10:00:00', init: voixSimulee('parlante'), sons: true });
   await l.getByRole('button', { name: /Reprendre/ }).click();
-  await l.locator('[data-serie]').first().waitFor();
-  const series = await l.locator('[data-serie]').count(), paires = await l.locator('[data-contraste] [data-paire]').count();
+  await avancer(l, s, '[data-serie]');
+  const seriesVisibles = await l.locator('[data-serie]').count(); // une lettre par écran : ج, puis ح
+  await l.locator('[data-continuer]').click(); await l.locator('[data-serie]').first().waitFor();
   await l.locator('[data-serie="Son"]').first().click();
   const sons = await l.locator('.series-sons').first().locator('.ar').count();
   const nues = await l.evaluate(() => [...document.querySelectorAll('.ecoutable')].map((e) => e.textContent.trim()).filter((t) => /^[\sـ]*[ء-ي][\sـ]*$/.test(t)));
@@ -944,9 +972,10 @@ CAS.MAD009son = async () => {
   const ditNue = await l.evaluate(() => window.__parles.at(-1));
   await l.locator('.series-sons').first().scrollIntoViewIfNeeded(); await l.waitForTimeout(1500); // fin des animations d'apparition
   await capture(l, 'MAD009-lecon-series');
-  if (CAPT) await l.locator('.fiche-lettre').nth(1).screenshot({ path: path.join(CAPT, 'MAD009-lecon-series-ha.png') });
+  let series = seriesVisibles; await avancer(l, s, '[data-contraste]', async () => { series += await l.locator('[data-serie]').count(); });
+  const paires = await l.locator('[data-contraste] [data-paire]').count();
   // MAD-013 : la série « Son » a les 7 positions (3 brèves, 3 longues, soukoun أَ…ْ), comme la fiche de la lettre.
-  if (series !== 9 || paires !== 1 || sons !== 7 || ditNue !== 'حَاءٌ') fautes.push(`leçon : ${JSON.stringify({ series, paires, sons, nues: nues.length, ditNue })}`);
+  if (series !== 9 || seriesVisibles !== 3 || paires !== 1 || sons !== 7 || ditNue !== 'حَاءٌ') fautes.push(`leçon : ${JSON.stringify({ series, seriesVisibles, paires, sons, nues: nues.length, ditNue })}`);
   else obs.push(`leçon : 3 lettres × 3 séries (une visible), 7 positions dans « Son », paires ح/خ une à la fois ; ${nues.length} lettres nues à toucher, ح touchée → son nom ${ditNue}, jamais une consonne nue`);
   await l.context().close();
   verifier(!fautes.length, fautes.join(' ‖ '));
@@ -959,16 +988,19 @@ CAS.MAD009pedagogie = async () => {
   // Leçon : paires ح/خ une à la fois.
   let p = await ouvrir(neuf({ enCours: { id: 'A-004', etape: 'comprendre', date: J1, tentative: 'p1' } }), '#/seance/A-004', o);
   await p.getByRole('button', { name: /Reprendre/ }).click();
-  const c = p.locator('[data-contraste]').first(); await c.waitFor();
+  await avancer(p, a4, '[data-contraste]');
+  const c = p.locator('[data-contraste]').first();
   const vues = [];
   for (let k = 0; k < 3; k++) { vues.push((await c.locator('[data-paire] .ar').allInnerTexts()).join('/')); if (k < 2) await c.locator('[data-paire-suivante]').click(); }
   if (vues.join(' ; ') !== 'حَ/خَ ; حِ/خِ ; حَالٌ/خَالٌ' || /null|undefined/.test(await c.innerText())) fautes.push('paires : ' + vues.join(' ; ') + ' | ' + (await c.innerText()).slice(-60)); else obs.push('leçon : حَ/خَ, puis حِ/خِ, puis حَالٌ/خَالٌ, une paire visible');
   await p.context().close();
-  // Exemples corrigés : 3 par notion, correction visible à l'ouverture.
+  // Exemples corrigés : 3 par notion, un par écran ; correction cachée tant qu'on cherche, puis dévoilée (MAD-016).
   p = await ouvrir(neuf({ enCours: { id: 'A-004', etape: 'exemples', date: J1, tentative: 'p2' } }), '#/seance/A-004', o);
-  await p.getByRole('button', { name: /Reprendre/ }).click(); await p.locator('[data-exemple="A-004.x9"]').waitFor();
-  const nEx = await p.locator('[data-exemple]').count(), cache = await p.locator('[data-exemple] .raisonnement[hidden]').count();
-  if (nEx !== 9 || cache) fautes.push(`exemples : ${nEx}, cachés ${cache}`); else obs.push('exemples : 3 notions × 3, corrections visibles');
+  await p.getByRole('button', { name: /Reprendre/ }).click(); await p.locator('[data-exemple="A-004.x1"]').waitFor();
+  const exVus = new Set(), devoiles = new Set();
+  await avancer(p, a4, null, async () => { if (!(await p.locator('[data-exemple]').count())) return;
+    const id = await p.locator('[data-exemple]').getAttribute('data-exemple'); exVus.add(id); if (await p.locator('.raisonnement:not([hidden])').count()) devoiles.add(id); });
+  if (exVus.size !== 9 || devoiles.size !== 9) fautes.push(`exemples : ${exVus.size}, dévoilés ${devoiles.size}`); else obs.push('exemples : 3 notions × 3, un par écran, correction dévoilée après recherche');
   await capture(p, 'MAD009-A004-exemples');
   await p.context().close();
   // Exercices : écoute guidée ratée → réécoute des deux sons + explication, puis autre exemple (variante) ; sans modèle ; dictée de syllabe.
@@ -1238,11 +1270,12 @@ CAS.MAD010silence = async () => {
   const opt = (mode = 'parlante') => ({ permissions: ['microphone'], init: SONDE_MICRO + voixSimulee(mode), sons: true, horloge: J1 + 'T10:00:00' });
   // 1. Leçons : séries et contraste (A-004), dialogue (B-005) dans tous ses modes
   let p = await ouvrir(neuf({ enCours: { id: 'A-004', etape: 'comprendre', date: J1, tentative: 's1' } }), '#/seance/A-004', opt());
-  await p.getByRole('button', { name: /Reprendre/ }).click(); await p.locator('[data-serie]').first().waitFor();
-  for (const b of await p.locator('[data-serie]').all()) { await b.click(); await sonde(p, 'A-004 série ' + await b.innerText()); }
+  await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
+  await avancer(p, seance('A-004'), null, async () => { await sonde(p, 'A-004 écran de leçon');
+    for (const b of await p.locator('[data-serie]').all()) { await b.click(); await sonde(p, 'A-004 série ' + await b.innerText()); } });
   await p.context().close();
   p = await ouvrir(neuf({ enCours: { id: 'B-005', etape: 'comprendre', date: J1, tentative: 's2' } }), '#/seance/B-005', opt());
-  await p.getByRole('button', { name: /Reprendre/ }).click(); const pr = p.locator('[data-pratique]').first(); await pr.waitFor();
+  await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300); await avancer(p, seance('B-005'), '[data-pratique]'); const pr = p.locator('[data-pratique]').first();
   await sonde(p, 'B-005 dialogue');
   await pr.locator('[data-mode="repeter"]').click(); await sonde(p, 'B-005 réplique par réplique');
   for (const r of await pr.locator('.choix-aides [data-role]').all()) { await r.click(); await sonde(p, 'B-005 jeu de rôle');
@@ -1400,6 +1433,7 @@ CAS.MAD002calendrier = async () => {
   // Jour 1 joué jusqu'aux exemples, puis « Terminer le jour 1 »
   const p = await ouvrir({ ...base, enCours: { id: 'B-005', etape: 'exemples', date: J1 } }, '#/seance/B-005', { horloge: J1 + 'T10:00:00' });
   await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
+  await avancer(p, seance('B-005'), '[data-arret="exemples"]');
   await p.locator('[data-arret="exemples"]').click(); await p.waitForTimeout(400);
   const e = await lireEtat(p); await p.context().close();
   if (e.enCours?.etape !== 'entrainer') fautes.push('après le jour 1 : étape ' + JSON.stringify(e.enCours));
@@ -1425,6 +1459,7 @@ CAS.MAD002 = async () => {
   for (const parcours of ['standard', 'libre', 'fractionne']) {
     const p = await ouvrir(neuf({ reglages: { jours: [0, 1, 2, 3, 4, 5, 6], parcours }, enCours: { id: 'B-005', etape: 'exemples', date: J1 } }), '#/seance/B-005', { horloge: J1 + 'T10:00:00' });
     await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
+    await avancer(p, s, '[data-arret="exemples"]');
     verifier(await p.locator('[data-arret-jour="1"]').count() === 1, `${parcours} : fin du jour 1 absente après les exemples`);
     const t = await texte(p);
     verifier(/jour 1/i.test(t) && /exercices/.test(t), `${parcours} : message du jour 1 : ${t.slice(-300)}`);
@@ -1515,7 +1550,7 @@ CAS.L3 = async () => {
   await jouerQuiz(p, s.quiz, (item, i) => i !== iq);
   await p.getByText('Bilan de la séance').waitFor();
   const bilan = await texte(p);
-  verifier(/Séance validée/.test(bilan) && bilan.includes(s.competences[central]), 'bilan du jour 1 : ' + bilan.slice(0, 300));
+  verifier(/séance validée/i.test(bilan) && bilan.includes(s.competences[central]), 'bilan du jour 1 : ' + bilan.slice(0, 300));
   await capture(p, 'L3-jour1-bilan');
   const e1 = await lireEtat(p);
   verifier(e1.seances['B-006'].valideLe === J1 && e1.competences[central].ko === 1 && !e1.seances['B-006'].revuLe, 'jour 1 : ' + JSON.stringify(e1.seances['B-006']));
@@ -1554,11 +1589,7 @@ CAS.L4 = async () => {
   const s = seance('A-001');
   const p = await ouvrir(neuf({ reglages: { jours: [1, 2, 3, 4, 5], minParJour: 15 }, enCours: { id: 'A-001', etape: 'comprendre', date: auj } }), '#/seance/A-001');
   await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
-  for (const v of s.contenu.filter((b) => b.t === 'verif')) {
-    await repondre(p, v, true);
-    const cont = p.getByRole('button', { name: 'Continuer' }); if (await cont.count()) await cont.last().click();
-    await p.waitForTimeout(200);
-  }
+  await avancer(p, s);
   await p.getByRole('button', { name: 'M’arrêter ici pour aujourd’hui' }).click(); await p.waitForTimeout(500);
   const e = await lireEtat(p);
   // V4 (5B) : la séance reprend au volet qui suit la leçon (« Exemples corrigés » dans une séance pilote, sinon « Exercices »)
@@ -1598,7 +1629,7 @@ CAS.L5album = async () => {
     await p.getByText('Trois questions sur la fiche').click();
     for (const [k, q] of a.questions.entries()) {
       const z = p.locator('.question-album').nth(k);
-      await z.locator('.choix button').filter({ hasText: new RegExp('^' + q.choix[q.rep].replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '$') }).first().click();
+      await z.locator('.choix button').filter({ hasText: new RegExp('^' + q.choix[q.rep].replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/ /g, '\\s') + '$') }).first().click();
       verifier(/Juste/i.test(await z.innerText()), `${id} question ${k + 1} : réponse juste refusée`);
     }
     await capture(p, 'L5-album-' + id);
@@ -1845,11 +1876,7 @@ CAS.G1parcours = async () => {
   // Fractionné : arrêt conseillé après la leçon ; s'arrêter garde « Exemples corrigés » pour la reprise
   p = await ouvrir(neuf({ reglages: { jours: [1, 2, 3, 4, 5], parcours: 'fractionne' }, enCours: { id: 'B-006', etape: 'comprendre', date: auj } }), '#/seance/B-006');
   await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
-  for (const v of s.contenu.filter((b) => b.t === 'verif')) {
-    await repondre(p, v, true);
-    const cont = p.getByRole('button', { name: 'Continuer' }); if (await cont.count()) await cont.last().click();
-    await p.waitForTimeout(200);
-  }
+  await avancer(p, s);
   verifier(await p.locator('[data-arret-conseille="comprendre"]').count() === 1, 'fractionné : arrêt conseillé après la leçon absent');
   await p.locator('[data-arret="comprendre"]').click(); await p.waitForTimeout(300);
   let e = await lireEtat(p);
@@ -1858,6 +1885,7 @@ CAS.G1parcours = async () => {
   // Standard : l'arrêt conseillé est après les exemples ; il reprend aux exercices
   p = await ouvrir(neuf({ reglages: { jours: [1, 2, 3, 4, 5], parcours: 'standard' }, enCours: { id: 'B-006', etape: 'exemples', date: auj } }), '#/seance/B-006');
   await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
+  await avancer(p, s, '[data-arret="exemples"]');
   verifier(await p.locator('[data-arret-conseille="exemples"]').count() === 1 && await p.locator('[data-arret="exemples"]').count() === 1, 'standard : arrêt après les exemples absent');
   await p.locator('[data-arret="exemples"]').click(); await p.waitForTimeout(300);
   verifier((await lireEtat(p)).enCours.etape === 'entrainer', 'arrêt après les exemples : reprise perdue');
@@ -1865,6 +1893,7 @@ CAS.G1parcours = async () => {
   // Libre : arrêt possible, jamais « conseillé »
   p = await ouvrir(neuf({ reglages: { jours: [1, 2, 3, 4, 5], parcours: 'libre' }, enCours: { id: 'B-006', etape: 'exemples', date: auj } }), '#/seance/B-006');
   await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
+  await avancer(p, s, '[data-arret="exemples"]');
   verifier(await p.locator('[data-arret="exemples"]').count() === 1 && !(await p.locator('[data-arret-conseille]').count()), 'libre : arrêt possible sans conseil attendu');
   // Approfondi : exercices facultatifs des séances précédentes, que l'on peut passer
   p = await ouvrir(neuf({ reglages: { jours: [1, 2, 3, 4, 5], parcours: 'approfondi' }, enCours: { id: 'B-006', etape: 'approfondir', date: auj } }), '#/seance/B-006');
@@ -1951,8 +1980,8 @@ CAS.G2dialogue = async () => {
   const d1 = []; for (const b of s.contenu) { if (b.t === 'pratique') break; const m = /^([A-ZÀ-Ý][\p{L}'-]+) : (.+)$/u.exec(b.fr || ''); if (b.t === 'exemple' && m) d1.push({ qui: m[1], ar: b.ar, fr: m[2] }); }
   const p = await ouvrir(neuf({ enCours: { id: 'B-005', etape: 'comprendre', date: auj } }), '#/seance/B-005');
   await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
+  await avancer(p, s, '[data-pratique]');
   const pr = p.locator('[data-pratique]').first();
-  await pr.waitFor();
   // 1-2-4 (MAD-013) : toutes les répliques de B-005 sont des phrases : lecture complète, une ligne par réplique, sans bouton son
   // ni « Écoute à vérifier » (rien à entendre), lettres latines selon le réglage (activées par défaut), traduction repliée.
   await pr.locator('[data-mode="tout"]').click();
@@ -1991,12 +2020,44 @@ CAS.G2dialogue = async () => {
   return obs;
 };
 
+// MAD-016 : reprise de la leçon. Nouvelle sauvegarde (bloc) : l'écran quitté ; ancienne (pos seul) : l'écran qui suit la dernière
+// vérification faite ; position hors limites : la leçon s'ouvre quand même. La barre avance à chaque écran, sans débordement.
+CAS.MAD016seance = async () => {
+  const obs = [], s = seance('A-003'), verifs = s.contenu.filter((b) => b.t === 'verif');
+  const ouvrirA = async (enCours, options) => { const p = await ouvrir(neuf({ enCours: { id: 'A-003', etape: 'comprendre', date: auj, ...enCours } }), '#/seance/A-003', options);
+    await p.getByRole('button', { name: /Reprendre/ }).click(); await p.locator('.ecran').waitFor(); return p; };
+  let p = await ouvrirA({ pos: 1 });
+  const apres = s.contenu[s.contenu.indexOf(verifs[0]) + 1].fr;
+  verifier((await texte(p)).includes(apres), 'ancienne sauvegarde (pos 1) : ' + (await texte(p)).slice(0, 120));
+  await p.getByRole('button', { name: 'Précédent' }).click(); await p.locator('[data-verif]').waitFor();
+  verifier(await p.locator('[data-continuer]').count() === 1, 'vérification faite avant le rechargement : à refaire pour avancer');
+  await p.context().close();
+  for (const enCours of [{ pos: 99 }, { pos: 0, bloc: 9999 }]) { const x = await ouvrirA(enCours); verifier(await x.locator('.ecran').count() === 1, 'position hors limites : ' + JSON.stringify(enCours)); await x.context().close(); }
+  for (const largeur of [320, 375]) {
+    p = await ouvrirA({}, { viewport: { width: largeur, height: 667 } });
+    let avance = -1, n = 0;
+    await avancer(p, s, null, async () => {
+      const m = await p.evaluate(() => ({ l: document.documentElement.scrollWidth - innerWidth, a: +document.querySelector('.progression span').style.width.replace('%', ''), b: document.querySelector('.pied')?.getBoundingClientRect().bottom, h: innerHeight, f: document.activeElement?.id }));
+      n++; verifier(m.l <= 0, `débordement de ${m.l} px à ${largeur} px, écran ${n}`); verifier(m.a >= avance, `la barre recule : ${avance} → ${m.a}`); avance = m.a;
+      verifier(m.b === undefined || Math.abs(m.b - m.h) < 2, `bouton principal hors du bas de l’écran : ${m.b} / ${m.h}`);
+      verifier(m.f === 'vue', 'focus non déplacé sur le nouvel écran');
+      if (n === 8 && largeur === 375) { const avant = await p.locator('.ecran').innerText(); await p.reload(); await p.waitForTimeout(400); await p.getByRole('button', { name: /Reprendre/ }).click(); await p.locator('.ecran').waitFor();
+        verifier(await p.locator('.ecran').innerText() === avant, 'rechargement : écran quitté perdu'); }
+    });
+    obs.push(`${largeur} px : ${n} écrans, bouton toujours en bas, aucun débordement`);
+    await p.context().close();
+  }
+  return 'reprise : ancienne sauvegarde après la vérification faite, nouvelle à l’écran quitté ; ' + obs.join(' ; ');
+};
+
 CAS.V4volets = async () => {
   const s = seance('B-006'), obs = [];
   const p = await ouvrir(neuf({ enCours: { id: 'B-006', etape: 'comprendre', date: auj } }), '#/seance/B-006');
   await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300);
   verifier(/Leçon/i.test(await p.locator('.tete-etape').first().innerText()), 'en-tête : volet « Leçon » attendu');
   // cinq aides sous la première notion, ouvertes sur place
+  await avancer(p, s, 'details.pas-compris');
+  const vusAides = new Set();
   await p.locator('details.pas-compris summary').first().click();
   for (const k of ['simple', 'exemple', 'compare', 'erreur', 'prerequis']) {
     await p.locator('details.pas-compris').first().locator(`[data-aide="${k}"]`).click(); await p.waitForTimeout(150);
@@ -2006,26 +2067,33 @@ CAS.V4volets = async () => {
   let e = await lireEtat(p);
   verifier((e.enCours.aides || []).length === 5 && e.enCours.etape === 'comprendre', 'aides consultées non notées : ' + JSON.stringify(e.enCours.aides));
   obs.push('« Je n’ai pas compris » : 5 aides ouvertes sur place, notées dans la séance en cours');
-  for (const v of s.contenu.filter((b) => b.t === 'verif')) {
-    await repondre(p, v, true);
-    const cont = p.getByRole('button', { name: 'Continuer' }); if (await cont.count()) await cont.last().click();
-    await p.waitForTimeout(200);
-  }
-  verifier((await p.locator('details.pas-compris').count()) === s.aides.length, 'une aide par partie attendue');
+  await avancer(p, s, null, async () => { for (const x of await p.locator('details.pas-compris > summary').allInnerTexts()) vusAides.add(x); });
+  verifier(vusAides.size === s.aides.length, 'une aide par partie attendue');
+  // « Précédent » : l'écran d'avant revient ; une vérification déjà faite garde sa réponse et ne bloque plus
+  await p.getByRole('button', { name: 'Précédent' }).click(); await p.locator('.fiche-album').waitFor();
+  await p.getByRole('button', { name: 'Précédent' }).click(); await p.getByRole('button', { name: 'Précédent' }).click();
+  verifier(await p.locator('[data-verif] .retour').count() === 1 && await p.locator('main .actions button').count() === 1, '« Précédent » : la vérification faite a perdu sa réponse');
+  await avancer(p, { contenu: [] }); // aucune question à refaire pour revenir à la fin
   const compAvant = JSON.stringify((await lireEtat(p)).competences || {});
   await p.getByRole('button', { name: 'Voir les exemples corrigés' }).click(); await p.waitForTimeout(300);
   const nEx = s.exemples_corriges.reduce((t, n) => t + n.items.length, 0);
-  verifier((await p.locator('.exemple-corrige').count()) === nEx && (await p.locator('.raisonnement:not([hidden])').count()) === nEx, 'exemples ou corrections invisibles à l’ouverture');
-  await p.locator('[data-masquer]').first().click();
-  verifier((await p.locator('.raisonnement[hidden]').count()) === 1 && /Afficher la correction/.test(await p.locator('[data-masquer]').first().innerText()), '« Masquer la correction » sans effet');
+  verifier(await p.locator('.exemple-corrige').count() === 1 && await p.locator('.raisonnement[hidden]').count() === 1, 'exemple : un par écran, correction cachée d’abord');
+  await p.locator('[data-voir]').click();
+  verifier(await p.locator('.raisonnement:not([hidden]) ol li').count() >= 2, '« Voir la réponse » sans effet');
   await capture(p, 'V4-exemples');
+  const exVus = new Set();
+  await p.locator('[data-continuer]').click(); await p.waitForTimeout(150);
   e = await lireEtat(p);
-  verifier(JSON.stringify(e.competences || {}) === compAvant && e.enCours.etape === 'exemples', 'étudier un exemple a changé les compétences (P04) ou la position');
-  obs.push(`${nEx} exemples corrigés, correction visible puis masquable, aucune compétence modifiée (P04)`);
+  verifier(JSON.stringify(e.competences || {}) === compAvant && e.enCours.etape === 'exemples' && e.enCours.pos === 1, 'étudier un exemple a changé les compétences (P04) ou la position');
+  obs.push(`${nEx} exemples corrigés, un par écran, on cherche puis on dévoile, aucune compétence modifiée (P04)`);
   // reprise après rechargement : au volet « Exemples corrigés »
   await p.reload(); await p.waitForTimeout(400);
   verifier((await texte(p)).includes('Reprendre à l\'étape « Exemples corrigés »'), 'reprise : volet perdu');
-  await p.getByRole('button', { name: /Reprendre/ }).click();
+  await p.getByRole('button', { name: /Reprendre/ }).click(); await p.locator('[data-exemple]').waitFor();
+  verifier(await p.locator('[data-exemple]').getAttribute('data-exemple') === s.exemples_corriges[0].items[1].id, 'reprise : pas au 2e exemple');
+  exVus.add(s.exemples_corriges[0].items[0].id);
+  await avancer(p, s, null, async () => { if (await p.locator('[data-exemple]').count()) exVus.add(await p.locator('[data-exemple]').getAttribute('data-exemple')); });
+  verifier(exVus.size === nEx, `exemples vus : ${exVus.size} sur ${nEx}`);
   await p.getByRole('button', { name: 'Passer aux exercices' }).click(); await p.waitForTimeout(300);
   // « Revoir la règle » : fenêtre, puis retour à la même question ; réussite comptée « avec aide »
   const id1 = await p.locator('[data-item]').first().getAttribute('data-item');
@@ -2094,7 +2162,7 @@ async function jouerQuiz(p, items, juste, avant = null) {
 }
 // Unités à toucher d'un exercice « écrire » : lettres seules, ou lettres et signes (mode vocalisation, F3).
 const uniteesEcrire = (item) => [...item.rep.replace(item.mode === 'vocalisation' ? /[\u0653-\u065F\u0670\u0640؟،.!?\s]/g : /[\u064B-\u065F\u0670\u0640؟،.!?\s]/g, '')];
-const exact = (t) => new RegExp('^' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '$');
+const exact = (t) => new RegExp('^' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/ /g, '\\s') + '$');
 async function repondre(p, item, juste) {
   const f = item.forme;
   if (['qcm', 'completer', 'ecoute'].includes(f)) {
@@ -2240,7 +2308,7 @@ CAS.DIALOGUE_changement = async () => {
   const obs = [], fautes = [];
   for (const mode of ['parlante', 'absente']) {
     const p = await ouvrir(neuf({ enCours: { id: 'B-005', etape: 'comprendre', date: J1, tentative: 'd' + mode } }), '#/seance/B-005', { horloge: J1 + 'T10:00:00', sons: mode !== 'absente', init: voixSimulee(mode) });
-    await p.getByRole('button', { name: /Reprendre/ }).click(); const pr = p.locator('[data-pratique]').first(); await pr.waitFor();
+    await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300); await avancer(p, seance('B-005'), '[data-pratique]'); const pr = p.locator('[data-pratique]').first();
     const roles = await pr.locator('.choix-aides [data-role]').evaluateAll((l) => l.map((b) => b.dataset.role));
     let audio = 0; p.on('request', (q) => { if (/\/sons\/.+\.mp3/.test(q.url())) audio++; });
     for (const sel of ['[data-mode="tout"]', '[data-mode="repeter"]', '[data-suite]', ...roles.map((r) => `.choix-aides [data-role="${r}"]`), '[data-suite]', '[data-modele]']) {
@@ -2313,6 +2381,7 @@ CAS.MAD011 = async () => {
     for (const sid of ['A-001', 'A-002']) {
       const p = await ouvrir(neuf({ enCours: { id: sid, etape: 'comprendre', date: J1, tentative: 'l' } }), '#/seance/' + sid, { horloge: J1 + 'T10:00:00', init, sons: true });
       await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(400);
+      await avancer(p, seance(sid), 'main button.son:not(.lent)');
       await ecouter(p, 'main button.son:not(.lent)', `${mode}, leçon ${sid}`); n++;
       await p.context().close();
     }
@@ -2326,17 +2395,20 @@ CAS.MAD011 = async () => {
     const p = await ouvrir(sid ? neuf({ enCours: { id: sid, etape: 'comprendre', date: J1, tentative: 'c' } }) : neuf(), hash, { horloge: J1 + 'T10:00:00', init: voixSimulee('parlante') });
     if (sid) { await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(400); }
     if (hash.startsWith('#/alphabet')) await deplier(p);
-    const indispo = await p.locator('[data-son-indisponible]').count();
-    if (indispo) fautes.push(`${hash} : ${indispo} son(s) indisponible(s)`);
-    const textes = await p.locator('button[data-son]:not(.lent)').evaluateAll((l) => l.filter((b) => b.offsetParent).map((b) => b.dataset.son));
-    vus += textes.length;
-    for (const t of [...new Set(textes)].slice(0, 40)) { // 40 au plus par écran : le reste est couvert par le contrôle de livraison
-      await p.evaluate(() => { window.__parles.length = 0; });
-      await p.locator(`button[data-son="${t.replace(/"/g, '\\"')}"]:not(.lent)`).first().click();
-      const dit = await p.waitForFunction(() => window.__parles[0], null, { timeout: 3000 }).then((h) => h.jsonValue(), () => null);
-      clics++;
-      if (cleSon(dit) !== cleSon(nomDe(t))) fautes.push(`${hash} : « ${t} » a joué « ${dit} »`);
-    }
+    const faits = new Set(), ecran = async () => {
+      const indispo = await p.locator('[data-son-indisponible]').count();
+      if (indispo) fautes.push(`${hash} : ${indispo} son(s) indisponible(s)`);
+      const textes = await p.locator('button[data-son]:not(.lent)').evaluateAll((l) => l.filter((b) => b.offsetParent).map((b) => b.dataset.son));
+      vus += textes.length;
+      for (const t of [...new Set(textes)].filter((t) => !faits.has(t)).slice(0, 40)) { // 40 au plus par écran : le reste est couvert par le contrôle de livraison
+        await p.evaluate(() => { window.__parles.length = 0; });
+        await p.locator(`button[data-son="${t.replace(/"/g, '\\"')}"]:not(.lent)`).first().click();
+        const dit = await p.waitForFunction(() => window.__parles[0], null, { timeout: 3000 }).then((h) => h.jsonValue(), () => null);
+        clics++; faits.add(t);
+        if (cleSon(dit) !== cleSon(nomDe(t))) fautes.push(`${hash} : « ${t} » a joué « ${dit} »`);
+      }
+    };
+    if (sid) await avancer(p, seance(sid), null, ecran); else await ecran(); // leçon : chacun de ses écrans
     if (await p.evaluate(() => window.__voixAppelee)) fautes.push(`${hash} : voix de l’appareil appelée`);
     await p.context().close();
   }
@@ -2349,7 +2421,7 @@ CAS.MAD011 = async () => {
     const une = await p.evaluate(() => [window.__parles.length, window.__debits.at(-1)]);
     await p.context().close();
     const q = await ouvrir(neuf({ enCours: { id: 'A-004', etape: 'comprendre', date: J1, tentative: 'l' } }), '#/seance/A-004', { horloge: J1 + 'T10:00:00', init: voixSimulee('parlante') + debits });
-    await q.getByRole('button', { name: /Reprendre/ }).click(); await q.locator('[data-contraste] button.lent').first().waitFor();
+    await q.getByRole('button', { name: /Reprendre/ }).click(); await avancer(q, seance('A-004'), '[data-contraste] button.lent');
     await q.locator('[data-contraste] button.lent').first().click(); await q.waitForTimeout(300);
     const debit = await q.evaluate(() => window.__debits.at(-1));
     if (une[0] !== 1 || une[1] !== 1 || debit !== 0.75) fautes.push(`case : ${une[0]} lecture(s), débit ${une[1]} ; lent : débit ${debit}`); else obs.push('case : 1 lecture au débit normal ; lent (paire ح/خ) : débit 0,75');
@@ -2552,7 +2624,7 @@ CAS.MAD013 = async () => {
   await p.context().close();
   const b5 = seance('B-005');
   p = await ouvrir(neuf({ enCours: { id: 'B-005', etape: 'comprendre', date: J1, tentative: 'p' } }), '#/seance/B-005', { horloge: J1 + 'T10:00:00', init: voixSimulee('parlante') });
-  await p.getByRole('button', { name: /Reprendre/ }).click(); const pr = p.locator('[data-pratique]').first(); await pr.waitFor();
+  await p.getByRole('button', { name: /Reprendre/ }).click(); await p.waitForTimeout(300); await avancer(p, seance('B-005'), '[data-pratique]'); const pr = p.locator('[data-pratique]').first();
   await pr.locator('[data-mode="tout"]').click(); await p.waitForTimeout(800);
   if (await pr.locator('[data-ecoute="a-verifier"]').count() || !/Lire tout le dialogue/.test(await pr.innerText())) fautes.push('dialogue B-005 : ' + (await pr.innerText()).slice(0, 120));
   await sansSonDePhrase(p, 'leçon B-005');
