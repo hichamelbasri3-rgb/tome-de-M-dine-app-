@@ -1,10 +1,10 @@
 # STATUS : état de MADINA
 
-- Dernière mise à jour : 24 décembre 2026 (MAD-014 sur branche `muse`, non fusionnée, rien publié : missions de correction du 24 décembre appliquées sauf audio, lots 0, 1, 3, 4, 5, 6).
-- Version : V4 généralisée (G1 à G6), MAD-001, MAD-009 à MAD-014 ; service worker `mam-2026-12-24-mad014-6` (branche `muse`).
-- Branche commune : `main` ; travail en cours sur `muse` (MAD-014), à fusionner seulement avec l'accord du propriétaire.
-- Dernier commit fonctionnel : voir `git log` sur `muse` (MAD-014 lot 6).
-- MAD-014 À AUDITER (branche `muse`). MAD-009/010 : corrections `5bd85c7` À AUDITER. MAD-011, MAD-012 (voix F choisie), MAD-013 À AUDITER. MAD-001/MAD-002 validés sur leur périmètre.
+- Dernière mise à jour : 24 décembre 2026 (branche `muse`, non fusionnée, rien publié : MAD-014 missions de correction sauf audio ; MAD-015 propositions du « Document unique » P-02, P-05, P-06, P-08 (contrôle), P-09, P-11, P-13).
+- Version : V4 généralisée (G1 à G6), MAD-001, MAD-009 à MAD-015 ; service worker `mam-2026-12-24-mad015-2` (branche `muse`).
+- Branche commune : `main` ; travail en cours sur `muse` (MAD-014, MAD-015), à fusionner seulement avec l'accord du propriétaire.
+- Dernier commit fonctionnel : voir `git log` sur `muse` (MAD-015).
+- MAD-014 et MAD-015 À AUDITER (branche `muse`). MAD-009/010 : corrections `5bd85c7` À AUDITER. MAD-011, MAD-012 (voix F choisie), MAD-013 À AUDITER. MAD-001/MAD-002 validés sur leur périmètre.
 
 ## Situation actuelle
 <!-- chiffres:debut (scripts/chiffres.py) -->
@@ -15,12 +15,11 @@
 - Audio : 824 cibles, 822 fichiers intégrés (13,7 Mo), voix F (VoxCPM2) ; 2 noms de lettres à enregistrer (ة تَاءٌ مَرْبُوطَةٌ, ى أَلِفٌ مَقْصُورَةٌ, commande « à venir » affichée) ; aucun son de phrase ; aucune voix de l'appareil ; tous provisoires, 0 écouté par un humain (MAD-004). Les anciens chiffres 979 sons / 89 douteux décrivaient le lot d'avant la refonte des lettres. Pas de nouvelle leçon.
 
 ## Dernière livraison
+- MAD-015 (24 décembre, `muse`) : protection de la progression lue et dite (P-05, avertissement iPhone 7 jours, transfert en 3 étapes) ; journal local borné des réponses notées (P-02) et mémoire dans Progrès (P-13) ; export TSV pour Anki (P-11) ; entraînement des lettres réversible à tirage pondéré, `#/lettres` (P-06) ; variantes admises nommées, ordres admis (P-09) ; charge B signalée par le build (P-08 : 5 séances à 12 mots pour une cible de 8, à décider). Reprise : `docs/audits/MAD-015_reprise.md`.
 - MAD-014 (24 décembre, `muse`) : séances inconnues non comptées ; chiffres d'état générés (`scripts/chiffres.py`) ; révisions « sur les séances disponibles », R-002 vide masquée, diagnostic partiel annoncé ; A-015 sans ambiguïté, contrôle « chadda sans voyelle », formes au féminin (B-005, non évaluées), translittération `ʾ` ; direction artistique « Manuscrit contemporain » généralisée (Manrope retirée) ; cibles de 44 px bloquantes, tableaux et tracé accessibles, Naskh en woff2 (308 → 123 Ko), tailles de texte en rem, observateurs déconnectés, écran redessiné après fusion d'onglets. Audio exclu. Reprise : `docs/audits/MAD-014_reprise.md`.
 - MAD-013, suite (18 décembre) : synthèse arrêtée ; liste des 822 sons à enregistrer par le propriétaire (`docs/audits/MAD-013_a_enregistrer.html`, plan d'intégration dans `MAD-013_reprise.md`) ; sons actuels gardés d'ici là. Ergonomie : accueil (indicateurs sous le salut, proposition de délais en bas), titre du niveau au-dessus du château, grande lettre et « Écouter » juste après les formes sur la fiche, son manquant « à venir » ; 5 sons de tanwīn des séances remis.
 - MAD-013 : voix F (979 sons à l'époque, aucun étirement, 89 douteux d'alors) ; plus de son de phrase (14 exercices réécrits) ; fiches de lettres à 7 positions (tanwīn et chadda retirés ensuite) ; navigation à 5 entrées. Compte rendu : `docs/audits/MAD-013_livraison.md`.
 - MAD-011 : haut-parleur à côté de chaque cible (29 fiches, 26 séances, épreuve, Lexique, cartes, Mes erreurs) ; lettre seule → son nom ; son absent → « son indisponible », jamais crédité ; catalogue entier hors ligne ; contrôle de couverture à chaque livraison. Compte rendu : `docs/audits/MAD-011_livraison.md`.
-- Contre-audit MAD-009/010, points 1 à 4 (`5bd85c7`) et MAD-010 (silence, sans micro) : comptes rendus `docs/audits/MAD-009_010_corrections.md`, `MAD-010_livraison.md`.
-- MAD-009, contre-audit A à E : écoute jugée au premier envoi (F1) ; B-001 sans son et reprises filtrées ; arrêt au changement d’écran ; protocole MAD-005 en deux listes ; ClArTTS : un locuteur homme. Compte rendu : `docs/audits/MAD-009_corrections.md`.
 - MAD-009 étape 2 : 29 modèles sonores A-004 (synthèse locale, **provisoires**, 0 approuvé par un humain), lus hors ligne ; lecteur commun ; « Tester le son » ; séries Nom / Son / Mot et comparaison ح/خ dans la leçon.
 - MAD-009 étape 3 : A-004 (ح/خ entendus et comparés, écoute guidée puis sans modèle, dictée de syllabe, réécoute après erreur), B-001 (suite d'objets), A-001 (coupure de liaison jugée), protocole MAD-005.
 
@@ -31,6 +30,7 @@
 - Hors ligne, profil local, sauvegarde et restauration, rappels par agenda.
 
 ## Tâches actives
+- **MAD-015 — À AUDITER** : branche `muse` ; [reprise](docs/audits/MAD-015_reprise.md) ; à décider : charge B (8 mots), licence du contenu, intercalage et rappel d'ouverture (P-03).
 - **MAD-014 — À AUDITER** : branche `muse` ; [reprise](docs/audits/MAD-014_reprise.md) ; questions au propriétaire : émojis, intercalage, cap (lot 7), fusion dans `main`, relecture arabophone de B-005.
 - **MAD-013 — À AUDITER** : Astra ; [livraison](docs/audits/MAD-013_livraison.md) ; `verifier` refuse 10 paires brève/longue de lettres (à juger à l'oreille).
 - **MAD-012 — À AUDITER** : étude des voix ([livraison](docs/audits/MAD-012_livraison.md)) ; F choisie par le propriétaire le 17 décembre 2026.
@@ -43,6 +43,7 @@
 3. Pas de nouvelle leçon (MAD-006), ni publication ou mise à jour de l'aperçu sans accord ; MAD-008 reste à cadrer.
 
 ## Tests de Claude Code (MAD-013, état livré ; détail dans `docs/audits/MAD-013_livraison.md`)
+- **MAD-015 (24 déc., `muse`)** : unitaires 96/96 ; défauts V4 (dont variante d'ordre), profils, sons 0 échec ; affichage 0 défaut (écrans `lettres` et `progres` ajoutés) ; recette 20/20 ; cas nommés 9/10 (MAD011 rouge attendu) ; cas `MAD015` réussi ; e2e : seul « sons indisponibles [ى, ة] » ; import réel dans Anki non essayé.
 - **MAD-014 (24 déc., `muse`)** : unitaires 90/90 ; défauts V4, profils, sons 0 échec ; affichage 0 défaut (zones < 44 px désormais bloquantes) ; recette T01-T20 20/20 ; cas nommés 8/9 (MAD011 rouge attendu : ة/ى sans son) ; e2e ordinateur et iPhone SE : seul échec « sons indisponibles [ى, ة] » ; `build_contenu.py` : seules les 2 lignes ة/ى ; `chiffres.py --verifier` conforme.
 - **Réussis (18 déc.)** : défauts V4, profils, pannes de sons : 0 échec ; unitaires 77/77 ; recette T01-T20 20/20 ; affichage 0 défaut ; essais complets ordinateur et iPhone SE simulé. **Revérification 24 déc.** : unitaires 83/83, défauts V4/profils/sons 0 échec ; `build_contenu.py` signale uniquement les 2 sons ة/ى manquants ; recette/affichage/e2e non rejoués (Playwright absent de l'environnement).
 - **Échecs** : `sons.py verifier` relancé le 24 décembre 2026 sur le lot actuel : 824 cibles, 822 fichiers décodables et non muets, 0 approuvé par un humain, 85 fautes (83 brève/longue + 2 fichiers ة/ى manquants). Les « 13 refus » dataient d'avant la refonte.

@@ -26,3 +26,7 @@
 - 26 séances : A-001 à A-015, B-001 à B-006, R-001 à R-005 (format V4) ; épreuve A.
 - MAD-011 : seule retouche de contenu, رِيالٌ → رِيَالٌ (fiche ا, `work/mad011_riyal.py`).
 - MAD-013 (`work/mad013/phrases_sans_son.py`) : les 14 exercices dont la consigne était un son de phrase (B-001 à B-006) sont devenus des lectures (phrase écrite, choix en images), une traduction (dictées B-004, B-006) ou un choix de phrase (quiz B-006) ; consignes, conseils et libellés « écoutez » de ces exercices → « lisez » ; aucun mot arabe ajouté ni retiré. Un exercice `audio` d'un seul mot reste une écoute ; une phrase ne reçoit jamais de son.
+
+## MAD-015 (24 décembre 2026, branche `muse`)
+- `variantes` : textes pour `libre`, autres ordres des mêmes mots pour `ordre` (contrôlés) ; retour « Juste (forme admise) » / « Ordre admis lui aussi ».
+- Charge B signalée par le build (cible 8 mots nouveaux évalués ; 5 séances à 12) : couper est une décision du propriétaire.

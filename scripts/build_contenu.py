@@ -62,6 +62,7 @@ ALPHABET = set("ابتثجحخدذرزسشصضطظعغفقكلمنهويءىة")
 # Album (demande du 6 décembre 2026) : une fiche par séance, en fin de leçon = un dessin sans être vivant (app/dessins.js),
 # un texte très court avec les mots et règles de la séance, sa traduction, la règle en une phrase.
 DESSINS = set(re.findall(r"^  '?([a-z0-9-]+)'?: ", open(os.path.join(RACINE, "app", "dessins.js"), encoding="utf-8").read(), re.M))
+CHARGE_B_MAX = 8  # P-08 (MAD-015) : mots nouveaux évalués par séance B, au plus (signalé, non bloquant)
 BLOCS = ("texte", "titre", "exemple", "formes", "verif", "decomposition", "carte", "pratique", "contraste")  # contraste : paires de sons à comparer (MAD-009)  # pratique : pratique du dialogue qui précède (G2)  # verif : vérification ; carte : carte mentale
 TYPES = ("ecriture", "grammaire", "lecture", "expression", "revision")
 # Totaux du programme « langue seule » (docs/programme_54_semaines.md), plus le module F « Vers le B2 » (6 décembre 2026)
@@ -462,6 +463,7 @@ def main():
         evalues = [*s.get("quiz", []), *[i for e in s.get("exercices", []) for i in e.get("items", [])], *s.get("rappel", []),
                    *[b for b in s.get("contenu", []) if b.get("t") == "verif"], *([s["devinette"]] if s.get("devinette") else [])]
         vus_id = set()
+        ordres = {id(i) for e in s.get("exercices", []) if e.get("forme") == "ordre" for i in e.get("items", [])} | {id(i) for i in s.get("quiz", []) if i.get("forme") == "ordre"}
         for it in evalues:
             if not isinstance(it.get("id"), str) or not it["id"].startswith(sid + "."):
                 problemes.append("%s : question sans identifiant stable (lancer work/cahier/lot2_ids.py) : %s" % (sid, str(it)[:60]))
@@ -472,7 +474,10 @@ def main():
                 problemes.append("%s : compétence non déclarée : %s" % (sid, it["comp"]))
             if it.get("mode") not in (None, "lettres", "orthographe", "vocalisation"):
                 problemes.append("%s : mode de correction inconnu : %s" % (sid, it["mode"]))
-            if "variantes" in it and not (isinstance(it["variantes"], list) and all(isinstance(v, str) and v for v in it["variantes"])):
+            if "variantes" in it and id(it) in ordres:  # P-09 : autres ordres justes, faits des mêmes mots
+                if not (isinstance(it["variantes"], list) and all(isinstance(v, list) and sorted(v) == sorted(it.get("mots", [])) and v != it.get("mots") for v in it["variantes"])):
+                    problemes.append("%s : variantes d'ordre invalides (autres ordres des mêmes mots)" % sid)
+            elif "variantes" in it and not (isinstance(it["variantes"], list) and all(isinstance(v, str) and v for v in it["variantes"])):
                 problemes.append("%s : variantes invalides (liste de réponses admises)" % sid)
             if "criteres" in it and not (isinstance(it["criteres"], list) and all(isinstance(c, dict) and c.get("contient") and (c.get("ok") or c.get("manque")) for c in it["criteres"])):
                 problemes.append("%s : critères invalides ({contient: [...], ok, manque})" % sid)
@@ -883,6 +888,14 @@ def main():
     import sons  # noqa: E402
     problemes += ["sons : " + x for x in sons.couverture()]
     print("seances:", len(seances), "| mots:", len(mots), "| essentiels:", sum(m["essentiel"] for m in mots.values()))
+    # P-08 (MAD-015) : charge des séances B, mesurée et signalée sans bloquer (cible : 8 mots nouveaux évalués au plus ;
+    # couper ou passer le surplus en découverte non évaluée est une décision de contenu du propriétaire).
+    charge = {}
+    for m in mots.values():
+        if m.get("essentiel") and str(m.get("seance", "")).startswith("B-"):
+            charge[m["seance"]] = charge.get(m["seance"], 0) + 1
+    trop = ["%s : %d" % (k, n) for k, n in sorted(charge.items()) if n > CHARGE_B_MAX]
+    print("charge B (mots nouveaux évalués, cible <= %d) :" % CHARGE_B_MAX, ", ".join(trop) if trop else "conforme")
     problemes = list(dict.fromkeys(problemes))  # sans doublons, dans l'ordre
     print("problemes:", "\n  " + "\n  ".join(problemes) if problemes else "aucun")
     if problemes:

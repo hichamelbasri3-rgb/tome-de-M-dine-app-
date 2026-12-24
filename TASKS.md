@@ -474,3 +474,16 @@ Ordre du propriétaire (24 décembre 2026) : « Applique ce que muse a dit sauf 
 ### État
 Fait et poussé sur `muse`. Détail et reprise : `docs/audits/MAD-014_reprise.md`.
 
+## MAD-015 — Propositions du « Document unique MADINA pour Claude » (24 décembre 2026), sauf audio
+- Priorité : P1 · Statut : **À AUDITER** · Responsable actuel : Astra (audit) · Prochain intervenant : propriétaire (décisions), Astra (audit)
+- Dépendances : MAD-014 · Branche : `muse` (aucune fusion sans accord) · Pull Request : aucune
+### Objectif
+Appliquer les propositions de la Partie II qui ne touchent ni l'audio ni une décision réservée au propriétaire.
+### Périmètre
+- Faits : P-05, P-02, P-13, P-11, P-06, P-09, P-08 (contrôle seulement).
+- Exclus : P-01, P-04, P-07, P-12 (audio, précache) ; P-03 (intercalage, décision) ; P-14, P-15 (différés) ; P-10 (fait en MAD-014).
+### Critères d'acceptation
+- Unitaires (`app/mad015.test.mjs`), `test_v4.py` (variante d'ordre), cas recette `MAD015`, affichage 0 défaut (`#/lettres`, `#/progres`).
+- Rouges attendus inchangés (ة/ى sans son).
+### État
+Fait et poussé sur `muse`. Reprise : `docs/audits/MAD-015_reprise.md`.

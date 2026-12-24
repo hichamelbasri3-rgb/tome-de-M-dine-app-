@@ -359,6 +359,7 @@ export function validerSauvegarde(d, connues = null) {
     }
   }
   if (d.journal !== undefined && !(Array.isArray(d.journal) && d.journal.length <= JOURNAL_MAX && d.journal.every(entreeJournalValide))) err.push('journal des révisions illisible');
+  if (d.lettres !== undefined && !(objet(d.lettres) && Object.keys(d.lettres).length <= 60 && Object.entries(d.lettres).every(([l, x]) => chaine(l, 4) && objet(x) && entier(x.ok) && entier(x.ko) && (x.dernierKo === undefined || dateValide(x.dernierKo))))) err.push('entraînement des lettres illisible');
   if (!objet(d.cartes)) err.push('cartes illisibles');
   else {
     const cles = Object.keys(d.cartes);
@@ -784,7 +785,7 @@ export function jugerLibre(item, saisi) {
   const modeles = [item.modele, ...(item.variantes || [])];
   const essais = modeles.map((m) => ({ m, r: comparerLettres(m, saisi, mode) }));
   const bon = essais.find((e) => e.r.juste && !(e.r.espaces && estPhrase(e.m)));
-  if (bon) return { verdict: 'juste', mode, modele: bon.m, r: bon.r, messages: [] };
+  if (bon) return { verdict: 'juste', mode, modele: bon.m, r: bon.r, messages: [], admise: bon.m !== item.modele }; // admise : juste avec une variante (P-09)
   const proche = essais.reduce((a, e) => (e.r.manquantes + e.r.enTrop < a.r.manquantes + a.r.enTrop ? e : a));
   const base = { mode, modele: proche.m, r: proche.r };
   if (item.criteres?.length) {
@@ -899,4 +900,39 @@ export function statsJournal(journal = []) {
     const k = mod || 'autre'; (parMod[k] ||= { n: 0, justes: 0 }).n++; if (note > 0) parMod[k].justes++;
   }
   return { total: journal.length, oublies: [...oublis].sort((x, y) => y[1] - x[1]).slice(0, 8), parMod };
+}
+
+// ---------- Export Anki (P-11, MAD-015) ----------
+// TSV avec en-têtes de fichier Anki (séparateur, colonnes) ; un mot par ligne : arabe voyellé, sens, exemple, nom du fichier son.
+// Aucun champ personnel. Tabulations et retours à la ligne d'un champ remplacés par une espace.
+export function exportAnki(lignes) {
+  const champ = (x) => String(x ?? '').replace(/[\t\r\n]+/g, ' ').trim();
+  return ['#separator:tab', '#html:false', '#columns:Arabe\tSens\tExemple\tSon', '#tags:madina',
+    ...lignes.map((l) => [l.ar, l.fr, l.exemple, l.son].map(champ).join('\t'))].join('\n') + '\n';
+}
+
+// ---------- Entraînement des lettres (P-06, MAD-015) ----------
+// Tirage pondéré : une lettre ratée aujourd'hui pèse 5 fois plus, un retard d'erreurs anciennes jusqu'à 3 de plus.
+export function poidsLettre(s = {}, auj) {
+  return 1 + (s.dernierKo === auj ? 4 : 0) + Math.min(3, Math.max(0, (s.ko || 0) - Math.floor((s.ok || 0) / 2)));
+}
+export function tirerLettre(lettres, stats = {}, auj, alea = Math.random, eviter = null) {
+  const c = lettres.filter((l) => l !== eviter), w = c.map((l) => poidsLettre(stats[l], auj));
+  let x = alea() * w.reduce((a, b) => a + b, 0);
+  for (let i = 0; i < c.length; i++) if ((x -= w[i]) < 0) return c[i];
+  return c.at(-1);
+}
+// Première réponse seulement : juste ou fausse, la lettre garde ses compteurs et la date de sa dernière erreur.
+export function noterLettre(s = {}, juste, auj) {
+  const r = { ok: (s.ok || 0) + (juste ? 1 : 0), ko: (s.ko || 0) + (juste ? 0 : 1) };
+  const d = juste ? s.dernierKo : auj;
+  return d ? { ...r, dernierKo: d } : r;
+}
+
+// ---------- Ordre des mots : variantes admises (P-09, MAD-015) ----------
+// item.mots : l'ordre du modèle ; item.variantes : autres ordres justes (mêmes mots). admise : juste avec une variante.
+export function jugerOrdre(item, choisis) {
+  const t = choisis.join(' ');
+  if (t === item.mots.join(' ')) return { juste: true, admise: false };
+  return { juste: (item.variantes || []).some((v) => v.join(' ') === t), admise: true };
 }

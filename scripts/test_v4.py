@@ -209,6 +209,17 @@ sortie = complet('A-015', lambda s: s['contenu'].append({'t': 'texte', 'ar': 'إ
 ok = 'chadda sans voyelle dans إِلّا' in sortie
 echecs += not ok
 print('%s A-015 · 4.1 (chadda sans voyelle, contrôle complet sur copie) → %s' % ('ok ' if ok else 'ÉCHEC', next((l.strip() for l in sortie.splitlines() if 'chadda' in l), 'aucun refus')))
+# MAD-015 (P-09) : variantes d'ordre = autres ordres des mêmes mots ; une variante faite d'autres mots est refusée.
+def ordre_variante(v):
+    def f(s):
+        it = next(e for e in s['exercices'] if e['forme'] == 'ordre')['items'][0]
+        it['variantes'] = [v(it['mots'])]
+    return f
+bonne = complet('B-001', ordre_variante(lambda m: m[::-1]))
+mauvaise = complet('B-001', ordre_variante(lambda m: m[:-1] + ['قَلَمٌ']))
+ok = "variantes d'ordre invalides" not in bonne and "variantes d'ordre invalides" in mauvaise
+echecs += not ok
+print('%s B-001 · P-09 (variante d\'ordre : mêmes mots admis, autres mots refusés) → %s' % ('ok ' if ok else 'ÉCHEC', 'conforme' if ok else 'contrôle absent'))
 # Admis : choix qui ne diffèrent que par la lettre ciblée (حَالٌ / خَالٌ), copie d'un modèle affiché, lettres nommées dans la consigne
 sortie = complet('A-004', lambda s: None)
 # Seuls refus admis : les 2 sons ة/ى à enregistrer (revérification du 24 décembre 2026), nommés par la couverture.

@@ -38,3 +38,43 @@ test('P-13 : statistiques sobres tirées du journal', () => {
   assert.deepEqual(s.oublies, [['أ', 2], ['ج', 1]]);
   assert.deepEqual(s.parMod, { ecoute: { n: 2, justes: 0 }, reconnaissance: { n: 1, justes: 1 }, autre: { n: 1, justes: 0 } });
 });
+
+test('P-11 : export TSV compatible Anki, champs nettoyés', () => {
+  const t = L.exportAnki([{ ar: 'بَيْتٌ', fr: 'une maison', exemple: 'هَذَا بَيْتٌ — Ceci est\tune maison', son: 'w_1.mp3' }, { ar: 'قَلَمٌ', fr: 'un stylo\nbleu' }]);
+  assert.ok(t.endsWith('\n')); const l = t.slice(0, -1).split('\n');
+  assert.deepEqual(l.slice(0, 4), ['#separator:tab', '#html:false', '#columns:Arabe\tSens\tExemple\tSon', '#tags:madina']);
+  assert.equal(l[4], 'بَيْتٌ\tune maison\tهَذَا بَيْتٌ — Ceci est une maison\tw_1.mp3');
+  assert.equal(l[5], 'قَلَمٌ\tun stylo bleu\t\t');
+  assert.ok(l.slice(4).every((x) => x.split('\t').length === 4));
+});
+
+test('P-06 : tirage pondéré par les erreurs du jour et anciennes, notation, import contrôlé', () => {
+  const auj = '2026-12-24';
+  assert.equal(L.poidsLettre(undefined, auj), 1);
+  assert.equal(L.poidsLettre({ ok: 0, ko: 1, dernierKo: auj }, auj), 6);
+  assert.equal(L.poidsLettre({ ok: 2, ko: 9, dernierKo: '2026-12-01' }, auj), 4);
+  // 1 000 tirages réguliers : la lettre ratée aujourd'hui (poids 6) sort ~6 fois plus que chacune des 2 autres (poids 1).
+  const n = { ب: 0, ت: 0, ث: 0 };
+  for (let i = 0; i < 1000; i++) n[L.tirerLettre(['ب', 'ت', 'ث'], { ت: { ok: 0, ko: 1, dernierKo: auj } }, auj, () => (i + 0.5) / 1000)]++;
+  assert.ok(n['ت'] > 700 && n['ب'] > 100 && n['ث'] > 100, JSON.stringify(n));
+  assert.equal(L.tirerLettre(['ب', 'ت'], {}, auj, () => 0, 'ب'), 'ت', 'jamais deux fois la même lettre de suite');
+  assert.deepEqual(L.noterLettre(undefined, false, auj), { ok: 0, ko: 1, dernierKo: auj });
+  assert.deepEqual(L.noterLettre({ ok: 0, ko: 1, dernierKo: auj }, true, auj), { ok: 1, ko: 1, dernierKo: auj });
+  assert.deepEqual(L.noterLettre(undefined, true, auj), { ok: 1, ko: 0 });
+  const base = { version: 1, profil: null, seances: {}, cartes: {}, jours: [] };
+  assert.equal(L.validerSauvegarde({ ...base, lettres: { ب: { ok: 1, ko: 2, dernierKo: auj } } }).ok, true);
+  assert.equal(L.validerSauvegarde({ ...base, lettres: { ب: { ok: 'x', ko: 2 } } }).ok, false);
+});
+
+test('P-09 : variantes admises nommées (réponse libre, ordre des mots)', () => {
+  const item = { modele: 'أَنَا طَالِبٌ', variantes: ['أَنَا تِلْمِيذٌ'] };
+  const m = L.jugerLibre(item, 'أنا طالب'), v = L.jugerLibre(item, 'أنا تلميذ'), f = L.jugerLibre(item, 'أنا معلم');
+  assert.equal(m.verdict, 'juste'); assert.equal(m.admise, false);
+  assert.equal(v.verdict, 'juste'); assert.equal(v.admise, true);
+  assert.notEqual(f.verdict, 'juste');
+  const o = { mots: ['هَذَا', 'بَيْتٌ', 'كَبِيرٌ'], variantes: [['بَيْتٌ', 'كَبِيرٌ', 'هَذَا']] };
+  assert.deepEqual(L.jugerOrdre(o, ['هَذَا', 'بَيْتٌ', 'كَبِيرٌ']), { juste: true, admise: false });
+  assert.deepEqual(L.jugerOrdre(o, ['بَيْتٌ', 'كَبِيرٌ', 'هَذَا']), { juste: true, admise: true });
+  assert.equal(L.jugerOrdre(o, ['كَبِيرٌ', 'هَذَا', 'بَيْتٌ']).juste, false);
+  assert.equal(L.jugerOrdre({ mots: ['a', 'b'] }, ['b', 'a']).juste, false);
+});

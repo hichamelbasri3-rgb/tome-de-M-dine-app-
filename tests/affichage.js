@@ -10,7 +10,7 @@ const CAPT = process.env.CAPTURES || null;
 const auj = (() => { const d = new Date(), p = (n) => String(n).padStart(2, '0'); return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`; })();
 const etat = (mode) => ({ version: 1, profil: { pseudo: 'Essai', cree: auj }, reglages: { jours: [1, 2, 3, 4, 5], mode }, seances: { 'A-001': { date: auj, pct: 100 } }, cartes: {}, enAttente: [], introduits: {}, jours: [auj], erreurs: { 'A-001#1': 1 }, raisons: { 'A-001#1': { mod: 'reconnaissance', le: auj, src: 'revision' } }, dernierExport: auj, rappelExport: auj });
 
-const ECRANS = [['accueil', '#/'], ['parcours', '#/parcours'], ['lettre', '#/alphabet/2'], ['erreurs', '#/erreurs'], ['album', '#/album/B-006'], ['lecon', '#/seance/B-006'], ['semaine', '#/semaine'], ['reglages', '#/reglages']];
+const ECRANS = [['accueil', '#/'], ['parcours', '#/parcours'], ['lettre', '#/alphabet/2'], ['erreurs', '#/erreurs'], ['album', '#/album/B-006'], ['lecon', '#/seance/B-006'], ['semaine', '#/semaine'], ['reglages', '#/reglages'], ['lettres', '#/lettres'], ['progres', '#/progres']];
 // Zones à toucher < 44 px : défaut bloquant (MAD-014, lot 6.1). La zone d'une case à cocher comprend son libellé cliquable.
 // Exceptions : .mot-touche, .ecoutable = mots touchables dans une phrase arabe (exception « en ligne » du critère WCAG 2.5.8).
 // SEANCES=A-003,B-002… : ajoute la fiche d'album de ces séances (audit de la généralisation, G6)

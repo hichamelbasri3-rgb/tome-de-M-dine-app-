@@ -2376,6 +2376,44 @@ CAS.MAD011 = async () => {
 // MAD-013 : fiche de lettre à 7 positions (mêmes textes et même ordre que pistes_lettre de scripts/sons.py), accessible ;
 // une phrase (plus d'un mot) n'a aucune commande de son, n'est pas « écoutable » et n'est jamais lue d'office ; les mots seuls gardent tout.
 // MAD-014 (revérification muse, lot 1.3) : sauvegarde et chargement rejoués dans un vrai navigateur.
+// MAD-015 : propositions du document unique (P-05 protection, P-02 journal, P-13 mémoire, P-11 export Anki, P-06 lettres).
+CAS.MAD015 = async () => {
+  const fautes = [], obs = [];
+  const w = motsDe('B-001', 3), cartes = Object.fromEntries(w.map((k) => [k, { box: 1, due: auj, ok: 0, ko: 0 }]));
+  const p = await ouvrir(neuf({ cartes, dernierExport: null }), '#/reglages/sauvegarde');
+  const prot = await p.locator('[data-protection]').getAttribute('data-protection'), tprot = await p.locator('[data-protection]').innerText();
+  if (!['fragile', 'risque', 'protegee'].includes(prot) || !/Exportez votre progression : aucun fichier/.test(tprot)) fautes.push(`protection : ${prot} « ${tprot.slice(0, 80)} »`); else obs.push(`protection « ${prot} » dite, export conseillé`);
+  if (!(await p.getByText('Changer d’appareil, en 3 étapes').count())) fautes.push('transfert guidé absent');
+  const [d] = await Promise.all([p.waitForEvent('download'), p.locator('[data-export-anki]').click()]);
+  const tsv = fs.readFileSync(await d.path(), 'utf8').split('\n');
+  if (tsv[0] !== '#separator:tab' || tsv.filter((l) => l && !l.startsWith('#')).length !== 3 || /Essai/.test(tsv.join())) fautes.push('export Anki : ' + tsv.slice(0, 6).join(' | ')); else obs.push('export Anki : 3 mots, sans donnée personnelle');
+  await p.goto(URL + '#/cartes'); await p.waitForTimeout(400);
+  await p.getByRole('button', { name: /Commencer/ }).click();
+  const vus = await reviserTout(p, 2);
+  const e = await lireEtat(p);
+  if (!(e.journal?.length >= vus.length && e.journal.every((x) => x.length === 7 && w.includes(x[1])))) fautes.push(`journal : ${JSON.stringify(e.journal)?.slice(0, 120)} pour ${vus.length} réponses`); else obs.push(`journal : ${e.journal.length} réponses notées`);
+  await p.goto(URL + '#/progres'); await p.waitForTimeout(400);
+  const mem = await p.locator('[data-memoire]').getAttribute('data-memoire');
+  if (+mem !== e.journal.length) fautes.push(`mémoire : ${mem}`); else obs.push('Progrès : mémoire tirée du journal');
+  await p.context().close();
+  // Entraînement des lettres : 10 questions, une erreur volontaire sur la première, comptée une fois, bilan.
+  const q = await ouvrir(neuf(), '#/alphabet', { sons: true });
+  await q.locator('[data-entrainement-lettres]').click();
+  const modes = new Set(); let premiere = null;
+  for (let i = 0; i < 10; i++) {
+    const b = q.locator('[data-mode-lettre]'), m = await b.getAttribute('data-mode-lettre'), l = await b.getAttribute('data-lettre-cible'); modes.add(m);
+    if (i === 0) premiere = l;
+    if (m === 'syllabe') { await b.locator('button.son').click(); await q.getByRole('button', { name: i ? 'Je l’avais lue juste' : 'Je l’avais mal lue' }).click(); }
+    else await q.locator(i ? `.choix-lettre[data-lettre="${l}"]` : `.choix-lettre:not([data-lettre="${l}"])`).first().click();
+    if (!i && (await q.locator('.choix-lettre:not([disabled])').count())) fautes.push('lettres : choix encore actifs après la première réponse');
+    await q.getByRole('button', { name: /Continuer|Voir le bilan/ }).click();
+  }
+  const bil = await q.locator('[data-bilan-lettres]').getAttribute('data-bilan-lettres'), st = (await lireEtat(q)).lettres;
+  if (bil !== '9' || st[premiere]?.dernierKo !== auj) fautes.push(`lettres : bilan ${bil}, ${JSON.stringify(st)}`); else obs.push(`lettres : 10 questions (${[...modes].join(', ')}), 9/10, erreur gardée pour le tirage`);
+  await q.context().close();
+  verifier(!fautes.length, fautes.join(' ‖ '));
+  return obs.join(' ; ');
+};
 CAS.MUSE = async () => {
   const fautes = [], obs = [];
   // Réglages corrompus : l'accueil s'affiche au lieu de geler.

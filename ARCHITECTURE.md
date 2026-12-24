@@ -36,12 +36,15 @@
 - État dans `localStorage`, clé `mam_v1` (`etatVide()` dans `app/app.js`) :
   - profil, réglages, séances (tentatives, verdict) ;
   - cartes (boîte, échéance), erreurs, raisons par compétence ;
-  - tests, série, séance en cours.
+  - tests, série, séance en cours ;
+  - `journal` (P-02, MAD-015) : une entrée par réponse notée `[horodatage ms, mot, note -1..3, boîte avant, boîte après, modalité, latence en ds]`, 5 000 au plus (`journalResume` : nombre, justes, depuis, des entrées sorties), fusionné entre onglets ;
+  - `lettres` (P-06) : `{ lettre: { ok, ko, dernierKo } }` de l'entraînement des lettres (`#/lettres`), qui pondère le tirage.
 - Copies de secours :
   - `mam_v1_illisible` : état illisible gardé, exportable ;
   - `mam_v1_avant_import` : état d'avant une restauration.
 - Sauvegarde et restauration : `exporter()` et `importer()` dans `app/app.js` (fichier JSON, rubriques contrôlées à l'import).
-- `navigator.storage.persist()` est demandé.
+- `navigator.storage.persist()` est demandé, et `persisted()` lu : Réglages → Sauvegarde dit si la progression est protégée, non garantie ou à risque (iPhone/iPad non installé, 7 jours), avec les gestes à faire (`etatProtection` dans `logic.js`).
+- Export des mots pour Anki ou un tableur (P-11) : TSV avec en-têtes Anki (`exportAnki`), sans donnée personnelle.
 - Migrations : `completer()` dans `app/app.js`.
   - Elle complète toute sauvegarde chargée ou importée sans rien perdre : jours d'étude, délais, cartes « acquises », séances au format 2, raisons par compétence.
   - Toute nouvelle rubrique y passe.
@@ -209,6 +212,9 @@ Ce qui a été construit :
 - **Feuille d'écriture** à imprimer (PDF A4), depuis chaque tableau de formes.
 
 ## Identifiants, compétences, contrôles (cahier, V4)
+- Réponses écrites (P-09, MAD-015) : normalisation avant comparaison = `nettoyerSaisie` puis, pour les critères, lettres seules avec `souple` (أ إ آ ء → ا, ؤ → و, ئ ى → ي, ة → ه) ; l'orthographe exacte est jugée par `comparerLettres` selon `mode` (`lettres`, `orthographe`, `vocalisation`). Variantes admises : `variantes` = autres réponses écrites (`libre`, liste de textes) ou autres ordres des mêmes mots (`ordre`, liste de listes, contrôlée au build). Retour gradué : « Juste », « Juste (forme admise) » ou « Ordre admis lui aussi », sinon l'écart typé (lettres manquantes, en trop, à revoir). `ecrire` (lettres imposées) n'a qu'une réponse.
+- Provenance : chaque séance A/B déclare sa `fiche` du relevé et chaque mot sa forme `releve` ; le build refuse une séance sans fiche ou un mot absent de sa fiche ; les textes sont originaux (`AGENTS.md`). Licence du contenu : non choisie (décision du propriétaire).
+- Charge B (P-08) : le build affiche les séances B de plus de 8 mots nouveaux évalués (`CHARGE_B_MAX`), sans bloquer.
 - Chaque question évaluée a un identifiant stable (`<séance>.q<n>`, `.e<g>.<n>`, `.v<n>`, `.r<n>`, `.d`) et une compétence (`comp`, déclarée dans `competences` ; la compétence centrale dans `competence`). Une séance est validée à 80 % de réponses exactes **et** compétence centrale réussie au quiz ; moins de 3/4 de réponses vérifiables = résultat « partiel ». Un item raté revient une fois en fin d'étape. Mes erreurs → « Compétences à reprendre ».
 - Réglages → Cartes → « Délais de révision » : validés (par défaut) ou « essai du cahier ». Bouton « M'arrêter ici pour aujourd'hui » après Comprendre (rythme 15 min).
 - Album : `album.questions` = 3 questions (qcm ou vf), contrôlées.

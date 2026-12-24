@@ -949,6 +949,11 @@ canvas.trace { border-radius: 6px; background: var(--surface); }
 .par-competence { list-style: none; padding: 0; margin: 8px 0; }
 .par-competence li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 6px 0; border-bottom: 1px solid var(--trait); }
 
+/* Entraînement des lettres (P-06, MAD-015) : cibles de 56 px au moins */
+.choix-lettres { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
+.choix-lettre { min-height: 64px; }
+.lettre-posee { text-align: center; }
+
 /* --- Responsive --- */
 @media (min-width: 700px) {
   h1 { font-size: 2.75rem; }

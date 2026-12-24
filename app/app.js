@@ -1125,9 +1125,9 @@ function exOrdre(item, fini, zone) {
     verifier.disabled = choisis.length !== item.mots.length;
   }
   function valider() {
-    const juste = choisis.join(' ') === item.mots.join(' ');
+    const { juste, admise } = L.jugerOrdre(item, choisis);
     [...tuiles, ...reponse.children, verifier].forEach((b) => { b.disabled = true; });
-    zone.append(...retour(juste, item.corrige, fini));
+    zone.append(...retour(juste, juste && admise ? `Ordre admis lui aussi. Ordre du modèle : ${item.mots.join(' ')}. ${item.corrige || ''}` : item.corrige, fini));
   }
 }
 const modeleBloc = (t, titre = 'Corrigé modèle', contenu = null) => h('div', { class: 'bloc accent' }, h('div', { class: 'doux petit' }, titre),
@@ -1178,12 +1178,12 @@ function exLibre(item, fini, zone) {
     premier ??= v;
     const souligne = h('span', { class: 'ar grand', lang: 'ar', dir: 'rtl' }, r.morceaux.map((x) => (x.ok ? x.t : h('span', { class: 'lettre-fausse' }, x.t))));
     const lettres = [r.manquantes && `${pluriel(r.manquantes, 'lettre')} manquante${r.manquantes > 1 ? 's' : ''} ou fausse${r.manquantes > 1 ? 's' : ''} (soulignée${r.manquantes > 1 ? 's' : ''})`, r.enTrop && `${pluriel(r.enTrop, 'lettre')} en trop`].filter(Boolean).join(' ; ');
-    const detail = v.verdict === 'juste' ? [v.variante ? 'Réponse admise : elle remplit chaque point demandé.' : 'Toutes les lettres y sont.', ...v.messages, ...r.remarques].join(' ')
+    const detail = v.verdict === 'juste' ? [v.variante ? 'Réponse admise : elle remplit chaque point demandé.' : v.admise ? 'Forme admise : toutes les lettres y sont ; le modèle en donne une autre forme, juste elle aussi.' : 'Toutes les lettres y sont.', ...v.messages, ...r.remarques].join(' ')
       : ['incomplet', 'a-corriger'].includes(v.verdict) ? v.messages.join(' ')
       : v.verdict === 'a-comparer' ? [...v.messages, v.messages.length ? '' : 'Réponse libre : comparez-la avec ce modèle, qui n’est qu’une possibilité parmi d’autres.'].filter(Boolean).join(' ')
       : [lettres && lettres + '.', ...r.remarques].filter(Boolean).join(' ');
     const presque = v.verdict === 'juste' && r.remarques.length;
-    const titre = { juste: presque ? 'Presque juste' : 'Juste', incomplet: 'À compléter', 'a-corriger': 'À corriger', 'a-comparer': 'À comparer', faux: 'Pas tout à fait' }[v.verdict];
+    const titre = { juste: presque ? 'Presque juste' : v.admise ? 'Juste (forme admise)' : 'Juste', incomplet: 'À compléter', 'a-corriger': 'À corriger', 'a-comparer': 'À comparer', faux: 'Pas tout à fait' }[v.verdict];
     const classe = v.verdict === 'juste' ? 'juste' : v.verdict === 'a-comparer' ? 'neutre' : 'faux';
     const boite = h('div', { class: `retour ${classe}`, role: 'status', 'data-verdict': v.verdict }, icone(v.verdict === 'juste' ? 'coche' : 'refaire', 'icone marque-retour'), h('strong', {}, titre), h('div', { class: 'corrige' }, ...mixte(detail)));
     const aReprendre = ['incomplet', 'a-corriger', 'faux'].includes(v.verdict);
@@ -2333,12 +2333,58 @@ function ecranAlphabet(param) {
   if (lettres[param]) return ecranLettre(lettres, Number(param));
   afficher(h('div', { class: 'surtitre' }, 'Les lettres'), h('h1', {}, "L'alphabet"),
     h('p', { class: 'doux' }, "Les 28 lettres et la hamza. Touchez une lettre pour ouvrir sa fiche : prononciation, tracé, pièges, et un espace pour vous exercer à l'écrire."),
+    h('a', { class: 'bouton principal large', href: '#/lettres', 'data-entrainement-lettres': '' }, icone('refaire'), 'S’entraîner sur les lettres'),
     h('div', { class: 'grille-lettres', dir: 'rtl' }, lettres.map((x, k) => h('a', { href: `#/alphabet/${k}`, class: `tuile-lettre ${NON_LIEES.includes(x.lettre) ? 'non-liee' : ''}`, 'aria-label': x.nom },
       ar(x.lettre, 'grand'), h('span', { class: 'petit', dir: 'ltr' }, x.nom)))),
     h('p', { class: 'petit doux' }, "Cadre en pointillés : les 6 lettres qui ne s'attachent jamais à la suivante (", ar('ا د ذ ر ز و', 'petit'), ')'),
     h('h2', {}, 'Les familles de formes'),
     h('p', { class: 'doux petit' }, 'Beaucoup de lettres ont la même forme : seuls les points les distinguent. Apprenez-les par famille.'),
     blocCarte({ centre: 'الْحُرُوفُ', fr: 'Les lettres, par familles de formes', branches: familles.map((f) => ({ titre: f.nom, items: [f.lettres, f.note] })) }));
+}
+// P-06 (MAD-015) : entraînement réversible des lettres, 10 questions, tirage pondéré par les erreurs (du jour, puis anciennes).
+// Modes : son → lettre, lettre → nom, nom → forme selon la position, syllabe lue puis vérifiée à l'écoute (autoévaluation).
+// Seule la première réponse compte ; un mode qui demande un son n'est tiré que si ce son existe (ة, ى : jamais).
+function ecranLettres() {
+  const lettres = [...alphabet.values()], toutes = lettres.map((x) => x.lettre), auj = L.aujourdhui();
+  let n = 0, justes = 0, precedente = null; const ratees = new Set();
+  const choixDe = (f) => { // la bonne lettre et 3 voisines : d'abord ses confusions de forme et de son, puis au hasard
+    const voisines = [...new Set([...f.confusions.forme, ...f.confusions.son])].filter((x) => x !== f.lettre && alphabet.has(x));
+    const reste = melanger(toutes.filter((x) => x !== f.lettre && !voisines.includes(x) && x !== 'ء'));
+    return melanger([f.lettre, ...melanger(voisines).slice(0, 3), ...reste].slice(0, 4));
+  };
+  const question = () => {
+    if (n === 10) return bilan();
+    n++;
+    const l = L.tirerLettre(toutes, etat.lettres || {}, auj, Math.random, precedente); precedente = l;
+    const f = alphabet.get(l), syll = L.pistesLettre(l).positions[0][2][Math.floor(Math.random() * 3)];
+    const modes = [sonDispo(f.nom_ar) && 'son', 'nom', l !== 'ء' && 'forme', sonDispo(syll) && 'syllabe'].filter(Boolean);
+    const mode = modes[Math.floor(Math.random() * modes.length)], pos = 1 + Math.floor(Math.random() * 3);
+    const suite = h('div', { class: 'suite-lettre' });
+    const noter = (juste) => { etat.lettres = { ...etat.lettres, [l]: L.noterLettre(etat.lettres?.[l], juste, auj) }; sauver();
+      if (juste) justes++; else ratees.add(l);
+      const cont = h('button', { class: 'principal large', onclick: question }, n === 10 ? 'Voir le bilan' : 'Continuer');
+      suite.replaceChildren(h('div', { class: `retour ${juste ? 'juste' : 'faux'}`, role: 'status' }, h('strong', {}, juste ? 'Juste' : 'Pas tout à fait'),
+        h('p', {}, ar(l, 'grand'), ` ${f.nom}${mode === 'forme' ? ` : ${POSITIONS[pos]}, `: ''}`, mode === 'forme' ? ar(formesDe(l)[pos], 'grand') : null), sonDispo(f.nom_ar) ? boutonSon(f.nom_ar) : null), cont);
+      focaliser(cont); };
+    const options = (valeurs, rendu) => { const bs = valeurs.map((x) => h('button', { type: 'button', class: 'choix-lettre', 'data-lettre': x, onclick: () => {
+      bs.forEach((b) => { b.disabled = true; if (b.dataset.lettre === l) b.classList.add('juste'); }); if (x !== l) bs[valeurs.indexOf(x)].classList.add('faux'); noter(x === l); } }, rendu(x)));
+      return h('div', { class: 'choix-lettres', dir: 'rtl' }, bs); };
+    const corps = {
+      son: () => [h('p', {}, 'Quelle lettre entendez-vous ?'), boutonSon(f.nom_ar), options(choixDe(f), (x) => ar(x, 'grand'))],
+      nom: () => [h('p', {}, 'Comment s’appelle cette lettre ?'), h('div', { class: 'lettre-posee' }, ar(l, 'grand geant')), options(choixDe(f), (x) => h('span', { dir: 'ltr' }, alphabet.get(x).nom))],
+      forme: () => [h('p', {}, `Quelle est la forme de ${f.nom} ${POSITIONS[pos]} du mot ?`), options(choixDe(f), (x) => ar(formesDe(x)[pos], 'grand'))],
+      syllabe: () => { const juge = h('div', { class: 'actions', hidden: true }, h('button', { class: 'large', onclick: () => noter(true) }, 'Je l’avais lue juste'), h('button', { class: 'large', onclick: () => noter(false) }, 'Je l’avais mal lue'));
+        return [h('p', {}, 'Lisez cette syllabe à voix basse, puis écoutez pour vérifier.'), h('div', { class: 'lettre-posee' }, ar(syll, 'grand geant')),
+          h('div', { onclick: () => { juge.hidden = false; } }, boutonSon(syll)), juge]; },
+    }[mode]();
+    afficher(h('a', { href: '#/alphabet', class: 'lien-retour' }, icone('retour'), 'L’alphabet'), h('div', { class: 'surtitre' }, `Question ${n} sur 10`), h('h1', {}, 'Entraînement des lettres'),
+      h('div', { class: 'bloc', 'data-mode-lettre': mode, 'data-lettre-cible': l }, ...corps), suite);
+  };
+  const bilan = () => afficher(h('a', { href: '#/alphabet', class: 'lien-retour' }, icone('retour'), 'L’alphabet'), h('h1', {}, 'Entraînement des lettres'),
+    h('div', { class: 'bloc', 'data-bilan-lettres': justes }, h('strong', {}, `${justes} sur 10 du premier coup.`),
+      ratees.size ? h('p', {}, 'À revoir : ', ...[...ratees].flatMap((x, i) => [i ? ', ' : '', ar(x), ` (${alphabet.get(x).nom})`]), '. Elles reviendront plus souvent.') : h('p', {}, 'Aucune erreur.')),
+    h('div', { class: 'actions' }, h('button', { class: 'principal', onclick: ecranLettres }, 'Encore 10 questions'), h('a', { class: 'bouton', href: '#/alphabet' }, 'Retour à l’alphabet')));
+  question();
 }
 // Écoute d'une lettre (MAD-013) : exactement les pistes de pistes_lettre (scripts/sons.py), dans le même ordre : le nom,
 // les 7 positions (une rangée de brèves a, ou, i ; une de longues ; le soukoun) ; tanwīn et chadda retirés (18 décembre 2026).
@@ -2889,6 +2935,9 @@ function ecranReglages() {
     lireCopieAvantImport() ? h('div', { class: 'actions' }, h('button', { onclick: restaurerAvantImport }, `Revenir à la progression d'avant l'import (${fmtDate(lireCopieAvantImport().date)})`)) : null,
     lireCopiesIllisibles().length ? h('div', { class: 'bloc' }, h('p', { class: 'petit' }, "Une ancienne sauvegarde illisible a été trouvée sur cet appareil. Elle a été mise de côté, sans être effacée."),
       h('div', { class: 'actions' }, h('button', { onclick: exporterIllisible }, icone('telecharger'), 'Télécharger cette copie'))) : null,
+    h('h3', {}, 'Mes mots, ailleurs'),
+    h('p', { class: 'aide' }, "Vos mots vous appartiennent : exportez-les en fichier texte (TSV) pour les réviser aussi dans Anki ou un tableur. Le fichier contient l'arabe voyellé, le sens, un exemple et le nom du fichier son, sans aucune donnée personnelle. Dans Anki : Fichier, puis Importer."),
+    h('div', { class: 'actions' }, h('button', { onclick: exporterAnki, 'data-export-anki': '' }, icone('telecharger'), `Exporter mes mots (${pluriel(motsExportables().length, 'mot')})`)),
     h('details', { class: 'transfert' }, h('summary', {}, 'Changer d’appareil, en 3 étapes'),
       h('ol', {}, h('li', {}, 'Ici : « Exporter ma progression ». Un fichier madina-sauvegarde-….json est enregistré.'),
         h('li', {}, 'Faites passer ce fichier sur l’autre appareil : courriel à vous-même, messagerie, câble ou nuage.'),
@@ -2910,6 +2959,13 @@ function blocProtection() {
   remplir(false);
   Promise.resolve(navigator.storage?.persisted?.()).then((x) => remplir(!!x), () => {});
   return b;
+}
+// P-11 (MAD-015) : les mots en carte, pour Anki ou un tableur ; les cartes de règle (pas des mots) restent ici.
+const motsExportables = () => Object.keys(etat.cartes).filter((k) => !regles.has(k));
+function exporterAnki() {
+  const lignes = motsExportables().map((k) => { const m = motDe(k) || { ar: k, fr: '' }, p = phrasesDe(k)[0];
+    return { ar: m.ar, fr: m.fr, exemple: p ? `${p.ar} — ${p.fr}` : '', son: (lecteur.fichierDe(aJouer(m.ar))?.fichier || '').split('/').pop() }; });
+  telecharger(new Blob([L.exportAnki(lignes)], { type: 'text/tab-separated-values;charset=utf-8' }), `madina-mots-${L.aujourdhui()}.tsv`);
 }
 // Export : le navigateur reçoit le fichier ; l'application ne peut pas savoir s'il a bien été enregistré.
 // On note donc un « export demandé », et l'on propose de vérifier le fichier (relu sans rien remplacer).
@@ -3014,7 +3070,7 @@ function ecranCredits() {
 // Mes erreurs dans Révision ; progrès, réglages, sauvegardes, certificats, crédits dans Profil).
 const ESPACES = { '': '', semaine: '', alphabet: 'alphabet', parcours: 'parcours', seance: 'parcours', epreuve: 'parcours', album: 'parcours',
   cartes: 'cartes', erreurs: 'cartes', vocabulaire: 'cartes', lexique: 'cartes', grammaire: 'cartes', famille: 'cartes',
-  profil: 'profil', progres: 'profil', reglages: 'profil', certificat: 'profil', credits: 'profil' };
+  lettres: 'alphabet', profil: 'profil', progres: 'profil', reglages: 'profil', certificat: 'profil', credits: 'profil' };
 function router() {
   const [, page, param] = location.hash.split('/');
   lecteur.arreter(); // changer d'écran coupe la lecture en cours
@@ -3031,7 +3087,7 @@ function router() {
   if (!etat.profil) return ecranBienvenue();
   if (page === 'seance' && index.seances.some((s) => s.id === param)) return lancerSeance(param);
   if (page === 'epreuve' && (index.epreuves || []).some((x) => x.id === param)) return lancerEpreuve(param);
-  ({ parcours: ecranParcours, vocabulaire: ecranLexique, profil: ecranProfil, erreurs: ecranErreurs, semaine: ecranSemaine, cartes: ecranCartes, lexique: ecranLexique, album: ecranAlbum, alphabet: ecranAlphabet, grammaire: ecranGrammaire, famille: ecranFamille, progres: ecranProgres, certificat: ecranCertificat, reglages: ecranReglages, credits: ecranCredits }[page] || ecranAccueil)(param);
+  ({ parcours: ecranParcours, vocabulaire: ecranLexique, profil: ecranProfil, erreurs: ecranErreurs, semaine: ecranSemaine, cartes: ecranCartes, lexique: ecranLexique, album: ecranAlbum, alphabet: ecranAlphabet, lettres: ecranLettres, grammaire: ecranGrammaire, famille: ecranFamille, progres: ecranProgres, certificat: ecranCertificat, reglages: ecranReglages, credits: ecranCredits }[page] || ecranAccueil)(param);
   if (page === 'reglages' && param) setTimeout(() => document.getElementById(param)?.scrollIntoView({ block: 'start' }), 0); // Profil → Sauvegardes
 }
 

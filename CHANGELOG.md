@@ -2,6 +2,15 @@
 
 Du plus récent au plus ancien. Détails et preuves dans `docs/`.
 
+## 24 décembre 2026 : MAD-015, propositions du « Document unique » (branche `muse`, non fusionnée, rien publié)
+- P-05 : Réglages → Sauvegarde dit si la progression est protégée (`persisted()` lu), non garantie ou à risque (iPhone/iPad non installé, 7 jours), avec les gestes (installer, exporter) ; « Changer d'appareil, en 3 étapes ».
+- P-02 : journal local de chaque réponse notée (mot, note, boîtes avant/après, modalité, latence), 5 000 entrées au plus, fusionné entre onglets, exporté et contrôlé à l'import. P-13 : Progrès → « Mémoire » (réussite par compétence, mots les plus oubliés), sans points ni classement.
+- P-11 : export TSV des mots en carte pour Anki ou un tableur (en-têtes Anki, aucune donnée personnelle).
+- P-06 : « S'entraîner sur les lettres » (`#/lettres`) : son → lettre, lettre → nom, nom → forme selon la position, syllabe lue puis vérifiée à l'écoute ; tirage pondéré par les erreurs du jour et anciennes ; première réponse comptée.
+- P-09 : « Juste (forme admise) » pour une variante de réponse libre ; autres ordres admis pour « Remettre dans l'ordre » (`variantes`, contrôlées au build) ; normalisation et provenance documentées (`fiche` + `releve`, déjà exigés).
+- P-08 : le build signale la charge des séances B (5 séances à 12 mots évalués, cible 8), sans bloquer ni couper.
+- Non faits : P-01, P-04, P-07, P-12 (audio ou précache, exclus) ; P-03 (lié à l'intercalage, décision du propriétaire) ; P-10 déjà fait en MAD-014 ; P-14, P-15 (différés par le document).
+
 ## 24 décembre 2026 : MAD-014, missions de correction sauf audio (branche `muse`, non fusionnée, rien publié)
 - Lot 1 : séance inconnue d'une sauvegarde gardée sans être comptée ; cas recette MUSE (réglages corrompus, import après EPR-A, tout effacer, ة/ى « à venir », séance sans fichier, deux onglets).
 - Lot 3 : `scripts/chiffres.py` écrit et vérifie les chiffres de STATUS ; R-001 à R-005 « sur les séances disponibles » ; R-002 vide masquée ; test annoncé comme diagnostic partiel ; `hors_livre.json` documenté.
