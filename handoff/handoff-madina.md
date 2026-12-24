@@ -1,5 +1,7 @@
 # active-memory handoff: MADINA — Mon arabe de Médine
 
+> Mise à jour du 24 décembre 2026 (MAD-016) : `muse` est fusionnée dans `main`, le propriétaire a donné carte blanche dans `main`. Ce qui suit décrit l'état d'avant ; état présent : `STATUS.md` et `docs/audits/MAD-016_reprise.md`.
+
 **Handoff #9** · 2026-12-24 · Lineage: #1 (2026-12-06) appli construite ; #2-#3 (2026-12-14) MAD-009, MAD-010, MAD-011 ; #4 (2026-12-14) MAD-011 livré ; #5 (2026-12-18) MAD-012 et MAD-013 ; #6 (2026-12-18) ergonomie MAD-013 ; #7 (2026-12-24) MAD-014 sur la branche `muse` (missions de correction sauf audio), À AUDITER, non fusionné ; #8 (2026-12-24) MAD-015 sur `muse` (propositions du « Document unique » sauf audio), À AUDITER ; #9 (2026-12-24) décisions du propriétaire appliquées : charge B à 8 cartes, aucune licence, intercalage P-03.
 
 ## 0. Instructions for Claude (read first)

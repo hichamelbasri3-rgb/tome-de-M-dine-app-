@@ -2,6 +2,16 @@
 
 Du plus récent au plus ancien. Détails et preuves dans `docs/`.
 
+## 24 décembre 2026 : MAD-016, refonte « 5 étoiles » (dans `main`, rien publié)
+- Demande du propriétaire : « trop d'erreurs de contenu », « appli 1 étoile », carte blanche. `muse` fusionnée dans `main`.
+- Séances A : A-001 rebâtie sur des mots avec ب (بَابٌ, بَيْتٌ, بَارِدٌ, كِتَابٌ, كَلْبٌ, بَرِيدٌ, ثَوْبٌ) ; règle fausse après ا corrigée dans deux conseils ; point de ج « à l'intérieur » partout ; ح « sans raclement » ; ه du début « côte à côte » ; chadda montrée sur جَيِّدٌ, جِدًّا, حَادٌّ (plus سُكَّرٌ) ; A-011 : dictée et album avec ف ou ق ; notes « à relire par un arabophone » retirées du texte de l'élève.
+- Alphabet : accents français rétablis, lettres proches par la forme corrigées.
+- Séances B, grammaire, EPR-A : corrigés, choix ambigus, conseils hors sujet, jargon (détail : reprise). Aucune faute trouvée dans l'arabe.
+- Séance : une idée par écran, « Continuer » toujours en bas, « Précédent », exemples à chercher puis dévoiler, détails repliés, bilan simplifié ; conseil affiché seulement après une erreur.
+- Autres écrans : première leçon en une touche, sans formulaire ; une action et un message au plus sur l'Accueil ; seules les séances disponibles sont montrées et comptées ; Progrès, Réglages, Alphabet et Révision repliés.
+- Rien n'est mêlé aux exercices avant A-005 ; rythme de révision proposé seulement après une première révision.
+- Tests : `ecrans.test.mjs`, cas `MAD016ecrans` et `MAD016seance`, écrans de séance dans `affichage.js` ; `B_reprise` et `G1bdecouverte` corrigés (défauts des tests, pas de l'appli).
+
 ## 24 décembre 2026 : MAD-015, propositions du « Document unique » (branche `muse`, non fusionnée, rien publié)
 - P-05 : Réglages → Sauvegarde dit si la progression est protégée (`persisted()` lu), non garantie ou à risque (iPhone/iPad non installé, 7 jours), avec les gestes (installer, exporter) ; « Changer d'appareil, en 3 étapes ».
 - P-02 : journal local de chaque réponse notée (mot, note, boîtes avant/après, modalité, latence), 5 000 entrées au plus, fusionné entre onglets, exporté et contrôlé à l'import. P-13 : Progrès → « Mémoire » (réussite par compétence, mots les plus oubliés), sans points ni classement.

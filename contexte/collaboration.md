@@ -23,3 +23,4 @@
 
 ## État (24 décembre 2026, MAD-014)
 - Travail sur la branche `muse` (document « Missions de correction » du 24 décembre, ordre du propriétaire : tout sauf l'audio) ; aucune fusion dans `main`, aucune publication, aucun push forcé sans accord explicite du propriétaire. Reprise : `docs/audits/MAD-014_reprise.md`.
+- MAD-016 : agents en copies de travail séparées (un propriétaire par fichier), fusionnées puis vérifiées par l'agent principal.

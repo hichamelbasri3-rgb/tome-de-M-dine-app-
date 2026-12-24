@@ -487,3 +487,6 @@ Appliquer les propositions de la Partie II qui ne touchent ni l'audio ni une dé
 - Rouges attendus inchangés (ة/ى sans son).
 ### État
 Fait et poussé sur `muse`. Reprise : `docs/audits/MAD-015_reprise.md`.
+
+## MAD-016 — Refonte « 5 étoiles » : contenu et écrans (24 décembre 2026)
+Statut : À AUDITER. Demande du propriétaire : corriger le contenu, d'abord les premiers cours, et rendre l'appli simple et vendable, dans `main`, avec des agents. Fait : voir `docs/audits/MAD-016_reprise.md`.

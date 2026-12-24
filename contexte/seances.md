@@ -27,7 +27,13 @@
 - MAD-011 : seule retouche de contenu, رِيالٌ → رِيَالٌ (fiche ا, `work/mad011_riyal.py`).
 - MAD-013 (`work/mad013/phrases_sans_son.py`) : les 14 exercices dont la consigne était un son de phrase (B-001 à B-006) sont devenus des lectures (phrase écrite, choix en images), une traduction (dictées B-004, B-006) ou un choix de phrase (quiz B-006) ; consignes, conseils et libellés « écoutez » de ces exercices → « lisez » ; aucun mot arabe ajouté ni retiré. Un exercice `audio` d'un seul mot reste une écoute ; une phrase ne reçoit jamais de son.
 
-## MAD-015 (24 décembre 2026, branche `muse`)
+## MAD-016 (24 décembre 2026)
+- Leçon et exemples : un écran par idée (`ecransLecon`, `app/logic.js`) ; un titre ne reste jamais seul ; détails repliés ; reprise à l'écran quitté.
+- Une leçon de lettre s'appuie sur des mots qui contiennent la lettre : `work/mad016_lettres.py` ; A-001 contrôlée par `test_v4.py`.
+- Conseil « Pour une question semblable » : seulement après une erreur. Rien de mêlé avant A-005.
+- Aucune note de travail dans le texte de l'élève.
+
+## MAD-015 (24 décembre 2026)
 - `variantes` : textes pour `libre`, autres ordres des mêmes mots pour `ordre` (contrôlés) ; retour « Juste (forme admise) » / « Ordre admis lui aussi ».
 - Charge B (décision du propriétaire, 24 déc.) : 8 mots nouveaux en carte au plus par séance B, contrôle bloquant ; le surplus reste en découverte (`"carte": false`, `work/mad015_charge_b.py`).
 - Intercalage (P-03) : l'appli mêle à « S'entraîner » jusqu'à 1 item sur 5 des séances du même module déjà faites (`entrelacer`) ; inutile d'en écrire dans le contenu (les `"ancien": true` écrits comptent).

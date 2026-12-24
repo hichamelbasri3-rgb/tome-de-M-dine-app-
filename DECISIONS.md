@@ -15,6 +15,10 @@ Journal détaillé des écarts V4 (J1 à J25) : `docs/v4/journal_decisions.md`. 
 
 ## Validé
 
+### 24 décembre 2026 — MAD-016 (propriétaire)
+- « Change tout et améliore tout dans main directement », « t'as toute les autorisations », « garde tout ce qu'est bien » : travail dans `main`, `muse` fusionnée ; la publication et la vente restent à décider par le propriétaire.
+- Une leçon sur une lettre s'appuie sur des mots qui contiennent cette lettre (exceptions : comparaisons de sons, nombres).
+
 ### 24 décembre 2026 — MAD-015 (branche `muse`, propriétaire)
 - Charge B (P-08) : « fais le mieux selon toi ». Retenu : 8 mots nouveaux en carte au plus par séance B ; les 4 autres restent dans la séance, en découverte (`"carte": false`) ; contrôle bloquant au build.
 - Licence du contenu : « aucune pour l'instant ».
