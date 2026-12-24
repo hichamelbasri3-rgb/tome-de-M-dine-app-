@@ -14,7 +14,7 @@
 - `app/lecteur.js` (lecteur, `cle()`), `app/app.js` (`parler`, `aJouer`, `phrase`, `sonDispo`, `caseSon`, `chargerSons`, `testerSon`), `app/style.css` (`.son`, 44 px).
 - `scripts/sons.py` : convertisseur arabe → phonèmes (`test`, 43 cas), `inventaire`, `produire --modele <VoxCPM2> --whisper <faster-whisper> [--lot lettres|mots] [--refaire id,…] [--originaux <dossier>]`, `ecoute` (page `docs/audits/MAD-013_ecoute.html`, douteux d'abord), `importer`, `valider`, `verifier --rapport`.
 - `scripts/voix.py` : `studio_wav` (−18 dBFS, coupe-bas, compression, aucun étirement), `mesurer`, `timbre`, `reconnu` ; environnement hors dépôt (venv torch, voxcpm 2.0.3, faster-whisper, modèles VoxCPM2 et Whisper large-v3).
-- Synthèse arrêtée (18 décembre 2026) : le propriétaire enregistre les 822 sons ; découpe, nettoyage et `sons.py importer` selon `docs/audits/MAD-013_reprise.md` ; sons actuels gardés jusque-là. Son manquant : commande gardée, libellé « à venir ». Les tanwīn des séances (`L02.un`, `L03.un`, `L08.un`, `L12.un`, `L24.un`) restent des cibles même hors des fiches.
+- Synthèse arrêtée (18 décembre 2026) : le propriétaire enregistre les 824 sons (822 + ة/ى) ; découpe, nettoyage et `sons.py importer` selon `docs/audits/MAD-013_reprise.md` ; sons actuels gardés jusque-là. Son manquant : commande gardée, libellé « à venir ». Les tanwīn des séances (`L02.un`, `L03.un`, `L08.un`, `L12.un`, `L24.un`) restent des cibles même hors des fiches.
 - Fiche de lettre (`pistes_lettre` = `logic.pistesLettre`) : nom ; َ ُ ِ ; ا و ي longues ; soukoun أَXْ ; rien d'autre (tanwīn et chadda retirés le 18 décembre 2026). Cas adaptés : ا = بَا تَا سَا ; ء = أَ أُ إِ / آ أُو إِي / بَأْ.
 - `scripts/test_sons.py` (pannes provoquées) ; `build_contenu.py` appelle `sons.couverture()`.
 - `docs/audits/MAD-011_inventaire.csv`, `MAD-011_couverture.md` (générés), `MAD-011_livraison.md`, `MAD-011_echantillon/`.
@@ -37,8 +37,8 @@
 - Production : `scripts/sons.py produire` (VoxCPM2 local, 30 étapes, cfg 2,0 ; clonage sur `MAD-012_voix/F/reference.wav` ; studio −18 dBFS ; MP3 44,1 kHz 96 kb/s). Environ 10 à 25 s par prise sur 4 processeurs ; lot lettres environ 6 h, lot mots environ 9 h.
 - Chaque son garde dans `sons.json` : `voix`, `seed`, `essais`, `parole_s`, `timbre`, `whisper`, `douteux`.
 
-## État (18 décembre 2026)
-- 979 cibles (lettres 387, mots et fragments 592), 979 fichiers F ; 504 exclusions justifiées (dont les phrases) ; 0 écouté ni approuvé par un humain.
-- 89 sons douteux d'après les contrôles automatiques (24 lettres, 65 mots ; 78 fois « Whisper entend » autre chose, souvent une simple graphie) : `docs/audits/MAD-013_ecoute.html`, douteux d'abord.
-- `verifier` : 13 refus brève/longue sur 10 paires de lettres (L05, L07, L13, L14, L21, L22, L24, L25, L28), restés après reprises : à juger à l'oreille (MAD-004).
+## État (24 décembre 2026, revérification A)
+- 824 cibles, 822 fichiers F (13,7 Mo) ; 502 exclusions justifiées (dont les phrases) ; 0 écouté ni approuvé par un humain. Les chiffres 979/89 douteux décrivaient le lot d'avant la refonte des lettres.
+- ة (تَاءٌ مَرْبُوطَةٌ) et ى (أَلِفٌ مَقْصُورَةٌ) : noms en deux mots, exception à la règle anti-phrase dans `phrase()` et `exclusion()` ; commande « à venir » affichée, 2 fichiers à enregistrer (la couverture les nomme, `build_contenu.py` échoue sur ces 2 lignes tant qu'ils manquent).
+- `verifier --rapport` relancé le 24 décembre : 85 fautes (83 brève/longue + 2 manquants) ; liste des douteux à régénérer sur le lot actuel avant MAD-004.
 - Page d'essai Claude : pas mise à jour (aucune autorisation demandée).

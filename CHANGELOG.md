@@ -2,6 +2,11 @@
 
 Du plus récent au plus ancien. Détails et preuves dans `docs/`.
 
+## 24 décembre 2026 : revérification A (branche `muse`, non fusionnée, rien publié)
+- Sauvegarde/progression : import après épreuve réparé, réglages validés et normalisés, copies illisibles horodatées en liste bornée, version future protégée, « Tout effacer » complet, restauration réversible.
+- ة et ى : commande son « à venir » visible (2 fichiers à enregistrer, cibles 824) ; erreurs de chargement dites avec réessai ; service worker limité à son cache, échec d'installation signalé, mise à jour jamais pendant séance/épreuve/cartes ; cache `mam-2026-12-24-reverification-a`.
+- Vérité documentaire : 822 fichiers / 824 cibles (les 979/89 douteux dataient d'avant la refonte) ; `verifier` relancé : 85 fautes. Unitaires 83/83.
+
 ## 18 décembre 2026 : MAD-013, suite : enregistrements du propriétaire, ergonomie
 - Synthèse arrêtée : le propriétaire enregistre les 822 sons (liste en 17 parties : `docs/audits/MAD-013_a_enregistrer.html`) ; les sons actuels restent jusqu'à leur remplacement.
 - Accueil : jours de suite, cartes à revoir et jours de la semaine juste sous le salut ; proposition des nouveaux délais déplacée en bas. Titre du niveau au-dessus du dessin du château (plus de chevauchement) ; mot العربية de l'écran d'accueil sur une plaque lisible.

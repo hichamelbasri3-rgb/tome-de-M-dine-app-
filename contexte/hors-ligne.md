@@ -12,7 +12,7 @@
 ## Pièges connus
 - Ne rien changer (catalogue, `VERSION`) pendant qu'une passe de tests tourne : échecs parasites.
 - Lecture hors ligne en parallèle sous forte charge : délais dépassés ; relancer seul avant de conclure.
-- Non testé : Safari, vrais iPhone et Android (17 Mo de sons à la première installation).
+- Non testé : Safari, vrais iPhone et Android (13,7 Mo de sons à la première installation).
 
-## État (14 décembre 2026)
-- `VERSION` = `mam-2026-12-14-mad011-2`.
+## État (24 décembre 2026, revérification A, branche `muse`)
+- `VERSION` = `mam-2026-12-24-reverification-da-polices` (3e passe DA : Amiri 400/700 + Source Serif 4 woff2 précachées, 257 712 o ; Manrope gardée, encore utilisée par le canvas certificat). Lecture dans le seul cache de la version ; repli navigation hors ligne vers `index.html` ; échec d'installation du précache (822 sons, 13,7 Mo, tout-ou-rien) signalé à l'utilisateur avec réessai ; rechargement de mise à jour jamais pendant séance, épreuve ou cartes.

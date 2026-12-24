@@ -13,5 +13,5 @@
 ## Tests
 - `node --test app/*.test.mjs` ; recette `V12` à `V33`, `V18*`, `G5revision`, `MAD002calendrier`, `B_reprise`, `B_avis` ; fixtures `tests/fixtures/`.
 
-## État (14 décembre 2026)
-- MAD-001 et MAD-002 validés ; aucune modification de cette partie par MAD-011.
+## État (24 décembre 2026, revérification A, branche `muse`)
+- MAD-001 et MAD-002 validés. Sauvegarde durcie : import après épreuve réparé (format `dernier.verdict`), réglages validés/normalisés (listes blanches `logic.js`), copies illisibles en liste bornée horodatée, version future jamais écrasée, « Tout effacer » complet (copies + cache rappel), restauration d'avant-import réversible. Tests : `app/reverification.test.mjs`.

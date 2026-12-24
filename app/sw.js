@@ -1,9 +1,10 @@
 // Fonctionnement hors ligne : tout est mis en cache à l'installation, puis servi depuis le cache.
 // Changer VERSION à chaque mise à jour du code ou du contenu pour que l'appareil la récupère.
-const VERSION = 'mam-2026-12-18-mad013-ux';
+const VERSION = 'mam-2026-12-24-reverification-da-polices';
 const FICHIERS = [
   './', 'index.html', 'style.css', 'app.js', 'logic.js', 'chateaux.js', 'dessins.js', 'manifest.webmanifest', 'icon.svg', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'fonts/NotoNaskhArabic.ttf', 'icones.js',
   'fonts/inter-latin-wght-normal.woff2', 'fonts/inter-latin-ext-wght-normal.woff2', 'fonts/manrope-latin-wght-normal.woff2', 'fonts/manrope-latin-ext-wght-normal.woff2',
+  'fonts/amiri-regular.woff2', 'fonts/amiri-bold.woff2', 'fonts/source-serif-4-latin-wght-normal.woff2',
   'content/fr/index.json', 'content/fr/mots.json', 'content/fr/alphabet.json', 'content/fr/grammaire.json', 'lecteur.js', 'content/fr/sons.json',
 ];
 // Téléchargés à neuf (cache: 'reload') : sinon le cache HTTP du navigateur peut redonner l'ancienne version des fichiers.
@@ -28,8 +29,20 @@ self.addEventListener('activate', (e) => e.waitUntil(
   caches.keys().then((cles) => Promise.all(cles.filter(DE_MADINA).map((k) => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET') return;
+  if (new URL(e.request.url).origin !== self.location.origin) return; // jamais les requêtes d'autres origines
   const plage = e.request.headers.get('range');
-  e.respondWith(caches.match(e.request, { ignoreSearch: true }).then((r) => (r && plage ? partiel(r, plage) : r || fetch(e.request))));
+  // Lecture dans le seul cache de cette version : jamais une réponse d'un autre cache de l'origine
+  // (ancienne version, autre application du même site, cache de rappel).
+  e.respondWith(caches.open(VERSION).then(async (cache) => {
+    const r = await cache.match(e.request, { ignoreSearch: true });
+    if (r) return plage ? partiel(r, plage) : r;
+    try { return await fetch(e.request); }
+    catch (err) {
+      // Navigation hors ligne vers un chemin non précaché : servir l'application plutôt que la page d'erreur du navigateur.
+      if (e.request.mode === 'navigate') { const accueil = await cache.match('index.html'); if (accueil) return accueil; }
+      throw err;
+    }
+  }));
 });
 // Sons (MAD-011) : Safari demande un fichier audio par morceaux (en-tête Range) et refuse une réponse entière venue du cache ;
 // on sert le morceau demandé (206), ou 416 si la plage est hors du fichier.

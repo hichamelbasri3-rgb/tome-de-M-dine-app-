@@ -19,19 +19,34 @@ const DEFAUTS = {
 const NOMS_JOURS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
 // Complète un état chargé ou importé (anciennes sauvegardes : ajoute les jours d'étude, sans rien perdre).
 function completer(e) {
-  const r = { ...DEFAUTS, ...e.reglages };
+  if (!e || typeof e !== 'object' || Array.isArray(e)) e = etatVide();
+  // Réglages normalisés (listes blanches de logic.js) : une valeur corrompue ou importée hors liste
+  // retombe sur le défaut au lieu de geler ou planter l'accueil (revérification A2).
+  const r = L.normaliserReglages(e.reglages, DEFAUTS);
   r.delais = L.delaisDe(e); // ancien profil (réglages absents ou sans délais) : délais validés, inchangés sans son accord (V29)
   if (Array.isArray(r.jours)) r.jours = [...new Set(r.jours.filter((j) => Number.isInteger(j) && j >= 0 && j <= 6))];
   if (!Array.isArray(r.jours) || !r.jours.length) r.jours = L.joursParDefaut(Number(r.joursParSemaine) || 5);
   r.joursParSemaine = r.jours.length;
   // Anciennes sauvegardes : les cartes « acquises » (boîte 7, sans échéance) reviennent en boîte 6, à revoir aujourd'hui.
-  const cartes = { ...e.cartes };
-  for (const [k, c] of Object.entries(cartes)) if (c && (c.box > 6 || !c.due)) cartes[k] = { ...c, box: Math.min(6, c.box), due: L.aujourdhui() };
+  const cartes = {};
+  for (const [k, c] of Object.entries(e.cartes && typeof e.cartes === 'object' ? e.cartes : {})) {
+    if (!c || typeof c !== 'object') continue; // carte corrompue écartée plutôt que plantage
+    cartes[k] = (c.box > 6 || !c.due) ? { ...c, box: Math.min(6, c.box), due: L.aujourdhui() } : c;
+  }
   // migreLe : premier jour sous les règles du cahier (certificats : un parcours fini avant n'est jamais révoqué en silence)
   // Séances : format 2 (tentatives, verdict enregistré) ; rien n'est perdu, une réussite sans preuve devient « ancien ».
-  const seances = Object.fromEntries(Object.entries(e.seances || {}).map(([k, v]) => [k, L.migrerSeance(v)]));
+  const seances = Object.fromEntries(Object.entries(e.seances && typeof e.seances === 'object' ? e.seances : {})
+    .filter(([, v]) => v && typeof v === 'object').map(([k, v]) => [k, L.migrerSeance(v)]));
+  // Profil et rubriques utilisées telles quelles à l'affichage : types assainis (données locales abîmées).
+  const profil = e.profil && typeof e.profil === 'object' && typeof e.profil.pseudo === 'string' && e.profil.pseudo.trim()
+    ? { ...e.profil, prenom: typeof e.profil.prenom === 'string' ? e.profil.prenom : undefined, nom: typeof e.profil.nom === 'string' ? e.profil.nom : undefined } : null;
+  const competences = Object.fromEntries(Object.entries(e.competences && typeof e.competences === 'object' ? e.competences : {})
+    .filter(([, c]) => c && typeof c === 'object' && Array.isArray(c.items))
+    .map(([k, c]) => [k, { ...c, libelle: typeof c.libelle === 'string' ? c.libelle : k, seance: /^[A-Z]-\d{3}$/.test(c.seance || '') ? c.seance : undefined }]));
+  const ecoutes = Object.fromEntries(Object.entries(e.ecoutes && typeof e.ecoutes === 'object' ? e.ecoutes : {})
+    .filter(([, x]) => x && typeof x === 'object' && typeof x.audio === 'string' && /^[A-Z]-\d{3}$/.test(x.seance || '')));
   // Raisons du lot 4 (une par mot) → une par compétence (V27, V28).
-  return { ...etatVide(), ...e, cartes, seances, reglages: r, raisons: L.migrerRaisons(e.raisons), migreLe: e.migreLe || L.aujourdhui() };
+  return { ...etatVide(), ...e, profil, cartes, seances, competences, ecoutes, reglages: r, raisons: L.migrerRaisons(e.raisons), migreLe: e.migreLe || L.aujourdhui() };
 }
 let sonsCatalogue = { sons: {} };
 let etat, index, mots, regles, phrases, alphabet, familles, grammaire, horsLivre, horsLivreMots = new Map(), sonsEnPanne = false;
@@ -47,15 +62,39 @@ function etatVide() {
   return { version: 1, profil: null, reglages: { ...DEFAUTS }, seances: {}, cartes: {}, enAttente: [], introduits: {}, jours: [], erreurs: {}, dernierExport: null, revues: {}, raisons: {} };
 }
 const CLE_ILLISIBLE = 'mam_v1_illisible', CLE_AVANT_IMPORT = 'mam_v1_avant_import';
+// Copies des données illisibles : liste bornée (5 dernières, horodatées), jamais une copie unique écrasable.
+// Ancien format ({ date, texte } seul) relu tel quel. Réglages → Sauvegarde les propose à l'export.
+function lireCopiesIllisibles() {
+  try {
+    const brut = JSON.parse(localStorage.getItem(CLE_ILLISIBLE) || 'null');
+    const liste = Array.isArray(brut) ? brut : brut ? [brut] : [];
+    return liste.filter((c) => c && typeof c.texte === 'string');
+  } catch { return []; }
+}
+function copierIllisible(texte) {
+  if (!texte) return true;
+  try {
+    const liste = lireCopiesIllisibles().filter((c) => c.texte !== texte);
+    liste.push({ date: L.aujourdhui(), texte });
+    localStorage.setItem(CLE_ILLISIBLE, JSON.stringify(liste.slice(-5)));
+    return true;
+  } catch { return false; }
+}
+let versionFuture = null; // sauvegarde d'une version plus récente que cette application : rien n'est touché
+let texteAProteger = null; // données illisibles pas encore copiées : sauver() refuse d'écraser tant que la copie échoue
 function charger() {
   let texte = null;
   try {
     texte = localStorage.getItem(CLE);
     const brut = JSON.parse(texte);
     if (brut === null || brut?.version === 1) { base = texte; return completer(brut || etatVide()); }
+    if (typeof brut?.version === 'number' && brut.version > 1) {
+      // Rétrogradation d'application : ce n'est pas une corruption. On ne remplace rien, on explique (demarrer).
+      versionFuture = brut.version; texteAProteger = texte; copierIllisible(texte);
+      return completer(etatVide());
+    }
   } catch { /* lu plus bas */ }
-  // Données illisibles : mises de côté avant toute écriture, pour ne jamais les écraser (Réglages → Sauvegarde les propose à l'export).
-  try { if (texte && !localStorage.getItem(CLE_ILLISIBLE)) localStorage.setItem(CLE_ILLISIBLE, JSON.stringify({ date: L.aujourdhui(), texte })); } catch { /* mémoire pleine : la copie reste sous CLE */ }
+  if (texte && !copierIllisible(texte)) texteAProteger = texte;
   return completer(etatVide());
 }
 // Renvoie true si l'écriture a réussi. En cas d'échec, l'ancienne progression reste intacte sur l'appareil (rien n'est effacé),
@@ -63,6 +102,13 @@ function charger() {
 let echecSignale = false;
 let base = null; // dernière sauvegarde connue de cet onglet (texte) : sert à fusionner ce qu'un autre onglet a écrit
 function sauver() {
+  if (versionFuture) return false; // sauvegarde plus récente : jamais écrasée par cette version
+  if (texteAProteger && !copierIllisible(texteAProteger)) {
+    if (!echecSignale) alert("Une ancienne progression illisible n'a pas encore pu être mise de côté (mémoire pleine). Rien n'est écrasé : libérez de la place, puis rouvrez l'application.");
+    echecSignale = true;
+    return false;
+  }
+  texteAProteger = null;
   majRappelAbsence();
   try { const t = JSON.stringify(etat); localStorage.setItem(CLE, t); base = t; return true; }
   catch {
@@ -137,7 +183,7 @@ function appliquerApparence() {
   const sombre = R().mode === 'sombre' || (R().mode === 'auto' && sombreSysteme?.matches);
   document.documentElement.dataset.mode = sombre ? 'sombre' : 'clair';
   document.documentElement.style.setProperty('--ar', R().tailleAr);
-  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', sombre ? '#0b1f23' : '#f8f7f2');
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', sombre ? '#0e2422' : '#f7f1e3');
 }
 
 // ---------- Petit constructeur d'éléments (texte toujours inséré sans interprétation HTML) ----------
@@ -154,11 +200,38 @@ function h(tag, attrs = {}, ...enfants) {
 }
 const ar = (texte, classe = '') => h('span', { class: `ar ${classe}`, lang: 'ar', dir: 'rtl' }, texte);
 const melanger = (t) => t.map((x) => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
+// Focus après une réponse (revérification E-07) : le bouton répondu est désactivé ou remplacé, le focus
+// retomberait sur <body> et le clavier repartirait du haut à chaque question. On le déplace donc, au tick
+// suivant (l'élément doit être dans la page), vers le retour ou le bouton suivant. Gardes : élément détaché
+// entre-temps (navigation), désactivé ou masqué (ex. questions d'album, sans « Continuer ») = aucun vol de
+// focus. doux : pour un événement asynchrone (son en panne), ne pas arracher le focus hors de l'écran.
+function focaliser(el, { doux = false } = {}) {
+  if (!el) return;
+  setTimeout(() => {
+    const actif = document.activeElement;
+    if (doux && actif && actif !== document.body && !vue.contains?.(actif)) return;
+    if (el.isConnected === false || el.disabled || el.getClientRects?.().length === 0) return;
+    el.focus();
+  }, 0);
+}
+const premierBouton = (el) => {
+  if (!el) return null;
+  if (el.tagName === 'BUTTON' && !el.disabled) return el;
+  for (const c of el.children || []) { const b = premierBouton(c); if (b) return b; }
+  return null;
+};
 // Nouvel écran : les blocs apparaissent en cascade (animation CSS « entree », coupée si l'appareil demande moins d'animations).
 function afficher(...enfants) {
   itemCourant = null; // la question en cours est reposée par suiteItems ou par la vérification de la leçon
   lecteur.arreter(); // nouvel écran (question suivante comprise) : son en cours et départs en attente coupés (contre-audit MAD-009, C)
-  vue.replaceChildren(...enfants.flat(2).filter((e) => e != null && e !== false));
+  const blocs = enfants.flat(2).filter((e) => e != null && e !== false);
+  // Titre de l'onglet / de l'historique / annoncé par le lecteur d'écran (E-05) : le <h1> de l'écran.
+  // Écran sans h1 (question, carte : le contexte est déjà nommé par l'écran précédent, séance ou Révision) :
+  // le titre en cours est gardé, il reste juste.
+  const chercherH1 = (noeuds) => { for (const n of noeuds) { if (n?.tagName === 'H1') return n; const t = n?.children && chercherH1([...n.children]); if (t) return t; } return null; };
+  const titre = chercherH1(blocs)?.textContent.replace(/\s+/g, ' ').trim();
+  if (titre) document.title = titre.startsWith('MADINA') ? 'MADINA · Mon arabe de Médine' : `${titre} · MADINA`;
+  vue.replaceChildren(...blocs);
   [...vue.children].forEach((e, i) => e.style.setProperty('--i', Math.min(i, 8)));
   vue.classList.remove('entree'); void vue.offsetWidth; vue.classList.add('entree');
   vue.focus({ preventScroll: true }); window.scrollTo(0, 0);
@@ -190,8 +263,18 @@ const aJouer = (t) => {
 };
 const RAISONS_HORS = { absent: 'aucun son ne répondait', panne: 'le son s’est arrêté en erreur', interrompue: 'le son n’a pas été entendu jusqu’au bout' };
 // Texte de plus d'un mot (phrase, liste de noms de lettres) : jamais de son, aucune commande (MAD-013, même règle que exclusion() de sons.py).
-const phrase = (t) => cle(aJouer(t)).includes(' ');
+// Exception : le nom d'une seule lettre en deux mots (ة « تَاءٌ مَرْبُوطَةٌ », ى « أَلِفٌ مَقْصُورَةٌ ») est un nom de lettre,
+// pas une phrase : la commande s'affiche (« à venir » tant que le fichier n'existe pas), jamais une place vide muette.
+const NOMS_DEUX_MOTS = new Set(Object.values(FORMES));
+const phrase = (t) => { const lu = aJouer(t); return !NOMS_DEUX_MOTS.has(lu) && cle(lu).includes(' '); };
 const sonDispo = (t) => !!t && !phrase(t) && lecteur.disponible(aJouer(t));
+// Nom accessible d'une commande son (E-08) : « Écouter bābun », pas dix « Écouter » identiques dans une leçon.
+// Translittération du texte réellement lu (une lettre seule : son nom). Réservé aux textes affichés à côté :
+// quand le son EST la réponse à trouver (dictée, carte d'écoute), le libellé reste « Écouter » tout court.
+const nomSon = (texte, lent = false) => {
+  const tr = L.translitterer(aJouer(texte) || texte || '').replace(/\s+/g, ' ').trim();
+  return tr ? `Écouter ${lent ? 'lentement ' : ''}${tr}` : lent ? 'Écouter lentement' : 'Écouter';
+};
 const RAISONS_SON = { absent: 'pas de fichier son pour ce texte', illisible: 'le fichier son est illisible ou n’a pas démarré au bout de 5 secondes' };
 let boutonParlant = null;
 // onEchec(raison) : rien n'a pu être entendu ; l'écoute devient « à vérifier » (ordres V2). Le bouton le montre (réessai possible).
@@ -223,13 +306,16 @@ const boutonDiagnostic = () => { const sortie = h('p', { class: 'doux petit', ro
 // « seule la lettre étudiée compte ». Jamais noté, jamais mis en carte (contrôlé par build_contenu.py).
 let decouv = null; // { mots: Map(mot → sens), cibles: Set(lettres de la séance) } de la séance de l'alphabet ouverte
 const enQuestion = () => !!vue.querySelector('[data-item]');
-function motDecouverte(w, k, couleur) {
+function motDecouverte(w, k, couleur, question = false) {
   const morceaux = [];
   for (let i = 0; i < w.length;) {
     let j = i + 1; while (j < w.length && /[\u064B-\u0652\u0670]/.test(w[j])) j++;
     const g = w.slice(i, j); morceaux.push(couleur && decouv.cibles.has(g[0]) ? h('span', { class: 'lettre-cible' }, g) : g); i = j;
   }
-  return h('span', { class: 'decouverte', 'data-mot': k, tabindex: 0, role: 'button', title: 'Mot de découverte : touchez pour l’entendre' }, ...morceaux);
+  // Nom accessible (E-08) : l'action et le mot, pas le seul mot arabe ; en question, le sens n'est pas promis.
+  const tr = L.translitterer(k).trim();
+  const action = sonDispo(k) ? (question ? `écouter ${tr}` : `écouter et voir le sens : ${tr}`) : question ? tr : `voir le sens : ${tr}`;
+  return h('span', { class: 'decouverte', 'data-mot': k, tabindex: 0, role: 'button', 'aria-label': `Mot de découverte, ${action}`, title: 'Mot de découverte : touchez pour l’entendre' }, ...morceaux);
 }
 function marquerDecouverte() {
   if (!decouv) return;
@@ -240,7 +326,7 @@ function marquerDecouverte() {
     const parts = el.textContent.split(/(\s+)/), cle = (w) => w.replace(/[؟،.!:«»]/g, '');
     if (!parts.some((w) => decouv.mots.has(cle(w)))) continue;
     const couleur = !question && !el.closest('.verif');
-    el.replaceChildren(...parts.map((w) => (decouv.mots.has(cle(w)) ? motDecouverte(w, cle(w), couleur) : w)));
+    el.replaceChildren(...parts.map((w) => (decouv.mots.has(cle(w)) ? motDecouverte(w, cle(w), couleur, question || !!el.closest('.verif')) : w)));
   }
 }
 function montrerDecouverte(el) {
@@ -256,16 +342,29 @@ function montrerDecouverte(el) {
     : [h('strong', {}, decouv.mots.get(k) || ''), ` · mot de découverte : repérez seulement la lettre en couleur (${lettres}).`]));
 }
 const noteDecouverte = () => (decouv ? h('p', { class: 'doux petit note-decouverte' }, 'Les mots soulignés en pointillés sont des mots de découverte : touchez-les pour les entendre et voir leur sens. Seule la lettre en couleur est à reconnaître ; ils ne sont ni notés ni mis en cartes.') : null);
+// Nom accessible d'un mot touchable (E-08) : l'action réelle selon le contexte (écouter, voir le sens,
+// voir les voyelles) et le mot en lettres latines. Sans son disponible, « écouter » n'est pas promis.
+function etiquetteMot(el) {
+  const texte = (el.dataset.complet || el.textContent).trim();
+  const tr = texte && L.translitterer(aJouer(texte) || texte).replace(/\s+/g, ' ').trim();
+  if (!tr) return;
+  const actions = [sonDispo(texte) && 'écouter', el.classList.contains('mot-lu') && 'voir le sens',
+    el.classList.contains('sans-voyelles') && 'voir les voyelles'].filter(Boolean);
+  if (!actions.length) return;
+  const phrase = actions.length === 1 && actions[0] === 'écouter' ? `Écouter ${tr}`
+    : `${actions.join(' et ').replace(/^./, (c) => c.toUpperCase())} : ${tr}`;
+  el.setAttribute('aria-label', phrase);
+}
 function rendreEcoutable() {
   marquerDecouverte();
   // mot à toucher (sens) ou sans voyelles (les faire revenir) : utilisable au clavier, avec ou sans voix arabe
   for (const el of vue.querySelectorAll('.mot-lu:not([tabindex]), .sans-voyelles:not([tabindex])')) {
     if (el.closest('button, a, label, select, .reponse, .tuiles')) continue;
-    el.tabIndex = 0; el.setAttribute('role', 'button');
+    el.tabIndex = 0; el.setAttribute('role', 'button'); etiquetteMot(el);
   }
   for (const el of vue.querySelectorAll('.ar:not(.ecoutable)')) {
     if (el.closest('button, a, label, select, .reponse, .tuiles') || /[_…]/.test(el.textContent) || !sonDispo((el.dataset.complet || el.textContent).trim())) continue;
-    el.classList.add('ecoutable'); el.tabIndex = 0; el.setAttribute('role', 'button');
+    el.classList.add('ecoutable'); el.tabIndex = 0; el.setAttribute('role', 'button'); etiquetteMot(el);
     el.title = el.classList.contains('sans-voyelles') ? 'Toucher pour voir les voyelles et écouter' : 'Toucher pour écouter';
   }
 }
@@ -283,25 +382,38 @@ vue.addEventListener('keydown', (e) => {
   if ((e.key === 'Enter' || e.key === ' ') && e.target.matches?.('.ecoutable, .mot-lu, .sans-voyelles, .decouverte')) { e.preventDefault(); e.target.click(); }
 });
 const lireAuto = (texte) => { if (R().lectureAuto) lecteur.plusTard(() => parler(texte), 250); };
-const boutonSon = (texte, rond = false) => attenteSon(texte, () => h('button', { class: rond ? 'son rond' : 'son', type: 'button', 'data-son': texte, 'aria-label': 'Écouter', title: 'Écouter', onclick: (e) => parler(texte, e.currentTarget) }, icone('son')));
+const boutonSon = (texte, rond = false) => attenteSon(texte, () => h('button', { class: rond ? 'son rond' : 'son', type: 'button', 'data-son': texte, 'aria-label': nomSon(texte), title: nomSon(texte), onclick: (e) => parler(texte, e.currentTarget) }, icone('son')));
 // Bouton ou lien avec une icône (flèche, etc.) après le texte
 // Lecture lente (×0,75 de la vitesse choisie) : pour mieux distinguer les sons.
-const boutonLent = (texte) => attenteSon(texte, () => h('button', { class: 'son lent', type: 'button', 'data-son': texte, 'aria-label': 'Écouter lentement', title: 'Écouter lentement', onclick: (e) => parler(texte, e.currentTarget, null, 0.75) }, icone('son'), h('span', { class: 'petit' }, 'lent')), true);
+const boutonLent = (texte) => attenteSon(texte, () => h('button', { class: 'son lent', type: 'button', 'data-son': texte, 'aria-label': nomSon(texte, true), title: nomSon(texte, true), onclick: (e) => parler(texte, e.currentTarget, null, 0.75) }, icone('son'), h('span', { class: 'petit' }, 'lent')), true);
 // Commande de son : posée si un son existe pour ce texte ; sinon un contrôle « indisponible » qui le dit et permet de réessayer
 // (catalogue rechargé) : jamais de bouton factice, jamais de place vide muette (MAD-011). Lent n'ajoute rien de plus.
 // Phrase à trou : jamais lue (la réponse s'entendrait), aucune commande. Phrase (plus d'un mot) : aucune commande (MAD-013).
-function attenteSon(texte, fabrique, seul = false) { if (/[_…]/.test(texte || '')) return h('span', { hidden: true }); if (phrase(texte)) return null; return sonDispo(texte) ? fabrique() : enAttente(texte, seul ? h('span', { hidden: true }) : sonIndisponible(), fabrique); }
-const sonIndisponible = () => h('button', { type: 'button', class: 'son indisponible', 'data-son-indisponible': '', 'aria-label': sonsEnPanne ? 'Son indisponible, réessayer' : 'Son à venir, réessayer',
-  title: sonsEnPanne ? 'Les sons n’ont pas pu être chargés. Touchez pour réessayer.' : 'Pas de fichier son pour ce texte dans cette version. Touchez pour réessayer.', onclick: chargerSons }, icone('son'), h('span', { class: 'petit' }, sonsEnPanne ? 'indisponible' : 'à venir'));
+function attenteSon(texte, fabrique, seul = false) { if (/[_…]/.test(texte || '')) return h('span', { hidden: true }); if (phrase(texte)) return null; return sonDispo(texte) ? fabrique() : enAttente(texte, seul ? h('span', { hidden: true }) : sonIndisponible(texte), fabrique); }
+const sonIndisponible = (texte = '') => { const tr = L.translitterer(aJouer(texte) || texte).trim(); return h('button', { type: 'button', class: 'son indisponible', 'data-son-indisponible': '', 'aria-label': `${sonsEnPanne ? 'Son indisponible' : 'Son à venir'}${tr ? ` pour ${tr}` : ''}, réessayer`,
+  title: sonsEnPanne ? 'Les sons n’ont pas pu être chargés. Touchez pour réessayer.' : 'Pas de fichier son pour ce texte dans cette version. Touchez pour réessayer.', onclick: chargerSons }, icone('son'), h('span', { class: 'petit' }, sonsEnPanne ? 'indisponible' : 'à venir')); };
 // Case d'une syllabe (fiche de lettre, série « Son ») : toute la case se touche pour écouter ; sans fichier, la case reste lisible.
 function caseSon(x) {
   const texte = () => [ar(x), h('span', { class: 'translit', dir: 'ltr' }, L.translitterer(x))];
   const bouton = () => h('button', { type: 'button', class: 'case-son', 'data-son': x, 'aria-label': `Écouter ${L.translitterer(x)}`, onclick: (e) => parler(x, e.currentTarget) }, ...texte(), icone('son'));
-  return sonDispo(x) ? bouton() : enAttente(x, h('div', { class: 'case-son' }, ...texte(), sonIndisponible()), bouton);
+  return sonDispo(x) ? bouton() : enAttente(x, h('div', { class: 'case-son' }, ...texte(), sonIndisponible(x)), bouton);
 }
 async function chargerSons() {
-  try { sonsCatalogue = await (await fetch('content/fr/sons.json')).json(); sonsEnPanne = false; } catch { sonsEnPanne = true; }
+  try { sonsCatalogue = await chargerJson('content/fr/sons.json'); sonsEnPanne = false; } catch { sonsEnPanne = true; }
   lecteur.charger(sonsCatalogue); rafraichirSons();
+}
+// Chargement de contenu : un échec (hors ligne sans cache, fichier manquant, JSON abîmé) est dit à
+// l'utilisateur avec un réessai, jamais un écran figé sans message (revérification C1).
+async function chargerJson(url) {
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(`chargement ${url} : ${r.status}`);
+  return r.json();
+}
+function ecranErreurChargement(reessayer, retour = '#/') {
+  afficher(h('h1', {}, 'Ce contenu n’a pas pu être chargé'),
+    h('p', {}, 'Vérifiez votre connexion, puis réessayez. Votre progression n’est pas touchée.'),
+    h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: reessayer }, 'Réessayer'),
+      h('a', { class: 'bouton large', href: retour }, 'Retour')));
 }
 function enAttente(texte, el, fabrique) { el.dataset.attenteSon = texte; el._fabrique = fabrique; return el; }
 function rafraichirSons() { for (const p of vue.querySelectorAll('[data-attente-son]')) if (sonDispo(p.dataset.attenteSon) && p._fabrique) p.replaceWith(p._fabrique()); rendreEcoutable(); }
@@ -401,21 +513,21 @@ function blocPratique(lignes) {
   const zone = h('div', { class: 'pratique-zone', 'aria-live': 'polite' });
   const marquer = (l) => { lignes.forEach((x) => x.bulle?.classList.toggle('en-cours', x === l)); };
   // Tout changement de mode, de rôle ou de réplique coupe la lecture et les départs en attente, même vers une étape silencieuse.
-  const montrer = (...x) => { lecteur.arreter(); zone.replaceChildren(...x.filter(Boolean)); };
+  const montrer = (...x) => { lecteur.arreter(); zone.replaceChildren(...x.filter(Boolean)); focaliser(zone.querySelector('h3, .actions button')); }; // le bouton cliqué disparaît : titre de la nouvelle étape
   const traduction = (l) => h('details', { class: 'traduction' }, h('summary', {}, 'Traduction'), h('div', { class: 'fr doux' }, l.fr));
   const sonore = lignes.some((l) => !phrase(l.ar)); // MAD-013 : une réplique de plus d'un mot n'a pas de son, elle se lit
   const sansSon = () => (lignes.every((l) => phrase(l.ar) || sonDispo(l.ar)) ? null : h('p', { class: 'doux petit', 'data-ecoute': 'a-verifier' }, h('span', { class: 'mention' }, 'Écoute à vérifier'), ' Son indisponible pour certaines répliques : suivez chaque réplique des yeux, avec les lettres latines.'));
   const replique = (l) => h('div', { class: 'bloc pratique-ligne', 'data-qui': l.qui }, h('div', { class: 'locuteur' }, l.qui),
     h('div', { class: 'phrase-ar' }, arP(l.ar), ' ', boutonSon(l.ar), boutonLent(l.ar)), (phrase(l.ar) ? R().translit : !sonDispo(l.ar)) ? h('div', { class: 'translit' }, L.translitterer(l.ar)) : null, traduction(l));
   const tout = () => {
-    montrer(h('h3', {}, sonore ? 'Écouter tout le dialogue' : 'Lire tout le dialogue'), sansSon(), ...lignes.map(replique));
+    montrer(h('h3', { tabindex: -1 }, sonore ? 'Écouter tout le dialogue' : 'Lire tout le dialogue'), sansSon(), ...lignes.map(replique));
     const audibles = lignes.filter((l) => sonDispo(l.ar));
     if (audibles.length) lecteur.suite(audibles.map((l) => l.ar), { onLigne: (k) => marquer(audibles[k]), onFin: () => marquer(null), onEchec: () => marquer(null) });
   };
   // Réplique par réplique : une réplique à la fois, à réécouter (normal ou lent) ; la suivante à la demande.
   const repeter = (i = 0) => {
     const l = lignes[i]; marquer(l);
-    montrer(h('h3', {}, `Réplique par réplique : réplique ${i + 1} sur ${lignes.length}`), sansSon(), replique(l),
+    montrer(h('h3', { tabindex: -1 }, `Réplique par réplique : réplique ${i + 1} sur ${lignes.length}`), sansSon(), replique(l),
       h('p', {}, phrase(l.ar) ? 'Lisez la réplique, puis passez à la suivante.' : 'Écoutez la réplique, normalement ou lentement, autant de fois que vous voulez.'),
       h('div', { class: 'actions' }, i + 1 < lignes.length ? h('button', { class: 'principal', 'data-suite': '', onclick: () => repeter(i + 1) }, 'Réplique suivante') : h('button', { class: 'principal', onclick: () => fin('Répétition terminée.') }, 'Terminer')));
     lecteur.plusTard(() => parler(l.ar), 250);
@@ -428,7 +540,7 @@ function blocPratique(lignes) {
     }
     const l = lignes[i], suite = h('div', { class: 'actions' }, h('button', { class: 'principal', 'data-suite': '', onclick: () => jouer(role, i + 1) }, 'Suite'));
     marquer(l);
-    const tete = h('h3', {}, `Vous jouez ${role} : réplique ${i + 1} sur ${lignes.length}`);
+    const tete = h('h3', { tabindex: -1 }, `Vous jouez ${role} : réplique ${i + 1} sur ${lignes.length}`);
     if (l.qui !== role) {
       montrer(tete, sansSon(), replique(l), suite);
       lecteur.plusTard(() => parler(l.ar), 250);
@@ -436,8 +548,8 @@ function blocPratique(lignes) {
     }
     const modele = h('div', { hidden: true }, replique(l), suite);
     montrer(tete, h('div', { class: 'bloc a-vous', 'data-a-vous': '' }, h('div', { class: 'surtitre' }, 'À vous'), h('p', {}, 'Écrivez en arabe : « ', l.fr, ' »'),
-      h('textarea', { rows: 2, lang: 'ar', dir: 'rtl', 'aria-label': 'Votre réplique au clavier arabe (ou sur papier)' })),
-      h('div', { class: 'actions' }, h('button', { class: 'principal', 'data-modele': '', onclick: (e) => { e.currentTarget.parentNode.remove(); modele.hidden = false; parler(l.ar); } }, 'Voir la réplique modèle')), modele);
+      h('textarea', { rows: 2, maxlength: 1000, lang: 'ar', dir: 'rtl', 'aria-label': 'Votre réplique au clavier arabe (ou sur papier)' })),
+      h('div', { class: 'actions' }, h('button', { class: 'principal', 'data-modele': '', onclick: (e) => { e.currentTarget.parentNode.remove(); modele.hidden = false; parler(l.ar); focaliser(premierBouton(suite)); } }, 'Voir la réplique modèle')), modele);
   };
   const fin = (texte, ...plus) => { marquer(null); montrer(h('p', {}, texte), h('div', { class: 'actions' }, ...plus.filter(Boolean))); };
   return h('section', { class: 'bloc pratique', 'data-pratique': '' }, h('div', { class: 'surtitre' }, 'Pratiquer le dialogue'),
@@ -459,7 +571,7 @@ const groupes = (t) => t.split('\n\n').map((g) => g.split('\n'));
 function blocSchema(sc, fini = null) {
   const trous = new Set(sc.trous.map(([b, i]) => `${b}.${i}`));
   const manquants = melanger(sc.trous.map(([b, i]) => sc.branches[b].items[i]));
-  const listes = [], resultat = h('p', { class: 'petit', role: 'status' });
+  const listes = [], resultat = h('p', { class: 'petit', role: 'status', tabindex: -1 });
   const carte = h('div', { class: 'schema-branches' }, sc.branches.map((br, b) => h('div', { class: 'schema-branche' }, h('strong', {}, ...mixte(br.titre)),
     h('ul', {}, br.items.map((it, i) => {
       if (!trous.has(`${b}.${i}`)) return h('li', {}, ...mixte(it));
@@ -473,7 +585,7 @@ function blocSchema(sc, fini = null) {
       if (!ok) l.after(h('span', { class: 'petit corrige-trou' }, ' attendu : ', ...mixte(l.dataset.attendu)));
     }
     resultat.textContent = `${n} sur ${listes.length} retrouvé${n > 1 ? 's' : ''} de mémoire. La synthèse complète est ouverte ci-dessous.`;
-    bouton.remove(); fini?.(n, listes.length);
+    bouton.remove(); fini?.(n, listes.length); focaliser(resultat);
   } }, 'Vérifier mon schéma');
   return h('div', { class: 'bloc schema-album', 'data-schema': '' }, h('div', { class: 'surtitre' }, 'Schéma à reconstruire'), h('h3', {}, ...mixte(sc.titre)),
     h('p', { class: 'doux petit' }, 'Complétez de mémoire les cases vides, puis vérifiez. La synthèse complète s’ouvre ensuite. Rien n’est noté.'), carte, h('div', { class: 'actions' }, bouton), resultat);
@@ -509,7 +621,9 @@ function ecranAlbum(id) {
       : h('p', {}, 'Aucune fiche pour l’instant.'));
 }
 async function ficheAlbum(x) {
-  const s = await (await fetch(`content/fr/seances/${x.id}.json`)).json();
+  let s;
+  try { s = await chargerJson(`content/fr/seances/${x.id}.json`); }
+  catch { if (location.hash === `#/album/${x.id}`) ecranErreurChargement(() => ficheAlbum(x), '#/album'); return; }
   if (location.hash !== `#/album/${x.id}`) return; // on a changé de page pendant le chargement
   remplirDico(s);
   palier = R().voyelles === 'toujours' ? 0 : L.PALIERS[royaume(s)] ?? 0;
@@ -783,7 +897,7 @@ function clavierLettres(motAr, { imposes = [], signes = false } = {}) {
   const vu = (x) => (SIGNES_TUILES.includes(x) ? 'ـ' + x : x); // un signe seul se montre sur un trait d'attente
   const reponse = h('div', { class: 'reponse', role: 'group', 'aria-label': 'Votre réponse' });
   const tuiles = h('div', { class: 'tuiles' }, melanger([...lettres, ...pieges]).map((x) => {
-    const t = h('button', { type: 'button', class: 'ar', lang: 'ar', 'data-v': x, onclick: () => { t.disabled = true; reponse.append(h('button', { type: 'button', class: 'ar', lang: 'ar', 'data-v': x, onclick: (e) => { e.currentTarget.remove(); t.disabled = false; } }, vu(x))); } }, vu(x));
+    const t = h('button', { type: 'button', class: 'ar', lang: 'ar', 'data-v': x, onclick: () => { t.disabled = true; const posee = h('button', { type: 'button', class: 'ar', lang: 'ar', 'data-v': x, onclick: (e) => { e.currentTarget.remove(); t.disabled = false; focaliser(t); } }, vu(x)); reponse.append(posee); focaliser(posee); } }, vu(x));
     return t;
   }));
   return { reponse, tuiles, juste: () => [...reponse.children].map((b) => b.dataset.v).join('') === lettres.join(''),
@@ -841,9 +955,11 @@ function revision(liste, fin, { libre = false, entete = (i, n) => barreHaut(i / 
     function voixMuette(pasFinie = false) {
       if (!zone.isConnected || zone.dataset.ecoute) return;
       zone.dataset.ecoute = 'a-verifier';
+      const continuer = h('button', { class: 'principal large', onclick: () => suivante() }, 'Continuer');
       zone.replaceChildren(h('div', { class: 'retour', role: 'status' }, h('strong', {}, 'Écoute à vérifier'),
         h('p', {}, `${pasFinie === true ? 'Le son n’a pas été entendu jusqu’au bout' : 'Le son n’a pas pu être lu'} : cette écoute ne compte ni comme réussie ni comme ratée. La carte garde sa boîte et sa date.`)),
-      h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => suivante() }, 'Continuer')));
+      h('div', { class: 'actions' }, continuer));
+      focaliser(continuer, { doux: true }); // échec de son asynchrone : ne pas arracher un focus parti ailleurs
     }
     let lue = false, figee; function carteEntendue() { lue = true; } // figee : lecture constatée à l'ouverture de la réponse (contre-audit MAD-009, A)
     if (sens === 'ecoute') lecteur.plusTard(() => parler(m.ar, document.querySelector('.grand-son'), voixMuette, null, carteEntendue), 300);
@@ -851,8 +967,10 @@ function revision(liste, fin, { libre = false, entete = (i, n) => barreHaut(i / 
     // Réponse à construire (écrit, phrase) : juste → Difficile / Bien / Facile ; faux → la carte repart en boîte 1.
     const verdict = (juste) => {
       lireAuto(m.ar);
+      const boutonsNotes = notes(juste ? [1, 2, 3] : [0]);
       zone.replaceChildren(h('div', { class: `retour ${juste ? 'juste' : 'faux'}`, role: 'status' }, icone(juste ? 'coche' : 'refaire', 'icone marque-retour'), h('strong', {}, juste ? 'Juste' : 'Pas tout à fait')),
-        carteMot(m), notes(juste ? [1, 2, 3] : [0]));
+        carteMot(m), boutonsNotes);
+      focaliser(premierBouton(boutonsNotes)); // E-07 : le choix répondu disparaît, la note prend le focus
     };
     if (sens === 'fr-ar') {
       const c = clavierLettres(m.ar);
@@ -864,8 +982,12 @@ function revision(liste, fin, { libre = false, entete = (i, n) => barreHaut(i / 
       const pris = autres.length < 2 ? melanger([...new Set(phrases.flatMap((x) => x.mots))].filter((x) => x !== motAr)).slice(0, 2) : autres;
       zone.append(h('div', { class: 'choix' }, melanger([motAr, ...pris]).map((x) => h('button', { class: 'ar', lang: 'ar', onclick: () => verdict(x === motAr) }, x))));
     } else {
-      zone.append(h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => (figee = lue, rg || lireAuto(m.ar), zone.replaceChildren(
-        rg ? h('div', { class: 'carte-mot regle' }, h('div', { class: 'surtitre' }, 'Réponse'), h('p', {}, ...mixte(rg.r))) : carteMot(m), notes([0, 1, 2, 3]))) }, 'Voir la réponse')));
+      zone.append(h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => {
+        figee = lue; if (!rg) lireAuto(m.ar);
+        const boutonsNotes = notes([0, 1, 2, 3]);
+        zone.replaceChildren(rg ? h('div', { class: 'carte-mot regle' }, h('div', { class: 'surtitre' }, 'Réponse'), h('p', {}, ...mixte(rg.r))) : carteMot(m), boutonsNotes);
+        focaliser(premierBouton(boutonsNotes)); // E-07 : « Voir la réponse » remplacé, première note focalisée
+      } }, 'Voir la réponse')));
     }
     // Boutons de note, de même poids ; sous chacun, le délai avant la prochaine révision.
     function notes(choix) {
@@ -905,7 +1027,7 @@ function retour(juste, corrige, fini) {
   const b = h('div', { class: `retour ${juste ? 'juste' : 'faux'}`, role: 'status' },
     icone(juste ? 'coche' : 'refaire', 'icone marque-retour'), h('strong', {}, juste ? 'Juste' : 'Pas tout à fait'),
     corrige ? h('div', { class: 'corrige' }, ...mixte(corrige)) : null, conseilBloc());
-  setTimeout(() => bouton.focus(), 0);
+  focaliser(bouton);
   return [b, h('div', { class: 'actions' }, bouton)];
 }
 function enonce(item) {
@@ -966,6 +1088,7 @@ function exRelier(item, fini, zone) {
       [bg, bouton].forEach((b) => { b.classList.remove('choisi'); b.classList.add('relie'); b.disabled = true; });
       choisiG = null;
       if (--restant === 0) zone.append(...retour(erreurs === 0, item.corrige + (erreurs ? ` (${erreurs} erreur${erreurs > 1 ? 's' : ''} en chemin)` : ''), fini));
+      else focaliser(gauche.find((b) => !b.disabled)); // E-07 : la paire reliée est désactivée, on repart de la colonne de gauche
     } else {
       erreurs++;
       bouton.classList.add('faux'); setTimeout(() => bouton.classList.remove('faux'), 600);
@@ -981,8 +1104,8 @@ function exOrdre(item, fini, zone) {
   zone.append(h('p', { class: 'fr' }, `« ${item.fr} »`), reponse, h('div', { class: 'tuiles' }, tuiles), h('div', { class: 'actions' }, verifier));
   function prendre(x, tuile) {
     tuile.disabled = true; choisis.push(x.m);
-    const b = h('button', { class: 'ar', lang: 'ar', onclick: () => { b.remove(); tuile.disabled = false; choisis.splice(choisis.indexOf(x.m), 1); verifier.disabled = true; } }, x.m);
-    reponse.append(b);
+    const b = h('button', { class: 'ar', lang: 'ar', onclick: () => { b.remove(); tuile.disabled = false; choisis.splice(choisis.indexOf(x.m), 1); verifier.disabled = true; focaliser(tuile); } }, x.m);
+    reponse.append(b); focaliser(b);
     verifier.disabled = choisis.length !== item.mots.length;
   }
   function valider() {
@@ -1007,10 +1130,12 @@ function boutonEcouter(texte, item = null) {
 }
 // Réponse libre (traduction, dictée) : écrite au clavier arabe, elle est comparée lettre par lettre au modèle (sans les voyelles) ;
 // les lettres manquantes ou fausses sont soulignées. Écrite sur papier (champ vide) : on compare soi-même.
+// Saisie libre bornée (maxlength, revérification M7) : très au-delà du plus long modèle du contenu (93 caractères),
+// pour qu'un collage accidentel ne fige pas la comparaison lettre par lettre, sans jamais tronquer une réponse.
 const SIGNES_SAISIE = [['َ', 'fatha'], ['ُ', 'damma'], ['ِ', 'kasra'], ['ْ', 'soukoun'], ['ّ', 'chadda'], ['ً', 'tanwine -an'], ['ٌ', 'tanwine -un'], ['ٍ', 'tanwine -in']];
 function exLibre(item, fini, zone) {
   const voir = h('button', { class: 'principal large', onclick: montrer }, 'Voir le corrigé');
-  const champ = h('textarea', { id: 'libre', rows: 2, lang: 'ar', dir: 'rtl' });
+  const champ = h('textarea', { id: 'libre', rows: 2, maxlength: 1000, lang: 'ar', dir: 'rtl' });
   // Vocalisation évaluée : touches pour les signes, absents de beaucoup de claviers arabes de téléphone
   const signes = item.mode === 'vocalisation' ? h('div', { class: 'tuiles signes', role: 'group', 'aria-label': 'Signes à ajouter' }, SIGNES_SAISIE.map(([c, nom]) =>
     h('button', { type: 'button', class: 'ar', 'aria-label': nom, onclick: () => { const d = champ.selectionStart ?? champ.value.length; champ.value = champ.value.slice(0, d) + c + champ.value.slice(champ.selectionEnd ?? d); champ.focus(); champ.selectionStart = champ.selectionEnd = d + 1; } }, `ـ${c}`))) : null;
@@ -1027,8 +1152,9 @@ function exLibre(item, fini, zone) {
     voir.remove(); champ.readOnly = true; signes?.remove();
     zone.querySelector('.retour')?.remove();
     if (!champ.value.trim()) { // sur papier : même explication qu'au clavier, avant le choix (F4)
-      return zone.append(modeleBloc(item.modele), ...pourquoi(), h('p', {}, 'Comparez avec votre réponse :'), autoeval,
-        h('div', { class: 'actions' }, h('button', { onclick: () => fini(false, 'auto') }, 'À revoir'), h('button', { class: 'principal', onclick: () => fini(true, 'auto') }, 'Juste')));
+      const choix = h('div', { class: 'actions' }, h('button', { onclick: () => fini(false, 'auto') }, 'À revoir'), h('button', { class: 'principal', onclick: () => fini(true, 'auto') }, 'Juste'));
+      zone.append(modeleBloc(item.modele), ...pourquoi(), h('p', {}, 'Comparez avec votre réponse :'), autoeval, choix);
+      return focaliser(premierBouton(choix)); // E-07 : « Voir le corrigé » retiré, le choix prend le focus
     }
     // Retour en trois temps : ce qui est juste, la différence localisée, puis le modèle (cahier, page 8).
     const v = L.jugerLibre(item, champ.value), r = v.r;
@@ -1051,8 +1177,9 @@ function exLibre(item, fini, zone) {
         champ.readOnly = false; champ.focus();
         zone.append(h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: (e) => { e.currentTarget.parentNode.remove(); montrer(); } }, 'Vérifier mon second essai')));
       } }, 'Réessayer');
-      return zone.append(boite, h('p', { class: 'doux petit actions-essai' }, 'Essayez de corriger avant d’ouvrir le modèle. Le premier essai reste celui qui compte.'),
+      zone.append(boite, h('p', { class: 'doux petit actions-essai' }, 'Essayez de corriger avant d’ouvrir le modèle. Le premier essai reste celui qui compte.'),
         h('div', { class: 'actions actions-essai' }, h('button', { onclick: () => { zone.querySelectorAll('.actions-essai').forEach((x) => x.remove()); fin(v, souligne, false); } }, 'Voir le modèle'), reessayer));
+      return focaliser(reessayer);
     }
     zone.append(boite);
     fin(v, souligne, second);
@@ -1062,11 +1189,12 @@ function exLibre(item, fini, zone) {
     const p = premier, garde = apresEssai && p.verdict !== 'juste';
     zone.append(...[modeleBloc(v.modele, v.verdict === 'a-comparer' ? 'Un modèle possible' : 'Corrigé modèle', v.verdict === 'a-comparer' ? null : souligne),
       ...pourquoi(), garde && v.verdict === 'juste' ? h('p', { class: 'doux petit' }, 'Juste au second essai. Le premier essai reste celui qui compte pour le bilan ; ce point reviendra.') : null].filter(Boolean)); // F5 : rien de vide n'est affiché
-    if (garde) return zone.append(h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => fini(false, 'seul') }, 'Continuer')));
-    zone.append(...[v.verdict === 'a-comparer' || v.verdict === 'faux' ? autoeval : null,
-      v.verdict === 'juste' ? h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => fini(true, 'seul') }, 'Continuer'))
+    const actions = garde ? h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => fini(false, 'seul') }, 'Continuer'))
+      : v.verdict === 'juste' ? h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => fini(true, 'seul') }, 'Continuer'))
         : v.verdict === 'a-comparer' ? h('div', { class: 'actions' }, h('button', { onclick: () => fini(false, 'auto') }, 'À revoir'), h('button', { class: 'principal', onclick: () => fini(true, 'auto') }, 'Ma réponse convient'))
-        : h('div', { class: 'actions' }, h('button', { onclick: () => fini(true, 'auto') }, 'Ma réponse est juste aussi'), h('button', { class: 'principal', onclick: () => fini(false, 'seul') }, 'Continuer'))].filter(Boolean));
+        : h('div', { class: 'actions' }, h('button', { onclick: () => fini(true, 'auto') }, 'Ma réponse est juste aussi'), h('button', { class: 'principal', onclick: () => fini(false, 'seul') }, 'Continuer'));
+    zone.append(...[!garde && (v.verdict === 'a-comparer' || v.verdict === 'faux') ? autoeval : null, actions].filter(Boolean));
+    focaliser(premierBouton(actions)); // E-07 : retour lu (role=status), bouton suivant focalisé
   }
 }
 // Écrire un mot avec les lettres à toucher : dictée de mot (audio), nationalité, conjugaison, transformation.
@@ -1093,6 +1221,7 @@ function exErreur(item, fini, zone) {
     if (i !== item.faux) { mots[i].classList.add('faux'); return suite.append(...retour(false, item.corrige, fini)); }
     suite.append(h('p', { class: 'doux petit' }, 'Bien vu. Choisissez maintenant la correction :'));
     exChoix({ ...item, forme: 'qcm' }, fini, suite);
+    focaliser(premierBouton(suite.querySelector('.choix'))); // les mots sont désactivés, la correction prend le focus
   }
 }
 // Ranger en colonnes : toucher un élément, puis sa colonne.
@@ -1114,13 +1243,14 @@ function exTri(item, fini, zone) {
     if (choisi.c !== k) { erreurs++; b.classList.add('faux'); setTimeout(() => b.classList.remove('faux'), 600); return; }
     b.remove(); liste.append(h('span', { class: estArabe(choisi.t) ? 'ar tri-pose' : 'tri-pose', lang: estArabe(choisi.t) ? 'ar' : null }, choisi.t)); choisi = null;
     if (--restant === 0) zone.append(...retour(erreurs === 0, item.corrige + (erreurs ? ` (${erreurs} erreur${erreurs > 1 ? 's' : ''} en chemin)` : ''), fini));
+    else focaliser(els.find((y) => y.isConnected)); // l'élément posé quitte la page, le suivant prend le focus
   }
 }
 // Forme historique « oral » (MAD-010, sans prise de parole) : on écoute le modèle (puis on le cache) ou la question,
 // on écrit sa réponse au clavier ou sur papier, puis on compare au modèle expliqué ; l'élève se juge (aucune prononciation évaluée).
 function exOral(item, fini, zone) {
   const texteSon = item.question || item.modele;
-  const champ = h('textarea', { id: 'libre', rows: 2, lang: 'ar', dir: 'rtl' });
+  const champ = h('textarea', { id: 'libre', rows: 2, maxlength: 1000, lang: 'ar', dir: 'rtl' });
   const ecrire = h('div', { hidden: !item.question }, h('label', { for: 'libre' }, 'Votre réponse au clavier arabe (ou sur papier)'), champ,
     h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: (e) => { e.currentTarget.parentNode.remove(); champ.readOnly = true; juger(); } }, 'Voir la réponse modèle')));
   const pistes = (t) => h('span', { class: 'boutons-piste' }, boutonSon(t), boutonLent(t));
@@ -1137,14 +1267,15 @@ function exOral(item, fini, zone) {
     ecrire].filter(Boolean));
   if (item.question && sonDispo(item.question)) lecteur.plusTard(() => parler(item.question), 300);
   function juger() {
+    const choix = h('div', { class: 'actions' }, h('button', { onclick: () => fini(false) }, 'À revoir'), h('button', { class: 'principal', onclick: () => fini(true) }, 'Réussi'));
     zone.append(...[modeleBloc(item.modele, 'Réponse modèle'), item.corrige ? h('p', { class: 'explication' }, ...mixte(item.corrige)) : null,
-      h('p', {}, 'Comparez votre réponse écrite avec le modèle, puis jugez :'),
-      h('div', { class: 'actions' }, h('button', { onclick: () => fini(false) }, 'À revoir'), h('button', { class: 'principal', onclick: () => fini(true) }, 'Réussi'))].filter(Boolean));
+      h('p', {}, 'Comparez votre réponse écrite avec le modèle, puis jugez :'), choix].filter(Boolean));
+    focaliser(premierBouton(choix));
   }
 }
 // Rédaction guidée : débuts de phrases, contrôles simples (mots attendus, nombre de phrases), grille à cocher, modèle.
 function exRedaction(item, fini, zone) {
-  const champ = h('textarea', { id: 'redaction', rows: 5, lang: 'ar', dir: 'rtl' });
+  const champ = h('textarea', { id: 'redaction', rows: 5, maxlength: 3000, lang: 'ar', dir: 'rtl' });
   const verifier = h('button', { class: 'principal large', onclick: () => { verifier.remove(); champ.readOnly = true; bilanTexte(); } }, 'Vérifier mon texte');
   zone.append(...[h('p', { class: 'fr' }, ...mixte(item.fr)),
     item.debuts ? h('div', { class: 'bloc' }, h('div', { class: 'surtitre' }, 'Pour commencer vos phrases'), h('ul', { class: 'liste-sobre debuts' }, item.debuts.map((d) => h('li', {}, ar(d))))) : null,
@@ -1153,14 +1284,15 @@ function exRedaction(item, fini, zone) {
     const texte = champ.value.trim(), voulu = item.phrases || 1;
     const nb = texte ? texte.split(/[.؟!?\n]+/).filter((x) => /[\u0621-\u064A]/.test(x)).length : 0;
     const ligne = (ok, ...t) => h('li', { class: ok ? 'ok' : 'non' }, icone(ok ? 'coche' : 'attention'), ' ', ...t);
+    const choix = h('div', { class: 'actions' }, h('button', { onclick: () => fini(false) }, 'À reprendre'), h('button', { class: 'principal', onclick: () => fini(true) }, 'Réussi'));
     zone.append(...[texte ? h('div', { class: 'bloc' }, h('div', { class: 'surtitre' }, 'Contrôles automatiques'), h('ul', { class: 'liste-sobre controles' },
         ligne(nb >= voulu, `${pluriel(nb, 'phrase')} (${voulu} demandée${voulu > 1 ? 's' : ''})`),
         item.attendus.map((a) => ligne(L.squelette(texte).includes(L.squelette(a)), ar(a, 'petit'), L.squelette(texte).includes(L.squelette(a)) ? ' : présent' : ' : absent'))))
         : h('p', { class: 'doux petit' }, 'Texte écrit sur papier : comparez-le directement avec le modèle.'),
       item.grille ? h('div', { class: 'bloc grille' }, h('div', { class: 'surtitre' }, 'Relisez-vous : cochez ce qui est fait'),
         item.grille.map((g, i) => h('div', { class: 'reglage' }, h('label', { for: `grille${i}` }, ...mixte(g)), h('input', { type: 'checkbox', id: `grille${i}` })))) : null,
-      modeleBloc(item.modele, 'Un modèle possible'),
-      h('div', { class: 'actions' }, h('button', { onclick: () => fini(false) }, 'À reprendre'), h('button', { class: 'principal', onclick: () => fini(true) }, 'Réussi'))].filter(Boolean));
+      modeleBloc(item.modele, 'Un modèle possible'), choix].filter(Boolean));
+    focaliser(zone.querySelector('.grille input') || premierBouton(choix)); // relire-cocher avant de juger
   }
 }
 // Lecture d'une traite, chronométrée : un texte déjà lu ; le nombre de mots par minute progresse avec l'habitude.
@@ -1171,11 +1303,13 @@ function exRapide(item, fini, zone) {
   const fin = h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => {
     const sec = Math.max(1, Math.round((performance.now() - debut) / 1000)), parMin = Math.round((nbMots * 60) / sec);
     fin.remove(); texte.hidden = true;
+    const continuer = h('button', { class: 'principal large', onclick: () => fini(true) }, 'Continuer');
     zone.append(h('div', { class: 'bloc centre' }, h('strong', {}, `${sec} s`), h('p', {}, `${nbMots} mots : environ ${parMin} mots par minute.`),
       h('p', { class: 'doux petit' }, 'Relisez ce texte un autre jour : le temps baisse avec l’habitude.')),
-    h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => fini(true) }, 'Continuer')));
+    h('div', { class: 'actions' }, continuer));
+    focaliser(continuer);
   } }, 'J’ai fini'));
-  const go = h('button', { class: 'principal large', onclick: () => { go.parentNode.remove(); texte.hidden = false; debut = performance.now(); zone.append(fin); } }, 'Commencer');
+  const go = h('button', { class: 'principal large', onclick: () => { go.parentNode.remove(); texte.hidden = false; debut = performance.now(); zone.append(fin); focaliser(premierBouton(fin)); } }, 'Commencer');
   zone.append(h('p', { class: 'doux petit' }, `${item.fr ? item.fr + ' · ' : ''}${nbMots} mots. Lisez sans vous arrêter sur chaque mot, puis touchez « J’ai fini ».`), texte, h('div', { class: 'actions' }, go));
 }
 const RENDUS = { qcm: exChoix, completer: exChoix, ecoute: exChoix, vf: exVraiFaux, relier: exRelier, ordre: exOrdre, libre: exLibre,
@@ -1230,8 +1364,8 @@ function noterAide(quoi) {
 }
 // Indice et rappel de règle d'une question « À vous de jouer » : fermés d'office ; les ouvrir rend la réussite « accompagnée ».
 function aidesQuestion(item) {
-  const bouton = (titre, texte, quoi) => { const t = h('p', { class: 'aide-question', hidden: true }, ...mixte(texte));
-    return [h('button', { type: 'button', class: 'petit', 'data-aide': quoi, onclick: (e) => { t.hidden = false; e.currentTarget.disabled = true; noterAide(quoi); } }, titre), t]; };
+  const bouton = (titre, texte, quoi) => { const t = h('p', { class: 'aide-question', hidden: true, tabindex: -1 }, ...mixte(texte));
+    return [h('button', { type: 'button', class: 'petit', 'data-aide': quoi, onclick: (e) => { t.hidden = false; e.currentTarget.disabled = true; noterAide(quoi); focaliser(t); } }, titre), t]; };
   return item._indice || item._rappel ? h('div', { class: 'aides-question' },
     ...(item._indice ? bouton('Un indice', item._indice, 'indice') : []), ...(item._rappel ? bouton('Rappel de la règle', item._rappel, 'rappel') : []),
     h('p', { class: 'doux petit' }, 'Une aide ouverte compte la réponse comme « réussie avec aide ».')) : null;
@@ -1317,13 +1451,14 @@ const SORTES_EXEMPLE = { direct: 'Exemple direct', variation: 'Variation', contr
 // Fenêtre de confirmation propre à l'application (même aspect sur Android et iPhone).
 function dialogue(texte, oui, non = 'Annuler') {
   return new Promise((fin) => {
+    const annuler = h('button', { type: 'button', onclick: () => { d.close(); fin(false); } }, non);
     const d = h('dialog', { class: 'dialogue', 'aria-label': texte },
       h('p', {}, texte),
-      h('div', { class: 'actions' }, h('button', { type: 'button', onclick: () => { d.close(); fin(false); } }, non),
+      h('div', { class: 'actions' }, annuler,
         h('button', { type: 'button', class: 'principal', onclick: () => { d.close(); fin(true); } }, oui)));
     d.addEventListener('close', () => { d.remove(); fin(false); });
     document.body.append(d);
-    if (d.showModal) d.showModal(); else { d.remove(); fin(true); }
+    if (d.showModal) { d.showModal(); annuler.focus(); } else { d.remove(); fin(true); } // focus initial : l'action sûre (E-07)
   });
 }
 const QUITTER = 'Quitter la séance ? Vous la reprendrez au début de l’étape en cours.';
@@ -1373,7 +1508,7 @@ async function composerRevision(s) {
   const src = s.source;
   const lecon = (x) => Number(/-L(\d+)/.exec(x.fiche || '')?.[1] || 0);
   const choisies = index.seances.filter((x) => x.type !== 'revision' && src.modules.includes(x.module) && (!src.types || src.types.includes(x.type)));
-  const sources = (await Promise.all(choisies.map((x) => fetch(`content/fr/seances/${x.id}.json`).then((r) => r.json()))))
+  const sources = (await Promise.all(choisies.map((x) => chargerJson(`content/fr/seances/${x.id}.json`))))
     .filter((x) => !src.lecons || (lecon(x) >= src.lecons[0] && lecon(x) <= src.lecons[1]));
   const marque = (x, it, forme, consigne) => ({ forme, consigne, ...it, _type: x.type, _seance: x.id, _central: x.competence || null, _comps: x.competences, _conseils: x.conseils, _titre: x.titre_fr, _n: x.n, ancien: undefined });
   const exos = sources.flatMap((x) => x.exercices.flatMap((e) => e.items.map((it) => marque(x, it, e.forme, e.consigne))));
@@ -1399,8 +1534,11 @@ async function composerRevision(s) {
 let chargementSeance = 0;
 async function lancerSeance(id) {
   const jeton = ++chargementSeance;
-  let s = await (await fetch(`content/fr/seances/${id}.json`)).json();
-  if (s.type === 'revision') s = await composerRevision(s);
+  let s;
+  try {
+    s = await chargerJson(`content/fr/seances/${id}.json`);
+    if (s.type === 'revision') s = await composerRevision(s);
+  } catch { if (jeton === chargementSeance && location.hash === `#/seance/${id}`) ecranErreurChargement(() => lancerSeance(id), '#/parcours'); return; }
   if (jeton !== chargementSeance || location.hash !== `#/seance/${id}`) return; // autre chargement plus récent, ou autre page
   protegerSeance();
   seanceOuverte = { id: s.id, n: s.n, titre_fr: s.titre_fr, competence: s.competence || null, competences: s.competences, conseils: s.conseils };
@@ -1623,7 +1761,9 @@ async function lancerSeance(id) {
   const approfondir = async () => {
     noter('approfondir');
     const avant = index.seances.filter((x) => x.module === s.module && x.type !== 'revision' && x.n < s.n).slice(-2);
-    const sources = await Promise.all(avant.map((x) => fetch(`content/fr/seances/${x.id}.json`).then((r) => r.json())));
+    let sources;
+    try { sources = await Promise.all(avant.map((x) => chargerJson(`content/fr/seances/${x.id}.json`))); }
+    catch { return ecranErreurChargement(() => lancerSeance(s.id), '#/parcours'); }
     const items = melanger(sources.flatMap((x) => x.exercices.flatMap((e) => e.items.filter((it) => !AUTO_EVALUES.includes(e.forme) && !it.audio)
       .map((it) => ({ forme: e.forme, consigne: e.consigne, ...it, _type: x.type, _seance: x.id, _central: x.competence || null, _comps: x.competences, _conseils: x.conseils, ancien: true }))))).slice(0, 6);
     if (!items.length) return retenir();
@@ -1640,12 +1780,12 @@ async function lancerSeance(id) {
         h('h1', {}, 'Exercices terminés'), h('p', {}, 'Reste le quiz. Il valide la séance à partir de 80 % de bonnes réponses.')),
       h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: verifier }, 'Commencer le quiz')));
     }
-    const essentiel = h('div', { hidden: true },
+    const essentiel = h('div', { hidden: true, tabindex: -1, 'aria-label': "L'essentiel" },
       h('div', { class: 'bloc encadre-retenir' }, h('div', { class: 'surtitre' }, "L'essentiel"), h('ol', {}, s.retenir.map((x) => h('li', {}, ...mixte(x))))),
       s.regles?.length ? h('p', { class: 'doux petit' }, `À la fin de la séance, ${s.regles.length > 1 ? `ces règles deviendront ${s.regles.length} cartes` : 'cette règle deviendra une carte'} de révision.`) : null,
       h('p', { class: 'centre' }, 'Reste le quiz. Il valide la séance à partir de 80 % de bonnes réponses.'),
       h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: verifier }, 'Commencer le quiz')));
-    const voir = h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => { voir.remove(); essentiel.hidden = false; } }, "Voir l'essentiel"));
+    const voir = h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => { voir.remove(); essentiel.hidden = false; focaliser(essentiel); } }, "Voir l'essentiel"));
     const schema = s.album?.schema ? blocSchema(s.album.schema, () => { voir.hidden = false; }) : null; // reconstruire les liens de mémoire avant la synthèse complète
     if (schema) voir.hidden = true;
     afficher(etapeHaut('Retenir'), h('div', { class: 'carte-pause' }, h('div', { class: 'pause-icone' }, icone('ampoule')),
@@ -2117,7 +2257,7 @@ function etatMot(a) {
   return etat.enAttente.includes(a) ? 'en attente' : 'pas en carte';
 }
 function ecranLexique() {
-  const champ = h('input', { type: 'search', placeholder: 'Chercher un mot (français, arabe ou translittération)', 'aria-label': 'Chercher un mot' });
+  const champ = h('input', { type: 'search', maxlength: 100, placeholder: 'Chercher un mot (français, arabe ou translittération)', 'aria-label': 'Chercher un mot' });
   const liste = h('div', { class: 'bloc' });
   const remplir = () => {
     const q = champ.value.trim().toLowerCase();
@@ -2204,6 +2344,7 @@ function ecranLettre(lettres, k) {
   afficher(
     h('a', { href: '#/alphabet', class: 'lien-retour' }, icone('retour'), 'Toutes les lettres'),
     h('div', { class: 'surtitre' }, `Lettre ${k + 1} sur ${lettres.length}`),
+    h('h1', {}, f.nom, ' ', ar(l, 'titre-ar')), // seul écran sans h1 (E-05) : titre de l'écran, repris dans document.title
     l === 'ء'
       ? h('div', { class: 'bloc fiche-lettre' }, h('div', { class: 'ligne' }, ar(l, 'grand geant'), h('div', {}, h('strong', {}, f.nom), h('div', { class: 'doux petit' }, ...mixte(f.son)))),
         h('div', { class: 'formes', dir: 'rtl' }, [['ء', 'seule'], ['أ', 'sur alif'], ['إ', 'sous alif'], ['ؤ', 'sur wāw'], ['ئ', 'sur yā’']].map(([x, t]) => h('div', {}, ar(x), h('div', { class: 'doux petit', dir: 'ltr' }, t)))),
@@ -2233,7 +2374,10 @@ const NOMS_TYPES = { ecriture: 'Écriture et orthographe', grammaire: 'Grammaire
 // Reprise ciblée d'une compétence : d'autres questions de la même compétence que celles ratées (pas le même corrigé),
 // trois au plus ; une réussite fait baisser le compteur d'erreurs de la compétence.
 async function reprendreCompetence(comp) {
-  const c = etat.competences[comp], s = await (await fetch(`content/fr/seances/${c.seance}.json`)).json();
+  const c = etat.competences[comp];
+  let s;
+  try { s = await chargerJson(`content/fr/seances/${c.seance}.json`); }
+  catch { return ecranErreurChargement(() => reprendreCompetence(comp), '#/erreurs'); }
   const tous = [...s.quiz.map((q) => ({ ...q })), ...s.exercices.flatMap((e) => e.items.map((it) => ({ forme: e.forme, consigne: e.consigne, ...it }))),
     ...s.contenu.filter((b) => b.t === 'verif').map((b) => ({ ...b }))].filter((it) => !AUTO_EVALUES.includes(it.forme) && compDe(it, s.id) === comp);
   const autres = tous.filter((it) => !c.items.includes(it.id));
@@ -2256,7 +2400,9 @@ async function reprendreCompetence(comp) {
 async function reprendreEcoutes(liste) {
   const items = [];
   for (const sid of new Set(liste.map(([, e]) => e.seance))) {
-    const s = await (await fetch(`content/fr/seances/${sid}.json`)).json();
+    let s;
+    try { s = await chargerJson(`content/fr/seances/${sid}.json`); }
+    catch { return ecranErreurChargement(() => reprendreEcoutes(liste), '#/erreurs'); }
     const tous = [...s.quiz, ...s.exercices.flatMap((e) => e.items.map((it) => ({ forme: e.forme, consigne: e.consigne, ...it })))];
     for (const [id] of liste.filter(([, e]) => e.seance === sid)) {
       const it = tous.find((x) => x.id === id);
@@ -2423,7 +2569,9 @@ function certificat(m) {
 // Épreuve indépendante (EPR-A) : questions jamais vues dans les séances, sans aide ni son, première réponse retenue.
 // Le résultat est enregistré à part (etat.epreuves) avec la décision unique ; il ne touche ni aux séances ni aux cartes.
 async function lancerEpreuve(id) {
-  const ep = await (await fetch(`content/fr/epreuves/${id}.json`)).json();
+  let ep;
+  try { ep = await chargerJson(`content/fr/epreuves/${id}.json`); }
+  catch { if (location.hash === `#/epreuve/${id}`) ecranErreurChargement(() => lancerEpreuve(id), '#/parcours'); return; }
   if (location.hash !== `#/epreuve/${id}`) return;
   protegerSeance();
   seanceOuverte = { id, n: null, titre_fr: ep.titre_fr, competence: ep.competence, competences: ep.competences };
@@ -2659,7 +2807,7 @@ function ecranReglages() {
     h('p', { class: 'aide' }, `Une seule voix, enregistrée dans l’application (${lecteur.nombre()} sons, lus sans internet) : le téléphone ne fabrique aucun son. Ces sons sont provisoires tant qu’un arabophone ne les a pas écoutés.`),
     liste('vitesseVoix', 'Vitesse', [[0.6, 'Lente'], [0.8, 'Normale'], [1, 'Rapide']]),
     caseACocher('lectureAuto', 'Lecture automatique des cartes', 'Comme Anki : le mot est lu dès qu’il apparaît sur une carte, puis quand la réponse s’affiche. Sur iPhone, la première carte peut rester muette : touchez-la.'),
-    h('p', { class: 'aide' }, 'Partout dans l’application, touchez le haut-parleur, ou un mot ou une phrase en arabe, pour l’entendre.'),
+    h('p', { class: 'aide' }, 'Partout dans l’application, touchez le haut-parleur, ou un mot en arabe, pour l’entendre. Les phrases, elles, ne sont pas lues.'),
     boutonDiagnostic(),
     h('h2', {}, 'Rythme'),
     liste('minParJour', 'Minutes par jour', [[15, '15 min'], [30, '30 min'], [45, '45 min'], [60, '60 min']]),
@@ -2700,8 +2848,8 @@ function ecranReglages() {
     h('div', { class: 'actions' }, h('button', { class: 'principal', onclick: exporter }, icone('telecharger'), 'Exporter ma progression'), h('button', { onclick: () => fichier.click() }, icone('envoyer'), 'Importer')), fichier,
     etat.dernierExport ? h('p', { class: 'aide' }, `Dernier export demandé le ${fmtDate(etat.dernierExport)}. Pour être sûr du fichier enregistré, vérifiez-le ci-dessous.`) : null,
     h('div', { class: 'actions' }, h('button', { onclick: () => controle.click() }, 'Vérifier un fichier de sauvegarde')), controle, msgControle,
-    localStorage.getItem(CLE_AVANT_IMPORT) ? h('div', { class: 'actions' }, h('button', { onclick: restaurerAvantImport }, `Revenir à la progression d'avant l'import (${fmtDate(JSON.parse(localStorage.getItem(CLE_AVANT_IMPORT)).date)})`)) : null,
-    localStorage.getItem(CLE_ILLISIBLE) ? h('div', { class: 'bloc' }, h('p', { class: 'petit' }, "Une ancienne sauvegarde illisible a été trouvée sur cet appareil. Elle a été mise de côté, sans être effacée."),
+    lireCopieAvantImport() ? h('div', { class: 'actions' }, h('button', { onclick: restaurerAvantImport }, `Revenir à la progression d'avant l'import (${fmtDate(lireCopieAvantImport().date)})`)) : null,
+    lireCopiesIllisibles().length ? h('div', { class: 'bloc' }, h('p', { class: 'petit' }, "Une ancienne sauvegarde illisible a été trouvée sur cet appareil. Elle a été mise de côté, sans être effacée."),
       h('div', { class: 'actions' }, h('button', { onclick: exporterIllisible }, icone('telecharger'), 'Télécharger cette copie'))) : null,
     h('h2', {}, 'À propos'),
     h('a', { class: 'lien-ligne', href: '#/credits' }, icone('livre'), h('span', {}, h('strong', {}, 'Sources et crédits')), icone('droite')),
@@ -2743,22 +2891,44 @@ async function importer(ev) {
   if (!sauver()) { etat = completer(JSON.parse(avant)); return alert("L'import n'a pas pu être enregistré. Votre progression n'a pas été modifiée."); }
   appliquerApparence(); alert('Progression importée.'); location.hash = '#/'; router();
 }
+// Copie d'avant-import relue sans planter, même si elle est abîmée (elle est alors ignorée).
+function lireCopieAvantImport() {
+  try {
+    const copie = JSON.parse(localStorage.getItem(CLE_AVANT_IMPORT) || 'null');
+    return copie && typeof copie.texte === 'string' ? copie : null;
+  } catch { return null; }
+}
 async function restaurerAvantImport() {
-  const copie = JSON.parse(localStorage.getItem(CLE_AVANT_IMPORT) || 'null');
-  if (!copie || !(await dialogue(`Revenir à la progression d'avant l'import du ${fmtDate(copie.date)} ? La progression actuelle sera remplacée.`, 'Revenir'))) return;
-  const avant = etat;
-  etat = completer(JSON.parse(copie.texte));
-  if (!sauver()) { etat = avant; return alert("Le retour n'a pas pu être enregistré. Rien n'a été modifié."); }
-  localStorage.removeItem(CLE_AVANT_IMPORT);
+  const copie = lireCopieAvantImport();
+  if (!copie) return alert("La copie d'avant l'import est illisible : rien n'a été modifié.");
+  let d;
+  try { d = JSON.parse(copie.texte); } catch { return alert("La copie d'avant l'import est illisible : rien n'a été modifié."); }
+  const v = L.validerSauvegarde(d);
+  if (!v.ok) return alert(`La copie d'avant l'import ne peut pas être restaurée (${v.erreurs.slice(0, 2).join(' ; ')}) : rien n'a été modifié.`);
+  if (!(await dialogue(`Revenir à la progression d'avant l'import du ${fmtDate(copie.date)} ? La progression actuelle sera gardée de côté : vous pourrez revenir en arrière de la même façon.`, 'Revenir'))) return;
+  // Échange réversible : la progression actuelle devient la nouvelle copie d'avant-import.
+  const avant = etat, texteAvant = JSON.stringify(etat);
+  try { localStorage.setItem(CLE_AVANT_IMPORT, JSON.stringify({ date: L.aujourdhui(), texte: texteAvant })); }
+  catch { return alert("Retour annulé : la mémoire de l'appareil est pleine, la progression actuelle n'a pas pu être mise de côté. Rien n'a été modifié."); }
+  etat = completer(d);
+  if (!sauver()) { etat = avant; try { localStorage.setItem(CLE_AVANT_IMPORT, JSON.stringify(copie)); } catch { /* copie d'origine déjà remplacée par l'actuelle, elle-même intacte */ } return alert("Le retour n'a pas pu être enregistré. Rien n'a été modifié."); }
   appliquerApparence(); location.hash = '#/'; router();
 }
-// Sauvegarde illisible trouvée au démarrage : on la rend au propriétaire sous forme de fichier, telle quelle.
+// Sauvegardes illisibles trouvées au démarrage : on les rend au propriétaire sous forme de fichier, telles quelles.
 function exporterIllisible() {
-  const copie = JSON.parse(localStorage.getItem(CLE_ILLISIBLE) || 'null');
-  if (copie) telecharger(new Blob([copie.texte], { type: 'application/json' }), `madina-sauvegarde-illisible-${copie.date}.json`);
+  const copies = lireCopiesIllisibles();
+  if (!copies.length) return;
+  const derniere = copies.at(-1);
+  const contenu = copies.length === 1 ? derniere.texte : JSON.stringify({ copies }, null, 1);
+  telecharger(new Blob([contenu], { type: 'application/json' }), `madina-sauvegarde-illisible-${derniere.date || L.aujourdhui()}.json`);
 }
 function reinitialiser() {
-  if (!confirm('Effacer toute votre progression sur cet appareil ? Cette action est définitive (sauf si vous avez exporté une sauvegarde).')) return;
+  if (!confirm('Effacer toute votre progression sur cet appareil, y compris les copies de secours ? Cette action est définitive (sauf si vous avez exporté une sauvegarde).')) return;
+  // « Tout effacer » efface tout : progression, copie d'avant-import, copies illisibles, cache de rappel.
+  localStorage.removeItem(CLE_AVANT_IMPORT);
+  localStorage.removeItem(CLE_ILLISIBLE);
+  texteAProteger = null; rappelMemo = '';
+  if ('caches' in window) caches.delete('madina-rappel').catch(() => {});
   etat = completer(etatVide()); sauver(); appliquerApparence(); location.hash = '#/'; router();
 }
 
@@ -2777,7 +2947,7 @@ function ecranCredits() {
     h('h2', {}, 'Signes utilisés'),
     h('p', {}, h('span', { class: 'de-moi' }, '✎'), " signale des voyelles, un sens ou une réponse qui ne sont pas imprimés dans le livre et ont été ajoutés par nous."),
     h('h2', {}, 'Polices, icônes, sons'),
-    h('p', { class: 'doux petit' }, 'Polices : Noto Naskh Arabic, Manrope et Inter (licence SIL OFL 1.1). Icônes : Tabler Icons (licence MIT) ; animaux, pierre, chaise, drapeaux et châteaux : dessins originaux. Voix : sons intégrés, synthèse préparée à l’avance avec le modèle VoxCPM2 (licence Apache 2.0), une seule lectrice ; aucune phrase n’est lue, seulement les lettres et les mots ; provisoires tant qu’un arabophone ne les a pas validés.'));
+    h('p', { class: 'doux petit' }, 'Polices : Amiri, Source Serif 4, Noto Naskh Arabic, Manrope et Inter (licence SIL OFL 1.1). Icônes : Tabler Icons (licence MIT) ; animaux, pierre, chaise, drapeaux et châteaux : dessins originaux. Voix : sons intégrés, synthèse préparée à l’avance avec le modèle VoxCPM2 (licence Apache 2.0), une seule lectrice ; aucune phrase n’est lue, seulement les lettres et les mots ; provisoires tant qu’un arabophone ne les a pas validés.'));
 }
 
 // ---------- Navigation ----------
@@ -2797,7 +2967,7 @@ function router() {
   document.querySelector('.menu')?.style.setProperty('--i', Math.max(0, liens.findIndex((a) => a.dataset.route === onglet)));
   document.body.classList.toggle('en-seance', page === 'seance' || page === 'epreuve' || !etat.profil);
   gardeSeance = false; seanceFinie = false; enQuiz = false; palier = 0; ecriture = false; // la séance qui s'ouvre posera sa propre garde ; un quiz quitté ne masque plus la translittération ailleurs
-  if (page !== 'seance') { delete document.body.dataset.theme; appliquerMiseAJour(); }
+  if (page !== 'seance') { delete document.body.dataset.theme; appliquerMiseAJour(); } // appliquerMiseAJour garde aussi épreuve et cartes
   if (!etat.profil) return ecranBienvenue();
   if (page === 'seance' && index.seances.some((s) => s.id === param)) return lancerSeance(param);
   if (page === 'epreuve' && (index.epreuves || []).some((x) => x.id === param)) return lancerEpreuve(param);
@@ -2809,13 +2979,23 @@ async function demarrer() {
   document.querySelectorAll('.menu a[data-icone]').forEach((a) => a.prepend(icone(a.dataset.icone)));
   etat = charger();
   appliquerApparence();
+  if (versionFuture) {
+    // Sauvegarde d'une version plus récente : rien n'est écrasé ni reparti à zéro ; on explique et on
+    // laisse télécharger la copie. La mise à jour de l'application reste cherchée (service worker ci-dessous).
+    afficher(h('h1', {}, 'Progression plus récente que cette version'),
+      h('p', {}, `Votre progression a été enregistrée par une version plus récente de MADINA (version ${versionFuture}). Cette version-ci ne peut pas la lire, et elle n'y touchera pas : rien n'est effacé.`),
+      h('p', {}, "Mettez l'application à jour, puis rouvrez-la : votre progression sera retrouvée. En attendant, vous pouvez télécharger une copie de sauvegarde."),
+      h('div', { class: 'actions' }, h('button', { class: 'principal', onclick: exporterIllisible }, icone('telecharger'), 'Télécharger la copie de sauvegarde')));
+    enregistrerSW();
+    return;
+  }
   sombreSysteme?.addEventListener?.('change', appliquerApparence);
   navigator.storage?.persist?.(); // demande au navigateur de ne pas effacer la progression (utile sur iPhone)
   // Clavier ouvert (la zone visible rétrécit) : on cache la barre du bas, qui sinon remonte au-dessus du clavier sur Android.
   window.visualViewport?.addEventListener('resize', () => document.body.classList.toggle('clavier', visualViewport.height < window.innerHeight * 0.75));
   try {
     let d, a, g;
-    [index, d, a, g] = await Promise.all(['index', 'mots', 'alphabet', 'grammaire'].map((n) => fetch(`content/fr/${n}.json`).then((r) => r.json())));
+    [index, d, a, g] = await Promise.all(['index', 'mots', 'alphabet', 'grammaire'].map((n) => chargerJson(`content/fr/${n}.json`)));
     grammaire = g.tableaux;
     horsLivre = d.hors_livre || [];
     alphabet = new Map(a.lettres.map((x) => [x.lettre, x]));
@@ -2826,7 +3006,9 @@ async function demarrer() {
     phrases = d.phrases || [];
     await chargerSons(); // échec : sonsEnPanne, contrôles « indisponible » avec réessai (MAD-011)
   } catch {
-    afficher(h('p', {}, 'Le contenu ne peut pas être chargé. Vérifiez votre connexion pour la toute première ouverture.'));
+    afficher(h('h1', {}, 'Le contenu ne peut pas être chargé'),
+      h('p', {}, 'Vérifiez votre connexion pour la toute première ouverture, puis réessayez. Votre progression n’est pas touchée.'),
+      h('div', { class: 'actions' }, h('button', { class: 'principal large', onclick: () => location.reload() }, 'Réessayer')));
     return;
   }
   window.addEventListener('online', () => { if (sonsEnPanne) chargerSons(); }); // sons non chargés (première ouverture hors ligne) : repris au retour du réseau
@@ -2844,17 +3026,45 @@ async function demarrer() {
   };
   setInterval(nouveauJour, 30000);
   document.addEventListener('visibilitychange', () => { if (!document.hidden) nouveauJour(); });
-  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
-    navigator.serviceWorker.register('sw.js').then((reg) => { inscription = reg; reg.addEventListener('updatefound', () => reg.installing?.addEventListener('statechange', appliquerMiseAJour)); appliquerMiseAJour(); }).catch(() => {});
-    // La nouvelle version a pris la main : on recharge, hors séance seulement (appliquerMiseAJour ne l'a demandée qu'à ce moment-là).
-    // Première installation (aucune version en service avant) : rien à recharger, la page est déjà la bonne.
-    let recharge = !navigator.serviceWorker.controller;
-    navigator.serviceWorker.addEventListener('controllerchange', () => { if (!recharge && navigator.serviceWorker.controller && !location.hash.startsWith('#/seance')) { recharge = true; location.reload(); } });
-  }
+  enregistrerSW();
+}
+function enregistrerSW() {
+  if (!('serviceWorker' in navigator) || !location.protocol.startsWith('http')) return;
+  const surveiller = (worker) => worker?.addEventListener('statechange', () => {
+    if (worker.state === 'redundant') signalerHorsLigneIncomplet(); // installation échouée (précache incomplet)
+    appliquerMiseAJour();
+  });
+  navigator.serviceWorker.register('sw.js').then((reg) => {
+    inscription = reg;
+    surveiller(reg.installing);
+    reg.addEventListener('updatefound', () => surveiller(reg.installing));
+    appliquerMiseAJour();
+  }).catch(() => signalerHorsLigneIncomplet());
+  // La nouvelle version a pris la main : on recharge, hors activité seulement.
+  // Seule la toute première prise de contrôle est ignorée (la page est déjà la bonne) ; une mise à jour
+  // appliquée plus tard dans la même session recharge bien, même si la session a commencé sans contrôleur.
+  let premierControle = !navigator.serviceWorker.controller, recharge = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (premierControle) { premierControle = false; return; }
+    if (!recharge && navigator.serviceWorker.controller && !enActivite()) { recharge = true; location.reload(); }
+  });
 }
 // Mise à jour hors ligne : une version téléchargée attend la sortie de la séance pour s'appliquer.
 let inscription = null;
+// Jamais de mise à jour ni de rechargement pendant une séance, une épreuve ou une révision de cartes.
+const enActivite = () => ['#/seance', '#/epreuve', '#/cartes'].some((p) => location.hash.startsWith(p));
 function appliquerMiseAJour() {
-  if (inscription?.waiting && navigator.serviceWorker.controller && !location.hash.startsWith('#/seance')) inscription.waiting.postMessage('appliquer');
+  if (inscription?.waiting && navigator.serviceWorker.controller && !enActivite()) inscription.waiting.postMessage('appliquer');
+}
+// Échec d'installation hors ligne (précache tout-ou-rien : un fichier manquant ou un quota dépassé) :
+// dit à l'utilisateur, avec réessai, au lieu d'un silence qui laisse croire au hors-ligne.
+let horsLigneSignale = false;
+function signalerHorsLigneIncomplet() {
+  if (horsLigneSignale || document.querySelector?.('[data-hors-ligne-incomplet]')) return;
+  horsLigneSignale = true;
+  const bandeau = h('div', { class: 'bandeau', 'data-hors-ligne-incomplet': '', role: 'status' },
+    'Le hors-ligne n’a pas pu être installé complètement (connexion coupée ou mémoire pleine). Reconnectez-vous, puis réessayez : sans cela, l’application aura besoin d’internet.',
+    h('div', { class: 'actions' }, h('button', { onclick: () => location.reload() }, 'Réessayer')));
+  document.body.append(bandeau);
 }
 demarrer();

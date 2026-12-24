@@ -17,5 +17,5 @@
 - `tests/e2e.js` : sondes MAD-010 (micro) et MAD-011 (voix de l'appareil, « son indisponible ») ; attend la fin du son sur une carte d'écoute.
 - MAD-013 : `MAD013` (fiche à 7 positions exactement, sans tanwīn ni chadda, aucune commande de son sur une phrase) ; `app/lettres.test.mjs` (pistes de l'appli = `pistes_lettre`, Python appelé par le test) ; T16 joue l'écoute au quiz sur A-013 (B-006 n'en a plus) ; T16 et V04 sur A-013 ; la dictée testée (F1*, MAD009son, B_reprise, B_avis…) est `A-015.e5.1` (un mot) au lieu de `B-006.e9.3` (phrase) ; B_modele, G2dialogue et DIALOGUE_changement vérifient que les phrases restent muettes (la coupure de lecture est couverte par `lecteur.test.mjs`).
 
-## État (14 décembre 2026, MAD-011)
-- Tout vert : unitaires 76/76, T01-T20 20/20, 53/53 cas nommés, `MAD011`, `MAJ` (deux versions), affichage 0 défaut, e2e ordinateur et iPhone SE simulé.
+## État (24 décembre 2026, revérification A)
+- Unitaires 83/83 (dont `app/reverification.test.mjs` : app.js exécuté sous harnais DOM Node) ; défauts V4/profils/sons 0 échec ; `build_contenu.py` : seuls les 2 sons ة/ى manquants ; `verifier` : 85 fautes (voir `audio.md`). Recette T01-T20, affichage et e2e non rejoués ce jour-là (Playwright absent) ; derniers résultats connus : 18 décembre, tout vert.

@@ -139,7 +139,7 @@
     {
       "t": "exemple",
       "ar": "حَقِيبَةٌ",
-      "fr": "ـٌ : on lit « un » à la fin : « un sac »."
+      "fr": "ـٌ : on lit « un » à la fin : « une valise » (le mot est féminin en arabe)."
     },
     {
       "t": "exemple",
@@ -836,7 +836,7 @@
         {
           "id": "A-004.x3",
           "sorte": "contraste",
-          "consigne": "Comparez خُبْزٌ « du pain » et حَقِيبَةٌ « un sac » : quelle est la première lettre de chacun ?",
+          "consigne": "Comparez خُبْزٌ « du pain » et حَقِيبَةٌ « une valise » : quelle est la première lettre de chacun ?",
           "ar": "خُبْزٌ",
           "fr": "du pain",
           "raisonnement": [
@@ -846,7 +846,7 @@
           ],
           "contraste": {
             "ar": "حَقِيبَةٌ",
-            "fr": "un sac"
+            "fr": "une valise, un sac (féminin en arabe)"
           }
         }
       ]
@@ -1005,7 +1005,7 @@
       "simple": "À la fin d'un nom, une voyelle écrite deux fois ajoute un n : -un, -in, -an.",
       "exemple": {
         "ar": "حَقِيبَةٌ",
-        "fr": "un sac",
+        "fr": "une valise, un sac (féminin en arabe)",
         "explication": "Damma doublée à la fin : -un, ḥaqībatun."
       },
       "compare": "بُ se lit bu ; avec la damma doublée, la fin d'un nom se lit -un. Même voyelle, plus un n.",
@@ -1117,7 +1117,7 @@
     },
     {
       "ar": "حَقِيبَةٌ",
-      "fr": "un sac"
+      "fr": "une valise, un sac (féminin en arabe)"
     },
     {
       "ar": "شُكْرًا",

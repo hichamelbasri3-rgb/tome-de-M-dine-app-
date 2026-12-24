@@ -305,6 +305,8 @@ def exclusion(t):
         return 'morceau de mot qui commence par un soukoun (le mot entier s\'écoute)'
     if re.search(r'[+=()0-9]', t):
         return 'schéma avec symboles (chaque mot a son propre son)'
+    if t in FORMES.values():
+        return None  # nom d'une seule lettre en deux mots (ة, ى) : un son est exigé, comme les autres noms de lettres
     if ' ' in cle(t):
         return 'phrase : plus d\'un mot, pas de son (décision du propriétaire du 17 décembre 2026)'
     return None

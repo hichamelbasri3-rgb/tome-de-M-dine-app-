@@ -2,7 +2,8 @@
    MADINA · Mon arabe de Médine : charte « pétrole, émeraude, or mat » (6 décembre 2026)
    D'après l'identité visuelle fournie par l'utilisateur : fond ivoire, vert pétrole pour les titres et
    les boutons principaux, émeraude pour l'action et la progression, or mat pour la distinction.
-   Manrope (titres), Inter (interface), Noto Naskh Arabic (arabe vocalisé) ; cartes de 12 à 16 px de rayon,
+   Source Serif 4 (titres, prototype DA), Inter (interface), Amiri (arabe >= 24 px),
+   Noto Naskh Arabic (arabe vocalisé petit), Manrope (canvas certificat) ; cartes de 12 à 16 px de rayon,
    contours fins, ombres légères. Les noms de variables restent ceux d'avant (--lapis = l'accent).
    ========================================================================== */
 
@@ -16,6 +17,16 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 @font-face { font-family: "Manrope"; src: url("fonts/manrope-latin-ext-wght-normal.woff2") format("woff2"); font-weight: 200 800; font-display: swap;
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+/* Prototype DA direction 1 (STOP Sa) : sous-ensembles woff2 locaux, SIL OFL 1.1
+   (fonts/OFL-Amiri.txt, fonts/OFL-SourceSerif4.txt), précachés par sw.js.
+   Amiri : bloc arabe complet U+0600-06FF ; Source Serif 4 : variable wght 400-800,
+   opsz figé à 20 (défaut de la police), latin + latin étendu + translittération. */
+@font-face { font-family: "Amiri"; src: url("fonts/amiri-regular.woff2") format("woff2"); font-weight: 400; font-display: swap;
+  unicode-range: U+0020-0040, U+005B-0060, U+007B-007E, U+0600-06FF, U+200C-200F; }
+@font-face { font-family: "Amiri"; src: url("fonts/amiri-bold.woff2") format("woff2"); font-weight: 700; font-display: swap;
+  unicode-range: U+0020-0040, U+005B-0060, U+007B-007E, U+0600-06FF, U+200C-200F; }
+@font-face { font-family: "Source Serif 4"; src: url("fonts/source-serif-4-latin-wght-normal.woff2") format("woff2"); font-weight: 400 800; font-display: swap;
+  unicode-range: U+0000-024F, U+0250-02FF, U+0300-036F, U+0370-03FF, U+1E00-1EFF, U+2000-206F, U+20AC, U+2122, U+2190-2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 
 /* Anneau du score animé (de 0 au résultat) */
 @property --pct { syntax: "<number>"; inherits: false; initial-value: 0; }
@@ -23,47 +34,51 @@
 /* ---------- Couleurs et mesures ---------- */
 :root {
   color-scheme: light;
-  --fond: #f8f7f2;          /* ivoire (fond principal) */
-  --surface: #ffffff;       /* cartes */
-  --creux: #eeede5;         /* zones en retrait */
-  --encre: #102d32;         /* vert pétrole : texte, titres, boutons principaux */
-  --encre-2: #3d5357;       /* texte secondaire */
-  --encre-3: #5a6b6e;       /* indications */
-  --trait: rgba(16, 45, 50, .12);
-  --trait-fort: rgba(16, 45, 50, .26);
-  --lapis: #246b61;         /* émeraude : l'accent (action, sélection, progression) */
-  --lapis-fonce: #1a5048;
-  --lapis-doux: #e1eeeb;
+  --fond: #f7f1e3;          /* ivoire (fond principal) */
+  --surface: #fffcf4;       /* cartes */
+  --creux: #efe7d6;         /* zones en retrait */
+  --encre: #123b3a;         /* vert pétrole : texte, titres, boutons principaux */
+  --encre-2: #43584f;       /* texte secondaire */
+  --encre-3: #5a6b5e;       /* indications */
+  --trait: rgba(18, 59, 58, .16);
+  --trait-fort: rgba(18, 59, 58, .34);
+  --lapis: #1e6655;         /* émeraude : l'accent (action, sélection, progression) */
+  --lapis-fonce: #174f43;
+  --lapis-doux: #e2eee6;
   --sur-lapis: #ffffff;
-  --or: #c5a36a;             /* or mat : distinction, certificats */
-  --or-doux: #f3ead9; --or-texte: #7a5c22;
-  --vert: #1f7a55;          /* fait, juste */
-  --vert-doux: #dcefe5;
+  --or: #b08d4c;             /* or mat : distinction, certificats */
+  --or-doux: #f3ead3; --or-texte: #7a5a1e;
+  --vert: #1e6b4a;          /* fait, juste */
+  --vert-doux: #e0efe3;
   --brique: #b3402e;        /* faux (jamais pour un jour manqué) */
   --brique-doux: #f6e1dc;
   --couleur-ar: var(--encre);
-  --sur-encre: #f8f7f2;
+  --sur-encre: #f7f1e3;
   /* Catégories de cours (points du calendrier, cartes mentales) */
-  --t-ecriture: #9a7b3f; --t-grammaire: #246b61; --t-lecture: #2f6f8f; --t-expression: #7b5578; --t-revision: #7a5c22;
-  --rayon: 16px;
-  --rayon-petit: 12px;
+  --t-ecriture: #7a5a1e; --t-grammaire: #1e6655; --t-lecture: #123b3a; --t-expression: #43584f; --t-revision: #7a5a1e;
+  --rayon: 6px;
+  --rayon-petit: 6px;
   --ar: 1;                  /* taille de l'arabe, réglable */
-  --serif: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; /* titres */
+  --serif: "Source Serif 4", Georgia, "Times New Roman", Times, serif; /* titres : serif latine (prototype, voir fin de fichier) */
+  --arabe: "Amiri", "Noto Naskh Arabic", serif; /* arabe >= 24 px seulement */
+  --arabe-petit: "Noto Naskh Arabic", serif; /* arabe < 24 px : voyelles plus robustes */
+  --arc: 80px 80px 6px 6px; /* forme signature : arc outrepassé */
+  --filet-double: 3px double var(--or);
   --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
   --doux-ease: cubic-bezier(.2, .8, .2, 1);
   --rebond: cubic-bezier(.34, 1.4, .64, 1);
 }
 :root[data-mode="sombre"] {
   color-scheme: dark;
-  --fond: #0b1f23; --surface: #102d32; --creux: #16383e;
-  --encre: #f8f7f2; --encre-2: #c3cfcd; --encre-3: #94a8a6;
-  --trait: rgba(248, 247, 242, .12); --trait-fort: rgba(248, 247, 242, .26);
-  --lapis: #5cc0ad; --lapis-fonce: #8ad6c7; --lapis-doux: #173f3a; --sur-lapis: #0b1f23;
-  --or: #d9bc86; --or-doux: #2c2a1e; --or-texte: #d9bc86;
-  --vert: #6fd1a4; --vert-doux: #14352b;
+  --fond: #0e2422; --surface: #16302e; --creux: #1c3a37;
+  --encre: #f7f1e3; --encre-2: #c9d2c6; --encre-3: #a8b8a9;
+  --trait: rgba(247, 241, 227, .16); --trait-fort: rgba(247, 241, 227, .34);
+  --lapis: #6fc2a8; --lapis-fonce: #9ad8c4; --lapis-doux: #1a3d34; --sur-lapis: #0e2422;
+  --or: #c9a86a; --or-doux: #2e2a1c; --or-texte: #d9bc86;
+  --vert: #7fd3a8; --vert-doux: #17382a;
   --brique: #ff917c; --brique-doux: #35191a;
-  --sur-encre: #0b1f23;
-  --t-ecriture: #d9bc86; --t-grammaire: #5cc0ad; --t-lecture: #7fb6d3; --t-expression: #c39bc0; --t-revision: #d9bc86;
+  --sur-encre: #0e2422;
+  --t-ecriture: #d9bc86; --t-grammaire: #6fc2a8; --t-lecture: #f7f1e3; --t-expression: #c9d2c6; --t-revision: #d9bc86;
 }
 
 /* ---------- Base ---------- */
@@ -796,3 +811,139 @@ details.traduction > summary, details.glossaire > summary { cursor: pointer; col
 .contraste-sons .formes { margin: .5rem 0; }
 .ecoutes-attente { border-left: 4px solid var(--creux); }
 .diagnostic-son { margin-top: .5rem; }
+
+/* ============================================================================
+   PROTOTYPE DA — Direction 1 « Manuscrit contemporain » (24 déc. 2026)
+   Réversible : ce bloc + les tokens :root ci-dessus sont tout le prototype.
+   Retour arrière : git checkout 6409b1e -- app/style.css app/index.html app/app.js
+   (ou appliquer da-prototype.patch à l'envers). Polices embarquées le
+   24 déc. 2026 (3e passe DA, woff2 locaux précachés, voir @font-face en tête
+   de fichier) ; repli Georgia / Noto Naskh si un fichier manque. DA finale
+   toujours STOP Sa : rien n'est publié.
+   Règles : or = filets/arcs seulement, jamais de texte ; arabe en Amiri
+   >= 24 px, Noto Naskh en dessous ; rayons 6 px ; aucun flou, aucune ombre
+   de carte ; un seul geste signature (l'arc), mouvement réduit au minimum.
+   ========================================================================== */
+
+/* --- Typographie : une voix latine (serif) face au naskh --- */
+body { font-size: 16.5px; }
+h1 { font-weight: 650; letter-spacing: 0; }
+h2 { font-weight: 650; letter-spacing: 0; }
+.surtitre { font-size: 11px; font-stretch: normal; letter-spacing: .16em; color: var(--or-texte); }
+.marque-nom { font-weight: 700; }
+.marque-ar { font-family: var(--arabe-petit); }
+.ar { font-family: var(--arabe); font-size: calc(28px * var(--ar)); }
+.ar.petit { font-family: var(--arabe-petit); font-size: calc(20px * var(--ar)); }
+[lang="ar"], textarea { font-family: var(--arabe-petit); }
+.ar.grand, .ar.geant, .ar.titre-ar, .choix button.ar, .tuiles button, .reponse button { font-family: var(--arabe); }
+.indicateur strong, .hero-n, .grand-chiffre, .chiffre strong, .compteur, .rond { font-variant-numeric: tabular-nums; }
+
+/* --- En-tête : double filet d'or, comme une page de livre --- */
+.entete { border-bottom: var(--filet-double); padding-bottom: 10px; }
+main { padding-top: 18px; }
+
+/* --- Navigation : opaque, sans flou, rayon 10 --- */
+.menu { background: var(--surface); border-radius: 10px; backdrop-filter: none; -webkit-backdrop-filter: none;
+  box-shadow: 0 10px 28px rgba(18, 59, 58, .14); }
+.menu .curseur { border-radius: 6px; }
+.menu a { min-height: 54px; }
+.menu a:hover { color: var(--encre); }
+.menu a[aria-current="page"]:hover { color: var(--sur-encre); }
+
+/* --- Mouvement : plus de cascade d'entrée ni de rebonds décoratifs --- */
+main.entree > * { animation: none; }
+button:active:not(:disabled), .bouton:active { transform: none; }
+.retour { animation: none; }
+button.juste, button.relie, .reponse button { animation: none; }
+.noeud.courant .rond { animation: none; }
+.tuile-lettre:hover, .royaumes button:hover .chateau, .etape-lien:hover .rond, .jour-semaine:hover .jour-rond { transform: none; }
+
+/* --- États : focus, hover, disabled, sélection --- */
+button, .bouton { border-radius: 6px; }
+button:hover:not(:disabled), .bouton:hover { box-shadow: inset 0 0 0 1.5px var(--encre); }
+button.principal:hover:not(:disabled), .bouton.principal:hover { background: var(--lapis); box-shadow: none; }
+button:disabled { opacity: .45; cursor: not-allowed; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible,
+textarea:focus-visible, summary:focus-visible, .ecoutable:focus-visible, .decouverte:focus-visible {
+  outline: 2.5px solid var(--lapis); outline-offset: 3px; }
+button.choisi { box-shadow: inset 0 0 0 1.5px var(--encre); background: var(--surface); }
+.son.indisponible { border-radius: 6px; border: 1px dashed var(--or-texte); box-shadow: none; color: var(--encre-2); }
+.lien-ligne:hover > .icone:last-child { transform: none; }
+.lien-ligne:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+
+/* --- Accueil : salut serif, indicateurs en filets, héro sans carte vitrée --- */
+.salut h1 { font-size: 40px; line-height: 1.05; margin: 7px 0 14px; }
+.indicateurs { border-top: var(--filet-double); margin-top: 14px; }
+.indicateur strong { font-size: 30px; font-weight: 650; letter-spacing: 0; }
+.indicateur:hover strong { color: var(--lapis); }
+.hero { border-radius: 6px; box-shadow: 0 2px 0 color-mix(in srgb, var(--or) 30%, transparent); }
+.hero-n { font-size: 52px; font-weight: 650; letter-spacing: 0; color: var(--or-texte); }
+.hero-nom { font-weight: 650; }
+.hero-nom small { font-stretch: normal; }
+.hero-carte { margin: 0; border-radius: 0; border: none; border-top: 1px solid var(--trait);
+  background: var(--surface); backdrop-filter: none; -webkit-backdrop-filter: none; padding: 16px 20px 18px; }
+.hero-carte h2 { font-size: 27px; font-weight: 650; }
+.hero-meta .ar { color: var(--lapis); }
+.bloc, .carte-mot, .carte-revision, .reprendre, .verif, .tuile-lettre, .vignette-album { border-radius: 6px; box-shadow: none; }
+.bandeau, .encadre, .mention { border-radius: 6px; }
+.mention { border-radius: 999px; } /* seule pilule conservée : étiquette courte */
+
+/* --- Séance : consigne serif, choix nets, retour sans bascule 3D --- */
+.etape { font-stretch: normal; color: var(--lapis); }
+.consigne { font-weight: 650; font-size: 27px; line-height: 1.18; text-align: start; }
+.choix button { border-radius: 6px; min-height: 64px; background: var(--surface); }
+.choix button:hover:not(:disabled) { box-shadow: inset 0 0 0 1.5px var(--encre); }
+button.juste, button.juste:disabled { box-shadow: inset 0 0 0 1.5px var(--vert); }
+button.faux, button.faux:disabled { box-shadow: inset 0 0 0 1.5px var(--brique); }
+.retour { border-radius: 6px; }
+.retour.juste { border: 1px solid color-mix(in srgb, var(--vert) 40%, transparent); }
+.retour.faux { border: 1px solid color-mix(in srgb, var(--brique) 40%, transparent); }
+.retour strong { font-weight: 650; }
+.formes > div { background: var(--surface); border: 1px solid var(--trait); border-radius: 6px; }
+.bulle, .bulle.droite { border-radius: 6px; }
+body[data-theme] { --couleur-ar: var(--encre); } /* une seule couleur de référence pour l'arabe */
+body[data-theme="grammaire"] .lecon { border-radius: 6px; box-shadow: inset 3px 0 0 var(--or); }
+body[data-theme="lecture"] .ar.titre-ar, body[data-theme="expression"] .ar.titre-ar { color: var(--lapis); }
+body[data-theme="lecture"] .progression > span, body[data-theme="expression"] .progression > span { background: var(--lapis); }
+
+/* --- Fiche de lettre : l'arc signature encadre la lettre --- */
+.fiche-lettre .ar.grand.geant {
+  display: grid; place-items: center; flex: none;
+  width: 128px; min-height: 148px; padding: 10px 6px 16px;
+  font-size: calc(88px * var(--ar)); line-height: 1.35; color: var(--lapis);
+  background: var(--surface); border: 1px solid var(--or); border-radius: var(--arc);
+  box-shadow: inset 0 0 0 4px var(--fond), inset 0 0 0 5px color-mix(in srgb, var(--or) 55%, transparent);
+}
+.fiche-lettre .ligne { align-items: stretch; gap: 20px; }
+.fiche-lettre .ligne strong { font: 650 24px/1.15 var(--serif); }
+.case-son { border-radius: 6px; background: var(--surface); }
+.case-son:hover:not(:disabled) { box-shadow: inset 0 0 0 1.5px var(--encre); }
+.segments { border-radius: 6px; background: var(--creux); }
+.segments button { border-radius: 4px; }
+.detail-icone { border-radius: 6px; }
+canvas.trace { border-radius: 6px; background: var(--surface); }
+.certificat-cadre { border-radius: 6px; box-shadow: none; border: var(--filet-double); }
+.certificat-annonce { background: var(--surface); border: var(--filet-double); }
+.dialogue { border-radius: 6px; }
+.dialogue::backdrop { backdrop-filter: none; -webkit-backdrop-filter: none; }
+
+/* --- Responsive --- */
+@media (min-width: 700px) {
+  h1 { font-size: 44px; }
+  .salut h1 { font-size: 46px; }
+  .hero-n { font-size: 60px; }
+  .hero-carte { margin: 0; }
+  .fiche-lettre .ar.grand.geant { width: 148px; min-height: 168px; font-size: calc(96px * var(--ar)); }
+}
+@media (max-width: 430px) {
+  .fiche-lettre .ligne { gap: 14px; }
+  .fiche-lettre .ar.grand.geant { width: 112px; min-height: 132px; font-size: calc(76px * var(--ar)); }
+  .consigne { font-size: 24px; }
+}
+@media (max-width: 360px) {
+  h1, .salut h1 { font-size: 34px; }
+  .hero-carte h2 { font-size: 23px; }
+  .fiche-lettre .ar.grand.geant { width: 96px; min-height: 118px; font-size: calc(64px * var(--ar)); }
+  .menu a { font-size: 10.5px; }
+}
+@media (max-height: 800px) { .salut h1 { font-size: 34px; } .hero-carte h2 { font-size: 23px; } }

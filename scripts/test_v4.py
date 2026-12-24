@@ -206,7 +206,9 @@ for sid, ctrl, atteinte, attendu in F3:
     print('%s %s · F3 (%s, contrôle complet sur copie) → %s' % ('ok ' if ok else 'ÉCHEC', sid, ctrl, next((l.strip() for l in sortie.splitlines() if l.strip().startswith(sid)), 'aucun refus')))
 # Admis : choix qui ne diffèrent que par la lettre ciblée (حَالٌ / خَالٌ), copie d'un modèle affiché, lettres nommées dans la consigne
 sortie = complet('A-004', lambda s: None)
-ok = 'G1b' not in sortie and 'problemes: aucun' in sortie
+# Seuls refus admis : les 2 sons ة/ى à enregistrer (revérification du 24 décembre 2026), nommés par la couverture.
+problemes = [l.strip() for l in sortie.splitlines() if l.strip().startswith('sons : cible sans fichier son')]
+ok = 'G1b' not in sortie and len(problemes) == 2 and all(('مَرْبُوطَة' in l or 'مَقْصُورَة' in l) for l in problemes)
 echecs += not ok
 print('%s A-004 · G1b (choix ne différant que par la lettre ciblée admis) → %s' % ('ok ' if ok else 'ÉCHEC', 'aucun refus' if ok else sortie[-300:]))
 print('\n%d échec%s' % (echecs, 's' if echecs > 1 else ''))

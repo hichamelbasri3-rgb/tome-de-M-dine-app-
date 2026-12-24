@@ -55,7 +55,11 @@ with tempfile.TemporaryDirectory() as t:
         finally:
             sons.cibles = garde
 
-    cas('copie intacte : couverture complète', sons.couverture() == [])
+    # ة et ى (noms en deux mots) sont des cibles depuis la revérification du 24 décembre 2026 :
+    # leurs 2 fichiers restent à enregistrer, la couverture doit les nommer, et rien d'autre.
+    manquants = sons.couverture()
+    cas('copie intacte : couverture complète sauf ة et ى à enregistrer',
+        len(manquants) == 2 and any('مَرْبُوطَة' in x for x in manquants) and any('مَقْصُورَة' in x for x in manquants))
     cas('copie intacte : verifier vert sur L01.nom, L02.a, L02.aa', verifier_sur({'L01.nom', 'L02.a', 'L02.aa'}))
     remettre()
     fichier('L02.nom').unlink()

@@ -297,15 +297,46 @@ const DATE = /^\d{4}-\d{2}-\d{2}$/;
 const dateValide = (d) => typeof d === 'string' && DATE.test(d) && !Number.isNaN(Date.parse(d + 'T12:00:00Z')) && new Date(d + 'T12:00:00Z').toISOString().startsWith(d);
 const objet = (x) => x !== null && typeof x === 'object' && !Array.isArray(x);
 const entier = (x, min = 0, max = 1e7) => Number.isInteger(x) && x >= min && x <= max;
+const chaine = (x, max = 200) => typeof x === 'string' && x.length <= max;
+// Réglages : seules les valeurs que l'interface sait produire sont acceptées (listes blanches des Réglages).
+// Une valeur importée ou corrompue hors liste est remplacée par le défaut, jamais propagée : un « depart »
+// illisible gelait le planificateur, un « minParJour » à 0 le faisait planter dès l'accueil (revérification A2).
+const REGLES_REGLAGES = {
+  minParJour: [15, 30, 45, 60], vitesseVoix: [0.6, 0.8, 1], tailleAr: [1, 1.15, 1.3, 1.5],
+  nouveauxMax: [5, 10, 15, 20], revisionsMax: [30, 60, 100, 200], rappelAvance: [0, 10, 30], absenceJours: [2, 3, 5, 7],
+  mode: ['auto', 'clair', 'sombre'], voyelles: ['paliers', 'toujours'], delais: ['essai', 'valides'],
+  parcours: ['fractionne', 'standard', 'approfondi', 'libre'],
+};
+const BOOLEENS_REGLAGES = ['translit', 'arabeDabord', 'translitQuiz', 'lectureAuto', 'absenceNotif'];
+const reglageValide = (cle, v) => {
+  if (cle in REGLES_REGLAGES) return REGLES_REGLAGES[cle].includes(v);
+  if (BOOLEENS_REGLAGES.includes(cle)) return typeof v === 'boolean';
+  if (cle === 'depart') return dateValide(v);
+  if (cle === 'rappelHeure') return typeof v === 'string' && /^([01]\d|2[0-3]):[0-5]\d$/.test(v);
+  if (cle === 'rappelTitre') return chaine(v, 80) && !!v.trim();
+  if (cle === 'voix') return chaine(v, 100);
+  if (cle === 'jours') return v === null || (Array.isArray(v) && v.length <= 7 && v.every((j) => entier(j, 0, 6)));
+  if (cle === 'joursParSemaine') return entier(v, 1, 7);
+  return false; // clé inconnue : jamais propagée
+};
+export function normaliserReglages(reglages, defauts = {}) {
+  const r = { ...defauts };
+  if (objet(reglages)) for (const [cle, v] of Object.entries(reglages)) if (reglageValide(cle, v)) r[cle] = cle === 'jours' && Array.isArray(v) ? [...new Set(v)] : v;
+  return r;
+}
+const CLES_DANGEREUSES = ['__proto__', 'constructor', 'prototype'];
+const clesSaines = (x) => !objet(x) || Object.keys(x).every((k) => k.length <= 200 && !CLES_DANGEREUSES.includes(k));
 export function validerSauvegarde(d) {
   const err = [];
   if (!objet(d)) return { ok: false, erreurs: ["Ce fichier n'est pas une sauvegarde de MADINA."] };
   if (d.version !== 1) err.push(`version de sauvegarde inconnue (${JSON.stringify(d.version)})`);
   if (d.profil !== null && d.profil !== undefined) {
     if (!objet(d.profil)) err.push('profil illisible');
-    else if (typeof d.profil.pseudo !== 'string' || d.profil.pseudo.length > 40) err.push('pseudo illisible');
+    else if (!chaine(d.profil.pseudo, 40) || !d.profil.pseudo.trim()) err.push('pseudo illisible');
+    else if (['prenom', 'nom'].some((k) => d.profil[k] !== undefined && !chaine(d.profil[k], 60))) err.push('nom du profil illisible');
+    else if (d.profil.cree !== undefined && !dateValide(d.profil.cree)) err.push('date de création du profil illisible');
   }
-  if (d.reglages !== undefined && !objet(d.reglages)) err.push('réglages illisibles');
+  if (d.reglages !== undefined && (!objet(d.reglages) || !Object.entries(d.reglages).every(([cle, v]) => reglageValide(cle, v)))) err.push('réglages illisibles');
   if (!objet(d.seances)) err.push('liste des séances illisible');
   else {
     const ids = Object.keys(d.seances);
@@ -340,9 +371,22 @@ export function validerSauvegarde(d) {
   const compteurs = (x, libelle) => { if (x !== undefined && (!objet(x) || !Object.values(x).every((n) => entier(n)))) err.push(libelle); };
   compteurs(d.erreurs, 'erreurs illisibles');
   compteurs(d.introduits, 'compteur de mots nouveaux illisible');
-  if (d.epreuves !== undefined && (!objet(d.epreuves) || !Object.values(d.epreuves).every((t) => objet(t) && dateValide(t.date) && typeof t.verdict === 'string'))) err.push('résultats d’épreuves illisibles');
-  if (d.tests !== undefined && (!objet(d.tests) || !Object.values(d.tests).every((t) => objet(t) && typeof t.pct === 'number' && dateValide(t.date)))) err.push('résultats de tests illisibles');
-  if (d.competences !== undefined && (!objet(d.competences) || !Object.values(d.competences).every((c) => objet(c) && entier(c.ko) && entier(c.ok) && Array.isArray(c.items)))) err.push('compétences illisibles');
+  // Épreuves : format réel écrit par lancerEpreuve ({ date, dernier: { date, verdict }, passations, … })
+  // et ancien format plat ({ date, verdict }) acceptés ; sans cela, toute sauvegarde exportée après
+  // l'épreuve était refusée au réimport (revérification A1).
+  const unePassation = (x) => objet(x) && dateValide(x.date) && chaine(x.verdict, 40) && !!x.verdict;
+  if (d.epreuves !== undefined && (!objet(d.epreuves) || !clesSaines(d.epreuves) || !Object.values(d.epreuves).every((t) => objet(t) && dateValide(t.date)
+    && (chaine(t.verdict, 40) && !!t.verdict || unePassation(t.dernier))
+    && (t.passations === undefined || (Array.isArray(t.passations) && t.passations.length <= 100 && t.passations.every(unePassation)))
+    && ['premierValide', 'dernierValide'].every((k) => t[k] === undefined || t[k] === null || dateValide(t[k]))))) err.push('résultats d’épreuves illisibles');
+  if (d.tests !== undefined && (!objet(d.tests) || !clesSaines(d.tests) || !Object.values(d.tests).every((t) => objet(t) && typeof t.pct === 'number' && t.pct >= 0 && t.pct <= 100 && dateValide(t.date)
+    && (t.meilleur === undefined || (typeof t.meilleur === 'number' && t.meilleur >= 0 && t.meilleur <= 100))
+    && (t.parType === undefined || (objet(t.parType) && Object.values(t.parType).every((v) => objet(v) && entier(v.justes) && entier(v.total))))
+    && ['reussiLe', 'definitifLe'].every((k) => t[k] === undefined || t[k] === null || dateValide(t[k]))))) err.push('résultats de tests illisibles');
+  if (d.competences !== undefined && (!objet(d.competences) || !clesSaines(d.competences) || !Object.values(d.competences).every((c) => objet(c) && entier(c.ko) && entier(c.ok)
+    && Array.isArray(c.items) && c.items.length <= 10000 && c.items.every((i) => chaine(i))
+    && (c.libelle === undefined || chaine(c.libelle, 300)) && (c.seance === undefined || /^[A-Z]-\d{3}$/.test(c.seance))
+    && ['dernierKo', 'dernierOk'].every((k) => c[k] === undefined || dateValide(c[k]))))) err.push('compétences illisibles');
   if (d.historique !== undefined && (!objet(d.historique) || !Object.values(d.historique).every((x) => objet(x) && dateValide(x.p) && dateValide(x.d) && entier(x.n)))) err.push('historique des réponses illisible');
   if (d.revues !== undefined && (!objet(d.revues) || !Object.entries(d.revues).every(([k, n]) => dateValide(k) && entier(n)))) err.push('compteur de révisions illisible');
   if (d.choixDelais !== undefined && d.choixDelais !== null && !(objet(d.choixDelais) && ['essai', 'valides'].includes(d.choixDelais.choix) && dateValide(d.choixDelais.date))) err.push('choix des délais illisible');
@@ -354,7 +398,16 @@ export function validerSauvegarde(d) {
       : Object.entries(v).every(([m, x]) => MODALITES.includes(m) && uneRaison(x))));
     if (!ok) err.push('raisons des difficultés illisibles');
   }
-  if (d.ecoutes !== undefined && (!objet(d.ecoutes) || !Object.values(d.ecoutes).every((x) => objet(x)))) err.push('écoutes à vérifier illisibles');
+  if (d.ecoutes !== undefined && (!objet(d.ecoutes) || !clesSaines(d.ecoutes) || !Object.values(d.ecoutes).every((x) => objet(x) && chaine(x.audio) && /^[A-Z]-\d{3}$/.test(x.seance || '')
+    && (x.date === undefined || dateValide(x.date)) && (x.raison === undefined || chaine(x.raison, 40))))) err.push('écoutes à vérifier illisibles');
+  // Tentatives en cours et compteurs : formes minimales, pour qu'une reprise ne plante pas l'écran.
+  const uneTentative = (x) => x === undefined || x === null || (objet(x) && chaine(x.id, 40) && !!x.id
+    && (x.vus === undefined || (Array.isArray(x.vus) && x.vus.every((i) => chaine(i))))
+    && (x.reponses === undefined || objet(x.reponses)) && (x.date === undefined || dateValide(x.date)));
+  if (!uneTentative(d.enCours) || !uneTentative(d.enCoursEpreuve)) err.push('tentative en cours illisible');
+  if (d.meilleureSerie !== undefined && !entier(d.meilleureSerie)) err.push('meilleure série illisible');
+  if (d.migreLe !== undefined && d.migreLe !== null && !dateValide(d.migreLe)) err.push('date de migration illisible');
+  for (const k of ['cartes', 'erreurs', 'introduits', 'raisons', 'historique']) if (d[k] !== undefined && !clesSaines(d[k])) err.push(`clés illisibles (${k})`);
   for (const k of ['dernierExport', 'rappelExport']) if (d[k] !== undefined && d[k] !== null && !dateValide(d[k])) err.push(`date « ${k} » illisible`);
   const jours = Array.isArray(d.jours) ? [...d.jours].sort() : [];
   return { ok: !err.length, erreurs: err, resume: { pseudo: d.profil?.pseudo ?? null, seances: objet(d.seances) ? Object.keys(d.seances).length : 0, cartes: objet(d.cartes) ? Object.keys(d.cartes).length : 0, jours: jours.length, dernier: jours.at(-1) ?? null } };
@@ -371,9 +424,11 @@ export const joursParDefaut = (n) => [1, 2, 3, 4, 5, 6, 0].slice(0, Math.max(1, 
 // Renvoie [{ date, seances: [indices] }], un élément par jour d'étude.
 export function planifier(n, jours, depuis, minParJour) {
   const plan = [], cap = minParJour / 30;
-  if (n <= 0 || !jours.length || cap <= 0) return plan;
-  let pos = 0, date = depuis;
-  while (pos < n - 1e-9) {
+  const joursOk = Array.isArray(jours) ? [...new Set(jours.filter((j) => entier(j, 0, 6)))] : [];
+  if (!(n > 0) || !joursOk.length || !(cap > 0) || !Number.isFinite(cap) || !dateValide(depuis)) return plan;
+  jours = joursOk;
+  let pos = 0, date = depuis, garde = 0;
+  while (pos < n - 1e-9 && garde++ < 36600) { // borne : jamais de boucle infinie, quelles que soient les données
     if (jours.includes(jourSemaine(date))) {
       const fin = Math.min(n, pos + cap), seances = [];
       for (let i = Math.floor(pos + 1e-9); i < fin - 1e-9; i++) seances.push(i);
@@ -386,7 +441,8 @@ export function planifier(n, jours, depuis, minParJour) {
 }
 // Date de fin prévue : dernier jour du calendrier.
 export function dateFin(restantes, minParJour, jours, depuis) {
-  return restantes > 0 ? planifier(restantes, jours, depuis, minParJour).at(-1).date : depuis;
+  const plan = restantes > 0 ? planifier(restantes, jours, depuis, minParJour) : [];
+  return plan.at(-1)?.date || (dateValide(depuis) ? depuis : aujourdhui());
 }
 // Série : nombre de jours d'étude d'affilée, en comptant seulement les jours choisis.
 // Les jours de repos ne la cassent pas. Un jour choisi manqué est pardonné si l'on a étudié
